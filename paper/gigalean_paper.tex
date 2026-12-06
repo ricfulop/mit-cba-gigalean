@@ -1,0 +1,208 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\makeatletter
+\g@addto@macro{\UrlBreaks}{\do\/\do-\do\_\do.}
+\makeatother
+
+\title{\textbf{The MIT CBA GigaLean Repository:}\\
+Continuous Auto-Classified Indexing, Real-Time Agent Access,\\
+and RLM--CLM Inference over 400,000+ Formal Proofs}
+\author{Ric Fulop\\
+Center for Bits and Atoms, Massachusetts Institute of Technology\\
+\texttt{ricfulop@mit.edu}}
+\date{December 6, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The public formal-mathematics ecosystem has expanded rapidly from monolithic human-curated libraries into hundreds of thousands of AI-authored and community Lean~4 modules distributed across dozens of repositories. At this scale, naive repository cloning incurs multi-gigabyte storage and network overhead, GitHub REST API tree queries silently truncate past 100{,}000 objects, and frontier reasoning models suffer severe context rot and excessive token cost when attempting brute-force ingestion. We introduce the \textbf{MIT CBA GigaLean Repository}, a continually auto-updated, auto-classified, agent-searchable megarepo and three-layer inference substrate linking \textbf{77} repositories spanning \textbf{404{,}191} verified formal proof files (\textbf{393{,}344} Lean~4 \texttt{.lean} files plus \textbf{10{,}847} Isabelle/HOL, Rocq, and Metamath reference modules), \textbf{24{,}476} distinct formalized research papers, \textbf{1{,}043} Isabelle AFP entries, and MIT CBA's own \textbf{276}-file Lean~4 null-cone quantum gravity suite. Using blobless partial git clones, deterministic zero-mtime gzip sharding, and multi-signal 22-domain autoclassification, GigaLean compresses \textbf{4.84\,GiB} of Lean~4 upstream git history (\textbf{17.65\,GiB} across all 77 repositories) into a \textbf{6.65\,MiB} (\textbf{6.98\,MB}) search index ($745.3\times$ compression over Lean~4 sources and $2{,}716.6\times$ overall) while eliminating silent truncation. Over all 404{,}191 indexed modules, a local SQLite FTS5 layer answers 50 diverse agent queries at \textbf{2.82\,ms} median (\textbf{6.69\,ms} p95) latency, and an index-first \texttt{GigaLeanRLMEnv} REPL slices declarations without proof bodies ($3.73\times$ aggregate character reduction across six live physics and \texttt{PaperLib} files) for Recursive Language Model (RLM) inference backed by a Continual Language Model (CLM) retraction store.
+\end{abstract}
+
+\section{Introduction}
+Formal verification in Lean~4 has crossed a structural threshold. Whereas formal mathematics was previously concentrated in a handful of curated repositories such as \texttt{mathlib4}~\citep{mathlib4}, autonomous formalization pipelines have recently released hundreds of thousands of kernel-checked modules across period archives, downstream AI-maintained libraries, and open-conjecture suites~\citep{formalpapers,tauceti}. For autonomous theorem-proving agents, physics researchers, and coding assistants, this fragmentation creates three immediate operational bottlenecks:
+\begin{enumerate}
+    \item \textbf{Discovery fragmentation and silent API truncation.} Giant repositories such as \nolinkurl{google-deepmind/formal-papers} (84{,}024 \texttt{.lean} files), \nolinkurl{TauCetiProject/TauCeti} (61{,}046 \texttt{.lean} files), and recent annual paper archives (22k--40k files per year) exceed GitHub's 100{,}000-node recursive REST tree limit, silently hiding modules from naive API crawlers.
+    \item \textbf{Storage and synchronization overhead.} Mirroring and grepping across all 77 linked repositories requires up to 17.65\,GiB of upstream git history (or 4.84\,GiB for the 73 Lean~4 repositories alone), prohibiting rapid zero-install lookup by lightweight agents.
+    \item \textbf{Inference cost under brute-force context ingestion.} Feeding raw theorem corpora directly into transformer prompts causes context rot~\citep{zhang2025rlm}, while naive Recursive Language Model (RLM) graph traversal without heuristic pre-narrowing consumes 50k--721k tokens per query~\citep{volpini2026rlmonkg,zhang2026rlmcg}.
+\end{enumerate}
+
+The \textbf{MIT CBA GigaLean Repository} resolves these constraints by separating \emph{continuous untruncated indexing} (Layer~1), \emph{index-first RLM REPL slicing} (Layer~2), and \emph{SHA-pinned CLM persistence with retraction cascades} (Layer~3). The repository serves both humans---via auto-classified Markdown directories and a zero-backend browser-gzip search portal---and autonomous agents---via machine-readable \texttt{llms.txt}, JSON endpoints, sub-10\,ms SQLite FTS5 search, and a self-hostable MIT CBA Forgejo deployment.
+
+\section{Corpus Landscape and Empirical Audit}
+Table~\ref{tab:tiers} summarizes the live, untruncated inventory captured on December 6, 2026 across all 77 linked repositories (\texttt{0} truncated repositories). Unlike static snapshots, GigaLean automatically discovers new \nolinkurl{google-deepmind/formal-papers-*} period repositories and MIT CBA Lean repositories on every six-hour sync cycle.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Architectural Tier} & \textbf{Repos} & \textbf{Formal Files} & \textbf{Shard Index} & \textbf{Upstream Git} \\
+\midrule
+MIT CBA Original (\texttt{fuzzy-null-cone-gravity}) & 1 & 276 & 0.01\,MB & 572.2\,MB \\
+Core Foundations (\texttt{PaperLib}, \texttt{TauCeti}, \texttt{mathlib4}) & 9 & 174{,}687 & 2.30\,MB & 3{,}644.7\,MB \\
+Formalized Papers (42 periods, \texttt{AreaLaw2D}) & 43 & 205{,}081 & 3.61\,MB & 405.7\,MB \\
+Conjectures \& Blueprints (\texttt{physlib}, \texttt{FLT}) & 13 & 12{,}792 & 0.16\,MB & 311.7\,MB \\
+AI Provers \& Toolchains (\texttt{DeepSeek}, \texttt{LeanDojo}, \texttt{Seed}) & 8 & 545 & 0.01\,MB & 28.5\,MB \\
+Cross-Assistant (Isabelle AFP, Rocq, Metamath) & 3 & 10{,}810 & 0.17\,MB & 13{,}114.2\,MB \\
+\midrule
+\textbf{Lean~4 Subtotal (\texttt{.lean} files)} & \textbf{73} & \textbf{393{,}344} & \textemdash & \textbf{4.84\,GiB} \\
+\textbf{Grand Total (excl.\ \texttt{papers.jsonl.gz})} & \textbf{77} & \textbf{404{,}191} & \textbf{6.25\,MB} & \textbf{17.65\,GiB} \\
+\bottomrule
+\end{tabular}
+\caption{Live corpus distribution across all 77 linked repositories audited on December 6, 2026 (\texttt{18:29:00 UTC}). Including the 0.72\,MB deduplicated \texttt{papers.jsonl.gz} catalog yields a total compressed index of 6.98\,MB (6.65\,MiB). Across all 77 repositories, the crawler indexed 696{,}928 total files of any extension with zero tree truncation.}
+\label{tab:tiers}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=5.5in]{figs/fig2_corpus_scale.pdf}
+\caption{(\textbf{a}) Top auto-classified domains across all 404{,}191 formal proof files; 54.7\% (221{,}141 files) map cleanly via package namespace (41.9\%) or domain token inference (12.8\%), while 45.3\% remain grouped as multi-domain arXiv/journal papers pending import-graph inspection. (\textbf{b}) Log-scale storage comparison: GigaLean's 6.65\,MiB shard index and 8.02\,MiB repository checkout sit $745.3\times$ below the 4.84\,GiB Lean~4 upstream history and $2{,}716.6\times$ below all 77 upstream repositories (17.65\,GiB, dominated by \nolinkurl{metamath/set.mm}'s 12.06\,GiB git history).}
+\label{fig:scale}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=5.5in]{figs/fig3_papers_timeline.pdf}
+\caption{Annual distribution of standalone formalized papers (\textbf{a}) and corresponding \texttt{.lean} modules (\textbf{b}) across \texttt{formal-papers-2004} through \texttt{2026} (plus 15 pre-2000 archival repositories with 0 modules at baseline). Output jumps $3.8\times$ between 2020 (690 papers) and 2021 (2{,}631 papers), reaching 4{,}751 papers and 40{,}124 \texttt{.lean} files in 2026 alone.}
+\label{fig:timeline}
+\end{figure}
+
+As shown in Fig.~\ref{fig:scale}a, the largest individually classified domains outside general multi-domain arXiv archives are \emph{Analysis \& PDEs} (36{,}138 files), \emph{Algebra, Rings, Groups \& Fields} (33{,}793 files), and \emph{Geometry \& Topology} (25{,}678 files), followed by \emph{Computer Science, Complexity \& Verification} (18{,}037 files), \emph{Number Theory} (17{,}984 files), \emph{Probability \& Statistics} (17{,}171 files), \emph{Combinatorics \& Graph Theory} (16{,}729 files), and \emph{Linear Algebra \& Representation Theory} (13{,}476 files), with \emph{Theoretical Physics \& Quantum Gravity} spanning 3{,}663 files across 28 repositories (including MIT CBA's 276 Lean~4 files in \nolinkurl{ricfulop/fuzzy-null-cone-gravity} and 1{,}746 in \texttt{physlib}). Concurrently, \nolinkurl{google-deepmind/formal-papers} tracks \textbf{588} \texttt{PaperLib} files declaring unproved \texttt{@[megatheorem]} private axioms alongside \textbf{701} files tagged \nolinkurl{@[megatheorem_corollary]}. Fig.~\ref{fig:timeline} highlights the structural inflection across the 42 period archives totaling \textbf{24{,}476} standalone paper entries (\textbf{24{,}223} in \nolinkurl{formal-papers-*}, \textbf{1} in \nolinkurl{AxiomMath/AreaLaw2D}, and \textbf{252} paper and exploratory sub-entries in \nolinkurl{ricfulop/fuzzy-null-cone-gravity}), complemented by \textbf{1{,}043} Isabelle AFP entries~\citep{afp}.
+
+\section{Three-Layer Architecture (GigaLean + RLM + CLM)}
+Fig.~\ref{fig:arch} illustrates GigaLean's three-layer separation between metadata indexing, symbolic RLM exploration, and verified persistent memory.
+
+\begin{figure}[t]
+\centering
+\includegraphics{figs/fig1_architecture.pdf}
+\caption{Three-layer MIT CBA GigaLean architecture. \textbf{Layer~1} checks branch heads via \texttt{git ls-remote}, refreshes modified repositories using blobless partial clones, and emits deterministic \texttt{.jsonl.gz} shards and SQLite FTS5 indexes. \textbf{Layer~2} mounts \texttt{GigaLeanRLMEnv} as a Python REPL for Recursive Language Models, retrieving candidate modules in $<4$\,ms and slicing declarations ($2.4\times$--$5.5\times$ smaller) before recursive \texttt{sub-LM} calls or Lean kernel verification. \textbf{Layer~3} registers verified lemmas in \texttt{CLMVerifiedStore} pinned to exact commit SHAs so upstream shifts or \texttt{@[megatheorem]} changes trigger clean retraction cascades.}
+\label{fig:arch}
+\end{figure}
+
+\subsection{Layer 1: Untruncated Crawler, Sharding, and Autoclassification}
+To bypass REST API truncation completely without downloading gigabytes of source blobs, the crawler resolves each repository's default branch tip SHA using \texttt{git ls-remote} (zero GitHub REST quota). When the tip SHA matches the cached catalog and all on-disk shard files are present, cloning is skipped entirely. When a repository updates, GigaLean executes a single-branch blobless partial clone (\texttt{git clone -{}-filter=blob:none -{}-no-checkout -{}-depth=1}) followed by \texttt{git ls-tree -r -{}-name-only HEAD}, downloading only git tree objects ($\approx 2.86$\,MB for 61{,}046 files in \texttt{TauCeti} and $\approx 3.64$\,MB for 68{,}635 total paths in \nolinkurl{formal-papers-2026}).
+
+Each formal file is classified into one of 22 canonical domains by a three-stage deterministic pipeline:
+\begin{enumerate}
+    \item \textbf{Namespace mapping} ($169{,}395$ files, 41.9\%): exact package prefixes such as \texttt{PaperLib/<Area>}, \texttt{TauCeti/<Area>}, \texttt{Mathlib/<Area>}, \texttt{Physlib/<Area>}, and MIT CBA paths under \nolinkurl{ricfulop/fuzzy-null-cone-gravity}.
+    \item \textbf{Identifier and token inference} ($51{,}746$ files, 12.8\%): camelCase and snake\_case tokenization across arXiv, journal, and Isabelle AFP module names matched against curated mathematical and CS vocabularies.
+    \item \textbf{Repository prior fallback} ($183{,}050$ files, 45.3\%): multi-domain paper files lacking descriptive path tokens (e.g., \texttt{Section1.lean}), which retain their extracted \texttt{arXiv:<id>} or \texttt{journal:<id>} paper key.
+\end{enumerate}
+Records are sorted lexicographically and written per repository into \nolinkurl{index/repos/<owner>__<repo>.jsonl.gz} with \texttt{mtime=0} so unchanged repositories remain byte-identical across automated six-hourly CI commits. Dual workflow definitions (\nolinkurl{.forgejo/workflows/sync.yml} and \nolinkurl{.github/workflows/sync.yml}) support self-hosted CBA Forgejo and GitHub identically, and \nolinkurl{scripts/setup_forgejo_mirrors.py} provisions optional LAN pull-mirrors of all 73 Lean~4 repositories (4.84\,GiB).
+
+\subsection{Layer 2: Index-First RLM REPL Environment}
+Recursive Language Models~\citep{zhang2025rlm,zhang2026rlmcg} treat external corpora as programmable REPL state rather than long context prompts. However, empirical studies of knowledge-graph RLMs demonstrate that unguided recursive LLM traversal spends $\sim 50$\,k tokens and 2--5\,min per query where single-hop indexed lookup suffices, whereas LLM recursion shines when evidence is structurally scattered across 6--10+ documents~\citep{volpini2026rlmonkg}.
+
+To capture both regimes, \nolinkurl{gigalean/rlm_env.py} exposes \texttt{GigaLeanRLMEnv}:
+\begin{itemize}
+    \item \textbf{Fast deterministic narrowing:} \texttt{env.search()}, \texttt{env.papers()}, and \nolinkurl{env.domain_slice()} narrow 404{,}191 files to top-25 candidates in milliseconds using an auto-rebuilt local SQLite FTS5 cache (\nolinkurl{.cache/gigalean.db}, 150.1\,MiB).
+    \item \textbf{Low-token declaration slicing:} \nolinkurl{env.read_decls(repo, path)} fetches the exact pinned-SHA file (preferring local Forgejo mirrors or cached blobs) and extracts \texttt{theorem}, \texttt{lemma}, \texttt{def}, \texttt{structure}, \texttt{axiom}, and \texttt{@[megatheorem]} signatures while stripping proof bodies.
+    \item \textbf{Dependency-graph walking:} \texttt{env.imports(repo, path)} resolves explicit Lean \texttt{import} statements back to upstream GigaLean repositories (\texttt{Mathlib}, \texttt{TauCeti}, \texttt{PaperLib}, \texttt{Cslib}, \texttt{Physlib}), and \texttt{env.megatheorems()} flags unproved axiom assumptions.
+\end{itemize}
+
+\subsection{Layer 3: CLM Persistence and Retraction Cascades}
+Because RLMs are stateless across tasks, \nolinkurl{gigalean/clm_bridge.py} (\texttt{CLMVerifiedStore}) persists Lean-verified cross-repository syntheses indexed by statement hash and exact upstream dependency tuples \nolinkurl{(repo, path, pinned_sha)}. When a six-hourly GigaLean sync records a SHA change in \texttt{api/changes.json}, \nolinkurl{audit_upstream_changes()} identifies affected active blocks and \nolinkurl{retract_affected()} atomically retracts downstream dependents across arbitrary \texttt{clm:*} derivation chains, guaranteeing zero surviving stale dependents.
+
+\section{Empirical Benchmarks}
+All benchmarks were executed against the full 77-repository live snapshot via \nolinkurl{scripts/benchmark_gigalean.py} (persisted in \nolinkurl{paper/benchmark_results.json}) on a single workstation. Table~\ref{tab:bench} summarizes system-level crawl, storage, and query metrics, and Fig.~\ref{fig:latency} presents the full 50-query latency distribution alongside six live \texttt{read\_decls()} traces.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Metric} & \textbf{Measured Result} & \textbf{Scope / Condition} \\
+\midrule
+Cold blobless crawl (all 77 repos) & 35.42\,s & Concurrent sync, 0 truncations \\
+Partial delta sync (75 hits, 2 clones) & 18.43\,s & Incremental SHA check + re-aggregation \\
+No-op incremental sync (77 cache hits) & 24.51\,s & 77 \texttt{ls-remote} checks + full render \\
+Local SQLite FTS5 cold build & 2.72\,s & 404{,}191 files + 25{,}519 papers/AFP \\
+Index compression vs.\ Lean~4 history & $745.3\times$ & 6.65\,MiB shards vs.\ 4.84\,GiB upstream \\
+Index compression vs.\ all 77 repos & $2{,}716.6\times$ & 6.65\,MiB shards vs.\ 17.65\,GiB upstream \\
+FTS5 search latency (all 50 queries) & 2.82\,ms (p50) / 6.69\,ms (p95) & Mean 3.17\,ms, max 7.71\,ms \\
+FTS5 latency (global, $n=20$) & 3.54\,ms (p50) / 6.69\,ms (p95) & Unfiltered over 404{,}191 files \\
+FTS5 latency (domain-scoped, $n=15$) & 3.10\,ms (p50) / 4.01\,ms (p95) & Filtered by canonical domain \\
+FTS5 paper catalog ($n=15$) & 2.04\,ms (p50) / 2.19\,ms (p95) & 25{,}519 papers and AFP entries \\
+RLM decl.\ slice reduction (6 files) & $3.73\times$ aggregate & 183{,}049 raw chars $\rightarrow$ 49{,}019 slice chars \\
+\bottomrule
+\end{tabular}
+\caption{Measured empirical performance of MIT CBA GigaLean from live runs and \nolinkurl{scripts/benchmark_gigalean.py}. Latency benchmarks were executed with a warm SQLite FTS5 connection over all 404{,}191 indexed modules.}
+\label{tab:bench}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=5.5in]{figs/fig4_query_latency.pdf}
+\caption{(\textbf{a}) Warm SQLite FTS5 query latencies across 50 real agent queries (\texttt{graviton}, \texttt{Riemann}, \texttt{Navier}, \texttt{Noetherian}, \texttt{arXiv:2601}, etc.), with black bars marking medians and vertical lines spanning the 5th--95th percentiles; every query completes below 8\,ms over all 404{,}191 files. (\textbf{b}) Character payload reduction achieved by \nolinkurl{GigaLeanRLMEnv.read_decls()} relative to full-file ingestion across three MIT CBA quantum-gravity modules and three DeepMind \texttt{PaperLib} modules ($2.4\times$--$5.5\times$ smaller per file).}
+\label{fig:latency}
+\end{figure}
+
+In the live six-file RLM trace (Fig.~\ref{fig:latency}b), fetching pinned files over HTTP and parsing Lean headers required 207--426\,ms per file uncached (or $<1$\,ms once cached or mirrored locally), reducing payload from 18{,}575 to 3{,}377 characters ($5.50\times$) on MIT CBA's \nolinkurl{bmn3_su2_su3_theorems.lean} (44 declarations) and from 46{,}498 to 9{,}286 characters ($5.01\times$) on \nolinkurl{PaperLib/Algebra/AffineMonoid/Basic.lean} (92 declarations, resolving 3 \texttt{Mathlib} imports).
+
+\section{Real-Time Agent Applications}
+GigaLean is explicitly designed for zero-friction operational deployment by coding agents, automated provers, and RLM orchestrators:
+\begin{enumerate}
+    \item \textbf{Single-fetch agent orientation (\texttt{llms.txt} \& \texttt{api/*.json}).} Any web-enabled agent fetches \texttt{llms.txt} or \texttt{api/summary.json} in one HTTP request to read exact live totals, domain slugs, and pinned commit SHAs, then downloads only the relevant per-domain \texttt{.jsonl.gz} shard instead of cloning repositories.
+    \item \textbf{Physics-to-Mathlib RLM bridging.} On MIT CBA's \nolinkurl{ricfulop/fuzzy-null-cone-gravity} (276 Lean~4 files across manuscripts~1--4 and waves~7--25), an RLM agent searches \texttt{graviton}, \texttt{ikkt}, and \texttt{kms} in $<4.4$\,ms alongside \texttt{physlib} (1{,}746 files) and \texttt{SemidefiniteCone} in \texttt{PaperLib}, inspecting theorem signatures before writing bridge lemmas.
+    \item \textbf{Automated \texttt{@[megatheorem]} auditing and upstreaming tracking.} By pairing six-hourly shard diffs with \texttt{env.megatheorems()} and \texttt{CLMVerifiedStore}, agents detect immediately when unproved \texttt{PaperLib} axioms are discharged or consolidated upstream into \texttt{TauCeti} and \texttt{mathlib4}, retiring superseded proof scaffolding cleanly.
+    \item \textbf{LAN-speed local cluster inference on CBA Forgejo.} Because all 73 Lean~4 repositories occupy only 4.84\,GiB of git history, running the Forgejo pull-mirror setup script (\nolinkurl{scripts/setup_forgejo_mirrors.py}) gives a research lab's own Forgejo instance full offline mirror redundancy with zero external API rate limits while preserving GigaLean's lightweight $\sim 8$\,MB orchestrator index.
+\end{enumerate}
+
+\section{Limitations and Roadmap}
+First, autonomous paper formalizations inside \texttt{formal-papers*} guarantee Lean kernel type-checking modulo their declared \texttt{@[megatheorem]} axioms, not semantic fidelity between informal mathematics and formalized statements~\citep{formalpapers}; agents reusing external theorems should inspect \texttt{@[megatheorem]} tags and source paper notes. Second, 45.3\% of files currently fall into the multi-domain \nolinkurl{formalized-papers-general} bucket because generic filenames (\texttt{Section1.lean}) lack topic tokens; inspecting per-paper \texttt{formalization.yaml} metadata and Lean \texttt{import} sets during sync can refine those papers without reading full proofs. Third, integrating frozen dense neural embeddings alongside FTS5 lexical search is a natural next step for semantic theorem lookup when symbol names differ across mathematical subfields.
+
+\section*{Acknowledgments}
+Experiments in this work were run and tracked with OpenResearch~\citep{openresearch}.
+
+\begin{thebibliography}{9}
+
+\bibitem[Isabelle AFP(2026)]{afp}
+Archive of Formal Proofs.
+\newblock Isabelle/HOL Archive of Formal Proofs development mirror (\nolinkurl{isabelle-prover/mirror-afp-devel}), 2026.
+\newblock \url{https://www.isa-afp.org/}.
+
+\bibitem[alphaXiv(2026)]{openresearch}
+alphaXiv.
+\newblock OpenResearch: The local-first harness and workspace for research agents. 2026.
+\newblock \url{https://github.com/alphaXiv/OpenResearch}.
+
+\bibitem[DeepMind(2026)]{formalpapers}
+Google DeepMind.
+\newblock Formal Papers \& PaperLib: Machine-checked mathematical and computer science formalizations in Lean~4, 2026.
+\newblock \url{https://github.com/google-deepmind/formal-papers}.
+
+\bibitem[Mathlib Community(2026)]{mathlib4}
+The mathlib Community.
+\newblock \texttt{mathlib4}: The Lean~4 mathematical library, 2026.
+\newblock \url{https://github.com/leanprover-community/mathlib4}.
+
+\bibitem[TauCeti Project(2026)]{tauceti}
+TauCeti Project.
+\newblock \texttt{TauCeti}: An AIs-welcome Lean library downstream of Mathlib, 2026.
+\newblock \url{https://github.com/TauCetiProject/TauCeti}.
+
+\bibitem[Volpini and Raad(2026)]{volpini2026rlmonkg}
+Andrea Volpini and Elie Raad.
+\newblock RLM-on-KG: Heuristics first, LLMs when needed: Adaptive retrieval control over mention graphs for scattered evidence.
+\newblock \emph{arXiv preprint arXiv:2604.17056}, 2026.
+
+\bibitem[Zhang et~al.(2025)]{zhang2025rlm}
+Alex~L. Zhang, Tim Kraska, and Omar Khattab.
+\newblock Recursive Language Models.
+\newblock \emph{arXiv preprint arXiv:2512.24601}, 2025.
+
+\bibitem[Zhang et~al.(2026)]{zhang2026rlmcg}
+Alex~L. Zhang, Souradip Chakraborty, and Omar Khattab.
+\newblock Language model harnesses can be compositional generalizers.
+\newblock \emph{arXiv preprint arXiv:2611.28298}, 2026.
+
+\end{thebibliography}
+
+\end{document}

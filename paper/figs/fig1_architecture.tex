@@ -1,0 +1,80 @@
+% Shared TikZ scaffold for OpenResearch figures.
+\documentclass[border=2pt]{standalone}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta, positioning, fit, backgrounds, calc, shapes.geometric}
+
+\definecolor{orxblue}{HTML}{0072B2}
+\definecolor{orxorange}{HTML}{E69F00}
+\definecolor{orxgreen}{HTML}{009E73}
+\definecolor{orxred}{HTML}{D55E00}
+\definecolor{orxpurple}{HTML}{CC79A7}
+
+\tikzset{
+  orx/.style={
+    font=\sffamily\footnotesize,
+    >={Stealth[round, length=4pt, width=3pt]},
+    line width=0.5pt,
+    node distance=5mm and 9mm,
+  },
+  block/.style={
+    draw=black!55, fill=white, rounded corners=1pt,
+    minimum height=6.5mm, minimum width=15mm, inner sep=3pt, align=center,
+  },
+  ours/.style={block, draw=orxblue, fill=orxblue!7, line width=0.7pt},
+  muted/.style={block, draw=black!30, fill=black!3, text=black!65},
+  data/.style={
+    draw=black!45, fill=black!4, trapezium, trapezium left angle=72,
+    trapezium right angle=108, trapezium stretches body,
+    minimum height=6mm, inner sep=3pt, align=center,
+  },
+  flow/.style={->, draw=black!65},
+  backflow/.style={->, draw=orxorange, dashed},
+  edgelbl/.style={font=\sffamily\scriptsize, text=black!60, inner sep=1.5pt, fill=white},
+  stage/.style={draw=black!25, dashed, rounded corners=2pt, inner sep=4pt},
+  stagelbl/.style={font=\sffamily\scriptsize\itshape, text=black!55},
+}
+
+\begin{document}
+\begin{tikzpicture}[orx]
+
+  % Primary left-to-right pipeline
+  \node[data]                   (up)    {77 Proof Repos\\404k+ files};
+  \node[block, right=of up]     (scan)  {Blobless Crawler\\\& 22-Dom Shards};
+  \node[ours,  right=of scan]   (rlm)   {GigaLeanRLMEnv\\Index-First REPL};
+  \node[block, right=of rlm]    (clm)   {CLM Store \&\\Pinned Provenance};
+
+  \draw[flow] (up)   -- node[edgelbl, above] {ls-remote} (scan);
+  \draw[flow] (scan) -- node[edgelbl, above] {6.7 MiB} (rlm);
+  \draw[flow] (rlm)  -- node[edgelbl, above] {T0 Lean} (clm);
+
+  % Supporting storage, inference, and endpoint row
+  \node[muted, below=7mm of up]    (mirror) {Forgejo Mirror\\4.84 GiB LAN};
+  \node[block, below=7mm of scan]  (fts)    {SQLite FTS5\\\& API / Web UI};
+  \node[block, below=7mm of rlm]   (sub)    {Recursive Sub-LM\\+ Lean 4 Kernel};
+  \node[data,  below=7mm of clm]   (agents) {Coding Agents\\llms.txt / CLI};
+
+  \draw[flow] (mirror) -- (rlm.south west);
+  \draw[flow] (scan)   -- (fts);
+  \draw[flow] (fts)    -- node[edgelbl, below] {2.8 ms p50} (rlm.south);
+  \draw[flow] (rlm)    -- node[edgelbl, right] {3.7$\times$ slice} (sub);
+  \draw[flow] (sub)    -- (rlm);
+  \draw[flow] (clm)    -- (agents);
+  \draw[flow] (rlm.south east) -- (agents.north west);
+
+  % Retraction / upstream delta feedback path
+  \draw[backflow] (scan.north) to[out=25, in=155]
+    node[edgelbl, above] {SHA delta / megatheorem retraction} (clm.north);
+
+  % Stage groupings
+  \begin{scope}[on background layer]
+    \node[stage, fit=(scan)(fts)] (s1) {};
+    \node[stage, fit=(rlm)(sub)]  (s2) {};
+    \node[stage, fit=(clm)(agents)] (s3) {};
+  \end{scope}
+  \node[stagelbl, below=1mm of s1] {Layer 1: Auto-Sync Index};
+  \node[stagelbl, below=1mm of s2] {Layer 2: RLM Inference};
+  \node[stagelbl, below=1mm of s3] {Layer 3: CLM \& Access};
+
+\end{tikzpicture}
+\end{document}
