@@ -1,0 +1,16 @@
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.DS_Store
+_site/
+*.tmp
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/figs/*.aux
+paper/figs/*.log
+

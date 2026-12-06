@@ -1,0 +1,319 @@
+{
+  "name": "MIT CBA GigaLean Repository",
+  "slug": "mit-cba-gigalean",
+  "owner": "ricfulop",
+  "forgejo_host": "forge.cba.mit.edu",
+  "forgejo_owner": "ric.fulop",
+  "description": "Continually auto-updated, auto-classified, agent-searchable megarepo and RLM-CLM substrate indexing the global Lean 4 & formal proof ecosystem.",
+  "extensions_by_assistant": {
+    "lean4": [".lean"],
+    "isabelle": [".thy"],
+    "rocq": [".v"],
+    "metamath": [".mm"],
+    "multi": [".lean", ".v", ".thy", ".mm"]
+  },
+  "tiers": [
+    {
+      "slug": "mit-cba",
+      "label": "MIT CBA Original Formalizations",
+      "description": "Kernel-verified Lean 4 formalizations authored at MIT Center for Bits and Atoms."
+    },
+    {
+      "slug": "core-foundation",
+      "label": "Core Lean 4 Foundations & AI-Scale Libraries",
+      "description": "Canonical foundation libraries (Mathlib4, Batteries), upstreaming bridges (TauCeti), CS foundations (cslib), and shared PaperLib."
+    },
+    {
+      "slug": "formalized-papers",
+      "label": "Formalized Research Papers Archives",
+      "description": "Standalone machine-checked research papers grouped by period and monograph."
+    },
+    {
+      "slug": "conjectures-blueprints",
+      "label": "Open Conjectures, Domain Libraries & Blueprints",
+      "description": "Open problem corpora, formal physics libraries, and large collaborative proof blueprints."
+    },
+    {
+      "slug": "ai-provers",
+      "label": "AI Provers, Autoformalization & Toolchains",
+      "description": "Neural theorem provers, Lean REPL environments, corpora extractors, and cross-prover translators."
+    },
+    {
+      "slug": "cross-assistant",
+      "label": "Cross-Assistant Reference Libraries",
+      "description": "Large peer-reviewed formalization archives in Isabelle/HOL, Rocq/Coq, and Metamath."
+    }
+  ],
+  "curated_repos": [
+    {
+      "full_name": "ricfulop/fuzzy-null-cone-gravity",
+      "tier": "mit-cba",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "paper_style": "fuzzy-gravity",
+      "notes": "MIT CBA fuzzy-sphere completion of algebraic null-cone quantum gravity: manuscripts 1-4 and 24 exploratory Lean 4 formalizations."
+    },
+    {
+      "full_name": "leanprover-community/mathlib4",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Canonical community mathematical library for Lean 4 (Layer 1 foundation)."
+    },
+    {
+      "full_name": "leanprover-community/batteries",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Lean 4 standard library extensions and foundational data structures."
+    },
+    {
+      "full_name": "TauCetiProject/TauCeti",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "AI-authored and AI-reviewed Lean 4 mathematical library downstream of Mathlib."
+    },
+    {
+      "full_name": "TauCetiProject/TauCetiRoadmap",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Human-steered target theorem roadmaps for TauCeti."
+    },
+    {
+      "full_name": "TauCetiProject/TauCetiRoadmapJobs",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Job decomposition and tracking formalizations for TauCetiRoadmap."
+    },
+    {
+      "full_name": "leanprover/cslib",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Lean Computer Science Library covering automata, complexity, logic, and verification."
+    },
+    {
+      "full_name": "cslib-community/cslib-frontier",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Frontier theoretical computer science modules extending cslib in Lean 4."
+    },
+    {
+      "full_name": "google-deepmind/formal-papers",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Shared PaperLib across 31 mathematical/CS areas plus @[megatheorem] private-axiom tracking."
+    },
+    {
+      "full_name": "mathlib-initiative/formalization.yaml",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Metadata and axiom-auditing schema for modern Lean 4 formalizations."
+    },
+    {
+      "full_name": "AxiomMath/AreaLaw2D",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "paper_style": "area-law",
+      "notes": "AI-assisted Lean 4 formalization of a 2D entanglement area-law paper."
+    },
+    {
+      "full_name": "google-deepmind/formal-conjectures",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "open-conjectures",
+      "notes": "Open mathematical conjectures (Erdos, OEIS, arXiv, Millennium problems) formalized in Lean 4."
+    },
+    {
+      "full_name": "AxiomMath/gdm-formal-conjectures",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "open-conjectures",
+      "notes": "Community/AI proof attempts targeting DeepMind formal-conjectures."
+    },
+    {
+      "full_name": "BruceLoveLee000/erdos-lean-proofs",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "open-conjectures",
+      "notes": "Lean 4 proofs for Erdos conjecture statements."
+    },
+    {
+      "full_name": "leanprover-community/physlib",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "PhysLib (formerly HEPLean): theoretical physics formalization library in Lean 4."
+    },
+    {
+      "full_name": "ImperialCollegeLondon/FLT",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Kevin Buzzard's Fermat's Last Theorem collaborative Lean 4 blueprint formalization."
+    },
+    {
+      "full_name": "teorth/equational_theories",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "notes": "Terence Tao's collaborative Lean 4 implication graph across 4,694 magma equations."
+    },
+    {
+      "full_name": "teorth/erdosproblems",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "open-conjectures",
+      "notes": "Collaborative tracking and Lean 4 formalization helpers for Erdos problems."
+    },
+    {
+      "full_name": "teorth/analysis",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "analysis",
+      "notes": "Terence Tao's Lean 4 Analysis textbook companion formalization."
+    },
+    {
+      "full_name": "AlexKontorovich/PrimeNumberTheoremAnd",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Prime Number Theorem and analytic number theory blueprint in Lean 4."
+    },
+    {
+      "full_name": "fpvandoorn/carleson",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "analysis",
+      "notes": "Lean 4 formalization of generalized Carleson's theorem in harmonic analysis."
+    },
+    {
+      "full_name": "leanprover-community/lean-liquid",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "algebraic-geometry",
+      "notes": "Liquid Tensor Experiment: condensed mathematics formalized in Lean."
+    },
+    {
+      "full_name": "alpha-squared-labs/Lean-Goldbach",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "AI-assisted Lean 4 formalizations around Goldbach-type additive number theory."
+    },
+    {
+      "full_name": "plby/Erdos90",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "notes": "Lean 4 formalizations targeting Erdos problem 90 (unit distance problem)."
+    },
+    {
+      "full_name": "deepseek-ai/DeepSeek-Prover-V2",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "DeepSeek-Prover-V2 open-weight theorem prover and Lean 4 evaluation suite."
+    },
+    {
+      "full_name": "ByteDance-Seed/Seed-Prover",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "Seed-Prover lemma-based formal theorem prover in Lean 4."
+    },
+    {
+      "full_name": "Goedel-LM/Goedel-Prover",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "Goedel-Prover formal theorem proving models and Lean 4 workbook tools."
+    },
+    {
+      "full_name": "lean-dojo/LeanDojo",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "LeanDojo data extraction, premise retrieval, and ReProver toolchain."
+    },
+    {
+      "full_name": "InternLM/InternLM-Math",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "InternLM-Math & Lean-GitHub open formal reasoning toolchain."
+    },
+    {
+      "full_name": "harmonic-ai/aristotle",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "Harmonic Aristotle formal Lean 4 reasoning artifacts."
+    },
+    {
+      "full_name": "Sanexxxx777/ProofForge",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "AI formal theorem synthesis and proof verification workspace."
+    },
+    {
+      "full_name": "LLM4Rocq/babel-formal",
+      "tier": "ai-provers",
+      "proof_assistant": "multi",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "Cross-prover Lean 4 / Rocq formal translation benchmark and tools."
+    },
+    {
+      "full_name": "isabelle-prover/mirror-afp-devel",
+      "tier": "cross-assistant",
+      "proof_assistant": "isabelle",
+      "default_domain": "isabelle-afp",
+      "paper_style": "afp",
+      "notes": "Isabelle/HOL Archive of Formal Proofs development mirror (1,000+ peer-reviewed formal entries)."
+    },
+    {
+      "full_name": "math-comp/math-comp",
+      "tier": "cross-assistant",
+      "proof_assistant": "rocq",
+      "default_domain": "rocq-mathcomp",
+      "notes": "Mathematical Components library for Rocq (Coq)."
+    },
+    {
+      "full_name": "metamath/set.mm",
+      "tier": "cross-assistant",
+      "proof_assistant": "metamath",
+      "default_domain": "metamath-foundations",
+      "notes": "Metamath ZFC formal mathematics database."
+    }
+  ],
+  "auto_discover": [
+    {
+      "type": "org_prefix",
+      "org": "google-deepmind",
+      "prefix": "formal-papers-",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "paper_style": "formal-papers-period",
+      "notes": "Auto-discovered period archive from google-deepmind/formal-papers-*."
+    },
+    {
+      "type": "user_keyword",
+      "user": "ricfulop",
+      "keywords": ["lean"],
+      "exclude": ["ricfulop/mit-cba-gigalean"],
+      "tier": "mit-cba",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "Auto-discovered MIT CBA Lean 4 repository under ricfulop."
+    }
+  ]
+}

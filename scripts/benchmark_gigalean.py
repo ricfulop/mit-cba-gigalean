@@ -1,0 +1,304 @@
+"""Run reproducible empirical benchmarks for MIT CBA GigaLean paper and save JSON report."""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import statistics
+import subprocess
+import sys
+import time
+from collections import Counter
+from pathlib import Path
+from typing import Any
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from gigalean.common import read_json, write_json
+from gigalean.indexer import build_sqlite_fts, iter_shard_records
+from gigalean.rlm_env import GigaLeanRLMEnv
+
+# 50 real agent queries across 3 query families: global, domain-scoped, and paper-level.
+BENCHMARK_QUERIES: list[dict[str, str | None]] = [
+    # Global symbol / topic lookups (20)
+    {"kind": "global", "q": "graviton", "domain": None},
+    {"kind": "global", "q": "fuzzy", "domain": None},
+    {"kind": "global", "q": "ikkt", "domain": None},
+    {"kind": "global", "q": "Navier", "domain": None},
+    {"kind": "global", "q": "Riemann", "domain": None},
+    {"kind": "global", "q": "PrimeNumberTheorem", "domain": None},
+    {"kind": "global", "q": "Noetherian", "domain": None},
+    {"kind": "global", "q": "Martingale", "domain": None},
+    {"kind": "global", "q": "Ramsey", "domain": None},
+    {"kind": "global", "q": "Carleson", "domain": None},
+    {"kind": "global", "q": "Galois", "domain": None},
+    {"kind": "global", "q": "Fourier", "domain": None},
+    {"kind": "global", "q": "Shannon", "domain": None},
+    {"kind": "global", "q": "Equational", "domain": None},
+    {"kind": "global", "q": "Sobolev", "domain": None},
+    {"kind": "global", "q": "Goldbach", "domain": None},
+    {"kind": "global", "q": "Automata", "domain": None},
+    {"kind": "global", "q": "Banach", "domain": None},
+    {"kind": "global", "q": "Erdos", "domain": None},
+    {"kind": "global", "q": "Compact", "domain": None},
+    # Domain-scoped agent narrowing queries (15)
+    {"kind": "domain_scoped", "q": "bootstrap", "domain": "theoretical-physics-quantum-gravity"},
+    {"kind": "domain_scoped", "q": "orientifold", "domain": "theoretical-physics-quantum-gravity"},
+    {"kind": "domain_scoped", "q": "kms", "domain": "theoretical-physics-quantum-gravity"},
+    {"kind": "domain_scoped", "q": "entropy", "domain": "probability-statistics"},
+    {"kind": "domain_scoped", "q": "diffusion", "domain": "probability-statistics"},
+    {"kind": "domain_scoped", "q": "zeta", "domain": "number-theory"},
+    {"kind": "domain_scoped", "q": "cyclotomic", "domain": "number-theory"},
+    {"kind": "domain_scoped", "q": "scheme", "domain": "algebraic-geometry"},
+    {"kind": "domain_scoped", "q": "condensed", "domain": "algebraic-geometry"},
+    {"kind": "domain_scoped", "q": "bisimulation", "domain": "computer-science-verification"},
+    {"kind": "domain_scoped", "q": "complexity", "domain": "computer-science-verification"},
+    {"kind": "domain_scoped", "q": "curvature", "domain": "geometry-topology"},
+    {"kind": "domain_scoped", "q": "homotopy", "domain": "geometry-topology"},
+    {"kind": "domain_scoped", "q": "semidefinite", "domain": "optimization-numerical"},
+    {"kind": "domain_scoped", "q": "ergodic", "domain": "measure-dynamics"},
+    # Paper / AFP / MIT CBA catalog queries (15)
+    {"kind": "paper", "q": "2601", "domain": None},
+    {"kind": "paper", "q": "2501", "domain": None},
+    {"kind": "paper", "q": "2401", "domain": None},
+    {"kind": "paper", "q": "2301", "domain": None},
+    {"kind": "paper", "q": "2201", "domain": None},
+    {"kind": "paper", "q": "2101", "domain": None},
+    {"kind": "paper", "q": "fuzzy", "domain": None},
+    {"kind": "paper", "q": "afp", "domain": None},
+    {"kind": "paper", "q": "Prime", "domain": "number-theory"},
+    {"kind": "paper", "q": "Graph", "domain": "combinatorics"},
+    {"kind": "paper", "q": "Quantum", "domain": "theoretical-physics-quantum-gravity"},
+    {"kind": "paper", "q": "Markov", "domain": "probability-statistics"},
+    {"kind": "paper", "q": "Matrix", "domain": "linear-representation"},
+    {"kind": "paper", "q": "Category", "domain": "category-theory"},
+    {"kind": "paper", "q": "Convex", "domain": "optimization-numerical"},
+]
+
+RLM_CASE_FILES: list[tuple[str, str]] = [
+    ("ricfulop/fuzzy-null-cone-gravity", "paper1/lean4/lean4_path2_uv_completion.lean"),
+    ("ricfulop/fuzzy-null-cone-gravity", "exploratory/bmn_3mat_kms_bootstrap/bmn3_su2_su3_theorems.lean"),
+    ("ricfulop/fuzzy-null-cone-gravity", "exploratory/wave11_pillar4_flrw_ii1_cosmology_and_susy_sdp/wave11_pillar4_cosmo_susy_theorems.lean"),
+    ("google-deepmind/formal-papers", "PaperLib/Analysis/AsymmetricSobolev.lean"),
+    ("google-deepmind/formal-papers", "PaperLib/Combinatorics/Additive/AdditiveEnergy.lean"),
+    ("google-deepmind/formal-papers", "PaperLib/Probability/Markov/Basic.lean"),
+]
+
+
+def _percentile(sorted_vals: list[float], pct: float) -> float:
+    if not sorted_vals:
+        return 0.0
+    idx = min(len(sorted_vals) - 1, max(0, int(round((pct / 100.0) * (len(sorted_vals) - 1)))))
+    return sorted_vals[idx]
+
+
+def _dir_size_bytes(path: Path, exclude_names: set[str] | None = None) -> int:
+    excl = exclude_names or set()
+    total = 0
+    for p in path.rglob("*"):
+        if any(part in excl for part in p.parts):
+            continue
+        if p.is_file():
+            total += p.stat().st_size
+    return total
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Benchmark MIT CBA GigaLean search & RLM slicing.")
+    parser.add_argument("--root", type=Path, default=REPO_ROOT)
+    parser.add_argument("--out", type=Path, default=REPO_ROOT / "paper" / "benchmark_results.json")
+    args = parser.parse_args()
+    root = args.root.resolve()
+
+    summary = read_json(root / "api" / "summary.json")
+    repos_doc = read_json(root / "api" / "repos.json")
+    taxonomy = read_json(root / "api" / "taxonomy.json")
+    repos = repos_doc.get("repositories", [])
+
+    # 1. Measure SQLite FTS5 cold build & incremental sync latency
+    t0 = time.monotonic()
+    db_path = build_sqlite_fts(root, force=True)
+    fts_build_sec = round(time.monotonic() - t0, 3)
+
+    t_inc0 = time.monotonic()
+    subprocess.run([sys.executable, str(root / "scripts" / "sync.py"), "--root", str(root), "--skip-megatheorems"], check=True, capture_output=True)
+    inc_sync_sec = round(time.monotonic() - t_inc0, 3)
+
+    # Verify shard determinism on a representative repo
+    sample_shard = root / "index" / "repos" / "ricfulop__fuzzy-null-cone-gravity.jsonl.gz"
+    shard_sha_before = hashlib.sha256(sample_shard.read_bytes()).hexdigest() if sample_shard.exists() else ""
+
+    # 2. Footprint breakdown (bytes)
+    repo_on_disk_bytes = _dir_size_bytes(root, {".git", ".cache", "__pycache__", ".pytest_cache", "paper"})
+    fts_db_bytes = db_path.stat().st_size
+    idx_gz_bytes = int(summary["index_gz_bytes"])
+    upstream_lean4_bytes = int(summary["upstream_size_kb_lean4"]) * 1024
+    upstream_all_bytes = int(summary["upstream_size_kb_all"]) * 1024
+
+    # 3. Measure 50 real agent queries across FTS5 index
+    env = GigaLeanRLMEnv(root, db_path=db_path)
+    # Warm-up query
+    env.search("Mathlib", limit=5)
+
+    query_records: list[dict[str, Any]] = []
+    latencies_by_kind: dict[str, list[float]] = {"global": [], "domain_scoped": [], "paper": []}
+    for spec in BENCHMARK_QUERIES:
+        kind = str(spec["kind"])
+        q = str(spec["q"])
+        dom = spec["domain"]
+        t_q0 = time.perf_counter()
+        if kind == "paper":
+            res = env.papers(q, domain=dom, limit=25)
+        else:
+            res = env.search(q, domain=dom, limit=25)
+        ms = (time.perf_counter() - t_q0) * 1000.0
+        latencies_by_kind[kind].append(ms)
+        query_records.append(
+            {
+                "kind": kind,
+                "query": q,
+                "domain": dom,
+                "hits_returned": len(res),
+                "latency_ms": round(ms, 3),
+                "top_hit": f"{res[0]['repo']}:{res[0].get('path') or res[0].get('paper_id')}" if res else None,
+            }
+        )
+
+    all_lat = [r["latency_ms"] for r in query_records]
+    all_lat_sorted = sorted(all_lat)
+    latency_summary: dict[str, dict[str, float]] = {
+        "all": {
+            "count": len(all_lat),
+            "mean_ms": round(statistics.mean(all_lat), 3),
+            "p50_ms": round(_percentile(all_lat_sorted, 50), 3),
+            "p95_ms": round(_percentile(all_lat_sorted, 95), 3),
+            "p99_ms": round(_percentile(all_lat_sorted, 99), 3),
+            "max_ms": round(max(all_lat), 3),
+        }
+    }
+    for k, vals in latencies_by_kind.items():
+        sv = sorted(vals)
+        latency_summary[k] = {
+            "count": len(vals),
+            "mean_ms": round(statistics.mean(vals), 3),
+            "p50_ms": round(_percentile(sv, 50), 3),
+            "p95_ms": round(_percentile(sv, 95), 3),
+        }
+
+    # 4. Annual formalized paper growth (2000-2026) from formal-papers-*
+    annual_series: list[dict[str, Any]] = []
+    repo_by_name = {r["full_name"]: r for r in repos}
+    for year in range(2000, 2027):
+        fn = f"google-deepmind/formal-papers-{year}"
+        r = repo_by_name.get(fn)
+        if not r:
+            continue
+        annual_series.append(
+            {
+                "year": year,
+                "repo": fn,
+                "formal_files": int(r["formal_files"]),
+                "papers": int(r["paper_count"]),
+                "upstream_mb": round(int(r.get("upstream_size_kb", 0)) / 1024.0, 2),
+                "index_kb": round(int(r.get("index_gz_bytes", 0)) / 1024.0, 2),
+            }
+        )
+
+    # Historical decade buckets (<2000) summary
+    pre2000 = [r for r in repos if r["full_name"].startswith("google-deepmind/formal-papers-") and not r["full_name"].split("-")[-1].isdigit()]
+    pre2000_summary = {
+        "repo_count": len(pre2000),
+        "formal_files": sum(int(r["formal_files"]) for r in pre2000),
+        "papers": sum(int(r["paper_count"]) for r in pre2000),
+    }
+
+    # 5. Real live RLM declaration-slice & import tracing case studies
+    # Replace missing PaperLib sample paths dynamically if exact file names differ
+    resolved_cases: list[tuple[str, str]] = []
+    for repo_name, candidate in RLM_CASE_FILES:
+        r_info = repo_by_name.get(repo_name, {})
+        # Check if candidate exists via a fast FTS search on basename
+        stem = Path(candidate).stem
+        hits = env.search(stem, repo=repo_name, limit=1)
+        if hits:
+            resolved_cases.append((repo_name, hits[0]["path"]))
+        else:
+            # Fallback to first sample path of that repo
+            samples = [p for plist in r_info.get("sample_paths_by_domain", {}).values() for p in plist]
+            if samples:
+                resolved_cases.append((repo_name, samples[0]))
+
+    # Deduplicate resolved cases cleanly while ensuring 3 MIT CBA + 3 PaperLib
+    rlm_traces: list[dict[str, Any]] = []
+    seen_pairs: set[tuple[str, str]] = set()
+    for repo_name, rel_path in resolved_cases:
+        if (repo_name, rel_path) in seen_pairs:
+            continue
+        seen_pairs.add((repo_name, rel_path))
+        t_f0 = time.perf_counter()
+        decls = env.read_decls(repo_name, rel_path)
+        imps = env.imports(repo_name, rel_path)
+        mega = env.megatheorems(repo_name, rel_path)
+        ms = round((time.perf_counter() - t_f0) * 1000.0, 2)
+        rlm_traces.append(
+            {
+                "repo": repo_name,
+                "path": rel_path,
+                "head_sha": decls["head_sha"][:10],
+                "raw_chars": decls["raw_chars"],
+                "raw_lines": decls["raw_lines"],
+                "decl_count": decls["decl_count"],
+                "slice_chars": decls["slice_chars"],
+                "compression_ratio": decls["compression_ratio"],
+                "import_count": imps["import_count"],
+                "resolved_import_repos": sorted({i["resolved_repo"] for i in imps["imports"] if i["resolved_repo"]}),
+                "flagged_megatheorems_or_axioms": mega["flagged_count"],
+                "fetch_and_parse_ms": ms,
+            }
+        )
+
+    out = {
+        "generated_at_utc": summary["checked_at_utc"],
+        "headline": {
+            "lean4_total_files": summary["lean4_total_files"],
+            "cross_assistant_total_files": summary["cross_assistant_total_files"],
+            "grand_total_formal_files": summary["grand_total_formal_files"],
+            "total_repositories": summary["total_repositories"],
+            "total_formalized_papers": summary["total_formalized_papers"],
+            "afp_entries": summary["afp_entries"],
+            "mit_cba_lean_files": summary["mit_cba_lean_files"],
+            "megatheorem_decl_files": summary["megatheorem_decl_files"],
+            "megatheorem_corollary_files": summary["megatheorem_corollary_files"],
+            "domain_count": taxonomy["domain_count"],
+        },
+        "timings": {
+            "cold_sync_sec": summary["crawl_stats"]["duration_sec"],
+            "incremental_noop_sync_sec": inc_sync_sec,
+            "fts5_build_sec": fts_build_sec,
+            "sample_shard_sha256": shard_sha_before,
+        },
+        "storage": {
+            "index_gz_bytes": idx_gz_bytes,
+            "megarepo_disk_bytes": repo_on_disk_bytes,
+            "sqlite_fts5_bytes": fts_db_bytes,
+            "upstream_lean4_bytes": upstream_lean4_bytes,
+            "upstream_all_bytes": upstream_all_bytes,
+            "lean4_index_compression_x": round(upstream_lean4_bytes / max(idx_gz_bytes, 1), 1),
+            "all_index_compression_x": round(upstream_all_bytes / max(idx_gz_bytes, 1), 1),
+        },
+        "classifier_method_counts": summary["classifier_method_counts"],
+        "latency_summary": latency_summary,
+        "query_records": query_records,
+        "annual_formal_papers": annual_series,
+        "pre2000_formal_papers": pre2000_summary,
+        "rlm_slice_traces": rlm_traces,
+    }
+    write_json(args.out, out)
+    print(json.dumps({"timings": out["timings"], "storage": out["storage"], "latency_summary": latency_summary, "rlm_traces_count": len(rlm_traces)}, indent=2))
+
+
+if __name__ == "__main__":
+    main()

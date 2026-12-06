@@ -1,0 +1,226 @@
+"""Layer 3: CLM persistent verified-lemma store & upstream retraction cascade bridge."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import sqlite3
+from pathlib import Path
+from typing import Any
+
+from .common import utcnow_iso
+
+
+class CLMVerifiedStore:
+    """Stores Lean-verified RLM syntheses with pinned upstream dependencies and retraction cascades."""
+
+    def __init__(self, db_path: Path | str) -> None:
+        self.db_path = Path(db_path).resolve()
+        self.db_path.parent.mkdir(parents=True, exist_ok=True)
+        self._init_schema()
+
+    def _connect(self) -> sqlite3.Connection:
+        return sqlite3.connect(str(self.db_path))
+
+    def _init_schema(self) -> None:
+        with self._connect() as conn:
+            conn.executescript(
+                """
+                CREATE TABLE IF NOT EXISTS blocks (
+                    block_id TEXT PRIMARY KEY,
+                    statement TEXT NOT NULL,
+                    lean_code TEXT NOT NULL,
+                    statement_hash TEXT NOT NULL,
+                    verification_tier TEXT NOT NULL DEFAULT 'T0_LEAN4',
+                    status TEXT NOT NULL DEFAULT 'ACTIVE',
+                    created_at TEXT NOT NULL,
+                    retracted_at TEXT,
+                    retraction_reason TEXT
+                );
+                CREATE TABLE IF NOT EXISTS block_deps (
+                    block_id TEXT NOT NULL,
+                    dep_repo TEXT NOT NULL,
+                    dep_path TEXT NOT NULL,
+                    pinned_sha TEXT NOT NULL,
+                    is_megatheorem INTEGER NOT NULL DEFAULT 0,
+                    PRIMARY KEY (block_id, dep_repo, dep_path)
+                );
+                CREATE INDEX IF NOT EXISTS idx_deps_repo_path ON block_deps(dep_repo, dep_path);
+                """
+            )
+
+    def register_block(
+        self,
+        block_id: str,
+        statement: str,
+        lean_code: str,
+        deps: list[dict[str, Any]],
+        *,
+        verification_tier: str = "T0_LEAN4",
+    ) -> dict[str, Any]:
+        """Persist a verified lemma/synthesis block and its exact pinned GigaLean dependencies."""
+        stmt_hash = hashlib.sha256(statement.encode("utf-8")).hexdigest()[:16]
+        now = utcnow_iso()
+        with self._connect() as conn:
+            conn.execute(
+                """
+                INSERT OR REPLACE INTO blocks
+                (block_id, statement, lean_code, statement_hash, verification_tier, status, created_at, retracted_at, retraction_reason)
+                VALUES (?, ?, ?, ?, ?, 'ACTIVE', ?, NULL, NULL)
+                """,
+                (block_id, statement, lean_code, stmt_hash, verification_tier, now),
+            )
+            conn.execute("DELETE FROM block_deps WHERE block_id = ?", (block_id,))
+            for dep in deps:
+                conn.execute(
+                    """
+                    INSERT INTO block_deps (block_id, dep_repo, dep_path, pinned_sha, is_megatheorem)
+                    VALUES (?, ?, ?, ?, ?)
+                    """,
+                    (
+                        block_id,
+                        dep["repo"],
+                        dep["path"],
+                        dep.get("head_sha", "HEAD"),
+                        1 if dep.get("is_megatheorem") else 0,
+                    ),
+                )
+        return {"block_id": block_id, "statement_hash": stmt_hash, "status": "ACTIVE", "deps": len(deps)}
+
+    def get_block(self, block_id: str) -> dict[str, Any] | None:
+        with self._connect() as conn:
+            row = conn.execute(
+                "SELECT block_id, statement, lean_code, statement_hash, verification_tier, status, created_at, retracted_at, retraction_reason "
+                "FROM blocks WHERE block_id = ?",
+                (block_id,),
+            ).fetchone()
+            if not row:
+                return None
+            deps = conn.execute(
+                "SELECT dep_repo, dep_path, pinned_sha, is_megatheorem FROM block_deps WHERE block_id = ?",
+                (block_id,),
+            ).fetchall()
+        return {
+            "block_id": row[0],
+            "statement": row[1],
+            "lean_code": row[2],
+            "statement_hash": row[3],
+            "verification_tier": row[4],
+            "status": row[5],
+            "created_at": row[6],
+            "retracted_at": row[7],
+            "retraction_reason": row[8],
+            "deps": [
+                {"repo": d[0], "path": d[1], "pinned_sha": d[2], "is_megatheorem": bool(d[3])}
+                for d in deps
+            ],
+        }
+
+    def list_blocks(self, *, status: str | None = None) -> list[dict[str, Any]]:
+        with self._connect() as conn:
+            if status:
+                rows = conn.execute(
+                    "SELECT block_id, statement, verification_tier, status, created_at, retraction_reason FROM blocks WHERE status = ? ORDER BY created_at",
+                    (status,),
+                ).fetchall()
+            else:
+                rows = conn.execute(
+                    "SELECT block_id, statement, verification_tier, status, created_at, retraction_reason FROM blocks ORDER BY created_at"
+                ).fetchall()
+        return [
+            {
+                "block_id": r[0],
+                "statement": r[1],
+                "verification_tier": r[2],
+                "status": r[3],
+                "created_at": r[4],
+                "retraction_reason": r[5],
+            }
+            for r in rows
+        ]
+
+    def audit_upstream_changes(self, changes: dict[str, Any]) -> dict[str, Any]:
+        """Find active CLM blocks whose upstream GigaLean repository SHA changed in `changes.json`."""
+        changed_repos = {u["repo"]: u for u in changes.get("updated_repos", [])}
+        if not changed_repos:
+            return {"changed_repos": [], "impacted_blocks": []}
+        with self._connect() as conn:
+            placeholders = ",".join("?" for _ in changed_repos)
+            rows = conn.execute(
+                f"""
+                SELECT DISTINCT b.block_id, d.dep_repo, d.dep_path, d.pinned_sha
+                FROM blocks b
+                JOIN block_deps d ON b.block_id = d.block_id
+                WHERE b.status = 'ACTIVE' AND d.dep_repo IN ({placeholders})
+                """,
+                list(changed_repos.keys()),
+            ).fetchall()
+        impacted = [
+            {
+                "block_id": bid,
+                "dep_repo": dr,
+                "dep_path": dp,
+                "old_pinned_sha": psha,
+                "curr_sha": changed_repos[dr].get("curr_sha"),
+            }
+            for bid, dr, dp, psha in rows
+        ]
+        return {"changed_repos": sorted(changed_repos), "impacted_blocks": impacted}
+
+    def retract_affected(self, seed_targets: list[tuple[str, str]], reason: str) -> dict[str, Any]:
+        """Retract blocks referencing any (repo, path) in seed_targets and cascade over clm:* dependencies."""
+        if not seed_targets:
+            return {"retracted_blocks": [], "cascade_hops": 0, "surviving_poisoned": 0}
+
+        now = utcnow_iso()
+        retracted: list[str] = []
+        frontier: list[tuple[str, str]] = list(seed_targets)
+        hops = 0
+
+        with self._connect() as conn:
+            while frontier:
+                newly_retracted: list[str] = []
+                for dep_repo, dep_path in frontier:
+                    rows = conn.execute(
+                        """
+                        SELECT DISTINCT b.block_id
+                        FROM blocks b
+                        JOIN block_deps d ON b.block_id = d.block_id
+                        WHERE b.status = 'ACTIVE' AND d.dep_repo = ? AND d.dep_path = ?
+                        """,
+                        (dep_repo, dep_path),
+                    ).fetchall()
+                    for (bid,) in rows:
+                        if bid not in retracted and bid not in newly_retracted:
+                            newly_retracted.append(bid)
+                if not newly_retracted:
+                    break
+                hops += 1
+                for bid in newly_retracted:
+                    conn.execute(
+                        "UPDATE blocks SET status = 'RETRACTED', retracted_at = ?, retraction_reason = ? WHERE block_id = ?",
+                        (now, reason, bid),
+                    )
+                    retracted.append(bid)
+                frontier = [("clm", bid) for bid in newly_retracted]
+
+            # Safety verification: confirm zero ACTIVE blocks still depend on retracted seeds or retracted CLM blocks.
+            surviving = 0
+            for dep_repo, dep_path in seed_targets + [("clm", b) for b in retracted]:
+                cnt = conn.execute(
+                    """
+                    SELECT COUNT(*) FROM blocks b
+                    JOIN block_deps d ON b.block_id = d.block_id
+                    WHERE b.status = 'ACTIVE' AND d.dep_repo = ? AND d.dep_path = ?
+                    """,
+                    (dep_repo, dep_path),
+                ).fetchone()[0]
+                surviving += int(cnt)
+            conn.commit()
+
+        return {
+            "retracted_blocks": sorted(retracted),
+            "retracted_count": len(retracted),
+            "cascade_hops": hops,
+            "surviving_poisoned": surviving,
+        }

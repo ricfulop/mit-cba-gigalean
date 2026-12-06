@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MIT CBA GigaLean Repository</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --accent: #0072b2;
+      --accent-soft: #e0f2fe;
+      --good: #009e73;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.5; }
+    header { background: #0f172a; color: #fff; padding: 28px 20px; border-bottom: 3px solid var(--accent); }
+    .wrap { max-width: 1180px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; font-size: 1.75rem; letter-spacing: -0.02em; }
+    .sub { color: #cbd5e1; font-size: 0.95rem; max-width: 820px; }
+    .meta-bar { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; font-family: var(--mono); color: #94a3b8; }
+    .pill { background: rgba(255,255,255,0.08); padding: 3px 9px; border-radius: 999px; }
+    main { padding: 22px 20px 60px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 12px; margin-bottom: 22px; }
+    .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+    .kpi .label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi .val { font-size: 1.55rem; font-weight: 700; margin: 4px 0 2px; font-variant-numeric: tabular-nums; }
+    .kpi .note { font-size: 0.78rem; color: var(--muted); }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; border-bottom: 1px solid var(--line); padding-bottom: 10px; }
+    .tab-btn { border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 7px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.88rem; }
+    .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .panel { display: none; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px; }
+    .panel.active { display: block; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+    input[type="search"], select { padding: 8px 11px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.9rem; background: #fff; color: var(--ink); }
+    input[type="search"] { flex: 1 1 260px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code, pre { font-family: var(--mono); font-size: 0.82rem; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 12px 14px; border-radius: 8px; overflow-x: auto; }
+    .bar-bg { background: #e2e8f0; height: 8px; border-radius: 999px; overflow: hidden; min-width: 110px; }
+    .bar-fill { background: var(--accent); height: 100%; }
+    .tag { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 0.74rem; background: var(--accent-soft); color: #0369a1; font-family: var(--mono); }
+    .status { font-size: 0.83rem; color: var(--muted); margin: 6px 0 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>MIT CBA GigaLean Repository</h1>
+      <div class="sub">Continually auto-updated, auto-classified, agent-searchable index and 3-layer RLM–CLM substrate across the global Lean 4 and formal proof ecosystem.</div>
+      <div class="meta-bar" id="meta-bar">
+        <span class="pill">Loading api/summary.json...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="kpi-grid" id="kpis"></section>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="domains">Auto-Classified Domains</button>
+      <button class="tab-btn" data-tab="repos">Linked Repositories</button>
+      <button class="tab-btn" data-tab="modules">Live Module Search (GigaLean Shards)</button>
+      <button class="tab-btn" data-tab="papers">Formalized Papers</button>
+      <button class="tab-btn" data-tab="agents">Agent &amp; RLM API</button>
+    </div>
+
+    <section class="panel active" id="panel-domains">
+      <div class="status" id="domain-status"></div>
+      <table>
+        <thead><tr><th>Domain</th><th class="num">Formal Files</th><th class="num">Share</th><th class="num">Repos</th><th>Distribution</th></tr></thead>
+        <tbody id="domains-body"></tbody>
+      </table>
+    </section>
+
+    <section class="panel" id="panel-repos">
+      <div class="controls">
+        <input type="search" id="repo-q" placeholder="Filter repositories (e.g. fuzzy, TauCeti, physlib, 2026)..." />
+        <select id="repo-tier"><option value="">All tiers</option></select>
+        <select id="repo-asst"><option value="">All assistants</option></select>
+      </div>
+      <div class="status" id="repo-status"></div>
+      <table>
+        <thead><tr><th>Repository</th><th>Tier</th><th>Asst</th><th class="num">Files</th><th>Primary Domain</th><th>Pinned Head</th></tr></thead>
+        <tbody id="repos-body"></tbody>
+      </table>
+    </section>
+
+    <section class="panel" id="panel-modules">
+      <div class="controls">
+        <select id="mod-repo"></select>
+        <input type="search" id="mod-q" placeholder="Filter paths, modules, or subareas inside selected repo shard..." />
+      </div>
+      <div class="status" id="mod-status">Select any repository to decompress its pinned <code>.jsonl.gz</code> shard right in your browser.</div>
+      <table>
+        <thead><tr><th>Module / Path (Pinned SHA)</th><th>Domain</th><th>Subarea</th><th>Paper ID</th></tr></thead>
+        <tbody id="mod-body"></tbody>
+      </table>
+    </section>
+
+    <section class="panel" id="panel-papers">
+      <div class="controls">
+        <input type="search" id="paper-q" placeholder="Search 25,000+ papers & AFP entries (e.g. 2601, arXiv:2505, fuzzy, afp:)..." />
+        <select id="paper-domain"><option value="">All domains</option></select>
+      </div>
+      <div class="status" id="paper-status">Open this tab to load <code>index/papers.jsonl.gz</code> in-browser.</div>
+      <table>
+        <thead><tr><th>Paper / Entry ID</th><th>Repository</th><th>Primary Domain</th><th>Subarea</th><th class="num">Files</th></tr></thead>
+        <tbody id="papers-body"></tbody>
+      </table>
+    </section>
+
+    <section class="panel" id="panel-agents">
+      <h3>Single-Fetch Agent Endpoints &amp; CLI</h3>
+      <p>Agents can fetch raw JSON metadata or mount <code>GigaLeanRLMEnv</code> directly without cloning multi-GB upstream repositories.</p>
+      <ul>
+        <li><a href="llms.txt"><code>llms.txt</code></a> — machine-scannable index</li>
+        <li><a href="api/summary.json"><code>api/summary.json</code></a> — live counts, sizes &amp; deltas</li>
+        <li><a href="api/repos.json"><code>api/repos.json</code></a> — all repository metadata + pinned commit SHAs</li>
+        <li><a href="api/taxonomy.json"><code>api/taxonomy.json</code></a> — 22-domain taxonomy</li>
+        <li><a href="api/changes.json"><code>api/changes.json</code></a> — latest sync diff</li>
+        <li><a href="index/manifest.json"><code>index/manifest.json</code></a> — shard index directory</li>
+      </ul>
+      <pre>python3 scripts/gigalean.py stats --json
+python3 scripts/gigalean.py search "graviton" --domain theoretical-physics-quantum-gravity --json
+python3 scripts/gigalean.py decls ricfulop/fuzzy-null-cone-gravity paper1/lean4/lean4_path2_uv_completion.lean
+python3 scripts/gigalean.py papers "2601" --limit 15</pre>
+    </section>
+  </main>
+
+  <script>
+    const fmt = n => Number(n || 0).toLocaleString();
+    async function fetchRel(rel) {
+      for (const prefix of ["./", "../"]) {
+        const resp = await fetch(prefix + rel);
+        if (resp.ok) return resp;
+      }
+      throw new Error("Failed to fetch " + rel);
+    }
+    async function fetchJson(rel) { return (await fetchRel(rel)).json(); }
+    async function fetchGzipJsonl(rel) {
+      const resp = await fetchRel(rel);
+      const ds = new DecompressionStream("gzip");
+      const text = await new Response(resp.body.pipeThrough(ds)).text();
+      return text.split("\n").filter(Boolean).map(line => JSON.parse(line));
+    }
+
+    let SUMMARY = {}, REPOS = [], TAXONOMY = {}, PAPERS = null;
+    const SHARD_CACHE = new Map();
+
+    function renderOverview() {
+      const mb = document.getElementById("meta-bar");
+      mb.innerHTML = [
+        `Sync: ${SUMMARY.checked_at_utc}`,
+        `Repos: ${SUMMARY.total_repositories}`,
+        `Compressed Index: ${(SUMMARY.index_gz_bytes / 1e6).toFixed(2)} MB`,
+        `Lean 4 Upstream: ${(SUMMARY.upstream_size_kb_lean4 / 1048576).toFixed(2)} GB`
+      ].map(s => `<span class="pill">${s}</span>`).join("");
+
+      const kpis = [
+        ["Lean 4 Files", fmt(SUMMARY.lean4_total_files), `${SUMMARY.lean4_repositories} Lean 4 repos`],
+        ["Grand Total Formal", fmt(SUMMARY.grand_total_formal_files), "Lean 4 + Isabelle + Rocq + Metamath"],
+        ["Formalized Papers", fmt(SUMMARY.total_formalized_papers), `+ ${fmt(SUMMARY.afp_entries)} Isabelle AFP entries`],
+        ["MIT CBA Lean 4", fmt(SUMMARY.mit_cba_lean_files), "ricfulop/fuzzy-null-cone-gravity"],
+        ["Megatheorem Files", fmt(SUMMARY.megatheorem_decl_files), `${fmt(SUMMARY.megatheorem_corollary_files)} corollary files`],
+        ["Auto Domains", fmt(SUMMARY.domain_count), `${(SUMMARY.index_gz_bytes / 1e6).toFixed(2)} MB compressed index`]
+      ];
+      document.getElementById("kpis").innerHTML = kpis.map(([l, v, n]) =>
+        `<div class="kpi"><div class="label">${l}</div><div class="val">${v}</div><div class="note">${n}</div></div>`
+      ).join("");
+
+      const grand = Math.max(1, SUMMARY.grand_total_formal_files || 1);
+      const doms = TAXONOMY.domains || [];
+      const topVal = Math.max(1, ...doms.map(d => d.formal_files));
+      document.getElementById("domain-status").textContent = `${doms.length} active canonical domains covering ${fmt(grand)} formal files.`;
+      document.getElementById("domains-body").innerHTML = doms.map(d => {
+        const pct = (100 * d.formal_files / grand).toFixed(2);
+        const w = (100 * d.formal_files / topVal).toFixed(1);
+        return `<tr>
+          <td><strong>${d.label}</strong><br><span class="tag">${d.slug}</span></td>
+          <td class="num">${fmt(d.formal_files)}</td>
+          <td class="num">${pct}%</td>
+          <td class="num">${d.repo_count}</td>
+          <td><div class="bar-bg"><div class="bar-fill" style="width:${w}%"></div></div></td>
+        </tr>`;
+      }).join("");
+
+      const tiers = [...new Set(REPOS.map(r => r.tier))];
+      const assts = [...new Set(REPOS.map(r => r.proof_assistant))];
+      document.getElementById("repo-tier").innerHTML = '<option value="">All tiers</option>' + tiers.map(t => `<option value="${t}">${t}</option>`).join("");
+      document.getElementById("repo-asst").innerHTML = '<option value="">All assistants</option>' + assts.map(a => `<option value="${a}">${a}</option>`).join("");
+      document.getElementById("paper-domain").innerHTML = '<option value="">All domains</option>' + doms.map(d => `<option value="${d.slug}">${d.label}</option>`).join("");
+      const modSel = document.getElementById("mod-repo");
+      modSel.innerHTML = REPOS.map(r => `<option value="${r.full_name}">${r.full_name} (${fmt(r.formal_files)})</option>`).join("");
+      renderRepos();
+    }
+
+    function renderRepos() {
+      const q = document.getElementById("repo-q").value.toLowerCase();
+      const t = document.getElementById("repo-tier").value;
+      const a = document.getElementById("repo-asst").value;
+      const list = REPOS.filter(r =>
+        (!t || r.tier === t) &&
+        (!a || r.proof_assistant === a) &&
+        (!q || r.full_name.toLowerCase().includes(q) || (r.primary_domain || "").includes(q) || (r.notes || "").toLowerCase().includes(q))
+      );
+      document.getElementById("repo-status").textContent = `Showing ${list.length} of ${REPOS.length} tracked repositories.`;
+      document.getElementById("repos-body").innerHTML = list.map(r => {
+        const sha = (r.head_sha || "").slice(0, 8) || "n/a";
+        return `<tr>
+          <td><a href="${r.html_url}" target="_blank" rel="noopener"><code>${r.full_name}</code></a></td>
+          <td><span class="tag">${r.tier}</span></td>
+          <td><code>${r.proof_assistant}</code></td>
+          <td class="num">${fmt(r.formal_files)}</td>
+          <td><code>${r.primary_domain || ""}</code></td>
+          <td><code>${sha}</code></td>
+        </tr>`;
+      }).join("");
+    }
+
+    async function loadSelectedRepoShard() {
+      const fn = document.getElementById("mod-repo").value;
+      const q = document.getElementById("mod-q").value.toLowerCase();
+      const repo = REPOS.find(r => r.full_name === fn);
+      if (!repo) return;
+      document.getElementById("mod-status").textContent = `Loading shard(s) for ${fn}...`;
+      let rows = SHARD_CACHE.get(fn);
+      if (!rows) {
+        rows = [];
+        for (const sf of (repo.shard_files || [])) {
+          rows.push(...(await fetchGzipJsonl(sf)));
+        }
+        SHARD_CACHE.set(fn, rows);
+      }
+      const matched = q ? rows.filter(x => x.p.toLowerCase().includes(q) || (x.s || "").toLowerCase().includes(q) || (x.pid || "").toLowerCase().includes(q)) : rows;
+      const shown = matched.slice(0, 150);
+      document.getElementById("mod-status").textContent = `Matched ${fmt(matched.length)} of ${fmt(rows.length)} files in ${fn} (showing top ${shown.length}).`;
+      const sha = repo.head_sha || repo.default_branch || "main";
+      document.getElementById("mod-body").innerHTML = shown.map(x => {
+        const url = `https://github.com/${fn}/blob/${sha}/${x.p}`;
+        return `<tr>
+          <td><a href="${url}" target="_blank" rel="noopener"><code>${x.p}</code></a></td>
+          <td><span class="tag">${x.d}</span></td>
+          <td><code>${x.s || ""}</code></td>
+          <td><code>${x.pid || "—"}</code></td>
+        </tr>`;
+      }).join("");
+    }
+
+    async function renderPapers() {
+      if (!PAPERS) {
+        document.getElementById("paper-status").textContent = "Decompressing index/papers.jsonl.gz...";
+        PAPERS = await fetchGzipJsonl("index/papers.jsonl.gz");
+      }
+      const q = document.getElementById("paper-q").value.toLowerCase();
+      const d = document.getElementById("paper-domain").value;
+      const matched = PAPERS.filter(p =>
+        (!d || p.primary_domain === d) &&
+        (!q || p.paper_id.toLowerCase().includes(q) || p.repo.toLowerCase().includes(q) || (p.subarea || "").toLowerCase().includes(q))
+      );
+      const shown = matched.slice(0, 150);
+      document.getElementById("paper-status").textContent = `Matched ${fmt(matched.length)} of ${fmt(PAPERS.length)} cataloged papers/entries (showing top ${shown.length}).`;
+      document.getElementById("papers-body").innerHTML = shown.map(p =>
+        `<tr>
+          <td><a href="${p.url}" target="_blank" rel="noopener"><code>${p.paper_id}</code></a></td>
+          <td><code>${p.repo}</code></td>
+          <td><span class="tag">${p.primary_domain}</span></td>
+          <td><code>${p.subarea || ""}</code></td>
+          <td class="num">${fmt(p.file_count)}</td>
+        </tr>`
+      ).join("");
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("panel-" + btn.dataset.tab).classList.add("active");
+        if (btn.dataset.tab === "modules" && !SHARD_CACHE.has(document.getElementById("mod-repo").value)) {
+          loadSelectedRepoShard();
+        }
+        if (btn.dataset.tab === "papers") renderPapers();
+      });
+    });
+
+    ["repo-q", "repo-tier", "repo-asst"].forEach(id => document.getElementById(id).addEventListener("input", renderRepos));
+    ["mod-repo", "mod-q"].forEach(id => document.getElementById(id).addEventListener("input", loadSelectedRepoShard));
+    ["paper-q", "paper-domain"].forEach(id => document.getElementById(id).addEventListener("input", renderPapers));
+
+    Promise.all([fetchJson("api/summary.json"), fetchJson("api/repos.json"), fetchJson("api/taxonomy.json")])
+      .then(([s, r, t]) => {
+        SUMMARY = s;
+        REPOS = r.repositories || [];
+        TAXONOMY = t;
+        renderOverview();
+      })
+      .catch(err => {
+        document.getElementById("meta-bar").innerHTML = `<span class="pill">Error: ${err.message}</span>`;
+      });
+  </script>
+</body>
+</html>
