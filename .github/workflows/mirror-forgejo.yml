@@ -1,0 +1,33 @@
+name: Mirror to CBA Forgejo
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout GigaLean
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Push updates sequentially to CBA Forgejo
+        env:
+          FORGEJO_TOKEN: ${{ secrets.FORGEJO_TOKEN }}
+        run: |
+          if [ -z "$FORGEJO_TOKEN" ]; then
+            echo "FORGEJO_TOKEN secret not set; skipping mirror."
+            exit 0
+          fi
+          python3 scripts/mirror_to_forgejo.py --url https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean.git --branch main

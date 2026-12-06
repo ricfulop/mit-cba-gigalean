@@ -1,0 +1,32 @@
+name: Validate Proof Submissions
+
+on:
+  pull_request:
+    paths:
+      - 'submissions/**/*.json'
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout GigaLean
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Validate submitted proof JSON files
+        run: |
+          shopt -s globstar nullglob
+          found=0
+          for f in submissions/**/sub-*.json; do
+            found=1
+            echo "Validating $f ..."
+            python3 scripts/validate_submission.py "$f" --emit-yaml
+          done
+          if [ "$found" -eq 0 ]; then
+            echo "No submission JSON files found."
+          fi

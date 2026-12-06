@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taste · alphaXiv Scholarly Feed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+  :root { --canvas: #ecebe8; --canvas-ink: #6e6a67; }
+  :root {
+    --taste-ground: #ffffff;
+    --taste-surface: #fcf9f9;
+    --taste-surface-alt: #fafafa;
+    --taste-ink: #1d1b1a;
+    --taste-ink-soft: #737373;
+    --taste-line: #d4d4d4;
+    --taste-line-soft: #e5e7eb;
+    --taste-accent: #9a2036;
+    --taste-accent-soft: #f3e4e5;
+    --taste-dark-ground: #0e0c0c;
+    --taste-dark-surface: #1d1b1a;
+    --taste-dark-ink: #e6e1e0;
+    --taste-dark-accent: #ffb3ad;
+    --taste-display: 'Hanken Grotesk', system-ui, sans-serif;
+    --taste-sans: 'Golos Text', system-ui, sans-serif;
+    --taste-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --taste-radius: 12px;
+    --taste-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+</style>
+<script src="canvas.js"></script>
+</head>
+<body>
+<!--
+TASTE · ALPHAXIV
+Source:   https://www.alphaxiv.org/ & https://openresearch.sh/ · captured 2026-12-06 (source.png is the reference: not committed, remove it before sharing)
+Feels:    quiet academic clarity; crisp white paper ground, warm charcoal ink, one deep crimson accent, calm 150ms states
+Rules:    - Ink #1d1b1a and #737373 on #ffffff ground; left rail warm tint #fcf9f9; deep crimson #9a2036 with rose tint #f3e4e5
+          - Display headings Hanken Grotesk 700 at 24/30 (cards) and 500 at 24/32 (page); body Golos Text 400 at 14/23, tracking 0
+          - Three-column shell: 16% left rail, 48% centered feed (max 680px), 24% sticky right rail with 16px card gutters
+          - Borders 1px #e5e7eb on cards and #d4d4d4 on controls; radius 12px on cards, 8px on items, 9999px on search and pills
+          - Transitions color and background only over 150ms cubic-bezier(0.4,0,0.2,1); warm crimson shadow 0 2px 6px rgba(154,32,54,.08)
+Swaps:    KaTeX/system monospace → JetBrains Mono for Lean 4 theorem code blocks
+Avoid:    pure black #000 text, heavy drop shadows on feed cards, saturated neon accents, uppercase shouting headers
+-->
+
+<template id="source-ref" data-name="Source · desktop capture (1440×900)" data-w="720">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font: 12px/18px var(--taste-sans); }
+    .wrap { padding: 16px; }
+    img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--taste-line-soft); }
+    .cap { margin-top: 10px; color: var(--taste-ink-soft); display: flex; justify-content: space-between; }
+  </style>
+  <div class="wrap">
+    <img src="source.png" alt="Captured desktop reference screenshot at 1440 by 900 pixels">
+    <div class="cap"><span>Desktop 1440×900 capture</span><span>Reference only · gitignored</span></div>
+  </div>
+</template>
+
+<template id="palette" data-name="Palette · crisp white, warm ink, crimson and dark ground" data-w="680">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font: 13px/18px var(--taste-sans); }
+    .wrap { padding: 24px; }
+    .strip { display: flex; height: 96px; border-radius: 10px; overflow: hidden; border: 1px solid var(--taste-line-soft); }
+    .strip + .strip { height: 42px; margin-top: 10px; }
+    .keys { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 16px; margin-top: 18px; }
+    .keys i { display: block; width: 16px; height: 16px; border-radius: 4px; margin-bottom: 6px; border: 1px solid var(--taste-line); }
+    .hex { font: 500 12px/16px var(--taste-mono); color: var(--taste-ink); }
+    .role { font-size: 12px; color: var(--taste-ink-soft); margin-top: 2px; }
+  </style>
+  <div class="wrap">
+    <div class="strip">
+      <div style="flex:58;background:#ffffff"></div>
+      <div style="flex:18;background:#fcf9f9"></div>
+      <div style="flex:10;background:#1d1b1a"></div>
+      <div style="flex:6;background:#737373"></div>
+      <div style="flex:4;background:#f3e4e5"></div>
+      <div style="flex:4;background:#9a2036"></div>
+    </div>
+    <div class="strip">
+      <div style="flex:54;background:#0e0c0c"></div>
+      <div style="flex:24;background:#1d1b1a"></div>
+      <div style="flex:12;background:#e6e1e0"></div>
+      <div style="flex:5;background:#33191b"></div>
+      <div style="flex:5;background:#ffb3ad"></div>
+    </div>
+    <div class="keys">
+      <div><i style="background:#ffffff"></i><div class="hex">#ffffff</div><div class="role">light ground · 58%</div></div>
+      <div><i style="background:#fcf9f9"></i><div class="hex">#fcf9f9</div><div class="role">warm rail · 18%</div></div>
+      <div><i style="background:#1d1b1a"></i><div class="hex">#1d1b1a</div><div class="role">primary ink · 10%</div></div>
+      <div><i style="background:#737373"></i><div class="hex">#737373</div><div class="role">muted ink · 6%</div></div>
+      <div><i style="background:#9a2036"></i><div class="hex">#9a2036</div><div class="role">crimson accent · 4%</div></div>
+      <div><i style="background:#f3e4e5"></i><div class="hex">#f3e4e5</div><div class="role">active rose pill · 4%</div></div>
+      <div><i style="background:#0e0c0c"></i><div class="hex">#0e0c0c</div><div class="role">dark ground</div></div>
+      <div><i style="background:#ffb3ad"></i><div class="hex">#ffb3ad</div><div class="role">dark rose accent</div></div>
+    </div>
+  </div>
+</template>
+
+<template id="fonts" data-name="Fonts · Hanken Grotesk display and Golos Text body" data-w="640">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font-family: var(--taste-sans); }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 24px; }
+    .spec { border: 1px solid var(--taste-line-soft); border-radius: 12px; padding: 20px; background: var(--taste-surface); }
+    .aa { font-size: 64px; line-height: 0.9; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .disp .aa { font-family: var(--taste-display); font-weight: 700; }
+    .body .aa { font-family: var(--taste-sans); font-weight: 500; }
+    .abc { font-size: 12px; line-height: 18px; color: var(--taste-ink-soft); word-break: break-word; margin-bottom: 14px; }
+    .row { display: flex; justify-content: space-between; align-items: baseline; padding: 7px 0; border-top: 1px solid var(--taste-line-soft); font-size: 15px; }
+    .row span { font-size: 11px; color: var(--taste-ink-soft); font-weight: 400; font-family: var(--taste-sans); }
+    .meta { margin-top: 10px; font-size: 12px; color: var(--taste-accent); font-weight: 500; }
+  </style>
+  <div class="grid">
+    <div class="spec disp">
+      <div class="aa">Aa</div>
+      <div class="abc" style="font-family:var(--taste-display)">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789</div>
+      <div class="row" style="font-family:var(--taste-display);font-weight:700">Verified Theorems <span>700 · card titles</span></div>
+      <div class="row" style="font-family:var(--taste-display);font-weight:500">Explore Proofs <span>500 · page headers</span></div>
+      <div class="meta">Hanken Grotesk · open Google Font</div>
+    </div>
+    <div class="spec body">
+      <div class="aa">Aa</div>
+      <div class="abc">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789</div>
+      <div class="row" style="font-weight:600">Formal Corpus <span>600 · badges</span></div>
+      <div class="row" style="font-weight:500">Submit Proof <span>500 · controls</span></div>
+      <div class="row" style="font-weight:400">Abstract summary <span>400 · body copy</span></div>
+      <div class="meta">Golos Text · open Google Font</div>
+    </div>
+  </div>
+</template>
+
+<template id="type-scale" data-name="Type scale · card heading to metadata" data-w="720">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font-family: var(--taste-sans); }
+    .row { display: grid; grid-template-columns: 1fr 228px; align-items: baseline; gap: 20px; padding: 14px 24px; border-top: 1px solid var(--taste-line-soft); }
+    .row:first-child { border-top: 0; padding-top: 22px; }
+    .row:last-child { padding-bottom: 22px; }
+    .lbl { font: 400 12px/16px var(--taste-mono); color: var(--taste-ink-soft); text-align: right; }
+  </style>
+  <div class="row"><span style="font:700 24px/30px var(--taste-display)">Spectral Bounds on Null-Cone Lattices</span><span class="lbl">h2 card · 700 · 24/30 · 0</span></div>
+  <div class="row"><span style="font:500 24px/32px var(--taste-display)">Browse verified formal proofs</span><span class="lbl">h1 page · 500 · 24/32 · 0</span></div>
+  <div class="row"><span style="font:500 18px/28px var(--taste-display)">Suggested queries</span><span class="lbl">h2 rail · 500 · 18/28 · 0</span></div>
+  <div class="row"><span style="font:400 14px/23px var(--taste-sans)">Machine-checked proofs index declarations without proof bodies so agents retrieve lemmas in milliseconds.</span><span class="lbl">body · 400 · 14/23 · 0</span></div>
+  <div class="row"><span style="font:500 14px/20px var(--taste-sans)">Submit proof</span><span class="lbl">control · 500 · 14/20 · 0</span></div>
+  <div class="row"><span style="font:400 12px/16px var(--taste-sans);color:var(--taste-ink-soft)">Pinned SHA a49f5de4 · 401,799 Lean 4 files · 2.82 ms p50</span><span class="lbl">meta · 400 · 12/16 · 0</span></div>
+</template>
+
+<template id="signature" data-name="Signature · pill search hero and action bar" data-w="880">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font-family: var(--taste-sans); }
+    .hero { max-width: 680px; margin: 0 auto; padding: 36px 24px 32px; }
+    h1 { margin: 0 0 18px; text-align: center; font: 500 24px/32px var(--taste-display); color: var(--taste-ink); }
+    .search-pill {
+      display: flex; align-items: center; gap: 10px; padding: 6px 6px 6px 20px;
+      border-radius: 9999px; border: 1px solid var(--taste-line); background: var(--taste-ground);
+      box-shadow: 0 1px 2px rgba(154,32,54,0.06), 0 2px 6px rgba(154,32,54,0.08);
+      transition: border-color 150ms var(--taste-ease), box-shadow 150ms var(--taste-ease);
+    }
+    .search-pill:focus-within { border-color: var(--taste-accent); box-shadow: 0 0 0 3px rgba(154,32,54,0.12); }
+    .search-pill input {
+      flex: 1; border: 0; outline: 0; background: transparent; font: 400 14px/20px var(--taste-sans); color: var(--taste-ink);
+    }
+    .search-pill input::placeholder { color: var(--taste-ink-soft); }
+    .go {
+      width: 36px; height: 36px; border-radius: 9999px; border: 0; background: var(--taste-accent); color: #fff;
+      display: grid; place-items: center; cursor: pointer; transition: background-color 150ms var(--taste-ease);
+    }
+    .go:hover { background: #7f192b; }
+    .go:focus-visible { outline: 2px solid var(--taste-accent); outline-offset: 2px; }
+    .bar { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; gap: 10px; }
+    .left { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .chip {
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 9999px;
+      border: 1px solid var(--taste-line-soft); background: var(--taste-ground); color: var(--taste-ink);
+      font: 500 13px/18px var(--taste-sans); cursor: pointer; transition: background-color 150ms var(--taste-ease), border-color 150ms var(--taste-ease);
+    }
+    .chip:hover { background: var(--taste-surface); border-color: var(--taste-line); }
+    .chip.active { background: var(--taste-accent-soft); color: var(--taste-accent); border-color: transparent; }
+    .chip:focus-visible { outline: 2px solid var(--taste-accent); outline-offset: 2px; }
+    .publish {
+      display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 9999px;
+      border: 1px solid var(--taste-line-soft); background: var(--taste-surface-alt); color: var(--taste-ink);
+      font: 500 14px/20px var(--taste-sans); cursor: pointer; transition: background-color 150ms var(--taste-ease), border-color 150ms var(--taste-ease);
+    }
+    .publish:hover { background: var(--taste-accent-soft); color: var(--taste-accent); border-color: transparent; }
+    .publish:focus-visible { outline: 2px solid var(--taste-accent); outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) { .search-pill, .go, .chip, .publish { transition: none; } }
+  </style>
+  <div class="hero">
+    <h1>Search 400,000+ machine-checked proofs</h1>
+    <div class="search-pill">
+      <input type="search" value="graviton spectral gap OR arXiv:2601" aria-label="Search formal proofs">
+      <button class="go" type="button" aria-label="Run search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+    </div>
+    <div class="bar">
+      <div class="left">
+        <button class="chip active" type="button">All Proofs</button>
+        <button class="chip" type="button">Analysis &amp; PDEs</button>
+        <button class="chip" type="button">Quantum Gravity</button>
+        <button class="chip" type="button">Formalized Papers</button>
+      </div>
+      <button class="publish" type="button">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+        Submit Proof
+      </button>
+    </div>
+  </div>
+</template>
+
+<template id="buttons" data-name="Button · crimson pill, tinted pill and outline states" data-w="620">
+  <style>
+    :host { display: block; background: var(--taste-ground); font-family: var(--taste-sans); }
+    .grid { display: grid; grid-template-columns: repeat(4, auto); gap: 14px 18px; padding: 24px; justify-content: start; align-items: center; }
+    .lbl { font-size: 12px; color: var(--taste-ink-soft); }
+    button {
+      font: 500 14px/20px var(--taste-sans); border-radius: 9999px; padding: 8px 18px; cursor: pointer;
+      transition: background-color 150ms var(--taste-ease), color 150ms var(--taste-ease), border-color 150ms var(--taste-ease);
+    }
+    .pri { background: var(--taste-accent); color: #fff; border: 1px solid var(--taste-accent); }
+    .pri:hover, .pri.h { background: #7f192b; border-color: #7f192b; }
+    .tint { background: var(--taste-accent-soft); color: var(--taste-accent); border: 1px solid transparent; }
+    .tint:hover, .tint.h { background: #ebd5d7; }
+    .out { background: var(--taste-ground); color: var(--taste-ink); border: 1px solid var(--taste-line); }
+    .out:hover, .out.h { background: var(--taste-surface); border-color: #b5b5b5; }
+    button:active, button.p { opacity: 0.88; }
+    button:focus-visible, button.f { outline: 2px solid var(--taste-accent); outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) { button { transition: none; } }
+  </style>
+  <div class="grid">
+    <span class="lbl">rest</span><span class="lbl">hover</span><span class="lbl">press</span><span class="lbl">focus</span>
+    <button class="pri" type="button">Submit proof</button><button class="pri h" type="button">Submit proof</button><button class="pri p" type="button">Submit proof</button><button class="pri f" type="button">Submit proof</button>
+    <button class="tint" type="button">+ Track repo</button><button class="tint h" type="button">+ Track repo</button><button class="tint p" type="button">+ Track repo</button><button class="tint f" type="button">+ Track repo</button>
+    <button class="out" type="button">Inspect decls</button><button class="out h" type="button">Inspect decls</button><button class="out p" type="button">Inspect decls</button><button class="out f" type="button">Inspect decls</button>
+  </div>
+</template>
+
+<template id="nav-rail" data-name="Navigation · warm left rail with rose active pill" data-w="280">
+  <style>
+    :host { display: block; background: var(--taste-surface); color: var(--taste-ink); font-family: var(--taste-sans); }
+    .rail { padding: 18px 14px; border-right: 1px solid var(--taste-line-soft); display: flex; flex-direction: column; gap: 6px; }
+    .brand { display: flex; align-items: center; gap: 10px; padding: 6px 10px 14px; font: 700 18px/22px var(--taste-display); color: var(--taste-accent); }
+    .item {
+      display: flex; align-items: center; gap: 10px; padding: 9px 14px; border-radius: 9999px;
+      font: 500 14px/20px var(--taste-sans); color: var(--taste-ink); text-decoration: none;
+      transition: background-color 150ms var(--taste-ease), color 150ms var(--taste-ease);
+    }
+    .item:hover { background: rgba(154,32,54,0.06); }
+    .item.active { background: var(--taste-accent-soft); color: var(--taste-accent); }
+    .item:focus-visible { outline: 2px solid var(--taste-accent); outline-offset: 2px; }
+    .sep { height: 1px; background: var(--taste-line-soft); margin: 14px 8px; }
+    .sub { font-size: 13px; color: var(--taste-ink-soft); }
+    @media (prefers-reduced-motion: reduce) { .item { transition: none; } }
+  </style>
+  <nav class="rail" aria-label="Sample sidebar navigation">
+    <div class="brand">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" fill="#9a2036"/><path d="M8 7v10M8 12h8" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+      ProofIndex
+    </div>
+    <a class="item active" href="#explore">Explore Feed</a>
+    <a class="item" href="#papers">Formalized Papers</a>
+    <a class="item" href="#modules">Module Shards</a>
+    <a class="item" href="#domains">22 Domains</a>
+    <div class="sep"></div>
+    <a class="item sub" href="#mcp">MCP Server</a>
+    <a class="item sub" href="#skills">Agent Skills</a>
+    <a class="item sub" href="#paper">Technical Paper</a>
+  </nav>
+</template>
+
+<template id="paper-card" data-name="Card · proof feed item with Lean declaration slice" data-w="680">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font-family: var(--taste-sans); padding: 20px; }
+    .card { border: 1px solid var(--taste-line-soft); border-radius: 12px; padding: 20px 22px; background: var(--taste-ground); }
+    h3 { margin: 0 0 10px; font: 700 22px/28px var(--taste-display); color: var(--taste-ink); }
+    .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13px; color: var(--taste-ink-soft); margin-bottom: 10px; }
+    .badge { display: inline-flex; align-items: center; gap: 5px; padding: 2px 9px; border-radius: 9999px; background: var(--taste-accent-soft); color: var(--taste-accent); font-weight: 500; font-size: 12px; }
+    .desc { margin: 0 0 14px; font: 400 14px/23px var(--taste-sans); color: var(--taste-ink); }
+    pre {
+      margin: 0 0 14px; padding: 14px 16px; border-radius: 8px; border: 1px solid var(--taste-line-soft);
+      background: var(--taste-surface); font: 400 12.5px/19px var(--taste-mono); color: var(--taste-ink); white-space: pre; overflow-x: auto;
+    }
+    .kw { color: var(--taste-accent); font-weight: 500; }
+    .foot { display: flex; align-items: center; justify-content: space-between; font-size: 12px; color: var(--taste-ink-soft); }
+    .acts { display: flex; gap: 8px; }
+    .pill { padding: 4px 10px; border-radius: 9999px; border: 1px solid var(--taste-line-soft); background: var(--taste-ground); color: var(--taste-ink); font: 500 12px/16px var(--taste-sans); }
+  </style>
+  <article class="card">
+    <h3>Null-Cone UV Completion &amp; Fuzzy Graviton Spectral Bounds</h3>
+    <div class="meta">
+      <span class="badge">Lean 4.36</span>
+      <span>MIT CBA · fuzzy-null-cone-gravity</span>
+      <span>SHA 8a4f12c9</span>
+    </div>
+    <p class="desc">Declaration-sliced formal proof module verifying algebraic curvature identities and SU(2)/SU(3) bootstrap bounds with zero unproved axioms.</p>
+    <pre><span class="kw">theorem</span> bmn3_spectral_gap_pos (N : Nat) (hN : 2 ≤ N) :
+    0 &lt; spectralGap (fuzzyLaplacian N) := <span class="kw">by</span> ... <span style="color:#737373">-- sliced (5.5×)</span></pre>
+    <div class="foot">
+      <div class="acts"><span class="pill">44 decls</span><span class="pill">0 axioms</span><span class="pill">Copy CLM ref</span></div>
+      <span>Synced 12m ago · 276 files in repo</span>
+    </div>
+  </article>
+</template>
+
+<template id="side-widget" data-name="Widget · right-rail query prompts and repo follows" data-w="340">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font-family: var(--taste-sans); padding: 18px; }
+    .box { border: 1px solid var(--taste-line-soft); border-radius: 12px; padding: 16px; background: var(--taste-ground); }
+    .box + .box { margin-top: 14px; }
+    h3 { margin: 0 0 12px; font: 500 17px/24px var(--taste-display); }
+    .q { display: flex; align-items: center; gap: 10px; padding: 8px; border-radius: 8px; font-size: 13.5px; color: var(--taste-ink); }
+    .q:hover { background: var(--taste-surface); }
+    .ico { width: 28px; height: 28px; border-radius: 8px; background: var(--taste-accent-soft); color: var(--taste-accent); display: grid; place-items: center; font: 600 12px var(--taste-mono); flex: 0 0 28px; }
+    .repo { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 0; border-top: 1px solid var(--taste-line-soft); }
+    .repo:first-of-type { border-top: 0; }
+    .name { font: 500 13.5px/18px var(--taste-sans); }
+    .sub { font-size: 12px; color: var(--taste-ink-soft); }
+    .btn { padding: 5px 12px; border-radius: 9999px; border: 0; background: var(--taste-accent-soft); color: var(--taste-accent); font: 500 12px/16px var(--taste-sans); cursor: pointer; }
+    .btn:focus-visible { outline: 2px solid var(--taste-accent); outline-offset: 2px; }
+  </style>
+  <div class="box">
+    <h3>Try asking</h3>
+    <div class="q"><span class="ico">⊢</span><span>Which papers formalize Navier–Stokes?</span></div>
+    <div class="q"><span class="ico">@</span><span>Audit unproved megatheorem axioms</span></div>
+    <div class="q"><span class="ico">λ</span><span>Slice declarations in Physlib</span></div>
+  </div>
+  <div class="box">
+    <h3>Active repositories</h3>
+    <div class="repo"><div><div class="name">formal-papers</div><div class="sub">84,024 Lean 4 modules</div></div><button class="btn" type="button">Inspect</button></div>
+    <div class="repo"><div><div class="name">TauCeti</div><div class="sub">61,200 Lean 4 modules</div></div><button class="btn" type="button">Inspect</button></div>
+  </div>
+</template>
+
+<template id="application" data-name="Application · dark-mode proof submission dialog" data-w="560">
+  <style>
+    :host { display: block; background: var(--taste-dark-ground); color: var(--taste-dark-ink); font-family: var(--taste-sans); padding: 24px; }
+    .dlg { border: 1px solid #404040; border-radius: 16px; background: var(--taste-dark-surface); padding: 22px; }
+    h3 { margin: 0 0 6px; font: 600 20px/26px var(--taste-display); color: var(--taste-dark-ink); }
+    p { margin: 0 0 16px; font: 400 13.5px/20px var(--taste-sans); color: #a68e8b; }
+    label { display: block; font: 500 12px/16px var(--taste-sans); color: var(--taste-dark-ink); margin-bottom: 6px; }
+    input, textarea {
+      width: 100%; box-sizing: border-box; border-radius: 8px; border: 1px solid #525252; background: var(--taste-dark-ground);
+      color: var(--taste-dark-ink); font: 400 13px/20px var(--taste-mono); padding: 9px 12px; margin-bottom: 12px;
+    }
+    input:focus-visible, textarea:focus-visible { outline: 2px solid var(--taste-dark-accent); outline-offset: 1px; }
+    .row { display: flex; justify-content: flex-end; gap: 10px; margin-top: 6px; }
+    .btn { padding: 8px 18px; border-radius: 9999px; font: 500 13.5px/18px var(--taste-sans); cursor: pointer; transition: background-color 150ms var(--taste-ease); }
+    .sec { background: transparent; color: var(--taste-dark-ink); border: 1px solid #525252; }
+    .pri { background: var(--taste-accent); color: #fff; border: 1px solid var(--taste-accent); }
+    .pri:hover { background: #b42640; }
+    .btn:focus-visible { outline: 2px solid var(--taste-dark-accent); outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+  </style>
+  <div class="dlg">
+    <h3>Submit a verified Lean 4 proof</h3>
+    <p>Register a pinned Git repository or standalone theorem module for six-hourly untruncated indexing.</p>
+    <label for="u">Repository URL</label>
+    <input id="u" type="text" value="https://github.com/org/my-lean-proofs">
+    <label for="c">Declaration preview</label>
+    <textarea id="c" rows="2">theorem main_bound (x : Real) : 0 ≤ x ^ 2 := sq_nonneg x</textarea>
+    <div class="row">
+      <button class="btn sec" type="button">Download YAML</button>
+      <button class="btn pri" type="button">Submit to Index</button>
+    </div>
+  </div>
+</template>
+</body>
+</html>

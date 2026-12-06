@@ -1,0 +1,608 @@
+"""GigaLean Model Context Protocol (MCP) & HTTP REST API Server.
+
+Connects MIT CBA GigaLean (https://gigalean.org) to:
+- alphaXiv OpenResearch (`orx`), Claude Code, Cursor, Codex, Zed, Gemini CLI (MCP stdio + Streamable HTTP `/mcp/v1`)
+- Lean 4 toolchains, autonomous provers, and browsers (REST `/api/v1/*` + proof submission endpoint)
+"""
+
+from __future__ import annotations
+
+import json
+import mimetypes
+import sys
+import traceback
+from http import HTTPStatus
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from typing import Any
+from urllib.parse import parse_qs, urlparse
+
+from .clm_bridge import CLMVerifiedStore
+from .rlm_env import GigaLeanRLMEnv
+from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
+
+MCP_PROTOCOL_VERSION = "2025-11-25"
+SERVER_INFO = {
+    "name": "mit-cba-gigalean",
+    "version": "1.0.0",
+    "websiteUrl": "https://gigalean.org",
+}
+
+MCP_TOOLS: list[dict[str, Any]] = [
+    {
+        "name": "gigalean_stats",
+        "description": "Return live MIT CBA GigaLean corpus totals (401,799+ Lean 4 files, 77 repos, 25,259+ papers, compression ratios, sync deltas).",
+        "inputSchema": {"type": "object", "properties": {}, "additionalProperties": False},
+    },
+    {
+        "name": "gigalean_search",
+        "description": "Sub-10ms SQLite FTS5 search across 412,646+ formal proof modules (Lean 4, Isabelle/HOL, Rocq, Metamath) with optional domain/repo/tier/assistant filters.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "query": {"type": "string", "description": "Search query (e.g. 'graviton', 'Noetherian', 'NavierStokes', 'arXiv:2601')."},
+                "domain": {"type": "string", "description": "Optional canonical domain slug (e.g. 'analysis', 'theoretical-physics-quantum-gravity')."},
+                "repo": {"type": "string", "description": "Optional owner/repo filter (e.g. 'TauCetiProject/TauCeti')."},
+                "assistant": {"type": "string", "enum": ["lean4", "isabelle", "rocq", "metamath", "multi"]},
+                "tier": {"type": "string", "description": "Optional tier slug (mit-cba, core-foundation, formalized-papers, conjectures-blueprints, ai-provers, cross-assistant)."},
+                "limit": {"type": "integer", "minimum": 1, "maximum": 100, "default": 20},
+            },
+            "required": ["query"],
+        },
+    },
+    {
+        "name": "gigalean_search_papers",
+        "description": "Search 25,259+ formalized research papers (arXiv, journals, MIT CBA manuscripts) and 1,043 Isabelle AFP entries.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "query": {"type": "string", "default": "", "description": "arXiv ID, paper slug, or topic keyword."},
+                "domain": {"type": "string", "description": "Optional canonical domain slug."},
+                "limit": {"type": "integer", "minimum": 1, "maximum": 100, "default": 20},
+            },
+        },
+    },
+    {
+        "name": "gigalean_read_decls",
+        "description": "Layer 2 RLM declaration slicer: fetch an exact SHA-pinned formal file and return theorem/lemma/def/structure/axiom signatures stripped of proof bodies (3.7x-5.5x token reduction).",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "repo": {"type": "string", "description": "Repository full name (owner/repo)."},
+                "path": {"type": "string", "description": "File path inside the repository."},
+            },
+            "required": ["repo", "path"],
+        },
+    },
+    {
+        "name": "gigalean_imports",
+        "description": "Inspect Lean 4 import statements in a pinned file and resolve them back to upstream GigaLean repositories (Mathlib, TauCeti, PaperLib, Physlib, Cslib).",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "repo": {"type": "string"},
+                "path": {"type": "string"},
+            },
+            "required": ["repo", "path"],
+        },
+    },
+    {
+        "name": "gigalean_megatheorems",
+        "description": "Audit @[megatheorem] private axioms, corollaries, and unproved axiom declarations in a pinned Lean 4 file.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "repo": {"type": "string"},
+                "path": {"type": "string"},
+            },
+            "required": ["repo", "path"],
+        },
+    },
+    {
+        "name": "gigalean_domains",
+        "description": "List all 22 auto-classified mathematical and verification domains with file counts and top subareas.",
+        "inputSchema": {"type": "object", "properties": {}, "additionalProperties": False},
+    },
+    {
+        "name": "gigalean_repos",
+        "description": "List tracked repositories with exact pinned commit SHAs, Lean toolchains, tiers, and file counts.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "tier": {"type": "string"},
+                "domain": {"type": "string"},
+                "assistant": {"type": "string"},
+            },
+        },
+    },
+    {
+        "name": "gigalean_clm_register",
+        "description": "Layer 3 CLM: persist a Lean-verified synthesis block pinned to exact upstream (repo, path, pinned_sha) dependencies.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "statement_title": {"type": "string"},
+                "lean_statement": {"type": "string"},
+                "domain": {"type": "string"},
+                "dependencies": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "repo": {"type": "string"},
+                            "path": {"type": "string"},
+                            "pinned_sha": {"type": "string"},
+                        },
+                        "required": ["repo", "path", "pinned_sha"],
+                    },
+                },
+                "proof_notes": {"type": "string", "default": ""},
+                "megatheorem_free": {"type": "boolean", "default": True},
+            },
+            "required": ["statement_title", "lean_statement", "domain", "dependencies"],
+        },
+    },
+    {
+        "name": "gigalean_clm_audit",
+        "description": "Layer 3 CLM: audit verified blocks against api/changes.json upstream SHA deltas and optionally retract stale derivation chains.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "retract": {"type": "boolean", "default": False, "description": "If true, atomically retract affected blocks and downstream dependents."},
+            },
+        },
+    },
+    {
+        "name": "gigalean_submit_proof",
+        "description": "Submit a new Lean 4 proof snippet or formal repository to the MIT CBA GigaLean intake queue with static axiom/sorry audit and formalization.yaml generation.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "kind": {"type": "string", "enum": ["proof_snippet", "repository"], "default": "proof_snippet"},
+                "title": {"type": "string"},
+                "author": {"type": "string"},
+                "affiliation": {"type": "string", "default": ""},
+                "domain": {"type": "string", "default": "formalized-papers-general"},
+                "proof_assistant": {"type": "string", "default": "lean4"},
+                "lean_toolchain": {"type": "string", "default": "leanprover/lean4:v4.16.0"},
+                "paper_id": {"type": "string"},
+                "repo_url": {"type": "string"},
+                "commit_sha": {"type": "string"},
+                "lean_code": {"type": "string"},
+                "notes": {"type": "string", "default": ""},
+                "license": {"type": "string", "default": "MIT"},
+            },
+            "required": ["title", "author"],
+        },
+    },
+]
+
+MCP_RESOURCES: list[dict[str, Any]] = [
+    {
+        "uri": "gigalean://llms.txt",
+        "name": "GigaLean llms.txt",
+        "description": "Single-fetch agent orientation manifest with live corpus totals and 22-domain links.",
+        "mimeType": "text/markdown",
+    },
+    {
+        "uri": "gigalean://api/summary.json",
+        "name": "GigaLean Summary JSON",
+        "description": "Exact live counts, tier distribution, and deltas from the latest 6-hourly sync.",
+        "mimeType": "application/json",
+    },
+    {
+        "uri": "gigalean://skills/gigalean/SKILL.md",
+        "name": "GigaLean Agent Skill (OpenResearch / Lean 4)",
+        "description": "Portable SKILL.md teaching research & proving agents how to chain GigaLean with OpenResearch and Lean 4.",
+        "mimeType": "text/markdown",
+    },
+]
+
+
+class GigaLeanMCPCore:
+    """Shared JSON-RPC 2.0 MCP & tool dispatcher backed by GigaLeanRLMEnv + CLMVerifiedStore."""
+
+    def __init__(self, repo_root: Path | str, *, mirror_root: Path | str | None = None) -> None:
+        self.repo_root = Path(repo_root).resolve()
+        self.env = GigaLeanRLMEnv(self.repo_root, mirror_root=mirror_root)
+        self.clm = CLMVerifiedStore(self.repo_root / ".cache" / "clm_store.json")
+
+    def call_tool(self, name: str, args: dict[str, Any] | None = None) -> Any:
+        args = args or {}
+        if name == "gigalean_stats":
+            return self.env.stats()
+        if name == "gigalean_search":
+            return self.env.search(
+                str(args["query"]),
+                domain=args.get("domain"),
+                repo=args.get("repo"),
+                assistant=args.get("assistant"),
+                tier=args.get("tier"),
+                limit=int(args.get("limit", 20)),
+            )
+        if name == "gigalean_search_papers":
+            return self.env.papers(
+                str(args.get("query", "")),
+                domain=args.get("domain"),
+                limit=int(args.get("limit", 20)),
+            )
+        if name == "gigalean_read_decls":
+            return self.env.read_decls(str(args["repo"]), str(args["path"]))
+        if name == "gigalean_imports":
+            return self.env.imports(str(args["repo"]), str(args["path"]))
+        if name == "gigalean_megatheorems":
+            return self.env.megatheorems(str(args["repo"]), str(args["path"]))
+        if name == "gigalean_domains":
+            return self.env.domains()
+        if name == "gigalean_repos":
+            return self.env.repos(
+                tier=args.get("tier"),
+                domain=args.get("domain"),
+                assistant=args.get("assistant"),
+            )
+        if name == "gigalean_clm_register":
+            return self.clm.register_block(
+                statement_title=str(args["statement_title"]),
+                lean_statement=str(args["lean_statement"]),
+                domain=str(args["domain"]),
+                dependencies=list(args["dependencies"]),
+                proof_notes=str(args.get("proof_notes", "")),
+                megatheorem_free=bool(args.get("megatheorem_free", True)),
+            )
+        if name == "gigalean_clm_audit":
+            changes_path = self.repo_root / "api" / "changes.json"
+            affected = self.clm.audit_upstream_changes(changes_path)
+            if args.get("retract") and affected:
+                retracted = self.clm.retract_affected(affected)
+                return {"affected": affected, "retracted": retracted, "stats": self.clm.stats()}
+            return {"affected": affected, "retracted": [], "stats": self.clm.stats()}
+        if name == "gigalean_submit_proof":
+            ok, errors, record = save_submission(self.repo_root, args)
+            if not ok:
+                return {"ok": False, "errors": errors, "submission": record}
+            return {
+                "ok": True,
+                "submission": record,
+                "formalization_yaml": render_formalization_yaml(record),
+            }
+        raise ValueError(f"Unknown tool: {name}")
+
+    def read_resource(self, uri: str) -> dict[str, Any]:
+        mapping = {
+            "gigalean://llms.txt": (self.repo_root / "llms.txt", "text/markdown"),
+            "gigalean://api/summary.json": (self.repo_root / "api" / "summary.json", "application/json"),
+            "gigalean://skills/gigalean/SKILL.md": (self.repo_root / "skills" / "gigalean" / "SKILL.md", "text/markdown"),
+        }
+        if uri not in mapping:
+            raise ValueError(f"Unknown resource URI: {uri}")
+        path, mime = mapping[uri]
+        text = path.read_text(encoding="utf-8") if path.exists() else ""
+        return {"uri": uri, "mimeType": mime, "text": text}
+
+    def handle_jsonrpc(self, req: dict[str, Any]) -> dict[str, Any] | None:
+        req_id = req.get("id")
+        method = req.get("method", "")
+        params = req.get("params") or {}
+
+        # Notifications have no id and expect no reply.
+        if method.startswith("notifications/"):
+            return None
+
+        try:
+            if method == "initialize":
+                result = {
+                    "protocolVersion": MCP_PROTOCOL_VERSION,
+                    "capabilities": {"tools": {"listChanged": False}, "resources": {"listChanged": False}},
+                    "serverInfo": SERVER_INFO,
+                    "instructions": (
+                        "MIT CBA GigaLean Directory (https://gigalean.org). Follow Index-First, RLM-Second: "
+                        "narrow candidates with gigalean_search or gigalean_search_papers (<10ms), then call "
+                        "gigalean_read_decls to inspect theorem signatures without proof bodies."
+                    ),
+                }
+            elif method == "ping":
+                result = {}
+            elif method == "tools/list":
+                result = {"tools": MCP_TOOLS}
+            elif method == "tools/call":
+                tool_name = params.get("name")
+                tool_args = params.get("arguments") or {}
+                out = self.call_tool(tool_name, tool_args)
+                result = {
+                    "content": [{"type": "text", "text": json.dumps(out, indent=2, ensure_ascii=False)}],
+                    "structuredContent": out if isinstance(out, dict) else {"items": out},
+                    "isError": isinstance(out, dict) and out.get("ok") is False,
+                }
+            elif method == "resources/list":
+                result = {"resources": MCP_RESOURCES}
+            elif method == "resources/read":
+                res = self.read_resource(str(params.get("uri", "")))
+                result = {"contents": [res]}
+            else:
+                return {
+                    "jsonrpc": "2.0",
+                    "id": req_id,
+                    "error": {"code": -32601, "message": f"Method not found: {method}"},
+                }
+            return {"jsonrpc": "2.0", "id": req_id, "result": result}
+        except Exception as exc:
+            return {
+                "jsonrpc": "2.0",
+                "id": req_id,
+                "error": {"code": -32000, "message": str(exc), "data": traceback.format_exc(limit=3)},
+            }
+
+
+def serve_stdio(core: GigaLeanMCPCore) -> None:
+    """Run MCP JSON-RPC 2.0 over newline-delimited stdin/stdout."""
+    for raw_line in sys.stdin:
+        line = raw_line.strip()
+        if not line:
+            continue
+        try:
+            req = json.loads(line)
+        except json.JSONDecodeError as exc:
+            resp = {"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": f"Parse error: {exc}"}}
+            sys.stdout.write(json.dumps(resp, ensure_ascii=False) + "\n")
+            sys.stdout.flush()
+            continue
+        resp = core.handle_jsonrpc(req)
+        if resp is not None:
+            sys.stdout.write(json.dumps(resp, ensure_ascii=False) + "\n")
+            sys.stdout.flush()
+
+
+def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
+    """Build an HTTP handler exposing Streamable HTTP MCP (`/mcp/v1`), REST (`/api/v1/*`), and static web UI."""
+
+    class GigaLeanHTTPHandler(BaseHTTPRequestHandler):
+        protocol_version = "HTTP/1.1"
+
+        def log_message(self, fmt: str, *args: Any) -> None:
+            sys.stderr.write(f"[gigalean-api] {self.address_string()} - {fmt % args}\n")
+
+        def _cors_headers(self) -> None:
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
+            self.send_header("Access-Control-Allow-Headers", "Content-Type, Authorization, Mcp-Session-Id")
+
+        def _send_json(self, status: int, payload: Any) -> None:
+            raw = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+            self.send_response(status)
+            self._cors_headers()
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Content-Length", str(len(raw)))
+            self.end_headers()
+            self.wfile.write(raw)
+
+        def _read_json_body(self) -> dict[str, Any]:
+            length = int(self.headers.get("Content-Length", "0") or "0")
+            raw = self.rfile.read(length) if length > 0 else b"{}"
+            return json.loads(raw.decode("utf-8"))
+
+        def do_OPTIONS(self) -> None:
+            self.send_response(HTTPStatus.NO_CONTENT)
+            self._cors_headers()
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+
+        def do_POST(self) -> None:
+            parsed = urlparse(self.path)
+            path = parsed.path.rstrip("/")
+
+            if path in {"/mcp", "/mcp/v1"}:
+                try:
+                    req = self._read_json_body()
+                except Exception as exc:
+                    self._send_json(400, {"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": str(exc)}})
+                    return
+                if isinstance(req, list):
+                    out = [r for r in (core.handle_jsonrpc(item) for item in req) if r is not None]
+                    self._send_json(200, out)
+                    return
+                resp = core.handle_jsonrpc(req)
+                if resp is None:
+                    self.send_response(HTTPStatus.ACCEPTED)
+                    self._cors_headers()
+                    self.send_header("Content-Length", "0")
+                    self.end_headers()
+                    return
+                self._send_json(200, resp)
+                return
+
+            if path == "/api/v1/submissions":
+                try:
+                    payload = self._read_json_body()
+                    ok, errors, record = save_submission(core.repo_root, payload)
+                except Exception as exc:
+                    self._send_json(400, {"ok": False, "errors": [str(exc)]})
+                    return
+                if not ok:
+                    self._send_json(422, {"ok": False, "errors": errors, "submission": record})
+                    return
+                self._send_json(
+                    201,
+                    {
+                        "ok": True,
+                        "submission": record,
+                        "formalization_yaml": render_formalization_yaml(record),
+                    },
+                )
+                return
+
+            if path == "/api/v1/audit-lean":
+                try:
+                    payload = self._read_json_body()
+                    code = str(payload.get("lean_code") or "")
+                    self._send_json(200, {"ok": True, "audit": audit_lean_code(code)})
+                except Exception as exc:
+                    self._send_json(400, {"ok": False, "error": str(exc)})
+                return
+
+            self._send_json(404, {"error": f"Unknown POST route: {path}"})
+
+        def do_GET(self) -> None:
+            parsed = urlparse(self.path)
+            path = parsed.path
+            qs = parse_qs(parsed.query)
+
+            def q1(key: str, default: str | None = None) -> str | None:
+                vals = qs.get(key)
+                return vals[0] if vals else default
+
+            if path in {"/api/v1/health", "/health"}:
+                self._send_json(200, {"status": "ok", "server": SERVER_INFO, "mcp_endpoint": "/mcp/v1"})
+                return
+            if path == "/api/v1/stats":
+                self._send_json(200, core.env.stats())
+                return
+            if path == "/api/v1/domains":
+                self._send_json(200, {"domains": core.env.domains()})
+                return
+            if path == "/api/v1/repos":
+                self._send_json(
+                    200,
+                    {
+                        "repositories": core.env.repos(
+                            tier=q1("tier"),
+                            domain=q1("domain"),
+                            assistant=q1("assistant"),
+                        )
+                    },
+                )
+                return
+            if path == "/api/v1/search":
+                query = q1("q", "") or ""
+                if not query.strip():
+                    self._send_json(400, {"error": "Missing query parameter 'q'"})
+                    return
+                hits = core.env.search(
+                    query,
+                    domain=q1("domain"),
+                    repo=q1("repo"),
+                    assistant=q1("assistant"),
+                    tier=q1("tier"),
+                    limit=min(100, int(q1("limit", "25") or "25")),
+                )
+                self._send_json(200, {"query": query, "count": len(hits), "results": hits})
+                return
+            if path == "/api/v1/papers":
+                hits = core.env.papers(
+                    q1("q", "") or "",
+                    domain=q1("domain"),
+                    limit=min(100, int(q1("limit", "25") or "25")),
+                )
+                self._send_json(200, {"count": len(hits), "papers": hits})
+                return
+            if path == "/api/v1/decls":
+                repo, fpath = q1("repo"), q1("path")
+                if not repo or not fpath:
+                    self._send_json(400, {"error": "Missing required query parameters 'repo' and 'path'"})
+                    return
+                try:
+                    self._send_json(200, core.env.read_decls(repo, fpath))
+                except Exception as exc:
+                    self._send_json(502, {"error": str(exc)})
+                return
+            if path == "/api/v1/imports":
+                repo, fpath = q1("repo"), q1("path")
+                if not repo or not fpath:
+                    self._send_json(400, {"error": "Missing required query parameters 'repo' and 'path'"})
+                    return
+                try:
+                    self._send_json(200, core.env.imports(repo, fpath))
+                except Exception as exc:
+                    self._send_json(502, {"error": str(exc)})
+                return
+            if path == "/api/v1/megatheorems":
+                repo, fpath = q1("repo"), q1("path")
+                if not repo or not fpath:
+                    self._send_json(400, {"error": "Missing required query parameters 'repo' and 'path'"})
+                    return
+                try:
+                    self._send_json(200, core.env.megatheorems(repo, fpath))
+                except Exception as exc:
+                    self._send_json(502, {"error": str(exc)})
+                return
+            if path == "/api/v1/submissions":
+                self._send_json(200, {"submissions": list_submissions(core.repo_root)})
+                return
+            if path == "/api/v1/clm/audit":
+                changes_path = core.repo_root / "api" / "changes.json"
+                affected = core.clm.audit_upstream_changes(changes_path)
+                self._send_json(200, {"affected": affected, "stats": core.clm.stats()})
+                return
+            if path in {"/mcp", "/mcp/v1"}:
+                self._send_json(
+                    200,
+                    {
+                        "name": SERVER_INFO["name"],
+                        "version": SERVER_INFO["version"],
+                        "protocolVersion": MCP_PROTOCOL_VERSION,
+                        "transport": "streamable-http",
+                        "tools": [t["name"] for t in MCP_TOOLS],
+                        "docs": "https://gigalean.org/#mcp",
+                    },
+                )
+                return
+
+            # Static asset serving: check docs/ first, then repo root (for api/, index/, paper/, llms.txt, skills/).
+            rel = path.lstrip("/") or "index.html"
+            if ".." in Path(rel).parts:
+                self._send_json(403, {"error": "Forbidden path"})
+                return
+            candidates = [core.repo_root / "docs" / rel, core.repo_root / rel]
+            target = next((c for c in candidates if c.is_file()), None)
+            if target is None:
+                self._send_json(404, {"error": f"Not found: {path}"})
+                return
+
+            data = target.read_bytes()
+            ctype, _ = mimetypes.guess_type(str(target))
+            if target.name.endswith(".jsonl.gz"):
+                ctype = "application/gzip"
+            elif target.suffix == ".md" or target.name == "llms.txt":
+                ctype = "text/plain; charset=utf-8"
+            elif target.suffix == ".svg":
+                ctype = "image/svg+xml"
+            self.send_response(200)
+            self._cors_headers()
+            self.send_header("Content-Type", ctype or "application/octet-stream")
+            self.send_header("Content-Length", str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+
+    return GigaLeanHTTPHandler
+
+
+class ReusableThreadingHTTPServer(ThreadingHTTPServer):
+    allow_reuse_address = True
+
+
+def serve_http(core: GigaLeanMCPCore, host: str = "127.0.0.1", port: int = 8420) -> None:
+    """Start the threaded Streamable HTTP MCP + REST + Web UI server (auto-stepping port if busy)."""
+    handler = make_http_handler(core)
+    httpd: ReusableThreadingHTTPServer | None = None
+    bound_port = port
+    for candidate in range(port, port + 25):
+        try:
+            httpd = ReusableThreadingHTTPServer((host, candidate), handler)
+            bound_port = candidate
+            if candidate != port:
+                sys.stderr.write(f"Notice: port {port} is already in use; bound GigaLean to port {bound_port} instead.\n")
+            break
+        except OSError as exc:
+            if exc.errno != 48 and "Address already in use" not in str(exc):
+                raise
+    if httpd is None:
+        raise OSError(f"Could not bind GigaLean HTTP server to any port in {port}..{port + 24}")
+    sys.stderr.write(f"MIT CBA GigaLean server listening on http://{host}:{bound_port}\n")
+    sys.stderr.write(f"  Web UI       : http://{host}:{bound_port}/\n")
+    sys.stderr.write(f"  MCP Endpoint : http://{host}:{bound_port}/mcp/v1\n")
+    sys.stderr.write(f"  REST API     : http://{host}:{bound_port}/api/v1/stats\n")
+    try:
+        httpd.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        httpd.server_close()

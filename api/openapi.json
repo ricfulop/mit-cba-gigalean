@@ -1,0 +1,146 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "MIT CBA GigaLean Directory API",
+    "version": "1.0.0",
+    "summary": "Continually auto-updated, auto-classified Lean 4 & formal proof index, RLM declaration slicer, CLM provenance store, and proof submission API.",
+    "contact": {
+      "name": "MIT Center for Bits and Atoms — GigaLean",
+      "url": "https://gigalean.org",
+      "email": "ricfulop@mit.edu"
+    },
+    "license": {
+      "name": "MIT",
+      "url": "https://opensource.org/licenses/MIT"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://gigalean.org",
+      "description": "Static JSON & shard endpoints (zero-backend CDN)"
+    },
+    {
+      "url": "http://127.0.0.1:8420",
+      "description": "Local / self-hosted GigaLean MCP + REST API server"
+    }
+  ],
+  "paths": {
+    "/api/summary.json": {
+      "get": {
+        "summary": "Static live corpus summary snapshot",
+        "responses": { "200": { "description": "Headline counts, domain totals, and latest sync deltas." } }
+      }
+    },
+    "/api/repos.json": {
+      "get": {
+        "summary": "All tracked repositories with exact pinned commit SHAs",
+        "responses": { "200": { "description": "Repository catalog JSON." } }
+      }
+    },
+    "/api/taxonomy.json": {
+      "get": {
+        "summary": "22-domain auto-classified taxonomy",
+        "responses": { "200": { "description": "Canonical domain breakdown and sample modules." } }
+      }
+    },
+    "/api/v1/search": {
+      "get": {
+        "summary": "Sub-10ms SQLite FTS5 search over 412,646+ formal proof modules",
+        "parameters": [
+          { "name": "q", "in": "query", "required": true, "schema": { "type": "string" } },
+          { "name": "domain", "in": "query", "schema": { "type": "string" } },
+          { "name": "repo", "in": "query", "schema": { "type": "string" } },
+          { "name": "assistant", "in": "query", "schema": { "type": "string" } },
+          { "name": "tier", "in": "query", "schema": { "type": "string" } },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "default": 25 } }
+        ],
+        "responses": { "200": { "description": "Ranked formal module hits with pinned commit SHAs." } }
+      }
+    },
+    "/api/v1/papers": {
+      "get": {
+        "summary": "Search 25,259+ formalized papers and 1,043 Isabelle AFP entries",
+        "parameters": [
+          { "name": "q", "in": "query", "schema": { "type": "string" } },
+          { "name": "domain", "in": "query", "schema": { "type": "string" } },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "default": 25 } }
+        ],
+        "responses": { "200": { "description": "Matching formalized paper catalog entries." } }
+      }
+    },
+    "/api/v1/decls": {
+      "get": {
+        "summary": "Layer 2 RLM declaration slicer (strip proof bodies)",
+        "parameters": [
+          { "name": "repo", "in": "query", "required": true, "schema": { "type": "string" } },
+          { "name": "path", "in": "query", "required": true, "schema": { "type": "string" } }
+        ],
+        "responses": { "200": { "description": "Declaration signatures, reduction ratio, and pinned SHA." } }
+      }
+    },
+    "/api/v1/imports": {
+      "get": {
+        "summary": "Resolve Lean 4 imports back to upstream GigaLean repositories",
+        "parameters": [
+          { "name": "repo", "in": "query", "required": true, "schema": { "type": "string" } },
+          { "name": "path", "in": "query", "required": true, "schema": { "type": "string" } }
+        ],
+        "responses": { "200": { "description": "Import list and resolved upstream repositories." } }
+      }
+    },
+    "/api/v1/megatheorems": {
+      "get": {
+        "summary": "Audit @[megatheorem] axioms and unproved declarations",
+        "parameters": [
+          { "name": "repo", "in": "query", "required": true, "schema": { "type": "string" } },
+          { "name": "path", "in": "query", "required": true, "schema": { "type": "string" } }
+        ],
+        "responses": { "200": { "description": "Megatheorem and axiom audit report." } }
+      }
+    },
+    "/api/v1/submissions": {
+      "get": {
+        "summary": "List pending and validated proof submissions",
+        "responses": { "200": { "description": "Submission list." } }
+      },
+      "post": {
+        "summary": "Submit a new Lean 4 proof snippet or formal repository",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["title", "author"],
+                "properties": {
+                  "kind": { "type": "string", "enum": ["proof_snippet", "repository"] },
+                  "title": { "type": "string" },
+                  "author": { "type": "string" },
+                  "affiliation": { "type": "string" },
+                  "domain": { "type": "string" },
+                  "proof_assistant": { "type": "string", "default": "lean4" },
+                  "lean_toolchain": { "type": "string" },
+                  "paper_id": { "type": "string" },
+                  "repo_url": { "type": "string" },
+                  "commit_sha": { "type": "string" },
+                  "lean_code": { "type": "string" },
+                  "notes": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": { "description": "Validated and queued submission with generated formalization.yaml." },
+          "422": { "description": "Validation errors." }
+        }
+      }
+    },
+    "/mcp/v1": {
+      "post": {
+        "summary": "Streamable HTTP Model Context Protocol (MCP 2025-11-25) JSON-RPC endpoint",
+        "responses": { "200": { "description": "JSON-RPC 2.0 MCP response." } }
+      }
+    }
+  }
+}

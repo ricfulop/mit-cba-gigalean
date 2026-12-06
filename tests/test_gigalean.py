@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+import io
 import json
 import subprocess
 import sys
+import tarfile
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -292,4 +294,35 @@ def test_chunked_push_bin_packing() -> None:
         if len(b) > 1:
             assert total <= 700_000
     assert ["huge.gz"] in batches
+
+
+def test_rlm_env_reads_lfs_bundle(tmp_path: Path) -> None:
+    write_json(
+        tmp_path / "api" / "repos.json",
+        {
+            "repositories": [
+                {
+                    "full_name": "ricfulop/fuzzy-null-cone-gravity",
+                    "head_sha": "deadbeef01",
+                    "default_branch": "main",
+                }
+            ]
+        },
+    )
+    corpus_root = tmp_path / "corpus"
+    bundles_dir = corpus_root / "bundles"
+    bundles_dir.mkdir(parents=True)
+    bundle_file = bundles_dir / "ricfulop__fuzzy-null-cone-gravity.tar.gz"
+
+    lean_text = "theorem fuzzy_ok : True := trivial\n".encode("utf-8")
+    with tarfile.open(bundle_file, "w:gz") as tf:
+        info = tarfile.TarInfo("paper1/lean4/demo.lean")
+        info.size = len(lean_text)
+        tf.addfile(info, io.BytesIO(lean_text))
+
+    env = GigaLeanRLMEnv(tmp_path, mirror_root=corpus_root)
+    fetched = env.fetch_file("ricfulop/fuzzy-null-cone-gravity", "paper1/lean4/demo.lean")
+    assert fetched["source"] == "local_lfs_bundle"
+    assert fetched["text"].strip() == "theorem fuzzy_ok : True := trivial"
+
 

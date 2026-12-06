@@ -1,4 +1,4 @@
-name: Deploy GigaLean Web UI
+name: Deploy GigaLean Web Portal (gigalean.org)
 
 on:
   push:
@@ -20,16 +20,21 @@ jobs:
       - name: Checkout GigaLean
         uses: actions/checkout@v4
 
-      - name: Stage static site bundle
+      - name: Stage static site bundle for gigalean.org
         run: |
           mkdir -p _site
-          cp docs/index.html _site/index.html
+          cp -r docs/. _site/
           cp llms.txt AGENTS.md _site/
           cp -r api index _site/
+          if [ -d skills ]; then
+            mkdir -p _site/skills
+            cp -r skills/. _site/skills/
+          fi
           if [ -f paper/gigalean_paper.pdf ]; then
             mkdir -p _site/paper
             cp paper/gigalean_paper.pdf _site/paper/
           fi
+          touch _site/.nojekyll
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

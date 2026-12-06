@@ -1,313 +1,682 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>MIT CBA GigaLean Repository</title>
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --ink: #0f172a;
-      --muted: #475569;
-      --line: #e2e8f0;
-      --accent: #0072b2;
-      --accent-soft: #e0f2fe;
-      --good: #009e73;
-      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.5; }
-    header { background: #0f172a; color: #fff; padding: 28px 20px; border-bottom: 3px solid var(--accent); }
-    .wrap { max-width: 1180px; margin: 0 auto; }
-    h1 { margin: 0 0 6px; font-size: 1.75rem; letter-spacing: -0.02em; }
-    .sub { color: #cbd5e1; font-size: 0.95rem; max-width: 820px; }
-    .meta-bar { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.8rem; font-family: var(--mono); color: #94a3b8; }
-    .pill { background: rgba(255,255,255,0.08); padding: 3px 9px; border-radius: 999px; }
-    main { padding: 22px 20px 60px; }
-    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 12px; margin-bottom: 22px; }
-    .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
-    .kpi .label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
-    .kpi .val { font-size: 1.55rem; font-weight: 700; margin: 4px 0 2px; font-variant-numeric: tabular-nums; }
-    .kpi .note { font-size: 0.78rem; color: var(--muted); }
-    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; border-bottom: 1px solid var(--line); padding-bottom: 10px; }
-    .tab-btn { border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 7px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.88rem; }
-    .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-    .panel { display: none; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px; }
-    .panel.active { display: block; }
-    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
-    input[type="search"], select { padding: 8px 11px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.9rem; background: #fff; color: var(--ink); }
-    input[type="search"] { flex: 1 1 260px; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
-    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
-    th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
-    .num { text-align: right; font-variant-numeric: tabular-nums; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    code, pre { font-family: var(--mono); font-size: 0.82rem; }
-    pre { background: #0f172a; color: #e2e8f0; padding: 12px 14px; border-radius: 8px; overflow-x: auto; }
-    .bar-bg { background: #e2e8f0; height: 8px; border-radius: 999px; overflow: hidden; min-width: 110px; }
-    .bar-fill { background: var(--accent); height: 100%; }
-    .tag { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 0.74rem; background: var(--accent-soft); color: #0369a1; font-family: var(--mono); }
-    .status { font-size: 0.83rem; color: var(--muted); margin: 6px 0 10px; }
-  </style>
+  <title>GigaLean — MIT CBA Formal Proof Directory (gigalean.org)</title>
+  <meta name="description" content="Continually auto-updated, auto-classified, agent-searchable directory and 3-layer RLM–CLM inference substrate across 400,000+ Lean 4 and formal proof modules. Built at MIT Center for Bits and Atoms." />
+  <meta name="theme-color" content="#1966FF" />
+  <link rel="canonical" href="https://gigalean.org/" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta property="og:title" content="GigaLean — MIT CBA Formal Proof Directory" />
+  <meta property="og:description" content="Search 401,799+ Lean 4 files, 25,259+ formalized papers, slice theorem declarations in milliseconds, submit verified proofs, and connect via MCP & OpenResearch." />
+  <meta property="og:url" content="https://gigalean.org/" />
+  <meta property="og:image" content="https://gigalean.org/icon-512.png" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <h1>MIT CBA GigaLean Repository</h1>
-      <div class="sub">Continually auto-updated, auto-classified, agent-searchable index and 3-layer RLM–CLM substrate across the global Lean 4 and formal proof ecosystem.</div>
-      <div class="meta-bar" id="meta-bar">
-        <span class="pill">Loading api/summary.json...</span>
-      </div>
+  <!-- Mobile Top Header -->
+  <header class="mobile-header">
+    <a class="brand-link" href="#explore" data-nav="explore" aria-label="GigaLean.org home">
+      <img class="brand-lockup logo-light" src="assets/logos/gigalean-logo.svg" alt="GigaLean.org" style="height:26px;" />
+      <img class="brand-lockup logo-dark" src="assets/logos/gigalean-logo-white.svg" alt="GigaLean.org" style="height:26px;" />
+    </a>
+    <div style="display:flex;align-items:center;gap:6px;">
+      <button class="btn primary sm" type="button" data-open-submit>+ Submit Proof</button>
+      <button class="icon-btn" type="button" data-toggle-theme aria-label="Toggle light or dark theme" title="Toggle theme">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
     </div>
   </header>
 
-  <main class="wrap">
-    <section class="kpi-grid" id="kpis"></section>
+  <div class="app-shell" id="app-shell">
+    <!-- Left Navigation Rail -->
+    <aside class="left-rail" aria-label="Primary navigation">
+      <div>
+        <div class="brand-row">
+          <a class="brand-link" href="#explore" data-nav="explore" aria-label="GigaLean.org home">
+            <img class="brand-lockup logo-light" src="assets/logos/gigalean-logo.svg" alt="GigaLean.org" />
+            <img class="brand-lockup logo-dark" src="assets/logos/gigalean-logo-white.svg" alt="GigaLean.org" />
+            <img class="brand-mark logo-light" src="assets/logos/gigalean-mark.svg" alt="GigaLean" />
+            <img class="brand-mark logo-dark" src="assets/logos/gigalean-mark-white.svg" alt="GigaLean" />
+          </a>
+          <button class="icon-btn" type="button" id="rail-toggle" aria-label="Collapse sidebar" title="Collapse sidebar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg>
+          </button>
+        </div>
 
-    <div class="tabs">
-      <button class="tab-btn active" data-tab="domains">Auto-Classified Domains</button>
-      <button class="tab-btn" data-tab="repos">Linked Repositories</button>
-      <button class="tab-btn" data-tab="modules">Live Module Search (GigaLean Shards)</button>
-      <button class="tab-btn" data-tab="papers">Formalized Papers</button>
-      <button class="tab-btn" data-tab="agents">Agent &amp; RLM API</button>
+        <nav class="nav-group">
+          <button class="nav-item active" type="button" data-nav="explore">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            <span class="nav-label">Explore</span>
+          </button>
+          <button class="nav-item" type="button" data-nav="papers">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <span class="nav-label">Formal Papers</span>
+            <span class="nav-badge" id="badge-papers">25k</span>
+          </button>
+          <button class="nav-item" type="button" data-nav="modules">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            <span class="nav-label">Module Shards</span>
+            <span class="nav-badge" id="badge-files">401k</span>
+          </button>
+          <button class="nav-item" type="button" data-nav="domains">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+            <span class="nav-label">22 Domains</span>
+          </button>
+          <button class="nav-item" type="button" data-nav="repos">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            <span class="nav-label">Repositories</span>
+            <span class="nav-badge" id="badge-repos">77</span>
+          </button>
+          <button class="nav-item" type="button" data-nav="paper">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            <span class="nav-label">GigaLean Paper</span>
+          </button>
+          <button class="nav-item" type="button" data-nav="saved">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <span class="nav-label">Saved Library</span>
+            <span class="nav-badge" id="badge-saved">0</span>
+          </button>
+        </nav>
+
+        <div class="nav-divider"></div>
+
+        <button class="btn primary" type="button" style="width:100%;" data-open-submit>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+          <span class="nav-label">Submit Proof</span>
+        </button>
+      </div>
+
+      <div>
+        <div class="rail-bottom">
+          <button class="nav-item subtle" type="button" data-nav="mcp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v6M12 16v6M4.93 10.93l4.24 4.24M14.83 8.83l4.24 4.24M2 12h6M16 12h6"/></svg>
+            <span class="nav-label">MCP Server &amp; API</span>
+          </button>
+          <button class="nav-item subtle" type="button" data-nav="mcp" data-mcp-focus="openresearch">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+            <span class="nav-label">OpenResearch &amp; Lean</span>
+          </button>
+          <button class="nav-item subtle" type="button" data-toggle-theme>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2"/></svg>
+            <span class="nav-label" id="theme-label">Dark theme</span>
+          </button>
+        </div>
+
+        <div class="rail-logos">
+          <a class="logo-plate" href="https://cba.mit.edu" target="_blank" rel="noopener" title="MIT Center for Bits and Atoms">
+            <img src="assets/logos/mit-cba-logo.png" alt="The Center for Bits and Atoms, MIT" />
+          </a>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
+            <a class="logo-plate" href="https://web.mit.edu" target="_blank" rel="noopener" title="Massachusetts Institute of Technology Seal" style="justify-content:center;gap:6px;">
+              <img class="mit-seal-img" src="assets/logos/mit-seal.png" alt="MIT Seal" />
+              <span style="font-family:var(--taste-display);font-weight:700;font-size:13px;color:#0e1a2b;letter-spacing:0.04em;">MIT</span>
+            </a>
+            <a class="logo-plate" href="https://lean-lang.org" target="_blank" rel="noopener" title="Lean 4 Theorem Prover" style="justify-content:center;">
+              <img src="assets/logos/lean-logo.png" alt="Lean 4" style="height:20px;" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Center Scholarly Feed & Interactive Views -->
+    <main class="center-col">
+      <div class="center-inner">
+        <!-- AlphaXiv-Style Search Header -->
+        <section class="search-hero" aria-label="Search formal proofs">
+          <div class="hero-top">
+            <h1 class="hero-title" id="hero-title">Follow 401,799+ verified Lean 4 proofs</h1>
+            <p class="hero-sub" id="hero-sub">MIT CBA GigaLean Directory · 77 proof repositories · 25,259+ formalized papers · 2.82 ms FTS5</p>
+          </div>
+          <form class="search-pill" id="global-search-form" role="search">
+            <input type="search" id="global-search-input" placeholder="Search Lean 4 proofs, arXiv papers, theorems (e.g. graviton, Navier, arXiv:2601, TauCeti)..." aria-label="Search formal proofs and papers" />
+            <button type="button" class="search-clear" id="global-search-clear" aria-label="Clear search">Clear</button>
+            <button type="submit" class="search-submit" aria-label="Search">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            </button>
+          </form>
+
+          <div class="toolbar">
+            <div class="chip-row" id="tier-chips">
+              <button class="chip active" type="button" data-tier-filter="">All Proofs</button>
+              <button class="chip" type="button" data-tier-filter="mit-cba">MIT CBA</button>
+              <button class="chip" type="button" data-tier-filter="core-foundation">Core Libraries</button>
+              <button class="chip" type="button" data-tier-filter="formalized-papers">Formal Papers</button>
+              <button class="chip" type="button" data-tier-filter="conjectures-blueprints">Conjectures</button>
+            </div>
+            <button class="btn" type="button" data-open-submit>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+              Submit Proof
+            </button>
+          </div>
+        </section>
+
+        <!-- VIEW 1: EXPLORE FEED -->
+        <section class="view-section active" id="view-explore">
+          <article class="spotlight-card">
+            <div class="spotlight-eyebrow">
+              <span class="eyebrow-pill">MIT CBA Technical Paper · Dec 2026</span>
+              <span class="tag mono" id="live-sync-tag">Syncing api/summary.json...</span>
+            </div>
+            <h2>The MIT CBA GigaLean Directory: Continuous Indexing &amp; RLM–CLM Inference over 400,000+ Formal Proofs</h2>
+            <p>Blobless partial clones, 22-domain autoclassification, sub-10 ms SQLite FTS5 narrowing, index-first declaration slicing (3.73× fewer tokens), and SHA-pinned CLM retraction cascades across 77 proof repositories.</p>
+            <div class="spotlight-metrics" id="spotlight-kpis">
+              <div class="mini-kpi"><div class="v" id="kpi-lean4">401,799</div><div class="k">Lean 4 .lean files</div></div>
+              <div class="mini-kpi"><div class="v" id="kpi-papers">25,259</div><div class="k">Formalized papers</div></div>
+              <div class="mini-kpi"><div class="v" id="kpi-comp">745×</div><div class="k">Index compression</div></div>
+              <div class="mini-kpi"><div class="v">2.82 ms</div><div class="k">FTS5 median query</div></div>
+            </div>
+            <div class="spotlight-actions">
+              <button class="btn primary sm" type="button" data-nav="paper">Read Paper &amp; Figures</button>
+              <a class="btn sm" href="paper/gigalean_paper.pdf" target="_blank" rel="noopener">Download PDF</a>
+              <button class="btn sm" type="button" id="copy-bibtex-btn">Copy BibTeX</button>
+              <button class="btn sm" type="button" data-nav="mcp">Connect OpenResearch / MCP</button>
+            </div>
+          </article>
+
+          <div class="feed-status">
+            <span id="explore-status">Loading curated formal proof feed...</span>
+            <span id="api-mode-badge" class="tag mono">Static CDN mode</span>
+          </div>
+          <div class="feed-list" id="explore-feed"></div>
+        </section>
+
+        <!-- VIEW 2: FORMALIZED PAPERS -->
+        <section class="view-section" id="view-papers">
+          <div class="panel-card">
+            <h2>Formalized Research Papers &amp; AFP Catalog</h2>
+            <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Decompressed directly in your browser from <code>index/papers.jsonl.gz</code>. Every arXiv entry cross-links to both its pinned Lean 4 formalization and alphaXiv.</p>
+            <div class="controls-bar">
+              <input type="search" class="field-input grow" id="paper-q" placeholder="Filter by arXiv ID, topic, repo (e.g. 2601, 2505, fuzzy, afp:Prime)..." />
+              <select class="field-select" id="paper-domain"><option value="">All 22 domains</option></select>
+              <select class="field-select" id="paper-source">
+                <option value="">All sources</option>
+                <option value="arXiv:">arXiv papers</option>
+                <option value="afp:">Isabelle AFP</option>
+                <option value="mit-cba:">MIT CBA</option>
+              </select>
+            </div>
+            <div class="feed-status"><span id="paper-status">Loading 25,000+ papers...</span></div>
+            <div class="feed-list" id="papers-list"></div>
+          </div>
+        </section>
+
+        <!-- VIEW 3: MODULE SHARDS & LIVE RLM SLICER -->
+        <section class="view-section" id="view-modules">
+          <div class="panel-card">
+            <h2>Live Module Shards &amp; RLM Declaration Slicer</h2>
+            <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Decompress any repository's pinned <code>.jsonl.gz</code> shard in-browser and click <strong>Slice Decls</strong> on any <code>.lean</code> file to strip proof bodies and inspect theorem signatures &amp; imports live.</p>
+            <div class="controls-bar">
+              <select class="field-select grow" id="mod-repo"></select>
+              <input type="search" class="field-input grow" id="mod-q" placeholder="Filter paths, modules, subareas, or paper IDs..." />
+            </div>
+            <div class="feed-status"><span id="mod-status">Select a repository to inspect its shard.</span></div>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Module / Pinned Path</th><th>Domain</th><th>Paper ID</th><th class="num">RLM Slice</th></tr>
+                </thead>
+                <tbody id="mod-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 4: 22 DOMAINS -->
+        <section class="view-section" id="view-domains">
+          <div class="panel-card">
+            <h2>22 Auto-Classified Mathematical &amp; Verification Domains</h2>
+            <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Deterministic three-stage classification (exact namespace prefix → camelCase/snake_case token inference → repository prior). Click any domain to browse its papers.</p>
+            <div class="feed-status"><span id="domain-status"></span></div>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Canonical Domain</th><th class="num">Formal Files</th><th class="num">Share</th><th class="num">Repos</th><th>Distribution</th></tr>
+                </thead>
+                <tbody id="domains-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 5: 77 REPOSITORIES -->
+        <section class="view-section" id="view-repos">
+          <div class="panel-card">
+            <h2>77 Linked Proof Repositories (Zero Truncation)</h2>
+            <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Every repository is tracked via blobless partial git clones with exact pinned commit SHAs synced every six hours on MIT CBA Forgejo &amp; GitHub.</p>
+            <div class="controls-bar">
+              <input type="search" class="field-input grow" id="repo-q" placeholder="Filter repositories (e.g. fuzzy, TauCeti, physlib, 2026)..." />
+              <select class="field-select" id="repo-tier"><option value="">All tiers</option></select>
+              <select class="field-select" id="repo-asst"><option value="">All assistants</option></select>
+            </div>
+            <div class="feed-status"><span id="repo-status"></span></div>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Repository</th><th>Tier</th><th>Asst</th><th class="num">Files</th><th>Pinned Head</th><th class="num">Action</th></tr>
+                </thead>
+                <tbody id="repos-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 6: TECHNICAL PAPER & BENCHMARKS -->
+        <section class="view-section" id="view-paper">
+          <div class="panel-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
+              <span class="eyebrow-pill">MIT Center for Bits and Atoms · December 6, 2026</span>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <a class="btn primary sm" href="paper/gigalean_paper.pdf" target="_blank" rel="noopener">Open Full PDF (11 pages)</a>
+                <button class="btn sm" type="button" id="copy-bibtex-btn-2">Copy BibTeX</button>
+              </div>
+            </div>
+            <h2 style="font-size:23px;line-height:1.25;">The MIT CBA GigaLean Directory: Continuous Auto-Classified Indexing, Real-Time Agent Access, and RLM–CLM Inference over 400,000+ Formal Proofs</h2>
+            <p style="margin:4px 0 14px;color:var(--taste-ink-soft);font-size:13.5px;"><strong>Ric Fulop</strong> · Center for Bits and Atoms, Massachusetts Institute of Technology · <code>ricfulop@mit.edu</code></p>
+
+            <h3>Abstract</h3>
+            <p style="font-size:14px;line-height:1.65;">Autonomous mathematical discovery has crossed a historic inflection point: between May and December 2026, AI systems and human–AI teams resolved 32 of the 100 most-studied open mathematical problems and 88 of 95 resolved top-300 problems at an estimated equivalent human research cost of $1B–$3B. GigaLean introduces a continually auto-updated, auto-classified, agent-searchable repository and three-layer inference system linking 77 proof repositories (401,799+ Lean 4 files, 412,646+ total formal files, and 25,259+ formalized papers). Using blobless partial git clones, zero-mtime gzip sharding, and 22-domain autoclassification, GigaLean compresses 4.84 GiB of Lean 4 upstream history (17.65 GiB across all 77 repos) into a ~6.7–7.1 MB search index (745.3× over Lean 4, 2,716.6× overall) with zero truncation, 2.82 ms median SQLite FTS5 query latency, 3.73× RLM declaration slicing reduction, and SHA-pinned CLM retraction cascades.</p>
+
+            <h3>Empirical Benchmarks (Table 3)</h3>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Metric</th><th class="num">Measured Result</th><th>Condition / Scope</th></tr></thead>
+                <tbody>
+                  <tr><td>Cold blobless crawl (all 77 repos)</td><td class="num"><strong>35.42 s</strong></td><td>Concurrent sync, 0 truncations</td></tr>
+                  <tr><td>Local SQLite FTS5 cold build</td><td class="num"><strong>2.72 s</strong></td><td>404,191 files + 25,519 papers/AFP</td></tr>
+                  <tr><td>Index compression vs. Lean 4 history</td><td class="num"><strong>745.3×</strong></td><td>6.65 MiB shards vs. 4.84 GiB upstream</td></tr>
+                  <tr><td>Index compression vs. all 77 repos</td><td class="num"><strong>2,716.6×</strong></td><td>6.65 MiB shards vs. 17.65 GiB upstream</td></tr>
+                  <tr><td>FTS5 search latency (all 50 queries)</td><td class="num"><strong>2.82 ms p50 / 6.69 ms p95</strong></td><td>Mean 3.17 ms, max 7.71 ms</td></tr>
+                  <tr><td>FTS5 paper catalog (n = 15)</td><td class="num"><strong>2.04 ms p50 / 2.19 ms p95</strong></td><td>25,519 papers &amp; AFP entries</td></tr>
+                  <tr><td>RLM declaration slice reduction</td><td class="num"><strong>3.73× aggregate</strong></td><td>Up to 5.50× on MIT CBA quantum-gravity modules</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>Publication Figures</h3>
+            <div class="fig-grid">
+              <figure class="fig-box" style="margin:0;">
+                <img src="assets/figs/fig0_mathocalypse_surge.svg" alt="Figure 1: Top-100 and Top-300 open mathematical problem resolutions 1975-2026" loading="lazy" />
+                <figcaption class="fig-cap"><strong>Figure 1.</strong> More top-100 mathematical problems were resolved in seven months of 2026 (32) than in 1992–2025 combined (31), while 42 of 95 top-300 claims still lack formal or peer verification.</figcaption>
+              </figure>
+              <figure class="fig-box" style="margin:0;">
+                <img src="assets/figs/fig_economics_lean_growth.svg" alt="Figure 2: AI inference cost reduction and Lean 4 corpus scale" loading="lazy" />
+                <figcaption class="fig-cap"><strong>Figure 2.</strong> AI inference cuts discovery cost by three orders of magnitude ($110 solve / $940 Lean proof vs. $30k human paper) while public Lean 4 corpora scale past 400,000 modules.</figcaption>
+              </figure>
+              <figure class="fig-box" style="margin:0;">
+                <img src="assets/figs/fig2_corpus_scale.svg" alt="Figure 3: Autoclassification domains and storage compression" loading="lazy" />
+                <figcaption class="fig-cap"><strong>Figure 3.</strong> Autoclassification maps 54.7% of modules into mathematical domains while gzip sharding compresses 17.65 GiB of upstream history to 6.65 MiB.</figcaption>
+              </figure>
+              <figure class="fig-box" style="margin:0;">
+                <img src="assets/figs/fig3_papers_timeline.svg" alt="Figure 4: Annual formalized paper output timeline" loading="lazy" />
+                <figcaption class="fig-cap"><strong>Figure 4.</strong> Annual formalized paper output jumps 3.8× in 2021 and reaches 4,751+ papers (40,124+ Lean 4 modules) for 2026 alone.</figcaption>
+              </figure>
+              <figure class="fig-box" style="margin:0;">
+                <img src="assets/figs/fig4_query_latency.svg" alt="Figure 6: SQLite FTS5 latency and RLM declaration slicing reduction" loading="lazy" />
+                <figcaption class="fig-cap"><strong>Figure 6.</strong> Warm SQLite FTS5 answers all 50 agent queries below 8 ms while RLM declaration slicing shrinks module payloads 2.4×–5.5×.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 7: SAVED LIBRARY -->
+        <section class="view-section" id="view-saved">
+          <div class="panel-card">
+            <h2>Saved Proof &amp; Paper Library</h2>
+            <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Bookmarked modules and papers stored locally in your browser for quick CLM citation and OpenResearch handoff.</p>
+            <div class="feed-list" id="saved-list"></div>
+          </div>
+        </section>
+
+        <!-- VIEW 8: MCP SERVER, OPENRESEARCH & LEAN ECOSYSTEM HUB -->
+        <section class="view-section" id="view-mcp">
+          <div class="panel-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+              <h2>MCP Server, OpenResearch &amp; Lean 4 Integrations</h2>
+              <span class="tag crimson">MCP 2025-11-25 · Streamable HTTP &amp; stdio</span>
+            </div>
+            <p style="color:var(--taste-ink-soft);font-size:13.5px;margin:6px 0 14px;">Connect GigaLean directly to <strong>alphaXiv OpenResearch (<code>orx</code>)</strong>, Claude Code, Cursor, Codex, Gemini CLI, <strong>Lean 4 (<code>lean-lsp-mcp</code>, <code>lean4-skills</code>, Lake)</strong>, and autonomous theorem provers with zero-latency SQLite FTS5 search and RLM declaration slicing.</p>
+
+            <h3>1. Connect to OpenResearch (<code>orx</code>), Claude Code, Cursor &amp; Codex via MCP</h3>
+            <div class="code-block-wrap">
+              <button class="copy-btn" type="button" data-copy-target="code-mcp-stdio">Copy</button>
+              <pre class="code-block" id="code-mcp-stdio">{
+  "mcpServers": {
+    "gigalean": {
+      "command": "python3",
+      "args": ["/path/to/mit-cba-gigalean/scripts/gigalean_mcp.py", "--transport", "stdio"]
+    },
+    "alphaxiv": {
+      "url": "https://api.alphaxiv.org/mcp/v1"
+    }
+  }
+}</pre>
+            </div>
+
+            <h3>2. Run Local / Cluster Streamable HTTP MCP + REST API Server</h3>
+            <div class="code-block-wrap">
+              <button class="copy-btn" type="button" data-copy-target="code-mcp-http">Copy</button>
+              <pre class="code-block" id="code-mcp-http"># Start Streamable HTTP MCP (/mcp/v1) + REST (/api/v1/*) + Web UI on port 8420
+python3 scripts/gigalean_mcp.py --transport http --host 127.0.0.1 --port 8420
+
+# Example REST queries (sub-10ms FTS5 & RLM declaration slicing)
+curl "http://127.0.0.1:8420/api/v1/search?q=graviton&domain=theoretical-physics-quantum-gravity"
+curl "http://127.0.0.1:8420/api/v1/decls?repo=ricfulop/fuzzy-null-cone-gravity&path=paper1/lean4/lean4_path2_uv_completion.lean"</pre>
+            </div>
+
+            <h3>3. Install the Portable GigaLean Agent Skill (<code>SKILL.md</code>)</h3>
+            <p style="font-size:13px;color:var(--taste-ink-soft);margin:0 0 8px;">Follows the open <code>SKILL.md</code> standard used by alphaXiv OpenResearch and coding agents:</p>
+            <div class="code-block-wrap">
+              <button class="copy-btn" type="button" data-copy-target="code-skill-install">Copy</button>
+              <pre class="code-block" id="code-skill-install">mkdir -p .agents/skills/gigalean
+curl -fsSL https://gigalean.org/skills/gigalean/SKILL.md -o .agents/skills/gigalean/SKILL.md</pre>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">
+              <a class="btn sm" href="skills/gigalean/SKILL.md" target="_blank" rel="noopener">View SKILL.md</a>
+              <a class="btn sm" href="llms.txt" target="_blank" rel="noopener">llms.txt</a>
+              <a class="btn sm" href="api/openapi.json" target="_blank" rel="noopener">OpenAPI 3.1 JSON</a>
+              <a class="btn sm" href=".well-known/mcp.json" target="_blank" rel="noopener">.well-known/mcp.json</a>
+            </div>
+
+            <h3 id="openresearch-anchor">4. Pair with Lean 4 Tooling &amp; Python RLM–CLM Harness</h3>
+            <div class="code-block-wrap">
+              <button class="copy-btn" type="button" data-copy-target="code-rlm-python">Copy</button>
+              <pre class="code-block" id="code-rlm-python">from gigalean.rlm_env import GigaLeanRLMEnv
+from gigalean.clm_bridge import CLMVerifiedStore
+
+env = GigaLeanRLMEnv(".", mirror_root=None)
+hits = env.search("Noetherian", domain="algebraic-geometry", limit=10)
+decls = env.read_decls(hits[0]["repo"], hits[0]["path"])  # 3.7x–5.5x fewer tokens
+deps  = env.imports(hits[0]["repo"], hits[0]["path"])     # resolves Mathlib/TauCeti/PaperLib
+
+# Pin verified synthesis in Layer 3 CLM store for automatic SHA retraction cascades
+clm = CLMVerifiedStore(".cache/clm_store.json")
+clm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
+    {"repo": hits[0]["repo"], "path": hits[0]["path"], "pinned_sha": hits[0]["head_sha"]}
+])</pre>
+            </div>
+
+            <h3>5. Live API Endpoint Connection (Optional Override)</h3>
+            <p style="font-size:13px;color:var(--taste-ink-soft);margin:0 0 8px;">By default, <code>gigalean.org</code> runs zero-backend from static JSON/gzip shards. If you run <code>gigalean_mcp.py --transport http</code> locally or at <code>https://api.gigalean.org</code>, connect it here for live FTS5 search and direct proof submission:</p>
+            <div class="controls-bar">
+              <input type="url" class="field-input grow" id="api-base-input" placeholder="http://127.0.0.1:8420" />
+              <button class="btn primary" type="button" id="api-test-btn">Test &amp; Connect</button>
+              <button class="btn" type="button" id="api-reset-btn">Use Static Mode</button>
+            </div>
+            <div id="api-test-status" style="font-size:12.5px;color:var(--taste-ink-soft);"></div>
+
+            <h3>6. Connected Lean 4 Ecosystem Tools</h3>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;">
+              <a class="act-pill" href="https://github.com/alphaXiv/OpenResearch" target="_blank" rel="noopener">alphaXiv OpenResearch (orx)</a>
+              <a class="act-pill" href="https://loogle.lean-lang.org/" target="_blank" rel="noopener">Loogle Type Search</a>
+              <a class="act-pill" href="https://leansearch.net/" target="_blank" rel="noopener">LeanSearch Semantic</a>
+              <a class="act-pill" href="https://reservoir.lean-lang.org/" target="_blank" rel="noopener">Lean Reservoir</a>
+              <a class="act-pill" href="https://github.com/leanprover-community/mathlib4" target="_blank" rel="noopener">Mathlib4 Docs</a>
+              <a class="act-pill" href="https://lefttosolve.com/" target="_blank" rel="noopener">Left to Solve</a>
+              <a class="act-pill" href="https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean" target="_blank" rel="noopener">MIT CBA Forgejo Repo</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Institutional Footer -->
+        <footer class="site-footer">
+          <div class="footer-logos">
+            <a class="footer-logo-chip" href="https://web.mit.edu" target="_blank" rel="noopener" aria-label="Massachusetts Institute of Technology Seal" style="gap:10px;">
+              <img class="mit-seal-img" src="assets/logos/mit-seal.png" alt="Massachusetts Institute of Technology Seal" />
+              <span style="font-family:var(--taste-display);font-weight:700;font-size:13px;color:#0e1a2b;line-height:1.15;">Massachusetts Institute<br>of Technology</span>
+            </a>
+            <a class="footer-logo-chip" href="https://cba.mit.edu" target="_blank" rel="noopener" aria-label="MIT Center for Bits and Atoms">
+              <img src="assets/logos/mit-cba-logo.png" alt="The Center for Bits and Atoms, MIT" />
+            </a>
+            <a class="footer-logo-chip" href="https://lean-lang.org" target="_blank" rel="noopener" aria-label="Lean 4">
+              <img src="assets/logos/lean-logo.png" alt="Lean 4" />
+            </a>
+          </div>
+          <div class="footer-meta">
+            <span>© 2026 MIT Center for Bits and Atoms · <strong>gigalean.org</strong> · Open-Source MIT License</span>
+            <div class="footer-links">
+              <a href="https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean" target="_blank" rel="noopener">CBA Forgejo</a>
+              <a href="https://github.com/ricfulop/mit-cba-gigalean" target="_blank" rel="noopener">GitHub</a>
+              <a href="llms.txt" target="_blank" rel="noopener">llms.txt</a>
+              <a href="api/summary.json" target="_blank" rel="noopener">api/summary.json</a>
+              <a href="skills/gigalean/SKILL.md" target="_blank" rel="noopener">SKILL.md</a>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </main>
+
+    <!-- Right Contextual Rail -->
+    <aside class="right-rail" aria-label="Contextual insights and quick actions">
+      <div class="rail-card">
+        <h3>Try asking</h3>
+        <button class="ask-item" type="button" data-quick-query="graviton">
+          <span class="ask-ico">⊢</span>
+          <span>Quantum gravity &amp; graviton proofs</span>
+        </button>
+        <button class="ask-item" type="button" data-quick-query="2601" data-quick-view="papers">
+          <span class="ask-ico">26</span>
+          <span>2026 arXiv formalizations</span>
+        </button>
+        <button class="ask-item" type="button" data-quick-query="Navier">
+          <span class="ask-ico">∂</span>
+          <span>Navier–Stokes &amp; PDE formalizations</span>
+        </button>
+        <button class="ask-item" type="button" data-quick-query="Noetherian">
+          <span class="ask-ico">∀</span>
+          <span>Noetherian &amp; algebraic geometry</span>
+        </button>
+        <button class="ask-item" type="button" data-quick-query="Riemann">
+          <span class="ask-ico">ζ</span>
+          <span>Riemann Hypothesis &amp; number theory</span>
+        </button>
+      </div>
+
+      <div class="rail-card">
+        <h3>Live Index Pulse <a href="#paper" data-nav="paper">Paper →</a></h3>
+        <div class="pulse-row">
+          <div class="pulse-badge"><span>SYNC</span><strong>6h</strong></div>
+          <div>
+            <div class="pulse-title" id="pulse-delta">+8,455 Lean 4 files</div>
+            <div class="pulse-sub" id="pulse-sub">+783 papers · 0 truncations</div>
+          </div>
+        </div>
+        <div class="pulse-row">
+          <div class="pulse-badge"><span>RLM</span><strong>3.7×</strong></div>
+          <div>
+            <div class="pulse-title">Index-First Slicing</div>
+            <div class="pulse-sub">Declarations stripped of proof bodies · 2.82 ms p50</div>
+          </div>
+        </div>
+        <div class="pulse-row">
+          <div class="pulse-badge"><span>CLM</span><strong>SHA</strong></div>
+          <div>
+            <div class="pulse-title" id="pulse-mega">588 @[megatheorem] files</div>
+            <div class="pulse-sub">Pinned provenance &amp; retraction audit</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rail-card">
+        <h3>Top Repositories <a href="#repos" data-nav="repos">See all</a></h3>
+        <div id="rail-top-repos"></div>
+      </div>
+
+      <div class="rail-card inst-card">
+        <h3>Built at MIT CBA</h3>
+        <div class="inst-logos-stack">
+          <a class="inst-logo-tile" href="https://cba.mit.edu" target="_blank" rel="noopener" title="MIT Center for Bits and Atoms">
+            <img src="assets/logos/mit-cba-logo.png" alt="The Center for Bits and Atoms, MIT" />
+          </a>
+          <div class="inst-logo-row">
+            <a class="inst-logo-tile" href="https://web.mit.edu" target="_blank" rel="noopener" title="Massachusetts Institute of Technology Seal" style="gap:8px;">
+              <img class="mit-seal-img" src="assets/logos/mit-seal.png" alt="MIT Seal" />
+              <span style="font-family:var(--taste-display);font-weight:700;font-size:13px;color:#0e1a2b;">MIT</span>
+            </a>
+            <a class="inst-logo-tile" href="https://lean-lang.org" target="_blank" rel="noopener" title="Lean 4">
+              <img src="assets/logos/lean-logo.png" alt="Lean 4" style="max-height:24px;" />
+            </a>
+          </div>
+        </div>
+        <div style="font-size:12px;color:var(--taste-ink-soft);line-height:1.45;">
+          Maintained by <a href="https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean" target="_blank" rel="noopener">MIT CBA Forgejo</a> · Experiments tracked with <a href="https://github.com/alphaXiv/OpenResearch" target="_blank" rel="noopener">OpenResearch</a>.
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <button class="mob-tab active" type="button" data-nav="explore">Explore</button>
+    <button class="mob-tab" type="button" data-nav="papers">Papers</button>
+    <button class="mob-tab" type="button" data-nav="modules">Shards</button>
+    <button class="mob-tab" type="button" data-nav="paper">Paper</button>
+    <button class="mob-tab" type="button" data-nav="mcp">MCP/API</button>
+  </nav>
+
+  <!-- SUBMIT PROOF MODAL -->
+  <div class="backdrop" id="submit-backdrop" role="dialog" aria-modal="true" aria-labelledby="submit-modal-title">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <h2 id="submit-modal-title">Submit a Verified Lean 4 Proof</h2>
+          <p class="modal-sub">Add a standalone Lean 4 theorem or register a pinned Git repository for 6-hourly untruncated indexing on <strong>gigalean.org</strong>.</p>
+        </div>
+        <button class="icon-btn" type="button" id="close-submit-modal" aria-label="Close submission dialog">✕</button>
+      </div>
+
+      <div class="seg-tabs" role="tablist">
+        <button class="seg-tab active" type="button" data-submit-kind="proof_snippet" role="tab" aria-selected="true">Lean 4 Proof Snippet</button>
+        <button class="seg-tab" type="button" data-submit-kind="repository" role="tab" aria-selected="false">Git Repository</button>
+      </div>
+
+      <form id="submit-proof-form">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="sub-title">Proof / Formalization Title *</label>
+            <input class="field-input" id="sub-title" required placeholder="e.g. Fuzzy Sphere Spectral Gap Bound" />
+          </div>
+          <div class="form-field">
+            <label for="sub-author">Author / Agent *</label>
+            <input class="field-input" id="sub-author" required placeholder="e.g. Jane Doe (or Agent + Reviewer)" />
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="sub-affiliation">Affiliation</label>
+            <input class="field-input" id="sub-affiliation" placeholder="e.g. MIT Center for Bits and Atoms" />
+          </div>
+          <div class="form-field">
+            <label for="sub-domain">Canonical Domain</label>
+            <select class="field-select" id="sub-domain"></select>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="sub-paper-id">arXiv / Paper ID (optional)</label>
+            <input class="field-input" id="sub-paper-id" placeholder="e.g. arXiv:2601.00032" />
+          </div>
+          <div class="form-field">
+            <label for="sub-toolchain">Lean Toolchain</label>
+            <input class="field-input" id="sub-toolchain" value="leanprover/lean4:v4.16.0" />
+          </div>
+        </div>
+
+        <!-- Snippet fields -->
+        <div id="submit-snippet-fields">
+          <div class="form-field">
+            <label for="sub-code">Lean 4 Source Code *</label>
+            <textarea class="field-textarea" id="sub-code" rows="7" placeholder="import Mathlib&#10;&#10;theorem sq_nonneg_example (x : Real) : 0 ≤ x ^ 2 := by&#10;  exact sq_nonneg x"></textarea>
+            <span class="form-hint">Live static audit checks declarations, <code>sorry</code> placeholders, custom <code>axiom</code>s, and <code>@[megatheorem]</code> tags.</span>
+          </div>
+          <div class="audit-box" id="live-lean-audit">
+            <span class="tag">Paste Lean 4 code above for instant static audit</span>
+          </div>
+        </div>
+
+        <!-- Repository fields -->
+        <div id="submit-repo-fields" style="display:none;">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="sub-repo-url">GitHub or Forgejo Repo URL *</label>
+              <input class="field-input" id="sub-repo-url" type="url" placeholder="https://github.com/owner/my-lean-proofs" />
+            </div>
+            <div class="form-field">
+              <label for="sub-commit-sha">Pinned Commit SHA (optional)</label>
+              <input class="field-input" id="sub-commit-sha" placeholder="e.g. 8a4f12c9e1..." />
+            </div>
+          </div>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="sub-tier">Registry Tier</label>
+              <select class="field-select" id="sub-tier">
+                <option value="formalized-papers">Formalized Research Papers</option>
+                <option value="conjectures-blueprints">Open Conjectures &amp; Blueprints</option>
+                <option value="core-foundation">Core Lean 4 Foundations</option>
+                <option value="mit-cba">MIT CBA Original</option>
+                <option value="ai-provers">AI Provers &amp; Toolchains</option>
+                <option value="cross-assistant">Cross-Assistant Reference</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="sub-assistant">Proof Assistant</label>
+              <select class="field-select" id="sub-assistant">
+                <option value="lean4">Lean 4 (.lean)</option>
+                <option value="isabelle">Isabelle/HOL (.thy)</option>
+                <option value="rocq">Rocq / Coq (.v)</option>
+                <option value="metamath">Metamath (.mm)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="sub-notes">Notes / Verification Context</label>
+          <input class="field-input" id="sub-notes" placeholder="e.g. Zero sorry, builds cleanly with lake build on Lean 4.16" />
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-top:14px;">
+          <button class="btn" type="button" id="download-yaml-btn">Download formalization.yaml</button>
+          <button class="btn tinted" type="button" id="submit-github-btn">Submit via GitHub Issue</button>
+          <button class="btn tinted" type="button" id="submit-forgejo-btn">Submit via CBA Forgejo</button>
+          <button class="btn primary" type="submit" id="submit-api-btn">Submit to GigaLean API</button>
+        </div>
+      </form>
+
+      <div class="submit-result" id="submit-result"></div>
     </div>
+  </div>
 
-    <section class="panel active" id="panel-domains">
-      <div class="status" id="domain-status"></div>
-      <table>
-        <thead><tr><th>Domain</th><th class="num">Formal Files</th><th class="num">Share</th><th class="num">Repos</th><th>Distribution</th></tr></thead>
-        <tbody id="domains-body"></tbody>
-      </table>
-    </section>
-
-    <section class="panel" id="panel-repos">
-      <div class="controls">
-        <input type="search" id="repo-q" placeholder="Filter repositories (e.g. fuzzy, TauCeti, physlib, 2026)..." />
-        <select id="repo-tier"><option value="">All tiers</option></select>
-        <select id="repo-asst"><option value="">All assistants</option></select>
+  <!-- RLM DECLARATION SLICER DRAWER -->
+  <div class="drawer-backdrop" id="drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div class="drawer">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow-pill" id="drawer-eyebrow">Layer 2 · RLM Declaration Slice</span>
+          <h2 id="drawer-title" style="margin-top:6px;word-break:break-word;">Module Inspector</h2>
+          <p class="modal-sub" id="drawer-sub"></p>
+        </div>
+        <button class="icon-btn" type="button" id="close-drawer" aria-label="Close inspector">✕</button>
       </div>
-      <div class="status" id="repo-status"></div>
-      <table>
-        <thead><tr><th>Repository</th><th>Tier</th><th>Asst</th><th class="num">Files</th><th>Primary Domain</th><th>Pinned Head</th></tr></thead>
-        <tbody id="repos-body"></tbody>
-      </table>
-    </section>
+      <div id="drawer-body"></div>
+    </div>
+  </div>
 
-    <section class="panel" id="panel-modules">
-      <div class="controls">
-        <select id="mod-repo"></select>
-        <input type="search" id="mod-q" placeholder="Filter paths, modules, or subareas inside selected repo shard..." />
-      </div>
-      <div class="status" id="mod-status">Select any repository to decompress its pinned <code>.jsonl.gz</code> shard right in your browser.</div>
-      <table>
-        <thead><tr><th>Module / Path (Pinned SHA)</th><th>Domain</th><th>Subarea</th><th>Paper ID</th></tr></thead>
-        <tbody id="mod-body"></tbody>
-      </table>
-    </section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <section class="panel" id="panel-papers">
-      <div class="controls">
-        <input type="search" id="paper-q" placeholder="Search 25,000+ papers & AFP entries (e.g. 2601, arXiv:2505, fuzzy, afp:)..." />
-        <select id="paper-domain"><option value="">All domains</option></select>
-      </div>
-      <div class="status" id="paper-status">Open this tab to load <code>index/papers.jsonl.gz</code> in-browser.</div>
-      <table>
-        <thead><tr><th>Paper / Entry ID</th><th>Repository</th><th>Primary Domain</th><th>Subarea</th><th class="num">Files</th></tr></thead>
-        <tbody id="papers-body"></tbody>
-      </table>
-    </section>
-
-    <section class="panel" id="panel-agents">
-      <h3>Single-Fetch Agent Endpoints &amp; CLI</h3>
-      <p>Agents can fetch raw JSON metadata or mount <code>GigaLeanRLMEnv</code> directly without cloning multi-GB upstream repositories.</p>
-      <ul>
-        <li><a href="llms.txt"><code>llms.txt</code></a> — machine-scannable index</li>
-        <li><a href="api/summary.json"><code>api/summary.json</code></a> — live counts, sizes &amp; deltas</li>
-        <li><a href="api/repos.json"><code>api/repos.json</code></a> — all repository metadata + pinned commit SHAs</li>
-        <li><a href="api/taxonomy.json"><code>api/taxonomy.json</code></a> — 22-domain taxonomy</li>
-        <li><a href="api/changes.json"><code>api/changes.json</code></a> — latest sync diff</li>
-        <li><a href="index/manifest.json"><code>index/manifest.json</code></a> — shard index directory</li>
-      </ul>
-      <pre>python3 scripts/gigalean.py stats --json
-python3 scripts/gigalean.py search "graviton" --domain theoretical-physics-quantum-gravity --json
-python3 scripts/gigalean.py decls ricfulop/fuzzy-null-cone-gravity paper1/lean4/lean4_path2_uv_completion.lean
-python3 scripts/gigalean.py papers "2601" --limit 15</pre>
-    </section>
-  </main>
-
-  <script>
-    const fmt = n => Number(n || 0).toLocaleString();
-    async function fetchRel(rel) {
-      for (const prefix of ["./", "../"]) {
-        const resp = await fetch(prefix + rel);
-        if (resp.ok) return resp;
-      }
-      throw new Error("Failed to fetch " + rel);
-    }
-    async function fetchJson(rel) { return (await fetchRel(rel)).json(); }
-    async function fetchGzipJsonl(rel) {
-      const resp = await fetchRel(rel);
-      const ds = new DecompressionStream("gzip");
-      const text = await new Response(resp.body.pipeThrough(ds)).text();
-      return text.split("\n").filter(Boolean).map(line => JSON.parse(line));
-    }
-
-    let SUMMARY = {}, REPOS = [], TAXONOMY = {}, PAPERS = null;
-    const SHARD_CACHE = new Map();
-
-    function renderOverview() {
-      const mb = document.getElementById("meta-bar");
-      mb.innerHTML = [
-        `Sync: ${SUMMARY.checked_at_utc}`,
-        `Repos: ${SUMMARY.total_repositories}`,
-        `Compressed Index: ${(SUMMARY.index_gz_bytes / 1e6).toFixed(2)} MB`,
-        `Lean 4 Upstream: ${(SUMMARY.upstream_size_kb_lean4 / 1048576).toFixed(2)} GB`
-      ].map(s => `<span class="pill">${s}</span>`).join("");
-
-      const kpis = [
-        ["Lean 4 Files", fmt(SUMMARY.lean4_total_files), `${SUMMARY.lean4_repositories} Lean 4 repos`],
-        ["Grand Total Formal", fmt(SUMMARY.grand_total_formal_files), "Lean 4 + Isabelle + Rocq + Metamath"],
-        ["Formalized Papers", fmt(SUMMARY.total_formalized_papers), `+ ${fmt(SUMMARY.afp_entries)} Isabelle AFP entries`],
-        ["MIT CBA Lean 4", fmt(SUMMARY.mit_cba_lean_files), "ricfulop/fuzzy-null-cone-gravity"],
-        ["Megatheorem Files", fmt(SUMMARY.megatheorem_decl_files), `${fmt(SUMMARY.megatheorem_corollary_files)} corollary files`],
-        ["Auto Domains", fmt(SUMMARY.domain_count), `${(SUMMARY.index_gz_bytes / 1e6).toFixed(2)} MB compressed index`]
-      ];
-      document.getElementById("kpis").innerHTML = kpis.map(([l, v, n]) =>
-        `<div class="kpi"><div class="label">${l}</div><div class="val">${v}</div><div class="note">${n}</div></div>`
-      ).join("");
-
-      const grand = Math.max(1, SUMMARY.grand_total_formal_files || 1);
-      const doms = TAXONOMY.domains || [];
-      const topVal = Math.max(1, ...doms.map(d => d.formal_files));
-      document.getElementById("domain-status").textContent = `${doms.length} active canonical domains covering ${fmt(grand)} formal files.`;
-      document.getElementById("domains-body").innerHTML = doms.map(d => {
-        const pct = (100 * d.formal_files / grand).toFixed(2);
-        const w = (100 * d.formal_files / topVal).toFixed(1);
-        return `<tr>
-          <td><strong>${d.label}</strong><br><span class="tag">${d.slug}</span></td>
-          <td class="num">${fmt(d.formal_files)}</td>
-          <td class="num">${pct}%</td>
-          <td class="num">${d.repo_count}</td>
-          <td><div class="bar-bg"><div class="bar-fill" style="width:${w}%"></div></div></td>
-        </tr>`;
-      }).join("");
-
-      const tiers = [...new Set(REPOS.map(r => r.tier))];
-      const assts = [...new Set(REPOS.map(r => r.proof_assistant))];
-      document.getElementById("repo-tier").innerHTML = '<option value="">All tiers</option>' + tiers.map(t => `<option value="${t}">${t}</option>`).join("");
-      document.getElementById("repo-asst").innerHTML = '<option value="">All assistants</option>' + assts.map(a => `<option value="${a}">${a}</option>`).join("");
-      document.getElementById("paper-domain").innerHTML = '<option value="">All domains</option>' + doms.map(d => `<option value="${d.slug}">${d.label}</option>`).join("");
-      const modSel = document.getElementById("mod-repo");
-      modSel.innerHTML = REPOS.map(r => `<option value="${r.full_name}">${r.full_name} (${fmt(r.formal_files)})</option>`).join("");
-      renderRepos();
-    }
-
-    function renderRepos() {
-      const q = document.getElementById("repo-q").value.toLowerCase();
-      const t = document.getElementById("repo-tier").value;
-      const a = document.getElementById("repo-asst").value;
-      const list = REPOS.filter(r =>
-        (!t || r.tier === t) &&
-        (!a || r.proof_assistant === a) &&
-        (!q || r.full_name.toLowerCase().includes(q) || (r.primary_domain || "").includes(q) || (r.notes || "").toLowerCase().includes(q))
-      );
-      document.getElementById("repo-status").textContent = `Showing ${list.length} of ${REPOS.length} tracked repositories.`;
-      document.getElementById("repos-body").innerHTML = list.map(r => {
-        const sha = (r.head_sha || "").slice(0, 8) || "n/a";
-        return `<tr>
-          <td><a href="${r.html_url}" target="_blank" rel="noopener"><code>${r.full_name}</code></a></td>
-          <td><span class="tag">${r.tier}</span></td>
-          <td><code>${r.proof_assistant}</code></td>
-          <td class="num">${fmt(r.formal_files)}</td>
-          <td><code>${r.primary_domain || ""}</code></td>
-          <td><code>${sha}</code></td>
-        </tr>`;
-      }).join("");
-    }
-
-    async function loadSelectedRepoShard() {
-      const fn = document.getElementById("mod-repo").value;
-      const q = document.getElementById("mod-q").value.toLowerCase();
-      const repo = REPOS.find(r => r.full_name === fn);
-      if (!repo) return;
-      document.getElementById("mod-status").textContent = `Loading shard(s) for ${fn}...`;
-      let rows = SHARD_CACHE.get(fn);
-      if (!rows) {
-        rows = [];
-        for (const sf of (repo.shard_files || [])) {
-          rows.push(...(await fetchGzipJsonl(sf)));
-        }
-        SHARD_CACHE.set(fn, rows);
-      }
-      const matched = q ? rows.filter(x => x.p.toLowerCase().includes(q) || (x.s || "").toLowerCase().includes(q) || (x.pid || "").toLowerCase().includes(q)) : rows;
-      const shown = matched.slice(0, 150);
-      document.getElementById("mod-status").textContent = `Matched ${fmt(matched.length)} of ${fmt(rows.length)} files in ${fn} (showing top ${shown.length}).`;
-      const sha = repo.head_sha || repo.default_branch || "main";
-      document.getElementById("mod-body").innerHTML = shown.map(x => {
-        const url = `https://github.com/${fn}/blob/${sha}/${x.p}`;
-        return `<tr>
-          <td><a href="${url}" target="_blank" rel="noopener"><code>${x.p}</code></a></td>
-          <td><span class="tag">${x.d}</span></td>
-          <td><code>${x.s || ""}</code></td>
-          <td><code>${x.pid || "—"}</code></td>
-        </tr>`;
-      }).join("");
-    }
-
-    async function renderPapers() {
-      if (!PAPERS) {
-        document.getElementById("paper-status").textContent = "Decompressing index/papers.jsonl.gz...";
-        PAPERS = await fetchGzipJsonl("index/papers.jsonl.gz");
-      }
-      const q = document.getElementById("paper-q").value.toLowerCase();
-      const d = document.getElementById("paper-domain").value;
-      const matched = PAPERS.filter(p =>
-        (!d || p.primary_domain === d) &&
-        (!q || p.paper_id.toLowerCase().includes(q) || p.repo.toLowerCase().includes(q) || (p.subarea || "").toLowerCase().includes(q))
-      );
-      const shown = matched.slice(0, 150);
-      document.getElementById("paper-status").textContent = `Matched ${fmt(matched.length)} of ${fmt(PAPERS.length)} cataloged papers/entries (showing top ${shown.length}).`;
-      document.getElementById("papers-body").innerHTML = shown.map(p =>
-        `<tr>
-          <td><a href="${p.url}" target="_blank" rel="noopener"><code>${p.paper_id}</code></a></td>
-          <td><code>${p.repo}</code></td>
-          <td><span class="tag">${p.primary_domain}</span></td>
-          <td><code>${p.subarea || ""}</code></td>
-          <td class="num">${fmt(p.file_count)}</td>
-        </tr>`
-      ).join("");
-    }
-
-    document.querySelectorAll(".tab-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
-        document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
-        btn.classList.add("active");
-        document.getElementById("panel-" + btn.dataset.tab).classList.add("active");
-        if (btn.dataset.tab === "modules" && !SHARD_CACHE.has(document.getElementById("mod-repo").value)) {
-          loadSelectedRepoShard();
-        }
-        if (btn.dataset.tab === "papers") renderPapers();
-      });
-    });
-
-    ["repo-q", "repo-tier", "repo-asst"].forEach(id => document.getElementById(id).addEventListener("input", renderRepos));
-    ["mod-repo", "mod-q"].forEach(id => document.getElementById(id).addEventListener("input", loadSelectedRepoShard));
-    ["paper-q", "paper-domain"].forEach(id => document.getElementById(id).addEventListener("input", renderPapers));
-
-    Promise.all([fetchJson("api/summary.json"), fetchJson("api/repos.json"), fetchJson("api/taxonomy.json")])
-      .then(([s, r, t]) => {
-        SUMMARY = s;
-        REPOS = r.repositories || [];
-        TAXONOMY = t;
-        renderOverview();
-      })
-      .catch(err => {
-        document.getElementById("meta-bar").innerHTML = `<span class="pill">Error: ${err.message}</span>`;
-      });
-  </script>
+  <script src="assets/app.js"></script>
 </body>
 </html>

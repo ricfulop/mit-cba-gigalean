@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import re
 import sqlite3
+import tarfile
 import urllib.request
 from pathlib import Path
 from typing import Any
@@ -242,45 +243,70 @@ class GigaLeanRLMEnv:
                             return out
         return out
 
+    @staticmethod
+    def _file_payload(
+        full_name: str,
+        rel_path: str,
+        head_sha: str,
+        source: str,
+        text: str,
+    ) -> dict[str, Any]:
+        return {
+            "repo": full_name,
+            "path": rel_path,
+            "head_sha": head_sha,
+            "source": source,
+            "url": github_blob_url(full_name, head_sha, rel_path),
+            "text": text,
+            "chars": len(text),
+            "lines": text.count("\n") + 1,
+        }
+
     def fetch_file(self, full_name: str, rel_path: str) -> dict[str, Any]:
-        """Fetch raw source text from local Forgejo mirror, blob cache, or pinned GitHub raw URL."""
+        """Fetch raw source text from local Forgejo mirror, LFS .tar.gz bundle, blob cache, or pinned URL."""
         rmeta = self._repo_map().get(full_name, {})
         head_sha = rmeta.get("head_sha") or rmeta.get("default_branch", "main")
         clean_path = rel_path.lstrip("/")
 
-        # 1. Local CBA Forgejo / local source mirror fast-path.
+        # 1. Local directory mirror or unpacked LFS corpus fast-path.
         if self.mirror_root:
             for cand in (
                 self.mirror_root / full_name / clean_path,
+                self.mirror_root / "unpacked" / full_name / clean_path,
                 self.mirror_root / full_name.split("/")[-1] / clean_path,
             ):
                 if cand.is_file():
                     text = cand.read_text(encoding="utf-8", errors="replace")
-                    return {
-                        "repo": full_name,
-                        "path": clean_path,
-                        "head_sha": head_sha,
-                        "source": "local_mirror",
-                        "url": github_blob_url(full_name, head_sha, clean_path),
-                        "text": text,
-                        "chars": len(text),
-                        "lines": text.count("\n") + 1,
-                    }
+                    return self._file_payload(full_name, clean_path, head_sha, "local_mirror", text)
+
+            # 1b. Direct compressed bundle lookup (zero-unpack read from GitHub/Forgejo LFS bundles/*.tar.gz).
+            slug = repo_slug(full_name)
+            for bundle_path in (
+                self.mirror_root / "bundles" / f"{slug}.tar.gz",
+                self.mirror_root / f"{slug}.tar.gz",
+            ):
+                if not bundle_path.is_file():
+                    continue
+                try:
+                    with tarfile.open(bundle_path, "r:gz") as tf:
+                        for member_name in (clean_path, f"./{clean_path}"):
+                            try:
+                                member = tf.getmember(member_name)
+                            except KeyError:
+                                continue
+                            if member.isfile():
+                                fh = tf.extractfile(member)
+                                if fh is not None:
+                                    text = fh.read().decode("utf-8", errors="replace")
+                                    return self._file_payload(full_name, clean_path, head_sha, "local_lfs_bundle", text)
+                except (tarfile.TarError, OSError):
+                    pass
 
         # 2. Local pinned-SHA blob cache for fast repeated RLM sub-calls.
         cache_path = self.repo_root / ".cache" / "blobs" / repo_slug(full_name) / head_sha / clean_path
         if cache_path.is_file():
             text = cache_path.read_text(encoding="utf-8", errors="replace")
-            return {
-                "repo": full_name,
-                "path": clean_path,
-                "head_sha": head_sha,
-                "source": "blob_cache",
-                "url": github_blob_url(full_name, head_sha, clean_path),
-                "text": text,
-                "chars": len(text),
-                "lines": text.count("\n") + 1,
-            }
+            return self._file_payload(full_name, clean_path, head_sha, "blob_cache", text)
 
         # 3. Immutable pinned-SHA remote fetch.
         url = raw_github_url(full_name, head_sha, clean_path)
@@ -289,16 +315,7 @@ class GigaLeanRLMEnv:
             text = resp.read().decode("utf-8", errors="replace")
         cache_path.parent.mkdir(parents=True, exist_ok=True)
         cache_path.write_text(text, encoding="utf-8")
-        return {
-            "repo": full_name,
-            "path": clean_path,
-            "head_sha": head_sha,
-            "source": "github_raw_pinned",
-            "url": github_blob_url(full_name, head_sha, clean_path),
-            "text": text,
-            "chars": len(text),
-            "lines": text.count("\n") + 1,
-        }
+        return self._file_payload(full_name, clean_path, head_sha, "github_raw_pinned", text)
 
     def read_decls(
         self,

@@ -1,0 +1,1357 @@
+/* MIT CBA GigaLean Web Portal (https://gigalean.org)
+   Zero-backend static CDN + optional live GigaLean MCP/REST API integration. */
+
+(() => {
+  "use strict";
+
+  const FORGEJO_REPO = "https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean";
+  const GITHUB_REPO = "https://github.com/ricfulop/mit-cba-gigalean";
+  const BIBTEX = `@article{fulop2026gigalean,
+  title   = {The MIT CBA GigaLean Directory: Continuous Auto-Classified Indexing, Real-Time Agent Access, and RLM--CLM Inference over 400,000+ Formal Proofs},
+  author  = {Fulop, Ric},
+  journal = {MIT Center for Bits and Atoms Technical Report},
+  year    = {2026},
+  month   = dec,
+  url     = {https://gigalean.org}
+}`;
+
+  const CURATED_HIGHLIGHTS = [
+    {
+      id: "mit-cba-fuzzy",
+      title: "Fuzzy-Sphere Completion of Algebraic Null-Cone Quantum Gravity (276 Lean 4 Modules)",
+      repo: "ricfulop/fuzzy-null-cone-gravity",
+      samplePath: "exploratory/bmn_3mat_kms_bootstrap/bmn3_su2_su3_theorems.lean",
+      tier: "mit-cba",
+      assistant: "lean4",
+      domain: "theoretical-physics-quantum-gravity",
+      paperId: "mit-cba:fuzzy-gravity-paper1",
+      desc: "MIT Center for Bits and Atoms original Lean 4 formalizations spanning manuscripts 1–4 and exploratory waves 7–25: null-cone UV completion, BMN 3-matrix KMS bootstrap, SU(2)/SU(3) theorems, and IKKT holomorphic flow.",
+      snippet: `theorem bmn3_su2_su3_casimir_gap (N : Nat) (hN : 2 ≤ N) :\n    0 < spectralGap (fuzzyLaplacian N) := by ... -- 44 decls · 5.50× RLM slice`,
+    },
+    {
+      id: "gdm-formal-papers",
+      title: "Google DeepMind PaperLib & Formalized Papers (84,024+ Core Modules)",
+      repo: "google-deepmind/formal-papers",
+      samplePath: "PaperLib/Algebra/AffineMonoid/Basic.lean",
+      tier: "core-foundation",
+      assistant: "lean4",
+      domain: "algebra",
+      paperId: null,
+      desc: "Shared Lean 4 PaperLib across 31 mathematical and computer science subfields, alongside 588 @[megatheorem] private-axiom tracking files and 701 @[megatheorem_corollary] files.",
+      snippet: `theorem affineMonoid_finitelyGenerated [Monoid M] :\n    Submonoid.FG (closure S) := by ... -- 92 decls · 5.01× RLM slice · 3 Mathlib imports`,
+    },
+    {
+      id: "tauceti-library",
+      title: "TauCeti: AI-Authored & AI-Reviewed Lean 4 Library Downstream of Mathlib",
+      repo: "TauCetiProject/TauCeti",
+      samplePath: "TauCeti/AlgebraicGeometry/Noetherian.lean",
+      tier: "core-foundation",
+      assistant: "lean4",
+      domain: "algebraic-geometry",
+      paperId: null,
+      desc: "Large-scale AI-maintained Lean 4 library bridging newly formalized research theorems toward Mathlib4 across algebra, analysis, number theory, and algebraic geometry.",
+      snippet: `theorem isNoetherianRing_of_finitePresentation {R S : Type*} [CommRing R]\n    [CommRing S] [Algebra R S] : IsNoetherianRing S := by ...`,
+    },
+    {
+      id: "formal-papers-2026",
+      title: "2026 Formalized Research Papers Archive (42,000+ Lean 4 Modules, 4,900+ Papers)",
+      repo: "google-deepmind/formal-papers-2026",
+      samplePath: null,
+      tier: "formalized-papers",
+      assistant: "lean4",
+      domain: "formalized-papers-general",
+      paperId: "arXiv:2601",
+      desc: "Continually expanding 2026 arXiv formalization archive captured with zero GitHub REST API truncation via blobless partial git clones and six-hourly SHA-pinned diffs.",
+      snippet: `-- Indexed untruncated via git ls-tree HEAD (3.64 MB tree objects vs. GB blobs)\n-- Cross-linked to arXiv & alphaXiv across 42 period repositories`,
+    },
+    {
+      id: "mathlib4-core",
+      title: "Mathlib4: Canonical Community Mathematical Library for Lean 4",
+      repo: "leanprover-community/mathlib4",
+      samplePath: "Mathlib/Analysis/Calculus/FDeriv/Basic.lean",
+      tier: "core-foundation",
+      assistant: "lean4",
+      domain: "analysis",
+      paperId: null,
+      desc: "Foundational Layer 1 Lean 4 mathematics library spanning 9,374+ modules, 297,871+ theorems, and 2.5M+ lines of community-reviewed formalized mathematics.",
+      snippet: `theorem HasFDerivAt.comp (hg : HasFDerivAt g g' (f x)) (hf : HasFDerivAt f f' x) :\n    HasFDerivAt (g ∘ f) (g'.comp f') x := by ...`,
+    },
+    {
+      id: "physlib-hep",
+      title: "PhysLib (HEPLean): Theoretical & High-Energy Physics in Lean 4",
+      repo: "leanprover-community/physlib",
+      samplePath: null,
+      tier: "conjectures-blueprints",
+      assistant: "lean4",
+      domain: "theoretical-physics-quantum-gravity",
+      paperId: null,
+      desc: "Machine-checked theoretical physics library covering Lorentz group representations, quantum mechanics, QFT anomalies, and standard-model algebra.",
+      snippet: `-- 1,746 Lean 4 files bridged with MIT CBA fuzzy-null-cone-gravity\n-- Queryable in < 4.4 ms via GigaLean SQLite FTS5`,
+    },
+    {
+      id: "formal-conjectures",
+      title: "Formal Conjectures & Millennium Problems in Lean 4",
+      repo: "google-deepmind/formal-conjectures",
+      samplePath: "FormalConjectures/Millennium/NavierStokes.lean",
+      tier: "conjectures-blueprints",
+      assistant: "lean4",
+      domain: "open-conjectures",
+      paperId: null,
+      desc: "Formalized statements of open problems from Erdős, OEIS, arXiv, and the Clay Millennium Prize Problems ready for autonomous proving agents and verification.",
+      snippet: `@[category research open]\ntheorem navier_stokes_existence_smoothness : Prop := ...`,
+    },
+    {
+      id: "cslib-frontier",
+      title: "CSLib Frontier: Theoretical Computer Science & Verification in Lean 4",
+      repo: "cslib-community/cslib-frontier",
+      samplePath: null,
+      tier: "core-foundation",
+      assistant: "lean4",
+      domain: "computer-science-verification",
+      paperId: null,
+      desc: "Over 18,300 Lean 4 modules formalizing automata theory, complexity classes, distributed verification, and programming-language metatheory.",
+      snippet: `-- 18,341 Lean 4 modules · +54 modules in latest 6-hour sync window`,
+    },
+  ];
+
+  const state = {
+    summary: null,
+    repos: [],
+    reposByName: new Map(),
+    taxonomy: { domains: [] },
+    changes: null,
+    papers: null,
+    shardCache: new Map(),
+    activeView: "explore",
+    tierFilter: "",
+    searchQuery: "",
+    apiBase: localStorage.getItem("gigalean_api_base") || "",
+    apiOnline: false,
+    saved: loadSaved(),
+    submitKind: "proof_snippet",
+  };
+
+  function loadSaved() {
+    try {
+      return JSON.parse(localStorage.getItem("gigalean_saved") || "[]");
+    } catch {
+      return [];
+    }
+  }
+
+  function persistSaved() {
+    localStorage.setItem("gigalean_saved", JSON.stringify(state.saved));
+    updateSavedBadge();
+  }
+
+  const fmt = (n) => Number(n || 0).toLocaleString();
+  const esc = (s) =>
+    String(s ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+
+  function showToast(msg) {
+    const el = document.getElementById("toast");
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => el.classList.remove("show"), 2600);
+  }
+
+  async function copyText(text, label = "Copied to clipboard") {
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast(label);
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+      showToast(label);
+    }
+  }
+
+  async function fetchRel(rel) {
+    for (const prefix of ["./", "../"]) {
+      try {
+        const resp = await fetch(prefix + rel);
+        if (resp.ok) return resp;
+      } catch {
+        // try next prefix
+      }
+    }
+    throw new Error(`Could not fetch ${rel}`);
+  }
+
+  async function fetchJson(rel) {
+    return (await fetchRel(rel)).json();
+  }
+
+  async function fetchGzipJsonl(rel) {
+    const resp = await fetchRel(rel);
+    if (typeof DecompressionStream === "undefined") {
+      throw new Error("Browser does not support DecompressionStream('gzip').");
+    }
+    const ds = new DecompressionStream("gzip");
+    const text = await new Response(resp.body.pipeThrough(ds)).text();
+    return text
+      .split("\n")
+      .filter(Boolean)
+      .map((line) => JSON.parse(line));
+  }
+
+  function getApiBase() {
+    if (state.apiBase) return state.apiBase.replace(/\/+$/, "");
+    return "";
+  }
+
+  async function probeApi(customBase) {
+    const base = (customBase !== undefined ? customBase : getApiBase()).replace(/\/+$/, "");
+    const url = `${base}/api/v1/health`;
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 1600);
+      const resp = await fetch(url, { signal: ctrl.signal });
+      clearTimeout(timer);
+      if (resp.ok) {
+        const data = await resp.json();
+        if (data && data.status === "ok") {
+          state.apiOnline = true;
+          updateApiBadge(base || window.location.origin);
+          return true;
+        }
+      }
+    } catch {
+      // static mode
+    }
+    state.apiOnline = false;
+    updateApiBadge(null);
+    return false;
+  }
+
+  function updateApiBadge(connectedUrl) {
+    const badge = document.getElementById("api-mode-badge");
+    if (!badge) return;
+    if (connectedUrl) {
+      badge.textContent = "Live FTS5 + MCP API";
+      badge.className = "tag good mono";
+    } else {
+      badge.textContent = "Zero-backend CDN mode";
+      badge.className = "tag mono";
+    }
+  }
+
+  /* Theme */
+  function initTheme() {
+    const saved = localStorage.getItem("gigalean_theme");
+    if (saved === "dark" || (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+      document.documentElement.setAttribute("data-theme", "dark");
+    }
+    syncThemeLabel();
+  }
+
+  function toggleTheme() {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    const next = isDark ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    localStorage.setItem("gigalean_theme", next);
+    syncThemeLabel();
+  }
+
+  function syncThemeLabel() {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    const lbl = document.getElementById("theme-label");
+    if (lbl) lbl.textContent = isDark ? "Light theme" : "Dark theme";
+  }
+
+  /* Navigation */
+  function switchView(viewName, opts = {}) {
+    state.activeView = viewName;
+    document.querySelectorAll(".view-section").forEach((el) => el.classList.remove("active"));
+    const target = document.getElementById(`view-${viewName}`);
+    if (target) target.classList.add("active");
+
+    document.querySelectorAll("[data-nav]").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.nav === viewName && !btn.dataset.mcpFocus);
+    });
+
+    if (viewName === "papers") renderPapers();
+    if (viewName === "modules") {
+      const sel = document.getElementById("mod-repo");
+      if (opts.repo && sel) sel.value = opts.repo;
+      loadSelectedRepoShard();
+    }
+    if (viewName === "saved") renderSaved();
+    if (viewName === "mcp" && opts.focus === "openresearch") {
+      setTimeout(() => document.getElementById("openresearch-anchor")?.scrollIntoView({ behavior: "smooth" }), 50);
+    }
+    if (!opts.skipHash) {
+      history.replaceState(null, "", `#${viewName}`);
+    }
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  /* Highlight Lean 4 snippet (single-pass tokenizer so HTML attributes are never re-matched) */
+  function highlightLean(src) {
+    const safe = esc(src);
+    return safe.replace(
+      /(--[^\n]*)|\b(theorem|lemma|def|abbrev|structure|class|inductive|axiom|instance|import|by|where|noncomputable|private|protected)\b/g,
+      (match, comment, kw) => {
+        if (comment) return `<span class="cm">${comment}</span>`;
+        if (kw) return `<span class="kw">${kw}</span>`;
+        return match;
+      }
+    );
+  }
+
+  /* External ecosystem links for any paper/module */
+  function arxivLinks(paperId) {
+    if (!paperId) return "";
+    const m = /^arXiv:(\d{4}\.\d{4,5})/i.exec(paperId);
+    if (!m) return "";
+    const id = m[1];
+    return `
+      <a class="act-pill" href="https://www.alphaxiv.org/abs/${esc(id)}" target="_blank" rel="noopener">Read on alphaXiv</a>
+      <a class="act-pill" href="https://arxiv.org/abs/${esc(id)}" target="_blank" rel="noopener">arXiv:${esc(id)}</a>
+    `;
+  }
+
+  function isSaved(id) {
+    return state.saved.some((item) => item.id === id);
+  }
+
+  function toggleSave(item) {
+    const idx = state.saved.findIndex((x) => x.id === item.id);
+    if (idx >= 0) {
+      state.saved.splice(idx, 1);
+      showToast("Removed from Saved Library");
+    } else {
+      state.saved.unshift({ ...item, savedAt: new Date().toISOString() });
+      showToast("Saved to your Library");
+    }
+    persistSaved();
+    if (state.activeView === "explore") renderExplore();
+    if (state.activeView === "saved") renderSaved();
+  }
+
+  function updateSavedBadge() {
+    const el = document.getElementById("badge-saved");
+    if (el) el.textContent = String(state.saved.length);
+  }
+
+  /* Hydrate Header, KPIs, Domains, Repos, Right Rail */
+  function hydrateOverview() {
+    const s = state.summary || {};
+    const lean4 = s.lean4_total_files || 401799;
+    const papers = s.total_formalized_papers || 25259;
+    const reposN = s.total_repositories || 77;
+    const idxBytes = s.index_gz_bytes || 7145862;
+    const upLeanKb = s.upstream_size_kb_lean4 || 5262700;
+    const compX = Math.round((upLeanKb * 1024) / Math.max(1, idxBytes));
+
+    document.getElementById("hero-title").textContent = `Follow ${fmt(lean4)}+ verified Lean 4 proofs`;
+    document.getElementById("hero-sub").textContent =
+      `MIT CBA GigaLean Directory · ${reposN} proof repositories · ${fmt(papers)}+ formalized papers · ${(idxBytes / 1e6).toFixed(2)} MB compressed index`;
+
+    document.getElementById("badge-papers").textContent = `${Math.round(papers / 1000)}k`;
+    document.getElementById("badge-files").textContent = `${Math.round(lean4 / 1000)}k`;
+    document.getElementById("badge-repos").textContent = String(reposN);
+
+    document.getElementById("kpi-lean4").textContent = fmt(lean4);
+    document.getElementById("kpi-papers").textContent = fmt(papers);
+    document.getElementById("kpi-comp").textContent = `${compX}×`;
+    document.getElementById("live-sync-tag").textContent = `Synced ${s.checked_at_utc || "live"}`;
+
+    const deltas = s.deltas_since_previous || {};
+    const deltaLean = deltas.lean4_files_delta ?? 8455;
+    const deltaPapers = deltas.papers_delta ?? 783;
+    document.getElementById("pulse-delta").textContent = `+${fmt(deltaLean)} Lean 4 files`;
+    document.getElementById("pulse-sub").textContent = `+${fmt(deltaPapers)} papers · ${(s.truncated_repositories || []).length} truncations`;
+    document.getElementById("pulse-mega").textContent = `${fmt(s.megatheorem_decl_files || 588)} @[megatheorem] files`;
+
+    // Populate domains table & selectors
+    const doms = state.taxonomy.domains || [];
+    const grand = Math.max(1, s.grand_total_formal_files || 1);
+    const maxDom = Math.max(1, ...doms.map((d) => d.formal_files || 0));
+    document.getElementById("domain-status").textContent =
+      `${doms.length} canonical domains covering ${fmt(grand)} formal proof files across ${reposN} repositories.`;
+
+    document.getElementById("domains-body").innerHTML = doms
+      .map((d) => {
+        const pct = ((100 * d.formal_files) / grand).toFixed(2);
+        const barW = ((100 * d.formal_files) / maxDom).toFixed(1);
+        return `<tr>
+          <td>
+            <a href="#papers" data-domain-jump="${esc(d.slug)}" style="font-weight:600;color:var(--taste-ink);">${esc(d.label)}</a>
+            <div style="margin-top:3px;"><span class="tag mono">${esc(d.slug)}</span></div>
+          </td>
+          <td class="num"><strong>${fmt(d.formal_files)}</strong></td>
+          <td class="num">${pct}%</td>
+          <td class="num">${d.repo_count}</td>
+          <td><div class="bar-track"><div class="bar-fill" style="width:${barW}%"></div></div></td>
+        </tr>`;
+      })
+      .join("");
+
+    const domainOpts = doms.map((d) => `<option value="${esc(d.slug)}">${esc(d.label)} (${fmt(d.formal_files)})</option>`).join("");
+    document.getElementById("paper-domain").innerHTML = `<option value="">All ${doms.length} domains</option>` + domainOpts;
+    document.getElementById("sub-domain").innerHTML = domainOpts;
+
+    // Populate repo filters & shard selector (put MIT CBA first, then largest)
+    const tiers = [...new Set(state.repos.map((r) => r.tier))];
+    const assts = [...new Set(state.repos.map((r) => r.proof_assistant))];
+    document.getElementById("repo-tier").innerHTML =
+      `<option value="">All tiers</option>` + tiers.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`).join("");
+    document.getElementById("repo-asst").innerHTML =
+      `<option value="">All assistants</option>` + assts.map((a) => `<option value="${esc(a)}">${esc(a)}</option>`).join("");
+
+    const sortedForShards = [...state.repos].sort((a, b) => {
+      if (a.tier === "mit-cba" && b.tier !== "mit-cba") return -1;
+      if (b.tier === "mit-cba" && a.tier !== "mit-cba") return 1;
+      return (b.formal_files || 0) - (a.formal_files || 0);
+    });
+    document.getElementById("mod-repo").innerHTML = sortedForShards
+      .map((r) => `<option value="${esc(r.full_name)}">${esc(r.full_name)} (${fmt(r.formal_files)} files)</option>`)
+      .join("");
+
+    // Right rail top repos
+    const railRepos = [
+      "ricfulop/fuzzy-null-cone-gravity",
+      "google-deepmind/formal-papers",
+      "TauCetiProject/TauCeti",
+      "leanprover-community/mathlib4",
+      "leanprover-community/physlib",
+    ]
+      .map((n) => state.reposByName.get(n))
+      .filter(Boolean);
+
+    document.getElementById("rail-top-repos").innerHTML = railRepos
+      .map(
+        (r) => `
+      <div class="repo-row">
+        <div class="repo-row-info">
+          <div class="repo-row-name" title="${esc(r.full_name)}">${esc(r.full_name.split("/")[1])}</div>
+          <div class="repo-row-sub">${fmt(r.formal_files)} ${esc(r.proof_assistant)} files · ${(r.head_sha || "").slice(0, 7)}</div>
+        </div>
+        <button class="btn tinted sm" type="button" data-open-shard="${esc(r.full_name)}">Inspect</button>
+      </div>`
+      )
+      .join("");
+
+    renderRepos();
+    renderExplore();
+  }
+
+  /* Explore Feed (Curated highlights + live search via FTS5 API or client-side index) */
+  async function renderExplore() {
+    const feedEl = document.getElementById("explore-feed");
+    const statusEl = document.getElementById("explore-status");
+    const q = state.searchQuery.trim();
+    const tier = state.tierFilter;
+
+    if (q) {
+      // If local/hosted FTS5 API is connected, run sub-10ms live FTS5 search!
+      if (state.apiOnline) {
+        statusEl.textContent = `Searching 412,646+ modules via SQLite FTS5 for "${q}"...`;
+        try {
+          const params = new URLSearchParams({ q, limit: "25" });
+          if (tier) params.set("tier", tier);
+          const resp = await fetch(`${getApiBase()}/api/v1/search?${params.toString()}`);
+          const data = await resp.json();
+          const hits = data.results || [];
+          statusEl.textContent = `FTS5 returned ${hits.length} ranked formal proof hits for "${q}".`;
+          feedEl.innerHTML = hits.length
+            ? hits.map((h) => renderFtsHitCard(h)).join("")
+            : `<div class="panel-card">No FTS5 hits found for <strong>${esc(q)}</strong>. Try switching to Formal Papers or clearing tier filters.</div>`;
+          return;
+        } catch {
+          // fallback to static client search
+        }
+      }
+
+      // Static CDN search across curated cards, 77 repos, and 25,259+ papers!
+      statusEl.textContent = `Searching repositories & formalized papers for "${q}"...`;
+      const ql = q.toLowerCase();
+      const matchedRepos = state.repos.filter(
+        (r) =>
+          (!tier || r.tier === tier) &&
+          (r.full_name.toLowerCase().includes(ql) ||
+            (r.notes || "").toLowerCase().includes(ql) ||
+            (r.primary_domain || "").toLowerCase().includes(ql))
+      );
+
+      if (!state.papers) {
+        try {
+          state.papers = await fetchGzipJsonl("index/papers.jsonl.gz");
+        } catch {
+          state.papers = [];
+        }
+      }
+      const matchedPapers = state.papers
+        .filter(
+          (p) =>
+            p.paper_id.toLowerCase().includes(ql) ||
+            p.repo.toLowerCase().includes(ql) ||
+            (p.primary_domain || "").toLowerCase().includes(ql) ||
+            (p.subarea || "").toLowerCase().includes(ql)
+        )
+        .slice(0, 20);
+
+      const cards = [];
+      matchedRepos.slice(0, 8).forEach((r) => cards.push(renderRepoFeedCard(r)));
+      matchedPapers.forEach((p) => cards.push(renderPaperFeedCard(p)));
+
+      statusEl.textContent = `Found ${matchedRepos.length} repositories and ${matchedPapers.length}${matchedPapers.length === 20 ? "+" : ""} papers matching "${q}".`;
+      feedEl.innerHTML = cards.length
+        ? cards.join("")
+        : `<div class="panel-card">No direct repo/paper match for <strong>${esc(q)}</strong> in static index. Open <strong>Module Shards</strong> to search inside individual repository files, or connect the local FTS5 MCP server for full 412k-file search.</div>`;
+      return;
+    }
+
+    // Default curated feed filtered by tier
+    const items = CURATED_HIGHLIGHTS.filter((item) => !tier || item.tier === tier);
+    statusEl.textContent = `Showing ${items.length} highlighted proof collections${tier ? ` in tier "${tier}"` : ""} · synced every 6 hours`;
+    feedEl.innerHTML = items
+      .map((item) => {
+        const meta = state.reposByName.get(item.repo) || {};
+        const sha = (meta.head_sha || "").slice(0, 8) || "pinned";
+        const filesCount = meta.formal_files ? `${fmt(meta.formal_files)} files` : "Lean 4";
+        const saved = isSaved(item.id);
+        const sliceBtn = item.samplePath
+          ? `<button class="act-pill" type="button" data-slice-repo="${esc(item.repo)}" data-slice-path="${esc(item.samplePath)}">Slice Decls</button>`
+          : "";
+        return `
+        <article class="feed-card">
+          <h3 class="card-title"><a href="${esc(meta.html_url || `https://github.com/${item.repo}`)}" target="_blank" rel="noopener">${esc(item.title)}</a></h3>
+          <div class="card-meta">
+            <span class="tag crimson">${esc(item.assistant.toUpperCase())}</span>
+            <span class="tag">${esc(item.domain)}</span>
+            <span class="tag mono">${esc(item.repo)}@${esc(sha)}</span>
+            <span>${esc(filesCount)}</span>
+          </div>
+          <p class="card-desc">${esc(item.desc)}</p>
+          <pre class="code-preview">${highlightLean(item.snippet)}</pre>
+          <div class="card-footer">
+            <div class="footer-left">
+              ${sliceBtn}
+              <button class="act-pill" type="button" data-open-shard="${esc(item.repo)}">Browse Shard</button>
+              <button class="act-pill ${saved ? "saved" : ""}" type="button" data-save-card="${esc(item.id)}">${saved ? "★ Saved" : "☆ Save"}</button>
+              <button class="act-pill" type="button" data-copy-clm="${esc(item.repo)}@${esc(meta.head_sha || sha)}">Copy SHA Ref</button>
+            </div>
+            <div class="footer-right">
+              <a class="act-pill" href="https://loogle.lean-lang.org/?q=${encodeURIComponent(item.domain.split("-")[0])}" target="_blank" rel="noopener">Loogle</a>
+              <a class="act-pill" href="${esc(meta.html_url || `https://github.com/${item.repo}`)}" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+        </article>`;
+      })
+      .join("");
+  }
+
+  function renderFtsHitCard(h) {
+    const sha = (h.head_sha || "").slice(0, 8);
+    const id = `${h.repo}:${h.path}`;
+    const saved = isSaved(id);
+    return `
+    <article class="feed-card">
+      <h3 class="card-title"><a href="${esc(h.blob_url)}" target="_blank" rel="noopener"><code>${esc(h.module || h.path)}</code></a></h3>
+      <div class="card-meta">
+        <span class="tag crimson">${esc((h.assistant || "lean4").toUpperCase())}</span>
+        <span class="tag">${esc(h.domain)}</span>
+        <span class="tag mono">${esc(h.repo)}@${esc(sha)}</span>
+        ${h.paper_id ? `<span class="tag good mono">${esc(h.paper_id)}</span>` : ""}
+      </div>
+      <p class="card-desc" style="font-family:var(--taste-mono);font-size:12.5px;color:var(--taste-ink-soft);">${esc(h.path)}</p>
+      <div class="card-footer">
+        <div class="footer-left">
+          <button class="act-pill" type="button" data-slice-repo="${esc(h.repo)}" data-slice-path="${esc(h.path)}">Slice Decls (RLM)</button>
+          <button class="act-pill ${saved ? "saved" : ""}" type="button" data-save-custom='${esc(JSON.stringify({ id, title: h.path, repo: h.repo, url: h.blob_url, domain: h.domain }))}'>${saved ? "★ Saved" : "☆ Save"}</button>
+          <button class="act-pill" type="button" data-copy-clm="${esc(h.repo)}:${esc(h.path)}@${esc(h.head_sha || sha)}">Copy CLM Ref</button>
+        </div>
+        <div class="footer-right">
+          ${arxivLinks(h.paper_id)}
+          <a class="act-pill" href="${esc(h.blob_url)}" target="_blank" rel="noopener">Source ↗</a>
+        </div>
+      </div>
+    </article>`;
+  }
+
+  function renderRepoFeedCard(r) {
+    const sha = (r.head_sha || "").slice(0, 8) || "main";
+    return `
+    <article class="feed-card">
+      <h3 class="card-title"><a href="${esc(r.html_url)}" target="_blank" rel="noopener">${esc(r.full_name)}</a></h3>
+      <div class="card-meta">
+        <span class="tag crimson">${esc(r.proof_assistant.toUpperCase())}</span>
+        <span class="tag">${esc(r.tier)}</span>
+        <span class="tag">${esc(r.primary_domain || "")}</span>
+        <span class="tag mono">SHA ${esc(sha)}</span>
+        <span>${fmt(r.formal_files)} formal files</span>
+      </div>
+      <p class="card-desc">${esc(r.notes || r.description || "Tracked formal mathematics repository in MIT CBA GigaLean.")}</p>
+      <div class="card-footer">
+        <div class="footer-left">
+          <button class="act-pill" type="button" data-open-shard="${esc(r.full_name)}">Browse ${fmt(r.formal_files)} Files</button>
+          <button class="act-pill" type="button" data-copy-clm="${esc(r.full_name)}@${esc(r.head_sha || sha)}">Copy SHA Ref</button>
+        </div>
+        <div class="footer-right">
+          <a class="act-pill" href="${esc(r.html_url)}" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </article>`;
+  }
+
+  function renderPaperFeedCard(p) {
+    const id = `paper:${p.paper_id}`;
+    const saved = isSaved(id);
+    return `
+    <article class="feed-card">
+      <h3 class="card-title"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.paper_id)}</a></h3>
+      <div class="card-meta">
+        <span class="tag crimson">${esc(p.primary_domain)}</span>
+        <span class="tag mono">${esc(p.repo)}</span>
+        ${p.subarea ? `<span class="tag">${esc(p.subarea)}</span>` : ""}
+        <span>${fmt(p.file_count)} formal files</span>
+      </div>
+      <div class="card-footer">
+        <div class="footer-left">
+          <a class="act-pill" href="${esc(p.url)}" target="_blank" rel="noopener">Open Lean Proof ↗</a>
+          ${arxivLinks(p.paper_id)}
+          <button class="act-pill ${saved ? "saved" : ""}" type="button" data-save-custom='${esc(JSON.stringify({ id, title: p.paper_id, repo: p.repo, url: p.url, domain: p.primary_domain }))}'>${saved ? "★ Saved" : "☆ Save"}</button>
+        </div>
+        <div class="footer-right">
+          <button class="act-pill" type="button" data-open-shard="${esc(p.repo)}" data-shard-q="${esc(p.paper_id.replace(/^arXiv:/i, ""))}">Inspect Files</button>
+        </div>
+      </div>
+    </article>`;
+  }
+
+  /* Formalized Papers View */
+  async function renderPapers() {
+    const statusEl = document.getElementById("paper-status");
+    const listEl = document.getElementById("papers-list");
+    if (!state.papers) {
+      statusEl.textContent = "Decompressing index/papers.jsonl.gz in-browser...";
+      try {
+        state.papers = await fetchGzipJsonl("index/papers.jsonl.gz");
+      } catch (err) {
+        statusEl.textContent = `Could not load papers catalog: ${err.message}`;
+        return;
+      }
+    }
+    const q = (document.getElementById("paper-q").value || "").trim().toLowerCase();
+    const dom = document.getElementById("paper-domain").value;
+    const src = document.getElementById("paper-source").value;
+    const matched = state.papers.filter(
+      (p) =>
+        (!dom || p.primary_domain === dom) &&
+        (!src || p.paper_id.startsWith(src)) &&
+        (!q ||
+          p.paper_id.toLowerCase().includes(q) ||
+          p.repo.toLowerCase().includes(q) ||
+          (p.subarea || "").toLowerCase().includes(q))
+    );
+    const shown = matched.slice(0, 60);
+    statusEl.textContent = `Matched ${fmt(matched.length)} of ${fmt(state.papers.length)} cataloged formalized papers & AFP entries (showing top ${shown.length}).`;
+    listEl.innerHTML = shown.map((p) => renderPaperFeedCard(p)).join("");
+  }
+
+  /* Module Shards View */
+  async function loadSelectedRepoShard() {
+    const fn = document.getElementById("mod-repo").value;
+    const q = (document.getElementById("mod-q").value || "").trim().toLowerCase();
+    const repo = state.reposByName.get(fn);
+    if (!repo) return;
+    const statusEl = document.getElementById("mod-status");
+    const bodyEl = document.getElementById("mod-body");
+
+    let rows = state.shardCache.get(fn);
+    if (!rows) {
+      statusEl.textContent = `Decompressing pinned gzip shard(s) for ${fn}...`;
+      rows = [];
+      try {
+        for (const sf of repo.shard_files || []) {
+          rows.push(...(await fetchGzipJsonl(sf)));
+        }
+        state.shardCache.set(fn, rows);
+      } catch (err) {
+        statusEl.textContent = `Failed to load shard: ${err.message}`;
+        return;
+      }
+    }
+
+    const matched = q
+      ? rows.filter(
+          (x) =>
+            x.p.toLowerCase().includes(q) ||
+            (x.s || "").toLowerCase().includes(q) ||
+            (x.pid || "").toLowerCase().includes(q) ||
+            (x.d || "").toLowerCase().includes(q)
+        )
+      : rows;
+    const shown = matched.slice(0, 120);
+    const sha = repo.head_sha || repo.default_branch || "main";
+    statusEl.textContent = `Matched ${fmt(matched.length)} of ${fmt(rows.length)} files in ${fn} @ ${sha.slice(0, 8)} (showing top ${shown.length}).`;
+
+    bodyEl.innerHTML = shown
+      .map((x) => {
+        const url = `https://github.com/${fn}/blob/${sha}/${x.p}`;
+        return `<tr>
+          <td>
+            <a href="${esc(url)}" target="_blank" rel="noopener"><code style="word-break:break-all;">${esc(x.p)}</code></a>
+            ${x.s ? `<div style="font-size:11.5px;color:var(--taste-ink-soft);">${esc(x.s)}</div>` : ""}
+          </td>
+          <td><span class="tag">${esc(x.d)}</span></td>
+          <td><code style="font-size:11.5px;">${esc(x.pid || "—")}</code></td>
+          <td class="num"><button class="btn tinted sm" type="button" data-slice-repo="${esc(fn)}" data-slice-path="${esc(x.p)}">Slice Decls</button></td>
+        </tr>`;
+      })
+      .join("");
+  }
+
+  /* Repositories View */
+  function renderRepos() {
+    const q = (document.getElementById("repo-q").value || "").trim().toLowerCase();
+    const t = document.getElementById("repo-tier").value;
+    const a = document.getElementById("repo-asst").value;
+    const list = state.repos.filter(
+      (r) =>
+        (!t || r.tier === t) &&
+        (!a || r.proof_assistant === a) &&
+        (!q ||
+          r.full_name.toLowerCase().includes(q) ||
+          (r.primary_domain || "").toLowerCase().includes(q) ||
+          (r.notes || "").toLowerCase().includes(q))
+    );
+    document.getElementById("repo-status").textContent = `Showing ${list.length} of ${state.repos.length} tracked repositories.`;
+    document.getElementById("repos-body").innerHTML = list
+      .map((r) => {
+        const sha = (r.head_sha || "").slice(0, 8) || "n/a";
+        return `<tr>
+          <td>
+            <a href="${esc(r.html_url)}" target="_blank" rel="noopener"><strong><code>${esc(r.full_name)}</code></strong></a>
+            ${r.lean_toolchain ? `<div style="font-size:11px;color:var(--taste-ink-soft);">${esc(r.lean_toolchain)}</div>` : ""}
+          </td>
+          <td><span class="tag">${esc(r.tier)}</span></td>
+          <td><code>${esc(r.proof_assistant)}</code></td>
+          <td class="num"><strong>${fmt(r.formal_files)}</strong></td>
+          <td><code>${esc(sha)}</code></td>
+          <td class="num"><button class="btn sm" type="button" data-open-shard="${esc(r.full_name)}">Shard</button></td>
+        </tr>`;
+      })
+      .join("");
+  }
+
+  /* Saved Library View */
+  function renderSaved() {
+    const el = document.getElementById("saved-list");
+    if (!state.saved.length) {
+      el.innerHTML = `<div style="padding:24px 12px;text-align:center;color:var(--taste-ink-soft);">No saved proofs or papers yet. Click <strong>☆ Save</strong> on any card in Explore or Formal Papers to bookmark it here.</div>`;
+      return;
+    }
+    el.innerHTML = state.saved
+      .map(
+        (item) => `
+      <article class="feed-card">
+        <h3 class="card-title"><a href="${esc(item.url || "#")}" target="_blank" rel="noopener">${esc(item.title)}</a></h3>
+        <div class="card-meta">
+          <span class="tag crimson">${esc(item.domain || "formal-proof")}</span>
+          <span class="tag mono">${esc(item.repo || "")}</span>
+        </div>
+        <div class="card-footer">
+          <div class="footer-left">
+            <a class="act-pill" href="${esc(item.url || "#")}" target="_blank" rel="noopener">Open ↗</a>
+            <button class="act-pill saved" type="button" data-remove-saved="${esc(item.id)}">Remove</button>
+          </div>
+        </div>
+      </article>`
+      )
+      .join("");
+  }
+
+  /* Layer 2 RLM Declaration Slicer (Live in Browser OR via API) */
+  function clientSliceLean(code) {
+    const lines = code.split(/\r?\n/);
+    const declRe =
+      /^\s*(?:(?:private|protected|noncomputable|unsafe|partial)\s+)*(theorem|lemma|def|abbrev|structure|class|inductive|axiom|instance|opaque)\s+([A-Za-z0-9_'.]+)/;
+    const importRe = /^\s*import\s+([A-Za-z0-9_.]+)/;
+    const attrRe = /^\s*@\[([^\]]+)\]/;
+    const decls = [];
+    const imports = [];
+    const megas = [];
+    let pendingAttrs = [];
+
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
+      const imp = importRe.exec(line);
+      if (imp) {
+        imports.push(imp[1]);
+        continue;
+      }
+      const attr = attrRe.exec(line);
+      if (attr) {
+        pendingAttrs.push(attr[1]);
+        if (/megatheorem/i.test(attr[1])) megas.push({ line: i + 1, attr: attr[1] });
+        continue;
+      }
+      const m = declRe.exec(line);
+      if (m) {
+        let sig = line.trim();
+        let j = i + 1;
+        while (j < lines.length && j < i + 6 && !/:=\s*by\b|:=/.test(sig) && lines[j].trim() && !declRe.test(lines[j])) {
+          sig += "\n  " + lines[j].trim();
+          j++;
+        }
+        sig = sig.replace(/:=\s*by[\s\S]*$/, ":= by ...").replace(/:=[\s\S]*$/, ":= ...");
+        decls.push({ kind: m[1], name: m[2], line: i + 1, attrs: [...pendingAttrs], signature: sig });
+        pendingAttrs = [];
+      } else if (line.trim() === "") {
+        pendingAttrs = [];
+      }
+    }
+    const slicedText = decls.map((d) => (d.attrs.length ? `@[${d.attrs.join(", ")}]\n` : "") + d.signature).join("\n\n");
+    return {
+      raw_chars: code.length,
+      slice_chars: slicedText.length,
+      reduction_x: slicedText.length > 0 ? Number((code.length / slicedText.length).toFixed(2)) : 1,
+      declarations: decls,
+      imports,
+      megatheorems: megas,
+      sliced_text: slicedText || "-- No standard Lean 4 declarations detected in file.",
+    };
+  }
+
+  async function openSliceDrawer(repoName, filePath) {
+    const backdrop = document.getElementById("drawer-backdrop");
+    const titleEl = document.getElementById("drawer-title");
+    const subEl = document.getElementById("drawer-sub");
+    const bodyEl = document.getElementById("drawer-body");
+
+    const repoMeta = state.reposByName.get(repoName) || {};
+    const sha = repoMeta.head_sha || repoMeta.default_branch || "main";
+    const blobUrl = `https://github.com/${repoName}/blob/${sha}/${filePath}`;
+    const rawUrl = `https://raw.githubusercontent.com/${repoName}/${sha}/${filePath}`;
+
+    titleEl.textContent = filePath.split("/").pop() || filePath;
+    subEl.textContent = `${repoName} @ ${sha.slice(0, 10)} · ${filePath}`;
+    bodyEl.innerHTML = `<p style="color:var(--taste-ink-soft);">Fetching pinned source and slicing Lean 4 declarations...</p>`;
+    backdrop.classList.add("open");
+
+    try {
+      let result = null;
+      if (state.apiOnline) {
+        const resp = await fetch(
+          `${getApiBase()}/api/v1/decls?repo=${encodeURIComponent(repoName)}&path=${encodeURIComponent(filePath)}`
+        );
+        if (resp.ok) {
+          const apiData = await resp.json();
+          const decls = apiData.declarations || [];
+          const slicedText = decls.map((d) => d.header || `${d.kind} ${d.name}`).join("\n\n");
+          result = {
+            raw_chars: apiData.raw_chars || 0,
+            slice_chars: apiData.slice_chars || slicedText.length,
+            reduction_x: apiData.compression_ratio || Number(((apiData.raw_chars || 1) / Math.max(1, slicedText.length)).toFixed(2)),
+            declarations: decls,
+            imports: apiData.imports || [],
+            megatheorems: decls.filter((d) => d.kind === "axiom" || (d.attributes || []).some((a) => /megatheorem/i.test(a))),
+            sliced_text: slicedText || "-- No declarations returned.",
+          };
+        }
+      }
+      if (!result) {
+        const rawResp = await fetch(rawUrl);
+        if (!rawResp.ok) throw new Error(`HTTP ${rawResp.status} fetching pinned source from GitHub`);
+        const text = await rawResp.text();
+        result = clientSliceLean(text);
+      }
+
+      const pySnippet = `from gigalean.rlm_env import GigaLeanRLMEnv\nenv = GigaLeanRLMEnv(".")\ndecls = env.read_decls("${repoName}", "${filePath}")`;
+
+      bodyEl.innerHTML = `
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
+          <span class="tag crimson">${result.declarations.length} declarations</span>
+          <span class="tag good">${result.reduction_x}× smaller (${fmt(result.raw_chars)} → ${fmt(result.slice_chars)} chars)</span>
+          <span class="tag">${result.imports.length} imports</span>
+          ${
+            result.megatheorems.length
+              ? `<span class="tag warn">${result.megatheorems.length} axiom / @[megatheorem]</span>`
+              : `<span class="tag good">0 @[megatheorem] axioms</span>`
+          }
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
+          <a class="btn primary sm" href="${esc(blobUrl)}" target="_blank" rel="noopener">View Full File on GitHub ↗</a>
+          <button class="btn sm" type="button" id="drawer-copy-slice">Copy Sliced Decls</button>
+          <button class="btn sm" type="button" id="drawer-copy-clm">Copy CLM Pin</button>
+        </div>
+        ${
+          result.imports.length
+            ? `<h3 style="margin:0 0 6px;font-family:var(--taste-display);font-size:15px;">Resolved Imports</h3>
+               <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">${result.imports
+                 .slice(0, 24)
+                 .map((imp) => `<span class="tag mono">${esc(imp)}</span>`)
+                 .join("")}</div>`
+            : ""
+        }
+        <h3 style="margin:0 0 6px;font-family:var(--taste-display);font-size:15px;">Declaration Signatures (Proof Bodies Stripped)</h3>
+        <pre class="code-preview" style="max-height:360px;overflow:auto;">${highlightLean(result.sliced_text)}</pre>
+        <h3 style="margin:14px 0 6px;font-family:var(--taste-display);font-size:15px;">RLM Python Access</h3>
+        <pre class="code-block">${esc(pySnippet)}</pre>
+      `;
+
+      document.getElementById("drawer-copy-slice")?.addEventListener("click", () => copyText(result.sliced_text, "Sliced declarations copied"));
+      document.getElementById("drawer-copy-clm")?.addEventListener("click", () =>
+        copyText(JSON.stringify({ repo: repoName, path: filePath, pinned_sha: sha }, null, 2), "CLM pinned dependency copied")
+      );
+    } catch (err) {
+      bodyEl.innerHTML = `
+        <div class="panel-card">
+          <p style="margin:0 0 10px;"><strong>Live fetch notice:</strong> ${esc(err.message)}</p>
+          <p style="margin:0 0 12px;color:var(--taste-ink-soft);">You can still open the exact SHA-pinned source directly or slice via the local CLI:</p>
+          <pre class="code-block">python3 scripts/gigalean.py decls ${esc(repoName)} ${esc(filePath)} --json</pre>
+          <a class="btn primary sm" href="${esc(blobUrl)}" target="_blank" rel="noopener">Open Pinned Source on GitHub ↗</a>
+        </div>`;
+    }
+  }
+
+  /* Proof Submission Modal & Live Client-Side Lean Audit */
+  function auditLeanClient(code) {
+    const lines = code.split(/\r?\n/);
+    const declRe =
+      /^\s*(?:(?:private|protected|noncomputable|unsafe|partial)\s+)*(theorem|lemma|def|abbrev|structure|class|inductive|axiom|instance|opaque)\s+([A-Za-z0-9_'.]+)/;
+    const decls = [];
+    const axioms = [];
+    const sorries = [];
+    let megas = 0;
+    for (let i = 0; i < lines.length; i++) {
+      const stripped = lines[i].split("--")[0];
+      if (/@\[(?:megatheorem|megatheorem_corollary)\b/.test(stripped)) megas++;
+      const m = declRe.exec(stripped);
+      if (m) {
+        decls.push({ kind: m[1], name: m[2] });
+        if (m[1] === "axiom") axioms.push(m[2]);
+      }
+      if (/(?<![A-Za-z0-9_])sorry(?![A-Za-z0-9_])/.test(stripped)) sorries.push(i + 1);
+    }
+    return { decls, axioms, sorries, megas };
+  }
+
+  function updateLiveLeanAudit() {
+    const code = document.getElementById("sub-code").value || "";
+    const box = document.getElementById("live-lean-audit");
+    if (!code.trim()) {
+      box.innerHTML = `<span class="tag">Paste Lean 4 code above for instant static audit</span>`;
+      return;
+    }
+    const a = auditLeanClient(code);
+    box.innerHTML = `
+      <span class="tag ${a.decls.length ? "good" : "warn"}">${a.decls.length} declaration${a.decls.length === 1 ? "" : "s"}</span>
+      <span class="tag ${a.sorries.length === 0 ? "good" : "warn"}">${a.sorries.length === 0 ? "sorry-free" : `${a.sorries.length} sorry line(s)`}</span>
+      <span class="tag ${a.axioms.length === 0 && a.megas === 0 ? "good" : "warn"}">${a.axioms.length === 0 && a.megas === 0 ? "axiom-free" : `${a.axioms.length} axiom / ${a.megas} megatheorem`}</span>
+      ${a.decls.slice(0, 3).map((d) => `<span class="tag mono">${esc(d.kind)} ${esc(d.name)}</span>`).join("")}
+    `;
+  }
+
+  function collectSubmissionPayload() {
+    const kind = state.submitKind;
+    const base = {
+      kind,
+      title: document.getElementById("sub-title").value.trim(),
+      author: document.getElementById("sub-author").value.trim(),
+      affiliation: document.getElementById("sub-affiliation").value.trim(),
+      domain: document.getElementById("sub-domain").value,
+      paper_id: document.getElementById("sub-paper-id").value.trim() || undefined,
+      lean_toolchain: document.getElementById("sub-toolchain").value.trim(),
+      notes: document.getElementById("sub-notes").value.trim(),
+    };
+    if (kind === "repository") {
+      base.repo_url = document.getElementById("sub-repo-url").value.trim();
+      base.commit_sha = document.getElementById("sub-commit-sha").value.trim() || undefined;
+      base.tier = document.getElementById("sub-tier").value;
+      base.proof_assistant = document.getElementById("sub-assistant").value;
+    } else {
+      base.proof_assistant = "lean4";
+      base.lean_code = document.getElementById("sub-code").value.trim();
+    }
+    return base;
+  }
+
+  function buildFormalizationYaml(p) {
+    const lines = [
+      `# Generated by MIT CBA GigaLean (https://gigalean.org)`,
+      `title: ${JSON.stringify(p.title || "Untitled Formalization")}`,
+      `author: ${JSON.stringify(p.author || "")}`,
+      `affiliation: ${JSON.stringify(p.affiliation || "")}`,
+      `proof_assistant: ${p.proof_assistant || "lean4"}`,
+      `lean_toolchain: ${JSON.stringify(p.lean_toolchain || "leanprover/lean4:v4.16.0")}`,
+      `domain: ${p.domain || "formalized-papers-general"}`,
+    ];
+    if (p.paper_id) lines.push(`paper_id: ${JSON.stringify(p.paper_id)}`);
+    if (p.repo_url) lines.push(`repository: ${p.repo_url}`);
+    if (p.commit_sha) lines.push(`commit_sha: ${p.commit_sha}`);
+    if (p.notes) lines.push(`notes: ${JSON.stringify(p.notes)}`);
+    return lines.join("\n") + "\n";
+  }
+
+  function openTrackerSubmission(baseUrl) {
+    const p = collectSubmissionPayload();
+    if (!p.title || !p.author) {
+      showToast("Please fill in Title and Author first.");
+      return;
+    }
+    const issueTitle = `[Proof Submission] ${p.title}`;
+    const body = [
+      `### MIT CBA GigaLean Proof Submission`,
+      ``,
+      "```json",
+      JSON.stringify(p, null, 2),
+      "```",
+      ``,
+      "```yaml",
+      buildFormalizationYaml(p).trim(),
+      "```",
+    ].join("\n");
+    const url = `${baseUrl}/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(body)}`;
+    window.open(url, "_blank", "noopener");
+  }
+
+  function downloadYamlFile() {
+    const p = collectSubmissionPayload();
+    const yaml = buildFormalizationYaml(p);
+    const blob = new Blob([yaml], { type: "text/yaml;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "formalization.yaml";
+    a.click();
+    URL.revokeObjectURL(a.href);
+    showToast("Downloaded formalization.yaml");
+  }
+
+  async function handleApiSubmission(e) {
+    e.preventDefault();
+    const resEl = document.getElementById("submit-result");
+    const payload = collectSubmissionPayload();
+    if (payload.kind === "proof_snippet" && !payload.lean_code) {
+      resEl.className = "submit-result visible";
+      resEl.innerHTML = `<strong>Missing Lean 4 code:</strong> Paste a theorem or lemma before submitting.`;
+      return;
+    }
+    if (payload.kind === "repository" && !payload.repo_url) {
+      resEl.className = "submit-result visible";
+      resEl.innerHTML = `<strong>Missing repository URL:</strong> Enter a GitHub or Forgejo URL.`;
+      return;
+    }
+
+    if (state.apiOnline) {
+      try {
+        const resp = await fetch(`${getApiBase()}/api/v1/submissions`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const data = await resp.json();
+        resEl.className = "submit-result visible";
+        if (resp.ok && data.ok) {
+          resEl.innerHTML = `
+            <div style="color:var(--taste-good);font-weight:600;margin-bottom:6px;">✓ Proof submitted to GigaLean intake queue (${esc(data.submission.submission_id)})</div>
+            <div>Saved to <code>${esc(data.submission.saved_meta_file)}</code>. Ready for Lean kernel verification &amp; 6-hourly sync.</div>
+          `;
+          showToast("Proof submitted to GigaLean API!");
+          return;
+        }
+        resEl.innerHTML = `<strong style="color:var(--taste-accent);">Validation failed:</strong> ${esc((data.errors || ["Unknown error"]).join(" "))}`;
+        return;
+      } catch (err) {
+        // fall through to static guidance
+      }
+    }
+
+    // Static CDN mode fallback: store draft locally + guide one-click GitHub/Forgejo intake
+    const drafts = JSON.parse(localStorage.getItem("gigalean_submissions") || "[]");
+    drafts.unshift({ ...payload, savedAt: new Date().toISOString() });
+    localStorage.setItem("gigalean_submissions", JSON.stringify(drafts.slice(0, 20)));
+    resEl.className = "submit-result visible";
+    resEl.innerHTML = `
+      <div style="font-weight:600;margin-bottom:6px;">Static CDN mode detected — submission validated &amp; staged locally.</div>
+      <div style="color:var(--taste-ink-soft);margin-bottom:8px;">Complete submission via one-click GitHub/Forgejo intake (automated CI validates &amp; indexes it), or start <code>python3 scripts/gigalean_mcp.py --transport http</code> to submit directly via API.</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn primary sm" type="button" id="res-gh-btn">Open GitHub Submission ↗</button>
+        <button class="btn sm" type="button" id="res-fj-btn">Open MIT CBA Forgejo ↗</button>
+        <button class="btn sm" type="button" id="res-copy-json">Copy Submission JSON</button>
+      </div>
+    `;
+    document.getElementById("res-gh-btn")?.addEventListener("click", () => openTrackerSubmission(GITHUB_REPO));
+    document.getElementById("res-fj-btn")?.addEventListener("click", () => openTrackerSubmission(FORGEJO_REPO));
+    document.getElementById("res-copy-json")?.addEventListener("click", () => copyText(JSON.stringify(payload, null, 2), "Submission JSON copied"));
+  }
+
+  /* Event Wiring */
+  function bindEvents() {
+    document.querySelectorAll("[data-toggle-theme]").forEach((btn) => btn.addEventListener("click", toggleTheme));
+
+    document.getElementById("rail-toggle")?.addEventListener("click", () => {
+      document.getElementById("app-shell").classList.toggle("rail-collapsed");
+    });
+
+    document.querySelectorAll("[data-nav]").forEach((el) => {
+      el.addEventListener("click", (e) => {
+        e.preventDefault();
+        switchView(el.dataset.nav, { focus: el.dataset.mcpFocus });
+      });
+    });
+
+    // Global pill search
+    const searchForm = document.getElementById("global-search-form");
+    const searchInput = document.getElementById("global-search-input");
+    const clearBtn = document.getElementById("global-search-clear");
+
+    searchForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      state.searchQuery = searchInput.value;
+      clearBtn.classList.toggle("visible", !!state.searchQuery.trim());
+      if (state.activeView === "papers") {
+        document.getElementById("paper-q").value = state.searchQuery;
+        renderPapers();
+      } else if (state.activeView === "repos") {
+        document.getElementById("repo-q").value = state.searchQuery;
+        renderRepos();
+      } else {
+        switchView("explore");
+        renderExplore();
+      }
+    });
+
+    searchInput.addEventListener("input", () => {
+      clearBtn.classList.toggle("visible", !!searchInput.value.trim());
+    });
+
+    clearBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      state.searchQuery = "";
+      clearBtn.classList.remove("visible");
+      renderExplore();
+    });
+
+    // Tier chips
+    document.querySelectorAll("[data-tier-filter]").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        document.querySelectorAll("[data-tier-filter]").forEach((c) => c.classList.remove("active"));
+        chip.classList.add("active");
+        state.tierFilter = chip.dataset.tierFilter;
+        switchView("explore");
+        renderExplore();
+      });
+    });
+
+    // Right rail "Try asking" quick queries
+    document.querySelectorAll("[data-quick-query]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const q = btn.dataset.quickQuery;
+        const targetView = btn.dataset.quickView || "explore";
+        searchInput.value = q;
+        state.searchQuery = q;
+        clearBtn.classList.add("visible");
+        if (targetView === "papers") {
+          document.getElementById("paper-q").value = q;
+          switchView("papers");
+        } else {
+          switchView("explore");
+          renderExplore();
+        }
+      });
+    });
+
+    // Paper, Shard, Repo live filters
+    ["paper-q", "paper-domain", "paper-source"].forEach((id) =>
+      document.getElementById(id)?.addEventListener("input", renderPapers)
+    );
+    ["mod-repo", "mod-q"].forEach((id) =>
+      document.getElementById(id)?.addEventListener("input", loadSelectedRepoShard)
+    );
+    ["repo-q", "repo-tier", "repo-asst"].forEach((id) =>
+      document.getElementById(id)?.addEventListener("input", renderRepos)
+    );
+
+    // BibTeX + code block copy buttons
+    ["copy-bibtex-btn", "copy-bibtex-btn-2"].forEach((id) =>
+      document.getElementById(id)?.addEventListener("click", () => copyText(BIBTEX, "BibTeX citation copied"))
+    );
+    document.querySelectorAll("[data-copy-target]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = document.getElementById(btn.dataset.copyTarget);
+        if (target) copyText(target.textContent, "Snippet copied");
+      });
+    });
+
+    // API endpoint tester
+    const apiInput = document.getElementById("api-base-input");
+    if (apiInput) apiInput.value = state.apiBase || "http://127.0.0.1:8420";
+    document.getElementById("api-test-btn")?.addEventListener("click", async () => {
+      const val = (apiInput.value || "").trim().replace(/\/+$/, "");
+      const status = document.getElementById("api-test-status");
+      status.textContent = `Testing ${val}/api/v1/health...`;
+      const ok = await probeApi(val);
+      if (ok) {
+        state.apiBase = val;
+        localStorage.setItem("gigalean_api_base", val);
+        status.innerHTML = `<span style="color:var(--taste-good);font-weight:600;">✓ Connected to live GigaLean MCP + FTS5 API at ${esc(val)}</span>`;
+        showToast("Connected to live GigaLean API");
+      } else {
+        status.innerHTML = `<span style="color:var(--taste-accent);">Could not reach ${esc(val)}/api/v1/health. Staying in zero-backend static mode.</span>`;
+      }
+    });
+    document.getElementById("api-reset-btn")?.addEventListener("click", () => {
+      state.apiBase = "";
+      state.apiOnline = false;
+      localStorage.removeItem("gigalean_api_base");
+      updateApiBadge(null);
+      document.getElementById("api-test-status").textContent = "Switched back to zero-backend static CDN mode.";
+    });
+
+    // Submit Proof modal
+    const submitBackdrop = document.getElementById("submit-backdrop");
+    document.querySelectorAll("[data-open-submit]").forEach((btn) =>
+      btn.addEventListener("click", () => {
+        submitBackdrop.classList.add("open");
+        document.getElementById("submit-result").classList.remove("visible");
+      })
+    );
+    document.getElementById("close-submit-modal")?.addEventListener("click", () => submitBackdrop.classList.remove("open"));
+    submitBackdrop.addEventListener("click", (e) => {
+      if (e.target === submitBackdrop) submitBackdrop.classList.remove("open");
+    });
+
+    document.querySelectorAll("[data-submit-kind]").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll("[data-submit-kind]").forEach((t) => {
+          t.classList.remove("active");
+          t.setAttribute("aria-selected", "false");
+        });
+        tab.classList.add("active");
+        tab.setAttribute("aria-selected", "true");
+        state.submitKind = tab.dataset.submitKind;
+        document.getElementById("submit-snippet-fields").style.display = state.submitKind === "proof_snippet" ? "block" : "none";
+        document.getElementById("submit-repo-fields").style.display = state.submitKind === "repository" ? "block" : "none";
+      });
+    });
+
+    document.getElementById("sub-code")?.addEventListener("input", updateLiveLeanAudit);
+    document.getElementById("download-yaml-btn")?.addEventListener("click", downloadYamlFile);
+    document.getElementById("submit-github-btn")?.addEventListener("click", () => openTrackerSubmission(GITHUB_REPO));
+    document.getElementById("submit-forgejo-btn")?.addEventListener("click", () => openTrackerSubmission(FORGEJO_REPO));
+    document.getElementById("submit-proof-form")?.addEventListener("submit", handleApiSubmission);
+
+    // Drawer close
+    const drawerBackdrop = document.getElementById("drawer-backdrop");
+    document.getElementById("close-drawer")?.addEventListener("click", () => drawerBackdrop.classList.remove("open"));
+    drawerBackdrop.addEventListener("click", (e) => {
+      if (e.target === drawerBackdrop) drawerBackdrop.classList.remove("open");
+    });
+
+    // Global ESC key
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        submitBackdrop.classList.remove("open");
+        drawerBackdrop.classList.remove("open");
+      }
+    });
+
+    // Delegated dynamic actions (Slice Decls, Browse Shard, Save, Copy SHA, Domain Jump)
+    document.addEventListener("click", (e) => {
+      const sliceBtn = e.target.closest("[data-slice-repo]");
+      if (sliceBtn) {
+        openSliceDrawer(sliceBtn.dataset.sliceRepo, sliceBtn.dataset.slicePath);
+        return;
+      }
+      const shardBtn = e.target.closest("[data-open-shard]");
+      if (shardBtn) {
+        const repoName = shardBtn.dataset.openShard;
+        const sq = shardBtn.dataset.shardQ || "";
+        document.getElementById("mod-q").value = sq;
+        switchView("modules", { repo: repoName });
+        return;
+      }
+      const saveCardBtn = e.target.closest("[data-save-card]");
+      if (saveCardBtn) {
+        const item = CURATED_HIGHLIGHTS.find((x) => x.id === saveCardBtn.dataset.saveCard);
+        if (item) {
+          toggleSave({
+            id: item.id,
+            title: item.title,
+            repo: item.repo,
+            domain: item.domain,
+            url: `https://github.com/${item.repo}`,
+          });
+        }
+        return;
+      }
+      const saveCustomBtn = e.target.closest("[data-save-custom]");
+      if (saveCustomBtn) {
+        try {
+          toggleSave(JSON.parse(saveCustomBtn.dataset.saveCustom));
+        } catch {
+          // ignore
+        }
+        return;
+      }
+      const rmSavedBtn = e.target.closest("[data-remove-saved]");
+      if (rmSavedBtn) {
+        state.saved = state.saved.filter((x) => x.id !== rmSavedBtn.dataset.removeSaved);
+        persistSaved();
+        renderSaved();
+        showToast("Removed from Saved Library");
+        return;
+      }
+      const clmBtn = e.target.closest("[data-copy-clm]");
+      if (clmBtn) {
+        copyText(clmBtn.dataset.copyClm, "Pinned SHA reference copied");
+        return;
+      }
+      const domJump = e.target.closest("[data-domain-jump]");
+      if (domJump) {
+        e.preventDefault();
+        document.getElementById("paper-domain").value = domJump.dataset.domainJump;
+        switchView("papers");
+      }
+    });
+  }
+
+  /* Bootstrap */
+  async function init() {
+    initTheme();
+    updateSavedBadge();
+    bindEvents();
+
+    // Handle deep links (#paper, #mcp, #submit, etc.)
+    const hash = (window.location.hash || "").replace("#", "");
+    if (hash === "submit") {
+      document.getElementById("submit-backdrop").classList.add("open");
+    } else if (["explore", "papers", "modules", "domains", "repos", "paper", "saved", "mcp"].includes(hash)) {
+      switchView(hash, { skipHash: true });
+    }
+
+    try {
+      const [summary, reposDoc, taxonomy] = await Promise.all([
+        fetchJson("api/summary.json"),
+        fetchJson("api/repos.json"),
+        fetchJson("api/taxonomy.json"),
+      ]);
+      state.summary = summary;
+      state.repos = reposDoc.repositories || [];
+      state.reposByName = new Map(state.repos.map((r) => [r.full_name, r]));
+      state.taxonomy = taxonomy;
+      hydrateOverview();
+    } catch (err) {
+      document.getElementById("explore-status").textContent = `Could not load api/*.json (${err.message}).`;
+    }
+
+    // Non-blocking probe for local/configured live FTS5 + MCP API
+    probeApi();
+  }
+
+  init();
+})();

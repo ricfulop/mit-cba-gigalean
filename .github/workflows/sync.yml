@@ -14,6 +14,8 @@ jobs:
     steps:
       - name: Checkout GigaLean
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -31,7 +33,7 @@ jobs:
       - name: Run test suite
         run: python3 -m pytest -q tests/test_gigalean.py
 
-      - name: Commit & push updates
+      - name: Commit & chunked-push updates to GitHub
         run: |
           if [ -z "$(git status --porcelain)" ]; then
             echo "No index changes detected."
@@ -40,6 +42,14 @@ jobs:
           LEAN_TOTAL=$(python3 -c 'import json; print(json.load(open("api/summary.json"))["lean4_total_files"])')
           git config user.name "gigalean-bot"
           git config user.email "gigalean-bot@cba.mit.edu"
-          git add -A
-          git commit -m "chore(sync): update GigaLean index (${LEAN_TOTAL} Lean files)"
-          git push
+          python3 scripts/chunked_push.py --remote origin --branch main --prefix "chore(sync): update GigaLean index (${LEAN_TOTAL} Lean files)"
+
+      - name: Mirror main to CBA Forgejo
+        env:
+          FORGEJO_TOKEN: ${{ secrets.FORGEJO_TOKEN }}
+        run: |
+          if [ -z "$FORGEJO_TOKEN" ]; then
+            echo "FORGEJO_TOKEN secret not set; skipping CBA Forgejo mirror."
+            exit 0
+          fi
+          python3 scripts/mirror_to_forgejo.py --url https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean.git --branch main
