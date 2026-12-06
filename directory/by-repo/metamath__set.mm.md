@@ -1,0 +1,35 @@
+# metamath/set.mm
+
+- **Upstream URL:** https://github.com/metamath/set.mm
+- **Tier:** [`cross-assistant`](../by-tier/cross-assistant.md) | **Proof Assistant:** [`metamath`](../by-assistant/metamath.md)
+- **Pinned Commit (`develop`):** `db6f8940b8f5e9dca09cc6ab19769932713cd477`
+- **Formal Proof Files:** `9` (out of `104` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/metamath__set.mm.jsonl.gz` (209 B)
+- **Upstream Git Size:** `12.06 GB` | **Stars:** `341` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-06T13:16:29Z`
+- **Notes:** Metamath ZFC formal mathematics database.
+
+## Agent Commands
+```bash
+python3 scripts/gigalean.py search "<query>" --repo metamath/set.mm
+python3 scripts/gigalean.py fetch metamath/set.mm --dest .cache/checkouts
+```
+
+## Auto-Classified Domains
+| Domain | Files |
+|---|---:|
+| [`metamath-foundations`](../by-domain/metamath-foundations.md) | 8 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 1 |
+
+## Top Subareas
+| Domain | Subarea | Files |
+|---|---|---:|
+| `metamath-foundations` | `Root` | 8 |
+| `logic-foundations` | `Root` | 1 |
+
+## Sample Module Links (Pinned SHA)
+
+- `logic-foundations`: [`peano.mm`](https://github.com/metamath/set.mm/blob/db6f8940b8f5e9dca09cc6ab19769932713cd477/peano.mm)
+- `metamath-foundations`: [`big-unifier.mm`](https://github.com/metamath/set.mm/blob/db6f8940b8f5e9dca09cc6ab19769932713cd477/big-unifier.mm)
+- `metamath-foundations`: [`demo0.mm`](https://github.com/metamath/set.mm/blob/db6f8940b8f5e9dca09cc6ab19769932713cd477/demo0.mm)
+- `metamath-foundations`: [`hol.mm`](https://github.com/metamath/set.mm/blob/db6f8940b8f5e9dca09cc6ab19769932713cd477/hol.mm)
