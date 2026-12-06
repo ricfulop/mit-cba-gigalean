@@ -1,0 +1,308 @@
+{
+  "is_baseline": false,
+  "checked_at_utc": "2026-12-06T20:12:48Z",
+  "lean4_files_delta": 8455,
+  "grand_total_delta": 8455,
+  "repos_delta": 0,
+  "papers_delta": 783,
+  "megatheorem_decl_delta": 0,
+  "megatheorem_corollary_delta": 0,
+  "added_repos": [],
+  "updated_repos": [
+    {
+      "repo": "TauCetiProject/TauCeti",
+      "prev_sha": "742227b84b",
+      "curr_sha": "1d5eabdc0c",
+      "file_delta": 154,
+      "pushed_at": "2026-12-06T20:12:03Z"
+    },
+    {
+      "repo": "TauCetiProject/TauCetiRoadmap",
+      "prev_sha": "7bfb8f2b66",
+      "curr_sha": "242b2d9935",
+      "file_delta": 2,
+      "pushed_at": "2026-12-06T19:13:56Z"
+    },
+    {
+      "repo": "cslib-community/cslib-frontier",
+      "prev_sha": "81e9ad1085",
+      "curr_sha": "119294d165",
+      "file_delta": 54,
+      "pushed_at": "2026-12-06T20:11:52Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1500s",
+      "prev_sha": "5f4019cf7f",
+      "curr_sha": "a49f5de473",
+      "file_delta": 1,
+      "pushed_at": "2026-12-06T18:54:28Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1600s",
+      "prev_sha": "e4914a67a0",
+      "curr_sha": "a2533c9edb",
+      "file_delta": 2,
+      "pushed_at": "2026-12-06T18:54:27Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1700s",
+      "prev_sha": "9ae02bc8ec",
+      "curr_sha": "b1e3dfc050",
+      "file_delta": 1,
+      "pushed_at": "2026-12-06T18:54:11Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1800s",
+      "prev_sha": "9e7cb91699",
+      "curr_sha": "7857b1c362",
+      "file_delta": 1,
+      "pushed_at": "2026-12-06T18:54:08Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1900s",
+      "prev_sha": "bc7e5f268b",
+      "curr_sha": "118d8141b2",
+      "file_delta": 2,
+      "pushed_at": "2026-12-06T18:54:08Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1910s",
+      "prev_sha": "7ab63fc01f",
+      "curr_sha": "96058be6e8",
+      "file_delta": 2,
+      "pushed_at": "2026-12-06T18:54:08Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1920s",
+      "prev_sha": "bfae6f9483",
+      "curr_sha": "6e76d892bb",
+      "file_delta": 1,
+      "pushed_at": "2026-12-06T18:54:07Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1930s",
+      "prev_sha": "3c706d19d8",
+      "curr_sha": "2c6f4c640b",
+      "file_delta": 4,
+      "pushed_at": "2026-12-06T18:53:47Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1940s",
+      "prev_sha": "cf1706329b",
+      "curr_sha": "6a91569433",
+      "file_delta": 5,
+      "pushed_at": "2026-12-06T18:53:46Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1950s",
+      "prev_sha": "eca298b4bc",
+      "curr_sha": "246fa7c2bb",
+      "file_delta": 3,
+      "pushed_at": "2026-12-06T18:53:46Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1960s",
+      "prev_sha": "914ceec4b1",
+      "curr_sha": "5bd503d0d8",
+      "file_delta": 1,
+      "pushed_at": "2026-12-06T18:53:44Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1970s",
+      "prev_sha": "19d92be03a",
+      "curr_sha": "e0f57c3436",
+      "file_delta": 1,
+      "pushed_at": "2026-12-06T18:53:25Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1980s",
+      "prev_sha": "36356ce394",
+      "curr_sha": "b1afa63019",
+      "file_delta": 8,
+      "pushed_at": "2026-12-06T18:53:24Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1990s",
+      "prev_sha": "07c4e59734",
+      "curr_sha": "b7d574de39",
+      "file_delta": 9,
+      "pushed_at": "2026-12-06T18:53:23Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2000",
+      "prev_sha": "44bf883b44",
+      "curr_sha": "73e6f75e0a",
+      "file_delta": 11,
+      "pushed_at": "2026-12-06T18:53:25Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2001",
+      "prev_sha": "e55294a186",
+      "curr_sha": "3ee79061ba",
+      "file_delta": 17,
+      "pushed_at": "2026-12-06T18:35:44Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2002",
+      "prev_sha": "2f886894fb",
+      "curr_sha": "d094cce429",
+      "file_delta": 9,
+      "pushed_at": "2026-12-06T18:53:04Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2003",
+      "prev_sha": "e9198a61ed",
+      "curr_sha": "6d15decc6c",
+      "file_delta": 5,
+      "pushed_at": "2026-12-06T18:53:02Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2008",
+      "prev_sha": "4fc84c721b",
+      "curr_sha": "f350ee0841",
+      "file_delta": 17,
+      "pushed_at": "2026-12-06T18:52:36Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2009",
+      "prev_sha": "bcb57cd34b",
+      "curr_sha": "9843924710",
+      "file_delta": 24,
+      "pushed_at": "2026-12-06T18:52:06Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2010",
+      "prev_sha": "56fba13b9a",
+      "curr_sha": "fce07941ab",
+      "file_delta": 52,
+      "pushed_at": "2026-12-06T18:52:06Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2011",
+      "prev_sha": "8dda4afad2",
+      "curr_sha": "21319a761c",
+      "file_delta": 9,
+      "pushed_at": "2026-12-06T18:51:59Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2012",
+      "prev_sha": "461b7b4b0b",
+      "curr_sha": "8fd37c9ada",
+      "file_delta": 59,
+      "pushed_at": "2026-12-06T18:51:03Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2013",
+      "prev_sha": "445f0a3dcd",
+      "curr_sha": "550824a976",
+      "file_delta": 27,
+      "pushed_at": "2026-12-06T18:50:55Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2014",
+      "prev_sha": "db5bd9fc43",
+      "curr_sha": "ebc9ccaf85",
+      "file_delta": 59,
+      "pushed_at": "2026-12-06T18:51:00Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2015",
+      "prev_sha": "5414cd4780",
+      "curr_sha": "86526e0c53",
+      "file_delta": 17,
+      "pushed_at": "2026-12-06T18:49:29Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2016",
+      "prev_sha": "a985128a13",
+      "curr_sha": "3d3df5b702",
+      "file_delta": 60,
+      "pushed_at": "2026-12-06T18:49:22Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2017",
+      "prev_sha": "91fb733277",
+      "curr_sha": "694903d867",
+      "file_delta": 62,
+      "pushed_at": "2026-12-06T18:49:24Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2018",
+      "prev_sha": "dae9506922",
+      "curr_sha": "f049b067bc",
+      "file_delta": 76,
+      "pushed_at": "2026-12-06T18:48:27Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2019",
+      "prev_sha": "b0c5fd48a9",
+      "curr_sha": "9274a67ceb",
+      "file_delta": 74,
+      "pushed_at": "2026-12-06T18:46:58Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2020",
+      "prev_sha": "65ec228fe2",
+      "curr_sha": "342492a206",
+      "file_delta": 183,
+      "pushed_at": "2026-12-06T18:48:41Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2021",
+      "prev_sha": "1f8df356fa",
+      "curr_sha": "d4ca9d0724",
+      "file_delta": 1651,
+      "pushed_at": "2026-12-06T18:45:11Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2022",
+      "prev_sha": "8ef8ddd10b",
+      "curr_sha": "52d0e0da72",
+      "file_delta": 763,
+      "pushed_at": "2026-12-06T18:45:09Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2023",
+      "prev_sha": "b3424c5cdc",
+      "curr_sha": "1e4c7d23e3",
+      "file_delta": 554,
+      "pushed_at": "2026-12-06T18:47:49Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2024",
+      "prev_sha": "cd973309d7",
+      "curr_sha": "f54240219d",
+      "file_delta": 1291,
+      "pushed_at": "2026-12-06T18:53:35Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2025",
+      "prev_sha": "e6720d19c3",
+      "curr_sha": "9723d7c647",
+      "file_delta": 1215,
+      "pushed_at": "2026-12-06T18:52:17Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2026",
+      "prev_sha": "b24c226702",
+      "curr_sha": "8cd73ceae7",
+      "file_delta": 1968,
+      "pushed_at": "2026-12-06T18:54:01Z"
+    },
+    {
+      "repo": "google-deepmind/formal-papers-pre1500",
+      "prev_sha": "48520064b3",
+      "curr_sha": "ff987f6729",
+      "file_delta": 1,
+      "pushed_at": "2026-12-06T18:54:28Z"
+    },
+    {
+      "repo": "leanprover-community/mathlib4",
+      "prev_sha": "f3b3c8db0d",
+      "curr_sha": "e47bb54395",
+      "file_delta": 0,
+      "pushed_at": "2026-12-06T19:25:51Z"
+    }
+  ],
+  "has_material_change": true
+}

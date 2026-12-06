@@ -1,0 +1,782 @@
+{
+  "version": 1,
+  "checked_at_utc": "2026-12-06T20:12:48Z",
+  "total_formal_files": 412646,
+  "lean4_total_files": 401799,
+  "total_papers": 26302,
+  "papers_shard": "index/papers.jsonl.gz",
+  "shards": [
+    {
+      "repo": "google-deepmind/formal-papers",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "head_sha": "91adefe6461210c45db016e24d90cbff62062886",
+      "formal_files": 84024,
+      "files": [
+        "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+        "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "TauCetiProject/TauCeti",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "head_sha": "1d5eabdc0c026234b039aed9854b72260e11d623",
+      "formal_files": 61200,
+      "files": [
+        "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+        "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2026",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "formal_files": 42092,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2025",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "formal_files": 36817,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2024",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "formal_files": 35021,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2023",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "formal_files": 30777,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2022",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "52d0e0da7256318b16298f175e93b54a529e2bbd",
+      "formal_files": 26442,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2021",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "formal_files": 24016,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "cslib-community/cslib-frontier",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "head_sha": "119294d165504cda1184b29994963332457e7831",
+      "formal_files": 18341,
+      "files": [
+        "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "isabelle-prover/mirror-afp-devel",
+      "tier": "cross-assistant",
+      "proof_assistant": "isabelle",
+      "head_sha": "f2b4e54831ba40d94977c6d2ca96442e738c7969",
+      "formal_files": 10651,
+      "files": [
+        "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "leanprover-community/mathlib4",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "head_sha": "e47bb54395afdff63598e17ec9949c29f2c26a0d",
+      "formal_files": 9374,
+      "files": [
+        "index/repos/leanprover-community__mathlib4.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2020",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "formal_files": 5681,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "plby/Erdos90",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "head_sha": "2062b0e6c9770c81e397bfe41148e90b92ca0567",
+      "formal_files": 5271,
+      "files": [
+        "index/repos/plby__Erdos90.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2019",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "9274a67ceb38922703dd3db367e7e84302c83026",
+      "formal_files": 2579,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-conjectures",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "head_sha": "e1528c85e79cbeb98f16943eeef9079c068c79e7",
+      "formal_files": 2227,
+      "files": [
+        "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2018",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "f049b067bc61c28892c6aa83ca78c45e88ed4389",
+      "formal_files": 1790,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "leanprover-community/physlib",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "head_sha": "1381c143267c0fbc541750aea316389c9ecb30bb",
+      "formal_files": 1746,
+      "files": [
+        "index/repos/leanprover-community__physlib.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "teorth/equational_theories",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "head_sha": "8328d7670ca8db44e00e33bd0e484853d8409bdf",
+      "formal_files": 1347,
+      "files": [
+        "index/repos/teorth__equational_theories.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2017",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "694903d867ac6dd71a1f6e1deead8a460dfb68af",
+      "formal_files": 1194,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2015",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "86526e0c537b5df6b755a4ef734b7e76619cf309",
+      "formal_files": 1107,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "TauCetiProject/TauCetiRoadmap",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "head_sha": "242b2d9935bee9d61b96402f0302e22ad7238e3a",
+      "formal_files": 1059,
+      "files": [
+        "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "alpha-squared-labs/Lean-Goldbach",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "head_sha": "a6bda044bbd8c179aca1031c19e93a379beed934",
+      "formal_files": 1026,
+      "files": [
+        "index/repos/alpha-squared-labs__Lean-Goldbach.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2014",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "ebc9ccaf8547b33b47219f47a4171d6a061847c5",
+      "formal_files": 1012,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2016",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "3d3df5b702825f17f4224e2964643138b20abd8e",
+      "formal_files": 955,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2012",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "8fd37c9adafdec579e1d0cce4bcc3e158d14b907",
+      "formal_files": 727,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2013",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "550824a976dc26769b432fc5d66efff5976c7eb6",
+      "formal_files": 722,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2010",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "fce07941ab404b8455757e9f1cc73bd5e43565b3",
+      "formal_files": 658,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "ByteDance-Seed/Seed-Prover",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "head_sha": "38c59cebaf969ac259196eb091757518d5b54c67",
+      "formal_files": 503,
+      "files": [
+        "index/repos/ByteDance-Seed__Seed-Prover.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2009",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "984392471057eaae920a53ee1d17efe5a0e58224",
+      "formal_files": 489,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2011",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "21319a761c2cd4756ca2b5c301849058c6bc8737",
+      "formal_files": 454,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "leanprover-community/lean-liquid",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "head_sha": "ee4795874a99ea5f9d85bd0b364425f07b932377",
+      "formal_files": 412,
+      "files": [
+        "index/repos/leanprover-community__lean-liquid.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "leanprover/cslib",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "head_sha": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+      "formal_files": 380,
+      "files": [
+        "index/repos/leanprover__cslib.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "AxiomMath/AreaLaw2D",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "7768136b2e90d736e5de25a6d857b2ea4fdea7b2",
+      "formal_files": 335,
+      "files": [
+        "index/repos/AxiomMath__AreaLaw2D.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2008",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "f350ee0841943bc3517626f0c3b6fc75730b0f26",
+      "formal_files": 314,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "leanprover-community/batteries",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "head_sha": "647da92a5d4481809bf0f1d3fbe6165a219efbe2",
+      "formal_files": 285,
+      "files": [
+        "index/repos/leanprover-community__batteries.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "ricfulop/fuzzy-null-cone-gravity",
+      "tier": "mit-cba",
+      "proof_assistant": "lean4",
+      "head_sha": "1dcaa9a66d27dddeccf051bb9dc58b0efc1e0bbb",
+      "formal_files": 276,
+      "files": [
+        "index/repos/ricfulop__fuzzy-null-cone-gravity.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "ImperialCollegeLondon/FLT",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "head_sha": "9b206551518fab091d7c5170fece4e0f414646cc",
+      "formal_files": 271,
+      "files": [
+        "index/repos/ImperialCollegeLondon__FLT.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "AlexKontorovich/PrimeNumberTheoremAnd",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "head_sha": "471f10c8164d59ed782680c5cd5d884e632e43c9",
+      "formal_files": 235,
+      "files": [
+        "index/repos/AlexKontorovich__PrimeNumberTheoremAnd.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "TauCetiProject/TauCetiRoadmapJobs",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "head_sha": "64d81fd6235c6e25ea194bad3c2fd833cbbfcdbc",
+      "formal_files": 234,
+      "files": [
+        "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "math-comp/math-comp",
+      "tier": "cross-assistant",
+      "proof_assistant": "rocq",
+      "head_sha": "371dde094e342916b9901264f5630608580e5b3f",
+      "formal_files": 150,
+      "files": [
+        "index/repos/math-comp__math-comp.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "fpvandoorn/carleson",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "head_sha": "cda88b755539ed32a86b5af7de69cd04f80750e0",
+      "formal_files": 129,
+      "files": [
+        "index/repos/fpvandoorn__carleson.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "teorth/analysis",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "head_sha": "554b68e71ada4b4af7d48e860179a67400fc4ec7",
+      "formal_files": 109,
+      "files": [
+        "index/repos/teorth__analysis.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "LLM4Rocq/babel-formal",
+      "tier": "ai-provers",
+      "proof_assistant": "multi",
+      "head_sha": "71c2aa9bc78e6d41c5421f8ae8e9f551c12f570b",
+      "formal_files": 37,
+      "files": [
+        "index/repos/LLM4Rocq__babel-formal.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2007",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "e2df9586ada391360da4a14ac17f3db7b861f13e",
+      "formal_files": 20,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2007.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2001",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "3ee79061ba12c2bb12830076bc77b23c5e0c3fdb",
+      "formal_files": 17,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2001.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2006",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "757af3fad4131864cc573886de10914df312bbda",
+      "formal_files": 15,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2006.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "BruceLoveLee000/erdos-lean-proofs",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "head_sha": "80247e42e2e54148667da9bd5cfe6ff62e633569",
+      "formal_files": 14,
+      "files": [
+        "index/repos/BruceLoveLee000__erdos-lean-proofs.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2005",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "652a0aa3789797ea6e9a5fe0b15efe837a1cb026",
+      "formal_files": 13,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2005.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2004",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "7e49e8b85c697f4a34af3ca8995153abd9ec0f49",
+      "formal_files": 12,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2004.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2000",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "73e6f75e0a15d451610945b21d6dfc7932efaa57",
+      "formal_files": 11,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2000.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1990s",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "b7d574de39a34abc00f1770daaf1a3cda42aa588",
+      "formal_files": 9,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-1990s.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2002",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "d094cce4294edbe082ba961c4bfffc83d34253d4",
+      "formal_files": 9,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2002.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "metamath/set.mm",
+      "tier": "cross-assistant",
+      "proof_assistant": "metamath",
+      "head_sha": "db6f8940b8f5e9dca09cc6ab19769932713cd477",
+      "formal_files": 9,
+      "files": [
+        "index/repos/metamath__set.mm.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1980s",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "b1afa63019f3e5dfa6d504b8027203fa4c617967",
+      "formal_files": 8,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-1980s.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "AxiomMath/gdm-formal-conjectures",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "head_sha": "7944bd15b135bc0cecfca5d65798dd92ea707259",
+      "formal_files": 5,
+      "files": [
+        "index/repos/AxiomMath__gdm-formal-conjectures.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1940s",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "6a915694333b15777301311d60ef9cdfc3259baf",
+      "formal_files": 5,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-1940s.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-2003",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "6d15decc6cf69f74a7602cd03658a45daee55fe0",
+      "formal_files": 5,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-2003.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1930s",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "2c6f4c640b8b4476e33b6a16f192b2d7f719846b",
+      "formal_files": 4,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-1930s.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1950s",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "246fa7c2bb8732909f4470416ec3585868e5aa2e",
+      "formal_files": 3,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-1950s.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "Sanexxxx777/ProofForge",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "head_sha": "d25b797a8330716d8d08148269bd159fa290858f",
+      "formal_files": 2,
+      "files": [
+        "index/repos/Sanexxxx777__ProofForge.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1600s",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "a2533c9edb3492c9cf3045e0582d6b6122f28ee6",
+      "formal_files": 2,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-1600s.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1900s",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "118d8141b2178555683afb5b45fc2494582ee1e3",
+      "formal_files": 2,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-1900s.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1910s",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "96058be6e80094c6c7df73dab8b12ff80f8e00a1",
+      "formal_files": 2,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-1910s.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "lean-dojo/LeanDojo",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "head_sha": "7a9f600b250a89a62e991c05ffe81ba033018e6e",
+      "formal_files": 2,
+      "files": [
+        "index/repos/lean-dojo__LeanDojo.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "InternLM/InternLM-Math",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "head_sha": "eaead17b7b95670f0592f5b818080fb6762f3fdf",
+      "formal_files": 1,
+      "files": [
+        "index/repos/InternLM__InternLM-Math.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1500s",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "a49f5de47324c73e3a38fdb9ba207ad3d5e37c66",
+      "formal_files": 1,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-1500s.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1700s",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "b1e3dfc050440e6ebfefd17ae326a4163fd27468",
+      "formal_files": 1,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-1700s.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1800s",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "7857b1c3623547b02dc8e472f6eeb6be57127f64",
+      "formal_files": 1,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-1800s.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1920s",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "6e76d892bb0e04cd5a25474c12017cb676bcd207",
+      "formal_files": 1,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-1920s.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1960s",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "5bd503d0d8dc448bfcef1d1c00b699ef909ef390",
+      "formal_files": 1,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-1960s.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-1970s",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "e0f57c3436928fd9e46200c30cff43fab4378a17",
+      "formal_files": 1,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-1970s.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers-pre1500",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "head_sha": "ff987f67291105abf3ad9b80a7748a1f9044f1a9",
+      "formal_files": 1,
+      "files": [
+        "index/repos/google-deepmind__formal-papers-pre1500.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "Goedel-LM/Goedel-Prover",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "head_sha": "d80349d93a80305765492014f0b395cec46e5023",
+      "formal_files": 0,
+      "files": [
+        "index/repos/Goedel-LM__Goedel-Prover.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "deepseek-ai/DeepSeek-Prover-V2",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "head_sha": "e598a57ea3284997d4a2a168a069fdd5064afbc8",
+      "formal_files": 0,
+      "files": [
+        "index/repos/deepseek-ai__DeepSeek-Prover-V2.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "harmonic-ai/aristotle",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "head_sha": "b122f1cb4d00be5b0e05ffb2f5a20659e36ad0f1",
+      "formal_files": 0,
+      "files": [
+        "index/repos/harmonic-ai__aristotle.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "mathlib-initiative/formalization.yaml",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "head_sha": "99c678e569c7c4c0772db297c5ddd5e4c9b6322e",
+      "formal_files": 0,
+      "files": [
+        "index/repos/mathlib-initiative__formalization.yaml.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "teorth/erdosproblems",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "head_sha": "3c68f89625581208d3f2b47d754403d5893ee74b",
+      "formal_files": 0,
+      "files": [
+        "index/repos/teorth__erdosproblems.jsonl.gz"
+      ]
+    }
+  ]
+}

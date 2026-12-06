@@ -1,0 +1,3981 @@
+{
+  "analysis": {
+    "label": "Analysis & PDEs",
+    "formal_files": 36491,
+    "repos": [
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 18940,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 9910,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 1203,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 1026,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 1019,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 825,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 809,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 729,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 637,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 243,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 135,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 134,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "fpvandoorn/carleson",
+        "count": 129,
+        "shards": [
+          "index/repos/fpvandoorn__carleson.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "teorth/analysis",
+        "count": 91,
+        "shards": [
+          "index/repos/teorth__analysis.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AxiomMath/AreaLaw2D",
+        "count": 75,
+        "shards": [
+          "index/repos/AxiomMath__AreaLaw2D.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 74,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "ByteDance-Seed/Seed-Prover",
+        "count": 68,
+        "shards": [
+          "index/repos/ByteDance-Seed__Seed-Prover.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "plby/Erdos90",
+        "count": 64,
+        "shards": [
+          "index/repos/plby__Erdos90.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 56,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 48,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 43,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/physlib",
+        "count": 39,
+        "shards": [
+          "index/repos/leanprover-community__physlib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2012",
+        "count": 37,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2014",
+        "count": 22,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 22,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 20,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 17,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 15,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 13,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2010",
+        "count": 12,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2008",
+        "count": 11,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2011",
+        "count": 10,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2001",
+        "count": 5,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2001.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 5,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/lean-liquid",
+        "count": 4,
+        "shards": [
+          "index/repos/leanprover-community__lean-liquid.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1990s",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1990s.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "algebra": {
+    "label": "Algebra, Rings, Groups & Fields",
+    "formal_files": 33892,
+    "repos": [
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 13462,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 9159,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "plby/Erdos90",
+        "count": 3410,
+        "shards": [
+          "index/repos/plby__Erdos90.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 2794,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "teorth/equational_theories",
+        "count": 1347,
+        "shards": [
+          "index/repos/teorth__equational_theories.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 475,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 419,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 408,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 395,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 382,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 319,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 313,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 269,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/physlib",
+        "count": 165,
+        "shards": [
+          "index/repos/leanprover-community__physlib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "math-comp/math-comp",
+        "count": 102,
+        "shards": [
+          "index/repos/math-comp__math-comp.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 71,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 62,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 55,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 47,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/lean-liquid",
+        "count": 37,
+        "shards": [
+          "index/repos/leanprover-community__lean-liquid.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 23,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 21,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 19,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 16,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 16,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2010",
+        "count": 16,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover/cslib",
+        "count": 15,
+        "shards": [
+          "index/repos/leanprover__cslib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2014",
+        "count": 14,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2012",
+        "count": 12,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 12,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 12,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2011",
+        "count": 9,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2008",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2006",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2006.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AxiomMath/AreaLaw2D",
+        "count": 2,
+        "shards": [
+          "index/repos/AxiomMath__AreaLaw2D.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/batteries",
+        "count": 2,
+        "shards": [
+          "index/repos/leanprover-community__batteries.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2003",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2003.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2005",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2005.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "number-theory": {
+    "label": "Number Theory",
+    "formal_files": 18234,
+    "repos": [
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 6520,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 4905,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "alpha-squared-labs/Lean-Goldbach",
+        "count": 1025,
+        "shards": [
+          "index/repos/alpha-squared-labs__Lean-Goldbach.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "plby/Erdos90",
+        "count": 940,
+        "shards": [
+          "index/repos/plby__Erdos90.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 657,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 535,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 514,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 424,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 409,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 359,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 325,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "ImperialCollegeLondon/FLT",
+        "count": 267,
+        "shards": [
+          "index/repos/ImperialCollegeLondon__FLT.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 265,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AlexKontorovich/PrimeNumberTheoremAnd",
+        "count": 233,
+        "shards": [
+          "index/repos/AlexKontorovich__PrimeNumberTheoremAnd.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 193,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 148,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 113,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 85,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 62,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "ByteDance-Seed/Seed-Prover",
+        "count": 57,
+        "shards": [
+          "index/repos/ByteDance-Seed__Seed-Prover.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 49,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2012",
+        "count": 26,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 25,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 15,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 14,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2014",
+        "count": 12,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2011",
+        "count": 10,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 8,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2008",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/physlib",
+        "count": 6,
+        "shards": [
+          "index/repos/leanprover-community__physlib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 5,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2010",
+        "count": 4,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1910s",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1910s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover/cslib",
+        "count": 2,
+        "shards": [
+          "index/repos/leanprover__cslib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1600s",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1600s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1800s",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1800s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2001",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2001.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2006",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2006.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/lean-liquid",
+        "count": 1,
+        "shards": [
+          "index/repos/leanprover-community__lean-liquid.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "math-comp/math-comp",
+        "count": 1,
+        "shards": [
+          "index/repos/math-comp__math-comp.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "probability-statistics": {
+    "label": "Probability & Statistics",
+    "formal_files": 17353,
+    "repos": [
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 9033,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 2137,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 1080,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 940,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 846,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 648,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 642,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 571,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 545,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/physlib",
+        "count": 262,
+        "shards": [
+          "index/repos/leanprover-community__physlib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 143,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 141,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 106,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 45,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 38,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 37,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2008",
+        "count": 16,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 15,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 13,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2014",
+        "count": 13,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 13,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 13,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2011",
+        "count": 12,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2012",
+        "count": 12,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 11,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2010",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 4,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2000",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2000.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover/cslib",
+        "count": 2,
+        "shards": [
+          "index/repos/leanprover__cslib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2004",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2004.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/lean-liquid",
+        "count": 1,
+        "shards": [
+          "index/repos/leanprover-community__lean-liquid.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "combinatorics": {
+    "label": "Combinatorics & Graph Theory",
+    "formal_files": 16911,
+    "repos": [
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 8534,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 1235,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 1188,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 902,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 718,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 655,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 618,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 617,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 555,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "plby/Erdos90",
+        "count": 493,
+        "shards": [
+          "index/repos/plby__Erdos90.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 485,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 261,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 195,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 110,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 66,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 33,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2014",
+        "count": 32,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 32,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 31,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 24,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2010",
+        "count": 23,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 21,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 20,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/lean-liquid",
+        "count": 16,
+        "shards": [
+          "index/repos/leanprover-community__lean-liquid.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 11,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2008",
+        "count": 10,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2012",
+        "count": 10,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2011",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "BruceLoveLee000/erdos-lean-proofs",
+        "count": 4,
+        "shards": [
+          "index/repos/BruceLoveLee000__erdos-lean-proofs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover/cslib",
+        "count": 2,
+        "shards": [
+          "index/repos/leanprover__cslib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AxiomMath/AreaLaw2D",
+        "count": 1,
+        "shards": [
+          "index/repos/AxiomMath__AreaLaw2D.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 1,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/physlib",
+        "count": 1,
+        "shards": [
+          "index/repos/leanprover-community__physlib.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "geometry-topology": {
+    "label": "Geometry & Topology",
+    "formal_files": 25776,
+    "repos": [
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 13085,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 8927,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 1054,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 411,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 385,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 347,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 305,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 265,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 227,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "plby/Erdos90",
+        "count": 202,
+        "shards": [
+          "index/repos/plby__Erdos90.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 158,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 115,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 52,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 37,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 35,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/lean-liquid",
+        "count": 27,
+        "shards": [
+          "index/repos/leanprover-community__lean-liquid.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 22,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 18,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2012",
+        "count": 14,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 14,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 9,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 9,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 9,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 9,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2010",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2011",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/physlib",
+        "count": 6,
+        "shards": [
+          "index/repos/leanprover-community__physlib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AxiomMath/AreaLaw2D",
+        "count": 5,
+        "shards": [
+          "index/repos/AxiomMath__AreaLaw2D.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2014",
+        "count": 5,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 4,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2008",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2007",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2007.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover/cslib",
+        "count": 1,
+        "shards": [
+          "index/repos/leanprover__cslib.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "algebraic-geometry": {
+    "label": "Algebraic Geometry & Commutative Algebra",
+    "formal_files": 7978,
+    "repos": [
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 3421,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 3194,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/lean-liquid",
+        "count": 277,
+        "shards": [
+          "index/repos/leanprover-community__lean-liquid.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 176,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 158,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 138,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 132,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 105,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 102,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 81,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 51,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 36,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 23,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 21,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 15,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 9,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "plby/Erdos90",
+        "count": 8,
+        "shards": [
+          "index/repos/plby__Erdos90.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 5,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 5,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 5,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 4,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 4,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2008",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2011",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "linear-representation": {
+    "label": "Linear Algebra & Representation Theory",
+    "formal_files": 13595,
+    "repos": [
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 6227,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 3473,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 540,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 475,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 473,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 443,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 432,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 344,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 337,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 211,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 187,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 81,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "plby/Erdos90",
+        "count": 78,
+        "shards": [
+          "index/repos/plby__Erdos90.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AxiomMath/AreaLaw2D",
+        "count": 54,
+        "shards": [
+          "index/repos/AxiomMath__AreaLaw2D.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 39,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 28,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2014",
+        "count": 19,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 19,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 19,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 14,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 13,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2012",
+        "count": 12,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 10,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2001",
+        "count": 10,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2001.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2010",
+        "count": 9,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "math-comp/math-comp",
+        "count": 9,
+        "shards": [
+          "index/repos/math-comp__math-comp.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2011",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2008",
+        "count": 6,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/physlib",
+        "count": 6,
+        "shards": [
+          "index/repos/leanprover-community__physlib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 4,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 4,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/lean-liquid",
+        "count": 2,
+        "shards": [
+          "index/repos/leanprover-community__lean-liquid.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1950s",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1950s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2005",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2005.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover/cslib",
+        "count": 1,
+        "shards": [
+          "index/repos/leanprover__cslib.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "category-theory": {
+    "label": "Category Theory & Homological Algebra",
+    "formal_files": 4983,
+    "repos": [
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 1815,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 1218,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 1184,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 234,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 83,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 82,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 75,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 64,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 56,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 49,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/lean-liquid",
+        "count": 39,
+        "shards": [
+          "index/repos/leanprover-community__lean-liquid.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "plby/Erdos90",
+        "count": 20,
+        "shards": [
+          "index/repos/plby__Erdos90.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 10,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 9,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 6,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 6,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 5,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 5,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 4,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 3,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1940s",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1940s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2014",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/batteries",
+        "count": 1,
+        "shards": [
+          "index/repos/leanprover-community__batteries.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover/cslib",
+        "count": 1,
+        "shards": [
+          "index/repos/leanprover__cslib.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "logic-foundations": {
+    "label": "Logic, Set Theory & Model Theory",
+    "formal_files": 3539,
+    "repos": [
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 1891,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 429,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 330,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 324,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 138,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 70,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 67,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 64,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 60,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 48,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 42,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover/cslib",
+        "count": 26,
+        "shards": [
+          "index/repos/leanprover__cslib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 12,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 9,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2010",
+        "count": 6,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 5,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 5,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 2,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/batteries",
+        "count": 1,
+        "shards": [
+          "index/repos/leanprover-community__batteries.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "metamath/set.mm",
+        "count": 1,
+        "shards": [
+          "index/repos/metamath__set.mm.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "measure-dynamics": {
+    "label": "Measure Theory & Dynamical Systems",
+    "formal_files": 8068,
+    "repos": [
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 3945,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 1929,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 382,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 308,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 298,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 286,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 243,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 215,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 173,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 66,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 54,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 31,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 19,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 19,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "teorth/analysis",
+        "count": 18,
+        "shards": [
+          "index/repos/teorth__analysis.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 16,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2014",
+        "count": 14,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 10,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/physlib",
+        "count": 10,
+        "shards": [
+          "index/repos/leanprover-community__physlib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 6,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1940s",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1940s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2008",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2010",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2011",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 2,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2003",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2003.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2012",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover/cslib",
+        "count": 1,
+        "shards": [
+          "index/repos/leanprover__cslib.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "optimization-numerical": {
+    "label": "Optimization & Numerical Analysis",
+    "formal_files": 9125,
+    "repos": [
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 5664,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 652,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 567,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 525,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 447,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 410,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 363,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 100,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 84,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "plby/Erdos90",
+        "count": 48,
+        "shards": [
+          "index/repos/plby__Erdos90.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 46,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 40,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 31,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 29,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 22,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 14,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2010",
+        "count": 11,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 11,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2014",
+        "count": 10,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 10,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 8,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2012",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 6,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2008",
+        "count": 5,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2011",
+        "count": 4,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 3,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AxiomMath/AreaLaw2D",
+        "count": 1,
+        "shards": [
+          "index/repos/AxiomMath__AreaLaw2D.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "alpha-squared-labs/Lean-Goldbach",
+        "count": 1,
+        "shards": [
+          "index/repos/alpha-squared-labs__Lean-Goldbach.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1900s",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1900s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1960s",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1960s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/physlib",
+        "count": 1,
+        "shards": [
+          "index/repos/leanprover-community__physlib.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "information-game-theory": {
+    "label": "Information Theory & Game Theory",
+    "formal_files": 4297,
+    "repos": [
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 1787,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 506,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 316,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 302,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 299,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 272,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 240,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 233,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 161,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 46,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 40,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 19,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 15,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 10,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 9,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2011",
+        "count": 8,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 8,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 5,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AxiomMath/AreaLaw2D",
+        "count": 4,
+        "shards": [
+          "index/repos/AxiomMath__AreaLaw2D.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 4,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/lean-liquid",
+        "count": 3,
+        "shards": [
+          "index/repos/leanprover-community__lean-liquid.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2012",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2007",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2007.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2008",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "computer-science-verification": {
+    "label": "Computer Science, Complexity & Verification",
+    "formal_files": 18108,
+    "repos": [
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 14005,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 1519,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 1024,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover/cslib",
+        "count": 294,
+        "shards": [
+          "index/repos/leanprover__cslib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 240,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 194,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 162,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 125,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 124,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 123,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 120,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 31,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 29,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 29,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 18,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 16,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2012",
+        "count": 9,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 9,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 8,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2010",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2014",
+        "count": 4,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "plby/Erdos90",
+        "count": 4,
+        "shards": [
+          "index/repos/plby__Erdos90.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AxiomMath/AreaLaw2D",
+        "count": 2,
+        "shards": [
+          "index/repos/AxiomMath__AreaLaw2D.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 1,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2008",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "theoretical-physics-quantum-gravity": {
+    "label": "Theoretical Physics & Quantum Gravity",
+    "formal_files": 3736,
+    "repos": [
+      {
+        "repo": "leanprover-community/physlib",
+        "count": 982,
+        "shards": [
+          "index/repos/leanprover-community__physlib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 379,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 376,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 373,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 309,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "ricfulop/fuzzy-null-cone-gravity",
+        "count": 276,
+        "shards": [
+          "index/repos/ricfulop__fuzzy-null-cone-gravity.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 211,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 204,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 200,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AxiomMath/AreaLaw2D",
+        "count": 187,
+        "shards": [
+          "index/repos/AxiomMath__AreaLaw2D.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 53,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 40,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 32,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 24,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 23,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 10,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 8,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2012",
+        "count": 8,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 7,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2010",
+        "count": 5,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2014",
+        "count": 4,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 4,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "plby/Erdos90",
+        "count": 4,
+        "shards": [
+          "index/repos/plby__Erdos90.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 3,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2011",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2001",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2001.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2007",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2007.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "open-conjectures": {
+    "label": "Open Mathematical Conjectures",
+    "formal_files": 771,
+    "repos": [
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 756,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "BruceLoveLee000/erdos-lean-proofs",
+        "count": 10,
+        "shards": [
+          "index/repos/BruceLoveLee000__erdos-lean-proofs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AxiomMath/gdm-formal-conjectures",
+        "count": 5,
+        "shards": [
+          "index/repos/AxiomMath__gdm-formal-conjectures.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "formalized-papers-general": {
+    "label": "Formalized Research Papers (General / Multi-Domain)",
+    "formal_files": 178590,
+    "repos": [
+      {
+        "repo": "google-deepmind/formal-papers-2026",
+        "count": 34667,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2026.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2025",
+        "count": 30307,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2025.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2024",
+        "count": 28897,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2024.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2023",
+        "count": 25460,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2023.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2022",
+        "count": 21875,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2022.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2021",
+        "count": 19832,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2020",
+        "count": 4714,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2019",
+        "count": 2121,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 1999,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2018",
+        "count": 1499,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2017",
+        "count": 998,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2015",
+        "count": 916,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2014",
+        "count": 862,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2016",
+        "count": 813,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2013",
+        "count": 597,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2012",
+        "count": 577,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2010",
+        "count": 548,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 427,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2009",
+        "count": 402,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2011",
+        "count": 374,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 260,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2008",
+        "count": 242,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 82,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2007",
+        "count": 16,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2007.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2004",
+        "count": 11,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2004.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2005",
+        "count": 11,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2005.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2006",
+        "count": 11,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2006.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2002",
+        "count": 9,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2002.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1980s",
+        "count": 8,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1980s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1990s",
+        "count": 8,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1990s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2000",
+        "count": 8,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2000.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 7,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 6,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/lean-liquid",
+        "count": 5,
+        "shards": [
+          "index/repos/leanprover-community__lean-liquid.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1930s",
+        "count": 4,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1930s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/physlib",
+        "count": 4,
+        "shards": [
+          "index/repos/leanprover-community__physlib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-2003",
+        "count": 3,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-2003.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1950s",
+        "count": 2,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1950s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AlexKontorovich/PrimeNumberTheoremAnd",
+        "count": 1,
+        "shards": [
+          "index/repos/AlexKontorovich__PrimeNumberTheoremAnd.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1500s",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1500s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1600s",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1600s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1700s",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1700s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1900s",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1900s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1920s",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1920s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-1970s",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-1970s.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers-pre1500",
+        "count": 1,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers-pre1500.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "ai-provers-benchmarks": {
+    "label": "AI Provers, Autoformalization & Benchmarks",
+    "formal_files": 402,
+    "repos": [
+      {
+        "repo": "ByteDance-Seed/Seed-Prover",
+        "count": 378,
+        "shards": [
+          "index/repos/ByteDance-Seed__Seed-Prover.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "LLM4Rocq/babel-formal",
+        "count": 19,
+        "shards": [
+          "index/repos/LLM4Rocq__babel-formal.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Sanexxxx777/ProofForge",
+        "count": 2,
+        "shards": [
+          "index/repos/Sanexxxx777__ProofForge.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "lean-dojo/LeanDojo",
+        "count": 2,
+        "shards": [
+          "index/repos/lean-dojo__LeanDojo.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "InternLM/InternLM-Math",
+        "count": 1,
+        "shards": [
+          "index/repos/InternLM__InternLM-Math.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "tactics-meta-infrastructure": {
+    "label": "Tactics, Meta-Programming & Core Infrastructure",
+    "formal_files": 3745,
+    "repos": [
+      {
+        "repo": "leanprover-community/mathlib4",
+        "count": 1728,
+        "shards": [
+          "index/repos/leanprover-community__mathlib4.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 662,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "TauCetiProject/TauCeti",
+        "count": 430,
+        "shards": [
+          "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
+          "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/batteries",
+        "count": 281,
+        "shards": [
+          "index/repos/leanprover-community__batteries.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/physlib",
+        "count": 264,
+        "shards": [
+          "index/repos/leanprover-community__physlib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 214,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 64,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 40,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover/cslib",
+        "count": 35,
+        "shards": [
+          "index/repos/leanprover__cslib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "LLM4Rocq/babel-formal",
+        "count": 18,
+        "shards": [
+          "index/repos/LLM4Rocq__babel-formal.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AxiomMath/AreaLaw2D",
+        "count": 4,
+        "shards": [
+          "index/repos/AxiomMath__AreaLaw2D.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "ImperialCollegeLondon/FLT",
+        "count": 4,
+        "shards": [
+          "index/repos/ImperialCollegeLondon__FLT.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AlexKontorovich/PrimeNumberTheoremAnd",
+        "count": 1,
+        "shards": [
+          "index/repos/AlexKontorovich__PrimeNumberTheoremAnd.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "isabelle-afp": {
+    "label": "Isabelle/HOL Archive of Formal Proofs",
+    "formal_files": 7006,
+    "repos": [
+      {
+        "repo": "isabelle-prover/mirror-afp-devel",
+        "count": 7006,
+        "shards": [
+          "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "rocq-mathcomp": {
+    "label": "Rocq / Coq Mathematical Components",
+    "formal_files": 38,
+    "repos": [
+      {
+        "repo": "math-comp/math-comp",
+        "count": 38,
+        "shards": [
+          "index/repos/math-comp__math-comp.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "metamath-foundations": {
+    "label": "Metamath Formal Database",
+    "formal_files": 8,
+    "repos": [
+      {
+        "repo": "metamath/set.mm",
+        "count": 8,
+        "shards": [
+          "index/repos/metamath__set.mm.jsonl.gz"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "name": "MIT CBA GigaLean Repository",
+  "slug": "mit-cba-gigalean",
+  "checked_at_utc": "2026-12-06T20:12:48Z",
+  "lean4_total_files": 401799,
+  "cross_assistant_total_files": 10847,
+  "grand_total_formal_files": 412646,
+  "total_all_repo_files": 712642,
+  "total_repositories": 77,
+  "lean4_repositories": 73,
+  "cross_assistant_repositories": 4,
+  "formal_papers_period_repos": 42,
+  "total_formalized_papers": 25259,
+  "afp_entries": 1043,
+  "mit_cba_lean_files": 276,
+  "megatheorem_decl_files": 588,
+  "megatheorem_corollary_files": 701,
+  "domain_count": 22,
+  "index_gz_bytes": 7145862,
+  "repos_index_gz_bytes": 6400078,
+  "papers_index_gz_bytes": 745784,
+  "upstream_size_kb_lean4": 5262700,
+  "upstream_size_kb_all": 18695274,
+  "classifier_method_counts": {
+    "keyword": 53225,
+    "namespace": 169587,
+    "repo_prior": 189834
+  },
+  "tier_counts": {
+    "mit-cba": {
+      "label": "MIT CBA Original Formalizations",
+      "repositories": 1,
+      "formal_files": 276,
+      "upstream_size_kb": 600162,
+      "index_gz_bytes": 9281
+    },
+    "core-foundation": {
+      "label": "Core Lean 4 Foundations & AI-Scale Libraries",
+      "repositories": 9,
+      "formal_files": 174897,
+      "upstream_size_kb": 3733418,
+      "index_gz_bytes": 2305196
+    },
+    "formalized-papers": {
+      "label": "Formalized Research Papers Archives",
+      "repositories": 43,
+      "formal_files": 213326,
+      "upstream_size_kb": 584463,
+      "index_gz_bytes": 3753023
+    },
+    "conjectures-blueprints": {
+      "label": "Open Conjectures, Domain Libraries & Blueprints",
+      "repositories": 13,
+      "formal_files": 12792,
+      "upstream_size_kb": 319150,
+      "index_gz_bytes": 156920
+    },
+    "ai-provers": {
+      "label": "AI Provers, Autoformalization & Toolchains",
+      "repositories": 8,
+      "formal_files": 545,
+      "upstream_size_kb": 29151,
+      "index_gz_bytes": 9155
+    },
+    "cross-assistant": {
+      "label": "Cross-Assistant Reference Libraries",
+      "repositories": 3,
+      "formal_files": 10810,
+      "upstream_size_kb": 13428930,
+      "index_gz_bytes": 166503
+    }
+  },
+  "assistant_counts": {
+    "isabelle": {
+      "repositories": 1,
+      "formal_files": 10651
+    },
+    "lean4": {
+      "repositories": 73,
+      "formal_files": 401799
+    },
+    "metamath": {
+      "repositories": 1,
+      "formal_files": 9
+    },
+    "multi": {
+      "repositories": 1,
+      "formal_files": 37
+    },
+    "rocq": {
+      "repositories": 1,
+      "formal_files": 150
+    }
+  },
+  "domain_counts": {
+    "formalized-papers-general": 178590,
+    "analysis": 36491,
+    "algebra": 33892,
+    "geometry-topology": 25776,
+    "number-theory": 18234,
+    "computer-science-verification": 18108,
+    "probability-statistics": 17353,
+    "combinatorics": 16911,
+    "linear-representation": 13595,
+    "optimization-numerical": 9125,
+    "measure-dynamics": 8068,
+    "algebraic-geometry": 7978,
+    "isabelle-afp": 7006,
+    "category-theory": 4983,
+    "information-game-theory": 4297,
+    "tactics-meta-infrastructure": 3745,
+    "theoretical-physics-quantum-gravity": 3736,
+    "logic-foundations": 3539,
+    "open-conjectures": 771,
+    "ai-provers-benchmarks": 402,
+    "rocq-mathcomp": 38,
+    "metamath-foundations": 8
+  },
+  "crawl_stats": {
+    "duration_sec": 34.36,
+    "status_counts": {
+      "cloned_fresh": 42,
+      "reclassified": 35
+    },
+    "max_workers": 8
+  },
+  "truncated_repositories": [],
+  "deltas_since_previous": {
+    "lean4_files_delta": 8455,
+    "grand_total_delta": 8455,
+    "repos_delta": 0,
+    "papers_delta": 783,
+    "megatheorem_decl_delta": 0,
+    "megatheorem_corollary_delta": 0
+  }
+}
