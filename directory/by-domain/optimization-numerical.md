@@ -2,7 +2,7 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `9,125`
+- **Total Formal Files:** `9,126`
 - **Contributing Repositories:** `32`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
@@ -19,9 +19,9 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 100 | 10,651 | `f2b4e548` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 84 | 5,681 | `342492a2` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 48 | 5,271 | `2062b0e6` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 46 | 18,341 | `119294d1` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 40 | 61,200 | `1d5eabdc` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 31 | 1,059 | `242b2d99` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 46 | 18,443 | `ddc67db7` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 41 | 61,348 | `c1b405a5` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 31 | 1,059 | `30890deb` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 29 | 2,579 | `9274a67c` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 22 | 1,194 | `694903d8` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 14 | 1,790 | `f049b067` |
@@ -34,7 +34,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | Subarea / Package | Files |
 |---|---:|
 | `Optimization` | 3,446 |
-| `NumericalAnalysis` | 2,256 |
+| `NumericalAnalysis` | 2,257 |
 | `original` | 24 |
 | `submission` | 24 |
 | `CslibFrontierTests` | 22 |

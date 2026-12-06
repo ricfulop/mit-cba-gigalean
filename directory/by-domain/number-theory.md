@@ -2,7 +2,7 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `18,234`
+- **Total Formal Files:** `18,237`
 - **Contributing Repositories:** `41`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
@@ -10,7 +10,7 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 6,520 | 84,024 | `91adefe6` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 4,905 | 61,200 | `1d5eabdc` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 4,907 | 61,348 | `c1b405a5` |
 | [`alpha-squared-labs/Lean-Goldbach`](../by-repo/alpha-squared-labs__Lean-Goldbach.md) | 1,025 | 1,026 | `a6bda044` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 940 | 5,271 | `2062b0e6` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 657 | 42,092 | `8cd73cea` |
@@ -23,23 +23,23 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | [`ImperialCollegeLondon/FLT`](../by-repo/ImperialCollegeLondon__FLT.md) | 267 | 271 | `9b206551` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 265 | 9,374 | `e47bb543` |
 | [`AlexKontorovich/PrimeNumberTheoremAnd`](../by-repo/AlexKontorovich__PrimeNumberTheoremAnd.md) | 233 | 235 | `471f10c8` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 193 | 1,059 | `242b2d99` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 148 | 18,341 | `119294d1` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 193 | 1,059 | `30890deb` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 149 | 18,443 | `ddc67db7` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 113 | 5,681 | `342492a2` |
 | [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 85 | 2,227 | `e1528c85` |
-| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | 62 | 234 | `64d81fd6` |
+| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | 62 | 234 | `3b8dbd5a` |
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | 57 | 503 | `38c59ceb` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `NumberTheory` | 11,683 |
+| `NumberTheory` | 11,685 |
 | `LeanGoldbach` | 1,024 |
 | `original` | 470 |
 | `submission` | 470 |
 | `FLT` | 256 |
 | `PrimeNumberTheoremAnd` | 232 |
-| `CslibFrontierTests` | 70 |
+| `CslibFrontierTests` | 71 |
 | `packages` | 62 |
 | `SeedProver` | 57 |
 | `Diophantine_Universal_Pairs` | 47 |

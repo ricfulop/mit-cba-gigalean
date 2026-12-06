@@ -2,7 +2,7 @@
 
 Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.
 
-- **Total Formal Files:** `8,068`
+- **Total Formal Files:** `8,070`
 - **Contributing Repositories:** `32`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain measure-dynamics`
 
@@ -10,7 +10,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,945 | 84,024 | `91adefe6` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,929 | 61,200 | `1d5eabdc` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,931 | 61,348 | `c1b405a5` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 382 | 9,374 | `e47bb543` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 308 | 42,092 | `8cd73cea` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 298 | 36,817 | `9723d7c6` |
@@ -20,13 +20,13 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 173 | 24,016 | `d4ca9d07` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 66 | 10,651 | `f2b4e548` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 54 | 5,681 | `342492a2` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 31 | 18,341 | `119294d1` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 31 | 18,443 | `ddc67db7` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | 19 | 1,107 | `86526e0c` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 19 | 2,579 | `9274a67c` |
 | [`teorth/analysis`](../by-repo/teorth__analysis.md) | 18 | 109 | `554b68e7` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 16 | 1,790 | `f049b067` |
 | [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | 14 | 1,012 | `ebc9ccaf` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 10 | 1,059 | `242b2d99` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 10 | 1,059 | `30890deb` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 10 | 1,746 | `1381c143` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 6 | 1,194 | `694903d8` |
 
@@ -34,7 +34,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | Subarea / Package | Files |
 |---|---:|
 | `Dynamics` | 3,215 |
-| `MeasureTheory` | 3,040 |
+| `MeasureTheory` | 3,042 |
 | `Foundations` | 21 |
 | `Analysis` | 18 |
 | `arXiv:2603.26368` | 14 |

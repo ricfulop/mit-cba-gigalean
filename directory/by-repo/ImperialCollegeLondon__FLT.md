@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `271` (out of `384` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ImperialCollegeLondon__FLT.jsonl.gz` (4.2 KB)
 - **Upstream Git Size:** `38.78 MB` | **Stars:** `1,068` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2026-11-30T04:18:26Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2026-12-06T21:18:56Z`
 - **Notes:** Kevin Buzzard's Fermat's Last Theorem collaborative Lean 4 blueprint formalization.
 
 ## Agent Commands
