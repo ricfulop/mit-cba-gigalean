@@ -270,3 +270,26 @@ def test_clm_bridge_retraction_cascade(tmp_path: Path) -> None:
     assert ret["cascade_hops"] == 2
     assert ret["surviving_poisoned"] == 0
     assert store.get_block("b_unrelated")["status"] == "ACTIVE"
+
+
+def test_chunked_push_bin_packing() -> None:
+    sys.path.insert(0, str(REPO_ROOT / "scripts"))
+    from chunked_push import batch_paths_by_size
+
+    items = [
+        ("a.gz", 600_000),
+        ("b.gz", 500_000),
+        ("c.gz", 200_000),
+        ("d.gz", 100_000),
+        ("huge.gz", 850_000),
+    ]
+    batches = batch_paths_by_size(items, max_bytes=700_000)
+    flattened = sorted(p for b in batches for p in b)
+    assert flattened == ["a.gz", "b.gz", "c.gz", "d.gz", "huge.gz"]
+    size_map = dict(items)
+    for b in batches:
+        total = sum(size_map[p] for p in b)
+        if len(b) > 1:
+            assert total <= 700_000
+    assert ["huge.gz"] in batches
+

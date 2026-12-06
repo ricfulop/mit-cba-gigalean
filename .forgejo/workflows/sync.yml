@@ -25,13 +25,14 @@ jobs:
 
       - name: Run incremental GigaLean sync
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Avoid Forgejo reserved GITHUB_TOKEN name; optional read-only PAT raises rate limit from 60 to 5000 req/hr.
+          GITHUB_TOKEN: ${{ secrets.GIGALEAN_GITHUB_TOKEN }}
         run: python3 scripts/sync.py --max-workers 8
 
       - name: Run test suite
         run: python3 -m pytest -q tests/test_gigalean.py
 
-      - name: Commit & push updates
+      - name: Commit & chunked-push updates
         run: |
           if [ -z "$(git status --porcelain)" ]; then
             echo "No index changes detected."
@@ -40,6 +41,4 @@ jobs:
           LEAN_TOTAL=$(python3 -c 'import json; print(json.load(open("api/summary.json"))["lean4_total_files"])')
           git config user.name "gigalean-bot"
           git config user.email "gigalean-bot@cba.mit.edu"
-          git add -A
-          git commit -m "chore(sync): update GigaLean index (${LEAN_TOTAL} Lean files)"
-          git push
+          python3 scripts/chunked_push.py --remote origin --branch main --prefix "chore(sync): update GigaLean index (${LEAN_TOTAL} Lean files)"
