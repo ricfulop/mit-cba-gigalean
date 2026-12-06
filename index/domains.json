@@ -1,7 +1,7 @@
 {
   "analysis": {
     "label": "Analysis & PDEs",
-    "formal_files": 36491,
+    "formal_files": 36527,
     "repos": [
       {
         "repo": "google-deepmind/formal-papers",
@@ -13,7 +13,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 9910,
+        "count": 9943,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -70,7 +70,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 243,
+        "count": 246,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -261,11 +261,11 @@
   },
   "algebra": {
     "label": "Algebra, Rings, Groups & Fields",
-    "formal_files": 33892,
+    "formal_files": 33933,
     "repos": [
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 13462,
+        "count": 13496,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -309,7 +309,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 419,
+        "count": 426,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -535,7 +535,7 @@
   },
   "number-theory": {
     "label": "Number Theory",
-    "formal_files": 18234,
+    "formal_files": 18237,
     "repos": [
       {
         "repo": "google-deepmind/formal-papers",
@@ -547,7 +547,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 4905,
+        "count": 4907,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -646,7 +646,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 148,
+        "count": 149,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -830,7 +830,7 @@
   },
   "probability-statistics": {
     "label": "Probability & Statistics",
-    "formal_files": 17353,
+    "formal_files": 17362,
     "repos": [
       {
         "repo": "google-deepmind/formal-papers",
@@ -842,7 +842,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 2137,
+        "count": 2141,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -878,7 +878,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 642,
+        "count": 647,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -1062,7 +1062,7 @@
   },
   "combinatorics": {
     "label": "Combinatorics & Graph Theory",
-    "formal_files": 16911,
+    "formal_files": 16919,
     "repos": [
       {
         "repo": "google-deepmind/formal-papers",
@@ -1074,7 +1074,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 1235,
+        "count": 1241,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -1110,7 +1110,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 618,
+        "count": 620,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -1301,11 +1301,11 @@
   },
   "geometry-topology": {
     "label": "Geometry & Topology",
-    "formal_files": 25776,
+    "formal_files": 25818,
     "repos": [
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 13085,
+        "count": 13127,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -1540,11 +1540,11 @@
   },
   "algebraic-geometry": {
     "label": "Algebraic Geometry & Commutative Algebra",
-    "formal_files": 7978,
+    "formal_files": 7983,
     "repos": [
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 3421,
+        "count": 3426,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -1730,11 +1730,11 @@
   },
   "linear-representation": {
     "label": "Linear Algebra & Representation Theory",
-    "formal_files": 13595,
+    "formal_files": 13610,
     "repos": [
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 6227,
+        "count": 6237,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -1799,7 +1799,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 211,
+        "count": 216,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -1990,11 +1990,11 @@
   },
   "category-theory": {
     "label": "Category Theory & Homological Algebra",
-    "formal_files": 4983,
+    "formal_files": 4986,
     "repos": [
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 1815,
+        "count": 1818,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -2187,7 +2187,7 @@
   },
   "logic-foundations": {
     "label": "Logic, Set Theory & Model Theory",
-    "formal_files": 3539,
+    "formal_files": 3546,
     "repos": [
       {
         "repo": "google-deepmind/formal-papers",
@@ -2199,7 +2199,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 429,
+        "count": 434,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -2213,7 +2213,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 324,
+        "count": 326,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -2377,7 +2377,7 @@
   },
   "measure-dynamics": {
     "label": "Measure Theory & Dynamical Systems",
-    "formal_files": 8068,
+    "formal_files": 8070,
     "repos": [
       {
         "repo": "google-deepmind/formal-papers",
@@ -2389,7 +2389,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 1929,
+        "count": 1931,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -2609,7 +2609,7 @@
   },
   "optimization-numerical": {
     "label": "Optimization & Numerical Analysis",
-    "formal_files": 9125,
+    "formal_files": 9126,
     "repos": [
       {
         "repo": "google-deepmind/formal-papers",
@@ -2691,7 +2691,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 40,
+        "count": 41,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -2841,7 +2841,7 @@
   },
   "information-game-theory": {
     "label": "Information Theory & Game Theory",
-    "formal_files": 4297,
+    "formal_files": 4299,
     "repos": [
       {
         "repo": "google-deepmind/formal-papers",
@@ -2853,7 +2853,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 506,
+        "count": 507,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -2902,7 +2902,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 161,
+        "count": 162,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -3038,11 +3038,11 @@
   },
   "computer-science-verification": {
     "label": "Computer Science, Complexity & Verification",
-    "formal_files": 18108,
+    "formal_files": 18177,
     "repos": [
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 14005,
+        "count": 14074,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -3471,7 +3471,7 @@
   },
   "formalized-papers-general": {
     "label": "Formalized Research Papers (General / Multi-Domain)",
-    "formal_files": 178590,
+    "formal_files": 178591,
     "repos": [
       {
         "repo": "google-deepmind/formal-papers-2026",
@@ -3531,7 +3531,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 1999,
+        "count": 2000,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -3842,7 +3842,7 @@
   },
   "tactics-meta-infrastructure": {
     "label": "Tactics, Meta-Programming & Core Infrastructure",
-    "formal_files": 3745,
+    "formal_files": 3751,
     "repos": [
       {
         "repo": "leanprover-community/mathlib4",
@@ -3853,14 +3853,14 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 662,
+        "count": 666,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 430,
+        "count": 432,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
