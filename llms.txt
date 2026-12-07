@@ -1,6 +1,6 @@
 # MIT CBA GigaLean Repository
 
-> Continually auto-updated, auto-classified index of 402,049 Lean 4 files (412,896 total formal proof files across 78 repositories, 25,259 formalized papers, and 276 MIT CBA Lean files). Last sync: 2026-12-06T22:09:58Z.
+> Continually auto-updated, auto-classified index of 402,373 Lean 4 files (413,220 total formal proof files across 78 repositories, 25,259 formalized papers, and 276 MIT CBA Lean files). Last sync: 2026-12-07T00:31:21Z.
 
 ## Primary Machine Endpoints
 - [Summary Totals](api/summary.json): Live Lean 4 & grand totals, tier counts, compression metrics, and deltas
@@ -18,24 +18,24 @@
 - CLI: `python3 scripts/gigalean.py {stats,domains,repos,search,papers,decls,imports,fetch,rlm-demo} --json`
 
 ## Auto-Classified Domains
-- [Formalized Research Papers (General / Multi-Domain) (178,591 files)](directory/by-domain/formalized-papers-general.md): `formalized-papers-general`
-- [Analysis & PDEs (36,527 files)](directory/by-domain/analysis.md): `analysis`
-- [Algebra, Rings, Groups & Fields (33,933 files)](directory/by-domain/algebra.md): `algebra`
-- [Geometry & Topology (25,818 files)](directory/by-domain/geometry-topology.md): `geometry-topology`
-- [Number Theory (18,237 files)](directory/by-domain/number-theory.md): `number-theory`
-- [Computer Science, Complexity & Verification (18,177 files)](directory/by-domain/computer-science-verification.md): `computer-science-verification`
-- [Probability & Statistics (17,362 files)](directory/by-domain/probability-statistics.md): `probability-statistics`
-- [Combinatorics & Graph Theory (16,919 files)](directory/by-domain/combinatorics.md): `combinatorics`
-- [Linear Algebra & Representation Theory (13,610 files)](directory/by-domain/linear-representation.md): `linear-representation`
-- [Optimization & Numerical Analysis (9,126 files)](directory/by-domain/optimization-numerical.md): `optimization-numerical`
-- [Measure Theory & Dynamical Systems (8,070 files)](directory/by-domain/measure-dynamics.md): `measure-dynamics`
-- [Algebraic Geometry & Commutative Algebra (7,983 files)](directory/by-domain/algebraic-geometry.md): `algebraic-geometry`
+- [Formalized Research Papers (General / Multi-Domain) (178,594 files)](directory/by-domain/formalized-papers-general.md): `formalized-papers-general`
+- [Analysis & PDEs (36,583 files)](directory/by-domain/analysis.md): `analysis`
+- [Algebra, Rings, Groups & Fields (33,982 files)](directory/by-domain/algebra.md): `algebra`
+- [Geometry & Topology (25,875 files)](directory/by-domain/geometry-topology.md): `geometry-topology`
+- [Number Theory (18,248 files)](directory/by-domain/number-theory.md): `number-theory`
+- [Computer Science, Complexity & Verification (18,232 files)](directory/by-domain/computer-science-verification.md): `computer-science-verification`
+- [Probability & Statistics (17,376 files)](directory/by-domain/probability-statistics.md): `probability-statistics`
+- [Combinatorics & Graph Theory (16,936 files)](directory/by-domain/combinatorics.md): `combinatorics`
+- [Linear Algebra & Representation Theory (13,629 files)](directory/by-domain/linear-representation.md): `linear-representation`
+- [Optimization & Numerical Analysis (9,131 files)](directory/by-domain/optimization-numerical.md): `optimization-numerical`
+- [Measure Theory & Dynamical Systems (8,077 files)](directory/by-domain/measure-dynamics.md): `measure-dynamics`
+- [Algebraic Geometry & Commutative Algebra (7,990 files)](directory/by-domain/algebraic-geometry.md): `algebraic-geometry`
 - [Isabelle/HOL Archive of Formal Proofs (7,006 files)](directory/by-domain/isabelle-afp.md): `isabelle-afp`
-- [Category Theory & Homological Algebra (4,986 files)](directory/by-domain/category-theory.md): `category-theory`
-- [Information Theory & Game Theory (4,299 files)](directory/by-domain/information-game-theory.md): `information-game-theory`
-- [Tactics, Meta-Programming & Core Infrastructure (3,751 files)](directory/by-domain/tactics-meta-infrastructure.md): `tactics-meta-infrastructure`
-- [Theoretical Physics & Quantum Gravity (3,736 files)](directory/by-domain/theoretical-physics-quantum-gravity.md): `theoretical-physics-quantum-gravity`
-- [Logic, Set Theory & Model Theory (3,546 files)](directory/by-domain/logic-foundations.md): `logic-foundations`
+- [Category Theory & Homological Algebra (4,993 files)](directory/by-domain/category-theory.md): `category-theory`
+- [Information Theory & Game Theory (4,301 files)](directory/by-domain/information-game-theory.md): `information-game-theory`
+- [Tactics, Meta-Programming & Core Infrastructure (3,752 files)](directory/by-domain/tactics-meta-infrastructure.md): `tactics-meta-infrastructure`
+- [Theoretical Physics & Quantum Gravity (3,744 files)](directory/by-domain/theoretical-physics-quantum-gravity.md): `theoretical-physics-quantum-gravity`
+- [Logic, Set Theory & Model Theory (3,552 files)](directory/by-domain/logic-foundations.md): `logic-foundations`
 - [Open Mathematical Conjectures (771 files)](directory/by-domain/open-conjectures.md): `open-conjectures`
 - [AI Provers, Autoformalization & Benchmarks (402 files)](directory/by-domain/ai-provers-benchmarks.md): `ai-provers-benchmarks`
 - [Rocq / Coq Mathematical Components (38 files)](directory/by-domain/rocq-mathcomp.md): `rocq-mathcomp`
@@ -43,14 +43,14 @@
 
 ## Highlighted Repositories
 - [google-deepmind/formal-papers (84,024 lean4 files)](directory/by-repo/google-deepmind__formal-papers.md): `index/repos/google-deepmind__formal-papers__part01.jsonl.gz`, `index/repos/google-deepmind__formal-papers__part02.jsonl.gz`
-- [TauCetiProject/TauCeti (61,348 lean4 files)](directory/by-repo/TauCetiProject__TauCeti.md): `index/repos/TauCetiProject__TauCeti__part01.jsonl.gz`, `index/repos/TauCetiProject__TauCeti__part02.jsonl.gz`
+- [TauCetiProject/TauCeti (61,591 lean4 files)](directory/by-repo/TauCetiProject__TauCeti.md): `index/repos/TauCetiProject__TauCeti__part01.jsonl.gz`, `index/repos/TauCetiProject__TauCeti__part02.jsonl.gz`
 - [google-deepmind/formal-papers-2026 (42,092 lean4 files)](directory/by-repo/google-deepmind__formal-papers-2026.md): `index/repos/google-deepmind__formal-papers-2026.jsonl.gz`
 - [google-deepmind/formal-papers-2025 (36,817 lean4 files)](directory/by-repo/google-deepmind__formal-papers-2025.md): `index/repos/google-deepmind__formal-papers-2025.jsonl.gz`
 - [google-deepmind/formal-papers-2024 (35,021 lean4 files)](directory/by-repo/google-deepmind__formal-papers-2024.md): `index/repos/google-deepmind__formal-papers-2024.jsonl.gz`
 - [google-deepmind/formal-papers-2023 (30,777 lean4 files)](directory/by-repo/google-deepmind__formal-papers-2023.md): `index/repos/google-deepmind__formal-papers-2023.jsonl.gz`
 - [google-deepmind/formal-papers-2022 (26,442 lean4 files)](directory/by-repo/google-deepmind__formal-papers-2022.md): `index/repos/google-deepmind__formal-papers-2022.jsonl.gz`
 - [google-deepmind/formal-papers-2021 (24,016 lean4 files)](directory/by-repo/google-deepmind__formal-papers-2021.md): `index/repos/google-deepmind__formal-papers-2021.jsonl.gz`
-- [cslib-community/cslib-frontier (18,443 lean4 files)](directory/by-repo/cslib-community__cslib-frontier.md): `index/repos/cslib-community__cslib-frontier.jsonl.gz`
+- [cslib-community/cslib-frontier (18,524 lean4 files)](directory/by-repo/cslib-community__cslib-frontier.md): `index/repos/cslib-community__cslib-frontier.jsonl.gz`
 - [isabelle-prover/mirror-afp-devel (10,651 isabelle files)](directory/by-repo/isabelle-prover__mirror-afp-devel.md): `index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz`
 - [leanprover-community/mathlib4 (9,374 lean4 files)](directory/by-repo/leanprover-community__mathlib4.md): `index/repos/leanprover-community__mathlib4.jsonl.gz`
 - [google-deepmind/formal-papers-2020 (5,681 lean4 files)](directory/by-repo/google-deepmind__formal-papers-2020.md): `index/repos/google-deepmind__formal-papers-2020.jsonl.gz`

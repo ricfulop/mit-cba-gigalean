@@ -2,7 +2,7 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `3,736`
+- **Total Formal Files:** `3,744`
 - **Contributing Repositories:** `29`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
@@ -16,14 +16,14 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 309 | 30,777 | `1e4c7d23` |
 | [`ricfulop/fuzzy-null-cone-gravity`](../by-repo/ricfulop__fuzzy-null-cone-gravity.md) | 276 | 276 | `1dcaa9a6` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 211 | 26,442 | `52d0e0da` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 208 | 18,524 | `d7ae211d` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 204 | 24,016 | `d4ca9d07` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 200 | 18,443 | `ddc67db7` |
 | [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | 187 | 335 | `7768136b` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 53 | 10,651 | `f2b4e548` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 40 | 5,681 | `342492a2` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 32 | 2,579 | `9274a67c` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 24 | 1,790 | `f049b067` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 23 | 1,059 | `30890deb` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 23 | 1,059 | `43f34122` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | 10 | 1,107 | `86526e0c` |
 | [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 8 | 2,227 | `e1528c85` |
 | [`google-deepmind/formal-papers-2012`](../by-repo/google-deepmind__formal-papers-2012.md) | 8 | 727 | `8fd37c9a` |
@@ -36,9 +36,9 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `PhyslibAlpha` | 301 |
 | `AreaLaw` | 141 |
 | `Relativity` | 114 |
-| `Foundations` | 104 |
+| `Foundations` | 105 |
+| `CslibFrontierTests` | 83 |
 | `QuantumInfo` | 78 |
-| `CslibFrontierTests` | 77 |
 | `QuantumMechanics` | 77 |
 | `QFT` | 76 |
 | `Particles` | 70 |
@@ -48,7 +48,7 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `Electromagnetism` | 36 |
 | `Optics` | 25 |
 | `Units` | 25 |
-| `Crypto` | 16 |
+| `Crypto` | 17 |
 | `blueprint` | 16 |
 | `CondensedMatter` | 16 |
 | `AreaLawForMathlib` | 15 |

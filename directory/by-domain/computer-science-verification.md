@@ -2,14 +2,14 @@
 
 Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.
 
-- **Total Formal Files:** `18,177`
+- **Total Formal Files:** `18,232`
 - **Contributing Repositories:** `27`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain computer-science-verification`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 14,074 | 18,443 | `ddc67db7` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 14,129 | 18,524 | `d7ae211d` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,519 | 84,024 | `91adefe6` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 1,024 | 10,651 | `f2b4e548` |
 | [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | 294 | 380 | `63e8565c` |
@@ -19,7 +19,7 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 125 | 26,442 | `52d0e0da` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 124 | 30,777 | `1e4c7d23` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 123 | 24,016 | `d4ca9d07` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 120 | 61,348 | `c1b405a5` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 120 | 61,591 | `938c6072` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 31 | 9,374 | `e47bb543` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 29 | 2,579 | `9274a67c` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 29 | 5,681 | `342492a2` |
@@ -33,13 +33,13 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Computability` | 7,601 |
-| `CslibFrontierTests` | 3,786 |
-| `Crypto` | 1,528 |
-| `Algorithms` | 1,489 |
+| `Computability` | 7,622 |
+| `CslibFrontierTests` | 3,808 |
+| `Crypto` | 1,532 |
+| `Algorithms` | 1,490 |
 | `DataStructure` | 685 |
-| `CslibFrontierResults` | 237 |
-| `Languages` | 234 |
+| `Languages` | 240 |
+| `CslibFrontierResults` | 238 |
 | `AutoCorres2` | 200 |
 | `MachineLearning` | 161 |
 | `Logics` | 151 |

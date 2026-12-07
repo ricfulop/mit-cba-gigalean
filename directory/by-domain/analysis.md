@@ -2,7 +2,7 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `36,527`
+- **Total Formal Files:** `36,583`
 - **Contributing Repositories:** `36`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
@@ -10,7 +10,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 18,940 | 84,024 | `91adefe6` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 9,943 | 61,348 | `c1b405a5` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 9,994 | 61,591 | `938c6072` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 1,203 | 42,092 | `8cd73cea` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 1,026 | 35,021 | `f5424021` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 1,019 | 36,817 | `9723d7c6` |
@@ -18,13 +18,13 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 809 | 30,777 | `1e4c7d23` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 729 | 26,442 | `52d0e0da` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 637 | 24,016 | `d4ca9d07` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 246 | 18,443 | `ddc67db7` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 251 | 18,524 | `d7ae211d` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 135 | 10,651 | `f2b4e548` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 134 | 5,681 | `342492a2` |
 | [`fpvandoorn/carleson`](../by-repo/fpvandoorn__carleson.md) | 129 | 129 | `cda88b75` |
 | [`teorth/analysis`](../by-repo/teorth__analysis.md) | 91 | 109 | `554b68e7` |
 | [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | 75 | 335 | `7768136b` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 74 | 1,059 | `30890deb` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 74 | 1,059 | `43f34122` |
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | 68 | 503 | `38c59ceb` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 64 | 5,271 | `2062b0e6` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 56 | 2,579 | `9274a67c` |
@@ -33,14 +33,14 @@ Real, complex, functional, harmonic, and PDE analysis.
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Analysis` | 29,792 |
-| `Foundations` | 194 |
+| `Analysis` | 29,843 |
+| `Foundations` | 196 |
 | `Carleson` | 124 |
 | `AreaLawForMathlib` | 69 |
 | `SeedProver` | 68 |
 | `original` | 32 |
 | `submission` | 32 |
-| `CslibFrontierTests` | 27 |
+| `CslibFrontierTests` | 30 |
 | `PhyslibAlpha` | 25 |
 | `Logics` | 21 |
 | `arXiv:2407.06661` | 18 |

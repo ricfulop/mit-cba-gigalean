@@ -2,14 +2,14 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `13,610`
+- **Total Formal Files:** `13,629`
 - **Contributing Repositories:** `36`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 6,237 | 61,348 | `c1b405a5` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 6,253 | 61,591 | `938c6072` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,473 | 84,024 | `91adefe6` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 540 | 42,092 | `8cd73cea` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 475 | 36,817 | `9723d7c6` |
@@ -18,12 +18,12 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 432 | 30,777 | `1e4c7d23` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 344 | 26,442 | `52d0e0da` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 337 | 24,016 | `d4ca9d07` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 216 | 18,443 | `ddc67db7` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 219 | 18,524 | `d7ae211d` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 187 | 10,651 | `f2b4e548` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 81 | 5,681 | `342492a2` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 78 | 5,271 | `2062b0e6` |
 | [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | 54 | 335 | `7768136b` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 39 | 1,059 | `30890deb` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 39 | 1,059 | `43f34122` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 28 | 2,579 | `9274a67c` |
 | [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | 19 | 1,012 | `ebc9ccaf` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | 19 | 1,107 | `86526e0c` |
@@ -33,12 +33,12 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `LinearAlgebra` | 5,623 |
-| `RepresentationTheory` | 4,436 |
-| `Foundations` | 169 |
+| `LinearAlgebra` | 5,629 |
+| `RepresentationTheory` | 4,446 |
+| `Foundations` | 171 |
 | `QuantumGroups` | 109 |
 | `AreaLawForMathlib` | 53 |
-| `CslibFrontierTests` | 41 |
+| `CslibFrontierTests` | 42 |
 | `original` | 39 |
 | `submission` | 39 |
 | `Jordan_Normal_Form` | 37 |

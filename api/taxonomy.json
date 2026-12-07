@@ -1,12 +1,12 @@
 {
   "domain_count": 22,
-  "total_formal_files": 412896,
+  "total_formal_files": 413220,
   "domains": [
     {
       "slug": "formalized-papers-general",
       "label": "Formalized Research Papers (General / Multi-Domain)",
       "description": "Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.",
-      "formal_files": 178591,
+      "formal_files": 178594,
       "repo_count": 46,
       "top_repos": [
         {
@@ -43,7 +43,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 2000
+          "count": 2003
         },
         {
           "repo": "google-deepmind/formal-papers-2018",
@@ -93,7 +93,7 @@
       "top_subareas": [
         {
           "subarea": "Examples",
-          "count": 1994
+          "count": 1997
         },
         {
           "subarea": "arXiv:2611.22656",
@@ -213,55 +213,55 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti.lean",
           "module": "TauCeti",
-          "head_sha": "c1b405a572ca8a5533de0e2396d51c61330b9871"
+          "head_sha": "938c60721c6ee6634b29adb1984d9e623ac4fb29"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/AdditiveGroup/SchematicClosureNotHopf.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.AdditiveGroup.SchematicClosureNotHopf",
-          "head_sha": "c1b405a572ca8a5533de0e2396d51c61330b9871"
+          "head_sha": "938c60721c6ee6634b29adb1984d9e623ac4fb29"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/RootSubgroup.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.RootSubgroup",
-          "head_sha": "c1b405a572ca8a5533de0e2396d51c61330b9871"
+          "head_sha": "938c60721c6ee6634b29adb1984d9e623ac4fb29"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/ShortRootSubgroup.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.ShortRootSubgroup",
-          "head_sha": "c1b405a572ca8a5533de0e2396d51c61330b9871"
+          "head_sha": "938c60721c6ee6634b29adb1984d9e623ac4fb29"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/SplitForm.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.SplitForm",
-          "head_sha": "c1b405a572ca8a5533de0e2396d51c61330b9871"
+          "head_sha": "938c60721c6ee6634b29adb1984d9e623ac4fb29"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/RootProduct.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.Chevalley.RootProduct",
-          "head_sha": "c1b405a572ca8a5533de0e2396d51c61330b9871"
+          "head_sha": "938c60721c6ee6634b29adb1984d9e623ac4fb29"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/SimpleCoordinates.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.Chevalley.SimpleCoordinates",
-          "head_sha": "c1b405a572ca8a5533de0e2396d51c61330b9871"
+          "head_sha": "938c60721c6ee6634b29adb1984d9e623ac4fb29"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/DeligneTorus/MumfordTate/MixedTate.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.MixedTate",
-          "head_sha": "c1b405a572ca8a5533de0e2396d51c61330b9871"
+          "head_sha": "938c60721c6ee6634b29adb1984d9e623ac4fb29"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/DeligneTorus/MumfordTate/TautologicalSquare.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.TautologicalSquare",
-          "head_sha": "c1b405a572ca8a5533de0e2396d51c61330b9871"
+          "head_sha": "938c60721c6ee6634b29adb1984d9e623ac4fb29"
         }
       ]
     },
@@ -269,7 +269,7 @@
       "slug": "analysis",
       "label": "Analysis & PDEs",
       "description": "Real, complex, functional, harmonic, and PDE analysis.",
-      "formal_files": 36527,
+      "formal_files": 36583,
       "repo_count": 36,
       "top_repos": [
         {
@@ -278,7 +278,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 9943
+          "count": 9994
         },
         {
           "repo": "google-deepmind/formal-papers-2026",
@@ -310,7 +310,7 @@
         },
         {
           "repo": "cslib-community/cslib-frontier",
-          "count": 246
+          "count": 251
         },
         {
           "repo": "isabelle-prover/mirror-afp-devel",
@@ -356,11 +356,11 @@
       "top_subareas": [
         {
           "subarea": "Analysis",
-          "count": 29792
+          "count": 29843
         },
         {
           "subarea": "Foundations",
-          "count": 194
+          "count": 196
         },
         {
           "subarea": "Carleson",
@@ -384,7 +384,7 @@
         },
         {
           "subarea": "CslibFrontierTests",
-          "count": 27
+          "count": 30
         },
         {
           "subarea": "PhyslibAlpha",
@@ -532,12 +532,12 @@
       "slug": "algebra",
       "label": "Algebra, Rings, Groups & Fields",
       "description": "Abstract algebra, groups, rings, fields, order theory, and equational theories.",
-      "formal_files": 33933,
+      "formal_files": 33982,
       "repo_count": 38,
       "top_repos": [
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 13496
+          "count": 13543
         },
         {
           "repo": "google-deepmind/formal-papers",
@@ -561,7 +561,7 @@
         },
         {
           "repo": "cslib-community/cslib-frontier",
-          "count": 426
+          "count": 428
         },
         {
           "repo": "google-deepmind/formal-papers-2024",
@@ -619,11 +619,11 @@
       "top_subareas": [
         {
           "subarea": "Algebra",
-          "count": 11858
+          "count": 11883
         },
         {
           "subarea": "RingTheory",
-          "count": 7289
+          "count": 7310
         },
         {
           "subarea": "GroupTheory",
@@ -647,11 +647,11 @@
         },
         {
           "subarea": "FieldTheory",
-          "count": 1230
+          "count": 1231
         },
         {
           "subarea": "Foundations",
-          "count": 317
+          "count": 318
         },
         {
           "subarea": "PhyslibAlpha",
@@ -659,7 +659,7 @@
         },
         {
           "subarea": "CslibFrontierTests",
-          "count": 104
+          "count": 105
         },
         {
           "subarea": "FormalConjecturesForMathlib",
@@ -795,12 +795,12 @@
       "slug": "geometry-topology",
       "label": "Geometry & Topology",
       "description": "Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.",
-      "formal_files": 25818,
+      "formal_files": 25875,
       "repo_count": 33,
       "top_repos": [
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 13127
+          "count": 13184
         },
         {
           "repo": "google-deepmind/formal-papers",
@@ -882,15 +882,15 @@
       "top_subareas": [
         {
           "subarea": "Geometry",
-          "count": 12631
+          "count": 12669
         },
         {
           "subarea": "Topology",
-          "count": 5706
+          "count": 5717
         },
         {
           "subarea": "AlgebraicTopology",
-          "count": 3284
+          "count": 3290
         },
         {
           "subarea": "KnotTheory",
@@ -898,7 +898,7 @@
         },
         {
           "subarea": "LowDimTopology",
-          "count": 472
+          "count": 474
         },
         {
           "subarea": "Foundations",
@@ -1058,7 +1058,7 @@
       "slug": "number-theory",
       "label": "Number Theory",
       "description": "Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.",
-      "formal_files": 18237,
+      "formal_files": 18248,
       "repo_count": 41,
       "top_repos": [
         {
@@ -1067,7 +1067,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 4907
+          "count": 4918
         },
         {
           "repo": "alpha-squared-labs/Lean-Goldbach",
@@ -1145,7 +1145,7 @@
       "top_subareas": [
         {
           "subarea": "NumberTheory",
-          "count": 11685
+          "count": 11696
         },
         {
           "subarea": "LeanGoldbach",
@@ -1321,12 +1321,12 @@
       "slug": "computer-science-verification",
       "label": "Computer Science, Complexity & Verification",
       "description": "Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.",
-      "formal_files": 18177,
+      "formal_files": 18232,
       "repo_count": 27,
       "top_repos": [
         {
           "repo": "cslib-community/cslib-frontier",
-          "count": 14074
+          "count": 14129
         },
         {
           "repo": "google-deepmind/formal-papers",
@@ -1408,31 +1408,31 @@
       "top_subareas": [
         {
           "subarea": "Computability",
-          "count": 7601
+          "count": 7622
         },
         {
           "subarea": "CslibFrontierTests",
-          "count": 3786
+          "count": 3808
         },
         {
           "subarea": "Crypto",
-          "count": 1528
+          "count": 1532
         },
         {
           "subarea": "Algorithms",
-          "count": 1489
+          "count": 1490
         },
         {
           "subarea": "DataStructure",
           "count": 685
         },
         {
-          "subarea": "CslibFrontierResults",
-          "count": 237
+          "subarea": "Languages",
+          "count": 240
         },
         {
-          "subarea": "Languages",
-          "count": 234
+          "subarea": "CslibFrontierResults",
+          "count": 238
         },
         {
           "subarea": "AutoCorres2",
@@ -1584,7 +1584,7 @@
       "slug": "probability-statistics",
       "label": "Probability & Statistics",
       "description": "Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.",
-      "formal_files": 17362,
+      "formal_files": 17376,
       "repo_count": 32,
       "top_repos": [
         {
@@ -1593,7 +1593,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 2141
+          "count": 2153
         },
         {
           "repo": "google-deepmind/formal-papers-2026",
@@ -1608,12 +1608,12 @@
           "count": 846
         },
         {
-          "repo": "google-deepmind/formal-papers-2023",
-          "count": 648
+          "repo": "cslib-community/cslib-frontier",
+          "count": 649
         },
         {
-          "repo": "cslib-community/cslib-frontier",
-          "count": 647
+          "repo": "google-deepmind/formal-papers-2023",
+          "count": 648
         },
         {
           "repo": "google-deepmind/formal-papers-2021",
@@ -1671,11 +1671,11 @@
       "top_subareas": [
         {
           "subarea": "Probability",
-          "count": 10390
+          "count": 10401
         },
         {
           "subarea": "Statistics",
-          "count": 1337
+          "count": 1339
         },
         {
           "subarea": "PhyslibAlpha",
@@ -1683,7 +1683,7 @@
         },
         {
           "subarea": "CslibFrontierTests",
-          "count": 107
+          "count": 108
         },
         {
           "subarea": "Foundations",
@@ -1847,7 +1847,7 @@
       "slug": "combinatorics",
       "label": "Combinatorics & Graph Theory",
       "description": "Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.",
-      "formal_files": 16919,
+      "formal_files": 16936,
       "repo_count": 33,
       "top_repos": [
         {
@@ -1856,7 +1856,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 1241
+          "count": 1256
         },
         {
           "repo": "google-deepmind/formal-conjectures",
@@ -1876,7 +1876,7 @@
         },
         {
           "repo": "cslib-community/cslib-frontier",
-          "count": 620
+          "count": 622
         },
         {
           "repo": "google-deepmind/formal-papers-2023",
@@ -1934,7 +1934,7 @@
       "top_subareas": [
         {
           "subarea": "Combinatorics",
-          "count": 9967
+          "count": 9982
         },
         {
           "subarea": "ErdosProblems",
@@ -1942,7 +1942,7 @@
         },
         {
           "subarea": "Foundations",
-          "count": 328
+          "count": 329
         },
         {
           "subarea": "submission",
@@ -1954,7 +1954,7 @@
         },
         {
           "subarea": "CslibFrontierTests",
-          "count": 162
+          "count": 163
         },
         {
           "subarea": "Logics",
@@ -2110,12 +2110,12 @@
       "slug": "linear-representation",
       "label": "Linear Algebra & Representation Theory",
       "description": "Matrices, spectral theory, Lie/group representations, and quantum groups.",
-      "formal_files": 13610,
+      "formal_files": 13629,
       "repo_count": 36,
       "top_repos": [
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 6237
+          "count": 6253
         },
         {
           "repo": "google-deepmind/formal-papers",
@@ -2151,7 +2151,7 @@
         },
         {
           "repo": "cslib-community/cslib-frontier",
-          "count": 216
+          "count": 219
         },
         {
           "repo": "isabelle-prover/mirror-afp-devel",
@@ -2197,15 +2197,15 @@
       "top_subareas": [
         {
           "subarea": "LinearAlgebra",
-          "count": 5623
+          "count": 5629
         },
         {
           "subarea": "RepresentationTheory",
-          "count": 4436
+          "count": 4446
         },
         {
           "subarea": "Foundations",
-          "count": 169
+          "count": 171
         },
         {
           "subarea": "QuantumGroups",
@@ -2217,7 +2217,7 @@
         },
         {
           "subarea": "CslibFrontierTests",
-          "count": 41
+          "count": 42
         },
         {
           "subarea": "original",
@@ -2373,7 +2373,7 @@
       "slug": "optimization-numerical",
       "label": "Optimization & Numerical Analysis",
       "description": "Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.",
-      "formal_files": 9126,
+      "formal_files": 9131,
       "repo_count": 32,
       "top_repos": [
         {
@@ -2413,16 +2413,16 @@
           "count": 84
         },
         {
+          "repo": "cslib-community/cslib-frontier",
+          "count": 48
+        },
+        {
           "repo": "plby/Erdos90",
           "count": 48
         },
         {
-          "repo": "cslib-community/cslib-frontier",
-          "count": 46
-        },
-        {
           "repo": "TauCetiProject/TauCeti",
-          "count": 41
+          "count": 44
         },
         {
           "repo": "TauCetiProject/TauCetiRoadmap",
@@ -2464,7 +2464,7 @@
         },
         {
           "subarea": "NumericalAnalysis",
-          "count": 2257
+          "count": 2259
         },
         {
           "subarea": "original",
@@ -2476,7 +2476,7 @@
         },
         {
           "subarea": "CslibFrontierTests",
-          "count": 22
+          "count": 23
         },
         {
           "subarea": "Projected_Gradient_Descent",
@@ -2527,12 +2527,12 @@
           "count": 8
         },
         {
-          "subarea": "arXiv:2603.06157",
+          "subarea": "Logics",
           "count": 7
         },
         {
-          "subarea": "Logics",
-          "count": 6
+          "subarea": "arXiv:2603.06157",
+          "count": 7
         },
         {
           "subarea": "arXiv:2602.06095",
@@ -2636,7 +2636,7 @@
       "slug": "measure-dynamics",
       "label": "Measure Theory & Dynamical Systems",
       "description": "Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.",
-      "formal_files": 8070,
+      "formal_files": 8077,
       "repo_count": 32,
       "top_repos": [
         {
@@ -2645,7 +2645,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 1931
+          "count": 1938
         },
         {
           "repo": "leanprover-community/mathlib4",
@@ -2727,7 +2727,7 @@
         },
         {
           "subarea": "MeasureTheory",
-          "count": 3042
+          "count": 3049
         },
         {
           "subarea": "Foundations",
@@ -2899,12 +2899,12 @@
       "slug": "algebraic-geometry",
       "label": "Algebraic Geometry & Commutative Algebra",
       "description": "Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.",
-      "formal_files": 7983,
+      "formal_files": 7990,
       "repo_count": 26,
       "top_repos": [
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 3426
+          "count": 3433
         },
         {
           "repo": "google-deepmind/formal-papers",
@@ -2986,7 +2986,7 @@
       "top_subareas": [
         {
           "subarea": "AlgebraicGeometry",
-          "count": 6642
+          "count": 6649
         },
         {
           "subarea": "for_mathlib",
@@ -3349,12 +3349,12 @@
       "slug": "category-theory",
       "label": "Category Theory & Homological Algebra",
       "description": "Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.",
-      "formal_files": 4986,
+      "formal_files": 4993,
       "repo_count": 27,
       "top_repos": [
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 1818
+          "count": 1825
         },
         {
           "repo": "google-deepmind/formal-papers",
@@ -3436,7 +3436,7 @@
       "top_subareas": [
         {
           "subarea": "CategoryTheory",
-          "count": 4152
+          "count": 4159
         },
         {
           "subarea": "MathlibTest",
@@ -3612,7 +3612,7 @@
       "slug": "information-game-theory",
       "label": "Information Theory & Game Theory",
       "description": "Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.",
-      "formal_files": 4299,
+      "formal_files": 4301,
       "repo_count": 27,
       "top_repos": [
         {
@@ -3621,7 +3621,7 @@
         },
         {
           "repo": "cslib-community/cslib-frontier",
-          "count": 507
+          "count": 509
         },
         {
           "repo": "google-deepmind/formal-papers-2026",
@@ -3703,11 +3703,11 @@
         },
         {
           "subarea": "GameTheory",
-          "count": 317
+          "count": 318
         },
         {
           "subarea": "CslibFrontierTests",
-          "count": 191
+          "count": 192
         },
         {
           "subarea": "arXiv:2406.06312",
@@ -3875,7 +3875,7 @@
       "slug": "tactics-meta-infrastructure",
       "label": "Tactics, Meta-Programming & Core Infrastructure",
       "description": "Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.",
-      "formal_files": 3751,
+      "formal_files": 3752,
       "repo_count": 13,
       "top_repos": [
         {
@@ -3888,7 +3888,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 432
+          "count": 433
         },
         {
           "repo": "leanprover-community/batteries",
@@ -3934,7 +3934,7 @@
       "top_subareas": [
         {
           "subarea": "Data",
-          "count": 1382
+          "count": 1383
         },
         {
           "subarea": "Foundations",
@@ -4110,7 +4110,7 @@
       "slug": "theoretical-physics-quantum-gravity",
       "label": "Theoretical Physics & Quantum Gravity",
       "description": "Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.",
-      "formal_files": 3736,
+      "formal_files": 3744,
       "repo_count": 29,
       "top_repos": [
         {
@@ -4142,12 +4142,12 @@
           "count": 211
         },
         {
-          "repo": "google-deepmind/formal-papers-2021",
-          "count": 204
+          "repo": "cslib-community/cslib-frontier",
+          "count": 208
         },
         {
-          "repo": "cslib-community/cslib-frontier",
-          "count": 200
+          "repo": "google-deepmind/formal-papers-2021",
+          "count": 204
         },
         {
           "repo": "AxiomMath/AreaLaw2D",
@@ -4209,15 +4209,15 @@
         },
         {
           "subarea": "Foundations",
-          "count": 104
+          "count": 105
+        },
+        {
+          "subarea": "CslibFrontierTests",
+          "count": 83
         },
         {
           "subarea": "QuantumInfo",
           "count": 78
-        },
-        {
-          "subarea": "CslibFrontierTests",
-          "count": 77
         },
         {
           "subarea": "QuantumMechanics",
@@ -4257,7 +4257,7 @@
         },
         {
           "subarea": "Crypto",
-          "count": 16
+          "count": 17
         },
         {
           "subarea": "blueprint",
@@ -4373,7 +4373,7 @@
       "slug": "logic-foundations",
       "label": "Logic, Set Theory & Model Theory",
       "description": "Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.",
-      "formal_files": 3546,
+      "formal_files": 3552,
       "repo_count": 26,
       "top_repos": [
         {
@@ -4385,12 +4385,12 @@
           "count": 434
         },
         {
-          "repo": "isabelle-prover/mirror-afp-devel",
-          "count": 330
+          "repo": "TauCetiProject/TauCeti",
+          "count": 332
         },
         {
-          "repo": "TauCetiProject/TauCeti",
-          "count": 326
+          "repo": "isabelle-prover/mirror-afp-devel",
+          "count": 330
         },
         {
           "repo": "leanprover-community/mathlib4",
@@ -4468,7 +4468,7 @@
         },
         {
           "subarea": "SetTheory",
-          "count": 702
+          "count": 708
         },
         {
           "subarea": "Logics",

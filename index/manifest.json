@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checked_at_utc": "2026-12-06T22:09:58Z",
-  "total_formal_files": 412896,
-  "lean4_total_files": 402049,
+  "checked_at_utc": "2026-12-07T00:31:21Z",
+  "total_formal_files": 413220,
+  "lean4_total_files": 402373,
   "total_papers": 26302,
   "papers_shard": "index/papers.jsonl.gz",
   "shards": [
@@ -21,8 +21,8 @@
       "repo": "TauCetiProject/TauCeti",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "c1b405a572ca8a5533de0e2396d51c61330b9871",
-      "formal_files": 61348,
+      "head_sha": "938c60721c6ee6634b29adb1984d9e623ac4fb29",
+      "formal_files": 61591,
       "files": [
         "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
         "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -92,8 +92,8 @@
       "repo": "cslib-community/cslib-frontier",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "ddc67db79f9321d143f0a44f576cbfe1c1fb977f",
-      "formal_files": 18443,
+      "head_sha": "d7ae211d0dd9283844ad39cb4753ab6cb57107fa",
+      "formal_files": 18524,
       "files": [
         "index/repos/cslib-community__cslib-frontier.jsonl.gz"
       ]
@@ -212,7 +212,7 @@
       "repo": "TauCetiProject/TauCetiRoadmap",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "30890deb7caa242bb487de665af0ec55803b7474",
+      "head_sha": "43f34122d370b94eb817b3252dfbdb490b06238f",
       "formal_files": 1059,
       "files": [
         "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
@@ -392,7 +392,7 @@
       "repo": "TauCetiProject/TauCetiRoadmapJobs",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273",
+      "head_sha": "f5b09b215b51f6125ccef780f7adf97911804b53",
       "formal_files": 234,
       "files": [
         "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
@@ -772,7 +772,7 @@
       "repo": "ricfulop/mit-cba-gigalean-corpus",
       "tier": "mit-cba",
       "proof_assistant": "lean4",
-      "head_sha": "3109931272d171803ed325d7ca5e12d6b24a80a1",
+      "head_sha": "d6a141d3fd8149f643447080b94810d30cde2f43",
       "formal_files": 0,
       "files": [
         "index/repos/ricfulop__mit-cba-gigalean-corpus.jsonl.gz"

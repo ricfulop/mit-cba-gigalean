@@ -2,7 +2,7 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `3,751`
+- **Total Formal Files:** `3,752`
 - **Contributing Repositories:** `13`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
@@ -10,8 +10,8 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,728 | 9,374 | `e47bb543` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 666 | 18,443 | `ddc67db7` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 432 | 61,348 | `c1b405a5` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 666 | 18,524 | `d7ae211d` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 433 | 61,591 | `938c6072` |
 | [`leanprover-community/batteries`](../by-repo/leanprover-community__batteries.md) | 281 | 285 | `647da92a` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 264 | 1,746 | `1381c143` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 214 | 84,024 | `91adefe6` |
@@ -26,7 +26,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Data` | 1,382 |
+| `Data` | 1,383 |
 | `Foundations` | 611 |
 | `Tactic` | 504 |
 | `MathlibTest` | 355 |

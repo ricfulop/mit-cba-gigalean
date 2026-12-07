@@ -2,14 +2,14 @@
 
 Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.
 
-- **Total Formal Files:** `25,818`
+- **Total Formal Files:** `25,875`
 - **Contributing Repositories:** `33`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain geometry-topology`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 13,127 | 61,348 | `c1b405a5` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 13,184 | 61,591 | `938c6072` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 8,927 | 84,024 | `91adefe6` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,054 | 9,374 | `e47bb543` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 411 | 42,092 | `8cd73cea` |
@@ -19,25 +19,25 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 265 | 26,442 | `52d0e0da` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 227 | 24,016 | `d4ca9d07` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 202 | 5,271 | `2062b0e6` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 158 | 18,443 | `ddc67db7` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 158 | 18,524 | `d7ae211d` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 115 | 10,651 | `f2b4e548` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 52 | 1,059 | `30890deb` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 52 | 1,059 | `43f34122` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 37 | 5,681 | `342492a2` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 35 | 2,579 | `9274a67c` |
 | [`leanprover-community/lean-liquid`](../by-repo/leanprover-community__lean-liquid.md) | 27 | 412 | `ee479587` |
 | [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 22 | 2,227 | `e1528c85` |
-| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | 18 | 234 | `3b8dbd5a` |
+| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | 18 | 234 | `f5b09b21` |
 | [`google-deepmind/formal-papers-2012`](../by-repo/google-deepmind__formal-papers-2012.md) | 14 | 727 | `8fd37c9a` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 14 | 1,790 | `f049b067` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Geometry` | 12,631 |
-| `Topology` | 5,706 |
-| `AlgebraicTopology` | 3,284 |
+| `Geometry` | 12,669 |
+| `Topology` | 5,717 |
+| `AlgebraicTopology` | 3,290 |
 | `KnotTheory` | 1,013 |
-| `LowDimTopology` | 472 |
+| `LowDimTopology` | 474 |
 | `Foundations` | 134 |
 | `original` | 101 |
 | `submission` | 101 |

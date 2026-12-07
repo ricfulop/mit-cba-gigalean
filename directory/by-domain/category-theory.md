@@ -2,14 +2,14 @@
 
 Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.
 
-- **Total Formal Files:** `4,986`
+- **Total Formal Files:** `4,993`
 - **Contributing Repositories:** `27`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain category-theory`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,818 | 61,348 | `c1b405a5` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,825 | 61,591 | `938c6072` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,218 | 84,024 | `91adefe6` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,184 | 9,374 | `e47bb543` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 234 | 10,651 | `f2b4e548` |
@@ -22,7 +22,7 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | [`leanprover-community/lean-liquid`](../by-repo/leanprover-community__lean-liquid.md) | 39 | 412 | `ee479587` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 20 | 5,271 | `2062b0e6` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 10 | 1,194 | `694903d8` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 9 | 1,059 | `30890deb` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 9 | 1,059 | `43f34122` |
 | [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | 7 | 722 | `550824a9` |
 | [`google-deepmind/formal-papers-2009`](../by-repo/google-deepmind__formal-papers-2009.md) | 6 | 489 | `98439247` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 6 | 5,681 | `342492a2` |
@@ -33,7 +33,7 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `CategoryTheory` | 4,152 |
+| `CategoryTheory` | 4,159 |
 | `MathlibTest` | 42 |
 | `CZH_Elementary_Categories` | 35 |
 | `Monad_Memo_DP` | 29 |

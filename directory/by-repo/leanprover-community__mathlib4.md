@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `e47bb54395afdff63598e17ec9949c29f2c26a0d`
 - **Formal Proof Files:** `9,374` (out of `9,544` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__mathlib4.jsonl.gz` (109.0 KB)
-- **Upstream Git Size:** `505.89 MB` | **Stars:** `4,764` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-06T20:18:48Z`
+- **Upstream Git Size:** `505.89 MB` | **Stars:** `4,765` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-06T23:41:48Z`
 - **Notes:** Canonical community mathematical library for Lean 4 (Layer 1 foundation).
 
 ## Agent Commands
