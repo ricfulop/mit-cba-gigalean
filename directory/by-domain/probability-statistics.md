@@ -2,27 +2,27 @@
 
 Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.
 
-- **Total Formal Files:** `17,427`
+- **Total Formal Files:** `17,451`
 - **Contributing Repositories:** `32`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain probability-statistics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,033 | 84,024 | `91adefe6` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,184 | 62,236 | `a5b57aa5` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,033 | 84,024 | `c28811be` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,199 | 62,456 | `f98bd9c3` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 1,080 | 42,092 | `8cd73cea` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 940 | 36,817 | `9723d7c6` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 846 | 35,021 | `f5424021` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 667 | 18,887 | `6e781785` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 673 | 19,230 | `f0598d5e` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 648 | 30,777 | `1e4c7d23` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 571 | 24,016 | `d4ca9d07` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 545 | 26,442 | `52d0e0da` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 262 | 1,752 | `d0fd6654` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 143 | 9,375 | `d22dddbe` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 143 | 9,375 | `475d1b91` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 141 | 5,681 | `342492a2` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 106 | 10,651 | `6b508f15` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 47 | 1,066 | `aad422fa` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 50 | 1,078 | `da3881e9` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 38 | 1,790 | `f049b067` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 37 | 2,579 | `9274a67c` |
 | [`google-deepmind/formal-papers-2008`](../by-repo/google-deepmind__formal-papers-2008.md) | 16 | 314 | `f350ee08` |
@@ -33,13 +33,13 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Probability` | 10,437 |
-| `Statistics` | 1,343 |
+| `Probability` | 10,454 |
+| `Statistics` | 1,345 |
 | `PhyslibAlpha` | 210 |
-| `CslibFrontierTests` | 115 |
+| `CslibFrontierTests` | 116 |
 | `Foundations` | 85 |
 | `ProbabilisticTheory` | 51 |
-| `Crypto` | 23 |
+| `Crypto` | 24 |
 | `Markov_Models` | 17 |
 | `arXiv:2409.09498` | 16 |
 | `arXiv:2510.22701` | 14 |
@@ -56,15 +56,15 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineRecurrence/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Probability/AffineRecurrence/Basic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineRecurrence/CausalConvergence.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Probability/AffineRecurrence/CausalConvergence.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineRecurrence/GuivarchLePage.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Probability/AffineRecurrence/GuivarchLePage.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineRecurrence/Semigroup.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Probability/AffineRecurrence/Semigroup.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Probability/AffineTermStructure/Basic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/Characterization.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Probability/AffineTermStructure/Characterization.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/Conservativeness.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Probability/AffineTermStructure/Conservativeness.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/Mechanisms.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Probability/AffineTermStructure/Mechanisms.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/Riccati.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Probability/AffineTermStructure/Riccati.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/RiccatiLevy/BernsteinFlow.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Probability/AffineTermStructure/RiccatiLevy/BernsteinFlow.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/RiccatiLevy/BondGenerator.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Probability/AffineTermStructure/RiccatiLevy/BondGenerator.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/RiccatiLevy/BondMartingale.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Probability/AffineTermStructure/RiccatiLevy/BondMartingale.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineRecurrence/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Probability/AffineRecurrence/Basic.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineRecurrence/CausalConvergence.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Probability/AffineRecurrence/CausalConvergence.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineRecurrence/GuivarchLePage.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Probability/AffineRecurrence/GuivarchLePage.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineRecurrence/Semigroup.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Probability/AffineRecurrence/Semigroup.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Probability/AffineTermStructure/Basic.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/Characterization.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Probability/AffineTermStructure/Characterization.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/Conservativeness.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Probability/AffineTermStructure/Conservativeness.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/Mechanisms.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Probability/AffineTermStructure/Mechanisms.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/Riccati.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Probability/AffineTermStructure/Riccati.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/RiccatiLevy/BernsteinFlow.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Probability/AffineTermStructure/RiccatiLevy/BernsteinFlow.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/RiccatiLevy/BondGenerator.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Probability/AffineTermStructure/RiccatiLevy/BondGenerator.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Probability/AffineTermStructure/RiccatiLevy/BondMartingale.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Probability/AffineTermStructure/RiccatiLevy/BondMartingale.lean)

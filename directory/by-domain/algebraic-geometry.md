@@ -2,27 +2,27 @@
 
 Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.
 
-- **Total Formal Files:** `8,003`
+- **Total Formal Files:** `8,005`
 - **Contributing Repositories:** `26`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebraic-geometry`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,445 | 62,236 | `a5b57aa5` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,194 | 84,024 | `91adefe6` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,447 | 62,456 | `f98bd9c3` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,194 | 84,024 | `c28811be` |
 | [`leanprover-community/lean-liquid`](../by-repo/leanprover-community__lean-liquid.md) | 277 | 412 | `ee479587` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 176 | 9,375 | `d22dddbe` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 176 | 9,375 | `475d1b91` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 158 | 42,092 | `8cd73cea` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 138 | 30,777 | `1e4c7d23` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 132 | 36,817 | `9723d7c6` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 105 | 35,021 | `f5424021` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 102 | 24,016 | `d4ca9d07` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 81 | 26,442 | `52d0e0da` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 51 | 1,066 | `aad422fa` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 51 | 1,078 | `da3881e9` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 36 | 10,651 | `6b508f15` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 24 | 18,887 | `6e781785` |
-| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | 21 | 234 | `89072e6d` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 24 | 19,230 | `f0598d5e` |
+| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | 21 | 236 | `6b3f7a7c` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 15 | 5,681 | `342492a2` |
 | [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 9 | 2,230 | `599cfdfc` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 8 | 5,271 | `2062b0e6` |
@@ -33,7 +33,7 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `AlgebraicGeometry` | 6,661 |
+| `AlgebraicGeometry` | 6,663 |
 | `for_mathlib` | 128 |
 | `Condensed` | 114 |
 | `CommutativeAlgebra` | 37 |
@@ -56,15 +56,15 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/AbelianTangent.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/AbelianTangent.lean)
-- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/DeformationQuotient.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/DeformationQuotient.lean)
-- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Basic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Canonical.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Canonical.lean)
-- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Cyclotomic.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Cyclotomic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/MixedTensor.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/MixedTensor.lean)
-- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Terminal.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Terminal.lean)
-- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/Basic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/MixedAction.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/MixedAction.lean)
-- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/RauchPopp.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/RauchPopp.lean)
-- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/Witnesses.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/Witnesses.lean)
-- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/VertexRegularity.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/VertexRegularity.lean)
+- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/AbelianTangent.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/AbelianTangent.lean)
+- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/DeformationQuotient.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/DeformationQuotient.lean)
+- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Basic.lean)
+- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Canonical.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Canonical.lean)
+- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Cyclotomic.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Cyclotomic.lean)
+- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/MixedTensor.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/MixedTensor.lean)
+- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Terminal.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/ReidTaiAge/Terminal.lean)
+- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/Basic.lean)
+- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/MixedAction.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/MixedAction.lean)
+- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/RauchPopp.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/RauchPopp.lean)
+- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/Witnesses.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/SymmetricSquare/Witnesses.lean)
+- [`google-deepmind/formal-papers` `PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/VertexRegularity.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/VertexRegularity.lean)

@@ -9,7 +9,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 5,664 | 84,024 | `91adefe6` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 5,664 | 84,024 | `c28811be` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 652 | 42,092 | `8cd73cea` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 567 | 36,817 | `9723d7c6` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 525 | 35,021 | `f5424021` |
@@ -18,10 +18,10 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 363 | 24,016 | `d4ca9d07` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 100 | 10,651 | `6b508f15` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 84 | 5,681 | `342492a2` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 48 | 18,887 | `6e781785` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 48 | 19,230 | `f0598d5e` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 48 | 5,271 | `2062b0e6` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 46 | 62,236 | `a5b57aa5` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 31 | 1,066 | `aad422fa` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 46 | 62,456 | `f98bd9c3` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 31 | 1,078 | `da3881e9` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 29 | 2,579 | `9274a67c` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 22 | 1,194 | `694903d8` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 14 | 1,790 | `f049b067` |
@@ -56,15 +56,15 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/AnisotropicLagrange/ApelError.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumericalAnalysis/AnisotropicLagrange/ApelError.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/AnisotropicLagrange/Domain.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumericalAnalysis/AnisotropicLagrange/Domain.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/AnisotropicLagrange/GlobalBasis.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumericalAnalysis/AnisotropicLagrange/GlobalBasis.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/AnisotropicLagrange/OneDim.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumericalAnalysis/AnisotropicLagrange/OneDim.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/AnisotropicLagrange/PiecewiseIBP.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumericalAnalysis/AnisotropicLagrange/PiecewiseIBP.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/AnisotropicLagrange/TensorMesh.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumericalAnalysis/AnisotropicLagrange/TensorMesh.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/Approximation/AbsApprox.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumericalAnalysis/Approximation/AbsApprox.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/Approximation/AnalysisSuitableG1.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumericalAnalysis/Approximation/AnalysisSuitableG1.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/Approximation/AnalyticTensorChebyshev.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumericalAnalysis/Approximation/AnalyticTensorChebyshev.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/Approximation/AnisotropicBasis/HermitePoly.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumericalAnalysis/Approximation/AnisotropicBasis/HermitePoly.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/Approximation/AnisotropicBasis/MomentConsistency.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumericalAnalysis/Approximation/AnisotropicBasis/MomentConsistency.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/Approximation/AnisotropicSplineProjection.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumericalAnalysis/Approximation/AnisotropicSplineProjection.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/AnisotropicLagrange/ApelError.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/NumericalAnalysis/AnisotropicLagrange/ApelError.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/AnisotropicLagrange/Domain.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/NumericalAnalysis/AnisotropicLagrange/Domain.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/AnisotropicLagrange/GlobalBasis.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/NumericalAnalysis/AnisotropicLagrange/GlobalBasis.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/AnisotropicLagrange/OneDim.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/NumericalAnalysis/AnisotropicLagrange/OneDim.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/AnisotropicLagrange/PiecewiseIBP.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/NumericalAnalysis/AnisotropicLagrange/PiecewiseIBP.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/AnisotropicLagrange/TensorMesh.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/NumericalAnalysis/AnisotropicLagrange/TensorMesh.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/Approximation/AbsApprox.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/NumericalAnalysis/Approximation/AbsApprox.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/Approximation/AnalysisSuitableG1.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/NumericalAnalysis/Approximation/AnalysisSuitableG1.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/Approximation/AnalyticTensorChebyshev.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/NumericalAnalysis/Approximation/AnalyticTensorChebyshev.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/Approximation/AnisotropicBasis/HermitePoly.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/NumericalAnalysis/Approximation/AnisotropicBasis/HermitePoly.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/Approximation/AnisotropicBasis/MomentConsistency.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/NumericalAnalysis/Approximation/AnisotropicBasis/MomentConsistency.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumericalAnalysis/Approximation/AnisotropicSplineProjection.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/NumericalAnalysis/Approximation/AnisotropicSplineProjection.lean)

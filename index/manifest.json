@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checked_at_utc": "2026-12-07T12:17:41Z",
-  "total_formal_files": 414245,
-  "lean4_total_files": 403398,
+  "checked_at_utc": "2026-12-07T18:14:50Z",
+  "total_formal_files": 414823,
+  "lean4_total_files": 403976,
   "total_papers": 26302,
   "papers_shard": "index/papers.jsonl.gz",
   "shards": [
@@ -10,7 +10,7 @@
       "repo": "google-deepmind/formal-papers",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "91adefe6461210c45db016e24d90cbff62062886",
+      "head_sha": "c28811be418dce558b225fd513bc3756df808472",
       "formal_files": 84024,
       "files": [
         "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
@@ -21,8 +21,8 @@
       "repo": "TauCetiProject/TauCeti",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "a5b57aa5bbe0c7fd2a030fab9563c5d2ff625011",
-      "formal_files": 62236,
+      "head_sha": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
+      "formal_files": 62456,
       "files": [
         "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
         "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -92,8 +92,8 @@
       "repo": "cslib-community/cslib-frontier",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "6e781785c019a807ba8625ba1199977d309508c0",
-      "formal_files": 18887,
+      "head_sha": "f0598d5e3db01af19987b9c0ee737d89bc7b179e",
+      "formal_files": 19230,
       "files": [
         "index/repos/cslib-community__cslib-frontier.jsonl.gz"
       ]
@@ -112,7 +112,7 @@
       "repo": "leanprover-community/mathlib4",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "d22dddbed6cfdf9b98ed2218ee36f9a316362226",
+      "head_sha": "475d1b919b5edd716dfb8217c4495a632616e700",
       "formal_files": 9375,
       "files": [
         "index/repos/leanprover-community__mathlib4.jsonl.gz"
@@ -212,8 +212,8 @@
       "repo": "TauCetiProject/TauCetiRoadmap",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "aad422fad1249a656c9d0c132a7be9f95e39eb6c",
-      "formal_files": 1066,
+      "head_sha": "da3881e9ed90d4b87962adce59d076b9005e8c3a",
+      "formal_files": 1078,
       "files": [
         "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
       ]
@@ -322,8 +322,8 @@
       "repo": "leanprover/cslib",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "25276c4f91decbefca686493af028a1319b293a0",
-      "formal_files": 380,
+      "head_sha": "573984db555153fe8e6a7e29687753107ba388e4",
+      "formal_files": 381,
       "files": [
         "index/repos/leanprover__cslib.jsonl.gz"
       ]
@@ -379,6 +379,16 @@
       ]
     },
     {
+      "repo": "TauCetiProject/TauCetiRoadmapJobs",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "head_sha": "6b3f7a7cc7586ee0586af60177b6521b0126bd47",
+      "formal_files": 236,
+      "files": [
+        "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+      ]
+    },
+    {
       "repo": "AlexKontorovich/PrimeNumberTheoremAnd",
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
@@ -386,16 +396,6 @@
       "formal_files": 235,
       "files": [
         "index/repos/AlexKontorovich__PrimeNumberTheoremAnd.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "TauCetiProject/TauCetiRoadmapJobs",
-      "tier": "core-foundation",
-      "proof_assistant": "lean4",
-      "head_sha": "89072e6dd77e24e3993cdfe89fdd5940d89abe59",
-      "formal_files": 234,
-      "files": [
-        "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
       ]
     },
     {
@@ -772,7 +772,7 @@
       "repo": "ricfulop/mit-cba-gigalean-corpus",
       "tier": "mit-cba",
       "proof_assistant": "lean4",
-      "head_sha": "cbe2a11f5e0e733a5431b96177e25bb344d314d3",
+      "head_sha": "81357d3f105bd27591c129cce9daf2a20c3b4a0c",
       "formal_files": 0,
       "files": [
         "index/repos/ricfulop__mit-cba-gigalean-corpus.jsonl.gz"

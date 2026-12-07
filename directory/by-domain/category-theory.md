@@ -2,16 +2,16 @@
 
 Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.
 
-- **Total Formal Files:** `5,044`
+- **Total Formal Files:** `5,055`
 - **Contributing Repositories:** `27`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain category-theory`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,876 | 62,236 | `a5b57aa5` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,218 | 84,024 | `91adefe6` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,184 | 9,375 | `d22dddbe` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,887 | 62,456 | `f98bd9c3` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,218 | 84,024 | `c28811be` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,184 | 9,375 | `475d1b91` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 234 | 10,651 | `6b508f15` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 83 | 42,092 | `8cd73cea` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 82 | 35,021 | `f5424021` |
@@ -22,7 +22,7 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | [`leanprover-community/lean-liquid`](../by-repo/leanprover-community__lean-liquid.md) | 39 | 412 | `ee479587` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 20 | 5,271 | `2062b0e6` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 10 | 1,194 | `694903d8` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 9 | 1,066 | `aad422fa` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 9 | 1,078 | `da3881e9` |
 | [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | 7 | 722 | `550824a9` |
 | [`google-deepmind/formal-papers-2009`](../by-repo/google-deepmind__formal-papers-2009.md) | 6 | 489 | `98439247` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 6 | 5,681 | `342492a2` |
@@ -33,7 +33,7 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `CategoryTheory` | 4,210 |
+| `CategoryTheory` | 4,221 |
 | `MathlibTest` | 42 |
 | `CZH_Elementary_Categories` | 35 |
 | `Monad_Memo_DP` | 29 |
@@ -56,15 +56,15 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Biadjunction.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/CategoryTheory/AInfinity/Biadjunction.lean)
-- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/DGUnitallyPositive.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/CategoryTheory/AInfinity/DGUnitallyPositive.lean)
-- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Formality.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/CategoryTheory/AInfinity/Formality.lean)
-- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Homotopy.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/CategoryTheory/AInfinity/Homotopy.lean)
-- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Iso.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/CategoryTheory/AInfinity/Iso.lean)
-- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Minimal.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/CategoryTheory/AInfinity/Minimal.lean)
-- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/QuasiEquivalence.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/CategoryTheory/AInfinity/QuasiEquivalence.lean)
-- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/SingleObj.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/CategoryTheory/AInfinity/SingleObj.lean)
-- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Transfer.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/CategoryTheory/AInfinity/Transfer.lean)
-- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Transformation.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/CategoryTheory/AInfinity/Transformation.lean)
-- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Unital.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/CategoryTheory/AInfinity/Unital.lean)
-- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/UnitallyPositive.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/CategoryTheory/AInfinity/UnitallyPositive.lean)
+- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Biadjunction.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/CategoryTheory/AInfinity/Biadjunction.lean)
+- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/DGUnitallyPositive.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/CategoryTheory/AInfinity/DGUnitallyPositive.lean)
+- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Formality.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/CategoryTheory/AInfinity/Formality.lean)
+- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Homotopy.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/CategoryTheory/AInfinity/Homotopy.lean)
+- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Iso.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/CategoryTheory/AInfinity/Iso.lean)
+- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Minimal.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/CategoryTheory/AInfinity/Minimal.lean)
+- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/QuasiEquivalence.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/CategoryTheory/AInfinity/QuasiEquivalence.lean)
+- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/SingleObj.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/CategoryTheory/AInfinity/SingleObj.lean)
+- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Transfer.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/CategoryTheory/AInfinity/Transfer.lean)
+- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Transformation.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/CategoryTheory/AInfinity/Transformation.lean)
+- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/Unital.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/CategoryTheory/AInfinity/Unital.lean)
+- [`google-deepmind/formal-papers` `PaperLib/CategoryTheory/AInfinity/UnitallyPositive.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/CategoryTheory/AInfinity/UnitallyPositive.lean)

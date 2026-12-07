@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `599cfdfc8758de33186b134b3da34563305b7e9c`
 - **Formal Proof Files:** `2,230` (out of `2,325` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-conjectures.jsonl.gz` (22.9 KB)
-- **Upstream Git Size:** `15.87 MB` | **Stars:** `1,491` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `15.87 MB` | **Stars:** `1,494` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-07T10:44:41Z`
 - **Notes:** Open mathematical conjectures (Erdos, OEIS, arXiv, Millennium problems) formalized in Lean 4.
 

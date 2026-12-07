@@ -2,16 +2,16 @@
 
 Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.
 
-- **Total Formal Files:** `8,087`
+- **Total Formal Files:** `8,094`
 - **Contributing Repositories:** `32`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain measure-dynamics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,945 | 84,024 | `91adefe6` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,948 | 62,236 | `a5b57aa5` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 382 | 9,375 | `d22dddbe` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,945 | 84,024 | `c28811be` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,954 | 62,456 | `f98bd9c3` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 382 | 9,375 | `475d1b91` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 308 | 42,092 | `8cd73cea` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 298 | 36,817 | `9723d7c6` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 286 | 30,777 | `1e4c7d23` |
@@ -20,21 +20,21 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 173 | 24,016 | `d4ca9d07` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 66 | 10,651 | `6b508f15` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 54 | 5,681 | `342492a2` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 31 | 18,887 | `6e781785` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 31 | 19,230 | `f0598d5e` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | 19 | 1,107 | `86526e0c` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 19 | 2,579 | `9274a67c` |
 | [`teorth/analysis`](../by-repo/teorth__analysis.md) | 18 | 109 | `554b68e7` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 16 | 1,790 | `f049b067` |
 | [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | 14 | 1,012 | `ebc9ccaf` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 10 | 1,066 | `aad422fa` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 11 | 1,078 | `da3881e9` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 10 | 1,752 | `d0fd6654` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 6 | 1,194 | `694903d8` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Dynamics` | 3,217 |
-| `MeasureTheory` | 3,057 |
+| `Dynamics` | 3,219 |
+| `MeasureTheory` | 3,061 |
 | `Foundations` | 21 |
 | `Analysis` | 18 |
 | `arXiv:2603.26368` | 14 |
@@ -56,15 +56,15 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/AffineRigidityPillars.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Dynamics/Algebraic/AffineRigidityPillars.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/AlgebraicDCC.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Dynamics/Algebraic/AlgebraicDCC.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/Expansive.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Dynamics/Algebraic/Expansive.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/HaarMixing.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Dynamics/Algebraic/HaarMixing.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/LaurentL2Annihilation.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Dynamics/Algebraic/LaurentL2Annihilation.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/LaurentPolynomial.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Dynamics/Algebraic/LaurentPolynomial.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/MahlerEntropy.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Dynamics/Algebraic/MahlerEntropy.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/Surjunctivity.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Dynamics/Algebraic/Surjunctivity.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Amenable/BanachDensity.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Dynamics/Amenable/BanachDensity.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Amenable/BogoliubovFolner.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Dynamics/Amenable/BogoliubovFolner.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Amenable/BorelFlagAmenability.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Dynamics/Amenable/BorelFlagAmenability.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Amenable/BorelFlagManifold.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Dynamics/Amenable/BorelFlagManifold.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/AffineRigidityPillars.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Dynamics/Algebraic/AffineRigidityPillars.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/AlgebraicDCC.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Dynamics/Algebraic/AlgebraicDCC.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/Expansive.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Dynamics/Algebraic/Expansive.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/HaarMixing.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Dynamics/Algebraic/HaarMixing.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/LaurentL2Annihilation.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Dynamics/Algebraic/LaurentL2Annihilation.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/LaurentPolynomial.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Dynamics/Algebraic/LaurentPolynomial.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/MahlerEntropy.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Dynamics/Algebraic/MahlerEntropy.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Algebraic/Surjunctivity.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Dynamics/Algebraic/Surjunctivity.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Amenable/BanachDensity.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Dynamics/Amenable/BanachDensity.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Amenable/BogoliubovFolner.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Dynamics/Amenable/BogoliubovFolner.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Amenable/BorelFlagAmenability.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Dynamics/Amenable/BorelFlagAmenability.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Dynamics/Amenable/BorelFlagManifold.lean`](https://github.com/google-deepmind/formal-papers/blob/c28811be418dce558b225fd513bc3756df808472/PaperLib/Dynamics/Amenable/BorelFlagManifold.lean)
