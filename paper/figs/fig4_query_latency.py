@@ -16,9 +16,9 @@ from orx_figstyle import MUTED, PALETTE, TEXT, figure_grid, panel_labels, save, 
 def _short_trace_label(trace: dict) -> str:
     stem = Path(trace["path"]).stem
     mapping = {
-        "lean4_path2_uv_completion": "CBA: uv_completion",
-        "bmn3_su2_su3_theorems": "CBA: bmn3_su2_su3",
-        "wave11_pillar4_cosmo_susy_theorems": "CBA: cosmo_susy",
+        "Noetherian": "Mathlib4: Noetherian",
+        "LorentzMix": "PhysLib: LorentzMix",
+        "GraphSemantics": "TorchLean: GraphSem.",
         "Basic": "PaperLib: HomogPolar" if "HomogPolar" in trace["path"] else "PaperLib: AffineMonoid",
         "AdditiveEnergy": "PaperLib: AdditiveEnergy",
     }

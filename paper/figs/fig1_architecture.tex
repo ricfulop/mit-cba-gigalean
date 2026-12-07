@@ -42,39 +42,39 @@
   \node[data]                   (up)    {271 Repos\\1.59M files};
   \node[block, right=of up]     (scan)  {Auto-Discover\\25-Dom Shards};
   \node[ours,  right=of scan]   (rlm)   {GigaLeanRLMEnv\\Index-First REPL};
-  \node[block, right=of rlm]    (clm)   {CLM Store \&\\Pinned Provenance};
+  \node[block, right=of rlm]    (vbm)   {VBM Block Store\\\& Pinned Provenance};
 
   \draw[flow] (up)   -- node[edgelbl, above] {SHA/API} (scan);
   \draw[flow] (scan) -- node[edgelbl, above] {19.7 MiB} (rlm);
-  \draw[flow] (rlm)  -- node[edgelbl, above] {T0 Lean} (clm);
+  \draw[flow] (rlm)  -- node[edgelbl, above] {T0 Lean} (vbm);
 
   % Supporting storage, inference, and endpoint row
-  \node[muted, below=8mm of up]    (mirror) {Forgejo Mirror\\39.1 GiB LAN};
+  \node[muted, below=8mm of up]    (mirror) {Local Git Mirror\\39.1 GiB LAN};
   \node[block, below=8mm of scan]  (fts)    {SQLite FTS5\\\& API / Web UI};
   \node[block, below=8mm of rlm]   (sub)    {Recursive Sub-LM\\+ Lean 4 Kernel};
-  \node[data,  below=8mm of clm]   (agents) {Coding Agents\\MCP / CLI / Web};
+  \node[data,  below=8mm of vbm]   (agents) {Coding Agents\\MCP / CLI / Web};
 
   \draw[flow] (mirror) -- (rlm.south west);
   \draw[flow] (scan)   -- (fts);
-  \draw[flow] (fts)    -- node[edgelbl, below] {2.1 ms p50} (rlm.south);
-  \draw[flow] (rlm)    -- node[edgelbl, right] {3.7$\times$ slice} (sub);
+  \draw[flow] (fts)    -- node[edgelbl, below] {3.3 ms p50} (rlm.south);
+  \draw[flow] (rlm)    -- node[edgelbl, right] {3.9$\times$ slice} (sub);
   \draw[flow] (sub)    -- (rlm);
-  \draw[flow] (clm)    -- (agents);
+  \draw[flow] (vbm)    -- (agents);
   \draw[flow] (rlm.south east) -- (agents.north west);
 
   % Retraction / upstream delta feedback path
   \draw[backflow] (scan.north) to[out=25, in=155]
-    node[edgelbl, above] {SHA delta / megatheorem retraction} (clm.north);
+    node[edgelbl, above] {SHA delta / megatheorem retraction} (vbm.north);
 
   % Stage groupings
   \begin{scope}[on background layer]
     \node[stage, fit=(scan)(fts)] (s1) {};
     \node[stage, fit=(rlm)(sub)]  (s2) {};
-    \node[stage, fit=(clm)(agents)] (s3) {};
+    \node[stage, fit=(vbm)(agents)] (s3) {};
   \end{scope}
   \node[stagelbl, below=1mm of s1] {Layer 1: Auto-Sync Index};
   \node[stagelbl, below=1mm of s2] {Layer 2: RLM Inference};
-  \node[stagelbl, below=1mm of s3] {Layer 3: CLM \& Access};
+  \node[stagelbl, below=1mm of s3] {Layer 3: VBM \& Access};
 
 \end{tikzpicture}
 \end{document}

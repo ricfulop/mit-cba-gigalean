@@ -91,12 +91,12 @@
     "cold_sync_sec": 145.35,
     "full_or_reclassify_sync_sec": 160.51,
     "incremental_noop_sync_sec": 151.258,
-    "fts5_build_sec": 15.077,
-    "sample_shard_sha256": "f3a91b1f349402d1b06482cf5df1040ab3c607d2f10a0d6e1dbf4d10f3af7fd9"
+    "fts5_build_sec": 16.394,
+    "sample_shard_sha256": "19af4b00db7e3e3ba55e98651b1d8b418ce4723f7370bd617c9ac55050709b23"
   },
   "storage": {
     "index_gz_bytes": 20651657,
-    "megarepo_disk_bytes": 25581495,
+    "megarepo_disk_bytes": 25585302,
     "sqlite_fts5_bytes": 598663168,
     "upstream_lean4_bytes": 41972477952,
     "upstream_all_bytes": 55727515648,
@@ -113,62 +113,62 @@
   "latency_summary": {
     "all": {
       "count": 50,
-      "mean_ms": 4.994,
-      "p50_ms": 2.115,
-      "p95_ms": 7.64,
-      "p99_ms": 84.583,
-      "max_ms": 84.583
+      "mean_ms": 6.583,
+      "p50_ms": 3.289,
+      "p95_ms": 9.883,
+      "p99_ms": 104.786,
+      "max_ms": 104.786
     },
     "global": {
       "count": 20,
-      "mean_ms": 8.732,
-      "p50_ms": 2.718,
-      "p95_ms": 29.389
+      "mean_ms": 11.369,
+      "p50_ms": 3.986,
+      "p95_ms": 37.054
     },
     "domain_scoped": {
       "count": 15,
-      "mean_ms": 3.475,
-      "p50_ms": 3.117,
-      "p95_ms": 6.385
+      "mean_ms": 4.901,
+      "p50_ms": 4.38,
+      "p95_ms": 8.651
     },
     "paper": {
       "count": 15,
-      "mean_ms": 1.528,
-      "p50_ms": 1.437,
-      "p95_ms": 2.048
+      "mean_ms": 1.886,
+      "p50_ms": 1.843,
+      "p95_ms": 2.288
     }
   },
   "query_records": [
     {
       "kind": "global",
-      "query": "graviton",
+      "query": "TensorLean",
       "domain": null,
-      "hits_returned": 6,
-      "latency_ms": 1.709,
-      "top_hit": "ricfulop/fuzzy-null-cone-gravity:exploratory/wave10_pillar3_fuzzy_bg_graviton_and_thimbles/wave10_pillar3_fuzzy_graviton_thimble_theorems.lean"
+      "hits_returned": 25,
+      "latency_ms": 6.595,
+      "top_hit": "TensorLean/TensorLean.proof:FA3/FlashAttnFwdCombine/GroupA.lean"
     },
     {
       "kind": "global",
-      "query": "fuzzy",
+      "query": "Sparkle",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 1.936,
-      "top_hit": "google-deepmind/formal-papers:PaperLib/GroupTheory/Subgroup/FuzzyGroup/FuzzyHom.lean"
+      "latency_ms": 3.494,
+      "top_hit": "Verilean/sparkle:Sparkle/Display.lean"
     },
     {
       "kind": "global",
-      "query": "ikkt",
+      "query": "QEC",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 1.749,
-      "top_hit": "ricfulop/fuzzy-null-cone-gravity:exploratory/wave25_d3_ikkt_holomorphic_flow/IKKTHolomorphicFlow.lean"
+      "latency_ms": 4.102,
+      "top_hit": "QECLean/QECLean:QECWidgets/ToricLattice.lean"
     },
     {
       "kind": "global",
       "query": "Navier",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 4.431,
+      "latency_ms": 5.857,
       "top_hit": "openai/NavierStokesAndEuler:NavierStokes/ActivationBounds.lean"
     },
     {
@@ -176,7 +176,7 @@
       "query": "Riemann",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 84.583,
+      "latency_ms": 104.786,
       "top_hit": "TauCetiProject/TauCetiRoadmap:TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/RiemannHypothesisStatementsAndConsequences/Suggested.lean"
     },
     {
@@ -184,7 +184,7 @@
       "query": "PrimeNumberTheorem",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 2.718,
+      "latency_ms": 3.31,
       "top_hit": "AlexKontorovich/PrimeNumberTheoremAnd:PrimeNumberTheoremAnd/Auxiliary.lean"
     },
     {
@@ -192,7 +192,7 @@
       "query": "Noetherian",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 3.001,
+      "latency_ms": 3.986,
       "top_hit": "AxiomMath/Stacks:StacksFrontier/AlgebraicGeometry/Spaces/NoetherianCoherator/NoetherianExtension.lean"
     },
     {
@@ -200,7 +200,7 @@
       "query": "Martingale",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 2.373,
+      "latency_ms": 3.267,
       "top_hit": "isabelle-prover/mirror-afp-devel:thys/Martingales/Martingale.thy"
     },
     {
@@ -208,7 +208,7 @@
       "query": "Ramsey",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 2.918,
+      "latency_ms": 3.758,
       "top_hit": "isabelle-prover/mirror-afp-devel:thys/Ramsey-Infinite/Ramsey.thy"
     },
     {
@@ -216,7 +216,7 @@
       "query": "Carleson",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 2.011,
+      "latency_ms": 3.036,
       "top_hit": "fpvandoorn/carleson:Carleson/Classical/CarlesonHunt.lean"
     },
     {
@@ -224,7 +224,7 @@
       "query": "Galois",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 6.971,
+      "latency_ms": 8.844,
       "top_hit": "AxiomMath/Stacks:StacksCore/FieldTheory/Galois/GaloisClosure.lean"
     },
     {
@@ -232,7 +232,7 @@
       "query": "Fourier",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 6.599,
+      "latency_ms": 8.17,
       "top_hit": "isabelle-prover/mirror-afp-devel:thys/Fourier/Fourier.thy"
     },
     {
@@ -240,7 +240,7 @@
       "query": "Shannon",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 2.159,
+      "latency_ms": 2.65,
       "top_hit": "google-deepmind/formal-papers:PaperLib/InformationTheory/Coding/ShannonConverseNetCode/ShannonArimotoMulticast.lean"
     },
     {
@@ -248,7 +248,7 @@
       "query": "Equational",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 2.694,
+      "latency_ms": 3.255,
       "top_hit": "teorth/equational_theories:equational_theories/EquationalResult.lean"
     },
     {
@@ -256,7 +256,7 @@
       "query": "Sobolev",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 5.12,
+      "latency_ms": 6.225,
       "top_hit": "google-deepmind/formal-papers:PaperLib/Analysis/Sobolev/SobolevHalf.lean"
     },
     {
@@ -264,7 +264,7 @@
       "query": "Goldbach",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 2.171,
+      "latency_ms": 3.123,
       "top_hit": "lefttosolve2/open-math-agents:reductions/GoldbachConjecture.goldbach.R1.lean"
     },
     {
@@ -272,7 +272,7 @@
       "query": "Automata",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 1.972,
+      "latency_ms": 2.754,
       "top_hit": "isabelle-prover/mirror-afp-devel:thys/CAVA_Automata/Automata.thy"
     },
     {
@@ -280,7 +280,7 @@
       "query": "Banach",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 2.489,
+      "latency_ms": 3.289,
       "top_hit": "isabelle-prover/mirror-afp-devel:thys/Banach_Steinhaus/Banach_Steinhaus.thy"
     },
     {
@@ -288,7 +288,7 @@
       "query": "Erdos",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 29.389,
+      "latency_ms": 37.054,
       "top_hit": "BruceLoveLee000/erdos-lean-proofs:ErdosProofs/Erdos1139/Axioms.lean"
     },
     {
@@ -296,39 +296,39 @@
       "query": "Compact",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 7.64,
+      "latency_ms": 9.816,
       "top_hit": "isabelle-prover/mirror-afp-devel:thys/FOL_Compactness/Ground_FOL_Compactness.thy"
     },
     {
       "kind": "domain_scoped",
-      "query": "bootstrap",
+      "query": "Lorentz",
       "domain": "theoretical-physics-quantum-gravity",
       "hits_returned": 25,
-      "latency_ms": 2.444,
-      "top_hit": "ricfulop/fuzzy-null-cone-gravity:exploratory/wave9_causal_diamond_bootstrap_bridge/wave9_diamond_bootstrap_theorems.lean"
+      "latency_ms": 3.295,
+      "top_hit": "LionSR/QICLean:QICLean/Channel/LorentzNormalForm/LorentzFrame.lean"
     },
     {
       "kind": "domain_scoped",
-      "query": "orientifold",
+      "query": "Hamiltonian",
       "domain": "theoretical-physics-quantum-gravity",
-      "hits_returned": 1,
-      "latency_ms": 1.943,
-      "top_hit": "ricfulop/fuzzy-null-cone-gravity:exploratory/wave11_pillar1_orientifold_sm_moduli/wave11_pillar1_orientifold_theorems.lean"
+      "hits_returned": 25,
+      "latency_ms": 4.268,
+      "top_hit": "TauCetiProject/TauCetiRoadmap:TauCetiRoadmap/HamiltonianCycles/Suggested.lean"
     },
     {
       "kind": "domain_scoped",
-      "query": "kms",
-      "domain": "theoretical-physics-quantum-gravity",
-      "hits_returned": 2,
-      "latency_ms": 1.548,
-      "top_hit": "ricfulop/fuzzy-null-cone-gravity:exploratory/bmn_3mat_kms_bootstrap/bmn3_su2_su3_theorems.lean"
+      "query": "Stabilizer",
+      "domain": "quantum-computation-info",
+      "hits_returned": 25,
+      "latency_ms": 5.553,
+      "top_hit": "QECLean/QECLean:QEC/Stabilizer/Framework/Core/Stabilizer/StabilizerCode.lean"
     },
     {
       "kind": "domain_scoped",
       "query": "entropy",
       "domain": "probability-statistics",
       "hits_returned": 25,
-      "latency_ms": 4.359,
+      "latency_ms": 5.451,
       "top_hit": "LionSR/QICLean:QICLean/Entropy/StrongSubadditivity/EntropyMarkovReverse.lean"
     },
     {
@@ -336,7 +336,7 @@
       "query": "diffusion",
       "domain": "probability-statistics",
       "hits_returned": 25,
-      "latency_ms": 2.467,
+      "latency_ms": 3.343,
       "top_hit": "google-deepmind/formal-papers:PaperLib/Probability/Diffusion/DiffusionMaps.lean"
     },
     {
@@ -344,7 +344,7 @@
       "query": "zeta",
       "domain": "number-theory",
       "hits_returned": 25,
-      "latency_ms": 4.518,
+      "latency_ms": 5.973,
       "top_hit": "anthropics/formal-math:zeta23/Zeta23/ZetaReflect.lean"
     },
     {
@@ -352,7 +352,7 @@
       "query": "cyclotomic",
       "domain": "number-theory",
       "hits_returned": 25,
-      "latency_ms": 4.628,
+      "latency_ms": 5.962,
       "top_hit": "TauCetiProject/TauCeti:TauCeti/NumberTheory/Cyclotomic/CyclotomicCharacter.lean"
     },
     {
@@ -360,7 +360,7 @@
       "query": "scheme",
       "domain": "algebraic-geometry",
       "hits_returned": 25,
-      "latency_ms": 7.565,
+      "latency_ms": 9.883,
       "top_hit": "isabelle-prover/mirror-afp-devel:thys/Grothendieck_Schemes/Scheme.thy"
     },
     {
@@ -368,7 +368,7 @@
       "query": "condensed",
       "domain": "algebraic-geometry",
       "hits_returned": 25,
-      "latency_ms": 2.115,
+      "latency_ms": 2.801,
       "top_hit": "google-deepmind/formal-papers:PaperLib/Condensed/CondensedRing/InternalModule/CondensedRingModule.lean"
     },
     {
@@ -376,7 +376,7 @@
       "query": "bisimulation",
       "domain": "computer-science-verification",
       "hits_returned": 25,
-      "latency_ms": 1.784,
+      "latency_ms": 2.623,
       "top_hit": "isabelle-prover/mirror-afp-devel:thys/Bisimulation_Logic/Bisimulation_Logic.thy"
     },
     {
@@ -384,7 +384,7 @@
       "query": "complexity",
       "domain": "computer-science-verification",
       "hits_returned": 25,
-      "latency_ms": 6.385,
+      "latency_ms": 8.651,
       "top_hit": "google-deepmind/formal-papers:PaperLib/Computability/Complexity/SubgraphIsomorphism/Complexity.lean"
     },
     {
@@ -392,7 +392,7 @@
       "query": "curvature",
       "domain": "geometry-topology",
       "hits_returned": 25,
-      "latency_ms": 3.719,
+      "latency_ms": 4.38,
       "top_hit": "google-deepmind/formal-papers:PaperLib/Geometry/CurvatureFlow/CurvatureMoments.lean"
     },
     {
@@ -400,7 +400,7 @@
       "query": "homotopy",
       "domain": "geometry-topology",
       "hits_returned": 25,
-      "latency_ms": 3.796,
+      "latency_ms": 5.204,
       "top_hit": "TauCetiProject/TauCeti:TauCeti/Topology/Homotopy/HomotopyGroup/Homotopy.lean"
     },
     {
@@ -408,7 +408,7 @@
       "query": "semidefinite",
       "domain": "optimization-numerical",
       "hits_returned": 22,
-      "latency_ms": 1.74,
+      "latency_ms": 2.241,
       "top_hit": "LionSR/QICLean:QICLean/Channel/BoundarySDP/SemidefiniteRepair.lean"
     },
     {
@@ -416,7 +416,7 @@
       "query": "ergodic",
       "domain": "measure-dynamics",
       "hits_returned": 25,
-      "latency_ms": 3.117,
+      "latency_ms": 3.882,
       "top_hit": "isabelle-prover/mirror-afp-devel:thys/Ergodic_Theory/Ergodicity.thy"
     },
     {
@@ -424,7 +424,7 @@
       "query": "2601",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 1.723,
+      "latency_ms": 2.099,
       "top_hit": "google-deepmind/formal-papers-2026:arXiv:2601.19775"
     },
     {
@@ -432,7 +432,7 @@
       "query": "2501",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 1.494,
+      "latency_ms": 2.011,
       "top_hit": "google-deepmind/formal-papers-2025:arXiv:2501.08151"
     },
     {
@@ -440,7 +440,7 @@
       "query": "2401",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 1.437,
+      "latency_ms": 1.843,
       "top_hit": "google-deepmind/formal-papers-2024:arXiv:2401.14689"
     },
     {
@@ -448,7 +448,7 @@
       "query": "2301",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 1.398,
+      "latency_ms": 1.965,
       "top_hit": "google-deepmind/formal-papers-2023:arXiv:2301.09234"
     },
     {
@@ -456,7 +456,7 @@
       "query": "2201",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 1.587,
+      "latency_ms": 1.813,
       "top_hit": "google-deepmind/formal-papers-2022:arXiv:2201.10397"
     },
     {
@@ -464,23 +464,23 @@
       "query": "2101",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 1.328,
+      "latency_ms": 1.889,
       "top_hit": "google-deepmind/formal-papers-2021:arXiv:2101.01945"
     },
     {
       "kind": "paper",
-      "query": "fuzzy",
+      "query": "2001",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 1.42,
-      "top_hit": "ricfulop/fuzzy-null-cone-gravity:mit-cba:fuzzy-gravity-paper1"
+      "latency_ms": 1.701,
+      "top_hit": "google-deepmind/formal-papers-2020:arXiv:2001.01098"
     },
     {
       "kind": "paper",
       "query": "afp",
       "domain": null,
       "hits_returned": 25,
-      "latency_ms": 2.048,
+      "latency_ms": 2.473,
       "top_hit": "isabelle-prover/mirror-afp-devel:afp:AutoCorres2"
     },
     {
@@ -488,7 +488,7 @@
       "query": "Prime",
       "domain": "number-theory",
       "hits_returned": 10,
-      "latency_ms": 1.356,
+      "latency_ms": 1.631,
       "top_hit": "isabelle-prover/mirror-afp-devel:afp:Probabilistic_Prime_Tests"
     },
     {
@@ -496,7 +496,7 @@
       "query": "Graph",
       "domain": "combinatorics",
       "hits_returned": 11,
-      "latency_ms": 1.444,
+      "latency_ms": 1.566,
       "top_hit": "isabelle-prover/mirror-afp-devel:afp:Graph_Theory"
     },
     {
@@ -504,7 +504,7 @@
       "query": "Quantum",
       "domain": "theoretical-physics-quantum-gravity",
       "hits_returned": 25,
-      "latency_ms": 1.679,
+      "latency_ms": 2.288,
       "top_hit": "AxiomMath/AreaLaw2D:axiom:AreaLaw2D"
     },
     {
@@ -512,7 +512,7 @@
       "query": "Markov",
       "domain": "probability-statistics",
       "hits_returned": 3,
-      "latency_ms": 1.388,
+      "latency_ms": 1.738,
       "top_hit": "isabelle-prover/mirror-afp-devel:afp:Markov_Models"
     },
     {
@@ -520,7 +520,7 @@
       "query": "Matrix",
       "domain": "linear-representation",
       "hits_returned": 8,
-      "latency_ms": 1.237,
+      "latency_ms": 1.606,
       "top_hit": "isabelle-prover/mirror-afp-devel:afp:QHLProver"
     },
     {
@@ -528,7 +528,7 @@
       "query": "Category",
       "domain": "category-theory",
       "hits_returned": 25,
-      "latency_ms": 1.3,
+      "latency_ms": 1.676,
       "top_hit": "isabelle-prover/mirror-afp-devel:afp:CZH_Elementary_Categories"
     },
     {
@@ -536,7 +536,7 @@
       "query": "Convex",
       "domain": "optimization-numerical",
       "hits_returned": 10,
-      "latency_ms": 2.085,
+      "latency_ms": 1.992,
       "top_hit": "google-deepmind/formal-papers-2026:arXiv:2604.15416"
     }
   ],
@@ -765,14 +765,14 @@
   },
   "rlm_slice_traces": [
     {
-      "repo": "ricfulop/fuzzy-null-cone-gravity",
-      "path": "paper1/lean4/lean4_path2_uv_completion.lean",
-      "head_sha": "1dcaa9a66d",
-      "raw_chars": 7540,
-      "raw_lines": 127,
-      "decl_count": 8,
-      "slice_chars": 1620,
-      "compression_ratio": 4.65,
+      "repo": "leanprover-community/mathlib4",
+      "path": "Mathlib/AlgebraicGeometry/Noetherian.lean",
+      "head_sha": "6ab08a033f",
+      "raw_chars": 15770,
+      "raw_lines": 363,
+      "decl_count": 17,
+      "slice_chars": 2255,
+      "compression_ratio": 6.99,
       "import_count": 0,
       "resolved_import_repos": [],
       "flagged_megatheorems_or_axioms": 0,
@@ -780,17 +780,17 @@
       "sorry_free": true,
       "axiom_count": 0,
       "axiom_free": true,
-      "fetch_and_parse_ms": 7.62
+      "fetch_and_parse_ms": 8.83
     },
     {
-      "repo": "ricfulop/fuzzy-null-cone-gravity",
-      "path": "exploratory/bmn_3mat_kms_bootstrap/bmn3_su2_su3_theorems.lean",
-      "head_sha": "1dcaa9a66d",
-      "raw_chars": 18575,
-      "raw_lines": 390,
-      "decl_count": 44,
-      "slice_chars": 3377,
-      "compression_ratio": 5.5,
+      "repo": "leanprover-community/physlib",
+      "path": "PhyslibAlpha/Relativity/LorentzMix.lean",
+      "head_sha": "d0fd66544a",
+      "raw_chars": 14870,
+      "raw_lines": 311,
+      "decl_count": 18,
+      "slice_chars": 3876,
+      "compression_ratio": 3.84,
       "import_count": 0,
       "resolved_import_repos": [],
       "flagged_megatheorems_or_axioms": 0,
@@ -798,17 +798,17 @@
       "sorry_free": true,
       "axiom_count": 0,
       "axiom_free": true,
-      "fetch_and_parse_ms": 4.76
+      "fetch_and_parse_ms": 5.59
     },
     {
-      "repo": "ricfulop/fuzzy-null-cone-gravity",
-      "path": "exploratory/wave11_pillar4_flrw_ii1_cosmology_and_susy_sdp/wave11_pillar4_cosmo_susy_theorems.lean",
-      "head_sha": "1dcaa9a66d",
-      "raw_chars": 12488,
-      "raw_lines": 266,
-      "decl_count": 12,
-      "slice_chars": 3648,
-      "compression_ratio": 3.42,
+      "repo": "lean-dojo/TorchLean",
+      "path": "TorchLeanExamples/DeepDives/GraphSemantics.lean",
+      "head_sha": "71f513f886",
+      "raw_chars": 8033,
+      "raw_lines": 211,
+      "decl_count": 15,
+      "slice_chars": 832,
+      "compression_ratio": 9.66,
       "import_count": 0,
       "resolved_import_repos": [],
       "flagged_megatheorems_or_axioms": 0,
@@ -816,7 +816,7 @@
       "sorry_free": true,
       "axiom_count": 0,
       "axiom_free": true,
-      "fetch_and_parse_ms": 3.79
+      "fetch_and_parse_ms": 3.63
     },
     {
       "repo": "google-deepmind/formal-papers",
@@ -836,7 +836,7 @@
       "sorry_free": true,
       "axiom_count": 0,
       "axiom_free": true,
-      "fetch_and_parse_ms": 398.66
+      "fetch_and_parse_ms": 7.5
     },
     {
       "repo": "google-deepmind/formal-papers",
@@ -854,7 +854,7 @@
       "sorry_free": true,
       "axiom_count": 0,
       "axiom_free": true,
-      "fetch_and_parse_ms": 400.52
+      "fetch_and_parse_ms": 7.66
     },
     {
       "repo": "google-deepmind/formal-papers",
@@ -874,7 +874,7 @@
       "sorry_free": true,
       "axiom_count": 0,
       "axiom_free": true,
-      "fetch_and_parse_ms": 366.03
+      "fetch_and_parse_ms": 8.24
     }
   ]
 }

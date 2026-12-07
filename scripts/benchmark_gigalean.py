@@ -24,9 +24,9 @@ from gigalean.rlm_env import GigaLeanRLMEnv
 # 50 real agent queries across 3 query families: global, domain-scoped, and paper-level.
 BENCHMARK_QUERIES: list[dict[str, str | None]] = [
     # Global symbol / topic lookups (20)
-    {"kind": "global", "q": "graviton", "domain": None},
-    {"kind": "global", "q": "fuzzy", "domain": None},
-    {"kind": "global", "q": "ikkt", "domain": None},
+    {"kind": "global", "q": "TensorLean", "domain": None},
+    {"kind": "global", "q": "Sparkle", "domain": None},
+    {"kind": "global", "q": "QEC", "domain": None},
     {"kind": "global", "q": "Navier", "domain": None},
     {"kind": "global", "q": "Riemann", "domain": None},
     {"kind": "global", "q": "PrimeNumberTheorem", "domain": None},
@@ -45,9 +45,9 @@ BENCHMARK_QUERIES: list[dict[str, str | None]] = [
     {"kind": "global", "q": "Erdos", "domain": None},
     {"kind": "global", "q": "Compact", "domain": None},
     # Domain-scoped agent narrowing queries (15)
-    {"kind": "domain_scoped", "q": "bootstrap", "domain": "theoretical-physics-quantum-gravity"},
-    {"kind": "domain_scoped", "q": "orientifold", "domain": "theoretical-physics-quantum-gravity"},
-    {"kind": "domain_scoped", "q": "kms", "domain": "theoretical-physics-quantum-gravity"},
+    {"kind": "domain_scoped", "q": "Lorentz", "domain": "theoretical-physics-quantum-gravity"},
+    {"kind": "domain_scoped", "q": "Hamiltonian", "domain": "theoretical-physics-quantum-gravity"},
+    {"kind": "domain_scoped", "q": "Stabilizer", "domain": "quantum-computation-info"},
     {"kind": "domain_scoped", "q": "entropy", "domain": "probability-statistics"},
     {"kind": "domain_scoped", "q": "diffusion", "domain": "probability-statistics"},
     {"kind": "domain_scoped", "q": "zeta", "domain": "number-theory"},
@@ -67,7 +67,7 @@ BENCHMARK_QUERIES: list[dict[str, str | None]] = [
     {"kind": "paper", "q": "2301", "domain": None},
     {"kind": "paper", "q": "2201", "domain": None},
     {"kind": "paper", "q": "2101", "domain": None},
-    {"kind": "paper", "q": "fuzzy", "domain": None},
+    {"kind": "paper", "q": "2001", "domain": None},
     {"kind": "paper", "q": "afp", "domain": None},
     {"kind": "paper", "q": "Prime", "domain": "number-theory"},
     {"kind": "paper", "q": "Graph", "domain": "combinatorics"},
@@ -79,12 +79,12 @@ BENCHMARK_QUERIES: list[dict[str, str | None]] = [
 ]
 
 RLM_CASE_FILES: list[tuple[str, str]] = [
-    ("ricfulop/fuzzy-null-cone-gravity", "paper1/lean4/lean4_path2_uv_completion.lean"),
-    ("ricfulop/fuzzy-null-cone-gravity", "exploratory/bmn_3mat_kms_bootstrap/bmn3_su2_su3_theorems.lean"),
-    ("ricfulop/fuzzy-null-cone-gravity", "exploratory/wave11_pillar4_flrw_ii1_cosmology_and_susy_sdp/wave11_pillar4_cosmo_susy_theorems.lean"),
-    ("google-deepmind/formal-papers", "PaperLib/Analysis/AsymmetricSobolev.lean"),
-    ("google-deepmind/formal-papers", "PaperLib/Combinatorics/Additive/AdditiveEnergy.lean"),
-    ("google-deepmind/formal-papers", "PaperLib/Probability/Markov/Basic.lean"),
+    ("leanprover-community/mathlib4", "Mathlib/AlgebraicGeometry/Noetherian.lean"),
+    ("leanprover-community/physlib", "PhyslibAlpha/Relativity/LorentzMix.lean"),
+    ("lean-dojo/TorchLean", "TorchLeanExamples/DeepDives/GraphSemantics.lean"),
+    ("google-deepmind/formal-papers", "PaperLib/Algebra/AffineMonoid/Basic.lean"),
+    ("google-deepmind/formal-papers", "PaperLib/Combinatorics/PointPlaneIncidence/AdditiveEnergy.lean"),
+    ("google-deepmind/formal-papers", "PaperLib/RepresentationTheory/Rep/Basic/HomogPolar/Basic.lean"),
 ]
 
 
@@ -110,16 +110,26 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Benchmark MIT CBA GigaLean search & RLM slicing.")
     parser.add_argument("--root", type=Path, default=REPO_ROOT)
     parser.add_argument("--out", type=Path, default=REPO_ROOT / "paper" / "benchmark_results.json")
+    parser.add_argument("--skip-sync", action="store_true", help="Keep current on-disk snapshot without running sync.py.")
     args = parser.parse_args()
     root = args.root.resolve()
 
     prev_summary = read_json(root / "api" / "summary.json")
-    full_sync_sec = float(((prev_summary or {}).get("crawl_stats") or {}).get("duration_sec") or 0.0)
+    prev_bench = read_json(args.out) or {}
+    prev_timings = prev_bench.get("timings") or {}
+    full_sync_sec = float(
+        prev_timings.get("full_or_reclassify_sync_sec")
+        or ((prev_summary or {}).get("crawl_stats") or {}).get("duration_sec")
+        or 0.0
+    )
 
-    # 1. Measure incremental sync latency first, then read final on-disk snapshot and rebuild FTS5.
-    t_inc0 = time.monotonic()
-    subprocess.run([sys.executable, str(root / "scripts" / "sync.py"), "--root", str(root), "--skip-megatheorems"], check=True, capture_output=True)
-    inc_sync_sec = round(time.monotonic() - t_inc0, 3)
+    # 1. Measure incremental sync latency first (unless --skip-sync preserves exact snapshot), then rebuild FTS5.
+    if args.skip_sync:
+        inc_sync_sec = float(prev_timings.get("incremental_noop_sync_sec") or 0.0)
+    else:
+        t_inc0 = time.monotonic()
+        subprocess.run([sys.executable, str(root / "scripts" / "sync.py"), "--root", str(root), "--skip-megatheorems"], check=True, capture_output=True)
+        inc_sync_sec = round(time.monotonic() - t_inc0, 3)
 
     summary = read_json(root / "api" / "summary.json")
     repos_doc = read_json(root / "api" / "repos.json")
@@ -131,8 +141,8 @@ def main() -> None:
     db_path = build_sqlite_fts(root, force=True)
     fts_build_sec = round(time.monotonic() - t0, 3)
 
-    # Verify shard determinism on a representative repo and measure shard sizes.
-    sample_shard = root / "index" / "repos" / "ricfulop__fuzzy-null-cone-gravity.jsonl.gz"
+    # Verify shard determinism on a representative public repo and measure shard sizes.
+    sample_shard = root / "index" / "repos" / "leanprover-community__mathlib4.jsonl.gz"
     shard_sha_before = hashlib.sha256(sample_shard.read_bytes()).hexdigest() if sample_shard.exists() else ""
     shard_sizes = [p.stat().st_size for p in (root / "index" / "repos").glob("*.jsonl.gz")]
     shard_count = len(shard_sizes)
@@ -223,22 +233,22 @@ def main() -> None:
     }
 
     # 5. Real live RLM declaration-slice & import tracing case studies
-    # Replace missing PaperLib sample paths dynamically if exact file names differ
     resolved_cases: list[tuple[str, str]] = []
     for repo_name, candidate in RLM_CASE_FILES:
         r_info = repo_by_name.get(repo_name, {})
-        # Check if candidate exists via a fast FTS search on basename
         stem = Path(candidate).stem
-        hits = env.search(stem, repo=repo_name, limit=1)
-        if hits:
+        hits = env.search(stem, repo=repo_name, limit=25)
+        exact = next((h["path"] for h in hits if h["path"] == candidate), None)
+        if exact:
+            resolved_cases.append((repo_name, exact))
+        elif hits:
             resolved_cases.append((repo_name, hits[0]["path"]))
         else:
-            # Fallback to first sample path of that repo
             samples = [p for plist in r_info.get("sample_paths_by_domain", {}).values() for p in plist]
             if samples:
                 resolved_cases.append((repo_name, samples[0]))
 
-    # Deduplicate resolved cases cleanly while ensuring 3 MIT CBA + 3 PaperLib
+    # Deduplicate resolved cases cleanly across public & PaperLib modules
     rlm_traces: list[dict[str, Any]] = []
     seen_pairs: set[tuple[str, str]] = set()
     for repo_name, rel_path in resolved_cases:
