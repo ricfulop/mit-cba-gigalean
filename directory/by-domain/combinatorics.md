@@ -2,7 +2,7 @@
 
 Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.
 
-- **Total Formal Files:** `16,936`
+- **Total Formal Files:** `16,947`
 - **Contributing Repositories:** `33`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain combinatorics`
 
@@ -10,21 +10,21 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 8,534 | 84,024 | `91adefe6` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,256 | 61,591 | `938c6072` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,188 | 2,227 | `e1528c85` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,263 | 61,930 | `92cc7472` |
+| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,188 | 2,229 | `28503fd4` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 902 | 42,092 | `8cd73cea` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 718 | 36,817 | `9723d7c6` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 655 | 35,021 | `f5424021` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 622 | 18,524 | `d7ae211d` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 626 | 18,635 | `907fa6f0` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 617 | 30,777 | `1e4c7d23` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 555 | 26,442 | `52d0e0da` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 493 | 5,271 | `2062b0e6` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 485 | 24,016 | `d4ca9d07` |
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 261 | 10,651 | `f2b4e548` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 195 | 9,374 | `e47bb543` |
+| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 261 | 10,651 | `6b508f15` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 195 | 9,374 | `4db97fd6` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 110 | 5,681 | `342492a2` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 66 | 2,579 | `9274a67c` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 33 | 1,059 | `43f34122` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 33 | 1,059 | `63d17d17` |
 | [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | 32 | 1,012 | `ebc9ccaf` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | 32 | 1,107 | `86526e0c` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 31 | 1,790 | `f049b067` |
@@ -33,12 +33,12 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Combinatorics` | 9,982 |
+| `Combinatorics` | 9,989 |
 | `ErdosProblems` | 1,028 |
-| `Foundations` | 329 |
+| `Foundations` | 331 |
 | `submission` | 249 |
 | `original` | 244 |
-| `CslibFrontierTests` | 163 |
+| `CslibFrontierTests` | 165 |
 | `Logics` | 105 |
 | `FormalConjecturesForMathlib` | 81 |
 | `WrittenOnTheWallII` | 63 |

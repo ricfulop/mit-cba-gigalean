@@ -2,21 +2,21 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `3,752`
+- **Total Formal Files:** `3,758`
 - **Contributing Repositories:** `13`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,728 | 9,374 | `e47bb543` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 666 | 18,524 | `d7ae211d` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 433 | 61,591 | `938c6072` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,728 | 9,374 | `4db97fd6` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 668 | 18,635 | `907fa6f0` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 437 | 61,930 | `92cc7472` |
 | [`leanprover-community/batteries`](../by-repo/leanprover-community__batteries.md) | 281 | 285 | `647da92a` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 264 | 1,746 | `1381c143` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 214 | 84,024 | `91adefe6` |
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 64 | 10,651 | `f2b4e548` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 40 | 2,227 | `e1528c85` |
+| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 64 | 10,651 | `6b508f15` |
+| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 40 | 2,229 | `28503fd4` |
 | [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | 35 | 380 | `63e8565c` |
 | [`LLM4Rocq/babel-formal`](../by-repo/LLM4Rocq__babel-formal.md) | 18 | 37 | `71c2aa9b` |
 | [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | 4 | 335 | `7768136b` |
@@ -26,8 +26,8 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Data` | 1,383 |
-| `Foundations` | 611 |
+| `Data` | 1,387 |
+| `Foundations` | 612 |
 | `Tactic` | 504 |
 | `MathlibTest` | 355 |
 | `PhyslibAlpha` | 164 |
@@ -36,8 +36,8 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | `Archive` | 77 |
 | `Basic` | 65 |
 | `Lean` | 64 |
+| `CslibFrontierTests` | 41 |
 | `Util` | 41 |
-| `CslibFrontierTests` | 40 |
 | `Control` | 33 |
 | `Meta` | 30 |
 | `FormalConjecturesForMathlib` | 29 |

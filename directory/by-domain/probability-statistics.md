@@ -2,7 +2,7 @@
 
 Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.
 
-- **Total Formal Files:** `17,376`
+- **Total Formal Files:** `17,395`
 - **Contributing Repositories:** `32`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain probability-statistics`
 
@@ -10,19 +10,19 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,033 | 84,024 | `91adefe6` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,153 | 61,591 | `938c6072` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,164 | 61,930 | `92cc7472` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 1,080 | 42,092 | `8cd73cea` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 940 | 36,817 | `9723d7c6` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 846 | 35,021 | `f5424021` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 649 | 18,524 | `d7ae211d` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 657 | 18,635 | `907fa6f0` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 648 | 30,777 | `1e4c7d23` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 571 | 24,016 | `d4ca9d07` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 545 | 26,442 | `52d0e0da` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 262 | 1,746 | `1381c143` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 143 | 9,374 | `e47bb543` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 143 | 9,374 | `4db97fd6` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 141 | 5,681 | `342492a2` |
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 106 | 10,651 | `f2b4e548` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 45 | 1,059 | `43f34122` |
+| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 106 | 10,651 | `6b508f15` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 45 | 1,059 | `63d17d17` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 38 | 1,790 | `f049b067` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 37 | 2,579 | `9274a67c` |
 | [`google-deepmind/formal-papers-2008`](../by-repo/google-deepmind__formal-papers-2008.md) | 16 | 314 | `f350ee08` |
@@ -33,11 +33,11 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Probability` | 10,401 |
-| `Statistics` | 1,339 |
+| `Probability` | 10,412 |
+| `Statistics` | 1,341 |
 | `PhyslibAlpha` | 210 |
-| `CslibFrontierTests` | 108 |
-| `Foundations` | 83 |
+| `CslibFrontierTests` | 112 |
+| `Foundations` | 85 |
 | `ProbabilisticTheory` | 51 |
 | `Crypto` | 23 |
 | `Markov_Models` | 17 |

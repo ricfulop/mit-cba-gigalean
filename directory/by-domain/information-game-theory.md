@@ -2,7 +2,7 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `4,301`
+- **Total Formal Files:** `4,306`
 - **Contributing Repositories:** `27`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
@@ -10,32 +10,32 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,787 | 84,024 | `91adefe6` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 509 | 18,524 | `d7ae211d` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 513 | 18,635 | `907fa6f0` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 316 | 42,092 | `8cd73cea` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 302 | 36,817 | `9723d7c6` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 299 | 35,021 | `f5424021` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 272 | 30,777 | `1e4c7d23` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 240 | 26,442 | `52d0e0da` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 233 | 24,016 | `d4ca9d07` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 162 | 61,591 | `938c6072` |
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 46 | 10,651 | `f2b4e548` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 163 | 61,930 | `92cc7472` |
+| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 46 | 10,651 | `6b508f15` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 40 | 5,681 | `342492a2` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 19 | 2,579 | `9274a67c` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 15 | 1,790 | `f049b067` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 10 | 1,194 | `694903d8` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 9 | 9,374 | `e47bb543` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 9 | 9,374 | `4db97fd6` |
 | [`google-deepmind/formal-papers-2011`](../by-repo/google-deepmind__formal-papers-2011.md) | 8 | 454 | `21319a76` |
 | [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | 8 | 722 | `550824a9` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | 5 | 1,107 | `86526e0c` |
 | [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | 4 | 335 | `7768136b` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 4 | 1,059 | `43f34122` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 4 | 1,059 | `63d17d17` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `InformationTheory` | 1,930 |
-| `GameTheory` | 318 |
-| `CslibFrontierTests` | 192 |
+| `InformationTheory` | 1,931 |
+| `GameTheory` | 319 |
+| `CslibFrontierTests` | 194 |
 | `arXiv:2406.06312` | 22 |
 | `arXiv:2307.04530` | 12 |
 | `Parity_Game` | 12 |

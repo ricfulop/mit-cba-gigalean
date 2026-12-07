@@ -8,7 +8,7 @@ Neural theorem provers, Lean REPL environments, corpora extractors, and cross-pr
 |---|---|---:|---|---|
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | `lean4` | 503 | `ai-provers-benchmarks` | `38c59cebaf` |
 | [`LLM4Rocq/babel-formal`](../by-repo/LLM4Rocq__babel-formal.md) | `multi` | 37 | `ai-provers-benchmarks` | `71c2aa9bc7` |
-| [`Sanexxxx777/ProofForge`](../by-repo/Sanexxxx777__ProofForge.md) | `lean4` | 2 | `ai-provers-benchmarks` | `d25b797a83` |
+| [`Sanexxxx777/ProofForge`](../by-repo/Sanexxxx777__ProofForge.md) | `lean4` | 2 | `ai-provers-benchmarks` | `4c07d6fa72` |
 | [`lean-dojo/LeanDojo`](../by-repo/lean-dojo__LeanDojo.md) | `lean4` | 2 | `ai-provers-benchmarks` | `7a9f600b25` |
 | [`InternLM/InternLM-Math`](../by-repo/InternLM__InternLM-Math.md) | `lean4` | 1 | `ai-provers-benchmarks` | `eaead17b7b` |
 | [`Goedel-LM/Goedel-Prover`](../by-repo/Goedel-LM__Goedel-Prover.md) | `lean4` | 0 | `ai-provers-benchmarks` | `d80349d93a` |

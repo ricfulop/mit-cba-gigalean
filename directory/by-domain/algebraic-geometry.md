@@ -2,29 +2,29 @@
 
 Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.
 
-- **Total Formal Files:** `7,990`
+- **Total Formal Files:** `7,996`
 - **Contributing Repositories:** `26`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebraic-geometry`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,433 | 61,591 | `938c6072` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,439 | 61,930 | `92cc7472` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,194 | 84,024 | `91adefe6` |
 | [`leanprover-community/lean-liquid`](../by-repo/leanprover-community__lean-liquid.md) | 277 | 412 | `ee479587` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 176 | 9,374 | `e47bb543` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 176 | 9,374 | `4db97fd6` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 158 | 42,092 | `8cd73cea` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 138 | 30,777 | `1e4c7d23` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 132 | 36,817 | `9723d7c6` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 105 | 35,021 | `f5424021` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 102 | 24,016 | `d4ca9d07` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 81 | 26,442 | `52d0e0da` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 51 | 1,059 | `43f34122` |
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 36 | 10,651 | `f2b4e548` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 23 | 18,524 | `d7ae211d` |
-| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | 21 | 234 | `f5b09b21` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 51 | 1,059 | `63d17d17` |
+| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 36 | 10,651 | `6b508f15` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 23 | 18,635 | `907fa6f0` |
+| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | 21 | 234 | `4c6bd4a0` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 15 | 5,681 | `342492a2` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 9 | 2,227 | `e1528c85` |
+| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 9 | 2,229 | `28503fd4` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 8 | 5,271 | `2062b0e6` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | 5 | 1,107 | `86526e0c` |
 | [`google-deepmind/formal-papers-2016`](../by-repo/google-deepmind__formal-papers-2016.md) | 5 | 955 | `3d3df5b7` |
@@ -33,7 +33,7 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `AlgebraicGeometry` | 6,649 |
+| `AlgebraicGeometry` | 6,655 |
 | `for_mathlib` | 128 |
 | `Condensed` | 114 |
 | `CommutativeAlgebra` | 37 |

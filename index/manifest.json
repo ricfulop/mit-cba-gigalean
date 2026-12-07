@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checked_at_utc": "2026-12-07T00:31:21Z",
-  "total_formal_files": 413220,
-  "lean4_total_files": 402373,
+  "checked_at_utc": "2026-12-07T06:28:17Z",
+  "total_formal_files": 413672,
+  "lean4_total_files": 402825,
   "total_papers": 26302,
   "papers_shard": "index/papers.jsonl.gz",
   "shards": [
@@ -21,8 +21,8 @@
       "repo": "TauCetiProject/TauCeti",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "938c60721c6ee6634b29adb1984d9e623ac4fb29",
-      "formal_files": 61591,
+      "head_sha": "92cc74725f291a753c2e245707612febb2cfbd17",
+      "formal_files": 61930,
       "files": [
         "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
         "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -92,8 +92,8 @@
       "repo": "cslib-community/cslib-frontier",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "d7ae211d0dd9283844ad39cb4753ab6cb57107fa",
-      "formal_files": 18524,
+      "head_sha": "907fa6f0fd4811742e11830230258b7bd085283b",
+      "formal_files": 18635,
       "files": [
         "index/repos/cslib-community__cslib-frontier.jsonl.gz"
       ]
@@ -102,7 +102,7 @@
       "repo": "isabelle-prover/mirror-afp-devel",
       "tier": "cross-assistant",
       "proof_assistant": "isabelle",
-      "head_sha": "f2b4e54831ba40d94977c6d2ca96442e738c7969",
+      "head_sha": "6b508f1501878003ce8cfc76c5db4dd96855d2ca",
       "formal_files": 10651,
       "files": [
         "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
@@ -112,7 +112,7 @@
       "repo": "leanprover-community/mathlib4",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "e47bb54395afdff63598e17ec9949c29f2c26a0d",
+      "head_sha": "4db97fd673f3ae9cf35fdb2f55872bfa1bbd5699",
       "formal_files": 9374,
       "files": [
         "index/repos/leanprover-community__mathlib4.jsonl.gz"
@@ -152,8 +152,8 @@
       "repo": "google-deepmind/formal-conjectures",
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
-      "head_sha": "e1528c85e79cbeb98f16943eeef9079c068c79e7",
-      "formal_files": 2227,
+      "head_sha": "28503fd490f4419ab2301b0503d9223ed764ef8a",
+      "formal_files": 2229,
       "files": [
         "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
       ]
@@ -212,7 +212,7 @@
       "repo": "TauCetiProject/TauCetiRoadmap",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "43f34122d370b94eb817b3252dfbdb490b06238f",
+      "head_sha": "63d17d17661adfbdf168a26f7390fdebb21539a9",
       "formal_files": 1059,
       "files": [
         "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
@@ -392,7 +392,7 @@
       "repo": "TauCetiProject/TauCetiRoadmapJobs",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "f5b09b215b51f6125ccef780f7adf97911804b53",
+      "head_sha": "4c6bd4a095abc9ab6be83831c1fe9b1a665ed051",
       "formal_files": 234,
       "files": [
         "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
@@ -602,7 +602,7 @@
       "repo": "Sanexxxx777/ProofForge",
       "tier": "ai-provers",
       "proof_assistant": "lean4",
-      "head_sha": "d25b797a8330716d8d08148269bd159fa290858f",
+      "head_sha": "4c07d6fa72660ac3370df509cbb7efd0386cc869",
       "formal_files": 2,
       "files": [
         "index/repos/Sanexxxx777__ProofForge.jsonl.gz"
@@ -772,7 +772,7 @@
       "repo": "ricfulop/mit-cba-gigalean-corpus",
       "tier": "mit-cba",
       "proof_assistant": "lean4",
-      "head_sha": "d6a141d3fd8149f643447080b94810d30cde2f43",
+      "head_sha": "a0f6a26c18b3cbc07fefbf36502b5e2ff59e3fae",
       "formal_files": 0,
       "files": [
         "index/repos/ricfulop__mit-cba-gigalean-corpus.jsonl.gz"
@@ -782,7 +782,7 @@
       "repo": "teorth/erdosproblems",
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
-      "head_sha": "3c68f89625581208d3f2b47d754403d5893ee74b",
+      "head_sha": "7d339eaf336c38d06859b3eb533efacc4b9e7cc3",
       "formal_files": 0,
       "files": [
         "index/repos/teorth__erdosproblems.jsonl.gz"
