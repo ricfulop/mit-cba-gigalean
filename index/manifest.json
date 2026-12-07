@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checked_at_utc": "2026-12-07T06:28:17Z",
-  "total_formal_files": 413672,
-  "lean4_total_files": 402825,
+  "checked_at_utc": "2026-12-07T12:17:41Z",
+  "total_formal_files": 414245,
+  "lean4_total_files": 403398,
   "total_papers": 26302,
   "papers_shard": "index/papers.jsonl.gz",
   "shards": [
@@ -21,8 +21,8 @@
       "repo": "TauCetiProject/TauCeti",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "92cc74725f291a753c2e245707612febb2cfbd17",
-      "formal_files": 61930,
+      "head_sha": "a5b57aa5bbe0c7fd2a030fab9563c5d2ff625011",
+      "formal_files": 62236,
       "files": [
         "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
         "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
@@ -92,8 +92,8 @@
       "repo": "cslib-community/cslib-frontier",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "907fa6f0fd4811742e11830230258b7bd085283b",
-      "formal_files": 18635,
+      "head_sha": "6e781785c019a807ba8625ba1199977d309508c0",
+      "formal_files": 18887,
       "files": [
         "index/repos/cslib-community__cslib-frontier.jsonl.gz"
       ]
@@ -112,8 +112,8 @@
       "repo": "leanprover-community/mathlib4",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "4db97fd673f3ae9cf35fdb2f55872bfa1bbd5699",
-      "formal_files": 9374,
+      "head_sha": "d22dddbed6cfdf9b98ed2218ee36f9a316362226",
+      "formal_files": 9375,
       "files": [
         "index/repos/leanprover-community__mathlib4.jsonl.gz"
       ]
@@ -152,8 +152,8 @@
       "repo": "google-deepmind/formal-conjectures",
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
-      "head_sha": "28503fd490f4419ab2301b0503d9223ed764ef8a",
-      "formal_files": 2229,
+      "head_sha": "599cfdfc8758de33186b134b3da34563305b7e9c",
+      "formal_files": 2230,
       "files": [
         "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
       ]
@@ -172,8 +172,8 @@
       "repo": "leanprover-community/physlib",
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
-      "head_sha": "1381c143267c0fbc541750aea316389c9ecb30bb",
-      "formal_files": 1746,
+      "head_sha": "d0fd66544a9d230412656f15c2f90395c37bba67",
+      "formal_files": 1752,
       "files": [
         "index/repos/leanprover-community__physlib.jsonl.gz"
       ]
@@ -212,8 +212,8 @@
       "repo": "TauCetiProject/TauCetiRoadmap",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "63d17d17661adfbdf168a26f7390fdebb21539a9",
-      "formal_files": 1059,
+      "head_sha": "aad422fad1249a656c9d0c132a7be9f95e39eb6c",
+      "formal_files": 1066,
       "files": [
         "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
       ]
@@ -322,7 +322,7 @@
       "repo": "leanprover/cslib",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+      "head_sha": "25276c4f91decbefca686493af028a1319b293a0",
       "formal_files": 380,
       "files": [
         "index/repos/leanprover__cslib.jsonl.gz"
@@ -392,7 +392,7 @@
       "repo": "TauCetiProject/TauCetiRoadmapJobs",
       "tier": "core-foundation",
       "proof_assistant": "lean4",
-      "head_sha": "4c6bd4a095abc9ab6be83831c1fe9b1a665ed051",
+      "head_sha": "89072e6dd77e24e3993cdfe89fdd5940d89abe59",
       "formal_files": 234,
       "files": [
         "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
@@ -532,7 +532,7 @@
       "repo": "metamath/set.mm",
       "tier": "cross-assistant",
       "proof_assistant": "metamath",
-      "head_sha": "db6f8940b8f5e9dca09cc6ab19769932713cd477",
+      "head_sha": "22572c1dcbf0cdafb706813109f3791d853c9309",
       "formal_files": 9,
       "files": [
         "index/repos/metamath__set.mm.jsonl.gz"
@@ -772,7 +772,7 @@
       "repo": "ricfulop/mit-cba-gigalean-corpus",
       "tier": "mit-cba",
       "proof_assistant": "lean4",
-      "head_sha": "a0f6a26c18b3cbc07fefbf36502b5e2ff59e3fae",
+      "head_sha": "cbe2a11f5e0e733a5431b96177e25bb344d314d3",
       "formal_files": 0,
       "files": [
         "index/repos/ricfulop__mit-cba-gigalean-corpus.jsonl.gz"
@@ -782,7 +782,7 @@
       "repo": "teorth/erdosproblems",
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
-      "head_sha": "7d339eaf336c38d06859b3eb533efacc4b9e7cc3",
+      "head_sha": "bfc2381fd7300aad307d8899f26c81c616edbec8",
       "formal_files": 0,
       "files": [
         "index/repos/teorth__erdosproblems.jsonl.gz"
