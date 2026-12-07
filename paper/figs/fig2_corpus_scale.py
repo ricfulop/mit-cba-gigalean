@@ -15,23 +15,37 @@ from orx_figstyle import MUTED, PALETTE, TEXT, figure_grid, panel_labels, save, 
 
 SHORT_DOMAIN_LABELS = {
     "formalized-papers-general": "Papers (General)",
-    "analysis": "Analysis & PDEs",
-    "number-theory": "Number Theory",
-    "combinatorics": "Combinatorics",
-    "probability-statistics": "Probability & Stats",
+    "tactics-meta-infrastructure": "Tactics & Meta",
     "algebra": "Algebra & Rings",
+    "algebraic-geometry": "Algebraic Geometry",
+    "number-theory": "Number Theory",
+    "open-conjectures": "Open Conjectures",
+    "combinatorics": "Combinatorics",
+    "analysis": "Analysis & PDEs",
+    "tensors-ml-gpu": "Tensors, ML & GPU",
+    "linear-representation": "Linear & Rep. Theory",
     "geometry-topology": "Geometry & Topology",
     "computer-science-verification": "CS & Verification",
-    "isabelle-afp": "Isabelle AFP",
+    "probability-statistics": "Probability & Stats",
+    "theoretical-physics-quantum-gravity": "Physics & Q. Gravity",
     "optimization-numerical": "Optimization & Num.",
-    "algebraic-geometry": "Algebraic Geometry",
-    "linear-representation": "Linear & Rep. Theory",
+    "category-theory": "Category Theory",
+    "measure-dynamics": "Measure & Dynamics",
+    "hardware-circuits-zk": "Hardware, HDL & ZK",
+    "information-game-theory": "Info & Game Theory",
+    "isabelle-afp": "Isabelle AFP",
+    "logic-foundations": "Logic & Foundations",
+    "quantum-computation-info": "Quantum Info & QEC",
+    "ai-provers-benchmarks": "AI Provers & Bench.",
+    "rocq-mathcomp": "Rocq MathComp",
+    "metamath-foundations": "Metamath",
 }
 
 
 def main() -> None:
     use_style()
     tax = json.loads((ROOT_DIR / "api" / "taxonomy.json").read_text(encoding="utf-8"))
+    summary = json.loads((ROOT_DIR / "api" / "summary.json").read_text(encoding="utf-8"))
     bench = json.loads((ROOT_DIR / "paper" / "benchmark_results.json").read_text(encoding="utf-8"))
 
     domains = tax["domains"]
@@ -87,8 +101,8 @@ def main() -> None:
         ("Shard index (.jsonl.gz)", st["index_gz_bytes"] / mib, PALETTE["blue"]),
         ("Full GigaLean repo", st["megarepo_disk_bytes"] / mib, PALETTE["blue"]),
         ("Local SQLite FTS5 DB", st["sqlite_fts5_bytes"] / mib, PALETTE["cyan"]),
-        ("Lean 4 upstream (73 repos)", st["upstream_lean4_bytes"] / mib, MUTED),
-        ("All 77 upstream repos", st["upstream_all_bytes"] / mib, MUTED),
+        (f"Lean 4 upstream ({summary['lean4_repositories']} repos)", st["upstream_lean4_bytes"] / mib, MUTED),
+        (f"All {summary['total_repositories']} upstream repos", st["upstream_all_bytes"] / mib, MUTED),
     ]
     labels_b = [it[0] for it in items_b][::-1]
     vals_b = [it[1] for it in items_b][::-1]
@@ -102,7 +116,7 @@ def main() -> None:
         ax_b.text(v * 1.25, yi, lbl, va="center", ha="left", fontsize=5.5)
 
     ax_b.set_xscale("log")
-    ax_b.set_xlim(1.0, max(vals_b) * 14.0)
+    ax_b.set_xlim(1.0, max(vals_b) * 18.0)
     ax_b.set_yticks(y_b, labels_b)
     ax_b.set_xlabel("Storage size (MiB, log scale)")
     ax_b.grid(axis="x")

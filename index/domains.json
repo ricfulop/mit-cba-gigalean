@@ -2828,11 +2828,11 @@
   },
   "combinatorics": {
     "label": "Combinatorics & Graph Theory",
-    "formal_files": 66056,
+    "formal_files": 66059,
     "repos": [
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 28969,
+        "count": 28972,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -8749,11 +8749,11 @@
   },
   "open-conjectures": {
     "label": "Open Mathematical Conjectures",
-    "formal_files": 94122,
+    "formal_files": 94137,
     "repos": [
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 87592,
+        "count": 87607,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -9890,7 +9890,7 @@
   },
   "tactics-meta-infrastructure": {
     "label": "Tactics, Meta-Programming & Core Infrastructure",
-    "formal_files": 259346,
+    "formal_files": 259347,
     "repos": [
       {
         "repo": "openai/math",
@@ -9916,7 +9916,7 @@
       },
       {
         "repo": "leanprover/lean4",
-        "count": 7927,
+        "count": 7928,
         "shards": [
           "index/repos/leanprover__lean4.jsonl.gz"
         ]

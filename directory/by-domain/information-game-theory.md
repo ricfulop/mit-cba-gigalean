@@ -12,7 +12,7 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 2,300 | 229,751 | `b74053fd` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,787 | 84,024 | `e40841e3` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 555 | 2,450 | `02b7c35b` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 508 | 19,375 | `5d400dab` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 508 | 19,375 | `733574b4` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 407 | 74,385 | `fda75961` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 315 | 42,257 | `74af66e0` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 302 | 37,162 | `6ef2753c` |
@@ -23,11 +23,11 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | [`leanprover-community/NNG4`](../by-repo/leanprover-community__NNG4.md) | 169 | 182 | `e32d568d` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 165 | 62,456 | `f98bd9c3` |
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | 134 | 9,582 | `4cdd81c5` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 69 | 119,566 | `7332a56d` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 69 | 119,584 | `2f976a63` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 46 | 174,793 | `7cbf7a0c` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 46 | 10,651 | `6b508f15` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 40 | 5,694 | `836e7da9` |
-| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | 39 | 8,524 | `533c87d2` |
+| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | 39 | 8,525 | `fd7b5c79` |
 | [`teorth/pfr`](../by-repo/teorth__pfr.md) | 35 | 74 | `33488bff` |
 
 ## Top Auto-Classified Subareas

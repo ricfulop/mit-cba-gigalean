@@ -1,13 +1,13 @@
 # Proof Assistant: `lean4`
 
-- **Repositories:** `267` | **Total Formal Files:** `1,576,491`
+- **Repositories:** `267` | **Total Formal Files:** `1,576,510`
 
 | Repository | Tier | Formal Files | Primary Domain |
 |---|---|---:|---|
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | `community-discovered` | 229,751 | `algebra` |
 | [`openai/math`](../by-repo/openai__math.md) | `formalized-papers` | 191,855 | `tactics-meta-infrastructure` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | `community-discovered` | 174,793 | `algebraic-geometry` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `conjectures-blueprints` | 119,566 | `open-conjectures` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `conjectures-blueprints` | 119,584 | `open-conjectures` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | `community-discovered` | 89,563 | `formalized-papers-general` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | `core-foundation` | 84,024 | `analysis` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | `community-discovered` | 74,385 | `formalized-papers-general` |
@@ -26,7 +26,7 @@
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | `community-discovered` | 9,582 | `tactics-meta-infrastructure` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | `systems-hardware-physics` | 9,449 | `tensors-ml-gpu` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | `core-foundation` | 9,375 | `algebra` |
-| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | `community-discovered` | 8,524 | `tactics-meta-infrastructure` |
+| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | `community-discovered` | 8,525 | `tactics-meta-infrastructure` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | `formalized-papers` | 6,480 | `formalized-papers-general` |
 | [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | `community-discovered` | 6,349 | `tensors-ml-gpu` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | `community-discovered` | 6,307 | `theoretical-physics-quantum-gravity` |

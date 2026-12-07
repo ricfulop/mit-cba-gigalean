@@ -24,9 +24,9 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 627 | 60,478 | `6e837e75` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 567 | 5,528 | `15f9d0d3` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 538 | 2,450 | `02b7c35b` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 429 | 119,566 | `7332a56d` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 429 | 119,584 | `2f976a63` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 315 | 10,150 | `33588d74` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 273 | 19,375 | `5d400dab` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 273 | 19,375 | `733574b4` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 201 | 6,307 | `971dc8be` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 135 | 5,694 | `836e7da9` |
 

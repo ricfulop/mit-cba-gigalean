@@ -26,7 +26,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 84 | 5,694 | `836e7da9` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 81 | 89,563 | `88fe48fb` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 56 | 2,450 | `02b7c35b` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 48 | 19,375 | `5d400dab` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 48 | 19,375 | `733574b4` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 48 | 5,271 | `2062b0e6` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 46 | 64,216 | `0fda2261` |
 

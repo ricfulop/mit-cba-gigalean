@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4,223` (out of `6,908` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LionSR__TNLean.jsonl.gz` (55.2 KB)
 - **Upstream Git Size:** `196.65 MB` | **Stars:** `50` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2026-12-07T20:04:20Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2026-12-07T20:45:02Z`
 - **Notes:** Tensor-network theory formalized in Lean 4.
 
 ## Agent Commands

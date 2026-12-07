@@ -2,7 +2,7 @@
 
 Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs, GitHub search, and accepted community submissions.
 
-- **Repositories:** `166` | **Total Formal Files:** `821,908`
+- **Repositories:** `166` | **Total Formal Files:** `821,909`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -14,7 +14,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | `lean4` | `community` | 60,478 | `number-theory` | `6e837e7535` |
 | [`anthropics/FlashProve`](../by-repo/anthropics__FlashProve.md) | `lean4` | `community` | 29,566 | `tactics-meta-infrastructure` | `9e2bdd8ff5` |
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | `lean4` | `community` | 9,582 | `tactics-meta-infrastructure` | `4cdd81c5ef` |
-| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | `lean4` | `community` | 8,524 | `tactics-meta-infrastructure` | `533c87d270` |
+| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | `lean4` | `community` | 8,525 | `tactics-meta-infrastructure` | `fd7b5c797f` |
 | [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | `lean4` | `community` | 6,349 | `tensors-ml-gpu` | `948dc9e985` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | `lean4` | `community` | 6,307 | `theoretical-physics-quantum-gravity` | `971dc8be8a` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | `lean4` | `community` | 5,528 | `number-theory` | `15f9d0d31f` |

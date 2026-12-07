@@ -9,7 +9,7 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 14,576 | 19,375 | `5d400dab` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 14,576 | 19,375 | `733574b4` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 2,272 | 3,510 | `5cb57613` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 1,664 | 6,307 | `971dc8be` |
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | 1,644 | 9,582 | `4cdd81c5` |

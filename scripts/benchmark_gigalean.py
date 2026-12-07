@@ -113,23 +113,30 @@ def main() -> None:
     args = parser.parse_args()
     root = args.root.resolve()
 
-    summary = read_json(root / "api" / "summary.json")
-    repos_doc = read_json(root / "api" / "repos.json")
-    taxonomy = read_json(root / "api" / "taxonomy.json")
-    repos = repos_doc.get("repositories", [])
+    prev_summary = read_json(root / "api" / "summary.json")
+    full_sync_sec = float(((prev_summary or {}).get("crawl_stats") or {}).get("duration_sec") or 0.0)
 
-    # 1. Measure SQLite FTS5 cold build & incremental sync latency
-    t0 = time.monotonic()
-    db_path = build_sqlite_fts(root, force=True)
-    fts_build_sec = round(time.monotonic() - t0, 3)
-
+    # 1. Measure incremental sync latency first, then read final on-disk snapshot and rebuild FTS5.
     t_inc0 = time.monotonic()
     subprocess.run([sys.executable, str(root / "scripts" / "sync.py"), "--root", str(root), "--skip-megatheorems"], check=True, capture_output=True)
     inc_sync_sec = round(time.monotonic() - t_inc0, 3)
 
-    # Verify shard determinism on a representative repo
+    summary = read_json(root / "api" / "summary.json")
+    repos_doc = read_json(root / "api" / "repos.json")
+    taxonomy = read_json(root / "api" / "taxonomy.json")
+    candidates_doc = read_json(root / "api" / "candidates.json") or {}
+    repos = repos_doc.get("repositories", [])
+
+    t0 = time.monotonic()
+    db_path = build_sqlite_fts(root, force=True)
+    fts_build_sec = round(time.monotonic() - t0, 3)
+
+    # Verify shard determinism on a representative repo and measure shard sizes.
     sample_shard = root / "index" / "repos" / "ricfulop__fuzzy-null-cone-gravity.jsonl.gz"
     shard_sha_before = hashlib.sha256(sample_shard.read_bytes()).hexdigest() if sample_shard.exists() else ""
+    shard_sizes = [p.stat().st_size for p in (root / "index" / "repos").glob("*.jsonl.gz")]
+    shard_count = len(shard_sizes)
+    max_shard_bytes = max(shard_sizes) if shard_sizes else 0
 
     # 2. Footprint breakdown (bytes)
     repo_on_disk_bytes = _dir_size_bytes(root, {".git", ".cache", "__pycache__", ".pytest_cache", "paper"})
@@ -256,6 +263,10 @@ def main() -> None:
                 "import_count": imps["import_count"],
                 "resolved_import_repos": sorted({i["resolved_repo"] for i in imps["imports"] if i["resolved_repo"]}),
                 "flagged_megatheorems_or_axioms": mega["flagged_count"],
+                "sorry_count": decls["sorry_count"],
+                "sorry_free": decls["sorry_free"],
+                "axiom_count": decls["axiom_count"],
+                "axiom_free": decls["axiom_free"],
                 "fetch_and_parse_ms": ms,
             }
         )
@@ -267,15 +278,21 @@ def main() -> None:
             "cross_assistant_total_files": summary["cross_assistant_total_files"],
             "grand_total_formal_files": summary["grand_total_formal_files"],
             "total_repositories": summary["total_repositories"],
+            "lean4_repositories": summary["lean4_repositories"],
+            "cross_assistant_repositories": summary["cross_assistant_repositories"],
             "total_formalized_papers": summary["total_formalized_papers"],
             "afp_entries": summary["afp_entries"],
             "mit_cba_lean_files": summary["mit_cba_lean_files"],
             "megatheorem_decl_files": summary["megatheorem_decl_files"],
             "megatheorem_corollary_files": summary["megatheorem_corollary_files"],
             "domain_count": taxonomy["domain_count"],
+            "trust_level_counts": summary.get("trust_level_counts", {}),
+            "tier_counts": summary.get("tier_counts", {}),
+            "candidate_count": int(candidates_doc.get("candidate_count", len(candidates_doc.get("candidates", [])))),
         },
         "timings": {
             "cold_sync_sec": summary["crawl_stats"]["duration_sec"],
+            "full_or_reclassify_sync_sec": full_sync_sec,
             "incremental_noop_sync_sec": inc_sync_sec,
             "fts5_build_sec": fts_build_sec,
             "sample_shard_sha256": shard_sha_before,
@@ -286,6 +303,8 @@ def main() -> None:
             "sqlite_fts5_bytes": fts_db_bytes,
             "upstream_lean4_bytes": upstream_lean4_bytes,
             "upstream_all_bytes": upstream_all_bytes,
+            "shard_count": shard_count,
+            "max_shard_bytes": max_shard_bytes,
             "lean4_index_compression_x": round(upstream_lean4_bytes / max(idx_gz_bytes, 1), 1),
             "all_index_compression_x": round(upstream_all_bytes / max(idx_gz_bytes, 1), 1),
         },

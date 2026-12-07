@@ -2,7 +2,7 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `259,346`
+- **Total Formal Files:** `259,347`
 - **Contributing Repositories:** `94`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
@@ -11,7 +11,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 |---|---:|---:|---|
 | [`openai/math`](../by-repo/openai__math.md) | 191,855 | 191,855 | `231fff3d` |
 | [`anthropics/FlashProve`](../by-repo/anthropics__FlashProve.md) | 29,563 | 29,566 | `9e2bdd8f` |
-| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | 7,927 | 8,524 | `533c87d2` |
+| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | 7,928 | 8,525 | `fd7b5c79` |
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | 7,685 | 9,582 | `4cdd81c5` |
 | [`physical-superintelligence/oqp-batch-2026`](../by-repo/physical-superintelligence__oqp-batch-2026.md) | 5,230 | 5,230 | `e5dd29ca` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 4,374 | 229,751 | `b74053fd` |
@@ -19,7 +19,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,728 | 9,375 | `6ab08a03` |
 | [`haimengzhao/quantum-oracle-sketching`](../by-repo/haimengzhao__quantum-oracle-sketching.md) | 1,319 | 1,319 | `f9989f0b` |
 | [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | 782 | 1,822 | `30b8a9bb` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 687 | 19,375 | `5d400dab` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 687 | 19,375 | `733574b4` |
 | [`MachinaIO/mxx`](../by-repo/MachinaIO__mxx.md) | 601 | 607 | `1ddf8d93` |
 | [`dalek-cryptography/curve25519-dalek`](../by-repo/dalek-cryptography__curve25519-dalek.md) | 560 | 560 | `015e476f` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 442 | 62,456 | `f98bd9c3` |
@@ -34,7 +34,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | Subarea / Package | Files |
 |---|---:|
 | `lean` | 226,280 |
-| `tests` | 5,094 |
+| `tests` | 5,095 |
 | `Certificates` | 4,374 |
 | `oqp02-three-copy-werner` | 3,619 |
 | `Computational` | 2,492 |

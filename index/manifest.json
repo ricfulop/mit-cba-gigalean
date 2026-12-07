@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "checked_at_utc": "2026-12-07T20:30:16Z",
-  "total_formal_files": 1587338,
-  "lean4_total_files": 1576491,
+  "checked_at_utc": "2026-12-07T20:47:29Z",
+  "total_formal_files": 1587357,
+  "lean4_total_files": 1576510,
   "total_papers": 26295,
   "papers_shard": "index/papers.jsonl.gz",
   "shards": [
@@ -70,8 +70,8 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "7332a56d8dc881f1708481bf13626f9ceb3eaec5",
-      "formal_files": 119566,
+      "head_sha": "2f976a63fc65eea085219bd44e02455f35771536",
+      "formal_files": 119584,
       "files": [
         "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
         "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -262,7 +262,7 @@
       "trust_level": "verified_core",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "5d400dabc2ec1f26bb5a8ba04f989480ef9bc6de",
+      "head_sha": "733574b4f4d272487c36d9325123be0a04c67573",
       "formal_files": 19375,
       "files": [
         "index/repos/cslib-community__cslib-frontier.jsonl.gz"
@@ -334,8 +334,8 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "533c87d270e34c5697ee71305d66dcbd863ea8dc",
-      "formal_files": 8524,
+      "head_sha": "fd7b5c797fce041d7709a5ad3a4768c56601b693",
+      "formal_files": 8525,
       "files": [
         "index/repos/leanprover__lean4.jsonl.gz"
       ]
@@ -766,7 +766,7 @@
       "trust_level": "verified_core",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "a0b608ef7851715223da906d92d8a3699e64fe46",
+      "head_sha": "488efcefbfb2adc06663e8b347bcc24123ed67c3",
       "formal_files": 1078,
       "files": [
         "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
@@ -1366,7 +1366,7 @@
       "trust_level": "verified_core",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "5e3cff5e63b77fc4ad812442867674293f21c480",
+      "head_sha": "eac3fa92bb05465b3367441b8e91e8472bf0086a",
       "formal_files": 238,
       "files": [
         "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"

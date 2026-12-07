@@ -1,6 +1,6 @@
 # MIT CBA GigaLean Directory
 
-Untruncated, auto-classified directory of **1,587,338** formal files (**1,576,491** `.lean`) as of `2026-12-07T20:30:16Z`.
+Untruncated, auto-classified directory of **1,587,357** formal files (**1,576,510** `.lean`) as of `2026-12-07T20:47:29Z`.
 
 ## Browse Views
 - **By Domain:** `directory/by-domain/<domain-slug>.md`
@@ -12,12 +12,12 @@ Untruncated, auto-classified directory of **1,587,338** formal files (**1,576,49
 | Domain | Files | Repos |
 |---|---:|---:|
 | [Formalized Research Papers (General / Multi-Domain)](by-domain/formalized-papers-general.md) | 321,908 | 147 |
-| [Tactics, Meta-Programming & Core Infrastructure](by-domain/tactics-meta-infrastructure.md) | 259,346 | 94 |
+| [Tactics, Meta-Programming & Core Infrastructure](by-domain/tactics-meta-infrastructure.md) | 259,347 | 94 |
 | [Algebra, Rings, Groups & Fields](by-domain/algebra.md) | 245,611 | 121 |
 | [Algebraic Geometry & Commutative Algebra](by-domain/algebraic-geometry.md) | 143,989 | 54 |
 | [Number Theory](by-domain/number-theory.md) | 120,167 | 107 |
-| [Open Mathematical Conjectures](by-domain/open-conjectures.md) | 94,122 | 5 |
-| [Combinatorics & Graph Theory](by-domain/combinatorics.md) | 66,056 | 85 |
+| [Open Mathematical Conjectures](by-domain/open-conjectures.md) | 94,137 | 5 |
+| [Combinatorics & Graph Theory](by-domain/combinatorics.md) | 66,059 | 85 |
 | [Analysis & PDEs](by-domain/analysis.md) | 56,361 | 75 |
 | [Tensors, GPU Kernels & Verified ML](by-domain/tensors-ml-gpu.md) | 53,520 | 83 |
 | [Linear Algebra & Representation Theory](by-domain/linear-representation.md) | 41,268 | 90 |

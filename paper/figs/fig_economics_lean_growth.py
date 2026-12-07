@@ -44,9 +44,11 @@ def main() -> None:
     mathlib_files = int(repos["leanprover-community/mathlib4"]["formal_files"])
     tauceti_files = int(repos["TauCetiProject/TauCeti"]["formal_files"])
     paperlib_files = int(repos["google-deepmind/formal-papers"]["formal_files"])
+    lefttosolve_files = int(repos["lefttosolve2/open-math-agents"]["formal_files"])
+    openai_math_files = int(repos["openai/math"]["formal_files"])
+    axiom_cfsg_files = int(repos["AxiomMath/CFSG"]["formal_files"])
     gigalean_lean4 = int(summary["lean4_total_files"])
-    gigalean_delta = int(summary["deltas_since_previous"]["lean4_files_delta"])
-    lefttosolve_proofs = 45392  # Live count observed 2026-12-06 on https://lefttosolve.com (+7,492 in 24h)
+    lean4_repos = int(summary["lean4_repositories"])
 
     fig, (ax_a, ax_b) = figure_grid(1, 2, width=TEXT, ratio=0.45)
     panel_labels([ax_a, ax_b])
@@ -110,13 +112,15 @@ def main() -> None:
     ax_a.grid(axis="y", visible=False)
     ax_a.tick_params(axis="y", length=0)
 
-    # Panel (b): Lean 4 corpus & live agent proof volume (Dec 2026)
+    # Panel (b): Lean 4 corpus & frontier repository scale (Dec 2026)
     rows_b = [
         ("mathlib4", mathlib_files, "#8C8C8C", f"{mathlib_files:,}"),
-        ("Left to Solve", lefttosolve_proofs, PALETTE["cyan"], f"{lefttosolve_proofs:,}"),
         ("TauCeti", tauceti_files, PALETTE["blue"], f"{tauceti_files:,}"),
         ("DeepMind PaperLib", paperlib_files, PALETTE["blue"], f"{paperlib_files:,}"),
-        ("CBA GigaLean", gigalean_lean4, PALETTE["green"], f"{gigalean_lean4:,}\n(+{gigalean_delta:,}/103m)"),
+        ("Left to Solve", lefttosolve_files, PALETTE["cyan"], f"{lefttosolve_files:,}"),
+        ("OpenAI Math", openai_math_files, PALETTE["blue"], f"{openai_math_files:,}"),
+        ("AxiomMath CFSG", axiom_cfsg_files, PALETTE["blue"], f"{axiom_cfsg_files:,}"),
+        ("CBA GigaLean", gigalean_lean4, PALETTE["green"], f"{gigalean_lean4:,}\n({lean4_repos} repos)"),
     ]
     y_b = np.arange(len(rows_b))
     labels_b = [r[0] for r in rows_b]
@@ -132,14 +136,14 @@ def main() -> None:
             tag,
             va="center",
             ha="left",
-            fontsize=5.5,
+            fontsize=5.4,
             fontweight=weight,
             color="#222222",
             parse_math=False,
         )
 
     ax_b.set_xscale("log")
-    ax_b.set_xlim(x_min_b, 2.5e7)
+    ax_b.set_xlim(x_min_b, 8.0e7)
     ax_b.set_ylim(-0.6, len(rows_b) - 0.3)
     ax_b.set_yticks(y_b, labels_b)
     ax_b.set_xticks([1e4, 1e5, 1e6])

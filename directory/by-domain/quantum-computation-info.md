@@ -25,7 +25,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 50 | 30,950 | `1e0b6083` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 39 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-quantum-computation`](../by-repo/google-deepmind__formal-quantum-computation.md) | 37 | 67 | `489edc70` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 20 | 119,566 | `7332a56d` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 20 | 119,584 | `2f976a63` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 16 | 6,480 | `6bb031d7` |
 | [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | 15 | 335 | `7768136b` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 12 | 5,694 | `836e7da9` |
@@ -56,15 +56,15 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 
 ## Sample Indexed Modules
 
-- [`cslib-community/cslib-frontier` `CslibFrontierTests/PauliBraidingAnticommutation.lean`](https://github.com/cslib-community/cslib-frontier/blob/5d400dabc2ec1f26bb5a8ba04f989480ef9bc6de/CslibFrontierTests/PauliBraidingAnticommutation.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontierTests/PauliBraidingCompleteness.lean`](https://github.com/cslib-community/cslib-frontier/blob/5d400dabc2ec1f26bb5a8ba04f989480ef9bc6de/CslibFrontierTests/PauliBraidingCompleteness.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontierTests/PauliBraidingGame.lean`](https://github.com/cslib-community/cslib-frontier/blob/5d400dabc2ec1f26bb5a8ba04f989480ef9bc6de/CslibFrontierTests/PauliBraidingGame.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontierTests/PauliCompression.lean`](https://github.com/cslib-community/cslib-frontier/blob/5d400dabc2ec1f26bb5a8ba04f989480ef9bc6de/CslibFrontierTests/PauliCompression.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontierTests/PauliFamily.lean`](https://github.com/cslib-community/cslib-frontier/blob/5d400dabc2ec1f26bb5a8ba04f989480ef9bc6de/CslibFrontierTests/PauliFamily.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontierTests/PauliStoneVonNeumann.lean`](https://github.com/cslib-community/cslib-frontier/blob/5d400dabc2ec1f26bb5a8ba04f989480ef9bc6de/CslibFrontierTests/PauliStoneVonNeumann.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontierTests/QubitMeasurementFixture.lean`](https://github.com/cslib-community/cslib-frontier/blob/5d400dabc2ec1f26bb5a8ba04f989480ef9bc6de/CslibFrontierTests/QubitMeasurementFixture.lean)
-- [`TauCetiProject/TauCetiRoadmap` `TauCetiRoadmap/K3BlochGroups/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/a0b608ef7851715223da906d92d8a3699e64fe46/TauCetiRoadmap/K3BlochGroups/Suggested.lean)
-- [`TauCetiProject/TauCetiRoadmapJobs` `packages/K3BlochGroups/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/K3BlochGroups/Suggested.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontierTests/PauliBraidingAnticommutation.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontierTests/PauliBraidingAnticommutation.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontierTests/PauliBraidingCompleteness.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontierTests/PauliBraidingCompleteness.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontierTests/PauliBraidingGame.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontierTests/PauliBraidingGame.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontierTests/PauliCompression.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontierTests/PauliCompression.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontierTests/PauliFamily.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontierTests/PauliFamily.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontierTests/PauliStoneVonNeumann.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontierTests/PauliStoneVonNeumann.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontierTests/QubitMeasurementFixture.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontierTests/QubitMeasurementFixture.lean)
+- [`TauCetiProject/TauCetiRoadmap` `TauCetiRoadmap/K3BlochGroups/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/488efcefbfb2adc06663e8b347bcc24123ed67c3/TauCetiRoadmap/K3BlochGroups/Suggested.lean)
+- [`TauCetiProject/TauCetiRoadmapJobs` `packages/K3BlochGroups/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/eac3fa92bb05465b3367441b8e91e8472bf0086a/packages/K3BlochGroups/Suggested.lean)
 - [`google-deepmind/formal-papers-2026` `arxiv/2601.11040/Papers/arxiv_2601_11040/PauliBasis.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/74af66e0efa81b88015ad1a417c9749fe05e2636/arxiv/2601.11040/Papers/arxiv_2601_11040/PauliBasis.lean)
 - [`google-deepmind/formal-papers-2026` `arxiv/2601.17930/Papers/arxiv_2601_17930/GroverRudolph.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/74af66e0efa81b88015ad1a417c9749fe05e2636/arxiv/2601.17930/Papers/arxiv_2601_17930/GroverRudolph.lean)
 - [`google-deepmind/formal-papers-2026` `arxiv/2601.21801/Papers/arxiv_2601_21801/TwoQubitExample.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/74af66e0efa81b88015ad1a417c9749fe05e2636/arxiv/2601.21801/Papers/arxiv_2601_21801/TwoQubitExample.lean)

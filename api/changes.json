@@ -1,66 +1,48 @@
 {
   "is_baseline": false,
-  "checked_at_utc": "2026-12-07T20:30:16Z",
-  "lean4_files_delta": 144549,
-  "grand_total_delta": 144549,
-  "repos_delta": 17,
+  "checked_at_utc": "2026-12-07T20:47:29Z",
+  "lean4_files_delta": 19,
+  "grand_total_delta": 19,
+  "repos_delta": 0,
   "papers_delta": 0,
   "megatheorem_decl_delta": 0,
   "megatheorem_corollary_delta": 0,
-  "added_repos": [
-    "Clap-lang/clap-lean",
-    "LFDT-Nightstream/SuperNeo-deprecated",
-    "LionSR/QICLean",
-    "Pauli-Group/Hegemon",
-    "QudeLeap/Lean-QuantumAlg",
-    "ShirleyLIYuxin/Lean4PHYS",
-    "VerifiedQC/Lean-QEC",
-    "andrejbauer/formalized-mathematics-in-lean",
-    "blueshift-gg/xark",
-    "duckki/quantum-computing-lean",
-    "emberian/dregg",
-    "haimengzhao/quantum-oracle-sketching",
-    "inQWIRE/LeanQuantum",
-    "libdither/disp",
-    "physical-superintelligence/oqp-batch-2026",
-    "rhovision-org/quantum-logical-framework",
-    "satnam6502/bird-meertens"
-  ],
+  "added_repos": [],
   "updated_repos": [
     {
-      "repo": "TauCetiProject/TauCetiRoadmapJobs",
-      "prev_sha": "2f162303b9",
-      "curr_sha": "5e3cff5e63",
+      "repo": "TauCetiProject/TauCetiRoadmap",
+      "prev_sha": "a0b608ef78",
+      "curr_sha": "488efcefbf",
       "file_delta": 0,
-      "pushed_at": "2026-12-07T20:25:13Z"
+      "pushed_at": "2026-12-07T20:45:25Z"
+    },
+    {
+      "repo": "TauCetiProject/TauCetiRoadmapJobs",
+      "prev_sha": "5e3cff5e63",
+      "curr_sha": "eac3fa92bb",
+      "file_delta": 0,
+      "pushed_at": "2026-12-07T20:43:48Z"
     },
     {
       "repo": "cslib-community/cslib-frontier",
-      "prev_sha": "9b7b98b6cf",
-      "curr_sha": "5d400dabc2",
-      "file_delta": 7,
-      "pushed_at": "2026-12-07T20:28:18Z"
+      "prev_sha": "5d400dabc2",
+      "curr_sha": "733574b4f4",
+      "file_delta": 0,
+      "pushed_at": "2026-12-07T20:45:18Z"
     },
     {
-      "repo": "leanprover-community/riemann-hypothesis",
-      "prev_sha": "e2142b903f",
-      "curr_sha": "138ca6bd9c",
-      "file_delta": 0,
-      "pushed_at": "2026-12-07T20:23:45Z"
+      "repo": "leanprover/lean4",
+      "prev_sha": "533c87d270",
+      "curr_sha": "fd7b5c797f",
+      "file_delta": 1,
+      "pushed_at": "2026-12-07T20:38:43Z"
     },
     {
       "repo": "lefttosolve2/open-math-agents",
-      "prev_sha": "",
-      "curr_sha": "7332a56d8d",
-      "file_delta": 119566,
-      "pushed_at": "2026-12-07T20:27:52Z"
-    },
-    {
-      "repo": "strata-org/Strata",
-      "prev_sha": "0ac132f101",
-      "curr_sha": "df86a8bd46",
-      "file_delta": 2,
-      "pushed_at": "2026-12-07T20:22:19Z"
+      "prev_sha": "7332a56d8d",
+      "curr_sha": "2f976a63fc",
+      "file_delta": 18,
+      "pushed_at": "2026-12-07T20:43:49Z"
     }
   ],
   "has_material_change": true
