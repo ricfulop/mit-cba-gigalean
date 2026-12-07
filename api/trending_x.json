@@ -1,0 +1,87 @@
+{
+  "source": "curated_x_streams",
+  "updated_at_utc": "2026-12-06T23:35:00Z",
+  "note": "Set X_BEARER_TOKEN and run scripts/sync_trending_x.py to populate live X API v2 posts automatically on every sync.",
+  "items": [
+    {
+      "id": "x-lean4-proofs",
+      "author": "Lean Prover",
+      "handle": "@leanprover",
+      "tag": "Lean 4",
+      "time": "Live",
+      "summary": "Core Lean 4 releases, kernel updates, tactic improvements, and formal verification news from the Lean FRO.",
+      "x_url": "https://x.com/leanprover",
+      "gigalean_query": "Mathlib"
+    },
+    {
+      "id": "x-mathlib4-lemmas",
+      "author": "Mathlib4 & Lemmas",
+      "handle": "#Lean4 · #mathlib4",
+      "tag": "Lemmas",
+      "time": "Live",
+      "summary": "Latest community-verified lemmas, tactic golfing, and newly upstreamed theorems across mathlib4.",
+      "x_url": "https://x.com/search?q=(%22mathlib4%22%20OR%20%22Lean%204%22)%20(lemma%20OR%20theorem)&f=live",
+      "gigalean_query": "Noetherian"
+    },
+    {
+      "id": "x-formal-papers",
+      "author": "Google DeepMind",
+      "handle": "@GoogleDeepMind",
+      "tag": "Formal Papers",
+      "time": "Live",
+      "summary": "Machine-checked paper formalizations across PaperLib and formal-papers-* archives (25,000+ papers indexed).",
+      "x_url": "https://x.com/search?q=(%22formal-papers%22%20OR%20PaperLib%20OR%20megatheorem)%20Lean&f=live",
+      "gigalean_query": "PaperLib"
+    },
+    {
+      "id": "x-tauceti",
+      "author": "TauCeti & Downstream Libs",
+      "handle": "TauCeti · Lean 4",
+      "tag": "AI Proofs",
+      "time": "Live",
+      "summary": "AI-authored and AI-reviewed Lean 4 modules downstream of Mathlib bridging frontier research proofs.",
+      "x_url": "https://x.com/search?q=TauCeti%20Lean%204&f=live",
+      "gigalean_query": "TauCeti"
+    },
+    {
+      "id": "x-lefttosolve",
+      "author": "Left to Solve Agents",
+      "handle": "lefttosolve.com",
+      "tag": "Open Problems",
+      "time": "Live",
+      "summary": "Autonomous proving agents closing open mathematical problems and emitting kernel-checked Lean 4 proofs.",
+      "x_url": "https://x.com/search?q=(%22lefttosolve%22%20OR%20%22Left%20to%20Solve%22)%20Lean&f=live",
+      "gigalean_query": "Erdos"
+    },
+    {
+      "id": "x-alphaxiv-orx",
+      "author": "alphaXiv & OpenResearch",
+      "handle": "@askalphaxiv",
+      "tag": "Agents",
+      "time": "Live",
+      "summary": "Local-first research agent harnesses, MCP literature workflows, and formalization experiments.",
+      "x_url": "https://x.com/askalphaxiv",
+      "gigalean_query": "2601"
+    },
+    {
+      "id": "x-harmonic",
+      "author": "Harmonic Aristotle",
+      "handle": "@HarmonicInc",
+      "tag": "Provers",
+      "time": "Live",
+      "summary": "Mathematical Superintelligence & automated Lean 4 theorem proving discussions on X.",
+      "x_url": "https://x.com/search?q=(%22Lean%204%22%20OR%20Aristotle)%20%22formal%20proof%22&f=live",
+      "gigalean_query": "Riemann"
+    },
+    {
+      "id": "x-physlib-qg",
+      "author": "Formal Physics & PhysLib",
+      "handle": "PhysLib · MIT CBA",
+      "tag": "Physics",
+      "time": "Live",
+      "summary": "Lean 4 formalizations in theoretical physics, quantum gravity, spectral bounds, and PDEs.",
+      "x_url": "https://x.com/search?q=(Physlib%20OR%20%22Navier-Stokes%22%20OR%20%22quantum%20gravity%22)%20Lean&f=live",
+      "gigalean_query": "graviton"
+    }
+  ]
+}

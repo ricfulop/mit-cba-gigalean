@@ -354,12 +354,13 @@
     const upLeanKb = s.upstream_size_kb_lean4 || 5262700;
     const compX = Math.round((upLeanKb * 1024) / Math.max(1, idxBytes));
 
-    document.getElementById("hero-title").textContent = `Follow ${fmt(lean4)}+ verified Lean 4 proofs`;
+    document.getElementById("hero-title").textContent = `Agent native access to all +${fmt(lean4)} verified Lean 4 proofs on the web`;
     document.getElementById("hero-sub").textContent =
-      `MIT CBA GigaLean Directory · ${reposN} proof repositories · ${fmt(papers)}+ formalized papers · ${(idxBytes / 1e6).toFixed(2)} MB compressed index`;
+      `MIT CBA GigaLean Directory · ${reposN} proof repositories · ${fmt(papers)}+ formalized papers`;
 
-    document.getElementById("badge-papers").textContent = `${Math.round(papers / 1000)}k`;
-    document.getElementById("badge-files").textContent = `${Math.round(lean4 / 1000)}k`;
+    const fmtShort = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(2).replace(/\.00$/, "")}M` : `${Math.round(n / 1000)}k`);
+    document.getElementById("badge-papers").textContent = fmtShort(papers);
+    document.getElementById("badge-files").textContent = fmtShort(lean4);
     document.getElementById("badge-repos").textContent = String(reposN);
 
     document.getElementById("kpi-lean4").textContent = fmt(lean4);
@@ -367,42 +368,21 @@
     document.getElementById("kpi-comp").textContent = `${compX}×`;
     document.getElementById("live-sync-tag").textContent = `Synced ${s.checked_at_utc || "live"}`;
 
-    const deltas = s.deltas_since_previous || {};
-    const deltaLean = deltas.lean4_files_delta ?? 8455;
-    const deltaPapers = deltas.papers_delta ?? 783;
-    document.getElementById("pulse-delta").textContent = `+${fmt(deltaLean)} Lean 4 files`;
-    document.getElementById("pulse-sub").textContent = `+${fmt(deltaPapers)} papers · ${(s.truncated_repositories || []).length} truncations`;
-    document.getElementById("pulse-mega").textContent = `${fmt(s.megatheorem_decl_files || 588)} @[megatheorem] files`;
+    const pulseDeltaEl = document.getElementById("pulse-delta");
+    if (pulseDeltaEl) {
+      const deltas = s.deltas_since_previous || {};
+      pulseDeltaEl.textContent = `+${fmt(deltas.lean4_files_delta ?? 0)} Lean 4 files`;
+      document.getElementById("pulse-sub").textContent = `+${fmt(deltas.papers_delta ?? 0)} papers · ${(s.truncated_repositories || []).length} truncations`;
+      document.getElementById("pulse-mega").textContent = `${fmt(s.megatheorem_decl_files || 588)} @[megatheorem] files`;
+    }
 
-    // Populate domains table & selectors
+    // Populate domain selectors
     const doms = state.taxonomy.domains || [];
-    const grand = Math.max(1, s.grand_total_formal_files || 1);
-    const maxDom = Math.max(1, ...doms.map((d) => d.formal_files || 0));
-    document.getElementById("domain-status").textContent =
-      `${doms.length} canonical domains covering ${fmt(grand)} formal proof files across ${reposN} repositories.`;
-
-    document.getElementById("domains-body").innerHTML = doms
-      .map((d) => {
-        const pct = ((100 * d.formal_files) / grand).toFixed(2);
-        const barW = ((100 * d.formal_files) / maxDom).toFixed(1);
-        return `<tr>
-          <td>
-            <a href="#papers" data-domain-jump="${esc(d.slug)}" style="font-weight:600;color:var(--taste-ink);">${esc(d.label)}</a>
-            <div style="margin-top:3px;"><span class="tag mono">${esc(d.slug)}</span></div>
-          </td>
-          <td class="num"><strong>${fmt(d.formal_files)}</strong></td>
-          <td class="num">${pct}%</td>
-          <td class="num">${d.repo_count}</td>
-          <td><div class="bar-track"><div class="bar-fill" style="width:${barW}%"></div></div></td>
-        </tr>`;
-      })
-      .join("");
-
     const domainOpts = doms.map((d) => `<option value="${esc(d.slug)}">${esc(d.label)} (${fmt(d.formal_files)})</option>`).join("");
     document.getElementById("paper-domain").innerHTML = `<option value="">All ${doms.length} domains</option>` + domainOpts;
     document.getElementById("sub-domain").innerHTML = domainOpts;
 
-    // Populate repo filters & shard selector (put MIT CBA first, then largest)
+    // Populate repo filters & shard selector ranked strictly by proof file count
     const tiers = [...new Set(state.repos.map((r) => r.tier))];
     const assts = [...new Set(state.repos.map((r) => r.proof_assistant))];
     document.getElementById("repo-tier").innerHTML =
@@ -410,25 +390,15 @@
     document.getElementById("repo-asst").innerHTML =
       `<option value="">All assistants</option>` + assts.map((a) => `<option value="${esc(a)}">${esc(a)}</option>`).join("");
 
-    const sortedForShards = [...state.repos].sort((a, b) => {
-      if (a.tier === "mit-cba" && b.tier !== "mit-cba") return -1;
-      if (b.tier === "mit-cba" && a.tier !== "mit-cba") return 1;
-      return (b.formal_files || 0) - (a.formal_files || 0);
-    });
-    document.getElementById("mod-repo").innerHTML = sortedForShards
+    const sortedByProofs = [...state.repos].sort(
+      (a, b) => (b.formal_files || 0) - (a.formal_files || 0) || a.full_name.localeCompare(b.full_name)
+    );
+    document.getElementById("mod-repo").innerHTML = sortedByProofs
       .map((r) => `<option value="${esc(r.full_name)}">${esc(r.full_name)} (${fmt(r.formal_files)} files)</option>`)
       .join("");
 
-    // Right rail top repos
-    const railRepos = [
-      "ricfulop/fuzzy-null-cone-gravity",
-      "google-deepmind/formal-papers",
-      "TauCetiProject/TauCeti",
-      "leanprover-community/mathlib4",
-      "leanprover-community/physlib",
-    ]
-      .map((n) => state.reposByName.get(n))
-      .filter(Boolean);
+    // Right rail top repos ranked strictly by number of formal proof files
+    const railRepos = sortedByProofs.slice(0, 6);
 
     document.getElementById("rail-top-repos").innerHTML = railRepos
       .map(
@@ -513,44 +483,67 @@
       return;
     }
 
-    // Default curated feed filtered by tier
-    const items = CURATED_HIGHLIGHTS.filter((item) => !tier || item.tier === tier);
-    statusEl.textContent = `Showing ${items.length} highlighted proof collections${tier ? ` in tier "${tier}"` : ""} · synced every 6 hours`;
-    feedEl.innerHTML = items
-      .map((item) => {
-        const meta = state.reposByName.get(item.repo) || {};
-        const sha = (meta.head_sha || "").slice(0, 8) || "pinned";
-        const filesCount = meta.formal_files ? `${fmt(meta.formal_files)} files` : "Lean 4";
-        const saved = isSaved(item.id);
-        const sliceBtn = item.samplePath
-          ? `<button class="act-pill" type="button" data-slice-repo="${esc(item.repo)}" data-slice-path="${esc(item.samplePath)}">Slice Decls</button>`
-          : "";
+    // Default Explore feed: 22 auto-classified formal proof domains with direct links to content
+    const allDomains = state.taxonomy.domains || [];
+    const tierRepos = tier ? state.repos.filter((r) => r.tier === tier) : state.repos;
+    const tierCountsByDomain = new Map();
+    if (tier) {
+      for (const r of tierRepos) {
+        const dc = r.domain_counts || {};
+        for (const [slug, cnt] of Object.entries(dc)) {
+          if (cnt > 0) tierCountsByDomain.set(slug, (tierCountsByDomain.get(slug) || 0) + cnt);
+        }
+      }
+    }
+
+    const domains = allDomains
+      .map((d) => ({
+        ...d,
+        active_files: tier ? tierCountsByDomain.get(d.slug) || 0 : d.formal_files || 0,
+      }))
+      .filter((d) => d.active_files > 0)
+      .sort((a, b) => b.active_files - a.active_files);
+
+    const grand = Math.max(1, domains.reduce((acc, d) => acc + d.active_files, 0));
+    const maxCount = Math.max(1, ...domains.map((d) => d.active_files));
+
+    statusEl.textContent = `Explore ${domains.length} formal proof domains${tier ? ` in "${tier}"` : ""} · ${fmt(grand)} indexed modules`;
+    feedEl.innerHTML = `<div class="domain-grid">${domains
+      .map((d) => {
+        const pct = ((100 * d.active_files) / grand).toFixed(1);
+        const barW = Math.max(3, (100 * d.active_files) / maxCount).toFixed(1);
+        const topRepo = (d.top_repos || [])[0]?.repo || "";
+        const sample = (d.sample_modules || []).find((m) => m.repo && m.path);
+        const dirUrl = `${FORGEJO_REPO}/src/branch/main/directory/by-domain/${encodeURIComponent(d.slug)}.md`;
         return `
-        <article class="feed-card">
-          <h3 class="card-title"><a href="${esc(meta.html_url || `https://github.com/${item.repo}`)}" target="_blank" rel="noopener">${esc(item.title)}</a></h3>
-          <div class="card-meta">
-            <span class="tag crimson">${esc(item.assistant.toUpperCase())}</span>
-            <span class="tag">${esc(item.domain)}</span>
-            <span class="tag mono">${esc(item.repo)}@${esc(sha)}</span>
-            <span>${esc(filesCount)}</span>
-          </div>
-          <p class="card-desc">${esc(item.desc)}</p>
-          <pre class="code-preview">${highlightLean(item.snippet)}</pre>
-          <div class="card-footer">
-            <div class="footer-left">
-              ${sliceBtn}
-              <button class="act-pill" type="button" data-open-shard="${esc(item.repo)}">Browse Shard</button>
-              <button class="act-pill ${saved ? "saved" : ""}" type="button" data-save-card="${esc(item.id)}">${saved ? "★ Saved" : "☆ Save"}</button>
-              <button class="act-pill" type="button" data-copy-clm="${esc(item.repo)}@${esc(meta.head_sha || sha)}">Copy SHA Ref</button>
+        <article class="domain-card">
+          <div>
+            <div class="domain-card-head">
+              <h3 class="domain-card-title">
+                <a href="#papers" data-domain-jump="${esc(d.slug)}">${esc(d.label)}</a>
+              </h3>
+              <span class="domain-count">${fmt(d.active_files)}</span>
             </div>
-            <div class="footer-right">
-              <a class="act-pill" href="https://loogle.lean-lang.org/?q=${encodeURIComponent(item.domain.split("-")[0])}" target="_blank" rel="noopener">Loogle</a>
-              <a class="act-pill" href="${esc(meta.html_url || `https://github.com/${item.repo}`)}" target="_blank" rel="noopener">GitHub ↗</a>
+            <div class="bar-track" style="margin:8px 0 8px;"><div class="bar-fill" style="width:${barW}%"></div></div>
+            <p class="domain-card-desc">${esc(d.description || "")}</p>
+          </div>
+          <div>
+            <div class="domain-meta-row" style="margin-bottom:8px;">
+              <span>${pct}% of corpus</span>
+              <span>·</span>
+              <span>${d.repo_count || 0} repos</span>
+              ${topRepo ? `<span>·</span><span class="tag mono" style="padding:1px 7px;">${esc(topRepo.split("/")[1])}</span>` : ""}
+            </div>
+            <div class="domain-card-actions">
+              <button class="act-pill" type="button" data-domain-jump="${esc(d.slug)}">Papers</button>
+              ${topRepo ? `<button class="act-pill" type="button" data-open-shard="${esc(topRepo)}" data-shard-q="${esc(d.slug)}">Shards</button>` : ""}
+              ${sample ? `<button class="act-pill" type="button" data-slice-repo="${esc(sample.repo)}" data-slice-path="${esc(sample.path)}">Sample Decl</button>` : ""}
+              <a class="act-pill" href="${esc(dirUrl)}" target="_blank" rel="noopener">Index ↗</a>
             </div>
           </div>
         </article>`;
       })
-      .join("");
+      .join("")}</div>`;
   }
 
   function renderFtsHitCard(h) {
@@ -719,15 +712,17 @@
     const q = (document.getElementById("repo-q").value || "").trim().toLowerCase();
     const t = document.getElementById("repo-tier").value;
     const a = document.getElementById("repo-asst").value;
-    const list = state.repos.filter(
-      (r) =>
-        (!t || r.tier === t) &&
-        (!a || r.proof_assistant === a) &&
-        (!q ||
-          r.full_name.toLowerCase().includes(q) ||
-          (r.primary_domain || "").toLowerCase().includes(q) ||
-          (r.notes || "").toLowerCase().includes(q))
-    );
+    const list = state.repos
+      .filter(
+        (r) =>
+          (!t || r.tier === t) &&
+          (!a || r.proof_assistant === a) &&
+          (!q ||
+            r.full_name.toLowerCase().includes(q) ||
+            (r.primary_domain || "").toLowerCase().includes(q) ||
+            (r.notes || "").toLowerCase().includes(q))
+      )
+      .sort((a, b) => (b.formal_files || 0) - (a.formal_files || 0) || a.full_name.localeCompare(b.full_name));
     document.getElementById("repo-status").textContent = `Showing ${list.length} of ${state.repos.length} tracked repositories.`;
     document.getElementById("repos-body").innerHTML = list
       .map((r) => {
@@ -1176,6 +1171,20 @@
       document.getElementById(id)?.addEventListener("input", renderRepos)
     );
 
+    // Resources live filter
+    document.getElementById("resources-q")?.addEventListener("input", (e) => {
+      const q = (e.target.value || "").trim().toLowerCase();
+      document.querySelectorAll("#resources-container [data-res-group]").forEach((group) => {
+        let visible = 0;
+        group.querySelectorAll(".res-card").forEach((card) => {
+          const match = !q || card.textContent.toLowerCase().includes(q);
+          card.style.display = match ? "" : "none";
+          if (match) visible++;
+        });
+        group.style.display = visible > 0 ? "" : "none";
+      });
+    });
+
     // BibTeX + code block copy buttons
     ["copy-bibtex-btn", "copy-bibtex-btn-2"].forEach((id) =>
       document.getElementById(id)?.addEventListener("click", () => copyText(BIBTEX, "BibTeX citation copied"))
@@ -1330,7 +1339,7 @@
     const hash = (window.location.hash || "").replace("#", "");
     if (hash === "submit") {
       document.getElementById("submit-backdrop").classList.add("open");
-    } else if (["explore", "papers", "modules", "domains", "repos", "paper", "saved", "mcp"].includes(hash)) {
+    } else if (["explore", "papers", "modules", "repos", "paper", "saved", "resources", "mcp"].includes(hash)) {
       switchView(hash, { skipHash: true });
     }
 
@@ -1349,8 +1358,59 @@
       document.getElementById("explore-status").textContent = `Could not load api/*.json (${err.message}).`;
     }
 
-    // Non-blocking probe for local/configured live FTS5 + MCP API
+    // Non-blocking load of Trending on X feed + live FTS5 API probe
+    loadTrendingX();
     probeApi();
+  }
+
+  async function loadTrendingX() {
+    const el = document.getElementById("rail-trending-x");
+    if (!el) return;
+    try {
+      const doc = await fetchJson("api/trending_x.json");
+      const items = doc.items || [];
+      if (!items.length) {
+        el.innerHTML = `<div style="font-size:12px;color:var(--taste-ink-soft);padding:6px 0;">No X activity items yet.</div>`;
+        return;
+      }
+      el.innerHTML = items
+        .map(
+          (item) => `
+        <div class="x-item">
+          <div class="x-item-head">
+            <span class="x-author" title="${esc(item.author)}">${esc(item.author)}</span>
+            <span class="x-tag">${esc(item.tag || "Lean 4")}</span>
+          </div>
+          <div class="x-handle">${esc(item.handle || "")}${item.time ? ` · ${esc(item.time)}` : ""}</div>
+          <p class="x-text">${esc(item.summary || "")}</p>
+          <div class="x-actions">
+            <a class="x-link" href="${esc(item.x_url)}" target="_blank" rel="noopener">Open on X ↗</a>
+            ${
+              item.gigalean_query
+                ? `<button class="x-query-btn" type="button" data-quick-query="${esc(item.gigalean_query)}">Search proofs →</button>`
+                : ""
+            }
+          </div>
+        </div>`
+        )
+        .join("");
+
+      // Bind the newly rendered quick-query buttons
+      el.querySelectorAll("[data-quick-query]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const q = btn.dataset.quickQuery;
+          const searchInput = document.getElementById("global-search-input");
+          const clearBtn = document.getElementById("global-search-clear");
+          if (searchInput) searchInput.value = q;
+          state.searchQuery = q;
+          clearBtn?.classList.add("visible");
+          switchView("explore");
+          renderExplore();
+        });
+      });
+    } catch {
+      el.innerHTML = `<div style="font-size:12px;color:var(--taste-ink-soft);padding:6px 0;">Browse live <a href="https://x.com/search?q=%22Lean%204%22%20(lemma%20OR%20proof)&f=live" target="_blank" rel="noopener">Lean 4 discussions on X ↗</a></div>`;
+    }
   }
 
   init();

@@ -20,7 +20,7 @@
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" />
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body>
@@ -69,10 +69,6 @@
             <span class="nav-label">Module Shards</span>
             <span class="nav-badge" id="badge-files">401k</span>
           </button>
-          <button class="nav-item" type="button" data-nav="domains">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
-            <span class="nav-label">22 Domains</span>
-          </button>
           <button class="nav-item" type="button" data-nav="repos">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
             <span class="nav-label">Repositories</span>
@@ -86,6 +82,10 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
             <span class="nav-label">Saved Library</span>
             <span class="nav-badge" id="badge-saved">0</span>
+          </button>
+          <button class="nav-item" type="button" data-nav="resources">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <span class="nav-label">Resources</span>
           </button>
         </nav>
 
@@ -103,10 +103,6 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v6M12 16v6M4.93 10.93l4.24 4.24M14.83 8.83l4.24 4.24M2 12h6M16 12h6"/></svg>
             <span class="nav-label">MCP Server &amp; API</span>
           </button>
-          <button class="nav-item subtle" type="button" data-nav="mcp" data-mcp-focus="openresearch">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
-            <span class="nav-label">OpenResearch &amp; Lean</span>
-          </button>
           <button class="nav-item subtle" type="button" data-toggle-theme>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2"/></svg>
             <span class="nav-label" id="theme-label">Dark theme</span>
@@ -114,16 +110,13 @@
         </div>
 
         <div class="rail-logos">
-          <a class="logo-plate" href="https://cba.mit.edu" target="_blank" rel="noopener" title="MIT Center for Bits and Atoms">
-            <img src="assets/logos/mit-cba-logo.png" alt="The Center for Bits and Atoms, MIT" />
-          </a>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
-            <a class="logo-plate" href="https://web.mit.edu" target="_blank" rel="noopener" title="Massachusetts Institute of Technology Seal" style="justify-content:center;gap:6px;">
-              <img class="mit-seal-img" src="assets/logos/mit-seal.png" alt="MIT Seal" />
-              <span style="font-family:var(--taste-display);font-weight:700;font-size:13px;color:#0e1a2b;letter-spacing:0.04em;">MIT</span>
+          <div class="rail-logos-row">
+            <a class="logo-plate" href="https://web.mit.edu" target="_blank" rel="noopener" title="Massachusetts Institute of Technology">
+              <img class="mono-logo" src="assets/logos/mit-lockup-black.png" alt="Massachusetts Institute of Technology" />
             </a>
-            <a class="logo-plate" href="https://lean-lang.org" target="_blank" rel="noopener" title="Lean 4 Theorem Prover" style="justify-content:center;">
-              <img src="assets/logos/lean-logo.png" alt="Lean 4" style="height:20px;" />
+            <a class="logo-plate" href="https://cba.mit.edu" target="_blank" rel="noopener" title="MIT Center for Bits and Atoms">
+              <img class="logo-light" src="assets/logos/mit-cba-logo.png" alt="The Center for Bits and Atoms, MIT" />
+              <img class="logo-dark" src="assets/logos/mit-cba-logo-dark.png" alt="The Center for Bits and Atoms, MIT" />
             </a>
           </div>
         </div>
@@ -136,21 +129,21 @@
         <!-- AlphaXiv-Style Search Header -->
         <section class="search-hero" aria-label="Search formal proofs">
           <div class="hero-top">
-            <h1 class="hero-title" id="hero-title">Follow 401,799+ verified Lean 4 proofs</h1>
-            <p class="hero-sub" id="hero-sub">MIT CBA GigaLean Directory · 77 proof repositories · 25,259+ formalized papers · 2.82 ms FTS5</p>
+            <h1 class="hero-title" id="hero-title">Agent native access to all +1,576,491 verified Lean 4 proofs on the web</h1>
+            <p class="hero-sub" id="hero-sub">MIT CBA GigaLean Directory · 77 proof repositories · 25,259+ formalized papers</p>
           </div>
           <form class="search-pill" id="global-search-form" role="search">
-            <input type="search" id="global-search-input" placeholder="Search Lean 4 proofs, arXiv papers, theorems (e.g. graviton, Navier, arXiv:2601, TauCeti)..." aria-label="Search formal proofs and papers" />
+            <input type="search" id="global-search-input" placeholder="Search Lean 4 proofs, arXiv papers, theorems (e.g. Noetherian, Navier, arXiv:2601, TauCeti)..." aria-label="Search formal proofs and papers" />
             <button type="button" class="search-clear" id="global-search-clear" aria-label="Clear search">Clear</button>
             <button type="submit" class="search-submit" aria-label="Search">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <span>Search</span>
             </button>
           </form>
 
           <div class="toolbar">
             <div class="chip-row" id="tier-chips">
               <button class="chip active" type="button" data-tier-filter="">All Proofs</button>
-              <button class="chip" type="button" data-tier-filter="mit-cba">MIT CBA</button>
               <button class="chip" type="button" data-tier-filter="core-foundation">Core Libraries</button>
               <button class="chip" type="button" data-tier-filter="formalized-papers">Formal Papers</button>
               <button class="chip" type="button" data-tier-filter="conjectures-blueprints">Conjectures</button>
@@ -228,23 +221,6 @@
                   <tr><th>Module / Pinned Path</th><th>Domain</th><th>Paper ID</th><th class="num">RLM Slice</th></tr>
                 </thead>
                 <tbody id="mod-body"></tbody>
-              </table>
-            </div>
-          </div>
-        </section>
-
-        <!-- VIEW 4: 22 DOMAINS -->
-        <section class="view-section" id="view-domains">
-          <div class="panel-card">
-            <h2>22 Auto-Classified Mathematical &amp; Verification Domains</h2>
-            <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Deterministic three-stage classification (exact namespace prefix → camelCase/snake_case token inference → repository prior). Click any domain to browse its papers.</p>
-            <div class="feed-status"><span id="domain-status"></span></div>
-            <div class="data-table-wrap">
-              <table class="data-table">
-                <thead>
-                  <tr><th>Canonical Domain</th><th class="num">Formal Files</th><th class="num">Share</th><th class="num">Repos</th><th>Distribution</th></tr>
-                </thead>
-                <tbody id="domains-body"></tbody>
               </table>
             </div>
           </div>
@@ -336,6 +312,147 @@
             <h2>Saved Proof &amp; Paper Library</h2>
             <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Bookmarked modules and papers stored locally in your browser for quick CLM citation and OpenResearch handoff.</p>
             <div class="feed-list" id="saved-list"></div>
+          </div>
+        </section>
+
+        <!-- VIEW 7B: RESOURCES & LEARNING HUB -->
+        <section class="view-section" id="view-resources">
+          <div class="panel-card">
+            <h2>Lean 4, OpenResearch &amp; Formal Math Resources</h2>
+            <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Essential getting-started guides, interactive tutorials, research agent harnesses, premise search engines, and community hubs.</p>
+            <div class="controls-bar">
+              <input type="search" class="field-input grow" id="resources-q" placeholder="Filter resources (e.g. OpenResearch, tutorial, Loogle, Zulip, Mathlib)..." />
+            </div>
+
+            <div id="resources-container">
+              <div class="res-group" data-res-group>
+                <h3>Getting Started &amp; Tutorials</h3>
+                <div class="res-grid">
+                  <a class="res-card" href="https://lean-lang.org/install/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Install Lean 4 (elan &amp; Lake)</strong><span class="tag crimson">Start</span></div>
+                    <p>Official Lean 4 toolchain manager, VS Code extension setup, and Lake build tool.</p>
+                  </a>
+                  <a class="res-card" href="https://live.lean-lang.org/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Lean 4 Web Playground</strong><span class="tag">Browser</span></div>
+                    <p>Write and verify Lean 4 + Mathlib proofs directly in your browser with zero local setup.</p>
+                  </a>
+                  <a class="res-card" href="https://adam.math.hhu.de/#/g/leanprover-community/nng4" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>The Natural Number Game</strong><span class="tag">Interactive</span></div>
+                    <p>Hands-on interactive puzzle game introducing Lean 4 tactics from Peano axioms up.</p>
+                  </a>
+                  <a class="res-card" href="https://leanprover-community.github.io/mathematics_in_lean/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Mathematics in Lean</strong><span class="tag">Tutorial</span></div>
+                    <p>The standard guided textbook for formalizing modern mathematics with Lean 4 and Mathlib.</p>
+                  </a>
+                  <a class="res-card" href="https://lean-lang.org/theorem_proving_in_lean4/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Theorem Proving in Lean 4</strong><span class="tag">Manual</span></div>
+                    <p>Official reference covering dependent type theory, tactics, inductive types, and type classes.</p>
+                  </a>
+                  <a class="res-card" href="https://lean-lang.org/functional_programming_in_lean/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Functional Programming in Lean</strong><span class="tag">Book</span></div>
+                    <p>Learn Lean 4 as a programming and metaprogramming language for custom tactics and tools.</p>
+                  </a>
+                </div>
+              </div>
+
+              <div class="res-group" data-res-group>
+                <h3>AI Research Harnesses, Provers &amp; Agent Tooling</h3>
+                <div class="res-grid">
+                  <a class="res-card" href="https://github.com/alphaXiv/OpenResearch" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>alphaXiv OpenResearch (orx)</strong><span class="tag crimson">Harness</span></div>
+                    <p>Local-first research agent harness &amp; git-worktree experiment workspace used to track GigaLean.</p>
+                  </a>
+                  <a class="res-card" href="https://www.alphaxiv.org/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>alphaXiv</strong><span class="tag">Papers + MCP</span></div>
+                    <p>Open-access research paper discussions, LLM-friendly paper views, and official MCP server.</p>
+                  </a>
+                  <a class="res-card" href="https://lefttosolve.com/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Left to Solve</strong><span class="tag">Agents</span></div>
+                    <p>Live platform coordinating autonomous coding &amp; proving agents over 36,000+ open Lean 4 problems.</p>
+                  </a>
+                  <a class="res-card" href="https://github.com/cameronfreer/lean4-skills" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Lean 4 Agent Skills (lean4-skills)</strong><span class="tag">Skills</span></div>
+                    <p>Portable SKILL.md workflows for compiler-guided proving, golfing, and axiom-free repair.</p>
+                  </a>
+                  <a class="res-card" href="https://github.com/lean-dojo/LeanDojo" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>LeanDojo &amp; ReProver</strong><span class="tag">Toolchain</span></div>
+                    <p>Open-source proof data extraction, premise retrieval benchmarks, and neural prover framework.</p>
+                  </a>
+                  <a class="res-card" href="https://github.com/deepseek-ai/DeepSeek-Prover-V2" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>DeepSeek-Prover-V2</strong><span class="tag">Prover</span></div>
+                    <p>Open-weight formal theorem proving models and Lean 4 evaluation pipelines.</p>
+                  </a>
+                </div>
+              </div>
+
+              <div class="res-group" data-res-group>
+                <h3>Premise Search, Packages &amp; Core Libraries</h3>
+                <div class="res-grid">
+                  <a class="res-card" href="https://loogle.lean-lang.org/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Loogle</strong><span class="tag crimson">Search</span></div>
+                    <p>Type-signature and pattern search engine across Mathlib4 and Batteries definitions.</p>
+                  </a>
+                  <a class="res-card" href="https://leansearch.net/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>LeanSearch</strong><span class="tag">Semantic</span></div>
+                    <p>Natural-language semantic theorem search engine over Mathlib4 declarations.</p>
+                  </a>
+                  <a class="res-card" href="https://leanprover-community.github.io/mathlib4_docs/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Mathlib4 API Docs</strong><span class="tag">Docs</span></div>
+                    <p>Complete auto-generated documentation for all 297,000+ theorems in Mathlib4.</p>
+                  </a>
+                  <a class="res-card" href="https://reservoir.lean-lang.org/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Lean Reservoir</strong><span class="tag">Registry</span></div>
+                    <p>Official Lean 4 package index for discovering Lake dependencies and libraries.</p>
+                  </a>
+                  <a class="res-card" href="https://github.com/google-deepmind/formal-papers" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>DeepMind Formal Papers &amp; PaperLib</strong><span class="tag">Corpus</span></div>
+                    <p>Shared Lean 4 PaperLib and 25,000+ formalized research papers with @[megatheorem] tracking.</p>
+                  </a>
+                  <a class="res-card" href="https://github.com/TauCetiProject/TauCeti" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>TauCeti Project</strong><span class="tag">Library</span></div>
+                    <p>AI-authored, AI-reviewed Lean 4 library bridging research formalizations toward Mathlib4.</p>
+                  </a>
+                  <a class="res-card" href="https://github.com/leanprover-community/physlib" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>PhysLib (HEPLean)</strong><span class="tag">Physics</span></div>
+                    <p>Community library formalizing high-energy and theoretical physics in Lean 4.</p>
+                  </a>
+                  <a class="res-card" href="https://github.com/mathlib-initiative/formalization.yaml" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>formalization.yaml Schema</strong><span class="tag">Spec</span></div>
+                    <p>Standard metadata and axiom-auditing specification supported by GigaLean proof submissions.</p>
+                  </a>
+                </div>
+              </div>
+
+              <div class="res-group" data-res-group>
+                <h3>Community, Open Problems &amp; Cross-Assistant Archives</h3>
+                <div class="res-grid">
+                  <a class="res-card" href="https://leanprover.zulipchat.com/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Lean Zulip Chat</strong><span class="tag crimson">Community</span></div>
+                    <p>Primary real-time discussion forum for Lean 4 core developers, Mathlib, and research proofs.</p>
+                  </a>
+                  <a class="res-card" href="https://leanprover-community.github.io/learn.html" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Lean Community Learning Hub</strong><span class="tag">Directory</span></div>
+                    <p>Curated list of Lean 4 courses, workshops, video lectures, and cheat sheets.</p>
+                  </a>
+                  <a class="res-card" href="https://www.erdosproblems.com/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Erdős Problems Portal</strong><span class="tag">Open Math</span></div>
+                    <p>Catalog of open and solved Erdős conjectures tracked alongside Lean 4 formalizations.</p>
+                  </a>
+                  <a class="res-card" href="https://github.com/google-deepmind/formal-conjectures" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Formal Conjectures</strong><span class="tag">Benchmarks</span></div>
+                    <p>Machine-checked Lean 4 statements of open conjectures including Millennium problems.</p>
+                  </a>
+                  <a class="res-card" href="https://www.isa-afp.org/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>Isabelle/HOL Archive of Formal Proofs</strong><span class="tag">Cross-Asst</span></div>
+                    <p>1,000+ peer-reviewed Isabelle/HOL formalizations indexed in GigaLean for cross-assistant discovery.</p>
+                  </a>
+                  <a class="res-card" href="https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>MIT CBA GigaLean Repository</strong><span class="tag">Forgejo</span></div>
+                    <p>Source code, 6-hourly crawler, MCP server, and RLM–CLM inference tools for gigalean.org.</p>
+                  </a>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -432,19 +549,16 @@ clm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
         <!-- Institutional Footer -->
         <footer class="site-footer">
           <div class="footer-logos">
-            <a class="footer-logo-chip" href="https://web.mit.edu" target="_blank" rel="noopener" aria-label="Massachusetts Institute of Technology Seal" style="gap:10px;">
-              <img class="mit-seal-img" src="assets/logos/mit-seal.png" alt="Massachusetts Institute of Technology Seal" />
-              <span style="font-family:var(--taste-display);font-weight:700;font-size:13px;color:#0e1a2b;line-height:1.15;">Massachusetts Institute<br>of Technology</span>
+            <a class="footer-logo-chip" href="https://web.mit.edu" target="_blank" rel="noopener" aria-label="Massachusetts Institute of Technology">
+              <img class="mono-logo" src="assets/logos/mit-lockup-black.png" alt="Massachusetts Institute of Technology" />
             </a>
             <a class="footer-logo-chip" href="https://cba.mit.edu" target="_blank" rel="noopener" aria-label="MIT Center for Bits and Atoms">
-              <img src="assets/logos/mit-cba-logo.png" alt="The Center for Bits and Atoms, MIT" />
-            </a>
-            <a class="footer-logo-chip" href="https://lean-lang.org" target="_blank" rel="noopener" aria-label="Lean 4">
-              <img src="assets/logos/lean-logo.png" alt="Lean 4" />
+              <img class="logo-light" src="assets/logos/mit-cba-logo.png" alt="The Center for Bits and Atoms, MIT" />
+              <img class="logo-dark" src="assets/logos/mit-cba-logo-dark.png" alt="The Center for Bits and Atoms, MIT" />
             </a>
           </div>
           <div class="footer-meta">
-            <span>© 2026 MIT Center for Bits and Atoms · <strong>gigalean.org</strong> · Open-Source MIT License</span>
+            <span>© 2026 Ric Fulop, MIT Center for Bits and Atoms · <strong>gigalean.org</strong> · Open-Source MIT License</span>
             <div class="footer-links">
               <a href="https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean" target="_blank" rel="noopener">CBA Forgejo</a>
               <a href="https://github.com/ricfulop/mit-cba-gigalean" target="_blank" rel="noopener">GitHub</a>
@@ -461,10 +575,6 @@ clm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
     <aside class="right-rail" aria-label="Contextual insights and quick actions">
       <div class="rail-card">
         <h3>Try asking</h3>
-        <button class="ask-item" type="button" data-quick-query="graviton">
-          <span class="ask-ico">⊢</span>
-          <span>Quantum gravity &amp; graviton proofs</span>
-        </button>
         <button class="ask-item" type="button" data-quick-query="2601" data-quick-view="papers">
           <span class="ask-ico">26</span>
           <span>2026 arXiv formalizations</span>
@@ -483,55 +593,22 @@ clm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
         </button>
       </div>
 
-      <div class="rail-card">
-        <h3>Live Index Pulse <a href="#paper" data-nav="paper">Paper →</a></h3>
-        <div class="pulse-row">
-          <div class="pulse-badge"><span>SYNC</span><strong>6h</strong></div>
-          <div>
-            <div class="pulse-title" id="pulse-delta">+8,455 Lean 4 files</div>
-            <div class="pulse-sub" id="pulse-sub">+783 papers · 0 truncations</div>
-          </div>
-        </div>
-        <div class="pulse-row">
-          <div class="pulse-badge"><span>RLM</span><strong>3.7×</strong></div>
-          <div>
-            <div class="pulse-title">Index-First Slicing</div>
-            <div class="pulse-sub">Declarations stripped of proof bodies · 2.82 ms p50</div>
-          </div>
-        </div>
-        <div class="pulse-row">
-          <div class="pulse-badge"><span>CLM</span><strong>SHA</strong></div>
-          <div>
-            <div class="pulse-title" id="pulse-mega">588 @[megatheorem] files</div>
-            <div class="pulse-sub">Pinned provenance &amp; retraction audit</div>
-          </div>
+      <div class="rail-card trending-card">
+        <h3>
+          <span style="display:inline-flex;align-items:center;gap:7px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            Trending on X
+          </span>
+          <a href="https://x.com/search?q=(%22Lean%204%22%20OR%20mathlib4)%20(lemma%20OR%20proof%20OR%20theorem)&f=live" target="_blank" rel="noopener">Live ↗</a>
+        </h3>
+        <div class="trending-scroll" id="rail-trending-x" aria-label="Trending Lean 4 and formal proof activity on X">
+          <div style="font-size:12.5px;color:var(--taste-ink-soft);padding:8px 0;">Loading Lean 4 X activity...</div>
         </div>
       </div>
 
       <div class="rail-card">
         <h3>Top Repositories <a href="#repos" data-nav="repos">See all</a></h3>
         <div id="rail-top-repos"></div>
-      </div>
-
-      <div class="rail-card inst-card">
-        <h3>Built at MIT CBA</h3>
-        <div class="inst-logos-stack">
-          <a class="inst-logo-tile" href="https://cba.mit.edu" target="_blank" rel="noopener" title="MIT Center for Bits and Atoms">
-            <img src="assets/logos/mit-cba-logo.png" alt="The Center for Bits and Atoms, MIT" />
-          </a>
-          <div class="inst-logo-row">
-            <a class="inst-logo-tile" href="https://web.mit.edu" target="_blank" rel="noopener" title="Massachusetts Institute of Technology Seal" style="gap:8px;">
-              <img class="mit-seal-img" src="assets/logos/mit-seal.png" alt="MIT Seal" />
-              <span style="font-family:var(--taste-display);font-weight:700;font-size:13px;color:#0e1a2b;">MIT</span>
-            </a>
-            <a class="inst-logo-tile" href="https://lean-lang.org" target="_blank" rel="noopener" title="Lean 4">
-              <img src="assets/logos/lean-logo.png" alt="Lean 4" style="max-height:24px;" />
-            </a>
-          </div>
-        </div>
-        <div style="font-size:12px;color:var(--taste-ink-soft);line-height:1.45;">
-          Maintained by <a href="https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean" target="_blank" rel="noopener">MIT CBA Forgejo</a> · Experiments tracked with <a href="https://github.com/alphaXiv/OpenResearch" target="_blank" rel="noopener">OpenResearch</a>.
-        </div>
       </div>
     </aside>
   </div>
