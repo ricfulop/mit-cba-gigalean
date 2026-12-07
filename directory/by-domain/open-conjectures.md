@@ -2,21 +2,21 @@
 
 Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.
 
-- **Total Formal Files:** `773`
+- **Total Formal Files:** `774`
 - **Contributing Repositories:** `3`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain open-conjectures`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 758 | 2,229 | `28503fd4` |
+| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 759 | 2,230 | `599cfdfc` |
 | [`BruceLoveLee000/erdos-lean-proofs`](../by-repo/BruceLoveLee000__erdos-lean-proofs.md) | 10 | 14 | `80247e42` |
 | [`AxiomMath/gdm-formal-conjectures`](../by-repo/AxiomMath__gdm-formal-conjectures.md) | 5 | 5 | `7944bd15` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `OEIS` | 366 |
+| `OEIS` | 367 |
 | `Wikipedia` | 160 |
 | `GreensOpenProblems` | 79 |
 | `Paper` | 43 |
@@ -39,15 +39,15 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/0911.2077/Conjecture6_3.lean`](https://github.com/google-deepmind/formal-conjectures/blob/28503fd490f4419ab2301b0503d9223ed764ef8a/FormalConjectures/Arxiv/0911.2077/Conjecture6_3.lean)
-- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean`](https://github.com/google-deepmind/formal-conjectures/blob/28503fd490f4419ab2301b0503d9223ed764ef8a/FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean)
-- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean`](https://github.com/google-deepmind/formal-conjectures/blob/28503fd490f4419ab2301b0503d9223ed764ef8a/FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean)
-- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1104.1579/CunninghamChain.lean`](https://github.com/google-deepmind/formal-conjectures/blob/28503fd490f4419ab2301b0503d9223ed764ef8a/FormalConjectures/Arxiv/1104.1579/CunninghamChain.lean)
-- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1207.5099/SubprimeFibonacci.lean`](https://github.com/google-deepmind/formal-conjectures/blob/28503fd490f4419ab2301b0503d9223ed764ef8a/FormalConjectures/Arxiv/1207.5099/SubprimeFibonacci.lean)
-- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1308.0994/BoxdotConjecture.lean`](https://github.com/google-deepmind/formal-conjectures/blob/28503fd490f4419ab2301b0503d9223ed764ef8a/FormalConjectures/Arxiv/1308.0994/BoxdotConjecture.lean)
-- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean`](https://github.com/google-deepmind/formal-conjectures/blob/28503fd490f4419ab2301b0503d9223ed764ef8a/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean)
-- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1601.03081/UniqueCrystalComponents.lean`](https://github.com/google-deepmind/formal-conjectures/blob/28503fd490f4419ab2301b0503d9223ed764ef8a/FormalConjectures/Arxiv/1601.03081/UniqueCrystalComponents.lean)
-- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean`](https://github.com/google-deepmind/formal-conjectures/blob/28503fd490f4419ab2301b0503d9223ed764ef8a/FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean)
-- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1701.08900/SecondMoment.lean`](https://github.com/google-deepmind/formal-conjectures/blob/28503fd490f4419ab2301b0503d9223ed764ef8a/FormalConjectures/Arxiv/1701.08900/SecondMoment.lean)
-- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/2001.02665/RingelConjecture.lean`](https://github.com/google-deepmind/formal-conjectures/blob/28503fd490f4419ab2301b0503d9223ed764ef8a/FormalConjectures/Arxiv/2001.02665/RingelConjecture.lean)
-- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean`](https://github.com/google-deepmind/formal-conjectures/blob/28503fd490f4419ab2301b0503d9223ed764ef8a/FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean)
+- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/0911.2077/Conjecture6_3.lean`](https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/Arxiv/0911.2077/Conjecture6_3.lean)
+- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean`](https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean)
+- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean`](https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean)
+- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1104.1579/CunninghamChain.lean`](https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/Arxiv/1104.1579/CunninghamChain.lean)
+- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1207.5099/SubprimeFibonacci.lean`](https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/Arxiv/1207.5099/SubprimeFibonacci.lean)
+- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1308.0994/BoxdotConjecture.lean`](https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/Arxiv/1308.0994/BoxdotConjecture.lean)
+- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean`](https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean)
+- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1601.03081/UniqueCrystalComponents.lean`](https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/Arxiv/1601.03081/UniqueCrystalComponents.lean)
+- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean`](https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean)
+- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/1701.08900/SecondMoment.lean`](https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/Arxiv/1701.08900/SecondMoment.lean)
+- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/2001.02665/RingelConjecture.lean`](https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/Arxiv/2001.02665/RingelConjecture.lean)
+- [`google-deepmind/formal-conjectures` `FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean`](https://github.com/google-deepmind/formal-conjectures/blob/599cfdfc8758de33186b134b3da34563305b7e9c/FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean)

@@ -1,29 +1,29 @@
 # Proof Assistant: `lean4`
 
-- **Repositories:** `74` | **Total Formal Files:** `402,825`
+- **Repositories:** `74` | **Total Formal Files:** `403,398`
 
 | Repository | Tier | Formal Files | Primary Domain |
 |---|---|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | `core-foundation` | 84,024 | `analysis` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | `core-foundation` | 61,930 | `algebra` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | `core-foundation` | 62,236 | `algebra` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | `formalized-papers` | 42,092 | `formalized-papers-general` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | `formalized-papers` | 36,817 | `formalized-papers-general` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | `formalized-papers` | 35,021 | `formalized-papers-general` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | `formalized-papers` | 30,777 | `formalized-papers-general` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | `formalized-papers` | 26,442 | `formalized-papers-general` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | `formalized-papers` | 24,016 | `formalized-papers-general` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | `core-foundation` | 18,635 | `computer-science-verification` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | `core-foundation` | 9,374 | `algebra` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | `core-foundation` | 18,887 | `computer-science-verification` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | `core-foundation` | 9,375 | `algebra` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | `formalized-papers` | 5,681 | `formalized-papers-general` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | `conjectures-blueprints` | 5,271 | `algebra` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | `formalized-papers` | 2,579 | `formalized-papers-general` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | `conjectures-blueprints` | 2,229 | `combinatorics` |
+| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | `conjectures-blueprints` | 2,230 | `combinatorics` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | `formalized-papers` | 1,790 | `formalized-papers-general` |
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | `conjectures-blueprints` | 1,746 | `theoretical-physics-quantum-gravity` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | `conjectures-blueprints` | 1,752 | `theoretical-physics-quantum-gravity` |
 | [`teorth/equational_theories`](../by-repo/teorth__equational_theories.md) | `conjectures-blueprints` | 1,347 | `algebra` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | `formalized-papers` | 1,194 | `formalized-papers-general` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | `formalized-papers` | 1,107 | `formalized-papers-general` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | `core-foundation` | 1,059 | `formalized-papers-general` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | `core-foundation` | 1,066 | `formalized-papers-general` |
 | [`alpha-squared-labs/Lean-Goldbach`](../by-repo/alpha-squared-labs__Lean-Goldbach.md) | `conjectures-blueprints` | 1,026 | `number-theory` |
 | [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | `formalized-papers` | 1,012 | `formalized-papers-general` |
 | [`google-deepmind/formal-papers-2016`](../by-repo/google-deepmind__formal-papers-2016.md) | `formalized-papers` | 955 | `formalized-papers-general` |
