@@ -1,4 +1,4 @@
-"""Incremental untruncated crawler using GitHub discovery + blobless partial git clones."""
+"""Incremental untruncated crawler using GitHub discovery + Reservoir + blobless partial clones."""
 
 from __future__ import annotations
 
@@ -7,16 +7,18 @@ import json
 import os
 import shutil
 import subprocess
+import sys
 import tempfile
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from typing import Any
 from pathlib import Path
+from typing import Any
 
-from .common import raw_github_url, read_json, utcnow_iso
-from .indexer import read_shard_paths, write_catalog_and_apis, write_repo_shards
+from .classifier import infer_repo_default_domain
+from .common import raw_github_url, read_json, repo_slug, utcnow_iso
+from .indexer import derive_trust_level, read_shard_paths, write_catalog_and_apis, write_repo_shards
 
 _CACHED_TOKEN: str | None = None
 
@@ -89,97 +91,426 @@ def fetch_raw_text(full_name: str, head_sha: str, rel_path: str) -> str | None:
         return None
 
 
-def resolve_remote_head_sha(full_name: str, default_branch: str) -> str | None:
-    """Resolve branch tip SHA via git ls-remote (0 GitHub REST API calls)."""
-    res = subprocess.run(
-        ["git", "ls-remote", f"https://github.com/{full_name}.git", f"refs/heads/{default_branch}"],
-        capture_output=True,
-        text=True,
-        timeout=45,
-    )
-    if res.returncode != 0 or not res.stdout.strip():
+def _resolve_head_sha_via_api(full_name: str, default_branch: str) -> str | None:
+    """Resolve branch tip SHA via GitHub Git Ref API."""
+    try:
+        doc = gh_api_json(f"repos/{full_name}/git/ref/heads/{default_branch}")
+    except Exception:
         return None
-    return res.stdout.strip().split()[0]
+    sha = (doc.get("object") or {}).get("sha") if isinstance(doc, dict) else None
+    return str(sha) if sha else None
+
+
+def resolve_remote_head_sha(full_name: str, default_branch: str, *, prefer_api: bool = False) -> str | None:
+    """Resolve branch tip SHA via git ls-remote with GitHub REST API fallback on timeout/failure."""
+    if prefer_api:
+        sha = _resolve_head_sha_via_api(full_name, default_branch)
+        if sha:
+            return sha
+
+    try:
+        res = subprocess.run(
+            ["git", "ls-remote", f"https://github.com/{full_name}.git", f"refs/heads/{default_branch}"],
+            capture_output=True,
+            text=True,
+            timeout=25,
+        )
+    except subprocess.TimeoutExpired:
+        res = None
+
+    if res is not None and res.returncode == 0 and res.stdout.strip():
+        return res.stdout.strip().split()[0]
+    return _resolve_head_sha_via_api(full_name, default_branch)
+
+
+def list_repo_paths_via_github_trees(
+    full_name: str,
+    head_sha: str,
+    max_depth: int = 4,
+) -> tuple[list[str], bool]:
+    """List repository blob paths via GitHub Git Trees API, descending subtrees on truncation."""
+    root_resp = gh_api_json(f"repos/{full_name}/git/trees/{head_sha}", {"recursive": "1"})
+    if not isinstance(root_resp, dict):
+        raise RuntimeError(f"Unexpected git/trees response for {full_name}")
+    if not root_resp.get("truncated"):
+        paths = [
+            str(e["path"])
+            for e in root_resp.get("tree", [])
+            if isinstance(e, dict) and e.get("type") == "blob" and e.get("path")
+        ]
+        return sorted(set(paths)), False
+
+    collected: list[str] = []
+    any_truncated = False
+
+    def _walk(tree_sha: str, prefix: str, depth: int) -> None:
+        nonlocal any_truncated
+        if depth > 0:
+            sub_rec = gh_api_json(f"repos/{full_name}/git/trees/{tree_sha}", {"recursive": "1"})
+            sub_entries = sub_rec.get("tree", []) if isinstance(sub_rec, dict) else []
+            if not (isinstance(sub_rec, dict) and sub_rec.get("truncated")):
+                for entry in sub_entries:
+                    if isinstance(entry, dict) and entry.get("type") == "blob" and entry.get("path"):
+                        collected.append(f"{prefix}{entry['path']}")
+                return
+            if depth >= max_depth:
+                any_truncated = True
+                for entry in sub_entries:
+                    if isinstance(entry, dict) and entry.get("type") == "blob" and entry.get("path"):
+                        collected.append(f"{prefix}{entry['path']}")
+                return
+
+        non_rec = gh_api_json(f"repos/{full_name}/git/trees/{tree_sha}")
+        entries = non_rec.get("tree", []) if isinstance(non_rec, dict) else []
+        if isinstance(non_rec, dict) and non_rec.get("truncated"):
+            any_truncated = True
+        for entry in entries:
+            if not isinstance(entry, dict) or not entry.get("path"):
+                continue
+            etype = entry.get("type")
+            epath = str(entry["path"])
+            if etype == "blob":
+                collected.append(f"{prefix}{epath}")
+            elif etype == "tree" and entry.get("sha"):
+                _walk(str(entry["sha"]), f"{prefix}{epath}/", depth + 1)
+
+    _walk(head_sha, "", 0)
+    return sorted(set(collected)), any_truncated
+
+
+def parse_reservoir_metadata_dir(
+    root_dir: Path,
+    rule: dict[str, Any],
+) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
+    """Parse Lean Reservoir index <owner>/<pkg>/metadata.json files into repo configs."""
+    min_stars = int(rule.get("min_stars", 15))
+    max_repos = int(rule.get("max_repos", 90))
+    excl = set(rule.get("exclude", []))
+    tier = str(rule.get("tier", "community-discovered"))
+    assistant = str(rule.get("proof_assistant", "lean4"))
+
+    candidates: list[tuple[int, dict[str, Any], dict[str, Any]]] = []
+    seen: set[str] = set()
+    for meta_path in root_dir.glob("*/*/metadata.json"):
+        try:
+            doc = json.loads(meta_path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        sources = doc.get("sources") or []
+        git_src = next(
+            (s for s in sources if isinstance(s, dict) and s.get("type") == "git" and s.get("host") == "github"),
+            None,
+        )
+        full_name = (git_src or {}).get("fullName") or doc.get("fullName") or ""
+        if not full_name or "/" not in full_name or full_name in excl or full_name in seen:
+            continue
+        seen.add(full_name)
+        stars = int(doc.get("stars") or 0)
+        if stars < min_stars:
+            continue
+        desc = (doc.get("description") or "").strip()
+        kws = [str(k) for k in (doc.get("keywords") or []) if k]
+        default_branch = (git_src or {}).get("defaultBranch") or "main"
+        dom = infer_repo_default_domain(full_name, desc, kws)
+        cfg = {
+            "full_name": full_name,
+            "tier": tier,
+            "proof_assistant": assistant,
+            "default_domain": dom,
+            "notes": rule.get("notes", "Auto-discovered Lean 4 library indexed in Lean Reservoir."),
+            "auto_discovered": True,
+            "discovery_source": "reservoir_index",
+        }
+        gh_stub = {
+            "full_name": full_name,
+            "stargazers_count": stars,
+            "description": desc,
+            "default_branch": default_branch,
+            "pushed_at": doc.get("updatedAt"),
+            "html_url": (git_src or {}).get("repoUrl") or f"https://github.com/{full_name}",
+            "license": {"spdx_id": doc.get("license") or "Unknown"},
+        }
+        candidates.append((stars, cfg, gh_stub))
+
+    candidates.sort(key=lambda item: (-item[0], item[1]["full_name"]))
+    selected = candidates[:max_repos] if max_repos > 0 else candidates
+    return [c[1] for c in selected], {c[1]["full_name"]: c[2] for c in selected}
+
+
+def discover_from_reservoir_index(
+    rule: dict[str, Any],
+) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
+    """Sparse-checkout leanprover/reservoir-index metadata.json files with minimal bandwidth."""
+    repo_name = str(rule.get("repo", "leanprover/reservoir-index"))
+    branch = str(rule.get("branch", "master"))
+    with tempfile.TemporaryDirectory(prefix="gigalean_reservoir_") as tmpdir:
+        clone_cmd = [
+            "git",
+            "clone",
+            "--depth=1",
+            "--single-branch",
+            "--filter=blob:none",
+            "--sparse",
+            "--branch",
+            branch,
+            f"https://github.com/{repo_name}.git",
+            tmpdir,
+        ]
+        res = subprocess.run(clone_cmd, capture_output=True, text=True, timeout=90)
+        if res.returncode != 0:
+            raise RuntimeError(f"Reservoir sparse clone failed: {res.stderr.strip()[:160]}")
+        sp = subprocess.run(
+            ["git", "-C", tmpdir, "sparse-checkout", "set", "--no-cone", "/*/*/metadata.json"],
+            capture_output=True,
+            text=True,
+            timeout=90,
+        )
+        if sp.returncode != 0:
+            raise RuntimeError(f"Reservoir sparse-checkout failed: {sp.stderr.strip()[:160]}")
+        return parse_reservoir_metadata_dir(Path(tmpdir), rule)
+
+
+def load_accepted_submissions(repo_root: Path, allowed_tiers: set[str]) -> list[dict[str, Any]]:
+    """Load accepted community/agent repository submissions from submissions/accepted/."""
+    accepted_dir = repo_root / "submissions" / "accepted"
+    if not accepted_dir.exists():
+        return []
+    out: list[dict[str, Any]] = []
+    for path in sorted(accepted_dir.glob("*.json")):
+        try:
+            doc = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if str(doc.get("kind") or "").lower() != "repository":
+            continue
+        full_name = str(doc.get("full_name") or "").strip()
+        if not full_name or "/" not in full_name:
+            continue
+        req_tier = str(doc.get("tier") or "community-discovered").strip()
+        tier = req_tier if req_tier in allowed_tiers and req_tier not in ("mit-cba", "core-foundation") else "community-discovered"
+        dom = str(doc.get("domain") or "").strip() or infer_repo_default_domain(full_name, str(doc.get("title") or ""))
+        out.append(
+            {
+                "full_name": full_name,
+                "tier": tier,
+                "proof_assistant": str(doc.get("proof_assistant") or "lean4"),
+                "default_domain": dom,
+                "notes": str(doc.get("notes") or f"Community-submitted repository ({doc.get('submission_id', path.stem)})."),
+                "auto_discovered": True,
+                "discovery_source": "submission",
+            }
+        )
+    return out
 
 
 def discover_repos(
     registry: dict[str, Any],
     only: set[str] | None = None,
+    *,
+    repo_root: Path | None = None,
+    skip_discovery: bool = False,
 ) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
-    """Expand curated list + auto-discovery rules and return metadata map keyed by full_name."""
+    """Expand curated list, accepted submissions, and auto-discovery rules."""
     targets: dict[str, dict[str, Any]] = {}
     for entry in registry.get("curated_repos", []):
-        targets[entry["full_name"]] = dict(entry)
+        cfg = dict(entry)
+        cfg.setdefault("auto_discovered", False)
+        cfg.setdefault("discovery_source", "curated")
+        targets[entry["full_name"]] = cfg
+
+    allowed_tiers = {t["slug"] for t in registry.get("tiers", []) if t.get("slug")}
+    if repo_root is not None:
+        for sub_cfg in load_accepted_submissions(repo_root, allowed_tiers):
+            if sub_cfg["full_name"] not in targets:
+                targets[sub_cfg["full_name"]] = sub_cfg
 
     gh_meta_cache: dict[str, dict[str, Any]] = {}
 
-    for rule in registry.get("auto_discover", []):
-        rtype = rule.get("type")
-        if rtype == "org_prefix":
-            org = rule["org"]
-            prefix = rule["prefix"]
-            page = 1
-            while True:
-                rows = gh_api_json(
-                    f"orgs/{org}/repos",
-                    {"per_page": "100", "sort": "pushed", "direction": "desc", "page": str(page)},
-                )
-                if not rows:
-                    break
-                for row in rows:
-                    fn = row.get("full_name", "")
-                    gh_meta_cache[fn] = row
-                    name = row.get("name", "")
-                    if name.startswith(prefix) and fn not in targets:
-                        targets[fn] = {
-                            "full_name": fn,
-                            "tier": rule["tier"],
-                            "proof_assistant": rule["proof_assistant"],
-                            "default_domain": rule["default_domain"],
-                            "paper_style": rule.get("paper_style"),
-                            "notes": rule.get("notes", ""),
-                            "auto_discovered": True,
-                        }
-                if len(rows) < 100:
-                    break
-                page += 1
-        elif rtype == "user_keyword":
-            user = rule["user"]
-            kws = [k.lower() for k in rule.get("keywords", [])]
-            excl = set(rule.get("exclude", []))
-            page = 1
-            while True:
-                rows = gh_api_json(
-                    f"users/{user}/repos",
-                    {"per_page": "100", "sort": "pushed", "direction": "desc", "page": str(page)},
-                )
-                if not rows:
-                    break
-                for row in rows:
-                    fn = row.get("full_name", "")
-                    gh_meta_cache[fn] = row
-                    if fn in excl or fn in targets or row.get("fork") or row.get("private"):
-                        continue
-                    hay = f"{row.get('name', '')} {row.get('description') or ''}".lower()
-                    if any(k in hay for k in kws):
-                        targets[fn] = {
-                            "full_name": fn,
-                            "tier": rule["tier"],
-                            "proof_assistant": rule["proof_assistant"],
-                            "default_domain": rule["default_domain"],
-                            "notes": rule.get("notes", ""),
-                            "auto_discovered": True,
-                        }
-                if len(rows) < 100:
-                    break
-                page += 1
+    if not skip_discovery:
+        for rule in registry.get("auto_discover", []):
+            rtype = rule.get("type")
+            try:
+                if rtype == "org_prefix":
+                    org = rule["org"]
+                    prefix = rule["prefix"]
+                    page = 1
+                    while True:
+                        rows = gh_api_json(
+                            f"orgs/{org}/repos",
+                            {"per_page": "100", "sort": "pushed", "direction": "desc", "page": str(page)},
+                        )
+                        if not rows:
+                            break
+                        for row in rows:
+                            fn = row.get("full_name", "")
+                            gh_meta_cache[fn] = row
+                            name = row.get("name", "")
+                            if name.startswith(prefix) and fn not in targets and not row.get("archived"):
+                                targets[fn] = {
+                                    "full_name": fn,
+                                    "tier": rule["tier"],
+                                    "proof_assistant": rule["proof_assistant"],
+                                    "default_domain": rule["default_domain"],
+                                    "paper_style": rule.get("paper_style"),
+                                    "notes": rule.get("notes", ""),
+                                    "auto_discovered": True,
+                                    "discovery_source": "org_prefix",
+                                }
+                        if len(rows) < 100:
+                            break
+                        page += 1
+
+                elif rtype == "user_keyword":
+                    user = rule["user"]
+                    kws = [k.lower() for k in rule.get("keywords", [])]
+                    excl = set(rule.get("exclude", []))
+                    page = 1
+                    while True:
+                        rows = gh_api_json(
+                            f"users/{user}/repos",
+                            {"per_page": "100", "sort": "pushed", "direction": "desc", "page": str(page)},
+                        )
+                        if not rows:
+                            break
+                        for row in rows:
+                            fn = row.get("full_name", "")
+                            gh_meta_cache[fn] = row
+                            if fn in excl or fn in targets or row.get("fork") or row.get("private") or row.get("archived"):
+                                continue
+                            hay = f"{row.get('name', '')} {row.get('description') or ''}".lower()
+                            if any(k in hay for k in kws):
+                                targets[fn] = {
+                                    "full_name": fn,
+                                    "tier": rule["tier"],
+                                    "proof_assistant": rule["proof_assistant"],
+                                    "default_domain": rule["default_domain"],
+                                    "notes": rule.get("notes", ""),
+                                    "auto_discovered": True,
+                                    "discovery_source": "user_keyword",
+                                }
+                        if len(rows) < 100:
+                            break
+                        page += 1
+
+                elif rtype == "reservoir_index":
+                    res_cfgs, res_meta = discover_from_reservoir_index(rule)
+                    for fn, m in res_meta.items():
+                        gh_meta_cache.setdefault(fn, m)
+                    for cfg in res_cfgs:
+                        fn = cfg["full_name"]
+                        if fn not in targets:
+                            targets[fn] = cfg
+
+                elif rtype == "org_lean":
+                    excl = set(rule.get("exclude", []))
+                    tier = str(rule.get("tier", "community-discovered"))
+                    assistant = str(rule.get("proof_assistant", "lean4"))
+                    for org_spec in rule.get("orgs", []):
+                        org_name = str(org_spec["org"])
+                        min_stars = int(org_spec.get("min_stars", 10))
+                        req_kw = bool(org_spec.get("require_keyword_match", False))
+                        page = 1
+                        while True:
+                            try:
+                                rows = gh_api_json(
+                                    f"orgs/{org_name}/repos",
+                                    {"per_page": "100", "sort": "pushed", "direction": "desc", "page": str(page)},
+                                )
+                            except urllib.error.HTTPError as exc:
+                                if exc.code == 404:
+                                    rows = gh_api_json(
+                                        f"users/{org_name}/repos",
+                                        {"per_page": "100", "sort": "pushed", "direction": "desc", "page": str(page)},
+                                    )
+                                else:
+                                    raise
+                            if not rows:
+                                break
+                            for row in rows:
+                                fn = row.get("full_name", "")
+                                gh_meta_cache[fn] = row
+                                if fn in excl or fn in targets or row.get("fork") or row.get("private") or row.get("archived"):
+                                    continue
+                                if int(row.get("stargazers_count") or 0) < min_stars:
+                                    continue
+                                lang = (row.get("language") or "").lower()
+                                desc = row.get("description") or ""
+                                topics = [str(t) for t in (row.get("topics") or [])]
+                                hay = f"{row.get('name', '')} {desc} {' '.join(topics)}".lower()
+                                if req_kw:
+                                    is_lean = lang == "lean" or any(k in hay for k in ("lean4", "lean 4", "formal-"))
+                                else:
+                                    is_lean = lang == "lean" or "lean" in hay
+                                if not is_lean:
+                                    continue
+                                dom = infer_repo_default_domain(fn, desc, topics)
+                                targets[fn] = {
+                                    "full_name": fn,
+                                    "tier": tier,
+                                    "proof_assistant": assistant,
+                                    "default_domain": dom,
+                                    "notes": rule.get("notes", ""),
+                                    "auto_discovered": True,
+                                    "discovery_source": "org_lean",
+                                }
+                            if len(rows) < 100 or page >= 3:
+                                break
+                            page += 1
+
+                elif rtype == "github_search":
+                    excl = set(rule.get("exclude", []))
+                    min_stars = int(rule.get("min_stars", 20))
+                    max_repos = int(rule.get("max_repos", 50))
+                    per_page = int(rule.get("per_page", 25))
+                    tier = str(rule.get("tier", "community-discovered"))
+                    assistant = str(rule.get("proof_assistant", "lean4"))
+                    added_here = 0
+                    for q in rule.get("queries", []):
+                        if added_here >= max_repos:
+                            break
+                        try:
+                            res = gh_api_json(
+                                "search/repositories",
+                                {"q": q, "sort": "stars", "order": "desc", "per_page": str(per_page)},
+                            )
+                        except Exception as q_exc:
+                            print(f"[gigalean] github_search query warning ({q!r}): {q_exc}", file=sys.stderr)
+                            continue
+                        for row in res.get("items", []):
+                            fn = row.get("full_name", "")
+                            gh_meta_cache[fn] = row
+                            if fn in excl or fn in targets or row.get("fork") or row.get("private") or row.get("archived"):
+                                continue
+                            if int(row.get("stargazers_count") or 0) < min_stars:
+                                continue
+                            desc = row.get("description") or ""
+                            topics = [str(t) for t in (row.get("topics") or [])]
+                            dom = infer_repo_default_domain(fn, desc, topics)
+                            targets[fn] = {
+                                "full_name": fn,
+                                "tier": tier,
+                                "proof_assistant": assistant,
+                                "default_domain": dom,
+                                "notes": rule.get("notes", ""),
+                                "auto_discovered": True,
+                                "discovery_source": "github_search",
+                            }
+                            added_here += 1
+                            if added_here >= max_repos:
+                                break
+            except Exception as exc:
+                print(f"[gigalean] discovery rule {rtype!r} warning: {exc}", file=sys.stderr)
 
     ordered_cfgs = list(targets.values())
     if only:
         ordered_cfgs = [c for c in ordered_cfgs if c["full_name"] in only]
 
-    # Fetch missing GitHub metadata concurrently for curated repos outside bulk org listings.
-    missing = [c["full_name"] for c in ordered_cfgs if c["full_name"] not in gh_meta_cache]
+    # Fetch missing full GitHub metadata (e.g. upstream size) concurrently.
+    missing = [
+        c["full_name"]
+        for c in ordered_cfgs
+        if c["full_name"] not in gh_meta_cache or "size" not in gh_meta_cache[c["full_name"]]
+    ]
     if missing:
         with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
             futs = {ex.submit(gh_api_json, f"repos/{fn}"): fn for fn in missing}
@@ -230,17 +561,37 @@ def _scan_and_shard_one(
     license_id = ((gh_meta or {}).get("license") or {}).get("spdx_id") or (prev_repo or {}).get("license") or "Unknown"
     description = ((gh_meta or {}).get("description") or (prev_repo or {}).get("description") or "").strip()
     html_url = (gh_meta or {}).get("html_url") or f"https://github.com/{full_name}"
+    trust_level = derive_trust_level(repo_cfg)
+    discovery_source = str(
+        repo_cfg.get("discovery_source")
+        or ("curated" if not repo_cfg.get("auto_discovered", False) else "auto_discover")
+    )
+
+    scan_strategy = str(repo_cfg.get("scan_strategy") or "git")
+    was_truncated = False
 
     try:
-        head_sha = resolve_remote_head_sha(full_name, default_branch)
+        head_sha = resolve_remote_head_sha(
+            full_name,
+            default_branch,
+            prefer_api=(scan_strategy == "github_trees"),
+        )
         if not head_sha:
-            raise RuntimeError(f"git ls-remote failed for {full_name} ({default_branch})")
+            raise RuntimeError(f"HEAD SHA resolution failed for {full_name} ({default_branch})")
 
         prev_shards = (prev_repo or {}).get("shard_files", [])
         shards_exist = bool(prev_shards) and all((repo_root / s).exists() for s in prev_shards)
 
-        # Case 1: Clean SHA cache hit -> zero cloning, zero shard rewrite!
-        if prev_repo and prev_repo.get("head_sha") == head_sha and shards_exist and not force and not reclassify:
+        # Case 1: Clean SHA cache hit -> zero cloning, zero shard rewrite when trust/tier unchanged.
+        if (
+            prev_repo
+            and prev_repo.get("head_sha") == head_sha
+            and prev_repo.get("tier") == repo_cfg["tier"]
+            and prev_repo.get("trust_level", trust_level) == trust_level
+            and shards_exist
+            and not force
+            and not reclassify
+        ):
             rec = dict(prev_repo)
             rec.update(
                 {
@@ -250,8 +601,13 @@ def _scan_and_shard_one(
                     "upstream_size_kb": upstream_size_kb,
                     "license": license_id,
                     "description": description or rec.get("description", ""),
+                    "trust_level": trust_level,
+                    "discovery_source": discovery_source,
+                    "has_lean_toolchain": bool(rec.get("has_lean_toolchain", bool(rec.get("lean_toolchain")))),
+                    "has_lakefile": bool(rec.get("has_lakefile", False)),
+                    "has_formalization_yaml": bool(rec.get("has_formalization_yaml", False)),
                     "sync_status": "cached_sha_hit",
-                    "truncated": False,
+                    "truncated": was_truncated,
                 }
             )
             return rec, "cached_sha_hit"
@@ -261,39 +617,52 @@ def _scan_and_shard_one(
             formal_paths = read_shard_paths(repo_root, prev_shards)
             total_repo_files = int(prev_repo.get("total_repo_files", len(formal_paths)))
             lean_toolchain = prev_repo.get("lean_toolchain")
+            has_lean_toolchain = bool(prev_repo.get("has_lean_toolchain", bool(lean_toolchain)))
+            has_lakefile = bool(prev_repo.get("has_lakefile", False))
+            has_formalization_yaml = bool(prev_repo.get("has_formalization_yaml", False))
             status = "reclassified"
         else:
-            # Case 3: Blobless partial clone -> 100% untruncated tree listing without downloading file contents.
-            with tempfile.TemporaryDirectory(prefix="gigalean_") as tmpdir:
-                clone_cmd = [
-                    "git", "clone",
-                    "--filter=blob:none",
-                    "--no-checkout",
-                    "--depth=1",
-                    "--single-branch",
-                    "--branch", default_branch,
-                    f"https://github.com/{full_name}.git",
-                    tmpdir,
-                ]
-                res = subprocess.run(clone_cmd, capture_output=True, text=True, timeout=240)
-                if res.returncode != 0:
-                    raise RuntimeError(f"blobless clone failed: {res.stderr.strip()[:160]}")
-                ls = subprocess.run(
-                    ["git", "-C", tmpdir, "ls-tree", "-r", "--name-only", "HEAD"],
-                    capture_output=True,
-                    text=True,
-                    timeout=90,
-                )
-                if ls.returncode != 0:
-                    raise RuntimeError(f"git ls-tree failed: {ls.stderr.strip()[:160]}")
-                all_paths = ls.stdout.splitlines()
+            # Case 3: GitHub Trees API (explicit strategy) or blobless partial clone with Git Trees fallback.
+            if scan_strategy == "github_trees":
+                all_paths, was_truncated = list_repo_paths_via_github_trees(full_name, head_sha)
+                status = "api_trees_fresh"
+            else:
+                try:
+                    with tempfile.TemporaryDirectory(prefix="gigalean_") as tmpdir:
+                        clone_cmd = [
+                            "git", "clone",
+                            "--filter=blob:none",
+                            "--no-checkout",
+                            "--depth=1",
+                            "--single-branch",
+                            "--branch", default_branch,
+                            f"https://github.com/{full_name}.git",
+                            tmpdir,
+                        ]
+                        res = subprocess.run(clone_cmd, capture_output=True, text=True, timeout=240)
+                        if res.returncode != 0:
+                            raise RuntimeError(f"blobless clone failed: {res.stderr.strip()[:160]}")
+                        ls = subprocess.run(
+                            ["git", "-C", tmpdir, "ls-tree", "-r", "--name-only", "HEAD"],
+                            capture_output=True,
+                            text=True,
+                            timeout=90,
+                        )
+                        if ls.returncode != 0:
+                            raise RuntimeError(f"git ls-tree failed: {ls.stderr.strip()[:160]}")
+                        all_paths = ls.stdout.splitlines()
+                    status = "cloned_fresh"
+                except (subprocess.TimeoutExpired, RuntimeError):
+                    all_paths, was_truncated = list_repo_paths_via_github_trees(full_name, head_sha)
+                    status = "api_trees_fallback"
 
             total_repo_files = len(all_paths)
+            all_path_set = set(all_paths)
             formal_paths = [p for p in all_paths if p.endswith(exts)]
-            lean_toolchain = None
-            if "lean-toolchain" in all_paths:
-                lean_toolchain = fetch_raw_text(full_name, head_sha, "lean-toolchain")
-            status = "cloned_fresh"
+            has_lean_toolchain = "lean-toolchain" in all_path_set
+            has_lakefile = "lakefile.lean" in all_path_set or "lakefile.toml" in all_path_set
+            has_formalization_yaml = any(p == "formalization.yaml" or p.endswith("/formalization.yaml") for p in all_paths)
+            lean_toolchain = fetch_raw_text(full_name, head_sha, "lean-toolchain") if has_lean_toolchain else None
 
         shard_info = write_repo_shards(repo_root, repo_cfg, formal_paths)
         primary_domain = (
@@ -305,6 +674,8 @@ def _scan_and_shard_one(
             "full_name": full_name,
             "html_url": html_url,
             "tier": repo_cfg["tier"],
+            "trust_level": trust_level,
+            "discovery_source": discovery_source,
             "proof_assistant": repo_cfg["proof_assistant"],
             "default_domain": repo_cfg["default_domain"],
             "primary_domain": primary_domain,
@@ -319,9 +690,12 @@ def _scan_and_shard_one(
             "license": license_id,
             "description": description,
             "lean_toolchain": lean_toolchain,
+            "has_lean_toolchain": has_lean_toolchain,
+            "has_lakefile": has_lakefile,
+            "has_formalization_yaml": has_formalization_yaml,
             "upstream_size_kb": upstream_size_kb,
             "total_repo_files": total_repo_files,
-            "truncated": False,
+            "truncated": was_truncated,
             "sync_status": status,
             **shard_info,
         }
@@ -330,16 +704,21 @@ def _scan_and_shard_one(
     except Exception as exc:
         if prev_repo:
             rec = dict(prev_repo)
+            rec.setdefault("trust_level", trust_level)
+            rec.setdefault("discovery_source", discovery_source)
             rec["sync_status"] = f"cached_on_error: {str(exc)[:100]}"
             return rec, "cached_on_error"
         return {
             "full_name": full_name,
             "html_url": html_url,
             "tier": repo_cfg["tier"],
+            "trust_level": trust_level,
+            "discovery_source": discovery_source,
             "proof_assistant": repo_cfg["proof_assistant"],
             "default_domain": repo_cfg["default_domain"],
             "primary_domain": repo_cfg["default_domain"],
             "notes": repo_cfg.get("notes", ""),
+            "auto_discovered": bool(repo_cfg.get("auto_discovered", False)),
             "default_branch": default_branch,
             "head_sha": None,
             "pushed_at": pushed_at,
@@ -348,6 +727,9 @@ def _scan_and_shard_one(
             "license": license_id,
             "description": description,
             "lean_toolchain": None,
+            "has_lean_toolchain": False,
+            "has_lakefile": False,
+            "has_formalization_yaml": False,
             "upstream_size_kb": upstream_size_kb,
             "total_repo_files": 0,
             "formal_files": 0,
@@ -371,6 +753,7 @@ def sync_all(
     max_workers: int = 8,
     only: set[str] | None = None,
     skip_megatheorems: bool = False,
+    skip_discovery: bool = False,
 ) -> tuple[dict[str, Any], dict[str, Any], dict[str, Any]]:
     """Run full discovery, incremental blobless scan, API aggregation, and return outputs."""
     t0 = time.monotonic()
@@ -379,8 +762,12 @@ def sync_all(
     prev_repos_doc = read_json(repo_root / "api" / "repos.json") or {}
     prev_repo_map = {r["full_name"]: r for r in prev_repos_doc.get("repositories", [])}
 
-    repo_cfgs, gh_meta_cache = discover_repos(registry, only=only)
-    # Preserve untouched repos if running with --only.
+    repo_cfgs, gh_meta_cache = discover_repos(
+        registry,
+        only=only,
+        repo_root=repo_root,
+        skip_discovery=skip_discovery,
+    )
     preserved_repos = [
         r for fn, r in prev_repo_map.items() if only and fn not in only
     ]
@@ -405,6 +792,14 @@ def sync_all(
         ]
         for fut in concurrent.futures.as_completed(futs):
             rec, st = fut.result()
+            # Filter out auto-discovered repos with zero formal files (e.g. docs/empty/tooling-only repos).
+            if rec.get("auto_discovered") and int(rec.get("formal_files", 0)) == 0:
+                for rel in rec.get("shard_files", []):
+                    sp = repo_root / rel
+                    if sp.exists():
+                        sp.unlink()
+                status_counts["filtered_empty"] = status_counts.get("filtered_empty", 0) + 1
+                continue
             scanned_records.append(rec)
             status_counts[st] = status_counts.get(st, 0) + 1
 

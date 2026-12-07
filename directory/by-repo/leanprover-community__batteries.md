@@ -1,12 +1,12 @@
 # leanprover-community/batteries
 
 - **Upstream URL:** https://github.com/leanprover-community/batteries
-- **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `647da92a5d4481809bf0f1d3fbe6165a219efbe2`
 - **Formal Proof Files:** `285` (out of `310` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/leanprover-community__batteries.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `29.68 MB` | **Stars:** `445` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-06T10:14:09Z`
+- **Compressed Shard(s):** `index/repos/leanprover-community__batteries.jsonl.gz` (3.4 KB)
+- **Upstream Git Size:** `29.65 MB` | **Stars:** `445` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-07T10:18:08Z`
 - **Notes:** Lean 4 standard library extensions and foundational data structures.
 
 ## Agent Commands

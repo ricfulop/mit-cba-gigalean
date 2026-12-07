@@ -4,7 +4,7 @@
   "owner": "ricfulop",
   "forgejo_host": "forge.cba.mit.edu",
   "forgejo_owner": "ric.fulop",
-  "description": "Continually auto-updated, auto-classified, agent-searchable megarepo and RLM-CLM substrate indexing the global Lean 4 & formal proof ecosystem.",
+  "description": "Continually auto-updated, auto-classified, agent-searchable megarepo and RLM-CLM inference system indexing the global Lean 4, hardware, tensor, physics, and formal proof ecosystem.",
   "extensions_by_assistant": {
     "lean4": [".lean"],
     "isabelle": [".thy"],
@@ -34,6 +34,11 @@
       "description": "Open problem corpora, formal physics libraries, and large collaborative proof blueprints."
     },
     {
+      "slug": "systems-hardware-physics",
+      "label": "Hardware, Circuits, Tensor/GPU & Applied Physics",
+      "description": "Lean 4 verification for GPU kernels (TensorLean, TorchLean, Hesper), digital/HDL/ZK circuits (Sparkle, Clean, ArkLib), quantum info/QEC, and scientific computing."
+    },
+    {
       "slug": "ai-provers",
       "label": "AI Provers, Autoformalization & Toolchains",
       "description": "Neural theorem provers, Lean REPL environments, corpora extractors, and cross-prover translators."
@@ -42,6 +47,11 @@
       "slug": "cross-assistant",
       "label": "Cross-Assistant Reference Libraries",
       "description": "Large peer-reviewed formalization archives in Isabelle/HOL, Rocq/Coq, and Metamath."
+    },
+    {
+      "slug": "community-discovered",
+      "label": "Auto-Discovered & Community-Submitted Repositories",
+      "description": "Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs, GitHub search, and accepted community submissions."
     }
   ],
   "curated_repos": [
@@ -125,6 +135,20 @@
       "notes": "AI-assisted Lean 4 formalization of a 2D entanglement area-law paper."
     },
     {
+      "full_name": "openai/math",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "OpenAI mathematical preprints and machine-checked Lean 4 certificates."
+    },
+    {
+      "full_name": "anthropics/formal-math",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Anthropic public repository of machine-checked Lean 4 research paper formalizations."
+    },
+    {
       "full_name": "google-deepmind/formal-conjectures",
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
@@ -144,6 +168,21 @@
       "proof_assistant": "lean4",
       "default_domain": "open-conjectures",
       "notes": "Lean 4 proofs for Erdos conjecture statements."
+    },
+    {
+      "full_name": "lefttosolve2/open-math-agents",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "open-conjectures",
+      "scan_strategy": "github_trees",
+      "notes": "Crowdsourced Lean 4 open-problem registry and verified agent submissions powering lefttosolve.com."
+    },
+    {
+      "full_name": "isitsolved/lean-receipts",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "open-conjectures",
+      "notes": "Machine-checked Lean 4 proof receipts built from source on isitsolved.com."
     },
     {
       "full_name": "leanprover-community/physlib",
@@ -214,6 +253,174 @@
       "proof_assistant": "lean4",
       "default_domain": "combinatorics",
       "notes": "Lean 4 formalizations targeting Erdos problem 90 (unit distance problem)."
+    },
+    {
+      "full_name": "TensorLean/TensorLean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "tensors-ml-gpu",
+      "notes": "Formal verification framework for NVIDIA GPU kernels (FlashAttention, DeepGEMM, PTX) in Lean 4."
+    },
+    {
+      "full_name": "lean-dojo/TorchLean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "tensors-ml-gpu",
+      "notes": "Unified Lean 4 framework for verified tensors, autograd, neural networks, and CUDA execution."
+    },
+    {
+      "full_name": "leanprover/TensorLib",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "tensors-ml-gpu",
+      "notes": "Verified tensor computation library in Lean 4."
+    },
+    {
+      "full_name": "Verilean/hesper",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "tensors-ml-gpu",
+      "notes": "Verified GPU programming framework for Lean 4."
+    },
+    {
+      "full_name": "lambdaclass/supertensor_lean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "tensors-ml-gpu",
+      "notes": "Verified tensor graph optimizer via equality saturation in Lean 4."
+    },
+    {
+      "full_name": "LionSR/TNLean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "tensors-ml-gpu",
+      "notes": "Tensor-network theory formalized in Lean 4."
+    },
+    {
+      "full_name": "opencompl/lean-mlir",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "tensors-ml-gpu",
+      "notes": "MLIR and SSA compiler verification theory in Lean 4."
+    },
+    {
+      "full_name": "lecopivo/SciLean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "optimization-numerical",
+      "notes": "Scientific computing, automatic differentiation, and differential geometry in Lean 4."
+    },
+    {
+      "full_name": "Verilean/sparkle",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Type-safe, formally verifiable hardware description language (HDL) compiler in Lean 4."
+    },
+    {
+      "full_name": "verilog-proof/VerilLean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Lean-embedded framework for verifying Verilog hardware modules."
+    },
+    {
+      "full_name": "VCA-EPFL/graphiti",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Verified graph rewriting for asynchronous dataflow hardware circuits in Lean 4."
+    },
+    {
+      "full_name": "matthunz/circuitlib",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Digital circuit verification library in Lean 4."
+    },
+    {
+      "full_name": "Verified-zkEVM/clean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Clean: Lean 4 embedded arithmetic and ZK circuit DSL with verified semantics."
+    },
+    {
+      "full_name": "Verified-zkEVM/ArkLib",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Formally verified arguments of knowledge (IOP/SNARK/STARK) in Lean 4."
+    },
+    {
+      "full_name": "GaloisInc/zkLean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Domain-specific language in Lean 4 for verifying zero-knowledge circuits."
+    },
+    {
+      "full_name": "reilabs/proven-zk",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Support library for zero-knowledge circuit formal verification in Lean 4."
+    },
+    {
+      "full_name": "reilabs/lampe",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "End-to-end verification of Noir ZK circuits extracted to Lean 4."
+    },
+    {
+      "full_name": "lambdaclass/vr1cs_lean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Formally verified R1CS constraint-system optimizer in Lean 4."
+    },
+    {
+      "full_name": "math-inc/ZkLinalg",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Lean 4 verification of Reed-Solomon proximity and ZK linear algebra."
+    },
+    {
+      "full_name": "BoltonBailey/formal-snarks-project",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Formal verification of Linear PCP SNARKs in Lean 4."
+    },
+    {
+      "full_name": "google-deepmind/formal-quantum-computation",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "Google DeepMind Lean 4 library for specifying and verifying quantum computations."
+    },
+    {
+      "full_name": "Timeroot/Lean-QuantumInfo",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "Quantum information theory, channels, and entanglement in Lean 4."
+    },
+    {
+      "full_name": "QECLean/QECLean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "Formalization of Quantum Error Correction (QEC) and stabilizer codes in Lean 4."
+    },
+    {
+      "full_name": "Hayata-Yamasaki-Group/lean-quantum",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "Lean 4 formalization of quantum information theory."
     },
     {
       "full_name": "deepseek-ai/DeepSeek-Prover-V2",
@@ -309,11 +516,59 @@
       "type": "user_keyword",
       "user": "ricfulop",
       "keywords": ["lean"],
-      "exclude": ["ricfulop/mit-cba-gigalean"],
+      "exclude": ["ricfulop/mit-cba-gigalean", "ricfulop/mit-cba-gigalean-corpus"],
       "tier": "mit-cba",
       "proof_assistant": "lean4",
       "default_domain": "theoretical-physics-quantum-gravity",
       "notes": "Auto-discovered MIT CBA Lean 4 repository under ricfulop."
+    },
+    {
+      "type": "reservoir_index",
+      "repo": "leanprover/reservoir-index",
+      "branch": "master",
+      "min_stars": 15,
+      "max_repos": 90,
+      "exclude": ["leanprover-community/leanprover-community.github.io"],
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "notes": "Auto-discovered Lean 4 library indexed in official Lean Reservoir."
+    },
+    {
+      "type": "org_lean",
+      "orgs": [
+        {"org": "Verilean", "min_stars": 0},
+        {"org": "Verified-zkEVM", "min_stars": 5},
+        {"org": "TensorLean", "min_stars": 0},
+        {"org": "QECLean", "min_stars": 0},
+        {"org": "AxiomMath", "min_stars": 5},
+        {"org": "TauCetiProject", "min_stars": 5},
+        {"org": "lefttosolve2", "min_stars": 5},
+        {"org": "isitsolved", "min_stars": 0},
+        {"org": "leanprover-community", "min_stars": 20},
+        {"org": "google-deepmind", "min_stars": 20, "require_keyword_match": true},
+        {"org": "openai", "min_stars": 20, "require_keyword_match": true},
+        {"org": "anthropics", "min_stars": 20, "require_keyword_match": true}
+      ],
+      "exclude": ["leanprover-community/leanprover-community.github.io"],
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "notes": "Auto-discovered active Lean 4 repository from watched organization."
+    },
+    {
+      "type": "github_search",
+      "queries": [
+        "language:Lean fork:false archived:false stars:>=40",
+        "language:Lean fork:false archived:false (tensor OR gpu OR cuda OR mlir OR autograd) stars:>=15",
+        "language:Lean fork:false archived:false (circuit OR hardware OR verilog OR rtl OR hdl) stars:>=15",
+        "language:Lean fork:false archived:false (zk OR snark OR stark OR r1cs OR zkevm) stars:>=15",
+        "language:Lean fork:false archived:false (physics OR quantum OR qubit OR qec OR relativity) stars:>=15"
+      ],
+      "min_stars": 15,
+      "max_repos": 60,
+      "per_page": 25,
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "notes": "Auto-discovered via daily GitHub Lean 4 ecosystem sweep."
     }
   ]
 }

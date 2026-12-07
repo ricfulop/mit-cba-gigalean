@@ -2,69 +2,69 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `178,591`
-- **Contributing Repositories:** `46`
+- **Total Formal Files:** `321,908`
+- **Contributing Repositories:** `147`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 34,667 | 42,092 | `8cd73cea` |
-| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 30,307 | 36,817 | `9723d7c6` |
-| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 28,897 | 35,021 | `f5424021` |
-| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 25,460 | 30,777 | `1e4c7d23` |
-| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 21,875 | 26,442 | `52d0e0da` |
-| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 19,832 | 24,016 | `d4ca9d07` |
-| [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 4,714 | 5,681 | `342492a2` |
-| [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 2,121 | 2,579 | `9274a67c` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,000 | 61,348 | `c1b405a5` |
-| [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 1,499 | 1,790 | `f049b067` |
-| [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 998 | 1,194 | `694903d8` |
-| [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | 916 | 1,107 | `86526e0c` |
-| [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | 862 | 1,012 | `ebc9ccaf` |
-| [`google-deepmind/formal-papers-2016`](../by-repo/google-deepmind__formal-papers-2016.md) | 813 | 955 | `3d3df5b7` |
-| [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | 597 | 722 | `550824a9` |
-| [`google-deepmind/formal-papers-2012`](../by-repo/google-deepmind__formal-papers-2012.md) | 577 | 727 | `8fd37c9a` |
-| [`google-deepmind/formal-papers-2010`](../by-repo/google-deepmind__formal-papers-2010.md) | 548 | 658 | `fce07941` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 427 | 1,059 | `30890deb` |
-| [`google-deepmind/formal-papers-2009`](../by-repo/google-deepmind__formal-papers-2009.md) | 402 | 489 | `98439247` |
-| [`google-deepmind/formal-papers-2011`](../by-repo/google-deepmind__formal-papers-2011.md) | 374 | 454 | `21319a76` |
+| [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 77,009 | 89,563 | `88fe48fb` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 34,750 | 74,385 | `fda75961` |
+| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 34,477 | 42,257 | `74af66e0` |
+| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 30,215 | 37,162 | `6ef2753c` |
+| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 28,858 | 35,266 | `8c34f76d` |
+| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 25,363 | 30,950 | `1e0b6083` |
+| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 21,833 | 26,624 | `d343daaa` |
+| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 19,709 | 24,077 | `004978f6` |
+| [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 14,070 | 60,478 | `6e837e75` |
+| [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 4,665 | 5,694 | `836e7da9` |
+| [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 4,331 | 6,480 | `6bb031d7` |
+| [`Verified-zkEVM/evm-asm`](../by-repo/Verified-zkEVM__evm-asm.md) | 2,771 | 3,120 | `7e65e4d0` |
+| [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 2,102 | 2,581 | `3345dc9d` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,034 | 62,456 | `f98bd9c3` |
+| [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 1,581 | 64,216 | `0fda2261` |
+| [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 1,487 | 1,794 | `e4ec360a` |
+| [`google-deepmind/cryptids`](../by-repo/google-deepmind__cryptids.md) | 1,195 | 1,347 | `272ee417` |
+| [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | 996 | 2,175 | `df86a8bd` |
+| [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 993 | 1,196 | `0683f27b` |
+| [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | 909 | 1,110 | `f1140588` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Examples` | 1,994 |
-| `arXiv:2611.22656` | 160 |
-| `arXiv:2512.09374` | 129 |
-| `arXiv:2208.12543` | 83 |
-| `arXiv:2007.08123` | 83 |
-| `packages` | 82 |
-| `arXiv:2203.09361` | 78 |
-| `arXiv:2101.01945` | 75 |
-| `arXiv:2502.12939` | 62 |
-| `arXiv:2111.09250` | 60 |
-| `arXiv:2510.20802` | 59 |
-| `arXiv:2605.13074` | 57 |
-| `arXiv:2110.07264` | 56 |
-| `arXiv:2404.13486` | 55 |
-| `arXiv:2611.11577` | 53 |
-| `arXiv:2608.17227` | 52 |
-| `arXiv:2206.02396` | 52 |
-| `arXiv:2506.19542` | 50 |
-| `arXiv:2301.09234` | 50 |
-| `arXiv:2307.01967` | 50 |
+| `cfsg` | 75,157 |
+| `LeanPool` | 34,743 |
+| `P2M` | 6,763 |
+| `Theorems` | 6,761 |
+| `EvmAsm` | 2,756 |
+| `lattices` | 2,681 |
+| `Examples` | 2,440 |
+| `stacks` | 1,852 |
+| `StacksFrontier` | 1,573 |
+| `BusyBeaver` | 1,101 |
+| `eth` | 801 |
+| `Definitions` | 544 |
+| `Compfiles` | 541 |
+| `ClusterAlgebras` | 420 |
+| `StrataLaurel` | 415 |
+| `Strata` | 378 |
+| `3sum-apsp` | 372 |
+| `formal` | 350 |
+| `Ember` | 329 |
+| `vp-vnp` | 309 |
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-papers` `PaperLib.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Meta.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Meta.lean)
-- [`google-deepmind/formal-papers` `scripts/Axioms.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/scripts/Axioms.lean)
-- [`google-deepmind/formal-papers` `scripts/Cache.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/scripts/Cache.lean)
-- [`google-deepmind/formal-papers` `scripts/KernelCheck.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/scripts/KernelCheck.lean)
-- [`google-deepmind/formal-papers` `scripts/runLinter.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/scripts/runLinter.lean)
-- [`TauCetiProject/TauCeti` `TauCeti.lean`](https://github.com/TauCetiProject/TauCeti/blob/c1b405a572ca8a5533de0e2396d51c61330b9871/TauCeti.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AdditiveGroup/SchematicClosureNotHopf.lean`](https://github.com/TauCetiProject/TauCeti/blob/c1b405a572ca8a5533de0e2396d51c61330b9871/TauCeti/Examples/Algebra/AlgebraicGroup/AdditiveGroup/SchematicClosureNotHopf.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/RootSubgroup.lean`](https://github.com/TauCetiProject/TauCeti/blob/c1b405a572ca8a5533de0e2396d51c61330b9871/TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/RootSubgroup.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/ShortRootSubgroup.lean`](https://github.com/TauCetiProject/TauCeti/blob/c1b405a572ca8a5533de0e2396d51c61330b9871/TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/ShortRootSubgroup.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/SplitForm.lean`](https://github.com/TauCetiProject/TauCeti/blob/c1b405a572ca8a5533de0e2396d51c61330b9871/TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/SplitForm.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/RootProduct.lean`](https://github.com/TauCetiProject/TauCeti/blob/c1b405a572ca8a5533de0e2396d51c61330b9871/TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/RootProduct.lean)
+- [`google-deepmind/formal-papers` `PaperLib.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Meta.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Meta.lean)
+- [`google-deepmind/formal-papers` `scripts/Axioms.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/scripts/Axioms.lean)
+- [`google-deepmind/formal-papers` `scripts/Cache.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/scripts/Cache.lean)
+- [`google-deepmind/formal-papers` `scripts/runLinter.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/scripts/runLinter.lean)
+- [`TauCetiProject/TauCeti` `TauCeti.lean`](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AdditiveGroup/SchematicClosureNotHopf.lean`](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/Examples/Algebra/AlgebraicGroup/AdditiveGroup/SchematicClosureNotHopf.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/RootSubgroup.lean`](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/RootSubgroup.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/ShortRootSubgroup.lean`](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/ShortRootSubgroup.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/SplitForm.lean`](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/SplitForm.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/RootProduct.lean`](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/RootProduct.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/SimpleCoordinates.lean`](https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/SimpleCoordinates.lean)

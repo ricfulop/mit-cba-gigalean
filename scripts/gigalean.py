@@ -76,6 +76,8 @@ def main() -> None:
     p_repos.add_argument("--tier", default=None)
     p_repos.add_argument("--domain", default=None)
     p_repos.add_argument("--assistant", default=None)
+    p_repos.add_argument("--trust-level", dest="trust_level", default=None, choices=["verified_core", "curated", "community"])
+    p_repos.add_argument("--verified-only", dest="verified_only", action="store_true")
     add_json(p_repos)
 
     p_search = sub.add_parser("search", help="Search all formal files via SQLite FTS5.")
@@ -84,6 +86,8 @@ def main() -> None:
     p_search.add_argument("--repo", default=None)
     p_search.add_argument("--assistant", default=None)
     p_search.add_argument("--tier", default=None)
+    p_search.add_argument("--trust-level", dest="trust_level", default=None, choices=["verified_core", "curated", "community"])
+    p_search.add_argument("--verified-only", dest="verified_only", action="store_true")
     p_search.add_argument("--limit", type=int, default=20)
     add_json(p_search)
 
@@ -150,16 +154,32 @@ def main() -> None:
             {
                 "full_name": r["full_name"],
                 "tier": r["tier"],
+                "trust_level": r.get("trust_level", "curated"),
                 "proof_assistant": r["proof_assistant"],
                 "formal_files": r["formal_files"],
                 "head_sha": r.get("head_sha"),
                 "primary_domain": r.get("primary_domain"),
             }
-            for r in env.repos(tier=args.tier, domain=args.domain, assistant=args.assistant)
+            for r in env.repos(
+                tier=args.tier,
+                domain=args.domain,
+                assistant=args.assistant,
+                trust_level=args.trust_level,
+                verified_only=args.verified_only,
+            )
         ]
         _emit(rs, args.json)
     elif args.cmd == "search":
-        hits = env.search(args.query, domain=args.domain, repo=args.repo, assistant=args.assistant, tier=args.tier, limit=args.limit)
+        hits = env.search(
+            args.query,
+            domain=args.domain,
+            repo=args.repo,
+            assistant=args.assistant,
+            tier=args.tier,
+            trust_level=args.trust_level,
+            verified_only=args.verified_only,
+            limit=args.limit,
+        )
         _emit(hits, args.json)
     elif args.cmd == "papers":
         rows = env.papers(args.query, domain=args.domain, limit=args.limit)

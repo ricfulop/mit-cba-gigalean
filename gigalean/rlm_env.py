@@ -11,6 +11,7 @@ from typing import Any
 
 from .common import github_blob_url, raw_github_url, read_json, repo_slug
 from .indexer import build_sqlite_fts, iter_shard_records
+from .submissions import audit_lean_code
 
 # Maps Lean 4 top-level module root to canonical GigaLean repository.
 MODULE_ROOT_TO_REPO: dict[str, str] = {
@@ -29,6 +30,27 @@ MODULE_ROOT_TO_REPO: dict[str, str] = {
     "Carleson": "fpvandoorn/carleson",
     "Liquid": "leanprover-community/lean-liquid",
     "FormalConjectures": "google-deepmind/formal-conjectures",
+    "TensorLean": "TensorLean/TensorLean",
+    "TorchLean": "lean-dojo/TorchLean",
+    "TensorLib": "leanprover/TensorLib",
+    "SciLean": "lecopivo/SciLean",
+    "Hesper": "Verilean/hesper",
+    "SuperTensor": "lambdaclass/supertensor_lean",
+    "TNLean": "LionSR/TNLean",
+    "LeanMLIR": "opencompl/lean-mlir",
+    "Sparkle": "Verilean/sparkle",
+    "VerilLean": "verilog-proof/VerilLean",
+    "Graphiti": "VCA-EPFL/graphiti",
+    "CircuitLib": "matthunz/circuitlib",
+    "Clean": "Verified-zkEVM/clean",
+    "ArkLib": "Verified-zkEVM/ArkLib",
+    "ZkLean": "GaloisInc/zkLean",
+    "ProvenZK": "reilabs/proven-zk",
+    "Lampe": "reilabs/lampe",
+    "VR1CS": "lambdaclass/vr1cs_lean",
+    "ZkLinalg": "math-inc/ZkLinalg",
+    "QuantumInfo": "Timeroot/Lean-QuantumInfo",
+    "QECLean": "QECLean/QECLean",
 }
 
 _LEAN_DECL_RE = re.compile(
@@ -93,8 +115,10 @@ class GigaLeanRLMEnv:
         tier: str | None = None,
         domain: str | None = None,
         assistant: str | None = None,
+        trust_level: str | None = None,
+        verified_only: bool = False,
     ) -> list[dict[str, Any]]:
-        """List repositories matching optional tier, domain, or proof assistant filters."""
+        """List repositories matching optional tier, domain, assistant, or trust filters."""
         out = []
         for r in self._repo_map().values():
             if tier and r.get("tier") != tier:
@@ -102,6 +126,11 @@ class GigaLeanRLMEnv:
             if assistant and r.get("proof_assistant") != assistant:
                 continue
             if domain and r.get("domain_counts", {}).get(domain, 0) <= 0:
+                continue
+            r_tl = r.get("trust_level", "curated")
+            if trust_level and r_tl != trust_level:
+                continue
+            if verified_only and r_tl not in ("verified_core", "curated"):
                 continue
             out.append(r)
         return sorted(out, key=lambda r: (-r.get("formal_files", 0), r["full_name"]))
@@ -114,6 +143,8 @@ class GigaLeanRLMEnv:
         repo: str | None = None,
         assistant: str | None = None,
         tier: str | None = None,
+        trust_level: str | None = None,
+        verified_only: bool = False,
         limit: int = 25,
     ) -> list[dict[str, Any]]:
         """Sub-10ms FTS5 search across all indexed modules with optional scoped filters."""
@@ -133,10 +164,15 @@ class GigaLeanRLMEnv:
         if tier:
             clauses.append("tier = ?")
             params.append(tier)
+        if trust_level:
+            clauses.append("trust_level = ?")
+            params.append(trust_level)
+        if verified_only:
+            clauses.append("trust_level IN ('verified_core', 'curated')")
         params.append(int(limit))
 
         sql = (
-            "SELECT repo, path, module, ext, domain, subarea, paper_id, tier, assistant, bm25(files_fts) AS rank "
+            "SELECT repo, path, module, ext, domain, subarea, paper_id, tier, assistant, trust_level, bm25(files_fts) AS rank "
             f"FROM files_fts WHERE {' AND '.join(clauses)} ORDER BY rank LIMIT ?"
         )
         conn = sqlite3.connect(str(db))
@@ -147,7 +183,7 @@ class GigaLeanRLMEnv:
 
         rmap = self._repo_map()
         results: list[dict[str, Any]] = []
-        for r_name, path, module, ext, dom, sub, pid, t, a, rank in rows:
+        for r_name, path, module, ext, dom, sub, pid, t, a, tl, rank in rows:
             rmeta = rmap.get(r_name, {})
             sha = rmeta.get("head_sha") or rmeta.get("default_branch", "main")
             results.append(
@@ -161,6 +197,7 @@ class GigaLeanRLMEnv:
                     "paper_id": pid or None,
                     "tier": t,
                     "assistant": a,
+                    "trust_level": tl,
                     "head_sha": sha,
                     "url": github_blob_url(r_name, sha, path),
                     "score": round(-float(rank), 4),
@@ -385,6 +422,7 @@ class GigaLeanRLMEnv:
         raw_chars = len(text)
         slice_chars = sum(len(d["signature"]) + len(",".join(d["attributes"])) for d in decls)
         ratio = round(raw_chars / max(slice_chars, 1), 2)
+        audit = audit_lean_code(text) if rel_path.endswith(".lean") else None
         return {
             "repo": full_name,
             "path": rel_path,
@@ -395,6 +433,10 @@ class GigaLeanRLMEnv:
             "decl_count": len(decls),
             "slice_chars": slice_chars,
             "compression_ratio": ratio,
+            "sorry_count": len(audit["sorry_lines"]) if audit else 0,
+            "sorry_free": audit["sorry_free"] if audit else True,
+            "axiom_count": (len(audit["axioms"]) + len(audit["megatheorem_lines"])) if audit else 0,
+            "axiom_free": audit["axiom_free"] if audit else True,
             "declarations": decls,
         }
 
@@ -444,7 +486,7 @@ class GigaLeanRLMEnv:
             f"- Formalized papers: {s.get('total_formalized_papers', 0):,} (+{s.get('afp_entries', 0):,} AFP) | MIT CBA Lean: {s.get('mit_cba_lean_files', 0):,}\n"
             f"- Top domains: {top_doms}\n"
             "Available REPL methods on `env`:\n"
-            "  env.search(query, domain=None, repo=None, assistant=None, tier=None, limit=25)\n"
+            "  env.search(query, domain=None, repo=None, assistant=None, tier=None, trust_level=None, verified_only=False, limit=25)\n"
             "  env.papers(query='', domain=None, limit=25)\n"
             "  env.domain_slice(domain_slug, limit=100)\n"
             "  env.read_decls(repo, path)        # header signatures only (saves ~5-20x tokens)\n"

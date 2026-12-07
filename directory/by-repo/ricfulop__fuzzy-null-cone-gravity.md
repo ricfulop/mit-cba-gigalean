@@ -1,7 +1,7 @@
 # ricfulop/fuzzy-null-cone-gravity
 
 - **Upstream URL:** https://github.com/ricfulop/fuzzy-null-cone-gravity
-- **Tier:** [`mit-cba`](../by-tier/mit-cba.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`mit-cba`](../by-tier/mit-cba.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `1dcaa9a66d27dddeccf051bb9dc58b0efc1e0bbb`
 - **Formal Proof Files:** `276` (out of `11,040` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ricfulop__fuzzy-null-cone-gravity.jsonl.gz` (9.1 KB)

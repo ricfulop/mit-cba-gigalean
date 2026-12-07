@@ -1,11 +1,11 @@
 # lean-dojo/LeanDojo
 
 - **Upstream URL:** https://github.com/lean-dojo/LeanDojo
-- **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `7a9f600b250a89a62e991c05ffe81ba033018e6e`
 - **Formal Proof Files:** `2` (out of `68` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lean-dojo__LeanDojo.jsonl.gz` (181 B)
-- **Upstream Git Size:** `2.51 MB` | **Stars:** `858` | **License:** `MIT`
+- **Compressed Shard(s):** `index/repos/lean-dojo__LeanDojo.jsonl.gz` (188 B)
+- **Upstream Git Size:** `2.51 MB` | **Stars:** `859` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.20.0` | **Last Pushed:** `2026-01-18T21:33:30Z`
 - **Notes:** LeanDojo data extraction, premise retrieval, and ReProver toolchain.
 

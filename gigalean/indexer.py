@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import gzip
+import io
 import json
 import sqlite3
 from collections import Counter, defaultdict
@@ -12,7 +13,32 @@ from typing import Any
 from .classifier import CANONICAL_DOMAINS, DOMAIN_BY_SLUG, classify_file, module_name_from_path
 from .common import github_tree_url, read_json, repo_slug, sha256_file, write_json
 
-SHARD_MAX_ROWS = 45_000
+SHARD_MAX_ROWS = 25_000
+SHARD_MAX_GZ_BYTES = 650_000
+
+
+def derive_trust_level(repo_cfg: dict[str, Any]) -> str:
+    """Classify repository trust level into verified_core, curated, or community."""
+    explicit = repo_cfg.get("trust_level")
+    if explicit in {"verified_core", "curated", "community"}:
+        return str(explicit)
+    tier = str(repo_cfg.get("tier") or "")
+    auto_disc = bool(repo_cfg.get("auto_discovered", False))
+    if tier in ("mit-cba", "core-foundation") and not auto_disc:
+        return "verified_core"
+    if not auto_disc and tier != "community-discovered":
+        return "curated"
+    return "community"
+
+
+def _gzip_lines_bytes(lines: list[str]) -> bytes:
+    """Serialize lines into deterministic gzip bytes (mtime=0)."""
+    buf = io.BytesIO()
+    with gzip.GzipFile(filename="", mode="wb", fileobj=buf, compresslevel=6, mtime=0) as gz:
+        for line in lines:
+            gz.write(line.encode("utf-8"))
+            gz.write(b"\n")
+    return buf.getvalue()
 
 
 def _write_gzip_lines(path: Path, lines: list[str]) -> None:
@@ -23,6 +49,33 @@ def _write_gzip_lines(path: Path, lines: list[str]) -> None:
             for line in lines:
                 gz.write(line.encode("utf-8"))
                 gz.write(b"\n")
+
+
+def _chunk_lines_for_shards(
+    lines: list[str],
+    max_rows: int | None = None,
+    max_gz_bytes: int | None = None,
+) -> list[bytes]:
+    """Split JSONL lines into deterministic gzip payloads bounded by row and byte caps."""
+    row_limit = SHARD_MAX_ROWS if max_rows is None else max_rows
+    byte_limit = SHARD_MAX_GZ_BYTES if max_gz_bytes is None else max_gz_bytes
+    if not lines:
+        return [_gzip_lines_bytes([])]
+
+    payloads: list[bytes] = []
+
+    def _emit_bounded(chunk: list[str]) -> None:
+        gz_bytes = _gzip_lines_bytes(chunk)
+        if len(gz_bytes) <= byte_limit or len(chunk) <= 1:
+            payloads.append(gz_bytes)
+            return
+        mid = len(chunk) // 2
+        _emit_bounded(chunk[:mid])
+        _emit_bounded(chunk[mid:])
+
+    for idx in range(0, len(lines), row_limit):
+        _emit_bounded(lines[idx : idx + row_limit])
+    return payloads
 
 
 def iter_shard_records(shard_path: Path):
@@ -53,6 +106,7 @@ def write_repo_shards(
     full_name = repo_cfg["full_name"]
     slug = repo_slug(full_name)
     tier = repo_cfg["tier"]
+    trust_level = derive_trust_level(repo_cfg)
     assistant = repo_cfg["proof_assistant"]
     repos_dir = repo_root / "index" / "repos"
     repos_dir.mkdir(parents=True, exist_ok=True)
@@ -83,6 +137,7 @@ def write_repo_shards(
             "d": domain_slug,
             "s": subarea,
             "t": tier,
+            "tl": trust_level,
             "a": assistant,
             "cm": method,
         }
@@ -98,19 +153,19 @@ def write_repo_shards(
 
     shard_rel_paths: list[str] = []
     total_gz_bytes = 0
-    if len(lines) <= SHARD_MAX_ROWS:
+    payloads = _chunk_lines_for_shards(lines)
+    if len(payloads) == 1:
         shard_path = repos_dir / f"{slug}.jsonl.gz"
-        _write_gzip_lines(shard_path, lines)
+        shard_path.write_bytes(payloads[0])
         shard_rel_paths.append(f"index/repos/{slug}.jsonl.gz")
-        total_gz_bytes += shard_path.stat().st_size
+        total_gz_bytes += len(payloads[0])
     else:
-        for idx in range(0, len(lines), SHARD_MAX_ROWS):
-            part = idx // SHARD_MAX_ROWS + 1
+        for part, payload in enumerate(payloads, start=1):
             shard_name = f"{slug}__part{part:02d}.jsonl.gz"
             shard_path = repos_dir / shard_name
-            _write_gzip_lines(shard_path, lines[idx : idx + SHARD_MAX_ROWS])
+            shard_path.write_bytes(payload)
             shard_rel_paths.append(f"index/repos/{shard_name}")
-            total_gz_bytes += shard_path.stat().st_size
+            total_gz_bytes += len(payload)
 
     top_subareas = []
     for key, count in subarea_counts.most_common(25):
@@ -371,10 +426,14 @@ def write_catalog_and_apis(
         }
 
     assistant_counts: dict[str, dict[str, Any]] = defaultdict(lambda: {"repositories": 0, "formal_files": 0})
+    trust_level_counts: dict[str, dict[str, Any]] = defaultdict(lambda: {"repositories": 0, "formal_files": 0})
     for r in repo_records:
         a = r["proof_assistant"]
         assistant_counts[a]["repositories"] += 1
         assistant_counts[a]["formal_files"] += r["formal_files"]
+        tl = r.get("trust_level") or derive_trust_level(r)
+        trust_level_counts[tl]["repositories"] += 1
+        trust_level_counts[tl]["formal_files"] += r["formal_files"]
 
     summary: dict[str, Any] = {
         "name": registry["name"],
@@ -401,6 +460,7 @@ def write_catalog_and_apis(
         "upstream_size_kb_all": upstream_kb_all,
         "classifier_method_counts": dict(sorted(method_totals.items())),
         "tier_counts": tier_counts,
+        "trust_level_counts": dict(sorted(trust_level_counts.items())),
         "assistant_counts": dict(sorted(assistant_counts.items())),
         "domain_counts": {d["slug"]: d["formal_files"] for d in taxonomy["domains"]},
         "crawl_stats": crawl_stats,
@@ -418,7 +478,7 @@ def write_catalog_and_apis(
     }
 
     manifest = {
-        "version": 1,
+        "version": 2,
         "checked_at_utc": checked_at_utc,
         "total_formal_files": grand_total,
         "lean4_total_files": lean4_files,
@@ -428,6 +488,8 @@ def write_catalog_and_apis(
             {
                 "repo": r["full_name"],
                 "tier": r["tier"],
+                "trust_level": r.get("trust_level") or derive_trust_level(r),
+                "discovery_source": r.get("discovery_source", "curated"),
                 "proof_assistant": r["proof_assistant"],
                 "head_sha": r.get("head_sha"),
                 "formal_files": r["formal_files"],
@@ -481,8 +543,9 @@ def build_sqlite_fts(repo_root: Path, db_path: Path | None = None, force: bool =
         try:
             conn = sqlite3.connect(str(db_path))
             row = conn.execute("SELECT value FROM meta WHERE key='manifest_sha256'").fetchone()
+            cols = [c[1] for c in conn.execute("PRAGMA table_info(files_fts)").fetchall()]
             conn.close()
-            if row and row[0] == manifest_sig:
+            if row and row[0] == manifest_sig and "trust_level" in cols:
                 return db_path
         except sqlite3.Error:
             pass
@@ -502,7 +565,7 @@ def build_sqlite_fts(repo_root: Path, db_path: Path | None = None, force: bool =
         conn.execute(
             """
             CREATE VIRTUAL TABLE files_fts USING fts5(
-                repo, path, module, ext, domain, subarea, paper_id, tier, assistant,
+                repo, path, module, ext, domain, subarea, paper_id, tier, assistant, trust_level,
                 tokenize='unicode61'
             )
             """
@@ -518,6 +581,7 @@ def build_sqlite_fts(repo_root: Path, db_path: Path | None = None, force: bool =
 
         batch: list[tuple[str, ...]] = []
         for shard_info in manifest.get("shards", []):
+            shard_tl = shard_info.get("trust_level", "curated")
             for rel in shard_info.get("files", []):
                 sp = repo_root / rel
                 if not sp.exists():
@@ -534,16 +598,17 @@ def build_sqlite_fts(repo_root: Path, db_path: Path | None = None, force: bool =
                             rec.get("pid", ""),
                             rec["t"],
                             rec["a"],
+                            rec.get("tl") or shard_tl,
                         )
                     )
                     if len(batch) >= 10_000:
                         conn.executemany(
-                            "INSERT INTO files_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                            "INSERT INTO files_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                             batch,
                         )
                         batch.clear()
         if batch:
-            conn.executemany("INSERT INTO files_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)", batch)
+            conn.executemany("INSERT INTO files_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", batch)
 
         papers_gz = repo_root / manifest.get("papers_shard", "index/papers.jsonl.gz")
         if papers_gz.exists():

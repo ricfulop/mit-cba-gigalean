@@ -1,7 +1,7 @@
 # deepseek-ai/DeepSeek-Prover-V2
 
 - **Upstream URL:** https://github.com/deepseek-ai/DeepSeek-Prover-V2
-- **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `e598a57ea3284997d4a2a168a069fdd5064afbc8`
 - **Formal Proof Files:** `0` (out of `5` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/deepseek-ai__DeepSeek-Prover-V2.jsonl.gz` (20 B)

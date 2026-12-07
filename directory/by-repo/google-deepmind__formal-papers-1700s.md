@@ -1,12 +1,12 @@
 # google-deepmind/formal-papers-1700s
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-1700s
-- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b1e3dfc050440e6ebfefd17ae326a4163fd27468`
+- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `8633ae193d8596839c546db2c7aeda24b34d6c1e`
 - **Formal Proof Files:** `1` (out of `12` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-1700s.jsonl.gz` (190 B)
-- **Upstream Git Size:** `21.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-06T18:54:11Z`
+- **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-1700s.jsonl.gz` (201 B)
+- **Upstream Git Size:** `22.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T18:19:49Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-1700s --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`1771/journals/lagrange-wilson-theorem-1771/Papers/lagrange_wilson_theorem_1771/Main.lean`](https://github.com/google-deepmind/formal-papers-1700s/blob/b1e3dfc050440e6ebfefd17ae326a4163fd27468/1771/journals/lagrange-wilson-theorem-1771/Papers/lagrange_wilson_theorem_1771/Main.lean)
+- `formalized-papers-general`: [`1771/journals/lagrange-wilson-theorem-1771/Papers/lagrange_wilson_theorem_1771/Main.lean`](https://github.com/google-deepmind/formal-papers-1700s/blob/8633ae193d8596839c546db2c7aeda24b34d6c1e/1771/journals/lagrange-wilson-theorem-1771/Papers/lagrange_wilson_theorem_1771/Main.lean)

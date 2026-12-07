@@ -1,0 +1,99 @@
+name: Submit Formal Repository
+description: Propose a new Lean 4 (or Isabelle/Rocq/Metamath) repository for indexing in MIT CBA GigaLean.
+title: "[Repo]: "
+labels: ["repo-submission"]
+body:
+  - type: input
+    id: repo_url
+    attributes:
+      label: Repository URL
+      description: Public GitHub or Forgejo repository URL.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: Short descriptive name of the formalization repository
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author / Organization
+      placeholder: Lead author or maintaining organization
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation
+      placeholder: University, lab, or independent
+    validations:
+      required: false
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Primary Domain
+      options:
+        - formalized-papers-general
+        - tensors-ml-gpu
+        - hardware-circuits-zk
+        - quantum-computation-info
+        - theoretical-physics-quantum-gravity
+        - open-conjectures
+        - analysis
+        - algebra
+        - number-theory
+        - probability-statistics
+        - combinatorics
+        - geometry-topology
+        - algebraic-geometry
+        - linear-representation
+        - category-theory
+        - logic-foundations
+        - measure-dynamics
+        - optimization-numerical
+        - information-game-theory
+        - computer-science-verification
+        - ai-provers-benchmarks
+        - tactics-meta-infrastructure
+      default: 0
+    validations:
+      required: true
+  - type: dropdown
+    id: proof_assistant
+    attributes:
+      label: Proof Assistant
+      options:
+        - lean4
+        - isabelle
+        - rocq
+        - metamath
+        - multi
+      default: 0
+    validations:
+      required: true
+  - type: input
+    id: paper_id
+    attributes:
+      label: Paper ID (optional)
+      placeholder: arXiv:2601.00032
+    validations:
+      required: false
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: Apache-2.0 or MIT
+      value: MIT
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Brief description of formalized results or hardware/tensor/physics targets.
+    validations:
+      required: false

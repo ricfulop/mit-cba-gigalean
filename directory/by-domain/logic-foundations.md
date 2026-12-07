@@ -2,69 +2,69 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `3,546`
-- **Contributing Repositories:** `26`
+- **Total Formal Files:** `4,927`
+- **Contributing Repositories:** `59`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,891 | 84,024 | `91adefe6` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 434 | 18,443 | `ddc67db7` |
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 330 | 10,651 | `f2b4e548` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 326 | 61,348 | `c1b405a5` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 138 | 9,374 | `e47bb543` |
-| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 70 | 42,092 | `8cd73cea` |
-| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 67 | 36,817 | `9723d7c6` |
-| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 64 | 30,777 | `1e4c7d23` |
-| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 60 | 35,021 | `f5424021` |
-| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 48 | 26,442 | `52d0e0da` |
-| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 42 | 24,016 | `d4ca9d07` |
-| [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | 26 | 380 | `63e8565c` |
-| [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 12 | 5,681 | `342492a2` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 9 | 2,227 | `e1528c85` |
-| [`google-deepmind/formal-papers-2010`](../by-repo/google-deepmind__formal-papers-2010.md) | 6 | 658 | `fce07941` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 5 | 1,059 | `30890deb` |
-| [`google-deepmind/formal-papers-2016`](../by-repo/google-deepmind__formal-papers-2016.md) | 5 | 955 | `3d3df5b7` |
-| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | 2 | 234 | `3b8dbd5a` |
-| [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 2 | 1,194 | `694903d8` |
-| [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 2 | 1,790 | `f049b067` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,891 | 84,024 | `e40841e3` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 594 | 74,385 | `fda75961` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 478 | 19,375 | `5d400dab` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 346 | 62,456 | `f98bd9c3` |
+| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 330 | 10,651 | `6b508f15` |
+| [`FormalizedFormalLogic/Foundation`](../by-repo/FormalizedFormalLogic__Foundation.md) | 208 | 327 | `1a233b4f` |
+| [`leanprover-community/con-nf`](../by-repo/leanprover-community__con-nf.md) | 167 | 171 | `73f4033c` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 138 | 9,375 | `6ab08a03` |
+| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 72 | 42,257 | `74af66e0` |
+| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 66 | 37,162 | `6ef2753c` |
+| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 64 | 30,950 | `1e0b6083` |
+| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 61 | 35,266 | `8c34f76d` |
+| [`Verified-zkEVM/riscv-zkvm`](../by-repo/Verified-zkEVM__riscv-zkvm.md) | 56 | 226 | `b878729f` |
+| [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 51 | 2,359 | `a26a3c6e` |
+| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 49 | 26,624 | `d343daaa` |
+| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 41 | 24,077 | `004978f6` |
+| [`emberian/dregg`](../by-repo/emberian__dregg.md) | 32 | 3,656 | `83908efd` |
+| [`openai/NavierStokesAndEuler`](../by-repo/openai__NavierStokesAndEuler.md) | 31 | 2,659 | `f9e8bc5b` |
+| [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | 26 | 381 | `573984db` |
+| [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 22 | 3,510 | `5cb57613` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `ModelTheory` | 943 |
-| `Logic` | 709 |
-| `SetTheory` | 702 |
-| `Logics` | 362 |
-| `CslibFrontierTests` | 85 |
+| `ModelTheory` | 947 |
+| `SetTheory` | 717 |
+| `Logic` | 710 |
+| `LeanPool` | 594 |
+| `Logics` | 384 |
+| `Foundation` | 203 |
+| `CslibFrontierTests` | 107 |
+| `Old` | 103 |
+| `ConNF` | 63 |
+| `RiscvZkvm` | 56 |
 | `Propositional_Proof_Systems` | 45 |
 | `Forcing` | 34 |
+| `VCVio` | 33 |
+| `Euler` | 31 |
 | `Modal_Logics_for_NTS` | 28 |
+| `metatheory` | 28 |
 | `Goedel_Incompleteness` | 18 |
-| `Differential_Dynamic_Logic` | 16 |
-| `Hybrid_Multi_Lane_Spatial_Logic` | 16 |
-| `arXiv:2301.02125` | 14 |
-| `Incompleteness` | 13 |
-| `HyperHoareLogic` | 11 |
-| `Ordinal` | 10 |
-| `Foundations` | 9 |
-| `FormalConjecturesForMathlib` | 9 |
-| `Separation_Logic_Imperative_HOL` | 8 |
-| `Syntax_Independent_Logic` | 8 |
-| `ZFC_in_HOL` | 8 |
+| `Iris` | 18 |
+| `MIL` | 18 |
+| `IxC` | 17 |
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/Algebraizability.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/AlgebraicLogic/Algebraizability.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/Algebraizable.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/AlgebraicLogic/Algebraizable.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/AlgebraicLogic/Basic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/BlokPigozzi.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/AlgebraicLogic/BlokPigozzi.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/BlokPigozziResiduated.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/AlgebraicLogic/BlokPigozziResiduated.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/BridgeCoherence.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/AlgebraicLogic/BridgeCoherence.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/BridgeEDPC.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/AlgebraicLogic/BridgeEDPC.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/BridgeInterpolation.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/AlgebraicLogic/BridgeInterpolation.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/BrouwerianAlgebraization.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/AlgebraicLogic/BrouwerianAlgebraization.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/Czelakowski.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/AlgebraicLogic/Czelakowski.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/DeductionEDPC.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/AlgebraicLogic/DeductionEDPC.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/Equational.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Logic/AlgebraicLogic/Equational.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/Algebraizability.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Logic/AlgebraicLogic/Algebraizability.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/Algebraizable.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Logic/AlgebraicLogic/Algebraizable.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Logic/AlgebraicLogic/Basic.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/BlokPigozzi.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Logic/AlgebraicLogic/BlokPigozzi.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/BlokPigozziResiduated.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Logic/AlgebraicLogic/BlokPigozziResiduated.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/BridgeCoherence.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Logic/AlgebraicLogic/BridgeCoherence.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/BridgeEDPC.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Logic/AlgebraicLogic/BridgeEDPC.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/BridgeInterpolation.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Logic/AlgebraicLogic/BridgeInterpolation.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/BrouwerianAlgebraization.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Logic/AlgebraicLogic/BrouwerianAlgebraization.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/Czelakowski.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Logic/AlgebraicLogic/Czelakowski.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/DeductionEDPC.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Logic/AlgebraicLogic/DeductionEDPC.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Logic/AlgebraicLogic/Equational.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Logic/AlgebraicLogic/Equational.lean)

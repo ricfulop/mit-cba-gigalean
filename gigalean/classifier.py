@@ -116,6 +116,21 @@ CANONICAL_DOMAINS: list[dict[str, str]] = [
       "label": "Metamath Formal Database",
       "description": "Metamath formal axiom and theorem databases.",
     },
+    {
+      "slug": "tensors-ml-gpu",
+      "label": "Tensors, GPU Kernels & Verified ML",
+      "description": "GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.",
+    },
+    {
+      "slug": "hardware-circuits-zk",
+      "label": "Hardware, Circuit Design & ZK Systems",
+      "description": "Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.",
+    },
+    {
+      "slug": "quantum-computation-info",
+      "label": "Quantum Computing, Information & Error Correction",
+      "description": "Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.",
+    },
 ]
 
 DOMAIN_BY_SLUG: dict[str, dict[str, str]] = {d["slug"]: d for d in CANONICAL_DOMAINS}
@@ -206,6 +221,63 @@ NAMESPACE_AREA_MAP: dict[str, str] = {
     "solvable": "algebra",
     "character": "linear-representation",
     "field": "algebra",
+    "scilean": "optimization-numerical",
+    "openmathagents": "open-conjectures",
+    "leanreceipts": "open-conjectures",
+    "tensorlean": "tensors-ml-gpu",
+    "torchlean": "tensors-ml-gpu",
+    "tensorlib": "tensors-ml-gpu",
+    "supertensor": "tensors-ml-gpu",
+    "supertensorlean": "tensors-ml-gpu",
+    "hesper": "tensors-ml-gpu",
+    "tnlean": "tensors-ml-gpu",
+    "mlir": "tensors-ml-gpu",
+    "leanmlir": "tensors-ml-gpu",
+    "ssa": "tensors-ml-gpu",
+    "autograd": "tensors-ml-gpu",
+    "neural": "tensors-ml-gpu",
+    "gpu": "tensors-ml-gpu",
+    "ptx": "tensors-ml-gpu",
+    "cuda": "tensors-ml-gpu",
+    "tensornetwork": "tensors-ml-gpu",
+    "sparkle": "hardware-circuits-zk",
+    "circuitlib": "hardware-circuits-zk",
+    "verillean": "hardware-circuits-zk",
+    "graphiti": "hardware-circuits-zk",
+    "clean": "hardware-circuits-zk",
+    "arklib": "hardware-circuits-zk",
+    "zklean": "hardware-circuits-zk",
+    "provenzk": "hardware-circuits-zk",
+    "lampe": "hardware-circuits-zk",
+    "vr1cs": "hardware-circuits-zk",
+    "vr1cslean": "hardware-circuits-zk",
+    "zklinalg": "hardware-circuits-zk",
+    "r1cs": "hardware-circuits-zk",
+    "verilog": "hardware-circuits-zk",
+    "rtl": "hardware-circuits-zk",
+    "hdl": "hardware-circuits-zk",
+    "hardware": "hardware-circuits-zk",
+    "circuits": "hardware-circuits-zk",
+    "circuit": "hardware-circuits-zk",
+    "snark": "hardware-circuits-zk",
+    "stark": "hardware-circuits-zk",
+    "zkevm": "hardware-circuits-zk",
+    "chip": "hardware-circuits-zk",
+    "alu": "hardware-circuits-zk",
+    "fpga": "hardware-circuits-zk",
+    "dataflow": "hardware-circuits-zk",
+    "quantuminfo": "quantum-computation-info",
+    "leanquantuminfo": "quantum-computation-info",
+    "qeclean": "quantum-computation-info",
+    "quantumcomputation": "quantum-computation-info",
+    "formalquantumcomputation": "quantum-computation-info",
+    "leanquantum": "quantum-computation-info",
+    "qubit": "quantum-computation-info",
+    "qubits": "quantum-computation-info",
+    "qec": "quantum-computation-info",
+    "stabilizer": "quantum-computation-info",
+    "quantumcircuit": "quantum-computation-info",
+    "quantumcircuits": "quantum-computation-info",
 }
 
 # Weighted keyword patterns checked only when namespace mapping does not already lock the domain.
@@ -219,6 +291,34 @@ DOMAIN_KEYWORDS: list[tuple[str, tuple[str, ...]]] = [
             "causal", "diamond", "fuzzy", "null", "kms", "entanglement", "arealaw",
             "hamiltonian", "lagrangian", "schrodinger", "dirac", "feynman", "maxwell",
             "einstein", "minkowski", "de", "sitter", "holography", "blackhole", "physics",
+        ),
+    ),
+    (
+        "tensors-ml-gpu",
+        (
+            "ptx", "cuda", "gpu", "kernel", "autograd", "backprop", "nn", "neural",
+            "conv2d", "matmul", "gemm", "flashattention", "mlir", "ssa", "egraph",
+            "tensorlean", "torchlean", "tensorlib", "supertensor", "hesper", "tnlean",
+            "triton", "warp",
+        ),
+    ),
+    (
+        "hardware-circuits-zk",
+        (
+            "circuit", "circuits", "verilog", "rtl", "hdl", "hardware", "fpga", "asic",
+            "netlist", "logicgate", "adder", "alu", "mux", "flipflop", "latch", "pipeline",
+            "dataflow", "r1cs", "snark", "stark", "plonk", "fri", "zkevm", "zkvm", "zk",
+            "air", "lookup", "poseidon", "noir", "yul", "sparkle", "verillean", "arklib",
+            "zklean",
+        ),
+    ),
+    (
+        "quantum-computation-info",
+        (
+            "qubit", "qubits", "qec", "stabilizer", "stabilizers", "kraus", "cptp",
+            "povm", "bloch", "cliffordgate", "pauli", "hadamardgate", "cnot", "toffoli",
+            "surfacecode", "toriccode", "quantuminfo", "quantumcircuit", "teleportation",
+            "bellstate", "shor", "grover",
         ),
     ),
     (
@@ -458,6 +558,35 @@ def _match_keywords(rel_path: str) -> str | None:
             best_hits = hits
             best_domain = domain_slug
     return best_domain if best_hits >= 1 else None
+
+
+def infer_repo_default_domain(
+    full_name: str,
+    description: str = "",
+    keywords: list[str] | None = None,
+) -> str:
+    """Infer a canonical domain slug from repository name, description, and metadata keywords."""
+    repo_part = full_name.split("/")[-1]
+    for seg in [repo_part] + list(keywords or []):
+        key = re.sub(r"[^a-z0-9]", "", str(seg).lower())
+        if key in NAMESPACE_AREA_MAP:
+            return NAMESPACE_AREA_MAP[key]
+
+    joined = " ".join([repo_part, description or "", " ".join(keywords or [])])
+    tokens = set(split_tokens(joined))
+    if "formal" in tokens and ("conjecture" in tokens or "conjectures" in tokens or "erdos" in tokens):
+        return "open-conjectures"
+    if "scilean" in tokens or "scientific" in tokens:
+        return "optimization-numerical"
+    if "quantum" in tokens and ("info" in tokens or "circuit" in tokens or "circuits" in tokens or "error" in tokens):
+        return "quantum-computation-info"
+
+    kw_dom = _match_keywords(joined)
+    if kw_dom is not None:
+        return kw_dom
+    if "tactic" in tokens or "tactics" in tokens or "mathlib" in tokens or "lake" in tokens:
+        return "tactics-meta-infrastructure"
+    return "formalized-papers-general"
 
 
 def classify_file(repo_cfg: dict[str, Any], rel_path: str) -> tuple[str, str, str | None, str]:

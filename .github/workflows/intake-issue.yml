@@ -1,0 +1,58 @@
+name: Repository Submission Intake
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  intake:
+    if: contains(github.event.issue.labels.*.name, 'repo-submission')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout GigaLean
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Validate submission and verify remote git HEAD
+        id: validate
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          printf '%s\n' "$ISSUE_BODY" > /tmp/issue_body.md
+          python3 scripts/validate_submission.py --from-issue-body /tmp/issue_body.md --verify-remote --save --root . > /tmp/intake.json || {
+            echo "valid=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          }
+          echo "valid=true" >> "$GITHUB_OUTPUT"
+          SUB_ID=$(python3 -c 'import json; print(json.load(open("/tmp/intake.json"))["submission"]["submission_id"])')
+          echo "sub_id=$SUB_ID" >> "$GITHUB_OUTPUT"
+
+      - name: Open PR for valid submission
+        if: steps.validate.outputs.valid == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: intake/${{ steps.validate.outputs.sub_id }}
+          commit-message: "intake: add repository submission ${{ steps.validate.outputs.sub_id }}"
+          title: "Intake submission ${{ steps.validate.outputs.sub_id }} (Issue #${{ github.event.issue.number }})"
+          body: |
+            Automated intake for #${{ github.event.issue.number }}.
+            Move the JSON file from `submissions/pending/` to `submissions/accepted/` before merging to enroll this repository into `scripts/sync.py`.
+          add-paths: |
+            submissions/pending/
+
+      - name: Report validation errors on issue
+        if: steps.validate.outputs.valid != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue comment "${{ github.event.issue.number }}" --body "GigaLean intake validation failed. Please verify the repository URL is public and all required fields are filled."

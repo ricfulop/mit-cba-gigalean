@@ -1,7 +1,7 @@
 # alpha-squared-labs/Lean-Goldbach
 
 - **Upstream URL:** https://github.com/alpha-squared-labs/Lean-Goldbach
-- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `a6bda044bbd8c179aca1031c19e93a379beed934`
 - **Formal Proof Files:** `1,026` (out of `1,034` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alpha-squared-labs__Lean-Goldbach.jsonl.gz` (8.7 KB)

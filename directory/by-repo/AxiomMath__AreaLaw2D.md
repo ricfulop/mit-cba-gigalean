@@ -1,10 +1,10 @@
 # AxiomMath/AreaLaw2D
 
 - **Upstream URL:** https://github.com/AxiomMath/AreaLaw2D
-- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `7768136b2e90d736e5de25a6d857b2ea4fdea7b2`
 - **Formal Proof Files:** `335` (out of `387` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/AxiomMath__AreaLaw2D.jsonl.gz` (4.9 KB)
+- **Compressed Shard(s):** `index/repos/AxiomMath__AreaLaw2D.jsonl.gz` (5.0 KB)
 - **Upstream Git Size:** `6.93 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-11-09T19:05:50Z`
 - **Notes:** AI-assisted Lean 4 formalization of a 2D entanglement area-law paper.
@@ -18,9 +18,10 @@ python3 scripts/gigalean.py fetch AxiomMath/AreaLaw2D --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 187 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 172 |
 | [`analysis`](../by-domain/analysis.md) | 75 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 54 |
+| [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 15 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 5 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 4 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 4 |
@@ -36,7 +37,7 @@ python3 scripts/gigalean.py fetch AxiomMath/AreaLaw2D --dest .cache/checkouts
 | `analysis` | `AreaLawForMathlib` | 69 |
 | `linear-representation` | `AreaLawForMathlib` | 53 |
 | `theoretical-physics-quantum-gravity` | `blueprint` | 16 |
-| `theoretical-physics-quantum-gravity` | `AreaLawForMathlib` | 15 |
+| `quantum-computation-info` | `AreaLawForMathlib` | 15 |
 | `analysis` | `AreaLaw` | 6 |
 | `theoretical-physics-quantum-gravity` | `OpenAI` | 6 |
 | `theoretical-physics-quantum-gravity` | `AreaLaw2D` | 5 |

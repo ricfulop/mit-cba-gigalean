@@ -1,10 +1,10 @@
 # leanprover-community/lean-liquid
 
 - **Upstream URL:** https://github.com/leanprover-community/lean-liquid
-- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`master`):** `ee4795874a99ea5f9d85bd0b364425f07b932377`
 - **Formal Proof Files:** `412` (out of `439` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/leanprover-community__lean-liquid.jsonl.gz` (5.3 KB)
+- **Compressed Shard(s):** `index/repos/leanprover-community__lean-liquid.jsonl.gz` (5.4 KB)
 - **Upstream Git Size:** `7.21 MB` | **Stars:** `258` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-02T07:08:06Z`
 - **Notes:** Liquid Tensor Experiment: condensed mathematics formalized in Lean.
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch leanprover-community/lean-liquid --dest .cache
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 277 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 275 |
 | [`category-theory`](../by-domain/category-theory.md) | 39 |
 | [`algebra`](../by-domain/algebra.md) | 37 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 27 |
@@ -27,17 +27,18 @@ python3 scripts/gigalean.py fetch leanprover-community/lean-liquid --dest .cache
 | [`analysis`](../by-domain/analysis.md) | 4 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 3 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 2 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 2 |
 | [`number-theory`](../by-domain/number-theory.md) | 1 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `algebraic-geometry` | `for_mathlib` | 128 |
+| `algebraic-geometry` | `for_mathlib` | 127 |
 | `algebraic-geometry` | `condensed` | 35 |
 | `category-theory` | `for_mathlib` | 25 |
 | `geometry-topology` | `for_mathlib` | 24 |
-| `algebraic-geometry` | `Lbar` | 18 |
+| `algebraic-geometry` | `Lbar` | 17 |
 | `algebra` | `pseudo_normed_group` | 15 |
 | `algebra` | `for_mathlib` | 13 |
 | `algebraic-geometry` | `laurent_measures` | 13 |

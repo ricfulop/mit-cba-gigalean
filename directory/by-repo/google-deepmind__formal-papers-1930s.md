@@ -1,12 +1,12 @@
 # google-deepmind/formal-papers-1930s
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-1930s
-- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2c6f4c640b8b4476e33b6a16f192b2d7f719846b`
+- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `bc0b757bee5ace740f521641b3825d559efeaefd`
 - **Formal Proof Files:** `4` (out of `27` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-1930s.jsonl.gz` (294 B)
-- **Upstream Git Size:** `54.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-06T18:53:47Z`
+- **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-1930s.jsonl.gz` (305 B)
+- **Upstream Git Size:** `59.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T18:19:25Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-1930s --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`1930/journals/kubota-satz-eiflaechen-1930/Papers/kubota_satz_eiflaechen_1930/Main.lean`](https://github.com/google-deepmind/formal-papers-1930s/blob/2c6f4c640b8b4476e33b6a16f192b2d7f719846b/1930/journals/kubota-satz-eiflaechen-1930/Papers/kubota_satz_eiflaechen_1930/Main.lean)
-- `formalized-papers-general`: [`1930/journals/shoda-gruppentheoretischer-matrizen-1930/Papers/shoda_gruppentheoretischer_matrizen_1930/Main.lean`](https://github.com/google-deepmind/formal-papers-1930s/blob/2c6f4c640b8b4476e33b6a16f192b2d7f719846b/1930/journals/shoda-gruppentheoretischer-matrizen-1930/Papers/shoda_gruppentheoretischer_matrizen_1930/Main.lean)
-- `formalized-papers-general`: [`1930/journals/shoda-gruppentheoretischer-matrizen-1930/Papers/shoda_gruppentheoretischer_matrizen_1930/Part1.lean`](https://github.com/google-deepmind/formal-papers-1930s/blob/2c6f4c640b8b4476e33b6a16f192b2d7f719846b/1930/journals/shoda-gruppentheoretischer-matrizen-1930/Papers/shoda_gruppentheoretischer_matrizen_1930/Part1.lean)
+- `formalized-papers-general`: [`1930/journals/kubota-satz-eiflaechen-1930/Papers/kubota_satz_eiflaechen_1930/Main.lean`](https://github.com/google-deepmind/formal-papers-1930s/blob/bc0b757bee5ace740f521641b3825d559efeaefd/1930/journals/kubota-satz-eiflaechen-1930/Papers/kubota_satz_eiflaechen_1930/Main.lean)
+- `formalized-papers-general`: [`1930/journals/shoda-gruppentheoretischer-matrizen-1930/Papers/shoda_gruppentheoretischer_matrizen_1930/Main.lean`](https://github.com/google-deepmind/formal-papers-1930s/blob/bc0b757bee5ace740f521641b3825d559efeaefd/1930/journals/shoda-gruppentheoretischer-matrizen-1930/Papers/shoda_gruppentheoretischer_matrizen_1930/Main.lean)
+- `formalized-papers-general`: [`1930/journals/shoda-gruppentheoretischer-matrizen-1930/Papers/shoda_gruppentheoretischer_matrizen_1930/Part1.lean`](https://github.com/google-deepmind/formal-papers-1930s/blob/bc0b757bee5ace740f521641b3825d559efeaefd/1930/journals/shoda-gruppentheoretischer-matrizen-1930/Papers/shoda_gruppentheoretischer_matrizen_1930/Part1.lean)

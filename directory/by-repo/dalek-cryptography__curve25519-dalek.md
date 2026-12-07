@@ -1,0 +1,32 @@
+# dalek-cryptography/curve25519-dalek
+
+- **Upstream URL:** https://github.com/dalek-cryptography/curve25519-dalek
+- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `015e476fa92ae2b12e4f4e9879ad9942ad95f2b1`
+- **Formal Proof Files:** `560` (out of `738` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/dalek-cryptography__curve25519-dalek.jsonl.gz` (6.1 KB)
+- **Upstream Git Size:** `5.67 MB` | **Stars:** `1,222` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-02T16:52:43Z`
+- **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
+
+## Agent Commands
+```bash
+python3 scripts/gigalean.py search "<query>" --repo dalek-cryptography/curve25519-dalek
+python3 scripts/gigalean.py fetch dalek-cryptography/curve25519-dalek --dest .cache/checkouts
+```
+
+## Auto-Classified Domains
+| Domain | Files |
+|---|---:|
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 560 |
+
+## Top Subareas
+| Domain | Subarea | Files |
+|---|---|---:|
+| `tactics-meta-infrastructure` | `curve25519-dalek` | 560 |
+
+## Sample Module Links (Pinned SHA)
+
+- `tactics-meta-infrastructure`: [`curve25519-dalek/lean/Curve25519Dalek.lean`](https://github.com/dalek-cryptography/curve25519-dalek/blob/015e476fa92ae2b12e4f4e9879ad9942ad95f2b1/curve25519-dalek/lean/Curve25519Dalek.lean)
+- `tactics-meta-infrastructure`: [`curve25519-dalek/lean/Curve25519Dalek/Funs.lean`](https://github.com/dalek-cryptography/curve25519-dalek/blob/015e476fa92ae2b12e4f4e9879ad9942ad95f2b1/curve25519-dalek/lean/Curve25519Dalek/Funs.lean)
+- `tactics-meta-infrastructure`: [`curve25519-dalek/lean/Curve25519Dalek/Types.lean`](https://github.com/dalek-cryptography/curve25519-dalek/blob/015e476fa92ae2b12e4f4e9879ad9942ad95f2b1/curve25519-dalek/lean/Curve25519Dalek/Types.lean)

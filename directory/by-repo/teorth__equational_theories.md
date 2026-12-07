@@ -1,11 +1,11 @@
 # teorth/equational_theories
 
 - **Upstream URL:** https://github.com/teorth/equational_theories
-- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `8328d7670ca8db44e00e33bd0e484853d8409bdf`
 - **Formal Proof Files:** `1,347` (out of `2,512` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teorth__equational_theories.jsonl.gz` (10.2 KB)
-- **Upstream Git Size:** `161.50 MB` | **Stars:** `571` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `161.50 MB` | **Stars:** `572` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-05T16:36:57Z`
 - **Notes:** Terence Tao's collaborative Lean 4 implication graph across 4,694 magma equations.
 

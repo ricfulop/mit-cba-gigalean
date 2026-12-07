@@ -1,7 +1,7 @@
 # fpvandoorn/carleson
 
 - **Upstream URL:** https://github.com/fpvandoorn/carleson
-- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`master`):** `cda88b755539ed32a86b5af7de69cd04f80750e0`
 - **Formal Proof Files:** `129` (out of `185` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fpvandoorn__carleson.jsonl.gz` (2.0 KB)

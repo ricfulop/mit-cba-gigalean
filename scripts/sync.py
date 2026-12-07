@@ -22,6 +22,7 @@ def main() -> None:
     parser.add_argument("--max-workers", type=int, default=8, help="Concurrent repo workers.")
     parser.add_argument("--only", action="append", default=None, help="Restrict sync to specific owner/repo.")
     parser.add_argument("--skip-megatheorems", action="store_true", help="Skip GitHub Code Search megatheorem query.")
+    parser.add_argument("--skip-discovery", action="store_true", help="Skip auto-discovery rules (curated + accepted submissions only).")
     args = parser.parse_args()
 
     only_set = set(args.only) if args.only else None
@@ -32,6 +33,7 @@ def main() -> None:
         max_workers=args.max_workers,
         only=only_set,
         skip_megatheorems=args.skip_megatheorems,
+        skip_discovery=args.skip_discovery,
     )
     render_all(args.root.resolve())
 

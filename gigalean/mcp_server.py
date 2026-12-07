@@ -31,20 +31,22 @@ SERVER_INFO = {
 MCP_TOOLS: list[dict[str, Any]] = [
     {
         "name": "gigalean_stats",
-        "description": "Return live MIT CBA GigaLean corpus totals (401,799+ Lean 4 files, 77 repos, 25,259+ papers, compression ratios, sync deltas).",
+        "description": "Return live MIT CBA GigaLean corpus totals (Lean 4 & cross-assistant files, repository count, trust-level counts, compression ratios, sync deltas).",
         "inputSchema": {"type": "object", "properties": {}, "additionalProperties": False},
     },
     {
         "name": "gigalean_search",
-        "description": "Sub-10ms SQLite FTS5 search across 412,646+ formal proof modules (Lean 4, Isabelle/HOL, Rocq, Metamath) with optional domain/repo/tier/assistant filters.",
+        "description": "Sub-10ms SQLite FTS5 search across all formal proof modules (Lean 4, Isabelle/HOL, Rocq, Metamath) with optional domain/repo/tier/trust/assistant filters.",
         "inputSchema": {
             "type": "object",
             "properties": {
-                "query": {"type": "string", "description": "Search query (e.g. 'graviton', 'Noetherian', 'NavierStokes', 'arXiv:2601')."},
-                "domain": {"type": "string", "description": "Optional canonical domain slug (e.g. 'analysis', 'theoretical-physics-quantum-gravity')."},
+                "query": {"type": "string", "description": "Search query (e.g. 'graviton', 'TensorLean', 'Sparkle', 'arXiv:2601')."},
+                "domain": {"type": "string", "description": "Optional canonical domain slug (e.g. 'analysis', 'tensors-ml-gpu', 'hardware-circuits-zk', 'quantum-computation-info')."},
                 "repo": {"type": "string", "description": "Optional owner/repo filter (e.g. 'TauCetiProject/TauCeti')."},
                 "assistant": {"type": "string", "enum": ["lean4", "isabelle", "rocq", "metamath", "multi"]},
-                "tier": {"type": "string", "description": "Optional tier slug (mit-cba, core-foundation, formalized-papers, conjectures-blueprints, ai-provers, cross-assistant)."},
+                "tier": {"type": "string", "description": "Optional tier slug (mit-cba, core-foundation, formalized-papers, conjectures-blueprints, systems-hardware-physics, ai-provers, cross-assistant, community-discovered)."},
+                "trust_level": {"type": "string", "enum": ["verified_core", "curated", "community"], "description": "Filter by trust tier."},
+                "verified_only": {"type": "boolean", "default": False, "description": "If true, exclude auto-discovered community repos and search only verified_core/curated repos."},
                 "limit": {"type": "integer", "minimum": 1, "maximum": 100, "default": 20},
             },
             "required": ["query"],
@@ -100,18 +102,20 @@ MCP_TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "gigalean_domains",
-        "description": "List all 22 auto-classified mathematical and verification domains with file counts and top subareas.",
+        "description": "List all auto-classified mathematical, physics, tensor, hardware/circuit, and verification domains with file counts and top subareas.",
         "inputSchema": {"type": "object", "properties": {}, "additionalProperties": False},
     },
     {
         "name": "gigalean_repos",
-        "description": "List tracked repositories with exact pinned commit SHAs, Lean toolchains, tiers, and file counts.",
+        "description": "List tracked repositories with exact pinned commit SHAs, Lean toolchains, trust levels, tiers, and file counts.",
         "inputSchema": {
             "type": "object",
             "properties": {
                 "tier": {"type": "string"},
                 "domain": {"type": "string"},
                 "assistant": {"type": "string"},
+                "trust_level": {"type": "string", "enum": ["verified_core", "curated", "community"]},
+                "verified_only": {"type": "boolean", "default": False},
             },
         },
     },
@@ -218,6 +222,8 @@ class GigaLeanMCPCore:
                 repo=args.get("repo"),
                 assistant=args.get("assistant"),
                 tier=args.get("tier"),
+                trust_level=args.get("trust_level"),
+                verified_only=bool(args.get("verified_only", False)),
                 limit=int(args.get("limit", 20)),
             )
         if name == "gigalean_search_papers":
@@ -239,6 +245,8 @@ class GigaLeanMCPCore:
                 tier=args.get("tier"),
                 domain=args.get("domain"),
                 assistant=args.get("assistant"),
+                trust_level=args.get("trust_level"),
+                verified_only=bool(args.get("verified_only", False)),
             )
         if name == "gigalean_clm_register":
             return self.clm.register_block(
@@ -467,6 +475,8 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                             tier=q1("tier"),
                             domain=q1("domain"),
                             assistant=q1("assistant"),
+                            trust_level=q1("trust_level"),
+                            verified_only=(q1("verified_only", "false") or "").lower() in {"1", "true", "yes"},
                         )
                     },
                 )
@@ -482,6 +492,8 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                     repo=q1("repo"),
                     assistant=q1("assistant"),
                     tier=q1("tier"),
+                    trust_level=q1("trust_level"),
+                    verified_only=(q1("verified_only", "false") or "").lower() in {"1", "true", "yes"},
                     limit=min(100, int(q1("limit", "25") or "25")),
                 )
                 self._send_json(200, {"query": query, "count": len(hits), "results": hits})

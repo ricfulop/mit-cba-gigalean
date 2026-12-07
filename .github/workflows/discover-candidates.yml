@@ -1,0 +1,38 @@
+name: Discover Lean 4 Candidate Repositories
+
+on:
+  schedule:
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout GigaLean
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run daily candidate discovery sweep
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/discover_candidates.py --lookback-days 14 --max-candidates 100
+
+      - name: Commit updated api/candidates.json
+        run: |
+          if [ -z "$(git status --porcelain api/candidates.json)" ]; then
+            echo "No candidate changes."
+            exit 0
+          fi
+          git config user.name "gigalean-bot"
+          git config user.email "gigalean-bot@cba.mit.edu"
+          git add api/candidates.json
+          git commit -m "chore(discover): update daily Lean 4 candidate watchlist"
+          git push origin main

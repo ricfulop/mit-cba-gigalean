@@ -1,11 +1,11 @@
 # teorth/analysis
 
 - **Upstream URL:** https://github.com/teorth/analysis
-- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `554b68e71ada4b4af7d48e860179a67400fc4ec7`
 - **Formal Proof Files:** `109` (out of `125` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/teorth__analysis.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `2.89 MB` | **Stars:** `2,015` | **License:** `Apache-2.0`
+- **Compressed Shard(s):** `index/repos/teorth__analysis.jsonl.gz` (1.1 KB)
+- **Upstream Git Size:** `2.89 MB` | **Stars:** `2,017` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-29T00:57:26Z`
 - **Notes:** Terence Tao's Lean 4 Analysis textbook companion formalization.
 

@@ -1,12 +1,12 @@
 # google-deepmind/formal-papers-pre1500
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-pre1500
-- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ff987f67291105abf3ad9b80a7748a1f9044f1a9`
+- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `70c4fe221e5936c65c13b730ff1c67ae245c5d7b`
 - **Formal Proof Files:** `1` (out of `12` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-pre1500.jsonl.gz` (187 B)
-- **Upstream Git Size:** `14.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-06T18:54:28Z`
+- **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-pre1500.jsonl.gz` (197 B)
+- **Upstream Git Size:** `15.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T18:20:09Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-pre1500 --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`bce300/books/euclid-elements-ix-20/Papers/euclid_elements_ix_20/Main.lean`](https://github.com/google-deepmind/formal-papers-pre1500/blob/ff987f67291105abf3ad9b80a7748a1f9044f1a9/bce300/books/euclid-elements-ix-20/Papers/euclid_elements_ix_20/Main.lean)
+- `formalized-papers-general`: [`bce300/books/euclid-elements-ix-20/Papers/euclid_elements_ix_20/Main.lean`](https://github.com/google-deepmind/formal-papers-pre1500/blob/70c4fe221e5936c65c13b730ff1c67ae245c5d7b/bce300/books/euclid-elements-ix-20/Papers/euclid_elements_ix_20/Main.lean)

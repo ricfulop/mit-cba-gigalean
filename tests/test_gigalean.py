@@ -326,3 +326,224 @@ def test_rlm_env_reads_lfs_bundle(tmp_path: Path) -> None:
     assert fetched["text"].strip() == "theorem fuzzy_ok : True := trivial"
 
 
+def test_new_vertical_classification_and_inference() -> None:
+    from gigalean.classifier import infer_repo_default_domain
+
+    dom, _, _, meth = classify_file(
+        {"full_name": "TensorLean/TensorLean", "tier": "systems-hardware-physics", "default_domain": "tensors-ml-gpu"},
+        "TensorLean/PTX/FlashAttention.lean",
+    )
+    assert dom == "tensors-ml-gpu" and meth == "namespace"
+
+    dom, _, _, meth = classify_file(
+        {"full_name": "Verilean/sparkle", "tier": "systems-hardware-physics", "default_domain": "hardware-circuits-zk"},
+        "Sparkle/Verilog/Adder.lean",
+    )
+    assert dom == "hardware-circuits-zk" and meth == "namespace"
+
+    dom, _, _, meth = classify_file(
+        {"full_name": "QECLean/QECLean", "tier": "systems-hardware-physics", "default_domain": "quantum-computation-info"},
+        "QECLean/Stabilizer/SurfaceCode.lean",
+    )
+    assert dom == "quantum-computation-info" and meth == "namespace"
+
+    assert infer_repo_default_domain("TensorLean/TensorLean", "NVIDIA GPU PTX kernel verification") == "tensors-ml-gpu"
+    assert infer_repo_default_domain("Verified-zkEVM/clean", "Lean circuit DSL") == "hardware-circuits-zk"
+    assert infer_repo_default_domain("QECLean/QECLean", "Quantum error correction stabilizer codes") == "quantum-computation-info"
+
+
+def test_reservoir_parser_submissions_and_trust_filtering(tmp_path: Path) -> None:
+    from gigalean.crawler import discover_repos, parse_reservoir_metadata_dir
+
+    res_dir = tmp_path / "reservoir"
+    pkg_a = res_dir / "alice" / "gpu_verify"
+    pkg_a.mkdir(parents=True)
+    write_json(
+        pkg_a / "metadata.json",
+        {
+            "name": "gpu_verify",
+            "fullName": "alice/gpu_verify",
+            "description": "CUDA kernel PTX verifier in Lean 4",
+            "stars": 42,
+            "keywords": ["cuda", "ptx"],
+            "license": "MIT",
+            "sources": [{"type": "git", "host": "github", "fullName": "alice/gpu_verify", "defaultBranch": "main"}],
+        },
+    )
+    pkg_low = res_dir / "bob" / "tiny"
+    pkg_low.mkdir(parents=True)
+    write_json(
+        pkg_low / "metadata.json",
+        {
+            "name": "tiny",
+            "fullName": "bob/tiny",
+            "stars": 2,
+            "sources": [{"type": "git", "host": "github", "fullName": "bob/tiny", "defaultBranch": "main"}],
+        },
+    )
+    cfgs, meta = parse_reservoir_metadata_dir(
+        res_dir,
+        {"min_stars": 15, "max_repos": 10, "tier": "community-discovered", "proof_assistant": "lean4"},
+    )
+    assert len(cfgs) == 1
+    assert cfgs[0]["full_name"] == "alice/gpu_verify"
+    assert cfgs[0]["default_domain"] == "tensors-ml-gpu"
+    assert meta["alice/gpu_verify"]["stargazers_count"] == 42
+
+    # Accepted submission wiring into discover_repos(skip_discovery=True)
+    reg = _sample_registry()
+    write_json(
+        tmp_path / "submissions" / "accepted" / "sub-demo123.json",
+        {
+            "kind": "repository",
+            "submission_id": "sub-demo123",
+            "title": "Demo Circuit Library",
+            "author": "Tester",
+            "full_name": "demo-org/demo-circuits",
+            "tier": "community-discovered",
+            "domain": "hardware-circuits-zk",
+            "proof_assistant": "lean4",
+        },
+    )
+    discovered, _ = discover_repos(reg, repo_root=tmp_path, skip_discovery=True)
+    names = {c["full_name"]: c for c in discovered}
+    assert "demo-org/demo-circuits" in names
+    assert names["demo-org/demo-circuits"]["discovery_source"] == "submission"
+
+    # Trust-level FTS filtering and read_decls sorry/axiom signals
+    comm_cfg = names["demo-org/demo-circuits"]
+    core_cfg = next(r for r in reg["curated_repos"] if r["full_name"] == "leanprover-community/mathlib4")
+    s_comm = write_repo_shards(tmp_path, comm_cfg, ["DemoCircuits/Mux.lean"])
+    s_core = write_repo_shards(tmp_path, core_cfg, ["Mathlib/Algebra/MuxCore.lean"])
+    records = [
+        {
+            "full_name": comm_cfg["full_name"],
+            "html_url": "https://github.com/demo-org/demo-circuits",
+            "tier": "community-discovered",
+            "trust_level": "community",
+            "discovery_source": "submission",
+            "proof_assistant": "lean4",
+            "default_domain": "hardware-circuits-zk",
+            "primary_domain": "hardware-circuits-zk",
+            "default_branch": "main",
+            "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            **s_comm,
+        },
+        {
+            "full_name": core_cfg["full_name"],
+            "html_url": "https://github.com/leanprover-community/mathlib4",
+            "tier": "core-foundation",
+            "trust_level": "verified_core",
+            "discovery_source": "curated",
+            "proof_assistant": "lean4",
+            "default_domain": "tactics-meta-infrastructure",
+            "primary_domain": "algebra",
+            "default_branch": "main",
+            "head_sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            **s_core,
+        },
+    ]
+    summary, _, _ = write_catalog_and_apis(
+        tmp_path,
+        reg,
+        records,
+        "2026-12-07T00:00:00Z",
+        {"duration_sec": 0.1, "status_counts": {"cloned_fresh": 2}},
+        {"megatheorem_decl_files": 0, "megatheorem_corollary_files": 0},
+    )
+    assert summary["trust_level_counts"]["verified_core"]["repositories"] == 1
+    assert summary["trust_level_counts"]["community"]["repositories"] == 1
+
+    build_sqlite_fts(tmp_path, force=True)
+    env = GigaLeanRLMEnv(tmp_path)
+    all_hits = env.search("Mux")
+    verified_hits = env.search("Mux", verified_only=True)
+    assert len(all_hits) == 2
+    assert len(verified_hits) == 1
+    assert verified_hits[0]["repo"] == "leanprover-community/mathlib4"
+    assert verified_hits[0]["trust_level"] == "verified_core"
+
+    decls = env.read_decls(
+        "demo-org/demo-circuits",
+        "DemoCircuits/Mux.lean",
+        text="theorem mux_wip : True := by sorry\n",
+    )
+    assert decls["sorry_count"] == 1
+    assert decls["sorry_free"] is False
+    assert decls["axiom_free"] is True
+
+
+def test_byte_capped_shard_splitting(tmp_path: Path, monkeypatch) -> None:
+    import gigalean.indexer as indexer
+    from gigalean.indexer import _chunk_lines_for_shards, read_shard_paths
+
+    monkeypatch.setattr(indexer, "SHARD_MAX_GZ_BYTES", 2_000)
+    monkeypatch.setattr(indexer, "SHARD_MAX_ROWS", 500)
+
+    cfg = {
+        "full_name": "demo-org/deep-paths",
+        "tier": "curated",
+        "proof_assistant": "lean4",
+        "default_domain": "number-theory",
+    }
+    paths = [
+        f"DeepLib/Section_{i:03d}/Submodule_{(i * 37) % 97:02d}/VeryLongTheoremIdentifier_{(i * 13) % 997:03d}.lean"
+        for i in range(180)
+    ]
+    info = write_repo_shards(tmp_path, cfg, paths)
+    assert len(info["shard_files"]) > 1
+    for rel in info["shard_files"]:
+        shard_path = tmp_path / rel
+        assert "__part" in shard_path.name
+        assert shard_path.stat().st_size <= 2_000
+
+    assert read_shard_paths(tmp_path, info["shard_files"]) == sorted(paths)
+    direct_chunks = _chunk_lines_for_shards([f"row-{i:04d}-" + ("x" * 60) for i in range(12)], max_rows=3, max_gz_bytes=400)
+    assert len(direct_chunks) >= 4
+    assert all(len(c) <= 400 for c in direct_chunks)
+
+
+def test_ref_api_and_github_trees_fallback(monkeypatch) -> None:
+    import gigalean.crawler as crawler
+
+    def fake_timeout(*args, **kwargs):
+        raise subprocess.TimeoutExpired(cmd=args[0], timeout=kwargs.get("timeout", 25))
+
+    head_sha = "deadbeef" * 5
+    seen_calls: list[tuple[str, dict[str, str] | None]] = []
+
+    def fake_gh_api(endpoint: str, query_params: dict[str, str] | None = None, retries: int = 3):
+        seen_calls.append((endpoint, query_params))
+        if endpoint == "repos/org/huge-repo/git/ref/heads/main":
+            return {"object": {"sha": head_sha}}
+        if endpoint == f"repos/org/huge-repo/git/trees/{head_sha}":
+            if query_params and query_params.get("recursive") == "1":
+                return {"truncated": True, "tree": []}
+            return {
+                "truncated": False,
+                "tree": [
+                    {"path": "README.md", "type": "blob", "sha": "b0"},
+                    {"path": "proofs", "type": "tree", "sha": "sub_proofs"},
+                    {"path": "statements", "type": "tree", "sha": "sub_stmts"},
+                ],
+            }
+        if endpoint == "repos/org/huge-repo/git/trees/sub_proofs":
+            return {"truncated": False, "tree": [{"path": "A/Thm1.lean", "type": "blob", "sha": "b1"}]}
+        if endpoint == "repos/org/huge-repo/git/trees/sub_stmts":
+            return {"truncated": False, "tree": [{"path": "B/Stmt1.lean", "type": "blob", "sha": "b2"}]}
+        raise AssertionError(f"Unexpected endpoint: {endpoint} ({query_params})")
+
+    monkeypatch.setattr(crawler.subprocess, "run", fake_timeout)
+    monkeypatch.setattr(crawler, "gh_api_json", fake_gh_api)
+
+    resolved = crawler.resolve_remote_head_sha("org/huge-repo", "main")
+    assert resolved == head_sha
+
+    paths, truncated = crawler.list_repo_paths_via_github_trees("org/huge-repo", head_sha)
+    assert truncated is False
+    assert paths == ["README.md", "proofs/A/Thm1.lean", "statements/B/Stmt1.lean"]
+    assert ("repos/org/huge-repo/git/ref/heads/main", None) in seen_calls
+
+
+
+

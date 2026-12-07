@@ -2,69 +2,69 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `18,237`
-- **Contributing Repositories:** `41`
+- **Total Formal Files:** `120,167`
+- **Contributing Repositories:** `107`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 6,520 | 84,024 | `91adefe6` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 4,907 | 61,348 | `c1b405a5` |
+| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 51,589 | 174,793 | `7cbf7a0c` |
+| [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 24,991 | 60,478 | `6e837e75` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 7,383 | 74,385 | `fda75961` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 6,520 | 84,024 | `e40841e3` |
+| [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 5,630 | 89,563 | `88fe48fb` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 4,965 | 62,456 | `f98bd9c3` |
+| [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 3,182 | 5,528 | `15f9d0d3` |
+| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 2,232 | 10,150 | `33588d74` |
+| [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 1,607 | 229,751 | `b74053fd` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 1,163 | 119,566 | `7332a56d` |
+| [`lsernau/grh-lean`](../by-repo/lsernau__grh-lean.md) | 1,046 | 1,601 | `72fead10` |
 | [`alpha-squared-labs/Lean-Goldbach`](../by-repo/alpha-squared-labs__Lean-Goldbach.md) | 1,025 | 1,026 | `a6bda044` |
-| [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 940 | 5,271 | `2062b0e6` |
-| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 657 | 42,092 | `8cd73cea` |
-| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 535 | 36,817 | `9723d7c6` |
-| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 514 | 35,021 | `f5424021` |
-| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 424 | 26,442 | `52d0e0da` |
-| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 409 | 30,777 | `1e4c7d23` |
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 359 | 10,651 | `f2b4e548` |
-| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 325 | 24,016 | `d4ca9d07` |
-| [`ImperialCollegeLondon/FLT`](../by-repo/ImperialCollegeLondon__FLT.md) | 267 | 271 | `9b206551` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 265 | 9,374 | `e47bb543` |
-| [`AlexKontorovich/PrimeNumberTheoremAnd`](../by-repo/AlexKontorovich__PrimeNumberTheoremAnd.md) | 233 | 235 | `471f10c8` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 193 | 1,059 | `30890deb` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 149 | 18,443 | `ddc67db7` |
-| [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 113 | 5,681 | `342492a2` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 85 | 2,227 | `e1528c85` |
-| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | 62 | 234 | `3b8dbd5a` |
-| [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | 57 | 503 | `38c59ceb` |
+| [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 936 | 5,271 | `2062b0e6` |
+| [`AxiomMath/RamanujanPetersson`](../by-repo/AxiomMath__RamanujanPetersson.md) | 661 | 1,261 | `dd91d581` |
+| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 651 | 42,257 | `74af66e0` |
+| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 533 | 37,162 | `6ef2753c` |
+| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 509 | 35,266 | `8c34f76d` |
+| [`leanprover-community/riemann-hypothesis`](../by-repo/leanprover-community__riemann-hypothesis.md) | 503 | 816 | `138ca6bd` |
+| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 421 | 26,624 | `d343daaa` |
+| [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 414 | 6,307 | `971dc8be` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `NumberTheory` | 11,685 |
+| `Development` | 35,612 |
+| `P2M` | 12,244 |
+| `Theorems` | 12,244 |
+| `NumberTheory` | 11,753 |
+| `LeanPool` | 7,383 |
+| `Formalism` | 6,752 |
+| `stacks` | 5,565 |
+| `GroundTheory` | 4,630 |
+| `ReciprocityTheory` | 3,635 |
+| `DedekindZetaZeroFree` | 2,740 |
+| `receipts` | 2,232 |
+| `CFSG` | 1,607 |
 | `LeanGoldbach` | 1,024 |
-| `original` | 470 |
-| `submission` | 470 |
-| `FLT` | 256 |
-| `PrimeNumberTheoremAnd` | 232 |
-| `CslibFrontierTests` | 71 |
-| `packages` | 62 |
-| `SeedProver` | 57 |
-| `Diophantine_Universal_Pairs` | 47 |
-| `RiemannHypothesisForDirichletLFunctions` | 42 |
-| `FormalConjecturesForMathlib` | 42 |
-| `Foundations` | 41 |
-| `Wikipedia` | 33 |
-| `Transport` | 26 |
-| `Logics` | 23 |
-| `Affine_Arithmetic` | 20 |
-| `Elliptic_Functions` | 18 |
-| `DPRM_Theorem` | 15 |
-| `Dirichlet_Series` | 15 |
+| `RamanujanPetersson` | 632 |
+| `proofs` | 561 |
+| `reductions` | 559 |
+| `grh-compact` | 550 |
+| `Definitions` | 503 |
+| `grh` | 496 |
+| `original` | 468 |
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/AbelianVariety/MontgomeryMordellWeilInterop/MontgomeryModelTwoTorsionNeronTateBridge.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumberTheory/AbelianVariety/MontgomeryMordellWeilInterop/MontgomeryModelTwoTorsionNeronTateBridge.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/AdditionChain/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumberTheory/Additive/AdditionChain/Basic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/AdditionChain/Bounds.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumberTheory/Additive/AdditionChain/Bounds.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/AdditionChain/BrauerScheme.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumberTheory/Additive/AdditionChain/BrauerScheme.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/AdditiveBasis/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumberTheory/Additive/AdditiveBasis/Basic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/AdditiveBasis/Stability.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumberTheory/Additive/AdditiveBasis/Stability.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/BalogSzemerediGowersRoth/BalogSzemerediRoth.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumberTheory/Additive/BalogSzemerediGowersRoth/BalogSzemerediRoth.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/BinaryPartition/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumberTheory/Additive/BinaryPartition/Basic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/BinaryPartition/Colored.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumberTheory/Additive/BinaryPartition/Colored.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/BinaryPartition/ColoredCongruences.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumberTheory/Additive/BinaryPartition/ColoredCongruences.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/BinaryPartition/GeneratingAsymptotics.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumberTheory/Additive/BinaryPartition/GeneratingAsymptotics.lean)
-- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/BinaryPartition/Growth.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/NumberTheory/Additive/BinaryPartition/Growth.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/AbelianVariety/MontgomeryMordellWeilInterop/MontgomeryModelTwoTorsionNeronTateBridge.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/NumberTheory/AbelianVariety/MontgomeryMordellWeilInterop/MontgomeryModelTwoTorsionNeronTateBridge.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/AdditionChain/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/NumberTheory/Additive/AdditionChain/Basic.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/AdditionChain/Bounds.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/NumberTheory/Additive/AdditionChain/Bounds.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/AdditionChain/BrauerScheme.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/NumberTheory/Additive/AdditionChain/BrauerScheme.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/AdditiveBasis/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/NumberTheory/Additive/AdditiveBasis/Basic.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/AdditiveBasis/Stability.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/NumberTheory/Additive/AdditiveBasis/Stability.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/BalogSzemerediGowersRoth/BalogSzemerediRoth.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/NumberTheory/Additive/BalogSzemerediGowersRoth/BalogSzemerediRoth.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/BinaryPartition/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/NumberTheory/Additive/BinaryPartition/Basic.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/BinaryPartition/Colored.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/NumberTheory/Additive/BinaryPartition/Colored.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/BinaryPartition/ColoredCongruences.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/NumberTheory/Additive/BinaryPartition/ColoredCongruences.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/BinaryPartition/GeneratingAsymptotics.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/NumberTheory/Additive/BinaryPartition/GeneratingAsymptotics.lean)
+- [`google-deepmind/formal-papers` `PaperLib/NumberTheory/Additive/BinaryPartition/Growth.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/NumberTheory/Additive/BinaryPartition/Growth.lean)

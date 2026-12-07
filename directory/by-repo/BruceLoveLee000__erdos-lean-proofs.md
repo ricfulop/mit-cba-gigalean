@@ -1,10 +1,10 @@
 # BruceLoveLee000/erdos-lean-proofs
 
 - **Upstream URL:** https://github.com/BruceLoveLee000/erdos-lean-proofs
-- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `80247e42e2e54148667da9bd5cfe6ff62e633569`
 - **Formal Proof Files:** `14` (out of `36` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/BruceLoveLee000__erdos-lean-proofs.jsonl.gz` (355 B)
+- **Compressed Shard(s):** `index/repos/BruceLoveLee000__erdos-lean-proofs.jsonl.gz` (363 B)
 - **Upstream Git Size:** `136.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-24T09:39:00Z`
 - **Notes:** Lean 4 proofs for Erdos conjecture statements.

@@ -11,7 +11,7 @@ Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-pro
 |---|---:|---:|---|
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | 378 | 503 | `38c59ceb` |
 | [`LLM4Rocq/babel-formal`](../by-repo/LLM4Rocq__babel-formal.md) | 19 | 37 | `71c2aa9b` |
-| [`Sanexxxx777/ProofForge`](../by-repo/Sanexxxx777__ProofForge.md) | 2 | 2 | `d25b797a` |
+| [`Sanexxxx777/ProofForge`](../by-repo/Sanexxxx777__ProofForge.md) | 2 | 2 | `4c07d6fa` |
 | [`lean-dojo/LeanDojo`](../by-repo/lean-dojo__LeanDojo.md) | 2 | 2 | `7a9f600b` |
 | [`InternLM/InternLM-Math`](../by-repo/InternLM__InternLM-Math.md) | 1 | 1 | `eaead17b` |
 

@@ -1,10 +1,10 @@
 # LLM4Rocq/babel-formal
 
 - **Upstream URL:** https://github.com/LLM4Rocq/babel-formal
-- **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Proof Assistant:** [`multi`](../by-assistant/multi.md)
+- **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`multi`](../by-assistant/multi.md)
 - **Pinned Commit (`main`):** `71c2aa9bc78e6d41c5421f8ae8e9f551c12f570b`
 - **Formal Proof Files:** `37` (out of `180` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/LLM4Rocq__babel-formal.jsonl.gz` (672 B)
+- **Compressed Shard(s):** `index/repos/LLM4Rocq__babel-formal.jsonl.gz` (681 B)
 - **Upstream Git Size:** `3.56 MB` | **Stars:** `4` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-05-19T18:40:51Z`
 - **Notes:** Cross-prover Lean 4 / Rocq formal translation benchmark and tools.

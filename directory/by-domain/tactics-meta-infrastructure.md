@@ -2,62 +2,69 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `3,751`
-- **Contributing Repositories:** `13`
+- **Total Formal Files:** `259,346`
+- **Contributing Repositories:** `94`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,728 | 9,374 | `e47bb543` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 666 | 18,443 | `ddc67db7` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 432 | 61,348 | `c1b405a5` |
+| [`openai/math`](../by-repo/openai__math.md) | 191,855 | 191,855 | `231fff3d` |
+| [`anthropics/FlashProve`](../by-repo/anthropics__FlashProve.md) | 29,563 | 29,566 | `9e2bdd8f` |
+| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | 7,927 | 8,524 | `533c87d2` |
+| [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | 7,685 | 9,582 | `4cdd81c5` |
+| [`physical-superintelligence/oqp-batch-2026`](../by-repo/physical-superintelligence__oqp-batch-2026.md) | 5,230 | 5,230 | `e5dd29ca` |
+| [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 4,374 | 229,751 | `b74053fd` |
+| [`AxiomMath/erh-totally-real`](../by-repo/AxiomMath__erh-totally-real.md) | 2,611 | 2,613 | `c578e9b1` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,728 | 9,375 | `6ab08a03` |
+| [`haimengzhao/quantum-oracle-sketching`](../by-repo/haimengzhao__quantum-oracle-sketching.md) | 1,319 | 1,319 | `f9989f0b` |
+| [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | 782 | 1,822 | `30b8a9bb` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 687 | 19,375 | `5d400dab` |
+| [`MachinaIO/mxx`](../by-repo/MachinaIO__mxx.md) | 601 | 607 | `1ddf8d93` |
+| [`dalek-cryptography/curve25519-dalek`](../by-repo/dalek-cryptography__curve25519-dalek.md) | 560 | 560 | `015e476f` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 442 | 62,456 | `f98bd9c3` |
+| [`rhovision-org/quantum-logical-framework`](../by-repo/rhovision-org__quantum-logical-framework.md) | 407 | 408 | `80b1d71f` |
+| [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 380 | 4,027 | `9a5afdde` |
+| [`Th0rgal/orb`](../by-repo/Th0rgal__orb.md) | 326 | 333 | `3844973f` |
+| [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 284 | 6,307 | `971dc8be` |
 | [`leanprover-community/batteries`](../by-repo/leanprover-community__batteries.md) | 281 | 285 | `647da92a` |
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 264 | 1,746 | `1381c143` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 214 | 84,024 | `91adefe6` |
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 64 | 10,651 | `f2b4e548` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 40 | 2,227 | `e1528c85` |
-| [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | 35 | 380 | `63e8565c` |
-| [`LLM4Rocq/babel-formal`](../by-repo/LLM4Rocq__babel-formal.md) | 18 | 37 | `71c2aa9b` |
-| [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | 4 | 335 | `7768136b` |
-| [`ImperialCollegeLondon/FLT`](../by-repo/ImperialCollegeLondon__FLT.md) | 4 | 271 | `9b206551` |
-| [`AlexKontorovich/PrimeNumberTheoremAnd`](../by-repo/AlexKontorovich__PrimeNumberTheoremAnd.md) | 1 | 235 | `471f10c8` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 262 | 1,752 | `d0fd6654` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Data` | 1,382 |
-| `Foundations` | 611 |
-| `Tactic` | 504 |
-| `MathlibTest` | 355 |
-| `PhyslibAlpha` | 164 |
-| `BatteriesTest` | 81 |
-| `Mathematics` | 81 |
-| `Archive` | 77 |
-| `Basic` | 65 |
-| `Lean` | 64 |
-| `Util` | 41 |
-| `CslibFrontierTests` | 40 |
-| `Control` | 33 |
-| `Meta` | 30 |
-| `FormalConjecturesForMathlib` | 29 |
-| `Counterexamples` | 20 |
-| `Cache` | 19 |
-| `dataset` | 18 |
-| `scripts` | 14 |
-| `FormalConjecturesTest` | 11 |
+| `lean` | 226,280 |
+| `tests` | 5,094 |
+| `Certificates` | 4,374 |
+| `oqp02-three-copy-werner` | 3,619 |
+| `Computational` | 2,492 |
+| `BugInjection` | 2,436 |
+| `Lean` | 1,555 |
+| `Data` | 1,399 |
+| `LibsignalBinary` | 1,161 |
+| `oqp12-vacuum-bell-correlations` | 1,017 |
+| `Symbolic` | 848 |
+| `arm64-semantics` | 712 |
+| `Init` | 677 |
+| `ArkLib` | 650 |
+| `Foundations` | 625 |
+| `crates` | 601 |
+| `curve25519-dalek` | 560 |
+| `Tactic` | 506 |
+| `oqp27-cglmp-inequalities` | 471 |
+| `Std` | 454 |
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-papers` `PaperLib/Data/Array/MultiIndexBoustroInterop/BoustrophedonRankBridge.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Data/Array/MultiIndexBoustroInterop/BoustrophedonRankBridge.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Data/Array/OrderStatSpacingArrayInterop/TupleSpacingBridge.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Data/Array/OrderStatSpacingArrayInterop/TupleSpacingBridge.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Data/Array/PersistentSliceKMP/BorderZPatience.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Data/Array/PersistentSliceKMP/BorderZPatience.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Data/Array/SuffixArrayKasaiCartesian/SuffixKasaiCartesian.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Data/Array/SuffixArrayKasaiCartesian/SuffixKasaiCartesian.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Data/Array/TreeLayoutBridge.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Data/Array/TreeLayoutBridge.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Data/BitVec/BinaryDeBruijn.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Data/BitVec/BinaryDeBruijn.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Data/BitVec/CarryGrayPopcount.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Data/BitVec/CarryGrayPopcount.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Data/BitVec/CarrylessHenselInverse.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Data/BitVec/CarrylessHenselInverse.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Data/BitVec/GrayPopcountWalsh.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Data/BitVec/GrayPopcountWalsh.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Data/BitVec/SignedOverflowSwar.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Data/BitVec/SignedOverflowSwar.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Data/Bool/AlgebraicDecisionDiagram/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Data/Bool/AlgebraicDecisionDiagram/Basic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Data/Bool/AlgebraicDecisionDiagram/Constraints.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Data/Bool/AlgebraicDecisionDiagram/Constraints.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Data/Array/MultiIndexBoustroInterop/BoustrophedonRankBridge.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Data/Array/MultiIndexBoustroInterop/BoustrophedonRankBridge.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Data/Array/OrderStatSpacingArrayInterop/TupleSpacingBridge.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Data/Array/OrderStatSpacingArrayInterop/TupleSpacingBridge.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Data/Array/PersistentSliceKMP/BorderZPatience.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Data/Array/PersistentSliceKMP/BorderZPatience.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Data/Array/SuffixArrayKasaiCartesian/SuffixKasaiCartesian.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Data/Array/SuffixArrayKasaiCartesian/SuffixKasaiCartesian.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Data/Array/TreeLayoutBridge.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Data/Array/TreeLayoutBridge.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Data/BitVec/BinaryDeBruijn.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Data/BitVec/BinaryDeBruijn.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Data/BitVec/CarryGrayPopcount.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Data/BitVec/CarryGrayPopcount.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Data/BitVec/CarrylessHenselInverse.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Data/BitVec/CarrylessHenselInverse.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Data/BitVec/GrayPopcountWalsh.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Data/BitVec/GrayPopcountWalsh.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Data/BitVec/SignedOverflowSwar.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Data/BitVec/SignedOverflowSwar.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Data/Bool/AlgebraicDecisionDiagram/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Data/Bool/AlgebraicDecisionDiagram/Basic.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Data/Bool/AlgebraicDecisionDiagram/Constraints.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Data/Bool/AlgebraicDecisionDiagram/Constraints.lean)

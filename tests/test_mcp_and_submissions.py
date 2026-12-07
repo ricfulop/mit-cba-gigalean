@@ -124,3 +124,40 @@ def test_mcp_jsonrpc_and_http_endpoints(tmp_path: Path) -> None:
     finally:
         server.shutdown()
         server.server_close()
+
+
+def test_issue_form_parser() -> None:
+    sys.path.insert(0, str(REPO_ROOT / "scripts"))
+    from validate_submission import parse_issue_form_body
+
+    issue_md = """### Repository URL
+
+https://github.com/TensorLean/TensorLean
+
+### Title
+
+TensorLean GPU PTX Verification
+
+### Author / Organization
+
+TensorLean Authors
+
+### Primary Domain
+
+tensors-ml-gpu
+
+### Proof Assistant
+
+lean4
+
+### License
+
+Apache-2.0
+"""
+    payload = parse_issue_form_body(issue_md)
+    assert payload["kind"] == "repository"
+    assert payload["repo_url"] == "https://github.com/TensorLean/TensorLean"
+    assert payload["domain"] == "tensors-ml-gpu"
+    ok, errs, rec = validate_submission(payload)
+    assert ok, errs
+    assert rec["full_name"] == "TensorLean/TensorLean"

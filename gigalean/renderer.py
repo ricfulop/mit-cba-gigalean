@@ -93,7 +93,7 @@ def _render_readme(
         f"| **MIT CBA Lean 4 Files** | **{summary.get('mit_cba_lean_files', 0):,}** | — | [`ricfulop/fuzzy-null-cone-gravity`](directory/by-repo/ricfulop__fuzzy-null-cone-gravity.md) |",
         f"| **PaperLib `@[megatheorem]` Axioms** | **{summary.get('megatheorem_decl_files', 0):,}** | `{_fmt_delta(deltas.get('megatheorem_decl_delta', 0))}` | `{summary.get('megatheorem_corollary_files', 0):,}` corollary files tagged |",
         f"| **All Repository Files (Any Ext.)** | **{summary.get('total_all_repo_files', 0):,}** | — | Untruncated `git ls-tree` across all linked heads |",
-        f"| **Upstream Source Mirror Footprint** | **{_fmt_kb(upstream_lean4_kb)}** (Lean 4) | — | **{_fmt_kb(upstream_all_kb)}** all 77 repos; compressed index is **{_fmt_bytes(idx_bytes)}** |",
+        f"| **Upstream Source Mirror Footprint** | **{_fmt_kb(upstream_lean4_kb)}** (Lean 4) | — | **{_fmt_kb(upstream_all_kb)}** all {summary.get('total_repositories', len(repos))} repos; compressed index is **{_fmt_bytes(idx_bytes)}** |",
         "",
     ]
 
@@ -168,16 +168,17 @@ def _render_readme(
             [
                 f"### {tier_cfg['label']} ({len(t_repos)} repos · {t_total:,} formal files)",
                 "",
-                "| Repository | Assistant | Formal Files | Papers | Primary Domain | Pinned Head | Directory |",
-                "|---|---|---:|---:|---|---|---|",
+                "| Repository | Assistant | Trust | Formal Files | Papers | Primary Domain | Pinned Head | Directory |",
+                "|---|---|---|---|---:|---|---|---|",
             ]
         )
         for r in t_repos:
             sha = (r.get("head_sha") or "")[:8] or "n/a"
             sha_link = f"[`{sha}`]({r['html_url']}/tree/{r['head_sha']})" if r.get("head_sha") else "`n/a`"
             pcount = f"{r['paper_count']:,}" if r.get("paper_count") else "—"
+            tl = r.get("trust_level", "curated")
             lines.append(
-                f"| [`{r['full_name']}`]({r['html_url']}) | `{r['proof_assistant']}` | {r['formal_files']:,} | {pcount} | `{r.get('primary_domain', '')}` | {sha_link} | [`card`](directory/by-repo/{repo_slug(r['full_name'])}.md) |"
+                f"| [`{r['full_name']}`]({r['html_url']}) | `{r['proof_assistant']}` | `{tl}` | {r['formal_files']:,} | {pcount} | `{r.get('primary_domain', '')}` | {sha_link} | [`card`](directory/by-repo/{repo_slug(r['full_name'])}.md) |"
             )
         lines.append("")
 
@@ -219,9 +220,9 @@ def _render_llms_txt(
         f"> Continually auto-updated, auto-classified index of {summary.get('lean4_total_files', 0):,} Lean 4 files ({summary.get('grand_total_formal_files', 0):,} total formal proof files across {summary.get('total_repositories', 0)} repositories, {summary.get('total_formalized_papers', 0):,} formalized papers, and {summary.get('mit_cba_lean_files', 0):,} MIT CBA Lean files). Last sync: {summary.get('checked_at_utc', '')}.",
         "",
         "## Primary Machine Endpoints",
-        "- [Summary Totals](api/summary.json): Live Lean 4 & grand totals, tier counts, compression metrics, and deltas",
-        "- [Repository Catalog](api/repos.json): Every linked repo with exact pinned commit SHA, Lean toolchain, stars, and domain counts",
-        "- [Domain Taxonomy](api/taxonomy.json): 22-domain autoclassified breakdown with subareas and sample modules",
+        "- [Summary Totals](api/summary.json): Live Lean 4 & grand totals, tier & trust counts, compression metrics, and deltas",
+        "- [Repository Catalog](api/repos.json): Every linked repo with exact pinned commit SHA, Lean toolchain, trust level, and domain counts",
+        f"- [Domain Taxonomy](api/taxonomy.json): {summary.get('domain_count', len(domains))}-domain autoclassified breakdown with subareas and sample modules",
         "- [Latest Sync Changes](api/changes.json): Newly updated commits, file deltas, and added repositories",
         "- [Shard Manifest](index/manifest.json): Compressed `.jsonl.gz` shard directory (one file per repo)",
         "- [Domain-to-Shard Map](index/domains.json): Map from domain slug to relevant `.jsonl.gz` shards for scoped search",
@@ -233,7 +234,7 @@ def _render_llms_txt(
         "- `gigalean/clm_bridge.py` (`CLMVerifiedStore`): `register_block()`, `audit_upstream_changes()`, `retract_affected()`",
         "- CLI: `python3 scripts/gigalean.py {stats,domains,repos,search,papers,decls,imports,fetch,rlm-demo} --json`",
         "",
-        "## Auto-Classified Domains",
+        f"## Auto-Classified Domains ({summary.get('domain_count', len(domains))})",
     ]
     for d in domains:
         lines.append(
@@ -365,13 +366,14 @@ def _render_directory(
             "",
             f"- **Repositories:** `{len(tr_list)}` | **Total Formal Files:** `{sum(r['formal_files'] for r in tr_list):,}`",
             "",
-            "| Repository | Assistant | Formal Files | Primary Domain | Head SHA |",
-            "|---|---|---:|---|---|",
+            "| Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |",
+            "|---|---|---|---:|---|---|",
         ]
         for r in tr_list:
             sha = (r.get("head_sha") or "")[:10] or "n/a"
+            trust = r.get("trust_level", "curated")
             tl.append(
-                f"| [`{r['full_name']}`](../by-repo/{repo_slug(r['full_name'])}.md) | `{r['proof_assistant']}` | {r['formal_files']:,} | `{r.get('primary_domain', '')}` | `{sha}` |"
+                f"| [`{r['full_name']}`](../by-repo/{repo_slug(r['full_name'])}.md) | `{r['proof_assistant']}` | `{trust}` | {r['formal_files']:,} | `{r.get('primary_domain', '')}` | `{sha}` |"
             )
         tl.append("")
         tier_files[f"{tslug}.md"] = "\n".join(tl)
@@ -408,7 +410,7 @@ def _render_directory(
             f"# {fn}",
             "",
             f"- **Upstream URL:** {r['html_url']}",
-            f"- **Tier:** [`{r['tier']}`](../by-tier/{r['tier']}.md) | **Proof Assistant:** [`{r['proof_assistant']}`](../by-assistant/{r['proof_assistant']}.md)",
+            f"- **Tier:** [`{r['tier']}`](../by-tier/{r['tier']}.md) | **Trust:** `{r.get('trust_level', 'curated')}` (`{r.get('discovery_source', 'curated')}`) | **Proof Assistant:** [`{r['proof_assistant']}`](../by-assistant/{r['proof_assistant']}.md)",
             f"- **Pinned Commit (`{r.get('default_branch', 'main')}`):** `{sha}`",
             f"- **Formal Proof Files:** `{r['formal_files']:,}` (out of `{r.get('total_repo_files', 0):,}` total files; `truncated: {str(r.get('truncated', False)).lower()}`)",
             f"- **Compressed Shard(s):** `{'`, `'.join(r.get('shard_files', [])) or 'none'}` ({_fmt_bytes(int(r.get('index_gz_bytes', 0)))})",

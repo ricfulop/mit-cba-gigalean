@@ -1,10 +1,10 @@
 # AxiomMath/gdm-formal-conjectures
 
 - **Upstream URL:** https://github.com/AxiomMath/gdm-formal-conjectures
-- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `7944bd15b135bc0cecfca5d65798dd92ea707259`
 - **Formal Proof Files:** `5` (out of `19` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/AxiomMath__gdm-formal-conjectures.jsonl.gz` (221 B)
+- **Compressed Shard(s):** `index/repos/AxiomMath__gdm-formal-conjectures.jsonl.gz` (229 B)
 - **Upstream Git Size:** `28.0 KB` | **Stars:** `5` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-26T04:59:54Z`
 - **Notes:** Community/AI proof attempts targeting DeepMind formal-conjectures.

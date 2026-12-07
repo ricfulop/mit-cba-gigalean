@@ -2,57 +2,57 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `3,736`
-- **Contributing Repositories:** `29`
+- **Total Formal Files:** `15,466`
+- **Contributing Repositories:** `68`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 982 | 1,746 | `1381c143` |
-| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 379 | 35,021 | `f5424021` |
-| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 376 | 42,092 | `8cd73cea` |
-| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 373 | 36,817 | `9723d7c6` |
-| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 309 | 30,777 | `1e4c7d23` |
+| [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 3,725 | 6,307 | `971dc8be` |
+| [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 2,252 | 4,027 | `9a5afdde` |
+| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,601 | 174,793 | `7cbf7a0c` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 930 | 74,385 | `fda75961` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 910 | 1,752 | `d0fd6654` |
+| [`LFDT-Nightstream/SuperNeo-deprecated`](../by-repo/LFDT-Nightstream__SuperNeo-deprecated.md) | 732 | 1,052 | `96fddfbc` |
+| [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 713 | 60,478 | `6e837e75` |
+| [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 403 | 6,480 | `6bb031d7` |
+| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 380 | 35,266 | `8c34f76d` |
+| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 377 | 42,257 | `74af66e0` |
+| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 373 | 37,162 | `6ef2753c` |
+| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 310 | 30,950 | `1e0b6083` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 310 | 119,566 | `7332a56d` |
+| [`QECLean/bb-distance-lean`](../by-repo/QECLean__bb-distance-lean.md) | 301 | 351 | `a83cafad` |
+| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 299 | 2,450 | `02b7c35b` |
 | [`ricfulop/fuzzy-null-cone-gravity`](../by-repo/ricfulop__fuzzy-null-cone-gravity.md) | 276 | 276 | `1dcaa9a6` |
-| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 211 | 26,442 | `52d0e0da` |
-| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 204 | 24,016 | `d4ca9d07` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 200 | 18,443 | `ddc67db7` |
-| [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | 187 | 335 | `7768136b` |
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 53 | 10,651 | `f2b4e548` |
-| [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 40 | 5,681 | `342492a2` |
-| [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 32 | 2,579 | `9274a67c` |
-| [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 24 | 1,790 | `f049b067` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 23 | 1,059 | `30890deb` |
-| [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | 10 | 1,107 | `86526e0c` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 8 | 2,227 | `e1528c85` |
-| [`google-deepmind/formal-papers-2012`](../by-repo/google-deepmind__formal-papers-2012.md) | 8 | 727 | `8fd37c9a` |
-| [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | 7 | 722 | `550824a9` |
-| [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 7 | 1,194 | `694903d8` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 238 | 19,375 | `5d400dab` |
+| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 215 | 26,624 | `d343daaa` |
+| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 204 | 24,077 | `004978f6` |
+| [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | 172 | 335 | `7768136b` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `PhyslibAlpha` | 301 |
+| `QuantumAlg` | 3,724 |
+| `formal` | 1,890 |
+| `.agent` | 1,096 |
+| `Development` | 989 |
+| `LeanPool` | 930 |
+| `Formalism` | 520 |
+| `lattices` | 381 |
+| `P2M` | 355 |
+| `Theorems` | 355 |
+| `PhyslibAlpha` | 306 |
+| `QICLean` | 297 |
+| `BBDistance` | 296 |
+| `proofs` | 167 |
 | `AreaLaw` | 141 |
+| `reductions` | 123 |
+| `Foundations` | 118 |
 | `Relativity` | 114 |
-| `Foundations` | 104 |
-| `QuantumInfo` | 78 |
-| `CslibFrontierTests` | 77 |
-| `QuantumMechanics` | 77 |
-| `QFT` | 76 |
-| `Particles` | 70 |
-| `ClassicalMechanics` | 66 |
-| `SpaceAndTime` | 38 |
-| `scripts` | 36 |
-| `Electromagnetism` | 36 |
-| `Optics` | 25 |
-| `Units` | 25 |
-| `Crypto` | 16 |
-| `blueprint` | 16 |
-| `CondensedMatter` | 16 |
-| `AreaLawForMathlib` | 15 |
-| `Cosmology` | 15 |
+| `CFSG` | 106 |
+| `Quantum` | 105 |
+| `CslibFrontierTests` | 97 |
 
 ## Sample Indexed Modules
 

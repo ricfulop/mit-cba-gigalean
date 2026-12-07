@@ -1,12 +1,12 @@
 # math-comp/math-comp
 
 - **Upstream URL:** https://github.com/math-comp/math-comp
-- **Tier:** [`cross-assistant`](../by-tier/cross-assistant.md) | **Proof Assistant:** [`rocq`](../by-assistant/rocq.md)
+- **Tier:** [`cross-assistant`](../by-tier/cross-assistant.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`rocq`](../by-assistant/rocq.md)
 - **Pinned Commit (`master`):** `371dde094e342916b9901264f5630608580e5b3f`
 - **Formal Proof Files:** `150` (out of `294` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-comp__math-comp.jsonl.gz` (1.8 KB)
 - **Upstream Git Size:** `19.74 MB` | **Stars:** `713` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-06T21:44:18Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T20:08:58Z`
 - **Notes:** Mathematical Components library for Rocq (Coq).
 
 ## Agent Commands

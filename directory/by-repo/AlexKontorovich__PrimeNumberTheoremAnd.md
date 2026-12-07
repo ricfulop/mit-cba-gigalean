@@ -1,10 +1,10 @@
 # AlexKontorovich/PrimeNumberTheoremAnd
 
 - **Upstream URL:** https://github.com/AlexKontorovich/PrimeNumberTheoremAnd
-- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `471f10c8164d59ed782680c5cd5d884e632e43c9`
 - **Formal Proof Files:** `235` (out of `281` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/AlexKontorovich__PrimeNumberTheoremAnd.jsonl.gz` (3.2 KB)
+- **Compressed Shard(s):** `index/repos/AlexKontorovich__PrimeNumberTheoremAnd.jsonl.gz` (3.3 KB)
 - **Upstream Git Size:** `9.83 MB` | **Stars:** `359` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-26T16:23:02Z`
 - **Notes:** Prime Number Theorem and analytic number theory blueprint in Lean 4.

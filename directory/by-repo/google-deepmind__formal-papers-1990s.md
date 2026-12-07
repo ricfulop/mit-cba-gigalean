@@ -1,12 +1,12 @@
 # google-deepmind/formal-papers-1990s
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-1990s
-- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b7d574de39a34abc00f1770daaf1a3cda42aa588`
+- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `cc99db48c8402cd3d2e4f8e8b7efba837d5dab81`
 - **Formal Proof Files:** `9` (out of `28` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-1990s.jsonl.gz` (399 B)
-- **Upstream Git Size:** `136.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-06T18:53:23Z`
+- **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-1990s.jsonl.gz` (409 B)
+- **Upstream Git Size:** `138.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T18:17:19Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-1990s --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/ExamplesLp.lean`](https://github.com/google-deepmind/formal-papers-1990s/blob/b7d574de39a34abc00f1770daaf1a3cda42aa588/1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/ExamplesLp.lean)
-- `formalized-papers-general`: [`1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/Defs.lean`](https://github.com/google-deepmind/formal-papers-1990s/blob/b7d574de39a34abc00f1770daaf1a3cda42aa588/1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/Defs.lean)
-- `formalized-papers-general`: [`1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/Demiclosedness.lean`](https://github.com/google-deepmind/formal-papers-1990s/blob/b7d574de39a34abc00f1770daaf1a3cda42aa588/1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/Demiclosedness.lean)
-- `formalized-papers-general`: [`1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/ExamplesSequence.lean`](https://github.com/google-deepmind/formal-papers-1990s/blob/b7d574de39a34abc00f1770daaf1a3cda42aa588/1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/ExamplesSequence.lean)
+- `analysis`: [`1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/ExamplesLp.lean`](https://github.com/google-deepmind/formal-papers-1990s/blob/cc99db48c8402cd3d2e4f8e8b7efba837d5dab81/1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/ExamplesLp.lean)
+- `formalized-papers-general`: [`1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/Defs.lean`](https://github.com/google-deepmind/formal-papers-1990s/blob/cc99db48c8402cd3d2e4f8e8b7efba837d5dab81/1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/Defs.lean)
+- `formalized-papers-general`: [`1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/Demiclosedness.lean`](https://github.com/google-deepmind/formal-papers-1990s/blob/cc99db48c8402cd3d2e4f8e8b7efba837d5dab81/1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/Demiclosedness.lean)
+- `formalized-papers-general`: [`1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/ExamplesSequence.lean`](https://github.com/google-deepmind/formal-papers-1990s/blob/cc99db48c8402cd3d2e4f8e8b7efba837d5dab81/1993/journals/bruck-kuczumow-reich-asymptotically-nonexpansive-1993/Papers/bruck_kuczumow_reich_asymptotically_nonexpansive_1993/ExamplesSequence.lean)

@@ -2,69 +2,69 @@
 
 Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.
 
-- **Total Formal Files:** `16,919`
-- **Contributing Repositories:** `33`
+- **Total Formal Files:** `66,056`
+- **Contributing Repositories:** `85`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain combinatorics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 8,534 | 84,024 | `91adefe6` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,241 | 61,348 | `c1b405a5` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,188 | 2,227 | `e1528c85` |
-| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 902 | 42,092 | `8cd73cea` |
-| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 718 | 36,817 | `9723d7c6` |
-| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 655 | 35,021 | `f5424021` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 620 | 18,443 | `ddc67db7` |
-| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 617 | 30,777 | `1e4c7d23` |
-| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 555 | 26,442 | `52d0e0da` |
-| [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 493 | 5,271 | `2062b0e6` |
-| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 485 | 24,016 | `d4ca9d07` |
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 261 | 10,651 | `f2b4e548` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 195 | 9,374 | `e47bb543` |
-| [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 110 | 5,681 | `342492a2` |
-| [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 66 | 2,579 | `9274a67c` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 33 | 1,059 | `30890deb` |
-| [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | 32 | 1,012 | `ebc9ccaf` |
-| [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | 32 | 1,107 | `86526e0c` |
-| [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 31 | 1,790 | `f049b067` |
-| [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | 24 | 722 | `550824a9` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 28,969 | 119,566 | `7332a56d` |
+| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 9,984 | 174,793 | `7cbf7a0c` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 8,534 | 84,024 | `e40841e3` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 4,612 | 74,385 | `fda75961` |
+| [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 2,909 | 229,751 | `b74053fd` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,280 | 62,456 | `f98bd9c3` |
+| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,188 | 2,230 | `599cfdfc` |
+| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 901 | 42,257 | `74af66e0` |
+| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 769 | 10,150 | `33588d74` |
+| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 711 | 37,162 | `6ef2753c` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 656 | 19,375 | `5d400dab` |
+| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 648 | 35,266 | `8c34f76d` |
+| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 612 | 30,950 | `1e0b6083` |
+| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 555 | 26,624 | `d343daaa` |
+| [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 491 | 5,271 | `2062b0e6` |
+| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 485 | 24,077 | `004978f6` |
+| [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 428 | 60,478 | `6e837e75` |
+| [`isitsolved/journal`](../by-repo/isitsolved__journal.md) | 319 | 457 | `52e9bf53` |
+| [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 275 | 6,480 | `6bb031d7` |
+| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 259 | 10,651 | `6b508f15` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Combinatorics` | 9,967 |
+| `proofs` | 15,521 |
+| `reductions` | 13,224 |
+| `Combinatorics` | 10,007 |
+| `Development` | 7,889 |
+| `LeanPool` | 4,612 |
+| `CFSG` | 2,909 |
+| `Formalism` | 1,885 |
 | `ErdosProblems` | 1,028 |
-| `Foundations` | 328 |
-| `submission` | 249 |
-| `original` | 244 |
-| `CslibFrontierTests` | 162 |
-| `Logics` | 105 |
-| `FormalConjecturesForMathlib` | 81 |
-| `WrittenOnTheWallII` | 63 |
-| `arXiv:2111.06267` | 18 |
-| `Graph_Theory` | 17 |
-| `arXiv:2610.21036` | 15 |
-| `arXiv:2410.12083` | 15 |
-| `CslibFrontierResults` | 14 |
-| `arXiv:2311.04031` | 12 |
-| `Combinatorial_Enumeration_Algorithms` | 12 |
-| `Expander_Graphs` | 12 |
-| `arXiv:2605.05430` | 11 |
-| `arXiv:2101.06434` | 11 |
-| `Diagonal_Ramsey` | 11 |
+| `receipts` | 769 |
+| `Foundations` | 346 |
+| `papers` | 319 |
+| `submission` | 248 |
+| `original` | 243 |
+| `lattices` | 236 |
+| `statements` | 224 |
+| `P2M` | 210 |
+| `Theorems` | 210 |
+| `CslibFrontierTests` | 178 |
+| `GroundTheory` | 169 |
+| `Logics` | 108 |
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Combinatorics/AbstractCubeComplex/Basic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/CubeConvexity.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Combinatorics/AbstractCubeComplex/CubeConvexity.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/CubeHyperplanes.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Combinatorics/AbstractCubeComplex/CubeHyperplanes.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/CycleComplex.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Combinatorics/AbstractCubeComplex/CycleComplex.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/CycleFiveLarge.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Combinatorics/AbstractCubeComplex/CycleFiveLarge.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/Links.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Combinatorics/AbstractCubeComplex/Links.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/SimplyConnected.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Combinatorics/AbstractCubeComplex/SimplyConnected.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/SquareBridge.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Combinatorics/AbstractCubeComplex/SquareBridge.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/Thickening.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Combinatorics/AbstractCubeComplex/Thickening.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/ThickeningFiveLarge.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Combinatorics/AbstractCubeComplex/ThickeningFiveLarge.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/ThickeningFlag.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Combinatorics/AbstractCubeComplex/ThickeningFlag.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/ThickeningHomotopy.lean`](https://github.com/google-deepmind/formal-papers/blob/91adefe6461210c45db016e24d90cbff62062886/PaperLib/Combinatorics/AbstractCubeComplex/ThickeningHomotopy.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Combinatorics/AbstractCubeComplex/Basic.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/CubeConvexity.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Combinatorics/AbstractCubeComplex/CubeConvexity.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/CubeHyperplanes.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Combinatorics/AbstractCubeComplex/CubeHyperplanes.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/CycleComplex.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Combinatorics/AbstractCubeComplex/CycleComplex.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/CycleFiveLarge.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Combinatorics/AbstractCubeComplex/CycleFiveLarge.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/Links.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Combinatorics/AbstractCubeComplex/Links.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/SimplyConnected.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Combinatorics/AbstractCubeComplex/SimplyConnected.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/SquareBridge.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Combinatorics/AbstractCubeComplex/SquareBridge.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/Thickening.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Combinatorics/AbstractCubeComplex/Thickening.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/ThickeningFiveLarge.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Combinatorics/AbstractCubeComplex/ThickeningFiveLarge.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/ThickeningFlag.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Combinatorics/AbstractCubeComplex/ThickeningFlag.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Combinatorics/AbstractCubeComplex/ThickeningHomotopy.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/Combinatorics/AbstractCubeComplex/ThickeningHomotopy.lean)

@@ -1,7 +1,7 @@
 # harmonic-ai/aristotle
 
 - **Upstream URL:** https://github.com/harmonic-ai/aristotle
-- **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `b122f1cb4d00be5b0e05ffb2f5a20659e36ad0f1`
 - **Formal Proof Files:** `0` (out of `217` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/harmonic-ai__aristotle.jsonl.gz` (20 B)

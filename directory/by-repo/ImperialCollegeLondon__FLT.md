@@ -1,10 +1,10 @@
 # ImperialCollegeLondon/FLT
 
 - **Upstream URL:** https://github.com/ImperialCollegeLondon/FLT
-- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `9b206551518fab091d7c5170fece4e0f414646cc`
 - **Formal Proof Files:** `271` (out of `384` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/ImperialCollegeLondon__FLT.jsonl.gz` (4.2 KB)
+- **Compressed Shard(s):** `index/repos/ImperialCollegeLondon__FLT.jsonl.gz` (4.3 KB)
 - **Upstream Git Size:** `38.78 MB` | **Stars:** `1,068` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2026-12-06T21:18:56Z`
 - **Notes:** Kevin Buzzard's Fermat's Last Theorem collaborative Lean 4 blueprint formalization.

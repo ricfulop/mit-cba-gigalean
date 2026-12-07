@@ -1,12 +1,12 @@
 # google-deepmind/formal-papers-2008
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2008
-- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f350ee0841943bc3517626f0c3b6fc75730b0f26`
-- **Formal Proof Files:** `314` (out of `586` total files; `truncated: false`)
+- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `22f293451d676108fe70be8ab02ebe60d441024e`
+- **Formal Proof Files:** `314` (out of `577` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2008.jsonl.gz` (6.1 KB)
-- **Upstream Git Size:** `940.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-06T18:52:36Z`
+- **Upstream Git Size:** `1.07 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T18:16:23Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2008 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`arxiv/0804.0117/Papers/arxiv_0804_0117/BakerAkhiezerModule.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0804.0117/Papers/arxiv_0804_0117/BakerAkhiezerModule.lean)
-- `algebra`: [`arxiv/0804.0475/Papers/arxiv_0804_0475/GenericTreeIdeal.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0804.0475/Papers/arxiv_0804_0475/GenericTreeIdeal.lean)
-- `algebra`: [`arxiv/0807.1214/Papers/arxiv_0807_1214/GroupWreath.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0807.1214/Papers/arxiv_0807_1214/GroupWreath.lean)
-- `algebraic-geometry`: [`arxiv/0809.1307/Papers/arxiv_0809_1307/ZeroDivisorAndBoolean.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0809.1307/Papers/arxiv_0809_1307/ZeroDivisorAndBoolean.lean)
-- `algebraic-geometry`: [`arxiv/0809.1307/Papers/arxiv_0809_1307/ZeroDivisorCounterexample.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0809.1307/Papers/arxiv_0809_1307/ZeroDivisorCounterexample.lean)
-- `analysis`: [`arxiv/0803.1749/Papers/arxiv_0803_1749/CauchyLimitSets.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0803.1749/Papers/arxiv_0803_1749/CauchyLimitSets.lean)
-- `analysis`: [`arxiv/0803.3787/Papers/arxiv_0803_3787/MertensAsymptotic.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0803.3787/Papers/arxiv_0803_3787/MertensAsymptotic.lean)
-- `analysis`: [`arxiv/0804.0117/Papers/arxiv_0804_0117/AnalyticDiffOp.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0804.0117/Papers/arxiv_0804_0117/AnalyticDiffOp.lean)
-- `combinatorics`: [`arxiv/0803.3840/Papers/arxiv_0803_3840/GraphAndComparablePairs.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0803.3840/Papers/arxiv_0803_3840/GraphAndComparablePairs.lean)
-- `combinatorics`: [`arxiv/0803.3840/Papers/arxiv_0803_3840/TreePosetBasic.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0803.3840/Papers/arxiv_0803_3840/TreePosetBasic.lean)
-- `combinatorics`: [`arxiv/0803.3840/Papers/arxiv_0803_3840/TreePosetLeafInterval.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0803.3840/Papers/arxiv_0803_3840/TreePosetLeafInterval.lean)
-- `computer-science-verification`: [`arxiv/0804.3628/Papers/arxiv_0804_3628/NonlinearConsensus.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0804.3628/Papers/arxiv_0804_3628/NonlinearConsensus.lean)
-- `formalized-papers-general`: [`arxiv/0802.2564/Papers/arxiv_0802_2564/Basic.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0802.2564/Papers/arxiv_0802_2564/Basic.lean)
-- `formalized-papers-general`: [`arxiv/0802.2564/Papers/arxiv_0802_2564/Comparison.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0802.2564/Papers/arxiv_0802_2564/Comparison.lean)
-- `formalized-papers-general`: [`arxiv/0802.2564/Papers/arxiv_0802_2564/FigureOne.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0802.2564/Papers/arxiv_0802_2564/FigureOne.lean)
-- `geometry-topology`: [`arxiv/0804.0117/Papers/arxiv_0804_0117/ProjectiveGamma.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0804.0117/Papers/arxiv_0804_0117/ProjectiveGamma.lean)
-- `geometry-topology`: [`arxiv/0807.1620/Papers/arxiv_0807_1620/ProjectivePlane.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0807.1620/Papers/arxiv_0807_1620/ProjectivePlane.lean)
-- `geometry-topology`: [`arxiv/0809.3814/Papers/arxiv_0809_3814/CompositeCohomology.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/f350ee0841943bc3517626f0c3b6fc75730b0f26/arxiv/0809.3814/Papers/arxiv_0809_3814/CompositeCohomology.lean)
+- `algebra`: [`arxiv/0804.0117/Papers/arxiv_0804_0117/BakerAkhiezerModule.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0804.0117/Papers/arxiv_0804_0117/BakerAkhiezerModule.lean)
+- `algebra`: [`arxiv/0804.0475/Papers/arxiv_0804_0475/GenericTreeIdeal.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0804.0475/Papers/arxiv_0804_0475/GenericTreeIdeal.lean)
+- `algebra`: [`arxiv/0807.1214/Papers/arxiv_0807_1214/GroupWreath.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0807.1214/Papers/arxiv_0807_1214/GroupWreath.lean)
+- `algebraic-geometry`: [`arxiv/0809.1307/Papers/arxiv_0809_1307/ZeroDivisorAndBoolean.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0809.1307/Papers/arxiv_0809_1307/ZeroDivisorAndBoolean.lean)
+- `algebraic-geometry`: [`arxiv/0809.1307/Papers/arxiv_0809_1307/ZeroDivisorCounterexample.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0809.1307/Papers/arxiv_0809_1307/ZeroDivisorCounterexample.lean)
+- `analysis`: [`arxiv/0803.1749/Papers/arxiv_0803_1749/CauchyLimitSets.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0803.1749/Papers/arxiv_0803_1749/CauchyLimitSets.lean)
+- `analysis`: [`arxiv/0803.3787/Papers/arxiv_0803_3787/MertensAsymptotic.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0803.3787/Papers/arxiv_0803_3787/MertensAsymptotic.lean)
+- `analysis`: [`arxiv/0804.0117/Papers/arxiv_0804_0117/AnalyticDiffOp.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0804.0117/Papers/arxiv_0804_0117/AnalyticDiffOp.lean)
+- `combinatorics`: [`arxiv/0803.3840/Papers/arxiv_0803_3840/GraphAndComparablePairs.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0803.3840/Papers/arxiv_0803_3840/GraphAndComparablePairs.lean)
+- `combinatorics`: [`arxiv/0803.3840/Papers/arxiv_0803_3840/TreePosetBasic.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0803.3840/Papers/arxiv_0803_3840/TreePosetBasic.lean)
+- `combinatorics`: [`arxiv/0803.3840/Papers/arxiv_0803_3840/TreePosetLeafInterval.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0803.3840/Papers/arxiv_0803_3840/TreePosetLeafInterval.lean)
+- `computer-science-verification`: [`arxiv/0804.3628/Papers/arxiv_0804_3628/NonlinearConsensus.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0804.3628/Papers/arxiv_0804_3628/NonlinearConsensus.lean)
+- `formalized-papers-general`: [`arxiv/0802.2564/Papers/arxiv_0802_2564/Basic.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0802.2564/Papers/arxiv_0802_2564/Basic.lean)
+- `formalized-papers-general`: [`arxiv/0802.2564/Papers/arxiv_0802_2564/Comparison.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0802.2564/Papers/arxiv_0802_2564/Comparison.lean)
+- `formalized-papers-general`: [`arxiv/0802.2564/Papers/arxiv_0802_2564/FigureOne.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0802.2564/Papers/arxiv_0802_2564/FigureOne.lean)
+- `geometry-topology`: [`arxiv/0804.0117/Papers/arxiv_0804_0117/ProjectiveGamma.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0804.0117/Papers/arxiv_0804_0117/ProjectiveGamma.lean)
+- `geometry-topology`: [`arxiv/0807.1620/Papers/arxiv_0807_1620/ProjectivePlane.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0807.1620/Papers/arxiv_0807_1620/ProjectivePlane.lean)
+- `geometry-topology`: [`arxiv/0809.3814/Papers/arxiv_0809_3814/CompositeCohomology.lean`](https://github.com/google-deepmind/formal-papers-2008/blob/22f293451d676108fe70be8ab02ebe60d441024e/arxiv/0809.3814/Papers/arxiv_0809_3814/CompositeCohomology.lean)

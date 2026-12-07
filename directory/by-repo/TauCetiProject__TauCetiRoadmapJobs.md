@@ -1,12 +1,12 @@
 # TauCetiProject/TauCetiRoadmapJobs
 
 - **Upstream URL:** https://github.com/TauCetiProject/TauCetiRoadmapJobs
-- **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273`
-- **Formal Proof Files:** `234` (out of `24,326` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz` (4.6 KB)
-- **Upstream Git Size:** `228.04 MB` | **Stars:** `3` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-06T22:07:12Z`
+- **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `5e3cff5e63b77fc4ad812442867674293f21c480`
+- **Formal Proof Files:** `238` (out of `25,049` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz` (4.7 KB)
+- **Upstream Git Size:** `250.37 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T20:25:13Z`
 - **Notes:** Job decomposition and tracking formalizations for TauCetiRoadmap.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch TauCetiProject/TauCetiRoadmapJobs --dest .cach
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 82 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 85 |
 | [`number-theory`](../by-domain/number-theory.md) | 62 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 21 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 18 |
@@ -32,11 +32,12 @@ python3 scripts/gigalean.py fetch TauCetiProject/TauCetiRoadmapJobs --dest .cach
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 2 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 2 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 1 |
+| [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `packages` | 82 |
+| `formalized-papers-general` | `packages` | 85 |
 | `number-theory` | `packages` | 62 |
 | `algebraic-geometry` | `packages` | 21 |
 | `geometry-topology` | `packages` | 18 |
@@ -50,24 +51,25 @@ python3 scripts/gigalean.py fetch TauCetiProject/TauCetiRoadmapJobs --dest .cach
 | `measure-dynamics` | `packages` | 2 |
 | `logic-foundations` | `packages` | 2 |
 | `combinatorics` | `packages` | 1 |
+| `quantum-computation-info` | `packages` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`packages/ClassicalGroupsPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/ClassicalGroupsPartII/Suggested.lean)
-- `algebra`: [`packages/ConstructiveFieldTheoryPhi4/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/ConstructiveFieldTheoryPhi4/Suggested.lean)
-- `algebra`: [`packages/ExplicitNumberFields/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/ExplicitNumberFields/Suggested.lean)
-- `algebraic-geometry`: [`packages/AbelianSchemesAndArithmeticModuliPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/AbelianSchemesAndArithmeticModuliPartII/Suggested.lean)
-- `algebraic-geometry`: [`packages/CstConjectureForDaggerVarieties/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/CstConjectureForDaggerVarieties/Suggested.lean)
-- `algebraic-geometry`: [`packages/EtaleDualityAndPerverseSheavesPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/EtaleDualityAndPerverseSheavesPartII/Suggested.lean)
-- `analysis`: [`packages/AnalyticNumberTheoryPartIII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/AnalyticNumberTheoryPartIII/Suggested.lean)
-- `analysis`: [`packages/AnalyticStacks/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/AnalyticStacks/Suggested.lean)
-- `analysis`: [`packages/AnalyticToricGeometryPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/AnalyticToricGeometryPartII/Suggested.lean)
-- `category-theory`: [`packages/AbelianSurfacesModularity/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/AbelianSurfacesModularity/Suggested.lean)
-- `category-theory`: [`packages/ArakelovGeometryAndAbelianHeightsPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/ArakelovGeometryAndAbelianHeightsPartII/Suggested.lean)
-- `category-theory`: [`packages/ExoticMonoidalStructuresAndAbstractAutomorphicity/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/ExoticMonoidalStructuresAndAbstractAutomorphicity/Suggested.lean)
-- `combinatorics`: [`packages/ErdosProgressionPowers/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/ErdosProgressionPowers/Suggested.lean)
-- `formalized-papers-general`: [`packages/AlgebraicTopologyPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/AlgebraicTopologyPartII/Suggested.lean)
-- `formalized-papers-general`: [`packages/AmenableTracesOnCStarAlgebras/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/AmenableTracesOnCStarAlgebras/Suggested.lean)
-- `formalized-papers-general`: [`packages/AnticyclotomicLocalUnits/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/AnticyclotomicLocalUnits/Suggested.lean)
-- `geometry-topology`: [`packages/ChromaticHomotopyTheory/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/ChromaticHomotopyTheory/Suggested.lean)
-- `geometry-topology`: [`packages/CohomologyComparisonsPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/3b8dbd5ad2a92f370ba05a2ed2ad7f949fd4e273/packages/CohomologyComparisonsPartII/Suggested.lean)
+- `algebra`: [`packages/AdditivePolynomialsAndWoundUnipotentGroups/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/AdditivePolynomialsAndWoundUnipotentGroups/Suggested.lean)
+- `algebra`: [`packages/ClassicalGroupsPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/ClassicalGroupsPartII/Suggested.lean)
+- `algebra`: [`packages/ConstructiveFieldTheoryPhi4/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/ConstructiveFieldTheoryPhi4/Suggested.lean)
+- `algebraic-geometry`: [`packages/AbelianSchemesAndArithmeticModuliPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/AbelianSchemesAndArithmeticModuliPartII/Suggested.lean)
+- `algebraic-geometry`: [`packages/CstConjectureForDaggerVarieties/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/CstConjectureForDaggerVarieties/Suggested.lean)
+- `algebraic-geometry`: [`packages/EtaleDualityAndPerverseSheavesPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/EtaleDualityAndPerverseSheavesPartII/Suggested.lean)
+- `analysis`: [`packages/AnalyticNumberTheoryPartIII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/AnalyticNumberTheoryPartIII/Suggested.lean)
+- `analysis`: [`packages/AnalyticStacks/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/AnalyticStacks/Suggested.lean)
+- `analysis`: [`packages/AnalyticToricGeometryPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/AnalyticToricGeometryPartII/Suggested.lean)
+- `category-theory`: [`packages/AbelianSurfacesModularity/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/AbelianSurfacesModularity/Suggested.lean)
+- `category-theory`: [`packages/ArakelovGeometryAndAbelianHeightsPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/ArakelovGeometryAndAbelianHeightsPartII/Suggested.lean)
+- `category-theory`: [`packages/ExoticMonoidalStructuresAndAbstractAutomorphicity/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/ExoticMonoidalStructuresAndAbstractAutomorphicity/Suggested.lean)
+- `combinatorics`: [`packages/ErdosProgressionPowers/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/ErdosProgressionPowers/Suggested.lean)
+- `formalized-papers-general`: [`packages/AlgebraicFoliations/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/AlgebraicFoliations/Suggested.lean)
+- `formalized-papers-general`: [`packages/AlgebraicTopologyPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/AlgebraicTopologyPartII/Suggested.lean)
+- `formalized-papers-general`: [`packages/AmenableTracesOnCStarAlgebras/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/AmenableTracesOnCStarAlgebras/Suggested.lean)
+- `geometry-topology`: [`packages/ChromaticHomotopyTheory/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/ChromaticHomotopyTheory/Suggested.lean)
+- `geometry-topology`: [`packages/CohomologyComparisonsPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/blob/5e3cff5e63b77fc4ad812442867674293f21c480/packages/CohomologyComparisonsPartII/Suggested.lean)
