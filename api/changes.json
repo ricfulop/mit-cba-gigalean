@@ -1,8 +1,8 @@
 {
   "is_baseline": false,
-  "checked_at_utc": "2026-12-07T06:28:17Z",
-  "lean4_files_delta": 452,
-  "grand_total_delta": 452,
+  "checked_at_utc": "2026-12-07T12:17:41Z",
+  "lean4_files_delta": 573,
+  "grand_total_delta": 573,
   "repos_delta": 0,
   "papers_delta": 0,
   "megatheorem_decl_delta": 0,
@@ -10,74 +10,81 @@
   "added_repos": [],
   "updated_repos": [
     {
-      "repo": "Sanexxxx777/ProofForge",
-      "prev_sha": "d25b797a83",
-      "curr_sha": "4c07d6fa72",
-      "file_delta": 0,
-      "pushed_at": "2026-12-07T02:06:57Z"
-    },
-    {
       "repo": "TauCetiProject/TauCeti",
-      "prev_sha": "938c60721c",
-      "curr_sha": "92cc74725f",
-      "file_delta": 339,
-      "pushed_at": "2026-12-07T06:28:03Z"
+      "prev_sha": "92cc74725f",
+      "curr_sha": "a5b57aa5bb",
+      "file_delta": 306,
+      "pushed_at": "2026-12-07T12:15:28Z"
     },
     {
       "repo": "TauCetiProject/TauCetiRoadmap",
-      "prev_sha": "43f34122d3",
-      "curr_sha": "63d17d1766",
-      "file_delta": 0,
-      "pushed_at": "2026-12-07T06:27:54Z"
+      "prev_sha": "63d17d1766",
+      "curr_sha": "aad422fad1",
+      "file_delta": 7,
+      "pushed_at": "2026-12-07T12:01:37Z"
     },
     {
       "repo": "TauCetiProject/TauCetiRoadmapJobs",
-      "prev_sha": "f5b09b215b",
-      "curr_sha": "4c6bd4a095",
+      "prev_sha": "4c6bd4a095",
+      "curr_sha": "89072e6dd7",
       "file_delta": 0,
-      "pushed_at": "2026-12-07T06:27:18Z"
+      "pushed_at": "2026-12-07T12:15:14Z"
     },
     {
       "repo": "cslib-community/cslib-frontier",
-      "prev_sha": "d7ae211d0d",
-      "curr_sha": "907fa6f0fd",
-      "file_delta": 111,
-      "pushed_at": "2026-12-07T06:24:16Z"
+      "prev_sha": "907fa6f0fd",
+      "curr_sha": "6e781785c0",
+      "file_delta": 252,
+      "pushed_at": "2026-12-07T12:17:22Z"
     },
     {
       "repo": "google-deepmind/formal-conjectures",
-      "prev_sha": "e1528c85e7",
-      "curr_sha": "28503fd490",
-      "file_delta": 2,
-      "pushed_at": "2026-12-07T04:05:22Z"
-    },
-    {
-      "repo": "isabelle-prover/mirror-afp-devel",
-      "prev_sha": "f2b4e54831",
-      "curr_sha": "6b508f1501",
-      "file_delta": 0,
-      "pushed_at": "2026-12-07T02:00:12Z"
+      "prev_sha": "28503fd490",
+      "curr_sha": "599cfdfc87",
+      "file_delta": 1,
+      "pushed_at": "2026-12-07T10:44:41Z"
     },
     {
       "repo": "leanprover-community/mathlib4",
-      "prev_sha": "e47bb54395",
-      "curr_sha": "4db97fd673",
+      "prev_sha": "4db97fd673",
+      "curr_sha": "d22dddbed6",
+      "file_delta": 1,
+      "pushed_at": "2026-12-07T12:00:24Z"
+    },
+    {
+      "repo": "leanprover-community/physlib",
+      "prev_sha": "1381c14326",
+      "curr_sha": "d0fd66544a",
+      "file_delta": 6,
+      "pushed_at": "2026-12-07T08:59:41Z"
+    },
+    {
+      "repo": "leanprover/cslib",
+      "prev_sha": "63e8565ceb",
+      "curr_sha": "25276c4f91",
       "file_delta": 0,
-      "pushed_at": "2026-12-07T02:02:28Z"
+      "pushed_at": "2026-12-07T11:30:52Z"
+    },
+    {
+      "repo": "metamath/set.mm",
+      "prev_sha": "db6f8940b8",
+      "curr_sha": "22572c1dcb",
+      "file_delta": 0,
+      "pushed_at": "2026-12-07T09:59:01Z"
     },
     {
       "repo": "ricfulop/mit-cba-gigalean-corpus",
-      "prev_sha": "d6a141d3fd",
-      "curr_sha": "a0f6a26c18",
+      "prev_sha": "a0f6a26c18",
+      "curr_sha": "cbe2a11f5e",
       "file_delta": 0,
-      "pushed_at": "2026-12-07T00:51:22Z"
+      "pushed_at": "2026-12-07T06:53:43Z"
     },
     {
       "repo": "teorth/erdosproblems",
-      "prev_sha": "3c68f89625",
-      "curr_sha": "7d339eaf33",
+      "prev_sha": "7d339eaf33",
+      "curr_sha": "bfc2381fd7",
       "file_delta": 0,
-      "pushed_at": "2026-12-07T06:25:45Z"
+      "pushed_at": "2026-12-07T06:34:00Z"
     }
   ],
   "has_material_change": true

@@ -2,7 +2,7 @@
 
 Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.
 
-- **Total Formal Files:** `8,086`
+- **Total Formal Files:** `8,087`
 - **Contributing Repositories:** `32`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain measure-dynamics`
 
@@ -10,8 +10,8 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,945 | 84,024 | `91adefe6` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,947 | 61,930 | `92cc7472` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 382 | 9,374 | `4db97fd6` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,948 | 62,236 | `a5b57aa5` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 382 | 9,375 | `d22dddbe` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 308 | 42,092 | `8cd73cea` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 298 | 36,817 | `9723d7c6` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 286 | 30,777 | `1e4c7d23` |
@@ -20,21 +20,21 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 173 | 24,016 | `d4ca9d07` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 66 | 10,651 | `6b508f15` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 54 | 5,681 | `342492a2` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 31 | 18,635 | `907fa6f0` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 31 | 18,887 | `6e781785` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | 19 | 1,107 | `86526e0c` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 19 | 2,579 | `9274a67c` |
 | [`teorth/analysis`](../by-repo/teorth__analysis.md) | 18 | 109 | `554b68e7` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 16 | 1,790 | `f049b067` |
 | [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | 14 | 1,012 | `ebc9ccaf` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 10 | 1,059 | `63d17d17` |
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 10 | 1,746 | `1381c143` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 10 | 1,066 | `aad422fa` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 10 | 1,752 | `d0fd6654` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 6 | 1,194 | `694903d8` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Dynamics` | 3,217 |
-| `MeasureTheory` | 3,056 |
+| `MeasureTheory` | 3,057 |
 | `Foundations` | 21 |
 | `Analysis` | 18 |
 | `arXiv:2603.26368` | 14 |

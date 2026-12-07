@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ricfulop/mit-cba-gigalean-corpus
 - **Tier:** [`mit-cba`](../by-tier/mit-cba.md) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a0f6a26c18b3cbc07fefbf36502b5e2ff59e3fae`
+- **Pinned Commit (`main`):** `cbe2a11f5e0e733a5431b96177e25bb344d314d3`
 - **Formal Proof Files:** `0` (out of `76` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ricfulop__mit-cba-gigalean-corpus.jsonl.gz` (20 B)
-- **Upstream Git Size:** `33.0 KB` | **Stars:** `0` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T00:51:22Z`
+- **Upstream Git Size:** `36.0 KB` | **Stars:** `0` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T06:53:43Z`
 - **Notes:** Auto-discovered MIT CBA Lean 4 repository under ricfulop.
 
 ## Agent Commands

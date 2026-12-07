@@ -2,7 +2,7 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `9,131`
+- **Total Formal Files:** `9,133`
 - **Contributing Repositories:** `32`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
@@ -18,10 +18,10 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 363 | 24,016 | `d4ca9d07` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 100 | 10,651 | `6b508f15` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 84 | 5,681 | `342492a2` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 48 | 18,635 | `907fa6f0` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 48 | 18,887 | `6e781785` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 48 | 5,271 | `2062b0e6` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 44 | 61,930 | `92cc7472` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 31 | 1,059 | `63d17d17` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 46 | 62,236 | `a5b57aa5` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 31 | 1,066 | `aad422fa` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 29 | 2,579 | `9274a67c` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 22 | 1,194 | `694903d8` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 14 | 1,790 | `f049b067` |
@@ -34,7 +34,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | Subarea / Package | Files |
 |---|---:|
 | `Optimization` | 3,446 |
-| `NumericalAnalysis` | 2,259 |
+| `NumericalAnalysis` | 2,261 |
 | `original` | 24 |
 | `submission` | 24 |
 | `CslibFrontierTests` | 23 |

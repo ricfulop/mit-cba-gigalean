@@ -2,7 +2,7 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `3,569`
+- **Total Formal Files:** `3,580`
 - **Contributing Repositories:** `26`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
@@ -10,23 +10,23 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,891 | 84,024 | `91adefe6` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 440 | 18,635 | `907fa6f0` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 343 | 61,930 | `92cc7472` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 450 | 18,887 | `6e781785` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 344 | 62,236 | `a5b57aa5` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 330 | 10,651 | `6b508f15` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 138 | 9,374 | `4db97fd6` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 138 | 9,375 | `d22dddbe` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 70 | 42,092 | `8cd73cea` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 67 | 36,817 | `9723d7c6` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 64 | 30,777 | `1e4c7d23` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 60 | 35,021 | `f5424021` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 48 | 26,442 | `52d0e0da` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 42 | 24,016 | `d4ca9d07` |
-| [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | 26 | 380 | `63e8565c` |
+| [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | 26 | 380 | `25276c4f` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 12 | 5,681 | `342492a2` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 9 | 2,229 | `28503fd4` |
+| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 9 | 2,230 | `599cfdfc` |
 | [`google-deepmind/formal-papers-2010`](../by-repo/google-deepmind__formal-papers-2010.md) | 6 | 658 | `fce07941` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 5 | 1,059 | `63d17d17` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | 5 | 1,066 | `aad422fa` |
 | [`google-deepmind/formal-papers-2016`](../by-repo/google-deepmind__formal-papers-2016.md) | 5 | 955 | `3d3df5b7` |
-| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | 2 | 234 | `4c6bd4a0` |
+| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | 2 | 234 | `89072e6d` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 2 | 1,194 | `694903d8` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 2 | 1,790 | `f049b067` |
 
@@ -35,9 +35,9 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 |---|---:|
 | `ModelTheory` | 945 |
 | `SetTheory` | 717 |
-| `Logic` | 709 |
-| `Logics` | 365 |
-| `CslibFrontierTests` | 88 |
+| `Logic` | 710 |
+| `Logics` | 370 |
+| `CslibFrontierTests` | 93 |
 | `Propositional_Proof_Systems` | 45 |
 | `Forcing` | 34 |
 | `Modal_Logics_for_NTS` | 28 |

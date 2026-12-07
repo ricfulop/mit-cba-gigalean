@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `150` (out of `294` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-comp__math-comp.jsonl.gz` (1.8 KB)
 - **Upstream Git Size:** `19.74 MB` | **Stars:** `713` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T00:49:41Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T11:30:38Z`
 - **Notes:** Mathematical Components library for Rocq (Coq).
 
 ## Agent Commands

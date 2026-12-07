@@ -7,4 +7,4 @@ Kernel-verified Lean 4 formalizations authored at MIT Center for Bits and Atoms.
 | Repository | Assistant | Formal Files | Primary Domain | Head SHA |
 |---|---|---:|---|---|
 | [`ricfulop/fuzzy-null-cone-gravity`](../by-repo/ricfulop__fuzzy-null-cone-gravity.md) | `lean4` | 276 | `theoretical-physics-quantum-gravity` | `1dcaa9a66d` |
-| [`ricfulop/mit-cba-gigalean-corpus`](../by-repo/ricfulop__mit-cba-gigalean-corpus.md) | `lean4` | 0 | `theoretical-physics-quantum-gravity` | `a0f6a26c18` |
+| [`ricfulop/mit-cba-gigalean-corpus`](../by-repo/ricfulop__mit-cba-gigalean-corpus.md) | `lean4` | 0 | `theoretical-physics-quantum-gravity` | `cbe2a11f5e` |
