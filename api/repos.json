@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-07T12:17:41Z",
+  "checked_at_utc": "2026-12-07T18:14:50Z",
   "repository_count": 78,
   "repositories": [
     {
@@ -185,14 +185,14 @@
       "notes": "Auto-discovered MIT CBA Lean 4 repository under ricfulop.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "cbe2a11f5e0e733a5431b96177e25bb344d314d3",
-      "pushed_at": "2026-12-07T06:53:43Z",
+      "head_sha": "81357d3f105bd27591c129cce9daf2a20c3b4a0c",
+      "pushed_at": "2026-12-07T12:40:59Z",
       "stars": 0,
       "open_issues": 0,
       "license": "MIT",
       "description": "GitHub LFS Lean 4 source archive (.tar.gz bundles per repo) for MIT CBA GigaLean — auto-synced every 6h and pull-mirrored to CBA Forgejo",
       "lean_toolchain": null,
-      "upstream_size_kb": 36,
+      "upstream_size_kb": 39,
       "total_repo_files": 76,
       "truncated": false,
       "sync_status": "cloned_fresh",
@@ -218,17 +218,17 @@
       "notes": "Shared PaperLib across 31 mathematical/CS areas plus @[megatheorem] private-axiom tracking.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "91adefe6461210c45db016e24d90cbff62062886",
-      "pushed_at": "2026-12-05T22:52:04Z",
-      "stars": 1131,
-      "open_issues": 28,
+      "head_sha": "c28811be418dce558b225fd513bc3756df808472",
+      "pushed_at": "2026-12-07T17:30:16Z",
+      "stars": 1229,
+      "open_issues": 33,
       "license": "Apache-2.0",
       "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
-      "upstream_size_kb": 1245620,
+      "upstream_size_kb": 1087251,
       "total_repo_files": 168082,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
+      "sync_status": "cloned_fresh",
       "formal_files": 84024,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
@@ -528,121 +528,121 @@
       "notes": "AI-authored and AI-reviewed Lean 4 mathematical library downstream of Mathlib.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "a5b57aa5bbe0c7fd2a030fab9563c5d2ff625011",
-      "pushed_at": "2026-12-07T12:15:28Z",
-      "stars": 369,
-      "open_issues": 1570,
+      "head_sha": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
+      "pushed_at": "2026-12-07T18:14:06Z",
+      "stars": 372,
+      "open_issues": 1554,
       "license": "Apache-2.0",
       "description": "An AIs-welcome Lean library downstream of Mathlib: AI handle the implementation and review, humans write the roadmaps and review rubrics",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
-      "upstream_size_kb": 1207093,
-      "total_repo_files": 62351,
+      "upstream_size_kb": 1216752,
+      "total_repo_files": 62571,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 62236,
+      "formal_files": 62456,
       "shard_files": [
         "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
         "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz"
       ],
-      "index_gz_bytes": 769611,
+      "index_gz_bytes": 772481,
       "domain_counts": {
-        "algebra": 13647,
-        "algebraic-geometry": 3445,
-        "analysis": 10116,
-        "category-theory": 1876,
-        "combinatorics": 1273,
+        "algebra": 13686,
+        "algebraic-geometry": 3447,
+        "analysis": 10164,
+        "category-theory": 1887,
+        "combinatorics": 1280,
         "computer-science-verification": 120,
-        "formalized-papers-general": 2020,
-        "geometry-topology": 13320,
-        "information-game-theory": 164,
-        "linear-representation": 6342,
-        "logic-foundations": 344,
-        "measure-dynamics": 1948,
-        "number-theory": 4953,
+        "formalized-papers-general": 2034,
+        "geometry-topology": 13367,
+        "information-game-theory": 165,
+        "linear-representation": 6354,
+        "logic-foundations": 346,
+        "measure-dynamics": 1954,
+        "number-theory": 4965,
         "optimization-numerical": 46,
-        "probability-statistics": 2184,
-        "tactics-meta-infrastructure": 438
+        "probability-statistics": 2199,
+        "tactics-meta-infrastructure": 442
       },
       "method_counts": {
         "keyword": 1,
-        "namespace": 62229,
+        "namespace": 62449,
         "repo_prior": 6
       },
       "top_subareas": [
         {
           "domain": "analysis",
           "subarea": "Analysis",
-          "count": 10114
+          "count": 10162
         },
         {
           "domain": "geometry-topology",
           "subarea": "Geometry",
-          "count": 7515
+          "count": 7545
         },
         {
           "domain": "algebra",
           "subarea": "Algebra",
-          "count": 7186
+          "count": 7197
         },
         {
           "domain": "number-theory",
           "subarea": "NumberTheory",
-          "count": 4953
+          "count": 4965
         },
         {
           "domain": "algebra",
           "subarea": "RingTheory",
-          "count": 4352
+          "count": 4378
         },
         {
           "domain": "linear-representation",
           "subarea": "LinearAlgebra",
-          "count": 3373
+          "count": 3378
         },
         {
           "domain": "algebraic-geometry",
           "subarea": "AlgebraicGeometry",
-          "count": 3371
+          "count": 3373
         },
         {
           "domain": "geometry-topology",
           "subarea": "Topology",
-          "count": 2986
+          "count": 2996
         },
         {
           "domain": "linear-representation",
           "subarea": "RepresentationTheory",
-          "count": 2860
+          "count": 2867
         },
         {
           "domain": "probability-statistics",
           "subarea": "Probability",
-          "count": 2067
+          "count": 2080
         },
         {
           "domain": "formalized-papers-general",
           "subarea": "Examples",
-          "count": 2014
+          "count": 2028
         },
         {
           "domain": "geometry-topology",
           "subarea": "AlgebraicTopology",
-          "count": 1888
+          "count": 1890
         },
         {
           "domain": "category-theory",
           "subarea": "CategoryTheory",
-          "count": 1851
+          "count": 1862
         },
         {
           "domain": "measure-dynamics",
           "subarea": "MeasureTheory",
-          "count": 1541
+          "count": 1545
         },
         {
           "domain": "combinatorics",
           "subarea": "Combinatorics",
-          "count": 1273
+          "count": 1280
         },
         {
           "domain": "algebra",
@@ -652,7 +652,7 @@
         {
           "domain": "algebra",
           "subarea": "FieldTheory",
-          "count": 729
+          "count": 730
         },
         {
           "domain": "geometry-topology",
@@ -662,32 +662,32 @@
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "Data",
-          "count": 425
+          "count": 429
         },
         {
           "domain": "measure-dynamics",
           "subarea": "Dynamics",
-          "count": 407
+          "count": 409
         },
         {
           "domain": "geometry-topology",
           "subarea": "LowDimTopology",
-          "count": 321
+          "count": 326
         },
         {
           "domain": "logic-foundations",
           "subarea": "ModelTheory",
-          "count": 241
+          "count": 243
         },
         {
           "domain": "algebra",
           "subarea": "Order",
-          "count": 147
+          "count": 148
         },
         {
           "domain": "information-game-theory",
           "subarea": "InformationTheory",
-          "count": 135
+          "count": 136
         },
         {
           "domain": "computer-science-verification",
@@ -838,59 +838,59 @@
       "notes": "Frontier theoretical computer science modules extending cslib in Lean 4.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "6e781785c019a807ba8625ba1199977d309508c0",
-      "pushed_at": "2026-12-07T12:17:22Z",
+      "head_sha": "f0598d5e3db01af19987b9c0ee737d89bc7b179e",
+      "pushed_at": "2026-12-07T18:13:18Z",
       "stars": 86,
-      "open_issues": 875,
+      "open_issues": 863,
       "license": "Apache-2.0",
       "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
-      "upstream_size_kb": 307933,
-      "total_repo_files": 19395,
+      "upstream_size_kb": 317061,
+      "total_repo_files": 19752,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 18887,
+      "formal_files": 19230,
       "shard_files": [
         "index/repos/cslib-community__cslib-frontier.jsonl.gz"
       ],
-      "index_gz_bytes": 242096,
+      "index_gz_bytes": 246704,
       "domain_counts": {
-        "algebra": 444,
+        "algebra": 450,
         "algebraic-geometry": 24,
-        "analysis": 258,
-        "combinatorics": 642,
-        "computer-science-verification": 14378,
+        "analysis": 260,
+        "combinatorics": 652,
+        "computer-science-verification": 14650,
         "geometry-topology": 160,
         "information-game-theory": 515,
-        "linear-representation": 224,
-        "logic-foundations": 450,
+        "linear-representation": 235,
+        "logic-foundations": 460,
         "measure-dynamics": 31,
-        "number-theory": 149,
+        "number-theory": 150,
         "optimization-numerical": 48,
-        "probability-statistics": 667,
-        "tactics-meta-infrastructure": 683,
-        "theoretical-physics-quantum-gravity": 214
+        "probability-statistics": 673,
+        "tactics-meta-infrastructure": 684,
+        "theoretical-physics-quantum-gravity": 238
       },
       "method_counts": {
-        "keyword": 4161,
-        "namespace": 10944,
-        "repo_prior": 3782
+        "keyword": 4285,
+        "namespace": 11119,
+        "repo_prior": 3826
       },
       "top_subareas": [
         {
           "domain": "computer-science-verification",
           "subarea": "Computability",
-          "count": 5920
+          "count": 5990
         },
         {
           "domain": "computer-science-verification",
           "subarea": "CslibFrontierTests",
-          "count": 3923
+          "count": 4035
         },
         {
           "domain": "computer-science-verification",
           "subarea": "Crypto",
-          "count": 1526
+          "count": 1579
         },
         {
           "domain": "computer-science-verification",
@@ -900,32 +900,32 @@
         {
           "domain": "computer-science-verification",
           "subarea": "DataStructure",
-          "count": 695
+          "count": 711
         },
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "Foundations",
-          "count": 588
+          "count": 589
         },
         {
           "domain": "probability-statistics",
           "subarea": "Probability",
-          "count": 422
+          "count": 426
         },
         {
           "domain": "logic-foundations",
           "subarea": "Logics",
-          "count": 352
+          "count": 357
         },
         {
           "domain": "combinatorics",
           "subarea": "Foundations",
-          "count": 339
+          "count": 343
         },
         {
           "domain": "algebra",
           "subarea": "Foundations",
-          "count": 314
+          "count": 319
         },
         {
           "domain": "information-game-theory",
@@ -935,17 +935,17 @@
         {
           "domain": "computer-science-verification",
           "subarea": "CslibFrontierResults",
-          "count": 241
+          "count": 247
         },
         {
           "domain": "computer-science-verification",
           "subarea": "Languages",
-          "count": 201
+          "count": 211
         },
         {
           "domain": "analysis",
           "subarea": "Foundations",
-          "count": 199
+          "count": 201
         },
         {
           "domain": "information-game-theory",
@@ -955,22 +955,22 @@
         {
           "domain": "linear-representation",
           "subarea": "Foundations",
-          "count": 173
+          "count": 179
         },
         {
           "domain": "combinatorics",
           "subarea": "CslibFrontierTests",
-          "count": 172
+          "count": 176
         },
         {
           "domain": "computer-science-verification",
           "subarea": "MachineLearning",
-          "count": 159
+          "count": 162
         },
         {
           "domain": "computer-science-verification",
           "subarea": "Logics",
-          "count": 150
+          "count": 152
         },
         {
           "domain": "geometry-topology",
@@ -978,29 +978,29 @@
           "count": 134
         },
         {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "Foundations",
+          "count": 118
+        },
+        {
           "domain": "probability-statistics",
           "subarea": "CslibFrontierTests",
-          "count": 115
+          "count": 116
         },
         {
           "domain": "algebra",
           "subarea": "CslibFrontierTests",
-          "count": 111
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "Foundations",
-          "count": 108
+          "count": 112
         },
         {
           "domain": "combinatorics",
           "subarea": "Logics",
-          "count": 105
+          "count": 107
         },
         {
           "domain": "logic-foundations",
           "subarea": "CslibFrontierTests",
-          "count": 93
+          "count": 98
         }
       ],
       "paper_count": 0,
@@ -1010,8 +1010,8 @@
           "CslibFrontier/DataStructure/StateTransition/Module.lean",
           "CslibFrontier/Foundations/Algebra/BigOperators/EraseTwo.lean",
           "CslibFrontier/Foundations/Algebra/BigOperators/Fin.lean",
-          "CslibFrontier/Foundations/Algebra/BigOperators/IteMem.lean",
-          "CslibFrontier/Foundations/Algebra/BigOperators/PiFinset.lean"
+          "CslibFrontier/Foundations/Algebra/BigOperators/Intervals.lean",
+          "CslibFrontier/Foundations/Algebra/BigOperators/IteMem.lean"
         ],
         "algebraic-geometry": [
           "CslibFrontier/DataStructure/Dictionary/WordRAM/SubconstantRedundancy/SchemeSampler.lean",
@@ -1121,9 +1121,9 @@
           "CslibFrontier/Crypto/Computational/FuzzyExtractor/Basic.lean",
           "CslibFrontier/Crypto/Computational/FuzzyExtractor/Concrete.lean",
           "CslibFrontier/Crypto/Computational/FuzzyExtractor/DecodeThenExtract.lean",
+          "CslibFrontier/Crypto/Computational/FuzzyExtractor/DecodeThenExtract/Concrete.lean",
           "CslibFrontier/Crypto/Computational/FuzzyExtractor/Reusable.lean",
-          "CslibFrontier/Crypto/Computational/FuzzyExtractor/Reusable/Encrypt.lean",
-          "CslibFrontier/Crypto/Computational/MLDSA/QuantumCommitment.lean"
+          "CslibFrontier/Crypto/Computational/FuzzyExtractor/Reusable/Concrete.lean"
         ]
       }
     },
@@ -1138,14 +1138,14 @@
       "notes": "Canonical community mathematical library for Lean 4 (Layer 1 foundation).",
       "auto_discovered": false,
       "default_branch": "master",
-      "head_sha": "d22dddbed6cfdf9b98ed2218ee36f9a316362226",
-      "pushed_at": "2026-12-07T12:00:24Z",
-      "stars": 4775,
-      "open_issues": 3274,
+      "head_sha": "475d1b919b5edd716dfb8217c4495a632616e700",
+      "pushed_at": "2026-12-07T18:06:36Z",
+      "stars": 4776,
+      "open_issues": 3284,
       "license": "Apache-2.0",
       "description": "The math library of Lean 4",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
-      "upstream_size_kb": 517801,
+      "upstream_size_kb": 517822,
       "total_repo_files": 9545,
       "truncated": false,
       "sync_status": "cloned_fresh",
@@ -1438,44 +1438,44 @@
       "notes": "Human-steered target theorem roadmaps for TauCeti.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "aad422fad1249a656c9d0c132a7be9f95e39eb6c",
-      "pushed_at": "2026-12-07T12:01:37Z",
+      "head_sha": "da3881e9ed90d4b87962adce59d076b9005e8c3a",
+      "pushed_at": "2026-12-07T17:48:04Z",
       "stars": 65,
-      "open_issues": 510,
+      "open_issues": 523,
       "license": "Apache-2.0",
       "description": "Human-controlled roadmaps for Tau Ceti, an AIs-welcome Lean library downstream of Mathlib.",
       "lean_toolchain": "leanprover/lean4:v4.36.0-rc2",
-      "upstream_size_kb": 203914,
-      "total_repo_files": 5013,
+      "upstream_size_kb": 204234,
+      "total_repo_files": 5051,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 1066,
+      "formal_files": 1078,
       "shard_files": [
         "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
       ],
-      "index_gz_bytes": 22552,
+      "index_gz_bytes": 22825,
       "domain_counts": {
-        "algebra": 62,
+        "algebra": 63,
         "algebraic-geometry": 51,
         "analysis": 74,
         "category-theory": 9,
-        "combinatorics": 33,
+        "combinatorics": 34,
         "computer-science-verification": 1,
-        "formalized-papers-general": 430,
-        "geometry-topology": 52,
+        "formalized-papers-general": 433,
+        "geometry-topology": 53,
         "information-game-theory": 5,
         "linear-representation": 39,
         "logic-foundations": 5,
-        "measure-dynamics": 10,
-        "number-theory": 194,
+        "measure-dynamics": 11,
+        "number-theory": 196,
         "optimization-numerical": 31,
-        "probability-statistics": 47,
+        "probability-statistics": 50,
         "theoretical-physics-quantum-gravity": 23
       },
       "method_counts": {
-        "keyword": 610,
+        "keyword": 619,
         "namespace": 26,
-        "repo_prior": 430
+        "repo_prior": 433
       },
       "top_subareas": [
         {
@@ -1640,11 +1640,11 @@
         ],
         "combinatorics": [
           "Completed/DenseGraphLimits/Suggested.lean",
+          "TauCetiRoadmap/AnalyticCombinatoricsSingularityAnalysis/Suggested.lean",
           "TauCetiRoadmap/CombinatorialHeegaardFloer/Suggested.lean",
           "TauCetiRoadmap/CombinatoricsOfWords/Suggested.lean",
           "TauCetiRoadmap/DistanceRegularGraphsCodesAndPolygons/Suggested.lean",
-          "TauCetiRoadmap/EquiangularLinesAndTwoGraphs/Suggested.lean",
-          "TauCetiRoadmap/ErdosProgressionPowers/Suggested.lean"
+          "TauCetiRoadmap/EquiangularLinesAndTwoGraphs/Suggested.lean"
         ],
         "computer-science-verification": [
           "TauCetiRoadmap/ComparisonSortingAndSelection/Suggested.lean"
@@ -1690,10 +1690,10 @@
         "measure-dynamics": [
           "TauCetiRoadmap/BorelEquivalenceRelations/Suggested.lean",
           "TauCetiRoadmap/BorelRegulators/Suggested.lean",
+          "TauCetiRoadmap/BorelSummabilityAndResurgence/Suggested.lean",
           "TauCetiRoadmap/ClassicalErgodicTheory/Suggested.lean",
           "TauCetiRoadmap/DynamicalDegreesOfRationalMaps/Suggested.lean",
-          "TauCetiRoadmap/FractalGeometry/Suggested.lean",
-          "TauCetiRoadmap/GeometricMeasureTheory/Suggested.lean"
+          "TauCetiRoadmap/FractalGeometry/Suggested.lean"
         ],
         "number-theory": [
           "Completed/AdicSpaces/Suggested.lean",
@@ -1740,27 +1740,27 @@
       "notes": "Lean Computer Science Library covering automata, complexity, logic, and verification.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "25276c4f91decbefca686493af028a1319b293a0",
-      "pushed_at": "2026-12-07T11:30:52Z",
-      "stars": 878,
-      "open_issues": 241,
+      "head_sha": "573984db555153fe8e6a7e29687753107ba388e4",
+      "pushed_at": "2026-12-07T18:12:30Z",
+      "stars": 883,
+      "open_issues": 242,
       "license": "Apache-2.0",
       "description": "The Lean Computer Science Library (CSLib)",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
-      "upstream_size_kb": 16135,
-      "total_repo_files": 440,
+      "upstream_size_kb": 16132,
+      "total_repo_files": 441,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 380,
+      "formal_files": 381,
       "shard_files": [
         "index/repos/leanprover__cslib.jsonl.gz"
       ],
-      "index_gz_bytes": 5460,
+      "index_gz_bytes": 5474,
       "domain_counts": {
         "algebra": 15,
         "category-theory": 1,
         "combinatorics": 2,
-        "computer-science-verification": 294,
+        "computer-science-verification": 295,
         "geometry-topology": 1,
         "linear-representation": 1,
         "logic-foundations": 26,
@@ -1771,14 +1771,14 @@
       },
       "method_counts": {
         "keyword": 56,
-        "namespace": 265,
+        "namespace": 266,
         "repo_prior": 59
       },
       "top_subareas": [
         {
           "domain": "computer-science-verification",
           "subarea": "Computability",
-          "count": 123
+          "count": 124
         },
         {
           "domain": "computer-science-verification",
@@ -2119,29 +2119,29 @@
       "notes": "Job decomposition and tracking formalizations for TauCetiRoadmap.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "89072e6dd77e24e3993cdfe89fdd5940d89abe59",
-      "pushed_at": "2026-12-07T12:15:14Z",
+      "head_sha": "6b3f7a7cc7586ee0586af60177b6521b0126bd47",
+      "pushed_at": "2026-12-07T18:13:03Z",
       "stars": 3,
-      "open_issues": 741,
+      "open_issues": 801,
       "license": "Unknown",
       "description": "Job board for TauCetiRoadmapWorker: one issue per roadmap-planning job; packages and reviews live here until a draft PR opens on TauCetiRoadmap",
       "lean_toolchain": null,
-      "upstream_size_kb": 243717,
-      "total_repo_files": 24756,
+      "upstream_size_kb": 253388,
+      "total_repo_files": 24937,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 234,
+      "formal_files": 236,
       "shard_files": [
         "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
       ],
-      "index_gz_bytes": 4692,
+      "index_gz_bytes": 4748,
       "domain_counts": {
-        "algebra": 16,
+        "algebra": 17,
         "algebraic-geometry": 21,
         "analysis": 13,
         "category-theory": 3,
         "combinatorics": 1,
-        "formalized-papers-general": 82,
+        "formalized-papers-general": 83,
         "geometry-topology": 18,
         "linear-representation": 4,
         "logic-foundations": 2,
@@ -2152,15 +2152,15 @@
         "theoretical-physics-quantum-gravity": 3
       },
       "method_counts": {
-        "keyword": 151,
+        "keyword": 152,
         "namespace": 1,
-        "repo_prior": 82
+        "repo_prior": 83
       },
       "top_subareas": [
         {
           "domain": "formalized-papers-general",
           "subarea": "packages",
-          "count": 82
+          "count": 83
         },
         {
           "domain": "number-theory",
@@ -2180,7 +2180,7 @@
         {
           "domain": "algebra",
           "subarea": "packages",
-          "count": 16
+          "count": 17
         },
         {
           "domain": "analysis",
@@ -2231,12 +2231,12 @@
       "paper_count": 0,
       "sample_paths_by_domain": {
         "algebra": [
+          "packages/AdditivePolynomialsAndWoundUnipotentGroups/Suggested.lean",
           "packages/ClassicalGroupsPartII/Suggested.lean",
           "packages/ConstructiveFieldTheoryPhi4/Suggested.lean",
           "packages/ExplicitNumberFields/Suggested.lean",
           "packages/FinitenessAndDualityOfGroups/Suggested.lean",
-          "packages/GanGrossPrasadUnitaryGroups/Suggested.lean",
-          "packages/HabiroNumberFields/Suggested.lean"
+          "packages/GanGrossPrasadUnitaryGroups/Suggested.lean"
         ],
         "algebraic-geometry": [
           "packages/AbelianSchemesAndArithmeticModuliPartII/Suggested.lean",
@@ -2364,7 +2364,7 @@
       "default_branch": "main",
       "head_sha": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
       "pushed_at": "2026-12-06T18:54:01Z",
-      "stars": 31,
+      "stars": 32,
       "open_issues": 14,
       "license": "Apache-2.0",
       "description": "",
@@ -2672,7 +2672,7 @@
       "default_branch": "main",
       "head_sha": "9723d7c647bd42b3c8f451f3913d535195da94a2",
       "pushed_at": "2026-12-06T18:52:17Z",
-      "stars": 4,
+      "stars": 7,
       "open_issues": 5,
       "license": "Apache-2.0",
       "description": "",
@@ -2980,7 +2980,7 @@
       "default_branch": "main",
       "head_sha": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
       "pushed_at": "2026-12-06T18:53:35Z",
-      "stars": 11,
+      "stars": 12,
       "open_issues": 10,
       "license": "Apache-2.0",
       "description": "",
@@ -3288,7 +3288,7 @@
       "default_branch": "main",
       "head_sha": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
       "pushed_at": "2026-12-06T18:47:49Z",
-      "stars": 46,
+      "stars": 47,
       "open_issues": 9,
       "license": "Apache-2.0",
       "description": "",
@@ -9182,7 +9182,7 @@
       "default_branch": "main",
       "head_sha": "a49f5de47324c73e3a38fdb9ba207ad3d5e37c66",
       "pushed_at": "2026-12-06T18:54:28Z",
-      "stars": 2,
+      "stars": 3,
       "open_issues": 0,
       "license": "Apache-2.0",
       "description": "",
@@ -9755,15 +9755,15 @@
       "default_branch": "main",
       "head_sha": "599cfdfc8758de33186b134b3da34563305b7e9c",
       "pushed_at": "2026-12-07T10:44:41Z",
-      "stars": 1491,
-      "open_issues": 2831,
+      "stars": 1494,
+      "open_issues": 2841,
       "license": "Apache-2.0",
       "description": "A collection of formalized statements of conjectures in Lean.",
       "lean_toolchain": "leanprover/lean4:v4.33.1",
       "upstream_size_kb": 16255,
       "total_repo_files": 2325,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2230,
       "shard_files": [
         "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
@@ -10061,14 +10061,14 @@
       "head_sha": "d0fd66544a9d230412656f15c2f90395c37bba67",
       "pushed_at": "2026-12-07T08:59:41Z",
       "stars": 939,
-      "open_issues": 148,
+      "open_issues": 153,
       "license": "Apache-2.0",
       "description": "A project to digitalise results from physics into Lean.",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
       "upstream_size_kb": 23185,
       "total_repo_files": 1891,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1752,
       "shard_files": [
         "index/repos/leanprover-community__physlib.jsonl.gz"
@@ -10694,7 +10694,7 @@
       "default_branch": "main",
       "head_sha": "9b206551518fab091d7c5170fece4e0f414646cc",
       "pushed_at": "2026-12-06T21:18:56Z",
-      "stars": 1068,
+      "stars": 1067,
       "open_issues": 69,
       "license": "Apache-2.0",
       "description": "Ongoing Lean formalisation of the proof of Fermat's Last Theorem",
@@ -10775,7 +10775,7 @@
       "default_branch": "main",
       "head_sha": "471f10c8164d59ed782680c5cd5d884e632e43c9",
       "pushed_at": "2026-11-26T16:23:02Z",
-      "stars": 359,
+      "stars": 358,
       "open_issues": 61,
       "license": "Apache-2.0",
       "description": "Blueprint for the PNT+ Project",
@@ -11118,14 +11118,14 @@
       "head_sha": "bfc2381fd7300aad307d8899f26c81c616edbec8",
       "pushed_at": "2026-12-07T06:34:00Z",
       "stars": 899,
-      "open_issues": 26,
+      "open_issues": 27,
       "license": "Apache-2.0",
       "description": "A community database for the problems on the erdosproblems.com site",
       "lean_toolchain": null,
       "upstream_size_kb": 22043,
       "total_repo_files": 85,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 0,
       "shard_files": [
         "index/repos/teorth__erdosproblems.jsonl.gz"
@@ -11484,7 +11484,7 @@
       "default_branch": "main",
       "head_sha": "e598a57ea3284997d4a2a168a069fdd5064afbc8",
       "pushed_at": "2025-07-18T08:11:37Z",
-      "stars": 1333,
+      "stars": 1332,
       "open_issues": 12,
       "license": "NOASSERTION",
       "description": "",
@@ -11878,7 +11878,7 @@
       "head_sha": "371dde094e342916b9901264f5630608580e5b3f",
       "pushed_at": "2026-12-07T11:30:38Z",
       "stars": 713,
-      "open_issues": 191,
+      "open_issues": 192,
       "license": "NOASSERTION",
       "description": "Mathematical Components",
       "lean_toolchain": null,
@@ -12021,7 +12021,7 @@
       "upstream_size_kb": 12641956,
       "total_repo_files": 104,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 9,
       "shard_files": [
         "index/repos/metamath__set.mm.jsonl.gz"
