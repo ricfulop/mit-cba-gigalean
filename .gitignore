@@ -14,3 +14,10 @@ paper/*.blg
 paper/figs/*.aux
 paper/figs/*.log
 
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example

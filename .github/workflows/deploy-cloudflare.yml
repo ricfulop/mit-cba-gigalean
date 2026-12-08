@@ -1,0 +1,58 @@
+name: Deploy GigaLean Portal to Cloudflare
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'api/**'
+      - 'index/**'
+      - 'skills/**'
+      - 'paper/gigalean_paper.pdf'
+      - 'scripts/build_pages_site.sh'
+      - 'wrangler.jsonc'
+      - 'llms.txt'
+      - 'AGENTS.md'
+  workflow_run:
+    workflows: ["Sync GigaLean Index"]
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: cloudflare-deploy-gigalean
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check CLOUDFLARE_API_TOKEN secret
+        id: check
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "CLOUDFLARE_API_TOKEN not set; skipping Cloudflare deploy."
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout GigaLean
+        if: steps.check.outputs.enabled == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Build static portal bundle
+        if: steps.check.outputs.enabled == 'true'
+        run: bash scripts/build_pages_site.sh _site
+
+      - name: Deploy to Cloudflare Workers Static Assets
+        if: steps.check.outputs.enabled == 'true'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy

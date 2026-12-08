@@ -207,7 +207,12 @@
 
   function defaultApiBase() {
     const host = (window.location.hostname || "").toLowerCase();
-    if (host === "gigalean.org" || host === "www.gigalean.org" || host.endsWith(".pages.dev")) {
+    if (
+      host === "gigalean.org" ||
+      host === "www.gigalean.org" ||
+      host.endsWith(".pages.dev") ||
+      host.endsWith(".workers.dev")
+    ) {
       return "https://api.gigalean.org";
     }
     return "";
