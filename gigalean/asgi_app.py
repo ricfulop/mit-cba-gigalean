@@ -220,7 +220,7 @@ class ProductionGigaLeanRuntime:
 _CORS_HEADERS: list[tuple[bytes, bytes]] = [
     (b"access-control-allow-origin", b"*"),
     (b"access-control-allow-methods", b"GET, HEAD, POST, OPTIONS"),
-    (b"access-control-allow-headers", b"Content-Type, Authorization, Mcp-Session-Id"),
+    (b"access-control-allow-headers", b"Content-Type, Authorization, Mcp-Session-Id, MCP-Protocol-Version"),
     (b"x-content-type-options", b"nosniff"),
 ]
 
@@ -232,6 +232,7 @@ async def _send_bytes(
     content_type: bytes = b"application/json; charset=utf-8",
     cache_control: bytes = b"no-store",
     head_only: bool = False,
+    extra_headers: list[tuple[bytes, bytes]] | None = None,
 ) -> None:
     headers = [
         (b"content-type", content_type),
@@ -239,6 +240,8 @@ async def _send_bytes(
         (b"cache-control", cache_control),
         *_CORS_HEADERS,
     ]
+    if extra_headers:
+        headers.extend(extra_headers)
     await send({"type": "http.response.start", "status": status, "headers": headers})
     await send({"type": "http.response.body", "body": b"" if head_only else body, "more_body": False})
 
@@ -516,6 +519,23 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             return
 
         if path in {"/mcp", "/mcp/v1"}:
+            accept = ""
+            for hk, hv in scope.get("headers") or ():
+                if hk.lower() == b"accept":
+                    accept = hv.decode("latin1", errors="ignore").lower()
+                    break
+            if "text/event-stream" in accept:
+                await _send_bytes(
+                    send,
+                    405,
+                    runtime._encode_json(
+                        {"error": "Server-initiated SSE stream on GET /mcp/v1 is not offered; use POST /mcp/v1."}
+                    ),
+                    cache_control=b"no-store",
+                    head_only=head_only,
+                    extra_headers=[(b"allow", b"POST, OPTIONS")],
+                )
+                return
             await _send_bytes(
                 send,
                 200,

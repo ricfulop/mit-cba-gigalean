@@ -23,6 +23,7 @@ async def _call_asgi(
     *,
     query: str = "",
     body: bytes = b"",
+    extra_headers: list[tuple[bytes, bytes]] | None = None,
 ) -> tuple[int, dict[str, str], bytes]:
     sent: list[dict[str, Any]] = []
     delivered = False
@@ -37,6 +38,9 @@ async def _call_asgi(
     async def send(msg: dict[str, Any]) -> None:
         sent.append(msg)
 
+    req_headers: list[tuple[bytes, bytes]] = [(b"content-type", b"application/json")]
+    if extra_headers:
+        req_headers.extend(extra_headers)
     scope = {
         "type": "http",
         "asgi": {"version": "3.0"},
@@ -45,7 +49,7 @@ async def _call_asgi(
         "scheme": "https",
         "path": path,
         "query_string": query.encode("utf-8"),
-        "headers": [(b"content-type", b"application/json")],
+        "headers": req_headers,
     }
     await asgi_app(scope, receive, send)
     start = next(m for m in sent if m["type"] == "http.response.start")
@@ -172,4 +176,59 @@ def test_openapi_typed_schemas_and_llms_txt_routes() -> None:
     assert summary_props["tier_counts"]["additionalProperties"]["$ref"] == "#/components/schemas/TierCountEntry"
     assert summary_props["assistant_counts"]["additionalProperties"]["$ref"] == "#/components/schemas/BucketCountEntry"
     assert summary_props["trust_level_counts"]["additionalProperties"]["$ref"] == "#/components/schemas/BucketCountEntry"
+
+
+def test_mcp_streamable_http_compliance_and_persistent_env_paths(tmp_path: Path, monkeypatch: Any) -> None:
+    from gigalean.submissions import list_submissions, save_submission
+
+    app = create_asgi_app(REPO_ROOT)
+
+    # 1. GET /mcp/v1 with Accept: text/event-stream must return 405 Method Not Allowed with Allow header
+    st_sse, hdrs_sse, _ = asyncio.run(
+        _call_asgi(app, "GET", "/mcp/v1", extra_headers=[(b"accept", b"text/event-stream")])
+    )
+    assert st_sse == 405
+    assert "POST" in hdrs_sse.get("allow", "")
+
+    # GET /mcp/v1 without text/event-stream still serves JSON server metadata
+    st_info, _, body_info = asyncio.run(
+        _call_asgi(app, "GET", "/mcp/v1", extra_headers=[(b"accept", b"application/json")])
+    )
+    assert st_info == 200
+    assert json.loads(body_info)["transport"] == "streamable-http"
+
+    # 2. initialize echoes mutually supported protocolVersion (e.g. 2025-03-26) and falls back cleanly
+    for req_ver, expected in (("2025-03-26", "2025-03-26"), ("2025-11-25", "2025-11-25"), ("2099-01-01", "2025-11-25")):
+        init_body = json.dumps(
+            {"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": req_ver}}
+        ).encode("utf-8")
+        st_i, _, body_i = asyncio.run(_call_asgi(app, "POST", "/mcp/v1", body=init_body))
+        assert st_i == 200
+        assert json.loads(body_i)["result"]["protocolVersion"] == expected
+
+    # 3. Persistent external GIGALEAN_SUBMISSIONS_DIR (e.g. Fly.io /data) works outside repo_root
+    ext_subs = tmp_path / "data" / "submissions" / "pending"
+    monkeypatch.setenv("GIGALEAN_SUBMISSIONS_DIR", str(ext_subs))
+    ok, errs, rec = save_submission(
+        REPO_ROOT,
+        {
+            "kind": "proof_snippet",
+            "title": "Persistent Fly Volume Test",
+            "author": "MIT CBA Test",
+            "domain": "algebra",
+            "lean_code": "theorem persistent_ok : True := trivial",
+        },
+    )
+    assert ok and not errs
+    assert (ext_subs / f"{rec['submission_id']}.json").is_file()
+    listed = list_submissions(REPO_ROOT, limit=10)
+    assert any(item["submission_id"] == rec["submission_id"] for item in listed)
+
+    # 4. Published SKILL.md stays synced and lists hosted api.gigalean.org/mcp/v1
+    skill_main = (REPO_ROOT / "skills" / "gigalean" / "SKILL.md").read_text(encoding="utf-8")
+    skill_docs = (REPO_ROOT / "docs" / "skills" / "gigalean" / "SKILL.md").read_text(encoding="utf-8")
+    assert skill_main == skill_docs
+    assert "https://api.gigalean.org/mcp/v1" in skill_main
+    assert "gigalean_type_search" in skill_main
+    assert "400,000+" not in skill_main
 

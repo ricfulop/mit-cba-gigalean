@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import mimetypes
+import os
 import sys
 import traceback
 from http import HTTPStatus
@@ -23,6 +24,22 @@ from .rlm_env import GigaLeanRLMEnv
 from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
 
 MCP_PROTOCOL_VERSION = "2025-11-25"
+SUPPORTED_MCP_PROTOCOL_VERSIONS: tuple[str, ...] = (
+    "2025-11-25",
+    "2025-06-18",
+    "2025-03-26",
+    "2024-11-05",
+)
+
+
+def negotiate_mcp_protocol_version(requested: str | None) -> str:
+    """Echo a mutually supported MCP protocol version, falling back to latest."""
+    req = str(requested or "").strip()
+    if req in SUPPORTED_MCP_PROTOCOL_VERSIONS:
+        return req
+    return MCP_PROTOCOL_VERSION
+
+
 SERVER_INFO = {
     "name": "mit-cba-gigalean",
     "version": "1.0.0",
@@ -227,7 +244,9 @@ class GigaLeanMCPCore:
         self.repo_root = Path(repo_root).resolve()
         self.env = GigaLeanRLMEnv(self.repo_root, mirror_root=mirror_root)
         self.loogle = GigaLeanLoogleEngine(self.repo_root)
-        self.clm = CLMVerifiedStore(self.repo_root / ".cache" / "clm_store.json")
+        vbm_env = os.environ.get("GIGALEAN_VBM_DB", "").strip()
+        vbm_path = Path(vbm_env).resolve() if vbm_env else (self.repo_root / ".cache" / "clm_store.json")
+        self.clm = CLMVerifiedStore(vbm_path)
 
     def call_tool(self, name: str, args: dict[str, Any] | None = None) -> Any:
         args = args or {}
@@ -330,14 +349,15 @@ class GigaLeanMCPCore:
 
         try:
             if method == "initialize":
+                negotiated = negotiate_mcp_protocol_version(params.get("protocolVersion"))
                 result = {
-                    "protocolVersion": MCP_PROTOCOL_VERSION,
+                    "protocolVersion": negotiated,
                     "capabilities": {"tools": {"listChanged": False}, "resources": {"listChanged": False}},
                     "serverInfo": SERVER_INFO,
                     "instructions": (
                         "MIT CBA GigaLean Directory (https://gigalean.org). Follow Index-First, RLM-Second: "
-                        "narrow candidates with gigalean_search or gigalean_search_papers (<10ms), then call "
-                        "gigalean_read_decls to inspect theorem signatures without proof bodies."
+                        "narrow candidates with gigalean_search, gigalean_type_search, or gigalean_search_papers (<10ms), "
+                        "then call gigalean_read_decls to inspect theorem signatures without proof bodies."
                     ),
                 }
             elif method == "ping":
@@ -633,12 +653,27 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 self._send_json(200, {"affected": affected, "stats": core.clm.stats()})
                 return
             if path in {"/mcp", "/mcp/v1"}:
+                accept = (self.headers.get("Accept") or "").lower()
+                if "text/event-stream" in accept:
+                    raw = json.dumps(
+                        {"error": "Server-initiated SSE stream on GET /mcp/v1 is not offered; use POST /mcp/v1."},
+                        ensure_ascii=False,
+                    ).encode("utf-8")
+                    self.send_response(HTTPStatus.METHOD_NOT_ALLOWED)
+                    self.send_header("Content-Type", "application/json; charset=utf-8")
+                    self.send_header("Content-Length", str(len(raw)))
+                    self.send_header("Allow", "POST, OPTIONS")
+                    self._cors_headers()
+                    self.end_headers()
+                    self.wfile.write(raw)
+                    return
                 self._send_json(
                     200,
                     {
                         "name": SERVER_INFO["name"],
                         "version": SERVER_INFO["version"],
                         "protocolVersion": MCP_PROTOCOL_VERSION,
+                        "supportedProtocolVersions": list(SUPPORTED_MCP_PROTOCOL_VERSIONS),
                         "transport": "streamable-http",
                         "tools": [t["name"] for t in MCP_TOOLS],
                         "docs": "https://gigalean.org/#mcp",

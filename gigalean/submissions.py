@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 from datetime import datetime, timezone
 from pathlib import Path
@@ -184,13 +185,28 @@ def render_formalization_yaml(record: dict[str, Any]) -> str:
     return "\n".join(lines) + "\n"
 
 
+def resolve_submissions_dir(repo_root: Path) -> Path:
+    """Resolve persistent submissions pending directory (honors GIGALEAN_SUBMISSIONS_DIR)."""
+    env_dir = os.environ.get("GIGALEAN_SUBMISSIONS_DIR", "").strip()
+    if env_dir:
+        return Path(env_dir).resolve()
+    return Path(repo_root).resolve() / "submissions" / "pending"
+
+
+def _display_saved_path(path: Path, repo_root: Path) -> str:
+    try:
+        return str(path.relative_to(Path(repo_root).resolve()))
+    except ValueError:
+        return str(path)
+
+
 def save_submission(repo_root: Path, payload: dict[str, Any]) -> tuple[bool, list[str], dict[str, Any]]:
-    """Validate and persist a submission into submissions/pending/."""
+    """Validate and persist a submission into submissions/pending/ (or GIGALEAN_SUBMISSIONS_DIR)."""
     ok, errors, record = validate_submission(payload)
     if not ok:
         return False, errors, record
 
-    out_dir = Path(repo_root).resolve() / "submissions" / "pending"
+    out_dir = resolve_submissions_dir(repo_root)
     out_dir.mkdir(parents=True, exist_ok=True)
     sub_id = record["submission_id"]
 
@@ -203,22 +219,35 @@ def save_submission(repo_root: Path, payload: dict[str, Any]) -> tuple[bool, lis
     if record["kind"] == "proof_snippet" and record.get("lean_code"):
         lean_path = out_dir / f"{sub_id}.lean"
         lean_path.write_text(record["lean_code"].rstrip() + "\n", encoding="utf-8")
-        record["saved_lean_file"] = str(lean_path.relative_to(Path(repo_root).resolve()))
+        record["saved_lean_file"] = _display_saved_path(lean_path, repo_root)
 
-    record["saved_meta_file"] = str(meta_path.relative_to(Path(repo_root).resolve()))
-    record["saved_yaml_file"] = str(yaml_path.relative_to(Path(repo_root).resolve()))
+    record["saved_meta_file"] = _display_saved_path(meta_path, repo_root)
+    record["saved_yaml_file"] = _display_saved_path(yaml_path, repo_root)
     return True, [], record
 
 
 def list_submissions(repo_root: Path, limit: int = 50) -> list[dict[str, Any]]:
     """Return recent pending/accepted submissions."""
-    base = Path(repo_root).resolve() / "submissions"
+    env_dir = os.environ.get("GIGALEAN_SUBMISSIONS_DIR", "").strip()
+    roots: list[Path] = []
+    if env_dir:
+        roots.append(Path(env_dir).resolve())
+    repo_subs = Path(repo_root).resolve() / "submissions"
+    if repo_subs not in roots:
+        roots.append(repo_subs)
+    seen_ids: set[str] = set()
+    files: list[Path] = []
+    for base in roots:
+        if base.exists():
+            files.extend(base.rglob("sub-*.json"))
     items: list[dict[str, Any]] = []
-    if not base.exists():
-        return items
-    for p in sorted(base.rglob("sub-*.json"), key=lambda x: x.stat().st_mtime, reverse=True):
+    for p in sorted(files, key=lambda x: x.stat().st_mtime, reverse=True):
         try:
             doc = json.loads(p.read_text(encoding="utf-8"))
+            sid = str(doc.get("submission_id") or p.stem)
+            if sid in seen_ids:
+                continue
+            seen_ids.add(sid)
             items.append(doc)
         except Exception:
             continue

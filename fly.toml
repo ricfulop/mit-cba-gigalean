@@ -13,6 +13,8 @@ primary_region = "ewr"
   WEB_CONCURRENCY = "2"
   GIGALEAN_DECL_CACHE_MAX = "4096"
   GIGALEAN_DECLS_DB = "/data/gigalean_decls.db"
+  GIGALEAN_VBM_DB = "/data/vbm_store.db"
+  GIGALEAN_SUBMISSIONS_DIR = "/data/submissions/pending"
 
 [mounts]
   source = "gigalean_data"
