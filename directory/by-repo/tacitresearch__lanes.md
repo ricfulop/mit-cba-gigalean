@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `538` (out of `1,086` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tacitresearch__lanes.jsonl.gz` (5.6 KB)
 - **Upstream Git Size:** `24.13 MB` | **Stars:** `36` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-08T02:13:01Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-08T03:08:10Z`
 - **Notes:** Lean on Lanes: verified web framework, typed database layer, and runtime for Lean 4.
 
 ## Agent Commands

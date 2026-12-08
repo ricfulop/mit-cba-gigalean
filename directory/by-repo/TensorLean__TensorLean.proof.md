@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `948dc9e985b96bd908e6a716c627393b2a728504`
 - **Formal Proof Files:** `6,349` (out of `6,540` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TensorLean__TensorLean.proof.jsonl.gz` (60.4 KB)
-- **Upstream Git Size:** `386.24 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `386.24 MB` | **Stars:** `4` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-06T05:21:19Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
