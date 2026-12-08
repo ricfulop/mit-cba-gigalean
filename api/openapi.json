@@ -2,9 +2,9 @@
   "openapi": "3.1.0",
   "info": {
     "title": "MIT CBA GigaLean Directory API",
-    "version": "1.0.0",
-    "summary": "Continually auto-updated, auto-classified Lean 4 & formal proof index, RLM declaration slicer, VBM provenance store, and proof submission API.",
-    "description": "Production REST, static CDN, proof submission, and Streamable HTTP MCP (2025-11-25) API for the MIT Center for Bits and Atoms GigaLean Directory.",
+    "version": "1.1.0",
+    "summary": "Continually auto-updated, auto-classified Lean 4 & formal proof index (2.08M+ files, 28k+ papers), Type Search (527k+ declarations + Mathlib4 Loogle), RLM declaration slicer, VBM provenance store, and proof submission API.",
+    "description": "Production REST, static CDN, Type Search (declaration/type/conclusion FTS5 + live Mathlib4 Loogle pass-through), proof submission, and 12-tool Streamable HTTP MCP (2025-11-25) API for the MIT Center for Bits and Atoms GigaLean Directory.",
     "contact": {
       "name": "MIT Center for Bits and Atoms — GigaLean",
       "url": "https://gigalean.org",
@@ -14,6 +14,10 @@
       "name": "MIT",
       "url": "https://opensource.org/licenses/MIT"
     }
+  },
+  "externalDocs": {
+    "description": "Agent discovery guide (llms.txt) and GigaLean Agent Skill",
+    "url": "https://gigalean.org/llms.txt"
   },
   "servers": [
     {
@@ -106,6 +110,57 @@
         }
       }
     },
+    "/api/candidates.json": {
+      "get": {
+        "tags": ["Discovery"],
+        "operationId": "getCandidateRepos",
+        "summary": "Daily auto-discovered Lean 4 candidate repository watchlist",
+        "responses": {
+          "200": {
+            "description": "Unindexed candidate Lean 4 repositories queued for review or admission.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/CandidatesResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/index/decls_manifest.json": {
+      "get": {
+        "tags": ["Discovery"],
+        "operationId": "getDeclsManifest",
+        "summary": "Type Search declaration shard manifest (527k+ declarations across flagship Lean 4 repos)",
+        "responses": {
+          "200": {
+            "description": "Compressed declaration shard inventory and pinned commit SHAs.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/DeclsManifestResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/mcp.json": {
+      "get": {
+        "tags": ["MCP"],
+        "operationId": "getWellKnownMcp",
+        "summary": "Machine-readable MCP & OpenAPI discovery manifest",
+        "responses": {
+          "200": {
+            "description": "MCP transports (stdio and Streamable HTTP), OpenAPI, llms.txt, and SKILL.md links.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/WellKnownMcpResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/health": {
       "get": {
         "tags": ["System"],
@@ -183,7 +238,7 @@
       "get": {
         "tags": ["Discovery"],
         "operationId": "searchModules",
-        "summary": "Sub-10ms SQLite FTS5 search over 1.89M+ formal proof modules",
+        "summary": "Sub-10ms SQLite FTS5 search over 2.08M+ formal proof modules",
         "parameters": [
           { "name": "q", "in": "query", "required": true, "schema": { "type": "string", "minLength": 1 }, "description": "Full-text search query (FTS5 syntax or keywords)." },
           { "name": "domain", "in": "query", "schema": { "type": "string" }, "description": "Filter by canonical domain slug." },
@@ -216,7 +271,7 @@
       "get": {
         "tags": ["Discovery"],
         "operationId": "searchLoogle",
-        "summary": "Lean 4 declaration, type-signature, and conclusion pattern search across GigaLean + Mathlib4",
+        "summary": "Type Search: Lean 4 declaration, type-signature, and conclusion pattern search across GigaLean (527k+ decls) + Mathlib4 Loogle",
         "parameters": [
           { "name": "q", "in": "query", "required": true, "schema": { "type": "string", "minLength": 1 }, "description": "Loogle query supporting '\"substr\"', '|- <conclusion>', '(?a -> ?b) -> List ?a -> List ?b', 'Constant.Name', and comma-separated conjunctions." },
           { "name": "repo", "in": "query", "schema": { "type": "string" }, "description": "Optional owner/repo scope filter." },
@@ -249,7 +304,10 @@
       "get": {
         "tags": ["Discovery"],
         "operationId": "getLoogleStats",
-        "summary": "Indexed Lean 4 declaration count and repository coverage for Loogle-style search",
+        "summary": "Indexed Lean 4 declaration count and repository coverage for Type Search",
+        "parameters": [
+          { "name": "include_repos", "in": "query", "schema": { "type": "boolean", "default": false }, "description": "Include per-repository declaration counts and shard listings." }
+        ],
         "responses": {
           "200": {
             "description": "Declaration FTS5 index metrics.",
@@ -266,7 +324,7 @@
       "get": {
         "tags": ["Discovery"],
         "operationId": "searchPapers",
-        "summary": "Search 25,250+ formalized papers and 1,043 Isabelle AFP entries",
+        "summary": "Search 28,170+ distinct formalized papers (arXiv, journals, standalone papers, MIT CBA) and 1,043 Isabelle AFP entries",
         "parameters": [
           { "name": "q", "in": "query", "schema": { "type": "string" }, "description": "Optional paper ID, arXiv ID, or keyword query." },
           { "name": "domain", "in": "query", "schema": { "type": "string" }, "description": "Filter by primary domain slug." },
@@ -644,13 +702,100 @@
           "upstream_size_kb_lean4": { "type": "integer" },
           "upstream_size_kb_all": { "type": "integer" },
           "classifier_method_counts": { "type": "object", "additionalProperties": { "type": "integer" } },
-          "tier_counts": { "type": "object", "additionalProperties": { "type": "integer" } },
-          "trust_level_counts": { "type": "object", "additionalProperties": { "type": "integer" } },
-          "assistant_counts": { "type": "object", "additionalProperties": { "type": "integer" } },
+          "tier_counts": { "type": "object", "additionalProperties": { "$ref": "#/components/schemas/TierCountEntry" } },
+          "trust_level_counts": { "type": "object", "additionalProperties": { "$ref": "#/components/schemas/BucketCountEntry" } },
+          "assistant_counts": { "type": "object", "additionalProperties": { "$ref": "#/components/schemas/BucketCountEntry" } },
           "domain_counts": { "type": "object", "additionalProperties": { "type": "integer" } },
           "crawl_stats": { "type": "object", "additionalProperties": true },
           "truncated_repositories": { "type": "array", "items": { "type": "string" } },
           "deltas_since_previous": { "type": "object", "additionalProperties": true }
+        }
+      },
+      "TierCountEntry": {
+        "type": "object",
+        "required": ["label", "repositories", "formal_files"],
+        "properties": {
+          "label": { "type": "string" },
+          "repositories": { "type": "integer" },
+          "formal_files": { "type": "integer" },
+          "upstream_size_kb": { "type": "integer" },
+          "index_gz_bytes": { "type": "integer" }
+        }
+      },
+      "BucketCountEntry": {
+        "type": "object",
+        "required": ["repositories", "formal_files"],
+        "properties": {
+          "repositories": { "type": "integer" },
+          "formal_files": { "type": "integer" }
+        }
+      },
+      "CandidateRepoEntry": {
+        "type": "object",
+        "required": ["full_name", "html_url", "stars"],
+        "properties": {
+          "full_name": { "type": "string" },
+          "html_url": { "type": "string", "format": "uri" },
+          "stars": { "type": "integer" },
+          "default_branch": { "type": "string" },
+          "pushed_at": { "type": ["string", "null"] },
+          "description": { "type": "string" },
+          "suggested_domain": { "type": "string" },
+          "discovery_source": { "type": "string" },
+          "head_sha": { "type": ["string", "null"] }
+        }
+      },
+      "CandidatesResponse": {
+        "type": "object",
+        "required": ["checked_at_utc", "candidate_count", "candidates"],
+        "properties": {
+          "checked_at_utc": { "type": "string", "format": "date-time" },
+          "lookback_days": { "type": "integer" },
+          "candidate_count": { "type": "integer" },
+          "candidates": { "type": "array", "items": { "$ref": "#/components/schemas/CandidateRepoEntry" } }
+        }
+      },
+      "DeclsManifestRepoEntry": {
+        "type": "object",
+        "required": ["repo", "decl_count"],
+        "properties": {
+          "repo": { "type": "string" },
+          "decl_count": { "type": "integer" },
+          "shard_files": { "type": "array", "items": { "type": "string" } },
+          "gz_bytes": { "type": "integer" },
+          "files_parsed": { "type": "integer" },
+          "head_sha": { "type": ["string", "null"] },
+          "elapsed_sec": { "type": "number" }
+        }
+      },
+      "DeclsManifestResponse": {
+        "type": "object",
+        "required": ["checked_at_utc", "repo_count", "decl_count", "repositories"],
+        "properties": {
+          "checked_at_utc": { "type": "string", "format": "date-time" },
+          "repo_count": { "type": "integer" },
+          "decl_count": { "type": "integer" },
+          "total_gz_bytes": { "type": "integer" },
+          "duration_sec": { "type": "number" },
+          "repositories": { "type": "array", "items": { "$ref": "#/components/schemas/DeclsManifestRepoEntry" } }
+        }
+      },
+      "WellKnownMcpResponse": {
+        "type": "object",
+        "required": ["name", "website", "protocol_version", "transports", "openapi"],
+        "properties": {
+          "name": { "type": "string" },
+          "display_name": { "type": "string" },
+          "website": { "type": "string", "format": "uri" },
+          "repository": { "type": "string", "format": "uri" },
+          "github_mirror": { "type": "string", "format": "uri" },
+          "protocol_version": { "type": "string" },
+          "transports": { "type": "object", "additionalProperties": true },
+          "skill_url": { "type": "string", "format": "uri" },
+          "llms_txt": { "type": "string", "format": "uri" },
+          "openapi": { "type": "string", "format": "uri" },
+          "openresearch_compatible": { "type": "boolean" },
+          "lean4_ecosystem": { "type": "array", "items": { "type": "string" } }
         }
       },
       "DomainEntry": {
@@ -833,7 +978,12 @@
         "properties": {
           "decl_count": { "type": "integer" },
           "repo_count": { "type": "integer" },
-          "built_at_utc": { "type": ["string", "null"], "format": "date-time" }
+          "built_at_utc": { "type": ["string", "null"], "format": "date-time" },
+          "repositories": {
+            "type": "array",
+            "description": "Included when include_repos=true.",
+            "items": { "$ref": "#/components/schemas/DeclsManifestRepoEntry" }
+          }
         }
       },
       "LoogleHit": {
@@ -1110,7 +1260,24 @@
           "transport": { "type": "string", "example": "streamable-http" },
           "endpoint": { "type": "string", "example": "/mcp/v1" },
           "server": { "$ref": "#/components/schemas/ServerInfo" },
-          "tools": { "type": "array", "items": { "type": "string" } }
+          "tools": {
+            "type": "array",
+            "items": { "type": "string" },
+            "example": [
+              "gigalean_stats",
+              "gigalean_search",
+              "gigalean_search_papers",
+              "gigalean_read_decls",
+              "gigalean_imports",
+              "gigalean_megatheorems",
+              "gigalean_domains",
+              "gigalean_repos",
+              "gigalean_loogle",
+              "gigalean_vbm_register",
+              "gigalean_vbm_audit",
+              "gigalean_submit_proof"
+            ]
+          }
         }
       },
       "JsonRpcRequest": {

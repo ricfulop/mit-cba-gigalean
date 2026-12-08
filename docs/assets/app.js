@@ -376,8 +376,10 @@
     const compX = Math.round((upLeanKb * 1024) / Math.max(1, idxBytes));
 
     document.getElementById("hero-title").textContent = `Agent native access to all +${fmt(lean4)} verified Lean 4 proofs on the web`;
-    document.getElementById("hero-sub").textContent =
-      `MIT CBA GigaLean Directory · ${reposN} proof repositories · ${fmt(papers)}+ formalized papers`;
+    const heroSubEl = document.getElementById("hero-sub");
+    if (heroSubEl) {
+      heroSubEl.textContent = `MIT CBA GigaLean Directory · ${reposN} proof repositories · ${fmt(papers)}+ formalized papers`;
+    }
 
     const fmtShort = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(2).replace(/\.00$/, "")}M` : `${Math.round(n / 1000)}k`);
     document.getElementById("badge-papers").textContent = fmtShort(papers);

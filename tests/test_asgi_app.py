@@ -158,3 +158,18 @@ def test_openapi_typed_schemas_and_llms_txt_routes() -> None:
     assert "affected" in vbm_doc and "stats" in vbm_doc
     assert "active_blocks" in vbm_doc["stats"]
 
+    # Ensure OpenAPI 1.1.0 includes Type Search, candidate watchlist, decls manifest, and fixed count schemas
+    assert spec["info"]["version"] == "1.1.0"
+    for expected_path in (
+        "/api/v1/loogle",
+        "/api/v1/loogle/stats",
+        "/api/candidates.json",
+        "/index/decls_manifest.json",
+        "/.well-known/mcp.json",
+    ):
+        assert expected_path in spec["paths"], f"Missing OpenAPI path: {expected_path}"
+    summary_props = schemas["SummaryResponse"]["properties"]
+    assert summary_props["tier_counts"]["additionalProperties"]["$ref"] == "#/components/schemas/TierCountEntry"
+    assert summary_props["assistant_counts"]["additionalProperties"]["$ref"] == "#/components/schemas/BucketCountEntry"
+    assert summary_props["trust_level_counts"]["additionalProperties"]["$ref"] == "#/components/schemas/BucketCountEntry"
+
