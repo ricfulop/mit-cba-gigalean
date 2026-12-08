@@ -410,7 +410,7 @@
   function updateHeroTitle() {
     const heroEl = document.getElementById("hero-title");
     if (!heroEl) return;
-    heroEl.textContent = `Agent native access to all +${fmt(state.liveLean4Files)} verified Lean 4 proofs and +${fmt(state.liveDeclCount)} Lean 4 declarations on the web`;
+    heroEl.textContent = `Agentic access to all +${fmt(state.liveLean4Files)} verified Lean 4 proofs and +${fmt(state.liveDeclCount)} Lean 4 declarations on the web`;
   }
 
   /* Hydrate Header, KPIs, Domains, Repos, Right Rail */
