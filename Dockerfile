@@ -22,8 +22,9 @@ COPY skills ./skills
 COPY paper/gigalean_paper.pdf ./paper/gigalean_paper.pdf
 COPY llms.txt AGENTS.md ./
 
-# Pre-build SQLite FTS5 index at image build time for instant ~3 ms cold-start search
-RUN python3 scripts/gigalean.py build-db --json >/dev/null
+# Pre-build SQLite FTS5 indexes (modules + 527k declarations) at image build time for instant cold start
+RUN python3 scripts/gigalean.py build-db --json >/dev/null \
+    && python3 -c "from pathlib import Path; from gigalean.loogle_engine import build_decls_sqlite_fts; build_decls_sqlite_fts(Path('.'), Path('.cache/gigalean_decls.db'), force=True)"
 
 EXPOSE 8420
 

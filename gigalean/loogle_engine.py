@@ -21,6 +21,7 @@ import os
 import re
 import shutil
 import sqlite3
+import threading
 import time
 import urllib.parse
 import urllib.request
@@ -568,11 +569,16 @@ def build_decls_sqlite_fts(
 
     # Seed an empty external volume DB from the baked .cache/gigalean_decls.db if available
     baked = (repo_root / ".cache" / "gigalean_decls.db").resolve()
+    uniq = f"{os.getpid()}.{threading.get_ident()}"
     if not force and not target.is_file() and target != baked and baked.is_file():
-        tmp_seed = target.with_suffix(".db.seed")
-        shutil.copy2(baked, tmp_seed)
-        tmp_seed.replace(target)
-        return target
+        tmp_seed = target.with_name(f"{target.name}.{uniq}.seed")
+        try:
+            shutil.copy2(baked, tmp_seed)
+            tmp_seed.replace(target)
+            return target
+        finally:
+            if tmp_seed.exists():
+                tmp_seed.unlink(missing_ok=True)
 
     if not force and target.is_file():
         try:
@@ -585,7 +591,7 @@ def build_decls_sqlite_fts(
         except Exception:
             pass
 
-    tmp = target.with_suffix(".db.tmp")
+    tmp = target.with_name(f"{target.name}.{uniq}.tmp")
     if tmp.exists():
         tmp.unlink()
 
@@ -664,7 +670,12 @@ def build_decls_sqlite_fts(
     finally:
         conn.close()
 
-    tmp.replace(target)
+    try:
+        tmp.replace(target)
+    except Exception:
+        if tmp.exists():
+            tmp.unlink(missing_ok=True)
+        raise
     return target
 
 
