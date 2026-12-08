@@ -2,18 +2,20 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `4,927`
-- **Contributing Repositories:** `59`
+- **Total Formal Files:** `62,752`
+- **Contributing Repositories:** `65`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
+| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 57,377 | 58,262 | `d4b263e6` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,891 | 84,024 | `e40841e3` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 594 | 75,695 | `31d0a617` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 478 | 19,601 | `6992f3ef` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 478 | 19,618 | `fc276009` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 419 | 53,611 | `31881823` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 346 | 62,456 | `f98bd9c3` |
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 330 | 10,651 | `6b508f15` |
+| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 330 | 10,651 | `114d6650` |
 | [`FormalizedFormalLogic/Foundation`](../by-repo/FormalizedFormalLogic__Foundation.md) | 208 | 327 | `1a233b4f` |
 | [`leanprover-community/con-nf`](../by-repo/leanprover-community__con-nf.md) | 167 | 171 | `73f4033c` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 138 | 9,375 | `9f5e3ee2` |
@@ -22,17 +24,17 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 64 | 30,950 | `1e0b6083` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 61 | 35,266 | `8c34f76d` |
 | [`Verified-zkEVM/riscv-zkvm`](../by-repo/Verified-zkEVM__riscv-zkvm.md) | 56 | 226 | `b878729f` |
-| [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 51 | 2,359 | `a26a3c6e` |
+| [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 51 | 2,355 | `258e173c` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 49 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 41 | 24,077 | `004978f6` |
 | [`emberian/dregg`](../by-repo/emberian__dregg.md) | 32 | 3,656 | `83908efd` |
 | [`openai/NavierStokesAndEuler`](../by-repo/openai__NavierStokesAndEuler.md) | 31 | 2,659 | `f9e8bc5b` |
-| [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | 26 | 381 | `573984db` |
-| [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 22 | 3,510 | `5cb57613` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
+| `States` | 50,758 |
+| `UsLaw` | 6,593 |
 | `ModelTheory` | 947 |
 | `SetTheory` | 717 |
 | `Logic` | 710 |
@@ -41,18 +43,16 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | `Foundation` | 203 |
 | `CslibFrontierTests` | 107 |
 | `Old` | 103 |
+| `MathlibExt` | 95 |
+| `MathlibExtTest` | 94 |
+| `CSLibExt` | 92 |
+| `CSLibExtTest` | 74 |
 | `ConNF` | 63 |
 | `RiscvZkvm` | 56 |
+| `WantedExt` | 55 |
 | `Propositional_Proof_Systems` | 45 |
 | `Forcing` | 34 |
 | `VCVio` | 33 |
-| `Euler` | 31 |
-| `Modal_Logics_for_NTS` | 28 |
-| `metatheory` | 28 |
-| `Goedel_Incompleteness` | 18 |
-| `Iris` | 18 |
-| `MIL` | 18 |
-| `IxC` | 17 |
 
 ## Sample Indexed Modules
 

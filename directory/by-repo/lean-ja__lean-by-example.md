@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lean-ja/lean-by-example
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `186f21b86832f1c6be50e75a7f20bd78b213777d`
+- **Pinned Commit (`main`):** `fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b`
 - **Formal Proof Files:** `411` (out of `480` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-ja__lean-by-example.jsonl.gz` (4.8 KB)
 - **Upstream Git Size:** `4.45 MB` | **Stars:** `200` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-05T21:46:30Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-08T01:47:43Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -46,21 +46,21 @@ python3 scripts/gigalean.py fetch lean-ja/lean-by-example --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanByExample/Syntax/FieldNotation.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/Syntax/FieldNotation.lean)
-- `algebra`: [`LeanByExample/Syntax/FieldNotation/Doc.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/Syntax/FieldNotation/Doc.lean)
-- `category-theory`: [`LeanByExample/TypeClass/Functor.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/TypeClass/Functor.lean)
-- `category-theory`: [`LeanByExample/TypeClass/LawfulFunctor.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/TypeClass/LawfulFunctor.lean)
-- `category-theory`: [`LeanByExample/TypeClass/LawfulFunctor/MapEquiv.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/TypeClass/LawfulFunctor/MapEquiv.lean)
-- `combinatorics`: [`LeanByExample/Diagnostic/Html/GraphDisplay.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/Diagnostic/Html/GraphDisplay.lean)
-- `combinatorics`: [`LeanByExample/EXTRA/CompleteLattice.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/EXTRA/CompleteLattice.lean)
-- `computer-science-verification`: [`LeanByExample/Declarative/Syntax/Parser.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/Declarative/Syntax/Parser.lean)
-- `computer-science-verification`: [`LeanByExample/Type/HashMap.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/Type/HashMap.lean)
-- `computer-science-verification`: [`LeanByExample/Type/HashSet.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/Type/HashSet.lean)
-- `formalized-papers-general`: [`LeanByExample/404.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/404.lean)
-- `formalized-papers-general`: [`LeanByExample/Attribute/Aesop.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/Attribute/Aesop.lean)
-- `formalized-papers-general`: [`LeanByExample/Attribute/AppUnexpander.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/Attribute/AppUnexpander.lean)
-- `information-game-theory`: [`LeanByExample/Declarative/Mutual.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/Declarative/Mutual.lean)
-- `linear-representation`: [`LeanByExample/Attribute/Irreducible.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/Attribute/Irreducible.lean)
-- `probability-statistics`: [`LeanByExample/Random.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/Random.lean)
-- `tactics-meta-infrastructure`: [`LeanByExample/Tactic/AcRfl.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/Tactic/AcRfl.lean)
-- `tactics-meta-infrastructure`: [`LeanByExample/Tactic/Aesop.lean`](https://github.com/lean-ja/lean-by-example/blob/186f21b86832f1c6be50e75a7f20bd78b213777d/LeanByExample/Tactic/Aesop.lean)
+- `algebra`: [`LeanByExample/Syntax/FieldNotation.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/Syntax/FieldNotation.lean)
+- `algebra`: [`LeanByExample/Syntax/FieldNotation/Doc.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/Syntax/FieldNotation/Doc.lean)
+- `category-theory`: [`LeanByExample/TypeClass/Functor.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/TypeClass/Functor.lean)
+- `category-theory`: [`LeanByExample/TypeClass/LawfulFunctor.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/TypeClass/LawfulFunctor.lean)
+- `category-theory`: [`LeanByExample/TypeClass/LawfulFunctor/MapEquiv.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/TypeClass/LawfulFunctor/MapEquiv.lean)
+- `combinatorics`: [`LeanByExample/Diagnostic/Html/GraphDisplay.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/Diagnostic/Html/GraphDisplay.lean)
+- `combinatorics`: [`LeanByExample/EXTRA/CompleteLattice.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/EXTRA/CompleteLattice.lean)
+- `computer-science-verification`: [`LeanByExample/Declarative/Syntax/Parser.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/Declarative/Syntax/Parser.lean)
+- `computer-science-verification`: [`LeanByExample/Type/HashMap.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/Type/HashMap.lean)
+- `computer-science-verification`: [`LeanByExample/Type/HashSet.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/Type/HashSet.lean)
+- `formalized-papers-general`: [`LeanByExample/404.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/404.lean)
+- `formalized-papers-general`: [`LeanByExample/Attribute/Aesop.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/Attribute/Aesop.lean)
+- `formalized-papers-general`: [`LeanByExample/Attribute/AppUnexpander.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/Attribute/AppUnexpander.lean)
+- `information-game-theory`: [`LeanByExample/Declarative/Mutual.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/Declarative/Mutual.lean)
+- `linear-representation`: [`LeanByExample/Attribute/Irreducible.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/Attribute/Irreducible.lean)
+- `probability-statistics`: [`LeanByExample/Random.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/Random.lean)
+- `tactics-meta-infrastructure`: [`LeanByExample/Tactic/AcRfl.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/Tactic/AcRfl.lean)
+- `tactics-meta-infrastructure`: [`LeanByExample/Tactic/Aesop.lean`](https://github.com/lean-ja/lean-by-example/blob/fdf90f36fecfc83543dbfcdcb5db4b6301cc0b9b/LeanByExample/Tactic/Aesop.lean)

@@ -6,11 +6,24 @@
   "forgejo_owner": "ric.fulop",
   "description": "Continually auto-updated, auto-classified, agent-searchable megarepo and RLM-CLM inference system indexing the global Lean 4, hardware, tensor, physics, and formal proof ecosystem.",
   "extensions_by_assistant": {
-    "lean4": [".lean"],
-    "isabelle": [".thy"],
-    "rocq": [".v"],
-    "metamath": [".mm"],
-    "multi": [".lean", ".v", ".thy", ".mm"]
+    "lean4": [
+      ".lean"
+    ],
+    "isabelle": [
+      ".thy"
+    ],
+    "rocq": [
+      ".v"
+    ],
+    "metamath": [
+      ".mm"
+    ],
+    "multi": [
+      ".lean",
+      ".v",
+      ".thy",
+      ".mm"
+    ]
   },
   "tiers": [
     {
@@ -499,6 +512,160 @@
       "proof_assistant": "metamath",
       "default_domain": "metamath-foundations",
       "notes": "Metamath ZFC formal mathematics database."
+    },
+    {
+      "full_name": "facebookresearch/atlas-lean",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Meta FAIR large-scale formalized mathematics corpus in Lean 4."
+    },
+    {
+      "full_name": "open-goat/pequalnp-proofs",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "open-conjectures",
+      "notes": "Lean 4 proof archive from the public AI attempt at P vs NP (pequalnp.com)."
+    },
+    {
+      "full_name": "CBirkbeck/resolutionOfSingularities",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "algebraic-geometry",
+      "notes": "Lean 4 formalization of Resolution of Singularities in algebraic geometry."
+    },
+    {
+      "full_name": "1337isnot1337/solved-conjectures",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "open-conjectures",
+      "notes": "AI-curated Lean 4 formalizations of solved mathematical conjectures."
+    },
+    {
+      "full_name": "kim-em/exotic-s4",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "geometry-topology",
+      "notes": "Lean 4 formalization of the claimed Khovanov-homology disproof of the smooth 4D Poincare conjecture."
+    },
+    {
+      "full_name": "mccorvie/riemann-masullo",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Lean 4 formalization of A. M. Masullo, The Music of the Primes."
+    },
+    {
+      "full_name": "lexifina/lean-us-law",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "logic-foundations",
+      "notes": "US federal and state statutory law in force formalized in Lean 4."
+    },
+    {
+      "full_name": "chainreactors/vulnology",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Formal vulnerability semantics and security proofs in Lean 4."
+    },
+    {
+      "full_name": "leanprover/con-leche",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Official Lean FRO external Lean kernel checker with a formal proof of consistency."
+    },
+    {
+      "full_name": "tacitresearch/lanes",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Lean on Lanes: verified web framework, typed database layer, and runtime for Lean 4."
+    },
+    {
+      "full_name": "cedar-policy/cedar-spec",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "AWS Cedar authorization policy language definitional specification and Lean 4 proofs."
+    },
+    {
+      "full_name": "OpenPremise/openpremise",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Formal reasoning kernel and premised formal graphs for security and correctness."
+    },
+    {
+      "full_name": "josevalim/lynx",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Formally verify Erlang and Elixir programs through embedded Lean 4 proofs."
+    },
+    {
+      "full_name": "mit-zardini-lab/leanncd",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "category-theory",
+      "notes": "MIT Zardini Lab Lean 4 formalization of heterogeneous taped categories."
+    },
+    {
+      "full_name": "stubbi/qed",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "QED formal proof registry and Lean 4 verification tooling."
+    },
+    {
+      "full_name": "aeyakovenko/lean-svm",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Native Lean 4 to Solana sBPF optimizing compiler toolchain."
+    },
+    {
+      "full_name": "Roasbeef/finneycurves",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "384-bit secp256k1 analogue elliptic curve search and Lean 4 proofs."
+    },
+    {
+      "full_name": "mo271/FormalBook",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean 4 formalization of Proofs from THE BOOK."
+    },
+    {
+      "full_name": "YaelDillies/cam-combi",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "notes": "Formalization of Cambridge Part II and Part III Graph Theory and Combinatorics in Lean 4."
+    },
+    {
+      "full_name": "hanwenzhu/LeanArchitect",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "LeanArchitect extracts formal dependency blueprints directly from Lean 4 source."
+    },
+    {
+      "full_name": "sunblaze-ucb/verina",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "Verina (Verifiable Code Generation Arena) formal verification benchmark in Lean 4."
+    },
+    {
+      "full_name": "leanprover/Pantograph",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "Machine-to-machine proof interaction system for Lean 4."
     }
   ],
   "auto_discover": [
@@ -515,8 +682,13 @@
     {
       "type": "user_keyword",
       "user": "ricfulop",
-      "keywords": ["lean"],
-      "exclude": ["ricfulop/mit-cba-gigalean", "ricfulop/mit-cba-gigalean-corpus"],
+      "keywords": [
+        "lean"
+      ],
+      "exclude": [
+        "ricfulop/mit-cba-gigalean",
+        "ricfulop/mit-cba-gigalean-corpus"
+      ],
       "tier": "mit-cba",
       "proof_assistant": "lean4",
       "default_domain": "theoretical-physics-quantum-gravity",
@@ -528,7 +700,9 @@
       "branch": "master",
       "min_stars": 15,
       "max_repos": 90,
-      "exclude": ["leanprover-community/leanprover-community.github.io"],
+      "exclude": [
+        "leanprover-community/leanprover-community.github.io"
+      ],
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "notes": "Auto-discovered Lean 4 library indexed in official Lean Reservoir."
@@ -536,20 +710,61 @@
     {
       "type": "org_lean",
       "orgs": [
-        {"org": "Verilean", "min_stars": 0},
-        {"org": "Verified-zkEVM", "min_stars": 5},
-        {"org": "TensorLean", "min_stars": 0},
-        {"org": "QECLean", "min_stars": 0},
-        {"org": "AxiomMath", "min_stars": 5},
-        {"org": "TauCetiProject", "min_stars": 5},
-        {"org": "lefttosolve2", "min_stars": 5},
-        {"org": "isitsolved", "min_stars": 0},
-        {"org": "leanprover-community", "min_stars": 20},
-        {"org": "google-deepmind", "min_stars": 20, "require_keyword_match": true},
-        {"org": "openai", "min_stars": 20, "require_keyword_match": true},
-        {"org": "anthropics", "min_stars": 20, "require_keyword_match": true}
+        {
+          "org": "Verilean",
+          "min_stars": 0
+        },
+        {
+          "org": "Verified-zkEVM",
+          "min_stars": 5
+        },
+        {
+          "org": "TensorLean",
+          "min_stars": 0
+        },
+        {
+          "org": "QECLean",
+          "min_stars": 0
+        },
+        {
+          "org": "AxiomMath",
+          "min_stars": 5
+        },
+        {
+          "org": "TauCetiProject",
+          "min_stars": 5
+        },
+        {
+          "org": "lefttosolve2",
+          "min_stars": 5
+        },
+        {
+          "org": "isitsolved",
+          "min_stars": 0
+        },
+        {
+          "org": "leanprover-community",
+          "min_stars": 20
+        },
+        {
+          "org": "google-deepmind",
+          "min_stars": 20,
+          "require_keyword_match": true
+        },
+        {
+          "org": "openai",
+          "min_stars": 20,
+          "require_keyword_match": true
+        },
+        {
+          "org": "anthropics",
+          "min_stars": 20,
+          "require_keyword_match": true
+        }
       ],
-      "exclude": ["leanprover-community/leanprover-community.github.io"],
+      "exclude": [
+        "leanprover-community/leanprover-community.github.io"
+      ],
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "notes": "Auto-discovered active Lean 4 repository from watched organization."

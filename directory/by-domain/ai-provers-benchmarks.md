@@ -2,14 +2,16 @@
 
 Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-prover translation.
 
-- **Total Formal Files:** `402`
-- **Contributing Repositories:** `5`
+- **Total Formal Files:** `629`
+- **Contributing Repositories:** `7`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain ai-provers-benchmarks`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | 378 | 503 | `38c59ceb` |
+| [`sunblaze-ucb/verina`](../by-repo/sunblaze-ucb__verina.md) | 192 | 192 | `66b3ce50` |
+| [`leanprover/Pantograph`](../by-repo/leanprover__Pantograph.md) | 35 | 41 | `6479c9bb` |
 | [`LLM4Rocq/babel-formal`](../by-repo/LLM4Rocq__babel-formal.md) | 19 | 37 | `71c2aa9b` |
 | [`Sanexxxx777/ProofForge`](../by-repo/Sanexxxx777__ProofForge.md) | 2 | 2 | `4c07d6fa` |
 | [`lean-dojo/LeanDojo`](../by-repo/lean-dojo__LeanDojo.md) | 2 | 2 | `7a9f600b` |
@@ -19,7 +21,11 @@ Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-pro
 | Subarea / Package | Files |
 |---|---:|
 | `SeedProver` | 377 |
+| `datasets` | 190 |
 | `dataset` | 17 |
+| `Pantograph` | 15 |
+| `PantographTest` | 15 |
+| `Root` | 7 |
 | `extract_term` | 2 |
 | `proofs` | 2 |
 | `lean_dojo` | 2 |

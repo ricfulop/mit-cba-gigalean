@@ -2,12 +2,16 @@
 
 Neural theorem provers, Lean REPL environments, corpora extractors, and cross-prover translators.
 
-- **Repositories:** `8` | **Total Formal Files:** `545`
+- **Repositories:** `12` | **Total Formal Files:** `888`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | `lean4` | `curated` | 503 | `ai-provers-benchmarks` | `38c59cebaf` |
+| [`sunblaze-ucb/verina`](../by-repo/sunblaze-ucb__verina.md) | `lean4` | `curated` | 192 | `ai-provers-benchmarks` | `66b3ce5014` |
+| [`stubbi/qed`](../by-repo/stubbi__qed.md) | `lean4` | `curated` | 95 | `tactics-meta-infrastructure` | `2125eba2b0` |
+| [`leanprover/Pantograph`](../by-repo/leanprover__Pantograph.md) | `lean4` | `curated` | 41 | `ai-provers-benchmarks` | `6479c9bb8c` |
 | [`LLM4Rocq/babel-formal`](../by-repo/LLM4Rocq__babel-formal.md) | `multi` | `curated` | 37 | `ai-provers-benchmarks` | `71c2aa9bc7` |
+| [`hanwenzhu/LeanArchitect`](../by-repo/hanwenzhu__LeanArchitect.md) | `lean4` | `curated` | 15 | `tactics-meta-infrastructure` | `9ff18aabc1` |
 | [`Sanexxxx777/ProofForge`](../by-repo/Sanexxxx777__ProofForge.md) | `lean4` | `curated` | 2 | `ai-provers-benchmarks` | `4c07d6fa72` |
 | [`lean-dojo/LeanDojo`](../by-repo/lean-dojo__LeanDojo.md) | `lean4` | `curated` | 2 | `ai-provers-benchmarks` | `7a9f600b25` |
 | [`InternLM/InternLM-Math`](../by-repo/InternLM__InternLM-Math.md) | `lean4` | `curated` | 1 | `ai-provers-benchmarks` | `eaead17b7b` |

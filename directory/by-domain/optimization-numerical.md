@@ -2,14 +2,15 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `13,848`
-- **Contributing Repositories:** `68`
+- **Total Formal Files:** `16,192`
+- **Contributing Repositories:** `73`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 5,664 | 84,024 | `e40841e3` |
+| [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,416 | `621033a6` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 174,793 | `7cbf7a0c` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,445 | 75,695 | `31d0a617` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 648 | 42,257 | `74af66e0` |
@@ -21,38 +22,37 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 364 | 24,077 | `004978f6` |
 | [`lecopivo/SciLean`](../by-repo/lecopivo__SciLean.md) | 227 | 568 | `95f8119a` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 187 | 60,478 | `6e837e75` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 165 | 53,611 | `31881823` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 108 | 6,480 | `6bb031d7` |
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 100 | 10,651 | `6b508f15` |
+| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 100 | 10,651 | `114d6650` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 84 | 5,694 | `836e7da9` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 81 | 89,563 | `88fe48fb` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 56 | 2,466 | `04add4b4` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 49 | 19,601 | `6992f3ef` |
-| [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 48 | 5,271 | `2062b0e6` |
-| [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 46 | 64,216 | `0fda2261` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 49 | 19,618 | `fc276009` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Optimization` | 3,446 |
 | `NumericalAnalysis` | 2,261 |
+| `Desingularization` | 1,859 |
 | `Development` | 1,536 |
 | `LeanPool` | 1,445 |
 | `CFSG` | 561 |
 | `SciLean` | 160 |
 | `CompanionTheory` | 134 |
+| `LargeCharacteristic` | 133 |
 | `Formalism` | 98 |
 | `P2M` | 89 |
 | `Theorems` | 89 |
+| `ResolutionCharZero` | 68 |
+| `Foliation` | 67 |
+| `CSLibExt` | 61 |
 | `eth` | 61 |
+| `CSLibExtTest` | 60 |
 | `Test` | 60 |
 | `QICLean` | 56 |
 | `stacks` | 53 |
-| `lattices` | 46 |
-| `StacksFrontier` | 46 |
-| `CompPoly` | 32 |
-| `Euler` | 30 |
-| `cfsg` | 28 |
-| `original` | 24 |
 
 ## Sample Indexed Modules
 

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3,510` (out of `4,386` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argumentcomputer__ix.jsonl.gz` (37.5 KB)
 - **Upstream Git Size:** `353.35 MB` | **Stars:** `114` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-07T23:01:53Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-08T02:25:14Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

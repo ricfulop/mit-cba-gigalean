@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `45` | **Total Formal Files:** `412,869`
+- **Repositories:** `46` | **Total Formal Files:** `412,937`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -28,6 +28,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`google-deepmind/formal-papers-2011`](../by-repo/google-deepmind__formal-papers-2011.md) | `lean4` | `community` | 454 | `formalized-papers-general` | `57dc3db1d9` |
 | [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | `lean4` | `curated` | 335 | `theoretical-physics-quantum-gravity` | `7768136b2e` |
 | [`google-deepmind/formal-papers-2008`](../by-repo/google-deepmind__formal-papers-2008.md) | `lean4` | `community` | 314 | `formalized-papers-general` | `22f293451d` |
+| [`mo271/FormalBook`](../by-repo/mo271__FormalBook.md) | `lean4` | `curated` | 68 | `formalized-papers-general` | `7df264a4d5` |
 | [`google-deepmind/formal-papers-2007`](../by-repo/google-deepmind__formal-papers-2007.md) | `lean4` | `community` | 20 | `formalized-papers-general` | `c3fc6cb091` |
 | [`google-deepmind/formal-papers-2001`](../by-repo/google-deepmind__formal-papers-2001.md) | `lean4` | `community` | 17 | `linear-representation` | `6370156a73` |
 | [`google-deepmind/formal-papers-2006`](../by-repo/google-deepmind__formal-papers-2006.md) | `lean4` | `community` | 15 | `formalized-papers-general` | `156c85db4f` |

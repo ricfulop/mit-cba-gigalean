@@ -2,8 +2,8 @@
 
 Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.
 
-- **Total Formal Files:** `11,714`
-- **Contributing Repositories:** `66`
+- **Total Formal Files:** `12,687`
+- **Contributing Repositories:** `74`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain measure-dynamics`
 
 ## Contributing Repositories
@@ -12,6 +12,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,945 | 84,024 | `e40841e3` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,954 | 62,456 | `f98bd9c3` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,774 | 75,695 | `31d0a617` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 754 | 53,611 | `31881823` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 524 | 60,478 | `6e837e75` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 492 | 174,793 | `7cbf7a0c` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 382 | 9,375 | `9f5e3ee2` |
@@ -22,13 +23,12 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 242 | 35,266 | `8c34f76d` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 214 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 174 | 24,077 | `004978f6` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 84 | 119,884 | `53babdb8` |
-| [`Verified-zkEVM/PolyFun`](../by-repo/Verified-zkEVM__PolyFun.md) | 82 | 1,082 | `e75f9106` |
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 66 | 10,651 | `6b508f15` |
-| [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 62 | 2,359 | `a26a3c6e` |
+| [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 167 | 38,416 | `621033a6` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 85 | 120,060 | `7a90e6ba` |
+| [`Verified-zkEVM/PolyFun`](../by-repo/Verified-zkEVM__PolyFun.md) | 82 | 1,084 | `ecbda703` |
+| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 66 | 10,651 | `114d6650` |
+| [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 62 | 2,355 | `258e173c` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 55 | 5,694 | `836e7da9` |
-| [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 37 | 6,480 | `6bb031d7` |
-| [`openai/NavierStokesAndEuler`](../by-repo/openai__NavierStokesAndEuler.md) | 34 | 2,659 | `f9e8bc5b` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -40,19 +40,19 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | `Development` | 265 |
 | `P2M` | 255 |
 | `Theorems` | 255 |
+| `MathlibExt` | 226 |
 | `Formalism` | 193 |
+| `MathlibExtTest` | 188 |
+| `Desingularization` | 156 |
+| `Domains` | 104 |
+| `DomainsTest` | 103 |
+| `WantedExt` | 86 |
 | `PolyFun` | 55 |
 | `reductions` | 39 |
+| `proofs` | 36 |
 | `lattices` | 35 |
-| `proofs` | 35 |
 | `Euler` | 34 |
-| `QICLean` | 29 |
-| `GroundTheory` | 27 |
-| `VCVio` | 25 |
-| `Foundations` | 21 |
-| `ToMathlib` | 21 |
-| `DedekindZetaZeroFree` | 19 |
-| `Analysis` | 18 |
+| `RiemannMasullo` | 29 |
 
 ## Sample Indexed Modules
 

@@ -2,8 +2,8 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `323,086`
-- **Contributing Repositories:** `147`
+- **Total Formal Files:** `330,329`
+- **Contributing Repositories:** `152`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
@@ -18,6 +18,7 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 21,833 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 19,709 | 24,077 | `004978f6` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 14,070 | 60,478 | `6e837e75` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 7,085 | 53,611 | `31881823` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 4,665 | 5,694 | `836e7da9` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 4,331 | 6,480 | `6bb031d7` |
 | [`Verified-zkEVM/evm-asm`](../by-repo/Verified-zkEVM__evm-asm.md) | 2,771 | 3,120 | `7e65e4d0` |
@@ -26,9 +27,8 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 1,581 | 64,216 | `0fda2261` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 1,487 | 1,794 | `e4ec360a` |
 | [`google-deepmind/cryptids`](../by-repo/google-deepmind__cryptids.md) | 1,195 | 1,347 | `272ee417` |
-| [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | 996 | 2,181 | `df304011` |
+| [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | 1,028 | 2,215 | `2b0f383a` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 993 | 1,196 | `0683f27b` |
-| [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | 909 | 1,110 | `f1140588` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -39,20 +39,20 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `Theorems` | 6,761 |
 | `EvmAsm` | 2,756 |
 | `lattices` | 2,681 |
-| `Examples` | 2,440 |
+| `Examples` | 2,451 |
+| `v1` | 1,855 |
 | `stacks` | 1,852 |
 | `StacksFrontier` | 1,573 |
+| `Domains` | 1,207 |
+| `DomainsTest` | 1,188 |
 | `BusyBeaver` | 1,101 |
+| `WantedExt` | 810 |
 | `eth` | 801 |
+| `CSLibExt` | 575 |
+| `CSLibExtTest` | 547 |
 | `Definitions` | 544 |
 | `Compfiles` | 541 |
 | `ClusterAlgebras` | 420 |
-| `StrataLaurel` | 415 |
-| `Strata` | 378 |
-| `3sum-apsp` | 372 |
-| `formal` | 350 |
-| `Ember` | 329 |
-| `vp-vnp` | 309 |
 
 ## Sample Indexed Modules
 

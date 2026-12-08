@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/AxiomMath/RamanujanPetersson
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `dd91d581966c5c49e9b1221afe2530e326718dba`
+- **Pinned Commit (`main`):** `370925d38490a88e5e8c302ea3a9086279eb8f2b`
 - **Formal Proof Files:** `1,261` (out of `1,271` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__RamanujanPetersson.jsonl.gz` (16.2 KB)
 - **Upstream Git Size:** `3.75 MB` | **Stars:** `32` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-29T18:59:59Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T01:44:25Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch AxiomMath/RamanujanPetersson --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`RamanujanPetersson/Weil/Algebra/Homology/DerivedCategory/Ext/ExtClassSignNaturality.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/RamanujanPetersson/Weil/Algebra/Homology/DerivedCategory/Ext/ExtClassSignNaturality.lean)
-- `algebra`: [`RamanujanPetersson/Weil/Algebra/Module/LAdicRankOfInverseSystem.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/RamanujanPetersson/Weil/Algebra/Module/LAdicRankOfInverseSystem.lean)
-- `algebra`: [`RamanujanPetersson/Weil/FieldTheory/IsAlgClosed/Classification.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/RamanujanPetersson/Weil/FieldTheory/IsAlgClosed/Classification.lean)
-- `algebraic-geometry`: [`RamanujanPetersson/Weil/AlgebraicGeometry/EtaleCohomology/Duality/AlternatingPoincareDualityConstantSystem.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/RamanujanPetersson/Weil/AlgebraicGeometry/EtaleCohomology/Duality/AlternatingPoincareDualityConstantSystem.lean)
-- `algebraic-geometry`: [`RamanujanPetersson/Weil/AlgebraicGeometry/EtaleCohomology/Duality/AlternatingPoincarePairing.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/RamanujanPetersson/Weil/AlgebraicGeometry/EtaleCohomology/Duality/AlternatingPoincarePairing.lean)
-- `algebraic-geometry`: [`RamanujanPetersson/Weil/AlgebraicGeometry/EtaleCohomology/Duality/CupSkewConstantCoefficients.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/RamanujanPetersson/Weil/AlgebraicGeometry/EtaleCohomology/Duality/CupSkewConstantCoefficients.lean)
-- `analysis`: [`RamanujanPetersson/Analysis/PowerSumAux.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/RamanujanPetersson/Analysis/PowerSumAux.lean)
-- `analysis`: [`RamanujanPetersson/Analysis/PowerSumBound.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/RamanujanPetersson/Analysis/PowerSumBound.lean)
-- `analysis`: [`RamanujanPetersson/Gamma0/Analysis/PowerSumPoly.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/RamanujanPetersson/Gamma0/Analysis/PowerSumPoly.lean)
-- `category-theory`: [`RamanujanPetersson/Weil/CategoryTheory/Monoidal/ExtUnitGradedComm.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/RamanujanPetersson/Weil/CategoryTheory/Monoidal/ExtUnitGradedComm.lean)
-- `geometry-topology`: [`TauCeti/Topology/Algebra/Nonarchimedean/AdicTopology.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/TauCeti/Topology/Algebra/Nonarchimedean/AdicTopology.lean)
-- `geometry-topology`: [`TauCeti/Topology/Algebra/Nonarchimedean/GeometricSeries.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/TauCeti/Topology/Algebra/Nonarchimedean/GeometricSeries.lean)
-- `geometry-topology`: [`TauCeti/Topology/Algebra/Nonarchimedean/LinearTopology.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/TauCeti/Topology/Algebra/Nonarchimedean/LinearTopology.lean)
-- `linear-representation`: [`RamanujanPetersson/Gamma0/Geometric/TensorMatrix.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/RamanujanPetersson/Gamma0/Geometric/TensorMatrix.lean)
-- `linear-representation`: [`RamanujanPetersson/Gamma0/LinearAlgebra/HeckeSeqAux.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/RamanujanPetersson/Gamma0/LinearAlgebra/HeckeSeqAux.lean)
-- `linear-representation`: [`RamanujanPetersson/Gamma0/LinearAlgebra/HeckeSeqTrace.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/RamanujanPetersson/Gamma0/LinearAlgebra/HeckeSeqTrace.lean)
-- `number-theory`: [`Challenge.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/Challenge.lean)
-- `number-theory`: [`Challenge/Basic.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/dd91d581966c5c49e9b1221afe2530e326718dba/Challenge/Basic.lean)
+- `algebra`: [`RamanujanPetersson/Weil/Algebra/Homology/DerivedCategory/Ext/ExtClassSignNaturality.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/RamanujanPetersson/Weil/Algebra/Homology/DerivedCategory/Ext/ExtClassSignNaturality.lean)
+- `algebra`: [`RamanujanPetersson/Weil/Algebra/Module/LAdicRankOfInverseSystem.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/RamanujanPetersson/Weil/Algebra/Module/LAdicRankOfInverseSystem.lean)
+- `algebra`: [`RamanujanPetersson/Weil/FieldTheory/IsAlgClosed/Classification.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/RamanujanPetersson/Weil/FieldTheory/IsAlgClosed/Classification.lean)
+- `algebraic-geometry`: [`RamanujanPetersson/Weil/AlgebraicGeometry/EtaleCohomology/Duality/AlternatingPoincareDualityConstantSystem.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/RamanujanPetersson/Weil/AlgebraicGeometry/EtaleCohomology/Duality/AlternatingPoincareDualityConstantSystem.lean)
+- `algebraic-geometry`: [`RamanujanPetersson/Weil/AlgebraicGeometry/EtaleCohomology/Duality/AlternatingPoincarePairing.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/RamanujanPetersson/Weil/AlgebraicGeometry/EtaleCohomology/Duality/AlternatingPoincarePairing.lean)
+- `algebraic-geometry`: [`RamanujanPetersson/Weil/AlgebraicGeometry/EtaleCohomology/Duality/CupSkewConstantCoefficients.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/RamanujanPetersson/Weil/AlgebraicGeometry/EtaleCohomology/Duality/CupSkewConstantCoefficients.lean)
+- `analysis`: [`RamanujanPetersson/Analysis/PowerSumAux.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/RamanujanPetersson/Analysis/PowerSumAux.lean)
+- `analysis`: [`RamanujanPetersson/Analysis/PowerSumBound.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/RamanujanPetersson/Analysis/PowerSumBound.lean)
+- `analysis`: [`RamanujanPetersson/Gamma0/Analysis/PowerSumPoly.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/RamanujanPetersson/Gamma0/Analysis/PowerSumPoly.lean)
+- `category-theory`: [`RamanujanPetersson/Weil/CategoryTheory/Monoidal/ExtUnitGradedComm.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/RamanujanPetersson/Weil/CategoryTheory/Monoidal/ExtUnitGradedComm.lean)
+- `geometry-topology`: [`TauCeti/Topology/Algebra/Nonarchimedean/AdicTopology.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/TauCeti/Topology/Algebra/Nonarchimedean/AdicTopology.lean)
+- `geometry-topology`: [`TauCeti/Topology/Algebra/Nonarchimedean/GeometricSeries.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/TauCeti/Topology/Algebra/Nonarchimedean/GeometricSeries.lean)
+- `geometry-topology`: [`TauCeti/Topology/Algebra/Nonarchimedean/LinearTopology.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/TauCeti/Topology/Algebra/Nonarchimedean/LinearTopology.lean)
+- `linear-representation`: [`RamanujanPetersson/Gamma0/Geometric/TensorMatrix.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/RamanujanPetersson/Gamma0/Geometric/TensorMatrix.lean)
+- `linear-representation`: [`RamanujanPetersson/Gamma0/LinearAlgebra/HeckeSeqAux.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/RamanujanPetersson/Gamma0/LinearAlgebra/HeckeSeqAux.lean)
+- `linear-representation`: [`RamanujanPetersson/Gamma0/LinearAlgebra/HeckeSeqTrace.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/RamanujanPetersson/Gamma0/LinearAlgebra/HeckeSeqTrace.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/Challenge.lean)
+- `number-theory`: [`Challenge/Basic.lean`](https://github.com/AxiomMath/RamanujanPetersson/blob/370925d38490a88e5e8c302ea3a9086279eb8f2b/Challenge/Basic.lean)
