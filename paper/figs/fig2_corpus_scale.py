@@ -113,7 +113,7 @@ def main() -> None:
         ax_b.plot([1.0, v], [yi, yi], color=col if col != MUTED else "#7F7F7F", linewidth=1.6, zorder=2)
         ax_b.plot([v], [yi], "o", color=col if col != MUTED else "#4D4D4D", markersize=5.0, markeredgecolor="black", markeredgewidth=0.4, zorder=3)
         lbl = f"{v/1024:.2f} GiB" if v >= 1024.0 else f"{v:.1f} MiB"
-        ax_b.text(v * 1.25, yi, lbl, va="center", ha="left", fontsize=5.5)
+        ax_b.annotate(lbl, xy=(v, yi), xytext=(6, 0), textcoords="offset points", va="center", ha="left", fontsize=5.5)
 
     ax_b.set_xscale("log")
     ax_b.set_xlim(1.0, max(vals_b) * 18.0)

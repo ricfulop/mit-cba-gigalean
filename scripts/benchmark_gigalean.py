@@ -19,6 +19,7 @@ if str(REPO_ROOT) not in sys.path:
 
 from gigalean.common import read_json, write_json
 from gigalean.indexer import build_sqlite_fts, iter_shard_records
+from gigalean.loogle_engine import GigaLeanLoogleEngine
 from gigalean.rlm_env import GigaLeanRLMEnv
 
 # 50 real agent queries across 3 query families: global, domain-scoped, and paper-level.
@@ -87,12 +88,31 @@ RLM_CASE_FILES: list[tuple[str, str]] = [
     ("google-deepmind/formal-papers", "PaperLib/RepresentationTheory/Rep/Basic/HomogPolar/Basic.lean"),
 ]
 
+# 10 representative syntax-level Type Search queries (name, constant, conclusion, wildcard structural patterns).
+TYPESEARCH_BENCHMARK_QUERIES: list[str] = [
+    'List.map, "len"',
+    '|- _ + _ = _ + _',
+    '|- Continuous _',
+    'Prime, |- _',
+    'Lorentz',
+    'Noetherian',
+    'Riemann, |- _',
+    '|- _ <= _',
+    'Matrix, |- _',
+    'Group, "hom"',
+]
+
 
 def _percentile(sorted_vals: list[float], pct: float) -> float:
     if not sorted_vals:
         return 0.0
-    idx = min(len(sorted_vals) - 1, max(0, int(round((pct / 100.0) * (len(sorted_vals) - 1)))))
-    return sorted_vals[idx]
+    if len(sorted_vals) == 1:
+        return sorted_vals[0]
+    pos = (pct / 100.0) * (len(sorted_vals) - 1)
+    lo = int(pos)
+    hi = min(len(sorted_vals) - 1, lo + 1)
+    frac = pos - lo
+    return sorted_vals[lo] + frac * (sorted_vals[hi] - sorted_vals[lo])
 
 
 def _dir_size_bytes(path: Path, exclude_names: set[str] | None = None) -> int:
@@ -281,6 +301,46 @@ def main() -> None:
             }
         )
 
+    # 6. Syntax-level Type Search benchmark over local declaration index (read-only over .cache/gigalean_decls.db)
+    decls_manifest = read_json(root / "index" / "decls_manifest.json") or {}
+    decls_db_path = root / ".cache" / "gigalean_decls.db"
+    type_search_summary: dict[str, Any] = {}
+    if decls_db_path.exists():
+        ts_engine = GigaLeanLoogleEngine(root, db_path=decls_db_path)
+        ts_stats = ts_engine.index_stats()
+        ts_engine.search_local_decls("List.map", limit=5)  # Warm-up
+        ts_records: list[dict[str, Any]] = []
+        ts_lat: list[float] = []
+        for tq in TYPESEARCH_BENCHMARK_QUERIES:
+            t_ts0 = time.perf_counter()
+            thits = ts_engine.search_local_decls(tq, limit=25)
+            tms = (time.perf_counter() - t_ts0) * 1000.0
+            ts_lat.append(tms)
+            ts_records.append(
+                {
+                    "query": tq,
+                    "hits_returned": len(thits),
+                    "latency_ms": round(tms, 3),
+                    "top_hit": f"{thits[0]['repo']}:{thits[0]['name']}" if thits else None,
+                }
+            )
+        ts_sorted = sorted(ts_lat)
+        type_search_summary = {
+            "decl_count": int(decls_manifest.get("decl_count") or ts_stats.get("decl_count") or 0),
+            "repo_count": int(decls_manifest.get("repo_count") or ts_stats.get("repo_count") or 0),
+            "decls_gz_bytes": int(decls_manifest.get("total_gz_bytes") or 0),
+            "decls_sqlite_bytes": decls_db_path.stat().st_size,
+            "extract_duration_sec": float(decls_manifest.get("duration_sec") or 0.0),
+            "latency_summary": {
+                "count": len(ts_lat),
+                "mean_ms": round(statistics.mean(ts_lat), 3),
+                "p50_ms": round(_percentile(ts_sorted, 50), 3),
+                "p95_ms": round(_percentile(ts_sorted, 95), 3),
+                "max_ms": round(max(ts_lat), 3),
+            },
+            "query_records": ts_records,
+        }
+
     out = {
         "generated_at_utc": summary["checked_at_utc"],
         "headline": {
@@ -302,8 +362,9 @@ def main() -> None:
         },
         "timings": {
             "cold_sync_sec": summary["crawl_stats"]["duration_sec"],
-            "full_or_reclassify_sync_sec": full_sync_sec,
-            "incremental_noop_sync_sec": inc_sync_sec,
+            "crawl_status_counts": summary["crawl_stats"].get("status_counts", {}),
+            "full_or_reclassify_sync_sec": summary["crawl_stats"]["duration_sec"] if args.skip_sync else full_sync_sec,
+            "incremental_noop_sync_sec": None if args.skip_sync else inc_sync_sec,
             "fts5_build_sec": fts_build_sec,
             "sample_shard_sha256": shard_sha_before,
         },
@@ -321,12 +382,13 @@ def main() -> None:
         "classifier_method_counts": summary["classifier_method_counts"],
         "latency_summary": latency_summary,
         "query_records": query_records,
+        "type_search": type_search_summary,
         "annual_formal_papers": annual_series,
         "pre2000_formal_papers": pre2000_summary,
         "rlm_slice_traces": rlm_traces,
     }
     write_json(args.out, out)
-    print(json.dumps({"timings": out["timings"], "storage": out["storage"], "latency_summary": latency_summary, "rlm_traces_count": len(rlm_traces)}, indent=2))
+    print(json.dumps({"timings": out["timings"], "storage": out["storage"], "latency_summary": latency_summary, "type_search_latency": type_search_summary.get("latency_summary"), "rlm_traces_count": len(rlm_traces)}, indent=2))
 
 
 if __name__ == "__main__":

@@ -34,7 +34,7 @@ def main() -> None:
     fig, (ax_a, ax_b) = figure_grid(1, 2, width=TEXT, ratio=0.42)
     panel_labels([ax_a, ax_b])
 
-    # Panel (a): 50 real FTS5 query latencies across all 404,191 indexed files
+    # Panel (a): 50 real FTS5 query latencies across all indexed files
     groups = [
         ("Global\n(n=20)", [r["latency_ms"] for r in queries if r["kind"] == "global"], PALETTE["blue"]),
         ("Domain-scoped\n(n=15)", [r["latency_ms"] for r in queries if r["kind"] == "domain_scoped"], PALETTE["green"]),
