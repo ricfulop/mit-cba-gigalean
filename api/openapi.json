@@ -16,12 +16,16 @@
   },
   "servers": [
     {
+      "url": "https://api.gigalean.org",
+      "description": "Hosted high-performance GigaLean MCP + FTS5 + Submission API (Fly.io)"
+    },
+    {
       "url": "https://gigalean.org",
-      "description": "Static JSON & shard endpoints (zero-backend CDN)"
+      "description": "Static JSON & gzip shard CDN (Cloudflare Pages)"
     },
     {
       "url": "http://127.0.0.1:8420",
-      "description": "Local / self-hosted GigaLean MCP + REST API server"
+      "description": "Local GigaLean MCP + REST API server"
     }
   ],
   "paths": {

@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>GigaLean — MIT CBA Formal Proof Directory (gigalean.org)</title>
-  <meta name="description" content="Continually auto-updated, auto-classified, agent-searchable directory and 3-layer RLM–CLM inference substrate across 400,000+ Lean 4 and formal proof modules. Built at MIT Center for Bits and Atoms." />
+  <meta name="description" content="GigaLean.org: Agent-friendly real-time inference, MCP/REST API, and proof chaining across 1,576,000+ verified Lean 4 and formal proof modules across 271 repositories. Built at MIT Center for Bits and Atoms." />
   <meta name="theme-color" content="#1966FF" />
   <link rel="canonical" href="https://gigalean.org/" />
   <link rel="icon" href="favicon.ico" sizes="any" />
@@ -14,7 +14,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="manifest" href="site.webmanifest" />
   <meta property="og:title" content="GigaLean — MIT CBA Formal Proof Directory" />
-  <meta property="og:description" content="Search 401,799+ Lean 4 files, 25,259+ formalized papers, slice theorem declarations in milliseconds, submit verified proofs, and connect via MCP & OpenResearch." />
+  <meta property="og:description" content="Agent-native access to +1,576,000 verified Lean 4 proofs, 25,252 formalized papers, 25 domains, RLM declaration slicing, and MCP/OpenResearch integration." />
   <meta property="og:url" content="https://gigalean.org/" />
   <meta property="og:image" content="https://gigalean.org/icon-512.png" />
   <meta property="og:type" content="website" />
@@ -159,20 +159,21 @@
         <section class="view-section active" id="view-explore">
           <article class="spotlight-card">
             <div class="spotlight-eyebrow">
-              <span class="eyebrow-pill">MIT CBA Technical Paper · Dec 2026</span>
+              <span class="eyebrow-pill">MIT CBA Technical Paper · Dec 7, 2026</span>
               <span class="tag mono" id="live-sync-tag">Syncing api/summary.json...</span>
             </div>
-            <h2>The MIT CBA GigaLean Directory: Continuous Indexing &amp; RLM–CLM Inference over 400,000+ Formal Proofs</h2>
-            <p>Blobless partial clones, 22-domain autoclassification, sub-10 ms SQLite FTS5 narrowing, index-first declaration slicing (3.73× fewer tokens), and SHA-pinned CLM retraction cascades across 77 proof repositories.</p>
+            <h2>GigaLean.org: Agent Friendly Real Time Inference and Chaining over +1,500,000 Formal Proofs</h2>
+            <p><strong>Ric Fulop &amp; Neil Gershenfeld</strong> · Daily auto-discovery, 25-domain byte-capped sharding (2,032× compression), 3.29 ms SQLite FTS5 narrowing, index-first RLM declaration slicing (3.87× fewer tokens), and SHA-pinned VBM persistence across 271 proof repositories.</p>
             <div class="spotlight-metrics" id="spotlight-kpis">
-              <div class="mini-kpi"><div class="v" id="kpi-lean4">401,799</div><div class="k">Lean 4 .lean files</div></div>
-              <div class="mini-kpi"><div class="v" id="kpi-papers">25,259</div><div class="k">Formalized papers</div></div>
-              <div class="mini-kpi"><div class="v" id="kpi-comp">745×</div><div class="k">Index compression</div></div>
-              <div class="mini-kpi"><div class="v">2.82 ms</div><div class="k">FTS5 median query</div></div>
+              <div class="mini-kpi"><div class="v" id="kpi-lean4">1,576,510</div><div class="k">Lean 4 .lean files</div></div>
+              <div class="mini-kpi"><div class="v" id="kpi-papers">25,252</div><div class="k">Formalized papers</div></div>
+              <div class="mini-kpi"><div class="v" id="kpi-comp">2,032×</div><div class="k">Index compression</div></div>
+              <div class="mini-kpi"><div class="v">3.29 ms</div><div class="k">FTS5 median (1.59M)</div></div>
             </div>
             <div class="spotlight-actions">
               <button class="btn primary sm" type="button" data-nav="paper">Read Paper &amp; Figures</button>
-              <a class="btn sm" href="paper/gigalean_paper.pdf" target="_blank" rel="noopener">Download PDF</a>
+              <a class="btn sm" href="paper/gigalean_paper.pdf" target="_blank" rel="noopener">View PDF (12 pp)</a>
+              <a class="btn sm" href="paper/gigalean_paper.pdf" download="gigalean_paper.pdf">Download PDF</a>
               <button class="btn sm" type="button" id="copy-bibtex-btn">Copy BibTeX</button>
               <button class="btn sm" type="button" data-nav="mcp">Connect OpenResearch / MCP</button>
             </div>
@@ -226,11 +227,11 @@
           </div>
         </section>
 
-        <!-- VIEW 5: 77 REPOSITORIES -->
+        <!-- VIEW 5: LINKED REPOSITORIES -->
         <section class="view-section" id="view-repos">
           <div class="panel-card">
-            <h2>77 Linked Proof Repositories (Zero Truncation)</h2>
-            <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Every repository is tracked via blobless partial git clones with exact pinned commit SHAs synced every six hours on MIT CBA Forgejo &amp; GitHub.</p>
+            <h2>Linked Proof Repositories (Zero Truncation)</h2>
+            <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Every repository is tracked via blobless partial git clones and hybrid Git Trees API fallback with exact pinned commit SHAs synced every six hours on GitHub &amp; MIT CBA Forgejo.</p>
             <div class="controls-bar">
               <input type="search" class="field-input grow" id="repo-q" placeholder="Filter repositories (e.g. fuzzy, TauCeti, physlib, 2026)..." />
               <select class="field-select" id="repo-tier"><option value="">All tiers</option></select>
@@ -252,30 +253,34 @@
         <section class="view-section" id="view-paper">
           <div class="panel-card">
             <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
-              <span class="eyebrow-pill">MIT Center for Bits and Atoms · December 6, 2026</span>
+              <span class="eyebrow-pill">MIT Center for Bits and Atoms · December 7, 2026</span>
               <div style="display:flex;gap:8px;flex-wrap:wrap;">
-                <a class="btn primary sm" href="paper/gigalean_paper.pdf" target="_blank" rel="noopener">Open Full PDF (11 pages)</a>
+                <a class="btn primary sm" href="paper/gigalean_paper.pdf" target="_blank" rel="noopener">Open Full PDF (12 pages)</a>
+                <a class="btn sm" href="paper/gigalean_paper.pdf" download="gigalean_paper.pdf">Download PDF</a>
                 <button class="btn sm" type="button" id="copy-bibtex-btn-2">Copy BibTeX</button>
               </div>
             </div>
-            <h2 style="font-size:23px;line-height:1.25;">The MIT CBA GigaLean Directory: Continuous Auto-Classified Indexing, Real-Time Agent Access, and RLM–CLM Inference over 400,000+ Formal Proofs</h2>
-            <p style="margin:4px 0 14px;color:var(--taste-ink-soft);font-size:13.5px;"><strong>Ric Fulop</strong> · Center for Bits and Atoms, Massachusetts Institute of Technology · <code>ricfulop@mit.edu</code></p>
+            <h2 style="font-size:23px;line-height:1.25;font-family:var(--taste-serif);">GigaLean.org: Agent Friendly Real Time Inference and Chaining over +1,500,000 Formal Proofs</h2>
+            <p style="margin:4px 0 14px;color:var(--taste-ink-soft);font-size:13.5px;"><strong>Ric Fulop</strong> (<code>ricfulop@mit.edu</code>) &amp; <strong>Neil Gershenfeld</strong> · Center for Bits and Atoms, Massachusetts Institute of Technology</p>
 
             <h3>Abstract</h3>
-            <p style="font-size:14px;line-height:1.65;">Autonomous mathematical discovery has crossed a historic inflection point: between May and December 2026, AI systems and human–AI teams resolved 32 of the 100 most-studied open mathematical problems and 88 of 95 resolved top-300 problems at an estimated equivalent human research cost of $1B–$3B. GigaLean introduces a continually auto-updated, auto-classified, agent-searchable repository and three-layer inference system linking 77 proof repositories (401,799+ Lean 4 files, 412,646+ total formal files, and 25,259+ formalized papers). Using blobless partial git clones, zero-mtime gzip sharding, and 22-domain autoclassification, GigaLean compresses 4.84 GiB of Lean 4 upstream history (17.65 GiB across all 77 repos) into a ~6.7–7.1 MB search index (745.3× over Lean 4, 2,716.6× overall) with zero truncation, 2.82 ms median SQLite FTS5 query latency, 3.73× RLM declaration slicing reduction, and SHA-pinned CLM retraction cascades.</p>
+            <p style="font-size:14px;line-height:1.65;">Autonomous mathematical discovery has crossed a historic inflection point: between May and December 2026, AI systems and human–AI teams resolved 32 of the 100 most-studied open mathematical problems and 88 of 95 resolved top-300 problems at an estimated equivalent human research cost of $1B–$3B. Concurrently, public Lean 4 formal code has expanded from <code>mathlib4</code>'s 9,375 core modules past 1.5 million files across open-problem agent fleets, arXiv paper formalizations, tensor/GPU kernel verification, hardware/HDL and ZK circuits, and quantum error correction. We present MIT CBA GigaLean (<code>https://gigalean.org</code>), a continually auto-updated, auto-classified, agent-searchable directory, MCP/REST service, and three-layer inference system linking 271 proof repositories. At our audited December 7, 2026 snapshot (20:47:29 UTC), GigaLean indexes 1,587,357 formal proof files (1,576,510 Lean 4 <code>.lean</code> files plus 10,847 Isabelle/HOL, Rocq, and Metamath modules) and 25,252 formalized papers across 25 canonical domains with zero truncated trees, compressing 51.90 GiB of upstream git history (39.09 GiB Lean 4) into 19.69 MiB (20.65 MB) of byte-capped shards (2,032.4× over Lean 4 and 2,698.5× overall) served at 3.29 ms overall median SQLite FTS5 query latency.</p>
 
-            <h3>Empirical Benchmarks (Table 3)</h3>
+            <h3>Empirical Benchmarks (Table 3 · 20:47:29 UTC)</h3>
             <div class="data-table-wrap">
               <table class="data-table">
                 <thead><tr><th>Metric</th><th class="num">Measured Result</th><th>Condition / Scope</th></tr></thead>
                 <tbody>
-                  <tr><td>Cold blobless crawl (all 77 repos)</td><td class="num"><strong>35.42 s</strong></td><td>Concurrent sync, 0 truncations</td></tr>
-                  <tr><td>Local SQLite FTS5 cold build</td><td class="num"><strong>2.72 s</strong></td><td>404,191 files + 25,519 papers/AFP</td></tr>
-                  <tr><td>Index compression vs. Lean 4 history</td><td class="num"><strong>745.3×</strong></td><td>6.65 MiB shards vs. 4.84 GiB upstream</td></tr>
-                  <tr><td>Index compression vs. all 77 repos</td><td class="num"><strong>2,716.6×</strong></td><td>6.65 MiB shards vs. 17.65 GiB upstream</td></tr>
-                  <tr><td>FTS5 search latency (all 50 queries)</td><td class="num"><strong>2.82 ms p50 / 6.69 ms p95</strong></td><td>Mean 3.17 ms, max 7.71 ms</td></tr>
-                  <tr><td>FTS5 paper catalog (n = 15)</td><td class="num"><strong>2.04 ms p50 / 2.19 ms p95</strong></td><td>25,519 papers &amp; AFP entries</td></tr>
-                  <tr><td>RLM declaration slice reduction</td><td class="num"><strong>3.73× aggregate</strong></td><td>Up to 5.50× on MIT CBA quantum-gravity modules</td></tr>
+                  <tr><td>Full / reclassify sync (all 271 repos)</td><td class="num"><strong>160.51 s</strong></td><td>Concurrent sync, 0 errors, 0 truncations</td></tr>
+                  <tr><td>Delta sync (266 hits, 4 clones, 1 API)</td><td class="num"><strong>145.35 s</strong></td><td>271 HEAD checks + full shard/API rebuild</td></tr>
+                  <tr><td>Local SQLite FTS5 cold build</td><td class="num"><strong>16.39 s</strong></td><td>1,587,357 files + 26,295 papers/AFP</td></tr>
+                  <tr><td>Index compression vs. Lean 4 history</td><td class="num"><strong>2,032.4×</strong></td><td>19.69 MiB shards vs. 39.09 GiB upstream</td></tr>
+                  <tr><td>Index compression vs. all 271 repos</td><td class="num"><strong>2,698.5×</strong></td><td>19.69 MiB shards vs. 51.90 GiB upstream</td></tr>
+                  <tr><td>Shard ceiling compliance (318 shards)</td><td class="num"><strong>538,881 B max</strong></td><td>Under 650 KB cap (750 KB proxy limit)</td></tr>
+                  <tr><td>FTS5 search latency (all 50 queries)</td><td class="num"><strong>3.29 ms p50 / 9.88 ms p95</strong></td><td>Mean 6.58 ms over 1,587,357 files</td></tr>
+                  <tr><td>FTS5 domain-scoped (n = 15)</td><td class="num"><strong>4.38 ms p50 / 8.65 ms p95</strong></td><td>Filtered across 25 canonical domains</td></tr>
+                  <tr><td>FTS5 paper catalog (n = 15)</td><td class="num"><strong>1.84 ms p50 / 2.29 ms p95</strong></td><td>26,295 paper &amp; AFP entries</td></tr>
+                  <tr><td>RLM declaration slice reduction (6 files)</td><td class="num"><strong>3.87× aggregate</strong></td><td>183,119 raw chars → 47,337 slice chars (2.4×–9.7×)</td></tr>
                 </tbody>
               </table>
             </div>
@@ -284,23 +289,27 @@
             <div class="fig-grid">
               <figure class="fig-box" style="margin:0;">
                 <img src="assets/figs/fig0_mathocalypse_surge.svg" alt="Figure 1: Top-100 and Top-300 open mathematical problem resolutions 1975-2026" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 1.</strong> More top-100 mathematical problems were resolved in seven months of 2026 (32) than in 1992–2025 combined (31), while 42 of 95 top-300 claims still lack formal or peer verification.</figcaption>
+                <figcaption class="fig-cap"><strong>Figure 1.</strong> More top-100 mathematical problems were resolved in seven months of 2026 (32) than in the previous 34 years combined (31), while 42 of 95 top-300 claims still lack formal or peer verification.</figcaption>
               </figure>
               <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig_economics_lean_growth.svg" alt="Figure 2: AI inference cost reduction and Lean 4 corpus scale" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 2.</strong> AI inference cuts discovery cost by three orders of magnitude ($110 solve / $940 Lean proof vs. $30k human paper) while public Lean 4 corpora scale past 400,000 modules.</figcaption>
+                <img src="assets/figs/fig_economics_lean_growth.svg" alt="Figure 2: AI inference cost reduction and 1.57M Lean 4 corpus scale" loading="lazy" />
+                <figcaption class="fig-cap"><strong>Figure 2.</strong> AI inference cuts discovery cost by three orders of magnitude ($110 solve / $940 Lean proof vs. $30k human paper) while indexed Lean 4 code scales past 1.57 million modules across 267 Lean 4 repositories.</figcaption>
               </figure>
               <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig2_corpus_scale.svg" alt="Figure 3: Autoclassification domains and storage compression" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 3.</strong> Autoclassification maps 54.7% of modules into mathematical domains while gzip sharding compresses 17.65 GiB of upstream history to 6.65 MiB.</figcaption>
+                <img src="assets/figs/fig2_corpus_scale.svg" alt="Figure 3: Autoclassification across 25 domains and storage compression" loading="lazy" />
+                <figcaption class="fig-cap"><strong>Figure 3.</strong> Autoclassification maps 59.0% of 1,587,357 modules into 25 domains while byte-capped sharding compresses 51.90 GiB of upstream history to 19.69 MiB (2,032.4× Lean 4 / 2,698.5× overall).</figcaption>
               </figure>
               <figure class="fig-box" style="margin:0;">
                 <img src="assets/figs/fig3_papers_timeline.svg" alt="Figure 4: Annual formalized paper output timeline" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 4.</strong> Annual formalized paper output jumps 3.8× in 2021 and reaches 4,751+ papers (40,124+ Lean 4 modules) for 2026 alone.</figcaption>
+                <figcaption class="fig-cap"><strong>Figure 4.</strong> Annual formalized paper output jumps 3.9× in 2021 (710 → 2,788) and reaches 4,912 papers (42,257 Lean 4 modules) for 2026 alone.</figcaption>
               </figure>
               <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig4_query_latency.svg" alt="Figure 6: SQLite FTS5 latency and RLM declaration slicing reduction" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 6.</strong> Warm SQLite FTS5 answers all 50 agent queries below 8 ms while RLM declaration slicing shrinks module payloads 2.4×–5.5×.</figcaption>
+                <img src="assets/figs/fig1_architecture.png" alt="Figure 5: Three-layer GigaLean architecture (Daily Auto-Sync, Index-First RLM Slicing, SHA-Pinned VBM Persistence)" loading="lazy" />
+                <figcaption class="fig-cap"><strong>Figure 5.</strong> GigaLean separates daily auto-discovery &amp; byte-capped sharding (Layer 1), index-first RLM slicing &amp; Streamable HTTP MCP (Layer 2), and SHA-pinned Verified Block Model (VBM) fast-loop persistence with atomic retraction cascades (Layer 3).</figcaption>
+              </figure>
+              <figure class="fig-box" style="margin:0;">
+                <img src="assets/figs/fig4_query_latency.svg" alt="Figure 6: SQLite FTS5 latency at 1.59M scale and RLM declaration slicing reduction" loading="lazy" />
+                <figcaption class="fig-cap"><strong>Figure 6.</strong> Warm SQLite FTS5 maintains 3.29 ms median latency at 1.59M-file scale while RLM declaration slicing shrinks module payloads 2.4×–9.7× (3.87× aggregate).</figcaption>
               </figure>
             </div>
           </div>
@@ -471,6 +480,9 @@
               <pre class="code-block" id="code-mcp-stdio">{
   "mcpServers": {
     "gigalean": {
+      "url": "https://api.gigalean.org/mcp/v1"
+    },
+    "gigalean-local": {
       "command": "python3",
       "args": ["/path/to/mit-cba-gigalean/scripts/gigalean_mcp.py", "--transport", "stdio"]
     },

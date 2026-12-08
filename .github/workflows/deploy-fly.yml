@@ -1,0 +1,54 @@
+name: Deploy GigaLean API to Fly.io
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'gigalean/**'
+      - 'scripts/gigalean_mcp.py'
+      - 'api/**'
+      - 'index/**'
+      - 'Dockerfile'
+      - 'fly.toml'
+      - 'requirements-api.txt'
+  workflow_run:
+    workflows: ["Sync GigaLean Index"]
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: fly-deploy-gigalean-api
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check FLY_API_TOKEN secret
+        id: check
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+        run: |
+          if [ -z "$FLY_API_TOKEN" ]; then
+            echo "FLY_API_TOKEN not set; skipping Fly.io deploy."
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout GigaLean
+        if: steps.check.outputs.enabled == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up flyctl
+        if: steps.check.outputs.enabled == 'true'
+        uses: superfly/flyctl-actions/setup-flyctl@master
+
+      - name: Deploy gigalean-api to Fly.io
+        if: steps.check.outputs.enabled == 'true'
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+        run: flyctl deploy --remote-only --yes

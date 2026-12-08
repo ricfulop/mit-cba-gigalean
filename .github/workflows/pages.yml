@@ -3,6 +3,9 @@ name: Deploy GigaLean Web Portal (gigalean.org)
 on:
   push:
     branches: [main]
+  workflow_run:
+    workflows: ["Sync GigaLean Index"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -12,6 +15,7 @@ permissions:
 
 jobs:
   deploy:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -19,22 +23,11 @@ jobs:
     steps:
       - name: Checkout GigaLean
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Stage static site bundle for gigalean.org
-        run: |
-          mkdir -p _site
-          cp -r docs/. _site/
-          cp llms.txt AGENTS.md _site/
-          cp -r api index _site/
-          if [ -d skills ]; then
-            mkdir -p _site/skills
-            cp -r skills/. _site/skills/
-          fi
-          if [ -f paper/gigalean_paper.pdf ]; then
-            mkdir -p _site/paper
-            cp paper/gigalean_paper.pdf _site/paper/
-          fi
-          touch _site/.nojekyll
+        run: bash scripts/build_pages_site.sh _site
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

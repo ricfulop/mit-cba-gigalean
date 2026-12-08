@@ -3,6 +3,10 @@ name: Sync GigaLean Index
 on:
   schedule:
     - cron: '0 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'config/registry.json'
   workflow_dispatch:
 
 permissions:

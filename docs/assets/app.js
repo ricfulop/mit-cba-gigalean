@@ -7,8 +7,8 @@
   const FORGEJO_REPO = "https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean";
   const GITHUB_REPO = "https://github.com/ricfulop/mit-cba-gigalean";
   const BIBTEX = `@article{fulop2026gigalean,
-  title   = {The MIT CBA GigaLean Directory: Continuous Auto-Classified Indexing, Real-Time Agent Access, and RLM--CLM Inference over 400,000+ Formal Proofs},
-  author  = {Fulop, Ric},
+  title   = {GigaLean.org: Agent Friendly Real Time Inference and Chaining over +1,500,000 Formal Proofs},
+  author  = {Fulop, Ric and Gershenfeld, Neil},
   journal = {MIT Center for Bits and Atoms Technical Report},
   year    = {2026},
   month   = dec,
@@ -205,9 +205,17 @@
       .map((line) => JSON.parse(line));
   }
 
+  function defaultApiBase() {
+    const host = (window.location.hostname || "").toLowerCase();
+    if (host === "gigalean.org" || host === "www.gigalean.org" || host.endsWith(".pages.dev")) {
+      return "https://api.gigalean.org";
+    }
+    return "";
+  }
+
   function getApiBase() {
     if (state.apiBase) return state.apiBase.replace(/\/+$/, "");
-    return "";
+    return defaultApiBase();
   }
 
   async function probeApi(customBase) {
@@ -1198,7 +1206,7 @@
 
     // API endpoint tester
     const apiInput = document.getElementById("api-base-input");
-    if (apiInput) apiInput.value = state.apiBase || "http://127.0.0.1:8420";
+    if (apiInput) apiInput.value = state.apiBase || defaultApiBase() || "http://127.0.0.1:8420";
     document.getElementById("api-test-btn")?.addEventListener("click", async () => {
       const val = (apiInput.value || "").trim().replace(/\/+$/, "");
       const status = document.getElementById("api-test-status");

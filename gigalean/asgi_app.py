@@ -1,0 +1,521 @@
+"""High-performance production ASGI server for MIT CBA GigaLean (https://api.gigalean.org).
+
+Designed for multi-worker Uvicorn (uvloop + httptools) on Fly.io behind Cloudflare CDN:
+- Per-worker persistent read-only SQLite FTS5 connection with 256 MiB mmap_size + 64 MiB page cache
+- In-memory LRU caches for SHA-pinned declaration slicing, imports, and megatheorem audits
+- Cloudflare-friendly Cache-Control + CORS headers
+- Full Streamable HTTP MCP 2025-11-25 (/mcp/v1), REST (/api/v1/*), HEAD /health, and proof submissions
+"""
+
+from __future__ import annotations
+
+import asyncio
+import json
+import mimetypes
+import os
+import re
+import sqlite3
+from collections import OrderedDict
+from pathlib import Path
+from typing import Any, Awaitable, Callable
+from urllib.parse import parse_qs
+
+from .common import github_blob_url, raw_github_url, read_json
+from .mcp_server import GigaLeanMCPCore, MCP_PROTOCOL_VERSION, MCP_TOOLS, SERVER_INFO
+from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
+
+REPO_ROOT = Path(os.environ.get("GIGALEAN_ROOT", Path(__file__).resolve().parent.parent)).resolve()
+MIRROR_ROOT = os.environ.get("GIGALEAN_MIRROR_ROOT") or None
+MAX_POST_BYTES = int(os.environ.get("GIGALEAN_MAX_POST_BYTES", str(512 * 1024)))
+DECL_CACHE_MAX = int(os.environ.get("GIGALEAN_DECL_CACHE_MAX", "2048"))
+
+_TOKEN_RE = re.compile(r"[A-Za-z0-9_]+")
+
+
+def _sanitize_fts_query(query: str) -> str:
+    tokens = _TOKEN_RE.findall(query)
+    if not tokens:
+        return '""'
+    parts = [f'"{tok}"*' if len(tok) >= 3 else f'"{tok}"' for tok in tokens]
+    return " AND ".join(parts)
+
+
+class _LRUCache:
+    def __init__(self, maxsize: int = 2048) -> None:
+        self.maxsize = maxsize
+        self._data: OrderedDict[Any, Any] = OrderedDict()
+
+    def get(self, key: Any) -> Any | None:
+        if key not in self._data:
+            return None
+        self._data.move_to_end(key)
+        return self._data[key]
+
+    def set(self, key: Any, value: Any) -> None:
+        self._data[key] = value
+        self._data.move_to_end(key)
+        if len(self._data) > self.maxsize:
+            self._data.popitem(last=False)
+
+
+class ProductionGigaLeanRuntime:
+    """Hot-memory FTS5 reader + cached declaration/metadata dispatcher for ASGI workers."""
+
+    def __init__(self, repo_root: Path = REPO_ROOT, mirror_root: str | None = MIRROR_ROOT) -> None:
+        self.repo_root = Path(repo_root).resolve()
+        self.core = GigaLeanMCPCore(self.repo_root, mirror_root=mirror_root)
+        self.db_path = self.core.env._ensure_db()
+        self._ro_conn: sqlite3.Connection | None = None
+        self._decl_cache = _LRUCache(DECL_CACHE_MAX)
+        self._imp_cache = _LRUCache(DECL_CACHE_MAX)
+        self._mega_cache = _LRUCache(DECL_CACHE_MAX)
+
+        # Pre-load hot read-only JSON snapshots in RAM
+        self._summary_bytes = self._encode_json(self.core.env.stats())
+        self._domains_bytes = self._encode_json({"domains": self.core.env.domains()})
+        self._repos_by_name = self.core.env._repo_map()
+        self._mcp_info_bytes = self._encode_json(
+            {
+                "name": SERVER_INFO["name"],
+                "version": SERVER_INFO["version"],
+                "protocolVersion": MCP_PROTOCOL_VERSION,
+                "transport": "streamable-http",
+                "tools": [t["name"] for t in MCP_TOOLS],
+                "docs": "https://gigalean.org/#mcp",
+            }
+        )
+
+    @staticmethod
+    def _encode_json(obj: Any) -> bytes:
+        return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+
+    def _get_ro_conn(self) -> sqlite3.Connection:
+        if self._ro_conn is None:
+            uri = f"file:{self.db_path}?mode=ro"
+            conn = sqlite3.connect(uri, uri=True, check_same_thread=False)
+            conn.execute("PRAGMA query_only = ON;")
+            conn.execute("PRAGMA mmap_size = 268435456;")  # 256 MiB memory-mapped I/O
+            conn.execute("PRAGMA cache_size = -65536;")    # 64 MiB page cache per worker
+            conn.execute("PRAGMA temp_store = MEMORY;")
+            self._ro_conn = conn
+        return self._ro_conn
+
+    def search_fast(
+        self,
+        query: str,
+        *,
+        domain: str | None = None,
+        repo: str | None = None,
+        assistant: str | None = None,
+        tier: str | None = None,
+        limit: int = 25,
+    ) -> list[dict[str, Any]]:
+        fts_expr = _sanitize_fts_query(query)
+        clauses = ["files_fts MATCH ?"]
+        params: list[Any] = [fts_expr]
+        if domain:
+            clauses.append("domain = ?")
+            params.append(domain)
+        if repo:
+            clauses.append("repo = ?")
+            params.append(repo)
+        if assistant:
+            clauses.append("assistant = ?")
+            params.append(assistant)
+        if tier:
+            clauses.append("tier = ?")
+            params.append(tier)
+        params.append(max(1, min(100, int(limit))))
+
+        sql = (
+            "SELECT repo, path, module, ext, domain, subarea, paper_id, tier, assistant, bm25(files_fts) AS rank "
+            f"FROM files_fts WHERE {' AND '.join(clauses)} ORDER BY rank LIMIT ?"
+        )
+        rows = self._get_ro_conn().execute(sql, params).fetchall()
+        rmap = self._repos_by_name
+        results: list[dict[str, Any]] = []
+        for r_name, path, module, ext, dom, sub, pid, t, a, rank in rows:
+            rmeta = rmap.get(r_name, {})
+            sha = rmeta.get("head_sha") or rmeta.get("default_branch", "main")
+            results.append(
+                {
+                    "repo": r_name,
+                    "path": path,
+                    "module": module,
+                    "ext": ext,
+                    "domain": dom,
+                    "subarea": sub,
+                    "paper_id": pid or None,
+                    "tier": t,
+                    "assistant": a,
+                    "head_sha": sha,
+                    "rank": round(float(rank), 4),
+                    "blob_url": github_blob_url(r_name, sha, path),
+                    "raw_url": raw_github_url(r_name, sha, path),
+                }
+            )
+        return results
+
+    def papers_fast(self, query: str = "", *, domain: str | None = None, limit: int = 25) -> list[dict[str, Any]]:
+        conn = self._get_ro_conn()
+        clauses: list[str] = []
+        params: list[Any] = []
+        if query.strip():
+            clauses.append("papers_fts MATCH ?")
+            params.append(_sanitize_fts_query(query))
+        if domain:
+            clauses.append("primary_domain = ?")
+            params.append(domain)
+        where = f"WHERE {' AND '.join(clauses)}" if clauses else ""
+        order = "ORDER BY bm25(papers_fts)" if query.strip() else "ORDER BY CAST(file_count AS INTEGER) DESC"
+        params.append(max(1, min(100, int(limit))))
+        sql = (
+            "SELECT paper_id, repo, primary_domain, subarea, file_count, url "
+            f"FROM papers_fts {where} {order} LIMIT ?"
+        )
+        rows = conn.execute(sql, params).fetchall()
+        return [
+            {
+                "paper_id": pid,
+                "repo": repo,
+                "primary_domain": dom,
+                "subarea": sub,
+                "file_count": int(fc),
+                "url": url,
+            }
+            for pid, repo, dom, sub, fc, url in rows
+        ]
+
+    def read_decls_cached(self, repo: str, path: str) -> dict[str, Any]:
+        sha = (self._repos_by_name.get(repo) or {}).get("head_sha") or "main"
+        key = (repo, path, sha)
+        hit = self._decl_cache.get(key)
+        if hit is not None:
+            return hit
+        res = self.core.env.read_decls(repo, path)
+        self._decl_cache.set(key, res)
+        return res
+
+    def imports_cached(self, repo: str, path: str) -> dict[str, Any]:
+        sha = (self._repos_by_name.get(repo) or {}).get("head_sha") or "main"
+        key = (repo, path, sha)
+        hit = self._imp_cache.get(key)
+        if hit is not None:
+            return hit
+        res = self.core.env.imports(repo, path)
+        self._imp_cache.set(key, res)
+        return res
+
+    def megatheorems_cached(self, repo: str, path: str) -> dict[str, Any]:
+        sha = (self._repos_by_name.get(repo) or {}).get("head_sha") or "main"
+        key = (repo, path, sha)
+        hit = self._mega_cache.get(key)
+        if hit is not None:
+            return hit
+        res = self.core.env.megatheorems(repo, path)
+        self._mega_cache.set(key, res)
+        return res
+
+
+_CORS_HEADERS: list[tuple[bytes, bytes]] = [
+    (b"access-control-allow-origin", b"*"),
+    (b"access-control-allow-methods", b"GET, HEAD, POST, OPTIONS"),
+    (b"access-control-allow-headers", b"Content-Type, Authorization, Mcp-Session-Id"),
+    (b"x-content-type-options", b"nosniff"),
+]
+
+
+async def _send_bytes(
+    send: Callable[[dict[str, Any]], Awaitable[None]],
+    status: int,
+    body: bytes,
+    content_type: bytes = b"application/json; charset=utf-8",
+    cache_control: bytes = b"no-store",
+    head_only: bool = False,
+) -> None:
+    headers = [
+        (b"content-type", content_type),
+        (b"content-length", str(len(body)).encode("ascii")),
+        (b"cache-control", cache_control),
+        *_CORS_HEADERS,
+    ]
+    await send({"type": "http.response.start", "status": status, "headers": headers})
+    await send({"type": "http.response.body", "body": b"" if head_only else body, "more_body": False})
+
+
+async def _read_body(receive: Callable[[], Awaitable[dict[str, Any]]], max_bytes: int = MAX_POST_BYTES) -> bytes:
+    chunks: list[bytes] = []
+    total = 0
+    while True:
+        msg = await receive()
+        if msg["type"] != "http.request":
+            continue
+        chunk = msg.get("body", b"")
+        total += len(chunk)
+        if total > max_bytes:
+            raise ValueError("Payload too large")
+        if chunk:
+            chunks.append(chunk)
+        if not msg.get("more_body", False):
+            break
+    return b"".join(chunks)
+
+
+def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None = MIRROR_ROOT):
+    """Create a production ASGI 3.0 application for GigaLean."""
+    runtime = ProductionGigaLeanRuntime(Path(repo_root), mirror_root=mirror_root)
+
+    async def asgi_app(
+        scope: dict[str, Any],
+        receive: Callable[[], Awaitable[dict[str, Any]]],
+        send: Callable[[dict[str, Any]], Awaitable[None]],
+    ) -> None:
+        if scope["type"] == "lifespan":
+            while True:
+                msg = await receive()
+                if msg["type"] == "lifespan.startup":
+                    # Warm the read-only FTS5 connection on worker boot
+                    runtime._get_ro_conn()
+                    await send({"type": "lifespan.startup.complete"})
+                elif msg["type"] == "lifespan.shutdown":
+                    if runtime._ro_conn is not None:
+                        runtime._ro_conn.close()
+                        runtime._ro_conn = None
+                    await send({"type": "lifespan.shutdown.complete"})
+                    return
+            return
+
+        if scope["type"] != "http":
+            return
+
+        method: str = scope["method"].upper()
+        path: str = scope.get("path", "/")
+        qs = parse_qs(scope.get("query_string", b"").decode("utf-8", errors="replace"))
+        head_only = method == "HEAD"
+
+        def q1(key: str, default: str | None = None) -> str | None:
+            vals = qs.get(key)
+            return vals[0] if vals else default
+
+        if method == "OPTIONS":
+            await _send_bytes(send, 204, b"", b"text/plain", b"public, max-age=86400", head_only=True)
+            return
+
+        if method == "POST":
+            norm_path = path.rstrip("/")
+            try:
+                raw_body = await _read_body(receive)
+                payload = json.loads(raw_body.decode("utf-8")) if raw_body else {}
+            except ValueError as exc:
+                await _send_bytes(send, 413, runtime._encode_json({"error": str(exc)}))
+                return
+            except Exception as exc:
+                await _send_bytes(send, 400, runtime._encode_json({"error": f"Invalid JSON: {exc}"}))
+                return
+
+            if norm_path in {"/mcp", "/mcp/v1"}:
+                if isinstance(payload, list):
+                    responses = [
+                        r
+                        for r in (await asyncio.to_thread(runtime.core.handle_jsonrpc, item) for item in payload)
+                        if r is not None
+                    ]
+                    await _send_bytes(send, 200, runtime._encode_json(responses))
+                    return
+                resp = await asyncio.to_thread(runtime.core.handle_jsonrpc, payload)
+                if resp is None:
+                    await _send_bytes(send, 202, b"", b"application/json", b"no-store", head_only=True)
+                    return
+                await _send_bytes(send, 200, runtime._encode_json(resp))
+                return
+
+            if norm_path == "/api/v1/submissions":
+                ok, errors, record = await asyncio.to_thread(save_submission, runtime.repo_root, payload)
+                if not ok:
+                    await _send_bytes(send, 422, runtime._encode_json({"ok": False, "errors": errors, "submission": record}))
+                    return
+                await _send_bytes(
+                    send,
+                    201,
+                    runtime._encode_json(
+                        {"ok": True, "submission": record, "formalization_yaml": render_formalization_yaml(record)}
+                    ),
+                )
+                return
+
+            if norm_path == "/api/v1/audit-lean":
+                code = str(payload.get("lean_code") or "")
+                await _send_bytes(send, 200, runtime._encode_json({"ok": True, "audit": audit_lean_code(code)}))
+                return
+
+            await _send_bytes(send, 404, runtime._encode_json({"error": f"Unknown POST route: {path}"}))
+            return
+
+        if method not in {"GET", "HEAD"}:
+            await _send_bytes(send, 405, runtime._encode_json({"error": f"Method not allowed: {method}"}))
+            return
+
+        # GET / HEAD routes
+        if path in {"/api/v1/health", "/health"}:
+            body = runtime._encode_json(
+                {"status": "ok", "server": SERVER_INFO, "engine": "asgi-uvicorn", "mcp_endpoint": "/mcp/v1"}
+            )
+            await _send_bytes(send, 200, body, cache_control=b"no-store", head_only=head_only)
+            return
+
+        if path == "/api/v1/stats":
+            await _send_bytes(
+                send,
+                200,
+                runtime._summary_bytes,
+                cache_control=b"public, max-age=60, s-maxage=300, stale-while-revalidate=600",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/domains":
+            await _send_bytes(
+                send,
+                200,
+                runtime._domains_bytes,
+                cache_control=b"public, max-age=60, s-maxage=300, stale-while-revalidate=600",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/repos":
+            data = runtime.core.env.repos(tier=q1("tier"), domain=q1("domain"), assistant=q1("assistant"))
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json({"repositories": data}),
+                cache_control=b"public, max-age=60, s-maxage=300, stale-while-revalidate=600",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/search":
+            query = q1("q", "") or ""
+            if not query.strip():
+                await _send_bytes(send, 400, runtime._encode_json({"error": "Missing query parameter 'q'"}), head_only=head_only)
+                return
+            limit = int(q1("limit", "25") or "25")
+            hits = await asyncio.to_thread(
+                runtime.search_fast,
+                query,
+                domain=q1("domain"),
+                repo=q1("repo"),
+                assistant=q1("assistant"),
+                tier=q1("tier"),
+                limit=limit,
+            )
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json({"query": query, "count": len(hits), "results": hits}),
+                cache_control=b"public, max-age=30, s-maxage=120, stale-while-revalidate=300",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/papers":
+            limit = int(q1("limit", "25") or "25")
+            hits = await asyncio.to_thread(runtime.papers_fast, q1("q", "") or "", domain=q1("domain"), limit=limit)
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json({"count": len(hits), "papers": hits}),
+                cache_control=b"public, max-age=30, s-maxage=120, stale-while-revalidate=300",
+                head_only=head_only,
+            )
+            return
+
+        if path in {"/api/v1/decls", "/api/v1/imports", "/api/v1/megatheorems"}:
+            repo, fpath = q1("repo"), q1("path")
+            if not repo or not fpath:
+                await _send_bytes(
+                    send,
+                    400,
+                    runtime._encode_json({"error": "Missing required query parameters 'repo' and 'path'"}),
+                    head_only=head_only,
+                )
+                return
+            fn = (
+                runtime.read_decls_cached
+                if path == "/api/v1/decls"
+                else runtime.imports_cached
+                if path == "/api/v1/imports"
+                else runtime.megatheorems_cached
+            )
+            try:
+                out = await asyncio.to_thread(fn, repo, fpath)
+                await _send_bytes(
+                    send,
+                    200,
+                    runtime._encode_json(out),
+                    cache_control=b"public, max-age=300, s-maxage=3600, stale-while-revalidate=86400",
+                    head_only=head_only,
+                )
+            except Exception as exc:
+                await _send_bytes(send, 502, runtime._encode_json({"error": str(exc)}), head_only=head_only)
+            return
+
+        if path == "/api/v1/submissions":
+            subs = await asyncio.to_thread(list_submissions, runtime.repo_root)
+            await _send_bytes(send, 200, runtime._encode_json({"submissions": subs}), cache_control=b"no-store", head_only=head_only)
+            return
+
+        if path == "/api/v1/clm/audit":
+            changes_path = runtime.repo_root / "api" / "changes.json"
+            affected = runtime.core.clm.audit_upstream_changes(changes_path)
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json({"affected": affected, "stats": runtime.core.clm.stats()}),
+                cache_control=b"no-store",
+                head_only=head_only,
+            )
+            return
+
+        if path in {"/mcp", "/mcp/v1"}:
+            await _send_bytes(
+                send,
+                200,
+                runtime._mcp_info_bytes,
+                cache_control=b"public, max-age=300, s-maxage=600",
+                head_only=head_only,
+            )
+            return
+
+        # Static fallback (docs/ then repo root for api/, index/, paper/, llms.txt, skills/)
+        rel = path.lstrip("/") or "index.html"
+        if ".." in Path(rel).parts:
+            await _send_bytes(send, 403, runtime._encode_json({"error": "Forbidden path"}), head_only=head_only)
+            return
+        target = next((c for c in (runtime.repo_root / "docs" / rel, runtime.repo_root / rel) if c.is_file()), None)
+        if target is None:
+            await _send_bytes(send, 404, runtime._encode_json({"error": f"Not found: {path}"}), head_only=head_only)
+            return
+
+        data = target.read_bytes()
+        ctype, _ = mimetypes.guess_type(str(target))
+        if target.name.endswith(".jsonl.gz"):
+            ctype = "application/gzip"
+            cc = b"public, max-age=300, s-maxage=3600"
+        elif target.suffix == ".md" or target.name == "llms.txt":
+            ctype = "text/plain; charset=utf-8"
+            cc = b"public, max-age=60, s-maxage=300"
+        elif target.suffix == ".svg":
+            ctype = "image/svg+xml"
+            cc = b"public, max-age=3600, s-maxage=86400"
+        elif target.suffix == ".json":
+            cc = b"public, max-age=60, s-maxage=300"
+        else:
+            cc = b"public, max-age=300, s-maxage=3600"
+        await _send_bytes(send, 200, data, (ctype or "application/octet-stream").encode("ascii"), cc, head_only=head_only)
+
+    return asgi_app
+
+
+# Default ASGI app exported for: uvicorn gigalean.asgi_app:app --workers 4
+app = create_asgi_app()
