@@ -1019,20 +1019,27 @@ class GigaLeanLoogleEngine:
         fts_expr = _build_fts_narrowing_expr(parsed)
 
         match_parts: list[str] = []
+        filter_match_parts: list[str] = []
         clauses: list[str] = []
         params: list[Any] = []
         if fts_expr:
             match_parts.append(f"({fts_expr})")
         if repo:
-            match_parts.append(_repo_match(repo))
+            rm = _repo_match(repo)
+            match_parts.append(rm)
+            filter_match_parts.append(rm)
             clauses.append("repo = ?")
             params.append(repo)
         if domain:
-            match_parts.append(f'domain : "{domain.replace(chr(34), "")}"')
+            dm = f'domain : "{domain.replace(chr(34), "")}"'
+            match_parts.append(dm)
+            filter_match_parts.append(dm)
             clauses.append("domain = ?")
             params.append(domain)
         if kind:
-            match_parts.append(f'kind : "{kind.replace(chr(34), "")}"')
+            km = f'kind : "{kind.replace(chr(34), "")}"'
+            match_parts.append(km)
+            filter_match_parts.append(km)
             clauses.append("kind = ?")
             params.append(kind)
         if match_parts:
@@ -1040,23 +1047,58 @@ class GigaLeanLoogleEngine:
             params.insert(0, " AND ".join(match_parts))
 
         where = f"WHERE {' AND '.join(clauses)}" if clauses else ""
-        order = "ORDER BY bm25(decls_fts, 6.0, 1.0, 2.5, 4.0, 1.0, 0.5, 0.5, 0.5, 0.5, 0.5)" if match_parts else ""
-        # Narrow generous candidate pool for exact pattern post-filtering
-        fetch_cap = max(400, min(limit * 20, 2500))
+        # Never run `ORDER BY bm25(...)` across multi-million-row FTS5 posting lists:
+        # streaming bounded candidates without BM25 sort runs in milliseconds even on 74M+ rows,
+        # and `_match_parsed_query` ranks the candidate pool accurately in Python.
+        fetch_cap = max(250, min(limit * 15, 1000))
         sql = f"""
             SELECT name, kind, type_sig, conclusion, doc, repo, path, domain, line, sorry_free, attrs
             FROM decls_fts
             {where}
-            {order}
             LIMIT ?
         """
         params.append(fetch_cap)
 
+        # Phase-1 name-focused lookup ensures exact/short declaration-name matches always
+        # enter the candidate pool immediately even when the token appears millions of times in signatures.
+        name_tokens: list[str] = []
+        for sub in parsed["name_substrings"]:
+            for tok in re.findall(r"[A-Za-z0-9_]{3,}", sub):
+                name_tokens.append(f'name : "{tok}"')
+        for const in parsed["constants"]:
+            parts = [p for p in re.findall(r"[A-Za-z0-9_]{3,}", const)]
+            if parts:
+                name_tokens.append(f'name : "{parts[-1]}"')
+
+        rows: list[tuple[Any, ...]] = []
+        seen_row_keys: set[tuple[str, str, str, int]] = set()
         with sqlite3.connect(f"file:{db}?mode=ro", uri=True) as conn:
             conn.execute("PRAGMA mmap_size=536870912")
             conn.execute("PRAGMA cache_size=-65536")
+            if name_tokens:
+                name_match_parts = [f"({' AND '.join(name_tokens[:4])})", *filter_match_parts]
+                name_clauses = ["decls_fts MATCH ?", *clauses[1 if match_parts else 0 :]]
+                name_params = [" AND ".join(name_match_parts), *params[1 if match_parts else 0 : -1], min(150, fetch_cap)]
+                name_sql = f"""
+                    SELECT name, kind, type_sig, conclusion, doc, repo, path, domain, line, sorry_free, attrs
+                    FROM decls_fts
+                    WHERE {' AND '.join(name_clauses)}
+                    LIMIT ?
+                """
+                try:
+                    for r in conn.execute(name_sql, name_params).fetchall():
+                        rk = (r[5], r[6], r[0], int(r[8] or 1))
+                        if rk not in seen_row_keys:
+                            seen_row_keys.add(rk)
+                            rows.append(r)
+                except sqlite3.OperationalError:
+                    pass
             try:
-                rows = conn.execute(sql, params).fetchall()
+                for r in conn.execute(sql, params).fetchall():
+                    rk = (r[5], r[6], r[0], int(r[8] or 1))
+                    if rk not in seen_row_keys:
+                        seen_row_keys.add(rk)
+                        rows.append(r)
             except sqlite3.OperationalError:
                 return []
             has_repo_state = conn.execute(
