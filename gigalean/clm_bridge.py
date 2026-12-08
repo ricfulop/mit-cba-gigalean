@@ -81,7 +81,7 @@ class CLMVerifiedStore:
                         block_id,
                         dep["repo"],
                         dep["path"],
-                        dep.get("head_sha", "HEAD"),
+                        dep.get("pinned_sha") or dep.get("head_sha") or "HEAD",
                         1 if dep.get("is_megatheorem") else 0,
                     ),
                 )
@@ -139,9 +139,28 @@ class CLMVerifiedStore:
             for r in rows
         ]
 
-    def audit_upstream_changes(self, changes: dict[str, Any]) -> dict[str, Any]:
-        """Find active CLM blocks whose upstream GigaLean repository SHA changed in `changes.json`."""
-        changed_repos = {u["repo"]: u for u in changes.get("updated_repos", [])}
+    def stats(self) -> dict[str, int]:
+        """Return summary counts for active/retracted blocks and pinned dependencies."""
+        with self._connect() as conn:
+            total = int(conn.execute("SELECT COUNT(*) FROM blocks").fetchone()[0])
+            active = int(conn.execute("SELECT COUNT(*) FROM blocks WHERE status = 'ACTIVE'").fetchone()[0])
+            retracted = int(conn.execute("SELECT COUNT(*) FROM blocks WHERE status = 'RETRACTED'").fetchone()[0])
+            deps = int(conn.execute("SELECT COUNT(*) FROM block_deps").fetchone()[0])
+        return {
+            "total_blocks": total,
+            "active_blocks": active,
+            "retracted_blocks": retracted,
+            "total_deps": deps,
+        }
+
+    def audit_upstream_changes(self, changes: dict[str, Any] | Path | str) -> dict[str, Any]:
+        """Find active VBM blocks whose upstream GigaLean repository SHA changed in `changes.json`."""
+        if isinstance(changes, (Path, str)):
+            p = Path(changes)
+            changes_doc = json.loads(p.read_text(encoding="utf-8")) if p.is_file() else {}
+        else:
+            changes_doc = changes or {}
+        changed_repos = {u["repo"]: u for u in changes_doc.get("updated_repos", [])}
         if not changed_repos:
             return {"changed_repos": [], "impacted_blocks": []}
         with self._connect() as conn:

@@ -111,3 +111,50 @@ def test_cloudflare_pages_build_script(tmp_path: Path) -> None:
     assert (out_dir / "skills" / "gigalean" / "SKILL.md").is_file()
     headers_txt = (out_dir / "_headers").read_text(encoding="utf-8")
     assert "Access-Control-Allow-Origin: *" in headers_txt
+
+
+def test_openapi_typed_schemas_and_llms_txt_routes() -> None:
+    spec = json.loads((REPO_ROOT / "api" / "openapi.json").read_text(encoding="utf-8"))
+    schemas = spec.get("components", {}).get("schemas", {})
+    assert len(schemas) >= 20
+
+    def _check_refs(node: object) -> None:
+        if isinstance(node, dict):
+            if "$ref" in node:
+                ref = str(node["$ref"])
+                assert ref.startswith("#/components/schemas/"), f"Unexpected $ref: {ref}"
+                name = ref.split("/")[-1]
+                assert name in schemas, f"Missing schema component: {name}"
+            for v in node.values():
+                _check_refs(v)
+        elif isinstance(node, list):
+            for item in node:
+                _check_refs(item)
+
+    _check_refs(spec)
+
+    for path, methods in spec["paths"].items():
+        for method, op in methods.items():
+            for code, resp in op["responses"].items():
+                if code == "202":
+                    continue
+                content = resp.get("content", {}).get("application/json", {})
+                assert "schema" in content, f"{method.upper()} {path} {code} is missing a typed JSON response schema"
+
+    llms = (REPO_ROOT / "llms.txt").read_text(encoding="utf-8")
+    for required in (
+        "https://api.gigalean.org/api/openapi.json",
+        "https://api.gigalean.org/api/v1/search",
+        "https://api.gigalean.org/mcp/v1",
+        "https://api.gigalean.org/api/v1/submissions",
+        "https://api.gigalean.org/api/v1/vbm/audit",
+    ):
+        assert required in llms, f"llms.txt missing route: {required}"
+
+    app = create_asgi_app(REPO_ROOT)
+    st, _, body = asyncio.run(_call_asgi(app, "GET", "/api/v1/vbm/audit"))
+    assert st == 200
+    vbm_doc = json.loads(body.decode("utf-8"))
+    assert "affected" in vbm_doc and "stats" in vbm_doc
+    assert "active_blocks" in vbm_doc["stats"]
+

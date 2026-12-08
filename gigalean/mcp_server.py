@@ -249,19 +249,21 @@ class GigaLeanMCPCore:
                 verified_only=bool(args.get("verified_only", False)),
             )
         if name in ("gigalean_vbm_register", "gigalean_clm_register"):
+            title = str(args["statement_title"])
+            lean_stmt = str(args["lean_statement"])
+            block_id = str(args.get("block_id") or f"vbm:{abs(hash((title, lean_stmt))) % 10**10:010d}")
             return self.clm.register_block(
-                statement_title=str(args["statement_title"]),
-                lean_statement=str(args["lean_statement"]),
-                domain=str(args["domain"]),
-                dependencies=list(args["dependencies"]),
-                proof_notes=str(args.get("proof_notes", "")),
-                megatheorem_free=bool(args.get("megatheorem_free", True)),
+                block_id=block_id,
+                statement=title,
+                lean_code=lean_stmt,
+                deps=list(args["dependencies"]),
             )
         if name in ("gigalean_vbm_audit", "gigalean_clm_audit"):
             changes_path = self.repo_root / "api" / "changes.json"
             affected = self.clm.audit_upstream_changes(changes_path)
-            if args.get("retract") and affected:
-                retracted = self.clm.retract_affected(affected)
+            if args.get("retract") and affected.get("impacted_blocks"):
+                seeds = [(b["dep_repo"], b["dep_path"]) for b in affected["impacted_blocks"]]
+                retracted = self.clm.retract_affected(seeds, reason="Upstream SHA changed in api/changes.json")
                 return {"affected": affected, "retracted": retracted, "stats": self.clm.stats()}
             return {"affected": affected, "retracted": [], "stats": self.clm.stats()}
         if name == "gigalean_submit_proof":

@@ -4,6 +4,7 @@
     "title": "MIT CBA GigaLean Directory API",
     "version": "1.0.0",
     "summary": "Continually auto-updated, auto-classified Lean 4 & formal proof index, RLM declaration slicer, VBM provenance store, and proof submission API.",
+    "description": "Production REST, static CDN, proof submission, and Streamable HTTP MCP (2025-11-25) API for the MIT Center for Bits and Atoms GigaLean Directory.",
     "contact": {
       "name": "MIT Center for Bits and Atoms — GigaLean",
       "url": "https://gigalean.org",
@@ -21,129 +22,1028 @@
     },
     {
       "url": "https://gigalean.org",
-      "description": "Static JSON & gzip shard CDN (Cloudflare Pages)"
+      "description": "Static JSON & gzip shard CDN (Cloudflare Workers Static Assets)"
     },
     {
       "url": "http://127.0.0.1:8420",
       "description": "Local GigaLean MCP + REST API server"
     }
   ],
+  "tags": [
+    { "name": "System", "description": "Health, summary statistics, and static index snapshots" },
+    { "name": "Discovery", "description": "Sub-10ms FTS5 search, domains, repositories, and formalized papers" },
+    { "name": "RLM", "description": "Layer 2 Recursive Language Model declaration slicing, import resolution, and megatheorem auditing" },
+    { "name": "VBM", "description": "Layer 3 Verified Block Model SHA-pinned provenance auditing" },
+    { "name": "Submissions", "description": "Lean 4 proof snippet and repository intake with static sorry/axiom verification" },
+    { "name": "MCP", "description": "Streamable HTTP Model Context Protocol (MCP 2025-11-25) endpoint" }
+  ],
   "paths": {
     "/api/summary.json": {
       "get": {
+        "tags": ["System"],
+        "operationId": "getSummarySnapshot",
         "summary": "Static live corpus summary snapshot",
-        "responses": { "200": { "description": "Headline counts, domain totals, and latest sync deltas." } }
+        "responses": {
+          "200": {
+            "description": "Headline counts, domain totals, compression metrics, and latest sync deltas.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/SummaryResponse" }
+              }
+            }
+          }
+        }
       }
     },
     "/api/repos.json": {
       "get": {
+        "tags": ["System"],
+        "operationId": "getReposSnapshot",
         "summary": "All tracked repositories with exact pinned commit SHAs",
-        "responses": { "200": { "description": "Repository catalog JSON." } }
+        "responses": {
+          "200": {
+            "description": "Repository catalog JSON.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ReposResponse" }
+              }
+            }
+          }
+        }
       }
     },
     "/api/taxonomy.json": {
       "get": {
-        "summary": "22-domain auto-classified taxonomy",
-        "responses": { "200": { "description": "Canonical domain breakdown and sample modules." } }
+        "tags": ["System"],
+        "operationId": "getTaxonomySnapshot",
+        "summary": "25-domain auto-classified taxonomy",
+        "responses": {
+          "200": {
+            "description": "Canonical 25-domain breakdown, top repositories, subareas, and sample modules.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/TaxonomyResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/changes.json": {
+      "get": {
+        "tags": ["System"],
+        "operationId": "getChangesSnapshot",
+        "summary": "Latest 6-hourly sync commit deltas and added repositories",
+        "responses": {
+          "200": {
+            "description": "Upstream SHA changes used by Layer 3 VBM retraction audits.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ChangesResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/health": {
+      "get": {
+        "tags": ["System"],
+        "operationId": "getHealth",
+        "summary": "Service health check and MCP server metadata",
+        "responses": {
+          "200": {
+            "description": "Health status payload.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/HealthResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/stats": {
+      "get": {
+        "tags": ["System"],
+        "operationId": "getStats",
+        "summary": "Live corpus summary statistics",
+        "responses": {
+          "200": {
+            "description": "Current Lean 4 and grand formal proof counts.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/SummaryResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/domains": {
+      "get": {
+        "tags": ["Discovery"],
+        "operationId": "listDomains",
+        "summary": "List all 25 canonical auto-classified formal proof domains",
+        "responses": {
+          "200": {
+            "description": "Domain list ordered by indexed formal files.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/DomainsResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/repos": {
+      "get": {
+        "tags": ["Discovery"],
+        "operationId": "listRepos",
+        "summary": "List and filter tracked proof repositories with pinned commit SHAs",
+        "parameters": [
+          { "name": "tier", "in": "query", "schema": { "type": "string" }, "description": "Filter by registry tier slug (e.g. core-foundation, mit-cba, formalized-papers)." },
+          { "name": "domain", "in": "query", "schema": { "type": "string" }, "description": "Filter by canonical domain slug (e.g. number-theory, algebraic-geometry)." },
+          { "name": "assistant", "in": "query", "schema": { "type": "string", "enum": ["lean4", "isabelle", "rocq", "metamath", "multi"] }, "description": "Filter by proof assistant." }
+        ],
+        "responses": {
+          "200": {
+            "description": "Filtered list of repositories.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ReposResponse" }
+              }
+            }
+          }
+        }
       }
     },
     "/api/v1/search": {
       "get": {
-        "summary": "Sub-10ms SQLite FTS5 search over 412,646+ formal proof modules",
+        "tags": ["Discovery"],
+        "operationId": "searchModules",
+        "summary": "Sub-10ms SQLite FTS5 search over 1.89M+ formal proof modules",
         "parameters": [
-          { "name": "q", "in": "query", "required": true, "schema": { "type": "string" } },
-          { "name": "domain", "in": "query", "schema": { "type": "string" } },
-          { "name": "repo", "in": "query", "schema": { "type": "string" } },
-          { "name": "assistant", "in": "query", "schema": { "type": "string" } },
-          { "name": "tier", "in": "query", "schema": { "type": "string" } },
-          { "name": "limit", "in": "query", "schema": { "type": "integer", "default": 25 } }
+          { "name": "q", "in": "query", "required": true, "schema": { "type": "string", "minLength": 1 }, "description": "Full-text search query (FTS5 syntax or keywords)." },
+          { "name": "domain", "in": "query", "schema": { "type": "string" }, "description": "Filter by canonical domain slug." },
+          { "name": "repo", "in": "query", "schema": { "type": "string" }, "description": "Filter by exact owner/repo." },
+          { "name": "assistant", "in": "query", "schema": { "type": "string" }, "description": "Filter by proof assistant (e.g. lean4)." },
+          { "name": "tier", "in": "query", "schema": { "type": "string" }, "description": "Filter by registry tier." },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "minimum": 1, "maximum": 200, "default": 25 } }
         ],
-        "responses": { "200": { "description": "Ranked formal module hits with pinned commit SHAs." } }
+        "responses": {
+          "200": {
+            "description": "Ranked formal module hits with pinned commit SHAs.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/SearchResponse" }
+              }
+            }
+          },
+          "400": {
+            "description": "Missing or empty query parameter 'q'.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" }
+              }
+            }
+          }
+        }
       }
     },
     "/api/v1/papers": {
       "get": {
-        "summary": "Search 25,259+ formalized papers and 1,043 Isabelle AFP entries",
+        "tags": ["Discovery"],
+        "operationId": "searchPapers",
+        "summary": "Search 25,250+ formalized papers and 1,043 Isabelle AFP entries",
         "parameters": [
-          { "name": "q", "in": "query", "schema": { "type": "string" } },
-          { "name": "domain", "in": "query", "schema": { "type": "string" } },
-          { "name": "limit", "in": "query", "schema": { "type": "integer", "default": 25 } }
+          { "name": "q", "in": "query", "schema": { "type": "string" }, "description": "Optional paper ID, arXiv ID, or keyword query." },
+          { "name": "domain", "in": "query", "schema": { "type": "string" }, "description": "Filter by primary domain slug." },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "minimum": 1, "maximum": 200, "default": 25 } }
         ],
-        "responses": { "200": { "description": "Matching formalized paper catalog entries." } }
+        "responses": {
+          "200": {
+            "description": "Matching formalized paper catalog entries.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/PapersResponse" }
+              }
+            }
+          }
+        }
       }
     },
     "/api/v1/decls": {
       "get": {
-        "summary": "Layer 2 RLM declaration slicer (strip proof bodies)",
+        "tags": ["RLM"],
+        "operationId": "readDeclarations",
+        "summary": "Layer 2 RLM declaration slicer (strip proof bodies and audit sorry/axioms)",
         "parameters": [
-          { "name": "repo", "in": "query", "required": true, "schema": { "type": "string" } },
-          { "name": "path", "in": "query", "required": true, "schema": { "type": "string" } }
+          { "name": "repo", "in": "query", "required": true, "schema": { "type": "string" }, "description": "Repository full name (owner/repo)." },
+          { "name": "path", "in": "query", "required": true, "schema": { "type": "string" }, "description": "Repository-relative file path to the Lean 4 module." }
         ],
-        "responses": { "200": { "description": "Declaration signatures, reduction ratio, and pinned SHA." } }
+        "responses": {
+          "200": {
+            "description": "Declaration signatures, token compression ratio, sorry/axiom audit counts, and pinned SHA.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/DeclsResponse" }
+              }
+            }
+          },
+          "400": {
+            "description": "Missing required query parameters 'repo' and 'path'.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" }
+              }
+            }
+          },
+          "502": {
+            "description": "Upstream source fetch failed.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" }
+              }
+            }
+          }
+        }
       }
     },
     "/api/v1/imports": {
       "get": {
+        "tags": ["RLM"],
+        "operationId": "resolveImports",
         "summary": "Resolve Lean 4 imports back to upstream GigaLean repositories",
         "parameters": [
           { "name": "repo", "in": "query", "required": true, "schema": { "type": "string" } },
           { "name": "path", "in": "query", "required": true, "schema": { "type": "string" } }
         ],
-        "responses": { "200": { "description": "Import list and resolved upstream repositories." } }
+        "responses": {
+          "200": {
+            "description": "Import list and resolved upstream repositories.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ImportsResponse" }
+              }
+            }
+          },
+          "400": {
+            "description": "Missing required query parameters 'repo' and 'path'.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" }
+              }
+            }
+          },
+          "502": {
+            "description": "Upstream source fetch failed.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" }
+              }
+            }
+          }
+        }
       }
     },
     "/api/v1/megatheorems": {
       "get": {
-        "summary": "Audit @[megatheorem] axioms and unproved declarations",
+        "tags": ["RLM"],
+        "operationId": "auditMegatheorems",
+        "summary": "Audit @[megatheorem] axioms and unproved declarations in a module",
         "parameters": [
           { "name": "repo", "in": "query", "required": true, "schema": { "type": "string" } },
           { "name": "path", "in": "query", "required": true, "schema": { "type": "string" } }
         ],
-        "responses": { "200": { "description": "Megatheorem and axiom audit report." } }
+        "responses": {
+          "200": {
+            "description": "Flagged @[megatheorem] and axiom declarations.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/MegatheoremsResponse" }
+              }
+            }
+          },
+          "400": {
+            "description": "Missing required query parameters 'repo' and 'path'.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" }
+              }
+            }
+          },
+          "502": {
+            "description": "Upstream source fetch failed.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/vbm/audit": {
+      "get": {
+        "tags": ["VBM"],
+        "operationId": "auditVbmBlocks",
+        "summary": "Audit Layer 3 Verified Block Model (VBM) blocks against latest upstream SHA changes",
+        "responses": {
+          "200": {
+            "description": "Impacted active VBM blocks and current store statistics.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/VbmAuditResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/audit-lean": {
+      "post": {
+        "tags": ["Submissions"],
+        "operationId": "auditLeanCode",
+        "summary": "Dry-run static Lean 4 audit for declarations, imports, sorry, axioms, and @[megatheorem]",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/AuditLeanRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Static Lean 4 audit report.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/AuditLeanResponse" }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid JSON body.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" }
+              }
+            }
+          },
+          "413": {
+            "description": "Request body exceeds 512 KiB limit.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" }
+              }
+            }
+          }
+        }
       }
     },
     "/api/v1/submissions": {
       "get": {
+        "tags": ["Submissions"],
+        "operationId": "listSubmissions",
         "summary": "List pending and validated proof submissions",
-        "responses": { "200": { "description": "Submission list." } }
+        "responses": {
+          "200": {
+            "description": "List of queued proof and repository submissions.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/SubmissionListResponse" }
+              }
+            }
+          }
+        }
       },
       "post": {
+        "tags": ["Submissions"],
+        "operationId": "createSubmission",
         "summary": "Submit a new Lean 4 proof snippet or formal repository",
         "requestBody": {
           "required": true,
           "content": {
             "application/json": {
+              "schema": { "$ref": "#/components/schemas/SubmissionRequest" }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Validated and queued submission with generated formalization.yaml.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/SubmissionCreatedResponse" }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid JSON body.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" }
+              }
+            }
+          },
+          "413": {
+            "description": "Request body exceeds 512 KiB limit.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation errors.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/SubmissionValidationErrorResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mcp/v1": {
+      "get": {
+        "tags": ["MCP"],
+        "operationId": "getMcpInfo",
+        "summary": "Inspect Streamable HTTP MCP server capabilities and tool catalog",
+        "responses": {
+          "200": {
+            "description": "MCP server metadata, protocol version, and available tool names.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/McpInfoResponse" }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": ["MCP"],
+        "operationId": "callMcpJsonRpc",
+        "summary": "Streamable HTTP Model Context Protocol (MCP 2025-11-25) JSON-RPC 2.0 endpoint",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
               "schema": {
-                "type": "object",
-                "required": ["title", "author"],
-                "properties": {
-                  "kind": { "type": "string", "enum": ["proof_snippet", "repository"] },
-                  "title": { "type": "string" },
-                  "author": { "type": "string" },
-                  "affiliation": { "type": "string" },
-                  "domain": { "type": "string" },
-                  "proof_assistant": { "type": "string", "default": "lean4" },
-                  "lean_toolchain": { "type": "string" },
-                  "paper_id": { "type": "string" },
-                  "repo_url": { "type": "string" },
-                  "commit_sha": { "type": "string" },
-                  "lean_code": { "type": "string" },
-                  "notes": { "type": "string" }
-                }
+                "oneOf": [
+                  { "$ref": "#/components/schemas/JsonRpcRequest" },
+                  { "type": "array", "items": { "$ref": "#/components/schemas/JsonRpcRequest" } }
+                ]
               }
             }
           }
         },
         "responses": {
-          "201": { "description": "Validated and queued submission with generated formalization.yaml." },
-          "422": { "description": "Validation errors." }
+          "200": {
+            "description": "JSON-RPC 2.0 MCP response (single object or batch array).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "oneOf": [
+                    { "$ref": "#/components/schemas/JsonRpcResponse" },
+                    { "type": "array", "items": { "$ref": "#/components/schemas/JsonRpcResponse" } }
+                  ]
+                }
+              }
+            }
+          },
+          "202": {
+            "description": "Accepted JSON-RPC notification (no response body)."
+          },
+          "400": {
+            "description": "Invalid JSON body.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" }
+              }
+            }
+          }
         }
       }
-    },
-    "/mcp/v1": {
-      "post": {
-        "summary": "Streamable HTTP Model Context Protocol (MCP 2025-11-25) JSON-RPC endpoint",
-        "responses": { "200": { "description": "JSON-RPC 2.0 MCP response." } }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ErrorResponse": {
+        "type": "object",
+        "required": ["error"],
+        "properties": {
+          "error": { "type": "string" }
+        }
+      },
+      "ServerInfo": {
+        "type": "object",
+        "required": ["name", "version"],
+        "properties": {
+          "name": { "type": "string", "example": "mit-cba-gigalean" },
+          "version": { "type": "string", "example": "1.0.0" },
+          "websiteUrl": { "type": "string", "format": "uri", "example": "https://gigalean.org" }
+        }
+      },
+      "HealthResponse": {
+        "type": "object",
+        "required": ["status", "server", "engine", "mcp_endpoint"],
+        "properties": {
+          "status": { "type": "string", "enum": ["ok"] },
+          "server": { "$ref": "#/components/schemas/ServerInfo" },
+          "engine": { "type": "string", "example": "asgi-uvicorn" },
+          "mcp_endpoint": { "type": "string", "example": "/mcp/v1" }
+        }
+      },
+      "SummaryResponse": {
+        "type": "object",
+        "required": [
+          "name",
+          "slug",
+          "checked_at_utc",
+          "lean4_total_files",
+          "grand_total_formal_files",
+          "total_repositories",
+          "lean4_repositories",
+          "total_formalized_papers",
+          "domain_count"
+        ],
+        "properties": {
+          "name": { "type": "string" },
+          "slug": { "type": "string" },
+          "checked_at_utc": { "type": "string", "format": "date-time" },
+          "lean4_total_files": { "type": "integer" },
+          "cross_assistant_total_files": { "type": "integer" },
+          "grand_total_formal_files": { "type": "integer" },
+          "total_all_repo_files": { "type": "integer" },
+          "total_repositories": { "type": "integer" },
+          "lean4_repositories": { "type": "integer" },
+          "cross_assistant_repositories": { "type": "integer" },
+          "formal_papers_period_repos": { "type": "integer" },
+          "total_formalized_papers": { "type": "integer" },
+          "afp_entries": { "type": "integer" },
+          "mit_cba_lean_files": { "type": "integer" },
+          "megatheorem_decl_files": { "type": "integer" },
+          "megatheorem_corollary_files": { "type": "integer" },
+          "domain_count": { "type": "integer" },
+          "index_gz_bytes": { "type": "integer" },
+          "repos_index_gz_bytes": { "type": "integer" },
+          "papers_index_gz_bytes": { "type": "integer" },
+          "upstream_size_kb_lean4": { "type": "integer" },
+          "upstream_size_kb_all": { "type": "integer" },
+          "classifier_method_counts": { "type": "object", "additionalProperties": { "type": "integer" } },
+          "tier_counts": { "type": "object", "additionalProperties": { "type": "integer" } },
+          "trust_level_counts": { "type": "object", "additionalProperties": { "type": "integer" } },
+          "assistant_counts": { "type": "object", "additionalProperties": { "type": "integer" } },
+          "domain_counts": { "type": "object", "additionalProperties": { "type": "integer" } },
+          "crawl_stats": { "type": "object", "additionalProperties": true },
+          "truncated_repositories": { "type": "array", "items": { "type": "string" } },
+          "deltas_since_previous": { "type": "object", "additionalProperties": true }
+        }
+      },
+      "DomainEntry": {
+        "type": "object",
+        "required": ["slug", "label", "description", "formal_files", "repo_count"],
+        "properties": {
+          "slug": { "type": "string" },
+          "label": { "type": "string" },
+          "description": { "type": "string" },
+          "formal_files": { "type": "integer" },
+          "repo_count": { "type": "integer" },
+          "top_repos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["repo", "count"],
+              "properties": {
+                "repo": { "type": "string" },
+                "count": { "type": "integer" }
+              }
+            }
+          },
+          "top_subareas": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["subarea", "count"],
+              "properties": {
+                "subarea": { "type": "string" },
+                "count": { "type": "integer" }
+              }
+            }
+          },
+          "sample_modules": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["repo", "path", "module", "head_sha"],
+              "properties": {
+                "repo": { "type": "string" },
+                "path": { "type": "string" },
+                "module": { "type": "string" },
+                "head_sha": { "type": "string" }
+              }
+            }
+          }
+        }
+      },
+      "DomainsResponse": {
+        "type": "object",
+        "required": ["domains"],
+        "properties": {
+          "domains": { "type": "array", "items": { "$ref": "#/components/schemas/DomainEntry" } }
+        }
+      },
+      "TaxonomyResponse": {
+        "type": "object",
+        "required": ["domain_count", "total_formal_files", "domains"],
+        "properties": {
+          "domain_count": { "type": "integer" },
+          "total_formal_files": { "type": "integer" },
+          "domains": { "type": "array", "items": { "$ref": "#/components/schemas/DomainEntry" } }
+        }
+      },
+      "RepositoryEntry": {
+        "type": "object",
+        "required": ["full_name", "html_url", "tier", "proof_assistant", "primary_domain", "head_sha", "formal_files"],
+        "properties": {
+          "full_name": { "type": "string" },
+          "html_url": { "type": "string", "format": "uri" },
+          "tier": { "type": "string" },
+          "trust_level": { "type": "string" },
+          "discovery_source": { "type": "string" },
+          "proof_assistant": { "type": "string" },
+          "default_domain": { "type": "string" },
+          "primary_domain": { "type": "string" },
+          "paper_style": { "type": ["string", "null"] },
+          "notes": { "type": "string" },
+          "auto_discovered": { "type": "boolean" },
+          "default_branch": { "type": "string" },
+          "head_sha": { "type": "string" },
+          "pushed_at": { "type": ["string", "null"] },
+          "stars": { "type": "integer" },
+          "open_issues": { "type": "integer" },
+          "license": { "type": "string" },
+          "description": { "type": "string" },
+          "lean_toolchain": { "type": ["string", "null"] },
+          "has_lean_toolchain": { "type": "boolean" },
+          "has_lakefile": { "type": "boolean" },
+          "has_formalization_yaml": { "type": "boolean" },
+          "upstream_size_kb": { "type": "integer" },
+          "total_repo_files": { "type": "integer" },
+          "truncated": { "type": "boolean" },
+          "sync_status": { "type": "string" },
+          "formal_files": { "type": "integer" },
+          "shard_files": { "type": "array", "items": { "type": "string" } },
+          "index_gz_bytes": { "type": "integer" },
+          "domain_counts": { "type": "object", "additionalProperties": { "type": "integer" } },
+          "method_counts": { "type": "object", "additionalProperties": { "type": "integer" } },
+          "top_subareas": { "type": "array", "items": { "type": "object", "additionalProperties": true } },
+          "paper_count": { "type": "integer" },
+          "sample_paths_by_domain": {
+            "type": "object",
+            "additionalProperties": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      },
+      "ReposResponse": {
+        "type": "object",
+        "required": ["repositories"],
+        "properties": {
+          "checked_at_utc": { "type": "string", "format": "date-time" },
+          "repository_count": { "type": "integer" },
+          "repositories": { "type": "array", "items": { "$ref": "#/components/schemas/RepositoryEntry" } }
+        }
+      },
+      "ChangesResponse": {
+        "type": "object",
+        "required": ["is_baseline", "checked_at_utc", "has_material_change", "added_repos", "updated_repos"],
+        "properties": {
+          "is_baseline": { "type": "boolean" },
+          "checked_at_utc": { "type": "string", "format": "date-time" },
+          "lean4_files_delta": { "type": "integer" },
+          "grand_total_delta": { "type": "integer" },
+          "repos_delta": { "type": "integer" },
+          "papers_delta": { "type": "integer" },
+          "megatheorem_decl_delta": { "type": "integer" },
+          "megatheorem_corollary_delta": { "type": "integer" },
+          "added_repos": { "type": "array", "items": { "type": "string" } },
+          "updated_repos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["repo"],
+              "properties": {
+                "repo": { "type": "string" },
+                "prev_sha": { "type": ["string", "null"] },
+                "curr_sha": { "type": ["string", "null"] },
+                "files_delta": { "type": "integer" }
+              }
+            }
+          },
+          "has_material_change": { "type": "boolean" }
+        }
+      },
+      "SearchHit": {
+        "type": "object",
+        "required": ["repo", "path", "module", "ext", "domain", "tier", "assistant", "head_sha"],
+        "properties": {
+          "repo": { "type": "string" },
+          "path": { "type": "string" },
+          "module": { "type": "string" },
+          "ext": { "type": "string" },
+          "domain": { "type": "string" },
+          "subarea": { "type": ["string", "null"] },
+          "paper_id": { "type": ["string", "null"] },
+          "tier": { "type": "string" },
+          "assistant": { "type": "string" },
+          "trust_level": { "type": ["string", "null"] },
+          "head_sha": { "type": "string" },
+          "rank": { "type": "number" },
+          "score": { "type": "number" },
+          "url": { "type": "string", "format": "uri" },
+          "blob_url": { "type": "string", "format": "uri" },
+          "raw_url": { "type": "string", "format": "uri" }
+        }
+      },
+      "SearchResponse": {
+        "type": "object",
+        "required": ["query", "count", "results"],
+        "properties": {
+          "query": { "type": "string" },
+          "count": { "type": "integer" },
+          "results": { "type": "array", "items": { "$ref": "#/components/schemas/SearchHit" } }
+        }
+      },
+      "PaperEntry": {
+        "type": "object",
+        "required": ["paper_id", "repo", "primary_domain", "file_count"],
+        "properties": {
+          "paper_id": { "type": "string" },
+          "repo": { "type": "string" },
+          "primary_domain": { "type": "string" },
+          "subarea": { "type": ["string", "null"] },
+          "file_count": { "type": "integer" },
+          "sample_path": { "type": ["string", "null"] },
+          "url": { "type": "string", "format": "uri" }
+        }
+      },
+      "PapersResponse": {
+        "type": "object",
+        "required": ["count", "papers"],
+        "properties": {
+          "count": { "type": "integer" },
+          "papers": { "type": "array", "items": { "$ref": "#/components/schemas/PaperEntry" } }
+        }
+      },
+      "DeclarationItem": {
+        "type": "object",
+        "required": ["line", "kind", "name", "signature"],
+        "properties": {
+          "line": { "type": "integer" },
+          "kind": { "type": "string", "example": "theorem" },
+          "name": { "type": "string" },
+          "signature": { "type": "string" },
+          "attributes": { "type": "array", "items": { "type": "string" } }
+        }
+      },
+      "DeclsResponse": {
+        "type": "object",
+        "required": ["repo", "path", "decl_count", "compression_ratio", "sorry_free", "axiom_free", "declarations"],
+        "properties": {
+          "repo": { "type": "string" },
+          "path": { "type": "string" },
+          "head_sha": { "type": ["string", "null"] },
+          "url": { "type": ["string", "null"], "format": "uri" },
+          "raw_chars": { "type": "integer" },
+          "raw_lines": { "type": "integer" },
+          "decl_count": { "type": "integer" },
+          "slice_chars": { "type": "integer" },
+          "compression_ratio": { "type": "number" },
+          "sorry_count": { "type": "integer" },
+          "sorry_free": { "type": "boolean" },
+          "axiom_count": { "type": "integer" },
+          "axiom_free": { "type": "boolean" },
+          "declarations": { "type": "array", "items": { "$ref": "#/components/schemas/DeclarationItem" } }
+        }
+      },
+      "ImportItem": {
+        "type": "object",
+        "required": ["line", "module", "resolved_repo"],
+        "properties": {
+          "line": { "type": "string" },
+          "module": { "type": "string" },
+          "resolved_repo": { "type": ["string", "null"] }
+        }
+      },
+      "ImportsResponse": {
+        "type": "object",
+        "required": ["repo", "path", "import_count", "imports"],
+        "properties": {
+          "repo": { "type": "string" },
+          "path": { "type": "string" },
+          "import_count": { "type": "integer" },
+          "imports": { "type": "array", "items": { "$ref": "#/components/schemas/ImportItem" } }
+        }
+      },
+      "MegatheoremsResponse": {
+        "type": "object",
+        "required": ["repo", "path", "flagged_count", "flagged_declarations"],
+        "properties": {
+          "repo": { "type": "string" },
+          "path": { "type": "string" },
+          "flagged_count": { "type": "integer" },
+          "flagged_declarations": { "type": "array", "items": { "$ref": "#/components/schemas/DeclarationItem" } }
+        }
+      },
+      "VbmStats": {
+        "type": "object",
+        "required": ["total_blocks", "active_blocks", "retracted_blocks", "total_deps"],
+        "properties": {
+          "total_blocks": { "type": "integer" },
+          "active_blocks": { "type": "integer" },
+          "retracted_blocks": { "type": "integer" },
+          "total_deps": { "type": "integer" }
+        }
+      },
+      "VbmAuditResponse": {
+        "type": "object",
+        "required": ["affected", "stats"],
+        "properties": {
+          "affected": {
+            "type": "object",
+            "required": ["changed_repos", "impacted_blocks"],
+            "properties": {
+              "changed_repos": { "type": "array", "items": { "type": "string" } },
+              "impacted_blocks": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["block_id", "dep_repo", "dep_path", "old_pinned_sha"],
+                  "properties": {
+                    "block_id": { "type": "string" },
+                    "dep_repo": { "type": "string" },
+                    "dep_path": { "type": "string" },
+                    "old_pinned_sha": { "type": "string" },
+                    "curr_sha": { "type": ["string", "null"] }
+                  }
+                }
+              }
+            }
+          },
+          "stats": { "$ref": "#/components/schemas/VbmStats" }
+        }
+      },
+      "LeanAuditReport": {
+        "type": "object",
+        "required": ["declaration_count", "sorry_free", "axiom_free", "imports", "declarations", "sorry_lines", "axioms", "megatheorem_lines"],
+        "properties": {
+          "declaration_count": { "type": "integer" },
+          "sorry_free": { "type": "boolean" },
+          "axiom_free": { "type": "boolean" },
+          "imports": { "type": "array", "items": { "type": "string" } },
+          "declarations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "line": { "type": "integer" },
+                "kind": { "type": "string" },
+                "name": { "type": "string" }
+              }
+            }
+          },
+          "sorry_lines": { "type": "array", "items": { "type": "integer" } },
+          "axioms": { "type": "array", "items": { "type": "string" } },
+          "megatheorem_lines": { "type": "array", "items": { "type": "integer" } }
+        }
+      },
+      "AuditLeanRequest": {
+        "type": "object",
+        "required": ["lean_code"],
+        "properties": {
+          "lean_code": { "type": "string", "description": "Raw Lean 4 source code to audit statically." }
+        }
+      },
+      "AuditLeanResponse": {
+        "type": "object",
+        "required": ["ok", "audit"],
+        "properties": {
+          "ok": { "type": "boolean" },
+          "audit": { "$ref": "#/components/schemas/LeanAuditReport" }
+        }
+      },
+      "SubmissionRequest": {
+        "type": "object",
+        "required": ["title", "author"],
+        "properties": {
+          "kind": { "type": "string", "enum": ["proof_snippet", "repository"], "default": "proof_snippet" },
+          "title": { "type": "string" },
+          "author": { "type": "string" },
+          "affiliation": { "type": "string" },
+          "domain": { "type": "string", "default": "formalized-papers-general" },
+          "proof_assistant": { "type": "string", "default": "lean4" },
+          "lean_toolchain": { "type": "string", "default": "leanprover/lean4:v4.16.0" },
+          "paper_id": { "type": ["string", "null"] },
+          "repo_url": { "type": "string", "format": "uri" },
+          "commit_sha": { "type": "string" },
+          "lean_code": { "type": "string" },
+          "license": { "type": "string", "default": "MIT" },
+          "notes": { "type": "string" }
+        }
+      },
+      "SubmissionRecord": {
+        "type": "object",
+        "required": ["submission_id", "kind", "title", "author", "domain", "proof_assistant", "status", "submitted_at_utc"],
+        "properties": {
+          "submission_id": { "type": "string" },
+          "kind": { "type": "string", "enum": ["proof_snippet", "repository"] },
+          "title": { "type": "string" },
+          "author": { "type": "string" },
+          "affiliation": { "type": "string" },
+          "domain": { "type": "string" },
+          "proof_assistant": { "type": "string" },
+          "lean_toolchain": { "type": "string" },
+          "paper_id": { "type": ["string", "null"] },
+          "repo_url": { "type": ["string", "null"] },
+          "full_name": { "type": ["string", "null"] },
+          "commit_sha": { "type": ["string", "null"] },
+          "license": { "type": "string" },
+          "notes": { "type": "string" },
+          "lean_code": { "type": ["string", "null"] },
+          "audit": { "$ref": "#/components/schemas/LeanAuditReport" },
+          "status": { "type": "string" },
+          "submitted_at_utc": { "type": "string", "format": "date-time" },
+          "saved_meta_file": { "type": "string" },
+          "saved_lean_file": { "type": "string" },
+          "saved_yaml_file": { "type": "string" }
+        }
+      },
+      "SubmissionListResponse": {
+        "type": "object",
+        "required": ["submissions"],
+        "properties": {
+          "submissions": { "type": "array", "items": { "$ref": "#/components/schemas/SubmissionRecord" } }
+        }
+      },
+      "SubmissionCreatedResponse": {
+        "type": "object",
+        "required": ["ok", "submission", "formalization_yaml"],
+        "properties": {
+          "ok": { "type": "boolean", "const": true },
+          "submission": { "$ref": "#/components/schemas/SubmissionRecord" },
+          "formalization_yaml": { "type": "string" }
+        }
+      },
+      "SubmissionValidationErrorResponse": {
+        "type": "object",
+        "required": ["ok", "errors"],
+        "properties": {
+          "ok": { "type": "boolean", "const": false },
+          "errors": { "type": "array", "items": { "type": "string" } },
+          "submission": { "type": "object", "additionalProperties": true }
+        }
+      },
+      "McpInfoResponse": {
+        "type": "object",
+        "required": ["protocol", "transport", "endpoint", "server", "tools"],
+        "properties": {
+          "protocol": { "type": "string", "example": "2025-11-25" },
+          "transport": { "type": "string", "example": "streamable-http" },
+          "endpoint": { "type": "string", "example": "/mcp/v1" },
+          "server": { "$ref": "#/components/schemas/ServerInfo" },
+          "tools": { "type": "array", "items": { "type": "string" } }
+        }
+      },
+      "JsonRpcRequest": {
+        "type": "object",
+        "required": ["jsonrpc", "method"],
+        "properties": {
+          "jsonrpc": { "type": "string", "const": "2.0" },
+          "id": { "type": ["string", "integer", "null"] },
+          "method": { "type": "string", "example": "tools/list" },
+          "params": { "type": "object", "additionalProperties": true }
+        }
+      },
+      "JsonRpcResponse": {
+        "type": "object",
+        "required": ["jsonrpc", "id"],
+        "properties": {
+          "jsonrpc": { "type": "string", "const": "2.0" },
+          "id": { "type": ["string", "integer", "null"] },
+          "result": { "type": "object", "additionalProperties": true },
+          "error": {
+            "type": "object",
+            "required": ["code", "message"],
+            "properties": {
+              "code": { "type": "integer" },
+              "message": { "type": "string" },
+              "data": {}
+            }
+          }
+        }
       }
     }
   }
