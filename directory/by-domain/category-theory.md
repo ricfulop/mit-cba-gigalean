@@ -2,8 +2,8 @@
 
 Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.
 
-- **Total Formal Files:** `15,383`
-- **Contributing Repositories:** `66`
+- **Total Formal Files:** `15,993`
+- **Contributing Repositories:** `88`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain category-theory`
 
 ## Contributing Repositories
@@ -18,6 +18,8 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | [`Verified-zkEVM/PolyFun`](../by-repo/Verified-zkEVM__PolyFun.md) | 651 | 1,084 | `ecbda703` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 230 | 10,651 | `114d6650` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 213 | 174,793 | `7cbf7a0c` |
+| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | 213 | 174,793 | `3c2640f0` |
+| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | 213 | 174,795 | `dfb571ff` |
 | [`AxiomMath/Weil`](../by-repo/AxiomMath__Weil.md) | 153 | 980 | `27cdb204` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 131 | 75,695 | `31d0a617` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 122 | 60,478 | `6e837e75` |
@@ -27,8 +29,6 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 64 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 64 | 37,162 | `6ef2753c` |
 | [`mit-zardini-lab/leanncd`](../by-repo/mit-zardini-lab__leanncd.md) | 53 | 112 | `6aa90797` |
-| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 51 | 24,077 | `004978f6` |
-| [`leanprover-community/lean-liquid`](../by-repo/leanprover-community__lean-liquid.md) | 39 | 412 | `ee479587` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -37,10 +37,10 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | `CategoryTheory` | 4,221 |
 | `CFSG` | 1,195 |
 | `MathlibExt` | 1,075 |
+| `Development` | 570 |
 | `MathlibExtTest` | 442 |
 | `PolyFun` | 375 |
 | `PolyFunTest` | 232 |
-| `Development` | 190 |
 | `Weil` | 153 |
 | `LeanPool` | 131 |
 | `StacksCore` | 116 |
@@ -48,11 +48,11 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | `P2M` | 52 |
 | `Theorems` | 52 |
 | `MathlibTest` | 42 |
+| `Linglib` | 39 |
+| `Silmaril` | 36 |
 | `CZH_Elementary_Categories` | 35 |
 | `para` | 31 |
-| `Monad_Memo_DP` | 29 |
-| `NoncommutativeGeometry` | 26 |
-| `for_mathlib` | 25 |
+| `CompanionTheory` | 30 |
 
 ## Sample Indexed Modules
 

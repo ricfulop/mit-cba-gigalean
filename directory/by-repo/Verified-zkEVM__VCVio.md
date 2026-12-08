@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `258e173ccae3e1bca659f69e4bd9a4b5cd7787f0`
 - **Formal Proof Files:** `2,355` (out of `2,665` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verified-zkEVM__VCVio.jsonl.gz` (30.3 KB)
-- **Upstream Git Size:** `80.96 MB` | **Stars:** `188` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `81.04 MB` | **Stars:** `188` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T02:09:23Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

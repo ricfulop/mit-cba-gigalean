@@ -2,57 +2,57 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `53,856`
-- **Contributing Repositories:** `92`
+- **Total Formal Files:** `81,669`
+- **Contributing Repositories:** `137`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 26,862 | 229,751 | `b74053fd` |
+| [`agenticsnz/unsorry`](../by-repo/agenticsnz__unsorry.md) | 10,967 | 11,305 | `fa688d85` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | 9,446 | 9,449 | `b8c4a771` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 9,415 | 51,783 | `2e2fe943` |
 | [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 4,317 | 6,349 | `948dc9e9` |
 | [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 4,272 | 4,281 | `350d93c3` |
+| [`leochlon/tiny-bayes`](../by-repo/leochlon__tiny-bayes.md) | 2,050 | 4,514 | `c7f2ae61` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 174,793 | `7cbf7a0c` |
+| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | 1,581 | 174,793 | `3c2640f0` |
+| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | 1,581 | 174,795 | `dfb571ff` |
 | [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | 1,363 | 1,464 | `71f513f8` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,065 | 75,695 | `31d0a617` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 757 | 3,510 | `5cb57613` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 724 | 60,478 | `6e837e75` |
+| [`brettkoonce/lean4-mlir`](../by-repo/brettkoonce__lean4-mlir.md) | 651 | 660 | `855ff2a5` |
 | [`lambdaclass/concrete`](../by-repo/lambdaclass__concrete.md) | 470 | 528 | `9c6d25c7` |
-| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 332 | 10,150 | `33588d74` |
-| [`Verilean/hesper`](../by-repo/Verilean__hesper.md) | 285 | 442 | `38fba720` |
-| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 257 | 42,257 | `74af66e0` |
-| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 200 | 37,162 | `6ef2753c` |
-| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 171 | 35,266 | `8c34f76d` |
-| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 162 | 30,950 | `1e0b6083` |
-| [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 150 | 89,563 | `88fe48fb` |
-| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 126 | 26,624 | `d343daaa` |
-| [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 122 | 38,416 | `621033a6` |
-| [`digama0/lean4lean`](../by-repo/digama0__lean4lean.md) | 110 | 113 | `23fd0341` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 425 | 31,975 | `2c59c13a` |
+| [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 379 | 8,118 | `399dad55` |
+| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 332 | 10,151 | `d7f04300` |
+| [`lean-dojo/SymLean`](../by-repo/lean-dojo__SymLean.md) | 322 | 768 | `27d1ee4c` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Certificates` | 17,377 |
 | `CFSG` | 9,485 |
+| `packages` | 9,346 |
+| `Silmaril` | 9,302 |
 | `SSA` | 9,253 |
 | `TNLean` | 4,270 |
+| `Development` | 3,147 |
 | `DeepGEMM` | 2,086 |
 | `FA2` | 1,908 |
+| `pythia` | 1,842 |
+| `Formalism` | 1,458 |
 | `TorchLean` | 1,103 |
 | `LeanPool` | 1,065 |
-| `Development` | 1,049 |
+| `targets` | 844 |
 | `IxC` | 573 |
-| `Formalism` | 486 |
+| `benchmark-goals` | 499 |
+| `tests` | 404 |
 | `P2M` | 356 |
 | `Theorems` | 356 |
-| `receipts` | 332 |
-| `Tests` | 208 |
-| `FA3` | 198 |
-| `Hesper` | 164 |
-| `stacks` | 145 |
-| `Concrete` | 143 |
-| `legacy` | 123 |
+| `D5` | 354 |
 
 ## Sample Indexed Modules
 

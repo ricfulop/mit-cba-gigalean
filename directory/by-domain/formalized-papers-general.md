@@ -2,8 +2,8 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `330,329`
-- **Contributing Repositories:** `152`
+- **Total Formal Files:** `357,473`
+- **Contributing Repositories:** `250`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
@@ -18,41 +18,41 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 21,833 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 19,709 | 24,077 | `004978f6` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 14,070 | 60,478 | `6e837e75` |
+| [`yang-mills-group/YM`](../by-repo/yang-mills-group__YM.md) | 7,569 | 9,564 | `319ecd52` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 7,085 | 53,611 | `31881823` |
+| [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 5,552 | 8,118 | `399dad55` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 4,665 | 5,694 | `836e7da9` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 4,331 | 6,480 | `6bb031d7` |
 | [`Verified-zkEVM/evm-asm`](../by-repo/Verified-zkEVM__evm-asm.md) | 2,771 | 3,120 | `7e65e4d0` |
+| [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 2,690 | 4,248 | `eb39b10c` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 2,102 | 2,581 | `3345dc9d` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,034 | 62,456 | `f98bd9c3` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 1,581 | 64,216 | `0fda2261` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 1,487 | 1,794 | `e4ec360a` |
-| [`google-deepmind/cryptids`](../by-repo/google-deepmind__cryptids.md) | 1,195 | 1,347 | `272ee417` |
-| [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | 1,028 | 2,215 | `2b0f383a` |
-| [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 993 | 1,196 | `0683f27b` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `cfsg` | 75,157 |
 | `LeanPool` | 35,918 |
+| `submissions` | 7,569 |
 | `P2M` | 6,763 |
 | `Theorems` | 6,761 |
+| `Kernels` | 4,982 |
 | `EvmAsm` | 2,756 |
 | `lattices` | 2,681 |
-| `Examples` | 2,451 |
+| `Examples` | 2,627 |
 | `v1` | 1,855 |
 | `stacks` | 1,852 |
 | `StacksFrontier` | 1,573 |
+| `generated` | 1,394 |
 | `Domains` | 1,207 |
 | `DomainsTest` | 1,188 |
+| `tests` | 1,148 |
 | `BusyBeaver` | 1,101 |
-| `WantedExt` | 810 |
-| `eth` | 801 |
-| `CSLibExt` | 575 |
-| `CSLibExtTest` | 547 |
-| `Definitions` | 544 |
-| `Compfiles` | 541 |
-| `ClusterAlgebras` | 420 |
+| `papers` | 984 |
+| `EthLib` | 983 |
+| `examples` | 860 |
 
 ## Sample Indexed Modules
 

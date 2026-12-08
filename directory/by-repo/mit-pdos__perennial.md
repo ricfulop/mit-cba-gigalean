@@ -1,0 +1,69 @@
+# mit-pdos/perennial
+
+- **Upstream URL:** https://github.com/mit-pdos/perennial
+- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`lean`):** `8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f`
+- **Formal Proof Files:** `2,985` (out of `3,557` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/mit-pdos__perennial.jsonl.gz` (34.1 KB)
+- **Upstream Git Size:** `59.73 MB` | **Stars:** `275` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-07T22:41:57Z`
+- **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
+
+## Agent Commands
+```bash
+python3 scripts/gigalean.py search "<query>" --repo mit-pdos/perennial
+python3 scripts/gigalean.py fetch mit-pdos/perennial --dest .cache/checkouts
+```
+
+## Auto-Classified Domains
+| Domain | Files |
+|---|---:|
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 2,746 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 129 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 39 |
+| [`algebra`](../by-domain/algebra.md) | 35 |
+| [`number-theory`](../by-domain/number-theory.md) | 15 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 14 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 2 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 2 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 2 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1 |
+
+## Top Subareas
+| Domain | Subarea | Files |
+|---|---|---:|
+| `computer-science-verification` | `Perennial` | 2,737 |
+| `information-game-theory` | `Perennial` | 129 |
+| `formalized-papers-general` | `goose` | 39 |
+| `algebra` | `Perennial` | 35 |
+| `number-theory` | `Perennial` | 15 |
+| `logic-foundations` | `Perennial` | 14 |
+| `computer-science-verification` | `goose` | 4 |
+| `computer-science-verification` | `Root` | 2 |
+| `probability-statistics` | `Perennial` | 2 |
+| `combinatorics` | `Perennial` | 2 |
+| `hardware-circuits-zk` | `Perennial` | 2 |
+| `computer-science-verification` | `docs` | 2 |
+| `computer-science-verification` | `etc` | 1 |
+| `tensors-ml-gpu` | `etc` | 1 |
+
+## Sample Module Links (Pinned SHA)
+
+- `algebra`: [`Perennial/Algebra/AuthProp.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial/Algebra/AuthProp.lean)
+- `algebra`: [`Perennial/Algebra/BigOp.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial/Algebra/BigOp.lean)
+- `algebra`: [`Perennial/Algebra/BigOp/BigSepL.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial/Algebra/BigOp/BigSepL.lean)
+- `combinatorics`: [`Perennial/Proof/github_com/goose_lang/std/std_core/Permutation.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial/Proof/github_com/goose_lang/std/std_core/Permutation.lean)
+- `combinatorics`: [`Perennial/Spec/github_com/goose_lang/std/std_core/Permutation.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial/Spec/github_com/goose_lang/std/std_core/Permutation.lean)
+- `computer-science-verification`: [`Perennial.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial.lean)
+- `computer-science-verification`: [`Perennial/Code/bytes.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial/Code/bytes.lean)
+- `computer-science-verification`: [`Perennial/Code/cmp.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial/Code/cmp.lean)
+- `formalized-papers-general`: [`goose/testdata/examples/async/async.gold.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/goose/testdata/examples/async/async.gold.lean)
+- `formalized-papers-general`: [`goose/testdata/examples/channel/channel.gold.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/goose/testdata/examples/channel/channel.gold.lean)
+- `formalized-papers-general`: [`goose/testdata/examples/channel/elimination_stack/elimination_stack.gold.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/goose/testdata/examples/channel/elimination_stack/elimination_stack.gold.lean)
+- `hardware-circuits-zk`: [`Perennial/Proof/unicode/lookupCaseRange.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial/Proof/unicode/lookupCaseRange.lean)
+- `hardware-circuits-zk`: [`Perennial/Spec/unicode/lookupCaseRange.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial/Spec/unicode/lookupCaseRange.lean)
+- `information-game-theory`: [`Perennial/Code/github_com/mit_pdos/perennial/goose/model/channel.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial/Code/github_com/mit_pdos/perennial/goose/model/channel.lean)
+- `information-game-theory`: [`Perennial/Code/github_com/mit_pdos/perennial/goose/testdata/examples/channel.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial/Code/github_com/mit_pdos/perennial/goose/testdata/examples/channel.lean)
+- `information-game-theory`: [`Perennial/Code/github_com/mit_pdos/perennial/goose/testdata/examples/channel/elimination_stack.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial/Code/github_com/mit_pdos/perennial/goose/testdata/examples/channel/elimination_stack.lean)
+- `logic-foundations`: [`Perennial/ProgramLogic/AssumeSumNoOverflowTest.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial/ProgramLogic/AssumeSumNoOverflowTest.lean)
+- `logic-foundations`: [`Perennial/ProgramLogic/AtomicFupd.lean`](https://github.com/mit-pdos/perennial/blob/8386854bd9ee3a1b47b29c38dc12f0ce2d0ca55f/Perennial/ProgramLogic/AtomicFupd.lean)

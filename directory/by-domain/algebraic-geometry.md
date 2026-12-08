@@ -2,14 +2,16 @@
 
 Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.
 
-- **Total Formal Files:** `170,079`
-- **Contributing Repositories:** `61`
+- **Total Formal Files:** `336,490`
+- **Contributing Repositories:** `74`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebraic-geometry`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 83,139 | 174,793 | `7cbf7a0c` |
+| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | 83,139 | 174,793 | `3c2640f0` |
+| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | 83,139 | 174,795 | `dfb571ff` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 44,812 | 64,216 | `0fda2261` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 23,022 | 38,416 | `621033a6` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 3,919 | 60,478 | `6e837e75` |
@@ -27,13 +29,11 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 138 | 30,950 | `1e0b6083` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 132 | 37,162 | `6ef2753c` |
 | [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 111 | 2,355 | `258e173c` |
-| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 104 | 35,266 | `8c34f76d` |
-| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 102 | 24,077 | `004978f6` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Development` | 82,935 |
+| `Development` | 248,805 |
 | `StacksFrontier` | 44,812 |
 | `Desingularization` | 19,907 |
 | `AlgebraicGeometry` | 6,926 |
@@ -47,10 +47,10 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | `LargeCharacteristic` | 556 |
 | `stacks` | 544 |
 | `WantedExt` | 450 |
+| `GroundTheory` | 435 |
 | `ResolutionCharZero` | 368 |
 | `LeanPool` | 301 |
 | `v1` | 148 |
-| `GroundTheory` | 145 |
 | `for_mathlib` | 140 |
 | `Condensed` | 114 |
 

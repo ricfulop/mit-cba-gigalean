@@ -2,57 +2,57 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `416,575`
-- **Contributing Repositories:** `105`
+- **Total Formal Files:** `977,403`
+- **Contributing Repositories:** `190`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`openai/math`](../by-repo/openai__math.md) | 191,855 | 191,855 | `231fff3d` |
+| [`TomasOrtega/RH`](../by-repo/TomasOrtega__RH.md) | 174,793 | 174,793 | `a6ac91a4` |
+| [`jsmorph/rh`](../by-repo/jsmorph__rh.md) | 174,793 | 174,793 | `ecd09ff9` |
+| [`tamnd/riemann-lean`](../by-repo/tamnd__riemann-lean.md) | 174,793 | 174,793 | `54f24d40` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | 148,626 | 148,626 | `4db4bf95` |
 | [`anthropics/FlashProve`](../by-repo/anthropics__FlashProve.md) | 29,563 | 29,566 | `9e2bdd8f` |
-| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | 7,950 | 8,548 | `789c829e` |
+| [`kumagi/tinylamb`](../by-repo/kumagi__tinylamb.md) | 8,078 | 8,078 | `117916c3` |
+| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | 7,950 | 8,549 | `66a0903c` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,757 | 31,975 | `2c59c13a` |
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | 7,685 | 9,582 | `4cdd81c5` |
-| [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 6,967 | 8,367 | `3dea54fb` |
+| [`ajt60gaibb/OpenProblemsInNLA`](../by-repo/ajt60gaibb__OpenProblemsInNLA.md) | 7,125 | 8,088 | `a80a92e7` |
+| [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 6,967 | 8,375 | `4a062c00` |
 | [`physical-superintelligence/oqp-batch-2026`](../by-repo/physical-superintelligence__oqp-batch-2026.md) | 5,230 | 5,230 | `e5dd29ca` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 4,374 | 229,751 | `b74053fd` |
+| [`MathePhysics/4D_Wilson_Loop_RG`](../by-repo/MathePhysics__4D_Wilson_Loop_RG.md) | 2,915 | 2,915 | `75e74807` |
 | [`AxiomMath/erh-totally-real`](../by-repo/AxiomMath__erh-totally-real.md) | 2,611 | 2,613 | `c578e9b1` |
+| [`tristanbuckmaster/navier-stokes`](../by-repo/tristanbuckmaster__navier-stokes.md) | 2,271 | 2,271 | `ad53419d` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,728 | 9,375 | `9f5e3ee2` |
+| [`Broyojo/python-formalization`](../by-repo/Broyojo__python-formalization.md) | 1,667 | 1,667 | `01687f56` |
 | [`haimengzhao/quantum-oracle-sketching`](../by-repo/haimengzhao__quantum-oracle-sketching.md) | 1,319 | 1,319 | `f9989f0b` |
-| [`leanprover/con-leche`](../by-repo/leanprover__con-leche.md) | 1,188 | 1,376 | `e43b32cc` |
-| [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | 782 | 1,822 | `30b8a9bb` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 690 | 19,618 | `fc276009` |
-| [`MachinaIO/mxx`](../by-repo/MachinaIO__mxx.md) | 601 | 607 | `1ddf8d93` |
-| [`dalek-cryptography/curve25519-dalek`](../by-repo/dalek-cryptography__curve25519-dalek.md) | 560 | 560 | `015e476f` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 442 | 62,456 | `f98bd9c3` |
-| [`rhovision-org/quantum-logical-framework`](../by-repo/rhovision-org__quantum-logical-framework.md) | 409 | 410 | `a95334f1` |
-| [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 380 | 4,027 | `b3a9582e` |
-| [`Th0rgal/orb`](../by-repo/Th0rgal__orb.md) | 326 | 333 | `39a69175` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `lean` | 381,907 |
-| `tests` | 5,665 |
+| `lean` | 745,281 |
+| `extracted` | 174,793 |
+| `tests` | 5,854 |
+| `D5` | 5,461 |
 | `Certificates` | 4,374 |
 | `oqp02-three-copy-werner` | 3,619 |
+| `LEAN` | 2,915 |
 | `Computational` | 2,492 |
 | `BugInjection` | 2,436 |
-| `Lean` | 1,676 |
+| `Reg` | 2,294 |
+| `Lean` | 1,952 |
+| `linear-systems-and-elimination` | 1,424 |
 | `Data` | 1,399 |
+| `arithmetic-and-complexity` | 1,207 |
 | `LibsignalBinary` | 1,161 |
+| `matrix-functions-and-stability` | 1,037 |
 | `oqp12-vacuum-bell-correlations` | 1,017 |
+| `library` | 899 |
 | `Symbolic` | 848 |
-| `arm64-semantics` | 712 |
-| `crates` | 694 |
-| `Init` | 677 |
-| `ArkLib` | 650 |
-| `Foundations` | 627 |
-| `ConLeche` | 563 |
-| `curve25519-dalek` | 560 |
-| `Tactic` | 506 |
-| `oqp27-cglmp-inequalities` | 471 |
+| `tensor-computations` | 787 |
 
 ## Sample Indexed Modules
 

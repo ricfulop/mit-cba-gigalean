@@ -2,57 +2,57 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `62,752`
-- **Contributing Repositories:** `65`
+- **Total Formal Files:** `71,818`
+- **Contributing Repositories:** `82`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 57,377 | 58,262 | `d4b263e6` |
+| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 61,169 | 62,055 | `99f6d125` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 3,872 | 51,783 | `2e2fe943` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,891 | 84,024 | `e40841e3` |
+| [`benbrastmckie/BimodalLogic`](../by-repo/benbrastmckie__BimodalLogic.md) | 1,086 | 1,292 | `10c926c4` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 594 | 75,695 | `31d0a617` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 478 | 19,618 | `fc276009` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 478 | 19,633 | `a8aa90b6` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 419 | 53,611 | `31881823` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 346 | 62,456 | `f98bd9c3` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 330 | 10,651 | `114d6650` |
 | [`FormalizedFormalLogic/Foundation`](../by-repo/FormalizedFormalLogic__Foundation.md) | 208 | 327 | `1a233b4f` |
 | [`leanprover-community/con-nf`](../by-repo/leanprover-community__con-nf.md) | 167 | 171 | `73f4033c` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 138 | 9,375 | `9f5e3ee2` |
+| [`linglib-community/linglib`](../by-repo/linglib-community__linglib.md) | 132 | 2,086 | `3c292ae4` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 74 | 31,975 | `2c59c13a` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 72 | 42,257 | `74af66e0` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 66 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 64 | 30,950 | `1e0b6083` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 61 | 35,266 | `8c34f76d` |
 | [`Verified-zkEVM/riscv-zkvm`](../by-repo/Verified-zkEVM__riscv-zkvm.md) | 56 | 226 | `b878729f` |
 | [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 51 | 2,355 | `258e173c` |
-| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 49 | 26,624 | `d343daaa` |
-| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 41 | 24,077 | `004978f6` |
-| [`emberian/dregg`](../by-repo/emberian__dregg.md) | 32 | 3,656 | `83908efd` |
-| [`openai/NavierStokesAndEuler`](../by-repo/openai__NavierStokesAndEuler.md) | 31 | 2,659 | `f9e8bc5b` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `States` | 50,758 |
+| `States` | 54,550 |
 | `UsLaw` | 6,593 |
+| `Silmaril` | 3,861 |
 | `ModelTheory` | 947 |
 | `SetTheory` | 717 |
 | `Logic` | 710 |
+| `FormalSystem` | 658 |
 | `LeanPool` | 594 |
 | `Logics` | 384 |
 | `Foundation` | 203 |
+| `Boneyard` | 161 |
+| `Linglib` | 132 |
 | `CslibFrontierTests` | 107 |
 | `Old` | 103 |
+| `specs` | 100 |
 | `MathlibExt` | 95 |
 | `MathlibExtTest` | 94 |
+| `Tests` | 94 |
 | `CSLibExt` | 92 |
 | `CSLibExtTest` | 74 |
-| `ConNF` | 63 |
-| `RiscvZkvm` | 56 |
-| `WantedExt` | 55 |
-| `Propositional_Proof_Systems` | 45 |
-| `Forcing` | 34 |
-| `VCVio` | 33 |
 
 ## Sample Indexed Modules
 
