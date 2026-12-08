@@ -116,7 +116,11 @@ def _clone_and_parse_repo(
         lean_files = sorted(
             p
             for p in root_p.rglob("*.lean")
-            if not p.is_symlink() and ".lake" not in p.parts and "lake-packages" not in p.parts and ".git" not in p.parts
+            if p.is_file()
+            and not p.is_symlink()
+            and ".lake" not in p.parts
+            and "lake-packages" not in p.parts
+            and ".git" not in p.parts
         )
         if max_files > 0:
             lean_files = lean_files[:max_files]
