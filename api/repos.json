@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-08T02:27:53Z",
+  "checked_at_utc": "2026-12-08T02:31:15Z",
   "repository_count": 293,
   "repositories": [
     {
@@ -513,9 +513,9 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
-      "pushed_at": "2026-12-08T02:26:49Z",
+      "pushed_at": "2026-12-08T02:30:20Z",
       "stars": 375,
-      "open_issues": 1679,
+      "open_issues": 1680,
       "license": "Apache-2.0",
       "description": "An AIs-welcome Lean library downstream of Mathlib: AI handle the implementation and review, humans write the roadmaps and review rubrics",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
@@ -829,19 +829,19 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "318818235c2ad117413fb337069da2550ba04241",
-      "pushed_at": "2026-12-08T02:27:08Z",
+      "pushed_at": "2026-12-08T02:30:18Z",
       "stars": 361,
-      "open_issues": 6937,
+      "open_issues": 6946,
       "license": "NOASSERTION",
       "description": "Large scale formalized mathematics",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": true,
-      "upstream_size_kb": 8802437,
+      "upstream_size_kb": 8932807,
       "total_repo_files": 283333,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 53611,
       "shard_files": [
         "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
@@ -1193,7 +1193,7 @@
       "upstream_size_kb": 326077,
       "total_repo_files": 20140,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 19618,
       "shard_files": [
         "index/repos/cslib-community__cslib-frontier.jsonl.gz"
@@ -1830,7 +1830,7 @@
       "upstream_size_kb": 100239,
       "total_repo_files": 2752,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1376,
       "shard_files": [
         "index/repos/leanprover__con-leche.jsonl.gz"
@@ -2044,10 +2044,10 @@
       "notes": "Human-steered target theorem roadmaps for TauCeti.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "d54c69e4901ee13233ab2dabb68b5d9438941812",
-      "pushed_at": "2026-12-08T02:26:22Z",
+      "head_sha": "47d46b139ec3e000eb89d6b01e0d5b58ba81c6e5",
+      "pushed_at": "2026-12-08T02:29:44Z",
       "stars": 65,
-      "open_issues": 518,
+      "open_issues": 517,
       "license": "Apache-2.0",
       "description": "Human-controlled roadmaps for Tau Ceti, an AIs-welcome Lean library downstream of Mathlib.",
       "lean_toolchain": "leanprover/lean4:v4.36.0-rc2",
@@ -2055,7 +2055,7 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "upstream_size_kb": 205301,
-      "total_repo_files": 5084,
+      "total_repo_files": 5088,
       "truncated": false,
       "sync_status": "cloned_fresh",
       "formal_files": 1085,
@@ -2760,10 +2760,10 @@
       "notes": "Job decomposition and tracking formalizations for TauCetiRoadmap.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "34aeed31aca3480c2d7a8f6f5be7920e4b2de04d",
-      "pushed_at": "2026-12-08T02:25:12Z",
+      "head_sha": "158e920db398942af34f595ba22981b7a9229d5a",
+      "pushed_at": "2026-12-08T02:30:11Z",
       "stars": 3,
-      "open_issues": 713,
+      "open_issues": 707,
       "license": "Unknown",
       "description": "Job board for TauCetiRoadmapWorker: one issue per roadmap-planning job; packages and reviews live here until a draft PR opens on TauCetiRoadmap",
       "lean_toolchain": null,
@@ -2771,7 +2771,7 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "upstream_size_kb": 255210,
-      "total_repo_files": 25433,
+      "total_repo_files": 25442,
       "truncated": false,
       "sync_status": "cloned_fresh",
       "formal_files": 239,
@@ -9679,7 +9679,7 @@
       "upstream_size_kb": 1309,
       "total_repo_files": 146,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 68,
       "shard_files": [
         "index/repos/mo271__FormalBook.jsonl.gz"
@@ -11294,7 +11294,7 @@
       "upstream_size_kb": 2598972,
       "total_repo_files": 148734,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 148626,
       "shard_files": [
         "index/repos/open-goat__pequalnp-proofs__part01.jsonl.gz",
@@ -11348,10 +11348,10 @@
       "notes": "Crowdsourced Lean 4 open-problem registry and verified agent submissions powering lefttosolve.com.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b",
-      "pushed_at": "2026-12-08T02:26:13Z",
+      "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb",
+      "pushed_at": "2026-12-08T02:30:08Z",
       "stars": 327,
-      "open_issues": 61806,
+      "open_issues": 61831,
       "license": "Apache-2.0",
       "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
       "lean_toolchain": null,
@@ -11694,7 +11694,7 @@
       "upstream_size_kb": 138551,
       "total_repo_files": 38441,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 38416,
       "shard_files": [
         "index/repos/CBirkbeck__resolutionOfSingularities__part01.jsonl.gz",
@@ -12251,7 +12251,7 @@
       "upstream_size_kb": 123992,
       "total_repo_files": 21131,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 8367,
       "shard_files": [
         "index/repos/1337isnot1337__solved-conjectures.jsonl.gz"
@@ -13119,7 +13119,7 @@
       "head_sha": "dbb99f0e6b761f31a64cccba628d6e8eb343b2d8",
       "pushed_at": "2026-12-08T02:27:11Z",
       "stars": 8,
-      "open_issues": 18,
+      "open_issues": 20,
       "license": "Unknown",
       "description": "Racing to a Lean formalization of the claimed Khovanov-homology disproof of the smooth 4D Poincaré conjecture",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
@@ -13129,7 +13129,7 @@
       "upstream_size_kb": 12608,
       "total_repo_files": 2320,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2115,
       "shard_files": [
         "index/repos/kim-em__exotic-s4.jsonl.gz"
@@ -13795,7 +13795,7 @@
       "upstream_size_kb": 29495,
       "total_repo_files": 834,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 684,
       "shard_files": [
         "index/repos/mccorvie__riemann-masullo.jsonl.gz"
@@ -14442,7 +14442,7 @@
       "upstream_size_kb": 3566,
       "total_repo_files": 118,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 112,
       "shard_files": [
         "index/repos/mit-zardini-lab__leanncd.jsonl.gz"
@@ -14655,7 +14655,7 @@
       "upstream_size_kb": 1062,
       "total_repo_files": 44,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 22,
       "shard_files": [
         "index/repos/YaelDillies__cam-combi.jsonl.gz"
@@ -15018,7 +15018,7 @@
       "upstream_size_kb": 27315,
       "total_repo_files": 4476,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 4461,
       "shard_files": [
         "index/repos/chainreactors__vulnology.jsonl.gz"
@@ -15306,7 +15306,7 @@
       "upstream_size_kb": 199869,
       "total_repo_files": 6969,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 4281,
       "shard_files": [
         "index/repos/LionSR__TNLean.jsonl.gz"
@@ -15871,7 +15871,7 @@
       "upstream_size_kb": 37629,
       "total_repo_files": 2020,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1390,
       "shard_files": [
         "index/repos/Verilean__sparkle.jsonl.gz"
@@ -16346,7 +16346,7 @@
       "upstream_size_kb": 24710,
       "total_repo_files": 1086,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 538,
       "shard_files": [
         "index/repos/tacitresearch__lanes.jsonl.gz"
@@ -16682,7 +16682,7 @@
       "upstream_size_kb": 11365,
       "total_repo_files": 905,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 408,
       "shard_files": [
         "index/repos/cedar-policy__cedar-spec.jsonl.gz"
@@ -16764,7 +16764,7 @@
       "upstream_size_kb": 20564,
       "total_repo_files": 14698,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 377,
       "shard_files": [
         "index/repos/OpenPremise__openpremise.jsonl.gz"
@@ -17199,7 +17199,7 @@
       "upstream_size_kb": 5381,
       "total_repo_files": 279,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 172,
       "shard_files": [
         "index/repos/josevalim__lynx.jsonl.gz"
@@ -17688,7 +17688,7 @@
       "upstream_size_kb": 1133,
       "total_repo_files": 110,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 87,
       "shard_files": [
         "index/repos/aeyakovenko__lean-svm.jsonl.gz"
@@ -18145,7 +18145,7 @@
       "upstream_size_kb": 2079,
       "total_repo_files": 151,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 39,
       "shard_files": [
         "index/repos/Roasbeef__finneycurves.jsonl.gz"
@@ -18630,7 +18630,7 @@
       "upstream_size_kb": 4249,
       "total_repo_files": 1358,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 192,
       "shard_files": [
         "index/repos/sunblaze-ucb__verina.jsonl.gz"
@@ -18681,7 +18681,7 @@
       "default_branch": "main",
       "head_sha": "2125eba2b02f980ea89052af4ae25ba0d7c8c4fd",
       "pushed_at": "2026-12-07T22:54:45Z",
-      "stars": 241,
+      "stars": 242,
       "open_issues": 59,
       "license": "Apache-2.0",
       "description": "The proof registry",
@@ -18692,7 +18692,7 @@
       "upstream_size_kb": 27632,
       "total_repo_files": 830,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 95,
       "shard_files": [
         "index/repos/stubbi__qed.jsonl.gz"
@@ -18755,7 +18755,7 @@
       "upstream_size_kb": 1400,
       "total_repo_files": 53,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 41,
       "shard_files": [
         "index/repos/leanprover__Pantograph.jsonl.gz"
@@ -18919,7 +18919,7 @@
       "upstream_size_kb": 264,
       "total_repo_files": 27,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 15,
       "shard_files": [
         "index/repos/hanwenzhu__LeanArchitect.jsonl.gz"
@@ -19263,7 +19263,7 @@
       "upstream_size_kb": 766839,
       "total_repo_files": 31534,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 10651,
       "shard_files": [
         "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
@@ -21756,7 +21756,7 @@
       "upstream_size_kb": 906147,
       "total_repo_files": 58942,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 58262,
       "shard_files": [
         "index/repos/lexifina__lean-us-law__part01.jsonl.gz",
@@ -22225,7 +22225,7 @@
       "upstream_size_kb": 8030845,
       "total_repo_files": 15842,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 8548,
       "shard_files": [
         "index/repos/leanprover__lean4.jsonl.gz"
@@ -24775,7 +24775,7 @@
       "upstream_size_kb": 82902,
       "total_repo_files": 2665,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2355,
       "shard_files": [
         "index/repos/Verified-zkEVM__VCVio.jsonl.gz"
@@ -25239,7 +25239,7 @@
       "upstream_size_kb": 109179,
       "total_repo_files": 2409,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2215,
       "shard_files": [
         "index/repos/strata-org__Strata.jsonl.gz"
@@ -26189,7 +26189,7 @@
       "upstream_size_kb": 3839,
       "total_repo_files": 1271,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1261,
       "shard_files": [
         "index/repos/AxiomMath__RamanujanPetersson.jsonl.gz"
@@ -26625,7 +26625,7 @@
       "upstream_size_kb": 9316,
       "total_repo_files": 1206,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1084,
       "shard_files": [
         "index/repos/Verified-zkEVM__PolyFun.jsonl.gz"
@@ -27239,7 +27239,7 @@
       "upstream_size_kb": 1287493,
       "total_repo_files": 884,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 816,
       "shard_files": [
         "index/repos/leanprover-community__riemann-hypothesis.jsonl.gz"
@@ -27856,7 +27856,7 @@
       "upstream_size_kb": 8349,
       "total_repo_files": 587,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 569,
       "shard_files": [
         "index/repos/dwrensha__compfiles.jsonl.gz"
@@ -29424,7 +29424,7 @@
       "upstream_size_kb": 4560,
       "total_repo_files": 480,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 411,
       "shard_files": [
         "index/repos/lean-ja__lean-by-example.jsonl.gz"
