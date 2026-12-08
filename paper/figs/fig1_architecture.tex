@@ -39,24 +39,24 @@
 \begin{tikzpicture}[orx]
 
   % Primary left-to-right pipeline
-  \node[data]                   (up)    {456 Repos\\2.10M files};
-  \node[block, right=of up]     (scan)  {Auto-Discover + Dedup\\25-Dom Shards};
+  \node[data]                   (up)    {468 Repos\\2.12M files};
+  \node[block, right=of up]     (scan)  {Auto-Discover + Dedup\\26-Dom Shards};
   \node[ours,  right=of scan]   (rlm)   {GigaLeanRLMEnv\\Index-First REPL};
   \node[block, right=of rlm]    (vbm)   {VBM Block Store\\\& Pinned Provenance};
 
   \draw[flow] (up)   -- node[edgelbl, above] {SHA/API} (scan);
-  \draw[flow] (scan) -- node[edgelbl, above] {24.8 MiB} (rlm);
+  \draw[flow] (scan) -- node[edgelbl, above] {25.0 MiB} (rlm);
   \draw[flow] (rlm)  -- node[edgelbl, above] {T0 Lean} (vbm);
 
   % Supporting storage, inference, and endpoint row
-  \node[muted, below=8mm of up]    (mirror) {Local Git Mirror\\62.5 GiB LAN};
-  \node[block, below=8mm of scan]  (fts)    {SQLite FTS5 \& Type\\Search (527k Decls)};
+  \node[muted, below=8mm of up]    (mirror) {Local Git Mirror\\86.1 GiB LAN};
+  \node[block, below=8mm of scan]  (fts)    {SQLite FTS5 \& Type\\Search (74.5M Decls)};
   \node[block, below=8mm of rlm]   (sub)    {Recursive Sub-LM\\+ Lean 4 Kernel};
   \node[data,  below=8mm of vbm]   (agents) {Coding Agents\\MCP (12) / REST / Web};
 
   \draw[flow] (mirror) -- (rlm.south west);
   \draw[flow] (scan)   -- (fts);
-  \draw[flow] (fts)    -- node[edgelbl, below] {6.2 ms p50} (rlm.south);
+  \draw[flow] (fts)    -- node[edgelbl, below] {2.7 ms p50} (rlm.south);
   \draw[flow] (rlm)    -- node[edgelbl, right] {3.9$\times$ slice} (sub);
   \draw[flow] (sub)    -- (rlm);
   \draw[flow] (vbm)    -- (agents);

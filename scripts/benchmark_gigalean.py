@@ -301,12 +301,11 @@ def main() -> None:
             }
         )
 
-    # 6. Syntax-level Type Search benchmark over local declaration index (read-only over .cache/gigalean_decls.db)
-    decls_manifest = read_json(root / "index" / "decls_manifest.json") or {}
-    decls_db_path = root / ".cache" / "gigalean_decls.db"
-    type_search_summary: dict[str, Any] = {}
-    if decls_db_path.exists():
-        ts_engine = GigaLeanLoogleEngine(root, db_path=decls_db_path)
+    # 6. Syntax-level Type Search benchmarks (read-only over portable & full-corpus declaration DBs)
+    def _run_type_search_bench(db_file: Path, manifest: dict[str, Any] | None = None) -> dict[str, Any]:
+        if not db_file.exists():
+            return {}
+        ts_engine = GigaLeanLoogleEngine(root, db_path=db_file)
         ts_stats = ts_engine.index_stats()
         ts_engine.search_local_decls("List.map", limit=5)  # Warm-up
         ts_records: list[dict[str, Any]] = []
@@ -325,12 +324,12 @@ def main() -> None:
                 }
             )
         ts_sorted = sorted(ts_lat)
-        type_search_summary = {
-            "decl_count": int(decls_manifest.get("decl_count") or ts_stats.get("decl_count") or 0),
-            "repo_count": int(decls_manifest.get("repo_count") or ts_stats.get("repo_count") or 0),
-            "decls_gz_bytes": int(decls_manifest.get("total_gz_bytes") or 0),
-            "decls_sqlite_bytes": decls_db_path.stat().st_size,
-            "extract_duration_sec": float(decls_manifest.get("duration_sec") or 0.0),
+        m = manifest or {}
+        out_ts: dict[str, Any] = {
+            "decl_count": int(m.get("decl_count") or ts_stats.get("decl_count") or 0),
+            "repo_count": int(m.get("repo_count") or ts_stats.get("repo_count") or 0),
+            "decls_sqlite_bytes": db_file.stat().st_size,
+            "built_at_utc": ts_stats.get("built_at_utc"),
             "latency_summary": {
                 "count": len(ts_lat),
                 "mean_ms": round(statistics.mean(ts_lat), 3),
@@ -340,6 +339,14 @@ def main() -> None:
             },
             "query_records": ts_records,
         }
+        if m:
+            out_ts["decls_gz_bytes"] = int(m.get("total_gz_bytes") or 0)
+            out_ts["extract_duration_sec"] = float(m.get("duration_sec") or 0.0)
+        return out_ts
+
+    decls_manifest = read_json(root / "index" / "decls_manifest.json") or {}
+    type_search_summary = _run_type_search_bench(root / ".cache" / "gigalean_decls.db", manifest=decls_manifest)
+    type_search_full_summary = _run_type_search_bench(root / ".cache" / "gigalean_decls_full.db")
 
     out = {
         "generated_at_utc": summary["checked_at_utc"],
@@ -383,12 +390,13 @@ def main() -> None:
         "latency_summary": latency_summary,
         "query_records": query_records,
         "type_search": type_search_summary,
+        "type_search_full": type_search_full_summary,
         "annual_formal_papers": annual_series,
         "pre2000_formal_papers": pre2000_summary,
         "rlm_slice_traces": rlm_traces,
     }
     write_json(args.out, out)
-    print(json.dumps({"timings": out["timings"], "storage": out["storage"], "latency_summary": latency_summary, "type_search_latency": type_search_summary.get("latency_summary"), "rlm_traces_count": len(rlm_traces)}, indent=2))
+    print(json.dumps({"timings": out["timings"], "storage": out["storage"], "latency_summary": latency_summary, "type_search_latency": type_search_summary.get("latency_summary"), "type_search_full_latency": type_search_full_summary.get("latency_summary"), "rlm_traces_count": len(rlm_traces)}, indent=2))
 
 
 if __name__ == "__main__":

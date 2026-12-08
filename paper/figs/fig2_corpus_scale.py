@@ -22,6 +22,7 @@ SHORT_DOMAIN_LABELS = {
     "open-conjectures": "Open Conjectures",
     "combinatorics": "Combinatorics",
     "analysis": "Analysis & PDEs",
+    "law-policy-compliance": "Law & Policy",
     "tensors-ml-gpu": "Tensors, ML & GPU",
     "linear-representation": "Linear & Rep. Theory",
     "geometry-topology": "Geometry & Topology",
