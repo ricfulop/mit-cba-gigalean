@@ -1145,7 +1145,7 @@
       },
       {
         "repo": "kim-em/exotic-s4",
-        "count": 127,
+        "count": 128,
         "shards": [
           "index/repos/kim-em__exotic-s4.jsonl.gz"
         ]
@@ -1200,13 +1200,6 @@
         ]
       },
       {
-        "repo": "linglib-community/linglib",
-        "count": 84,
-        "shards": [
-          "index/repos/linglib-community__linglib.jsonl.gz"
-        ]
-      },
-      {
         "repo": "Verified-zkEVM/PolyFun",
         "count": 83,
         "shards": [
@@ -1218,6 +1211,13 @@
         "count": 83,
         "shards": [
           "index/repos/leanprover-community__riemann-hypothesis.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "linglib-community/linglib",
+        "count": 83,
+        "shards": [
+          "index/repos/linglib-community__linglib.jsonl.gz"
         ]
       },
       {
@@ -2257,7 +2257,7 @@
   },
   "number-theory": {
     "label": "Number Theory",
-    "formal_files": 132163,
+    "formal_files": 132165,
     "repos": [
       {
         "repo": "CocoSgt/riemann-hypothesis-lean",
@@ -2369,7 +2369,7 @@
       },
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 1177,
+        "count": 1179,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -4281,11 +4281,11 @@
   },
   "combinatorics": {
     "label": "Combinatorics & Graph Theory",
-    "formal_files": 80050,
+    "formal_files": 80085,
     "repos": [
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 29052,
+        "count": 29087,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -5235,7 +5235,7 @@
   },
   "geometry-topology": {
     "label": "Geometry & Topology",
-    "formal_files": 47658,
+    "formal_files": 47690,
     "repos": [
       {
         "repo": "TauCetiProject/TauCeti",
@@ -5308,7 +5308,7 @@
       },
       {
         "repo": "kim-em/exotic-s4",
-        "count": 1818,
+        "count": 1847,
         "shards": [
           "index/repos/kim-em__exotic-s4.jsonl.gz"
         ]
@@ -5354,7 +5354,7 @@
       },
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 653,
+        "count": 656,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -8141,11 +8141,11 @@
   },
   "logic-foundations": {
     "label": "Logic, Set Theory & Model Theory",
-    "formal_files": 71818,
+    "formal_files": 75080,
     "repos": [
       {
         "repo": "lexifina/lean-us-law",
-        "count": 61169,
+        "count": 64431,
         "shards": [
           "index/repos/lexifina__lean-us-law__part01.jsonl.gz",
           "index/repos/lexifina__lean-us-law__part02.jsonl.gz",
@@ -10977,11 +10977,11 @@
   },
   "computer-science-verification": {
     "label": "Computer Science, Complexity & Verification",
-    "formal_files": 92918,
+    "formal_files": 92971,
     "repos": [
       {
         "repo": "hiloopai/silmaril-lean",
-        "count": 36216,
+        "count": 36259,
         "shards": [
           "index/repos/hiloopai__silmaril-lean__part01.jsonl.gz",
           "index/repos/hiloopai__silmaril-lean__part02.jsonl.gz",
@@ -10990,7 +10990,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 14749,
+        "count": 14758,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -11061,7 +11061,7 @@
       },
       {
         "repo": "ethereum/EthLib",
-        "count": 1263,
+        "count": 1264,
         "shards": [
           "index/repos/ethereum__EthLib.jsonl.gz"
         ]
@@ -12197,11 +12197,11 @@
   },
   "theoretical-physics-quantum-gravity": {
     "label": "Theoretical Physics & Quantum Gravity",
-    "formal_files": 25376,
+    "formal_files": 25468,
     "repos": [
       {
         "repo": "the-omega-institute/trureturing",
-        "count": 6360,
+        "count": 6362,
         "shards": [
           "index/repos/the-omega-institute__trureturing__part01.jsonl.gz",
           "index/repos/the-omega-institute__trureturing__part02.jsonl.gz"
@@ -12317,8 +12317,15 @@
         ]
       },
       {
+        "repo": "ricfulop/fuzzy-null-cone-gravity",
+        "count": 365,
+        "shards": [
+          "index/repos/ricfulop__fuzzy-null-cone-gravity.jsonl.gz"
+        ]
+      },
+      {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 316,
+        "count": 317,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -12347,13 +12354,6 @@
         "count": 299,
         "shards": [
           "index/repos/LionSR__QICLean.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "ricfulop/fuzzy-null-cone-gravity",
-        "count": 276,
-        "shards": [
-          "index/repos/ricfulop__fuzzy-null-cone-gravity.jsonl.gz"
         ]
       },
       {
@@ -12903,11 +12903,11 @@
   },
   "open-conjectures": {
     "label": "Open Mathematical Conjectures",
-    "formal_files": 94976,
+    "formal_files": 95073,
     "repos": [
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 88037,
+        "count": 88134,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -12955,7 +12955,7 @@
   },
   "formalized-papers-general": {
     "label": "Formalized Research Papers (General / Multi-Domain)",
-    "formal_files": 357098,
+    "formal_files": 357099,
     "repos": [
       {
         "repo": "AxiomMath/LeanEval-solutions",
@@ -13512,7 +13512,7 @@
       },
       {
         "repo": "goldbach-proofs-resources/goldbach-grh-circle-toolkit",
-        "count": 119,
+        "count": 120,
         "shards": [
           "index/repos/goldbach-proofs-resources__goldbach-grh-circle-toolkit.jsonl.gz"
         ]
@@ -14784,7 +14784,7 @@
   },
   "tactics-meta-infrastructure": {
     "label": "Tactics, Meta-Programming & Core Infrastructure",
-    "formal_files": 453024,
+    "formal_files": 452688,
     "repos": [
       {
         "repo": "openai/math",
@@ -14829,7 +14829,7 @@
       },
       {
         "repo": "leanprover/lean4",
-        "count": 7950,
+        "count": 7951,
         "shards": [
           "index/repos/leanprover__lean4.jsonl.gz"
         ]
@@ -14916,7 +14916,7 @@
       },
       {
         "repo": "Broyojo/python-formalization",
-        "count": 1667,
+        "count": 1668,
         "shards": [
           "index/repos/Broyojo__python-formalization.jsonl.gz"
         ]
@@ -14944,16 +14944,9 @@
       },
       {
         "repo": "linglib-community/linglib",
-        "count": 1055,
+        "count": 1056,
         "shards": [
           "index/repos/linglib-community__linglib.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "h5i-dev/NoCompiler",
-        "count": 1005,
-        "shards": [
-          "index/repos/h5i-dev__NoCompiler.jsonl.gz"
         ]
       },
       {
@@ -14968,6 +14961,13 @@
         "count": 692,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "h5i-dev/NoCompiler",
+        "count": 664,
+        "shards": [
+          "index/repos/h5i-dev__NoCompiler.jsonl.gz"
         ]
       },
       {
@@ -15082,7 +15082,7 @@
       },
       {
         "repo": "goldbach-proofs-resources/goldbach-grh-circle-toolkit",
-        "count": 199,
+        "count": 200,
         "shards": [
           "index/repos/goldbach-proofs-resources__goldbach-grh-circle-toolkit.jsonl.gz"
         ]
@@ -15713,6 +15713,13 @@
         ]
       },
       {
+        "repo": "tacitresearch/lanes",
+        "count": 8,
+        "shards": [
+          "index/repos/tacitresearch__lanes.jsonl.gz"
+        ]
+      },
+      {
         "repo": "thefundamentaltheor3m/Sphere-Packing-Lean",
         "count": 8,
         "shards": [
@@ -15766,13 +15773,6 @@
         "count": 7,
         "shards": [
           "index/repos/nasqret__riemann-rev.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "tacitresearch/lanes",
-        "count": 7,
-        "shards": [
-          "index/repos/tacitresearch__lanes.jsonl.gz"
         ]
       },
       {
