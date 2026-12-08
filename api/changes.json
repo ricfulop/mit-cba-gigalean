@@ -1,8 +1,8 @@
 {
   "is_baseline": false,
-  "checked_at_utc": "2026-12-07T20:47:29Z",
-  "lean4_files_delta": 19,
-  "grand_total_delta": 19,
+  "checked_at_utc": "2026-12-08T00:29:55Z",
+  "lean4_files_delta": 1932,
+  "grand_total_delta": 1932,
   "repos_delta": 0,
   "papers_delta": 0,
   "megatheorem_decl_delta": 0,
@@ -10,39 +10,137 @@
   "added_repos": [],
   "updated_repos": [
     {
-      "repo": "TauCetiProject/TauCetiRoadmap",
-      "prev_sha": "a0b608ef78",
-      "curr_sha": "488efcefbf",
+      "repo": "LeanPool/lean-pool",
+      "prev_sha": "fda759619e",
+      "curr_sha": "31d0a61798",
+      "file_delta": 1310,
+      "pushed_at": "2026-12-07T23:49:09Z"
+    },
+    {
+      "repo": "LionSR/QICLean",
+      "prev_sha": "02b7c35bee",
+      "curr_sha": "04add4b436",
+      "file_delta": 16,
+      "pushed_at": "2026-12-07T23:31:06Z"
+    },
+    {
+      "repo": "LionSR/TNLean",
+      "prev_sha": "29a4e668b4",
+      "curr_sha": "9793576021",
+      "file_delta": 28,
+      "pushed_at": "2026-12-08T00:13:21Z"
+    },
+    {
+      "repo": "Pauli-Group/Hegemon",
+      "prev_sha": "9a5afdde6b",
+      "curr_sha": "b3a9582e32",
       "file_delta": 0,
-      "pushed_at": "2026-12-07T20:45:25Z"
+      "pushed_at": "2026-12-07T22:34:15Z"
+    },
+    {
+      "repo": "TauCetiProject/TauCetiRoadmap",
+      "prev_sha": "488efcefbf",
+      "curr_sha": "11efef9e95",
+      "file_delta": 7,
+      "pushed_at": "2026-12-07T23:43:12Z"
     },
     {
       "repo": "TauCetiProject/TauCetiRoadmapJobs",
-      "prev_sha": "5e3cff5e63",
-      "curr_sha": "eac3fa92bb",
+      "prev_sha": "eac3fa92bb",
+      "curr_sha": "b37d61adda",
+      "file_delta": 1,
+      "pushed_at": "2026-12-08T00:28:41Z"
+    },
+    {
+      "repo": "Th0rgal/orb",
+      "prev_sha": "3844973f16",
+      "curr_sha": "39a6917575",
       "file_delta": 0,
-      "pushed_at": "2026-12-07T20:43:48Z"
+      "pushed_at": "2026-12-07T22:17:34Z"
     },
     {
       "repo": "cslib-community/cslib-frontier",
-      "prev_sha": "5d400dabc2",
-      "curr_sha": "733574b4f4",
+      "prev_sha": "733574b4f4",
+      "curr_sha": "6992f3ef49",
+      "file_delta": 226,
+      "pushed_at": "2026-12-08T00:27:44Z"
+    },
+    {
+      "repo": "dwrensha/compfiles",
+      "prev_sha": "2de2e65909",
+      "curr_sha": "22f11a38b0",
       "file_delta": 0,
-      "pushed_at": "2026-12-07T20:45:18Z"
+      "pushed_at": "2026-12-08T00:21:27Z"
+    },
+    {
+      "repo": "lambdaclass/concrete",
+      "prev_sha": "6f30199596",
+      "curr_sha": "9c6d25c7d0",
+      "file_delta": 15,
+      "pushed_at": "2026-12-07T23:34:18Z"
+    },
+    {
+      "repo": "leanprover-community/mathlib4",
+      "prev_sha": "6ab08a033f",
+      "curr_sha": "9f5e3ee289",
+      "file_delta": 0,
+      "pushed_at": "2026-12-07T22:11:50Z"
+    },
+    {
+      "repo": "leanprover-community/riemann-hypothesis",
+      "prev_sha": "138ca6bd9c",
+      "curr_sha": "ff0f232985",
+      "file_delta": 0,
+      "pushed_at": "2026-12-07T22:50:08Z"
     },
     {
       "repo": "leanprover/lean4",
-      "prev_sha": "533c87d270",
-      "curr_sha": "fd7b5c797f",
-      "file_delta": 1,
-      "pushed_at": "2026-12-07T20:38:43Z"
+      "prev_sha": "fd7b5c797f",
+      "curr_sha": "08bd312e06",
+      "file_delta": 21,
+      "pushed_at": "2026-12-07T23:25:45Z"
     },
     {
       "repo": "lefttosolve2/open-math-agents",
-      "prev_sha": "7332a56d8d",
-      "curr_sha": "2f976a63fc",
-      "file_delta": 18,
-      "pushed_at": "2026-12-07T20:43:49Z"
+      "prev_sha": "2f976a63fc",
+      "curr_sha": "53babdb805",
+      "file_delta": 300,
+      "pushed_at": "2026-12-08T00:26:49Z"
+    },
+    {
+      "repo": "libdither/disp",
+      "prev_sha": "8789d112ac",
+      "curr_sha": "5dcbcd04e5",
+      "file_delta": 0,
+      "pushed_at": "2026-12-08T00:16:41Z"
+    },
+    {
+      "repo": "math-comp/math-comp",
+      "prev_sha": "371dde094e",
+      "curr_sha": "6f4ae52618",
+      "file_delta": 0,
+      "pushed_at": "2026-12-07T21:59:39Z"
+    },
+    {
+      "repo": "rhovision-org/quantum-logical-framework",
+      "prev_sha": "80b1d71f6f",
+      "curr_sha": "a95334f1a1",
+      "file_delta": 2,
+      "pushed_at": "2026-12-07T21:33:07Z"
+    },
+    {
+      "repo": "strata-org/Strata",
+      "prev_sha": "df86a8bd46",
+      "curr_sha": "df30401102",
+      "file_delta": 6,
+      "pushed_at": "2026-12-07T23:19:54Z"
+    },
+    {
+      "repo": "teorth/equational_theories",
+      "prev_sha": "8328d7670c",
+      "curr_sha": "3cd3389819",
+      "file_delta": 0,
+      "pushed_at": "2026-12-07T23:43:00Z"
     }
   ],
   "has_material_change": true
