@@ -129,6 +129,8 @@
     apiOnline: false,
     saved: loadSaved(),
     submitKind: "proof_snippet",
+    paperPage: 1,
+    modPage: 1,
   };
 
   function loadSaved() {
@@ -304,7 +306,10 @@
     }
     if (viewName === "modules") {
       const sel = document.getElementById("mod-repo");
-      if (opts.repo && sel) sel.value = opts.repo;
+      if (opts.repo && sel) {
+        sel.value = opts.repo;
+        state.modPage = 1;
+      }
       loadSelectedRepoShard();
     }
     if (viewName === "saved") renderSaved();
@@ -648,10 +653,58 @@
     </article>`;
   }
 
+  /* Google-style numbered pagination bar */
+  function renderPager(el, totalItems, pageSize, currentPage, onPageChange) {
+    if (!el) return;
+    const totalPages = Math.max(1, Math.ceil(totalItems / pageSize));
+    if (totalItems <= pageSize) {
+      el.innerHTML = "";
+      return;
+    }
+    const page = Math.max(1, Math.min(currentPage, totalPages));
+    const start = (page - 1) * pageSize + 1;
+    const end = Math.min(totalItems, page * pageSize);
+
+    // Build compact Google-style page window: [1, ..., p-2, p-1, p, p+1, p+2, ..., totalPages]
+    const pages = [];
+    const add = (x) => {
+      if (pages[pages.length - 1] !== x) pages.push(x);
+    };
+    add(1);
+    if (page - 2 > 2) add("…");
+    for (let i = Math.max(2, page - 2); i <= Math.min(totalPages - 1, page + 2); i++) add(i);
+    if (page + 2 < totalPages - 1) add("…");
+    if (totalPages > 1) add(totalPages);
+
+    el.innerHTML = `
+      <span class="pager-info">Showing ${fmt(start)}–${fmt(end)} of ${fmt(totalItems)} · Page ${fmt(page)} of ${fmt(totalPages)}</span>
+      <div class="pager-controls">
+        <button class="pager-btn" type="button" data-page="${page - 1}" ${page <= 1 ? "disabled" : ""}>← Prev</button>
+        ${pages
+          .map((p) =>
+            p === "…"
+              ? `<span class="pager-ellipsis">…</span>`
+              : `<button class="pager-btn ${p === page ? "active" : ""}" type="button" data-page="${p}" ${p === page ? 'aria-current="page"' : ""}>${fmt(p)}</button>`
+          )
+          .join("")}
+        <button class="pager-btn" type="button" data-page="${page + 1}" ${page >= totalPages ? "disabled" : ""}>Next →</button>
+      </div>`;
+
+    el.querySelectorAll("button[data-page]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const next = Number(btn.dataset.page);
+        if (!Number.isFinite(next) || next < 1 || next > totalPages || next === page) return;
+        onPageChange(next);
+        el.closest(".panel-card")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+  }
+
   /* Formalized Papers View */
   async function renderPapers() {
     const statusEl = document.getElementById("paper-status");
     const listEl = document.getElementById("papers-list");
+    const pagerEl = document.getElementById("paper-pager");
     if (!state.papers) {
       statusEl.textContent = "Decompressing index/papers.jsonl.gz in-browser...";
       try {
@@ -673,12 +726,22 @@
           p.repo.toLowerCase().includes(q) ||
           (p.subarea || "").toLowerCase().includes(q))
     );
-    const shown = matched.slice(0, 60);
-    statusEl.textContent = `Matched ${fmt(matched.length)} of ${fmt(state.papers.length)} cataloged formalized papers & AFP entries (showing top ${shown.length}).`;
+    const pageSize = 50;
+    const totalPages = Math.max(1, Math.ceil(matched.length / pageSize));
+    state.paperPage = Math.max(1, Math.min(state.paperPage || 1, totalPages));
+    const startIdx = (state.paperPage - 1) * pageSize;
+    const shown = matched.slice(startIdx, startIdx + pageSize);
+    statusEl.textContent = matched.length
+      ? `Matched ${fmt(matched.length)} of ${fmt(state.papers.length)} cataloged formalized papers & AFP entries (showing ${fmt(startIdx + 1)}–${fmt(startIdx + shown.length)}).`
+      : `No papers matched your filter across ${fmt(state.papers.length)} entries.`;
     listEl.innerHTML = shown.map((p) => renderPaperFeedCard(p)).join("");
+    renderPager(pagerEl, matched.length, pageSize, state.paperPage, (nextPage) => {
+      state.paperPage = nextPage;
+      renderPapers();
+    });
   }
 
-  /* Module Shards View (progressive first-shard render + concurrent batch streaming) */
+  /* Module Shards View (progressive first-shard render + concurrent batch streaming + pagination) */
   async function loadSelectedRepoShard() {
     const fn = document.getElementById("mod-repo").value;
     const q = (document.getElementById("mod-q").value || "").trim().toLowerCase();
@@ -686,8 +749,10 @@
     if (!repo) return;
     const statusEl = document.getElementById("mod-status");
     const bodyEl = document.getElementById("mod-body");
+    const pagerEl = document.getElementById("mod-pager");
     const reqId = (state.shardReqId = (state.shardReqId || 0) + 1);
     const sha = repo.head_sha || repo.default_branch || "main";
+    const pageSize = 100;
 
     const renderRows = (rows, loadingNote = "") => {
       if (state.shardReqId !== reqId) return;
@@ -700,15 +765,21 @@
               (x.d || "").toLowerCase().includes(q)
           )
         : rows;
-      const shown = matched.slice(0, 120);
+      const totalPages = Math.max(1, Math.ceil(matched.length / pageSize));
+      state.modPage = Math.max(1, Math.min(state.modPage || 1, totalPages));
+      const startIdx = (state.modPage - 1) * pageSize;
+      const shown = matched.slice(startIdx, startIdx + pageSize);
       statusEl.textContent =
-        `Matched ${fmt(matched.length)} of ${fmt(rows.length)} files in ${fn} @ ${sha.slice(0, 8)} (showing top ${shown.length}).` +
+        (matched.length
+          ? `Matched ${fmt(matched.length)} of ${fmt(rows.length)} files in ${fn} @ ${sha.slice(0, 8)} (showing ${fmt(startIdx + 1)}–${fmt(startIdx + shown.length)}).`
+          : `Matched 0 of ${fmt(rows.length)} files in ${fn} @ ${sha.slice(0, 8)}.`) +
         (loadingNote ? ` ${loadingNote}` : "");
 
       if (!shown.length) {
         bodyEl.innerHTML = `<tr><td colspan="4" style="padding:20px;text-align:center;color:var(--taste-ink-soft);">${
           loadingNote || `No files matched "${esc(q)}" in ${esc(fn)}. Try clearing the filter box above.`
         }</td></tr>`;
+        if (pagerEl) pagerEl.innerHTML = "";
         return;
       }
 
@@ -726,6 +797,11 @@
           </tr>`;
         })
         .join("");
+
+      renderPager(pagerEl, matched.length, pageSize, state.modPage, (nextPage) => {
+        state.modPage = nextPage;
+        renderRows(rows, loadingNote);
+      });
     };
 
     const cached = state.shardCache.get(fn);
@@ -1444,10 +1520,16 @@
       });
     });
     ["paper-q", "paper-domain", "paper-source"].forEach((id) =>
-      document.getElementById(id)?.addEventListener("input", renderPapers)
+      document.getElementById(id)?.addEventListener("input", () => {
+        state.paperPage = 1;
+        renderPapers();
+      })
     );
     ["mod-repo", "mod-q"].forEach((id) =>
-      document.getElementById(id)?.addEventListener("input", loadSelectedRepoShard)
+      document.getElementById(id)?.addEventListener("input", () => {
+        state.modPage = 1;
+        loadSelectedRepoShard();
+      })
     );
     ["repo-q", "repo-tier", "repo-asst"].forEach((id) =>
       document.getElementById(id)?.addEventListener("input", renderRepos)

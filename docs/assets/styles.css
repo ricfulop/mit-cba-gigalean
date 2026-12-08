@@ -566,6 +566,66 @@ code, pre { font-family: var(--taste-mono); }
   gap: 14px;
 }
 
+.pager-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--taste-line-soft);
+}
+.pager-bar:empty { display: none; }
+.pager-info {
+  font-size: 12.5px;
+  color: var(--taste-ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+.pager-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.pager-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 30px;
+  padding: 0 9px;
+  border-radius: 6px;
+  border: 1px solid var(--taste-line);
+  background: var(--taste-ground);
+  color: var(--taste-ink);
+  font-size: 12.5px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: background 120ms var(--taste-ease), border-color 120ms var(--taste-ease), color 120ms var(--taste-ease);
+}
+.pager-btn:hover:not(:disabled) {
+  border-color: var(--taste-accent);
+  color: var(--taste-accent);
+}
+.pager-btn.active {
+  background: var(--taste-accent);
+  border-color: var(--taste-accent);
+  color: #fff;
+  font-weight: 600;
+}
+.pager-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+.pager-ellipsis {
+  padding: 0 4px;
+  color: var(--taste-ink-muted);
+  font-size: 12.5px;
+  user-select: none;
+}
+
 .feed-card {
   border: 1px solid var(--taste-line-soft);
   border-radius: var(--taste-radius);
