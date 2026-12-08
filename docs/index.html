@@ -79,6 +79,11 @@
             <span class="nav-label">Repositories</span>
             <span class="nav-badge" id="badge-repos">77</span>
           </button>
+          <button class="nav-item" type="button" data-nav="stats">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            <span class="nav-label">Stats &amp; Growth</span>
+            <span class="nav-badge" id="badge-growth">39.8×</span>
+          </button>
           <button class="nav-item" type="button" data-nav="paper">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
             <span class="nav-label">GigaLean Paper</span>
@@ -176,6 +181,7 @@
             <div class="spotlight-actions">
               <button class="btn primary sm" type="button" data-nav="mcp">Connect OpenResearch / MCP</button>
               <button class="btn sm" type="button" data-nav="typesearch">Type Search</button>
+              <button class="btn sm" type="button" data-nav="stats">Growth Stats</button>
               <button class="btn sm" type="button" data-nav="papers">Formal Papers</button>
               <button class="btn sm" type="button" data-nav="repos">Explore Repositories</button>
             </div>
@@ -304,6 +310,85 @@
                 <tbody id="repos-body"></tbody>
               </table>
             </div>
+          </div>
+        </section>
+
+        <!-- VIEW 5B: STATS & GROWTH TIMELINE -->
+        <section class="view-section" id="view-stats">
+          <div class="panel-card">
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
+              <div>
+                <h2 style="margin-bottom:4px;">Lean 4 Ecosystem Growth &amp; Telemetry</h2>
+                <p style="margin:0;color:var(--taste-ink-soft);font-size:13.5px;" id="stats-subtitle">Loading git commit-tree timeline across all tracked Lean 4 repositories…</p>
+              </div>
+              <a class="btn sm" href="api/growth_timeline.json" target="_blank" rel="noopener">JSON Data ↗</a>
+            </div>
+
+            <div class="stats-kpi-grid" id="stats-kpi-grid">
+              <div class="mini-kpi"><div class="v" id="stats-kpi-files">2.09M</div><div class="k">Lean 4 .lean files</div></div>
+              <div class="mini-kpi"><div class="v" id="stats-kpi-ytd">39.8×</div><div class="k">2026 YTD growth</div></div>
+              <div class="mini-kpi"><div class="v" id="stats-kpi-double">26.5 d</div><div class="k">Q4 2026 doubling time</div></div>
+              <div class="mini-kpi"><div class="v" id="stats-kpi-repos">452</div><div class="k">Tracked Lean 4 repos</div></div>
+            </div>
+
+            <div class="stats-panel">
+              <div class="stats-panel-head">
+                <div>
+                  <h3 style="margin:0;font-size:15px;">Cumulative Lean 4 Proof Files Over Time (2022–2026)</h3>
+                  <div style="font-size:12px;color:var(--taste-ink-soft);margin-top:2px;">Stacked by ecosystem cohort · hover any date for exact totals</div>
+                </div>
+                <div class="stats-seg" id="stats-mode-seg">
+                  <button type="button" data-stats-mode="linear" class="active">Linear</button>
+                  <button type="button" data-stats-mode="log">Log Scale</button>
+                  <button type="button" data-stats-mode="zoom2026">2026 Zoom</button>
+                </div>
+              </div>
+              <div class="stats-legend" id="stats-legend">
+                <span class="stats-leg-item"><span class="stats-swatch" style="background:#b31b1b;"></span>Frontier Lab &amp; Agent Corpora</span>
+                <span class="stats-leg-item"><span class="stats-swatch" style="background:#0f766e;"></span>DeepMind Formal Papers</span>
+                <span class="stats-leg-item"><span class="stats-swatch" style="background:#d97706;"></span>Community &amp; Research</span>
+                <span class="stats-leg-item"><span class="stats-swatch" style="background:#4f46e5;"></span>Core Foundations</span>
+              </div>
+              <div class="stats-chart-box" id="stats-main-box">
+                <svg id="stats-main-svg"></svg>
+                <div class="stats-tooltip" id="stats-main-tt"></div>
+              </div>
+            </div>
+
+            <div class="stats-two-col">
+              <div class="stats-panel">
+                <h3 style="margin:0 0 2px;font-size:14.5px;">Lean 4 Repositories Over Time</h3>
+                <div style="font-size:12px;color:var(--taste-ink-soft);margin-bottom:8px;">Cumulative repository count by GitHub creation date</div>
+                <div class="stats-chart-box-sm" id="stats-repo-box">
+                  <svg id="stats-repo-svg"></svg>
+                </div>
+              </div>
+
+              <div class="stats-panel">
+                <h3 style="margin:0 0 2px;font-size:14.5px;">Top 10 Repositories Driving the Q4 2026 Surge</h3>
+                <div style="font-size:12px;color:var(--taste-ink-soft);margin-bottom:8px;">Launch month and current indexed <code>.lean</code> count</div>
+                <div class="stats-bars" id="stats-top-bars"></div>
+              </div>
+            </div>
+
+            <h3 style="margin:18px 0 8px;">Historical Milestones (All Tracked Lean 4 Repositories)</h3>
+            <div class="data-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th class="num">Total .lean Files</th>
+                    <th class="num">Repos</th>
+                    <th class="num">Frontier &amp; Agents</th>
+                    <th class="num">DM Papers</th>
+                    <th class="num">Community</th>
+                    <th class="num">Core</th>
+                  </tr>
+                </thead>
+                <tbody id="stats-milestones-body"></tbody>
+              </table>
+            </div>
+            <p style="font-size:12px;color:var(--taste-ink-soft);margin:10px 0 0;" id="stats-methodology"></p>
           </div>
         </section>
 

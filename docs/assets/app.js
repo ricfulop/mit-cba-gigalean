@@ -131,6 +131,8 @@
     submitKind: "proof_snippet",
     paperPage: 1,
     modPage: 1,
+    growthData: null,
+    statsMode: "linear",
   };
 
   function loadSaved() {
@@ -313,6 +315,7 @@
       loadSelectedRepoShard();
     }
     if (viewName === "saved") renderSaved();
+    if (viewName === "stats") renderStatsView();
     if (viewName === "mcp" && opts.focus === "openresearch") {
       setTimeout(() => document.getElementById("openresearch-anchor")?.scrollIntoView({ behavior: "smooth" }), 50);
     }
@@ -1033,6 +1036,285 @@
     listEl.innerHTML = hits.map(renderTypeSearchHitCard).join("");
   }
 
+  /* Stats & Growth Telemetry View */
+  async function renderStatsView() {
+    const subEl = document.getElementById("stats-subtitle");
+    if (!state.growthData) {
+      try {
+        state.growthData = await fetchJson("api/growth_timeline.json");
+      } catch (err) {
+        if (subEl) subEl.textContent = `Could not load api/growth_timeline.json (${err.message}).`;
+        return;
+      }
+    }
+    const d = state.growthData;
+    const sm = d.summary_metrics || {};
+    const fmtK = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(2).replace(/\.00$/, "")}M` : n >= 1e3 ? `${Math.round(n / 1e3)}k` : String(n));
+
+    const kFiles = document.getElementById("stats-kpi-files");
+    const kYtd = document.getElementById("stats-kpi-ytd");
+    const kDouble = document.getElementById("stats-kpi-double");
+    const kRepos = document.getElementById("stats-kpi-repos");
+    if (kFiles) kFiles.textContent = fmtK(d.total_lean4_files || 0);
+    if (kYtd) kYtd.textContent = `${sm.growth_2026_ytd_x || 0}×`;
+    if (kDouble) kDouble.textContent = `${sm.q4_2026_doubling_time_days || 0} d`;
+    if (kRepos) kRepos.textContent = fmt(d.total_lean4_repos || 0);
+    if (subEl) {
+      subEl.textContent = `Snapshot ${d.snapshot_date} · ${fmt(d.total_lean4_files)} Lean 4 files across ${d.total_lean4_repos} repos · +${fmt(sm.added_since_2026_09_01 || 0)} added in the last ${sm.days_since_2026_09_01 || 98} days (${sm.cagr_2022_to_2026_jan_pct || 0}%/yr pre-2026 CAGR → ${sm.q4_2026_doubling_time_days || 0}-day Q4 2026 doubling time).`;
+    }
+    const methEl = document.getElementById("stats-methodology");
+    if (methEl) {
+      methEl.textContent = `Methodology: Exact git ls-tree commit-history snapshots for ${d.exact_git_repos_count} of the largest Lean 4 repositories (${fmt(d.exact_git_files_covered)} files, ${d.exact_git_coverage_pct}% of corpus) combined with GitHub GraphQL createdAt→pushedAt trajectories for the remaining ${d.total_lean4_repos - d.exact_git_repos_count} Lean 4 repositories. Updated automatically every 6 hours.`;
+    }
+
+    const COLORS = {
+      frontier: "#b31b1b",
+      papers: "#0f766e",
+      community: "#d97706",
+      core: "#4f46e5",
+    };
+    const parseT = (dt) => Date.parse(`${dt}T00:00:00Z`);
+
+    // 1. Main cumulative chart
+    const drawMain = (mode) => {
+      state.statsMode = mode;
+      const svg = document.getElementById("stats-main-svg");
+      const box = document.getElementById("stats-main-box");
+      if (!svg || !box) return;
+      const W = Math.max(320, box.clientWidth || 680);
+      const H = 300;
+      const pad = { t: 20, r: 16, b: 30, l: 54 };
+      const cw = W - pad.l - pad.r;
+      const ch = H - pad.t - pad.b;
+
+      const pts = mode === "zoom2026" ? d.series.filter((p) => p.date >= "2026-01-01") : d.series;
+      if (!pts.length) return;
+      const tMin = parseT(pts[0].date);
+      const tMax = parseT(pts[pts.length - 1].date);
+      const xOf = (dt) => pad.l + ((parseT(dt) - tMin) / Math.max(1, tMax - tMin)) * cw;
+      const maxY = Math.max(...pts.map((p) => p.total_files)) * 1.06;
+      const isLog = mode === "log";
+      const minLog = 3000;
+      const yOf = (v) => {
+        if (isLog) {
+          const frac = (Math.log10(Math.max(minLog, v)) - Math.log10(minLog)) / (Math.log10(maxY) - Math.log10(minLog));
+          return pad.t + ch * (1 - frac);
+        }
+        return pad.t + ch * (1 - v / maxY);
+      };
+
+      const yTicks = isLog
+        ? [5000, 10000, 50000, 100000, 500000, 1000000, 2000000]
+        : [0, 500000, 1000000, 1500000, 2000000];
+      const lastDate = pts[pts.length - 1].date;
+      const xTicks =
+        mode === "zoom2026"
+          ? [
+              ["2026-01-01", "Jan"],
+              ["2026-03-01", "Mar"],
+              ["2026-05-01", "May"],
+              ["2026-07-01", "Jul"],
+              ["2026-09-01", "Sep"],
+              ["2026-11-01", "Nov"],
+              [lastDate, "Now"],
+            ]
+          : [
+              ["2022-01-01", "2022"],
+              ["2023-01-01", "2023"],
+              ["2024-01-01", "2024"],
+              ["2025-01-01", "2025"],
+              ["2026-01-01", "2026"],
+              [lastDate, "Now"],
+            ];
+
+      let out = `<defs><clipPath id="clip-stats-main"><rect x="${pad.l}" y="${pad.t}" width="${cw}" height="${ch}" /></clipPath></defs>`;
+      for (const tv of yTicks) {
+        const y = yOf(tv);
+        if (y < pad.t - 2 || y > pad.t + ch + 2) continue;
+        out += `<line x1="${pad.l}" x2="${pad.l + cw}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="var(--taste-line-soft)" stroke-dasharray="2 3" />`;
+        out += `<text x="${pad.l - 8}" y="${(y + 3.5).toFixed(1)}" text-anchor="end" fill="var(--taste-ink-muted)" font-size="10.5" font-family="var(--taste-mono)">${fmtK(tv)}</text>`;
+      }
+      for (const [dt, lbl] of xTicks) {
+        out += `<text x="${xOf(dt).toFixed(1)}" y="${H - 8}" text-anchor="${lbl === "Now" ? "end" : "middle"}" fill="var(--taste-ink-muted)" font-size="10.5" font-family="var(--taste-mono)">${lbl}</text>`;
+      }
+
+      if (isLog) {
+        const lineFor = (fn, color, w) => {
+          const dp = pts.map((p, i) => `${i === 0 ? "M" : "L"}${xOf(p.date).toFixed(1)},${yOf(fn(p)).toFixed(1)}`).join(" ");
+          return `<path d="${dp}" fill="none" stroke="${color}" stroke-width="${w}" clip-path="url(#clip-stats-main)" />`;
+        };
+        out += lineFor((p) => p.core, COLORS.core, 1.8);
+        out += lineFor((p) => p.community, COLORS.community, 1.8);
+        out += lineFor((p) => p.frontier, COLORS.frontier, 2.0);
+        out += lineFor((p) => p.total_files, "var(--taste-ink)", 2.5);
+      } else {
+        const keys = ["core", "community", "papers", "frontier"];
+        const cum = pts.map(() => 0);
+        for (const k of keys) {
+          const lower = cum.slice();
+          const upper = pts.map((p, i) => (cum[i] += p[k]));
+          const topL = pts.map((p, i) => `${i === 0 ? "M" : "L"}${xOf(p.date).toFixed(1)},${yOf(upper[i]).toFixed(1)}`).join(" ");
+          const botL = pts
+            .slice()
+            .reverse()
+            .map((p, ri) => `L${xOf(p.date).toFixed(1)},${yOf(lower[pts.length - 1 - ri]).toFixed(1)}`)
+            .join(" ");
+          out += `<path d="${topL} ${botL} Z" fill="${COLORS[k]}" fill-opacity="0.82" clip-path="url(#clip-stats-main)" />`;
+        }
+        const totL = pts.map((p, i) => `${i === 0 ? "M" : "L"}${xOf(p.date).toFixed(1)},${yOf(p.total_files).toFixed(1)}`).join(" ");
+        out += `<path d="${totL}" fill="none" stroke="var(--taste-ink)" stroke-width="1.6" stroke-opacity="0.75" clip-path="url(#clip-stats-main)" />`;
+      }
+
+      const annos =
+        mode === "zoom2026"
+          ? [
+              ["2026-09-03", "Anthropic FLT", 22, "end"],
+              ["2026-10-06", "OpenAI Math", 44, "end"],
+              ["2026-10-27", "Axiom CFSG", 66, "end"],
+              ["2026-12-04", "DM Papers", 10, "end"],
+            ]
+          : [
+              ["2024-01-01", "Mathlib4 13k", 34, "start"],
+              ["2026-01-01", "Jan '26: 52.6k", 52, "end"],
+              ["2026-10-27", `Q4 Surge → ${fmtK(d.total_lean4_files)}`, 10, "end"],
+            ];
+      for (const [dt, lbl, yOff, align] of annos) {
+        const x = xOf(dt);
+        if (x < pad.l + 10 || x > pad.l + cw - 4) continue;
+        out += `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${pad.t + yOff}" y2="${pad.t + ch}" stroke="var(--taste-ink-muted)" stroke-dasharray="3 3" opacity="0.6" />`;
+        out += `<text x="${(x + (align === "end" ? -6 : 6)).toFixed(1)}" y="${pad.t + yOff + 8}" text-anchor="${align}" fill="var(--taste-ink)" font-size="10.5" font-weight="600">${esc(lbl)}</text>`;
+      }
+
+      out += `<line id="st-xhair" x1="0" x2="0" y1="${pad.t}" y2="${pad.t + ch}" stroke="var(--taste-ink)" stroke-width="1" stroke-dasharray="2 2" style="display:none" />`;
+      out += `<circle id="st-xdot" r="4" fill="var(--taste-ink)" stroke="var(--taste-ground)" stroke-width="2" style="display:none" />`;
+      out += `<rect id="st-hit" x="${pad.l}" y="${pad.t}" width="${cw}" height="${ch}" fill="transparent" style="cursor:crosshair" />`;
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.innerHTML = out;
+
+      const tt = document.getElementById("stats-main-tt");
+      const xhair = document.getElementById("st-xhair");
+      const xdot = document.getElementById("st-xdot");
+      const hit = document.getElementById("st-hit");
+      if (hit && tt) {
+        hit.addEventListener("mousemove", (e) => {
+          const rect = svg.getBoundingClientRect();
+          const mx = ((e.clientX - rect.left) / rect.width) * W;
+          let best = pts[0], bestD = Infinity;
+          for (const p of pts) {
+            const dist = Math.abs(xOf(p.date) - mx);
+            if (dist < bestD) { bestD = dist; best = p; }
+          }
+          const bx = xOf(best.date), by = yOf(best.total_files);
+          xhair.setAttribute("x1", bx); xhair.setAttribute("x2", bx); xhair.style.display = "block";
+          xdot.setAttribute("cx", bx); xdot.setAttribute("cy", by); xdot.style.display = "block";
+          tt.innerHTML = `
+            <div style="font-weight:700;margin-bottom:4px;font-family:var(--taste-mono);">${esc(best.date)} · ${fmt(best.repo_count)} repos</div>
+            <div style="display:flex;justify-content:space-between;gap:12px;"><span>Frontier &amp; Agents</span><span>${fmt(best.frontier)}</span></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;"><span>DeepMind Papers</span><span>${fmt(best.papers)}</span></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;"><span>Community</span><span>${fmt(best.community)}</span></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;"><span>Core Foundations</span><span>${fmt(best.core)}</span></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--taste-line-soft);margin-top:4px;padding-top:4px;font-weight:700;"><span>Total Lean 4</span><span>${fmt(best.total_files)}</span></div>`;
+          tt.style.display = "block";
+          const xPx = (bx / W) * box.clientWidth;
+          tt.style.left = `${bx > W * 0.62 ? Math.max(8, xPx - 208) : Math.min(box.clientWidth - 205, xPx + 12)}px`;
+          tt.style.top = "10px";
+        });
+        hit.addEventListener("mouseleave", () => {
+          xhair.style.display = "none";
+          xdot.style.display = "none";
+          tt.style.display = "none";
+        });
+      }
+    };
+
+    // 2. Repo count over time chart
+    const drawRepos = () => {
+      const svg = document.getElementById("stats-repo-svg");
+      const box = document.getElementById("stats-repo-box");
+      if (!svg || !box) return;
+      const W = Math.max(240, box.clientWidth || 310);
+      const H = 310;
+      const pad = { t: 14, r: 12, b: 26, l: 38 };
+      const cw = W - pad.l - pad.r;
+      const ch = H - pad.t - pad.b;
+      const pts = d.series;
+      const tMin = parseT(pts[0].date), tMax = parseT(pts[pts.length - 1].date);
+      const xOf = (dt) => pad.l + ((parseT(dt) - tMin) / Math.max(1, tMax - tMin)) * cw;
+      const maxR = Math.max(480, Math.ceil((d.total_lean4_repos || 452) / 50) * 50);
+      const yOf = (r) => pad.t + ch * (1 - r / maxR);
+      let out = "";
+      for (const tv of [0, 100, 200, 300, 400, d.total_lean4_repos || 452]) {
+        const y = yOf(tv);
+        out += `<line x1="${pad.l}" x2="${pad.l + cw}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="var(--taste-line-soft)" stroke-dasharray="2 3" />`;
+        out += `<text x="${pad.l - 6}" y="${(y + 3.5).toFixed(1)}" text-anchor="end" fill="var(--taste-ink-muted)" font-size="10.5" font-family="var(--taste-mono)">${tv}</text>`;
+      }
+      for (const [dt, lbl] of [["2022-01-01", "'22"], ["2023-01-01", "'23"], ["2024-01-01", "'24"], ["2025-01-01", "'25"], ["2026-01-01", "'26"], [pts[pts.length - 1].date, "Now"]]) {
+        out += `<text x="${xOf(dt).toFixed(1)}" y="${H - 6}" text-anchor="${lbl === "Now" ? "end" : "middle"}" fill="var(--taste-ink-muted)" font-size="10.5" font-family="var(--taste-mono)">${lbl}</text>`;
+      }
+      const line = pts.map((p, i) => `${i === 0 ? "M" : "L"}${xOf(p.date).toFixed(1)},${yOf(p.repo_count).toFixed(1)}`).join(" ");
+      const area = `${line} L${xOf(pts[pts.length - 1].date).toFixed(1)},${yOf(0).toFixed(1)} L${xOf(pts[0].date).toFixed(1)},${yOf(0).toFixed(1)} Z`;
+      out += `<path d="${area}" fill="#d97706" fill-opacity="0.2" />`;
+      out += `<path d="${line}" fill="none" stroke="#d97706" stroke-width="2.2" />`;
+      svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      svg.innerHTML = out;
+    };
+
+    // 3. Top 10 surge bars
+    const barsEl = document.getElementById("stats-top-bars");
+    if (barsEl && Array.isArray(d.top_surge_repos)) {
+      const top10 = d.top_surge_repos.slice(0, 10);
+      const maxF = Math.max(1, top10[0]?.formal_files || 1);
+      barsEl.innerHTML = top10
+        .map(
+          (b) => `
+        <div class="stats-bar-row">
+          <div class="stats-bar-meta">
+            <a class="stats-bar-name" href="https://github.com/${esc(b.repo)}" target="_blank" rel="noopener">${esc(b.repo)}</a>
+            <span class="stats-bar-num">${fmtK(b.formal_files)} · ${esc((b.launch_date || "").slice(0, 7))}</span>
+          </div>
+          <div class="stats-bar-track">
+            <div class="stats-bar-fill" style="width:${((b.formal_files / maxF) * 100).toFixed(1)}%;background:${COLORS[b.cohort] || COLORS.frontier};"></div>
+          </div>
+        </div>`
+        )
+        .join("");
+    }
+
+    // 4. Milestone table
+    const mBody = document.getElementById("stats-milestones-body");
+    if (mBody && Array.isArray(d.milestones)) {
+      mBody.innerHTML = d.milestones
+        .map(
+          (m) => `<tr>
+          <td><code>${esc(m.date)}</code></td>
+          <td class="num"><strong>${fmt(m.total_files)}</strong></td>
+          <td class="num">${fmt(m.repo_count)}</td>
+          <td class="num">${fmt(m.frontier)}</td>
+          <td class="num">${fmt(m.papers)}</td>
+          <td class="num">${fmt(m.community)}</td>
+          <td class="num">${fmt(m.core)}</td>
+        </tr>`
+        )
+        .join("");
+    }
+
+    // Bind segmented mode toggle once
+    const seg = document.getElementById("stats-mode-seg");
+    if (seg && !seg.dataset.bound) {
+      seg.dataset.bound = "1";
+      seg.querySelectorAll("button[data-stats-mode]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          seg.querySelectorAll("button").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          drawMain(btn.dataset.statsMode);
+        });
+      });
+    }
+
+    drawMain(state.statsMode || "linear");
+    drawRepos();
+  }
+
   /* Repositories View */
   function renderRepos() {
     const q = (document.getElementById("repo-q").value || "").trim().toLowerCase();
@@ -1704,7 +1986,7 @@
     const hash = rawHash === "loogle" ? "typesearch" : rawHash;
     if (hash === "submit") {
       document.getElementById("submit-backdrop").classList.add("open");
-    } else if (["explore", "typesearch", "papers", "modules", "repos", "paper", "saved", "resources", "mcp"].includes(hash)) {
+    } else if (["explore", "typesearch", "papers", "modules", "repos", "stats", "paper", "saved", "resources", "mcp"].includes(hash)) {
       switchView(hash, { skipHash: true });
     }
 
