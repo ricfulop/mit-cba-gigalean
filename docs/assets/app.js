@@ -165,6 +165,8 @@
     modPage: 1,
     growthData: null,
     statsMode: "linear",
+    liveLean4Files: 2113370,
+    liveDeclCount: 74452934,
   };
 
   function loadSaved() {
@@ -405,17 +407,24 @@
     if (el) el.textContent = String(state.saved.length);
   }
 
+  function updateHeroTitle() {
+    const heroEl = document.getElementById("hero-title");
+    if (!heroEl) return;
+    heroEl.textContent = `Agent native access to all +${fmt(state.liveLean4Files)} verified Lean 4 proofs and +${fmt(state.liveDeclCount)} Lean 4 declarations on the web`;
+  }
+
   /* Hydrate Header, KPIs, Domains, Repos, Right Rail */
   function hydrateOverview() {
     const s = state.summary || {};
-    const lean4 = s.lean4_total_files || 401799;
-    const papers = s.total_formalized_papers || 25259;
-    const reposN = s.total_repositories || 77;
+    const lean4 = s.lean4_total_files || state.liveLean4Files;
+    const papers = s.total_formalized_papers || 28195;
+    const reposN = s.total_repositories || 468;
     const idxBytes = s.index_gz_bytes || 7145862;
     const upLeanKb = s.upstream_size_kb_lean4 || 5262700;
     const compX = Math.round((upLeanKb * 1024) / Math.max(1, idxBytes));
 
-    document.getElementById("hero-title").textContent = `Agent native access to all +${fmt(lean4)} verified Lean 4 proofs on the web`;
+    state.liveLean4Files = lean4;
+    updateHeroTitle();
     const heroSubEl = document.getElementById("hero-sub");
     if (heroSubEl) {
       heroSubEl.textContent = `MIT CBA GigaLean Directory · ${reposN} proof repositories · ${fmt(papers)}+ formalized papers`;
@@ -952,6 +961,10 @@
       }
     }
     state.typeSearchManifest = manifest;
+    if (manifest.decl_count && fromLiveApi) {
+      state.liveDeclCount = manifest.decl_count;
+      updateHeroTitle();
+    }
     const kpiDecls = document.getElementById("kpi-decls");
     if (kpiDecls && manifest.decl_count && fromLiveApi) {
       kpiDecls.textContent = fmt(manifest.decl_count);
