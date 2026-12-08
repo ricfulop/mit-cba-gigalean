@@ -2,8 +2,8 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `25,830`
-- **Contributing Repositories:** `94`
+- **Total Formal Files:** `24,980`
+- **Contributing Repositories:** `93`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
@@ -16,7 +16,6 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,601 | 174,793 | `7cbf7a0c` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 943 | 75,776 | `0c7e575c` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 917 | 1,760 | `a7109802` |
-| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 850 | 80,096 | `9f8e3685` |
 | [`LFDT-Nightstream/SuperNeo-deprecated`](../by-repo/LFDT-Nightstream__SuperNeo-deprecated.md) | 732 | 1,052 | `96fddfbc` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 713 | 60,478 | `6e837e75` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 403 | 6,480 | `6bb031d7` |
@@ -29,6 +28,7 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 310 | 30,950 | `1e0b6083` |
 | [`QECLean/bb-distance-lean`](../by-repo/QECLean__bb-distance-lean.md) | 301 | 351 | `a83cafad` |
 | [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 252 | 19,930 | `133c2960` |
+| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 215 | 26,624 | `d343daaa` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -41,7 +41,6 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `PhyslibExt` | 1,060 |
 | `Development` | 989 |
 | `LeanPool` | 943 |
-| `States` | 850 |
 | `PhyslibExtTest` | 731 |
 | `Formalism` | 520 |
 | `QuantumLib` | 385 |
@@ -53,6 +52,7 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `WantedExt` | 157 |
 | `QICLean` | 143 |
 | `AreaLaw` | 141 |
+| `proofs` | 134 |
 
 ## Sample Indexed Modules
 

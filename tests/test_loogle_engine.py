@@ -105,6 +105,26 @@ end Toy
     assert any(h["name"] == "Toy.cont_add" for h in res4["hits"])
 
 
+def test_deployment_reuses_baked_index_when_external_shard_index_is_stale(tmp_path: Path) -> None:
+    repo = "org/toy"
+    external = tmp_path / "volume" / "decls.db"
+    old = extract_lean_declarations("theorem older : True := by trivial", repo=repo, rel_path="Toy.lean", domain="algebra")
+    write_decl_shards(tmp_path, repo, old)
+    build_decls_sqlite_fts(tmp_path, db_path=external, force=True)
+
+    new = extract_lean_declarations("theorem newer : True := by trivial", repo=repo, rel_path="Toy.lean", domain="algebra")
+    write_decl_shards(tmp_path, repo, old + new)
+    baked = build_decls_sqlite_fts(tmp_path, db_path=tmp_path / ".cache" / "gigalean_decls.db", force=True)
+
+    engine = GigaLeanLoogleEngine(tmp_path, db_path=external)
+    assert engine.ensure_db() == baked
+    assert [hit["name"] for hit in engine.search_local_decls('"newer"', repo=repo)] == ["newer"]
+
+    upsert_repo_decls(external, repo, "volume-head", 1, old)
+    assert engine.ensure_db() == external
+    assert engine.search_local_decls('"newer"', repo=repo) == []
+
+
 def test_incremental_repo_replacement_uses_indexed_commit(tmp_path: Path) -> None:
     api_dir = tmp_path / "api"
     api_dir.mkdir()

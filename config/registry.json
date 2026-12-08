@@ -559,7 +559,7 @@
       "full_name": "lexifina/lean-us-law",
       "tier": "community-discovered",
       "proof_assistant": "lean4",
-      "default_domain": "logic-foundations",
+      "default_domain": "law-policy-compliance",
       "notes": "US federal and state statutory law in force formalized in Lean 4."
     },
     {
@@ -587,7 +587,7 @@
       "full_name": "cedar-policy/cedar-spec",
       "tier": "systems-hardware-physics",
       "proof_assistant": "lean4",
-      "default_domain": "computer-science-verification",
+      "default_domain": "law-policy-compliance",
       "notes": "AWS Cedar authorization policy language definitional specification and Lean 4 proofs."
     },
     {

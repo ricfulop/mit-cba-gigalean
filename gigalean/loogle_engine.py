@@ -19,7 +19,6 @@ import hashlib
 import json
 import os
 import re
-import shutil
 import sqlite3
 import threading
 import time
@@ -576,30 +575,22 @@ def build_decls_sqlite_fts(
     target.parent.mkdir(parents=True, exist_ok=True)
     fp = _decls_fingerprint(repo_root)
 
-    # Seed an empty external volume DB from the baked .cache/gigalean_decls.db if available
     baked = (repo_root / ".cache" / "gigalean_decls.db").resolve()
-    uniq = f"{os.getpid()}.{threading.get_ident()}"
-    if not force and not target.is_file() and target != baked and baked.is_file():
-        tmp_seed = target.with_name(f"{target.name}.{uniq}.seed")
-        try:
-            shutil.copy2(baked, tmp_seed)
-            tmp_seed.replace(target)
-            return target
-        finally:
-            if tmp_seed.exists():
-                tmp_seed.unlink(missing_ok=True)
-
-    if not force and target.is_file():
-        try:
-            with sqlite3.connect(str(target)) as conn:
-                meta = dict(conn.execute("SELECT key, value FROM meta").fetchall())
-                if meta.get("mode") == "volume" and int(meta.get("decl_count", 0)) > 0:
+    if not force:
+        for candidate in dict.fromkeys((target, baked)):
+            if not candidate.is_file():
+                continue
+            try:
+                with sqlite3.connect(f"{candidate.as_uri()}?mode=ro", uri=True) as conn:
+                    meta = dict(conn.execute("SELECT key, value FROM meta"))
+                if candidate == target and meta.get("mode") == "volume" and int(meta.get("decl_count", 0)) > 0:
                     return target
                 if meta.get("fingerprint") == fp:
-                    return target
-        except Exception:
-            pass
+                    return candidate
+            except (sqlite3.Error, ValueError):
+                continue
 
+    uniq = f"{os.getpid()}.{threading.get_ident()}"
     tmp = target.with_name(f"{target.name}.{uniq}.tmp")
     if tmp.exists():
         tmp.unlink()

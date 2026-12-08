@@ -14,7 +14,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="manifest" href="site.webmanifest" />
   <meta property="og:title" content="GigaLean — MIT CBA Formal Proof Directory" />
-  <meta property="og:description" content="Agent-native access to +2,086,000 verified Lean 4 proofs across 452 repositories, 28,178 formalized papers, 527,399-declaration Type Search, 25 domains, RLM declaration slicing, and 12-tool MCP/OpenResearch integration." />
+  <meta property="og:description" content="Search millions of Lean 4 files and formalized research papers. Browse applied proof repositories, query Lean declaration signatures, and connect via MCP." />
   <meta property="og:url" content="https://gigalean.org/" />
   <meta property="og:image" content="https://gigalean.org/icon-512.png" />
   <meta property="og:type" content="website" />
@@ -186,6 +186,11 @@
               <button class="btn sm" type="button" data-nav="repos">Explore Repositories</button>
             </div>
           </article>
+
+          <section class="applied-verticals" id="applied-verticals" aria-labelledby="applied-verticals-title" hidden>
+            <h2 id="applied-verticals-title">Applied &amp; Commercial Verticals</h2>
+            <div class="domain-grid" id="applied-vertical-cards"></div>
+          </section>
 
           <div class="feed-status">
             <span id="explore-status">Loading curated formal proof feed...</span>

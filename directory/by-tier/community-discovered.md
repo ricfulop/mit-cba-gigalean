@@ -9,7 +9,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | `lean4` | `community` | 229,751 | `algebra` | `b74053fde8` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | `lean4` | `community` | 174,793 | `algebraic-geometry` | `7cbf7a0c32` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | `lean4` | `community` | 89,563 | `formalized-papers-general` | `88fe48fb09` |
-| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | `lean4` | `community` | 80,096 | `logic-foundations` | `9f8e368526` |
+| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | `lean4` | `community` | 80,096 | `law-policy-compliance` | `9f8e368526` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | `lean4` | `community` | 75,776 | `formalized-papers-general` | `0c7e575c1a` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | `lean4` | `community` | 64,216 | `algebraic-geometry` | `0fda22615c` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | `lean4` | `community` | 60,478 | `number-theory` | `6e837e7535` |

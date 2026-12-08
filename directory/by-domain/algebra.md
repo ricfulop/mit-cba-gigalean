@@ -2,8 +2,8 @@
 
 Abstract algebra, groups, rings, fields, order theory, and equational theories.
 
-- **Total Formal Files:** `264,666`
-- **Contributing Repositories:** `199`
+- **Total Formal Files:** `264,665`
+- **Contributing Repositories:** `198`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebra`
 
 ## Contributing Repositories

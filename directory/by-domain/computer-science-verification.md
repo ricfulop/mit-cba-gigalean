@@ -2,8 +2,8 @@
 
 Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.
 
-- **Total Formal Files:** `95,825`
-- **Contributing Repositories:** `176`
+- **Total Formal Files:** `95,399`
+- **Contributing Repositories:** `174`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain computer-science-verification`
 
 ## Contributing Repositories

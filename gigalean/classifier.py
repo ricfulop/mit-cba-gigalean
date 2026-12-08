@@ -57,6 +57,11 @@ CANONICAL_DOMAINS: list[dict[str, str]] = [
         "description": "Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.",
     },
     {
+        "slug": "law-policy-compliance",
+        "label": "Law, Policy & Compliance",
+        "description": "Formal models of statutes, authorization policy languages, and compliance rules.",
+    },
+    {
         "slug": "measure-dynamics",
         "label": "Measure Theory & Dynamical Systems",
         "description": "Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.",
@@ -676,6 +681,10 @@ def classify_file(repo_cfg: dict[str, Any], rel_path: str) -> tuple[str, str, st
     full_name = repo_cfg.get("full_name", "")
     tier = repo_cfg.get("tier", "")
     default_domain = repo_cfg.get("default_domain", "formalized-papers-general")
+
+    # These curated corpora model laws or policies even when paths contain generic logic terms.
+    if default_domain == "law-policy-compliance":
+        return default_domain, subarea, paper_id, "repo_prior"
 
     # MIT CBA original repos and AI prover suites preserve curated domain unless narrow sub-domain overrides.
     if tier == "mit-cba":

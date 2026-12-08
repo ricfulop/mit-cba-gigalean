@@ -1,10 +1,64 @@
 {
-  "checked_at_utc": "2026-12-08T04:09:04Z",
-  "repo_count": 25,
-  "decl_count": 527399,
-  "total_gz_bytes": 31111397,
-  "duration_sec": 102.73,
+  "checked_at_utc": "2026-12-08T15:45:40Z",
+  "repo_count": 31,
+  "decl_count": 4367585,
+  "total_gz_bytes": 79813304,
+  "duration_sec": 97.85,
   "repositories": [
+    {
+      "repo": "lexifina/lean-us-law",
+      "decl_count": 3677434,
+      "shard_files": [
+        "index/decls/lexifina__lean-us-law__part01.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part02.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part03.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part04.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part05.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part06.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part07.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part08.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part09.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part10.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part11.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part12.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part13.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part14.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part15.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part16.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part17.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part18.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part19.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part20.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part21.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part22.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part23.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part24.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part25.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part26.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part27.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part28.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part29.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part30.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part31.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part32.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part33.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part34.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part35.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part36.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part37.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part38.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part39.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part40.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part41.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part42.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part43.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part44.jsonl.gz",
+        "index/decls/lexifina__lean-us-law__part45.jsonl.gz"
+      ],
+      "gz_bytes": 40552161,
+      "files_parsed": 80096,
+      "head_sha": "9f8e368526c7a6db4af7a6f9f699249053ca071f"
+    },
     {
       "repo": "leanprover-community/mathlib4",
       "decl_count": 238351,
@@ -17,8 +71,38 @@
       ],
       "gz_bytes": 10542526,
       "files_parsed": 9375,
-      "head_sha": "9f5e3ee2890d150b4b0cd169c90365256c03287b",
-      "elapsed_sec": 94.41
+      "head_sha": "9f5e3ee2890d150b4b0cd169c90365256c03287b"
+    },
+    {
+      "repo": "opencompl/lean-mlir",
+      "decl_count": 50529,
+      "shard_files": [
+        "index/decls/opencompl__lean-mlir.jsonl.gz"
+      ],
+      "gz_bytes": 1000590,
+      "files_parsed": 9449,
+      "head_sha": "b8c4a771319a044854a4bbb49b8821381ef86ff8"
+    },
+    {
+      "repo": "ethereum/EthLib",
+      "decl_count": 42777,
+      "shard_files": [
+        "index/decls/ethereum__EthLib__part01.jsonl.gz",
+        "index/decls/ethereum__EthLib__part02.jsonl.gz"
+      ],
+      "gz_bytes": 3114339,
+      "files_parsed": 2372,
+      "head_sha": "7e7d0b9cbde480c8803e66105ac00db44158208f"
+    },
+    {
+      "repo": "chainreactors/vulnology",
+      "decl_count": 35832,
+      "shard_files": [
+        "index/decls/chainreactors__vulnology.jsonl.gz"
+      ],
+      "gz_bytes": 1604164,
+      "files_parsed": 4461,
+      "head_sha": "5aaa33bf76b3eaeca3f837f0a5a1cbb79ea7f5ee"
     },
     {
       "repo": "kim-em/exotic-s4",
@@ -28,8 +112,7 @@
       ],
       "gz_bytes": 2322438,
       "files_parsed": 2167,
-      "head_sha": "b25fcaac56529a4e400c359288e4dd34d2f8a077",
-      "elapsed_sec": 26.91
+      "head_sha": "b25fcaac56529a4e400c359288e4dd34d2f8a077"
     },
     {
       "repo": "TauCetiProject/TauCetiRoadmap",
@@ -40,8 +123,17 @@
       ],
       "gz_bytes": 3361370,
       "files_parsed": 1085,
-      "head_sha": "f5d7192e22afd03119a99cb3df07bdd00febb89b",
-      "elapsed_sec": 24.12
+      "head_sha": "f5d7192e22afd03119a99cb3df07bdd00febb89b"
+    },
+    {
+      "repo": "Verified-zkEVM/VCVio",
+      "decl_count": 28574,
+      "shard_files": [
+        "index/decls/Verified-zkEVM__VCVio.jsonl.gz"
+      ],
+      "gz_bytes": 2175510,
+      "files_parsed": 2355,
+      "head_sha": "258e173ccae3e1bca659f69e4bd9a4b5cd7787f0"
     },
     {
       "repo": "leanprover-community/physlib",
@@ -51,8 +143,7 @@
       ],
       "gz_bytes": 1627616,
       "files_parsed": 1752,
-      "head_sha": "d0fd66544a9d230412656f15c2f90395c37bba67",
-      "elapsed_sec": 17.2
+      "head_sha": "d0fd66544a9d230412656f15c2f90395c37bba67"
     },
     {
       "repo": "leanprover-community/riemann-hypothesis",
@@ -62,8 +153,7 @@
       ],
       "gz_bytes": 2760892,
       "files_parsed": 816,
-      "head_sha": "a00e38b8deff48295e52b93edf48168fa7529ce9",
-      "elapsed_sec": 18.92
+      "head_sha": "a00e38b8deff48295e52b93edf48168fa7529ce9"
     },
     {
       "repo": "Verified-zkEVM/ArkLib",
@@ -71,21 +161,19 @@
       "shard_files": [
         "index/decls/Verified-zkEVM__ArkLib.jsonl.gz"
       ],
-      "gz_bytes": 1780704,
+      "gz_bytes": 1747665,
       "files_parsed": 1822,
-      "head_sha": "30b8a9bbe53b192bede1b8e1a2940512073ffa4b",
-      "elapsed_sec": 24.32
+      "head_sha": "30b8a9bbe53b192bede1b8e1a2940512073ffa4b"
     },
     {
       "repo": "lean-dojo/TorchLean",
-      "decl_count": 21578,
+      "decl_count": 22239,
       "shard_files": [
         "index/decls/lean-dojo__TorchLean.jsonl.gz"
       ],
-      "gz_bytes": 1728174,
-      "files_parsed": 1464,
-      "head_sha": "71f513f8868bc2e9529fa13a4692b9992d27f0db",
-      "elapsed_sec": 26.91
+      "gz_bytes": 1746344,
+      "files_parsed": 1487,
+      "head_sha": "9231d5792134706d66f8837a0330413ef36b4d4f"
     },
     {
       "repo": "leanprover/con-leche",
@@ -95,8 +183,7 @@
       ],
       "gz_bytes": 1220523,
       "files_parsed": 1376,
-      "head_sha": "e43b32ccf03c6528d4cb4802bbd9f340377692e4",
-      "elapsed_sec": 20.87
+      "head_sha": "e43b32ccf03c6528d4cb4802bbd9f340377692e4"
     },
     {
       "repo": "ricfulop/fuzzy-null-cone-gravity",
@@ -106,8 +193,7 @@
       ],
       "gz_bytes": 769715,
       "files_parsed": 365,
-      "head_sha": "1dcaa9a66d27dddeccf051bb9dc58b0efc1e0bbb",
-      "elapsed_sec": 102.72
+      "head_sha": "1dcaa9a66d27dddeccf051bb9dc58b0efc1e0bbb"
     },
     {
       "repo": "teorth/equational_theories",
@@ -117,8 +203,7 @@
       ],
       "gz_bytes": 311727,
       "files_parsed": 1347,
-      "head_sha": "3cd33898195c4ac283b3e6fa98619110da1d7f72",
-      "elapsed_sec": 46.91
+      "head_sha": "3cd33898195c4ac283b3e6fa98619110da1d7f72"
     },
     {
       "repo": "google-deepmind/formal-conjectures",
@@ -128,8 +213,7 @@
       ],
       "gz_bytes": 1006140,
       "files_parsed": 2230,
-      "head_sha": "599cfdfc8758de33186b134b3da34563305b7e9c",
-      "elapsed_sec": 21.73
+      "head_sha": "599cfdfc8758de33186b134b3da34563305b7e9c"
     },
     {
       "repo": "Verilean/sparkle",
@@ -137,10 +221,9 @@
       "shard_files": [
         "index/decls/Verilean__sparkle.jsonl.gz"
       ],
-      "gz_bytes": 668646,
+      "gz_bytes": 661843,
       "files_parsed": 1390,
-      "head_sha": "d572f1c82f7793d07c037e976622464e40782517",
-      "elapsed_sec": 18.68
+      "head_sha": "d572f1c82f7793d07c037e976622464e40782517"
     },
     {
       "repo": "TensorLean/TensorLean",
@@ -150,8 +233,7 @@
       ],
       "gz_bytes": 873552,
       "files_parsed": 176,
-      "head_sha": "2f70cfcd6bdf9ef804e23318dd339e2d5136addd",
-      "elapsed_sec": 14.2
+      "head_sha": "2f70cfcd6bdf9ef804e23318dd339e2d5136addd"
     },
     {
       "repo": "AlexKontorovich/PrimeNumberTheoremAnd",
@@ -161,8 +243,7 @@
       ],
       "gz_bytes": 357835,
       "files_parsed": 235,
-      "head_sha": "471f10c8164d59ed782680c5cd5d884e632e43c9",
-      "elapsed_sec": 3.33
+      "head_sha": "471f10c8164d59ed782680c5cd5d884e632e43c9"
     },
     {
       "repo": "Verified-zkEVM/clean",
@@ -172,8 +253,7 @@
       ],
       "gz_bytes": 406699,
       "files_parsed": 335,
-      "head_sha": "f8b5502aa4d96a9c06a0e8ae1261e869ecc3fb6f",
-      "elapsed_sec": 6.0
+      "head_sha": "f8b5502aa4d96a9c06a0e8ae1261e869ecc3fb6f"
     },
     {
       "repo": "cedar-policy/cedar-spec",
@@ -181,10 +261,19 @@
       "shard_files": [
         "index/decls/cedar-policy__cedar-spec.jsonl.gz"
       ],
-      "gz_bytes": 223149,
+      "gz_bytes": 218702,
       "files_parsed": 408,
-      "head_sha": "7e39b9363271d6adc71780a793a41dc762c9cd3f",
-      "elapsed_sec": 6.94
+      "head_sha": "7e39b9363271d6adc71780a793a41dc762c9cd3f"
+    },
+    {
+      "repo": "matheconlib/matheconlib",
+      "decl_count": 4379,
+      "shard_files": [
+        "index/decls/matheconlib__matheconlib.jsonl.gz"
+      ],
+      "gz_bytes": 281262,
+      "files_parsed": 403,
+      "head_sha": "6795adb2db3a7ee7295d4c6481c13b06a95d4527"
     },
     {
       "repo": "ImperialCollegeLondon/FLT",
@@ -194,8 +283,7 @@
       ],
       "gz_bytes": 192299,
       "files_parsed": 271,
-      "head_sha": "9b206551518fab091d7c5170fece4e0f414646cc",
-      "elapsed_sec": 3.69
+      "head_sha": "9b206551518fab091d7c5170fece4e0f414646cc"
     },
     {
       "repo": "QECLean/QECLean",
@@ -205,8 +293,7 @@
       ],
       "gz_bytes": 175773,
       "files_parsed": 216,
-      "head_sha": "47876ae4e0e204e850ae30993d12a3c22c6e4511",
-      "elapsed_sec": 4.6
+      "head_sha": "47876ae4e0e204e850ae30993d12a3c22c6e4511"
     },
     {
       "repo": "fpvandoorn/carleson",
@@ -216,8 +303,7 @@
       ],
       "gz_bytes": 135509,
       "files_parsed": 128,
-      "head_sha": "cda88b755539ed32a86b5af7de69cd04f80750e0",
-      "elapsed_sec": 2.25
+      "head_sha": "cda88b755539ed32a86b5af7de69cd04f80750e0"
     },
     {
       "repo": "mo271/FormalBook",
@@ -227,8 +313,7 @@
       ],
       "gz_bytes": 161337,
       "files_parsed": 68,
-      "head_sha": "7df264a4d5e57f9036acdf85f7a2702b3ad82a06",
-      "elapsed_sec": 3.2
+      "head_sha": "7df264a4d5e57f9036acdf85f7a2702b3ad82a06"
     },
     {
       "repo": "mit-zardini-lab/leanncd",
@@ -238,8 +323,7 @@
       ],
       "gz_bytes": 184783,
       "files_parsed": 112,
-      "head_sha": "6aa907970b5a133527ce37142153bd8286736c94",
-      "elapsed_sec": 3.18
+      "head_sha": "6aa907970b5a133527ce37142153bd8286736c94"
     },
     {
       "repo": "leanprover-community/batteries",
@@ -249,8 +333,7 @@
       ],
       "gz_bytes": 104823,
       "files_parsed": 285,
-      "head_sha": "647da92a5d4481809bf0f1d3fbe6165a219efbe2",
-      "elapsed_sec": 2.93
+      "head_sha": "647da92a5d4481809bf0f1d3fbe6165a219efbe2"
     },
     {
       "repo": "Timeroot/Lean-QuantumInfo",
@@ -260,8 +343,7 @@
       ],
       "gz_bytes": 120336,
       "files_parsed": 94,
-      "head_sha": "56e83a9288a3c616285038748e273b3c0e1a36bf",
-      "elapsed_sec": 2.46
+      "head_sha": "56e83a9288a3c616285038748e273b3c0e1a36bf"
     },
     {
       "repo": "teorth/pfr",
@@ -271,8 +353,7 @@
       ],
       "gz_bytes": 67732,
       "files_parsed": 74,
-      "head_sha": "33488bffbe72da5f8939701e89d1ccc0d6954ce6",
-      "elapsed_sec": 2.5
+      "head_sha": "33488bffbe72da5f8939701e89d1ccc0d6954ce6"
     },
     {
       "repo": "YaelDillies/cam-combi",
@@ -282,8 +363,7 @@
       ],
       "gz_bytes": 7099,
       "files_parsed": 22,
-      "head_sha": "844be46b115ffc0b8a72bec5e0423cf5397ee67a",
-      "elapsed_sec": 2.34
+      "head_sha": "844be46b115ffc0b8a72bec5e0423cf5397ee67a"
     }
   ]
 }

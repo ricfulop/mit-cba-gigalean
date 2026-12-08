@@ -3,7 +3,7 @@
   "info": {
     "title": "MIT CBA GigaLean Directory API",
     "version": "1.1.0",
-    "summary": "Continually auto-updated, auto-classified Lean 4 & formal proof index (2.08M+ files, 28k+ papers), Type Search (527k+ declarations + Mathlib4 .olean pass-through), RLM declaration slicer, VBM provenance store, and proof submission API.",
+    "summary": "Continually auto-updated, auto-classified Lean 4 & formal proof index (2.08M+ files, 28k+ papers), Type Search (Lean 4 declarations + Mathlib4 .olean pass-through), RLM declaration slicer, VBM provenance store, and proof submission API.",
     "description": "Production REST, static CDN, Type Search (declaration/type/conclusion FTS5 + optional live Mathlib4 .olean pass-through), proof submission, and 12-tool Streamable HTTP MCP (2025-11-25) API for the MIT Center for Bits and Atoms GigaLean Directory.",
     "contact": {
       "name": "MIT Center for Bits and Atoms — GigaLean",
@@ -131,7 +131,7 @@
       "get": {
         "tags": ["Discovery"],
         "operationId": "getDeclsManifest",
-        "summary": "Type Search declaration shard manifest (527k+ declarations across flagship Lean 4 repos)",
+        "summary": "Type Search declaration shard manifest with pinned commits and per-repository counts",
         "responses": {
           "200": {
             "description": "Compressed declaration shard inventory and pinned commit SHAs.",
@@ -271,7 +271,7 @@
       "get": {
         "tags": ["Discovery"],
         "operationId": "searchTypeSignatures",
-        "summary": "Type Search: Lean 4 declaration, type-signature, and conclusion pattern search across GigaLean (527k+ decls) + Mathlib4 .olean",
+        "summary": "Type Search: Lean 4 declaration, type-signature, and conclusion pattern search across GigaLean + Mathlib4 .olean",
         "parameters": [
           { "name": "q", "in": "query", "required": true, "schema": { "type": "string", "minLength": 1 }, "description": "Type Search query supporting '\"substr\"', '|- <conclusion>', '(?a -> ?b) -> List ?a -> List ?b', 'Constant.Name', and comma-separated conjunctions." },
           { "name": "repo", "in": "query", "schema": { "type": "string" }, "description": "Optional owner/repo scope filter." },

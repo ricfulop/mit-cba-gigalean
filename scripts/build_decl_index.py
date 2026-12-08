@@ -56,6 +56,12 @@ DEFAULT_FLAGSHIP_REPOS: list[str] = [
     "Verilean/sparkle",
     "Verified-zkEVM/clean",
     "Verified-zkEVM/ArkLib",
+    "ethereum/EthLib",
+    "Verified-zkEVM/VCVio",
+    "opencompl/lean-mlir",
+    "chainreactors/vulnology",
+    "matheconlib/matheconlib",
+    "lexifina/lean-us-law",
     "Timeroot/Lean-QuantumInfo",
     "QECLean/QECLean",
     "mit-zardini-lab/leanncd",
@@ -101,7 +107,11 @@ def _clone_and_parse_repo(
     with tempfile.TemporaryDirectory(prefix="gigalean_decls_") as tmpdir:
         commands = (
             ["git", "init", "--quiet"],
-            ["git", "fetch", "--depth=1", "--no-tags", f"https://github.com/{full_name}.git", revision],
+            ["git", "remote", "add", "origin", f"https://github.com/{full_name}.git"],
+            ["git", "config", "core.sparseCheckout", "true"],
+            ["git", "sparse-checkout", "init", "--no-cone"],
+            ["git", "sparse-checkout", "set", "--no-cone", "**/*.lean", "*.lean"],
+            ["git", "fetch", "--depth=1", "--no-tags", "--filter=blob:none", "origin", revision],
             ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
         )
         for cmd in commands:
@@ -201,7 +211,11 @@ def main() -> None:
         # Process smaller/medium repos first so hundreds of repos get committed rapidly, then mega-repos
         targets.sort(key=lambda fn: (int(repo_map[fn].get("formal_files") or 0), fn))
     else:
-        targets = [r for r in (args.repos or DEFAULT_FLAGSHIP_REPOS) if r in repo_map]
+        if args.repos:
+            unknown = sorted(set(args.repos) - repo_map.keys())
+            if unknown:
+                parser.error(f"repositories missing from api/repos.json: {', '.join(unknown)}")
+        targets = [r for r in dict.fromkeys(args.repos or DEFAULT_FLAGSHIP_REPOS) if r in repo_map]
 
     t0 = time.monotonic()
 
@@ -279,7 +293,10 @@ def main() -> None:
 
     # Flagship shard mode
     print(f"Indexing Lean 4 declarations across {len(targets)} repositories...", flush=True)
-    results: list[dict[str, Any]] = []
+    manifest_path = repo_root / "index" / "decls_manifest.json"
+    previous = read_json(manifest_path, {}) or {}
+    results_by_repo = {row["repo"]: row for row in previous.get("repositories", [])}
+    errors = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.max_workers) as ex:
         futs = {
             ex.submit(
@@ -296,16 +313,19 @@ def main() -> None:
             fn = futs[fut]
             decls, nfiles, err = fut.result()
             if err:
-                res = {"repo": fn, "error": err, "decl_count": 0, "shard_files": [], "gz_bytes": 0}
-            else:
-                res = write_decl_shards(repo_root, fn, decls)
-                res["files_parsed"] = nfiles
-                res["head_sha"] = repo_map[fn].get("head_sha")
-            results.append(res)
-            status = f"ERR: {res['error']}" if res.get("error") else f"{res['decl_count']:,} decls ({nfiles:,} files, {res['gz_bytes']/1e6:.2f} MB)"
-            print(f"  {fn:42s} -> {status}", flush=True)
+                errors += 1
+                print(f"  {fn:42s} -> ERR: {err}", flush=True)
+                continue
+            res = write_decl_shards(repo_root, fn, decls)
+            res["files_parsed"] = nfiles
+            res["head_sha"] = repo_map[fn].get("head_sha")
+            results_by_repo[fn] = res
+            print(
+                f"  {fn:42s} -> {res['decl_count']:,} decls ({nfiles:,} files, {res['gz_bytes']/1e6:.2f} MB)",
+                flush=True,
+            )
 
-    results.sort(key=lambda r: (-int(r.get("decl_count") or 0), r["repo"]))
+    results = sorted(results_by_repo.values(), key=lambda r: (-int(r.get("decl_count") or 0), r["repo"]))
     total_decls = sum(int(r.get("decl_count") or 0) for r in results)
     total_gz = sum(int(r.get("gz_bytes") or 0) for r in results)
     manifest = {
@@ -316,12 +336,15 @@ def main() -> None:
         "duration_sec": round(time.monotonic() - t0, 2),
         "repositories": results,
     }
-    write_json(repo_root / "index" / "decls_manifest.json", manifest)
+    write_json(manifest_path, manifest)
     db_path = build_decls_sqlite_fts(repo_root, db_path=args.db_path, force=True)
     print(
         f"=== Declaration Index Complete: {total_decls:,} decls across {manifest['repo_count']} repos "
         f"({total_gz/1e6:.2f} MB gz) -> {db_path} ({manifest['duration_sec']}s) ==="
     )
+
+    if errors:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

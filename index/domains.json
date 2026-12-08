@@ -841,7 +841,7 @@
   },
   "algebra": {
     "label": "Algebra, Rings, Groups & Fields",
-    "formal_files": 264666,
+    "formal_files": 264665,
     "repos": [
       {
         "repo": "AxiomMath/CFSG",
@@ -2132,13 +2132,6 @@
         "count": 1,
         "shards": [
           "index/repos/astrainfinita__Algorithm.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "cedar-policy/cedar-spec",
-        "count": 1,
-        "shards": [
-          "index/repos/cedar-policy__cedar-spec.jsonl.gz"
         ]
       },
       {
@@ -8232,18 +8225,8 @@
   },
   "logic-foundations": {
     "label": "Logic, Set Theory & Model Theory",
-    "formal_files": 90007,
+    "formal_files": 10798,
     "repos": [
-      {
-        "repo": "lexifina/lean-us-law",
-        "count": 79209,
-        "shards": [
-          "index/repos/lexifina__lean-us-law__part01.jsonl.gz",
-          "index/repos/lexifina__lean-us-law__part02.jsonl.gz",
-          "index/repos/lexifina__lean-us-law__part03.jsonl.gz",
-          "index/repos/lexifina__lean-us-law__part04.jsonl.gz"
-        ]
-      },
       {
         "repo": "hiloopai/silmaril-lean",
         "count": 3872,
@@ -8850,6 +8833,29 @@
         "count": 1,
         "shards": [
           "index/repos/verse-lab__loom.jsonl.gz"
+        ]
+      }
+    ]
+  },
+  "law-policy-compliance": {
+    "label": "Law, Policy & Compliance",
+    "formal_files": 80504,
+    "repos": [
+      {
+        "repo": "lexifina/lean-us-law",
+        "count": 80096,
+        "shards": [
+          "index/repos/lexifina__lean-us-law__part01.jsonl.gz",
+          "index/repos/lexifina__lean-us-law__part02.jsonl.gz",
+          "index/repos/lexifina__lean-us-law__part03.jsonl.gz",
+          "index/repos/lexifina__lean-us-law__part04.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "cedar-policy/cedar-spec",
+        "count": 408,
+        "shards": [
+          "index/repos/cedar-policy__cedar-spec.jsonl.gz"
         ]
       }
     ]
@@ -11139,7 +11145,7 @@
   },
   "computer-science-verification": {
     "label": "Computer Science, Complexity & Verification",
-    "formal_files": 95825,
+    "formal_files": 95399,
     "repos": [
       {
         "repo": "hiloopai/silmaril-lean",
@@ -11317,13 +11323,6 @@
         "count": 408,
         "shards": [
           "index/repos/anthropics__formal-math.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "cedar-policy/cedar-spec",
-        "count": 401,
-        "shards": [
-          "index/repos/cedar-policy__cedar-spec.jsonl.gz"
         ]
       },
       {
@@ -11734,16 +11733,6 @@
         "count": 25,
         "shards": [
           "index/repos/cleverlang__cleverlang.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "lexifina/lean-us-law",
-        "count": 25,
-        "shards": [
-          "index/repos/lexifina__lean-us-law__part01.jsonl.gz",
-          "index/repos/lexifina__lean-us-law__part02.jsonl.gz",
-          "index/repos/lexifina__lean-us-law__part03.jsonl.gz",
-          "index/repos/lexifina__lean-us-law__part04.jsonl.gz"
         ]
       },
       {
@@ -12423,7 +12412,7 @@
   },
   "theoretical-physics-quantum-gravity": {
     "label": "Theoretical Physics & Quantum Gravity",
-    "formal_files": 25830,
+    "formal_files": 24980,
     "repos": [
       {
         "repo": "the-omega-institute/trureturing",
@@ -12484,16 +12473,6 @@
         "count": 917,
         "shards": [
           "index/repos/leanprover-community__physlib.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "lexifina/lean-us-law",
-        "count": 850,
-        "shards": [
-          "index/repos/lexifina__lean-us-law__part01.jsonl.gz",
-          "index/repos/lexifina__lean-us-law__part02.jsonl.gz",
-          "index/repos/lexifina__lean-us-law__part03.jsonl.gz",
-          "index/repos/lexifina__lean-us-law__part04.jsonl.gz"
         ]
       },
       {
@@ -14917,7 +14896,7 @@
   },
   "tactics-meta-infrastructure": {
     "label": "Tactics, Meta-Programming & Core Infrastructure",
-    "formal_files": 453778,
+    "formal_files": 453772,
     "repos": [
       {
         "repo": "openai/math",
@@ -15923,13 +15902,6 @@
         ]
       },
       {
-        "repo": "cedar-policy/cedar-spec",
-        "count": 6,
-        "shards": [
-          "index/repos/cedar-policy__cedar-spec.jsonl.gz"
-        ]
-      },
-      {
         "repo": "kiranandcode/StoryLangLib",
         "count": 6,
         "shards": [
@@ -16336,7 +16308,7 @@
   },
   "tensors-ml-gpu": {
     "label": "Tensors, GPU Kernels & Verified ML",
-    "formal_files": 79421,
+    "formal_files": 79409,
     "repos": [
       {
         "repo": "AxiomMath/CFSG",
@@ -16778,16 +16750,6 @@
         "count": 12,
         "shards": [
           "index/repos/leanprover-community__riemann-hypothesis.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "lexifina/lean-us-law",
-        "count": 12,
-        "shards": [
-          "index/repos/lexifina__lean-us-law__part01.jsonl.gz",
-          "index/repos/lexifina__lean-us-law__part02.jsonl.gz",
-          "index/repos/lexifina__lean-us-law__part03.jsonl.gz",
-          "index/repos/lexifina__lean-us-law__part04.jsonl.gz"
         ]
       },
       {

@@ -2,7 +2,7 @@
 
 **A continually auto-updated, auto-classified, agent-searchable megarepo and 3-layer RLM–VBM inference substrate linking the global Lean 4 & formal proof ecosystem.**
 
-> **Last Sync:** `2026-12-08T14:40:16Z` · **Tracked Repositories:** `468` · **Auto-Classified Domains:** `25` · **Search Index:** `25.04 MB` (`3,520x` smaller than Lean 4 upstream git history)
+> **Last Sync:** `2026-12-08T15:11:14Z` · **Tracked Repositories:** `468` · **Auto-Classified Domains:** `26` · **Search Index:** `25.04 MB` (`3,520x` smaller than Lean 4 upstream git history)
 
 ---
 
@@ -10,10 +10,10 @@
 
 | Headline Metric | Exact Count | Delta (Prev Sync) | Notes |
 |---|---:|---:|---|
-| **Lean 4 `.lean` Files** | **2,113,370** | `+27,102` | Across 464 Lean 4 repositories (`truncated: false`) |
-| **Grand Total Formal Proof Files** | **2,124,217** | `+27,102` | Lean 4 + Isabelle AFP + Rocq MathComp + Metamath |
-| **Tracked Repositories** | **468** | `+12` | Incl. 42 `google-deepmind/formal-papers-*` period archives |
-| **Distinct Formalized Papers** | **28,195** | `+17` | Plus **1,043** Isabelle AFP entries |
+| **Lean 4 `.lean` Files** | **2,113,370** | `0` | Across 464 Lean 4 repositories (`truncated: false`) |
+| **Grand Total Formal Proof Files** | **2,124,217** | `0` | Lean 4 + Isabelle AFP + Rocq MathComp + Metamath |
+| **Tracked Repositories** | **468** | `0` | Incl. 42 `google-deepmind/formal-papers-*` period archives |
+| **Distinct Formalized Papers** | **28,195** | `0` | Plus **1,043** Isabelle AFP entries |
 | **MIT CBA Lean 4 Files** | **379** | — | [`ricfulop/fuzzy-null-cone-gravity`](directory/by-repo/ricfulop__fuzzy-null-cone-gravity.md) |
 | **PaperLib `@[megatheorem]` Axioms** | **588** | `0` | `701` corollary files tagged |
 | **All Repository Files (Any Ext.)** | **3,415,341** | — | Untruncated `git ls-tree` across all linked heads |
@@ -39,33 +39,34 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 
 | Domain | Formal Files | Share | Repos | Directory |
 |---|---:|---:|---:|---|
-| [Tactics, Meta-Programming & Core Infrastructure](directory/by-domain/tactics-meta-infrastructure.md) (`tactics-meta-infrastructure`) | 453,778 | 21.36% | 190 | [`by-domain/tactics-meta-infrastructure.md`](directory/by-domain/tactics-meta-infrastructure.md) |
+| [Tactics, Meta-Programming & Core Infrastructure](directory/by-domain/tactics-meta-infrastructure.md) (`tactics-meta-infrastructure`) | 453,772 | 21.36% | 189 | [`by-domain/tactics-meta-infrastructure.md`](directory/by-domain/tactics-meta-infrastructure.md) |
 | [Formalized Research Papers (General / Multi-Domain)](directory/by-domain/formalized-papers-general.md) (`formalized-papers-general`) | 343,769 | 16.18% | 236 | [`by-domain/formalized-papers-general.md`](directory/by-domain/formalized-papers-general.md) |
-| [Algebra, Rings, Groups & Fields](directory/by-domain/algebra.md) (`algebra`) | 264,666 | 12.46% | 199 | [`by-domain/algebra.md`](directory/by-domain/algebra.md) |
+| [Algebra, Rings, Groups & Fields](directory/by-domain/algebra.md) (`algebra`) | 264,665 | 12.46% | 198 | [`by-domain/algebra.md`](directory/by-domain/algebra.md) |
 | [Algebraic Geometry & Commutative Algebra](directory/by-domain/algebraic-geometry.md) (`algebraic-geometry`) | 192,376 | 9.06% | 71 | [`by-domain/algebraic-geometry.md`](directory/by-domain/algebraic-geometry.md) |
 | [Number Theory](directory/by-domain/number-theory.md) (`number-theory`) | 124,999 | 5.88% | 160 | [`by-domain/number-theory.md`](directory/by-domain/number-theory.md) |
-| [Computer Science, Complexity & Verification](directory/by-domain/computer-science-verification.md) (`computer-science-verification`) | 95,825 | 4.51% | 176 | [`by-domain/computer-science-verification.md`](directory/by-domain/computer-science-verification.md) |
 | [Open Mathematical Conjectures](directory/by-domain/open-conjectures.md) (`open-conjectures`) | 95,727 | 4.51% | 6 | [`by-domain/open-conjectures.md`](directory/by-domain/open-conjectures.md) |
-| [Logic, Set Theory & Model Theory](directory/by-domain/logic-foundations.md) (`logic-foundations`) | 90,007 | 4.24% | 83 | [`by-domain/logic-foundations.md`](directory/by-domain/logic-foundations.md) |
+| [Computer Science, Complexity & Verification](directory/by-domain/computer-science-verification.md) (`computer-science-verification`) | 95,399 | 4.49% | 174 | [`by-domain/computer-science-verification.md`](directory/by-domain/computer-science-verification.md) |
+| [Law, Policy & Compliance](directory/by-domain/law-policy-compliance.md) (`law-policy-compliance`) | 80,504 | 3.79% | 2 | [`by-domain/law-policy-compliance.md`](directory/by-domain/law-policy-compliance.md) |
 | [Combinatorics & Graph Theory](directory/by-domain/combinatorics.md) (`combinatorics`) | 80,373 | 3.78% | 131 | [`by-domain/combinatorics.md`](directory/by-domain/combinatorics.md) |
-| [Tensors, GPU Kernels & Verified ML](directory/by-domain/tensors-ml-gpu.md) (`tensors-ml-gpu`) | 79,421 | 3.74% | 137 | [`by-domain/tensors-ml-gpu.md`](directory/by-domain/tensors-ml-gpu.md) |
+| [Tensors, GPU Kernels & Verified ML](directory/by-domain/tensors-ml-gpu.md) (`tensors-ml-gpu`) | 79,409 | 3.74% | 136 | [`by-domain/tensors-ml-gpu.md`](directory/by-domain/tensors-ml-gpu.md) |
 | [Analysis & PDEs](directory/by-domain/analysis.md) (`analysis`) | 63,365 | 2.98% | 113 | [`by-domain/analysis.md`](directory/by-domain/analysis.md) |
 | [Geometry & Topology](directory/by-domain/geometry-topology.md) (`geometry-topology`) | 47,780 | 2.25% | 107 | [`by-domain/geometry-topology.md`](directory/by-domain/geometry-topology.md) |
 | [Linear Algebra & Representation Theory](directory/by-domain/linear-representation.md) (`linear-representation`) | 43,012 | 2.02% | 125 | [`by-domain/linear-representation.md`](directory/by-domain/linear-representation.md) |
 | [Probability & Statistics](directory/by-domain/probability-statistics.md) (`probability-statistics`) | 34,236 | 1.61% | 119 | [`by-domain/probability-statistics.md`](directory/by-domain/probability-statistics.md) |
-| [Theoretical Physics & Quantum Gravity](directory/by-domain/theoretical-physics-quantum-gravity.md) (`theoretical-physics-quantum-gravity`) | 25,830 | 1.22% | 94 | [`by-domain/theoretical-physics-quantum-gravity.md`](directory/by-domain/theoretical-physics-quantum-gravity.md) |
+| [Theoretical Physics & Quantum Gravity](directory/by-domain/theoretical-physics-quantum-gravity.md) (`theoretical-physics-quantum-gravity`) | 24,980 | 1.18% | 93 | [`by-domain/theoretical-physics-quantum-gravity.md`](directory/by-domain/theoretical-physics-quantum-gravity.md) |
 | [Optimization & Numerical Analysis](directory/by-domain/optimization-numerical.md) (`optimization-numerical`) | 22,334 | 1.05% | 104 | [`by-domain/optimization-numerical.md`](directory/by-domain/optimization-numerical.md) |
 | [Category Theory & Homological Algebra](directory/by-domain/category-theory.md) (`category-theory`) | 15,599 | 0.73% | 86 | [`by-domain/category-theory.md`](directory/by-domain/category-theory.md) |
 | [Measure Theory & Dynamical Systems](directory/by-domain/measure-dynamics.md) (`measure-dynamics`) | 14,275 | 0.67% | 107 | [`by-domain/measure-dynamics.md`](directory/by-domain/measure-dynamics.md) |
 | [Information Theory & Game Theory](directory/by-domain/information-game-theory.md) (`information-game-theory`) | 12,678 | 0.60% | 94 | [`by-domain/information-game-theory.md`](directory/by-domain/information-game-theory.md) |
 | [Hardware, Circuit Design & ZK Systems](directory/by-domain/hardware-circuits-zk.md) (`hardware-circuits-zk`) | 12,245 | 0.58% | 103 | [`by-domain/hardware-circuits-zk.md`](directory/by-domain/hardware-circuits-zk.md) |
+| [Logic, Set Theory & Model Theory](directory/by-domain/logic-foundations.md) (`logic-foundations`) | 10,798 | 0.51% | 82 | [`by-domain/logic-foundations.md`](directory/by-domain/logic-foundations.md) |
 | [Isabelle/HOL Archive of Formal Proofs](directory/by-domain/isabelle-afp.md) (`isabelle-afp`) | 6,930 | 0.33% | 1 | [`by-domain/isabelle-afp.md`](directory/by-domain/isabelle-afp.md) |
 | [Quantum Computing, Information & Error Correction](directory/by-domain/quantum-computation-info.md) (`quantum-computation-info`) | 3,550 | 0.17% | 46 | [`by-domain/quantum-computation-info.md`](directory/by-domain/quantum-computation-info.md) |
 | [AI Provers, Autoformalization & Benchmarks](directory/by-domain/ai-provers-benchmarks.md) (`ai-provers-benchmarks`) | 629 | 0.03% | 7 | [`by-domain/ai-provers-benchmarks.md`](directory/by-domain/ai-provers-benchmarks.md) |
 | [Rocq / Coq Mathematical Components](directory/by-domain/rocq-mathcomp.md) (`rocq-mathcomp`) | 57 | 0.00% | 2 | [`by-domain/rocq-mathcomp.md`](directory/by-domain/rocq-mathcomp.md) |
 | [Metamath Formal Database](directory/by-domain/metamath-foundations.md) (`metamath-foundations`) | 8 | 0.00% | 1 | [`by-domain/metamath-foundations.md`](directory/by-domain/metamath-foundations.md) |
 
-**Classification signals:** `namespace` = `770,085` · `keyword` = `502,947` · `repo_prior` = `850,437`
+**Classification signals:** `namespace` = `770,079` · `keyword` = `502,014` · `repo_prior` = `851,376`
 
 ## Linked Repositories by Tier
 
@@ -184,7 +185,7 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 | [`tacitresearch/lanes`](https://github.com/tacitresearch/lanes) | `lean4` | `curated` | 553 | — | `computer-science-verification` | [`db171d7e`](https://github.com/tacitresearch/lanes/tree/db171d7ed654ffc1169c1908e1aedeac5fa037d6) | [`card`](directory/by-repo/tacitresearch__lanes.md) |
 | [`Verilean/hesper`](https://github.com/Verilean/hesper) | `lean4` | `curated` | 442 | — | `tensors-ml-gpu` | [`38fba720`](https://github.com/Verilean/hesper/tree/38fba72000a0d39a0421c5911378df9d28f6aca9) | [`card`](directory/by-repo/Verilean__hesper.md) |
 | [`Timeroot/Lean-QuantumInfo`](https://github.com/Timeroot/Lean-QuantumInfo) | `lean4` | `curated` | 410 | — | `theoretical-physics-quantum-gravity` | [`8a30df39`](https://github.com/Timeroot/Lean-QuantumInfo/tree/8a30df3999b89a89ac9dcb3484e6770b9d908c9a) | [`card`](directory/by-repo/Timeroot__Lean-QuantumInfo.md) |
-| [`cedar-policy/cedar-spec`](https://github.com/cedar-policy/cedar-spec) | `lean4` | `curated` | 408 | — | `computer-science-verification` | [`7e39b936`](https://github.com/cedar-policy/cedar-spec/tree/7e39b9363271d6adc71780a793a41dc762c9cd3f) | [`card`](directory/by-repo/cedar-policy__cedar-spec.md) |
+| [`cedar-policy/cedar-spec`](https://github.com/cedar-policy/cedar-spec) | `lean4` | `curated` | 408 | — | `law-policy-compliance` | [`7e39b936`](https://github.com/cedar-policy/cedar-spec/tree/7e39b9363271d6adc71780a793a41dc762c9cd3f) | [`card`](directory/by-repo/cedar-policy__cedar-spec.md) |
 | [`OpenPremise/openpremise`](https://github.com/OpenPremise/openpremise) | `lean4` | `curated` | 377 | — | `computer-science-verification` | [`0833fb92`](https://github.com/OpenPremise/openpremise/tree/0833fb9213ed8ab0d1ce35be0422c1ae47f99a03) | [`card`](directory/by-repo/OpenPremise__openpremise.md) |
 | [`reilabs/lampe`](https://github.com/reilabs/lampe) | `lean4` | `curated` | 366 | — | `hardware-circuits-zk` | [`3d7668f7`](https://github.com/reilabs/lampe/tree/3d7668f749711083425e1905d4dd1850c0b39f52) | [`card`](directory/by-repo/reilabs__lampe.md) |
 | [`Verified-zkEVM/clean`](https://github.com/Verified-zkEVM/clean) | `lean4` | `curated` | 335 | — | `hardware-circuits-zk` | [`f8b5502a`](https://github.com/Verified-zkEVM/clean/tree/f8b5502aa4d96a9c06a0e8ae1261e869ecc3fb6f) | [`card`](directory/by-repo/Verified-zkEVM__clean.md) |
@@ -238,7 +239,7 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 | [`AxiomMath/CFSG`](https://github.com/AxiomMath/CFSG) | `lean4` | `community` | 229,751 | — | `algebra` | [`b74053fd`](https://github.com/AxiomMath/CFSG/tree/b74053fde8c09f763d5537cedc5270ef8a8676b0) | [`card`](directory/by-repo/AxiomMath__CFSG.md) |
 | [`CocoSgt/riemann-hypothesis-lean`](https://github.com/CocoSgt/riemann-hypothesis-lean) | `lean4` | `community` | 174,793 | — | `algebraic-geometry` | [`7cbf7a0c`](https://github.com/CocoSgt/riemann-hypothesis-lean/tree/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4) | [`card`](directory/by-repo/CocoSgt__riemann-hypothesis-lean.md) |
 | [`AxiomMath/LeanEval-solutions`](https://github.com/AxiomMath/LeanEval-solutions) | `lean4` | `community` | 89,563 | — | `formalized-papers-general` | [`88fe48fb`](https://github.com/AxiomMath/LeanEval-solutions/tree/88fe48fb09ede5083add0877f1b2247f68c7a5dd) | [`card`](directory/by-repo/AxiomMath__LeanEval-solutions.md) |
-| [`lexifina/lean-us-law`](https://github.com/lexifina/lean-us-law) | `lean4` | `community` | 80,096 | — | `logic-foundations` | [`9f8e3685`](https://github.com/lexifina/lean-us-law/tree/9f8e368526c7a6db4af7a6f9f699249053ca071f) | [`card`](directory/by-repo/lexifina__lean-us-law.md) |
+| [`lexifina/lean-us-law`](https://github.com/lexifina/lean-us-law) | `lean4` | `community` | 80,096 | — | `law-policy-compliance` | [`9f8e3685`](https://github.com/lexifina/lean-us-law/tree/9f8e368526c7a6db4af7a6f9f699249053ca071f) | [`card`](directory/by-repo/lexifina__lean-us-law.md) |
 | [`LeanPool/lean-pool`](https://github.com/LeanPool/lean-pool) | `lean4` | `community` | 75,776 | — | `formalized-papers-general` | [`0c7e575c`](https://github.com/LeanPool/lean-pool/tree/0c7e575c1a520d407028923f4451271c026096f8) | [`card`](directory/by-repo/LeanPool__lean-pool.md) |
 | [`AxiomMath/Stacks`](https://github.com/AxiomMath/Stacks) | `lean4` | `community` | 64,216 | — | `algebraic-geometry` | [`0fda2261`](https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e) | [`card`](directory/by-repo/AxiomMath__Stacks.md) |
 | [`anthropics/fermats-last-theorem`](https://github.com/anthropics/fermats-last-theorem) | `lean4` | `community` | 60,478 | — | `number-theory` | [`6e837e75`](https://github.com/anthropics/fermats-last-theorem/tree/6e837e75355538c7f80bab5b956861e86c4eacc2) | [`card`](directory/by-repo/anthropics__fermats-last-theorem.md) |

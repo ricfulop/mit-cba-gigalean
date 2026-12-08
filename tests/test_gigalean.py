@@ -352,6 +352,29 @@ def test_new_vertical_classification_and_inference() -> None:
     assert infer_repo_default_domain("QECLean/QECLean", "Quantum error correction stabilizer codes") == "quantum-computation-info"
 
 
+def test_corpus_domain_change_reclassifies_cached_commit(tmp_path: Path, monkeypatch) -> None:
+    from gigalean import crawler
+
+    repo = {
+        "full_name": "lexifina/lean-us-law",
+        "tier": "community-discovered",
+        "proof_assistant": "lean4",
+        "default_domain": "logic-foundations",
+    }
+    path = "Logic/Rules.lean"
+    previous = {**repo, **write_repo_shards(tmp_path, repo, [path]), "head_sha": "same-sha"}
+    monkeypatch.setattr(crawler, "resolve_remote_head_sha", lambda *args, **kwargs: "same-sha")
+
+    updated, status = crawler._scan_and_shard_one(
+        tmp_path, {**repo, "default_domain": "law-policy-compliance"}, None, (".lean",), previous, False, False
+    )
+
+    assert status == "reclassified"
+    assert updated["head_sha"] == previous["head_sha"]
+    assert updated["primary_domain"] == "law-policy-compliance"
+    assert updated["domain_counts"] == {"law-policy-compliance": 1}
+
+
 def test_reservoir_parser_submissions_and_trust_filtering(tmp_path: Path) -> None:
     from gigalean.crawler import discover_repos, parse_reservoir_metadata_dir
 

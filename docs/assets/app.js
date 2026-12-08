@@ -114,6 +114,38 @@
     },
   ];
 
+  const APPLIED_VERTICALS = [
+    {
+      label: "ZK Circuits & Crypto Security",
+      description: "Proof systems, cryptographic primitives, and blockchain verification.",
+      sampleRepo: "Verified-zkEVM/ArkLib",
+      samplePath: "ArkLib/Commitments/Functional/Basic.lean",
+      repos: ["Verified-zkEVM/ArkLib", "Verified-zkEVM/clean", "ethereum/EthLib", "Verified-zkEVM/VCVio",
+        "NethermindEth/LeanCIL", "lfglabs-dev/verity", "starkware-libs/formal-proofs"],
+    },
+    {
+      label: "Verified GPU Kernels & Compilers",
+      description: "Tensor operations, machine learning libraries, and compiler verification.",
+      sampleRepo: "opencompl/lean-mlir",
+      samplePath: "LeanMLIR/LeanMLIR/Dialects/LLVM/Basic.lean",
+      repos: ["TensorLean/TensorLean.proof", "lean-dojo/TorchLean", "opencompl/lean-mlir"],
+    },
+    {
+      label: "Hardware, RTL & Quantum",
+      description: "Hardware design, quantum algorithms, and quantum error correction.",
+      sampleRepo: "Verilean/sparkle",
+      samplePath: "Examples/Sparkle16/ISA.lean",
+      repos: ["Verilean/sparkle", "QECLean/QECLean", "Timeroot/Lean-QuantumInfo", "QudeLeap/Lean-QuantumAlg"],
+    },
+    {
+      label: "Formal Law, Policy & Economics",
+      description: "Statutory models, authorization policies, and mathematical economics.",
+      sampleRepo: "cedar-policy/cedar-spec",
+      samplePath: "cedar-lean/Cedar/Thm/Authorization/Authorizer.lean",
+      repos: ["lexifina/lean-us-law", "cedar-policy/cedar-spec", "OpenPremise/openpremise", "matheconlib/matheconlib"],
+    },
+  ];
+
   const state = {
     summary: null,
     repos: [],
@@ -449,12 +481,46 @@
     renderExplore();
   }
 
+  function renderAppliedVerticals(tier, query) {
+    const showcase = document.getElementById("applied-verticals");
+    if (query) {
+      showcase.hidden = true;
+      return;
+    }
+    const cards = APPLIED_VERTICALS.flatMap(({ label, description, repos, sampleRepo, samplePath }) => {
+      const featured = repos.map((name) => state.reposByName.get(name))
+        .filter((r) => r?.shard_files?.length && (!tier || r.tier === tier));
+      if (!featured.length) return [];
+      const files = featured.reduce((total, r) => total + r.formal_files, 0);
+      const hasSampleRepo = featured.some((r) => r.full_name === sampleRepo);
+      return `
+        <article class="domain-card">
+          <div>
+            <h3 class="domain-card-title">${esc(label)}</h3>
+            <p class="domain-card-desc">${esc(description)}</p>
+            <p class="domain-meta-row">${fmt(files)} Lean files across ${featured.length} featured repositories</p>
+          </div>
+          <div class="domain-card-actions">
+            ${featured.map((r) => `
+              <button class="act-pill" type="button" data-open-shard="${esc(r.full_name)}"
+                aria-label="Browse module shards for ${esc(r.full_name)}">${esc(r.full_name.split("/")[1])}</button>
+            `).join("")}
+            ${hasSampleRepo ? `<button class="act-pill" type="button" data-slice-repo="${esc(sampleRepo)}"
+              data-slice-path="${esc(samplePath)}">Inspect proof</button>` : ""}
+          </div>
+        </article>`;
+    });
+    document.getElementById("applied-vertical-cards").innerHTML = cards.join("");
+    showcase.hidden = !cards.length;
+  }
+
   /* Explore Feed (Curated highlights + live search via FTS5 API or client-side index) */
   async function renderExplore() {
     const feedEl = document.getElementById("explore-feed");
     const statusEl = document.getElementById("explore-status");
     const q = state.searchQuery.trim();
     const tier = state.tierFilter;
+    renderAppliedVerticals(tier, q);
 
     if (q) {
       // If local/hosted FTS5 API is connected, run sub-10ms live FTS5 search!

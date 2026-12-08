@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-08T14:40:16Z",
+  "checked_at_utc": "2026-12-08T15:11:14Z",
   "repository_count": 468,
   "repositories": [
     {
@@ -17025,14 +17025,14 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "default_domain": "computer-science-verification",
-      "primary_domain": "computer-science-verification",
+      "default_domain": "law-policy-compliance",
+      "primary_domain": "law-policy-compliance",
       "paper_style": null,
       "notes": "AWS Cedar authorization policy language definitional specification and Lean 4 proofs.",
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "7e39b9363271d6adc71780a793a41dc762c9cd3f",
-      "pushed_at": "2026-12-07T18:36:16Z",
+      "pushed_at": "2026-12-08T15:08:13Z",
       "stars": 240,
       "open_issues": 42,
       "license": "Apache-2.0",
@@ -17044,59 +17044,34 @@
       "upstream_size_kb": 11365,
       "total_repo_files": 905,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
+      "sync_status": "reclassified",
       "formal_files": 408,
       "shard_files": [
         "index/repos/cedar-policy__cedar-spec.jsonl.gz"
       ],
-      "index_gz_bytes": 4525,
+      "index_gz_bytes": 4448,
       "domain_counts": {
-        "algebra": 1,
-        "computer-science-verification": 401,
-        "tactics-meta-infrastructure": 6
+        "law-policy-compliance": 408
       },
       "method_counts": {
-        "keyword": 22,
-        "namespace": 6,
-        "repo_prior": 380
+        "repo_prior": 408
       },
       "top_subareas": [
         {
-          "domain": "computer-science-verification",
+          "domain": "law-policy-compliance",
           "subarea": "cedar-lean",
-          "count": 401
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "cedar-lean",
-          "count": 6
-        },
-        {
-          "domain": "algebra",
-          "subarea": "cedar-lean",
-          "count": 1
+          "count": 408
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "algebra": [
-          "cedar-lean/Protobuf/Field.lean"
-        ],
-        "computer-science-verification": [
+        "law-policy-compliance": [
           "cedar-lean/Cedar.lean",
           "cedar-lean/Cedar/Data.lean",
-          "cedar-lean/Cedar/Frontend.lean",
-          "cedar-lean/Cedar/Frontend/Cst.lean",
-          "cedar-lean/Cedar/Frontend/Cst/Authorizer.lean",
-          "cedar-lean/Cedar/Frontend/Cst/Common.lean"
-        ],
-        "tactics-meta-infrastructure": [
           "cedar-lean/Cedar/Data/Int64.lean",
           "cedar-lean/Cedar/Data/LT.lean",
           "cedar-lean/Cedar/Data/List.lean",
-          "cedar-lean/Cedar/Data/Map.lean",
-          "cedar-lean/Cedar/Data/Set.lean",
-          "cedar-lean/Cedar/Data/SizeOf.lean"
+          "cedar-lean/Cedar/Data/Map.lean"
         ]
       }
     },
@@ -21030,15 +21005,15 @@
       "trust_level": "community",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "default_domain": "logic-foundations",
-      "primary_domain": "logic-foundations",
+      "default_domain": "law-policy-compliance",
+      "primary_domain": "law-policy-compliance",
       "paper_style": null,
       "notes": "US federal and state statutory law in force formalized in Lean 4.",
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "9f8e368526c7a6db4af7a6f9f699249053ca071f",
       "pushed_at": "2026-12-08T07:14:47Z",
-      "stars": 144,
+      "stars": 149,
       "open_issues": 0,
       "license": "CC0-1.0",
       "description": "US federal and state law in force, in Lean 4 · Part of global law",
@@ -21049,7 +21024,7 @@
       "upstream_size_kb": 998447,
       "total_repo_files": 80938,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
+      "sync_status": "reclassified",
       "formal_files": 80096,
       "shard_files": [
         "index/repos/lexifina__lean-us-law__part01.jsonl.gz",
@@ -21057,92 +21032,44 @@
         "index/repos/lexifina__lean-us-law__part03.jsonl.gz",
         "index/repos/lexifina__lean-us-law__part04.jsonl.gz"
       ],
-      "index_gz_bytes": 534352,
+      "index_gz_bytes": 534079,
       "domain_counts": {
-        "computer-science-verification": 25,
-        "logic-foundations": 79209,
-        "tensors-ml-gpu": 12,
-        "theoretical-physics-quantum-gravity": 850
+        "law-policy-compliance": 80096
       },
       "method_counts": {
-        "keyword": 911,
-        "repo_prior": 79185
+        "repo_prior": 80096
       },
       "top_subareas": [
         {
-          "domain": "logic-foundations",
+          "domain": "law-policy-compliance",
           "subarea": "States",
-          "count": 72590
+          "count": 73465
         },
         {
-          "domain": "logic-foundations",
+          "domain": "law-policy-compliance",
           "subarea": "UsLaw",
-          "count": 6593
+          "count": 6599
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "States",
-          "count": 850
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "States",
-          "count": 25
-        },
-        {
-          "domain": "logic-foundations",
+          "domain": "law-policy-compliance",
           "subarea": "Godel",
-          "count": 23
+          "count": 29
         },
         {
-          "domain": "tensors-ml-gpu",
-          "subarea": "Godel",
-          "count": 6
-        },
-        {
-          "domain": "tensors-ml-gpu",
-          "subarea": "UsLaw",
-          "count": 6
-        },
-        {
-          "domain": "logic-foundations",
+          "domain": "law-policy-compliance",
           "subarea": "Root",
           "count": 3
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "computer-science-verification": [
-          "States/AL/Faults/CompilerFlagged/F0.lean",
-          "States/CA/Faults/CompilerFlagged/F0.lean",
-          "States/CT/Faults/CompilerFlagged/F0.lean",
-          "States/FL/Faults/CompilerFlagged/F0.lean",
-          "States/IL/Faults/CompilerFlagged/F0.lean",
-          "States/MN/Faults/CompilerFlagged/F0.lean"
-        ],
-        "logic-foundations": [
+        "law-policy-compliance": [
           "Godel.lean",
-          "Godel/Loophole.lean",
-          "Godel/Paths.lean",
-          "Godel/Readings/Constitution.lean",
-          "Godel/Readings/Holdings.lean",
-          "Godel/Readings/Laws.lean"
-        ],
-        "tensors-ml-gpu": [
           "Godel/Kernel/Meta.lean",
           "Godel/Kernel/Search.lean",
           "Godel/Kernel/Semantics.lean",
           "Godel/Kernel/Syntax.lean",
-          "Godel/Kernel/Weight.lean",
-          "Godel/Kernel/World.lean"
-        ],
-        "theoretical-physics-quantum-gravity": [
-          "States/DE.lean",
-          "States/DE/Admin/T1.lean",
-          "States/DE/Admin/T1/C0.lean",
-          "States/DE/Admin/T1/Index.lean",
-          "States/DE/Admin/T1/R0.lean",
-          "States/DE/Admin/T1/S0.lean"
+          "Godel/Kernel/Weight.lean"
         ]
       }
     },

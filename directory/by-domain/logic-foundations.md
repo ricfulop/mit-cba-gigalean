@@ -2,14 +2,13 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `90,007`
-- **Contributing Repositories:** `83`
+- **Total Formal Files:** `10,798`
+- **Contributing Repositories:** `82`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 79,209 | 80,096 | `9f8e3685` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 3,872 | 53,048 | `87d9ab6f` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,891 | 84,024 | `e40841e3` |
 | [`benbrastmckie/BimodalLogic`](../by-repo/benbrastmckie__BimodalLogic.md) | 1,086 | 1,292 | `10c926c4` |
@@ -29,12 +28,11 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 64 | 30,950 | `1e0b6083` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 61 | 35,266 | `8c34f76d` |
 | [`Verified-zkEVM/riscv-zkvm`](../by-repo/Verified-zkEVM__riscv-zkvm.md) | 56 | 226 | `b878729f` |
+| [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 51 | 2,355 | `258e173c` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `States` | 72,590 |
-| `UsLaw` | 6,593 |
 | `Silmaril` | 3,861 |
 | `ModelTheory` | 947 |
 | `SetTheory` | 717 |
@@ -53,6 +51,8 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | `MathlibExtTest` | 95 |
 | `Tests` | 94 |
 | `CSLibExt` | 92 |
+| `WantedExt` | 82 |
+| `CSLibExtTest` | 74 |
 
 ## Sample Indexed Modules
 

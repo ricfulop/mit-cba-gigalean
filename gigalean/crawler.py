@@ -656,7 +656,11 @@ def _scan_and_shard_one(
         prev_shards = (prev_repo or {}).get("shard_files", [])
         shards_exist = bool(prev_shards) and all((repo_root / s).exists() for s in prev_shards)
 
-        # Case 1: Clean SHA cache hit -> zero cloning, zero shard rewrite when trust/tier unchanged.
+        classification_changed = bool(
+            prev_repo and prev_repo.get("default_domain") != repo_cfg["default_domain"]
+        )
+
+        # Case 1: Clean SHA cache hit when metadata and classification inputs are unchanged.
         if (
             prev_repo
             and prev_repo.get("head_sha") == head_sha
@@ -665,6 +669,7 @@ def _scan_and_shard_one(
             and shards_exist
             and not force
             and not reclassify
+            and not classification_changed
         ):
             rec = dict(prev_repo)
             rec.update(
@@ -687,7 +692,13 @@ def _scan_and_shard_one(
             return rec, "cached_sha_hit"
 
         # Case 2: SHA unchanged, reclassify existing paths from shards without re-cloning.
-        if prev_repo and prev_repo.get("head_sha") == head_sha and shards_exist and reclassify and not force:
+        if (
+            prev_repo
+            and prev_repo.get("head_sha") == head_sha
+            and shards_exist
+            and (reclassify or classification_changed)
+            and not force
+        ):
             formal_paths = read_shard_paths(repo_root, prev_shards)
             total_repo_files = int(prev_repo.get("total_repo_files", len(formal_paths)))
             lean_toolchain = prev_repo.get("lean_toolchain")
