@@ -292,10 +292,9 @@ def main() -> None:
                         )
 
         # Checkpoint WAL into single self-contained DB file for fast upload/mmap
-        with sqlite3.connect(str(db_path)) as conn:
+        with sqlite3.connect(str(db_path), timeout=60, isolation_level=None) as conn:
             conn.execute("PRAGMA wal_checkpoint(TRUNCATE)")
             conn.execute("PRAGMA journal_mode=DELETE")
-            conn.commit()
 
         manifest = _export_manifest_from_db(db_path, time.monotonic() - t0)
         print(
