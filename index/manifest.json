@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "checked_at_utc": "2026-12-08T03:17:16Z",
-  "total_formal_files": 2968676,
-  "lean4_total_files": 2957829,
+  "checked_at_utc": "2026-12-08T04:02:32Z",
+  "total_formal_files": 2093877,
+  "lean4_total_files": 2083030,
   "total_papers": 26295,
   "papers_shard": "index/papers.jsonl.gz",
   "shards": [
@@ -47,24 +47,6 @@
       ]
     },
     {
-      "repo": "homeowmorphism/riemann-hypothesis-original",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
-      "formal_files": 174795,
-      "files": [
-        "index/repos/homeowmorphism__riemann-hypothesis-original__part01.jsonl.gz",
-        "index/repos/homeowmorphism__riemann-hypothesis-original__part02.jsonl.gz",
-        "index/repos/homeowmorphism__riemann-hypothesis-original__part03.jsonl.gz",
-        "index/repos/homeowmorphism__riemann-hypothesis-original__part04.jsonl.gz",
-        "index/repos/homeowmorphism__riemann-hypothesis-original__part05.jsonl.gz",
-        "index/repos/homeowmorphism__riemann-hypothesis-original__part06.jsonl.gz",
-        "index/repos/homeowmorphism__riemann-hypothesis-original__part07.jsonl.gz"
-      ]
-    },
-    {
       "repo": "CocoSgt/riemann-hypothesis-lean",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -80,78 +62,6 @@
         "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
         "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
         "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "TomasOrtega/RH",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "a6ac91a412dcbaab31801355ec5707024a71bf65",
-      "formal_files": 174793,
-      "files": [
-        "index/repos/TomasOrtega__RH__part01.jsonl.gz",
-        "index/repos/TomasOrtega__RH__part02.jsonl.gz",
-        "index/repos/TomasOrtega__RH__part03.jsonl.gz",
-        "index/repos/TomasOrtega__RH__part04.jsonl.gz",
-        "index/repos/TomasOrtega__RH__part05.jsonl.gz",
-        "index/repos/TomasOrtega__RH__part06.jsonl.gz",
-        "index/repos/TomasOrtega__RH__part07.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "Tomodovodoo/Riemann",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "3c2640f015af442db8e3c971161f893e4266f580",
-      "formal_files": 174793,
-      "files": [
-        "index/repos/Tomodovodoo__Riemann__part01.jsonl.gz",
-        "index/repos/Tomodovodoo__Riemann__part02.jsonl.gz",
-        "index/repos/Tomodovodoo__Riemann__part03.jsonl.gz",
-        "index/repos/Tomodovodoo__Riemann__part04.jsonl.gz",
-        "index/repos/Tomodovodoo__Riemann__part05.jsonl.gz",
-        "index/repos/Tomodovodoo__Riemann__part06.jsonl.gz",
-        "index/repos/Tomodovodoo__Riemann__part07.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "jsmorph/rh",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "ecd09ff9b4aaf6c08f2b5ef17dc49ca9648a77de",
-      "formal_files": 174793,
-      "files": [
-        "index/repos/jsmorph__rh__part01.jsonl.gz",
-        "index/repos/jsmorph__rh__part02.jsonl.gz",
-        "index/repos/jsmorph__rh__part03.jsonl.gz",
-        "index/repos/jsmorph__rh__part04.jsonl.gz",
-        "index/repos/jsmorph__rh__part05.jsonl.gz",
-        "index/repos/jsmorph__rh__part06.jsonl.gz",
-        "index/repos/jsmorph__rh__part07.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "tamnd/riemann-lean",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "54f24d40f22dda515b978dfacfb3164991d30317",
-      "formal_files": 174793,
-      "files": [
-        "index/repos/tamnd__riemann-lean__part01.jsonl.gz",
-        "index/repos/tamnd__riemann-lean__part02.jsonl.gz",
-        "index/repos/tamnd__riemann-lean__part03.jsonl.gz",
-        "index/repos/tamnd__riemann-lean__part04.jsonl.gz",
-        "index/repos/tamnd__riemann-lean__part05.jsonl.gz",
-        "index/repos/tamnd__riemann-lean__part06.jsonl.gz",
-        "index/repos/tamnd__riemann-lean__part07.jsonl.gz"
       ]
     },
     {
@@ -1306,18 +1216,6 @@
       "formal_files": 963,
       "files": [
         "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "rohanarun/alpoge-rh-replay",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "3c375647699e92bb3e6acb1ab90f45830f895843",
-      "formal_files": 832,
-      "files": [
-        "index/repos/rohanarun__alpoge-rh-replay.jsonl.gz"
       ]
     },
     {

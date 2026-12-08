@@ -2,8 +2,8 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `22,212`
-- **Contributing Repositories:** `104`
+- **Total Formal Files:** `18,625`
+- **Contributing Repositories:** `101`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
@@ -12,8 +12,6 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 5,664 | 84,024 | `e40841e3` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,416 | `621033a6` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 174,793 | `7cbf7a0c` |
-| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | 1,792 | 174,793 | `3c2640f0` |
-| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | 1,792 | 174,795 | `dfb571ff` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,445 | 75,695 | `31d0a617` |
 | [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 1,214 | 4,248 | `eb39b10c` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 648 | 42,257 | `74af66e0` |
@@ -29,30 +27,32 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 187 | 60,478 | `6e837e75` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 165 | 53,611 | `31881823` |
 | [`input-output-hk/Lean-blaster`](../by-repo/input-output-hk__Lean-blaster.md) | 146 | 261 | `dbf0194d` |
+| [`lean-dojo/SymLean`](../by-repo/lean-dojo__SymLean.md) | 133 | 768 | `27d1ee4c` |
+| [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 108 | 6,480 | `6bb031d7` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Development` | 4,608 |
 | `Optimization` | 3,446 |
 | `NumericalAnalysis` | 2,261 |
 | `Desingularization` | 1,859 |
+| `Development` | 1,536 |
 | `LeanPool` | 1,445 |
 | `Library` | 1,167 |
 | `CFSG` | 561 |
-| `CompanionTheory` | 402 |
 | `formal` | 374 |
-| `Formalism` | 294 |
 | `D5` | 165 |
 | `SciLean` | 160 |
+| `CompanionTheory` | 134 |
 | `LargeCharacteristic` | 133 |
 | `CAS` | 133 |
 | `Tests` | 102 |
+| `Formalism` | 98 |
 | `P2M` | 89 |
 | `Theorems` | 89 |
 | `Reg` | 75 |
-| `GroundTheory` | 69 |
 | `ResolutionCharZero` | 68 |
+| `CvxLean` | 68 |
 
 ## Sample Indexed Modules
 

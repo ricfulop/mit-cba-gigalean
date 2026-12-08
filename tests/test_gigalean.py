@@ -603,6 +603,40 @@ def test_rolling_discovery_placeholders_and_sticky_retention(tmp_path: Path) -> 
     assert retained[0]["default_domain"] == "algebra"
 
 
+def test_deduplicate_repo_records_drops_non_fork_clones(tmp_path: Path) -> None:
+    import gzip
+    from gigalean.crawler import deduplicate_repo_records
+
+    shards_dir = tmp_path / "index" / "repos"
+    shards_dir.mkdir(parents=True, exist_ok=True)
+
+    def _write_shard(rel: str, prefix: str, count: int = 60) -> None:
+        with gzip.open(tmp_path / rel, "wt", encoding="utf-8") as fh:
+            for i in range(count):
+                fh.write(json.dumps({"p": f"{prefix}/BuildAid/D{i}.lean"}) + "\n")
+
+    s_canon = "index/repos/canon__rh.jsonl.gz"
+    s_clone = "index/repos/clone__rh.jsonl.gz"
+    s_other = "index/repos/other__lib.jsonl.gz"
+    _write_shard(s_canon, "src", 60)
+    _write_shard(s_clone, "extracted/lean/src", 60)
+    with gzip.open(tmp_path / s_other, "wt", encoding="utf-8") as fh:
+        for i in range(60):
+            fh.write(json.dumps({"p": f"UniquePkg/Thm{i}.lean"}) + "\n")
+
+    records = [
+        {"full_name": "clone/rh", "auto_discovered": True, "stars": 40, "formal_files": 60, "shard_files": [s_clone]},
+        {"full_name": "canon/rh", "auto_discovered": True, "stars": 620, "formal_files": 60, "shard_files": [s_canon]},
+        {"full_name": "other/lib", "auto_discovered": True, "stars": 15, "formal_files": 60, "shard_files": [s_other]},
+    ]
+    kept, dropped = deduplicate_repo_records(tmp_path, records, min_files=50, jaccard_threshold=0.85)
+    assert [r["full_name"] for r in kept] == ["canon/rh", "other/lib"]
+    assert len(dropped) == 1 and dropped[0]["repo"] == "clone/rh" and dropped[0]["duplicate_of"] == "canon/rh"
+    assert not (tmp_path / s_clone).exists()
+    assert (tmp_path / s_canon).exists()
+
+
+
 
 
 

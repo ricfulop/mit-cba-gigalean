@@ -2,8 +2,8 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `75,397`
-- **Contributing Repositories:** `116`
+- **Total Formal Files:** `63,367`
+- **Contributing Repositories:** `113`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
 ## Contributing Repositories
@@ -13,8 +13,6 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 10,164 | 62,456 | `f98bd9c3` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 8,062 | 75,695 | `31d0a617` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 6,000 | 174,793 | `7cbf7a0c` |
-| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | 6,000 | 174,793 | `3c2640f0` |
-| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | 6,000 | 174,795 | `dfb571ff` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 3,656 | 53,611 | `31881823` |
 | [`openai/NavierStokesAndEuler`](../by-repo/openai__NavierStokesAndEuler.md) | 2,318 | 2,659 | `f9e8bc5b` |
 | [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,612 | 31,975 | `2c59c13a` |
@@ -29,28 +27,30 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 627 | 60,478 | `6e837e75` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 567 | 5,528 | `15f9d0d3` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 538 | 2,466 | `04add4b4` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 432 | 120,132 | `3c466225` |
+| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 315 | 10,151 | `d7f04300` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Analysis` | 30,016 |
 | `LeanPool` | 8,062 |
-| `Development` | 7,869 |
-| `GroundTheory` | 5,868 |
-| `CompanionTheory` | 3,234 |
+| `Development` | 2,623 |
+| `GroundTheory` | 1,956 |
 | `MathlibExt` | 1,881 |
 | `Euler` | 1,498 |
 | `MathlibExtTest` | 1,330 |
 | `D5` | 1,176 |
+| `CompanionTheory` | 1,078 |
 | `submissions` | 891 |
 | `NavierStokes` | 816 |
-| `Formalism` | 762 |
 | `QICLean` | 538 |
 | `DedekindZetaZeroFree` | 460 |
 | `Reg` | 436 |
 | `receipts` | 315 |
 | `P2M` | 310 |
 | `Theorems` | 310 |
+| `Formalism` | 254 |
 | `WantedExt` | 232 |
 | `proofs` | 213 |
 

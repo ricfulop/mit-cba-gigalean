@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import concurrent.futures
+import gzip
 import json
 import os
 import re
@@ -817,6 +818,89 @@ def _scan_and_shard_one(
         }, "error"
 
 
+def _suffix_path_set(repo_root: Path, shard_files: list[str]) -> set[str]:
+    """Build suffix-normalized (last 2 path segments) set for clone deduplication."""
+    out: set[str] = set()
+    for rel in shard_files:
+        p = repo_root / rel
+        if not p.is_file():
+            continue
+        try:
+            with gzip.open(p, "rt", encoding="utf-8") as fh:
+                for line in fh:
+                    if not line.strip():
+                        continue
+                    rp = json.loads(line).get("p", "")
+                    if not rp:
+                        continue
+                    parts = rp.split("/")
+                    out.add("/".join(parts[-2:]) if len(parts) >= 2 else parts[-1])
+        except Exception:
+            continue
+    return out
+
+
+def deduplicate_repo_records(
+    repo_root: Path,
+    records: list[dict[str, Any]],
+    *,
+    min_files: int = 50,
+    jaccard_threshold: float = 0.85,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Drop auto-discovered non-fork clone repositories duplicating a canonical repo."""
+    # Higher priority first: curated repos before auto-discovered, then stars desc, formal_files desc.
+    ordered = sorted(
+        records,
+        key=lambda r: (
+            0 if not r.get("auto_discovered") else 1,
+            -int(r.get("stars") or 0),
+            -int(r.get("formal_files") or 0),
+            r.get("full_name", ""),
+        ),
+    )
+    kept: list[dict[str, Any]] = []
+    kept_sigs: list[tuple[str, set[str]]] = []
+    dropped: list[dict[str, Any]] = []
+
+    for rec in ordered:
+        n = int(rec.get("formal_files") or 0)
+        if n < min_files:
+            kept.append(rec)
+            continue
+        sig = _suffix_path_set(repo_root, list(rec.get("shard_files") or []))
+        if not sig:
+            kept.append(rec)
+            continue
+
+        dup_of: str | None = None
+        if rec.get("auto_discovered"):
+            for canon_name, canon_sig in kept_sigs:
+                lo = min(len(sig), len(canon_sig))
+                hi = max(len(sig), len(canon_sig))
+                if hi == 0 or (lo / hi) < jaccard_threshold:
+                    continue
+                inter = len(sig & canon_sig)
+                if inter == 0:
+                    continue
+                jacc = inter / len(sig | canon_sig)
+                if jacc >= jaccard_threshold:
+                    dup_of = canon_name
+                    break
+
+        if dup_of is not None:
+            for rel in rec.get("shard_files", []):
+                sp = repo_root / rel
+                if sp.exists():
+                    sp.unlink()
+            dropped.append({"repo": rec["full_name"], "duplicate_of": dup_of, "formal_files": n})
+            continue
+
+        kept.append(rec)
+        kept_sigs.append((rec["full_name"], sig))
+
+    return kept, dropped
+
+
 def sync_all(
     repo_root: Path,
     *,
@@ -876,6 +960,15 @@ def sync_all(
             status_counts[st] = status_counts.get(st, 0) + 1
 
     all_records = scanned_records + preserved_repos
+    if not only:
+        all_records, dropped_dups = deduplicate_repo_records(repo_root, all_records)
+        if dropped_dups:
+            status_counts["filtered_duplicate"] = len(dropped_dups)
+            for item in dropped_dups:
+                print(
+                    f"[gigalean] deduplicated {item['repo']} ({item['formal_files']:,} files, duplicate of {item['duplicate_of']})",
+                    file=sys.stderr,
+                )
     tier_order = {t["slug"]: idx for idx, t in enumerate(registry["tiers"])}
     all_records.sort(key=lambda r: (tier_order.get(r["tier"], 99), -r["formal_files"], r["full_name"]))
 

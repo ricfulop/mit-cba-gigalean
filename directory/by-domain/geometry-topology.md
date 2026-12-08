@@ -2,8 +2,8 @@
 
 Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.
 
-- **Total Formal Files:** `56,706`
-- **Contributing Repositories:** `110`
+- **Total Formal Files:** `47,658`
+- **Contributing Repositories:** `107`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain geometry-topology`
 
 ## Contributing Repositories
@@ -12,8 +12,6 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 13,367 | 62,456 | `f98bd9c3` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 8,927 | 84,024 | `e40841e3` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 4,512 | 174,793 | `7cbf7a0c` |
-| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | 4,512 | 174,793 | `3c2640f0` |
-| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | 4,512 | 174,795 | `dfb571ff` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 3,216 | 64,216 | `0fda2261` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,270 | 53,611 | `31881823` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,127 | 75,695 | `31d0a617` |
@@ -29,19 +27,20 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 351 | 35,266 | `8c34f76d` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 310 | 30,950 | `1e0b6083` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 265 | 26,624 | `d343daaa` |
+| [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 262 | 89,563 | `88fe48fb` |
+| [`leanprover/lean-eval`](../by-repo/leanprover__lean-eval.md) | 244 | 2,463 | `063acb7e` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Geometry` | 12,793 |
-| `Formalism` | 6,558 |
 | `Topology` | 5,753 |
-| `Development` | 5,490 |
 | `AlgebraicTopology` | 3,300 |
 | `StacksFrontier` | 3,149 |
+| `Formalism` | 2,186 |
 | `LeanPool` | 2,127 |
+| `Development` | 1,830 |
 | `ExoticS4` | 1,815 |
-| `GroundTheory` | 1,485 |
 | `CFSG` | 1,388 |
 | `D5` | 1,332 |
 | `MathlibExt` | 1,113 |
@@ -50,6 +49,7 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | `Theorems` | 914 |
 | `Desingularization` | 619 |
 | `MathlibExtTest` | 561 |
+| `GroundTheory` | 495 |
 | `LowDimTopology` | 488 |
 | `reductions` | 365 |
 | `v1` | 322 |

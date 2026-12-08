@@ -2,8 +2,8 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `28,586`
-- **Contributing Repositories:** `97`
+- **Total Formal Files:** `25,376`
+- **Contributing Repositories:** `94`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
@@ -14,8 +14,6 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 2,252 | 4,027 | `b3a9582e` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,140 | 53,611 | `31881823` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,601 | 174,793 | `7cbf7a0c` |
-| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | 1,601 | 174,793 | `3c2640f0` |
-| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | 1,601 | 174,795 | `dfb571ff` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 943 | 75,695 | `31d0a617` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 910 | 1,752 | `d0fd6654` |
 | [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 850 | 62,055 | `99f6d125` |
@@ -29,30 +27,32 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 310 | 30,950 | `1e0b6083` |
 | [`QECLean/bb-distance-lean`](../by-repo/QECLean__bb-distance-lean.md) | 301 | 351 | `a83cafad` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 299 | 2,466 | `04add4b4` |
+| [`ricfulop/fuzzy-null-cone-gravity`](../by-repo/ricfulop__fuzzy-null-cone-gravity.md) | 276 | 276 | `1dcaa9a6` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 250 | 19,633 | `a8aa90b6` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `D5` | 4,931 |
 | `QuantumAlg` | 3,724 |
-| `Development` | 2,967 |
 | `formal` | 1,910 |
-| `Formalism` | 1,560 |
 | `Reg` | 1,429 |
 | `.agent` | 1,096 |
 | `PhyslibExt` | 1,060 |
+| `Development` | 989 |
 | `LeanPool` | 943 |
 | `States` | 850 |
 | `PhyslibExtTest` | 731 |
+| `Formalism` | 520 |
 | `lattices` | 381 |
 | `P2M` | 355 |
 | `Theorems` | 355 |
 | `PhyslibAlpha` | 306 |
 | `QICLean` | 297 |
 | `BBDistance` | 296 |
-| `GroundTheory` | 180 |
 | `proofs` | 169 |
 | `AreaLaw` | 141 |
+| `submissions` | 134 |
 
 ## Sample Indexed Modules
 

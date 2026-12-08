@@ -701,7 +701,13 @@
       "min_stars": 10,
       "max_repos": 200,
       "exclude": [
-        "leanprover-community/leanprover-community.github.io"
+        "TomasOrtega/RH",
+        "Tomodovodoo/Riemann",
+        "homeowmorphism/riemann-hypothesis-original",
+        "jsmorph/rh",
+        "leanprover-community/leanprover-community.github.io",
+        "rohanarun/alpoge-rh-replay",
+        "tamnd/riemann-lean"
       ],
       "tier": "community-discovered",
       "proof_assistant": "lean4",
@@ -786,10 +792,16 @@
         }
       ],
       "exclude": [
+        "TomasOrtega/RH",
+        "Tomodovodoo/Riemann",
+        "homeowmorphism/riemann-hypothesis-original",
+        "jsmorph/rh",
         "leanprover-community/leanprover-community.github.io",
         "leanprover/elan",
         "leanprover/reservoir",
-        "leanprover/reservoir-index"
+        "leanprover/reservoir-index",
+        "rohanarun/alpoge-rh-replay",
+        "tamnd/riemann-lean"
       ],
       "tier": "community-discovered",
       "proof_assistant": "lean4",
@@ -854,9 +866,15 @@
       "proof_assistant": "lean4",
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "exclude": [
+        "TomasOrtega/RH",
+        "Tomodovodoo/Riemann",
+        "homeowmorphism/riemann-hypothesis-original",
+        "jsmorph/rh",
+        "leanprover-community/leanprover-community.github.io",
         "ricfulop/mit-cba-gigalean",
         "ricfulop/mit-cba-gigalean-corpus",
-        "leanprover-community/leanprover-community.github.io"
+        "rohanarun/alpoge-rh-replay",
+        "tamnd/riemann-lean"
       ]
     }
   ]

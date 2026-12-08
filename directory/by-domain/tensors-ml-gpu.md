@@ -2,8 +2,8 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `81,669`
-- **Contributing Repositories:** `137`
+- **Total Formal Files:** `78,493`
+- **Contributing Repositories:** `134`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
@@ -17,8 +17,6 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 4,272 | 4,281 | `350d93c3` |
 | [`leochlon/tiny-bayes`](../by-repo/leochlon__tiny-bayes.md) | 2,050 | 4,514 | `c7f2ae61` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 174,793 | `7cbf7a0c` |
-| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | 1,581 | 174,793 | `3c2640f0` |
-| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | 1,581 | 174,795 | `dfb571ff` |
 | [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | 1,363 | 1,464 | `71f513f8` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,065 | 75,695 | `31d0a617` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 757 | 3,510 | `5cb57613` |
@@ -29,6 +27,8 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 379 | 8,118 | `399dad55` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 332 | 10,151 | `d7f04300` |
 | [`lean-dojo/SymLean`](../by-repo/lean-dojo__SymLean.md) | 322 | 768 | `27d1ee4c` |
+| [`Verilean/hesper`](../by-repo/Verilean__hesper.md) | 285 | 442 | `38fba720` |
+| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 257 | 42,257 | `74af66e0` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -39,16 +39,16 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `Silmaril` | 9,302 |
 | `SSA` | 9,253 |
 | `TNLean` | 4,270 |
-| `Development` | 3,147 |
 | `DeepGEMM` | 2,086 |
 | `FA2` | 1,908 |
 | `pythia` | 1,842 |
-| `Formalism` | 1,458 |
 | `TorchLean` | 1,103 |
 | `LeanPool` | 1,065 |
+| `Development` | 1,049 |
 | `targets` | 844 |
 | `IxC` | 573 |
 | `benchmark-goals` | 499 |
+| `Formalism` | 486 |
 | `tests` | 404 |
 | `P2M` | 356 |
 | `Theorems` | 356 |

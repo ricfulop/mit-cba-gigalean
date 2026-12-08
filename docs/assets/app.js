@@ -440,7 +440,7 @@
     if (q) {
       // If local/hosted FTS5 API is connected, run sub-10ms live FTS5 search!
       if (state.apiOnline) {
-        statusEl.textContent = `Searching 412,646+ modules via SQLite FTS5 for "${q}"...`;
+        statusEl.textContent = `Searching ${fmt(state.summary?.grand_total_formal_files || 0)} modules via SQLite FTS5 for "${q}"...`;
         try {
           const params = new URLSearchParams({ q, limit: "25" });
           if (tier) params.set("tier", tier);
@@ -667,7 +667,7 @@
     listEl.innerHTML = shown.map((p) => renderPaperFeedCard(p)).join("");
   }
 
-  /* Module Shards View */
+  /* Module Shards View (progressive first-shard render + concurrent batch streaming) */
   async function loadSelectedRepoShard() {
     const fn = document.getElementById("mod-repo").value;
     const q = (document.getElementById("mod-q").value || "").trim().toLowerCase();
@@ -675,49 +675,92 @@
     if (!repo) return;
     const statusEl = document.getElementById("mod-status");
     const bodyEl = document.getElementById("mod-body");
+    const reqId = (state.shardReqId = (state.shardReqId || 0) + 1);
+    const sha = repo.head_sha || repo.default_branch || "main";
 
-    let rows = state.shardCache.get(fn);
-    if (!rows) {
-      statusEl.textContent = `Decompressing pinned gzip shard(s) for ${fn}...`;
-      rows = [];
-      try {
-        for (const sf of repo.shard_files || []) {
-          rows.push(...(await fetchGzipJsonl(sf)));
-        }
-        state.shardCache.set(fn, rows);
-      } catch (err) {
-        statusEl.textContent = `Failed to load shard: ${err.message}`;
+    const renderRows = (rows, loadingNote = "") => {
+      if (state.shardReqId !== reqId) return;
+      const matched = q
+        ? rows.filter(
+            (x) =>
+              x.p.toLowerCase().includes(q) ||
+              (x.s || "").toLowerCase().includes(q) ||
+              (x.pid || "").toLowerCase().includes(q) ||
+              (x.d || "").toLowerCase().includes(q)
+          )
+        : rows;
+      const shown = matched.slice(0, 120);
+      statusEl.textContent =
+        `Matched ${fmt(matched.length)} of ${fmt(rows.length)} files in ${fn} @ ${sha.slice(0, 8)} (showing top ${shown.length}).` +
+        (loadingNote ? ` ${loadingNote}` : "");
+
+      if (!shown.length) {
+        bodyEl.innerHTML = `<tr><td colspan="4" style="padding:20px;text-align:center;color:var(--taste-ink-soft);">${
+          loadingNote || `No files matched "${esc(q)}" in ${esc(fn)}. Try clearing the filter box above.`
+        }</td></tr>`;
         return;
       }
+
+      bodyEl.innerHTML = shown
+        .map((x) => {
+          const url = `https://github.com/${fn}/blob/${sha}/${x.p}`;
+          return `<tr>
+            <td>
+              <a href="${esc(url)}" target="_blank" rel="noopener"><code style="word-break:break-all;">${esc(x.p)}</code></a>
+              ${x.s ? `<div style="font-size:11.5px;color:var(--taste-ink-soft);">${esc(x.s)}</div>` : ""}
+            </td>
+            <td><span class="tag">${esc(x.d)}</span></td>
+            <td><code style="font-size:11.5px;">${esc(x.pid || "—")}</code></td>
+            <td class="num"><button class="btn tinted sm" type="button" data-slice-repo="${esc(fn)}" data-slice-path="${esc(x.p)}">Slice Decls</button></td>
+          </tr>`;
+        })
+        .join("");
+    };
+
+    const cached = state.shardCache.get(fn);
+    if (cached) {
+      renderRows(cached);
+      return;
     }
 
-    const matched = q
-      ? rows.filter(
-          (x) =>
-            x.p.toLowerCase().includes(q) ||
-            (x.s || "").toLowerCase().includes(q) ||
-            (x.pid || "").toLowerCase().includes(q) ||
-            (x.d || "").toLowerCase().includes(q)
-        )
-      : rows;
-    const shown = matched.slice(0, 120);
-    const sha = repo.head_sha || repo.default_branch || "main";
-    statusEl.textContent = `Matched ${fmt(matched.length)} of ${fmt(rows.length)} files in ${fn} @ ${sha.slice(0, 8)} (showing top ${shown.length}).`;
+    const shardFiles = repo.shard_files || [];
+    if (!shardFiles.length) {
+      statusEl.textContent = `No shard files indexed for ${fn}.`;
+      bodyEl.innerHTML = `<tr><td colspan="4" style="padding:20px;text-align:center;color:var(--taste-ink-soft);">No shard files available for ${esc(fn)}.</td></tr>`;
+      return;
+    }
 
-    bodyEl.innerHTML = shown
-      .map((x) => {
-        const url = `https://github.com/${fn}/blob/${sha}/${x.p}`;
-        return `<tr>
-          <td>
-            <a href="${esc(url)}" target="_blank" rel="noopener"><code style="word-break:break-all;">${esc(x.p)}</code></a>
-            ${x.s ? `<div style="font-size:11.5px;color:var(--taste-ink-soft);">${esc(x.s)}</div>` : ""}
-          </td>
-          <td><span class="tag">${esc(x.d)}</span></td>
-          <td><code style="font-size:11.5px;">${esc(x.pid || "—")}</code></td>
-          <td class="num"><button class="btn tinted sm" type="button" data-slice-repo="${esc(fn)}" data-slice-path="${esc(x.p)}">Slice Decls</button></td>
-        </tr>`;
-      })
-      .join("");
+    statusEl.textContent = `Decompressing pinned gzip shard 1/${shardFiles.length} for ${fn}...`;
+    bodyEl.innerHTML = `<tr><td colspan="4" style="padding:22px;text-align:center;color:var(--taste-ink-soft);">Loading ${esc(fn)} (${shardFiles.length} compressed shard${shardFiles.length === 1 ? "" : "s"})…</td></tr>`;
+
+    const rows = [];
+    try {
+      // Load first shard immediately so rows appear in <300ms even for 190k-file repos
+      rows.push(...(await fetchGzipJsonl(shardFiles[0])));
+      if (state.shardReqId !== reqId) return;
+      if (shardFiles.length === 1) {
+        state.shardCache.set(fn, rows);
+        renderRows(rows);
+        return;
+      }
+      renderRows(rows, `(streaming shards 2–${shardFiles.length} in background…)`);
+
+      // Stream remaining shards concurrently in batches of 3
+      for (let i = 1; i < shardFiles.length; i += 3) {
+        const batch = shardFiles.slice(i, i + 3);
+        const chunks = await Promise.all(batch.map((sf) => fetchGzipJsonl(sf)));
+        if (state.shardReqId !== reqId) return;
+        for (const c of chunks) rows.push(...c);
+        const doneN = Math.min(shardFiles.length, i + batch.length);
+        renderRows(rows, doneN < shardFiles.length ? `(loaded ${doneN}/${shardFiles.length} shards…)` : "");
+      }
+      state.shardCache.set(fn, rows);
+      renderRows(rows);
+    } catch (err) {
+      if (state.shardReqId !== reqId) return;
+      statusEl.textContent = `Failed to load shard: ${err.message}`;
+      bodyEl.innerHTML = `<tr><td colspan="4" style="padding:20px;text-align:center;color:var(--taste-accent);">Failed to load shard for ${esc(fn)}: ${esc(err.message)}</td></tr>`;
+    }
   }
 
   /* Repositories View */
@@ -853,22 +896,36 @@
     try {
       let result = null;
       if (state.apiOnline) {
-        const resp = await fetch(
-          `${getApiBase()}/api/v1/decls?repo=${encodeURIComponent(repoName)}&path=${encodeURIComponent(filePath)}`
-        );
-        if (resp.ok) {
-          const apiData = await resp.json();
-          const decls = apiData.declarations || [];
-          const slicedText = decls.map((d) => d.header || `${d.kind} ${d.name}`).join("\n\n");
-          result = {
-            raw_chars: apiData.raw_chars || 0,
-            slice_chars: apiData.slice_chars || slicedText.length,
-            reduction_x: apiData.compression_ratio || Number(((apiData.raw_chars || 1) / Math.max(1, slicedText.length)).toFixed(2)),
-            declarations: decls,
-            imports: apiData.imports || [],
-            megatheorems: decls.filter((d) => d.kind === "axiom" || (d.attributes || []).some((a) => /megatheorem/i.test(a))),
-            sliced_text: slicedText || "-- No declarations returned.",
-          };
+        try {
+          const ctrl = new AbortController();
+          const timer = setTimeout(() => ctrl.abort(), 3500);
+          const resp = await fetch(
+            `${getApiBase()}/api/v1/decls?repo=${encodeURIComponent(repoName)}&path=${encodeURIComponent(filePath)}`,
+            { signal: ctrl.signal }
+          );
+          clearTimeout(timer);
+          if (resp.ok) {
+            const apiData = await resp.json();
+            const decls = apiData.declarations || [];
+            const slicedText = decls
+              .map((d) => {
+                const attrs = (d.attributes || []).length ? `@[${d.attributes.join(", ")}]\n` : "";
+                return attrs + (d.signature || d.header || `${d.kind} ${d.name}`);
+              })
+              .join("\n\n");
+            result = {
+              raw_chars: apiData.raw_chars || 0,
+              slice_chars: apiData.slice_chars || slicedText.length,
+              reduction_x: apiData.compression_ratio || Number(((apiData.raw_chars || 1) / Math.max(1, slicedText.length)).toFixed(2)),
+              declarations: decls,
+              imports: apiData.imports || [],
+              megatheorems: decls.filter((d) => d.kind === "axiom" || (d.attributes || []).some((a) => /megatheorem/i.test(a))),
+              sliced_text: slicedText || "-- No declarations returned.",
+            };
+          }
+        } catch {
+          // API unreachable or slow — fall back seamlessly to pinned GitHub raw source
+          result = null;
         }
       }
       if (!result) {

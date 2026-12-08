@@ -1,17 +1,12 @@
 # Proof Assistant: `lean4`
 
-- **Repositories:** `458` | **Total Formal Files:** `2,957,829`
+- **Repositories:** `452` | **Total Formal Files:** `2,083,030`
 
 | Repository | Tier | Formal Files | Primary Domain |
 |---|---|---:|---|
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | `community-discovered` | 229,751 | `algebra` |
 | [`openai/math`](../by-repo/openai__math.md) | `formalized-papers` | 191,855 | `tactics-meta-infrastructure` |
-| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | `community-discovered` | 174,795 | `algebraic-geometry` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | `community-discovered` | 174,793 | `algebraic-geometry` |
-| [`TomasOrtega/RH`](../by-repo/TomasOrtega__RH.md) | `community-discovered` | 174,793 | `tactics-meta-infrastructure` |
-| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | `community-discovered` | 174,793 | `algebraic-geometry` |
-| [`jsmorph/rh`](../by-repo/jsmorph__rh.md) | `community-discovered` | 174,793 | `tactics-meta-infrastructure` |
-| [`tamnd/riemann-lean`](../by-repo/tamnd__riemann-lean.md) | `community-discovered` | 174,793 | `tactics-meta-infrastructure` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | `conjectures-blueprints` | 148,626 | `tactics-meta-infrastructure` |
 | [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `conjectures-blueprints` | 120,132 | `open-conjectures` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | `community-discovered` | 89,563 | `formalized-papers-general` |
@@ -104,7 +99,6 @@
 | [`formal-applied-math/formal-mathfin`](../by-repo/formal-applied-math__formal-mathfin.md) | `community-discovered` | 983 | `formalized-papers-general` |
 | [`AxiomMath/Weil`](../by-repo/AxiomMath__Weil.md) | `community-discovered` | 980 | `algebraic-geometry` |
 | [`google-deepmind/formal-papers-2016`](../by-repo/google-deepmind__formal-papers-2016.md) | `formalized-papers` | 963 | `formalized-papers-general` |
-| [`rohanarun/alpoge-rh-replay`](../by-repo/rohanarun__alpoge-rh-replay.md) | `community-discovered` | 832 | `formalized-papers-general` |
 | [`leanprover-community/riemann-hypothesis`](../by-repo/leanprover-community__riemann-hypothesis.md) | `community-discovered` | 816 | `number-theory` |
 | [`lean-dojo/SymLean`](../by-repo/lean-dojo__SymLean.md) | `community-discovered` | 768 | `tensors-ml-gpu` |
 | [`graydon/millipede`](../by-repo/graydon__millipede.md) | `community-discovered` | 766 | `formalized-papers-general` |

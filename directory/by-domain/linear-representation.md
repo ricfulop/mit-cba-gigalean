@@ -2,8 +2,8 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `54,098`
-- **Contributing Repositories:** `125`
+- **Total Formal Files:** `44,993`
+- **Contributing Repositories:** `122`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
 ## Contributing Repositories
@@ -13,8 +13,6 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 6,354 | 62,456 | `f98bd9c3` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 4,992 | 89,563 | `88fe48fb` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 4,540 | 174,793 | `7cbf7a0c` |
-| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | 4,540 | 174,793 | `3c2640f0` |
-| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | 4,540 | 174,795 | `dfb571ff` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,473 | 84,024 | `e40841e3` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 2,272 | 60,478 | `6e837e75` |
 | [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 2,030 | 6,349 | `948dc9e9` |
@@ -29,18 +27,20 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 433 | 30,950 | `1e0b6083` |
 | [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 399 | 31,975 | `2c59c13a` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 341 | 26,624 | `d343daaa` |
+| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 335 | 24,077 | `004978f6` |
+| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 308 | 10,151 | `d7f04300` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `CFSG` | 10,325 |
-| `Development` | 8,529 |
 | `LinearAlgebra` | 5,695 |
 | `cfsg` | 4,840 |
 | `RepresentationTheory` | 4,502 |
-| `Formalism` | 4,242 |
+| `Development` | 2,843 |
 | `LeanPool` | 1,555 |
 | `FA3` | 1,501 |
+| `Formalism` | 1,414 |
 | `P2M` | 1,119 |
 | `Theorems` | 1,119 |
 | `Desingularization` | 619 |
@@ -48,11 +48,11 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | `v1` | 537 |
 | `FA4` | 519 |
 | `DedekindZetaZeroFree` | 449 |
-| `GroundTheory` | 438 |
 | `MathlibExtTest` | 435 |
-| `CompanionTheory` | 330 |
 | `D5` | 320 |
 | `receipts` | 308 |
+| `Veir` | 217 |
+| `StacksFrontier` | 204 |
 
 ## Sample Indexed Modules
 

@@ -2,16 +2,14 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `235,486`
-- **Contributing Repositories:** `161`
+- **Total Formal Files:** `132,163`
+- **Contributing Repositories:** `158`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | 51,591 | 174,795 | `dfb571ff` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 51,589 | 174,793 | `7cbf7a0c` |
-| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | 51,589 | 174,793 | `3c2640f0` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 24,991 | 60,478 | `6e837e75` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 7,387 | 75,695 | `31d0a617` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 6,959 | 53,611 | `31881823` |
@@ -29,30 +27,32 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 874 | 38,416 | `621033a6` |
 | [`AxiomMath/RamanujanPetersson`](../by-repo/AxiomMath__RamanujanPetersson.md) | 661 | 1,261 | `370925d3` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 651 | 42,257 | `74af66e0` |
+| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 533 | 37,162 | `6ef2753c` |
+| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 509 | 35,266 | `8c34f76d` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Development` | 106,836 |
-| `Formalism` | 20,256 |
-| `GroundTheory` | 13,890 |
+| `Development` | 35,612 |
 | `P2M` | 12,244 |
 | `Theorems` | 12,244 |
 | `NumberTheory` | 11,753 |
-| `ReciprocityTheory` | 10,905 |
 | `LeanPool` | 7,387 |
+| `Formalism` | 6,752 |
 | `stacks` | 5,565 |
+| `GroundTheory` | 4,630 |
+| `ReciprocityTheory` | 3,635 |
 | `MathlibExt` | 3,028 |
 | `MathlibExtTest` | 2,760 |
 | `DedekindZetaZeroFree` | 2,740 |
 | `receipts` | 2,232 |
 | `D5` | 2,029 |
 | `CFSG` | 1,607 |
-| `CompanionTheory` | 1,347 |
 | `LeanGoldbach` | 1,024 |
-| `PositivityTheory` | 1,011 |
 | `Desingularization` | 665 |
-| `grh` | 639 |
+| `RamanujanPetersson` | 632 |
+| `WantedExt` | 630 |
+| `proofs` | 572 |
 
 ## Sample Indexed Modules
 

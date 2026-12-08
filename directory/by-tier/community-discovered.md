@@ -2,17 +2,12 @@
 
 Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs, GitHub search, and accepted community submissions.
 
-- **Repositories:** `336` | **Total Formal Files:** `1,942,494`
+- **Repositories:** `330` | **Total Formal Files:** `1,067,695`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | `lean4` | `community` | 229,751 | `algebra` | `b74053fde8` |
-| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | `lean4` | `community` | 174,795 | `algebraic-geometry` | `dfb571ff83` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | `lean4` | `community` | 174,793 | `algebraic-geometry` | `7cbf7a0c32` |
-| [`TomasOrtega/RH`](../by-repo/TomasOrtega__RH.md) | `lean4` | `community` | 174,793 | `tactics-meta-infrastructure` | `a6ac91a412` |
-| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | `lean4` | `community` | 174,793 | `algebraic-geometry` | `3c2640f015` |
-| [`jsmorph/rh`](../by-repo/jsmorph__rh.md) | `lean4` | `community` | 174,793 | `tactics-meta-infrastructure` | `ecd09ff9b4` |
-| [`tamnd/riemann-lean`](../by-repo/tamnd__riemann-lean.md) | `lean4` | `community` | 174,793 | `tactics-meta-infrastructure` | `54f24d40f2` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | `lean4` | `community` | 89,563 | `formalized-papers-general` | `88fe48fb09` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | `lean4` | `community` | 75,695 | `formalized-papers-general` | `31d0a61798` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | `lean4` | `community` | 64,216 | `algebraic-geometry` | `0fda22615c` |
@@ -67,7 +62,6 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`LFDT-Nightstream/SuperNeo-deprecated`](../by-repo/LFDT-Nightstream__SuperNeo-deprecated.md) | `lean4` | `community` | 1,052 | `theoretical-physics-quantum-gravity` | `96fddfbc26` |
 | [`formal-applied-math/formal-mathfin`](../by-repo/formal-applied-math__formal-mathfin.md) | `lean4` | `community` | 983 | `formalized-papers-general` | `d8e323a945` |
 | [`AxiomMath/Weil`](../by-repo/AxiomMath__Weil.md) | `lean4` | `community` | 980 | `algebraic-geometry` | `27cdb2049b` |
-| [`rohanarun/alpoge-rh-replay`](../by-repo/rohanarun__alpoge-rh-replay.md) | `lean4` | `community` | 832 | `formalized-papers-general` | `3c37564769` |
 | [`leanprover-community/riemann-hypothesis`](../by-repo/leanprover-community__riemann-hypothesis.md) | `lean4` | `community` | 816 | `number-theory` | `a00e38b8de` |
 | [`lean-dojo/SymLean`](../by-repo/lean-dojo__SymLean.md) | `lean4` | `community` | 768 | `tensors-ml-gpu` | `27d1ee4cf3` |
 | [`graydon/millipede`](../by-repo/graydon__millipede.md) | `lean4` | `community` | 766 | `formalized-papers-general` | `3d333d0696` |

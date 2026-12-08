@@ -1,6 +1,6 @@
 # MIT CBA GigaLean Repository
 
-> Continually auto-updated, auto-classified index of 2,957,829 Lean 4 files (2,968,676 total formal proof files across 462 repositories, 25,252 formalized papers, and 276 MIT CBA Lean files). Last sync: 2026-12-08T03:17:16Z.
+> Continually auto-updated, auto-classified index of 2,083,030 Lean 4 files (2,093,877 total formal proof files across 456 repositories, 25,252 formalized papers, and 276 MIT CBA Lean files). Last sync: 2026-12-08T04:02:32Z.
 
 ## Live Hosted REST API (https://api.gigalean.org)
 - [OpenAPI 3.1 Specification (Typed Schemas)](https://api.gigalean.org/api/openapi.json): Full machine-readable schemas for all REST, submission, and MCP endpoints
@@ -42,28 +42,28 @@
 - CLI: `python3 scripts/gigalean.py {stats,domains,repos,search,papers,decls,imports,fetch,rlm-demo} --json`
 
 ## Auto-Classified Domains (25)
-- [Tactics, Meta-Programming & Core Infrastructure (977,403 files)](directory/by-domain/tactics-meta-infrastructure.md): `tactics-meta-infrastructure`
-- [Formalized Research Papers (General / Multi-Domain) (357,473 files)](directory/by-domain/formalized-papers-general.md): `formalized-papers-general`
-- [Algebraic Geometry & Commutative Algebra (336,490 files)](directory/by-domain/algebraic-geometry.md): `algebraic-geometry`
-- [Algebra, Rings, Groups & Fields (279,867 files)](directory/by-domain/algebra.md): `algebra`
-- [Number Theory (235,486 files)](directory/by-domain/number-theory.md): `number-theory`
-- [Combinatorics & Graph Theory (100,113 files)](directory/by-domain/combinatorics.md): `combinatorics`
+- [Tactics, Meta-Programming & Core Infrastructure (453,024 files)](directory/by-domain/tactics-meta-infrastructure.md): `tactics-meta-infrastructure`
+- [Formalized Research Papers (General / Multi-Domain) (357,098 files)](directory/by-domain/formalized-papers-general.md): `formalized-papers-general`
+- [Algebra, Rings, Groups & Fields (265,337 files)](directory/by-domain/algebra.md): `algebra`
+- [Algebraic Geometry & Commutative Algebra (170,192 files)](directory/by-domain/algebraic-geometry.md): `algebraic-geometry`
+- [Number Theory (132,163 files)](directory/by-domain/number-theory.md): `number-theory`
 - [Open Mathematical Conjectures (94,976 files)](directory/by-domain/open-conjectures.md): `open-conjectures`
-- [Computer Science, Complexity & Verification (93,166 files)](directory/by-domain/computer-science-verification.md): `computer-science-verification`
-- [Tensors, GPU Kernels & Verified ML (81,669 files)](directory/by-domain/tensors-ml-gpu.md): `tensors-ml-gpu`
-- [Analysis & PDEs (75,397 files)](directory/by-domain/analysis.md): `analysis`
+- [Computer Science, Complexity & Verification (92,918 files)](directory/by-domain/computer-science-verification.md): `computer-science-verification`
+- [Combinatorics & Graph Theory (80,050 files)](directory/by-domain/combinatorics.md): `combinatorics`
+- [Tensors, GPU Kernels & Verified ML (78,493 files)](directory/by-domain/tensors-ml-gpu.md): `tensors-ml-gpu`
 - [Logic, Set Theory & Model Theory (71,818 files)](directory/by-domain/logic-foundations.md): `logic-foundations`
-- [Geometry & Topology (56,706 files)](directory/by-domain/geometry-topology.md): `geometry-topology`
-- [Linear Algebra & Representation Theory (54,098 files)](directory/by-domain/linear-representation.md): `linear-representation`
-- [Probability & Statistics (33,337 files)](directory/by-domain/probability-statistics.md): `probability-statistics`
-- [Theoretical Physics & Quantum Gravity (28,586 files)](directory/by-domain/theoretical-physics-quantum-gravity.md): `theoretical-physics-quantum-gravity`
-- [Optimization & Numerical Analysis (22,212 files)](directory/by-domain/optimization-numerical.md): `optimization-numerical`
-- [Category Theory & Homological Algebra (15,993 files)](directory/by-domain/category-theory.md): `category-theory`
-- [Measure Theory & Dynamical Systems (15,242 files)](directory/by-domain/measure-dynamics.md): `measure-dynamics`
-- [Information Theory & Game Theory (12,276 files)](directory/by-domain/information-game-theory.md): `information-game-theory`
-- [Hardware, Circuit Design & ZK Systems (11,997 files)](directory/by-domain/hardware-circuits-zk.md): `hardware-circuits-zk`
+- [Analysis & PDEs (63,367 files)](directory/by-domain/analysis.md): `analysis`
+- [Geometry & Topology (47,658 files)](directory/by-domain/geometry-topology.md): `geometry-topology`
+- [Linear Algebra & Representation Theory (44,993 files)](directory/by-domain/linear-representation.md): `linear-representation`
+- [Probability & Statistics (32,549 files)](directory/by-domain/probability-statistics.md): `probability-statistics`
+- [Theoretical Physics & Quantum Gravity (25,376 files)](directory/by-domain/theoretical-physics-quantum-gravity.md): `theoretical-physics-quantum-gravity`
+- [Optimization & Numerical Analysis (18,625 files)](directory/by-domain/optimization-numerical.md): `optimization-numerical`
+- [Category Theory & Homological Algebra (15,567 files)](directory/by-domain/category-theory.md): `category-theory`
+- [Measure Theory & Dynamical Systems (14,248 files)](directory/by-domain/measure-dynamics.md): `measure-dynamics`
+- [Information Theory & Game Theory (12,184 files)](directory/by-domain/information-game-theory.md): `information-game-theory`
+- [Hardware, Circuit Design & ZK Systems (11,995 files)](directory/by-domain/hardware-circuits-zk.md): `hardware-circuits-zk`
 - [Isabelle/HOL Archive of Formal Proofs (6,930 files)](directory/by-domain/isabelle-afp.md): `isabelle-afp`
-- [Quantum Computing, Information & Error Correction (6,755 files)](directory/by-domain/quantum-computation-info.md): `quantum-computation-info`
+- [Quantum Computing, Information & Error Correction (3,630 files)](directory/by-domain/quantum-computation-info.md): `quantum-computation-info`
 - [AI Provers, Autoformalization & Benchmarks (629 files)](directory/by-domain/ai-provers-benchmarks.md): `ai-provers-benchmarks`
 - [Rocq / Coq Mathematical Components (49 files)](directory/by-domain/rocq-mathcomp.md): `rocq-mathcomp`
 - [Metamath Formal Database (8 files)](directory/by-domain/metamath-foundations.md): `metamath-foundations`
@@ -71,12 +71,7 @@
 ## Highlighted Repositories
 - [AxiomMath/CFSG (229,751 lean4 files)](directory/by-repo/AxiomMath__CFSG.md): `index/repos/AxiomMath__CFSG__part01.jsonl.gz`, `index/repos/AxiomMath__CFSG__part02.jsonl.gz`, `index/repos/AxiomMath__CFSG__part03.jsonl.gz`, `index/repos/AxiomMath__CFSG__part04.jsonl.gz`, `index/repos/AxiomMath__CFSG__part05.jsonl.gz`, `index/repos/AxiomMath__CFSG__part06.jsonl.gz`, `index/repos/AxiomMath__CFSG__part07.jsonl.gz`, `index/repos/AxiomMath__CFSG__part08.jsonl.gz`, `index/repos/AxiomMath__CFSG__part09.jsonl.gz`, `index/repos/AxiomMath__CFSG__part10.jsonl.gz`
 - [openai/math (191,855 lean4 files)](directory/by-repo/openai__math.md): `index/repos/openai__math__part01.jsonl.gz`, `index/repos/openai__math__part02.jsonl.gz`, `index/repos/openai__math__part03.jsonl.gz`, `index/repos/openai__math__part04.jsonl.gz`, `index/repos/openai__math__part05.jsonl.gz`, `index/repos/openai__math__part06.jsonl.gz`, `index/repos/openai__math__part07.jsonl.gz`, `index/repos/openai__math__part08.jsonl.gz`
-- [homeowmorphism/riemann-hypothesis-original (174,795 lean4 files)](directory/by-repo/homeowmorphism__riemann-hypothesis-original.md): `index/repos/homeowmorphism__riemann-hypothesis-original__part01.jsonl.gz`, `index/repos/homeowmorphism__riemann-hypothesis-original__part02.jsonl.gz`, `index/repos/homeowmorphism__riemann-hypothesis-original__part03.jsonl.gz`, `index/repos/homeowmorphism__riemann-hypothesis-original__part04.jsonl.gz`, `index/repos/homeowmorphism__riemann-hypothesis-original__part05.jsonl.gz`, `index/repos/homeowmorphism__riemann-hypothesis-original__part06.jsonl.gz`, `index/repos/homeowmorphism__riemann-hypothesis-original__part07.jsonl.gz`
 - [CocoSgt/riemann-hypothesis-lean (174,793 lean4 files)](directory/by-repo/CocoSgt__riemann-hypothesis-lean.md): `index/repos/CocoSgt__riemann-hypothesis-lean__part01.jsonl.gz`, `index/repos/CocoSgt__riemann-hypothesis-lean__part02.jsonl.gz`, `index/repos/CocoSgt__riemann-hypothesis-lean__part03.jsonl.gz`, `index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz`, `index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz`, `index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz`, `index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz`
-- [TomasOrtega/RH (174,793 lean4 files)](directory/by-repo/TomasOrtega__RH.md): `index/repos/TomasOrtega__RH__part01.jsonl.gz`, `index/repos/TomasOrtega__RH__part02.jsonl.gz`, `index/repos/TomasOrtega__RH__part03.jsonl.gz`, `index/repos/TomasOrtega__RH__part04.jsonl.gz`, `index/repos/TomasOrtega__RH__part05.jsonl.gz`, `index/repos/TomasOrtega__RH__part06.jsonl.gz`, `index/repos/TomasOrtega__RH__part07.jsonl.gz`
-- [Tomodovodoo/Riemann (174,793 lean4 files)](directory/by-repo/Tomodovodoo__Riemann.md): `index/repos/Tomodovodoo__Riemann__part01.jsonl.gz`, `index/repos/Tomodovodoo__Riemann__part02.jsonl.gz`, `index/repos/Tomodovodoo__Riemann__part03.jsonl.gz`, `index/repos/Tomodovodoo__Riemann__part04.jsonl.gz`, `index/repos/Tomodovodoo__Riemann__part05.jsonl.gz`, `index/repos/Tomodovodoo__Riemann__part06.jsonl.gz`, `index/repos/Tomodovodoo__Riemann__part07.jsonl.gz`
-- [jsmorph/rh (174,793 lean4 files)](directory/by-repo/jsmorph__rh.md): `index/repos/jsmorph__rh__part01.jsonl.gz`, `index/repos/jsmorph__rh__part02.jsonl.gz`, `index/repos/jsmorph__rh__part03.jsonl.gz`, `index/repos/jsmorph__rh__part04.jsonl.gz`, `index/repos/jsmorph__rh__part05.jsonl.gz`, `index/repos/jsmorph__rh__part06.jsonl.gz`, `index/repos/jsmorph__rh__part07.jsonl.gz`
-- [tamnd/riemann-lean (174,793 lean4 files)](directory/by-repo/tamnd__riemann-lean.md): `index/repos/tamnd__riemann-lean__part01.jsonl.gz`, `index/repos/tamnd__riemann-lean__part02.jsonl.gz`, `index/repos/tamnd__riemann-lean__part03.jsonl.gz`, `index/repos/tamnd__riemann-lean__part04.jsonl.gz`, `index/repos/tamnd__riemann-lean__part05.jsonl.gz`, `index/repos/tamnd__riemann-lean__part06.jsonl.gz`, `index/repos/tamnd__riemann-lean__part07.jsonl.gz`
 - [open-goat/pequalnp-proofs (148,626 lean4 files)](directory/by-repo/open-goat__pequalnp-proofs.md): `index/repos/open-goat__pequalnp-proofs__part01.jsonl.gz`, `index/repos/open-goat__pequalnp-proofs__part02.jsonl.gz`, `index/repos/open-goat__pequalnp-proofs__part03.jsonl.gz`, `index/repos/open-goat__pequalnp-proofs__part04.jsonl.gz`, `index/repos/open-goat__pequalnp-proofs__part05.jsonl.gz`, `index/repos/open-goat__pequalnp-proofs__part06.jsonl.gz`
 - [lefttosolve2/open-math-agents (120,132 lean4 files)](directory/by-repo/lefttosolve2__open-math-agents.md): `index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part03.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part04.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz`
 - [AxiomMath/LeanEval-solutions (89,563 lean4 files)](directory/by-repo/AxiomMath__LeanEval-solutions.md): `index/repos/AxiomMath__LeanEval-solutions__part01.jsonl.gz`, `index/repos/AxiomMath__LeanEval-solutions__part02.jsonl.gz`, `index/repos/AxiomMath__LeanEval-solutions__part03.jsonl.gz`, `index/repos/AxiomMath__LeanEval-solutions__part04.jsonl.gz`
@@ -89,3 +84,8 @@
 - [facebookresearch/atlas-lean (53,611 lean4 files)](directory/by-repo/facebookresearch__atlas-lean.md): `index/repos/facebookresearch__atlas-lean__part01.jsonl.gz`, `index/repos/facebookresearch__atlas-lean__part02.jsonl.gz`, `index/repos/facebookresearch__atlas-lean__part03.jsonl.gz`
 - [hiloopai/silmaril-lean (51,783 lean4 files)](directory/by-repo/hiloopai__silmaril-lean.md): `index/repos/hiloopai__silmaril-lean__part01.jsonl.gz`, `index/repos/hiloopai__silmaril-lean__part02.jsonl.gz`, `index/repos/hiloopai__silmaril-lean__part03.jsonl.gz`
 - [google-deepmind/formal-papers-2026 (42,257 lean4 files)](directory/by-repo/google-deepmind__formal-papers-2026.md): `index/repos/google-deepmind__formal-papers-2026__part01.jsonl.gz`, `index/repos/google-deepmind__formal-papers-2026__part02.jsonl.gz`
+- [CBirkbeck/resolutionOfSingularities (38,416 lean4 files)](directory/by-repo/CBirkbeck__resolutionOfSingularities.md): `index/repos/CBirkbeck__resolutionOfSingularities__part01.jsonl.gz`, `index/repos/CBirkbeck__resolutionOfSingularities__part02.jsonl.gz`
+- [google-deepmind/formal-papers-2025 (37,162 lean4 files)](directory/by-repo/google-deepmind__formal-papers-2025.md): `index/repos/google-deepmind__formal-papers-2025__part01.jsonl.gz`, `index/repos/google-deepmind__formal-papers-2025__part02.jsonl.gz`
+- [google-deepmind/formal-papers-2024 (35,266 lean4 files)](directory/by-repo/google-deepmind__formal-papers-2024.md): `index/repos/google-deepmind__formal-papers-2024__part01.jsonl.gz`, `index/repos/google-deepmind__formal-papers-2024__part02.jsonl.gz`
+- [the-omega-institute/trureturing (31,975 lean4 files)](directory/by-repo/the-omega-institute__trureturing.md): `index/repos/the-omega-institute__trureturing__part01.jsonl.gz`, `index/repos/the-omega-institute__trureturing__part02.jsonl.gz`
+- [google-deepmind/formal-papers-2023 (30,950 lean4 files)](directory/by-repo/google-deepmind__formal-papers-2023.md): `index/repos/google-deepmind__formal-papers-2023__part01.jsonl.gz`, `index/repos/google-deepmind__formal-papers-2023__part02.jsonl.gz`

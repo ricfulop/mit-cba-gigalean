@@ -2,16 +2,14 @@
 
 Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.
 
-- **Total Formal Files:** `6,755`
-- **Contributing Repositories:** `50`
+- **Total Formal Files:** `3,630`
+- **Contributing Repositories:** `47`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain quantum-computation-info`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,562 | 174,793 | `7cbf7a0c` |
-| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | 1,562 | 174,793 | `3c2640f0` |
-| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | 1,562 | 174,795 | `dfb571ff` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 348 | 75,695 | `31d0a617` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 243 | 60,478 | `6e837e75` |
 | [`QECLean/QECLean`](../by-repo/QECLean__QECLean.md) | 214 | 216 | `47876ae4` |
@@ -29,14 +27,15 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 38 | 38,416 | `621033a6` |
 | [`google-deepmind/formal-quantum-computation`](../by-repo/google-deepmind__formal-quantum-computation.md) | 37 | 67 | `489edc70` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 36 | 53,611 | `31881823` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 28 | 31,975 | `2c59c13a` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 20 | 120,132 | `3c466225` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Formalism` | 2,679 |
-| `Development` | 1,785 |
+| `Formalism` | 893 |
+| `Development` | 595 |
 | `LeanPool` | 348 |
-| `GroundTheory` | 207 |
 | `QEC` | 201 |
 | `QICLean` | 184 |
 | `CFSG` | 177 |
@@ -44,15 +43,16 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | `P2M` | 121 |
 | `Theorems` | 121 |
 | `LeanQEC` | 75 |
+| `GroundTheory` | 69 |
 | `Desingularization` | 36 |
 | `QuantumComputation` | 36 |
 | `D5` | 20 |
 | `lattices` | 16 |
 | `AreaLawForMathlib` | 15 |
-| `CompanionTheory` | 15 |
 | `PhyslibExt` | 13 |
 | `PhyslibExtTest` | 13 |
 | `proofs` | 13 |
+| `Root` | 13 |
 
 ## Sample Indexed Modules
 

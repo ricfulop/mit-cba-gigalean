@@ -2,17 +2,14 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `977,403`
-- **Contributing Repositories:** `190`
+- **Total Formal Files:** `453,024`
+- **Contributing Repositories:** `187`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`openai/math`](../by-repo/openai__math.md) | 191,855 | 191,855 | `231fff3d` |
-| [`TomasOrtega/RH`](../by-repo/TomasOrtega__RH.md) | 174,793 | 174,793 | `a6ac91a4` |
-| [`jsmorph/rh`](../by-repo/jsmorph__rh.md) | 174,793 | 174,793 | `ecd09ff9` |
-| [`tamnd/riemann-lean`](../by-repo/tamnd__riemann-lean.md) | 174,793 | 174,793 | `54f24d40` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | 148,626 | 148,626 | `4db4bf95` |
 | [`anthropics/FlashProve`](../by-repo/anthropics__FlashProve.md) | 29,563 | 29,566 | `9e2bdd8f` |
 | [`kumagi/tinylamb`](../by-repo/kumagi__tinylamb.md) | 8,078 | 8,078 | `117916c3` |
@@ -29,12 +26,14 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,728 | 9,375 | `9f5e3ee2` |
 | [`Broyojo/python-formalization`](../by-repo/Broyojo__python-formalization.md) | 1,667 | 1,667 | `01687f56` |
 | [`haimengzhao/quantum-oracle-sketching`](../by-repo/haimengzhao__quantum-oracle-sketching.md) | 1,319 | 1,319 | `f9989f0b` |
+| [`leanprover/con-leche`](../by-repo/leanprover__con-leche.md) | 1,188 | 1,376 | `e43b32cc` |
+| [`Millillion/lasm`](../by-repo/Millillion__lasm.md) | 1,100 | 1,425 | `77af407f` |
+| [`linglib-community/linglib`](../by-repo/linglib-community__linglib.md) | 1,055 | 2,086 | `3c292ae4` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `lean` | 745,281 |
-| `extracted` | 174,793 |
+| `lean` | 395,695 |
 | `tests` | 5,854 |
 | `D5` | 5,461 |
 | `Certificates` | 4,374 |
@@ -53,6 +52,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | `library` | 899 |
 | `Symbolic` | 848 |
 | `tensor-computations` | 787 |
+| `arm64-semantics` | 712 |
 
 ## Sample Indexed Modules
 

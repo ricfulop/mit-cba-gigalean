@@ -2,8 +2,8 @@
 
 Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.
 
-- **Total Formal Files:** `100,113`
-- **Contributing Repositories:** `132`
+- **Total Formal Files:** `80,050`
+- **Contributing Repositories:** `129`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain combinatorics`
 
 ## Contributing Repositories
@@ -11,8 +11,6 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 |---|---:|---:|---|
 | [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 29,052 | 120,132 | `3c466225` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 9,984 | 174,793 | `7cbf7a0c` |
-| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | 9,984 | 174,793 | `3c2640f0` |
-| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | 9,984 | 174,795 | `dfb571ff` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 8,534 | 84,024 | `e40841e3` |
 | [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,176 | 31,975 | `2c59c13a` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 5,525 | 53,611 | `31881823` |
@@ -29,30 +27,32 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 555 | 26,624 | `d343daaa` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 491 | 5,271 | `2062b0e6` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 485 | 24,077 | `004978f6` |
+| [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 428 | 60,478 | `6e837e75` |
+| [`isitsolved/journal`](../by-repo/isitsolved__journal.md) | 319 | 457 | `52e9bf53` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Development` | 23,667 |
 | `proofs` | 15,584 |
 | `reductions` | 13,244 |
 | `Combinatorics` | 10,007 |
+| `Development` | 7,889 |
 | `D5` | 6,067 |
-| `Formalism` | 5,655 |
 | `LeanPool` | 4,621 |
 | `CFSG` | 2,909 |
 | `MathlibExt` | 2,494 |
 | `MathlibExtTest` | 2,207 |
+| `Formalism` | 1,885 |
 | `Reg` | 1,109 |
 | `ErdosProblems` | 1,028 |
 | `receipts` | 769 |
-| `GroundTheory` | 507 |
 | `WantedExt` | 506 |
 | `papers` | 488 |
 | `Foundations` | 359 |
 | `submission` | 248 |
 | `original` | 243 |
 | `lattices` | 236 |
+| `statements` | 224 |
 
 ## Sample Indexed Modules
 

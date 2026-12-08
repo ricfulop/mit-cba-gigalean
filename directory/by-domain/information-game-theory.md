@@ -2,8 +2,8 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `12,276`
-- **Contributing Repositories:** `94`
+- **Total Formal Files:** `12,184`
+- **Contributing Repositories:** `92`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
 ## Contributing Repositories
@@ -45,12 +45,12 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | `D5` | 189 |
 | `CslibFrontierTests` | 188 |
 | `Computational` | 133 |
-| `Development` | 132 |
 | `Perennial` | 129 |
 | `scripts` | 81 |
 | `tests` | 71 |
 | `WantedExt` | 56 |
 | `Domains` | 46 |
+| `Development` | 44 |
 | `DomainsTest` | 43 |
 | `AppliedModelingLib` | 42 |
 

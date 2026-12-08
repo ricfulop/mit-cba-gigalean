@@ -2,8 +2,8 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `357,473`
-- **Contributing Repositories:** `250`
+- **Total Formal Files:** `357,098`
+- **Contributing Repositories:** `249`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
@@ -52,7 +52,7 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `BusyBeaver` | 1,101 |
 | `papers` | 984 |
 | `EthLib` | 983 |
-| `examples` | 860 |
+| `examples` | 851 |
 
 ## Sample Indexed Modules
 

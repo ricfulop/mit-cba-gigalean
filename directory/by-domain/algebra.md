@@ -2,8 +2,8 @@
 
 Abstract algebra, groups, rings, fields, order theory, and equational theories.
 
-- **Total Formal Files:** `279,867`
-- **Contributing Repositories:** `198`
+- **Total Formal Files:** `265,337`
+- **Contributing Repositories:** `195`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebra`
 
 ## Contributing Repositories
@@ -16,8 +16,6 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,159 | 84,024 | `e40841e3` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 8,087 | 64,216 | `0fda2261` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 7,224 | 174,793 | `7cbf7a0c` |
-| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | 7,224 | 174,793 | `3c2640f0` |
-| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | 7,224 | 174,795 | `dfb571ff` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 4,900 | 53,611 | `31881823` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 3,358 | 5,271 | `2062b0e6` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,983 | 75,695 | `31d0a617` |
@@ -29,23 +27,24 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 707 | 89,563 | `88fe48fb` |
 | [`ajt60gaibb/OpenProblemsInNLA`](../by-repo/ajt60gaibb__OpenProblemsInNLA.md) | 600 | 8,088 | `a80a92e7` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 472 | 42,257 | `74af66e0` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 468 | 19,633 | `a8aa90b6` |
+| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 406 | 35,266 | `8c34f76d` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `CFSG` | 172,421 |
 | `Algebra` | 11,973 |
-| `Formalism` | 10,320 |
 | `Desingularization` | 9,552 |
-| `Development` | 8,262 |
 | `StacksFrontier` | 7,876 |
 | `RingTheory` | 7,475 |
 | `Certificates` | 4,948 |
 | `P2M` | 4,712 |
 | `Theorems` | 4,712 |
 | `GroupTheory` | 3,691 |
+| `Formalism` | 3,440 |
 | `LeanPool` | 2,983 |
-| `GroundTheory` | 2,226 |
+| `Development` | 2,754 |
 | `MathlibExt` | 2,167 |
 | `original` | 1,679 |
 | `submission` | 1,679 |
@@ -53,6 +52,7 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | `MathlibExtTest` | 1,529 |
 | `FieldTheory` | 1,346 |
 | `equational_theories` | 1,344 |
+| `Order` | 1,342 |
 
 ## Sample Indexed Modules
 

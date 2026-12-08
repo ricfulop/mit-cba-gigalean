@@ -2,8 +2,8 @@
 
 Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.
 
-- **Total Formal Files:** `33,337`
-- **Contributing Repositories:** `120`
+- **Total Formal Files:** `32,549`
+- **Contributing Repositories:** `117`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain probability-statistics`
 
 ## Contributing Repositories
@@ -25,10 +25,10 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 542 | 26,624 | `d343daaa` |
 | [`yang-mills-group/YM`](../by-repo/yang-mills-group__YM.md) | 424 | 9,564 | `319ecd52` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 393 | 174,793 | `7cbf7a0c` |
-| [`Tomodovodoo/Riemann`](../by-repo/Tomodovodoo__Riemann.md) | 393 | 174,793 | `3c2640f0` |
-| [`homeowmorphism/riemann-hypothesis-original`](../by-repo/homeowmorphism__riemann-hypothesis-original.md) | 393 | 174,795 | `dfb571ff` |
 | [`nikhgarg/AppliedModelingLib`](../by-repo/nikhgarg__AppliedModelingLib.md) | 389 | 2,232 | `194edcc9` |
 | [`formal-applied-math/formal-mathfin`](../by-repo/formal-applied-math__formal-mathfin.md) | 360 | 983 | `d8e323a9` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 259 | 1,752 | `d0fd6654` |
+| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 214 | 10,151 | `d7f04300` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -39,20 +39,20 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | `MathlibExt` | 1,349 |
 | `Statistics` | 1,345 |
 | `MathlibExtTest` | 1,258 |
-| `Development` | 891 |
 | `D5` | 629 |
 | `v1` | 468 |
 | `submissions` | 424 |
 | `Reg` | 423 |
 | `MathFin` | 356 |
 | `AppliedModelingLib` | 312 |
+| `Development` | 297 |
 | `VCVio` | 290 |
 | `receipts` | 214 |
 | `VCVioTest` | 208 |
 | `PhyslibAlpha` | 207 |
-| `Formalism` | 201 |
 | `WantedExt` | 174 |
 | `VeilTest` | 146 |
+| `CslibFrontierTests` | 122 |
 
 ## Sample Indexed Modules
 

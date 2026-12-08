@@ -10,7 +10,7 @@ primary_region = "ewr"
 
 [env]
   PORT = "8420"
-  WEB_CONCURRENCY = "4"
+  WEB_CONCURRENCY = "2"
   GIGALEAN_DECL_CACHE_MAX = "4096"
 
 [http_service]
