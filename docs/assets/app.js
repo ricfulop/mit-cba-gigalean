@@ -967,7 +967,7 @@
         if (repo) params.set("repo", repo);
         if (kind) params.set("kind", kind);
         const ctrl = new AbortController();
-        const timer = setTimeout(() => ctrl.abort(), 6500);
+        const timer = setTimeout(() => ctrl.abort(), 30000);
         const resp = await fetch(`${apiBase}/api/v1/typesearch?${params.toString()}`, { signal: ctrl.signal });
         clearTimeout(timer);
         if (resp.ok) data = await resp.json();
