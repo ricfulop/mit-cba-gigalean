@@ -519,7 +519,7 @@ code, pre { font-family: var(--taste-mono); }
 }
 .spotlight-metrics {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
   margin-bottom: 12px;
 }
@@ -1356,7 +1356,7 @@ code, pre { font-family: var(--taste-mono); }
     border-bottom: 1px solid var(--taste-line-soft);
   }
   .center-col { padding: 16px 14px 86px; }
-  .spotlight-metrics { grid-template-columns: repeat(2, 1fr); }
+  .spotlight-metrics { grid-template-columns: 1fr; }
   .form-grid { grid-template-columns: 1fr; }
   .mobile-bottom-nav {
     position: fixed;

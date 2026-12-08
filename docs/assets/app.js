@@ -386,7 +386,8 @@
 
     document.getElementById("kpi-lean4").textContent = fmt(lean4);
     document.getElementById("kpi-papers").textContent = fmt(papers);
-    document.getElementById("kpi-comp").textContent = `${compX}×`;
+    const kpiCompEl = document.getElementById("kpi-comp");
+    if (kpiCompEl) kpiCompEl.textContent = `${compX}×`;
     document.getElementById("live-sync-tag").textContent = `Synced ${s.checked_at_utc || "live"}`;
 
     const pulseDeltaEl = document.getElementById("pulse-delta");
