@@ -2,10 +2,21 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "gigalean",
   "compatibility_date": "2026-12-03",
+  "workers_dev": true,
   "observability": {
     "enabled": true
   },
   "assets": {
     "directory": "_site"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "gigalean.org",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.gigalean.org",
+      "custom_domain": true
+    }
+  ]
 }
