@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4cdd81c5efb0751f32b1871545e1c4cb3158473e`
 - **Formal Proof Files:** `9,582` (out of `10,520` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__code-verification.jsonl.gz` (97.7 KB)
-- **Upstream Git Size:** `163.39 MB` | **Stars:** `337` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `163.39 MB` | **Stars:** `339` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-07T19:36:42Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
