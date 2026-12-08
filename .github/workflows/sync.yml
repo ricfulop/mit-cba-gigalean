@@ -29,13 +29,15 @@ jobs:
       - name: Install pytest
         run: python3 -m pip install --quiet pytest
 
-      - name: Run incremental GigaLean sync
+      - name: Run incremental GigaLean sync & candidate refresh
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/sync.py --max-workers 8
+        run: |
+          python3 scripts/sync.py --max-workers 8
+          python3 scripts/discover_candidates.py
 
       - name: Run test suite
-        run: python3 -m pytest -q tests/test_gigalean.py
+        run: python3 -m pytest -q tests/
 
       - name: Commit & chunked-push updates to GitHub
         run: |

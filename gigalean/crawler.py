@@ -5,6 +5,7 @@ from __future__ import annotations
 import concurrent.futures
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -13,6 +14,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -303,6 +305,54 @@ def load_accepted_submissions(repo_root: Path, allowed_tiers: set[str]) -> list[
     return out
 
 
+_SINCE_DAYS_RE = re.compile(r"\{since_days_(\d+)\}")
+
+
+def expand_search_query(query: str, *, now: datetime | None = None) -> str:
+    """Expand rolling date placeholders like {since_days_30} into YYYY-MM-DD."""
+    ref = now or datetime.now(timezone.utc)
+
+    def _repl(match: re.Match[str]) -> str:
+        days = int(match.group(1))
+        return (ref - timedelta(days=days)).strftime("%Y-%m-%d")
+
+    return _SINCE_DAYS_RE.sub(_repl, query)
+
+
+def load_sticky_discovered_repos(
+    repo_root: Path,
+    exclude: set[str],
+    allowed_tiers: set[str],
+) -> list[dict[str, Any]]:
+    """Retain previously auto-discovered repos with indexed proofs across rolling windows."""
+    repos_doc = read_json(repo_root / "api" / "repos.json", {}) or {}
+    out: list[dict[str, Any]] = []
+    for row in repos_doc.get("repositories", []):
+        if not isinstance(row, dict) or not row.get("auto_discovered"):
+            continue
+        fn = str(row.get("full_name") or "").strip()
+        if not fn or "/" not in fn or fn in exclude:
+            continue
+        if int(row.get("formal_files") or 0) <= 0:
+            continue
+        tier = str(row.get("tier") or "community-discovered")
+        if allowed_tiers and tier not in allowed_tiers:
+            tier = "community-discovered"
+        out.append(
+            {
+                "full_name": fn,
+                "tier": tier,
+                "proof_assistant": str(row.get("proof_assistant") or "lean4"),
+                "default_domain": str(row.get("default_domain") or row.get("primary_domain") or "formalized-papers-general"),
+                "paper_style": row.get("paper_style"),
+                "notes": str(row.get("notes") or "Previously auto-discovered Lean 4 repository."),
+                "auto_discovered": True,
+                "discovery_source": str(row.get("discovery_source") or "retained_discovered"),
+            }
+        )
+    return out
+
+
 def discover_repos(
     registry: dict[str, Any],
     only: set[str] | None = None,
@@ -310,7 +360,7 @@ def discover_repos(
     repo_root: Path | None = None,
     skip_discovery: bool = False,
 ) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
-    """Expand curated list, accepted submissions, and auto-discovery rules."""
+    """Expand curated list, accepted submissions, sticky discoveries, and auto-discovery rules."""
     targets: dict[str, dict[str, Any]] = {}
     for entry in registry.get("curated_repos", []):
         cfg = dict(entry)
@@ -319,10 +369,18 @@ def discover_repos(
         targets[entry["full_name"]] = cfg
 
     allowed_tiers = {t["slug"] for t in registry.get("tiers", []) if t.get("slug")}
+    global_excl: set[str] = set()
+    for rule in registry.get("auto_discover", []):
+        global_excl.update(rule.get("exclude", []))
+
     if repo_root is not None:
         for sub_cfg in load_accepted_submissions(repo_root, allowed_tiers):
             if sub_cfg["full_name"] not in targets:
                 targets[sub_cfg["full_name"]] = sub_cfg
+        if not skip_discovery:
+            for prev_cfg in load_sticky_discovered_repos(repo_root, global_excl, allowed_tiers):
+                if prev_cfg["full_name"] not in targets:
+                    targets[prev_cfg["full_name"]] = prev_cfg
 
     gh_meta_cache: dict[str, dict[str, Any]] = {}
 
@@ -459,19 +517,33 @@ def discover_repos(
 
                 elif rtype == "github_search":
                     excl = set(rule.get("exclude", []))
-                    min_stars = int(rule.get("min_stars", 20))
+                    default_min_stars = int(rule.get("min_stars", 20))
                     max_repos = int(rule.get("max_repos", 50))
-                    per_page = int(rule.get("per_page", 25))
+                    default_per_page = int(rule.get("per_page", 25))
+                    default_sort = str(rule.get("sort", "stars"))
                     tier = str(rule.get("tier", "community-discovered"))
                     assistant = str(rule.get("proof_assistant", "lean4"))
                     added_here = 0
-                    for q in rule.get("queries", []):
+                    for q_spec in rule.get("queries", []):
                         if added_here >= max_repos:
                             break
+                        if isinstance(q_spec, dict):
+                            raw_q = str(q_spec.get("q") or "").strip()
+                            q_sort = str(q_spec.get("sort") or default_sort)
+                            q_min_stars = int(q_spec.get("min_stars", default_min_stars))
+                            q_per_page = int(q_spec.get("per_page", default_per_page))
+                        else:
+                            raw_q = str(q_spec).strip()
+                            q_sort = default_sort
+                            q_min_stars = default_min_stars
+                            q_per_page = default_per_page
+                        if not raw_q:
+                            continue
+                        q = expand_search_query(raw_q)
                         try:
                             res = gh_api_json(
                                 "search/repositories",
-                                {"q": q, "sort": "stars", "order": "desc", "per_page": str(per_page)},
+                                {"q": q, "sort": q_sort, "order": "desc", "per_page": str(q_per_page)},
                             )
                         except Exception as q_exc:
                             print(f"[gigalean] github_search query warning ({q!r}): {q_exc}", file=sys.stderr)
@@ -481,7 +553,7 @@ def discover_repos(
                             gh_meta_cache[fn] = row
                             if fn in excl or fn in targets or row.get("fork") or row.get("private") or row.get("archived"):
                                 continue
-                            if int(row.get("stargazers_count") or 0) < min_stars:
+                            if int(row.get("stargazers_count") or 0) < q_min_stars:
                                 continue
                             desc = row.get("description") or ""
                             topics = [str(t) for t in (row.get("topics") or [])]

@@ -545,5 +545,64 @@ def test_ref_api_and_github_trees_fallback(monkeypatch) -> None:
     assert ("repos/org/huge-repo/git/ref/heads/main", None) in seen_calls
 
 
+def test_rolling_discovery_placeholders_and_sticky_retention(tmp_path: Path) -> None:
+    from datetime import datetime, timezone
+    from gigalean.crawler import expand_search_query, load_sticky_discovered_repos
+
+    fixed = datetime(2026, 12, 8, 3, 0, tzinfo=timezone.utc)
+    q = expand_search_query(
+        "language:Lean created:>={since_days_30} pushed:>={since_days_14}",
+        now=fixed,
+    )
+    assert q == "language:Lean created:>=2026-11-08 pushed:>=2026-11-24"
+
+    (tmp_path / "api").mkdir(parents=True, exist_ok=True)
+    (tmp_path / "api" / "repos.json").write_text(
+        json.dumps(
+            {
+                "repositories": [
+                    {
+                        "full_name": "org/kept-discovered",
+                        "auto_discovered": True,
+                        "formal_files": 42,
+                        "tier": "community-discovered",
+                        "proof_assistant": "lean4",
+                        "primary_domain": "algebra",
+                        "discovery_source": "github_search",
+                    },
+                    {
+                        "full_name": "org/excluded-repo",
+                        "auto_discovered": True,
+                        "formal_files": 10,
+                        "tier": "community-discovered",
+                    },
+                    {
+                        "full_name": "org/empty-repo",
+                        "auto_discovered": True,
+                        "formal_files": 0,
+                        "tier": "community-discovered",
+                    },
+                    {
+                        "full_name": "org/curated-repo",
+                        "auto_discovered": False,
+                        "formal_files": 100,
+                        "tier": "core-foundation",
+                    },
+                ]
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    retained = load_sticky_discovered_repos(
+        tmp_path,
+        exclude={"org/excluded-repo"},
+        allowed_tiers={"community-discovered", "core-foundation"},
+    )
+    assert [r["full_name"] for r in retained] == ["org/kept-discovered"]
+    assert retained[0]["default_domain"] == "algebra"
+
+
+
 
 

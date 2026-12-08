@@ -698,8 +698,8 @@
       "type": "reservoir_index",
       "repo": "leanprover/reservoir-index",
       "branch": "master",
-      "min_stars": 15,
-      "max_repos": 90,
+      "min_stars": 10,
+      "max_repos": 200,
       "exclude": [
         "leanprover-community/leanprover-community.github.io"
       ],
@@ -744,7 +744,7 @@
         },
         {
           "org": "leanprover-community",
-          "min_stars": 20
+          "min_stars": 15
         },
         {
           "org": "google-deepmind",
@@ -760,10 +760,36 @@
           "org": "anthropics",
           "min_stars": 20,
           "require_keyword_match": true
+        },
+        {
+          "org": "leanprover",
+          "min_stars": 20
+        },
+        {
+          "org": "mit-zardini-lab",
+          "min_stars": 5
+        },
+        {
+          "org": "leanEthereum",
+          "min_stars": 10,
+          "require_keyword_match": true
+        },
+        {
+          "org": "facebookresearch",
+          "min_stars": 20,
+          "require_keyword_match": true
+        },
+        {
+          "org": "cedar-policy",
+          "min_stars": 20,
+          "require_keyword_match": true
         }
       ],
       "exclude": [
-        "leanprover-community/leanprover-community.github.io"
+        "leanprover-community/leanprover-community.github.io",
+        "leanprover/elan",
+        "leanprover/reservoir",
+        "leanprover/reservoir-index"
       ],
       "tier": "community-discovered",
       "proof_assistant": "lean4",
@@ -772,18 +798,66 @@
     {
       "type": "github_search",
       "queries": [
-        "language:Lean fork:false archived:false stars:>=40",
-        "language:Lean fork:false archived:false (tensor OR gpu OR cuda OR mlir OR autograd) stars:>=15",
-        "language:Lean fork:false archived:false (circuit OR hardware OR verilog OR rtl OR hdl) stars:>=15",
-        "language:Lean fork:false archived:false (zk OR snark OR stark OR r1cs OR zkevm) stars:>=15",
-        "language:Lean fork:false archived:false (physics OR quantum OR qubit OR qec OR relativity) stars:>=15"
+        {
+          "q": "language:Lean fork:false archived:false created:>={since_days_30} stars:>=8",
+          "sort": "stars",
+          "min_stars": 8,
+          "per_page": 50
+        },
+        {
+          "q": "language:Lean fork:false archived:false pushed:>={since_days_14} stars:>=20",
+          "sort": "updated",
+          "min_stars": 20,
+          "per_page": 50
+        },
+        {
+          "q": "topic:lean4 fork:false archived:false created:>={since_days_30} stars:>=10",
+          "sort": "stars",
+          "min_stars": 10,
+          "per_page": 30
+        },
+        {
+          "q": "language:Lean fork:false archived:false stars:>=40",
+          "sort": "stars",
+          "min_stars": 40,
+          "per_page": 50
+        },
+        {
+          "q": "language:Lean fork:false archived:false (tensor OR gpu OR cuda OR mlir OR autograd) stars:>=10",
+          "sort": "stars",
+          "min_stars": 10,
+          "per_page": 30
+        },
+        {
+          "q": "language:Lean fork:false archived:false (circuit OR hardware OR verilog OR rtl OR hdl) stars:>=10",
+          "sort": "stars",
+          "min_stars": 10,
+          "per_page": 30
+        },
+        {
+          "q": "language:Lean fork:false archived:false (zk OR snark OR stark OR r1cs OR zkevm) stars:>=10",
+          "sort": "stars",
+          "min_stars": 10,
+          "per_page": 30
+        },
+        {
+          "q": "language:Lean fork:false archived:false (physics OR quantum OR qubit OR qec OR relativity) stars:>=10",
+          "sort": "stars",
+          "min_stars": 10,
+          "per_page": 30
+        }
       ],
-      "min_stars": 15,
-      "max_repos": 60,
-      "per_page": 25,
+      "min_stars": 8,
+      "max_repos": 250,
+      "per_page": 50,
       "tier": "community-discovered",
       "proof_assistant": "lean4",
-      "notes": "Auto-discovered via daily GitHub Lean 4 ecosystem sweep."
+      "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
+      "exclude": [
+        "ricfulop/mit-cba-gigalean",
+        "ricfulop/mit-cba-gigalean-corpus",
+        "leanprover-community/leanprover-community.github.io"
+      ]
     }
   ]
 }
