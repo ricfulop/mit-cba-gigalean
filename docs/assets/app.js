@@ -1719,6 +1719,7 @@
       state.reposByName = new Map(state.repos.map((r) => [r.full_name, r]));
       state.taxonomy = taxonomy;
       hydrateOverview();
+      if (state.activeView === "modules") loadSelectedRepoShard();
     } catch (err) {
       document.getElementById("explore-status").textContent = `Could not load api/*.json (${err.message}).`;
     }
