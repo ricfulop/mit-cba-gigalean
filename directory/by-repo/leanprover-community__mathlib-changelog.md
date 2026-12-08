@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `994e5520a2db0334e4690b0a588a899421218ed8`
 - **Formal Proof Files:** `12` (out of `102` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__mathlib-changelog.jsonl.gz` (310 B)
-- **Upstream Git Size:** `172.76 MB` | **Stars:** `17` | **License:** `MIT`
+- **Upstream Git Size:** `197.72 MB` | **Stars:** `17` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T03:41:01Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

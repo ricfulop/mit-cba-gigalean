@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/AeneasVerif/kraken
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `120924f904a2c541a446c2cd898a24b44c0181a7`
-- **Formal Proof Files:** `80` (out of `231` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/AeneasVerif__kraken.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `96.03 MB` | **Stars:** `102` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2026-09-21` | **Last Pushed:** `2026-12-08T03:58:27Z`
+- **Pinned Commit (`main`):** `45f872e49cda5c28b41b1f4fdeb8e7eb950480b0`
+- **Formal Proof Files:** `83` (out of `234` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/AeneasVerif__kraken.jsonl.gz` (1.1 KB)
+- **Upstream Git Size:** `105.13 MB` | **Stars:** `102` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2026-09-21` | **Last Pushed:** `2026-12-08T14:26:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,24 +18,24 @@ python3 scripts/gigalean.py fetch AeneasVerif/kraken --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 68 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 71 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 11 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Kraken` | 62 |
+| `formalized-papers-general` | `Kraken` | 65 |
 | `computer-science-verification` | `Kraken` | 11 |
 | `formalized-papers-general` | `Root` | 6 |
 | `tactics-meta-infrastructure` | `Kraken` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Kraken/AArch64/Parser.lean`](https://github.com/AeneasVerif/kraken/blob/120924f904a2c541a446c2cd898a24b44c0181a7/Kraken/AArch64/Parser.lean)
-- `computer-science-verification`: [`Kraken/AArch64/Parser/Delab.lean`](https://github.com/AeneasVerif/kraken/blob/120924f904a2c541a446c2cd898a24b44c0181a7/Kraken/AArch64/Parser/Delab.lean)
-- `computer-science-verification`: [`Kraken/AArch64/Parser/Elab.lean`](https://github.com/AeneasVerif/kraken/blob/120924f904a2c541a446c2cd898a24b44c0181a7/Kraken/AArch64/Parser/Elab.lean)
-- `formalized-papers-general`: [`Att2Intel.lean`](https://github.com/AeneasVerif/kraken/blob/120924f904a2c541a446c2cd898a24b44c0181a7/Att2Intel.lean)
-- `formalized-papers-general`: [`Kraken.lean`](https://github.com/AeneasVerif/kraken/blob/120924f904a2c541a446c2cd898a24b44c0181a7/Kraken.lean)
-- `formalized-papers-general`: [`Kraken/AArch64/AAPCS64.lean`](https://github.com/AeneasVerif/kraken/blob/120924f904a2c541a446c2cd898a24b44c0181a7/Kraken/AArch64/AAPCS64.lean)
-- `tactics-meta-infrastructure`: [`Kraken/Data/List/Infix.lean`](https://github.com/AeneasVerif/kraken/blob/120924f904a2c541a446c2cd898a24b44c0181a7/Kraken/Data/List/Infix.lean)
+- `computer-science-verification`: [`Kraken/AArch64/Parser.lean`](https://github.com/AeneasVerif/kraken/blob/45f872e49cda5c28b41b1f4fdeb8e7eb950480b0/Kraken/AArch64/Parser.lean)
+- `computer-science-verification`: [`Kraken/AArch64/Parser/Delab.lean`](https://github.com/AeneasVerif/kraken/blob/45f872e49cda5c28b41b1f4fdeb8e7eb950480b0/Kraken/AArch64/Parser/Delab.lean)
+- `computer-science-verification`: [`Kraken/AArch64/Parser/Elab.lean`](https://github.com/AeneasVerif/kraken/blob/45f872e49cda5c28b41b1f4fdeb8e7eb950480b0/Kraken/AArch64/Parser/Elab.lean)
+- `formalized-papers-general`: [`Att2Intel.lean`](https://github.com/AeneasVerif/kraken/blob/45f872e49cda5c28b41b1f4fdeb8e7eb950480b0/Att2Intel.lean)
+- `formalized-papers-general`: [`Kraken.lean`](https://github.com/AeneasVerif/kraken/blob/45f872e49cda5c28b41b1f4fdeb8e7eb950480b0/Kraken.lean)
+- `formalized-papers-general`: [`Kraken/AArch64/AAPCS64.lean`](https://github.com/AeneasVerif/kraken/blob/45f872e49cda5c28b41b1f4fdeb8e7eb950480b0/Kraken/AArch64/AAPCS64.lean)
+- `tactics-meta-infrastructure`: [`Kraken/Data/List/Infix.lean`](https://github.com/AeneasVerif/kraken/blob/45f872e49cda5c28b41b1f4fdeb8e7eb950480b0/Kraken/Data/List/Infix.lean)

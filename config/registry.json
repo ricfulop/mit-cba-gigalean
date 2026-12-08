@@ -666,6 +666,13 @@
       "proof_assistant": "lean4",
       "default_domain": "ai-provers-benchmarks",
       "notes": "Machine-to-machine proof interaction system for Lean 4."
+    },
+    {
+      "full_name": "matheconlib/matheconlib",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "information-game-theory",
+      "notes": "Lean 4 library for machine-checked mathematical economics (utility, equilibrium, welfare, game theory)."
     }
   ],
   "auto_discover": [

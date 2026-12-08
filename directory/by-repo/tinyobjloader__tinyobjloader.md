@@ -5,7 +5,7 @@
 - **Pinned Commit (`release`):** `169783018c3761721de3e5c2fd68b4ea9b76d178`
 - **Formal Proof Files:** `346` (out of `865` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tinyobjloader__tinyobjloader.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `6.47 MB` | **Stars:** `3,915` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `6.47 MB` | **Stars:** `3,916` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T15:51:58Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

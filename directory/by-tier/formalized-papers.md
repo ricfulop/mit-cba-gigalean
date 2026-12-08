@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `46` | **Total Formal Files:** `412,937`
+- **Repositories:** `46` | **Total Formal Files:** `412,939`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -19,7 +19,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | `lean4` | `community` | 1,794 | `formalized-papers-general` | `e4ec360a2c` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | `lean4` | `community` | 1,196 | `formalized-papers-general` | `0683f27b32` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | `lean4` | `community` | 1,110 | `formalized-papers-general` | `f11405880c` |
-| [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | `lean4` | `community` | 1,012 | `formalized-papers-general` | `4a734ab6b3` |
+| [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | `lean4` | `community` | 1,014 | `formalized-papers-general` | `486b3c6058` |
 | [`google-deepmind/formal-papers-2016`](../by-repo/google-deepmind__formal-papers-2016.md) | `lean4` | `community` | 963 | `formalized-papers-general` | `86e212049a` |
 | [`google-deepmind/formal-papers-2012`](../by-repo/google-deepmind__formal-papers-2012.md) | `lean4` | `community` | 728 | `formalized-papers-general` | `bb9de96ca1` |
 | [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | `lean4` | `community` | 726 | `formalized-papers-general` | `75d5e89d3d` |

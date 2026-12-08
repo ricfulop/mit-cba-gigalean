@@ -500,6 +500,11 @@ def get_indexed_repo_shas(db_path: Path) -> dict[str, str]:
         return {}
 
 
+def _repo_match(repo: str) -> str:
+    phrase = repo.replace('"', '""')
+    return f'repo : "{phrase}"'
+
+
 def upsert_repo_decls(
     db_path: Path,
     repo: str,
@@ -529,7 +534,11 @@ def upsert_repo_decls(
     with sqlite3.connect(str(db_path), timeout=60.0) as conn:
         conn.execute("PRAGMA synchronous=NORMAL")
         _create_decls_schema(conn)
-        conn.execute("DELETE FROM decls_fts WHERE repo = ?", (repo,))
+        if conn.execute("SELECT 1 FROM repo_state WHERE repo = ?", (repo,)).fetchone():
+            conn.execute(
+                "DELETE FROM decls_fts WHERE decls_fts MATCH ? AND repo = ?",
+                (_repo_match(repo), repo),
+            )
         if rows:
             for start in range(0, len(rows), 10000):
                 conn.executemany(
@@ -1013,6 +1022,8 @@ class GigaLeanLoogleEngine:
             clauses.append("decls_fts MATCH ?")
             params.append(fts_expr)
         if repo:
+            clauses.append("decls_fts MATCH ?")
+            params.append(_repo_match(repo))
             clauses.append("repo = ?")
             params.append(repo)
         if domain:
@@ -1042,6 +1053,10 @@ class GigaLeanLoogleEngine:
                 rows = conn.execute(sql, params).fetchall()
             except sqlite3.OperationalError:
                 return []
+            has_repo_state = conn.execute(
+                "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'repo_state'"
+            ).fetchone()
+            indexed_shas = dict(conn.execute("SELECT repo, head_sha FROM repo_state")) if has_repo_state else {}
 
         repo_map = self._repo_map()
         scored: list[tuple[float, dict[str, Any]]] = []
@@ -1063,7 +1078,7 @@ class GigaLeanLoogleEngine:
             if sc is None:
                 continue
             rmeta = repo_map.get(rec["repo"], {})
-            sha = rmeta.get("head_sha") or rmeta.get("default_branch") or "main"
+            sha = indexed_shas.get(rec["repo"]) or rmeta.get("head_sha") or rmeta.get("default_branch") or "main"
             rec["head_sha"] = sha
             rec["module"] = rec["path"].removesuffix(".lean").replace("/", ".")
             rec["url"] = f"{github_blob_url(rec['repo'], sha, rec['path'])}#L{rec['line']}"

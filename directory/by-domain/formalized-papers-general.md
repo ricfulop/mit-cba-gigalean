@@ -2,15 +2,15 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `340,480`
-- **Contributing Repositories:** `226`
+- **Total Formal Files:** `343,769`
+- **Contributing Repositories:** `236`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 77,009 | 89,563 | `88fe48fb` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 35,925 | 75,695 | `31d0a617` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 36,001 | 75,776 | `0c7e575c` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 34,477 | 42,257 | `74af66e0` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 30,215 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 28,858 | 35,266 | `8c34f76d` |
@@ -18,12 +18,12 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 21,833 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 19,709 | 24,077 | `004978f6` |
 | [`yang-mills-group/YM`](../by-repo/yang-mills-group__YM.md) | 7,569 | 9,564 | `319ecd52` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 7,085 | 53,611 | `31881823` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 7,175 | 54,346 | `8fa1788d` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 5,552 | 8,118 | `399dad55` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 4,665 | 5,694 | `836e7da9` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 4,331 | 6,480 | `6bb031d7` |
 | [`Verified-zkEVM/evm-asm`](../by-repo/Verified-zkEVM__evm-asm.md) | 2,771 | 3,120 | `7e65e4d0` |
-| [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 2,690 | 4,248 | `5e71162f` |
+| [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 2,690 | 4,249 | `c07938e0` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 2,102 | 2,581 | `3345dc9d` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,034 | 62,456 | `f98bd9c3` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 1,487 | 1,794 | `e4ec360a` |
@@ -34,25 +34,25 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | Subarea / Package | Files |
 |---|---:|
 | `cfsg` | 75,157 |
-| `LeanPool` | 35,918 |
+| `LeanPool` | 35,994 |
 | `submissions` | 7,569 |
 | `Kernels` | 4,982 |
 | `EvmAsm` | 2,756 |
+| `Examples` | 2,736 |
 | `lattices` | 2,681 |
-| `Examples` | 2,627 |
-| `v1` | 1,855 |
 | `stacks` | 1,852 |
+| `v1` | 1,604 |
 | `generated` | 1,394 |
-| `Domains` | 1,207 |
-| `DomainsTest` | 1,188 |
+| `Domains` | 1,257 |
+| `DomainsTest` | 1,237 |
+| `tests` | 1,116 |
 | `BusyBeaver` | 1,101 |
-| `tests` | 1,060 |
+| `WantedExt` | 1,015 |
 | `papers` | 984 |
-| `examples` | 851 |
-| `WantedExt` | 810 |
+| `EthLib` | 983 |
+| `examples` | 856 |
 | `eth` | 801 |
 | `Verified` | 687 |
-| `LeanExe` | 636 |
 
 ## Sample Indexed Modules
 

@@ -5,7 +5,9 @@ from __future__ import annotations
 import gzip
 import io
 import json
+import os
 import sqlite3
+import threading
 from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
@@ -559,7 +561,7 @@ def build_sqlite_fts(repo_root: Path, db_path: Path | None = None, force: bool =
             pass
 
     db_path.parent.mkdir(parents=True, exist_ok=True)
-    tmp_path = db_path.with_suffix(".db.tmp")
+    tmp_path = db_path.with_name(f"{db_path.name}.{os.getpid()}.{threading.get_ident()}.tmp")
     if tmp_path.exists():
         tmp_path.unlink()
 

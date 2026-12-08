@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2f5835c322314f55f1026ec2f139d704b7c45c69`
 - **Formal Proof Files:** `8` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-inc__strongpnt.jsonl.gz` (295 B)
-- **Upstream Git Size:** `2.15 MB` | **Stars:** `329` | **License:** `Unknown`
+- **Upstream Git Size:** `2.15 MB` | **Stars:** `330` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `2025-09-11T06:14:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

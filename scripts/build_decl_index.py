@@ -94,44 +94,29 @@ def _clone_and_parse_repo(
     max_files: int = 0,
     clone_timeout: int = 420,
 ) -> tuple[list[dict[str, Any]], int, str | None]:
-    branch = str(repo_meta.get("default_branch") or "main")
+    revision = str(repo_meta.get("head_sha") or "HEAD")
     default_dom = str(repo_meta.get("primary_domain") or repo_meta.get("default_domain") or "formalized-papers-general")
     dom_map = _load_domain_map_for_repo(repo_root, repo_meta)
 
     with tempfile.TemporaryDirectory(prefix="gigalean_decls_") as tmpdir:
-        cmd = [
-            "git",
-            "clone",
-            "--depth=1",
-            "--single-branch",
-            "--branch",
-            branch,
-            f"https://github.com/{full_name}.git",
-            tmpdir,
-        ]
-        try:
-            res = subprocess.run(cmd, capture_output=True, text=True, timeout=clone_timeout)
-        except subprocess.TimeoutExpired:
-            return [], 0, f"clone timeout ({clone_timeout}s)"
-
-        if res.returncode != 0:
+        commands = (
+            ["git", "init", "--quiet"],
+            ["git", "fetch", "--depth=1", "--no-tags", f"https://github.com/{full_name}.git", revision],
+            ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
+        )
+        for cmd in commands:
             try:
-                res2 = subprocess.run(
-                    ["git", "clone", "--depth=1", "--single-branch", f"https://github.com/{full_name}.git", tmpdir],
-                    capture_output=True,
-                    text=True,
-                    timeout=clone_timeout,
-                )
+                res = subprocess.run(cmd, cwd=tmpdir, capture_output=True, text=True, timeout=clone_timeout)
             except subprocess.TimeoutExpired:
-                return [], 0, f"clone timeout ({clone_timeout}s)"
-            if res2.returncode != 0:
-                return [], 0, res2.stderr.strip()[:160]
+                return [], 0, f"Git {cmd[1]} timed out ({clone_timeout}s)"
+            if res.returncode != 0:
+                return [], 0, res.stderr.strip()[-400:]
 
         root_p = Path(tmpdir)
         lean_files = sorted(
             p
             for p in root_p.rglob("*.lean")
-            if ".lake" not in p.parts and "lake-packages" not in p.parts and ".git" not in p.parts
+            if not p.is_symlink() and ".lake" not in p.parts and "lake-packages" not in p.parts and ".git" not in p.parts
         )
         if max_files > 0:
             lean_files = lean_files[:max_files]
@@ -141,8 +126,8 @@ def _clone_and_parse_repo(
             rel = fpath.relative_to(root_p).as_posix()
             try:
                 src = fpath.read_text(encoding="utf-8", errors="ignore")
-            except Exception:
-                continue
+            except OSError as exc:
+                return [], 0, f"cannot read {rel}: {exc}"
             dom = dom_map.get(rel, default_dom)
             all_decls.extend(
                 extract_lean_declarations(
@@ -162,10 +147,9 @@ def _seed_db_from_existing_shards(repo_root: Path, db_path: Path) -> None:
         if existing:
             return
     build_decls_sqlite_fts(repo_root, db_path=db_path, force=True)
-    init_incremental_decls_db(db_path)
 
 
-def _export_manifest_from_db(repo_root: Path, db_path: Path, duration_sec: float) -> dict[str, Any]:
+def _export_manifest_from_db(db_path: Path, duration_sec: float) -> dict[str, Any]:
     with sqlite3.connect(str(db_path)) as conn:
         rows = conn.execute(
             "SELECT repo, decl_count, files_parsed, head_sha FROM repo_state ORDER BY decl_count DESC, repo ASC"
@@ -184,7 +168,7 @@ def _export_manifest_from_db(repo_root: Path, db_path: Path, duration_sec: float
         "duration_sec": round(duration_sec, 2),
         "repositories": repos,
     }
-    write_json(repo_root / "index" / "decls_manifest.json", manifest)
+    write_json(db_path.with_suffix(".manifest.json"), manifest)
     return manifest
 
 
@@ -220,6 +204,7 @@ def main() -> None:
     if args.incremental or args.all_repos:
         db_path = (args.db_path or (repo_root / ".cache" / "gigalean_decls_full.db")).resolve()
         _seed_db_from_existing_shards(repo_root, db_path)
+        init_incremental_decls_db(db_path)
         indexed_shas = get_indexed_repo_shas(db_path)
 
         todo: list[str] = []
@@ -278,12 +263,14 @@ def main() -> None:
             conn.execute("PRAGMA journal_mode=DELETE")
             conn.commit()
 
-        manifest = _export_manifest_from_db(repo_root, db_path, time.monotonic() - t0)
+        manifest = _export_manifest_from_db(db_path, time.monotonic() - t0)
         print(
             f"=== Full Declaration Index Complete: {manifest['decl_count']:,} decls across "
             f"{manifest['repo_count']} repos ({manifest['db_bytes']/1e9:.2f} GB DB, errors={errors}, {manifest['duration_sec']}s) ===",
             flush=True,
         )
+        if errors:
+            raise SystemExit(1)
         return
 
     # Flagship shard mode

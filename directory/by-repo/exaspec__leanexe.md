@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/exaspec/leanexe
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5e71162f9b5c468ab655c0b50e57e817c8ec89f7`
-- **Formal Proof Files:** `4,248` (out of `5,934` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c07938e0863d639c94720ced52852afe7eb9b4e1`
+- **Formal Proof Files:** `4,249` (out of `5,935` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/exaspec__leanexe.jsonl.gz` (41.6 KB)
-- **Upstream Git Size:** `155.22 MB` | **Stars:** `28` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T03:49:57Z`
+- **Upstream Git Size:** `155.15 MB` | **Stars:** `28` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T13:46:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -19,7 +19,7 @@ python3 scripts/gigalean.py fetch exaspec/leanexe --dest .cache/checkouts
 | Domain | Files |
 |---|---:|
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2,690 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1,214 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1,215 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 86 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 73 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 57 |
@@ -35,7 +35,7 @@ python3 scripts/gigalean.py fetch exaspec/leanexe --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `optimization-numerical` | `Library` | 1,167 |
+| `optimization-numerical` | `Library` | 1,168 |
 | `formalized-papers-general` | `Verified` | 687 |
 | `formalized-papers-general` | `LeanExe` | 636 |
 | `formalized-papers-general` | `Demos` | 551 |
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch exaspec/leanexe --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Demos/Energy/Fields.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/Demos/Energy/Fields.lean)
-- `algebra`: [`Demos/LineRating/Module.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/Demos/LineRating/Module.lean)
-- `algebra`: [`Demos/OrderBook/ProcessModule.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/Demos/OrderBook/ProcessModule.lean)
-- `analysis`: [`Demos/Rcv/Holder.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/Demos/Rcv/Holder.lean)
-- `analysis`: [`Demos/Rcv/Maine/Holder.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/Demos/Rcv/Maine/Holder.lean)
-- `combinatorics`: [`LeanExe/CallGraph.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/LeanExe/CallGraph.lean)
-- `combinatorics`: [`LeanExe/ProofKit/GammaStirling.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/LeanExe/ProofKit/GammaStirling.lean)
-- `combinatorics`: [`Library/Combinatorics/DancingLinks/Build.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/Library/Combinatorics/DancingLinks/Build.lean)
-- `computer-science-verification`: [`LeanExe/ProofKit/F32TruncSat.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/LeanExe/ProofKit/F32TruncSat.lean)
-- `computer-science-verification`: [`LeanExe/ProofKit/Signed64Wasm.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/LeanExe/ProofKit/Signed64Wasm.lean)
-- `computer-science-verification`: [`Library/HashTables/LinearProbing/Compiled.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/Library/HashTables/LinearProbing/Compiled.lean)
-- `formalized-papers-general`: [`Demos.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/Demos.lean)
-- `formalized-papers-general`: [`Demos/Attitude/Bound.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/Demos/Attitude/Bound.lean)
-- `formalized-papers-general`: [`Demos/Attitude/Box.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/Demos/Attitude/Box.lean)
-- `geometry-topology`: [`LeanExe/ProofKit/F64AffineUpdate.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/LeanExe/ProofKit/F64AffineUpdate.lean)
-- `geometry-topology`: [`LeanExe/ProofKit/RealAffineError.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/LeanExe/ProofKit/RealAffineError.lean)
-- `hardware-circuits-zk`: [`LeanExe/Pipeline/Aborts.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/LeanExe/Pipeline/Aborts.lean)
-- `hardware-circuits-zk`: [`LeanExe/Pipeline/AlignedAlloc.lean`](https://github.com/exaspec/leanexe/blob/5e71162f9b5c468ab655c0b50e57e817c8ec89f7/LeanExe/Pipeline/AlignedAlloc.lean)
+- `algebra`: [`Demos/Energy/Fields.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/Demos/Energy/Fields.lean)
+- `algebra`: [`Demos/LineRating/Module.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/Demos/LineRating/Module.lean)
+- `algebra`: [`Demos/OrderBook/ProcessModule.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/Demos/OrderBook/ProcessModule.lean)
+- `analysis`: [`Demos/Rcv/Holder.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/Demos/Rcv/Holder.lean)
+- `analysis`: [`Demos/Rcv/Maine/Holder.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/Demos/Rcv/Maine/Holder.lean)
+- `combinatorics`: [`LeanExe/CallGraph.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/LeanExe/CallGraph.lean)
+- `combinatorics`: [`LeanExe/ProofKit/GammaStirling.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/LeanExe/ProofKit/GammaStirling.lean)
+- `combinatorics`: [`Library/Combinatorics/DancingLinks/Build.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/Library/Combinatorics/DancingLinks/Build.lean)
+- `computer-science-verification`: [`LeanExe/ProofKit/F32TruncSat.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/LeanExe/ProofKit/F32TruncSat.lean)
+- `computer-science-verification`: [`LeanExe/ProofKit/Signed64Wasm.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/LeanExe/ProofKit/Signed64Wasm.lean)
+- `computer-science-verification`: [`Library/HashTables/LinearProbing/Compiled.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/Library/HashTables/LinearProbing/Compiled.lean)
+- `formalized-papers-general`: [`Demos.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/Demos.lean)
+- `formalized-papers-general`: [`Demos/Attitude/Bound.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/Demos/Attitude/Bound.lean)
+- `formalized-papers-general`: [`Demos/Attitude/Box.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/Demos/Attitude/Box.lean)
+- `geometry-topology`: [`LeanExe/ProofKit/F64AffineUpdate.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/LeanExe/ProofKit/F64AffineUpdate.lean)
+- `geometry-topology`: [`LeanExe/ProofKit/RealAffineError.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/LeanExe/ProofKit/RealAffineError.lean)
+- `hardware-circuits-zk`: [`LeanExe/Pipeline/Aborts.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/LeanExe/Pipeline/Aborts.lean)
+- `hardware-circuits-zk`: [`LeanExe/Pipeline/AlignedAlloc.lean`](https://github.com/exaspec/leanexe/blob/c07938e0863d639c94720ced52852afe7eb9b4e1/LeanExe/Pipeline/AlignedAlloc.lean)

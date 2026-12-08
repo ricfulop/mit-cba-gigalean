@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-08T06:15:16Z",
+  "generated_at_utc": "2026-12-08T14:40:27Z",
   "snapshot_date": "2026-12-08",
-  "total_lean4_repos": 452,
-  "total_lean4_files": 2094489,
+  "total_lean4_repos": 464,
+  "total_lean4_files": 2113370,
   "exact_git_repos_count": 41,
   "exact_git_files_covered": 1596905,
   "exact_git_coverage_pct": 76.2,
@@ -1056,12 +1056,12 @@
     },
     {
       "date": "2026-12-08",
-      "total_files": 2094489,
-      "repo_count": 452,
-      "core": 40042,
-      "community": 218904,
-      "frontier": 1537320,
-      "papers": 298223
+      "total_files": 2113370,
+      "repo_count": 464,
+      "core": 40300,
+      "community": 227841,
+      "frontier": 1547004,
+      "papers": 298225
     }
   ]
 }

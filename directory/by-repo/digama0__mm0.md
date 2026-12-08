@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `0d414c0bfdaaeb7fea571895127abc1fa5a3d956`
 - **Formal Proof Files:** `27` (out of `469` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/digama0__mm0.jsonl.gz` (501 B)
-- **Upstream Git Size:** `34.64 MB` | **Stars:** `441` | **License:** `CC0-1.0`
+- **Upstream Git Size:** `34.64 MB` | **Stars:** `442` | **License:** `CC0-1.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-30T20:01:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

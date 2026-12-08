@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c5a6a089d06d3619afe7ff45c5ccab9e2a30d5d2`
 - **Formal Proof Files:** `13` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__IMO2026.jsonl.gz` (265 B)
-- **Upstream Git Size:** `104.0 KB` | **Stars:** `106` | **License:** `MIT`
+- **Upstream Git Size:** `104.0 KB` | **Stars:** `105` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-17T17:22:11Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

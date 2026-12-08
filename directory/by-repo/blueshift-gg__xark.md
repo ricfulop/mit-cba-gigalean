@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `666558a9c2f862892f20ca39b4d8a30cd0c5a365`
 - **Formal Proof Files:** `268` (out of `1,045` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/blueshift-gg__xark.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `13.58 MB` | **Stars:** `61` | **License:** `MIT`
+- **Upstream Git Size:** `13.58 MB` | **Stars:** `62` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-03T15:41:07Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

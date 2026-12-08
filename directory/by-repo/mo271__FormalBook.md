@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7df264a4d5e57f9036acdf85f7a2702b3ad82a06`
 - **Formal Proof Files:** `68` (out of `146` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mo271__FormalBook.jsonl.gz` (928 B)
-- **Upstream Git Size:** `1.28 MB` | **Stars:** `96` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.28 MB` | **Stars:** `97` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-01T04:29:43Z`
 - **Notes:** Lean 4 formalization of Proofs from THE BOOK.
 

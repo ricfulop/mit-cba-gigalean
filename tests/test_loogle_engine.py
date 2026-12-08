@@ -19,6 +19,7 @@ from gigalean.loogle_engine import (
     extract_conclusion,
     extract_lean_declarations,
     parse_loogle_query,
+    upsert_repo_decls,
     write_decl_shards,
 )
 from gigalean.mcp_server import GigaLeanMCPCore
@@ -102,6 +103,32 @@ end Toy
     # 4. Conclusion after multiple arrows (ContinuousOn)
     res4 = eng.search("|- ContinuousOn _ _", include_loogle=False, limit=10)
     assert any(h["name"] == "Toy.cont_add" for h in res4["hits"])
+
+
+def test_incremental_repo_replacement_uses_indexed_commit(tmp_path: Path) -> None:
+    api_dir = tmp_path / "api"
+    api_dir.mkdir()
+    (api_dir / "repos.json").write_text(
+        json.dumps({"repositories": [{"full_name": "org/toy", "head_sha": "catalog-head"}]}),
+        encoding="utf-8",
+    )
+    db_path = tmp_path / "index.db"
+    alpha = extract_lean_declarations(
+        "theorem alpha : True := by trivial\n", repo="org/toy", rel_path="Toy.lean", domain="algebra"
+    )
+    bravo = extract_lean_declarations(
+        "theorem bravo : True := by trivial\n", repo="org/toy", rel_path="Toy.lean", domain="algebra"
+    )
+    upsert_repo_decls(db_path, "org/toy", "first-indexed-head", 1, alpha)
+    upsert_repo_decls(db_path, "org/toy-other", "other-indexed-head", 1, alpha)
+    upsert_repo_decls(db_path, "org/toy", "second-indexed-head", 1, bravo)
+
+    engine = GigaLeanLoogleEngine(tmp_path, db_path=db_path)
+    assert engine.search_local_decls('"alpha"', repo="org/toy") == []
+    assert [hit["name"] for hit in engine.search_local_decls('"alpha"', repo="org/toy-other")] == ["alpha"]
+    [hit] = engine.search_local_decls('"bravo"', repo="org/toy")
+    assert hit["head_sha"] == "second-indexed-head"
+    assert "/blob/second-indexed-head/Toy.lean#L1" in hit["url"]
 
 
 def test_loogle_mcp_tool_and_asgi_route() -> None:

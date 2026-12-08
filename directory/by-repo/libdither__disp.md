@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/libdither/disp
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8370e22f24206013b0da3c1ea5d8f5941f83fd64`
-- **Formal Proof Files:** `32` (out of `1,487` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b25a2c40722954814ad577d7c85b5799de6c180c`
+- **Formal Proof Files:** `32` (out of `1,509` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/libdither__disp.jsonl.gz` (542 B)
-- **Upstream Git Size:** `76.93 MB` | **Stars:** `36` | **License:** `Unlicense`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T03:59:20Z`
+- **Upstream Git Size:** `77.83 MB` | **Stars:** `37` | **License:** `Unlicense`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T09:43:33Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,7 +31,7 @@ python3 scripts/gigalean.py fetch libdither/disp --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`research/linear-ic-net/ideal/dump_old.lean`](https://github.com/libdither/disp/blob/8370e22f24206013b0da3c1ea5d8f5941f83fd64/research/linear-ic-net/ideal/dump_old.lean)
-- `tactics-meta-infrastructure`: [`core/lean/KernelLift.lean`](https://github.com/libdither/disp/blob/8370e22f24206013b0da3c1ea5d8f5941f83fd64/core/lean/KernelLift.lean)
-- `tactics-meta-infrastructure`: [`core/lean/KernelTree.lean`](https://github.com/libdither/disp/blob/8370e22f24206013b0da3c1ea5d8f5941f83fd64/core/lean/KernelTree.lean)
-- `tactics-meta-infrastructure`: [`core/lean/Lift.lean`](https://github.com/libdither/disp/blob/8370e22f24206013b0da3c1ea5d8f5941f83fd64/core/lean/Lift.lean)
+- `algebra`: [`research/linear-ic-net/ideal/dump_old.lean`](https://github.com/libdither/disp/blob/b25a2c40722954814ad577d7c85b5799de6c180c/research/linear-ic-net/ideal/dump_old.lean)
+- `tactics-meta-infrastructure`: [`core/lean/KernelLift.lean`](https://github.com/libdither/disp/blob/b25a2c40722954814ad577d7c85b5799de6c180c/core/lean/KernelLift.lean)
+- `tactics-meta-infrastructure`: [`core/lean/KernelTree.lean`](https://github.com/libdither/disp/blob/b25a2c40722954814ad577d7c85b5799de6c180c/core/lean/KernelTree.lean)
+- `tactics-meta-infrastructure`: [`core/lean/Lift.lean`](https://github.com/libdither/disp/blob/b25a2c40722954814ad577d7c85b5799de6c180c/core/lean/Lift.lean)

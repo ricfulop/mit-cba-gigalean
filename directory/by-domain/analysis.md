@@ -2,7 +2,7 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `63,367`
+- **Total Formal Files:** `63,365`
 - **Contributing Repositories:** `113`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
@@ -11,11 +11,11 @@ Real, complex, functional, harmonic, and PDE analysis.
 |---|---:|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 18,940 | 84,024 | `e40841e3` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 10,164 | 62,456 | `f98bd9c3` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 8,062 | 75,695 | `31d0a617` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 8,063 | 75,776 | `0c7e575c` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 6,000 | 174,793 | `7cbf7a0c` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 3,656 | 53,611 | `31881823` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 3,627 | 54,346 | `8fa1788d` |
 | [`openai/NavierStokesAndEuler`](../by-repo/openai__NavierStokesAndEuler.md) | 2,318 | 2,659 | `f9e8bc5b` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,612 | 31,977 | `3ce4a1dc` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,635 | 32,159 | `1d7f2c61` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 1,191 | 42,257 | `74af66e0` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 1,019 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 1,010 | 35,266 | `8c34f76d` |
@@ -27,32 +27,32 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 627 | 60,478 | `6e837e75` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 567 | 5,528 | `15f9d0d3` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 538 | 2,466 | `04add4b4` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 432 | 120,270 | `84776803` |
-| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 315 | 10,151 | `d7f04300` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 433 | 121,093 | `18824f5e` |
+| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 315 | 10,152 | `6f27eb7e` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Analysis` | 30,016 |
-| `LeanPool` | 8,062 |
+| `LeanPool` | 8,063 |
 | `Development` | 2,623 |
 | `GroundTheory` | 1,956 |
-| `MathlibExt` | 1,881 |
+| `MathlibExt` | 1,883 |
 | `Euler` | 1,498 |
-| `MathlibExtTest` | 1,330 |
-| `D5` | 1,176 |
+| `MathlibExtTest` | 1,332 |
+| `D5` | 1,194 |
 | `CompanionTheory` | 1,078 |
 | `submissions` | 891 |
 | `NavierStokes` | 816 |
 | `QICLean` | 538 |
 | `DedekindZetaZeroFree` | 460 |
-| `Reg` | 436 |
+| `Reg` | 441 |
 | `receipts` | 315 |
 | `P2M` | 310 |
 | `Theorems` | 310 |
 | `Formalism` | 254 |
-| `WantedExt` | 232 |
-| `proofs` | 211 |
+| `WantedExt` | 238 |
+| `proofs` | 212 |
 
 ## Sample Indexed Modules
 

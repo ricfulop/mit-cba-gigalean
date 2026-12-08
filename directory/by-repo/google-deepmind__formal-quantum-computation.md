@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `489edc7039aa4cdded53724b39ea90e33d2c88b4`
 - **Formal Proof Files:** `67` (out of `88` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-quantum-computation.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `35.06 MB` | **Stars:** `157` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `35.06 MB` | **Stars:** `158` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-23T16:21:58Z`
 - **Notes:** Google DeepMind Lean 4 library for specifying and verifying quantum computations.
 

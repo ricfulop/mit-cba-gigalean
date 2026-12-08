@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f92ead458fa97cce3b167b6fd15e117e25b26a21`
 - **Formal Proof Files:** `21` (out of `172` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nateberkopec__rack-proof.jsonl.gz` (405 B)
-- **Upstream Git Size:** `2.34 MB` | **Stars:** `18` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-05T23:56:13Z`
+- **Upstream Git Size:** `2.49 MB` | **Stars:** `19` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T04:58:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

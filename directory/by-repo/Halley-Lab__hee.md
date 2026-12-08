@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `87871a50fd57a2841cb774aa91bfb022a2fee025`
 - **Formal Proof Files:** `18` (out of `199` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Halley-Lab__hee.jsonl.gz` (508 B)
-- **Upstream Git Size:** `1.74 MB` | **Stars:** `61` | **License:** `MIT`
+- **Upstream Git Size:** `1.74 MB` | **Stars:** `62` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T16:37:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

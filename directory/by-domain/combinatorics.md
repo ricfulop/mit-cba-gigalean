@@ -2,57 +2,57 @@
 
 Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.
 
-- **Total Formal Files:** `80,085`
-- **Contributing Repositories:** `129`
+- **Total Formal Files:** `80,373`
+- **Contributing Repositories:** `131`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain combinatorics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 29,087 | 120,270 | `84776803` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 29,220 | 121,093 | `18824f5e` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 9,984 | 174,793 | `7cbf7a0c` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 8,534 | 84,024 | `e40841e3` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,176 | 31,977 | `3ce4a1dc` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 5,525 | 53,611 | `31881823` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 4,621 | 75,695 | `31d0a617` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,205 | 32,159 | `1d7f2c61` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 5,543 | 54,346 | `8fa1788d` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 4,624 | 75,776 | `0c7e575c` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 2,909 | 229,751 | `b74053fd` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,280 | 62,456 | `f98bd9c3` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,188 | 2,230 | `599cfdfc` |
+| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,188 | 2,230 | `5b15f63e` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 901 | 42,257 | `74af66e0` |
-| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 769 | 10,151 | `d7f04300` |
+| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 770 | 10,152 | `6f27eb7e` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 711 | 37,162 | `6ef2753c` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 680 | 19,642 | `cf5b0494` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 694 | 19,930 | `133c2960` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 648 | 35,266 | `8c34f76d` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 612 | 30,950 | `1e0b6083` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 555 | 26,624 | `d343daaa` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 491 | 5,271 | `2062b0e6` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 485 | 24,077 | `004978f6` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 428 | 60,478 | `6e837e75` |
-| [`isitsolved/journal`](../by-repo/isitsolved__journal.md) | 319 | 457 | `52e9bf53` |
+| [`isitsolved/journal`](../by-repo/isitsolved__journal.md) | 319 | 462 | `39137e33` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `proofs` | 15,616 |
-| `reductions` | 13,247 |
+| `proofs` | 15,717 |
+| `reductions` | 13,278 |
 | `Combinatorics` | 10,007 |
 | `Development` | 7,889 |
-| `D5` | 6,067 |
-| `LeanPool` | 4,621 |
+| `D5` | 6,089 |
+| `LeanPool` | 4,624 |
 | `CFSG` | 2,909 |
-| `MathlibExt` | 2,494 |
-| `MathlibExtTest` | 2,207 |
+| `MathlibExt` | 2,519 |
+| `MathlibExtTest` | 2,232 |
 | `Formalism` | 1,885 |
-| `Reg` | 1,109 |
+| `Reg` | 1,116 |
 | `ErdosProblems` | 1,028 |
-| `receipts` | 768 |
-| `WantedExt` | 506 |
-| `Foundations` | 359 |
+| `receipts` | 769 |
+| `WantedExt` | 517 |
+| `Foundations` | 367 |
 | `submission` | 248 |
 | `original` | 243 |
 | `lattices` | 236 |
-| `statements` | 224 |
-| `v1` | 210 |
+| `statements` | 225 |
+| `P2M` | 210 |
 
 ## Sample Indexed Modules
 
