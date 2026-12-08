@@ -120,14 +120,14 @@ def main() -> None:
     p_fetch.add_argument("--dest", default=".cache/checkouts", help="Checkout destination directory.")
     add_json(p_fetch)
 
-    p_loogle = sub.add_parser("loogle", help="Loogle-style type-signature & conclusion search across GigaLean decls + Mathlib Loogle.")
-    p_loogle.add_argument("query")
-    p_loogle.add_argument("--repo", default=None)
-    p_loogle.add_argument("--domain", default=None)
-    p_loogle.add_argument("--kind", default=None)
-    p_loogle.add_argument("--no-upstream", action="store_true", help="Search only GigaLean's local declaration index (skip loogle.lean-lang.org).")
-    p_loogle.add_argument("--limit", type=int, default=20)
-    add_json(p_loogle)
+    p_ts = sub.add_parser("typesearch", aliases=["loogle"], help="Type Search: type-signature & conclusion search across GigaLean decls + Mathlib4 .olean.")
+    p_ts.add_argument("query")
+    p_ts.add_argument("--repo", default=None)
+    p_ts.add_argument("--domain", default=None)
+    p_ts.add_argument("--kind", default=None)
+    p_ts.add_argument("--no-upstream", action="store_true", help="Search only GigaLean's local declaration index (skip external Mathlib4 .olean pass-through).")
+    p_ts.add_argument("--limit", type=int, default=20)
+    add_json(p_ts)
 
     p_db = sub.add_parser("build-db", help="Force rebuild local SQLite FTS5 cache (files + declarations).")
     add_json(p_db)
@@ -202,7 +202,7 @@ def main() -> None:
         _emit(env.megatheorems(args.repo, args.path), args.json)
     elif args.cmd == "fetch":
         _emit(cmd_fetch(env, args), args.json)
-    elif args.cmd == "loogle":
+    elif args.cmd in ("typesearch", "loogle"):
         eng = GigaLeanLoogleEngine(args.root)
         res = eng.search(
             args.query,

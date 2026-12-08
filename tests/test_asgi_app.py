@@ -161,8 +161,8 @@ def test_openapi_typed_schemas_and_llms_txt_routes() -> None:
     # Ensure OpenAPI 1.1.0 includes Type Search, candidate watchlist, decls manifest, and fixed count schemas
     assert spec["info"]["version"] == "1.1.0"
     for expected_path in (
-        "/api/v1/loogle",
-        "/api/v1/loogle/stats",
+        "/api/v1/typesearch",
+        "/api/v1/typesearch/stats",
         "/api/candidates.json",
         "/index/decls_manifest.json",
         "/.well-known/mcp.json",

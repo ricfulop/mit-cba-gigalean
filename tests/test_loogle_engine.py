@@ -107,15 +107,15 @@ end Toy
 def test_loogle_mcp_tool_and_asgi_route() -> None:
     core = GigaLeanMCPCore(REPO_ROOT)
     tools = [t["name"] for t in core.handle_jsonrpc({"jsonrpc": "2.0", "id": 1, "method": "tools/list", "params": {}})["result"]["tools"]]
-    assert "gigalean_loogle" in tools
+    assert "gigalean_type_search" in tools
 
-    # Call MCP gigalean_loogle offline (include_loogle=False) against live declaration shards
+    # Call MCP gigalean_type_search offline (include_upstream=False) against live declaration shards
     resp = core.handle_jsonrpc(
         {
             "jsonrpc": "2.0",
             "id": 2,
             "method": "tools/call",
-            "params": {"name": "gigalean_loogle", "arguments": {"query": "|- _ * _ = _ * _", "include_loogle": False, "limit": 5}},
+            "params": {"name": "gigalean_type_search", "arguments": {"query": "|- _ * _ = _ * _", "include_upstream": False, "limit": 5}},
         }
     )
     assert resp["result"]["isError"] is False
@@ -123,7 +123,7 @@ def test_loogle_mcp_tool_and_asgi_route() -> None:
     assert payload["index_stats"]["decl_count"] > 100000
     assert payload["count"] > 0
 
-    # Verify ASGI /api/v1/loogle and /api/v1/loogle/stats
+    # Verify ASGI /api/v1/typesearch and /api/v1/typesearch/stats (plus legacy aliases)
     app = create_asgi_app(REPO_ROOT)
 
     async def _get(path: str, qs: str = "") -> tuple[int, bytes]:
@@ -150,11 +150,15 @@ def test_loogle_mcp_tool_and_asgi_route() -> None:
         body = b"".join(m.get("body", b"") for m in sent if m["type"] == "http.response.body")
         return int(st), body
 
-    st_stats, b_stats = asyncio.run(_get("/api/v1/loogle/stats"))
+    st_stats, b_stats = asyncio.run(_get("/api/v1/typesearch/stats"))
     assert st_stats == 200
     assert json.loads(b_stats)["decl_count"] > 100000
 
-    st_q, b_q = asyncio.run(_get("/api/v1/loogle", "q=List.map&include_loogle=false&limit=5"))
+    st_q, b_q = asyncio.run(_get("/api/v1/typesearch", "q=List.map&include_upstream=false&limit=5"))
     assert st_q == 200
     doc = json.loads(b_q)
     assert doc["count"] > 0
+
+    # Legacy alias stays functional
+    st_legacy, _ = asyncio.run(_get("/api/v1/loogle/stats"))
+    assert st_legacy == 200

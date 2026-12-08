@@ -3,8 +3,8 @@
   "info": {
     "title": "MIT CBA GigaLean Directory API",
     "version": "1.1.0",
-    "summary": "Continually auto-updated, auto-classified Lean 4 & formal proof index (2.08M+ files, 28k+ papers), Type Search (527k+ declarations + Mathlib4 Loogle), RLM declaration slicer, VBM provenance store, and proof submission API.",
-    "description": "Production REST, static CDN, Type Search (declaration/type/conclusion FTS5 + live Mathlib4 Loogle pass-through), proof submission, and 12-tool Streamable HTTP MCP (2025-11-25) API for the MIT Center for Bits and Atoms GigaLean Directory.",
+    "summary": "Continually auto-updated, auto-classified Lean 4 & formal proof index (2.08M+ files, 28k+ papers), Type Search (527k+ declarations + Mathlib4 .olean pass-through), RLM declaration slicer, VBM provenance store, and proof submission API.",
+    "description": "Production REST, static CDN, Type Search (declaration/type/conclusion FTS5 + optional live Mathlib4 .olean pass-through), proof submission, and 12-tool Streamable HTTP MCP (2025-11-25) API for the MIT Center for Bits and Atoms GigaLean Directory.",
     "contact": {
       "name": "MIT Center for Bits and Atoms — GigaLean",
       "url": "https://gigalean.org",
@@ -267,25 +267,25 @@
         }
       }
     },
-    "/api/v1/loogle": {
+    "/api/v1/typesearch": {
       "get": {
         "tags": ["Discovery"],
-        "operationId": "searchLoogle",
-        "summary": "Type Search: Lean 4 declaration, type-signature, and conclusion pattern search across GigaLean (527k+ decls) + Mathlib4 Loogle",
+        "operationId": "searchTypeSignatures",
+        "summary": "Type Search: Lean 4 declaration, type-signature, and conclusion pattern search across GigaLean (527k+ decls) + Mathlib4 .olean",
         "parameters": [
-          { "name": "q", "in": "query", "required": true, "schema": { "type": "string", "minLength": 1 }, "description": "Loogle query supporting '\"substr\"', '|- <conclusion>', '(?a -> ?b) -> List ?a -> List ?b', 'Constant.Name', and comma-separated conjunctions." },
+          { "name": "q", "in": "query", "required": true, "schema": { "type": "string", "minLength": 1 }, "description": "Type Search query supporting '\"substr\"', '|- <conclusion>', '(?a -> ?b) -> List ?a -> List ?b', 'Constant.Name', and comma-separated conjunctions." },
           { "name": "repo", "in": "query", "schema": { "type": "string" }, "description": "Optional owner/repo scope filter." },
           { "name": "domain", "in": "query", "schema": { "type": "string" }, "description": "Optional canonical domain slug filter." },
           { "name": "kind", "in": "query", "schema": { "type": "string", "enum": ["theorem", "lemma", "def", "abbrev", "structure", "class", "inductive", "axiom", "opaque", "instance"] } },
-          { "name": "include_loogle", "in": "query", "schema": { "type": "boolean", "default": true }, "description": "Also merge live Mathlib4 .olean type-unification hits from loogle.lean-lang.org/json." },
+          { "name": "include_upstream", "in": "query", "schema": { "type": "boolean", "default": true }, "description": "Also merge live Mathlib4 .olean type-unification hits from external upstream." },
           { "name": "limit", "in": "query", "schema": { "type": "integer", "minimum": 1, "maximum": 100, "default": 25 } }
         ],
         "responses": {
           "200": {
-            "description": "Merged cross-repo Lean 4 declaration and Loogle type-pattern hits.",
+            "description": "Merged cross-repo Lean 4 declaration and type-pattern hits.",
             "content": {
               "application/json": {
-                "schema": { "$ref": "#/components/schemas/LoogleResponse" }
+                "schema": { "$ref": "#/components/schemas/TypeSearchResponse" }
               }
             }
           },
@@ -300,10 +300,10 @@
         }
       }
     },
-    "/api/v1/loogle/stats": {
+    "/api/v1/typesearch/stats": {
       "get": {
         "tags": ["Discovery"],
-        "operationId": "getLoogleStats",
+        "operationId": "getTypeSearchStats",
         "summary": "Indexed Lean 4 declaration count and repository coverage for Type Search",
         "parameters": [
           { "name": "include_repos", "in": "query", "schema": { "type": "boolean", "default": false }, "description": "Include per-repository declaration counts and shard listings." }
@@ -313,7 +313,7 @@
             "description": "Declaration FTS5 index metrics.",
             "content": {
               "application/json": {
-                "schema": { "$ref": "#/components/schemas/LoogleIndexStats" }
+                "schema": { "$ref": "#/components/schemas/TypeSearchIndexStats" }
               }
             }
           }
@@ -972,7 +972,7 @@
           "results": { "type": "array", "items": { "$ref": "#/components/schemas/SearchHit" } }
         }
       },
-      "LoogleIndexStats": {
+      "TypeSearchIndexStats": {
         "type": "object",
         "required": ["decl_count", "repo_count"],
         "properties": {
@@ -986,7 +986,7 @@
           }
         }
       },
-      "LoogleHit": {
+      "TypeSearchHit": {
         "type": "object",
         "required": ["name", "kind", "type_sig", "repo", "url", "source"],
         "properties": {
@@ -1007,9 +1007,9 @@
           "source": { "type": "string", "enum": ["gigalean_decls", "loogle_olean"] }
         }
       },
-      "LoogleResponse": {
+      "TypeSearchResponse": {
         "type": "object",
-        "required": ["query", "count", "local_count", "loogle_count", "index_stats", "hits"],
+        "required": ["query", "count", "local_count", "index_stats", "hits"],
         "properties": {
           "query": { "type": "string" },
           "parsed": { "type": "object", "additionalProperties": true },
@@ -1019,8 +1019,8 @@
           "loogle_total_upstream": { "type": "integer" },
           "loogle_header": { "type": ["string", "null"] },
           "loogle_ok": { "type": "boolean" },
-          "index_stats": { "$ref": "#/components/schemas/LoogleIndexStats" },
-          "hits": { "type": "array", "items": { "$ref": "#/components/schemas/LoogleHit" } }
+          "index_stats": { "$ref": "#/components/schemas/TypeSearchIndexStats" },
+          "hits": { "type": "array", "items": { "$ref": "#/components/schemas/TypeSearchHit" } }
         }
       },
       "PaperEntry": {
@@ -1272,7 +1272,7 @@
               "gigalean_megatheorems",
               "gigalean_domains",
               "gigalean_repos",
-              "gigalean_loogle",
+              "gigalean_type_search",
               "gigalean_vbm_register",
               "gigalean_vbm_audit",
               "gigalean_submit_proof"

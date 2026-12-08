@@ -121,16 +121,16 @@ MCP_TOOLS: list[dict[str, Any]] = [
         },
     },
     {
-        "name": "gigalean_loogle",
-        "description": "Lean 4 declaration & type-signature search across GigaLean's cross-repository declaration index plus optional live Mathlib4 .olean type-unification via loogle.lean-lang.org. Supports '\"substr\"', '|- <conclusion>', '(?a -> ?b) -> List ?a -> List ?b', 'Constant.Name', and comma-separated conjunctions.",
+        "name": "gigalean_type_search",
+        "description": "Type Search: Lean 4 declaration, type-signature, and conclusion pattern search across GigaLean's cross-repository declaration index plus optional live Mathlib4 .olean type-unification pass-through. Supports '\"substr\"', '|- <conclusion>', '(?a -> ?b) -> List ?a -> List ?b', 'Constant.Name', and comma-separated conjunctions.",
         "inputSchema": {
             "type": "object",
             "properties": {
-                "query": {"type": "string", "description": "Loogle query string (e.g. '|- _ * _ = _ * _', '(?a -> ?b) -> List ?a -> List ?b', 'Finset.sum, \"comm\"')."},
+                "query": {"type": "string", "description": "Type Search query string (e.g. '|- _ * _ = _ * _', '(?a -> ?b) -> List ?a -> List ?b', 'Finset.sum, \"comm\"')."},
                 "repo": {"type": "string", "description": "Optional owner/repo scope filter."},
                 "domain": {"type": "string", "description": "Optional canonical domain slug filter."},
                 "kind": {"type": "string", "enum": ["theorem", "lemma", "def", "abbrev", "structure", "class", "inductive", "axiom", "opaque", "instance"], "description": "Optional declaration kind filter."},
-                "include_loogle": {"type": "boolean", "default": True, "description": "Also query loogle.lean-lang.org/json for compiled Mathlib4 .olean type-unification matches."},
+                "include_upstream": {"type": "boolean", "default": True, "description": "Also merge live Mathlib4 .olean type-unification matches from external upstream."},
                 "limit": {"type": "integer", "default": 20, "minimum": 1, "maximum": 100},
             },
             "required": ["query"],
@@ -266,13 +266,16 @@ class GigaLeanMCPCore:
                 trust_level=args.get("trust_level"),
                 verified_only=bool(args.get("verified_only", False)),
             )
-        if name == "gigalean_loogle":
+        if name in ("gigalean_type_search", "gigalean_loogle"):
+            inc = args.get("include_upstream")
+            if inc is None:
+                inc = args.get("include_loogle", True)
             return self.loogle.search(
                 str(args["query"]),
                 repo=args.get("repo"),
                 domain=args.get("domain"),
                 kind=args.get("kind"),
-                include_loogle=bool(args.get("include_loogle", True)),
+                include_loogle=bool(inc),
                 limit=int(args.get("limit", 20)),
             )
         if name in ("gigalean_vbm_register", "gigalean_clm_register"):
@@ -461,25 +464,26 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 self._send_json(200, resp)
                 return
 
-            if path == "/api/v1/loogle":
+            if path in {"/api/v1/typesearch", "/api/v1/loogle"}:
                 q = q1("q", "") or ""
                 if not q.strip():
                     self._send_json(400, {"error": "Missing query parameter 'q'"})
                     return
-                inc_raw = (q1("include_loogle", "true") or "true").lower()
-                include_loogle = inc_raw not in ("0", "false", "no")
+                inc_raw = (q1("include_upstream") or q1("include_loogle") or "true").lower()
+                include_upstream = inc_raw not in ("0", "false", "no")
                 res = core.loogle.search(
                     q,
                     repo=q1("repo"),
                     domain=q1("domain"),
                     kind=q1("kind"),
-                    include_loogle=include_loogle,
+                    include_loogle=include_upstream,
                     limit=int(q1("limit", "25") or "25"),
                 )
                 self._send_json(200, res)
                 return
-            if path == "/api/v1/loogle/stats":
-                self._send_json(200, core.loogle.index_stats())
+            if path in {"/api/v1/typesearch/stats", "/api/v1/loogle/stats"}:
+                inc_repos = (q1("include_repos", "0") or "0").lower() in ("1", "true", "yes")
+                self._send_json(200, core.loogle.index_stats(include_repos=inc_repos))
                 return
             if path == "/api/v1/submissions":
                 try:
@@ -599,25 +603,26 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 except Exception as exc:
                     self._send_json(502, {"error": str(exc)})
                 return
-            if path == "/api/v1/loogle":
+            if path in {"/api/v1/typesearch", "/api/v1/loogle"}:
                 q = q1("q", "") or ""
                 if not q.strip():
                     self._send_json(400, {"error": "Missing query parameter 'q'"})
                     return
-                inc_raw = (q1("include_loogle", "true") or "true").lower()
-                include_loogle = inc_raw not in ("0", "false", "no")
+                inc_raw = (q1("include_upstream") or q1("include_loogle") or "true").lower()
+                include_upstream = inc_raw not in ("0", "false", "no")
                 res = core.loogle.search(
                     q,
                     repo=q1("repo"),
                     domain=q1("domain"),
                     kind=q1("kind"),
-                    include_loogle=include_loogle,
+                    include_loogle=include_upstream,
                     limit=int(q1("limit", "25") or "25"),
                 )
                 self._send_json(200, res)
                 return
-            if path == "/api/v1/loogle/stats":
-                self._send_json(200, core.loogle.index_stats())
+            if path in {"/api/v1/typesearch/stats", "/api/v1/loogle/stats"}:
+                inc_repos = (q1("include_repos", "0") or "0").lower() in ("1", "true", "yes")
+                self._send_json(200, core.loogle.index_stats(include_repos=inc_repos))
                 return
             if path == "/api/v1/submissions":
                 self._send_json(200, {"submissions": list_submissions(core.repo_root)})

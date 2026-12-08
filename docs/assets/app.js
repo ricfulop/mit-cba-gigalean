@@ -294,13 +294,13 @@
     });
 
     if (viewName === "papers") renderPapers();
-    if (viewName === "loogle") {
-      hydrateLoogleMeta();
-      const q = (opts.query ?? document.getElementById("loogle-q")?.value ?? "").trim();
-      if (opts.query !== undefined && document.getElementById("loogle-q")) {
-        document.getElementById("loogle-q").value = opts.query;
+    if (viewName === "typesearch") {
+      hydrateTypeSearchMeta();
+      const q = (opts.query ?? document.getElementById("typesearch-q")?.value ?? "").trim();
+      if (opts.query !== undefined && document.getElementById("typesearch-q")) {
+        document.getElementById("typesearch-q").value = opts.query;
       }
-      if (q) runLoogleSearch();
+      if (q) runTypeSearch();
     }
     if (viewName === "modules") {
       const sel = document.getElementById("mod-repo");
@@ -775,20 +775,20 @@
   }
 
   /* Type & Declaration Search */
-  function looksLikeLoogleQuery(q) {
+  function looksLikeTypeSearchQuery(q) {
     const s = (q || "").trim();
     return /^(?:\|-|⊢)/.test(s) || /(?:^|[\s,(])(?:\|-|⊢|\?[A-Za-z_]|->|→)/.test(s) || /"[^"]+"/.test(s);
   }
 
-  async function hydrateLoogleMeta() {
-    if (state.loogleManifest) return;
+  async function hydrateTypeSearchMeta() {
+    if (state.typeSearchManifest) return;
     let manifest = null;
     const apiBase = getApiBase();
     if (apiBase) {
       try {
         const ctrl = new AbortController();
         const timer = setTimeout(() => ctrl.abort(), 3500);
-        const resp = await fetch(`${apiBase}/api/v1/loogle/stats?include_repos=1`, { signal: ctrl.signal });
+        const resp = await fetch(`${apiBase}/api/v1/typesearch/stats?include_repos=1`, { signal: ctrl.signal });
         clearTimeout(timer);
         if (resp.ok) manifest = await resp.json();
       } catch {
@@ -802,13 +802,13 @@
         return;
       }
     }
-    state.loogleManifest = manifest;
+    state.typeSearchManifest = manifest;
     const badge = document.getElementById("badge-decls");
     if (badge && manifest.decl_count) {
       const n = manifest.decl_count;
       badge.textContent = n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : `${Math.round(n / 1000)}k`;
     }
-    const sel = document.getElementById("loogle-repo");
+    const sel = document.getElementById("typesearch-repo");
     if (sel && Array.isArray(manifest.repositories)) {
       const opts = manifest.repositories
         .filter((r) => (r.decl_count || 0) > 0)
@@ -816,13 +816,13 @@
         .join("");
       sel.innerHTML = `<option value="">All ${manifest.repo_count || ""} indexed repos + Mathlib4</option>${opts}`;
     }
-    const st = document.getElementById("loogle-status");
-    if (st && !(document.getElementById("loogle-q")?.value || "").trim() && manifest.decl_count) {
-      st.textContent = `Ready · ${fmt(manifest.decl_count)} Lean 4 declarations indexed across ${manifest.repo_count} repositories + live Mathlib4 Loogle (.olean) pass-through.`;
+    const st = document.getElementById("typesearch-status");
+    if (st && !(document.getElementById("typesearch-q")?.value || "").trim() && manifest.decl_count) {
+      st.textContent = `Ready · ${fmt(manifest.decl_count)} Lean 4 declarations indexed across ${manifest.repo_count} repositories + live Mathlib4 (.olean) pass-through.`;
     }
   }
 
-  function renderLoogleHitCard(h) {
+  function renderTypeSearchHitCard(h) {
     const isOlean = h.source === "loogle_olean";
     const shaShort = h.head_sha ? `@${h.head_sha.slice(0, 8)}` : "";
     const lineTag = h.line ? `:L${h.line}` : "";
@@ -833,7 +833,7 @@
     <article class="feed-card">
       <h3 class="card-title"><a href="${esc(h.url)}" target="_blank" rel="noopener"><code>${esc(h.name)}</code></a></h3>
       <div class="card-meta">
-        <span class="tag ${isOlean ? "good" : "crimson"}">${isOlean ? "Loogle · Mathlib4 .olean" : "GigaLean Decl"}</span>
+        <span class="tag ${isOlean ? "good" : "crimson"}">${isOlean ? "Mathlib4 .olean" : "GigaLean Decl"}</span>
         ${h.kind && h.kind !== "declaration" ? `<span class="tag mono">${esc(h.kind)}</span>` : ""}
         <span class="tag mono">${esc(h.repo)}${esc(shaShort)}${esc(lineTag)}</span>
         ${h.sorry_free === false ? `<span class="tag warn">contains sorry</span>` : ""}
@@ -854,26 +854,26 @@
     </article>`;
   }
 
-  async function runLoogleSearch() {
-    const qEl = document.getElementById("loogle-q");
-    const statusEl = document.getElementById("loogle-status");
-    const listEl = document.getElementById("loogle-results");
+  async function runTypeSearch() {
+    const qEl = document.getElementById("typesearch-q");
+    const statusEl = document.getElementById("typesearch-status");
+    const listEl = document.getElementById("typesearch-results");
     if (!qEl || !statusEl || !listEl) return;
 
     const q = qEl.value.trim();
     if (!q) {
-      statusEl.textContent = "Enter a Loogle query (e.g. |- _ * _ = _ * _ or (?a -> ?b) -> List ?a -> List ?b).";
+      statusEl.textContent = "Enter a Type Search query (e.g. |- _ * _ = _ * _ or (?a -> ?b) -> List ?a -> List ?b).";
       listEl.innerHTML = "";
       return;
     }
 
-    const repo = document.getElementById("loogle-repo")?.value || "";
-    const kind = document.getElementById("loogle-kind")?.value || "";
-    const includeUpstream = document.getElementById("loogle-include-upstream")?.checked !== false;
-    const reqId = (state.loogleReqId = (state.loogleReqId || 0) + 1);
+    const repo = document.getElementById("typesearch-repo")?.value || "";
+    const kind = document.getElementById("typesearch-kind")?.value || "";
+    const includeUpstream = document.getElementById("typesearch-include-upstream")?.checked !== false;
+    const reqId = (state.typeSearchReqId = (state.typeSearchReqId || 0) + 1);
 
-    statusEl.textContent = `Running Loogle declaration & type-signature search for ${q}...`;
-    listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">Searching GigaLean declaration shards${includeUpstream ? " + Mathlib4 Loogle (.olean)" : ""}…</div>`;
+    statusEl.textContent = `Running Type Search for ${q}...`;
+    listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">Searching GigaLean declaration shards${includeUpstream ? " + Mathlib4 (.olean)" : ""}…</div>`;
 
     const apiBase = getApiBase();
     let data = null;
@@ -883,13 +883,13 @@
         const params = new URLSearchParams({
           q,
           limit: "30",
-          include_loogle: includeUpstream ? "true" : "false",
+          include_upstream: includeUpstream ? "true" : "false",
         });
         if (repo) params.set("repo", repo);
         if (kind) params.set("kind", kind);
         const ctrl = new AbortController();
         const timer = setTimeout(() => ctrl.abort(), 6500);
-        const resp = await fetch(`${apiBase}/api/v1/loogle?${params.toString()}`, { signal: ctrl.signal });
+        const resp = await fetch(`${apiBase}/api/v1/typesearch?${params.toString()}`, { signal: ctrl.signal });
         clearTimeout(timer);
         if (resp.ok) data = await resp.json();
       } catch {
@@ -897,7 +897,7 @@
       }
     }
 
-    // Graceful browser fallback directly to loogle.lean-lang.org if API is unreachable
+    // Graceful browser fallback directly to external Mathlib4 .olean endpoint if API is unreachable
     if (!data && includeUpstream) {
       try {
         const resp = await fetch(`https://loogle.lean-lang.org/json?q=${encodeURIComponent(q)}`);
@@ -937,10 +937,10 @@
       }
     }
 
-    if (state.loogleReqId !== reqId) return;
+    if (state.typeSearchReqId !== reqId) return;
 
     if (!data) {
-      statusEl.textContent = "Could not reach GigaLean API or Loogle upstream. Try again in a moment.";
+      statusEl.textContent = "Could not reach GigaLean Type Search API. Try again in a moment.";
       listEl.innerHTML = "";
       return;
     }
@@ -948,13 +948,13 @@
     const hits = data.hits || [];
     const idxStats = data.index_stats || {};
     const statsNote = idxStats.decl_count ? ` · ${fmt(idxStats.decl_count)} local decls across ${idxStats.repo_count} repos` : "";
-    statusEl.textContent = `Found ${fmt(hits.length)} matching declarations (${data.local_count || 0} GigaLean cross-repo, ${data.loogle_count || 0} Mathlib4 Loogle${statsNote}).${data.loogle_header ? ` ${data.loogle_header}` : ""}`;
+    statusEl.textContent = `Found ${fmt(hits.length)} matching declarations (${data.local_count || 0} GigaLean cross-repo, ${data.loogle_count || 0} Mathlib4 .olean${statsNote}).${data.loogle_header ? ` ${data.loogle_header}` : ""}`;
 
     if (!hits.length) {
       listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">No declarations matched <code>${esc(q)}</code>. Try a broader constant name, <code>|- ...</code> conclusion pattern, or <code>"substring"</code>.</div>`;
       return;
     }
-    listEl.innerHTML = hits.map(renderLoogleHitCard).join("");
+    listEl.innerHTML = hits.map(renderTypeSearchHitCard).join("");
   }
 
   /* Repositories View */
@@ -1375,8 +1375,8 @@
       if (state.activeView === "papers") {
         document.getElementById("paper-q").value = state.searchQuery;
         renderPapers();
-      } else if (state.activeView === "loogle" || looksLikeLoogleQuery(state.searchQuery)) {
-        switchView("loogle", { query: state.searchQuery });
+      } else if (state.activeView === "typesearch" || looksLikeTypeSearchQuery(state.searchQuery)) {
+        switchView("typesearch", { query: state.searchQuery });
       } else if (state.activeView === "repos") {
         document.getElementById("repo-q").value = state.searchQuery;
         renderRepos();
@@ -1426,21 +1426,21 @@
       });
     });
 
-    // Paper, Shard, Repo, Loogle live filters
-    document.getElementById("loogle-form")?.addEventListener("submit", (e) => {
+    // Paper, Shard, Repo, Type Search live filters
+    document.getElementById("typesearch-form")?.addEventListener("submit", (e) => {
       e.preventDefault();
-      runLoogleSearch();
+      runTypeSearch();
     });
-    ["loogle-repo", "loogle-kind", "loogle-include-upstream"].forEach((id) =>
+    ["typesearch-repo", "typesearch-kind", "typesearch-include-upstream"].forEach((id) =>
       document.getElementById(id)?.addEventListener("change", () => {
-        if ((document.getElementById("loogle-q")?.value || "").trim()) runLoogleSearch();
+        if ((document.getElementById("typesearch-q")?.value || "").trim()) runTypeSearch();
       })
     );
-    document.querySelectorAll("[data-loogle-example]").forEach((btn) => {
+    document.querySelectorAll("[data-ts-example]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const qEl = document.getElementById("loogle-q");
-        if (qEl) qEl.value = btn.dataset.loogleExample;
-        runLoogleSearch();
+        const qEl = document.getElementById("typesearch-q");
+        if (qEl) qEl.value = btn.dataset.tsExample;
+        runTypeSearch();
       });
     });
     ["paper-q", "paper-domain", "paper-source"].forEach((id) =>
@@ -1617,11 +1617,12 @@
     updateSavedBadge();
     bindEvents();
 
-    // Handle deep links (#paper, #mcp, #submit, etc.)
-    const hash = (window.location.hash || "").replace("#", "");
+    // Handle deep links (#paper, #mcp, #typesearch, #submit, etc.)
+    const rawHash = (window.location.hash || "").replace("#", "");
+    const hash = rawHash === "loogle" ? "typesearch" : rawHash;
     if (hash === "submit") {
       document.getElementById("submit-backdrop").classList.add("open");
-    } else if (["explore", "loogle", "papers", "modules", "repos", "paper", "saved", "resources", "mcp"].includes(hash)) {
+    } else if (["explore", "typesearch", "papers", "modules", "repos", "paper", "saved", "resources", "mcp"].includes(hash)) {
       switchView(hash, { skipHash: true });
     }
 
@@ -1640,9 +1641,9 @@
       document.getElementById("explore-status").textContent = `Could not load api/*.json (${err.message}).`;
     }
 
-    // Non-blocking load of Trending on X feed, Loogle decl index metadata, + live FTS5 API probe
+    // Non-blocking load of Trending on X feed, Type Search decl index metadata, + live FTS5 API probe
     loadTrendingX();
-    hydrateLoogleMeta();
+    hydrateTypeSearchMeta();
     probeApi();
   }
 
