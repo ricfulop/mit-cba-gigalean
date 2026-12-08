@@ -51,6 +51,7 @@ jobs:
           python3 scripts/chunked_push.py --remote origin --branch main --prefix "chore(sync): update GigaLean index (${LEAN_TOTAL} Lean files)"
 
       - name: Mirror main to CBA Forgejo
+        continue-on-error: true
         env:
           FORGEJO_TOKEN: ${{ secrets.FORGEJO_TOKEN }}
         run: |

@@ -58,19 +58,36 @@ def mirror_to_forgejo(
             print(f"Forgejo already up to date at {local_head[:10]}.")
             return {"status": "up_to_date", "pushed_commits": 0, "head_sha": local_head}
 
+        is_ff = True
         if remote_head:
             # Ensure local shallow clone has enough history or verify ancestry cleanly.
             anc = _run_git(root, "cat-file", "-e", f"{remote_head}^{{commit}}", check=False)
             if anc.returncode != 0:
                 _run_git(root, "fetch", "--unshallow", check=False)
                 _run_git(root, "fetch", url, f"refs/heads/{branch}", env=env, check=False)
-            rev_range = f"{remote_head}..HEAD"
+            is_anc = _run_git(root, "merge-base", "--is-ancestor", remote_head, "HEAD", check=False).returncode == 0
+            if is_anc:
+                # Use --first-parent so merge commits do not attempt to push a non-descendant side branch first.
+                commits = _run_git(root, "rev-list", "--reverse", "--first-parent", f"{remote_head}..HEAD").stdout.splitlines()
+                if not commits or commits[-1] != local_head:
+                    commits = [local_head]
+            else:
+                is_ff = False
+                commits = [local_head]
         else:
-            rev_range = "HEAD"
+            commits = _run_git(root, "rev-list", "--reverse", "--first-parent", "HEAD").stdout.splitlines()
 
-        commits = _run_git(root, "rev-list", "--reverse", rev_range).stdout.splitlines()
         for i, sha in enumerate(commits, 1):
-            _run_git(root, "push", "-q", url, f"{sha}:refs/heads/{branch}", env=env, check=True)
+            push_args = ["push", "-q"]
+            if not is_ff and i == 1:
+                push_args.append("--force")
+            push_args.extend([url, f"{sha}:refs/heads/{branch}"])
+            res = _run_git(root, *push_args, env=env, check=False)
+            if res.returncode != 0:
+                # Fallback to force-pushing HEAD if intermediate parent is not fast-forward on remote.
+                _run_git(root, "push", "-q", "--force", url, f"{local_head}:refs/heads/{branch}", env=env, check=True)
+                print(f"Force-synced Forgejo to {local_head[:10]} after non-fast-forward history.")
+                return {"status": "mirrored_force", "pushed_commits": 1, "head_sha": local_head}
             print(f"Mirrored commit {i}/{len(commits)} to Forgejo: {sha[:10]}")
 
         return {"status": "mirrored", "pushed_commits": len(commits), "head_sha": local_head}
