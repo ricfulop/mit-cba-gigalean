@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/1337isnot1337/solved-conjectures
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3dea54fb7c73a22ef50892cfe9905f10eac717c4`
-- **Formal Proof Files:** `8,367` (out of `21,131` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/1337isnot1337__solved-conjectures.jsonl.gz` (87.1 KB)
-- **Upstream Git Size:** `121.09 MB` | **Stars:** `223` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T02:16:25Z`
+- **Pinned Commit (`main`):** `4a062c00d820c927983f49600afecd29c6b0c405`
+- **Formal Proof Files:** `8,375` (out of `21,155` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/1337isnot1337__solved-conjectures.jsonl.gz` (87.2 KB)
+- **Upstream Git Size:** `119.35 MB` | **Stars:** `223` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T02:50:55Z`
 - **Notes:** AI-curated Lean 4 formalizations of solved mathematical conjectures.
 
 ## Agent Commands
@@ -20,10 +20,10 @@ python3 scripts/gigalean.py fetch 1337isnot1337/solved-conjectures --dest .cache
 |---|---:|
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 6,967 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 835 |
-| [`open-conjectures`](../by-domain/open-conjectures.md) | 403 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 84 |
+| [`open-conjectures`](../by-domain/open-conjectures.md) | 408 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 85 |
 | [`number-theory`](../by-domain/number-theory.md) | 22 |
-| [`analysis`](../by-domain/analysis.md) | 11 |
+| [`analysis`](../by-domain/analysis.md) | 13 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 9 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 7 |
 | [`algebra`](../by-domain/algebra.md) | 5 |
@@ -42,11 +42,11 @@ python3 scripts/gigalean.py fetch 1337isnot1337/solved-conjectures --dest .cache
 |---|---|---:|
 | `tactics-meta-infrastructure` | `lean` | 6,967 |
 | `computer-science-verification` | `docs` | 666 |
-| `open-conjectures` | `integrations` | 402 |
+| `open-conjectures` | `integrations` | 407 |
 | `computer-science-verification` | `results` | 167 |
-| `combinatorics` | `integrations` | 84 |
+| `combinatorics` | `integrations` | 85 |
 | `number-theory` | `integrations` | 22 |
-| `analysis` | `integrations` | 11 |
+| `analysis` | `integrations` | 13 |
 | `theoretical-physics-quantum-gravity` | `integrations` | 9 |
 | `information-game-theory` | `integrations` | 7 |
 | `optimization-numerical` | `integrations` | 5 |
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch 1337isnot1337/solved-conjectures --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`integrations/prove2me/Definitions/Def_Prove2MeMaTangMixedGroupThreshold.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/Definitions/Def_Prove2MeMaTangMixedGroupThreshold.lean)
-- `algebra`: [`integrations/prove2me/missions/almiron-moyano-wilf-module-questions/goal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/missions/almiron-moyano-wilf-module-questions/goal.lean)
-- `algebra`: [`integrations/prove2me/missions/almiron-moyano-wilf-module-questions/uniform-at-generator-count.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/missions/almiron-moyano-wilf-module-questions/uniform-at-generator-count.lean)
-- `algebraic-geometry`: [`integrations/prove2me/Definitions/Def_Prove2MeChowStrictTypeD.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/Definitions/Def_Prove2MeChowStrictTypeD.lean)
-- `algebraic-geometry`: [`integrations/prove2me/Definitions/Def_Prove2MeDivisorSumPreimages.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/Definitions/Def_Prove2MeDivisorSumPreimages.lean)
-- `algebraic-geometry`: [`integrations/prove2me/missions/chow-strict-type-d-interlacing/common-root-rank-two.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/missions/chow-strict-type-d-interlacing/common-root-rank-two.lean)
-- `analysis`: [`integrations/prove2me/Definitions/Def_Prove2MeGreedyFourier.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/Definitions/Def_Prove2MeGreedyFourier.lean)
-- `analysis`: [`integrations/prove2me/Definitions/Def_Prove2MeKovalevHardyDuality.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/Definitions/Def_Prove2MeKovalevHardyDuality.lean)
-- `analysis`: [`integrations/prove2me/Definitions/Def_Prove2MeLineSizeAsymptotic.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/Definitions/Def_Prove2MeLineSizeAsymptotic.lean)
-- `category-theory`: [`integrations/prove2me/Definitions/Def_Prove2MeAbelianCoverPowerCycles.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/Definitions/Def_Prove2MeAbelianCoverPowerCycles.lean)
-- `combinatorics`: [`integrations/prove2me/Definitions/Def_Prove2MeAlexanderssonFussCatalanSimpleRoots.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/Definitions/Def_Prove2MeAlexanderssonFussCatalanSimpleRoots.lean)
-- `combinatorics`: [`integrations/prove2me/Definitions/Def_Prove2MeBollobasErdosTuzaTransversals.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/Definitions/Def_Prove2MeBollobasErdosTuzaTransversals.lean)
-- `combinatorics`: [`integrations/prove2me/Definitions/Def_Prove2MeBraunBrueggeMatching.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/Definitions/Def_Prove2MeBraunBrueggeMatching.lean)
-- `computer-science-verification`: [`docs/verification/critical-seven-exact-44547965580/src/CriticalSevenExactAudit.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/docs/verification/critical-seven-exact-44547965580/src/CriticalSevenExactAudit.lean)
-- `computer-science-verification`: [`docs/verification/critical-seven-five-speed-exact-44592471446/src/Conjectures/HaralambisCounting.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/docs/verification/critical-seven-five-speed-exact-44592471446/src/Conjectures/HaralambisCounting.lean)
-- `computer-science-verification`: [`docs/verification/critical-seven-five-speed-exact-44592471446/src/Conjectures/HaralambisDefects.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/docs/verification/critical-seven-five-speed-exact-44592471446/src/Conjectures/HaralambisDefects.lean)
-- `geometry-topology`: [`integrations/prove2me/Definitions/Def_Prove2MeErdos85AffinePolarityBarrier.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/Definitions/Def_Prove2MeErdos85AffinePolarityBarrier.lean)
-- `geometry-topology`: [`integrations/prove2me/Definitions/Def_Prove2MeProjectiveBlockingPencil.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/integrations/prove2me/Definitions/Def_Prove2MeProjectiveBlockingPencil.lean)
+- `algebra`: [`integrations/prove2me/Definitions/Def_Prove2MeMaTangMixedGroupThreshold.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/Definitions/Def_Prove2MeMaTangMixedGroupThreshold.lean)
+- `algebra`: [`integrations/prove2me/missions/almiron-moyano-wilf-module-questions/goal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/missions/almiron-moyano-wilf-module-questions/goal.lean)
+- `algebra`: [`integrations/prove2me/missions/almiron-moyano-wilf-module-questions/uniform-at-generator-count.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/missions/almiron-moyano-wilf-module-questions/uniform-at-generator-count.lean)
+- `algebraic-geometry`: [`integrations/prove2me/Definitions/Def_Prove2MeChowStrictTypeD.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/Definitions/Def_Prove2MeChowStrictTypeD.lean)
+- `algebraic-geometry`: [`integrations/prove2me/Definitions/Def_Prove2MeDivisorSumPreimages.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/Definitions/Def_Prove2MeDivisorSumPreimages.lean)
+- `algebraic-geometry`: [`integrations/prove2me/missions/chow-strict-type-d-interlacing/common-root-rank-two.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/missions/chow-strict-type-d-interlacing/common-root-rank-two.lean)
+- `analysis`: [`integrations/prove2me/Definitions/Def_Prove2MeGreedyFourier.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/Definitions/Def_Prove2MeGreedyFourier.lean)
+- `analysis`: [`integrations/prove2me/Definitions/Def_Prove2MeKovalevHardyDuality.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/Definitions/Def_Prove2MeKovalevHardyDuality.lean)
+- `analysis`: [`integrations/prove2me/Definitions/Def_Prove2MeLineSizeAsymptotic.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/Definitions/Def_Prove2MeLineSizeAsymptotic.lean)
+- `category-theory`: [`integrations/prove2me/Definitions/Def_Prove2MeAbelianCoverPowerCycles.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/Definitions/Def_Prove2MeAbelianCoverPowerCycles.lean)
+- `combinatorics`: [`integrations/prove2me/Definitions/Def_Prove2MeAlexanderssonFussCatalanSimpleRoots.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/Definitions/Def_Prove2MeAlexanderssonFussCatalanSimpleRoots.lean)
+- `combinatorics`: [`integrations/prove2me/Definitions/Def_Prove2MeBollobasErdosTuzaTransversals.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/Definitions/Def_Prove2MeBollobasErdosTuzaTransversals.lean)
+- `combinatorics`: [`integrations/prove2me/Definitions/Def_Prove2MeBraunBrueggeMatching.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/Definitions/Def_Prove2MeBraunBrueggeMatching.lean)
+- `computer-science-verification`: [`docs/verification/critical-seven-exact-44547965580/src/CriticalSevenExactAudit.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/docs/verification/critical-seven-exact-44547965580/src/CriticalSevenExactAudit.lean)
+- `computer-science-verification`: [`docs/verification/critical-seven-five-speed-exact-44592471446/src/Conjectures/HaralambisCounting.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/docs/verification/critical-seven-five-speed-exact-44592471446/src/Conjectures/HaralambisCounting.lean)
+- `computer-science-verification`: [`docs/verification/critical-seven-five-speed-exact-44592471446/src/Conjectures/HaralambisDefects.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/docs/verification/critical-seven-five-speed-exact-44592471446/src/Conjectures/HaralambisDefects.lean)
+- `geometry-topology`: [`integrations/prove2me/Definitions/Def_Prove2MeErdos85AffinePolarityBarrier.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/Definitions/Def_Prove2MeErdos85AffinePolarityBarrier.lean)
+- `geometry-topology`: [`integrations/prove2me/Definitions/Def_Prove2MeProjectiveBlockingPencil.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/4a062c00d820c927983f49600afecd29c6b0c405/integrations/prove2me/Definitions/Def_Prove2MeProjectiveBlockingPencil.lean)
