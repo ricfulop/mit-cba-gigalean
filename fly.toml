@@ -17,6 +17,10 @@ primary_region = "ewr"
 [mounts]
   source = "gigalean_data"
   destination = "/data"
+  initial_size = "10gb"
+  auto_extend_size_threshold = 80
+  auto_extend_size_increment = "10GB"
+  auto_extend_size_limit = "250GB"
 
 [http_service]
   internal_port = 8420
@@ -34,7 +38,7 @@ primary_region = "ewr"
   [[http_service.checks]]
     interval = "15s"
     timeout = "3s"
-    grace_period = "90s"
+    grace_period = "60s"
     method = "GET"
     path = "/api/v1/health"
 
