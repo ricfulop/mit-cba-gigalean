@@ -18,21 +18,18 @@ python3 scripts/gigalean.py fetch leanprover/nerodia --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 80 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 46 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 126 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 7 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `Nerodia` | 77 |
-| `formalized-papers-general` | `manual` | 23 |
-| `formalized-papers-general` | `tests` | 15 |
+| `tactics-meta-infrastructure` | `Nerodia` | 82 |
+| `tactics-meta-infrastructure` | `manual` | 26 |
+| `tactics-meta-infrastructure` | `tests` | 15 |
 | `computer-science-verification` | `Nerodia` | 7 |
-| `formalized-papers-general` | `Nerodia` | 5 |
-| `formalized-papers-general` | `Root` | 3 |
-| `tactics-meta-infrastructure` | `manual` | 3 |
+| `tactics-meta-infrastructure` | `Root` | 3 |
 | `algebra` | `manual` | 1 |
 
 ## Sample Module Links (Pinned SHA)

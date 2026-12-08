@@ -18,11 +18,10 @@ python3 scripts/gigalean.py fetch Verified-zkEVM/rust-lean --dest .cache/checkou
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 55 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 56 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 18 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 8 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 3 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1 |
 | [`number-theory`](../by-domain/number-theory.md) | 1 |
 
 ## Top Subareas
@@ -31,13 +30,12 @@ python3 scripts/gigalean.py fetch Verified-zkEVM/rust-lean --dest .cache/checkou
 | `tactics-meta-infrastructure` | `hax-merkle` | 31 |
 | `hardware-circuits-zk` | `aeneas-FRI` | 18 |
 | `tactics-meta-infrastructure` | `Plonky3-Field-Arithmetic` | 14 |
-| `tactics-meta-infrastructure` | `hax-horner` | 8 |
+| `tactics-meta-infrastructure` | `hax-horner` | 9 |
 | `computer-science-verification` | `hax-merkle` | 8 |
 | `tensors-ml-gpu` | `hax-FRI` | 3 |
 | `number-theory` | `Plonky3-Field-Arithmetic` | 1 |
 | `tactics-meta-infrastructure` | `hax-FRI` | 1 |
 | `tactics-meta-infrastructure` | `hax-annotations-adc` | 1 |
-| `formalized-papers-general` | `hax-horner` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 

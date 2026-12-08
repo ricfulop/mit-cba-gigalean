@@ -2,8 +2,8 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `357,099`
-- **Contributing Repositories:** `249`
+- **Total Formal Files:** `340,480`
+- **Contributing Repositories:** `226`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
@@ -17,7 +17,6 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 25,363 | 30,950 | `1e0b6083` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 21,833 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 19,709 | 24,077 | `004978f6` |
-| [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 14,070 | 60,478 | `6e837e75` |
 | [`yang-mills-group/YM`](../by-repo/yang-mills-group__YM.md) | 7,569 | 9,564 | `319ecd52` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 7,085 | 53,611 | `31881823` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 5,552 | 8,118 | `399dad55` |
@@ -27,8 +26,9 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 2,690 | 4,248 | `5e71162f` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 2,102 | 2,581 | `3345dc9d` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,034 | 62,456 | `f98bd9c3` |
-| [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 1,581 | 64,216 | `0fda2261` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 1,487 | 1,794 | `e4ec360a` |
+| [`leanprover/lean-eval`](../by-repo/leanprover__lean-eval.md) | 1,425 | 2,463 | `063acb7e` |
+| [`nikhgarg/AppliedModelingLib`](../by-repo/nikhgarg__AppliedModelingLib.md) | 1,401 | 2,232 | `194edcc9` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -36,23 +36,23 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `cfsg` | 75,157 |
 | `LeanPool` | 35,918 |
 | `submissions` | 7,569 |
-| `P2M` | 6,763 |
-| `Theorems` | 6,761 |
 | `Kernels` | 4,982 |
 | `EvmAsm` | 2,756 |
 | `lattices` | 2,681 |
 | `Examples` | 2,627 |
 | `v1` | 1,855 |
 | `stacks` | 1,852 |
-| `StacksFrontier` | 1,573 |
 | `generated` | 1,394 |
 | `Domains` | 1,207 |
 | `DomainsTest` | 1,188 |
-| `tests` | 1,148 |
 | `BusyBeaver` | 1,101 |
+| `tests` | 1,060 |
 | `papers` | 984 |
-| `EthLib` | 983 |
 | `examples` | 851 |
+| `WantedExt` | 810 |
+| `eth` | 801 |
+| `Verified` | 687 |
+| `LeanExe` | 636 |
 
 ## Sample Indexed Modules
 

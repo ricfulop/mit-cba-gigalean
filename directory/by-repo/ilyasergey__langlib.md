@@ -18,18 +18,15 @@ python3 scripts/gigalean.py fetch ilyasergey/langlib --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 226 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 79 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 305 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `Langlib` | 225 |
-| `formalized-papers-general` | `Langlib` | 65 |
-| `formalized-papers-general` | `site` | 7 |
-| `formalized-papers-general` | `scripts` | 6 |
-| `formalized-papers-general` | `Root` | 1 |
-| `computer-science-verification` | `scripts` | 1 |
+| `computer-science-verification` | `Langlib` | 290 |
+| `computer-science-verification` | `scripts` | 7 |
+| `computer-science-verification` | `site` | 7 |
+| `computer-science-verification` | `Root` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 

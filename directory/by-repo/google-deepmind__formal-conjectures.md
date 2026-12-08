@@ -4,7 +4,7 @@
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `599cfdfc8758de33186b134b3da34563305b7e9c`
 - **Formal Proof Files:** `2,230` (out of `2,325` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/google-deepmind__formal-conjectures.jsonl.gz` (23.1 KB)
+- **Compressed Shard(s):** `index/repos/google-deepmind__formal-conjectures.jsonl.gz` (23.5 KB)
 - **Upstream Git Size:** `15.87 MB` | **Stars:** `1,496` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-07T10:44:41Z`
 - **Notes:** Open mathematical conjectures (Erdos, OEIS, arXiv, Millennium problems) formalized in Lean 4.
@@ -49,7 +49,6 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-conjectures --dest .cac
 | `algebra` | `FormalConjecturesForMathlib` | 49 |
 | `open-conjectures` | `Paper` | 43 |
 | `number-theory` | `FormalConjecturesForMathlib` | 42 |
-| `open-conjectures` | `Arxiv` | 36 |
 | `number-theory` | `Wikipedia` | 33 |
 | `tactics-meta-infrastructure` | `FormalConjecturesForMathlib` | 29 |
 | `geometry-topology` | `FormalConjecturesForMathlib` | 21 |
@@ -60,6 +59,7 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-conjectures --dest .cac
 | `analysis` | `FormalConjecturesForMathlib` | 11 |
 | `tactics-meta-infrastructure` | `FormalConjecturesTest` | 11 |
 | `combinatorics` | `Wikipedia` | 10 |
+| `logic-foundations` | `FormalConjecturesForMathlib` | 9 |
 
 ## Sample Module Links (Pinned SHA)
 

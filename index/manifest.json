@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "checked_at_utc": "2026-12-08T04:05:54Z",
+  "checked_at_utc": "2026-12-08T04:36:39Z",
   "total_formal_files": 2097115,
   "lean4_total_files": 2086268,
-  "total_papers": 26347,
+  "total_papers": 29357,
   "papers_shard": "index/papers.jsonl.gz",
   "shards": [
     {

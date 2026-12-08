@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `127ace2fa4a00bfb1f2e40fa7ede1a1de7d86ca2`
 - **Formal Proof Files:** `21` (out of `28` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/duckki__quantum-computing-lean.jsonl.gz` (459 B)
+- **Compressed Shard(s):** `index/repos/duckki__quantum-computing-lean.jsonl.gz` (442 B)
 - **Upstream Git Size:** `455.0 KB` | **Stars:** `40` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-15T15:55:35Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
@@ -18,15 +18,13 @@ python3 scripts/gigalean.py fetch duckki/quantum-computing-lean --dest .cache/ch
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 20 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 21 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
 | `theoretical-physics-quantum-gravity` | `QuantumComputing` | 19 |
-| `theoretical-physics-quantum-gravity` | `Root` | 1 |
-| `tactics-meta-infrastructure` | `Root` | 1 |
+| `theoretical-physics-quantum-gravity` | `Root` | 2 |
 
 ## Sample Module Links (Pinned SHA)
 

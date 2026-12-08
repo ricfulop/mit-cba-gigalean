@@ -18,8 +18,7 @@ python3 scripts/gigalean.py fetch starkware-libs/formal-proofs --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 180 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 77 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 257 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 11 |
 | [`algebra`](../by-domain/algebra.md) | 4 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 4 |
@@ -29,13 +28,12 @@ python3 scripts/gigalean.py fetch starkware-libs/formal-proofs --dest .cache/che
 | Domain | Subarea | Files |
 |---|---|---:|
 | `computer-science-verification` | `Verification` | 100 |
-| `computer-science-verification` | `Stwo` | 80 |
-| `formalized-papers-general` | `lean3` | 73 |
+| `computer-science-verification` | `Stwo` | 82 |
+| `computer-science-verification` | `lean3` | 73 |
 | `hardware-circuits-zk` | `lean3` | 11 |
 | `algebra` | `lean3` | 4 |
 | `tensors-ml-gpu` | `lean3` | 4 |
-| `formalized-papers-general` | `Stwo` | 2 |
-| `formalized-papers-general` | `Root` | 2 |
+| `computer-science-verification` | `Root` | 2 |
 | `number-theory` | `lean3` | 2 |
 
 ## Sample Module Links (Pinned SHA)

@@ -18,14 +18,13 @@ python3 scripts/gigalean.py fetch AxiomMath/erh-totally-real --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,611 |
-| [`number-theory`](../by-domain/number-theory.md) | 2 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,613 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
 | `tactics-meta-infrastructure` | `lean` | 2,611 |
-| `number-theory` | `Root` | 2 |
+| `tactics-meta-infrastructure` | `Root` | 2 |
 
 ## Sample Module Links (Pinned SHA)
 

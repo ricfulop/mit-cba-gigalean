@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `22f70edcfa9b6def011d14ee47d6e2937dc5829f`
 - **Formal Proof Files:** `7` (out of `15` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/AxiomMath__AgreeToDisagree.jsonl.gz` (238 B)
+- **Compressed Shard(s):** `index/repos/AxiomMath__AgreeToDisagree.jsonl.gz` (251 B)
 - **Upstream Git Size:** `30.0 KB` | **Stars:** `22` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-05-27T19:10:25Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.

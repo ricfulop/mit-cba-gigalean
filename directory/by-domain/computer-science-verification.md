@@ -2,8 +2,8 @@
 
 Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.
 
-- **Total Formal Files:** `92,971`
-- **Contributing Repositories:** `167`
+- **Total Formal Files:** `94,736`
+- **Contributing Repositories:** `165`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain computer-science-verification`
 
 ## Contributing Repositories
@@ -14,17 +14,17 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 7,798 | 53,611 | `31881823` |
 | [`chainreactors/vulnology`](../by-repo/chainreactors__vulnology.md) | 4,235 | 4,461 | `5aaa33bf` |
 | [`mit-pdos/perennial`](../by-repo/mit-pdos__perennial.md) | 2,746 | 2,985 | `8386854b` |
+| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 2,286 | 2,372 | `976c5fd7` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 2,272 | 3,510 | `5cb57613` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 1,664 | 6,307 | `971dc8be` |
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | 1,644 | 9,582 | `4cdd81c5` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,519 | 84,024 | `e40841e3` |
+| [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 1,472 | 2,355 | `258e173c` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,414 | 75,695 | `31d0a617` |
-| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,264 | 2,372 | `976c5fd7` |
 | [`google/anneal`](../by-repo/google__anneal.md) | 1,243 | 1,318 | `2be649a0` |
 | [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 1,199 | 4,027 | `b3a9582e` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 1,024 | 10,651 | `114d6650` |
 | [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | 1,014 | 2,215 | `2b0f383a` |
-| [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 999 | 2,355 | `258e173c` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 888 | 8,118 | `399dad55` |
 | [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 835 | 8,375 | `4a062c00` |
 | [`linglib-community/linglib`](../by-repo/linglib-community__linglib.md) | 672 | 2,086 | `bff082f8` |
@@ -40,6 +40,7 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 | `CSLibExtTest` | 2,742 |
 | `Perennial` | 2,737 |
 | `Vulnology` | 2,450 |
+| `EthLib` | 2,247 |
 | `WantedExt` | 1,813 |
 | `formal` | 1,743 |
 | `QuantumAlg` | 1,664 |
@@ -47,8 +48,7 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 | `VulnologyTests` | 1,505 |
 | `Algorithms` | 1,504 |
 | `LeanPool` | 1,414 |
-| `EthLib` | 1,264 |
-| `tests` | 983 |
+| `tests` | 1,056 |
 | `LibsignalBinary` | 921 |
 | `IxVMRefinement` | 759 |
 | `Kernels` | 740 |

@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `fec0b5d1a03e90479945286532f89e4f22cfcd1e`
 - **Formal Proof Files:** `36` (out of `46` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/ShangtongZhang__rl-theory-in-lean.jsonl.gz` (872 B)
+- **Compressed Shard(s):** `index/repos/ShangtongZhang__rl-theory-in-lean.jsonl.gz` (850 B)
 - **Upstream Git Size:** `175.0 KB` | **Stars:** `62` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc3` | **Last Pushed:** `2026-08-21T12:51:45Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
@@ -18,9 +18,8 @@ python3 scripts/gigalean.py fetch ShangtongZhang/rl-theory-in-lean --dest .cache
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 18 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 23 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 6 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 5 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 5 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
 | [`analysis`](../by-domain/analysis.md) | 1 |
@@ -28,11 +27,10 @@ python3 scripts/gigalean.py fetch ShangtongZhang/rl-theory-in-lean --dest .cache
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `probability-statistics` | `RLTheory` | 18 |
+| `probability-statistics` | `RLTheory` | 22 |
 | `measure-dynamics` | `RLTheory` | 6 |
 | `tactics-meta-infrastructure` | `RLTheory` | 5 |
-| `formalized-papers-general` | `RLTheory` | 4 |
-| `formalized-papers-general` | `Root` | 1 |
+| `probability-statistics` | `Root` | 1 |
 | `analysis` | `RLTheory` | 1 |
 | `algebra` | `RLTheory` | 1 |
 

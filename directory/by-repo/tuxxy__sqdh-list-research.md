@@ -18,15 +18,14 @@ python3 scripts/gigalean.py fetch tuxxy/sqdh-list-research --dest .cache/checkou
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 70 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 5 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 75 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
 | `tactics-meta-infrastructure` | `lean` | 70 |
-| `formalized-papers-general` | `upstream` | 5 |
+| `tactics-meta-infrastructure` | `upstream` | 5 |
 | `computer-science-verification` | `upstream` | 1 |
 
 ## Sample Module Links (Pinned SHA)

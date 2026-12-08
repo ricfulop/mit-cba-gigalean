@@ -4,7 +4,7 @@
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `d7f04300ef1e094b331b50776ccd79da6475d356`
 - **Formal Proof Files:** `10,151` (out of `13,435` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/isitsolved__lean-receipts.jsonl.gz` (144.4 KB)
+- **Compressed Shard(s):** `index/repos/isitsolved__lean-receipts.jsonl.gz` (144.5 KB)
 - **Upstream Git Size:** `20.41 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T02:58:38Z`
 - **Notes:** Machine-checked Lean 4 proof receipts built from source on isitsolved.com.
@@ -36,9 +36,9 @@ python3 scripts/gigalean.py fetch isitsolved/lean-receipts --dest .cache/checkou
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `open-conjectures` | `receipts` | 5,759 |
+| `open-conjectures` | `receipts` | 5,736 |
 | `number-theory` | `receipts` | 2,232 |
-| `combinatorics` | `receipts` | 769 |
+| `combinatorics` | `receipts` | 768 |
 | `tensors-ml-gpu` | `receipts` | 332 |
 | `analysis` | `receipts` | 315 |
 | `linear-representation` | `receipts` | 308 |
@@ -46,10 +46,14 @@ python3 scripts/gigalean.py fetch isitsolved/lean-receipts --dest .cache/checkou
 | `algebra` | `receipts` | 123 |
 | `algebraic-geometry` | `receipts` | 26 |
 | `geometry-topology` | `receipts` | 25 |
-| `optimization-numerical` | `receipts` | 23 |
+| `open-conjectures` | `arXiv:2611.32334` | 23 |
 | `information-game-theory` | `receipts` | 20 |
-| `measure-dynamics` | `receipts` | 4 |
+| `optimization-numerical` | `receipts` | 17 |
+| `optimization-numerical` | `arXiv:2611.32334` | 6 |
+| `measure-dynamics` | `receipts` | 3 |
 | `theoretical-physics-quantum-gravity` | `receipts` | 1 |
+| `measure-dynamics` | `arXiv:2611.32334` | 1 |
+| `combinatorics` | `arXiv:2611.32334` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 

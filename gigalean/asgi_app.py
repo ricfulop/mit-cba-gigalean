@@ -487,7 +487,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             return
 
         if path == "/api/v1/loogle/stats":
-            stats = await asyncio.to_thread(runtime.core.loogle.index_stats)
+            inc_repos = (q1("include_repos", "0") or "0").lower() in ("1", "true", "yes")
+            stats = await asyncio.to_thread(runtime.core.loogle.index_stats, include_repos=inc_repos)
             await _send_bytes(
                 send,
                 200,

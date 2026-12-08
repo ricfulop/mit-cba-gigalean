@@ -18,8 +18,7 @@ python3 scripts/gigalean.py fetch TensorLean/TensorLean.proof --dest .cache/chec
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 4,317 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 2,030 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 6,347 |
 | [`algebra`](../by-domain/algebra.md) | 2 |
 
 ## Top Subareas
@@ -27,12 +26,9 @@ python3 scripts/gigalean.py fetch TensorLean/TensorLean.proof --dest .cache/chec
 |---|---|---:|
 | `tensors-ml-gpu` | `DeepGEMM` | 2,086 |
 | `tensors-ml-gpu` | `FA2` | 1,908 |
-| `linear-representation` | `FA3` | 1,501 |
-| `linear-representation` | `FA4` | 519 |
-| `tensors-ml-gpu` | `FA3` | 198 |
-| `tensors-ml-gpu` | `FA4` | 86 |
-| `tensors-ml-gpu` | `Lowered` | 39 |
-| `linear-representation` | `Lowered` | 10 |
+| `tensors-ml-gpu` | `FA3` | 1,699 |
+| `tensors-ml-gpu` | `FA4` | 605 |
+| `tensors-ml-gpu` | `Lowered` | 49 |
 | `algebra` | `FA3` | 2 |
 
 ## Sample Module Links (Pinned SHA)

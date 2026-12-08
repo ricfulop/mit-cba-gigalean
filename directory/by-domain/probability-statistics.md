@@ -2,7 +2,7 @@
 
 Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.
 
-- **Total Formal Files:** `32,549`
+- **Total Formal Files:** `34,153`
 - **Contributing Repositories:** `117`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain probability-statistics`
 
@@ -10,16 +10,15 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,033 | 84,024 | `e40841e3` |
+| [`leochlon/tiny-bayes`](../by-repo/leochlon__tiny-bayes.md) | 4,513 | 4,514 | `c7f2ae61` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 4,375 | 75,695 | `31d0a617` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 3,664 | 53,611 | `31881823` |
-| [`leochlon/tiny-bayes`](../by-repo/leochlon__tiny-bayes.md) | 2,463 | 4,514 | `c7f2ae61` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,199 | 62,456 | `f98bd9c3` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 1,074 | 42,257 | `74af66e0` |
 | [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,052 | 31,977 | `3ce4a1dc` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 938 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 842 | 35,266 | `8c34f76d` |
 | [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 690 | 19,642 | `cf5b0494` |
-| [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 648 | 2,355 | `258e173c` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 646 | 30,950 | `1e0b6083` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 568 | 24,077 | `004978f6` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 542 | 26,624 | `d343daaa` |
@@ -29,13 +28,15 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | [`formal-applied-math/formal-mathfin`](../by-repo/formal-applied-math__formal-mathfin.md) | 360 | 983 | `d8e323a9` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 259 | 1,752 | `d0fd6654` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 214 | 10,151 | `d7f04300` |
+| [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 175 | 2,355 | `258e173c` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Probability` | 10,462 |
 | `LeanPool` | 4,375 |
-| `pinn` | 2,463 |
+| `pinn` | 2,670 |
+| `pythia` | 1,842 |
 | `MathlibExt` | 1,349 |
 | `Statistics` | 1,345 |
 | `MathlibExtTest` | 1,258 |
@@ -46,13 +47,12 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | `MathFin` | 356 |
 | `AppliedModelingLib` | 312 |
 | `Development` | 297 |
-| `VCVio` | 290 |
 | `receipts` | 214 |
-| `VCVioTest` | 208 |
 | `PhyslibAlpha` | 207 |
 | `WantedExt` | 174 |
 | `VeilTest` | 146 |
 | `CslibFrontierTests` | 122 |
+| `Domains` | 115 |
 
 ## Sample Indexed Modules
 

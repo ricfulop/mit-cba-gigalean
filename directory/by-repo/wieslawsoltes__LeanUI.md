@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `196e6980742ad8f3910b2d385b2464407fb75bb2`
 - **Formal Proof Files:** `23` (out of `859` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/wieslawsoltes__LeanUI.jsonl.gz` (641 B)
+- **Compressed Shard(s):** `index/repos/wieslawsoltes__LeanUI.jsonl.gz` (625 B)
 - **Upstream Git Size:** `15.08 MB` | **Stars:** `74` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T14:30:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
@@ -18,9 +18,8 @@ python3 scripts/gigalean.py fetch wieslawsoltes/LeanUI --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 14 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 15 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 8 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
@@ -28,7 +27,7 @@ python3 scripts/gigalean.py fetch wieslawsoltes/LeanUI --dest .cache/checkouts
 | `formalized-papers-general` | `lean` | 9 |
 | `tactics-meta-infrastructure` | `lean` | 8 |
 | `formalized-papers-general` | `examples` | 5 |
-| `computer-science-verification` | `dotnet` | 1 |
+| `formalized-papers-general` | `dotnet` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 

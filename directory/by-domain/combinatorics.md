@@ -45,14 +45,14 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 | `Formalism` | 1,885 |
 | `Reg` | 1,109 |
 | `ErdosProblems` | 1,028 |
-| `receipts` | 769 |
+| `receipts` | 768 |
 | `WantedExt` | 506 |
-| `papers` | 488 |
 | `Foundations` | 359 |
 | `submission` | 248 |
 | `original` | 243 |
 | `lattices` | 236 |
 | `statements` | 224 |
+| `v1` | 210 |
 
 ## Sample Indexed Modules
 

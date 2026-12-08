@@ -18,9 +18,8 @@ python3 scripts/gigalean.py fetch LeanMachineLearning/LML --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 27 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 49 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 25 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 22 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 16 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 10 |
 | [`analysis`](../by-domain/analysis.md) | 5 |
@@ -31,17 +30,15 @@ python3 scripts/gigalean.py fetch LeanMachineLearning/LML --dest .cache/checkout
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
+| `probability-statistics` | `LeanMachineLearning` | 39 |
 | `tactics-meta-infrastructure` | `LeanMachineLearning` | 25 |
-| `probability-statistics` | `LeanMachineLearning` | 25 |
 | `measure-dynamics` | `LeanMachineLearning` | 16 |
-| `formalized-papers-general` | `LeanMachineLearning` | 14 |
 | `optimization-numerical` | `LeanMachineLearning` | 10 |
-| `formalized-papers-general` | `LMLTutorial` | 6 |
+| `probability-statistics` | `LMLTutorial` | 8 |
 | `analysis` | `LeanMachineLearning` | 5 |
 | `computer-science-verification` | `LeanMachineLearning` | 5 |
 | `information-game-theory` | `LeanMachineLearning` | 4 |
-| `formalized-papers-general` | `Root` | 2 |
-| `probability-statistics` | `LMLTutorial` | 2 |
+| `probability-statistics` | `Root` | 2 |
 | `algebra` | `LeanMachineLearning` | 2 |
 
 ## Sample Module Links (Pinned SHA)

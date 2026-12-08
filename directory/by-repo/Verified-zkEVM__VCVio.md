@@ -18,8 +18,8 @@ python3 scripts/gigalean.py fetch Verified-zkEVM/VCVio --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 999 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 648 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,472 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 175 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 111 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 111 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 110 |
@@ -40,22 +40,22 @@ python3 scripts/gigalean.py fetch Verified-zkEVM/VCVio --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `VCVio` | 410 |
+| `computer-science-verification` | `VCVio` | 594 |
 | `computer-science-verification` | `HashSig` | 364 |
-| `probability-statistics` | `VCVio` | 290 |
-| `probability-statistics` | `VCVioTest` | 208 |
+| `computer-science-verification` | `VCVioTest` | 217 |
 | `computer-science-verification` | `HashSigTest` | 145 |
 | `formalized-papers-general` | `Examples` | 108 |
+| `probability-statistics` | `VCVio` | 106 |
 | `algebraic-geometry` | `VCVio` | 98 |
 | `theoretical-physics-quantum-gravity` | `VCVio` | 78 |
-| `computer-science-verification` | `VCVioTest` | 55 |
+| `probability-statistics` | `VCVioTest` | 46 |
 | `tactics-meta-infrastructure` | `ToMathlib` | 44 |
-| `probability-statistics` | `Interop` | 41 |
+| `computer-science-verification` | `Interop` | 41 |
 | `combinatorics` | `LatticeCrypto` | 41 |
-| `probability-statistics` | `Extern` | 34 |
+| `computer-science-verification` | `Extern` | 35 |
 | `logic-foundations` | `VCVio` | 33 |
 | `algebra` | `VCVioTest` | 32 |
-| `probability-statistics` | `scripts` | 29 |
+| `computer-science-verification` | `scripts` | 29 |
 | `measure-dynamics` | `VCVio` | 25 |
 | `theoretical-physics-quantum-gravity` | `VCVioTest` | 22 |
 | `measure-dynamics` | `ToMathlib` | 21 |

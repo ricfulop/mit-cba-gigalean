@@ -2,22 +2,22 @@
 
 Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.
 
-- **Total Formal Files:** `170,192`
+- **Total Formal Files:** `192,372`
 - **Contributing Repositories:** `71`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebraic-geometry`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 83,139 | 174,793 | `7cbf7a0c` |
-| [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 44,812 | 64,216 | `0fda2261` |
+| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 104,303 | 174,793 | `7cbf7a0c` |
+| [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 45,820 | 64,216 | `0fda2261` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 23,022 | 38,416 | `621033a6` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 3,919 | 60,478 | `6e837e75` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,447 | 62,456 | `f98bd9c3` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,194 | 84,024 | `e40841e3` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 3,052 | 53,611 | `31881823` |
-| [`AxiomMath/MMP`](../by-repo/AxiomMath__MMP.md) | 1,930 | 2,269 | `53e5ba1a` |
-| [`AxiomMath/Weil`](../by-repo/AxiomMath__Weil.md) | 626 | 980 | `27cdb204` |
+| [`AxiomMath/MMP`](../by-repo/AxiomMath__MMP.md) | 1,932 | 2,269 | `53e5ba1a` |
+| [`AxiomMath/Weil`](../by-repo/AxiomMath__Weil.md) | 632 | 980 | `27cdb204` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 550 | 89,563 | `88fe48fb` |
 | [`AxiomMath/RamanujanPetersson`](../by-repo/AxiomMath__RamanujanPetersson.md) | 303 | 1,261 | `370925d3` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 301 | 75,695 | `31d0a617` |
@@ -33,26 +33,26 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Development` | 82,935 |
-| `StacksFrontier` | 44,812 |
+| `Development` | 94,024 |
+| `StacksFrontier` | 45,816 |
 | `Desingularization` | 19,907 |
 | `AlgebraicGeometry` | 6,926 |
+| `Formalism` | 5,799 |
+| `GroundTheory` | 3,768 |
 | `Foliation` | 2,119 |
 | `P2M` | 1,946 |
 | `Theorems` | 1,946 |
-| `MMP` | 1,930 |
+| `MMP` | 1,931 |
 | `MathlibExt` | 1,696 |
 | `MathlibExtTest` | 746 |
-| `Weil` | 626 |
+| `Weil` | 631 |
 | `LargeCharacteristic` | 556 |
 | `stacks` | 544 |
 | `WantedExt` | 450 |
 | `ResolutionCharZero` | 368 |
+| `CompanionTheory` | 350 |
 | `LeanPool` | 301 |
-| `v1` | 148 |
-| `GroundTheory` | 145 |
-| `for_mathlib` | 140 |
-| `Condensed` | 114 |
+| `PositivityTheory` | 164 |
 
 ## Sample Indexed Modules
 

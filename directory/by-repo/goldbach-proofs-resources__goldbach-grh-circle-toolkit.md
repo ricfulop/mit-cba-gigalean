@@ -18,10 +18,10 @@ python3 scripts/gigalean.py fetch goldbach-proofs-resources/goldbach-grh-circle-
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 200 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 245 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 120 |
-| [`number-theory`](../by-domain/number-theory.md) | 47 |
 | [`analysis`](../by-domain/analysis.md) | 2 |
+| [`number-theory`](../by-domain/number-theory.md) | 2 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 1 |
 
 ## Top Subareas
@@ -29,9 +29,10 @@ python3 scripts/gigalean.py fetch goldbach-proofs-resources/goldbach-grh-circle-
 |---|---|---:|
 | `tactics-meta-infrastructure` | `lean` | 189 |
 | `formalized-papers-general` | `lean` | 120 |
-| `number-theory` | `docs` | 47 |
+| `tactics-meta-infrastructure` | `docs` | 45 |
 | `tactics-meta-infrastructure` | `research_handoff` | 11 |
 | `analysis` | `docs` | 2 |
+| `number-theory` | `docs` | 2 |
 | `probability-statistics` | `docs` | 1 |
 
 ## Sample Module Links (Pinned SHA)

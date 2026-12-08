@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `52e9bf53234a28670bb40b776d28b33cf60f06ee`
 - **Formal Proof Files:** `457` (out of `3,977` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/isitsolved__journal.jsonl.gz` (10.3 KB)
+- **Compressed Shard(s):** `index/repos/isitsolved__journal.jsonl.gz` (12.3 KB)
 - **Upstream Git Size:** `197.89 MB` | **Stars:** `0` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T15:20:08Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
@@ -31,15 +31,26 @@ python3 scripts/gigalean.py fetch isitsolved/journal --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `combinatorics` | `papers` | 319 |
-| `number-theory` | `papers` | 50 |
-| `algebra` | `papers` | 33 |
-| `linear-representation` | `papers` | 21 |
-| `tensors-ml-gpu` | `papers` | 17 |
-| `analysis` | `papers` | 10 |
-| `probability-statistics` | `papers` | 3 |
-| `algebraic-geometry` | `papers` | 3 |
-| `optimization-numerical` | `papers` | 1 |
+| `algebra` | `iis-2611-00250` | 22 |
+| `combinatorics` | `iis-2611-00261` | 14 |
+| `combinatorics` | `iis-2611-00286` | 11 |
+| `combinatorics` | `iis-2611-00234` | 7 |
+| `number-theory` | `iis-2611-00273` | 7 |
+| `linear-representation` | `iis-2611-00269` | 6 |
+| `number-theory` | `iis-2611-00014` | 5 |
+| `linear-representation` | `iis-2611-00172` | 5 |
+| `combinatorics` | `iis-2611-00274` | 5 |
+| `combinatorics` | `iis-2611-00075` | 4 |
+| `combinatorics` | `iis-2611-00078` | 4 |
+| `combinatorics` | `iis-2611-00082` | 4 |
+| `combinatorics` | `iis-2611-00100` | 4 |
+| `combinatorics` | `iis-2611-00111` | 4 |
+| `combinatorics` | `iis-2611-00192` | 4 |
+| `tensors-ml-gpu` | `iis-2611-00197` | 4 |
+| `combinatorics` | `iis-2611-00270` | 4 |
+| `tensors-ml-gpu` | `iis-2611-00318` | 4 |
+| `tensors-ml-gpu` | `iis-2611-00436` | 4 |
+| `linear-representation` | `iis-2611-00101` | 3 |
 
 ## Sample Module Links (Pinned SHA)
 

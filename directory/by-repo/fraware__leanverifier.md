@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `b04208beae426c83e5cbe62df282a0b716814641`
 - **Formal Proof Files:** `39` (out of `164` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/fraware__leanverifier.jsonl.gz` (895 B)
+- **Compressed Shard(s):** `index/repos/fraware__leanverifier.jsonl.gz` (877 B)
 - **Upstream Git Size:** `1.97 MB` | **Stars:** `88` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-11-18T09:47:23Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
@@ -18,20 +18,18 @@ python3 scripts/gigalean.py fetch fraware/leanverifier --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 26 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 9 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 35 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 4 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
 | `tactics-meta-infrastructure` | `experimental` | 25 |
-| `formalized-papers-general` | `leanverifier` | 5 |
-| `formalized-papers-general` | `LeanVerifier` | 3 |
+| `tactics-meta-infrastructure` | `leanverifier` | 5 |
+| `tactics-meta-infrastructure` | `LeanVerifier` | 4 |
 | `geometry-topology` | `LeanVerifier` | 2 |
 | `geometry-topology` | `leanverifier` | 2 |
-| `formalized-papers-general` | `Root` | 1 |
-| `tactics-meta-infrastructure` | `LeanVerifier` | 1 |
+| `tactics-meta-infrastructure` | `Root` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 

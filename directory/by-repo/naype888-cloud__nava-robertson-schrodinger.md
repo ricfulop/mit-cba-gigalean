@@ -18,8 +18,7 @@ python3 scripts/gigalean.py fetch naype888-cloud/nava-robertson-schrodinger --de
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 68 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 37 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 105 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 2 |
 | [`analysis`](../by-domain/analysis.md) | 1 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 1 |
@@ -27,14 +26,13 @@ python3 scripts/gigalean.py fetch naype888-cloud/nava-robertson-schrodinger --de
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `NavaRobertsonIndependent` | 68 |
-| `theoretical-physics-quantum-gravity` | `NavaRobertsonCertificados` | 33 |
-| `theoretical-physics-quantum-gravity` | `Root` | 2 |
+| `tactics-meta-infrastructure` | `NavaRobertsonIndependent` | 69 |
+| `tactics-meta-infrastructure` | `NavaRobertsonCertificados` | 33 |
+| `tactics-meta-infrastructure` | `Root` | 2 |
 | `computer-science-verification` | `Verification` | 2 |
-| `theoretical-physics-quantum-gravity` | `Lenguaje` | 1 |
+| `tactics-meta-infrastructure` | `Lenguaje` | 1 |
 | `analysis` | `NavaRobertsonCertificados` | 1 |
 | `linear-representation` | `NavaRobertsonCertificados` | 1 |
-| `theoretical-physics-quantum-gravity` | `NavaRobertsonIndependent` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 

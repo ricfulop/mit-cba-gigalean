@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""Build GigaLean's syntax-level Lean 4 declaration & type-signature index (`index/decls/*.jsonl.gz`).
+"""Build GigaLean's syntax-level Lean 4 declaration & type-signature index.
 
-Shallow-clones selected flagship Lean 4 repositories in parallel, parses declarations using
-`gigalean.loogle_engine.extract_lean_declarations()`, writes deterministic gzipped JSONL shards
-under `index/decls/`, updates `index/decls_manifest.json`, and builds `.cache/gigalean_decls.db`.
+Supports two modes:
+  1. Flagship shard mode (default): writes compact `index/decls/*.jsonl.gz` shards + builds `.cache/gigalean_decls.db`.
+  2. Full-corpus incremental volume mode (`--all --incremental --db-path ...`):
+     streams ALL Lean 4 repositories from `api/repos.json` into a persistent SQLite FTS5 DB
+     (e.g. for Fly.io `/data/gigalean_decls.db`), skipping repos whose `head_sha` is already
+     indexed in `repo_state`, committing per-repo atomically so runs are 100% resumable, and
+     immediately removing each shallow clone after parsing.
 """
 
 from __future__ import annotations
@@ -12,9 +16,11 @@ import argparse
 import concurrent.futures
 import gzip
 import json
+import sqlite3
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 from pathlib import Path
 from typing import Any
@@ -24,7 +30,14 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from gigalean.common import read_json, utcnow_iso, write_json
-from gigalean.loogle_engine import build_decls_sqlite_fts, extract_lean_declarations, write_decl_shards
+from gigalean.loogle_engine import (
+    build_decls_sqlite_fts,
+    extract_lean_declarations,
+    get_indexed_repo_shas,
+    init_incremental_decls_db,
+    upsert_repo_decls,
+    write_decl_shards,
+)
 
 DEFAULT_FLAGSHIP_REPOS: list[str] = [
     "ricfulop/fuzzy-null-cone-gravity",
@@ -56,7 +69,6 @@ DEFAULT_FLAGSHIP_REPOS: list[str] = [
 
 
 def _load_domain_map_for_repo(repo_root: Path, repo_meta: dict[str, Any]) -> dict[str, str]:
-    """Read path -> domain map from existing repo index shards."""
     out: dict[str, str] = {}
     for rel in repo_meta.get("shard_files") or []:
         p = repo_root / rel
@@ -74,14 +86,14 @@ def _load_domain_map_for_repo(repo_root: Path, repo_meta: dict[str, Any]) -> dic
     return out
 
 
-def _index_one_repo(
+def _clone_and_parse_repo(
     repo_root: Path,
     full_name: str,
     repo_meta: dict[str, Any],
     *,
     max_files: int = 0,
-) -> dict[str, Any]:
-    t0 = time.monotonic()
+    clone_timeout: int = 420,
+) -> tuple[list[dict[str, Any]], int, str | None]:
     branch = str(repo_meta.get("default_branch") or "main")
     default_dom = str(repo_meta.get("primary_domain") or repo_meta.get("default_domain") or "formalized-papers-general")
     dom_map = _load_domain_map_for_repo(repo_root, repo_meta)
@@ -97,21 +109,28 @@ def _index_one_repo(
             f"https://github.com/{full_name}.git",
             tmpdir,
         ]
-        res = subprocess.run(cmd, capture_output=True, text=True, timeout=240)
+        try:
+            res = subprocess.run(cmd, capture_output=True, text=True, timeout=clone_timeout)
+        except subprocess.TimeoutExpired:
+            return [], 0, f"clone timeout ({clone_timeout}s)"
+
         if res.returncode != 0:
-            # Retry without explicit --branch in case default branch moved
-            res2 = subprocess.run(
-                ["git", "clone", "--depth=1", "--single-branch", f"https://github.com/{full_name}.git", tmpdir],
-                capture_output=True,
-                text=True,
-                timeout=240,
-            )
+            try:
+                res2 = subprocess.run(
+                    ["git", "clone", "--depth=1", "--single-branch", f"https://github.com/{full_name}.git", tmpdir],
+                    capture_output=True,
+                    text=True,
+                    timeout=clone_timeout,
+                )
+            except subprocess.TimeoutExpired:
+                return [], 0, f"clone timeout ({clone_timeout}s)"
             if res2.returncode != 0:
-                return {"repo": full_name, "error": res2.stderr.strip()[:160], "decl_count": 0, "shard_files": [], "gz_bytes": 0}
+                return [], 0, res2.stderr.strip()[:160]
 
         root_p = Path(tmpdir)
         lean_files = sorted(
-            p for p in root_p.rglob("*.lean")
+            p
+            for p in root_p.rglob("*.lean")
             if ".lake" not in p.parts and "lake-packages" not in p.parts and ".git" not in p.parts
         )
         if max_files > 0:
@@ -133,44 +152,166 @@ def _index_one_repo(
                     domain=dom,
                 )
             )
+        return all_decls, len(lean_files), None
 
-    info = write_decl_shards(repo_root, full_name, all_decls)
-    info["files_parsed"] = len(lean_files)
-    info["head_sha"] = repo_meta.get("head_sha")
-    info["elapsed_sec"] = round(time.monotonic() - t0, 2)
-    return info
+
+def _seed_db_from_existing_shards(repo_root: Path, db_path: Path) -> None:
+    """Seed persistent volume DB from already-built `index/decls/*.jsonl.gz` shards if empty."""
+    if db_path.is_file():
+        existing = get_indexed_repo_shas(db_path)
+        if existing:
+            return
+    build_decls_sqlite_fts(repo_root, db_path=db_path, force=True)
+    init_incremental_decls_db(db_path)
+
+
+def _export_manifest_from_db(repo_root: Path, db_path: Path, duration_sec: float) -> dict[str, Any]:
+    with sqlite3.connect(str(db_path)) as conn:
+        rows = conn.execute(
+            "SELECT repo, decl_count, files_parsed, head_sha FROM repo_state ORDER BY decl_count DESC, repo ASC"
+        ).fetchall()
+    repos = [
+        {"repo": r[0], "decl_count": int(r[1]), "files_parsed": int(r[2]), "head_sha": r[3] or None}
+        for r in rows
+    ]
+    total_decls = sum(r["decl_count"] for r in repos)
+    active_repos = sum(1 for r in repos if r["decl_count"] > 0)
+    manifest = {
+        "checked_at_utc": utcnow_iso(),
+        "repo_count": active_repos,
+        "decl_count": total_decls,
+        "db_bytes": db_path.stat().st_size if db_path.is_file() else 0,
+        "duration_sec": round(duration_sec, 2),
+        "repositories": repos,
+    }
+    write_json(repo_root / "index" / "decls_manifest.json", manifest)
+    return manifest
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build GigaLean Lean 4 declaration & type-signature index.")
     parser.add_argument("--root", type=Path, default=REPO_ROOT)
-    parser.add_argument("--repos", nargs="*", default=None, help="Specific owner/repo list (defaults to flagship set).")
-    parser.add_argument("--max-workers", type=int, default=6)
+    parser.add_argument("--repos", nargs="*", default=None, help="Specific owner/repo list.")
+    parser.add_argument("--all", dest="all_repos", action="store_true", help="Index ALL Lean 4 repositories in api/repos.json.")
+    parser.add_argument("--incremental", action="store_true", help="Stream directly into SQLite DB, skipping repos whose head_sha is already indexed.")
+    parser.add_argument("--db-path", type=Path, default=None, help="Target SQLite DB path (default: .cache/gigalean_decls.db).")
+    parser.add_argument("--max-workers", type=int, default=8)
     parser.add_argument("--max-files-per-repo", type=int, default=0)
+    parser.add_argument("--clone-timeout", type=int, default=420)
     args = parser.parse_args()
 
     repo_root = args.root.resolve()
     repos_doc = read_json(repo_root / "api" / "repos.json", {}) or {}
     repo_map = {r["full_name"]: r for r in repos_doc.get("repositories", [])}
 
-    targets = [r for r in (args.repos or DEFAULT_FLAGSHIP_REPOS) if r in repo_map]
-    print(f"Indexing Lean 4 declarations across {len(targets)} flagship repositories...", flush=True)
+    if args.all_repos:
+        targets = [
+            r["full_name"]
+            for r in repos_doc.get("repositories", [])
+            if r.get("proof_assistant") in ("lean4", "multi") and int(r.get("formal_files") or 0) > 0
+        ]
+        # Process smaller/medium repos first so hundreds of repos get committed rapidly, then mega-repos
+        targets.sort(key=lambda fn: (int(repo_map[fn].get("formal_files") or 0), fn))
+    else:
+        targets = [r for r in (args.repos or DEFAULT_FLAGSHIP_REPOS) if r in repo_map]
 
     t0 = time.monotonic()
+
+    if args.incremental or args.all_repos:
+        db_path = (args.db_path or (repo_root / ".cache" / "gigalean_decls_full.db")).resolve()
+        _seed_db_from_existing_shards(repo_root, db_path)
+        indexed_shas = get_indexed_repo_shas(db_path)
+
+        todo: list[str] = []
+        skipped = 0
+        for fn in targets:
+            curr_sha = str(repo_map[fn].get("head_sha") or "")
+            if fn in indexed_shas and (not curr_sha or indexed_shas[fn] == curr_sha):
+                skipped += 1
+                continue
+            todo.append(fn)
+
+        print(
+            f"Incremental declaration index ({db_path}): {len(targets)} total Lean 4 repos | "
+            f"{skipped} already up-to-date | {len(todo)} to index...",
+            flush=True,
+        )
+
+        db_lock = threading.Lock()
+        done_count = 0
+        errors = 0
+
+        def _worker(fn: str) -> tuple[str, int, int, float, str | None]:
+            wt0 = time.monotonic()
+            meta = repo_map[fn]
+            decls, nfiles, err = _clone_and_parse_repo(
+                repo_root,
+                fn,
+                meta,
+                max_files=args.max_files_per_repo,
+                clone_timeout=args.clone_timeout,
+            )
+            if err is not None:
+                return fn, 0, 0, round(time.monotonic() - wt0, 2), err
+            with db_lock:
+                n_written = upsert_repo_decls(db_path, fn, meta.get("head_sha"), nfiles, decls)
+            return fn, n_written, nfiles, round(time.monotonic() - wt0, 2), None
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=args.max_workers) as ex:
+            futs = [ex.submit(_worker, fn) for fn in todo]
+            for fut in concurrent.futures.as_completed(futs):
+                fn, ndecls, nfiles, sec, err = fut.result()
+                done_count += 1
+                if err:
+                    errors += 1
+                    print(f"  [{done_count:3d}/{len(todo)}] {fn:44s} -> ERR: {err}", flush=True)
+                else:
+                    if done_count <= 20 or done_count % 25 == 0 or ndecls >= 5000 or done_count == len(todo):
+                        print(
+                            f"  [{done_count:3d}/{len(todo)}] {fn:44s} -> {ndecls:7,d} decls ({nfiles:6,d} files, {sec}s)",
+                            flush=True,
+                        )
+
+        # Checkpoint WAL into single self-contained DB file for fast upload/mmap
+        with sqlite3.connect(str(db_path)) as conn:
+            conn.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+            conn.execute("PRAGMA journal_mode=DELETE")
+            conn.commit()
+
+        manifest = _export_manifest_from_db(repo_root, db_path, time.monotonic() - t0)
+        print(
+            f"=== Full Declaration Index Complete: {manifest['decl_count']:,} decls across "
+            f"{manifest['repo_count']} repos ({manifest['db_bytes']/1e9:.2f} GB DB, errors={errors}, {manifest['duration_sec']}s) ===",
+            flush=True,
+        )
+        return
+
+    # Flagship shard mode
+    print(f"Indexing Lean 4 declarations across {len(targets)} repositories...", flush=True)
     results: list[dict[str, Any]] = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.max_workers) as ex:
         futs = {
-            ex.submit(_index_one_repo, repo_root, fn, repo_map[fn], max_files=args.max_files_per_repo): fn
+            ex.submit(
+                _clone_and_parse_repo,
+                repo_root,
+                fn,
+                repo_map[fn],
+                max_files=args.max_files_per_repo,
+                clone_timeout=args.clone_timeout,
+            ): fn
             for fn in targets
         }
         for fut in concurrent.futures.as_completed(futs):
             fn = futs[fut]
-            try:
-                res = fut.result()
-            except Exception as exc:
-                res = {"repo": fn, "error": str(exc), "decl_count": 0, "shard_files": [], "gz_bytes": 0}
+            decls, nfiles, err = fut.result()
+            if err:
+                res = {"repo": fn, "error": err, "decl_count": 0, "shard_files": [], "gz_bytes": 0}
+            else:
+                res = write_decl_shards(repo_root, fn, decls)
+                res["files_parsed"] = nfiles
+                res["head_sha"] = repo_map[fn].get("head_sha")
             results.append(res)
-            status = f"ERR: {res['error']}" if res.get("error") else f"{res['decl_count']:,} decls ({res.get('files_parsed', 0):,} files, {res['gz_bytes']/1e6:.2f} MB, {res.get('elapsed_sec', 0)}s)"
+            status = f"ERR: {res['error']}" if res.get("error") else f"{res['decl_count']:,} decls ({nfiles:,} files, {res['gz_bytes']/1e6:.2f} MB)"
             print(f"  {fn:42s} -> {status}", flush=True)
 
     results.sort(key=lambda r: (-int(r.get("decl_count") or 0), r["repo"]))
@@ -185,8 +326,7 @@ def main() -> None:
         "repositories": results,
     }
     write_json(repo_root / "index" / "decls_manifest.json", manifest)
-
-    db_path = build_decls_sqlite_fts(repo_root, force=True)
+    db_path = build_decls_sqlite_fts(repo_root, db_path=args.db_path, force=True)
     print(
         f"=== Declaration Index Complete: {total_decls:,} decls across {manifest['repo_count']} repos "
         f"({total_gz/1e6:.2f} MB gz) -> {db_path} ({manifest['duration_sec']}s) ==="

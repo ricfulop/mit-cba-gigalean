@@ -640,7 +640,7 @@
           <button class="act-pill ${saved ? "saved" : ""}" type="button" data-save-custom='${esc(JSON.stringify({ id, title: p.paper_id, repo: p.repo, url: p.url, domain: p.primary_domain }))}'>${saved ? "★ Saved" : "☆ Save"}</button>
         </div>
         <div class="footer-right">
-          <button class="act-pill" type="button" data-open-shard="${esc(p.repo)}" data-shard-q="${esc(p.paper_id.replace(/^arXiv:/i, ""))}">Inspect Files</button>
+          <button class="act-pill" type="button" data-open-shard="${esc(p.repo)}" data-shard-q="${esc(p.paper_id.replace(/^(?:arXiv|journal|paper):/i, ""))}">Inspect Files</button>
         </div>
       </div>
     </article>`;
@@ -780,28 +780,43 @@
 
   async function hydrateLoogleMeta() {
     if (state.loogleManifest) return;
-    try {
-      const manifest = await fetchJson("index/decls_manifest.json");
-      state.loogleManifest = manifest;
-      const badge = document.getElementById("badge-decls");
-      if (badge && manifest.decl_count) {
-        const n = manifest.decl_count;
-        badge.textContent = n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : `${Math.round(n / 1000)}k`;
+    let manifest = null;
+    const apiBase = getApiBase();
+    if (apiBase) {
+      try {
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), 3500);
+        const resp = await fetch(`${apiBase}/api/v1/loogle/stats?include_repos=1`, { signal: ctrl.signal });
+        clearTimeout(timer);
+        if (resp.ok) manifest = await resp.json();
+      } catch {
+        manifest = null;
       }
-      const sel = document.getElementById("loogle-repo");
-      if (sel && Array.isArray(manifest.repositories)) {
-        const opts = manifest.repositories
-          .filter((r) => (r.decl_count || 0) > 0)
-          .map((r) => `<option value="${esc(r.repo)}">${esc(r.repo)} (${fmt(r.decl_count)} decls)</option>`)
-          .join("");
-        sel.innerHTML = `<option value="">All ${manifest.repo_count || ""} indexed repos + Mathlib4</option>${opts}`;
+    }
+    if (!manifest || !manifest.decl_count) {
+      try {
+        manifest = await fetchJson("index/decls_manifest.json");
+      } catch {
+        return;
       }
-      const st = document.getElementById("loogle-status");
-      if (st && !(document.getElementById("loogle-q")?.value || "").trim() && manifest.decl_count) {
-        st.textContent = `Ready · ${fmt(manifest.decl_count)} Lean 4 declarations indexed across ${manifest.repo_count} flagship repositories + live Mathlib4 Loogle (.olean) pass-through.`;
-      }
-    } catch {
-      // Optional static manifest not available yet
+    }
+    state.loogleManifest = manifest;
+    const badge = document.getElementById("badge-decls");
+    if (badge && manifest.decl_count) {
+      const n = manifest.decl_count;
+      badge.textContent = n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : `${Math.round(n / 1000)}k`;
+    }
+    const sel = document.getElementById("loogle-repo");
+    if (sel && Array.isArray(manifest.repositories)) {
+      const opts = manifest.repositories
+        .filter((r) => (r.decl_count || 0) > 0)
+        .map((r) => `<option value="${esc(r.repo)}">${esc(r.repo)} (${fmt(r.decl_count)} decls)</option>`)
+        .join("");
+      sel.innerHTML = `<option value="">All ${manifest.repo_count || ""} indexed repos + Mathlib4</option>${opts}`;
+    }
+    const st = document.getElementById("loogle-status");
+    if (st && !(document.getElementById("loogle-q")?.value || "").trim() && manifest.decl_count) {
+      st.textContent = `Ready · ${fmt(manifest.decl_count)} Lean 4 declarations indexed across ${manifest.repo_count} repositories + live Mathlib4 Loogle (.olean) pass-through.`;
     }
   }
 

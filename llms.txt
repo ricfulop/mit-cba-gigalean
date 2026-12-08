@@ -1,6 +1,6 @@
 # MIT CBA GigaLean Repository
 
-> Continually auto-updated, auto-classified index of 2,086,268 Lean 4 files (2,097,115 total formal proof files across 456 repositories, 25,304 formalized papers, and 365 MIT CBA Lean files). Last sync: 2026-12-08T04:05:54Z.
+> Continually auto-updated, auto-classified index of 2,086,268 Lean 4 files (2,097,115 total formal proof files across 456 repositories, 28,178 formalized papers, and 365 MIT CBA Lean files). Last sync: 2026-12-08T04:36:39Z.
 
 ## Live Hosted REST API (https://api.gigalean.org)
 - [OpenAPI 3.1 Specification (Typed Schemas)](https://api.gigalean.org/api/openapi.json): Full machine-readable schemas for all REST, submission, and MCP endpoints
@@ -44,30 +44,30 @@
 - CLI: `python3 scripts/gigalean.py {stats,domains,repos,search,papers,decls,imports,fetch,rlm-demo} --json`
 
 ## Auto-Classified Domains (25)
-- [Tactics, Meta-Programming & Core Infrastructure (452,688 files)](directory/by-domain/tactics-meta-infrastructure.md): `tactics-meta-infrastructure`
-- [Formalized Research Papers (General / Multi-Domain) (357,099 files)](directory/by-domain/formalized-papers-general.md): `formalized-papers-general`
-- [Algebra, Rings, Groups & Fields (265,337 files)](directory/by-domain/algebra.md): `algebra`
-- [Algebraic Geometry & Commutative Algebra (170,192 files)](directory/by-domain/algebraic-geometry.md): `algebraic-geometry`
-- [Number Theory (132,165 files)](directory/by-domain/number-theory.md): `number-theory`
+- [Tactics, Meta-Programming & Core Infrastructure (453,560 files)](directory/by-domain/tactics-meta-infrastructure.md): `tactics-meta-infrastructure`
+- [Formalized Research Papers (General / Multi-Domain) (340,480 files)](directory/by-domain/formalized-papers-general.md): `formalized-papers-general`
+- [Algebra, Rings, Groups & Fields (264,743 files)](directory/by-domain/algebra.md): `algebra`
+- [Algebraic Geometry & Commutative Algebra (192,372 files)](directory/by-domain/algebraic-geometry.md): `algebraic-geometry`
+- [Number Theory (125,021 files)](directory/by-domain/number-theory.md): `number-theory`
 - [Open Mathematical Conjectures (95,073 files)](directory/by-domain/open-conjectures.md): `open-conjectures`
-- [Computer Science, Complexity & Verification (92,971 files)](directory/by-domain/computer-science-verification.md): `computer-science-verification`
+- [Computer Science, Complexity & Verification (94,736 files)](directory/by-domain/computer-science-verification.md): `computer-science-verification`
 - [Combinatorics & Graph Theory (80,085 files)](directory/by-domain/combinatorics.md): `combinatorics`
-- [Tensors, GPU Kernels & Verified ML (78,493 files)](directory/by-domain/tensors-ml-gpu.md): `tensors-ml-gpu`
-- [Logic, Set Theory & Model Theory (75,080 files)](directory/by-domain/logic-foundations.md): `logic-foundations`
+- [Tensors, GPU Kernels & Verified ML (78,465 files)](directory/by-domain/tensors-ml-gpu.md): `tensors-ml-gpu`
+- [Logic, Set Theory & Model Theory (75,065 files)](directory/by-domain/logic-foundations.md): `logic-foundations`
 - [Analysis & PDEs (63,367 files)](directory/by-domain/analysis.md): `analysis`
-- [Geometry & Topology (47,690 files)](directory/by-domain/geometry-topology.md): `geometry-topology`
-- [Linear Algebra & Representation Theory (44,993 files)](directory/by-domain/linear-representation.md): `linear-representation`
-- [Probability & Statistics (32,549 files)](directory/by-domain/probability-statistics.md): `probability-statistics`
-- [Theoretical Physics & Quantum Gravity (25,468 files)](directory/by-domain/theoretical-physics-quantum-gravity.md): `theoretical-physics-quantum-gravity`
-- [Optimization & Numerical Analysis (18,625 files)](directory/by-domain/optimization-numerical.md): `optimization-numerical`
-- [Category Theory & Homological Algebra (15,567 files)](directory/by-domain/category-theory.md): `category-theory`
+- [Geometry & Topology (47,697 files)](directory/by-domain/geometry-topology.md): `geometry-topology`
+- [Linear Algebra & Representation Theory (42,981 files)](directory/by-domain/linear-representation.md): `linear-representation`
+- [Probability & Statistics (34,153 files)](directory/by-domain/probability-statistics.md): `probability-statistics`
+- [Theoretical Physics & Quantum Gravity (25,275 files)](directory/by-domain/theoretical-physics-quantum-gravity.md): `theoretical-physics-quantum-gravity`
+- [Optimization & Numerical Analysis (18,627 files)](directory/by-domain/optimization-numerical.md): `optimization-numerical`
+- [Category Theory & Homological Algebra (15,582 files)](directory/by-domain/category-theory.md): `category-theory`
 - [Measure Theory & Dynamical Systems (14,248 files)](directory/by-domain/measure-dynamics.md): `measure-dynamics`
-- [Information Theory & Game Theory (12,184 files)](directory/by-domain/information-game-theory.md): `information-game-theory`
+- [Information Theory & Game Theory (12,340 files)](directory/by-domain/information-game-theory.md): `information-game-theory`
 - [Hardware, Circuit Design & ZK Systems (11,995 files)](directory/by-domain/hardware-circuits-zk.md): `hardware-circuits-zk`
 - [Isabelle/HOL Archive of Formal Proofs (6,930 files)](directory/by-domain/isabelle-afp.md): `isabelle-afp`
-- [Quantum Computing, Information & Error Correction (3,630 files)](directory/by-domain/quantum-computation-info.md): `quantum-computation-info`
+- [Quantum Computing, Information & Error Correction (3,626 files)](directory/by-domain/quantum-computation-info.md): `quantum-computation-info`
 - [AI Provers, Autoformalization & Benchmarks (629 files)](directory/by-domain/ai-provers-benchmarks.md): `ai-provers-benchmarks`
-- [Rocq / Coq Mathematical Components (49 files)](directory/by-domain/rocq-mathcomp.md): `rocq-mathcomp`
+- [Rocq / Coq Mathematical Components (57 files)](directory/by-domain/rocq-mathcomp.md): `rocq-mathcomp`
 - [Metamath Formal Database (8 files)](directory/by-domain/metamath-foundations.md): `metamath-foundations`
 
 ## Highlighted Repositories

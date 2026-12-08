@@ -19,26 +19,26 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `statements` | 39,995 |
-| `proofs` | 38,045 |
-| `reductions` | 10,092 |
-| `receipts` | 5,759 |
+| `statements` | 37,297 |
+| `proofs` | 35,455 |
+| `reductions` | 9,588 |
+| `receipts` | 5,736 |
 | `integrations` | 407 |
 | `OEIS` | 367 |
 | `Wikipedia` | 159 |
+| `arXiv:0805.3777` | 95 |
+| `arXiv:2402.01471` | 81 |
 | `GreensOpenProblems` | 79 |
+| `arXiv:2608.04760` | 78 |
+| `arXiv:1601.03081` | 46 |
 | `Paper` | 43 |
-| `Arxiv` | 36 |
-| `Mathoverflow` | 16 |
-| `FormalConjecturesUtil` | 14 |
-| `Books` | 13 |
-| `Kourovka` | 12 |
-| `palomar` | 9 |
-| `Other` | 6 |
-| `Subsets` | 4 |
-| `Root` | 3 |
-| `tools` | 2 |
-| `Millennium` | 2 |
+| `arXiv:2605.02731` | 29 |
+| `arXiv:2501.03234` | 25 |
+| `arXiv:2607.08366` | 24 |
+| `arXiv:2604.14639` | 24 |
+| `arXiv:2611.32334` | 23 |
+| `arXiv:1908.11300` | 21 |
+| `arXiv:1811.10503` | 19 |
 
 ## Sample Indexed Modules
 

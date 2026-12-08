@@ -2,8 +2,8 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `25,468`
-- **Contributing Repositories:** `94`
+- **Total Formal Files:** `25,275`
+- **Contributing Repositories:** `92`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
@@ -27,8 +27,8 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 317 | 120,270 | `84776803` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 310 | 30,950 | `1e0b6083` |
 | [`QECLean/bb-distance-lean`](../by-repo/QECLean__bb-distance-lean.md) | 301 | 351 | `a83cafad` |
-| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 299 | 2,466 | `04add4b4` |
 | [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 250 | 19,642 | `cf5b0494` |
+| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 215 | 26,624 | `d343daaa` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -48,11 +48,11 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `P2M` | 355 |
 | `Theorems` | 355 |
 | `PhyslibAlpha` | 306 |
-| `QICLean` | 297 |
 | `BBDistance` | 296 |
-| `proofs` | 170 |
+| `QICLean` | 143 |
 | `AreaLaw` | 141 |
 | `submissions` | 134 |
+| `proofs` | 130 |
 
 ## Sample Indexed Modules
 

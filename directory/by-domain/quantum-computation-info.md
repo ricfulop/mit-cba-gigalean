@@ -2,8 +2,8 @@
 
 Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.
 
-- **Total Formal Files:** `3,630`
-- **Contributing Repositories:** `47`
+- **Total Formal Files:** `3,626`
+- **Contributing Repositories:** `46`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain quantum-computation-info`
 
 ## Contributing Repositories
@@ -52,7 +52,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | `PhyslibExt` | 13 |
 | `PhyslibExtTest` | 13 |
 | `proofs` | 13 |
-| `Root` | 13 |
+| `Root` | 11 |
 
 ## Sample Indexed Modules
 

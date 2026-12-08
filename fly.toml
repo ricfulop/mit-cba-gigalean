@@ -12,6 +12,11 @@ primary_region = "ewr"
   PORT = "8420"
   WEB_CONCURRENCY = "2"
   GIGALEAN_DECL_CACHE_MAX = "4096"
+  GIGALEAN_DECLS_DB = "/data/gigalean_decls.db"
+
+[mounts]
+  source = "gigalean_data"
+  destination = "/data"
 
 [http_service]
   internal_port = 8420

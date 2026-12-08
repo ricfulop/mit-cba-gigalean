@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`master`):** `69286ae288088cbabf10d867a10fea6d698dbbe8`
 - **Formal Proof Files:** `30` (out of `41` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/astrainfinita__Algorithm.jsonl.gz` (624 B)
+- **Compressed Shard(s):** `index/repos/astrainfinita__Algorithm.jsonl.gz` (602 B)
 - **Upstream Git Size:** `441.0 KB` | **Stars:** `42` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-10-24T21:12:49Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
@@ -18,8 +18,7 @@ python3 scripts/gigalean.py fetch astrainfinita/Algorithm --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 22 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 5 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 27 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 2 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
 
@@ -27,11 +26,11 @@ python3 scripts/gigalean.py fetch astrainfinita/Algorithm --dest .cache/checkout
 | Domain | Subarea | Files |
 |---|---|---:|
 | `tactics-meta-infrastructure` | `Algorithm` | 22 |
-| `formalized-papers-general` | `Root` | 2 |
+| `tactics-meta-infrastructure` | `Root` | 2 |
 | `combinatorics` | `Algorithm` | 2 |
-| `formalized-papers-general` | `AlgorithmTest` | 2 |
+| `tactics-meta-infrastructure` | `AlgorithmTest` | 2 |
 | `algebra` | `Algorithm` | 1 |
-| `formalized-papers-general` | `scripts` | 1 |
+| `tactics-meta-infrastructure` | `scripts` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 

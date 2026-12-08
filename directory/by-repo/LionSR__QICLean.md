@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `04add4b436f1c746c9beb76b8f27e56871cb6da2`
 - **Formal Proof Files:** `2,466` (out of `3,339` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/LionSR__QICLean.jsonl.gz` (33.9 KB)
+- **Compressed Shard(s):** `index/repos/LionSR__QICLean.jsonl.gz` (33.8 KB)
 - **Upstream Git Size:** `42.37 MB` | **Stars:** `15` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2026-12-08T01:40:09Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
@@ -18,12 +18,12 @@ python3 scripts/gigalean.py fetch LionSR/QICLean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 555 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 711 |
 | [`analysis`](../by-domain/analysis.md) | 538 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 299 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 265 |
 | [`algebra`](../by-domain/algebra.md) | 231 |
 | [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 184 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 143 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 103 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 91 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 56 |
@@ -38,12 +38,12 @@ python3 scripts/gigalean.py fetch LionSR/QICLean --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `information-game-theory` | `QICLean` | 555 |
+| `information-game-theory` | `QICLean` | 709 |
 | `analysis` | `QICLean` | 538 |
-| `theoretical-physics-quantum-gravity` | `QICLean` | 297 |
 | `hardware-circuits-zk` | `QICLean` | 265 |
 | `algebra` | `QICLean` | 231 |
 | `quantum-computation-info` | `QICLean` | 184 |
+| `theoretical-physics-quantum-gravity` | `QICLean` | 143 |
 | `probability-statistics` | `QICLean` | 103 |
 | `linear-representation` | `QICLean` | 91 |
 | `optimization-numerical` | `QICLean` | 56 |
@@ -53,9 +53,9 @@ python3 scripts/gigalean.py fetch LionSR/QICLean --dest .cache/checkouts
 | `number-theory` | `QICLean` | 18 |
 | `tensors-ml-gpu` | `QICLean` | 10 |
 | `computer-science-verification` | `QICLean` | 10 |
-| `theoretical-physics-quantum-gravity` | `Root` | 1 |
+| `information-game-theory` | `Root` | 1 |
 | `tactics-meta-infrastructure` | `QICLean` | 1 |
-| `theoretical-physics-quantum-gravity` | `scripts` | 1 |
+| `information-game-theory` | `scripts` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 

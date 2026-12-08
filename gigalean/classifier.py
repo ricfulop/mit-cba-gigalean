@@ -476,6 +476,70 @@ def _subarea_for_fuzzy_gravity(rel_path: str) -> tuple[str, str | None]:
     return top, "mit-cba:fuzzy-gravity"
 
 
+_PATH_ARXIV_RE = re.compile(
+    r"(?:^|[/._-])arxiv[/_.\s:-]*((?:0[7-9]|1[0-9]|2[0-9])(?:0[1-9]|1[0-2])[._-]\d{4,5})(?:v\d+)?(?=$|[^0-9])",
+    re.IGNORECASE,
+)
+_IIS_JOURNAL_RE = re.compile(r"^papers/(iis-\d{4}-\d{5})(?:v\d+)?[-/]", re.IGNORECASE)
+_DESC_ARXIV_RE = re.compile(
+    r"(?:arxiv\.org/(?:abs|pdf)/|arxiv[:\s]+)([0-9]{4}\.[0-9]{4,5}|[a-z-]+/[0-9]{7})",
+    re.IGNORECASE,
+)
+_STANDALONE_PAPER_DESC_RE = re.compile(
+    r"\b("
+    r"formaliz\w*\s+(?:of\s+)?(?:the\s+)?(?:paper|book|monograph|manuscript)"
+    r"|lean\s*4?\s+(?:formalization|proof)\s+(?:of|for)\s+(?:the\s+)?(?:paper|book|monograph|manuscript)"
+    r"|formalized\s+proof\s+of\b.*\btheorem"
+    r"|calculus\s+formalized\s+in\s+lean"
+    r")\b",
+    re.IGNORECASE,
+)
+_MULTI_TOPIC_AGGREGATOR_REPOS = frozenset(
+    {
+        "leanprover-community/mathlib4",
+        "leanprover-community/physlib",
+        "leanprover/lean4",
+        "leanprover/cslib",
+        "cslib-community/cslib-frontier",
+        "google-deepmind/formal-papers",
+        "google-deepmind/formal-conjectures",
+        "lefttosolve2/open-math-agents",
+        "openai/math",
+        "LeanPool/lean-pool",
+        "facebookresearch/atlas-lean",
+        "dwrensha/compfiles",
+        "AxiomMath/CFSG-applications",
+    }
+)
+
+
+def _extract_repo_level_paper_id(repo_cfg: dict[str, Any]) -> str | None:
+    """Detect a repo-level paper_id from explicit config, arXiv citation, or single-paper description."""
+    explicit = str(repo_cfg.get("paper_id") or "").strip()
+    if explicit:
+        return explicit
+
+    full_name = str(repo_cfg.get("full_name") or "")
+    if (
+        not full_name
+        or full_name in _MULTI_TOPIC_AGGREGATOR_REPOS
+        or full_name.startswith("google-deepmind/formal-papers")
+        or full_name.startswith("TauCetiProject/TauCeti")
+    ):
+        return None
+
+    desc = str(repo_cfg.get("description") or "")
+    homepage = str(repo_cfg.get("homepage") or "")
+    m = _DESC_ARXIV_RE.search(f"{desc} {homepage}")
+    if m:
+        return f"arXiv:{m.group(1)}"
+
+    if _STANDALONE_PAPER_DESC_RE.search(desc):
+        return f"paper:{full_name}"
+
+    return None
+
+
 def _extract_paper_id_and_raw_subarea(repo_cfg: dict[str, Any], rel_path: str) -> tuple[str | None, str]:
     style = repo_cfg.get("paper_style", "")
     parts = rel_path.split("/")
@@ -503,6 +567,22 @@ def _extract_paper_id_and_raw_subarea(repo_cfg: dict[str, Any], rel_path: str) -
                 return f"other:{ident}", f"other:{ident}"
         return None, parts[0] if len(parts) > 1 else "Root"
 
+    # Generic cross-repo paper ID extraction from structured paths:
+    # 1. IsItSolved Journal entries (papers/iis-YYMM-NNNNNvK-...)
+    m_iis = _IIS_JOURNAL_RE.match(rel_path)
+    if m_iis:
+        ident = m_iis.group(1).lower()
+        return f"journal:{ident}", ident
+
+    # 2. Explicit arXiv ID in file path (open-math-agents, formal-conjectures, lean-receipts, etc.)
+    m_arxiv = _PATH_ARXIV_RE.search(rel_path)
+    if m_arxiv:
+        aid = re.sub(r"[._-]", ".", m_arxiv.group(1))
+        return f"arXiv:{aid}", f"arXiv:{aid}"
+
+    # 3. Repo-level paper_id (explicit, arXiv link in description/homepage, or single-paper formalization)
+    repo_pid = _extract_repo_level_paper_id(repo_cfg)
+
     if full_name == "google-deepmind/formal-papers" and len(parts) >= 2 and parts[0] == "PaperLib":
         return None, parts[1]
 
@@ -522,8 +602,8 @@ def _extract_paper_id_and_raw_subarea(repo_cfg: dict[str, Any], rel_path: str) -
         return None, parts[1]
 
     if len(parts) >= 2:
-        return None, parts[1] if parts[0].lower() in _STOP_AREA_NAMES else parts[0]
-    return None, "Root"
+        return repo_pid, parts[1] if parts[0].lower() in _STOP_AREA_NAMES else parts[0]
+    return repo_pid, "Root"
 
 
 def _match_namespace(parts: list[str]) -> str | None:

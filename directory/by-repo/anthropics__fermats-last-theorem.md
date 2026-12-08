@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `6e837e75355538c7f80bab5b956861e86c4eacc2`
 - **Formal Proof Files:** `60,478` (out of `62,651` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/anthropics__fermats-last-theorem__part01.jsonl.gz`, `index/repos/anthropics__fermats-last-theorem__part02.jsonl.gz`, `index/repos/anthropics__fermats-last-theorem__part03.jsonl.gz` (1.23 MB)
+- **Compressed Shard(s):** `index/repos/anthropics__fermats-last-theorem__part01.jsonl.gz`, `index/repos/anthropics__fermats-last-theorem__part02.jsonl.gz`, `index/repos/anthropics__fermats-last-theorem__part03.jsonl.gz` (1.22 MB)
 - **Upstream Git Size:** `227.12 MB` | **Stars:** `1,344` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-24T14:06:42Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
@@ -18,8 +18,7 @@ python3 scripts/gigalean.py fetch anthropics/fermats-last-theorem --dest .cache/
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 24,991 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 14,070 |
+| [`number-theory`](../by-domain/number-theory.md) | 39,061 |
 | [`algebra`](../by-domain/algebra.md) | 9,625 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 3,919 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 2,272 |
@@ -39,26 +38,26 @@ python3 scripts/gigalean.py fetch anthropics/fermats-last-theorem --dest .cache/
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `number-theory` | `P2M` | 12,244 |
-| `number-theory` | `Theorems` | 12,244 |
-| `formalized-papers-general` | `P2M` | 6,763 |
-| `formalized-papers-general` | `Theorems` | 6,761 |
+| `number-theory` | `P2M` | 19,007 |
+| `number-theory` | `Theorems` | 19,005 |
 | `algebra` | `P2M` | 4,712 |
 | `algebra` | `Theorems` | 4,712 |
 | `algebraic-geometry` | `P2M` | 1,946 |
 | `algebraic-geometry` | `Theorems` | 1,946 |
 | `linear-representation` | `P2M` | 1,119 |
 | `linear-representation` | `Theorems` | 1,119 |
+| `number-theory` | `Definitions` | 1,047 |
 | `geometry-topology` | `P2M` | 914 |
 | `geometry-topology` | `Theorems` | 914 |
-| `formalized-papers-general` | `Definitions` | 544 |
-| `number-theory` | `Definitions` | 503 |
 | `tensors-ml-gpu` | `P2M` | 356 |
 | `tensors-ml-gpu` | `Theorems` | 356 |
 | `theoretical-physics-quantum-gravity` | `P2M` | 355 |
 | `theoretical-physics-quantum-gravity` | `Theorems` | 355 |
 | `analysis` | `P2M` | 310 |
 | `analysis` | `Theorems` | 310 |
+| `measure-dynamics` | `P2M` | 255 |
+| `measure-dynamics` | `Theorems` | 255 |
+| `combinatorics` | `P2M` | 210 |
 
 ## Sample Module Links (Pinned SHA)
 

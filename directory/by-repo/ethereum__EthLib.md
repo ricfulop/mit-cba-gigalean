@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`master`):** `976c5fd778f336bc28fa53e811db3c19d0f8c6bf`
 - **Formal Proof Files:** `2,372` (out of `42,260` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/ethereum__EthLib.jsonl.gz` (25.8 KB)
+- **Compressed Shard(s):** `index/repos/ethereum__EthLib.jsonl.gz` (25.6 KB)
 - **Upstream Git Size:** `95.99 MB` | **Stars:** `129` | **License:** `CC0-1.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T04:02:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
@@ -18,8 +18,7 @@ python3 scripts/gigalean.py fetch ethereum/EthLib --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,264 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,022 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 2,286 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 51 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 22 |
 | [`algebra`](../by-domain/algebra.md) | 4 |
@@ -32,19 +31,18 @@ python3 scripts/gigalean.py fetch ethereum/EthLib --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `EthLib` | 1,264 |
-| `formalized-papers-general` | `EthLib` | 983 |
+| `computer-science-verification` | `EthLib` | 2,247 |
 | `logic-foundations` | `EthLib` | 51 |
-| `formalized-papers-general` | `scripts` | 36 |
+| `computer-science-verification` | `scripts` | 36 |
 | `probability-statistics` | `EthLib` | 22 |
 | `number-theory` | `EthLib` | 3 |
 | `measure-dynamics` | `EthLib` | 3 |
 | `algebra` | `EthLib` | 3 |
-| `formalized-papers-general` | `Root` | 2 |
+| `computer-science-verification` | `Root` | 2 |
 | `combinatorics` | `EthLib` | 1 |
 | `optimization-numerical` | `EthLib` | 1 |
 | `algebra` | `scripts` | 1 |
-| `formalized-papers-general` | `tests` | 1 |
+| `computer-science-verification` | `tests` | 1 |
 | `tensors-ml-gpu` | `tests` | 1 |
 
 ## Sample Module Links (Pinned SHA)

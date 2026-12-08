@@ -18,10 +18,10 @@ python3 scripts/gigalean.py fetch verified-optimization/CvxLean --dest .cache/ch
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 101 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 71 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 170 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 8 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 6 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 2 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 1 |
@@ -29,11 +29,11 @@ python3 scripts/gigalean.py fetch verified-optimization/CvxLean --dest .cache/ch
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `CvxLean` | 101 |
-| `optimization-numerical` | `CvxLean` | 68 |
+| `tactics-meta-infrastructure` | `CvxLean` | 167 |
 | `linear-representation` | `CvxLean` | 8 |
 | `formalized-papers-general` | `CvxLean` | 6 |
-| `optimization-numerical` | `Root` | 3 |
+| `tactics-meta-infrastructure` | `Root` | 3 |
+| `optimization-numerical` | `CvxLean` | 2 |
 | `probability-statistics` | `CvxLean` | 1 |
 | `algebra` | `CvxLean` | 1 |
 | `computer-science-verification` | `CvxLean` | 1 |

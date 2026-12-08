@@ -52,7 +52,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 | `Theorems` | 310 |
 | `Formalism` | 254 |
 | `WantedExt` | 232 |
-| `proofs` | 213 |
+| `proofs` | 211 |
 
 ## Sample Indexed Modules
 

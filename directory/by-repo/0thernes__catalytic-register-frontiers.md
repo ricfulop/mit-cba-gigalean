@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `3b7b6e693bd69ce9706926dfb6d7e37638b2e642`
 - **Formal Proof Files:** `16` (out of `158` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/0thernes__catalytic-register-frontiers.jsonl.gz` (398 B)
+- **Compressed Shard(s):** `index/repos/0thernes__catalytic-register-frontiers.jsonl.gz` (424 B)
 - **Upstream Git Size:** `8.54 MB` | **Stars:** `17` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-28T04:43:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.

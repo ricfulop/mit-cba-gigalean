@@ -18,23 +18,20 @@ python3 scripts/gigalean.py fetch Verified-zkEVM/leanerVM --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 366 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 66 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 432 |
 | [`algebra`](../by-domain/algebra.md) | 3 |
 | [`number-theory`](../by-domain/number-theory.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `LeanerVM` | 253 |
-| `computer-science-verification` | `tests` | 113 |
-| `formalized-papers-general` | `LeanerVM` | 34 |
-| `formalized-papers-general` | `tests` | 26 |
-| `formalized-papers-general` | `bench` | 4 |
+| `computer-science-verification` | `LeanerVM` | 287 |
+| `computer-science-verification` | `tests` | 139 |
+| `computer-science-verification` | `bench` | 4 |
 | `algebra` | `tests` | 2 |
-| `formalized-papers-general` | `Root` | 1 |
+| `computer-science-verification` | `Root` | 1 |
 | `algebra` | `LeanerVM` | 1 |
-| `formalized-papers-general` | `scripts` | 1 |
+| `computer-science-verification` | `scripts` | 1 |
 | `number-theory` | `tests` | 1 |
 
 ## Sample Module Links (Pinned SHA)

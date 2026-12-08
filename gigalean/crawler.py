@@ -633,6 +633,7 @@ def _scan_and_shard_one(
     pushed_at = (gh_meta or {}).get("pushed_at") or (prev_repo or {}).get("pushed_at")
     license_id = ((gh_meta or {}).get("license") or {}).get("spdx_id") or (prev_repo or {}).get("license") or "Unknown"
     description = ((gh_meta or {}).get("description") or (prev_repo or {}).get("description") or "").strip()
+    homepage = ((gh_meta or {}).get("homepage") or (prev_repo or {}).get("homepage") or "").strip()
     html_url = (gh_meta or {}).get("html_url") or f"https://github.com/{full_name}"
     trust_level = derive_trust_level(repo_cfg)
     discovery_source = str(
@@ -737,7 +738,8 @@ def _scan_and_shard_one(
             has_formalization_yaml = any(p == "formalization.yaml" or p.endswith("/formalization.yaml") for p in all_paths)
             lean_toolchain = fetch_raw_text(full_name, head_sha, "lean-toolchain") if has_lean_toolchain else None
 
-        shard_info = write_repo_shards(repo_root, repo_cfg, formal_paths)
+        classify_cfg = {**repo_cfg, "description": description, "homepage": homepage}
+        shard_info = write_repo_shards(repo_root, classify_cfg, formal_paths)
         primary_domain = (
             max(shard_info["domain_counts"].items(), key=lambda kv: (kv[1], kv[0]))[0]
             if shard_info["domain_counts"]

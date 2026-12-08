@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`master`):** `b442ce1699ca9d996f4a6a19aecd3a56707cb51c`
 - **Formal Proof Files:** `38` (out of `49` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/yuma-mizuno__lean-math-workshop.jsonl.gz` (603 B)
+- **Compressed Shard(s):** `index/repos/yuma-mizuno__lean-math-workshop.jsonl.gz` (585 B)
 - **Upstream Git Size:** `266.0 KB` | **Stars:** `108` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `2026-03-07T10:33:36Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
@@ -18,11 +18,10 @@ python3 scripts/gigalean.py fetch yuma-mizuno/lean-math-workshop --dest .cache/c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebra`](../by-domain/algebra.md) | 12 |
+| [`algebra`](../by-domain/algebra.md) | 14 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 10 |
 | [`analysis`](../by-domain/analysis.md) | 8 |
 | [`category-theory`](../by-domain/category-theory.md) | 6 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
@@ -35,7 +34,7 @@ python3 scripts/gigalean.py fetch yuma-mizuno/lean-math-workshop --dest .cache/c
 | `analysis` | `Tutorial` | 4 |
 | `category-theory` | `Solution` | 3 |
 | `category-theory` | `Tutorial` | 3 |
-| `formalized-papers-general` | `Root` | 2 |
+| `algebra` | `Root` | 2 |
 
 ## Sample Module Links (Pinned SHA)
 

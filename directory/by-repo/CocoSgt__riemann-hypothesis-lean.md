@@ -18,8 +18,8 @@ python3 scripts/gigalean.py fetch CocoSgt/riemann-hypothesis-lean --dest .cache/
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 83,139 |
-| [`number-theory`](../by-domain/number-theory.md) | 51,589 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 104,303 |
+| [`number-theory`](../by-domain/number-theory.md) | 30,425 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 9,984 |
 | [`algebra`](../by-domain/algebra.md) | 7,224 |
 | [`analysis`](../by-domain/analysis.md) | 6,000 |
@@ -39,11 +39,11 @@ python3 scripts/gigalean.py fetch CocoSgt/riemann-hypothesis-lean --dest .cache/
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `algebraic-geometry` | `Development` | 82,935 |
-| `number-theory` | `Development` | 35,612 |
+| `algebraic-geometry` | `Development` | 94,024 |
+| `number-theory` | `Development` | 24,523 |
 | `combinatorics` | `Development` | 7,889 |
-| `number-theory` | `Formalism` | 6,752 |
-| `number-theory` | `GroundTheory` | 4,630 |
+| `algebraic-geometry` | `Formalism` | 5,799 |
+| `algebraic-geometry` | `GroundTheory` | 3,768 |
 | `number-theory` | `ReciprocityTheory` | 3,635 |
 | `algebra` | `Formalism` | 3,440 |
 | `linear-representation` | `Development` | 2,843 |
@@ -57,8 +57,8 @@ python3 scripts/gigalean.py fetch CocoSgt/riemann-hypothesis-lean --dest .cache/
 | `linear-representation` | `Formalism` | 1,414 |
 | `analysis` | `CompanionTheory` | 1,078 |
 | `tensors-ml-gpu` | `Development` | 1,049 |
+| `number-theory` | `GroundTheory` | 1,007 |
 | `theoretical-physics-quantum-gravity` | `Development` | 989 |
-| `quantum-computation-info` | `Formalism` | 893 |
 
 ## Sample Module Links (Pinned SHA)
 

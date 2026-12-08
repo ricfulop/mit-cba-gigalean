@@ -2,8 +2,8 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `44,993`
-- **Contributing Repositories:** `122`
+- **Total Formal Files:** `42,981`
+- **Contributing Repositories:** `121`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
 ## Contributing Repositories
@@ -15,7 +15,6 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 4,540 | 174,793 | `7cbf7a0c` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,473 | 84,024 | `e40841e3` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 2,272 | 60,478 | `6e837e75` |
-| [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 2,030 | 6,349 | `948dc9e9` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,639 | 53,611 | `31881823` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,555 | 75,695 | `31d0a617` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 732 | 38,416 | `621033a6` |
@@ -29,6 +28,7 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 341 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 335 | 24,077 | `004978f6` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 308 | 10,151 | `d7f04300` |
+| [`opencompl/veir`](../by-repo/opencompl__veir.md) | 306 | 458 | `bcf4de6a` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -39,20 +39,20 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | `RepresentationTheory` | 4,502 |
 | `Development` | 2,843 |
 | `LeanPool` | 1,555 |
-| `FA3` | 1,501 |
 | `Formalism` | 1,414 |
 | `P2M` | 1,119 |
 | `Theorems` | 1,119 |
 | `Desingularization` | 619 |
 | `MathlibExt` | 605 |
 | `v1` | 537 |
-| `FA4` | 519 |
 | `DedekindZetaZeroFree` | 449 |
 | `MathlibExtTest` | 435 |
 | `D5` | 320 |
 | `receipts` | 308 |
 | `Veir` | 217 |
 | `StacksFrontier` | 204 |
+| `Foundations` | 184 |
+| `stacks` | 152 |
 
 ## Sample Indexed Modules
 

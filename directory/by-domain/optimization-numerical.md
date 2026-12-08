@@ -2,7 +2,7 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `18,625`
+- **Total Formal Files:** `18,627`
 - **Contributing Repositories:** `101`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
@@ -24,9 +24,9 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 364 | 24,077 | `004978f6` |
 | [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 240 | 31,977 | `3ce4a1dc` |
 | [`lecopivo/SciLean`](../by-repo/lecopivo__SciLean.md) | 227 | 568 | `95f8119a` |
+| [`input-output-hk/Lean-blaster`](../by-repo/input-output-hk__Lean-blaster.md) | 217 | 261 | `dbf0194d` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 187 | 60,478 | `6e837e75` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 165 | 53,611 | `31881823` |
-| [`input-output-hk/Lean-blaster`](../by-repo/input-output-hk__Lean-blaster.md) | 146 | 261 | `dbf0194d` |
 | [`lean-dojo/SymLean`](../by-repo/lean-dojo__SymLean.md) | 133 | 768 | `27d1ee4c` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 108 | 6,480 | `6bb031d7` |
 
@@ -43,16 +43,16 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `formal` | 374 |
 | `D5` | 165 |
 | `SciLean` | 160 |
+| `Tests` | 159 |
 | `CompanionTheory` | 134 |
 | `LargeCharacteristic` | 133 |
 | `CAS` | 133 |
-| `Tests` | 102 |
 | `Formalism` | 98 |
 | `P2M` | 89 |
 | `Theorems` | 89 |
 | `Reg` | 75 |
 | `ResolutionCharZero` | 68 |
-| `CvxLean` | 68 |
+| `Foliation` | 67 |
 
 ## Sample Indexed Modules
 

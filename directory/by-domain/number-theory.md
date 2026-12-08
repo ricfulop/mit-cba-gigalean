@@ -2,15 +2,15 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `132,165`
-- **Contributing Repositories:** `158`
+- **Total Formal Files:** `125,021`
+- **Contributing Repositories:** `157`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 51,589 | 174,793 | `7cbf7a0c` |
-| [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 24,991 | 60,478 | `6e837e75` |
+| [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 39,061 | 60,478 | `6e837e75` |
+| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 30,425 | 174,793 | `7cbf7a0c` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 7,387 | 75,695 | `31d0a617` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 6,959 | 53,611 | `31881823` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 6,520 | 84,024 | `e40841e3` |
@@ -33,14 +33,12 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Development` | 35,612 |
-| `P2M` | 12,244 |
-| `Theorems` | 12,244 |
+| `Development` | 24,523 |
+| `P2M` | 19,007 |
+| `Theorems` | 19,005 |
 | `NumberTheory` | 11,753 |
 | `LeanPool` | 7,387 |
-| `Formalism` | 6,752 |
 | `stacks` | 5,565 |
-| `GroundTheory` | 4,630 |
 | `ReciprocityTheory` | 3,635 |
 | `MathlibExt` | 3,028 |
 | `MathlibExtTest` | 2,760 |
@@ -48,11 +46,13 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | `receipts` | 2,232 |
 | `D5` | 2,029 |
 | `CFSG` | 1,607 |
+| `Definitions` | 1,047 |
 | `LeanGoldbach` | 1,024 |
+| `GroundTheory` | 1,007 |
+| `Formalism` | 977 |
 | `Desingularization` | 665 |
 | `RamanujanPetersson` | 632 |
 | `WantedExt` | 630 |
-| `proofs` | 574 |
 
 ## Sample Indexed Modules
 

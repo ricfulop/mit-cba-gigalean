@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Any
 
 from .classifier import CANONICAL_DOMAINS, DOMAIN_BY_SLUG, classify_file, module_name_from_path
-from .common import github_tree_url, read_json, repo_slug, sha256_file, write_json
+from .common import github_blob_url, github_tree_url, read_json, repo_slug, sha256_file, write_json
 
 SHARD_MAX_ROWS = 25_000
 SHARD_MAX_GZ_BYTES = 650_000
@@ -230,13 +230,19 @@ def _reconcile_all_shards(
                     if entry is None:
                         parts = rec["p"].split("/")
                         if fn.startswith("google-deepmind/formal-papers-") and len(parts) >= 2:
-                            rel_dir = f"{parts[0]}/{parts[1]}"
+                            paper_url = github_tree_url(fn, head_sha, f"{parts[0]}/{parts[1]}")
                         elif fn == "isabelle-prover/mirror-afp-devel" and len(parts) >= 2:
-                            rel_dir = f"{parts[0]}/{parts[1]}"
+                            paper_url = github_tree_url(fn, head_sha, f"{parts[0]}/{parts[1]}")
                         elif fn == "ricfulop/fuzzy-null-cone-gravity":
-                            rel_dir = "/".join(parts[:-1])
+                            paper_url = github_tree_url(fn, head_sha, "/".join(parts[:-1]))
+                        elif fn in ("isitsolved/journal", "isitsolved/lean-receipts") and len(parts) >= 2:
+                            paper_url = github_tree_url(fn, head_sha, f"{parts[0]}/{parts[1]}")
+                        elif fn == "google-deepmind/formal-conjectures" and len(parts) >= 3:
+                            paper_url = github_tree_url(fn, head_sha, "/".join(parts[:3]))
+                        elif fn == "lefttosolve2/open-math-agents":
+                            paper_url = github_blob_url(fn, head_sha, rec["p"])
                         else:
-                            rel_dir = ""
+                            paper_url = github_tree_url(fn, head_sha, "")
                         entry = {
                             "paper_id": pid,
                             "repo": fn,
@@ -246,7 +252,7 @@ def _reconcile_all_shards(
                             "domain_counts": Counter(),
                             "file_count": 0,
                             "sample_path": rec["p"],
-                            "url": github_tree_url(fn, head_sha, rel_dir),
+                            "url": paper_url,
                         }
                         paper_acc[key] = entry
                     entry["domain_counts"][dom] += 1
@@ -409,8 +415,10 @@ def write_catalog_and_apis(
     upstream_kb_all = sum(int(r.get("upstream_size_kb", 0)) for r in repo_records)
     upstream_kb_lean4 = sum(int(r.get("upstream_size_kb", 0)) for r in repo_records if r["proof_assistant"] == "lean4")
 
-    formalized_paper_entries = sum(1 for p in papers_list if p["repo"].startswith("google-deepmind/formal-papers-") or p["repo"] in ("ricfulop/fuzzy-null-cone-gravity", "AxiomMath/AreaLaw2D"))
     afp_entries = sum(1 for p in papers_list if p["repo"] == "isabelle-prover/mirror-afp-devel")
+    formalized_paper_entries = len(
+        {p["paper_id"] for p in papers_list if p["repo"] != "isabelle-prover/mirror-afp-devel"}
+    )
     period_repo_count = sum(1 for r in repo_records if r["full_name"].startswith("google-deepmind/formal-papers-"))
 
     tier_counts: dict[str, dict[str, Any]] = {}

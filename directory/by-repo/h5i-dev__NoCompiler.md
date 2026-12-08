@@ -18,9 +18,8 @@ python3 scripts/gigalean.py fetch h5i-dev/NoCompiler --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 664 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 692 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 52 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 28 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 7 |
 
 ## Top Subareas
@@ -28,12 +27,12 @@ python3 scripts/gigalean.py fetch h5i-dev/NoCompiler --dest .cache/checkouts
 |---|---|---:|
 | `tactics-meta-infrastructure` | `lean` | 657 |
 | `optimization-numerical` | `benchmarks` | 52 |
-| `computer-science-verification` | `benchmarks` | 25 |
+| `tactics-meta-infrastructure` | `benchmarks` | 25 |
 | `tactics-meta-infrastructure` | `examples` | 7 |
 | `formalized-papers-general` | `examples` | 6 |
-| `computer-science-verification` | `fixtures` | 2 |
+| `tactics-meta-infrastructure` | `fixtures` | 2 |
 | `formalized-papers-general` | `lean` | 1 |
-| `computer-science-verification` | `scripts` | 1 |
+| `tactics-meta-infrastructure` | `scripts` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 

@@ -2,8 +2,8 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `78,493`
-- **Contributing Repositories:** `134`
+- **Total Formal Files:** `78,465`
+- **Contributing Repositories:** `132`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
@@ -13,9 +13,8 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`agenticsnz/unsorry`](../by-repo/agenticsnz__unsorry.md) | 10,967 | 11,305 | `690d2319` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | 9,446 | 9,449 | `b8c4a771` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 9,415 | 51,826 | `fc68f160` |
-| [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 4,317 | 6,349 | `948dc9e9` |
+| [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 6,347 | 6,349 | `948dc9e9` |
 | [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 4,272 | 4,281 | `350d93c3` |
-| [`leochlon/tiny-bayes`](../by-repo/leochlon__tiny-bayes.md) | 2,050 | 4,514 | `c7f2ae61` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 174,793 | `7cbf7a0c` |
 | [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | 1,363 | 1,464 | `71f513f8` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,065 | 75,695 | `31d0a617` |
@@ -29,6 +28,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`lean-dojo/SymLean`](../by-repo/lean-dojo__SymLean.md) | 322 | 768 | `27d1ee4c` |
 | [`Verilean/hesper`](../by-repo/Verilean__hesper.md) | 285 | 442 | `38fba720` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 257 | 42,257 | `74af66e0` |
+| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 200 | 37,162 | `6ef2753c` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -41,18 +41,18 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `TNLean` | 4,270 |
 | `DeepGEMM` | 2,086 |
 | `FA2` | 1,908 |
-| `pythia` | 1,842 |
+| `FA3` | 1,699 |
 | `TorchLean` | 1,103 |
 | `LeanPool` | 1,065 |
 | `Development` | 1,049 |
 | `targets` | 844 |
+| `FA4` | 605 |
 | `IxC` | 573 |
 | `benchmark-goals` | 499 |
 | `Formalism` | 486 |
 | `tests` | 404 |
 | `P2M` | 356 |
 | `Theorems` | 356 |
-| `D5` | 354 |
 
 ## Sample Indexed Modules
 

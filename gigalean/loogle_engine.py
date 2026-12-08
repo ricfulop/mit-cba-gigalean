@@ -17,7 +17,9 @@ import concurrent.futures
 import gzip
 import hashlib
 import json
+import os
 import re
+import shutil
 import sqlite3
 import time
 import urllib.parse
@@ -336,8 +338,8 @@ def extract_lean_declarations(
                 break
             k += 1
 
-        type_sig = _strip_leading_binders_and_get_type(" ".join(sig_parts))[:500]
-        conclusion = extract_conclusion(type_sig)[:300]
+        type_sig = _strip_leading_binders_and_get_type(" ".join(sig_parts))[:360]
+        conclusion = extract_conclusion(type_sig)[:240]
 
         ns_prefix = ".".join(name for kw, name in ns_stack if kw == "namespace")
         qual_name = f"{ns_prefix}.{short_name}" if ns_prefix and "." not in short_name else short_name
@@ -433,22 +435,152 @@ def _decls_fingerprint(repo_root: Path) -> str:
     return h.hexdigest()[:16]
 
 
+def resolve_decls_db_path(repo_root: Path, db_path: Path | str | None = None) -> Path:
+    """Resolve the active declaration SQLite DB path (honoring GIGALEAN_DECLS_DB for Fly.io /data volume)."""
+    if db_path is not None:
+        return Path(db_path).resolve()
+    env_path = os.environ.get("GIGALEAN_DECLS_DB", "").strip()
+    if env_path:
+        return Path(env_path).resolve()
+    return (repo_root / ".cache" / "gigalean_decls.db").resolve()
+
+
+def _create_decls_schema(conn: sqlite3.Connection) -> None:
+    conn.executescript(
+        """
+        CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+        CREATE TABLE IF NOT EXISTS repo_state (
+            repo TEXT PRIMARY KEY,
+            head_sha TEXT,
+            decl_count INTEGER NOT NULL DEFAULT 0,
+            files_parsed INTEGER NOT NULL DEFAULT 0,
+            updated_at TEXT NOT NULL
+        );
+        CREATE VIRTUAL TABLE IF NOT EXISTS decls_fts USING fts5(
+            name,
+            kind,
+            type_sig,
+            conclusion,
+            op_tokens,
+            doc,
+            repo,
+            path,
+            domain,
+            line UNINDEXED,
+            sorry_free UNINDEXED,
+            attrs,
+            tokenize='unicode61'
+        );
+        """
+    )
+
+
+def init_incremental_decls_db(db_path: Path) -> Path:
+    """Initialize (or open existing) persistent volume SQLite FTS5 declaration DB."""
+    db_path.parent.mkdir(parents=True, exist_ok=True)
+    with sqlite3.connect(str(db_path)) as conn:
+        conn.execute("PRAGMA journal_mode=WAL")
+        conn.execute("PRAGMA synchronous=NORMAL")
+        _create_decls_schema(conn)
+        conn.execute("INSERT OR REPLACE INTO meta VALUES ('mode', 'volume')")
+        conn.commit()
+    return db_path
+
+
+def get_indexed_repo_shas(db_path: Path) -> dict[str, str]:
+    """Return {repo: head_sha} already committed in a persistent declaration DB."""
+    if not db_path.is_file():
+        return {}
+    try:
+        with sqlite3.connect(str(db_path)) as conn:
+            rows = conn.execute("SELECT repo, COALESCE(head_sha, '') FROM repo_state").fetchall()
+        return {str(r[0]): str(r[1]) for r in rows}
+    except Exception:
+        return {}
+
+
+def upsert_repo_decls(
+    db_path: Path,
+    repo: str,
+    head_sha: str | None,
+    files_parsed: int,
+    decls: list[dict[str, Any]],
+) -> int:
+    """Atomically replace all FTS5 declaration rows for one repo and commit `repo_state`."""
+    now = utcnow_iso()
+    rows = [
+        (
+            rec.get("n", ""),
+            rec.get("k", "theorem"),
+            rec.get("t", "")[:360],
+            rec.get("c", "")[:240],
+            extract_op_tokens(rec.get("t", "")),
+            (rec.get("doc", "") or "")[:120],
+            repo,
+            rec.get("p", ""),
+            rec.get("d", ""),
+            int(rec.get("l") or 1),
+            int(rec.get("sf", 1)),
+            " ".join(rec.get("a") or []),
+        )
+        for rec in decls
+    ]
+    with sqlite3.connect(str(db_path), timeout=60.0) as conn:
+        conn.execute("PRAGMA synchronous=NORMAL")
+        _create_decls_schema(conn)
+        conn.execute("DELETE FROM decls_fts WHERE repo = ?", (repo,))
+        if rows:
+            for start in range(0, len(rows), 10000):
+                conn.executemany(
+                    "INSERT INTO decls_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                    rows[start : start + 10000],
+                )
+        conn.execute(
+            "INSERT OR REPLACE INTO repo_state (repo, head_sha, decl_count, files_parsed, updated_at) VALUES (?, ?, ?, ?, ?)",
+            (repo, head_sha or "", len(rows), int(files_parsed), now),
+        )
+        tot_decls, tot_repos = conn.execute(
+            "SELECT COALESCE(SUM(decl_count), 0), COUNT(*) FROM repo_state WHERE decl_count > 0"
+        ).fetchone()
+        conn.executemany(
+            "INSERT OR REPLACE INTO meta VALUES (?, ?)",
+            [
+                ("mode", "volume"),
+                ("decl_count", str(int(tot_decls or 0))),
+                ("repo_count", str(int(tot_repos or 0))),
+                ("built_at_utc", now),
+            ],
+        )
+        conn.commit()
+    return len(rows)
+
+
 def build_decls_sqlite_fts(
     repo_root: Path,
     db_path: Path | None = None,
     *,
     force: bool = False,
 ) -> Path:
-    """Build or refresh `.cache/gigalean_decls.db` FTS5 declaration index from `index/decls/*.jsonl.gz`."""
-    target = Path(db_path) if db_path else (repo_root / ".cache" / "gigalean_decls.db")
+    """Build or refresh FTS5 declaration index; preserves persistent volume DBs (`mode=volume`)."""
+    target = resolve_decls_db_path(repo_root, db_path)
     target.parent.mkdir(parents=True, exist_ok=True)
     fp = _decls_fingerprint(repo_root)
+
+    # Seed an empty external volume DB from the baked .cache/gigalean_decls.db if available
+    baked = (repo_root / ".cache" / "gigalean_decls.db").resolve()
+    if not force and not target.is_file() and target != baked and baked.is_file():
+        tmp_seed = target.with_suffix(".db.seed")
+        shutil.copy2(baked, tmp_seed)
+        tmp_seed.replace(target)
+        return target
 
     if not force and target.is_file():
         try:
             with sqlite3.connect(str(target)) as conn:
-                row = conn.execute("SELECT value FROM meta WHERE key = 'fingerprint'").fetchone()
-                if row and row[0] == fp:
+                meta = dict(conn.execute("SELECT key, value FROM meta").fetchall())
+                if meta.get("mode") == "volume" and int(meta.get("decl_count", 0)) > 0:
+                    return target
+                if meta.get("fingerprint") == fp:
                     return target
         except Exception:
             pass
@@ -462,31 +594,12 @@ def build_decls_sqlite_fts(
         conn.execute("PRAGMA journal_mode=OFF")
         conn.execute("PRAGMA synchronous=OFF")
         conn.execute("PRAGMA temp_store=MEMORY")
-        conn.executescript(
-            """
-            CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
-            CREATE VIRTUAL TABLE decls_fts USING fts5(
-                name,
-                kind,
-                type_sig,
-                conclusion,
-                op_tokens,
-                doc,
-                repo,
-                path,
-                domain,
-                line UNINDEXED,
-                sorry_free UNINDEXED,
-                attrs,
-                tokenize='unicode61'
-            );
-            """
-        )
+        _create_decls_schema(conn)
 
         decls_dir = repo_root / "index" / "decls"
         batch: list[tuple[Any, ...]] = []
         total = 0
-        repos_seen: set[str] = set()
+        repo_counts: dict[str, int] = {}
 
         if decls_dir.is_dir():
             for shard in sorted(decls_dir.glob("*.jsonl.gz")):
@@ -495,12 +608,12 @@ def build_decls_sqlite_fts(
                         if not line.strip():
                             continue
                         rec = json.loads(line)
-                        t_sig = rec.get("t", "")
-                        concl = rec.get("c", "")
+                        t_sig = rec.get("t", "")[:360]
+                        concl = rec.get("c", "")[:240]
                         ops = extract_op_tokens(t_sig)
                         repo_name = rec.get("r", "")
                         if repo_name:
-                            repos_seen.add(repo_name)
+                            repo_counts[repo_name] = repo_counts.get(repo_name, 0) + 1
                         batch.append(
                             (
                                 rec.get("n", ""),
@@ -508,7 +621,7 @@ def build_decls_sqlite_fts(
                                 t_sig,
                                 concl,
                                 ops,
-                                rec.get("doc", ""),
+                                (rec.get("doc", "") or "")[:120],
                                 repo_name,
                                 rec.get("p", ""),
                                 rec.get("d", ""),
@@ -531,13 +644,20 @@ def build_decls_sqlite_fts(
                 )
                 total += len(batch)
 
+        now = utcnow_iso()
+        manifest = read_json(repo_root / "index" / "decls_manifest.json", {}) or {}
+        sha_map = {r["repo"]: (r.get("head_sha") or "", int(r.get("files_parsed") or 0)) for r in manifest.get("repositories", []) if r.get("repo")}
         conn.executemany(
-            "INSERT INTO meta VALUES (?, ?)",
+            "INSERT OR REPLACE INTO repo_state (repo, head_sha, decl_count, files_parsed, updated_at) VALUES (?, ?, ?, ?, ?)",
+            [(r, sha_map.get(r, ("", 0))[0], cnt, sha_map.get(r, ("", 0))[1], now) for r, cnt in repo_counts.items()],
+        )
+        conn.executemany(
+            "INSERT OR REPLACE INTO meta VALUES (?, ?)",
             [
                 ("fingerprint", fp),
                 ("decl_count", str(total)),
-                ("repo_count", str(len(repos_seen))),
-                ("built_at_utc", utcnow_iso()),
+                ("repo_count", str(len(repo_counts))),
+                ("built_at_utc", now),
             ],
         )
         conn.commit()
@@ -823,7 +943,7 @@ class GigaLeanLoogleEngine:
 
     def __init__(self, repo_root: Path | str, *, db_path: Path | str | None = None) -> None:
         self.repo_root = Path(repo_root).resolve()
-        self.db_path = Path(db_path).resolve() if db_path else (self.repo_root / ".cache" / "gigalean_decls.db")
+        self.db_path = resolve_decls_db_path(self.repo_root, db_path)
         self._repos_by_name: dict[str, dict[str, Any]] | None = None
 
     def _repo_map(self) -> dict[str, dict[str, Any]]:
@@ -835,16 +955,28 @@ class GigaLeanLoogleEngine:
     def ensure_db(self, *, force: bool = False) -> Path:
         return build_decls_sqlite_fts(self.repo_root, self.db_path, force=force)
 
-    def index_stats(self) -> dict[str, Any]:
+    def index_stats(self, *, include_repos: bool = False) -> dict[str, Any]:
         db = self.ensure_db()
         try:
             with sqlite3.connect(f"file:{db}?mode=ro", uri=True) as conn:
                 meta = dict(conn.execute("SELECT key, value FROM meta").fetchall())
-            return {
-                "decl_count": int(meta.get("decl_count", 0)),
-                "repo_count": int(meta.get("repo_count", 0)),
-                "built_at_utc": meta.get("built_at_utc"),
-            }
+                out: dict[str, Any] = {
+                    "decl_count": int(meta.get("decl_count", 0)),
+                    "repo_count": int(meta.get("repo_count", 0)),
+                    "built_at_utc": meta.get("built_at_utc"),
+                }
+                if include_repos:
+                    try:
+                        rows = conn.execute(
+                            "SELECT repo, decl_count, files_parsed, head_sha FROM repo_state WHERE decl_count > 0 ORDER BY decl_count DESC, repo ASC"
+                        ).fetchall()
+                        out["repositories"] = [
+                            {"repo": r[0], "decl_count": int(r[1]), "files_parsed": int(r[2]), "head_sha": r[3] or None}
+                            for r in rows
+                        ]
+                    except sqlite3.OperationalError:
+                        out["repositories"] = []
+                return out
         except Exception:
             return {"decl_count": 0, "repo_count": 0, "built_at_utc": None}
 
@@ -893,6 +1025,8 @@ class GigaLeanLoogleEngine:
         params.append(fetch_cap)
 
         with sqlite3.connect(f"file:{db}?mode=ro", uri=True) as conn:
+            conn.execute("PRAGMA mmap_size=536870912")
+            conn.execute("PRAGMA cache_size=-65536")
             try:
                 rows = conn.execute(sql, params).fetchall()
             except sqlite3.OperationalError:

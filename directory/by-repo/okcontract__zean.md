@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch okcontract/zean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 362 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 20 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 363 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 19 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
 | `tactics-meta-infrastructure` | `lean` | 362 |
 | `formalized-papers-general` | `examples` | 19 |
-| `formalized-papers-general` | `Root` | 1 |
+| `tactics-meta-infrastructure` | `Root` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 

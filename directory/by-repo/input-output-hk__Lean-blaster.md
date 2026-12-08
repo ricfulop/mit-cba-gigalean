@@ -18,18 +18,18 @@ python3 scripts/gigalean.py fetch input-output-hk/Lean-blaster --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 146 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 113 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 217 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 42 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `optimization-numerical` | `Tests` | 99 |
-| `computer-science-verification` | `Tests` | 89 |
-| `optimization-numerical` | `Blaster` | 47 |
-| `computer-science-verification` | `Blaster` | 20 |
-| `computer-science-verification` | `Root` | 4 |
+| `optimization-numerical` | `Tests` | 156 |
+| `optimization-numerical` | `Blaster` | 57 |
+| `computer-science-verification` | `Tests` | 32 |
+| `computer-science-verification` | `Blaster` | 10 |
+| `optimization-numerical` | `Root` | 4 |
 | `tactics-meta-infrastructure` | `Blaster` | 2 |
 
 ## Sample Module Links (Pinned SHA)

@@ -18,8 +18,7 @@ python3 scripts/gigalean.py fetch AxiomMath/CFSGCorollary --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`linear-representation`](../by-domain/linear-representation.md) | 72 |
-| [`algebra`](../by-domain/algebra.md) | 15 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 87 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 2 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 1 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 1 |
@@ -27,14 +26,13 @@ python3 scripts/gigalean.py fetch AxiomMath/CFSGCorollary --dest .cache/checkout
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `linear-representation` | `CFSGCorollary` | 72 |
-| `algebra` | `CFSGCorollary` | 11 |
+| `linear-representation` | `CFSGCorollary` | 83 |
 | `computer-science-verification` | `CFSGCorollary` | 2 |
-| `algebra` | `Comparator` | 2 |
-| `algebra` | `Root` | 1 |
+| `linear-representation` | `Comparator` | 2 |
+| `linear-representation` | `Root` | 1 |
 | `geometry-topology` | `CFSGCorollary` | 1 |
 | `combinatorics` | `CFSGCorollary` | 1 |
-| `algebra` | `Checks` | 1 |
+| `linear-representation` | `Checks` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 

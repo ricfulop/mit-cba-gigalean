@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `d6037a4f286931709082cf88f557e998da296da3`
 - **Formal Proof Files:** `8` (out of `234` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/nasqret__readback.jsonl.gz` (293 B)
+- **Compressed Shard(s):** `index/repos/nasqret__readback.jsonl.gz` (274 B)
 - **Upstream Git Size:** `5.57 MB` | **Stars:** `18` | **License:** `0BSD`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-03T01:15:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
@@ -18,14 +18,13 @@ python3 scripts/gigalean.py fetch nasqret/readback --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 7 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 8 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
 | `formalized-papers-general` | `examples` | 7 |
-| `tactics-meta-infrastructure` | `skills` | 1 |
+| `formalized-papers-general` | `skills` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 

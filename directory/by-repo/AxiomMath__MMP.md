@@ -18,26 +18,24 @@ python3 scripts/gigalean.py fetch AxiomMath/MMP --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 1,930 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 1,932 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 233 |
 | [`algebra`](../by-domain/algebra.md) | 56 |
 | [`analysis`](../by-domain/analysis.md) | 40 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 5 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 2 |
 | [`category-theory`](../by-domain/category-theory.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `algebraic-geometry` | `MMP` | 1,930 |
+| `algebraic-geometry` | `MMP` | 1,931 |
 | `geometry-topology` | `MMP` | 233 |
 | `algebra` | `MMP` | 56 |
 | `analysis` | `MMP` | 40 |
 | `combinatorics` | `MMP` | 5 |
 | `linear-representation` | `MMP` | 2 |
-| `formalized-papers-general` | `Root` | 1 |
-| `formalized-papers-general` | `MMP` | 1 |
+| `algebraic-geometry` | `Root` | 1 |
 | `category-theory` | `MMP` | 1 |
 
 ## Sample Module Links (Pinned SHA)

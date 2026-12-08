@@ -2,7 +2,7 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `12,184`
+- **Total Formal Files:** `12,340`
 - **Contributing Repositories:** `92`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
@@ -13,7 +13,7 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,787 | 84,024 | `e40841e3` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,643 | 53,611 | `31881823` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 988 | 51,826 | `fc68f160` |
-| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 555 | 2,466 | `04add4b4` |
+| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 711 | 2,466 | `04add4b4` |
 | [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 508 | 19,642 | `cf5b0494` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 407 | 75,695 | `31d0a617` |
 | [`hhu-adam/Robo`](../by-repo/hhu-adam__Robo.md) | 399 | 425 | `6005ae63` |
@@ -38,15 +38,15 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | `Game` | 927 |
 | `Silmaril` | 901 |
 | `MathlibExt` | 711 |
+| `QICLean` | 709 |
 | `MathlibExtTest` | 705 |
-| `QICLean` | 555 |
 | `LeanPool` | 407 |
 | `GameTheory` | 319 |
 | `D5` | 189 |
 | `CslibFrontierTests` | 188 |
 | `Computational` | 133 |
 | `Perennial` | 129 |
-| `scripts` | 81 |
+| `scripts` | 82 |
 | `tests` | 71 |
 | `WantedExt` | 56 |
 | `Domains` | 46 |

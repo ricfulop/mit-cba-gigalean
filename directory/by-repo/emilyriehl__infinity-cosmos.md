@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `d5b7e3ca91c8fe51cacbdf580d7e39ead4945ec6`
 - **Formal Proof Files:** `32` (out of `71` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/emilyriehl__infinity-cosmos.jsonl.gz` (691 B)
+- **Compressed Shard(s):** `index/repos/emilyriehl__infinity-cosmos.jsonl.gz` (667 B)
 - **Upstream Git Size:** `6.82 MB` | **Stars:** `126` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2026-12-04T15:00:33Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
@@ -18,17 +18,15 @@ python3 scripts/gigalean.py fetch emilyriehl/infinity-cosmos --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 16 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 23 |
 | [`category-theory`](../by-domain/category-theory.md) | 9 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 7 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `geometry-topology` | `InfinityCosmos` | 16 |
+| `geometry-topology` | `InfinityCosmos` | 22 |
 | `category-theory` | `InfinityCosmos` | 9 |
-| `formalized-papers-general` | `InfinityCosmos` | 6 |
-| `formalized-papers-general` | `Root` | 1 |
+| `geometry-topology` | `Root` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 

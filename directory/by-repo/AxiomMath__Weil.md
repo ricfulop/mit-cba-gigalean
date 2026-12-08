@@ -18,26 +18,24 @@ python3 scripts/gigalean.py fetch AxiomMath/Weil --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 626 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 632 |
 | [`category-theory`](../by-domain/category-theory.md) | 153 |
 | [`algebra`](../by-domain/algebra.md) | 142 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 30 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 15 |
 | [`analysis`](../by-domain/analysis.md) | 7 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 6 |
 | [`number-theory`](../by-domain/number-theory.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `algebraic-geometry` | `Weil` | 626 |
+| `algebraic-geometry` | `Weil` | 631 |
 | `category-theory` | `Weil` | 153 |
 | `algebra` | `Weil` | 142 |
 | `geometry-topology` | `Weil` | 30 |
 | `linear-representation` | `Weil` | 15 |
 | `analysis` | `Weil` | 7 |
-| `formalized-papers-general` | `Weil` | 5 |
-| `formalized-papers-general` | `Root` | 1 |
+| `algebraic-geometry` | `Root` | 1 |
 | `number-theory` | `Weil` | 1 |
 
 ## Sample Module Links (Pinned SHA)

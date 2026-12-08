@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `a80a92e75fe1cc51c038c1cc9e572ef7860f09eb`
 - **Formal Proof Files:** `8,088` (out of `59,120` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/ajt60gaibb__OpenProblemsInNLA.jsonl.gz` (107.4 KB)
+- **Compressed Shard(s):** `index/repos/ajt60gaibb__OpenProblemsInNLA.jsonl.gz` (107.3 KB)
 - **Upstream Git Size:** `443.33 MB` | **Stars:** `87` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T01:09:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
@@ -18,12 +18,12 @@ python3 scripts/gigalean.py fetch ajt60gaibb/OpenProblemsInNLA --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 7,125 |
-| [`algebra`](../by-domain/algebra.md) | 600 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 7,706 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 115 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 81 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 63 |
 | [`analysis`](../by-domain/analysis.md) | 56 |
+| [`algebra`](../by-domain/algebra.md) | 19 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 14 |
 | [`number-theory`](../by-domain/number-theory.md) | 10 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 8 |
@@ -42,7 +42,7 @@ python3 scripts/gigalean.py fetch ajt60gaibb/OpenProblemsInNLA --dest .cache/che
 | `tactics-meta-infrastructure` | `tensor-computations` | 787 |
 | `tactics-meta-infrastructure` | `randomized-and-low-rank-approximation` | 571 |
 | `tactics-meta-infrastructure` | `eigenvalues-and-inverse-problems` | 564 |
-| `algebra` | `lean-statements` | 557 |
+| `tactics-meta-infrastructure` | `lean-statements` | 539 |
 | `tactics-meta-infrastructure` | `docs` | 509 |
 | `tactics-meta-infrastructure` | `matrix-inequalities-and-norms` | 472 |
 | `tactics-meta-infrastructure` | `nonnegative-and-positive-factorizations` | 294 |
@@ -52,10 +52,10 @@ python3 scripts/gigalean.py fetch ajt60gaibb/OpenProblemsInNLA --dest .cache/che
 | `computer-science-verification` | `reviews` | 65 |
 | `combinatorics` | `lean-statements` | 54 |
 | `analysis` | `lean-statements` | 42 |
-| `algebra` | `reviews` | 34 |
+| `tactics-meta-infrastructure` | `reviews` | 33 |
 | `tactics-meta-infrastructure` | `matrix-discrepancy-and-optimization` | 21 |
 | `linear-representation` | `lean-statements` | 19 |
-| `computer-science-verification` | `lean-statements` | 14 |
+| `algebra` | `lean-statements` | 18 |
 
 ## Sample Module Links (Pinned SHA)
 

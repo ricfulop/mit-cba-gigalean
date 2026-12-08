@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-08T04:05:54Z",
+  "checked_at_utc": "2026-12-08T04:36:39Z",
   "repository_count": 456,
   "repositories": [
     {
@@ -11370,7 +11370,7 @@
         "index/repos/lefttosolve2__open-math-agents__part04.jsonl.gz",
         "index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz"
       ],
-      "index_gz_bytes": 846822,
+      "index_gz_bytes": 886933,
       "domain_counts": {
         "algebra": 79,
         "algebraic-geometry": 30,
@@ -11399,12 +11399,12 @@
         {
           "domain": "open-conjectures",
           "subarea": "statements",
-          "count": 39995
+          "count": 37297
         },
         {
           "domain": "open-conjectures",
           "subarea": "proofs",
-          "count": 38045
+          "count": 35455
         },
         {
           "domain": "combinatorics",
@@ -11419,17 +11419,17 @@
         {
           "domain": "open-conjectures",
           "subarea": "reductions",
-          "count": 10092
+          "count": 9588
         },
         {
           "domain": "number-theory",
           "subarea": "proofs",
-          "count": 572
+          "count": 571
         },
         {
           "domain": "number-theory",
           "subarea": "reductions",
-          "count": 563
+          "count": 553
         },
         {
           "domain": "geometry-topology",
@@ -11449,7 +11449,7 @@
         {
           "domain": "analysis",
           "subarea": "proofs",
-          "count": 213
+          "count": 211
         },
         {
           "domain": "analysis",
@@ -11459,27 +11459,47 @@
         {
           "domain": "theoretical-physics-quantum-gravity",
           "subarea": "proofs",
-          "count": 170
+          "count": 130
+        },
+        {
+          "domain": "open-conjectures",
+          "subarea": "arXiv:0805.3777",
+          "count": 95
         },
         {
           "domain": "theoretical-physics-quantum-gravity",
           "subarea": "reductions",
-          "count": 127
+          "count": 90
+        },
+        {
+          "domain": "open-conjectures",
+          "subarea": "arXiv:2402.01471",
+          "count": 81
+        },
+        {
+          "domain": "open-conjectures",
+          "subarea": "arXiv:2608.04760",
+          "count": 78
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "arXiv:2607.27197",
+          "count": 77
         },
         {
           "domain": "algebra",
           "subarea": "proofs",
-          "count": 48
+          "count": 47
+        },
+        {
+          "domain": "open-conjectures",
+          "subarea": "arXiv:1601.03081",
+          "count": 45
         },
         {
           "domain": "number-theory",
           "subarea": "statements",
           "count": 44
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "proofs",
-          "count": 42
         },
         {
           "domain": "measure-dynamics",
@@ -11493,36 +11513,16 @@
         },
         {
           "domain": "probability-statistics",
-          "subarea": "reductions",
-          "count": 33
+          "subarea": "arXiv:2610.08796",
+          "count": 34
         },
         {
           "domain": "information-game-theory",
           "subarea": "proofs",
           "count": 30
-        },
-        {
-          "domain": "information-game-theory",
-          "subarea": "reductions",
-          "count": 27
-        },
-        {
-          "domain": "algebra",
-          "subarea": "reductions",
-          "count": 20
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "statements",
-          "count": 20
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "proofs",
-          "count": 19
         }
       ],
-      "paper_count": 0,
+      "paper_count": 2726,
       "sample_paths_by_domain": {
         "algebra": [
           "proofs/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField.lean",
@@ -12023,7 +12023,7 @@
       "shard_files": [
         "index/repos/isitsolved__lean-receipts.jsonl.gz"
       ],
-      "index_gz_bytes": 147887,
+      "index_gz_bytes": 147930,
       "domain_counts": {
         "algebra": 123,
         "algebraic-geometry": 26,
@@ -12048,7 +12048,7 @@
         {
           "domain": "open-conjectures",
           "subarea": "receipts",
-          "count": 5759
+          "count": 5736
         },
         {
           "domain": "number-theory",
@@ -12058,7 +12058,7 @@
         {
           "domain": "combinatorics",
           "subarea": "receipts",
-          "count": 769
+          "count": 768
         },
         {
           "domain": "tensors-ml-gpu",
@@ -12096,8 +12096,8 @@
           "count": 25
         },
         {
-          "domain": "optimization-numerical",
-          "subarea": "receipts",
+          "domain": "open-conjectures",
+          "subarea": "arXiv:2611.32334",
           "count": 23
         },
         {
@@ -12106,17 +12106,37 @@
           "count": 20
         },
         {
+          "domain": "optimization-numerical",
+          "subarea": "receipts",
+          "count": 17
+        },
+        {
+          "domain": "optimization-numerical",
+          "subarea": "arXiv:2611.32334",
+          "count": 6
+        },
+        {
           "domain": "measure-dynamics",
           "subarea": "receipts",
-          "count": 4
+          "count": 3
         },
         {
           "domain": "theoretical-physics-quantum-gravity",
           "subarea": "receipts",
           "count": 1
+        },
+        {
+          "domain": "measure-dynamics",
+          "subarea": "arXiv:2611.32334",
+          "count": 1
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "arXiv:2611.32334",
+          "count": 1
         }
       ],
-      "paper_count": 0,
+      "paper_count": 1,
       "sample_paths_by_domain": {
         "algebra": [
           "receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/FieldPairMoment.lean",
@@ -12819,7 +12839,7 @@
       "shard_files": [
         "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
       ],
-      "index_gz_bytes": 23623,
+      "index_gz_bytes": 24042,
       "domain_counts": {
         "algebra": 55,
         "algebraic-geometry": 9,
@@ -12890,11 +12910,6 @@
           "domain": "number-theory",
           "subarea": "FormalConjecturesForMathlib",
           "count": 42
-        },
-        {
-          "domain": "open-conjectures",
-          "subarea": "Arxiv",
-          "count": 36
         },
         {
           "domain": "number-theory",
@@ -12970,9 +12985,14 @@
           "domain": "linear-representation",
           "subarea": "FormalConjecturesForMathlib",
           "count": 6
+        },
+        {
+          "domain": "optimization-numerical",
+          "subarea": "OptimizationConstants",
+          "count": 5
         }
       ],
-      "paper_count": 0,
+      "paper_count": 42,
       "sample_paths_by_domain": {
         "algebra": [
           "FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean",
@@ -14379,7 +14399,7 @@
       "shard_files": [
         "index/repos/fpvandoorn__carleson.jsonl.gz"
       ],
-      "index_gz_bytes": 2056,
+      "index_gz_bytes": 2088,
       "domain_counts": {
         "analysis": 129
       },
@@ -14404,7 +14424,7 @@
           "count": 2
         }
       ],
-      "paper_count": 0,
+      "paper_count": 1,
       "sample_paths_by_domain": {
         "analysis": [
           "Carleson.lean",
@@ -20178,10 +20198,10 @@
         "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
         "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
       ],
-      "index_gz_bytes": 2608986,
+      "index_gz_bytes": 2610659,
       "domain_counts": {
         "algebra": 7224,
-        "algebraic-geometry": 83139,
+        "algebraic-geometry": 104303,
         "analysis": 6000,
         "category-theory": 213,
         "combinatorics": 9984,
@@ -20191,7 +20211,7 @@
         "information-game-theory": 46,
         "linear-representation": 4540,
         "measure-dynamics": 492,
-        "number-theory": 51589,
+        "number-theory": 30425,
         "optimization-numerical": 1792,
         "probability-statistics": 393,
         "quantum-computation-info": 1562,
@@ -20207,12 +20227,12 @@
         {
           "domain": "algebraic-geometry",
           "subarea": "Development",
-          "count": 82935
+          "count": 94024
         },
         {
           "domain": "number-theory",
           "subarea": "Development",
-          "count": 35612
+          "count": 24523
         },
         {
           "domain": "combinatorics",
@@ -20220,14 +20240,14 @@
           "count": 7889
         },
         {
-          "domain": "number-theory",
+          "domain": "algebraic-geometry",
           "subarea": "Formalism",
-          "count": 6752
+          "count": 5799
         },
         {
-          "domain": "number-theory",
+          "domain": "algebraic-geometry",
           "subarea": "GroundTheory",
-          "count": 4630
+          "count": 3768
         },
         {
           "domain": "number-theory",
@@ -20295,9 +20315,19 @@
           "count": 1049
         },
         {
+          "domain": "number-theory",
+          "subarea": "GroundTheory",
+          "count": 1007
+        },
+        {
           "domain": "theoretical-physics-quantum-gravity",
           "subarea": "Development",
           "count": 989
+        },
+        {
+          "domain": "number-theory",
+          "subarea": "Formalism",
+          "count": 977
         },
         {
           "domain": "quantum-computation-info",
@@ -20318,16 +20348,6 @@
           "domain": "theoretical-physics-quantum-gravity",
           "subarea": "Formalism",
           "count": 520
-        },
-        {
-          "domain": "geometry-topology",
-          "subarea": "GroundTheory",
-          "count": 495
-        },
-        {
-          "domain": "tensors-ml-gpu",
-          "subarea": "Formalism",
-          "count": 486
         }
       ],
       "paper_count": 0,
@@ -21267,14 +21287,14 @@
         "index/repos/AxiomMath__Stacks__part02.jsonl.gz",
         "index/repos/AxiomMath__Stacks__part03.jsonl.gz"
       ],
-      "index_gz_bytes": 808879,
+      "index_gz_bytes": 808762,
       "domain_counts": {
         "algebra": 8087,
-        "algebraic-geometry": 44812,
+        "algebraic-geometry": 45820,
         "analysis": 14,
         "category-theory": 5990,
         "combinatorics": 1,
-        "formalized-papers-general": 1581,
+        "formalized-papers-general": 573,
         "geometry-topology": 3216,
         "information-game-theory": 6,
         "linear-representation": 231,
@@ -21294,7 +21314,7 @@
         {
           "domain": "algebraic-geometry",
           "subarea": "StacksFrontier",
-          "count": 44812
+          "count": 45816
         },
         {
           "domain": "algebra",
@@ -21314,7 +21334,7 @@
         {
           "domain": "formalized-papers-general",
           "subarea": "StacksFrontier",
-          "count": 1573
+          "count": 569
         },
         {
           "domain": "algebra",
@@ -21384,10 +21404,10 @@
         {
           "domain": "formalized-papers-general",
           "subarea": "StacksCore",
-          "count": 5
+          "count": 4
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "algebraic-geometry",
           "subarea": "Root",
           "count": 3
         },
@@ -21407,12 +21427,12 @@
           "count": 1
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "StacksFrontier",
+          "domain": "algebraic-geometry",
+          "subarea": "StacksCore",
           "count": 1
         },
         {
-          "domain": "combinatorics",
+          "domain": "theoretical-physics-quantum-gravity",
           "subarea": "StacksFrontier",
           "count": 1
         }
@@ -21564,7 +21584,7 @@
         "index/repos/anthropics__fermats-last-theorem__part02.jsonl.gz",
         "index/repos/anthropics__fermats-last-theorem__part03.jsonl.gz"
       ],
-      "index_gz_bytes": 1286403,
+      "index_gz_bytes": 1283642,
       "domain_counts": {
         "algebra": 9625,
         "algebraic-geometry": 3919,
@@ -21572,12 +21592,11 @@
         "category-theory": 122,
         "combinatorics": 428,
         "computer-science-verification": 122,
-        "formalized-papers-general": 14070,
         "geometry-topology": 1897,
         "information-game-theory": 2,
         "linear-representation": 2272,
         "measure-dynamics": 524,
-        "number-theory": 24991,
+        "number-theory": 39061,
         "optimization-numerical": 187,
         "probability-statistics": 12,
         "quantum-computation-info": 243,
@@ -21593,22 +21612,12 @@
         {
           "domain": "number-theory",
           "subarea": "P2M",
-          "count": 12244
+          "count": 19007
         },
         {
           "domain": "number-theory",
           "subarea": "Theorems",
-          "count": 12244
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "P2M",
-          "count": 6763
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Theorems",
-          "count": 6761
+          "count": 19005
         },
         {
           "domain": "algebra",
@@ -21641,6 +21650,11 @@
           "count": 1119
         },
         {
+          "domain": "number-theory",
+          "subarea": "Definitions",
+          "count": 1047
+        },
+        {
           "domain": "geometry-topology",
           "subarea": "P2M",
           "count": 914
@@ -21649,16 +21663,6 @@
           "domain": "geometry-topology",
           "subarea": "Theorems",
           "count": 914
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Definitions",
-          "count": 544
-        },
-        {
-          "domain": "number-theory",
-          "subarea": "Definitions",
-          "count": 503
         },
         {
           "domain": "tensors-ml-gpu",
@@ -21714,6 +21718,21 @@
           "domain": "algebra",
           "subarea": "Definitions",
           "count": 201
+        },
+        {
+          "domain": "quantum-computation-info",
+          "subarea": "P2M",
+          "count": 121
+        },
+        {
+          "domain": "quantum-computation-info",
+          "subarea": "Theorems",
+          "count": 121
+        },
+        {
+          "domain": "optimization-numerical",
+          "subarea": "P2M",
+          "count": 89
         }
       ],
       "paper_count": 0,
@@ -22560,10 +22579,9 @@
         "index/repos/anthropics__FlashProve__part01.jsonl.gz",
         "index/repos/anthropics__FlashProve__part02.jsonl.gz"
       ],
-      "index_gz_bytes": 279733,
+      "index_gz_bytes": 279692,
       "domain_counts": {
-        "formalized-papers-general": 3,
-        "tactics-meta-infrastructure": 29563
+        "tactics-meta-infrastructure": 29566
       },
       "method_counts": {
         "namespace": 29563,
@@ -22576,12 +22594,12 @@
           "count": 29563
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "tools",
           "count": 2
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "integrations",
           "count": 1
         }
@@ -23928,9 +23946,9 @@
       "shard_files": [
         "index/repos/ajt60gaibb__OpenProblemsInNLA.jsonl.gz"
       ],
-      "index_gz_bytes": 109932,
+      "index_gz_bytes": 109857,
       "domain_counts": {
-        "algebra": 600,
+        "algebra": 19,
         "analysis": 56,
         "combinatorics": 63,
         "computer-science-verification": 81,
@@ -23941,7 +23959,7 @@
         "optimization-numerical": 4,
         "probability-statistics": 8,
         "quantum-computation-info": 3,
-        "tactics-meta-infrastructure": 7125,
+        "tactics-meta-infrastructure": 7706,
         "tensors-ml-gpu": 14,
         "theoretical-physics-quantum-gravity": 3
       },
@@ -23982,9 +24000,9 @@
           "count": 564
         },
         {
-          "domain": "algebra",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "lean-statements",
-          "count": 557
+          "count": 539
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -24032,9 +24050,9 @@
           "count": 42
         },
         {
-          "domain": "algebra",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "reviews",
-          "count": 34
+          "count": 33
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -24045,6 +24063,11 @@
           "domain": "linear-representation",
           "subarea": "lean-statements",
           "count": 19
+        },
+        {
+          "domain": "algebra",
+          "subarea": "lean-statements",
+          "count": 18
         },
         {
           "domain": "computer-science-verification",
@@ -24062,17 +24085,12 @@
           "count": 9
         },
         {
-          "domain": "algebra",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "references",
           "count": 9
         },
         {
           "domain": "number-theory",
-          "subarea": "lean-statements",
-          "count": 8
-        },
-        {
-          "domain": "probability-statistics",
           "subarea": "lean-statements",
           "count": 8
         }
@@ -24267,11 +24285,10 @@
       "shard_files": [
         "index/repos/TensorLean__TensorLean.proof.jsonl.gz"
       ],
-      "index_gz_bytes": 61879,
+      "index_gz_bytes": 61860,
       "domain_counts": {
         "algebra": 2,
-        "linear-representation": 2030,
-        "tensors-ml-gpu": 4317
+        "tensors-ml-gpu": 6347
       },
       "method_counts": {
         "keyword": 4287,
@@ -24290,34 +24307,19 @@
           "count": 1908
         },
         {
-          "domain": "linear-representation",
-          "subarea": "FA3",
-          "count": 1501
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "FA4",
-          "count": 519
-        },
-        {
           "domain": "tensors-ml-gpu",
           "subarea": "FA3",
-          "count": 198
+          "count": 1699
         },
         {
           "domain": "tensors-ml-gpu",
           "subarea": "FA4",
-          "count": 86
+          "count": 605
         },
         {
           "domain": "tensors-ml-gpu",
           "subarea": "Lowered",
-          "count": 39
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "Lowered",
-          "count": 10
+          "count": 49
         },
         {
           "domain": "algebra",
@@ -24854,11 +24856,10 @@
       "shard_files": [
         "index/repos/leochlon__tiny-bayes.jsonl.gz"
       ],
-      "index_gz_bytes": 30995,
+      "index_gz_bytes": 30988,
       "domain_counts": {
         "algebra": 1,
-        "probability-statistics": 2463,
-        "tensors-ml-gpu": 2050
+        "probability-statistics": 4513
       },
       "method_counts": {
         "keyword": 2464,
@@ -24868,20 +24869,15 @@
         {
           "domain": "probability-statistics",
           "subarea": "pinn",
-          "count": 2463
+          "count": 2670
         },
         {
-          "domain": "tensors-ml-gpu",
+          "domain": "probability-statistics",
           "subarea": "pythia",
           "count": 1842
         },
         {
-          "domain": "tensors-ml-gpu",
-          "subarea": "pinn",
-          "count": 207
-        },
-        {
-          "domain": "tensors-ml-gpu",
+          "domain": "probability-statistics",
           "subarea": "Root",
           "count": 1
         },
@@ -26789,10 +26785,9 @@
       "shard_files": [
         "index/repos/AxiomMath__erh-totally-real.jsonl.gz"
       ],
-      "index_gz_bytes": 34943,
+      "index_gz_bytes": 34918,
       "domain_counts": {
-        "number-theory": 2,
-        "tactics-meta-infrastructure": 2611
+        "tactics-meta-infrastructure": 2613
       },
       "method_counts": {
         "namespace": 2611,
@@ -26805,7 +26800,7 @@
           "count": 2611
         },
         {
-          "domain": "number-theory",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "Root",
           "count": 2
         }
@@ -27059,7 +27054,7 @@
       "shard_files": [
         "index/repos/LionSR__QICLean.jsonl.gz"
       ],
-      "index_gz_bytes": 34670,
+      "index_gz_bytes": 34657,
       "domain_counts": {
         "algebra": 231,
         "analysis": 538,
@@ -27067,7 +27062,7 @@
         "computer-science-verification": 10,
         "geometry-topology": 31,
         "hardware-circuits-zk": 265,
-        "information-game-theory": 555,
+        "information-game-theory": 711,
         "linear-representation": 91,
         "measure-dynamics": 29,
         "number-theory": 18,
@@ -27076,7 +27071,7 @@
         "quantum-computation-info": 184,
         "tactics-meta-infrastructure": 1,
         "tensors-ml-gpu": 10,
-        "theoretical-physics-quantum-gravity": 299
+        "theoretical-physics-quantum-gravity": 143
       },
       "method_counts": {
         "keyword": 1275,
@@ -27087,17 +27082,12 @@
         {
           "domain": "information-game-theory",
           "subarea": "QICLean",
-          "count": 555
+          "count": 709
         },
         {
           "domain": "analysis",
           "subarea": "QICLean",
           "count": 538
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "QICLean",
-          "count": 297
         },
         {
           "domain": "hardware-circuits-zk",
@@ -27113,6 +27103,11 @@
           "domain": "quantum-computation-info",
           "subarea": "QICLean",
           "count": 184
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "QICLean",
+          "count": 143
         },
         {
           "domain": "probability-statistics",
@@ -27160,7 +27155,7 @@
           "count": 10
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "information-game-theory",
           "subarea": "Root",
           "count": 1
         },
@@ -27170,7 +27165,7 @@
           "count": 1
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "information-game-theory",
           "subarea": "scripts",
           "count": 1
         }
@@ -27658,12 +27653,11 @@
       "shard_files": [
         "index/repos/ethereum__EthLib.jsonl.gz"
       ],
-      "index_gz_bytes": 26372,
+      "index_gz_bytes": 26261,
       "domain_counts": {
         "algebra": 4,
         "combinatorics": 1,
-        "computer-science-verification": 1264,
-        "formalized-papers-general": 1022,
+        "computer-science-verification": 2286,
         "logic-foundations": 51,
         "measure-dynamics": 3,
         "number-theory": 3,
@@ -27680,12 +27674,7 @@
         {
           "domain": "computer-science-verification",
           "subarea": "EthLib",
-          "count": 1264
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "EthLib",
-          "count": 983
+          "count": 2247
         },
         {
           "domain": "logic-foundations",
@@ -27693,7 +27682,7 @@
           "count": 51
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "computer-science-verification",
           "subarea": "scripts",
           "count": 36
         },
@@ -27718,7 +27707,7 @@
           "count": 3
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "computer-science-verification",
           "subarea": "Root",
           "count": 2
         },
@@ -27738,7 +27727,7 @@
           "count": 1
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "computer-science-verification",
           "subarea": "tests",
           "count": 1
         },
@@ -27840,14 +27829,14 @@
       "shard_files": [
         "index/repos/Verified-zkEVM__VCVio.jsonl.gz"
       ],
-      "index_gz_bytes": 31031,
+      "index_gz_bytes": 31045,
       "domain_counts": {
         "algebra": 52,
         "algebraic-geometry": 111,
         "analysis": 4,
         "category-theory": 15,
         "combinatorics": 93,
-        "computer-science-verification": 999,
+        "computer-science-verification": 1472,
         "formalized-papers-general": 111,
         "geometry-topology": 1,
         "hardware-circuits-zk": 3,
@@ -27856,7 +27845,7 @@
         "logic-foundations": 51,
         "measure-dynamics": 62,
         "number-theory": 9,
-        "probability-statistics": 648,
+        "probability-statistics": 175,
         "tactics-meta-infrastructure": 68,
         "tensors-ml-gpu": 9,
         "theoretical-physics-quantum-gravity": 110
@@ -27870,7 +27859,7 @@
         {
           "domain": "computer-science-verification",
           "subarea": "VCVio",
-          "count": 410
+          "count": 594
         },
         {
           "domain": "computer-science-verification",
@@ -27878,14 +27867,9 @@
           "count": 364
         },
         {
-          "domain": "probability-statistics",
-          "subarea": "VCVio",
-          "count": 290
-        },
-        {
-          "domain": "probability-statistics",
+          "domain": "computer-science-verification",
           "subarea": "VCVioTest",
-          "count": 208
+          "count": 217
         },
         {
           "domain": "computer-science-verification",
@@ -27898,6 +27882,11 @@
           "count": 108
         },
         {
+          "domain": "probability-statistics",
+          "subarea": "VCVio",
+          "count": 106
+        },
+        {
           "domain": "algebraic-geometry",
           "subarea": "VCVio",
           "count": 98
@@ -27908,9 +27897,9 @@
           "count": 78
         },
         {
-          "domain": "computer-science-verification",
+          "domain": "probability-statistics",
           "subarea": "VCVioTest",
-          "count": 55
+          "count": 46
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -27918,7 +27907,7 @@
           "count": 44
         },
         {
-          "domain": "probability-statistics",
+          "domain": "computer-science-verification",
           "subarea": "Interop",
           "count": 41
         },
@@ -27928,9 +27917,9 @@
           "count": 41
         },
         {
-          "domain": "probability-statistics",
+          "domain": "computer-science-verification",
           "subarea": "Extern",
-          "count": 34
+          "count": 35
         },
         {
           "domain": "logic-foundations",
@@ -27943,7 +27932,7 @@
           "count": 32
         },
         {
-          "domain": "probability-statistics",
+          "domain": "computer-science-verification",
           "subarea": "scripts",
           "count": 29
         },
@@ -27968,6 +27957,11 @@
           "count": 20
         },
         {
+          "domain": "computer-science-verification",
+          "subarea": "VCVioFrontier",
+          "count": 19
+        },
+        {
           "domain": "combinatorics",
           "subarea": "LatticeCryptoTest",
           "count": 17
@@ -27986,11 +27980,6 @@
           "domain": "measure-dynamics",
           "subarea": "VCVioTest",
           "count": 15
-        },
-        {
-          "domain": "category-theory",
-          "subarea": "VCVio",
-          "count": 14
         }
       ],
       "paper_count": 0,
@@ -28214,14 +28203,13 @@
       "shard_files": [
         "index/repos/AxiomMath__MMP.jsonl.gz"
       ],
-      "index_gz_bytes": 32572,
+      "index_gz_bytes": 32544,
       "domain_counts": {
         "algebra": 56,
-        "algebraic-geometry": 1930,
+        "algebraic-geometry": 1932,
         "analysis": 40,
         "category-theory": 1,
         "combinatorics": 5,
-        "formalized-papers-general": 2,
         "geometry-topology": 233,
         "linear-representation": 2
       },
@@ -28233,7 +28221,7 @@
         {
           "domain": "algebraic-geometry",
           "subarea": "MMP",
-          "count": 1930
+          "count": 1931
         },
         {
           "domain": "geometry-topology",
@@ -28261,13 +28249,8 @@
           "count": 2
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "algebraic-geometry",
           "subarea": "Root",
-          "count": 1
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "MMP",
           "count": 1
         },
         {
@@ -31755,13 +31738,12 @@
       "shard_files": [
         "index/repos/AxiomMath__Weil.jsonl.gz"
       ],
-      "index_gz_bytes": 16181,
+      "index_gz_bytes": 16135,
       "domain_counts": {
         "algebra": 142,
-        "algebraic-geometry": 626,
+        "algebraic-geometry": 632,
         "analysis": 7,
         "category-theory": 153,
-        "formalized-papers-general": 6,
         "geometry-topology": 30,
         "linear-representation": 15,
         "number-theory": 1
@@ -31775,7 +31757,7 @@
         {
           "domain": "algebraic-geometry",
           "subarea": "Weil",
-          "count": 626
+          "count": 631
         },
         {
           "domain": "category-theory",
@@ -31803,12 +31785,7 @@
           "count": 7
         },
         {
-          "domain": "formalized-papers-general",
-          "subarea": "Weil",
-          "count": 5
-        },
-        {
-          "domain": "formalized-papers-general",
+          "domain": "algebraic-geometry",
           "subarea": "Root",
           "count": 1
         },
@@ -32630,12 +32607,11 @@
       "shard_files": [
         "index/repos/h5i-dev__NoCompiler.jsonl.gz"
       ],
-      "index_gz_bytes": 8482,
+      "index_gz_bytes": 8449,
       "domain_counts": {
-        "computer-science-verification": 28,
         "formalized-papers-general": 7,
         "optimization-numerical": 52,
-        "tactics-meta-infrastructure": 664
+        "tactics-meta-infrastructure": 692
       },
       "method_counts": {
         "namespace": 723,
@@ -32653,7 +32629,7 @@
           "count": 52
         },
         {
-          "domain": "computer-science-verification",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "benchmarks",
           "count": 25
         },
@@ -32668,7 +32644,7 @@
           "count": 6
         },
         {
-          "domain": "computer-science-verification",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "fixtures",
           "count": 2
         },
@@ -32678,7 +32654,7 @@
           "count": 1
         },
         {
-          "domain": "computer-science-verification",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "scripts",
           "count": 1
         }
@@ -35032,7 +35008,7 @@
       "shard_files": [
         "index/repos/isitsolved__journal.jsonl.gz"
       ],
-      "index_gz_bytes": 10498,
+      "index_gz_bytes": 12554,
       "domain_counts": {
         "algebra": 33,
         "algebraic-geometry": 3,
@@ -35050,52 +35026,132 @@
       },
       "top_subareas": [
         {
+          "domain": "algebra",
+          "subarea": "iis-2611-00250",
+          "count": 22
+        },
+        {
           "domain": "combinatorics",
-          "subarea": "papers",
-          "count": 319
+          "subarea": "iis-2611-00261",
+          "count": 14
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "iis-2611-00286",
+          "count": 11
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "iis-2611-00234",
+          "count": 7
         },
         {
           "domain": "number-theory",
-          "subarea": "papers",
-          "count": 50
-        },
-        {
-          "domain": "algebra",
-          "subarea": "papers",
-          "count": 33
+          "subarea": "iis-2611-00273",
+          "count": 7
         },
         {
           "domain": "linear-representation",
-          "subarea": "papers",
-          "count": 21
+          "subarea": "iis-2611-00269",
+          "count": 6
+        },
+        {
+          "domain": "number-theory",
+          "subarea": "iis-2611-00014",
+          "count": 5
+        },
+        {
+          "domain": "linear-representation",
+          "subarea": "iis-2611-00172",
+          "count": 5
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "iis-2611-00274",
+          "count": 5
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "iis-2611-00075",
+          "count": 4
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "iis-2611-00078",
+          "count": 4
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "iis-2611-00082",
+          "count": 4
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "iis-2611-00100",
+          "count": 4
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "iis-2611-00111",
+          "count": 4
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "iis-2611-00192",
+          "count": 4
         },
         {
           "domain": "tensors-ml-gpu",
-          "subarea": "papers",
-          "count": 17
+          "subarea": "iis-2611-00197",
+          "count": 4
         },
         {
-          "domain": "analysis",
-          "subarea": "papers",
-          "count": 10
+          "domain": "combinatorics",
+          "subarea": "iis-2611-00270",
+          "count": 4
         },
         {
-          "domain": "probability-statistics",
-          "subarea": "papers",
+          "domain": "tensors-ml-gpu",
+          "subarea": "iis-2611-00318",
+          "count": 4
+        },
+        {
+          "domain": "tensors-ml-gpu",
+          "subarea": "iis-2611-00436",
+          "count": 4
+        },
+        {
+          "domain": "linear-representation",
+          "subarea": "iis-2611-00101",
           "count": 3
         },
         {
-          "domain": "algebraic-geometry",
-          "subarea": "papers",
+          "domain": "combinatorics",
+          "subarea": "iis-2611-00116",
           "count": 3
         },
         {
-          "domain": "optimization-numerical",
-          "subarea": "papers",
-          "count": 1
+          "domain": "combinatorics",
+          "subarea": "iis-2611-00177",
+          "count": 3
+        },
+        {
+          "domain": "linear-representation",
+          "subarea": "iis-2611-00183",
+          "count": 3
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "iis-2611-00185",
+          "count": 3
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "iis-2611-00193",
+          "count": 3
         }
       ],
-      "paper_count": 0,
+      "paper_count": 237,
       "sample_paths_by_domain": {
         "algebra": [
           "papers/iis-2611-00033v3-every-balanced-boolean-function-in-2n-8-variables-has/code/block-1.lean",
@@ -35191,11 +35247,10 @@
       "shard_files": [
         "index/repos/Verified-zkEVM__leanerVM.jsonl.gz"
       ],
-      "index_gz_bytes": 5241,
+      "index_gz_bytes": 5201,
       "domain_counts": {
         "algebra": 3,
-        "computer-science-verification": 366,
-        "formalized-papers-general": 66,
+        "computer-science-verification": 432,
         "number-theory": 1
       },
       "method_counts": {
@@ -35207,25 +35262,15 @@
         {
           "domain": "computer-science-verification",
           "subarea": "LeanerVM",
-          "count": 253
+          "count": 287
         },
         {
           "domain": "computer-science-verification",
           "subarea": "tests",
-          "count": 113
+          "count": 139
         },
         {
-          "domain": "formalized-papers-general",
-          "subarea": "LeanerVM",
-          "count": 34
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "tests",
-          "count": 26
-        },
-        {
-          "domain": "formalized-papers-general",
+          "domain": "computer-science-verification",
           "subarea": "bench",
           "count": 4
         },
@@ -35235,7 +35280,7 @@
           "count": 2
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "computer-science-verification",
           "subarea": "Root",
           "count": 1
         },
@@ -35245,7 +35290,7 @@
           "count": 1
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "computer-science-verification",
           "subarea": "scripts",
           "count": 1
         },
@@ -36263,10 +36308,9 @@
       "shard_files": [
         "index/repos/rhovision-org__quantum-logical-framework.jsonl.gz"
       ],
-      "index_gz_bytes": 4883,
+      "index_gz_bytes": 4863,
       "domain_counts": {
-        "tactics-meta-infrastructure": 409,
-        "theoretical-physics-quantum-gravity": 1
+        "tactics-meta-infrastructure": 410
       },
       "method_counts": {
         "namespace": 409,
@@ -36279,7 +36323,7 @@
           "count": 409
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "Root",
           "count": 1
         }
@@ -36330,10 +36374,10 @@
       "shard_files": [
         "index/repos/okcontract__zean.jsonl.gz"
       ],
-      "index_gz_bytes": 4186,
+      "index_gz_bytes": 4185,
       "domain_counts": {
-        "formalized-papers-general": 20,
-        "tactics-meta-infrastructure": 362
+        "formalized-papers-general": 19,
+        "tactics-meta-infrastructure": 363
       },
       "method_counts": {
         "namespace": 381,
@@ -36351,7 +36395,7 @@
           "count": 19
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "Root",
           "count": 1
         }
@@ -36778,13 +36822,13 @@
       "shard_files": [
         "index/repos/goldbach-proofs-resources__goldbach-grh-circle-toolkit.jsonl.gz"
       ],
-      "index_gz_bytes": 6408,
+      "index_gz_bytes": 6407,
       "domain_counts": {
         "analysis": 2,
         "formalized-papers-general": 120,
-        "number-theory": 47,
+        "number-theory": 2,
         "probability-statistics": 1,
-        "tactics-meta-infrastructure": 200
+        "tactics-meta-infrastructure": 245
       },
       "method_counts": {
         "keyword": 5,
@@ -36803,9 +36847,9 @@
           "count": 120
         },
         {
-          "domain": "number-theory",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "docs",
-          "count": 47
+          "count": 45
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -36814,6 +36858,11 @@
         },
         {
           "domain": "analysis",
+          "subarea": "docs",
+          "count": 2
+        },
+        {
+          "domain": "number-theory",
           "subarea": "docs",
           "count": 2
         },
@@ -37423,10 +37472,9 @@
       "shard_files": [
         "index/repos/MidTermDev__lean-Solana-client.jsonl.gz"
       ],
-      "index_gz_bytes": 4378,
+      "index_gz_bytes": 4333,
       "domain_counts": {
-        "computer-science-verification": 188,
-        "formalized-papers-general": 148,
+        "computer-science-verification": 336,
         "hardware-circuits-zk": 2,
         "information-game-theory": 1,
         "tensors-ml-gpu": 1
@@ -37439,40 +37487,30 @@
         {
           "domain": "computer-science-verification",
           "subarea": "tests",
-          "count": 169
+          "count": 215
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "computer-science-verification",
           "subarea": "lib",
-          "count": 48
+          "count": 67
         },
         {
-          "domain": "formalized-papers-general",
-          "subarea": "tests",
-          "count": 46
-        },
-        {
-          "domain": "formalized-papers-general",
+          "domain": "computer-science-verification",
           "subarea": "leanc",
           "count": 23
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "computer-science-verification",
           "subarea": "client",
           "count": 22
         },
         {
           "domain": "computer-science-verification",
-          "subarea": "lib",
-          "count": 19
-        },
-        {
-          "domain": "formalized-papers-general",
           "subarea": "proofs",
           "count": 6
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "computer-science-verification",
           "subarea": "conformance",
           "count": 2
         },
@@ -37487,7 +37525,7 @@
           "count": 1
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "computer-science-verification",
           "subarea": "rt",
           "count": 1
         },
@@ -37558,10 +37596,9 @@
       "shard_files": [
         "index/repos/Th0rgal__orb.jsonl.gz"
       ],
-      "index_gz_bytes": 3929,
+      "index_gz_bytes": 3912,
       "domain_counts": {
-        "formalized-papers-general": 7,
-        "tactics-meta-infrastructure": 326
+        "tactics-meta-infrastructure": 333
       },
       "method_counts": {
         "namespace": 326,
@@ -37574,7 +37611,7 @@
           "count": 326
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "scripts",
           "count": 7
         }
@@ -38641,10 +38678,9 @@
       "shard_files": [
         "index/repos/ilyasergey__langlib.jsonl.gz"
       ],
-      "index_gz_bytes": 3322,
+      "index_gz_bytes": 3287,
       "domain_counts": {
-        "computer-science-verification": 226,
-        "formalized-papers-general": 79
+        "computer-science-verification": 305
       },
       "method_counts": {
         "keyword": 2,
@@ -38655,31 +38691,21 @@
         {
           "domain": "computer-science-verification",
           "subarea": "Langlib",
-          "count": 225
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Langlib",
-          "count": 65
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "site",
-          "count": 7
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "scripts",
-          "count": 6
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Root",
-          "count": 1
+          "count": 290
         },
         {
           "domain": "computer-science-verification",
           "subarea": "scripts",
+          "count": 7
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "site",
+          "count": 7
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "Root",
           "count": 1
         }
       ],
@@ -39031,11 +39057,10 @@
       "shard_files": [
         "index/repos/starkware-libs__formal-proofs.jsonl.gz"
       ],
-      "index_gz_bytes": 3608,
+      "index_gz_bytes": 3588,
       "domain_counts": {
         "algebra": 4,
-        "computer-science-verification": 180,
-        "formalized-papers-general": 77,
+        "computer-science-verification": 257,
         "hardware-circuits-zk": 11,
         "number-theory": 2,
         "tensors-ml-gpu": 4
@@ -39054,10 +39079,10 @@
         {
           "domain": "computer-science-verification",
           "subarea": "Stwo",
-          "count": 80
+          "count": 82
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "computer-science-verification",
           "subarea": "lean3",
           "count": 73
         },
@@ -39077,12 +39102,7 @@
           "count": 4
         },
         {
-          "domain": "formalized-papers-general",
-          "subarea": "Stwo",
-          "count": 2
-        },
-        {
-          "domain": "formalized-papers-general",
+          "domain": "computer-science-verification",
           "subarea": "Root",
           "count": 2
         },
@@ -39492,10 +39512,10 @@
       "shard_files": [
         "index/repos/input-output-hk__Lean-blaster.jsonl.gz"
       ],
-      "index_gz_bytes": 2963,
+      "index_gz_bytes": 2981,
       "domain_counts": {
-        "computer-science-verification": 113,
-        "optimization-numerical": 146,
+        "computer-science-verification": 42,
+        "optimization-numerical": 217,
         "tactics-meta-infrastructure": 2
       },
       "method_counts": {
@@ -39507,25 +39527,25 @@
         {
           "domain": "optimization-numerical",
           "subarea": "Tests",
-          "count": 99
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "Tests",
-          "count": 89
+          "count": 156
         },
         {
           "domain": "optimization-numerical",
           "subarea": "Blaster",
-          "count": 47
+          "count": 57
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "Tests",
+          "count": 32
         },
         {
           "domain": "computer-science-verification",
           "subarea": "Blaster",
-          "count": 20
+          "count": 10
         },
         {
-          "domain": "computer-science-verification",
+          "domain": "optimization-numerical",
           "subarea": "Root",
           "count": 4
         },
@@ -40893,15 +40913,15 @@
       "shard_files": [
         "index/repos/verified-optimization__CvxLean.jsonl.gz"
       ],
-      "index_gz_bytes": 2591,
+      "index_gz_bytes": 2604,
       "domain_counts": {
         "algebra": 1,
         "computer-science-verification": 1,
         "formalized-papers-general": 6,
         "linear-representation": 8,
-        "optimization-numerical": 71,
+        "optimization-numerical": 2,
         "probability-statistics": 1,
-        "tactics-meta-infrastructure": 101
+        "tactics-meta-infrastructure": 170
       },
       "method_counts": {
         "keyword": 13,
@@ -40912,12 +40932,7 @@
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "CvxLean",
-          "count": 101
-        },
-        {
-          "domain": "optimization-numerical",
-          "subarea": "CvxLean",
-          "count": 68
+          "count": 167
         },
         {
           "domain": "linear-representation",
@@ -40930,9 +40945,14 @@
           "count": 6
         },
         {
-          "domain": "optimization-numerical",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "Root",
           "count": 3
+        },
+        {
+          "domain": "optimization-numerical",
+          "subarea": "CvxLean",
+          "count": 2
         },
         {
           "domain": "probability-statistics",
@@ -41566,7 +41586,7 @@
       "shard_files": [
         "index/repos/stormj-UH__spivak-lean.jsonl.gz"
       ],
-      "index_gz_bytes": 1426,
+      "index_gz_bytes": 1445,
       "domain_counts": {
         "formalized-papers-general": 162
       },
@@ -41585,7 +41605,7 @@
           "count": 1
         }
       ],
-      "paper_count": 0,
+      "paper_count": 1,
       "sample_paths_by_domain": {
         "formalized-papers-general": [
           "SpivakCalculus.lean",
@@ -42255,12 +42275,11 @@
       "shard_files": [
         "index/repos/leanprover__nerodia.jsonl.gz"
       ],
-      "index_gz_bytes": 1711,
+      "index_gz_bytes": 1699,
       "domain_counts": {
         "algebra": 1,
         "computer-science-verification": 7,
-        "formalized-papers-general": 46,
-        "tactics-meta-infrastructure": 80
+        "tactics-meta-infrastructure": 126
       },
       "method_counts": {
         "keyword": 8,
@@ -42271,15 +42290,15 @@
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "Nerodia",
-          "count": 77
+          "count": 82
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "manual",
-          "count": 23
+          "count": 26
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "tests",
           "count": 15
         },
@@ -42289,18 +42308,8 @@
           "count": 7
         },
         {
-          "domain": "formalized-papers-general",
-          "subarea": "Nerodia",
-          "count": 5
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Root",
-          "count": 3
-        },
-        {
           "domain": "tactics-meta-infrastructure",
-          "subarea": "manual",
+          "subarea": "Root",
           "count": 3
         },
         {
@@ -42758,16 +42767,15 @@
       "shard_files": [
         "index/repos/LeanMachineLearning__LML.jsonl.gz"
       ],
-      "index_gz_bytes": 2046,
+      "index_gz_bytes": 2034,
       "domain_counts": {
         "algebra": 2,
         "analysis": 5,
         "computer-science-verification": 5,
-        "formalized-papers-general": 22,
         "information-game-theory": 4,
         "measure-dynamics": 16,
         "optimization-numerical": 10,
-        "probability-statistics": 27,
+        "probability-statistics": 49,
         "tactics-meta-infrastructure": 25
       },
       "method_counts": {
@@ -42777,12 +42785,12 @@
       },
       "top_subareas": [
         {
-          "domain": "tactics-meta-infrastructure",
+          "domain": "probability-statistics",
           "subarea": "LeanMachineLearning",
-          "count": 25
+          "count": 39
         },
         {
-          "domain": "probability-statistics",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "LeanMachineLearning",
           "count": 25
         },
@@ -42792,19 +42800,14 @@
           "count": 16
         },
         {
-          "domain": "formalized-papers-general",
-          "subarea": "LeanMachineLearning",
-          "count": 14
-        },
-        {
           "domain": "optimization-numerical",
           "subarea": "LeanMachineLearning",
           "count": 10
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "probability-statistics",
           "subarea": "LMLTutorial",
-          "count": 6
+          "count": 8
         },
         {
           "domain": "analysis",
@@ -42822,13 +42825,8 @@
           "count": 4
         },
         {
-          "domain": "formalized-papers-general",
-          "subarea": "Root",
-          "count": 2
-        },
-        {
           "domain": "probability-statistics",
-          "subarea": "LMLTutorial",
+          "subarea": "Root",
           "count": 2
         },
         {
@@ -43286,13 +43284,12 @@
       "shard_files": [
         "index/repos/naype888-cloud__nava-robertson-schrodinger.jsonl.gz"
       ],
-      "index_gz_bytes": 2082,
+      "index_gz_bytes": 2058,
       "domain_counts": {
         "analysis": 1,
         "computer-science-verification": 2,
         "linear-representation": 1,
-        "tactics-meta-infrastructure": 68,
-        "theoretical-physics-quantum-gravity": 37
+        "tactics-meta-infrastructure": 105
       },
       "method_counts": {
         "keyword": 2,
@@ -43303,15 +43300,15 @@
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "NavaRobertsonIndependent",
-          "count": 68
+          "count": 69
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "NavaRobertsonCertificados",
           "count": 33
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "Root",
           "count": 2
         },
@@ -43321,7 +43318,7 @@
           "count": 2
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "Lenguaje",
           "count": 1
         },
@@ -43333,11 +43330,6 @@
         {
           "domain": "linear-representation",
           "subarea": "NavaRobertsonCertificados",
-          "count": 1
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "NavaRobertsonIndependent",
           "count": 1
         }
       ],
@@ -44674,13 +44666,12 @@
       "shard_files": [
         "index/repos/AxiomMath__CFSGCorollary.jsonl.gz"
       ],
-      "index_gz_bytes": 1325,
+      "index_gz_bytes": 1316,
       "domain_counts": {
-        "algebra": 15,
         "combinatorics": 1,
         "computer-science-verification": 2,
         "geometry-topology": 1,
-        "linear-representation": 72
+        "linear-representation": 87
       },
       "method_counts": {
         "keyword": 76,
@@ -44690,12 +44681,7 @@
         {
           "domain": "linear-representation",
           "subarea": "CFSGCorollary",
-          "count": 72
-        },
-        {
-          "domain": "algebra",
-          "subarea": "CFSGCorollary",
-          "count": 11
+          "count": 83
         },
         {
           "domain": "computer-science-verification",
@@ -44703,12 +44689,12 @@
           "count": 2
         },
         {
-          "domain": "algebra",
+          "domain": "linear-representation",
           "subarea": "Comparator",
           "count": 2
         },
         {
-          "domain": "algebra",
+          "domain": "linear-representation",
           "subarea": "Root",
           "count": 1
         },
@@ -44723,7 +44709,7 @@
           "count": 1
         },
         {
-          "domain": "algebra",
+          "domain": "linear-representation",
           "subarea": "Checks",
           "count": 1
         }
@@ -45226,13 +45212,12 @@
       "shard_files": [
         "index/repos/Verified-zkEVM__rust-lean.jsonl.gz"
       ],
-      "index_gz_bytes": 1531,
+      "index_gz_bytes": 1513,
       "domain_counts": {
         "computer-science-verification": 8,
-        "formalized-papers-general": 1,
         "hardware-circuits-zk": 18,
         "number-theory": 1,
-        "tactics-meta-infrastructure": 55,
+        "tactics-meta-infrastructure": 56,
         "tensors-ml-gpu": 3
       },
       "method_counts": {
@@ -45259,7 +45244,7 @@
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "hax-horner",
-          "count": 8
+          "count": 9
         },
         {
           "domain": "computer-science-verification",
@@ -45284,11 +45269,6 @@
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "hax-annotations-adc",
-          "count": 1
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "hax-horner",
           "count": 1
         }
       ],
@@ -45944,11 +45924,10 @@
       "shard_files": [
         "index/repos/algebraic-dev__http.jsonl.gz"
       ],
-      "index_gz_bytes": 1147,
+      "index_gz_bytes": 1133,
       "domain_counts": {
         "computer-science-verification": 1,
-        "formalized-papers-general": 23,
-        "tactics-meta-infrastructure": 54
+        "tactics-meta-infrastructure": 77
       },
       "method_counts": {
         "keyword": 1,
@@ -45959,20 +45938,15 @@
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "Http",
-          "count": 54
+          "count": 71
         },
         {
-          "domain": "formalized-papers-general",
-          "subarea": "Http",
-          "count": 17
-        },
-        {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "example",
           "count": 4
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "Root",
           "count": 2
         },
@@ -46036,11 +46010,10 @@
       "shard_files": [
         "index/repos/tuxxy__sqdh-list-research.jsonl.gz"
       ],
-      "index_gz_bytes": 1350,
+      "index_gz_bytes": 1332,
       "domain_counts": {
         "computer-science-verification": 1,
-        "formalized-papers-general": 5,
-        "tactics-meta-infrastructure": 70
+        "tactics-meta-infrastructure": 75
       },
       "method_counts": {
         "keyword": 1,
@@ -46054,7 +46027,7 @@
           "count": 70
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "upstream",
           "count": 5
         },
@@ -49434,11 +49407,10 @@
       "shard_files": [
         "index/repos/fraware__leanverifier.jsonl.gz"
       ],
-      "index_gz_bytes": 895,
+      "index_gz_bytes": 877,
       "domain_counts": {
-        "formalized-papers-general": 9,
         "geometry-topology": 4,
-        "tactics-meta-infrastructure": 26
+        "tactics-meta-infrastructure": 35
       },
       "method_counts": {
         "keyword": 4,
@@ -49452,14 +49424,14 @@
           "count": 25
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "leanverifier",
           "count": 5
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "LeanVerifier",
-          "count": 3
+          "count": 4
         },
         {
           "domain": "geometry-topology",
@@ -49472,13 +49444,8 @@
           "count": 2
         },
         {
-          "domain": "formalized-papers-general",
-          "subarea": "Root",
-          "count": 1
-        },
-        {
           "domain": "tactics-meta-infrastructure",
-          "subarea": "LeanVerifier",
+          "subarea": "Root",
           "count": 1
         }
       ],
@@ -49539,11 +49506,11 @@
       "shard_files": [
         "index/repos/verse-lab__loom.jsonl.gz"
       ],
-      "index_gz_bytes": 646,
+      "index_gz_bytes": 649,
       "domain_counts": {
-        "category-theory": 21,
+        "category-theory": 36,
         "computer-science-verification": 1,
-        "logic-foundations": 16
+        "logic-foundations": 1
       },
       "method_counts": {
         "keyword": 23,
@@ -49553,22 +49520,22 @@
         {
           "domain": "category-theory",
           "subarea": "Loom",
-          "count": 21
+          "count": 24
         },
         {
-          "domain": "logic-foundations",
+          "domain": "category-theory",
           "subarea": "CaseStudies",
-          "count": 10
+          "count": 9
         },
         {
-          "domain": "logic-foundations",
+          "domain": "category-theory",
           "subarea": "Root",
           "count": 3
         },
         {
           "domain": "logic-foundations",
-          "subarea": "Loom",
-          "count": 3
+          "subarea": "CaseStudies",
+          "count": 1
         },
         {
           "domain": "computer-science-verification",
@@ -49630,12 +49597,11 @@
       "shard_files": [
         "index/repos/yuma-mizuno__lean-math-workshop.jsonl.gz"
       ],
-      "index_gz_bytes": 603,
+      "index_gz_bytes": 585,
       "domain_counts": {
-        "algebra": 12,
+        "algebra": 14,
         "analysis": 8,
         "category-theory": 6,
-        "formalized-papers-general": 2,
         "tactics-meta-infrastructure": 10
       },
       "method_counts": {
@@ -49685,7 +49651,7 @@
           "count": 3
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "algebra",
           "subarea": "Root",
           "count": 2
         }
@@ -49854,13 +49820,12 @@
       "shard_files": [
         "index/repos/ShangtongZhang__rl-theory-in-lean.jsonl.gz"
       ],
-      "index_gz_bytes": 872,
+      "index_gz_bytes": 850,
       "domain_counts": {
         "algebra": 1,
         "analysis": 1,
-        "formalized-papers-general": 5,
         "measure-dynamics": 6,
-        "probability-statistics": 18,
+        "probability-statistics": 23,
         "tactics-meta-infrastructure": 5
       },
       "method_counts": {
@@ -49872,7 +49837,7 @@
         {
           "domain": "probability-statistics",
           "subarea": "RLTheory",
-          "count": 18
+          "count": 22
         },
         {
           "domain": "measure-dynamics",
@@ -49885,12 +49850,7 @@
           "count": 5
         },
         {
-          "domain": "formalized-papers-general",
-          "subarea": "RLTheory",
-          "count": 4
-        },
-        {
-          "domain": "formalized-papers-general",
+          "domain": "probability-statistics",
           "subarea": "Root",
           "count": 1
         },
@@ -50078,11 +50038,10 @@
       "shard_files": [
         "index/repos/Ivan-Sergeyev__seymour.jsonl.gz"
       ],
-      "index_gz_bytes": 643,
+      "index_gz_bytes": 626,
       "domain_counts": {
         "combinatorics": 11,
-        "formalized-papers-general": 3,
-        "linear-representation": 12,
+        "linear-representation": 15,
         "tactics-meta-infrastructure": 8
       },
       "method_counts": {
@@ -50094,7 +50053,7 @@
         {
           "domain": "linear-representation",
           "subarea": "Seymour",
-          "count": 12
+          "count": 14
         },
         {
           "domain": "combinatorics",
@@ -50107,12 +50066,7 @@
           "count": 8
         },
         {
-          "domain": "formalized-papers-general",
-          "subarea": "Seymour",
-          "count": 2
-        },
-        {
-          "domain": "formalized-papers-general",
+          "domain": "linear-representation",
           "subarea": "Root",
           "count": 1
         }
@@ -50568,11 +50522,10 @@
       "shard_files": [
         "index/repos/emilyriehl__infinity-cosmos.jsonl.gz"
       ],
-      "index_gz_bytes": 691,
+      "index_gz_bytes": 667,
       "domain_counts": {
         "category-theory": 9,
-        "formalized-papers-general": 7,
-        "geometry-topology": 16
+        "geometry-topology": 23
       },
       "method_counts": {
         "namespace": 25,
@@ -50582,7 +50535,7 @@
         {
           "domain": "geometry-topology",
           "subarea": "InfinityCosmos",
-          "count": 16
+          "count": 22
         },
         {
           "domain": "category-theory",
@@ -50590,12 +50543,7 @@
           "count": 9
         },
         {
-          "domain": "formalized-papers-general",
-          "subarea": "InfinityCosmos",
-          "count": 6
-        },
-        {
-          "domain": "formalized-papers-general",
+          "domain": "geometry-topology",
           "subarea": "Root",
           "count": 1
         }
@@ -50736,10 +50684,9 @@
       "shard_files": [
         "index/repos/inQWIRE__LeanQuantum.jsonl.gz"
       ],
-      "index_gz_bytes": 559,
+      "index_gz_bytes": 548,
       "domain_counts": {
-        "quantum-computation-info": 4,
-        "tactics-meta-infrastructure": 27
+        "tactics-meta-infrastructure": 31
       },
       "method_counts": {
         "namespace": 27,
@@ -50749,16 +50696,11 @@
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "Quantumlib",
-          "count": 27
+          "count": 29
         },
         {
-          "domain": "quantum-computation-info",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "Root",
-          "count": 2
-        },
-        {
-          "domain": "quantum-computation-info",
-          "subarea": "Quantumlib",
           "count": 2
         }
       ],
@@ -51357,12 +51299,11 @@
       "shard_files": [
         "index/repos/astrainfinita__Algorithm.jsonl.gz"
       ],
-      "index_gz_bytes": 624,
+      "index_gz_bytes": 602,
       "domain_counts": {
         "algebra": 1,
         "combinatorics": 2,
-        "formalized-papers-general": 5,
-        "tactics-meta-infrastructure": 22
+        "tactics-meta-infrastructure": 27
       },
       "method_counts": {
         "keyword": 2,
@@ -51376,7 +51317,7 @@
           "count": 22
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "Root",
           "count": 2
         },
@@ -51386,7 +51327,7 @@
           "count": 2
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "AlgorithmTest",
           "count": 2
         },
@@ -51396,7 +51337,7 @@
           "count": 1
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "scripts",
           "count": 1
         }
@@ -52865,11 +52806,10 @@
       "shard_files": [
         "index/repos/leanprover-community__lean4-metaprogramming-book.jsonl.gz"
       ],
-      "index_gz_bytes": 522,
+      "index_gz_bytes": 501,
       "domain_counts": {
         "category-theory": 1,
-        "formalized-papers-general": 3,
-        "tactics-meta-infrastructure": 19
+        "tactics-meta-infrastructure": 22
       },
       "method_counts": {
         "keyword": 1,
@@ -52883,12 +52823,12 @@
           "count": 19
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "temp",
           "count": 2
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "Root",
           "count": 1
         },
@@ -53074,10 +53014,9 @@
       "shard_files": [
         "index/repos/wieslawsoltes__LeanUI.jsonl.gz"
       ],
-      "index_gz_bytes": 641,
+      "index_gz_bytes": 625,
       "domain_counts": {
-        "computer-science-verification": 1,
-        "formalized-papers-general": 14,
+        "formalized-papers-general": 15,
         "tactics-meta-infrastructure": 8
       },
       "method_counts": {
@@ -53101,7 +53040,7 @@
           "count": 5
         },
         {
-          "domain": "computer-science-verification",
+          "domain": "formalized-papers-general",
           "subarea": "dotnet",
           "count": 1
         }
@@ -53441,10 +53380,9 @@
       "shard_files": [
         "index/repos/duckki__quantum-computing-lean.jsonl.gz"
       ],
-      "index_gz_bytes": 459,
+      "index_gz_bytes": 442,
       "domain_counts": {
-        "tactics-meta-infrastructure": 1,
-        "theoretical-physics-quantum-gravity": 20
+        "theoretical-physics-quantum-gravity": 21
       },
       "method_counts": {
         "keyword": 20,
@@ -53459,12 +53397,7 @@
         {
           "domain": "theoretical-physics-quantum-gravity",
           "subarea": "Root",
-          "count": 1
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "Root",
-          "count": 1
+          "count": 2
         }
       ],
       "paper_count": 0,
@@ -53633,11 +53566,10 @@
       "shard_files": [
         "index/repos/verse-lab__lean-ssr.jsonl.gz"
       ],
-      "index_gz_bytes": 442,
+      "index_gz_bytes": 426,
       "domain_counts": {
         "formalized-papers-general": 2,
-        "rocq-mathcomp": 11,
-        "tactics-meta-infrastructure": 8
+        "rocq-mathcomp": 19
       },
       "method_counts": {
         "namespace": 13,
@@ -53650,7 +53582,7 @@
           "count": 11
         },
         {
-          "domain": "tactics-meta-infrastructure",
+          "domain": "rocq-mathcomp",
           "subarea": "Talk",
           "count": 4
         },
@@ -53660,12 +53592,12 @@
           "count": 2
         },
         {
-          "domain": "tactics-meta-infrastructure",
+          "domain": "rocq-mathcomp",
           "subarea": "Root",
           "count": 2
         },
         {
-          "domain": "tactics-meta-infrastructure",
+          "domain": "rocq-mathcomp",
           "subarea": "Tests",
           "count": 2
         }
@@ -53725,10 +53657,9 @@
       "shard_files": [
         "index/repos/frenzymath__reap.jsonl.gz"
       ],
-      "index_gz_bytes": 417,
+      "index_gz_bytes": 406,
       "domain_counts": {
-        "tactics-meta-infrastructure": 12,
-        "tensors-ml-gpu": 8
+        "tactics-meta-infrastructure": 20
       },
       "method_counts": {
         "namespace": 12,
@@ -53738,15 +53669,10 @@
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "Reap",
-          "count": 12
+          "count": 19
         },
         {
-          "domain": "tensors-ml-gpu",
-          "subarea": "Reap",
-          "count": 7
-        },
-        {
-          "domain": "tensors-ml-gpu",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "Root",
           "count": 1
         }
@@ -54801,7 +54727,7 @@
       "shard_files": [
         "index/repos/0thernes__catalytic-register-frontiers.jsonl.gz"
       ],
-      "index_gz_bytes": 398,
+      "index_gz_bytes": 424,
       "domain_counts": {
         "tactics-meta-infrastructure": 16
       },
@@ -54815,7 +54741,7 @@
           "count": 16
         }
       ],
-      "paper_count": 0,
+      "paper_count": 1,
       "sample_paths_by_domain": {
         "tactics-meta-infrastructure": [
           "lean/Catalytic.lean",
@@ -55775,10 +55701,10 @@
       "shard_files": [
         "index/repos/nasqret__riemann-rev.jsonl.gz"
       ],
-      "index_gz_bytes": 383,
+      "index_gz_bytes": 388,
       "domain_counts": {
-        "number-theory": 5,
-        "tactics-meta-infrastructure": 7
+        "number-theory": 2,
+        "tactics-meta-infrastructure": 10
       },
       "method_counts": {
         "keyword": 2,
@@ -55792,13 +55718,18 @@
           "count": 7
         },
         {
-          "domain": "number-theory",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "references",
-          "count": 4
+          "count": 3
         },
         {
           "domain": "number-theory",
           "subarea": "lean-mathlib",
+          "count": 1
+        },
+        {
+          "domain": "number-theory",
+          "subarea": "references",
           "count": 1
         }
       ],
@@ -56556,10 +56487,9 @@
       "shard_files": [
         "index/repos/nasqret__readback.jsonl.gz"
       ],
-      "index_gz_bytes": 293,
+      "index_gz_bytes": 274,
       "domain_counts": {
-        "formalized-papers-general": 7,
-        "tactics-meta-infrastructure": 1
+        "formalized-papers-general": 8
       },
       "method_counts": {
         "namespace": 7,
@@ -56572,7 +56502,7 @@
           "count": 7
         },
         {
-          "domain": "tactics-meta-infrastructure",
+          "domain": "formalized-papers-general",
           "subarea": "skills",
           "count": 1
         }
@@ -56623,7 +56553,7 @@
       "shard_files": [
         "index/repos/AxiomMath__AgreeToDisagree.jsonl.gz"
       ],
-      "index_gz_bytes": 238,
+      "index_gz_bytes": 251,
       "domain_counts": {
         "formalized-papers-general": 7
       },
@@ -56652,7 +56582,7 @@
           "count": 1
         }
       ],
-      "paper_count": 0,
+      "paper_count": 1,
       "sample_paths_by_domain": {
         "formalized-papers-general": [
           "AgreeToDisagree.lean",
@@ -58226,10 +58156,9 @@
       "shard_files": [
         "index/repos/emad-ii__dot-product.jsonl.gz"
       ],
-      "index_gz_bytes": 228,
+      "index_gz_bytes": 211,
       "domain_counts": {
-        "formalized-papers-general": 1,
-        "tactics-meta-infrastructure": 1
+        "tactics-meta-infrastructure": 2
       },
       "method_counts": {
         "namespace": 1,
@@ -58237,7 +58166,7 @@
       },
       "top_subareas": [
         {
-          "domain": "formalized-papers-general",
+          "domain": "tactics-meta-infrastructure",
           "subarea": "docs",
           "count": 1
         },

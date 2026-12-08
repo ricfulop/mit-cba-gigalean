@@ -4,7 +4,7 @@
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `84776803a6370ae74253883f29bee4243a03b814`
 - **Formal Proof Files:** `120,270` (out of `120,979` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part03.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part04.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz` (827.0 KB)
+- **Compressed Shard(s):** `index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part03.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part04.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz` (866.1 KB)
 - **Upstream Git Size:** `2.62 GB` | **Stars:** `328` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T04:04:03Z`
 - **Notes:** Crowdsourced Lean 4 open-problem registry and verified agent submissions powering lefttosolve.com.
@@ -40,26 +40,26 @@ python3 scripts/gigalean.py fetch lefttosolve2/open-math-agents --dest .cache/ch
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `open-conjectures` | `statements` | 39,995 |
-| `open-conjectures` | `proofs` | 38,045 |
+| `open-conjectures` | `statements` | 37,297 |
+| `open-conjectures` | `proofs` | 35,455 |
 | `combinatorics` | `proofs` | 15,616 |
 | `combinatorics` | `reductions` | 13,247 |
-| `open-conjectures` | `reductions` | 10,092 |
-| `number-theory` | `proofs` | 572 |
-| `number-theory` | `reductions` | 563 |
+| `open-conjectures` | `reductions` | 9,588 |
+| `number-theory` | `proofs` | 571 |
+| `number-theory` | `reductions` | 553 |
 | `geometry-topology` | `reductions` | 365 |
 | `geometry-topology` | `proofs` | 281 |
 | `combinatorics` | `statements` | 224 |
-| `analysis` | `proofs` | 213 |
+| `analysis` | `proofs` | 211 |
 | `analysis` | `reductions` | 204 |
-| `theoretical-physics-quantum-gravity` | `proofs` | 170 |
-| `theoretical-physics-quantum-gravity` | `reductions` | 127 |
-| `algebra` | `proofs` | 48 |
-| `number-theory` | `statements` | 44 |
-| `probability-statistics` | `proofs` | 42 |
-| `measure-dynamics` | `reductions` | 39 |
-| `measure-dynamics` | `proofs` | 36 |
-| `probability-statistics` | `reductions` | 33 |
+| `theoretical-physics-quantum-gravity` | `proofs` | 130 |
+| `open-conjectures` | `arXiv:0805.3777` | 95 |
+| `theoretical-physics-quantum-gravity` | `reductions` | 90 |
+| `open-conjectures` | `arXiv:2402.01471` | 81 |
+| `open-conjectures` | `arXiv:2608.04760` | 78 |
+| `theoretical-physics-quantum-gravity` | `arXiv:2607.27197` | 77 |
+| `algebra` | `proofs` | 47 |
+| `open-conjectures` | `arXiv:1601.03081` | 45 |
 
 ## Sample Module Links (Pinned SHA)
 

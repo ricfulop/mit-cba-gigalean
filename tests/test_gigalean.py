@@ -636,6 +636,54 @@ def test_deduplicate_repo_records_drops_non_fork_clones(tmp_path: Path) -> None:
     assert (tmp_path / s_canon).exists()
 
 
+def test_generalized_paper_id_extraction() -> None:
+    dom, sub, pid, _ = classify_file(
+        {"full_name": "lefttosolve2/open-math-agents", "default_domain": "open-conjectures"},
+        "proofs/arxiv-1801.01878.lean",
+    )
+    assert pid == "arXiv:1801.01878"
+    assert sub == "arXiv:1801.01878"
+
+    _, _, pid2, _ = classify_file(
+        {"full_name": "lefttosolve2/open-math-agents", "default_domain": "open-conjectures"},
+        "proofs/Arxiv.0805.3777.cprank_le_of_square_slices.lean",
+    )
+    assert pid2 == "arXiv:0805.3777"
+
+    _, _, pid3, _ = classify_file(
+        {"full_name": "google-deepmind/formal-conjectures", "default_domain": "open-conjectures"},
+        "FormalConjectures/Arxiv/0911.2077/Conjecture6_3.lean",
+    )
+    assert pid3 == "arXiv:0911.2077"
+
+    _, _, pid4, _ = classify_file(
+        {"full_name": "isitsolved/journal", "default_domain": "open-conjectures"},
+        "papers/iis-2611-00011v3-an-unconditional-prime-race/files/PrimeRace.lean",
+    )
+    assert pid4 == "journal:iis-2611-00011"
+
+    _, _, pid5, _ = classify_file(
+        {
+            "full_name": "0thernes/catalytic-register-frontiers",
+            "default_domain": "computer-science-verification",
+            "description": "Zero-Mathlib Lean 4 results extending Vinciguerra's paper (arXiv:2609.18692)",
+        },
+        "Catalytic/Main.lean",
+    )
+    assert pid5 == "arXiv:2609.18692"
+
+    _, _, pid6, _ = classify_file(
+        {
+            "full_name": "fpvandoorn/carleson",
+            "default_domain": "analysis",
+            "description": "A formalized proof of Carleson's theorem in Lean",
+        },
+        "Carleson/Basic.lean",
+    )
+    assert pid6 == "paper:fpvandoorn/carleson"
+
+
+
 
 
 

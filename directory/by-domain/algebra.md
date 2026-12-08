@@ -2,8 +2,8 @@
 
 Abstract algebra, groups, rings, fields, order theory, and equational theories.
 
-- **Total Formal Files:** `265,337`
-- **Contributing Repositories:** `195`
+- **Total Formal Files:** `264,743`
+- **Contributing Repositories:** `194`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebra`
 
 ## Contributing Repositories
@@ -25,10 +25,10 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | [`teorth/equational_theories`](../by-repo/teorth__equational_theories.md) | 1,347 | 1,347 | `3cd33898` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 1,052 | 5,528 | `15f9d0d3` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 707 | 89,563 | `88fe48fb` |
-| [`ajt60gaibb/OpenProblemsInNLA`](../by-repo/ajt60gaibb__OpenProblemsInNLA.md) | 600 | 8,088 | `a80a92e7` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 472 | 42,257 | `74af66e0` |
 | [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 468 | 19,642 | `cf5b0494` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 406 | 35,266 | `8c34f76d` |
+| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 393 | 37,162 | `6ef2753c` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |

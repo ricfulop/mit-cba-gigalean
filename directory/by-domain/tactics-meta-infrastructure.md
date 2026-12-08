@@ -2,8 +2,8 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `452,688`
-- **Contributing Repositories:** `187`
+- **Total Formal Files:** `453,560`
+- **Contributing Repositories:** `184`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
 ## Contributing Repositories
@@ -11,17 +11,17 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 |---|---:|---:|---|
 | [`openai/math`](../by-repo/openai__math.md) | 191,855 | 191,855 | `231fff3d` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | 148,626 | 148,626 | `4db4bf95` |
-| [`anthropics/FlashProve`](../by-repo/anthropics__FlashProve.md) | 29,563 | 29,566 | `9e2bdd8f` |
+| [`anthropics/FlashProve`](../by-repo/anthropics__FlashProve.md) | 29,566 | 29,566 | `9e2bdd8f` |
 | [`kumagi/tinylamb`](../by-repo/kumagi__tinylamb.md) | 8,078 | 8,078 | `117916c3` |
 | [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | 7,951 | 8,550 | `c4249123` |
 | [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,757 | 31,977 | `3ce4a1dc` |
+| [`ajt60gaibb/OpenProblemsInNLA`](../by-repo/ajt60gaibb__OpenProblemsInNLA.md) | 7,706 | 8,088 | `a80a92e7` |
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | 7,685 | 9,582 | `4cdd81c5` |
-| [`ajt60gaibb/OpenProblemsInNLA`](../by-repo/ajt60gaibb__OpenProblemsInNLA.md) | 7,125 | 8,088 | `a80a92e7` |
 | [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 6,967 | 8,375 | `4a062c00` |
 | [`physical-superintelligence/oqp-batch-2026`](../by-repo/physical-superintelligence__oqp-batch-2026.md) | 5,230 | 5,230 | `e5dd29ca` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 4,374 | 229,751 | `b74053fd` |
 | [`MathePhysics/4D_Wilson_Loop_RG`](../by-repo/MathePhysics__4D_Wilson_Loop_RG.md) | 2,915 | 2,915 | `75e74807` |
-| [`AxiomMath/erh-totally-real`](../by-repo/AxiomMath__erh-totally-real.md) | 2,611 | 2,613 | `c578e9b1` |
+| [`AxiomMath/erh-totally-real`](../by-repo/AxiomMath__erh-totally-real.md) | 2,613 | 2,613 | `c578e9b1` |
 | [`tristanbuckmaster/navier-stokes`](../by-repo/tristanbuckmaster__navier-stokes.md) | 2,271 | 2,271 | `ad53419d` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,728 | 9,375 | `9f5e3ee2` |
 | [`Broyojo/python-formalization`](../by-repo/Broyojo__python-formalization.md) | 1,668 | 1,668 | `7b960cba` |
@@ -34,7 +34,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | Subarea / Package | Files |
 |---|---:|
 | `lean` | 395,356 |
-| `tests` | 5,855 |
+| `tests` | 5,870 |
 | `D5` | 5,461 |
 | `Certificates` | 4,374 |
 | `oqp02-three-copy-werner` | 3,619 |

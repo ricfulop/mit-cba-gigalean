@@ -4,7 +4,7 @@
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `2ca5a840035bcce14a5306ef3317ab310de44899`
 - **Formal Proof Files:** `20` (out of `28` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/frenzymath__reap.jsonl.gz` (417 B)
+- **Compressed Shard(s):** `index/repos/frenzymath__reap.jsonl.gz` (406 B)
 - **Upstream Git Size:** `6.92 MB` | **Stars:** `49` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-11-19T10:46:54Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
@@ -18,15 +18,13 @@ python3 scripts/gigalean.py fetch frenzymath/reap --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 12 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 8 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 20 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `Reap` | 12 |
-| `tensors-ml-gpu` | `Reap` | 7 |
-| `tensors-ml-gpu` | `Root` | 1 |
+| `tactics-meta-infrastructure` | `Reap` | 19 |
+| `tactics-meta-infrastructure` | `Root` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
