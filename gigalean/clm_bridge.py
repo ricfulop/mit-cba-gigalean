@@ -202,11 +202,11 @@ class CLMVerifiedStore:
                         (now, reason, bid),
                     )
                     retracted.append(bid)
-                frontier = [("clm", bid) for bid in newly_retracted]
+                frontier = [(ns, bid) for bid in newly_retracted for ns in ("vbm", "clm")]
 
-            # Safety verification: confirm zero ACTIVE blocks still depend on retracted seeds or retracted CLM blocks.
+            # Safety verification: confirm zero ACTIVE blocks still depend on retracted seeds or retracted VBM blocks.
             surviving = 0
-            for dep_repo, dep_path in seed_targets + [("clm", b) for b in retracted]:
+            for dep_repo, dep_path in seed_targets + [(ns, b) for b in retracted for ns in ("vbm", "clm")]:
                 cnt = conn.execute(
                     """
                     SELECT COUNT(*) FROM blocks b
@@ -224,3 +224,7 @@ class CLMVerifiedStore:
             "cascade_hops": hops,
             "surviving_poisoned": surviving,
         }
+
+
+# Canonical paper alias (Verified Block Model)
+VBMVerifiedStore = CLMVerifiedStore

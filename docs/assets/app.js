@@ -577,7 +577,7 @@
         <div class="footer-left">
           <button class="act-pill" type="button" data-slice-repo="${esc(h.repo)}" data-slice-path="${esc(h.path)}">Slice Decls (RLM)</button>
           <button class="act-pill ${saved ? "saved" : ""}" type="button" data-save-custom='${esc(JSON.stringify({ id, title: h.path, repo: h.repo, url: h.blob_url, domain: h.domain }))}'>${saved ? "★ Saved" : "☆ Save"}</button>
-          <button class="act-pill" type="button" data-copy-clm="${esc(h.repo)}:${esc(h.path)}@${esc(h.head_sha || sha)}">Copy CLM Ref</button>
+          <button class="act-pill" type="button" data-copy-vbm="${esc(h.repo)}:${esc(h.path)}@${esc(h.head_sha || sha)}">Copy VBM Ref</button>
         </div>
         <div class="footer-right">
           ${arxivLinks(h.paper_id)}
@@ -603,7 +603,7 @@
       <div class="card-footer">
         <div class="footer-left">
           <button class="act-pill" type="button" data-open-shard="${esc(r.full_name)}">Browse ${fmt(r.formal_files)} Files</button>
-          <button class="act-pill" type="button" data-copy-clm="${esc(r.full_name)}@${esc(r.head_sha || sha)}">Copy SHA Ref</button>
+          <button class="act-pill" type="button" data-copy-vbm="${esc(r.full_name)}@${esc(r.head_sha || sha)}">Copy SHA Ref</button>
         </div>
         <div class="footer-right">
           <a class="act-pill" href="${esc(r.html_url)}" target="_blank" rel="noopener">GitHub ↗</a>
@@ -894,7 +894,7 @@
         <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
           <a class="btn primary sm" href="${esc(blobUrl)}" target="_blank" rel="noopener">View Full File on GitHub ↗</a>
           <button class="btn sm" type="button" id="drawer-copy-slice">Copy Sliced Decls</button>
-          <button class="btn sm" type="button" id="drawer-copy-clm">Copy CLM Pin</button>
+          <button class="btn sm" type="button" id="drawer-copy-vbm">Copy VBM Pin</button>
         </div>
         ${
           result.imports.length
@@ -912,8 +912,8 @@
       `;
 
       document.getElementById("drawer-copy-slice")?.addEventListener("click", () => copyText(result.sliced_text, "Sliced declarations copied"));
-      document.getElementById("drawer-copy-clm")?.addEventListener("click", () =>
-        copyText(JSON.stringify({ repo: repoName, path: filePath, pinned_sha: sha }, null, 2), "CLM pinned dependency copied")
+      document.getElementById("drawer-copy-vbm")?.addEventListener("click", () =>
+        copyText(JSON.stringify({ repo: repoName, path: filePath, pinned_sha: sha }, null, 2), "VBM pinned dependency copied")
       );
     } catch (err) {
       bodyEl.innerHTML = `
@@ -1328,9 +1328,9 @@
         showToast("Removed from Saved Library");
         return;
       }
-      const clmBtn = e.target.closest("[data-copy-clm]");
-      if (clmBtn) {
-        copyText(clmBtn.dataset.copyClm, "Pinned SHA reference copied");
+      const vbmBtn = e.target.closest("[data-copy-vbm]");
+      if (vbmBtn) {
+        copyText(vbmBtn.dataset.copyVbm, "Pinned SHA reference copied");
         return;
       }
       const domJump = e.target.closest("[data-domain-jump]");

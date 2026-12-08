@@ -3,7 +3,7 @@
   "info": {
     "title": "MIT CBA GigaLean Directory API",
     "version": "1.0.0",
-    "summary": "Continually auto-updated, auto-classified Lean 4 & formal proof index, RLM declaration slicer, CLM provenance store, and proof submission API.",
+    "summary": "Continually auto-updated, auto-classified Lean 4 & formal proof index, RLM declaration slicer, VBM provenance store, and proof submission API.",
     "contact": {
       "name": "MIT Center for Bits and Atoms — GigaLean",
       "url": "https://gigalean.org",

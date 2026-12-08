@@ -12,9 +12,9 @@
 - [Formalized Papers Catalog](index/papers.jsonl.gz): Deduplicated catalog of arXiv/journal/AFP/MIT-CBA formalized papers
 - [Directory Overview](directory/README.md): Human- and agent-readable directory organized by domain, tier, assistant, and repo
 
-## RLM & CLM Python Interfaces
+## RLM & VBM Python Interfaces
 - `gigalean/rlm_env.py` (`GigaLeanRLMEnv`): `search()`, `papers()`, `domain_slice()`, `fetch_file()`, `read_decls()`, `imports()`, `megatheorems()`
-- `gigalean/clm_bridge.py` (`CLMVerifiedStore`): `register_block()`, `audit_upstream_changes()`, `retract_affected()`
+- `gigalean/vbm_bridge.py` (`VBMVerifiedStore`): `register_block()`, `audit_upstream_changes()`, `retract_affected()`
 - CLI: `python3 scripts/gigalean.py {stats,domains,repos,search,papers,decls,imports,fetch,rlm-demo} --json`
 
 ## Auto-Classified Domains (25)

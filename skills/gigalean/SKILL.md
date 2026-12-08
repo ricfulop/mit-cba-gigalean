@@ -48,7 +48,7 @@ Never blindly clone multi-gigabyte proof archives or dump full proof bodies into
 3. **Slice Declarations (3.7×–5.5× token savings):** Call `gigalean_read_decls(repo, path)` to extract `theorem`, `lemma`, `def`, `structure`, `axiom`, and `@[megatheorem]` signatures with proof bodies stripped.
 4. **Audit Dependencies & Axioms:** Call `gigalean_imports(repo, path)` to resolve upstream `Mathlib`/`TauCeti`/`PaperLib`/`Physlib` targets and `gigalean_megatheorems(repo, path)` to verify whether any unproved axioms are assumed.
 5. **Verify Locally with Lean 4:** Pair retrieved lemmas with `lake build`, `lean-lsp-mcp`, or `lean4-skills` inside an OpenResearch (`orx`) experiment worktree.
-6. **Pin & Persist (Layer 3 CLM):** Register verified syntheses with `gigalean_clm_register` pinned to exact `head_sha` tuples so `gigalean_clm_audit` detects upstream moves cleanly.
+6. **Pin & Persist (Layer 3 VBM):** Register verified syntheses with `gigalean_vbm_register` pinned to exact `head_sha` tuples so `gigalean_vbm_audit` detects upstream moves cleanly.
 
 ## 3. Pairing with OpenResearch (`orx`) & Lean 4 Tooling
 

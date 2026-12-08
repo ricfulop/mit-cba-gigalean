@@ -319,7 +319,7 @@
         <section class="view-section" id="view-saved">
           <div class="panel-card">
             <h2>Saved Proof &amp; Paper Library</h2>
-            <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Bookmarked modules and papers stored locally in your browser for quick CLM citation and OpenResearch handoff.</p>
+            <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Bookmarked modules and papers stored locally in your browser for quick VBM citation and OpenResearch handoff.</p>
             <div class="feed-list" id="saved-list"></div>
           </div>
         </section>
@@ -457,7 +457,7 @@
                   </a>
                   <a class="res-card" href="https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean" target="_blank" rel="noopener">
                     <div class="res-card-head"><strong>MIT CBA GigaLean Repository</strong><span class="tag">Forgejo</span></div>
-                    <p>Source code, 6-hourly crawler, MCP server, and RLM–CLM inference tools for gigalean.org.</p>
+                    <p>Source code, 6-hourly crawler, MCP server, and RLM–VBM inference tools for gigalean.org.</p>
                   </a>
                 </div>
               </div>
@@ -518,20 +518,20 @@ curl -fsSL https://gigalean.org/skills/gigalean/SKILL.md -o .agents/skills/gigal
               <a class="btn sm" href=".well-known/mcp.json" target="_blank" rel="noopener">.well-known/mcp.json</a>
             </div>
 
-            <h3 id="openresearch-anchor">4. Pair with Lean 4 Tooling &amp; Python RLM–CLM Harness</h3>
+            <h3 id="openresearch-anchor">4. Pair with Lean 4 Tooling &amp; Python RLM–VBM Harness</h3>
             <div class="code-block-wrap">
               <button class="copy-btn" type="button" data-copy-target="code-rlm-python">Copy</button>
               <pre class="code-block" id="code-rlm-python">from gigalean.rlm_env import GigaLeanRLMEnv
-from gigalean.clm_bridge import CLMVerifiedStore
+from gigalean.vbm_bridge import VBMVerifiedStore
 
 env = GigaLeanRLMEnv(".", mirror_root=None)
 hits = env.search("Noetherian", domain="algebraic-geometry", limit=10)
 decls = env.read_decls(hits[0]["repo"], hits[0]["path"])  # 3.7x–5.5x fewer tokens
 deps  = env.imports(hits[0]["repo"], hits[0]["path"])     # resolves Mathlib/TauCeti/PaperLib
 
-# Pin verified synthesis in Layer 3 CLM store for automatic SHA retraction cascades
-clm = CLMVerifiedStore(".cache/clm_store.json")
-clm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
+# Pin verified synthesis in Layer 3 VBM store for automatic SHA retraction cascades
+vbm = VBMVerifiedStore(".cache/vbm_store.db")
+vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
     {"repo": hits[0]["repo"], "path": hits[0]["path"], "pinned_sha": hits[0]["head_sha"]}
 ])</pre>
             </div>

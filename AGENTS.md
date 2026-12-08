@@ -24,4 +24,4 @@ GigaLean gives autonomous agents, provers, and Recursive Language Models (RLMs) 
    hits = env.search('Noetherian', domain='algebraic-geometry', limit=10)
    decls = env.read_decls(hits[0]['repo'], hits[0]['path'])
    ```
-5. **Pin every citation/dependency to exact `head_sha`:** Never cite `main` mutably when persisting CLM knowledge; register dependencies in `CLMVerifiedStore` (`gigalean/clm_bridge.py`) so `audit_upstream_changes()` detects upstream moves cleanly.
+5. **Pin every citation/dependency to exact `head_sha`:** Never cite `main` mutably when persisting VBM knowledge; register dependencies in `VBMVerifiedStore` (`gigalean/vbm_bridge.py`) so `audit_upstream_changes()` detects upstream moves cleanly.

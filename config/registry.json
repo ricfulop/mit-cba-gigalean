@@ -4,7 +4,7 @@
   "owner": "ricfulop",
   "forgejo_host": "forge.cba.mit.edu",
   "forgejo_owner": "ric.fulop",
-  "description": "Continually auto-updated, auto-classified, agent-searchable megarepo and RLM-CLM inference system indexing the global Lean 4, hardware, tensor, physics, and formal proof ecosystem.",
+  "description": "Continually auto-updated, auto-classified, agent-searchable megarepo and RLM-VBM inference system indexing the global Lean 4, hardware, tensor, physics, and formal proof ecosystem.",
   "extensions_by_assistant": {
     "lean4": [
       ".lean"

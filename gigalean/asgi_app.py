@@ -465,7 +465,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             await _send_bytes(send, 200, runtime._encode_json({"submissions": subs}), cache_control=b"no-store", head_only=head_only)
             return
 
-        if path == "/api/v1/clm/audit":
+        if path in ("/api/v1/vbm/audit", "/api/v1/clm/audit"):
             changes_path = runtime.repo_root / "api" / "changes.json"
             affected = runtime.core.clm.audit_upstream_changes(changes_path)
             await _send_bytes(

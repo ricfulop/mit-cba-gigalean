@@ -120,8 +120,8 @@ MCP_TOOLS: list[dict[str, Any]] = [
         },
     },
     {
-        "name": "gigalean_clm_register",
-        "description": "Layer 3 CLM: persist a Lean-verified synthesis block pinned to exact upstream (repo, path, pinned_sha) dependencies.",
+        "name": "gigalean_vbm_register",
+        "description": "Layer 3 VBM (Verified Block Model): persist a Lean-verified synthesis block pinned to exact upstream (repo, path, pinned_sha) dependencies.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -147,8 +147,8 @@ MCP_TOOLS: list[dict[str, Any]] = [
         },
     },
     {
-        "name": "gigalean_clm_audit",
-        "description": "Layer 3 CLM: audit verified blocks against api/changes.json upstream SHA deltas and optionally retract stale derivation chains.",
+        "name": "gigalean_vbm_audit",
+        "description": "Layer 3 VBM (Verified Block Model): audit verified blocks against api/changes.json upstream SHA deltas and optionally retract stale derivation chains.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -248,7 +248,7 @@ class GigaLeanMCPCore:
                 trust_level=args.get("trust_level"),
                 verified_only=bool(args.get("verified_only", False)),
             )
-        if name == "gigalean_clm_register":
+        if name in ("gigalean_vbm_register", "gigalean_clm_register"):
             return self.clm.register_block(
                 statement_title=str(args["statement_title"]),
                 lean_statement=str(args["lean_statement"]),
@@ -257,7 +257,7 @@ class GigaLeanMCPCore:
                 proof_notes=str(args.get("proof_notes", "")),
                 megatheorem_free=bool(args.get("megatheorem_free", True)),
             )
-        if name == "gigalean_clm_audit":
+        if name in ("gigalean_vbm_audit", "gigalean_clm_audit"):
             changes_path = self.repo_root / "api" / "changes.json"
             affected = self.clm.audit_upstream_changes(changes_path)
             if args.get("retract") and affected:
@@ -553,7 +553,7 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
             if path == "/api/v1/submissions":
                 self._send_json(200, {"submissions": list_submissions(core.repo_root)})
                 return
-            if path == "/api/v1/clm/audit":
+            if path in ("/api/v1/vbm/audit", "/api/v1/clm/audit"):
                 changes_path = core.repo_root / "api" / "changes.json"
                 affected = core.clm.audit_upstream_changes(changes_path)
                 self._send_json(200, {"affected": affected, "stats": core.clm.stats()})

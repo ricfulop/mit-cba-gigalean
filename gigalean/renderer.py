@@ -76,7 +76,7 @@ def _render_readme(
     lines: list[str] = [
         "# MIT CBA GigaLean Repository",
         "",
-        "**A continually auto-updated, auto-classified, agent-searchable megarepo and 3-layer RLM–CLM inference substrate linking the global Lean 4 & formal proof ecosystem.**",
+        "**A continually auto-updated, auto-classified, agent-searchable megarepo and 3-layer RLM–VBM inference substrate linking the global Lean 4 & formal proof ecosystem.**",
         "",
         f"> **Last Sync:** `{summary.get('checked_at_utc', '')}` · **Tracked Repositories:** `{summary.get('total_repositories', 0)}` · **Auto-Classified Domains:** `{summary.get('domain_count', 0)}` · **Search Index:** `{_fmt_bytes(idx_bytes)}` (`{comp_ratio:,.0f}x` smaller than Lean 4 upstream git history)",
         "",
@@ -111,14 +111,14 @@ def _render_readme(
                 lines.append(f"  - Modules: {subs}")
         lines.append("")
 
-    # Three-Layer RLM-CLM Architecture & Technical Paper
+    # Three-Layer RLM-VBM Architecture & Technical Paper
     lines.extend(
         [
-            "## Three-Layer RLM–CLM Architecture & Technical Paper",
+            "## Three-Layer RLM–VBM Architecture & Technical Paper",
             "",
             "1. **Layer 1 — Continually Auto-Updated Index & Optional Forgejo Source Mirror:** Blobless partial-clone crawler + deterministic `mtime=0` per-repo `.jsonl.gz` shards + multi-signal domain autoclassifier + `api/*.json`.",
             "2. **Layer 2 — RLM Inference REPL (`gigalean/rlm_env.py`):** Exposes `search()`, `papers()`, `domain_slice()`, `read_decls()`, `imports()`, and `megatheorems()` for Recursive Language Models (narrow with FTS5/metadata first; invoke recursive sub-calls only on verified candidate modules).",
-            "3. **Layer 3 — CLM Verified Persistence & Retraction (`gigalean/clm_bridge.py`):** Stores Lean-verified cross-repo bridges pinned to exact upstream SHAs and cascades retractions cleanly whenever upstream repos or `@[megatheorem]` statuses shift.",
+            "3. **Layer 3 — VBM Verified Persistence & Retraction (`gigalean/vbm_bridge.py`):** Stores Lean-verified cross-repo bridges pinned to exact upstream SHAs in the Verified Block Model (VBM) store and cascades retractions cleanly whenever upstream repos or `@[megatheorem]` statuses shift.",
             "",
             "- **Technical Paper:** [paper/gigalean_paper.tex](paper/gigalean_paper.tex) | [paper/gigalean_paper.pdf](paper/gigalean_paper.pdf)",
             "- **Agent Guide & Single-Fetch Discovery:** [AGENTS.md](AGENTS.md) · [llms.txt](llms.txt) · [Interactive Web Search UI](docs/index.html)",
@@ -229,9 +229,9 @@ def _render_llms_txt(
         "- [Formalized Papers Catalog](index/papers.jsonl.gz): Deduplicated catalog of arXiv/journal/AFP/MIT-CBA formalized papers",
         "- [Directory Overview](directory/README.md): Human- and agent-readable directory organized by domain, tier, assistant, and repo",
         "",
-        "## RLM & CLM Python Interfaces",
+        "## RLM & VBM Python Interfaces",
         "- `gigalean/rlm_env.py` (`GigaLeanRLMEnv`): `search()`, `papers()`, `domain_slice()`, `fetch_file()`, `read_decls()`, `imports()`, `megatheorems()`",
-        "- `gigalean/clm_bridge.py` (`CLMVerifiedStore`): `register_block()`, `audit_upstream_changes()`, `retract_affected()`",
+        "- `gigalean/vbm_bridge.py` (`VBMVerifiedStore`): `register_block()`, `audit_upstream_changes()`, `retract_affected()`",
         "- CLI: `python3 scripts/gigalean.py {stats,domains,repos,search,papers,decls,imports,fetch,rlm-demo} --json`",
         "",
         f"## Auto-Classified Domains ({summary.get('domain_count', len(domains))})",
@@ -279,7 +279,7 @@ def _render_agents_md(repo_root: Path, summary: dict[str, Any]) -> None:
             "   hits = env.search('Noetherian', domain='algebraic-geometry', limit=10)",
             "   decls = env.read_decls(hits[0]['repo'], hits[0]['path'])",
             "   ```",
-            "5. **Pin every citation/dependency to exact `head_sha`:** Never cite `main` mutably when persisting CLM knowledge; register dependencies in `CLMVerifiedStore` (`gigalean/clm_bridge.py`) so `audit_upstream_changes()` detects upstream moves cleanly.",
+            "5. **Pin every citation/dependency to exact `head_sha`:** Never cite `main` mutably when persisting VBM knowledge; register dependencies in `VBMVerifiedStore` (`gigalean/vbm_bridge.py`) so `audit_upstream_changes()` detects upstream moves cleanly.",
             "",
         ]
     )
