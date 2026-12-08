@@ -92,18 +92,15 @@ def _load_domain_map_for_repo(repo_root: Path, repo_meta: dict[str, Any]) -> dic
     return out
 
 
-def _clone_and_parse_repo(
-    repo_root: Path,
-    full_name: str,
+def _clone_repo_lean_files(
     repo_meta: dict[str, Any],
+    full_name: str,
+    tmpdir: str,
     *,
     max_files: int = 0,
     clone_timeout: int = 420,
-) -> tuple[list[dict[str, Any]], int, str | None]:
+) -> tuple[list[Path], str | None]:
     revision = str(repo_meta.get("head_sha") or "HEAD")
-    default_dom = str(repo_meta.get("primary_domain") or repo_meta.get("default_domain") or "formalized-papers-general")
-    dom_map = _load_domain_map_for_repo(repo_root, repo_meta)
-
     total_files = int(repo_meta.get("total_repo_files") or 0)
     formal_files = int(repo_meta.get("formal_files") or 0)
     upstream_kb = int(repo_meta.get("upstream_size_kb") or 0)
@@ -113,60 +110,99 @@ def _clone_and_parse_repo(
         total_files >= 500 and formal_files > 0 and (formal_files / total_files) < 0.25
     )
 
-    with tempfile.TemporaryDirectory(prefix="gigalean_decls_") as tmpdir:
-        if use_sparse:
-            commands: tuple[list[str], ...] = (
-                ["git", "init", "--quiet"],
-                ["git", "remote", "add", "origin", f"https://github.com/{full_name}.git"],
-                ["git", "config", "core.sparseCheckout", "true"],
-                ["git", "sparse-checkout", "init", "--no-cone"],
-                ["git", "sparse-checkout", "set", "--no-cone", "**/*.lean", "*.lean"],
-                ["git", "fetch", "--depth=1", "--no-tags", "--filter=blob:none", "origin", revision],
-                ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
-            )
-        else:
-            commands = (
-                ["git", "init", "--quiet"],
-                ["git", "fetch", "--depth=1", "--no-tags", f"https://github.com/{full_name}.git", revision],
-                ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
-            )
-        for cmd in commands:
-            try:
-                res = subprocess.run(cmd, cwd=tmpdir, capture_output=True, text=True, timeout=clone_timeout)
-            except subprocess.TimeoutExpired:
-                return [], 0, f"Git {cmd[1]} timed out ({clone_timeout}s)"
-            if res.returncode != 0:
-                return [], 0, res.stderr.strip()[-400:]
-
-        root_p = Path(tmpdir)
-        lean_files = sorted(
-            p
-            for p in root_p.rglob("*.lean")
-            if p.is_file()
-            and not p.is_symlink()
-            and ".lake" not in p.parts
-            and "lake-packages" not in p.parts
-            and ".git" not in p.parts
+    if use_sparse:
+        commands: tuple[list[str], ...] = (
+            ["git", "init", "--quiet"],
+            ["git", "remote", "add", "origin", f"https://github.com/{full_name}.git"],
+            ["git", "config", "core.sparseCheckout", "true"],
+            ["git", "sparse-checkout", "init", "--no-cone"],
+            ["git", "sparse-checkout", "set", "--no-cone", "**/*.lean", "*.lean"],
+            ["git", "fetch", "--depth=1", "--no-tags", "--filter=blob:none", "origin", revision],
+            ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
         )
-        if max_files > 0:
-            lean_files = lean_files[:max_files]
+    else:
+        commands = (
+            ["git", "init", "--quiet"],
+            ["git", "fetch", "--depth=1", "--no-tags", f"https://github.com/{full_name}.git", revision],
+            ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
+        )
+    for cmd in commands:
+        try:
+            res = subprocess.run(cmd, cwd=tmpdir, capture_output=True, text=True, timeout=clone_timeout)
+        except subprocess.TimeoutExpired:
+            return [], f"Git {cmd[1]} timed out ({clone_timeout}s)"
+        if res.returncode != 0:
+            return [], res.stderr.strip()[-400:]
 
-        all_decls: list[dict[str, Any]] = []
-        for fpath in lean_files:
-            rel = fpath.relative_to(root_p).as_posix()
-            try:
-                src = fpath.read_text(encoding="utf-8", errors="ignore")
-            except OSError as exc:
-                return [], 0, f"cannot read {rel}: {exc}"
-            dom = dom_map.get(rel, default_dom)
-            all_decls.extend(
-                extract_lean_declarations(
-                    src,
-                    repo=full_name,
-                    rel_path=rel,
-                    domain=dom,
-                )
+    root_p = Path(tmpdir)
+    lean_files = sorted(
+        p
+        for p in root_p.rglob("*.lean")
+        if p.is_file()
+        and not p.is_symlink()
+        and ".lake" not in p.parts
+        and "lake-packages" not in p.parts
+        and ".git" not in p.parts
+    )
+    if max_files > 0:
+        lean_files = lean_files[:max_files]
+    return lean_files, None
+
+
+def _iter_repo_decls(
+    root_p: Path,
+    lean_files: list[Path],
+    *,
+    full_name: str,
+    dom_map: dict[str, str],
+    default_dom: str,
+):
+    for fpath in lean_files:
+        rel = fpath.relative_to(root_p).as_posix()
+        try:
+            src = fpath.read_text(encoding="utf-8", errors="ignore")
+        except OSError:
+            continue
+        dom = dom_map.get(rel, default_dom)
+        yield from extract_lean_declarations(
+            src,
+            repo=full_name,
+            rel_path=rel,
+            domain=dom,
+        )
+
+
+def _clone_and_parse_repo(
+    repo_root: Path,
+    full_name: str,
+    repo_meta: dict[str, Any],
+    *,
+    max_files: int = 0,
+    clone_timeout: int = 420,
+) -> tuple[list[dict[str, Any]], int, str | None]:
+    default_dom = str(repo_meta.get("primary_domain") or repo_meta.get("default_domain") or "formalized-papers-general")
+    dom_map = _load_domain_map_for_repo(repo_root, repo_meta)
+
+    with tempfile.TemporaryDirectory(prefix="gigalean_decls_") as tmpdir:
+        lean_files, err = _clone_repo_lean_files(
+            repo_meta,
+            full_name,
+            tmpdir,
+            max_files=max_files,
+            clone_timeout=clone_timeout,
+        )
+        if err is not None:
+            return [], 0, err
+        root_p = Path(tmpdir)
+        all_decls = list(
+            _iter_repo_decls(
+                root_p,
+                lean_files,
+                full_name=full_name,
+                dom_map=dom_map,
+                default_dom=default_dom,
             )
+        )
         return all_decls, len(lean_files), None
 
 
@@ -263,15 +299,46 @@ def main() -> None:
         def _worker(fn: str) -> tuple[str, int, int, float, str | None]:
             wt0 = time.monotonic()
             meta = repo_map[fn]
-            decls, nfiles, err = _clone_and_parse_repo(
-                repo_root,
-                fn,
-                meta,
-                max_files=args.max_files_per_repo,
-                clone_timeout=args.clone_timeout,
-            )
-            if err is not None:
-                return fn, 0, 0, round(time.monotonic() - wt0, 2), err
+            default_dom = str(meta.get("primary_domain") or meta.get("default_domain") or "formalized-papers-general")
+            dom_map = _load_domain_map_for_repo(repo_root, meta)
+            with tempfile.TemporaryDirectory(prefix="gigalean_decls_") as tmpdir:
+                lean_files, err = _clone_repo_lean_files(
+                    meta,
+                    fn,
+                    tmpdir,
+                    max_files=args.max_files_per_repo,
+                    clone_timeout=args.clone_timeout,
+                )
+                if err is not None:
+                    return fn, 0, 0, round(time.monotonic() - wt0, 2), err
+                root_p = Path(tmpdir)
+                nfiles = len(lean_files)
+                if nfiles >= 2500:
+                    # Stream mega-repos directly into SQLite in 10k-row chunks (O(1) RAM).
+                    with db_lock:
+                        n_written = upsert_repo_decls(
+                            db_path,
+                            fn,
+                            meta.get("head_sha"),
+                            nfiles,
+                            _iter_repo_decls(
+                                root_p,
+                                lean_files,
+                                full_name=fn,
+                                dom_map=dom_map,
+                                default_dom=default_dom,
+                            ),
+                        )
+                    return fn, n_written, nfiles, round(time.monotonic() - wt0, 2), None
+                decls = list(
+                    _iter_repo_decls(
+                        root_p,
+                        lean_files,
+                        full_name=fn,
+                        dom_map=dom_map,
+                        default_dom=default_dom,
+                    )
+                )
             with db_lock:
                 n_written = upsert_repo_decls(db_path, fn, meta.get("head_sha"), nfiles, decls)
             return fn, n_written, nfiles, round(time.monotonic() - wt0, 2), None

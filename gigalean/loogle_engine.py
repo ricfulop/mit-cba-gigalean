@@ -24,6 +24,7 @@ import threading
 import time
 import urllib.parse
 import urllib.request
+from collections.abc import Iterable
 from pathlib import Path
 from typing import Any
 
@@ -509,28 +510,12 @@ def upsert_repo_decls(
     repo: str,
     head_sha: str | None,
     files_parsed: int,
-    decls: list[dict[str, Any]],
+    decls: Iterable[dict[str, Any]],
 ) -> int:
-    """Atomically replace all FTS5 declaration rows for one repo and commit `repo_state`."""
+    """Atomically replace all FTS5 declaration rows for one repo and commit `repo_state` (streaming O(1) RAM)."""
     now = utcnow_iso()
-    rows = [
-        (
-            rec.get("n", ""),
-            rec.get("k", "theorem"),
-            rec.get("t", "")[:360],
-            rec.get("c", "")[:240],
-            extract_op_tokens(rec.get("t", "")),
-            (rec.get("doc", "") or "")[:120],
-            repo,
-            rec.get("p", ""),
-            rec.get("d", ""),
-            int(rec.get("l") or 1),
-            int(rec.get("sf", 1)),
-            " ".join(rec.get("a") or []),
-        )
-        for rec in decls
-    ]
-    with sqlite3.connect(str(db_path), timeout=60.0) as conn:
+    inserted = 0
+    with sqlite3.connect(str(db_path), timeout=120.0) as conn:
         conn.execute("PRAGMA synchronous=NORMAL")
         _create_decls_schema(conn)
         if conn.execute("SELECT 1 FROM repo_state WHERE repo = ?", (repo,)).fetchone():
@@ -538,15 +523,41 @@ def upsert_repo_decls(
                 "DELETE FROM decls_fts WHERE decls_fts MATCH ? AND repo = ?",
                 (_repo_match(repo), repo),
             )
-        if rows:
-            for start in range(0, len(rows), 10000):
+        batch: list[tuple[Any, ...]] = []
+        for rec in decls:
+            batch.append(
+                (
+                    rec.get("n", ""),
+                    rec.get("k", "theorem"),
+                    rec.get("t", "")[:360],
+                    rec.get("c", "")[:240],
+                    extract_op_tokens(rec.get("t", "")),
+                    (rec.get("doc", "") or "")[:120],
+                    repo,
+                    rec.get("p", ""),
+                    rec.get("d", ""),
+                    int(rec.get("l") or 1),
+                    int(rec.get("sf", 1)),
+                    " ".join(rec.get("a") or []),
+                )
+            )
+            if len(batch) >= 10000:
                 conn.executemany(
                     "INSERT INTO decls_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
-                    rows[start : start + 10000],
+                    batch,
                 )
+                inserted += len(batch)
+                batch.clear()
+        if batch:
+            conn.executemany(
+                "INSERT INTO decls_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                batch,
+            )
+            inserted += len(batch)
+            batch.clear()
         conn.execute(
             "INSERT OR REPLACE INTO repo_state (repo, head_sha, decl_count, files_parsed, updated_at) VALUES (?, ?, ?, ?, ?)",
-            (repo, head_sha or "", len(rows), int(files_parsed), now),
+            (repo, head_sha or "", inserted, int(files_parsed), now),
         )
         tot_decls, tot_repos = conn.execute(
             "SELECT COALESCE(SUM(decl_count), 0), COUNT(*) FROM repo_state WHERE decl_count > 0"
@@ -561,7 +572,7 @@ def upsert_repo_decls(
             ],
         )
         conn.commit()
-    return len(rows)
+    return inserted
 
 
 def build_decls_sqlite_fts(
