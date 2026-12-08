@@ -1,17 +1,29 @@
 {
   "domain_count": 25,
-  "total_formal_files": 1907643,
+  "total_formal_files": 2968676,
   "domains": [
     {
       "slug": "tactics-meta-infrastructure",
       "label": "Tactics, Meta-Programming & Core Infrastructure",
       "description": "Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.",
-      "formal_files": 416575,
-      "repo_count": 105,
+      "formal_files": 977403,
+      "repo_count": 190,
       "top_repos": [
         {
           "repo": "openai/math",
           "count": 191855
+        },
+        {
+          "repo": "TomasOrtega/RH",
+          "count": 174793
+        },
+        {
+          "repo": "jsmorph/rh",
+          "count": 174793
+        },
+        {
+          "repo": "tamnd/riemann-lean",
+          "count": 174793
         },
         {
           "repo": "open-goat/pequalnp-proofs",
@@ -22,12 +34,24 @@
           "count": 29563
         },
         {
+          "repo": "kumagi/tinylamb",
+          "count": 8078
+        },
+        {
           "repo": "leanprover/lean4",
           "count": 7950
         },
         {
+          "repo": "the-omega-institute/trureturing",
+          "count": 7757
+        },
+        {
           "repo": "google-deepmind/code-verification",
           "count": 7685
+        },
+        {
+          "repo": "ajt60gaibb/OpenProblemsInNLA",
+          "count": 7125
         },
         {
           "repo": "1337isnot1337/solved-conjectures",
@@ -42,62 +66,46 @@
           "count": 4374
         },
         {
+          "repo": "MathePhysics/4D_Wilson_Loop_RG",
+          "count": 2915
+        },
+        {
           "repo": "AxiomMath/erh-totally-real",
           "count": 2611
+        },
+        {
+          "repo": "tristanbuckmaster/navier-stokes",
+          "count": 2271
         },
         {
           "repo": "leanprover-community/mathlib4",
           "count": 1728
         },
         {
+          "repo": "Broyojo/python-formalization",
+          "count": 1667
+        },
+        {
           "repo": "haimengzhao/quantum-oracle-sketching",
           "count": 1319
-        },
-        {
-          "repo": "leanprover/con-leche",
-          "count": 1188
-        },
-        {
-          "repo": "Verified-zkEVM/ArkLib",
-          "count": 782
-        },
-        {
-          "repo": "cslib-community/cslib-frontier",
-          "count": 690
-        },
-        {
-          "repo": "MachinaIO/mxx",
-          "count": 601
-        },
-        {
-          "repo": "dalek-cryptography/curve25519-dalek",
-          "count": 560
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "count": 442
-        },
-        {
-          "repo": "rhovision-org/quantum-logical-framework",
-          "count": 409
-        },
-        {
-          "repo": "Pauli-Group/Hegemon",
-          "count": 380
-        },
-        {
-          "repo": "Th0rgal/orb",
-          "count": 326
         }
       ],
       "top_subareas": [
         {
           "subarea": "lean",
-          "count": 381907
+          "count": 745281
+        },
+        {
+          "subarea": "extracted",
+          "count": 174793
         },
         {
           "subarea": "tests",
-          "count": 5665
+          "count": 5854
+        },
+        {
+          "subarea": "D5",
+          "count": 5461
         },
         {
           "subarea": "Certificates",
@@ -108,6 +116,10 @@
           "count": 3619
         },
         {
+          "subarea": "LEAN",
+          "count": 2915
+        },
+        {
           "subarea": "Computational",
           "count": 2492
         },
@@ -116,60 +128,48 @@
           "count": 2436
         },
         {
+          "subarea": "Reg",
+          "count": 2294
+        },
+        {
           "subarea": "Lean",
-          "count": 1676
+          "count": 1952
+        },
+        {
+          "subarea": "linear-systems-and-elimination",
+          "count": 1424
         },
         {
           "subarea": "Data",
           "count": 1399
         },
         {
+          "subarea": "arithmetic-and-complexity",
+          "count": 1207
+        },
+        {
           "subarea": "LibsignalBinary",
           "count": 1161
+        },
+        {
+          "subarea": "matrix-functions-and-stability",
+          "count": 1037
         },
         {
           "subarea": "oqp12-vacuum-bell-correlations",
           "count": 1017
         },
         {
+          "subarea": "library",
+          "count": 899
+        },
+        {
           "subarea": "Symbolic",
           "count": 848
         },
         {
-          "subarea": "arm64-semantics",
-          "count": 712
-        },
-        {
-          "subarea": "crates",
-          "count": 694
-        },
-        {
-          "subarea": "Init",
-          "count": 677
-        },
-        {
-          "subarea": "ArkLib",
-          "count": 650
-        },
-        {
-          "subarea": "Foundations",
-          "count": 627
-        },
-        {
-          "subarea": "ConLeche",
-          "count": 563
-        },
-        {
-          "subarea": "curve25519-dalek",
-          "count": 560
-        },
-        {
-          "subarea": "Tactic",
-          "count": 506
-        },
-        {
-          "subarea": "oqp27-cglmp-inequalities",
-          "count": 471
+          "subarea": "tensor-computations",
+          "count": 787
         }
       ],
       "sample_modules": [
@@ -269,8 +269,8 @@
       "slug": "formalized-papers-general",
       "label": "Formalized Research Papers (General / Multi-Domain)",
       "description": "Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.",
-      "formal_files": 330329,
-      "repo_count": 152,
+      "formal_files": 357473,
+      "repo_count": 250,
       "top_repos": [
         {
           "repo": "AxiomMath/LeanEval-solutions",
@@ -309,8 +309,16 @@
           "count": 14070
         },
         {
+          "repo": "yang-mills-group/YM",
+          "count": 7569
+        },
+        {
           "repo": "facebookresearch/atlas-lean",
           "count": 7085
+        },
+        {
+          "repo": "mlc-ai/tx-verify",
+          "count": 5552
         },
         {
           "repo": "google-deepmind/formal-papers-2020",
@@ -323,6 +331,10 @@
         {
           "repo": "Verified-zkEVM/evm-asm",
           "count": 2771
+        },
+        {
+          "repo": "exaspec/leanexe",
+          "count": 2690
         },
         {
           "repo": "google-deepmind/formal-papers-2019",
@@ -339,18 +351,6 @@
         {
           "repo": "google-deepmind/formal-papers-2018",
           "count": 1487
-        },
-        {
-          "repo": "google-deepmind/cryptids",
-          "count": 1195
-        },
-        {
-          "repo": "strata-org/Strata",
-          "count": 1028
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2017",
-          "count": 993
         }
       ],
       "top_subareas": [
@@ -363,12 +363,20 @@
           "count": 35918
         },
         {
+          "subarea": "submissions",
+          "count": 7569
+        },
+        {
           "subarea": "P2M",
           "count": 6763
         },
         {
           "subarea": "Theorems",
           "count": 6761
+        },
+        {
+          "subarea": "Kernels",
+          "count": 4982
         },
         {
           "subarea": "EvmAsm",
@@ -380,7 +388,7 @@
         },
         {
           "subarea": "Examples",
-          "count": 2451
+          "count": 2627
         },
         {
           "subarea": "v1",
@@ -395,6 +403,10 @@
           "count": 1573
         },
         {
+          "subarea": "generated",
+          "count": 1394
+        },
+        {
           "subarea": "Domains",
           "count": 1207
         },
@@ -403,36 +415,24 @@
           "count": 1188
         },
         {
+          "subarea": "tests",
+          "count": 1148
+        },
+        {
           "subarea": "BusyBeaver",
           "count": 1101
         },
         {
-          "subarea": "WantedExt",
-          "count": 810
+          "subarea": "papers",
+          "count": 984
         },
         {
-          "subarea": "eth",
-          "count": 801
+          "subarea": "EthLib",
+          "count": 983
         },
         {
-          "subarea": "CSLibExt",
-          "count": 575
-        },
-        {
-          "subarea": "CSLibExtTest",
-          "count": 547
-        },
-        {
-          "subarea": "Definitions",
-          "count": 544
-        },
-        {
-          "subarea": "Compfiles",
-          "count": 541
-        },
-        {
-          "subarea": "ClusterAlgebras",
-          "count": 420
+          "subarea": "examples",
+          "count": 860
         }
       ],
       "sample_modules": [
@@ -529,277 +529,22 @@
       ]
     },
     {
-      "slug": "algebra",
-      "label": "Algebra, Rings, Groups & Fields",
-      "description": "Abstract algebra, groups, rings, fields, order theory, and equational theories.",
-      "formal_files": 261220,
-      "repo_count": 133,
-      "top_repos": [
-        {
-          "repo": "AxiomMath/CFSG",
-          "count": 177374
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "count": 13686
-        },
-        {
-          "repo": "CBirkbeck/resolutionOfSingularities",
-          "count": 10371
-        },
-        {
-          "repo": "anthropics/fermats-last-theorem",
-          "count": 9625
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "count": 9159
-        },
-        {
-          "repo": "AxiomMath/Stacks",
-          "count": 8087
-        },
-        {
-          "repo": "CocoSgt/riemann-hypothesis-lean",
-          "count": 7224
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "count": 4900
-        },
-        {
-          "repo": "plby/Erdos90",
-          "count": 3358
-        },
-        {
-          "repo": "LeanPool/lean-pool",
-          "count": 2983
-        },
-        {
-          "repo": "leanprover-community/mathlib4",
-          "count": 2794
-        },
-        {
-          "repo": "AxiomMath/CFSG-applications",
-          "count": 1435
-        },
-        {
-          "repo": "teorth/equational_theories",
-          "count": 1347
-        },
-        {
-          "repo": "AxiomMath/DedekindZetaZeroFree",
-          "count": 1052
-        },
-        {
-          "repo": "AxiomMath/LeanEval-solutions",
-          "count": 707
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2026",
-          "count": 472
-        },
-        {
-          "repo": "cslib-community/cslib-frontier",
-          "count": 467
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2024",
-          "count": 406
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2025",
-          "count": 393
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2023",
-          "count": 376
-        }
-      ],
-      "top_subareas": [
-        {
-          "subarea": "CFSG",
-          "count": 172421
-        },
-        {
-          "subarea": "Algebra",
-          "count": 11973
-        },
-        {
-          "subarea": "Desingularization",
-          "count": 9552
-        },
-        {
-          "subarea": "StacksFrontier",
-          "count": 7876
-        },
-        {
-          "subarea": "RingTheory",
-          "count": 7475
-        },
-        {
-          "subarea": "Certificates",
-          "count": 4948
-        },
-        {
-          "subarea": "P2M",
-          "count": 4712
-        },
-        {
-          "subarea": "Theorems",
-          "count": 4712
-        },
-        {
-          "subarea": "GroupTheory",
-          "count": 3691
-        },
-        {
-          "subarea": "Formalism",
-          "count": 3440
-        },
-        {
-          "subarea": "LeanPool",
-          "count": 2983
-        },
-        {
-          "subarea": "Development",
-          "count": 2754
-        },
-        {
-          "subarea": "MathlibExt",
-          "count": 2167
-        },
-        {
-          "subarea": "original",
-          "count": 1679
-        },
-        {
-          "subarea": "submission",
-          "count": 1679
-        },
-        {
-          "subarea": "MathlibExtTest",
-          "count": 1529
-        },
-        {
-          "subarea": "FieldTheory",
-          "count": 1346
-        },
-        {
-          "subarea": "equational_theories",
-          "count": 1344
-        },
-        {
-          "subarea": "Order",
-          "count": 1342
-        },
-        {
-          "subarea": "conditional",
-          "count": 1260
-        }
-      ],
-      "sample_modules": [
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/Basic.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.Basic",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/CSemigroup/Basic.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.CSemigroup.Basic",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/CSemigroup/Frobenius.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.CSemigroup.Frobenius",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/ConeSemigroup/Basic.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.ConeSemigroup.Basic",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/ConeSemigroup/MonomialInvariants.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.ConeSemigroup.MonomialInvariants",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/ConeSemigroup/WilfConjectures.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.ConeSemigroup.WilfConjectures",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/Face.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.Face",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/GoodSemigroup/Basic.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.GoodSemigroup.Basic",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/GoodSemigroup/Delgado.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.GoodSemigroup.Delgado",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/GoodSemigroup/Maximal.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.GoodSemigroup.Maximal",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/Gordan.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.Gordan",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/HilbertBasis.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.HilbertBasis",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/Normal/GroupAlgebra.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.Normal.GroupAlgebra",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/Normal/HochsterGilmer.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.Normal.HochsterGilmer",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Algebra/AffineMonoid/Seminormal/Basic.lean",
-          "module": "PaperLib.Algebra.AffineMonoid.Seminormal.Basic",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        }
-      ]
-    },
-    {
       "slug": "algebraic-geometry",
       "label": "Algebraic Geometry & Commutative Algebra",
       "description": "Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.",
-      "formal_files": 170079,
-      "repo_count": 61,
+      "formal_files": 336490,
+      "repo_count": 74,
       "top_repos": [
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
+          "count": 83139
+        },
+        {
+          "repo": "Tomodovodoo/Riemann",
+          "count": 83139
+        },
+        {
+          "repo": "homeowmorphism/riemann-hypothesis-original",
           "count": 83139
         },
         {
@@ -869,20 +614,12 @@
         {
           "repo": "Verified-zkEVM/VCVio",
           "count": 111
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2024",
-          "count": 104
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2021",
-          "count": 102
         }
       ],
       "top_subareas": [
         {
           "subarea": "Development",
-          "count": 82935
+          "count": 248805
         },
         {
           "subarea": "StacksFrontier",
@@ -937,6 +674,10 @@
           "count": 450
         },
         {
+          "subarea": "GroundTheory",
+          "count": 435
+        },
+        {
           "subarea": "ResolutionCharZero",
           "count": 368
         },
@@ -947,10 +688,6 @@
         {
           "subarea": "v1",
           "count": 148
-        },
-        {
-          "subarea": "GroundTheory",
-          "count": 145
         },
         {
           "subarea": "for_mathlib",
@@ -1055,14 +792,285 @@
       ]
     },
     {
+      "slug": "algebra",
+      "label": "Algebra, Rings, Groups & Fields",
+      "description": "Abstract algebra, groups, rings, fields, order theory, and equational theories.",
+      "formal_files": 279867,
+      "repo_count": 198,
+      "top_repos": [
+        {
+          "repo": "AxiomMath/CFSG",
+          "count": 177374
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "count": 13686
+        },
+        {
+          "repo": "CBirkbeck/resolutionOfSingularities",
+          "count": 10371
+        },
+        {
+          "repo": "anthropics/fermats-last-theorem",
+          "count": 9625
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "count": 9159
+        },
+        {
+          "repo": "AxiomMath/Stacks",
+          "count": 8087
+        },
+        {
+          "repo": "CocoSgt/riemann-hypothesis-lean",
+          "count": 7224
+        },
+        {
+          "repo": "Tomodovodoo/Riemann",
+          "count": 7224
+        },
+        {
+          "repo": "homeowmorphism/riemann-hypothesis-original",
+          "count": 7224
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "count": 4900
+        },
+        {
+          "repo": "plby/Erdos90",
+          "count": 3358
+        },
+        {
+          "repo": "LeanPool/lean-pool",
+          "count": 2983
+        },
+        {
+          "repo": "leanprover-community/mathlib4",
+          "count": 2794
+        },
+        {
+          "repo": "the-omega-institute/trureturing",
+          "count": 2046
+        },
+        {
+          "repo": "AxiomMath/CFSG-applications",
+          "count": 1435
+        },
+        {
+          "repo": "teorth/equational_theories",
+          "count": 1347
+        },
+        {
+          "repo": "AxiomMath/DedekindZetaZeroFree",
+          "count": 1052
+        },
+        {
+          "repo": "AxiomMath/LeanEval-solutions",
+          "count": 707
+        },
+        {
+          "repo": "ajt60gaibb/OpenProblemsInNLA",
+          "count": 600
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2026",
+          "count": 472
+        }
+      ],
+      "top_subareas": [
+        {
+          "subarea": "CFSG",
+          "count": 172421
+        },
+        {
+          "subarea": "Algebra",
+          "count": 11973
+        },
+        {
+          "subarea": "Formalism",
+          "count": 10320
+        },
+        {
+          "subarea": "Desingularization",
+          "count": 9552
+        },
+        {
+          "subarea": "Development",
+          "count": 8262
+        },
+        {
+          "subarea": "StacksFrontier",
+          "count": 7876
+        },
+        {
+          "subarea": "RingTheory",
+          "count": 7475
+        },
+        {
+          "subarea": "Certificates",
+          "count": 4948
+        },
+        {
+          "subarea": "P2M",
+          "count": 4712
+        },
+        {
+          "subarea": "Theorems",
+          "count": 4712
+        },
+        {
+          "subarea": "GroupTheory",
+          "count": 3691
+        },
+        {
+          "subarea": "LeanPool",
+          "count": 2983
+        },
+        {
+          "subarea": "GroundTheory",
+          "count": 2226
+        },
+        {
+          "subarea": "MathlibExt",
+          "count": 2167
+        },
+        {
+          "subarea": "original",
+          "count": 1679
+        },
+        {
+          "subarea": "submission",
+          "count": 1679
+        },
+        {
+          "subarea": "D5",
+          "count": 1606
+        },
+        {
+          "subarea": "MathlibExtTest",
+          "count": 1529
+        },
+        {
+          "subarea": "FieldTheory",
+          "count": 1346
+        },
+        {
+          "subarea": "equational_theories",
+          "count": 1344
+        }
+      ],
+      "sample_modules": [
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/Basic.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.Basic",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/CSemigroup/Basic.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.CSemigroup.Basic",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/CSemigroup/Frobenius.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.CSemigroup.Frobenius",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/ConeSemigroup/Basic.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.ConeSemigroup.Basic",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/ConeSemigroup/MonomialInvariants.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.ConeSemigroup.MonomialInvariants",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/ConeSemigroup/WilfConjectures.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.ConeSemigroup.WilfConjectures",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/Face.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.Face",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/GoodSemigroup/Basic.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.GoodSemigroup.Basic",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/GoodSemigroup/Delgado.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.GoodSemigroup.Delgado",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/GoodSemigroup/Maximal.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.GoodSemigroup.Maximal",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/Gordan.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.Gordan",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/HilbertBasis.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.HilbertBasis",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/Normal/GroupAlgebra.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.Normal.GroupAlgebra",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/Normal/HochsterGilmer.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.Normal.HochsterGilmer",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Algebra/AffineMonoid/Seminormal/Basic.lean",
+          "module": "PaperLib.Algebra.AffineMonoid.Seminormal.Basic",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        }
+      ]
+    },
+    {
       "slug": "number-theory",
       "label": "Number Theory",
       "description": "Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.",
-      "formal_files": 128559,
-      "repo_count": 114,
+      "formal_files": 235486,
+      "repo_count": 161,
       "top_repos": [
         {
+          "repo": "homeowmorphism/riemann-hypothesis-original",
+          "count": 51591
+        },
+        {
           "repo": "CocoSgt/riemann-hypothesis-lean",
+          "count": 51589
+        },
+        {
+          "repo": "Tomodovodoo/Riemann",
           "count": 51589
         },
         {
@@ -1092,6 +1100,10 @@
         {
           "repo": "AxiomMath/DedekindZetaZeroFree",
           "count": 3182
+        },
+        {
+          "repo": "the-omega-institute/trureturing",
+          "count": 2522
         },
         {
           "repo": "isitsolved/lean-receipts",
@@ -1128,24 +1140,20 @@
         {
           "repo": "google-deepmind/formal-papers-2026",
           "count": 651
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2025",
-          "count": 533
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2024",
-          "count": 509
-        },
-        {
-          "repo": "leanprover-community/riemann-hypothesis",
-          "count": 503
         }
       ],
       "top_subareas": [
         {
           "subarea": "Development",
-          "count": 35612
+          "count": 106836
+        },
+        {
+          "subarea": "Formalism",
+          "count": 20256
+        },
+        {
+          "subarea": "GroundTheory",
+          "count": 13890
         },
         {
           "subarea": "P2M",
@@ -1160,24 +1168,16 @@
           "count": 11753
         },
         {
+          "subarea": "ReciprocityTheory",
+          "count": 10905
+        },
+        {
           "subarea": "LeanPool",
           "count": 7387
         },
         {
-          "subarea": "Formalism",
-          "count": 6752
-        },
-        {
           "subarea": "stacks",
           "count": 5565
-        },
-        {
-          "subarea": "GroundTheory",
-          "count": 4630
-        },
-        {
-          "subarea": "ReciprocityTheory",
-          "count": 3635
         },
         {
           "subarea": "MathlibExt",
@@ -1196,32 +1196,32 @@
           "count": 2232
         },
         {
+          "subarea": "D5",
+          "count": 2029
+        },
+        {
           "subarea": "CFSG",
           "count": 1607
+        },
+        {
+          "subarea": "CompanionTheory",
+          "count": 1347
         },
         {
           "subarea": "LeanGoldbach",
           "count": 1024
         },
         {
+          "subarea": "PositivityTheory",
+          "count": 1011
+        },
+        {
           "subarea": "Desingularization",
           "count": 665
         },
         {
-          "subarea": "RamanujanPetersson",
-          "count": 632
-        },
-        {
-          "subarea": "WantedExt",
-          "count": 630
-        },
-        {
-          "subarea": "proofs",
-          "count": 570
-        },
-        {
-          "subarea": "reductions",
-          "count": 563
+          "subarea": "grh",
+          "count": 639
         }
       ],
       "sample_modules": [
@@ -1318,230 +1318,35 @@
       ]
     },
     {
-      "slug": "open-conjectures",
-      "label": "Open Mathematical Conjectures",
-      "description": "Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.",
-      "formal_files": 94909,
-      "repo_count": 6,
-      "top_repos": [
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "count": 87976
-        },
-        {
-          "repo": "isitsolved/lean-receipts",
-          "count": 5758
-        },
-        {
-          "repo": "google-deepmind/formal-conjectures",
-          "count": 757
-        },
-        {
-          "repo": "1337isnot1337/solved-conjectures",
-          "count": 403
-        },
-        {
-          "repo": "BruceLoveLee000/erdos-lean-proofs",
-          "count": 10
-        },
-        {
-          "repo": "AxiomMath/gdm-formal-conjectures",
-          "count": 5
-        }
-      ],
-      "top_subareas": [
-        {
-          "subarea": "statements",
-          "count": 39983
-        },
-        {
-          "subarea": "proofs",
-          "count": 37922
-        },
-        {
-          "subarea": "reductions",
-          "count": 10069
-        },
-        {
-          "subarea": "receipts",
-          "count": 5758
-        },
-        {
-          "subarea": "integrations",
-          "count": 402
-        },
-        {
-          "subarea": "OEIS",
-          "count": 367
-        },
-        {
-          "subarea": "Wikipedia",
-          "count": 159
-        },
-        {
-          "subarea": "GreensOpenProblems",
-          "count": 79
-        },
-        {
-          "subarea": "Paper",
-          "count": 43
-        },
-        {
-          "subarea": "Arxiv",
-          "count": 36
-        },
-        {
-          "subarea": "Mathoverflow",
-          "count": 16
-        },
-        {
-          "subarea": "FormalConjecturesUtil",
-          "count": 14
-        },
-        {
-          "subarea": "Books",
-          "count": 13
-        },
-        {
-          "subarea": "Kourovka",
-          "count": 12
-        },
-        {
-          "subarea": "palomar",
-          "count": 9
-        },
-        {
-          "subarea": "Other",
-          "count": 6
-        },
-        {
-          "subarea": "Subsets",
-          "count": 4
-        },
-        {
-          "subarea": "Root",
-          "count": 3
-        },
-        {
-          "subarea": "tools",
-          "count": 2
-        },
-        {
-          "subarea": "Millennium",
-          "count": 2
-        }
-      ],
-      "sample_modules": [
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/ABC.abc.R1.H1.lean",
-          "module": "proofs.ABC.abc.R1.H1",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/ABC.abc.R1.H2.R1.H1.lean",
-          "module": "proofs.ABC.abc.R1.H2.R1.H1",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/ABC.abc.R1.H2.R1.H2.R1.H1.lean",
-          "module": "proofs.ABC.abc.R1.H2.R1.H2.R1.H1",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/ABC.abc.R1.H2.R2.H1.lean",
-          "module": "proofs.ABC.abc.R1.H2.R2.H1",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/ABC.abc.R1.H2.R2.H2.lean",
-          "module": "proofs.ABC.abc.R1.H2.R2.H2",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/ABC.abc.R2.H1.lean",
-          "module": "proofs.ABC.abc.R2.H1",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/ABC.abc.R2.H2.R1.H1.lean",
-          "module": "proofs.ABC.abc.R2.H2.R1.H1",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H1.lean",
-          "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H1",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1.lean",
-          "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2.lean",
-          "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/ABC.abc.variants.quality.R1.H1.lean",
-          "module": "proofs.ABC.abc.variants.quality.R1.H1",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.R1.H1.lean",
-          "module": "proofs.AgohGiuga.agoh_giuga.R1.H1.R1.H1",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.R1.H2.lean",
-          "module": "proofs.AgohGiuga.agoh_giuga.R1.H1.R1.H2",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.lean",
-          "module": "proofs.AgohGiuga.agoh_giuga.R1.H1",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "path": "proofs/AgohGiuga.agoh_giuga.R1.H2.R1.H1.lean",
-          "module": "proofs.AgohGiuga.agoh_giuga.R1.H2.R1.H1",
-          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
-        }
-      ]
-    },
-    {
       "slug": "combinatorics",
       "label": "Combinatorics & Graph Theory",
       "description": "Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.",
-      "formal_files": 72054,
-      "repo_count": 96,
+      "formal_files": 100113,
+      "repo_count": 132,
       "top_repos": [
         {
           "repo": "lefttosolve2/open-math-agents",
-          "count": 29043
+          "count": 29052
         },
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
           "count": 9984
         },
         {
+          "repo": "Tomodovodoo/Riemann",
+          "count": 9984
+        },
+        {
+          "repo": "homeowmorphism/riemann-hypothesis-original",
+          "count": 9984
+        },
+        {
           "repo": "google-deepmind/formal-papers",
           "count": 8534
+        },
+        {
+          "repo": "the-omega-institute/trureturing",
+          "count": 7176
         },
         {
           "repo": "facebookresearch/atlas-lean",
@@ -1598,36 +1403,32 @@
         {
           "repo": "google-deepmind/formal-papers-2021",
           "count": 485
-        },
-        {
-          "repo": "anthropics/fermats-last-theorem",
-          "count": 428
-        },
-        {
-          "repo": "isitsolved/journal",
-          "count": 319
-        },
-        {
-          "repo": "anthropics/formal-math",
-          "count": 275
         }
       ],
       "top_subareas": [
         {
+          "subarea": "Development",
+          "count": 23667
+        },
+        {
           "subarea": "proofs",
-          "count": 15577
+          "count": 15584
         },
         {
           "subarea": "reductions",
-          "count": 13242
+          "count": 13244
         },
         {
           "subarea": "Combinatorics",
           "count": 10007
         },
         {
-          "subarea": "Development",
-          "count": 7889
+          "subarea": "D5",
+          "count": 6067
+        },
+        {
+          "subarea": "Formalism",
+          "count": 5655
         },
         {
           "subarea": "LeanPool",
@@ -1646,8 +1447,8 @@
           "count": 2207
         },
         {
-          "subarea": "Formalism",
-          "count": 1885
+          "subarea": "Reg",
+          "count": 1109
         },
         {
           "subarea": "ErdosProblems",
@@ -1658,16 +1459,20 @@
           "count": 769
         },
         {
+          "subarea": "GroundTheory",
+          "count": 507
+        },
+        {
           "subarea": "WantedExt",
           "count": 506
         },
         {
-          "subarea": "Foundations",
-          "count": 359
+          "subarea": "papers",
+          "count": 488
         },
         {
-          "subarea": "papers",
-          "count": 319
+          "subarea": "Foundations",
+          "count": 359
         },
         {
           "subarea": "submission",
@@ -1680,18 +1485,6 @@
         {
           "subarea": "lattices",
           "count": 236
-        },
-        {
-          "subarea": "statements",
-          "count": 224
-        },
-        {
-          "subarea": "v1",
-          "count": 210
-        },
-        {
-          "subarea": "P2M",
-          "count": 210
         }
       ],
       "sample_modules": [
@@ -1788,791 +1581,209 @@
       ]
     },
     {
-      "slug": "logic-foundations",
-      "label": "Logic, Set Theory & Model Theory",
-      "description": "Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.",
-      "formal_files": 62752,
-      "repo_count": 65,
+      "slug": "open-conjectures",
+      "label": "Open Mathematical Conjectures",
+      "description": "Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.",
+      "formal_files": 94976,
+      "repo_count": 6,
       "top_repos": [
-        {
-          "repo": "lexifina/lean-us-law",
-          "count": 57377
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "count": 1891
-        },
-        {
-          "repo": "LeanPool/lean-pool",
-          "count": 594
-        },
-        {
-          "repo": "cslib-community/cslib-frontier",
-          "count": 478
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "count": 419
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "count": 346
-        },
-        {
-          "repo": "isabelle-prover/mirror-afp-devel",
-          "count": 330
-        },
-        {
-          "repo": "FormalizedFormalLogic/Foundation",
-          "count": 208
-        },
-        {
-          "repo": "leanprover-community/con-nf",
-          "count": 167
-        },
-        {
-          "repo": "leanprover-community/mathlib4",
-          "count": 138
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2026",
-          "count": 72
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2025",
-          "count": 66
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2023",
-          "count": 64
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2024",
-          "count": 61
-        },
-        {
-          "repo": "Verified-zkEVM/riscv-zkvm",
-          "count": 56
-        },
-        {
-          "repo": "Verified-zkEVM/VCVio",
-          "count": 51
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2022",
-          "count": 49
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2021",
-          "count": 41
-        },
-        {
-          "repo": "emberian/dregg",
-          "count": 32
-        },
-        {
-          "repo": "openai/NavierStokesAndEuler",
-          "count": 31
-        }
-      ],
-      "top_subareas": [
-        {
-          "subarea": "States",
-          "count": 50758
-        },
-        {
-          "subarea": "UsLaw",
-          "count": 6593
-        },
-        {
-          "subarea": "ModelTheory",
-          "count": 947
-        },
-        {
-          "subarea": "SetTheory",
-          "count": 717
-        },
-        {
-          "subarea": "Logic",
-          "count": 710
-        },
-        {
-          "subarea": "LeanPool",
-          "count": 594
-        },
-        {
-          "subarea": "Logics",
-          "count": 384
-        },
-        {
-          "subarea": "Foundation",
-          "count": 203
-        },
-        {
-          "subarea": "CslibFrontierTests",
-          "count": 107
-        },
-        {
-          "subarea": "Old",
-          "count": 103
-        },
-        {
-          "subarea": "MathlibExt",
-          "count": 95
-        },
-        {
-          "subarea": "MathlibExtTest",
-          "count": 94
-        },
-        {
-          "subarea": "CSLibExt",
-          "count": 92
-        },
-        {
-          "subarea": "CSLibExtTest",
-          "count": 74
-        },
-        {
-          "subarea": "ConNF",
-          "count": 63
-        },
-        {
-          "subarea": "RiscvZkvm",
-          "count": 56
-        },
-        {
-          "subarea": "WantedExt",
-          "count": 55
-        },
-        {
-          "subarea": "Propositional_Proof_Systems",
-          "count": 45
-        },
-        {
-          "subarea": "Forcing",
-          "count": 34
-        },
-        {
-          "subarea": "VCVio",
-          "count": 33
-        }
-      ],
-      "sample_modules": [
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/Algebraizability.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.Algebraizability",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/Algebraizable.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.Algebraizable",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/Basic.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.Basic",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/BlokPigozzi.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.BlokPigozzi",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/BlokPigozziResiduated.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.BlokPigozziResiduated",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/BridgeCoherence.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.BridgeCoherence",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/BridgeEDPC.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.BridgeEDPC",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/BridgeInterpolation.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.BridgeInterpolation",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/BrouwerianAlgebraization.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.BrouwerianAlgebraization",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/Czelakowski.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.Czelakowski",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/DeductionEDPC.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.DeductionEDPC",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/Equational.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.Equational",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/Isomorphism.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.Isomorphism",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/LanguageReduct.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.LanguageReduct",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Logic/AlgebraicLogic/MaeharaInterpolation.lean",
-          "module": "PaperLib.Logic.AlgebraicLogic.MaeharaInterpolation",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        }
-      ]
-    },
-    {
-      "slug": "analysis",
-      "label": "Analysis & PDEs",
-      "description": "Real, complex, functional, harmonic, and PDE analysis.",
-      "formal_files": 60251,
-      "repo_count": 81,
-      "top_repos": [
-        {
-          "repo": "google-deepmind/formal-papers",
-          "count": 18940
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "count": 10164
-        },
-        {
-          "repo": "LeanPool/lean-pool",
-          "count": 8062
-        },
-        {
-          "repo": "CocoSgt/riemann-hypothesis-lean",
-          "count": 6000
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "count": 3656
-        },
-        {
-          "repo": "openai/NavierStokesAndEuler",
-          "count": 2318
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2026",
-          "count": 1191
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2025",
-          "count": 1019
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2024",
-          "count": 1010
-        },
-        {
-          "repo": "leanprover-community/mathlib4",
-          "count": 825
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2023",
-          "count": 812
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2022",
-          "count": 727
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2021",
-          "count": 629
-        },
-        {
-          "repo": "anthropics/fermats-last-theorem",
-          "count": 627
-        },
-        {
-          "repo": "AxiomMath/DedekindZetaZeroFree",
-          "count": 567
-        },
-        {
-          "repo": "LionSR/QICLean",
-          "count": 538
-        },
         {
           "repo": "lefttosolve2/open-math-agents",
-          "count": 432
+          "count": 88037
         },
         {
           "repo": "isitsolved/lean-receipts",
-          "count": 315
+          "count": 5759
         },
         {
-          "repo": "cslib-community/cslib-frontier",
-          "count": 274
-        },
-        {
-          "repo": "QudeLeap/Lean-QuantumAlg",
-          "count": 201
-        }
-      ],
-      "top_subareas": [
-        {
-          "subarea": "Analysis",
-          "count": 30016
-        },
-        {
-          "subarea": "LeanPool",
-          "count": 8062
-        },
-        {
-          "subarea": "Development",
-          "count": 2623
-        },
-        {
-          "subarea": "GroundTheory",
-          "count": 1956
-        },
-        {
-          "subarea": "MathlibExt",
-          "count": 1881
-        },
-        {
-          "subarea": "Euler",
-          "count": 1498
-        },
-        {
-          "subarea": "MathlibExtTest",
-          "count": 1330
-        },
-        {
-          "subarea": "CompanionTheory",
-          "count": 1078
-        },
-        {
-          "subarea": "NavierStokes",
-          "count": 816
-        },
-        {
-          "subarea": "QICLean",
-          "count": 538
-        },
-        {
-          "subarea": "DedekindZetaZeroFree",
-          "count": 460
-        },
-        {
-          "subarea": "receipts",
-          "count": 315
-        },
-        {
-          "subarea": "P2M",
-          "count": 310
-        },
-        {
-          "subarea": "Theorems",
-          "count": 310
-        },
-        {
-          "subarea": "Formalism",
-          "count": 254
-        },
-        {
-          "subarea": "WantedExt",
-          "count": 232
-        },
-        {
-          "subarea": "proofs",
-          "count": 213
-        },
-        {
-          "subarea": "Foundations",
-          "count": 210
-        },
-        {
-          "subarea": "reductions",
-          "count": 204
-        },
-        {
-          "subarea": "QuantumAlg",
-          "count": 201
-        }
-      ],
-      "sample_modules": [
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AbstractConvexity/Basic.lean",
-          "module": "PaperLib.Analysis.AbstractConvexity.Basic",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AbstractConvexity/ClosureSpace.lean",
-          "module": "PaperLib.Analysis.AbstractConvexity.ClosureSpace",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AbstractConvexity/Conjugate.lean",
-          "module": "PaperLib.Analysis.AbstractConvexity.Conjugate",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AbstractConvexity/Defs.lean",
-          "module": "PaperLib.Analysis.AbstractConvexity.Defs",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AbstractConvexity/Envelope.lean",
-          "module": "PaperLib.Analysis.AbstractConvexity.Envelope",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AbstractConvexity/QuasiaffineGenerator.lean",
-          "module": "PaperLib.Analysis.AbstractConvexity.QuasiaffineGenerator",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AbstractConvexity/Radon.lean",
-          "module": "PaperLib.Analysis.AbstractConvexity.Radon",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AbstractConvexity/Variational.lean",
-          "module": "PaperLib.Analysis.AbstractConvexity.Variational",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AlmostPeriodic/Basic.lean",
-          "module": "PaperLib.Analysis.AlmostPeriodic.Basic",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AlmostPeriodic/BochnerCriterion.lean",
-          "module": "PaperLib.Analysis.AlmostPeriodic.BochnerCriterion",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AlmostPeriodic/Bogolyubov.lean",
-          "module": "PaperLib.Analysis.AlmostPeriodic.Bogolyubov",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AlmostPeriodic/Bohr.lean",
-          "module": "PaperLib.Analysis.AlmostPeriodic.Bohr",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AlmostPeriodic/ImpulsiveCauchy.lean",
-          "module": "PaperLib.Analysis.AlmostPeriodic.ImpulsiveCauchy",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AlmostPeriodic/ImpulsiveHalanay.lean",
-          "module": "PaperLib.Analysis.AlmostPeriodic.ImpulsiveHalanay",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "path": "PaperLib/Analysis/AlmostPeriodic/ImpulsiveSequence.lean",
-          "module": "PaperLib.Analysis.AlmostPeriodic.ImpulsiveSequence",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
-        }
-      ]
-    },
-    {
-      "slug": "tensors-ml-gpu",
-      "label": "Tensors, GPU Kernels & Verified ML",
-      "description": "GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.",
-      "formal_files": 53856,
-      "repo_count": 92,
-      "top_repos": [
-        {
-          "repo": "AxiomMath/CFSG",
-          "count": 26862
-        },
-        {
-          "repo": "opencompl/lean-mlir",
-          "count": 9446
-        },
-        {
-          "repo": "TensorLean/TensorLean.proof",
-          "count": 4317
-        },
-        {
-          "repo": "LionSR/TNLean",
-          "count": 4272
-        },
-        {
-          "repo": "CocoSgt/riemann-hypothesis-lean",
-          "count": 1581
-        },
-        {
-          "repo": "lean-dojo/TorchLean",
-          "count": 1363
-        },
-        {
-          "repo": "LeanPool/lean-pool",
-          "count": 1065
-        },
-        {
-          "repo": "argumentcomputer/ix",
+          "repo": "google-deepmind/formal-conjectures",
           "count": 757
         },
         {
-          "repo": "anthropics/fermats-last-theorem",
-          "count": 724
+          "repo": "1337isnot1337/solved-conjectures",
+          "count": 408
         },
         {
-          "repo": "lambdaclass/concrete",
-          "count": 470
+          "repo": "BruceLoveLee000/erdos-lean-proofs",
+          "count": 10
         },
         {
-          "repo": "isitsolved/lean-receipts",
-          "count": 332
-        },
-        {
-          "repo": "Verilean/hesper",
-          "count": 285
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2026",
-          "count": 257
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2025",
-          "count": 200
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2024",
-          "count": 171
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2023",
-          "count": 162
-        },
-        {
-          "repo": "AxiomMath/LeanEval-solutions",
-          "count": 150
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2022",
-          "count": 126
-        },
-        {
-          "repo": "CBirkbeck/resolutionOfSingularities",
-          "count": 122
-        },
-        {
-          "repo": "digama0/lean4lean",
-          "count": 110
+          "repo": "AxiomMath/gdm-formal-conjectures",
+          "count": 5
         }
       ],
       "top_subareas": [
         {
-          "subarea": "Certificates",
-          "count": 17377
+          "subarea": "statements",
+          "count": 39989
         },
         {
-          "subarea": "CFSG",
-          "count": 9485
+          "subarea": "proofs",
+          "count": 37969
         },
         {
-          "subarea": "SSA",
-          "count": 9253
-        },
-        {
-          "subarea": "TNLean",
-          "count": 4270
-        },
-        {
-          "subarea": "DeepGEMM",
-          "count": 2086
-        },
-        {
-          "subarea": "FA2",
-          "count": 1908
-        },
-        {
-          "subarea": "TorchLean",
-          "count": 1103
-        },
-        {
-          "subarea": "LeanPool",
-          "count": 1065
-        },
-        {
-          "subarea": "Development",
-          "count": 1049
-        },
-        {
-          "subarea": "IxC",
-          "count": 573
-        },
-        {
-          "subarea": "Formalism",
-          "count": 486
-        },
-        {
-          "subarea": "P2M",
-          "count": 356
-        },
-        {
-          "subarea": "Theorems",
-          "count": 356
+          "subarea": "reductions",
+          "count": 10077
         },
         {
           "subarea": "receipts",
-          "count": 332
+          "count": 5759
         },
         {
-          "subarea": "Tests",
-          "count": 208
+          "subarea": "integrations",
+          "count": 407
         },
         {
-          "subarea": "FA3",
-          "count": 198
+          "subarea": "OEIS",
+          "count": 367
         },
         {
-          "subarea": "Hesper",
-          "count": 164
+          "subarea": "Wikipedia",
+          "count": 159
         },
         {
-          "subarea": "stacks",
-          "count": 145
+          "subarea": "GreensOpenProblems",
+          "count": 79
         },
         {
-          "subarea": "Concrete",
-          "count": 143
+          "subarea": "Paper",
+          "count": 43
         },
         {
-          "subarea": "legacy",
-          "count": 123
+          "subarea": "Arxiv",
+          "count": 36
+        },
+        {
+          "subarea": "Mathoverflow",
+          "count": 16
+        },
+        {
+          "subarea": "FormalConjecturesUtil",
+          "count": 14
+        },
+        {
+          "subarea": "Books",
+          "count": 13
+        },
+        {
+          "subarea": "Kourovka",
+          "count": 12
+        },
+        {
+          "subarea": "palomar",
+          "count": 9
+        },
+        {
+          "subarea": "Other",
+          "count": 6
+        },
+        {
+          "subarea": "Subsets",
+          "count": 4
+        },
+        {
+          "subarea": "Root",
+          "count": 3
+        },
+        {
+          "subarea": "tools",
+          "count": 2
+        },
+        {
+          "subarea": "Millennium",
+          "count": 2
         }
       ],
       "sample_modules": [
         {
-          "repo": "google-deepmind/formal-papers",
-          "path": "scripts/KernelCheck.lean",
-          "module": "scripts.KernelCheck",
-          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/ABC.abc.R1.H1.lean",
+          "module": "proofs.ABC.abc.R1.H1",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "Atlas/CPythonListsort/Code/Correctness/MergeLoRegressionKernel.lean",
-          "module": "Atlas.CPythonListsort.Code.Correctness.MergeLoRegressionKernel",
-          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/ABC.abc.R1.H2.R1.H1.lean",
+          "module": "proofs.ABC.abc.R1.H2.R1.H1",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "CSLibExt/MachineLearning/NeuralNetworks/BarronApproximation.lean",
-          "module": "CSLibExt.MachineLearning.NeuralNetworks.BarronApproximation",
-          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/ABC.abc.R1.H2.R1.H2.R1.H1.lean",
+          "module": "proofs.ABC.abc.R1.H2.R1.H2.R1.H1",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "CSLibExt/MachineLearning/NeuralNetworks/BarronInverseApproximation.lean",
-          "module": "CSLibExt.MachineLearning.NeuralNetworks.BarronInverseApproximation",
-          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/ABC.abc.R1.H2.R2.H1.lean",
+          "module": "proofs.ABC.abc.R1.H2.R2.H1",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "CSLibExt/MachineLearning/NeuralNetworks/BarronSpace.lean",
-          "module": "CSLibExt.MachineLearning.NeuralNetworks.BarronSpace",
-          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/ABC.abc.R1.H2.R2.H2.lean",
+          "module": "proofs.ABC.abc.R1.H2.R2.H2",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassing.lean",
-          "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassing",
-          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/ABC.abc.R2.H1.lean",
+          "module": "proofs.ABC.abc.R2.H1",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingAggregationLimits.lean",
-          "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingAggregationLimits",
-          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/ABC.abc.R2.H2.R1.H1.lean",
+          "module": "proofs.ABC.abc.R2.H2.R1.H1",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingGIN.lean",
-          "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingGIN",
-          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H1.lean",
+          "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H1",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWL.lean",
-          "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingWL",
-          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1.lean",
+          "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLEquality.lean",
-          "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingWLEquality",
-          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2.lean",
+          "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLEquitable.lean",
-          "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingWLEquitable",
-          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/ABC.abc.variants.quality.R1.H1.lean",
+          "module": "proofs.ABC.abc.variants.quality.R1.H1",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLStabilization.lean",
-          "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingWLStabilization",
-          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.R1.H1.lean",
+          "module": "proofs.AgohGiuga.agoh_giuga.R1.H1.R1.H1",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "CSLibExt/MachineLearning/NeuralNetworks/ResidualNetworkFlow.lean",
-          "module": "CSLibExt.MachineLearning.NeuralNetworks.ResidualNetworkFlow",
-          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.R1.H2.lean",
+          "module": "proofs.AgohGiuga.agoh_giuga.R1.H1.R1.H2",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "CSLibExt/MachineLearning/NeuralTangentKernel.lean",
-          "module": "CSLibExt.MachineLearning.NeuralTangentKernel",
-          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.lean",
+          "module": "proofs.AgohGiuga.agoh_giuga.R1.H1",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         },
         {
-          "repo": "facebookresearch/atlas-lean",
-          "path": "CSLibExtTest/MachineLearning/NeuralNetworks/BarronApproximationTests.lean",
-          "module": "CSLibExtTest.MachineLearning.NeuralNetworks.BarronApproximationTests",
-          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+          "repo": "lefttosolve2/open-math-agents",
+          "path": "proofs/AgohGiuga.agoh_giuga.R1.H2.R1.H1.lean",
+          "module": "proofs.AgohGiuga.agoh_giuga.R1.H2.R1.H1",
+          "head_sha": "3c4662252a48fbdc8217cb717a13d703df3ebaa7"
         }
       ]
     },
@@ -2580,12 +1791,16 @@
       "slug": "computer-science-verification",
       "label": "Computer Science, Complexity & Verification",
       "description": "Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.",
-      "formal_files": 46722,
-      "repo_count": 103,
+      "formal_files": 93166,
+      "repo_count": 169,
       "top_repos": [
         {
+          "repo": "hiloopai/silmaril-lean",
+          "count": 36216
+        },
+        {
           "repo": "cslib-community/cslib-frontier",
-          "count": 14737
+          "count": 14749
         },
         {
           "repo": "facebookresearch/atlas-lean",
@@ -2594,6 +1809,10 @@
         {
           "repo": "chainreactors/vulnology",
           "count": 4235
+        },
+        {
+          "repo": "mit-pdos/perennial",
+          "count": 2746
         },
         {
           "repo": "argumentcomputer/ix",
@@ -2616,6 +1835,14 @@
           "count": 1414
         },
         {
+          "repo": "ethereum/EthLib",
+          "count": 1263
+        },
+        {
+          "repo": "google/anneal",
+          "count": 1243
+        },
+        {
           "repo": "Pauli-Group/Hegemon",
           "count": 1199
         },
@@ -2632,46 +1859,34 @@
           "count": 999
         },
         {
+          "repo": "mlc-ai/tx-verify",
+          "count": 888
+        },
+        {
           "repo": "1337isnot1337/solved-conjectures",
           "count": 835
         },
         {
+          "repo": "linglib-community/linglib",
+          "count": 672
+        },
+        {
           "repo": "tacitresearch/lanes",
           "count": 476
-        },
-        {
-          "repo": "emberian/dregg",
-          "count": 441
-        },
-        {
-          "repo": "anthropics/formal-math",
-          "count": 408
-        },
-        {
-          "repo": "cedar-policy/cedar-spec",
-          "count": 401
-        },
-        {
-          "repo": "OpenPremise/openpremise",
-          "count": 374
-        },
-        {
-          "repo": "Verified-zkEVM/leanerVM",
-          "count": 366
-        },
-        {
-          "repo": "leanprover/cslib",
-          "count": 291
         }
       ],
       "top_subareas": [
         {
+          "subarea": "Silmaril",
+          "count": 34948
+        },
+        {
           "subarea": "Computability",
-          "count": 7850
+          "count": 7852
         },
         {
           "subarea": "CslibFrontierTests",
-          "count": 4053
+          "count": 4057
         },
         {
           "subarea": "CSLibExt",
@@ -2682,6 +1897,10 @@
           "count": 2742
         },
         {
+          "subarea": "Perennial",
+          "count": 2737
+        },
+        {
           "subarea": "Vulnology",
           "count": 2450
         },
@@ -2690,12 +1909,16 @@
           "count": 1813
         },
         {
+          "subarea": "formal",
+          "count": 1743
+        },
+        {
           "subarea": "QuantumAlg",
           "count": 1664
         },
         {
           "subarea": "Crypto",
-          "count": 1549
+          "count": 1555
         },
         {
           "subarea": "VulnologyTests",
@@ -2710,8 +1933,12 @@
           "count": 1414
         },
         {
-          "subarea": "formal",
-          "count": 1363
+          "subarea": "EthLib",
+          "count": 1263
+        },
+        {
+          "subarea": "tests",
+          "count": 983
         },
         {
           "subarea": "LibsignalBinary",
@@ -2722,28 +1949,12 @@
           "count": 759
         },
         {
+          "subarea": "Kernels",
+          "count": 740
+        },
+        {
           "subarea": "DataStructure",
           "count": 712
-        },
-        {
-          "subarea": "Computational",
-          "count": 696
-        },
-        {
-          "subarea": "docs",
-          "count": 669
-        },
-        {
-          "subarea": "Strata",
-          "count": 526
-        },
-        {
-          "subarea": "Ix",
-          "count": 478
-        },
-        {
-          "subarea": "StrataTest",
-          "count": 473
         }
       ],
       "sample_modules": [
@@ -2840,11 +2051,800 @@
       ]
     },
     {
+      "slug": "tensors-ml-gpu",
+      "label": "Tensors, GPU Kernels & Verified ML",
+      "description": "GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.",
+      "formal_files": 81669,
+      "repo_count": 137,
+      "top_repos": [
+        {
+          "repo": "AxiomMath/CFSG",
+          "count": 26862
+        },
+        {
+          "repo": "agenticsnz/unsorry",
+          "count": 10967
+        },
+        {
+          "repo": "opencompl/lean-mlir",
+          "count": 9446
+        },
+        {
+          "repo": "hiloopai/silmaril-lean",
+          "count": 9415
+        },
+        {
+          "repo": "TensorLean/TensorLean.proof",
+          "count": 4317
+        },
+        {
+          "repo": "LionSR/TNLean",
+          "count": 4272
+        },
+        {
+          "repo": "leochlon/tiny-bayes",
+          "count": 2050
+        },
+        {
+          "repo": "CocoSgt/riemann-hypothesis-lean",
+          "count": 1581
+        },
+        {
+          "repo": "Tomodovodoo/Riemann",
+          "count": 1581
+        },
+        {
+          "repo": "homeowmorphism/riemann-hypothesis-original",
+          "count": 1581
+        },
+        {
+          "repo": "lean-dojo/TorchLean",
+          "count": 1363
+        },
+        {
+          "repo": "LeanPool/lean-pool",
+          "count": 1065
+        },
+        {
+          "repo": "argumentcomputer/ix",
+          "count": 757
+        },
+        {
+          "repo": "anthropics/fermats-last-theorem",
+          "count": 724
+        },
+        {
+          "repo": "brettkoonce/lean4-mlir",
+          "count": 651
+        },
+        {
+          "repo": "lambdaclass/concrete",
+          "count": 470
+        },
+        {
+          "repo": "the-omega-institute/trureturing",
+          "count": 425
+        },
+        {
+          "repo": "mlc-ai/tx-verify",
+          "count": 379
+        },
+        {
+          "repo": "isitsolved/lean-receipts",
+          "count": 332
+        },
+        {
+          "repo": "lean-dojo/SymLean",
+          "count": 322
+        }
+      ],
+      "top_subareas": [
+        {
+          "subarea": "Certificates",
+          "count": 17377
+        },
+        {
+          "subarea": "CFSG",
+          "count": 9485
+        },
+        {
+          "subarea": "packages",
+          "count": 9346
+        },
+        {
+          "subarea": "Silmaril",
+          "count": 9302
+        },
+        {
+          "subarea": "SSA",
+          "count": 9253
+        },
+        {
+          "subarea": "TNLean",
+          "count": 4270
+        },
+        {
+          "subarea": "Development",
+          "count": 3147
+        },
+        {
+          "subarea": "DeepGEMM",
+          "count": 2086
+        },
+        {
+          "subarea": "FA2",
+          "count": 1908
+        },
+        {
+          "subarea": "pythia",
+          "count": 1842
+        },
+        {
+          "subarea": "Formalism",
+          "count": 1458
+        },
+        {
+          "subarea": "TorchLean",
+          "count": 1103
+        },
+        {
+          "subarea": "LeanPool",
+          "count": 1065
+        },
+        {
+          "subarea": "targets",
+          "count": 844
+        },
+        {
+          "subarea": "IxC",
+          "count": 573
+        },
+        {
+          "subarea": "benchmark-goals",
+          "count": 499
+        },
+        {
+          "subarea": "tests",
+          "count": 404
+        },
+        {
+          "subarea": "P2M",
+          "count": 356
+        },
+        {
+          "subarea": "Theorems",
+          "count": 356
+        },
+        {
+          "subarea": "D5",
+          "count": 354
+        }
+      ],
+      "sample_modules": [
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "scripts/KernelCheck.lean",
+          "module": "scripts.KernelCheck",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "Atlas/CPythonListsort/Code/Correctness/MergeLoRegressionKernel.lean",
+          "module": "Atlas.CPythonListsort.Code.Correctness.MergeLoRegressionKernel",
+          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "CSLibExt/MachineLearning/NeuralNetworks/BarronApproximation.lean",
+          "module": "CSLibExt.MachineLearning.NeuralNetworks.BarronApproximation",
+          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "CSLibExt/MachineLearning/NeuralNetworks/BarronInverseApproximation.lean",
+          "module": "CSLibExt.MachineLearning.NeuralNetworks.BarronInverseApproximation",
+          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "CSLibExt/MachineLearning/NeuralNetworks/BarronSpace.lean",
+          "module": "CSLibExt.MachineLearning.NeuralNetworks.BarronSpace",
+          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassing.lean",
+          "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassing",
+          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingAggregationLimits.lean",
+          "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingAggregationLimits",
+          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingGIN.lean",
+          "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingGIN",
+          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWL.lean",
+          "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingWL",
+          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLEquality.lean",
+          "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingWLEquality",
+          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLEquitable.lean",
+          "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingWLEquitable",
+          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLStabilization.lean",
+          "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingWLStabilization",
+          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "CSLibExt/MachineLearning/NeuralNetworks/ResidualNetworkFlow.lean",
+          "module": "CSLibExt.MachineLearning.NeuralNetworks.ResidualNetworkFlow",
+          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "CSLibExt/MachineLearning/NeuralTangentKernel.lean",
+          "module": "CSLibExt.MachineLearning.NeuralTangentKernel",
+          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "path": "CSLibExtTest/MachineLearning/NeuralNetworks/BarronApproximationTests.lean",
+          "module": "CSLibExtTest.MachineLearning.NeuralNetworks.BarronApproximationTests",
+          "head_sha": "318818235c2ad117413fb337069da2550ba04241"
+        }
+      ]
+    },
+    {
+      "slug": "analysis",
+      "label": "Analysis & PDEs",
+      "description": "Real, complex, functional, harmonic, and PDE analysis.",
+      "formal_files": 75397,
+      "repo_count": 116,
+      "top_repos": [
+        {
+          "repo": "google-deepmind/formal-papers",
+          "count": 18940
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "count": 10164
+        },
+        {
+          "repo": "LeanPool/lean-pool",
+          "count": 8062
+        },
+        {
+          "repo": "CocoSgt/riemann-hypothesis-lean",
+          "count": 6000
+        },
+        {
+          "repo": "Tomodovodoo/Riemann",
+          "count": 6000
+        },
+        {
+          "repo": "homeowmorphism/riemann-hypothesis-original",
+          "count": 6000
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "count": 3656
+        },
+        {
+          "repo": "openai/NavierStokesAndEuler",
+          "count": 2318
+        },
+        {
+          "repo": "the-omega-institute/trureturing",
+          "count": 1612
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2026",
+          "count": 1191
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2025",
+          "count": 1019
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2024",
+          "count": 1010
+        },
+        {
+          "repo": "yang-mills-group/YM",
+          "count": 891
+        },
+        {
+          "repo": "leanprover-community/mathlib4",
+          "count": 825
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2023",
+          "count": 812
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2022",
+          "count": 727
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2021",
+          "count": 629
+        },
+        {
+          "repo": "anthropics/fermats-last-theorem",
+          "count": 627
+        },
+        {
+          "repo": "AxiomMath/DedekindZetaZeroFree",
+          "count": 567
+        },
+        {
+          "repo": "LionSR/QICLean",
+          "count": 538
+        }
+      ],
+      "top_subareas": [
+        {
+          "subarea": "Analysis",
+          "count": 30016
+        },
+        {
+          "subarea": "LeanPool",
+          "count": 8062
+        },
+        {
+          "subarea": "Development",
+          "count": 7869
+        },
+        {
+          "subarea": "GroundTheory",
+          "count": 5868
+        },
+        {
+          "subarea": "CompanionTheory",
+          "count": 3234
+        },
+        {
+          "subarea": "MathlibExt",
+          "count": 1881
+        },
+        {
+          "subarea": "Euler",
+          "count": 1498
+        },
+        {
+          "subarea": "MathlibExtTest",
+          "count": 1330
+        },
+        {
+          "subarea": "D5",
+          "count": 1176
+        },
+        {
+          "subarea": "submissions",
+          "count": 891
+        },
+        {
+          "subarea": "NavierStokes",
+          "count": 816
+        },
+        {
+          "subarea": "Formalism",
+          "count": 762
+        },
+        {
+          "subarea": "QICLean",
+          "count": 538
+        },
+        {
+          "subarea": "DedekindZetaZeroFree",
+          "count": 460
+        },
+        {
+          "subarea": "Reg",
+          "count": 436
+        },
+        {
+          "subarea": "receipts",
+          "count": 315
+        },
+        {
+          "subarea": "P2M",
+          "count": 310
+        },
+        {
+          "subarea": "Theorems",
+          "count": 310
+        },
+        {
+          "subarea": "WantedExt",
+          "count": 232
+        },
+        {
+          "subarea": "proofs",
+          "count": 213
+        }
+      ],
+      "sample_modules": [
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AbstractConvexity/Basic.lean",
+          "module": "PaperLib.Analysis.AbstractConvexity.Basic",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AbstractConvexity/ClosureSpace.lean",
+          "module": "PaperLib.Analysis.AbstractConvexity.ClosureSpace",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AbstractConvexity/Conjugate.lean",
+          "module": "PaperLib.Analysis.AbstractConvexity.Conjugate",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AbstractConvexity/Defs.lean",
+          "module": "PaperLib.Analysis.AbstractConvexity.Defs",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AbstractConvexity/Envelope.lean",
+          "module": "PaperLib.Analysis.AbstractConvexity.Envelope",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AbstractConvexity/QuasiaffineGenerator.lean",
+          "module": "PaperLib.Analysis.AbstractConvexity.QuasiaffineGenerator",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AbstractConvexity/Radon.lean",
+          "module": "PaperLib.Analysis.AbstractConvexity.Radon",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AbstractConvexity/Variational.lean",
+          "module": "PaperLib.Analysis.AbstractConvexity.Variational",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AlmostPeriodic/Basic.lean",
+          "module": "PaperLib.Analysis.AlmostPeriodic.Basic",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AlmostPeriodic/BochnerCriterion.lean",
+          "module": "PaperLib.Analysis.AlmostPeriodic.BochnerCriterion",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AlmostPeriodic/Bogolyubov.lean",
+          "module": "PaperLib.Analysis.AlmostPeriodic.Bogolyubov",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AlmostPeriodic/Bohr.lean",
+          "module": "PaperLib.Analysis.AlmostPeriodic.Bohr",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AlmostPeriodic/ImpulsiveCauchy.lean",
+          "module": "PaperLib.Analysis.AlmostPeriodic.ImpulsiveCauchy",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AlmostPeriodic/ImpulsiveHalanay.lean",
+          "module": "PaperLib.Analysis.AlmostPeriodic.ImpulsiveHalanay",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Analysis/AlmostPeriodic/ImpulsiveSequence.lean",
+          "module": "PaperLib.Analysis.AlmostPeriodic.ImpulsiveSequence",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        }
+      ]
+    },
+    {
+      "slug": "logic-foundations",
+      "label": "Logic, Set Theory & Model Theory",
+      "description": "Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.",
+      "formal_files": 71818,
+      "repo_count": 82,
+      "top_repos": [
+        {
+          "repo": "lexifina/lean-us-law",
+          "count": 61169
+        },
+        {
+          "repo": "hiloopai/silmaril-lean",
+          "count": 3872
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "count": 1891
+        },
+        {
+          "repo": "benbrastmckie/BimodalLogic",
+          "count": 1086
+        },
+        {
+          "repo": "LeanPool/lean-pool",
+          "count": 594
+        },
+        {
+          "repo": "cslib-community/cslib-frontier",
+          "count": 478
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "count": 419
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "count": 346
+        },
+        {
+          "repo": "isabelle-prover/mirror-afp-devel",
+          "count": 330
+        },
+        {
+          "repo": "FormalizedFormalLogic/Foundation",
+          "count": 208
+        },
+        {
+          "repo": "leanprover-community/con-nf",
+          "count": 167
+        },
+        {
+          "repo": "leanprover-community/mathlib4",
+          "count": 138
+        },
+        {
+          "repo": "linglib-community/linglib",
+          "count": 132
+        },
+        {
+          "repo": "the-omega-institute/trureturing",
+          "count": 74
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2026",
+          "count": 72
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2025",
+          "count": 66
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2023",
+          "count": 64
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2024",
+          "count": 61
+        },
+        {
+          "repo": "Verified-zkEVM/riscv-zkvm",
+          "count": 56
+        },
+        {
+          "repo": "Verified-zkEVM/VCVio",
+          "count": 51
+        }
+      ],
+      "top_subareas": [
+        {
+          "subarea": "States",
+          "count": 54550
+        },
+        {
+          "subarea": "UsLaw",
+          "count": 6593
+        },
+        {
+          "subarea": "Silmaril",
+          "count": 3861
+        },
+        {
+          "subarea": "ModelTheory",
+          "count": 947
+        },
+        {
+          "subarea": "SetTheory",
+          "count": 717
+        },
+        {
+          "subarea": "Logic",
+          "count": 710
+        },
+        {
+          "subarea": "FormalSystem",
+          "count": 658
+        },
+        {
+          "subarea": "LeanPool",
+          "count": 594
+        },
+        {
+          "subarea": "Logics",
+          "count": 384
+        },
+        {
+          "subarea": "Foundation",
+          "count": 203
+        },
+        {
+          "subarea": "Boneyard",
+          "count": 161
+        },
+        {
+          "subarea": "Linglib",
+          "count": 132
+        },
+        {
+          "subarea": "CslibFrontierTests",
+          "count": 107
+        },
+        {
+          "subarea": "Old",
+          "count": 103
+        },
+        {
+          "subarea": "specs",
+          "count": 100
+        },
+        {
+          "subarea": "MathlibExt",
+          "count": 95
+        },
+        {
+          "subarea": "MathlibExtTest",
+          "count": 94
+        },
+        {
+          "subarea": "Tests",
+          "count": 94
+        },
+        {
+          "subarea": "CSLibExt",
+          "count": 92
+        },
+        {
+          "subarea": "CSLibExtTest",
+          "count": 74
+        }
+      ],
+      "sample_modules": [
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/Algebraizability.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.Algebraizability",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/Algebraizable.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.Algebraizable",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/Basic.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.Basic",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/BlokPigozzi.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.BlokPigozzi",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/BlokPigozziResiduated.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.BlokPigozziResiduated",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/BridgeCoherence.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.BridgeCoherence",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/BridgeEDPC.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.BridgeEDPC",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/BridgeInterpolation.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.BridgeInterpolation",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/BrouwerianAlgebraization.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.BrouwerianAlgebraization",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/Czelakowski.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.Czelakowski",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/DeductionEDPC.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.DeductionEDPC",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/Equational.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.Equational",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/Isomorphism.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.Isomorphism",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/LanguageReduct.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.LanguageReduct",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "path": "PaperLib/Logic/AlgebraicLogic/MaeharaInterpolation.lean",
+          "module": "PaperLib.Logic.AlgebraicLogic.MaeharaInterpolation",
+          "head_sha": "e40841e338ca701766205118b02a9f4339ceef94"
+        }
+      ]
+    },
+    {
       "slug": "geometry-topology",
       "label": "Geometry & Topology",
       "description": "Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.",
-      "formal_files": 45855,
-      "repo_count": 85,
+      "formal_files": 56706,
+      "repo_count": 110,
       "top_repos": [
         {
           "repo": "TauCetiProject/TauCeti",
@@ -2856,6 +2856,14 @@
         },
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
+          "count": 4512
+        },
+        {
+          "repo": "Tomodovodoo/Riemann",
+          "count": 4512
+        },
+        {
+          "repo": "homeowmorphism/riemann-hypothesis-original",
           "count": 4512
         },
         {
@@ -2876,7 +2884,11 @@
         },
         {
           "repo": "kim-em/exotic-s4",
-          "count": 1801
+          "count": 1818
+        },
+        {
+          "repo": "the-omega-institute/trureturing",
+          "count": 1389
         },
         {
           "repo": "AxiomMath/CFSG",
@@ -2913,18 +2925,6 @@
         {
           "repo": "google-deepmind/formal-papers-2022",
           "count": 265
-        },
-        {
-          "repo": "AxiomMath/LeanEval-solutions",
-          "count": 262
-        },
-        {
-          "repo": "AxiomMath/MMP",
-          "count": 233
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2021",
-          "count": 226
         }
       ],
       "top_subareas": [
@@ -2933,8 +2933,16 @@
           "count": 12793
         },
         {
+          "subarea": "Formalism",
+          "count": 6558
+        },
+        {
           "subarea": "Topology",
           "count": 5753
+        },
+        {
+          "subarea": "Development",
+          "count": 5490
         },
         {
           "subarea": "AlgebraicTopology",
@@ -2945,24 +2953,24 @@
           "count": 3149
         },
         {
-          "subarea": "Formalism",
-          "count": 2186
-        },
-        {
           "subarea": "LeanPool",
           "count": 2127
         },
         {
-          "subarea": "Development",
-          "count": 1830
+          "subarea": "ExoticS4",
+          "count": 1815
         },
         {
-          "subarea": "ExoticS4",
-          "count": 1798
+          "subarea": "GroundTheory",
+          "count": 1485
         },
         {
           "subarea": "CFSG",
           "count": 1388
+        },
+        {
+          "subarea": "D5",
+          "count": 1332
         },
         {
           "subarea": "MathlibExt",
@@ -2989,10 +2997,6 @@
           "count": 561
         },
         {
-          "subarea": "GroundTheory",
-          "count": 495
-        },
-        {
           "subarea": "LowDimTopology",
           "count": 488
         },
@@ -3003,10 +3007,6 @@
         {
           "subarea": "v1",
           "count": 322
-        },
-        {
-          "subarea": "proofs",
-          "count": 278
         }
       ],
       "sample_modules": [
@@ -3106,8 +3106,8 @@
       "slug": "linear-representation",
       "label": "Linear Algebra & Representation Theory",
       "description": "Matrices, spectral theory, Lie/group representations, and quantum groups.",
-      "formal_files": 43716,
-      "repo_count": 96,
+      "formal_files": 54098,
+      "repo_count": 125,
       "top_repos": [
         {
           "repo": "AxiomMath/CFSG",
@@ -3123,6 +3123,14 @@
         },
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
+          "count": 4540
+        },
+        {
+          "repo": "Tomodovodoo/Riemann",
+          "count": 4540
+        },
+        {
+          "repo": "homeowmorphism/riemann-hypothesis-original",
           "count": 4540
         },
         {
@@ -3174,26 +3182,22 @@
           "count": 433
         },
         {
+          "repo": "the-omega-institute/trureturing",
+          "count": 399
+        },
+        {
           "repo": "google-deepmind/formal-papers-2022",
           "count": 341
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2021",
-          "count": 335
-        },
-        {
-          "repo": "isitsolved/lean-receipts",
-          "count": 308
-        },
-        {
-          "repo": "cslib-community/cslib-frontier",
-          "count": 242
         }
       ],
       "top_subareas": [
         {
           "subarea": "CFSG",
           "count": 10325
+        },
+        {
+          "subarea": "Development",
+          "count": 8529
         },
         {
           "subarea": "LinearAlgebra",
@@ -3208,8 +3212,8 @@
           "count": 4502
         },
         {
-          "subarea": "Development",
-          "count": 2843
+          "subarea": "Formalism",
+          "count": 4242
         },
         {
           "subarea": "LeanPool",
@@ -3218,10 +3222,6 @@
         {
           "subarea": "FA3",
           "count": 1501
-        },
-        {
-          "subarea": "Formalism",
-          "count": 1414
         },
         {
           "subarea": "P2M",
@@ -3252,24 +3252,24 @@
           "count": 449
         },
         {
+          "subarea": "GroundTheory",
+          "count": 438
+        },
+        {
           "subarea": "MathlibExtTest",
           "count": 435
         },
         {
+          "subarea": "CompanionTheory",
+          "count": 330
+        },
+        {
+          "subarea": "D5",
+          "count": 320
+        },
+        {
           "subarea": "receipts",
           "count": 308
-        },
-        {
-          "subarea": "StacksFrontier",
-          "count": 204
-        },
-        {
-          "subarea": "Foundations",
-          "count": 184
-        },
-        {
-          "subarea": "stacks",
-          "count": 152
         }
       ],
       "sample_modules": [
@@ -3369,8 +3369,8 @@
       "slug": "probability-statistics",
       "label": "Probability & Statistics",
       "description": "Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.",
-      "formal_files": 27405,
-      "repo_count": 82,
+      "formal_files": 33337,
+      "repo_count": 120,
       "top_repos": [
         {
           "repo": "google-deepmind/formal-papers",
@@ -3385,12 +3385,20 @@
           "count": 3664
         },
         {
+          "repo": "leochlon/tiny-bayes",
+          "count": 2463
+        },
+        {
           "repo": "TauCetiProject/TauCeti",
           "count": 2199
         },
         {
           "repo": "google-deepmind/formal-papers-2026",
           "count": 1074
+        },
+        {
+          "repo": "the-omega-institute/trureturing",
+          "count": 1052
         },
         {
           "repo": "google-deepmind/formal-papers-2025",
@@ -3421,36 +3429,28 @@
           "count": 542
         },
         {
+          "repo": "yang-mills-group/YM",
+          "count": 424
+        },
+        {
           "repo": "CocoSgt/riemann-hypothesis-lean",
           "count": 393
         },
         {
-          "repo": "leanprover-community/physlib",
-          "count": 259
+          "repo": "Tomodovodoo/Riemann",
+          "count": 393
         },
         {
-          "repo": "isitsolved/lean-receipts",
-          "count": 214
+          "repo": "homeowmorphism/riemann-hypothesis-original",
+          "count": 393
         },
         {
-          "repo": "verse-lab/veil",
-          "count": 146
+          "repo": "nikhgarg/AppliedModelingLib",
+          "count": 389
         },
         {
-          "repo": "leanprover-community/mathlib4",
-          "count": 143
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2020",
-          "count": 141
-        },
-        {
-          "repo": "isabelle-prover/mirror-afp-devel",
-          "count": 106
-        },
-        {
-          "repo": "LionSR/QICLean",
-          "count": 103
+          "repo": "formal-applied-math/formal-mathfin",
+          "count": 360
         }
       ],
       "top_subareas": [
@@ -3461,6 +3461,10 @@
         {
           "subarea": "LeanPool",
           "count": 4375
+        },
+        {
+          "subarea": "pinn",
+          "count": 2463
         },
         {
           "subarea": "MathlibExt",
@@ -3475,12 +3479,32 @@
           "count": 1258
         },
         {
+          "subarea": "Development",
+          "count": 891
+        },
+        {
+          "subarea": "D5",
+          "count": 629
+        },
+        {
           "subarea": "v1",
           "count": 468
         },
         {
-          "subarea": "Development",
-          "count": 297
+          "subarea": "submissions",
+          "count": 424
+        },
+        {
+          "subarea": "Reg",
+          "count": 423
+        },
+        {
+          "subarea": "MathFin",
+          "count": 356
+        },
+        {
+          "subarea": "AppliedModelingLib",
+          "count": 312
         },
         {
           "subarea": "VCVio",
@@ -3499,40 +3523,16 @@
           "count": 207
         },
         {
+          "subarea": "Formalism",
+          "count": 201
+        },
+        {
           "subarea": "WantedExt",
           "count": 174
         },
         {
           "subarea": "VeilTest",
           "count": 146
-        },
-        {
-          "subarea": "CslibFrontierTests",
-          "count": 122
-        },
-        {
-          "subarea": "Domains",
-          "count": 115
-        },
-        {
-          "subarea": "DomainsTest",
-          "count": 112
-        },
-        {
-          "subarea": "QICLean",
-          "count": 103
-        },
-        {
-          "subarea": "Foundations",
-          "count": 85
-        },
-        {
-          "subarea": "CSLibExt",
-          "count": 81
-        },
-        {
-          "subarea": "CSLibExtTest",
-          "count": 74
         }
       ],
       "sample_modules": [
@@ -3632,9 +3632,13 @@
       "slug": "theoretical-physics-quantum-gravity",
       "label": "Theoretical Physics & Quantum Gravity",
       "description": "Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.",
-      "formal_files": 18565,
-      "repo_count": 74,
+      "formal_files": 28586,
+      "repo_count": 97,
       "top_repos": [
+        {
+          "repo": "the-omega-institute/trureturing",
+          "count": 6360
+        },
         {
           "repo": "QudeLeap/Lean-QuantumAlg",
           "count": 3725
@@ -3649,6 +3653,14 @@
         },
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
+          "count": 1601
+        },
+        {
+          "repo": "Tomodovodoo/Riemann",
+          "count": 1601
+        },
+        {
+          "repo": "homeowmorphism/riemann-hypothesis-original",
           "count": 1601
         },
         {
@@ -3689,7 +3701,7 @@
         },
         {
           "repo": "lefttosolve2/open-math-agents",
-          "count": 315
+          "count": 316
         },
         {
           "repo": "google-deepmind/formal-papers-2023",
@@ -3702,28 +3714,32 @@
         {
           "repo": "LionSR/QICLean",
           "count": 299
-        },
-        {
-          "repo": "ricfulop/fuzzy-null-cone-gravity",
-          "count": 276
-        },
-        {
-          "repo": "cslib-community/cslib-frontier",
-          "count": 250
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2022",
-          "count": 215
         }
       ],
       "top_subareas": [
+        {
+          "subarea": "D5",
+          "count": 4931
+        },
         {
           "subarea": "QuantumAlg",
           "count": 3724
         },
         {
+          "subarea": "Development",
+          "count": 2967
+        },
+        {
           "subarea": "formal",
-          "count": 1890
+          "count": 1910
+        },
+        {
+          "subarea": "Formalism",
+          "count": 1560
+        },
+        {
+          "subarea": "Reg",
+          "count": 1429
         },
         {
           "subarea": ".agent",
@@ -3732,10 +3748,6 @@
         {
           "subarea": "PhyslibExt",
           "count": 1060
-        },
-        {
-          "subarea": "Development",
-          "count": 989
         },
         {
           "subarea": "LeanPool",
@@ -3748,10 +3760,6 @@
         {
           "subarea": "PhyslibExtTest",
           "count": 731
-        },
-        {
-          "subarea": "Formalism",
-          "count": 520
         },
         {
           "subarea": "lattices",
@@ -3778,24 +3786,16 @@
           "count": 296
         },
         {
+          "subarea": "GroundTheory",
+          "count": 180
+        },
+        {
           "subarea": "proofs",
-          "count": 168
+          "count": 169
         },
         {
           "subarea": "AreaLaw",
           "count": 141
-        },
-        {
-          "subarea": "reductions",
-          "count": 127
-        },
-        {
-          "subarea": "Foundations",
-          "count": 123
-        },
-        {
-          "subarea": "Relativity",
-          "count": 114
         }
       ],
       "sample_modules": [
@@ -3895,8 +3895,8 @@
       "slug": "optimization-numerical",
       "label": "Optimization & Numerical Analysis",
       "description": "Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.",
-      "formal_files": 16192,
-      "repo_count": 73,
+      "formal_files": 22212,
+      "repo_count": 104,
       "top_repos": [
         {
           "repo": "google-deepmind/formal-papers",
@@ -3911,8 +3911,20 @@
           "count": 1792
         },
         {
+          "repo": "Tomodovodoo/Riemann",
+          "count": 1792
+        },
+        {
+          "repo": "homeowmorphism/riemann-hypothesis-original",
+          "count": 1792
+        },
+        {
           "repo": "LeanPool/lean-pool",
           "count": 1445
+        },
+        {
+          "repo": "exaspec/leanexe",
+          "count": 1214
         },
         {
           "repo": "google-deepmind/formal-papers-2026",
@@ -3939,8 +3951,16 @@
           "count": 409
         },
         {
+          "repo": "Sounio-lang/sounio",
+          "count": 374
+        },
+        {
           "repo": "google-deepmind/formal-papers-2021",
           "count": 364
+        },
+        {
+          "repo": "the-omega-institute/trureturing",
+          "count": 240
         },
         {
           "repo": "lecopivo/SciLean",
@@ -3955,31 +3975,15 @@
           "count": 165
         },
         {
-          "repo": "anthropics/formal-math",
-          "count": 108
-        },
-        {
-          "repo": "isabelle-prover/mirror-afp-devel",
-          "count": 100
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2020",
-          "count": 84
-        },
-        {
-          "repo": "AxiomMath/LeanEval-solutions",
-          "count": 81
-        },
-        {
-          "repo": "LionSR/QICLean",
-          "count": 56
-        },
-        {
-          "repo": "cslib-community/cslib-frontier",
-          "count": 49
+          "repo": "input-output-hk/Lean-blaster",
+          "count": 146
         }
       ],
       "top_subareas": [
+        {
+          "subarea": "Development",
+          "count": 4608
+        },
         {
           "subarea": "Optimization",
           "count": 3446
@@ -3993,32 +3997,48 @@
           "count": 1859
         },
         {
-          "subarea": "Development",
-          "count": 1536
-        },
-        {
           "subarea": "LeanPool",
           "count": 1445
+        },
+        {
+          "subarea": "Library",
+          "count": 1167
         },
         {
           "subarea": "CFSG",
           "count": 561
         },
         {
-          "subarea": "SciLean",
-          "count": 160
+          "subarea": "CompanionTheory",
+          "count": 402
         },
         {
-          "subarea": "CompanionTheory",
-          "count": 134
+          "subarea": "formal",
+          "count": 374
+        },
+        {
+          "subarea": "Formalism",
+          "count": 294
+        },
+        {
+          "subarea": "D5",
+          "count": 165
+        },
+        {
+          "subarea": "SciLean",
+          "count": 160
         },
         {
           "subarea": "LargeCharacteristic",
           "count": 133
         },
         {
-          "subarea": "Formalism",
-          "count": 98
+          "subarea": "CAS",
+          "count": 133
+        },
+        {
+          "subarea": "Tests",
+          "count": 102
         },
         {
           "subarea": "P2M",
@@ -4029,36 +4049,16 @@
           "count": 89
         },
         {
+          "subarea": "Reg",
+          "count": 75
+        },
+        {
+          "subarea": "GroundTheory",
+          "count": 69
+        },
+        {
           "subarea": "ResolutionCharZero",
           "count": 68
-        },
-        {
-          "subarea": "Foliation",
-          "count": 67
-        },
-        {
-          "subarea": "CSLibExt",
-          "count": 61
-        },
-        {
-          "subarea": "eth",
-          "count": 61
-        },
-        {
-          "subarea": "CSLibExtTest",
-          "count": 60
-        },
-        {
-          "subarea": "Test",
-          "count": 60
-        },
-        {
-          "subarea": "QICLean",
-          "count": 56
-        },
-        {
-          "subarea": "stacks",
-          "count": 53
         }
       ],
       "sample_modules": [
@@ -4158,8 +4158,8 @@
       "slug": "category-theory",
       "label": "Category Theory & Homological Algebra",
       "description": "Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.",
-      "formal_files": 15383,
-      "repo_count": 66,
+      "formal_files": 15993,
+      "repo_count": 88,
       "top_repos": [
         {
           "repo": "AxiomMath/Stacks",
@@ -4198,6 +4198,14 @@
           "count": 213
         },
         {
+          "repo": "Tomodovodoo/Riemann",
+          "count": 213
+        },
+        {
+          "repo": "homeowmorphism/riemann-hypothesis-original",
+          "count": 213
+        },
+        {
           "repo": "AxiomMath/Weil",
           "count": 153
         },
@@ -4232,14 +4240,6 @@
         {
           "repo": "mit-zardini-lab/leanncd",
           "count": 53
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2021",
-          "count": 51
-        },
-        {
-          "repo": "leanprover-community/lean-liquid",
-          "count": 39
         }
       ],
       "top_subareas": [
@@ -4260,6 +4260,10 @@
           "count": 1075
         },
         {
+          "subarea": "Development",
+          "count": 570
+        },
+        {
           "subarea": "MathlibExtTest",
           "count": 442
         },
@@ -4270,10 +4274,6 @@
         {
           "subarea": "PolyFunTest",
           "count": 232
-        },
-        {
-          "subarea": "Development",
-          "count": 190
         },
         {
           "subarea": "Weil",
@@ -4304,6 +4304,14 @@
           "count": 42
         },
         {
+          "subarea": "Linglib",
+          "count": 39
+        },
+        {
+          "subarea": "Silmaril",
+          "count": 36
+        },
+        {
           "subarea": "CZH_Elementary_Categories",
           "count": 35
         },
@@ -4312,16 +4320,8 @@
           "count": 31
         },
         {
-          "subarea": "Monad_Memo_DP",
-          "count": 29
-        },
-        {
-          "subarea": "NoncommutativeGeometry",
-          "count": 26
-        },
-        {
-          "subarea": "for_mathlib",
-          "count": 25
+          "subarea": "CompanionTheory",
+          "count": 30
         }
       ],
       "sample_modules": [
@@ -4421,8 +4421,8 @@
       "slug": "measure-dynamics",
       "label": "Measure Theory & Dynamical Systems",
       "description": "Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.",
-      "formal_files": 12687,
-      "repo_count": 74,
+      "formal_files": 15242,
+      "repo_count": 106,
       "top_repos": [
         {
           "repo": "google-deepmind/formal-papers",
@@ -4437,6 +4437,10 @@
           "count": 1774
         },
         {
+          "repo": "mlc-ai/tx-verify",
+          "count": 995
+        },
+        {
           "repo": "facebookresearch/atlas-lean",
           "count": 754
         },
@@ -4446,6 +4450,14 @@
         },
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
+          "count": 492
+        },
+        {
+          "repo": "Tomodovodoo/Riemann",
+          "count": 492
+        },
+        {
+          "repo": "homeowmorphism/riemann-hypothesis-original",
           "count": 492
         },
         {
@@ -4469,6 +4481,10 @@
           "count": 287
         },
         {
+          "repo": "the-omega-institute/trureturing",
+          "count": 267
+        },
+        {
           "repo": "google-deepmind/formal-papers-2024",
           "count": 242
         },
@@ -4487,22 +4503,6 @@
         {
           "repo": "lefttosolve2/open-math-agents",
           "count": 85
-        },
-        {
-          "repo": "Verified-zkEVM/PolyFun",
-          "count": 82
-        },
-        {
-          "repo": "isabelle-prover/mirror-afp-devel",
-          "count": 66
-        },
-        {
-          "repo": "Verified-zkEVM/VCVio",
-          "count": 62
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2020",
-          "count": 55
         }
       ],
       "top_subareas": [
@@ -4519,12 +4519,24 @@
           "count": 1774
         },
         {
-          "subarea": "CFSG",
-          "count": 364
+          "subarea": "Development",
+          "count": 795
         },
         {
-          "subarea": "Development",
-          "count": 265
+          "subarea": "Formalism",
+          "count": 579
+        },
+        {
+          "subarea": "Kernels",
+          "count": 510
+        },
+        {
+          "subarea": "Lemmas",
+          "count": 464
+        },
+        {
+          "subarea": "CFSG",
+          "count": 364
         },
         {
           "subarea": "P2M",
@@ -4535,12 +4547,12 @@
           "count": 255
         },
         {
-          "subarea": "MathlibExt",
-          "count": 226
+          "subarea": "D5",
+          "count": 255
         },
         {
-          "subarea": "Formalism",
-          "count": 193
+          "subarea": "MathlibExt",
+          "count": 226
         },
         {
           "subarea": "MathlibExtTest",
@@ -4563,28 +4575,16 @@
           "count": 86
         },
         {
+          "subarea": "GroundTheory",
+          "count": 81
+        },
+        {
+          "subarea": "Clever",
+          "count": 64
+        },
+        {
           "subarea": "PolyFun",
           "count": 55
-        },
-        {
-          "subarea": "reductions",
-          "count": 39
-        },
-        {
-          "subarea": "proofs",
-          "count": 36
-        },
-        {
-          "subarea": "lattices",
-          "count": 35
-        },
-        {
-          "subarea": "Euler",
-          "count": 34
-        },
-        {
-          "subarea": "RiemannMasullo",
-          "count": 29
         }
       ],
       "sample_modules": [
@@ -4684,8 +4684,8 @@
       "slug": "information-game-theory",
       "label": "Information Theory & Game Theory",
       "description": "Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.",
-      "formal_files": 9895,
-      "repo_count": 68,
+      "formal_files": 12276,
+      "repo_count": 94,
       "top_repos": [
         {
           "repo": "AxiomMath/CFSG",
@@ -4700,6 +4700,10 @@
           "count": 1643
         },
         {
+          "repo": "hiloopai/silmaril-lean",
+          "count": 988
+        },
+        {
           "repo": "LionSR/QICLean",
           "count": 555
         },
@@ -4710,6 +4714,10 @@
         {
           "repo": "LeanPool/lean-pool",
           "count": 407
+        },
+        {
+          "repo": "hhu-adam/Robo",
+          "count": 399
         },
         {
           "repo": "google-deepmind/formal-papers-2026",
@@ -4736,6 +4744,18 @@
           "count": 232
         },
         {
+          "repo": "the-omega-institute/trureturing",
+          "count": 227
+        },
+        {
+          "repo": "AlexKontorovich/RealAnalysisGame",
+          "count": 209
+        },
+        {
+          "repo": "emilyriehl/ReintroductionToProofs",
+          "count": 189
+        },
+        {
           "repo": "leanprover-community/NNG4",
           "count": 169
         },
@@ -4746,26 +4766,6 @@
         {
           "repo": "google-deepmind/code-verification",
           "count": 134
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "count": 69
-        },
-        {
-          "repo": "CocoSgt/riemann-hypothesis-lean",
-          "count": 46
-        },
-        {
-          "repo": "isabelle-prover/mirror-afp-devel",
-          "count": 46
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2020",
-          "count": 40
-        },
-        {
-          "repo": "leanprover/lean4",
-          "count": 39
         }
       ],
       "top_subareas": [
@@ -4776,6 +4776,14 @@
         {
           "subarea": "InformationTheory",
           "count": 1932
+        },
+        {
+          "subarea": "Game",
+          "count": 927
+        },
+        {
+          "subarea": "Silmaril",
+          "count": 901
         },
         {
           "subarea": "MathlibExt",
@@ -4798,20 +4806,32 @@
           "count": 319
         },
         {
-          "subarea": "CslibFrontierTests",
-          "count": 188
+          "subarea": "D5",
+          "count": 189
         },
         {
-          "subarea": "Game",
-          "count": 160
+          "subarea": "CslibFrontierTests",
+          "count": 188
         },
         {
           "subarea": "Computational",
           "count": 133
         },
         {
+          "subarea": "Development",
+          "count": 132
+        },
+        {
+          "subarea": "Perennial",
+          "count": 129
+        },
+        {
+          "subarea": "scripts",
+          "count": 81
+        },
+        {
           "subarea": "tests",
-          "count": 63
+          "count": 71
         },
         {
           "subarea": "WantedExt",
@@ -4822,32 +4842,12 @@
           "count": 46
         },
         {
-          "subarea": "Development",
-          "count": 44
-        },
-        {
           "subarea": "DomainsTest",
           "count": 43
         },
         {
-          "subarea": "PFR",
-          "count": 32
-        },
-        {
-          "subarea": "proofs",
-          "count": 30
-        },
-        {
-          "subarea": "reductions",
-          "count": 27
-        },
-        {
-          "subarea": "docs",
-          "count": 25
-        },
-        {
-          "subarea": "CSLibExtTest",
-          "count": 21
+          "subarea": "AppliedModelingLib",
+          "count": 42
         }
       ],
       "sample_modules": [
@@ -4947,12 +4947,16 @@
       "slug": "hardware-circuits-zk",
       "label": "Hardware, Circuit Design & ZK Systems",
       "description": "Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.",
-      "formal_files": 9435,
-      "repo_count": 72,
+      "formal_files": 11997,
+      "repo_count": 100,
       "top_repos": [
         {
           "repo": "emberian/dregg",
           "count": 2998
+        },
+        {
+          "repo": "leanEthereum/leanVM",
+          "count": 2119
         },
         {
           "repo": "Verilean/sparkle",
@@ -4973,6 +4977,10 @@
         {
           "repo": "Verified-zkEVM/clean",
           "count": 310
+        },
+        {
+          "repo": "hiloopai/silmaril-lean",
+          "count": 266
         },
         {
           "repo": "LionSR/QICLean",
@@ -5021,24 +5029,16 @@
         {
           "repo": "google-deepmind/formal-papers-2026",
           "count": 75
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2024",
-          "count": 65
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2023",
-          "count": 64
         }
       ],
       "top_subareas": [
         {
-          "subarea": "metatheory",
-          "count": 2201
+          "subarea": "formal",
+          "count": 3399
         },
         {
-          "subarea": "formal",
-          "count": 1280
+          "subarea": "metatheory",
+          "count": 2201
         },
         {
           "subarea": "orb",
@@ -5050,7 +5050,7 @@
         },
         {
           "subarea": "Tests",
-          "count": 541
+          "count": 548
         },
         {
           "subarea": "Clean",
@@ -5059,6 +5059,10 @@
         {
           "subarea": "IP",
           "count": 294
+        },
+        {
+          "subarea": "Silmaril",
+          "count": 265
         },
         {
           "subarea": "QICLean",
@@ -5107,10 +5111,6 @@
         {
           "subarea": "VR1CS",
           "count": 87
-        },
-        {
-          "subarea": "CslibFrontierTests",
-          "count": 76
         }
       ],
       "sample_modules": [
@@ -5397,11 +5397,19 @@
       "slug": "quantum-computation-info",
       "label": "Quantum Computing, Information & Error Correction",
       "description": "Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.",
-      "formal_files": 3599,
-      "repo_count": 45,
+      "formal_files": 6755,
+      "repo_count": 50,
       "top_repos": [
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
+          "count": 1562
+        },
+        {
+          "repo": "Tomodovodoo/Riemann",
+          "count": 1562
+        },
+        {
+          "repo": "homeowmorphism/riemann-hypothesis-original",
           "count": 1562
         },
         {
@@ -5471,28 +5479,24 @@
         {
           "repo": "facebookresearch/atlas-lean",
           "count": 36
-        },
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "count": 20
-        },
-        {
-          "repo": "anthropics/formal-math",
-          "count": 16
         }
       ],
       "top_subareas": [
         {
           "subarea": "Formalism",
-          "count": 893
+          "count": 2679
         },
         {
           "subarea": "Development",
-          "count": 595
+          "count": 1785
         },
         {
           "subarea": "LeanPool",
           "count": 348
+        },
+        {
+          "subarea": "GroundTheory",
+          "count": 207
         },
         {
           "subarea": "QEC",
@@ -5523,10 +5527,6 @@
           "count": 75
         },
         {
-          "subarea": "GroundTheory",
-          "count": 69
-        },
-        {
           "subarea": "Desingularization",
           "count": 36
         },
@@ -5535,11 +5535,19 @@
           "count": 36
         },
         {
+          "subarea": "D5",
+          "count": 20
+        },
+        {
           "subarea": "lattices",
           "count": 16
         },
         {
           "subarea": "AreaLawForMathlib",
+          "count": 15
+        },
+        {
+          "subarea": "CompanionTheory",
           "count": 15
         },
         {
@@ -5553,14 +5561,6 @@
         {
           "subarea": "proofs",
           "count": 13
-        },
-        {
-          "subarea": "Root",
-          "count": 13
-        },
-        {
-          "subarea": "arXiv:2211.02756",
-          "count": 9
         }
       ],
       "sample_modules": [
@@ -5835,12 +5835,16 @@
       "slug": "rocq-mathcomp",
       "label": "Rocq / Coq Mathematical Components",
       "description": "Rocq / Coq Mathematical Components formalizations.",
-      "formal_files": 38,
-      "repo_count": 1,
+      "formal_files": 49,
+      "repo_count": 2,
       "top_repos": [
         {
           "repo": "math-comp/math-comp",
           "count": 38
+        },
+        {
+          "repo": "verse-lab/lean-ssr",
+          "count": 11
         }
       ],
       "top_subareas": [
@@ -5851,6 +5855,10 @@
         {
           "subarea": "test_suite",
           "count": 13
+        },
+        {
+          "subarea": "Ssreflect",
+          "count": 11
         },
         {
           "subarea": "all",
