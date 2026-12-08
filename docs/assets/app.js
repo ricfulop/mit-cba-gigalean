@@ -7,7 +7,7 @@
   const FORGEJO_REPO = "https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean";
   const GITHUB_REPO = "https://github.com/ricfulop/mit-cba-gigalean";
   const BIBTEX = `@article{fulop2026gigalean,
-  title   = {GigaLean.org: Agent Friendly Real Time Inference and Chaining over +1,500,000 Formal Proofs},
+  title   = {GigaLean.org: Agent Friendly Real Time Inference and Chaining over Millions of Formal Proofs},
   author  = {Fulop, Ric and Gershenfeld, Neil},
   journal = {MIT Center for Bits and Atoms Technical Report},
   year    = {2026},
