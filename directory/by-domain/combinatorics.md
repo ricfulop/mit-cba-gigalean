@@ -9,7 +9,7 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 29,043 | 120,060 | `7a90e6ba` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 29,043 | 120,060 | `a993de93` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 9,984 | 174,793 | `7cbf7a0c` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 8,534 | 84,024 | `e40841e3` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 5,525 | 53,611 | `31881823` |

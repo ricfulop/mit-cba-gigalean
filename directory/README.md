@@ -1,6 +1,6 @@
 # MIT CBA GigaLean Directory
 
-Untruncated, auto-classified directory of **1,907,643** formal files (**1,896,796** `.lean`) as of `2026-12-08T02:27:53Z`.
+Untruncated, auto-classified directory of **1,907,643** formal files (**1,896,796** `.lean`) as of `2026-12-08T02:31:15Z`.
 
 ## Browse Views
 - **By Domain:** `directory/by-domain/<domain-slug>.md`

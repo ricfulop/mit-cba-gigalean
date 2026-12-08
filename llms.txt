@@ -1,6 +1,6 @@
 # MIT CBA GigaLean Repository
 
-> Continually auto-updated, auto-classified index of 1,896,796 Lean 4 files (1,907,643 total formal proof files across 293 repositories, 25,252 formalized papers, and 276 MIT CBA Lean files). Last sync: 2026-12-08T02:27:53Z.
+> Continually auto-updated, auto-classified index of 1,896,796 Lean 4 files (1,907,643 total formal proof files across 293 repositories, 25,252 formalized papers, and 276 MIT CBA Lean files). Last sync: 2026-12-08T02:31:15Z.
 
 ## Primary Machine Endpoints
 - [Summary Totals](api/summary.json): Live Lean 4 & grand totals, tier & trust counts, compression metrics, and deltas

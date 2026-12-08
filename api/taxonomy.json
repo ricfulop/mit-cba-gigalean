@@ -1436,91 +1436,91 @@
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H1.lean",
           "module": "proofs.ABC.abc.R1.H1",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.R1.H2.R1.H1",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R1.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.R1.H2.R1.H2.R1.H1",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R2.H1.lean",
           "module": "proofs.ABC.abc.R1.H2.R2.H1",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R2.H2.lean",
           "module": "proofs.ABC.abc.R1.H2.R2.H2",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R2.H1.lean",
           "module": "proofs.ABC.abc.R2.H1",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R2.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.R2.H2.R1.H1",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H1.lean",
           "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H1",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2.lean",
           "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.quality.R1.H1.lean",
           "module": "proofs.ABC.abc.variants.quality.R1.H1",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.R1.H1.lean",
           "module": "proofs.AgohGiuga.agoh_giuga.R1.H1.R1.H1",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.R1.H2.lean",
           "module": "proofs.AgohGiuga.agoh_giuga.R1.H1.R1.H2",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.lean",
           "module": "proofs.AgohGiuga.agoh_giuga.R1.H1",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/AgohGiuga.agoh_giuga.R1.H2.R1.H1.lean",
           "module": "proofs.AgohGiuga.agoh_giuga.R1.H2.R1.H1",
-          "head_sha": "7a90e6babb3d646461372f7d6f5b3e968fbc657b"
+          "head_sha": "a993de93f268bb44d48254955ed6987ab9f5dabb"
         }
       ]
     },

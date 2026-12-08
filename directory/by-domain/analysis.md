@@ -25,7 +25,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 627 | 60,478 | `6e837e75` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 567 | 5,528 | `15f9d0d3` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 538 | 2,466 | `04add4b4` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 432 | 120,060 | `7a90e6ba` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 432 | 120,060 | `a993de93` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 315 | 10,150 | `33588d74` |
 | [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 274 | 19,618 | `fc276009` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 201 | 6,307 | `971dc8be` |

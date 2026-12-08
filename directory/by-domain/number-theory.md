@@ -19,7 +19,7 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 3,182 | 5,528 | `15f9d0d3` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 2,232 | 10,150 | `33588d74` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 1,607 | 229,751 | `b74053fd` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 1,177 | 120,060 | `7a90e6ba` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 1,177 | 120,060 | `a993de93` |
 | [`lsernau/grh-lean`](../by-repo/lsernau__grh-lean.md) | 1,046 | 1,601 | `72fead10` |
 | [`alpha-squared-labs/Lean-Goldbach`](../by-repo/alpha-squared-labs__Lean-Goldbach.md) | 1,025 | 1,026 | `a6bda044` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 936 | 5,271 | `2062b0e6` |

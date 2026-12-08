@@ -1,11 +1,11 @@
 {
   "name": "MIT CBA GigaLean Repository",
   "slug": "mit-cba-gigalean",
-  "checked_at_utc": "2026-12-08T02:27:53Z",
+  "checked_at_utc": "2026-12-08T02:31:15Z",
   "lean4_total_files": 1896796,
   "cross_assistant_total_files": 10847,
   "grand_total_formal_files": 1907643,
-  "total_all_repo_files": 2590214,
+  "total_all_repo_files": 2590227,
   "total_repositories": 293,
   "lean4_repositories": 289,
   "cross_assistant_repositories": 4,
@@ -19,8 +19,8 @@
   "index_gz_bytes": 23605893,
   "repos_index_gz_bytes": 22859488,
   "papers_index_gz_bytes": 746405,
-  "upstream_size_kb_lean4": 53717026,
-  "upstream_size_kb_all": 67149681,
+  "upstream_size_kb_lean4": 53847396,
+  "upstream_size_kb_all": 67280051,
   "classifier_method_counts": {
     "keyword": 452084,
     "namespace": 710048,
@@ -38,7 +38,7 @@
       "label": "Core Lean 4 Foundations & AI-Scale Libraries",
       "repositories": 11,
       "formal_files": 232450,
-      "upstream_size_kb": 12564186,
+      "upstream_size_kb": 12694556,
       "index_gz_bytes": 3181719
     },
     "formalized-papers": {
@@ -148,20 +148,20 @@
     "metamath-foundations": 8
   },
   "crawl_stats": {
-    "duration_sec": 87.14,
+    "duration_sec": 64.69,
     "status_counts": {
       "api_trees_fresh": 1,
-      "cached_sha_hit": 256,
-      "cloned_fresh": 36,
+      "cached_sha_hit": 290,
+      "cloned_fresh": 2,
       "filtered_empty": 4
     },
-    "max_workers": 10
+    "max_workers": 8
   },
   "truncated_repositories": [],
   "deltas_since_previous": {
-    "lean4_files_delta": 318354,
-    "grand_total_delta": 318354,
-    "repos_delta": 22,
+    "lean4_files_delta": 0,
+    "grand_total_delta": 0,
+    "repos_delta": 0,
     "papers_delta": 0,
     "megatheorem_decl_delta": 0,
     "megatheorem_corollary_delta": 0

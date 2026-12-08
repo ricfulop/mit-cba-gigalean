@@ -12,8 +12,8 @@ Canonical foundation libraries (Mathlib4, Batteries), upstreaming bridges (TauCe
 | [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | `lean4` | `verified_core` | 19,618 | `computer-science-verification` | `fc276009b6` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | `lean4` | `verified_core` | 9,375 | `algebra` | `9f5e3ee289` |
 | [`leanprover/con-leche`](../by-repo/leanprover__con-leche.md) | `lean4` | `verified_core` | 1,376 | `tactics-meta-infrastructure` | `e43b32ccf0` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | `lean4` | `verified_core` | 1,085 | `formalized-papers-general` | `d54c69e490` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | `lean4` | `verified_core` | 1,085 | `formalized-papers-general` | `47d46b139e` |
 | [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | `lean4` | `verified_core` | 381 | `computer-science-verification` | `573984db55` |
 | [`leanprover-community/batteries`](../by-repo/leanprover-community__batteries.md) | `lean4` | `verified_core` | 285 | `tactics-meta-infrastructure` | `647da92a5d` |
-| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | `lean4` | `verified_core` | 239 | `formalized-papers-general` | `34aeed31ac` |
+| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | `lean4` | `verified_core` | 239 | `formalized-papers-general` | `158e920db3` |
 | [`mathlib-initiative/formalization.yaml`](../by-repo/mathlib-initiative__formalization.yaml.md) | `lean4` | `verified_core` | 0 | `tactics-meta-infrastructure` | `99c678e569` |

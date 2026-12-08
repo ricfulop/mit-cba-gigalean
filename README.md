@@ -2,7 +2,7 @@
 
 **A continually auto-updated, auto-classified, agent-searchable megarepo and 3-layer RLM–CLM inference substrate linking the global Lean 4 & formal proof ecosystem.**
 
-> **Last Sync:** `2026-12-08T02:27:53Z` · **Tracked Repositories:** `293` · **Auto-Classified Domains:** `25` · **Search Index:** `22.51 MB` (`2,330x` smaller than Lean 4 upstream git history)
+> **Last Sync:** `2026-12-08T02:31:15Z` · **Tracked Repositories:** `293` · **Auto-Classified Domains:** `25` · **Search Index:** `22.51 MB` (`2,336x` smaller than Lean 4 upstream git history)
 
 ---
 
@@ -10,14 +10,14 @@
 
 | Headline Metric | Exact Count | Delta (Prev Sync) | Notes |
 |---|---:|---:|---|
-| **Lean 4 `.lean` Files** | **1,896,796** | `+318,354` | Across 289 Lean 4 repositories (`truncated: false`) |
-| **Grand Total Formal Proof Files** | **1,907,643** | `+318,354` | Lean 4 + Isabelle AFP + Rocq MathComp + Metamath |
-| **Tracked Repositories** | **293** | `+22` | Incl. 42 `google-deepmind/formal-papers-*` period archives |
+| **Lean 4 `.lean` Files** | **1,896,796** | `0` | Across 289 Lean 4 repositories (`truncated: false`) |
+| **Grand Total Formal Proof Files** | **1,907,643** | `0` | Lean 4 + Isabelle AFP + Rocq MathComp + Metamath |
+| **Tracked Repositories** | **293** | `0` | Incl. 42 `google-deepmind/formal-papers-*` period archives |
 | **Distinct Formalized Papers** | **25,252** | `0` | Plus **1,043** Isabelle AFP entries |
 | **MIT CBA Lean 4 Files** | **276** | — | [`ricfulop/fuzzy-null-cone-gravity`](directory/by-repo/ricfulop__fuzzy-null-cone-gravity.md) |
 | **PaperLib `@[megatheorem]` Axioms** | **588** | `0` | `701` corollary files tagged |
-| **All Repository Files (Any Ext.)** | **2,590,214** | — | Untruncated `git ls-tree` across all linked heads |
-| **Upstream Source Mirror Footprint** | **51.23 GB** (Lean 4) | — | **64.04 GB** all 293 repos; compressed index is **22.51 MB** |
+| **All Repository Files (Any Ext.)** | **2,590,227** | — | Untruncated `git ls-tree` across all linked heads |
+| **Upstream Source Mirror Footprint** | **51.35 GB** (Lean 4) | — | **64.16 GB** all 293 repos; compressed index is **22.51 MB** |
 
 ## MIT CBA Original Formalizations
 
@@ -85,10 +85,10 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 | [`cslib-community/cslib-frontier`](https://github.com/cslib-community/cslib-frontier) | `lean4` | `verified_core` | 19,618 | — | `computer-science-verification` | [`fc276009`](https://github.com/cslib-community/cslib-frontier/tree/fc276009b60ce17ce56cdcda7a7645cdc11da71a) | [`card`](directory/by-repo/cslib-community__cslib-frontier.md) |
 | [`leanprover-community/mathlib4`](https://github.com/leanprover-community/mathlib4) | `lean4` | `verified_core` | 9,375 | — | `algebra` | [`9f5e3ee2`](https://github.com/leanprover-community/mathlib4/tree/9f5e3ee2890d150b4b0cd169c90365256c03287b) | [`card`](directory/by-repo/leanprover-community__mathlib4.md) |
 | [`leanprover/con-leche`](https://github.com/leanprover/con-leche) | `lean4` | `verified_core` | 1,376 | — | `tactics-meta-infrastructure` | [`e43b32cc`](https://github.com/leanprover/con-leche/tree/e43b32ccf03c6528d4cb4802bbd9f340377692e4) | [`card`](directory/by-repo/leanprover__con-leche.md) |
-| [`TauCetiProject/TauCetiRoadmap`](https://github.com/TauCetiProject/TauCetiRoadmap) | `lean4` | `verified_core` | 1,085 | — | `formalized-papers-general` | [`d54c69e4`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/d54c69e4901ee13233ab2dabb68b5d9438941812) | [`card`](directory/by-repo/TauCetiProject__TauCetiRoadmap.md) |
+| [`TauCetiProject/TauCetiRoadmap`](https://github.com/TauCetiProject/TauCetiRoadmap) | `lean4` | `verified_core` | 1,085 | — | `formalized-papers-general` | [`47d46b13`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/47d46b139ec3e000eb89d6b01e0d5b58ba81c6e5) | [`card`](directory/by-repo/TauCetiProject__TauCetiRoadmap.md) |
 | [`leanprover/cslib`](https://github.com/leanprover/cslib) | `lean4` | `verified_core` | 381 | — | `computer-science-verification` | [`573984db`](https://github.com/leanprover/cslib/tree/573984db555153fe8e6a7e29687753107ba388e4) | [`card`](directory/by-repo/leanprover__cslib.md) |
 | [`leanprover-community/batteries`](https://github.com/leanprover-community/batteries) | `lean4` | `verified_core` | 285 | — | `tactics-meta-infrastructure` | [`647da92a`](https://github.com/leanprover-community/batteries/tree/647da92a5d4481809bf0f1d3fbe6165a219efbe2) | [`card`](directory/by-repo/leanprover-community__batteries.md) |
-| [`TauCetiProject/TauCetiRoadmapJobs`](https://github.com/TauCetiProject/TauCetiRoadmapJobs) | `lean4` | `verified_core` | 239 | — | `formalized-papers-general` | [`34aeed31`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/tree/34aeed31aca3480c2d7a8f6f5be7920e4b2de04d) | [`card`](directory/by-repo/TauCetiProject__TauCetiRoadmapJobs.md) |
+| [`TauCetiProject/TauCetiRoadmapJobs`](https://github.com/TauCetiProject/TauCetiRoadmapJobs) | `lean4` | `verified_core` | 239 | — | `formalized-papers-general` | [`158e920d`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/tree/158e920db398942af34f595ba22981b7a9229d5a) | [`card`](directory/by-repo/TauCetiProject__TauCetiRoadmapJobs.md) |
 | [`mathlib-initiative/formalization.yaml`](https://github.com/mathlib-initiative/formalization.yaml) | `lean4` | `verified_core` | 0 | — | `tactics-meta-infrastructure` | [`99c678e5`](https://github.com/mathlib-initiative/formalization.yaml/tree/99c678e569c7c4c0772db297c5ddd5e4c9b6322e) | [`card`](directory/by-repo/mathlib-initiative__formalization.yaml.md) |
 
 ### Formalized Research Papers Archives (46 repos · 412,937 formal files)
@@ -147,7 +147,7 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 | Repository | Assistant | Trust | Formal Files | Papers | Primary Domain | Pinned Head | Directory |
 |---|---|---|---|---:|---|---|---|
 | [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) | `lean4` | `curated` | 148,626 | — | `tactics-meta-infrastructure` | [`4db4bf95`](https://github.com/open-goat/pequalnp-proofs/tree/4db4bf951404b36631eab8311508cfb712268273) | [`card`](directory/by-repo/open-goat__pequalnp-proofs.md) |
-| [`lefttosolve2/open-math-agents`](https://github.com/lefttosolve2/open-math-agents) | `lean4` | `curated` | 120,060 | — | `open-conjectures` | [`7a90e6ba`](https://github.com/lefttosolve2/open-math-agents/tree/7a90e6babb3d646461372f7d6f5b3e968fbc657b) | [`card`](directory/by-repo/lefttosolve2__open-math-agents.md) |
+| [`lefttosolve2/open-math-agents`](https://github.com/lefttosolve2/open-math-agents) | `lean4` | `curated` | 120,060 | — | `open-conjectures` | [`a993de93`](https://github.com/lefttosolve2/open-math-agents/tree/a993de93f268bb44d48254955ed6987ab9f5dabb) | [`card`](directory/by-repo/lefttosolve2__open-math-agents.md) |
 | [`CBirkbeck/resolutionOfSingularities`](https://github.com/CBirkbeck/resolutionOfSingularities) | `lean4` | `curated` | 38,416 | — | `algebraic-geometry` | [`621033a6`](https://github.com/CBirkbeck/resolutionOfSingularities/tree/621033a6d259dbb39e7b8a6a2fd6d802895540f4) | [`card`](directory/by-repo/CBirkbeck__resolutionOfSingularities.md) |
 | [`isitsolved/lean-receipts`](https://github.com/isitsolved/lean-receipts) | `lean4` | `curated` | 10,150 | — | `open-conjectures` | [`33588d74`](https://github.com/isitsolved/lean-receipts/tree/33588d7472d34dfedffc517d4fd8343255ac314f) | [`card`](directory/by-repo/isitsolved__lean-receipts.md) |
 | [`1337isnot1337/solved-conjectures`](https://github.com/1337isnot1337/solved-conjectures) | `lean4` | `curated` | 8,367 | — | `tactics-meta-infrastructure` | [`3dea54fb`](https://github.com/1337isnot1337/solved-conjectures/tree/3dea54fb7c73a22ef50892cfe9905f10eac717c4) | [`card`](directory/by-repo/1337isnot1337__solved-conjectures.md) |
