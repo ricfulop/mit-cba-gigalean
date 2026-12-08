@@ -2,27 +2,27 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `71,818`
+- **Total Formal Files:** `75,080`
 - **Contributing Repositories:** `82`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 61,169 | 62,055 | `99f6d125` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 3,872 | 51,783 | `2e2fe943` |
+| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 64,431 | 65,317 | `310f951e` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 3,872 | 51,826 | `fc68f160` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,891 | 84,024 | `e40841e3` |
 | [`benbrastmckie/BimodalLogic`](../by-repo/benbrastmckie__BimodalLogic.md) | 1,086 | 1,292 | `10c926c4` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 594 | 75,695 | `31d0a617` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 478 | 19,633 | `a8aa90b6` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 478 | 19,642 | `cf5b0494` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 419 | 53,611 | `31881823` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 346 | 62,456 | `f98bd9c3` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 330 | 10,651 | `114d6650` |
 | [`FormalizedFormalLogic/Foundation`](../by-repo/FormalizedFormalLogic__Foundation.md) | 208 | 327 | `1a233b4f` |
 | [`leanprover-community/con-nf`](../by-repo/leanprover-community__con-nf.md) | 167 | 171 | `73f4033c` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 138 | 9,375 | `9f5e3ee2` |
-| [`linglib-community/linglib`](../by-repo/linglib-community__linglib.md) | 132 | 2,086 | `3c292ae4` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 74 | 31,975 | `2c59c13a` |
+| [`linglib-community/linglib`](../by-repo/linglib-community__linglib.md) | 132 | 2,086 | `bff082f8` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 74 | 31,977 | `3ce4a1dc` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 72 | 42,257 | `74af66e0` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 66 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 64 | 30,950 | `1e0b6083` |
@@ -33,7 +33,7 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `States` | 54,550 |
+| `States` | 57,812 |
 | `UsLaw` | 6,593 |
 | `Silmaril` | 3,861 |
 | `ModelTheory` | 947 |

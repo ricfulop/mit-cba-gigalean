@@ -2,17 +2,17 @@
 
 Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.
 
-- **Total Formal Files:** `80,050`
+- **Total Formal Files:** `80,085`
 - **Contributing Repositories:** `129`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain combinatorics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 29,052 | 120,132 | `3c466225` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 29,087 | 120,270 | `84776803` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 9,984 | 174,793 | `7cbf7a0c` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 8,534 | 84,024 | `e40841e3` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,176 | 31,975 | `2c59c13a` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,176 | 31,977 | `3ce4a1dc` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 5,525 | 53,611 | `31881823` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 4,621 | 75,695 | `31d0a617` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 2,909 | 229,751 | `b74053fd` |
@@ -21,7 +21,7 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 901 | 42,257 | `74af66e0` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 769 | 10,151 | `d7f04300` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 711 | 37,162 | `6ef2753c` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 680 | 19,633 | `a8aa90b6` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 680 | 19,642 | `cf5b0494` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 648 | 35,266 | `8c34f76d` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 612 | 30,950 | `1e0b6083` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 555 | 26,624 | `d343daaa` |
@@ -33,8 +33,8 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `proofs` | 15,584 |
-| `reductions` | 13,244 |
+| `proofs` | 15,616 |
+| `reductions` | 13,247 |
 | `Combinatorics` | 10,007 |
 | `Development` | 7,889 |
 | `D5` | 6,067 |

@@ -2,15 +2,15 @@
 
 Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.
 
-- **Total Formal Files:** `92,918`
+- **Total Formal Files:** `92,971`
 - **Contributing Repositories:** `167`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain computer-science-verification`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 36,216 | 51,783 | `2e2fe943` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 14,749 | 19,633 | `a8aa90b6` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 36,259 | 51,826 | `fc68f160` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 14,758 | 19,642 | `cf5b0494` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 7,798 | 53,611 | `31881823` |
 | [`chainreactors/vulnology`](../by-repo/chainreactors__vulnology.md) | 4,235 | 4,461 | `5aaa33bf` |
 | [`mit-pdos/perennial`](../by-repo/mit-pdos__perennial.md) | 2,746 | 2,985 | `8386854b` |
@@ -19,23 +19,23 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | 1,644 | 9,582 | `4cdd81c5` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,519 | 84,024 | `e40841e3` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,414 | 75,695 | `31d0a617` |
-| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,263 | 2,371 | `e341746c` |
-| [`google/anneal`](../by-repo/google__anneal.md) | 1,243 | 1,318 | `d331d514` |
+| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,264 | 2,372 | `976c5fd7` |
+| [`google/anneal`](../by-repo/google__anneal.md) | 1,243 | 1,318 | `2be649a0` |
 | [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 1,199 | 4,027 | `b3a9582e` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 1,024 | 10,651 | `114d6650` |
 | [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | 1,014 | 2,215 | `2b0f383a` |
 | [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 999 | 2,355 | `258e173c` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 888 | 8,118 | `399dad55` |
 | [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 835 | 8,375 | `4a062c00` |
-| [`linglib-community/linglib`](../by-repo/linglib-community__linglib.md) | 672 | 2,086 | `3c292ae4` |
-| [`tacitresearch/lanes`](../by-repo/tacitresearch__lanes.md) | 476 | 538 | `4aa616c8` |
+| [`linglib-community/linglib`](../by-repo/linglib-community__linglib.md) | 672 | 2,086 | `bff082f8` |
+| [`tacitresearch/lanes`](../by-repo/tacitresearch__lanes.md) | 476 | 539 | `365cbc40` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Silmaril` | 34,948 |
-| `Computability` | 7,852 |
-| `CslibFrontierTests` | 4,057 |
+| `Silmaril` | 34,991 |
+| `Computability` | 7,853 |
+| `CslibFrontierTests` | 4,061 |
 | `CSLibExt` | 3,104 |
 | `CSLibExtTest` | 2,742 |
 | `Perennial` | 2,737 |
@@ -43,11 +43,11 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 | `WantedExt` | 1,813 |
 | `formal` | 1,743 |
 | `QuantumAlg` | 1,664 |
-| `Crypto` | 1,555 |
+| `Crypto` | 1,559 |
 | `VulnologyTests` | 1,505 |
 | `Algorithms` | 1,504 |
 | `LeanPool` | 1,414 |
-| `EthLib` | 1,263 |
+| `EthLib` | 1,264 |
 | `tests` | 983 |
 | `LibsignalBinary` | 921 |
 | `IxVMRefinement` | 759 |

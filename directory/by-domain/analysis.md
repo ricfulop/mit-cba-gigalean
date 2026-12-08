@@ -15,7 +15,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 6,000 | 174,793 | `7cbf7a0c` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 3,656 | 53,611 | `31881823` |
 | [`openai/NavierStokesAndEuler`](../by-repo/openai__NavierStokesAndEuler.md) | 2,318 | 2,659 | `f9e8bc5b` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,612 | 31,975 | `2c59c13a` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,612 | 31,977 | `3ce4a1dc` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 1,191 | 42,257 | `74af66e0` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 1,019 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 1,010 | 35,266 | `8c34f76d` |
@@ -27,7 +27,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 627 | 60,478 | `6e837e75` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 567 | 5,528 | `15f9d0d3` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 538 | 2,466 | `04add4b4` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 432 | 120,132 | `3c466225` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 432 | 120,270 | `84776803` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 315 | 10,151 | `d7f04300` |
 
 ## Top Auto-Classified Subareas

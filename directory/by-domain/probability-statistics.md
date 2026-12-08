@@ -15,10 +15,10 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | [`leochlon/tiny-bayes`](../by-repo/leochlon__tiny-bayes.md) | 2,463 | 4,514 | `c7f2ae61` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,199 | 62,456 | `f98bd9c3` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 1,074 | 42,257 | `74af66e0` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,052 | 31,975 | `2c59c13a` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,052 | 31,977 | `3ce4a1dc` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 938 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 842 | 35,266 | `8c34f76d` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 690 | 19,633 | `a8aa90b6` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 690 | 19,642 | `cf5b0494` |
 | [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 648 | 2,355 | `258e173c` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 646 | 30,950 | `1e0b6083` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 568 | 24,077 | `004978f6` |

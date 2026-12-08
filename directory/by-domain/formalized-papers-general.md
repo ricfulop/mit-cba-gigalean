@@ -2,7 +2,7 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `357,098`
+- **Total Formal Files:** `357,099`
 - **Contributing Repositories:** `249`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
@@ -24,7 +24,7 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 4,665 | 5,694 | `836e7da9` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 4,331 | 6,480 | `6bb031d7` |
 | [`Verified-zkEVM/evm-asm`](../by-repo/Verified-zkEVM__evm-asm.md) | 2,771 | 3,120 | `7e65e4d0` |
-| [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 2,690 | 4,248 | `eb39b10c` |
+| [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 2,690 | 4,248 | `5e71162f` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 2,102 | 2,581 | `3345dc9d` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,034 | 62,456 | `f98bd9c3` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 1,581 | 64,216 | `0fda2261` |

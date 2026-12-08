@@ -2,7 +2,7 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `132,163`
+- **Total Formal Files:** `132,165`
 - **Contributing Repositories:** `158`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
@@ -17,10 +17,10 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 5,630 | 89,563 | `88fe48fb` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 4,965 | 62,456 | `f98bd9c3` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 3,182 | 5,528 | `15f9d0d3` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,522 | 31,975 | `2c59c13a` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,522 | 31,977 | `3ce4a1dc` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 2,232 | 10,151 | `d7f04300` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 1,607 | 229,751 | `b74053fd` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 1,177 | 120,132 | `3c466225` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 1,179 | 120,270 | `84776803` |
 | [`lsernau/grh-lean`](../by-repo/lsernau__grh-lean.md) | 1,046 | 1,601 | `72fead10` |
 | [`alpha-squared-labs/Lean-Goldbach`](../by-repo/alpha-squared-labs__Lean-Goldbach.md) | 1,025 | 1,026 | `a6bda044` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 936 | 5,271 | `2062b0e6` |
@@ -52,7 +52,7 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | `Desingularization` | 665 |
 | `RamanujanPetersson` | 632 |
 | `WantedExt` | 630 |
-| `proofs` | 572 |
+| `proofs` | 574 |
 
 ## Sample Indexed Modules
 

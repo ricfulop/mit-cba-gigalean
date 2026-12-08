@@ -20,14 +20,14 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 3,358 | 5,271 | `2062b0e6` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,983 | 75,695 | `31d0a617` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 2,794 | 9,375 | `9f5e3ee2` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,046 | 31,975 | `2c59c13a` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,046 | 31,977 | `3ce4a1dc` |
 | [`AxiomMath/CFSG-applications`](../by-repo/AxiomMath__CFSG-applications.md) | 1,435 | 1,751 | `15cab20a` |
 | [`teorth/equational_theories`](../by-repo/teorth__equational_theories.md) | 1,347 | 1,347 | `3cd33898` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 1,052 | 5,528 | `15f9d0d3` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 707 | 89,563 | `88fe48fb` |
 | [`ajt60gaibb/OpenProblemsInNLA`](../by-repo/ajt60gaibb__OpenProblemsInNLA.md) | 600 | 8,088 | `a80a92e7` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 472 | 42,257 | `74af66e0` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 468 | 19,633 | `a8aa90b6` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 468 | 19,642 | `cf5b0494` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 406 | 35,266 | `8c34f76d` |
 
 ## Top Auto-Classified Subareas

@@ -27,8 +27,8 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 38 | 38,416 | `621033a6` |
 | [`google-deepmind/formal-quantum-computation`](../by-repo/google-deepmind__formal-quantum-computation.md) | 37 | 67 | `489edc70` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 36 | 53,611 | `31881823` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 28 | 31,975 | `2c59c13a` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 20 | 120,132 | `3c466225` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 28 | 31,977 | `3ce4a1dc` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 20 | 120,270 | `84776803` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
