@@ -2,7 +2,7 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `259,347`
+- **Total Formal Files:** `259,372`
 - **Contributing Repositories:** `94`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
@@ -11,21 +11,21 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 |---|---:|---:|---|
 | [`openai/math`](../by-repo/openai__math.md) | 191,855 | 191,855 | `231fff3d` |
 | [`anthropics/FlashProve`](../by-repo/anthropics__FlashProve.md) | 29,563 | 29,566 | `9e2bdd8f` |
-| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | 7,928 | 8,525 | `fd7b5c79` |
+| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | 7,948 | 8,546 | `08bd312e` |
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | 7,685 | 9,582 | `4cdd81c5` |
 | [`physical-superintelligence/oqp-batch-2026`](../by-repo/physical-superintelligence__oqp-batch-2026.md) | 5,230 | 5,230 | `e5dd29ca` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 4,374 | 229,751 | `b74053fd` |
 | [`AxiomMath/erh-totally-real`](../by-repo/AxiomMath__erh-totally-real.md) | 2,611 | 2,613 | `c578e9b1` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,728 | 9,375 | `6ab08a03` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,728 | 9,375 | `9f5e3ee2` |
 | [`haimengzhao/quantum-oracle-sketching`](../by-repo/haimengzhao__quantum-oracle-sketching.md) | 1,319 | 1,319 | `f9989f0b` |
 | [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | 782 | 1,822 | `30b8a9bb` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 687 | 19,375 | `733574b4` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 690 | 19,601 | `6992f3ef` |
 | [`MachinaIO/mxx`](../by-repo/MachinaIO__mxx.md) | 601 | 607 | `1ddf8d93` |
 | [`dalek-cryptography/curve25519-dalek`](../by-repo/dalek-cryptography__curve25519-dalek.md) | 560 | 560 | `015e476f` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 442 | 62,456 | `f98bd9c3` |
-| [`rhovision-org/quantum-logical-framework`](../by-repo/rhovision-org__quantum-logical-framework.md) | 407 | 408 | `80b1d71f` |
-| [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 380 | 4,027 | `9a5afdde` |
-| [`Th0rgal/orb`](../by-repo/Th0rgal__orb.md) | 326 | 333 | `3844973f` |
+| [`rhovision-org/quantum-logical-framework`](../by-repo/rhovision-org__quantum-logical-framework.md) | 409 | 410 | `a95334f1` |
+| [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 380 | 4,027 | `b3a9582e` |
+| [`Th0rgal/orb`](../by-repo/Th0rgal__orb.md) | 326 | 333 | `39a69175` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 284 | 6,307 | `971dc8be` |
 | [`leanprover-community/batteries`](../by-repo/leanprover-community__batteries.md) | 281 | 285 | `647da92a` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 262 | 1,752 | `d0fd6654` |
@@ -33,8 +33,8 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `lean` | 226,280 |
-| `tests` | 5,095 |
+| `lean` | 226,282 |
+| `tests` | 5,113 |
 | `Certificates` | 4,374 |
 | `oqp02-three-copy-werner` | 3,619 |
 | `Computational` | 2,492 |
@@ -47,7 +47,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | `arm64-semantics` | 712 |
 | `Init` | 677 |
 | `ArkLib` | 650 |
-| `Foundations` | 625 |
+| `Foundations` | 627 |
 | `crates` | 601 |
 | `curve25519-dalek` | 560 |
 | `Tactic` | 506 |

@@ -2,22 +2,22 @@
 
 Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.
 
-- **Total Formal Files:** `32,289`
+- **Total Formal Files:** `32,451`
 - **Contributing Repositories:** `90`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain computer-science-verification`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 14,576 | 19,375 | `733574b4` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 14,721 | 19,601 | `6992f3ef` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 2,272 | 3,510 | `5cb57613` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 1,664 | 6,307 | `971dc8be` |
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | 1,644 | 9,582 | `4cdd81c5` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,519 | 84,024 | `e40841e3` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,404 | 74,385 | `fda75961` |
-| [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 1,199 | 4,027 | `9a5afdde` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,414 | 75,695 | `31d0a617` |
+| [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 1,199 | 4,027 | `b3a9582e` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 1,024 | 10,651 | `6b508f15` |
-| [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | 1,006 | 2,175 | `df86a8bd` |
+| [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | 1,012 | 2,181 | `df304011` |
 | [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 999 | 2,359 | `a26a3c6e` |
 | [`emberian/dregg`](../by-repo/emberian__dregg.md) | 441 | 3,656 | `83908efd` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 408 | 6,480 | `6bb031d7` |
@@ -33,20 +33,20 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Computability` | 7,801 |
-| `CslibFrontierTests` | 3,991 |
+| `Computability` | 7,848 |
+| `CslibFrontierTests` | 4,047 |
 | `QuantumAlg` | 1,664 |
-| `Crypto` | 1,539 |
-| `Algorithms` | 1,499 |
-| `LeanPool` | 1,404 |
+| `Crypto` | 1,543 |
+| `Algorithms` | 1,503 |
+| `LeanPool` | 1,414 |
 | `formal` | 1,363 |
 | `LibsignalBinary` | 921 |
 | `IxVMRefinement` | 759 |
-| `DataStructure` | 708 |
+| `DataStructure` | 711 |
 | `Computational` | 696 |
-| `Strata` | 524 |
+| `Strata` | 526 |
 | `Ix` | 478 |
-| `StrataTest` | 467 |
+| `StrataTest` | 471 |
 | `VCVio` | 410 |
 | `Aiur` | 385 |
 | `metatheory` | 372 |

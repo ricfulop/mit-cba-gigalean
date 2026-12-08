@@ -2,7 +2,7 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `13,844`
+- **Total Formal Files:** `13,848`
 - **Contributing Repositories:** `68`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
@@ -11,7 +11,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 |---|---:|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 5,664 | 84,024 | `e40841e3` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 174,793 | `7cbf7a0c` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,442 | 74,385 | `fda75961` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,445 | 75,695 | `31d0a617` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 648 | 42,257 | `74af66e0` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 568 | 37,162 | `6ef2753c` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 561 | 229,751 | `b74053fd` |
@@ -25,8 +25,8 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 100 | 10,651 | `6b508f15` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 84 | 5,694 | `836e7da9` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 81 | 89,563 | `88fe48fb` |
-| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 56 | 2,450 | `02b7c35b` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 48 | 19,375 | `733574b4` |
+| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 56 | 2,466 | `04add4b4` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 49 | 19,601 | `6992f3ef` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 48 | 5,271 | `2062b0e6` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 46 | 64,216 | `0fda2261` |
 
@@ -36,7 +36,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `Optimization` | 3,446 |
 | `NumericalAnalysis` | 2,261 |
 | `Development` | 1,536 |
-| `LeanPool` | 1,442 |
+| `LeanPool` | 1,445 |
 | `CFSG` | 561 |
 | `SciLean` | 160 |
 | `CompanionTheory` | 134 |

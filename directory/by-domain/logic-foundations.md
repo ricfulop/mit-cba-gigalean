@@ -10,13 +10,13 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,891 | 84,024 | `e40841e3` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 594 | 74,385 | `fda75961` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 478 | 19,375 | `733574b4` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 594 | 75,695 | `31d0a617` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 478 | 19,601 | `6992f3ef` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 346 | 62,456 | `f98bd9c3` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 330 | 10,651 | `6b508f15` |
 | [`FormalizedFormalLogic/Foundation`](../by-repo/FormalizedFormalLogic__Foundation.md) | 208 | 327 | `1a233b4f` |
 | [`leanprover-community/con-nf`](../by-repo/leanprover-community__con-nf.md) | 167 | 171 | `73f4033c` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 138 | 9,375 | `6ab08a03` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 138 | 9,375 | `9f5e3ee2` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 72 | 42,257 | `74af66e0` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 66 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 64 | 30,950 | `1e0b6083` |

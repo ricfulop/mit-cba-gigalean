@@ -2,7 +2,7 @@
 
 Abstract algebra, groups, rings, fields, order theory, and equational theories.
 
-- **Total Formal Files:** `245,611`
+- **Total Formal Files:** `245,670`
 - **Contributing Repositories:** `121`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebra`
 
@@ -16,14 +16,14 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 8,087 | 64,216 | `0fda2261` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 7,224 | 174,793 | `7cbf7a0c` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 3,358 | 5,271 | `2062b0e6` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,935 | 74,385 | `fda75961` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 2,794 | 9,375 | `6ab08a03` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,983 | 75,695 | `31d0a617` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 2,794 | 9,375 | `9f5e3ee2` |
 | [`AxiomMath/CFSG-applications`](../by-repo/AxiomMath__CFSG-applications.md) | 1,435 | 1,751 | `15cab20a` |
-| [`teorth/equational_theories`](../by-repo/teorth__equational_theories.md) | 1,347 | 1,347 | `8328d767` |
+| [`teorth/equational_theories`](../by-repo/teorth__equational_theories.md) | 1,347 | 1,347 | `3cd33898` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 1,052 | 5,528 | `15f9d0d3` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 707 | 89,563 | `88fe48fb` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 472 | 42,257 | `74af66e0` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 458 | 19,375 | `733574b4` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 467 | 19,601 | `6992f3ef` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 406 | 35,266 | `8c34f76d` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 393 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 376 | 30,950 | `1e0b6083` |
@@ -42,7 +42,7 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | `Theorems` | 4,712 |
 | `GroupTheory` | 3,691 |
 | `Formalism` | 3,440 |
-| `LeanPool` | 2,935 |
+| `LeanPool` | 2,983 |
 | `Development` | 2,754 |
 | `original` | 1,679 |
 | `submission` | 1,679 |

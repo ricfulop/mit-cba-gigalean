@@ -2,7 +2,7 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `321,908`
+- **Total Formal Files:** `323,086`
 - **Contributing Repositories:** `147`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
@@ -10,7 +10,7 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 77,009 | 89,563 | `88fe48fb` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 34,750 | 74,385 | `fda75961` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 35,925 | 75,695 | `31d0a617` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 34,477 | 42,257 | `74af66e0` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 30,215 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 28,858 | 35,266 | `8c34f76d` |
@@ -26,7 +26,7 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 1,581 | 64,216 | `0fda2261` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 1,487 | 1,794 | `e4ec360a` |
 | [`google-deepmind/cryptids`](../by-repo/google-deepmind__cryptids.md) | 1,195 | 1,347 | `272ee417` |
-| [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | 996 | 2,175 | `df86a8bd` |
+| [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | 996 | 2,181 | `df304011` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | 993 | 1,196 | `0683f27b` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | 909 | 1,110 | `f1140588` |
 
@@ -34,7 +34,7 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | Subarea / Package | Files |
 |---|---:|
 | `cfsg` | 75,157 |
-| `LeanPool` | 34,743 |
+| `LeanPool` | 35,918 |
 | `P2M` | 6,763 |
 | `Theorems` | 6,761 |
 | `EvmAsm` | 2,756 |

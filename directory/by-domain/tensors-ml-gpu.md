@@ -2,7 +2,7 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `53,520`
+- **Total Formal Files:** `53,567`
 - **Contributing Repositories:** `83`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
@@ -12,13 +12,13 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 26,862 | 229,751 | `b74053fd` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | 9,446 | 9,449 | `b8c4a771` |
 | [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 4,317 | 6,349 | `948dc9e9` |
-| [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 4,214 | 4,223 | `29a4e668` |
+| [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 4,242 | 4,251 | `97935760` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 174,793 | `7cbf7a0c` |
 | [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | 1,363 | 1,464 | `71f513f8` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,061 | 74,385 | `fda75961` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,065 | 75,695 | `31d0a617` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 757 | 3,510 | `5cb57613` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 724 | 60,478 | `6e837e75` |
-| [`lambdaclass/concrete`](../by-repo/lambdaclass__concrete.md) | 456 | 513 | `6f301995` |
+| [`lambdaclass/concrete`](../by-repo/lambdaclass__concrete.md) | 470 | 528 | `9c6d25c7` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 332 | 10,150 | `33588d74` |
 | [`Verilean/hesper`](../by-repo/Verilean__hesper.md) | 285 | 442 | `38fba720` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 257 | 42,257 | `74af66e0` |
@@ -36,11 +36,11 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `Certificates` | 17,377 |
 | `CFSG` | 9,485 |
 | `SSA` | 9,253 |
-| `TNLean` | 4,212 |
+| `TNLean` | 4,240 |
 | `DeepGEMM` | 2,086 |
 | `FA2` | 1,908 |
 | `TorchLean` | 1,103 |
-| `LeanPool` | 1,061 |
+| `LeanPool` | 1,065 |
 | `Development` | 1,049 |
 | `IxC` | 573 |
 | `Formalism` | 486 |
@@ -51,20 +51,20 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `FA3` | 198 |
 | `Hesper` | 164 |
 | `stacks` | 145 |
-| `Concrete` | 133 |
+| `Concrete` | 143 |
 | `legacy` | 123 |
 
 ## Sample Indexed Modules
 
 - [`google-deepmind/formal-papers` `scripts/KernelCheck.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/scripts/KernelCheck.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Lattice/QaryKernel.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/Crypto/Computational/Lattice/QaryKernel.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Protocols/UC/KernelIntertwine.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/Crypto/Protocols/UC/KernelIntertwine.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/MachineLearning/Kernel/Basic.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/MachineLearning/Kernel/Basic.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/MachineLearning/Kernel/Generalization.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/MachineLearning/Kernel/Generalization.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/MachineLearning/Kernel/Representer.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/MachineLearning/Kernel/Representer.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontierTests/FrontierWeightedKernel.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontierTests/FrontierWeightedKernel.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontierTests/LongPathKernel.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontierTests/LongPathKernel.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontierTests/MachineLearning/Kernel.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontierTests/MachineLearning/Kernel.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontierTests/ManyOneKernel.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontierTests/ManyOneKernel.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontierTests/PlanarNormalizationBoundaryKernel.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontierTests/PlanarNormalizationBoundaryKernel.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontierTests/SchonhagePrunedKernel.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontierTests/SchonhagePrunedKernel.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Lattice/QaryKernel.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/Crypto/Computational/Lattice/QaryKernel.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Protocols/UC/KernelIntertwine.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/Crypto/Protocols/UC/KernelIntertwine.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/MachineLearning/Kernel/Basic.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/MachineLearning/Kernel/Basic.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/MachineLearning/Kernel/Generalization.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/MachineLearning/Kernel/Generalization.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/MachineLearning/Kernel/Representer.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/MachineLearning/Kernel/Representer.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontierTests/FrontierWeightedKernel.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontierTests/FrontierWeightedKernel.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontierTests/LongPathKernel.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontierTests/LongPathKernel.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontierTests/MachineLearning/Kernel.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontierTests/MachineLearning/Kernel.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontierTests/ManyOneKernel.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontierTests/ManyOneKernel.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontierTests/PlanarNormalizationBoundaryKernel.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontierTests/PlanarNormalizationBoundaryKernel.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontierTests/SchonhagePrunedKernel.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontierTests/SchonhagePrunedKernel.lean)

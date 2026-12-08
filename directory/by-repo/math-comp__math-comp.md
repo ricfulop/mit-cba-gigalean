@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/math-comp/math-comp
 - **Tier:** [`cross-assistant`](../by-tier/cross-assistant.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`rocq`](../by-assistant/rocq.md)
-- **Pinned Commit (`master`):** `371dde094e342916b9901264f5630608580e5b3f`
-- **Formal Proof Files:** `150` (out of `294` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `6f4ae52618a8f2691db1bd972208dd91b21fa5a8`
+- **Formal Proof Files:** `150` (out of `296` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-comp__math-comp.jsonl.gz` (1.8 KB)
 - **Upstream Git Size:** `19.74 MB` | **Stars:** `713` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T20:08:58Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T21:59:39Z`
 - **Notes:** Mathematical Components library for Rocq (Coq).
 
 ## Agent Commands
@@ -42,13 +42,13 @@ python3 scripts/gigalean.py fetch math-comp/math-comp --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`algebra/algebra.v`](https://github.com/math-comp/math-comp/blob/371dde094e342916b9901264f5630608580e5b3f/algebra/algebra.v)
-- `algebra`: [`algebra/algebraic_hierarchy/algebraic_hierarchy.v`](https://github.com/math-comp/math-comp/blob/371dde094e342916b9901264f5630608580e5b3f/algebra/algebraic_hierarchy/algebraic_hierarchy.v)
-- `algebra`: [`algebra/algebraic_hierarchy/countalg.v`](https://github.com/math-comp/math-comp/blob/371dde094e342916b9901264f5630608580e5b3f/algebra/algebraic_hierarchy/countalg.v)
-- `linear-representation`: [`group_representation/all_character.v`](https://github.com/math-comp/math-comp/blob/371dde094e342916b9901264f5630608580e5b3f/group_representation/all_character.v)
-- `linear-representation`: [`group_representation/character.v`](https://github.com/math-comp/math-comp/blob/371dde094e342916b9901264f5630608580e5b3f/group_representation/character.v)
-- `linear-representation`: [`group_representation/classfun.v`](https://github.com/math-comp/math-comp/blob/371dde094e342916b9901264f5630608580e5b3f/group_representation/classfun.v)
-- `number-theory`: [`boot/prime.v`](https://github.com/math-comp/math-comp/blob/371dde094e342916b9901264f5630608580e5b3f/boot/prime.v)
-- `rocq-mathcomp`: [`all/all.v`](https://github.com/math-comp/math-comp/blob/371dde094e342916b9901264f5630608580e5b3f/all/all.v)
-- `rocq-mathcomp`: [`boot/all_boot.v`](https://github.com/math-comp/math-comp/blob/371dde094e342916b9901264f5630608580e5b3f/boot/all_boot.v)
-- `rocq-mathcomp`: [`boot/bigop.v`](https://github.com/math-comp/math-comp/blob/371dde094e342916b9901264f5630608580e5b3f/boot/bigop.v)
+- `algebra`: [`algebra/algebra.v`](https://github.com/math-comp/math-comp/blob/6f4ae52618a8f2691db1bd972208dd91b21fa5a8/algebra/algebra.v)
+- `algebra`: [`algebra/algebraic_hierarchy/algebraic_hierarchy.v`](https://github.com/math-comp/math-comp/blob/6f4ae52618a8f2691db1bd972208dd91b21fa5a8/algebra/algebraic_hierarchy/algebraic_hierarchy.v)
+- `algebra`: [`algebra/algebraic_hierarchy/countalg.v`](https://github.com/math-comp/math-comp/blob/6f4ae52618a8f2691db1bd972208dd91b21fa5a8/algebra/algebraic_hierarchy/countalg.v)
+- `linear-representation`: [`group_representation/all_character.v`](https://github.com/math-comp/math-comp/blob/6f4ae52618a8f2691db1bd972208dd91b21fa5a8/group_representation/all_character.v)
+- `linear-representation`: [`group_representation/character.v`](https://github.com/math-comp/math-comp/blob/6f4ae52618a8f2691db1bd972208dd91b21fa5a8/group_representation/character.v)
+- `linear-representation`: [`group_representation/classfun.v`](https://github.com/math-comp/math-comp/blob/6f4ae52618a8f2691db1bd972208dd91b21fa5a8/group_representation/classfun.v)
+- `number-theory`: [`boot/prime.v`](https://github.com/math-comp/math-comp/blob/6f4ae52618a8f2691db1bd972208dd91b21fa5a8/boot/prime.v)
+- `rocq-mathcomp`: [`all/all.v`](https://github.com/math-comp/math-comp/blob/6f4ae52618a8f2691db1bd972208dd91b21fa5a8/all/all.v)
+- `rocq-mathcomp`: [`boot/all_boot.v`](https://github.com/math-comp/math-comp/blob/6f4ae52618a8f2691db1bd972208dd91b21fa5a8/boot/all_boot.v)
+- `rocq-mathcomp`: [`boot/bigop.v`](https://github.com/math-comp/math-comp/blob/6f4ae52618a8f2691db1bd972208dd91b21fa5a8/boot/bigop.v)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7cbf7a0c32fca1badf05931879a37c3f8a2b03b4`
 - **Formal Proof Files:** `174,793` (out of `175,192` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CocoSgt__riemann-hypothesis-lean__part01.jsonl.gz`, `index/repos/CocoSgt__riemann-hypothesis-lean__part02.jsonl.gz`, `index/repos/CocoSgt__riemann-hypothesis-lean__part03.jsonl.gz`, `index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz`, `index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz`, `index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz`, `index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz` (2.49 MB)
-- **Upstream Git Size:** `309.98 MB` | **Stars:** `619` | **License:** `Unknown`
+- **Upstream Git Size:** `309.98 MB` | **Stars:** `620` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-20T15:13:36Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

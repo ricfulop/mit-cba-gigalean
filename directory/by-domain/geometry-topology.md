@@ -2,7 +2,7 @@
 
 Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.
 
-- **Total Formal Files:** `41,050`
+- **Total Formal Files:** `41,075`
 - **Contributing Repositories:** `79`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain geometry-topology`
 
@@ -13,11 +13,11 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 8,927 | 84,024 | `e40841e3` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 4,512 | 174,793 | `7cbf7a0c` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 3,216 | 64,216 | `0fda2261` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,112 | 74,385 | `fda75961` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,127 | 75,695 | `31d0a617` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 1,897 | 60,478 | `6e837e75` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 1,388 | 229,751 | `b74053fd` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,054 | 9,375 | `6ab08a03` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 642 | 119,584 | `2f976a63` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,054 | 9,375 | `9f5e3ee2` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 650 | 119,884 | `53babdb8` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 408 | 42,257 | `74af66e0` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 387 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 351 | 35,266 | `8c34f76d` |
@@ -28,7 +28,7 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 226 | 24,077 | `004978f6` |
 | [`loganrjmurphy/LeanEuclid`](../by-repo/loganrjmurphy__LeanEuclid.md) | 211 | 235 | `33a72c0f` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 202 | 5,271 | `2062b0e6` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 159 | 19,375 | `733574b4` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 161 | 19,601 | `6992f3ef` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -38,7 +38,7 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | `AlgebraicTopology` | 3,300 |
 | `StacksFrontier` | 3,149 |
 | `Formalism` | 2,186 |
-| `LeanPool` | 2,112 |
+| `LeanPool` | 2,127 |
 | `Development` | 1,830 |
 | `CFSG` | 1,388 |
 | `KnotTheory` | 1,016 |
@@ -47,7 +47,7 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | `GroundTheory` | 495 |
 | `LowDimTopology` | 488 |
 | `reductions` | 365 |
-| `proofs` | 267 |
+| `proofs` | 275 |
 | `MMP` | 233 |
 | `cfsg` | 149 |
 | `Foundations` | 135 |

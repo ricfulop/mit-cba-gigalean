@@ -2,7 +2,7 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `15,466`
+- **Total Formal Files:** `15,495`
 - **Contributing Repositories:** `68`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
@@ -10,9 +10,9 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 3,725 | 6,307 | `971dc8be` |
-| [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 2,252 | 4,027 | `9a5afdde` |
+| [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 2,252 | 4,027 | `b3a9582e` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,601 | 174,793 | `7cbf7a0c` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 930 | 74,385 | `fda75961` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 943 | 75,695 | `31d0a617` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 910 | 1,752 | `d0fd6654` |
 | [`LFDT-Nightstream/SuperNeo-deprecated`](../by-repo/LFDT-Nightstream__SuperNeo-deprecated.md) | 732 | 1,052 | `96fddfbc` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 713 | 60,478 | `6e837e75` |
@@ -20,12 +20,12 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 380 | 35,266 | `8c34f76d` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 377 | 42,257 | `74af66e0` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 373 | 37,162 | `6ef2753c` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 314 | 119,884 | `53babdb8` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 310 | 30,950 | `1e0b6083` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 310 | 119,584 | `2f976a63` |
 | [`QECLean/bb-distance-lean`](../by-repo/QECLean__bb-distance-lean.md) | 301 | 351 | `a83cafad` |
-| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 299 | 2,450 | `02b7c35b` |
+| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 299 | 2,466 | `04add4b4` |
 | [`ricfulop/fuzzy-null-cone-gravity`](../by-repo/ricfulop__fuzzy-null-cone-gravity.md) | 276 | 276 | `1dcaa9a6` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 238 | 19,375 | `733574b4` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 250 | 19,601 | `6992f3ef` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 215 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 204 | 24,077 | `004978f6` |
 | [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | 172 | 335 | `7768136b` |
@@ -37,7 +37,7 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `formal` | 1,890 |
 | `.agent` | 1,096 |
 | `Development` | 989 |
-| `LeanPool` | 930 |
+| `LeanPool` | 943 |
 | `Formalism` | 520 |
 | `lattices` | 381 |
 | `P2M` | 355 |
@@ -47,12 +47,12 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `BBDistance` | 296 |
 | `proofs` | 167 |
 | `AreaLaw` | 141 |
-| `reductions` | 123 |
-| `Foundations` | 118 |
+| `reductions` | 127 |
+| `Foundations` | 123 |
 | `Relativity` | 114 |
 | `CFSG` | 106 |
 | `Quantum` | 105 |
-| `CslibFrontierTests` | 97 |
+| `CslibFrontierTests` | 102 |
 
 ## Sample Indexed Modules
 

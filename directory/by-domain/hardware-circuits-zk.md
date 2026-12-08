@@ -2,7 +2,7 @@
 
 Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.
 
-- **Total Formal Files:** `9,261`
+- **Total Formal Files:** `9,266`
 - **Contributing Repositories:** `65`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain hardware-circuits-zk`
 
@@ -15,13 +15,13 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | 934 | 1,822 | `30b8a9bb` |
 | [`reilabs/lampe`](../by-repo/reilabs__lampe.md) | 336 | 366 | `3d7668f7` |
 | [`Verified-zkEVM/clean`](../by-repo/Verified-zkEVM__clean.md) | 310 | 335 | `f8b5502a` |
-| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 265 | 2,450 | `02b7c35b` |
+| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 265 | 2,466 | `04add4b4` |
 | [`blueshift-gg/xark`](../by-repo/blueshift-gg__xark.md) | 256 | 268 | `666558a9` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 224 | 3,510 | `5cb57613` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 204 | 6,480 | `6bb031d7` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 170 | 74,385 | `fda75961` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 174 | 75,695 | `31d0a617` |
 | [`Verified-zkEVM/riscv-zkvm`](../by-repo/Verified-zkEVM__riscv-zkvm.md) | 170 | 226 | `b878729f` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 167 | 19,375 | `733574b4` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 168 | 19,601 | `6992f3ef` |
 | [`VCA-EPFL/graphiti`](../by-repo/VCA-EPFL__graphiti.md) | 150 | 150 | `6fde142e` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 148 | 37,162 | `6ef2753c` |
 | [`lambdaclass/vr1cs_lean`](../by-repo/lambdaclass__vr1cs_lean.md) | 108 | 122 | `b8ead21c` |
@@ -41,7 +41,7 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | `Clean` | 328 |
 | `IP` | 294 |
 | `QICLean` | 265 |
-| `LeanPool` | 170 |
+| `LeanPool` | 174 |
 | `RiscvZkvm` | 167 |
 | `lattices` | 158 |
 | `ArkLibTest` | 158 |
@@ -56,15 +56,15 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 
 ## Sample Indexed Modules
 
-- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/GGM/Circuit.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/Crypto/Computational/GGM/Circuit.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Homomorphic/Circuit.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/Crypto/Computational/Homomorphic/Circuit.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Homomorphic/Circuit/PolyTime.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/Crypto/Computational/Homomorphic/Circuit/PolyTime.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Homomorphic/GSW/CircuitEvaluation.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/Crypto/Computational/Homomorphic/GSW/CircuitEvaluation.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Homomorphic/GSW/CircuitEvaluation/PolyTime.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/Crypto/Computational/Homomorphic/GSW/CircuitEvaluation/PolyTime.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Homomorphic/GSW/DecryptionCircuit.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/Crypto/Computational/Homomorphic/GSW/DecryptionCircuit.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Homomorphic/GSW/DecryptionCircuit/Parameters.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/Crypto/Computational/Homomorphic/GSW/DecryptionCircuit/Parameters.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Homomorphic/GSW/DecryptionCircuit/PolyTime.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/Crypto/Computational/Homomorphic/GSW/DecryptionCircuit/PolyTime.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/PseudorandomFunction/CircuitLowerBound.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/Crypto/Computational/PseudorandomFunction/CircuitLowerBound.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Primitives/Garbling/CircuitInverters.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/Crypto/Primitives/Garbling/CircuitInverters.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Primitives/Garbling/CircuitInvertersPPT.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/Crypto/Primitives/Garbling/CircuitInvertersPPT.lean)
-- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Primitives/HQC/SupportCircuit.lean`](https://github.com/cslib-community/cslib-frontier/blob/733574b4f4d272487c36d9325123be0a04c67573/CslibFrontier/Crypto/Primitives/HQC/SupportCircuit.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/GGM/Circuit.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/Crypto/Computational/GGM/Circuit.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Homomorphic/Circuit.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/Crypto/Computational/Homomorphic/Circuit.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Homomorphic/Circuit/PolyTime.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/Crypto/Computational/Homomorphic/Circuit/PolyTime.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Homomorphic/GSW/CircuitEvaluation.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/Crypto/Computational/Homomorphic/GSW/CircuitEvaluation.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Homomorphic/GSW/CircuitEvaluation/PolyTime.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/Crypto/Computational/Homomorphic/GSW/CircuitEvaluation/PolyTime.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Homomorphic/GSW/DecryptionCircuit.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/Crypto/Computational/Homomorphic/GSW/DecryptionCircuit.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Homomorphic/GSW/DecryptionCircuit/Parameters.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/Crypto/Computational/Homomorphic/GSW/DecryptionCircuit/Parameters.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/Homomorphic/GSW/DecryptionCircuit/PolyTime.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/Crypto/Computational/Homomorphic/GSW/DecryptionCircuit/PolyTime.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Computational/PseudorandomFunction/CircuitLowerBound.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/Crypto/Computational/PseudorandomFunction/CircuitLowerBound.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Primitives/Garbling/CircuitInverters.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/Crypto/Primitives/Garbling/CircuitInverters.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Primitives/Garbling/CircuitInvertersPPT.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/Crypto/Primitives/Garbling/CircuitInvertersPPT.lean)
+- [`cslib-community/cslib-frontier` `CslibFrontier/Crypto/Primitives/HQC/SupportCircuit.lean`](https://github.com/cslib-community/cslib-frontier/blob/6992f3ef495d3ad5597362716ace4f1956a3dc6c/CslibFrontier/Crypto/Primitives/HQC/SupportCircuit.lean)

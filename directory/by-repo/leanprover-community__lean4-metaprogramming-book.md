@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `23` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__lean4-metaprogramming-book.jsonl.gz` (522 B)
 - **Upstream Git Size:** `638.0 KB` | **Stars:** `324` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-05T00:09:01Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T00:09:27Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -2,7 +2,7 @@
 
 Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.
 
-- **Total Formal Files:** `143,989`
+- **Total Formal Files:** `143,991`
 - **Contributing Repositories:** `54`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebraic-geometry`
 
@@ -18,9 +18,9 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | [`AxiomMath/Weil`](../by-repo/AxiomMath__Weil.md) | 626 | 980 | `27cdb204` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 550 | 89,563 | `88fe48fb` |
 | [`AxiomMath/RamanujanPetersson`](../by-repo/AxiomMath__RamanujanPetersson.md) | 303 | 1,261 | `dd91d581` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 301 | 74,385 | `fda75961` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 301 | 75,695 | `31d0a617` |
 | [`leanprover-community/lean-liquid`](../by-repo/leanprover-community__lean-liquid.md) | 275 | 412 | `ee479587` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 176 | 9,375 | `6ab08a03` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 176 | 9,375 | `9f5e3ee2` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 156 | 42,257 | `74af66e0` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 138 | 30,950 | `1e0b6083` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 132 | 37,162 | `6ef2753c` |

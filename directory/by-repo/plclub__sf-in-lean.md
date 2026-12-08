@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `712dd01e1b4b4ff8956368ce9a995c2d4b892055`
 - **Formal Proof Files:** `90` (out of `351` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/plclub__sf-in-lean.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `34.22 MB` | **Stars:** `235` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `34.22 MB` | **Stars:** `236` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-04T18:30:35Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
