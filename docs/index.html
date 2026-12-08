@@ -549,18 +549,41 @@
 }</pre>
             </div>
 
-            <h3>2. Run Local / Cluster Streamable HTTP MCP + REST API Server</h3>
+            <h3>2. Hosted REST API (<code>https://api.gigalean.org</code>), Type Search &amp; CLI</h3>
             <div class="code-block-wrap">
               <button class="copy-btn" type="button" data-copy-target="code-mcp-http">Copy</button>
-              <pre class="code-block" id="code-mcp-http"># Start Streamable HTTP MCP (/mcp/v1) + REST (/api/v1/*) + Web UI on port 8420
-python3 scripts/gigalean_mcp.py --transport http --host 127.0.0.1 --port 8420
+              <pre class="code-block" id="code-mcp-http"># Live hosted REST API (no local setup required)
+curl "https://api.gigalean.org/api/v1/search?q=Riemann&amp;domain=number-theory&amp;limit=10"
+curl "https://api.gigalean.org/api/v1/loogle?q=%7C-+_+*+_+%3D+_+*_&amp;include_loogle=true&amp;limit=15"
+curl "https://api.gigalean.org/api/v1/loogle/stats?include_repos=1"
+curl "https://api.gigalean.org/api/v1/decls?repo=ricfulop/fuzzy-null-cone-gravity&amp;path=paper1/lean4/lean4_path2_uv_completion.lean"
 
-# Example REST queries (sub-10ms FTS5 & RLM declaration slicing)
-curl "http://127.0.0.1:8420/api/v1/search?q=graviton&domain=theoretical-physics-quantum-gravity"
-curl "http://127.0.0.1:8420/api/v1/decls?repo=ricfulop/fuzzy-null-cone-gravity&path=paper1/lean4/lean4_path2_uv_completion.lean"</pre>
+# CLI type/declaration search &amp; local Streamable HTTP MCP + REST server
+python3 scripts/gigalean.py loogle '|- _ * _ = _ * _' --json
+python3 scripts/gigalean_mcp.py --transport http --host 127.0.0.1 --port 8420</pre>
             </div>
 
-            <h3>3. Install the Portable GigaLean Agent Skill (<code>SKILL.md</code>)</h3>
+            <h3>3. Available MCP Tools (12 Tools at <code>POST https://api.gigalean.org/mcp/v1</code>)</h3>
+            <div class="data-table-wrap" style="margin-bottom:14px;">
+              <table class="data-table">
+                <thead>
+                  <tr><th>MCP Tool</th><th>REST Equivalent</th><th>Purpose</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><code>gigalean_loogle</code></td><td><code>GET /api/v1/loogle</code></td><td>Lean 4 declaration, type-signature &amp; <code>|-</code> conclusion search across GigaLean decls + Mathlib4 <code>.olean</code> pass-through</td></tr>
+                  <tr><td><code>gigalean_search</code></td><td><code>GET /api/v1/search</code></td><td>Sub-10ms SQLite FTS5 search across 2.08M+ formal modules with domain/repo/tier filters</td></tr>
+                  <tr><td><code>gigalean_search_papers</code></td><td><code>GET /api/v1/papers</code></td><td>Search 25,250+ formalized research papers and 1,043 Isabelle AFP entries</td></tr>
+                  <tr><td><code>gigalean_read_decls</code></td><td><code>GET /api/v1/decls</code></td><td>Layer 2 RLM declaration slicer (strips proof bodies; 3.87× fewer tokens + sorry/axiom counts)</td></tr>
+                  <tr><td><code>gigalean_imports</code></td><td><code>GET /api/v1/imports</code></td><td>Resolve Lean 4 imports back to upstream Mathlib/TauCeti/PaperLib/Physlib repos</td></tr>
+                  <tr><td><code>gigalean_megatheorems</code></td><td><code>GET /api/v1/megatheorems</code></td><td>Audit <code>@[megatheorem]</code> declarations and unproved axioms in a module</td></tr>
+                  <tr><td><code>gigalean_stats</code> / <code>domains</code> / <code>repos</code></td><td><code>GET /api/v1/stats</code> · <code>domains</code> · <code>repos</code></td><td>Live totals, 25 canonical domains, and SHA-pinned repository catalog</td></tr>
+                  <tr><td><code>gigalean_vbm_register</code> / <code>audit</code></td><td><code>GET /api/v1/vbm/audit</code></td><td>Layer 3 Verified Block Model (VBM) SHA-pinned persistence &amp; retraction cascade audit</td></tr>
+                  <tr><td><code>gigalean_submit_proof</code></td><td><code>POST /api/v1/submissions</code></td><td>Submit a Lean 4 proof snippet or repo with static sorry/axiom audit &amp; <code>formalization.yaml</code></td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>4. Install the Portable GigaLean Agent Skill (<code>SKILL.md</code>)</h3>
             <p style="font-size:13px;color:var(--taste-ink-soft);margin:0 0 8px;">Follows the open <code>SKILL.md</code> standard used by alphaXiv OpenResearch and coding agents:</p>
             <div class="code-block-wrap">
               <button class="copy-btn" type="button" data-copy-target="code-skill-install">Copy</button>
@@ -574,7 +597,7 @@ curl -fsSL https://gigalean.org/skills/gigalean/SKILL.md -o .agents/skills/gigal
               <a class="btn sm" href=".well-known/mcp.json" target="_blank" rel="noopener">.well-known/mcp.json</a>
             </div>
 
-            <h3 id="openresearch-anchor">4. Pair with Lean 4 Tooling &amp; Python RLM–VBM Harness</h3>
+            <h3 id="openresearch-anchor">5. Pair with Lean 4 Tooling &amp; Python RLM–VBM Harness</h3>
             <div class="code-block-wrap">
               <button class="copy-btn" type="button" data-copy-target="code-rlm-python">Copy</button>
               <pre class="code-block" id="code-rlm-python">from gigalean.rlm_env import GigaLeanRLMEnv
@@ -592,7 +615,7 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
 ])</pre>
             </div>
 
-            <h3>5. Live API Endpoint Connection (Optional Override)</h3>
+            <h3>6. Live API Endpoint Connection (Optional Override)</h3>
             <p style="font-size:13px;color:var(--taste-ink-soft);margin:0 0 8px;">By default, <code>gigalean.org</code> runs zero-backend from static JSON/gzip shards. If you run <code>gigalean_mcp.py --transport http</code> locally or at <code>https://api.gigalean.org</code>, connect it here for live FTS5 search and direct proof submission:</p>
             <div class="controls-bar">
               <input type="url" class="field-input grow" id="api-base-input" placeholder="http://127.0.0.1:8420" />
@@ -601,7 +624,7 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
             </div>
             <div id="api-test-status" style="font-size:12.5px;color:var(--taste-ink-soft);"></div>
 
-            <h3>6. Connected Lean 4 Ecosystem Tools</h3>
+            <h3>7. Connected Lean 4 Ecosystem Tools</h3>
             <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;">
               <a class="act-pill" href="https://github.com/alphaXiv/OpenResearch" target="_blank" rel="noopener">alphaXiv OpenResearch (orx)</a>
               <a class="act-pill" href="https://loogle.lean-lang.org/" target="_blank" rel="noopener">Loogle Type Search</a>
