@@ -14,6 +14,21 @@ cp -r docs/. "$OUT_DIR/"
 cp llms.txt AGENTS.md "$OUT_DIR/"
 cp -r api index "$OUT_DIR/"
 
+# Automatically append content-hash cache-busters (?v=<sha8>) to app.js & styles.css in built index.html
+python3 - "$OUT_DIR" <<'PY'
+import hashlib, pathlib, sys
+out = pathlib.Path(sys.argv[1])
+idx = out / "index.html"
+if idx.is_file():
+    html = idx.read_text(encoding="utf-8")
+    for rel in ("assets/styles.css", "assets/app.js"):
+        f = out / rel
+        if f.is_file():
+            h = hashlib.sha256(f.read_bytes()).hexdigest()[:10]
+            html = html.replace(f'"{rel}"', f'"{rel}?v={h}"')
+    idx.write_text(html, encoding="utf-8")
+PY
+
 if [ -d skills ]; then
   cp -r skills/. "$OUT_DIR/skills/"
 fi
