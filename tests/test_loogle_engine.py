@@ -1,0 +1,160 @@
+"""Unit and integration tests for GigaLean's Loogle-compatible declaration index & query engine."""
+
+from __future__ import annotations
+
+import asyncio
+import json
+import sys
+from pathlib import Path
+from typing import Any
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from gigalean.asgi_app import create_asgi_app
+from gigalean.loogle_engine import (
+    GigaLeanLoogleEngine,
+    build_decls_sqlite_fts,
+    extract_conclusion,
+    extract_lean_declarations,
+    parse_loogle_query,
+    write_decl_shards,
+)
+from gigalean.mcp_server import GigaLeanMCPCore
+
+
+def test_extract_lean_declarations_and_conclusions() -> None:
+    src = """
+namespace Demo.Algebra
+
+/-- Multiplication is commutative on natural numbers. -/
+@[simp]
+theorem my_mul_comm (a b : Nat) : a * b = b * a := by
+  exact Nat.mul_comm a b
+
+lemma map_length {α β : Type} (f : α -> β) (l : List α) :
+    (List.map f l).length = l.length := by
+  simp
+
+theorem incomplete_lemma (x : Nat) : x = x := by
+  sorry
+
+end Demo.Algebra
+"""
+    decls = extract_lean_declarations(src, repo="org/demo", rel_path="Demo/Algebra.lean", domain="algebra")
+    assert len(decls) == 3
+    assert decls[0]["n"] == "Demo.Algebra.my_mul_comm"
+    assert decls[0]["k"] == "theorem"
+    assert decls[0]["c"] == "a * b = b * a"
+    assert decls[0]["sf"] == 1
+    assert "simp" in decls[0]["a"]
+    assert "commutative" in decls[0]["doc"]
+
+    assert decls[1]["n"] == "Demo.Algebra.map_length"
+    assert decls[1]["c"] == "(List.map f l).length = l.length"
+    assert decls[2]["sf"] == 0
+    assert extract_conclusion("(f : α -> β) -> List α -> List β") == "List β"
+
+
+def test_loogle_query_parser_and_local_fts_matching(tmp_path: Path) -> None:
+    parsed = parse_loogle_query('List.map, "len", |- _ = _, (?a -> ?b) -> List ?a -> List ?b')
+    assert parsed["constants"] == ["List.map"]
+    assert parsed["name_substrings"] == ["len"]
+    assert parsed["conclusion_patterns"] == ["_ = _"]
+    assert len(parsed["type_patterns"]) == 1
+
+    src = """
+namespace Toy
+theorem nat_mul_comm (a b : Nat) : a * b = b * a := by exact Nat.mul_comm a b
+def list_map {α β : Type} : (α → β) → List α → List β := List.map
+theorem list_map_length {α β : Type} (f : α → β) (l : List α) : (List.map f l).length = l.length := by simp
+theorem cont_add (f g : Real → Real) (s : Set Real) : ContinuousOn f s → ContinuousOn g s → ContinuousOn (fun x => f x + g x) s := by sorry
+end Toy
+"""
+    decls = extract_lean_declarations(src, repo="org/toy", rel_path="Toy.lean", domain="algebra")
+    write_decl_shards(tmp_path, "org/toy", decls)
+    (tmp_path / "api").mkdir(parents=True, exist_ok=True)
+    (tmp_path / "api" / "repos.json").write_text(
+        json.dumps({"repositories": [{"full_name": "org/toy", "head_sha": "abc1234567890", "default_branch": "main"}]}),
+        encoding="utf-8",
+    )
+
+    build_decls_sqlite_fts(tmp_path, force=True)
+    eng = GigaLeanLoogleEngine(tmp_path)
+    stats = eng.index_stats()
+    assert stats["decl_count"] == 4
+    assert stats["repo_count"] == 1
+
+    # 1. Conclusion wildcard query
+    res1 = eng.search("|- _ * _ = _ * _", include_loogle=False, limit=10)
+    assert any(h["name"] == "Toy.nat_mul_comm" for h in res1["hits"])
+
+    # 2. Structural type pattern with ?a, ?b metavariables
+    res2 = eng.search("(?a -> ?b) -> List ?a -> List ?b", include_loogle=False, limit=10)
+    assert any(h["name"] == "Toy.list_map" for h in res2["hits"])
+
+    # 3. Comma-separated conjunction: constant + name substring + conclusion
+    res3 = eng.search('List.map, "length", |- _ = _', include_loogle=False, limit=10)
+    assert [h["name"] for h in res3["hits"]] == ["Toy.list_map_length"]
+    assert res3["hits"][0]["url"].endswith("#L5")
+
+    # 4. Conclusion after multiple arrows (ContinuousOn)
+    res4 = eng.search("|- ContinuousOn _ _", include_loogle=False, limit=10)
+    assert any(h["name"] == "Toy.cont_add" for h in res4["hits"])
+
+
+def test_loogle_mcp_tool_and_asgi_route() -> None:
+    core = GigaLeanMCPCore(REPO_ROOT)
+    tools = [t["name"] for t in core.handle_jsonrpc({"jsonrpc": "2.0", "id": 1, "method": "tools/list", "params": {}})["result"]["tools"]]
+    assert "gigalean_loogle" in tools
+
+    # Call MCP gigalean_loogle offline (include_loogle=False) against live declaration shards
+    resp = core.handle_jsonrpc(
+        {
+            "jsonrpc": "2.0",
+            "id": 2,
+            "method": "tools/call",
+            "params": {"name": "gigalean_loogle", "arguments": {"query": "|- _ * _ = _ * _", "include_loogle": False, "limit": 5}},
+        }
+    )
+    assert resp["result"]["isError"] is False
+    payload = json.loads(resp["result"]["content"][0]["text"])
+    assert payload["index_stats"]["decl_count"] > 100000
+    assert payload["count"] > 0
+
+    # Verify ASGI /api/v1/loogle and /api/v1/loogle/stats
+    app = create_asgi_app(REPO_ROOT)
+
+    async def _get(path: str, qs: str = "") -> tuple[int, bytes]:
+        sent: list[dict[str, Any]] = []
+
+        async def recv() -> dict[str, Any]:
+            return {"type": "http.request", "body": b"", "more_body": False}
+
+        async def send(msg: dict[str, Any]) -> None:
+            sent.append(msg)
+
+        scope = {
+            "type": "http",
+            "asgi": {"version": "3.0"},
+            "http_version": "1.1",
+            "method": "GET",
+            "scheme": "https",
+            "path": path,
+            "query_string": qs.encode("utf-8"),
+            "headers": [],
+        }
+        await app(scope, recv, send)
+        st = next(m["status"] for m in sent if m["type"] == "http.response.start")
+        body = b"".join(m.get("body", b"") for m in sent if m["type"] == "http.response.body")
+        return int(st), body
+
+    st_stats, b_stats = asyncio.run(_get("/api/v1/loogle/stats"))
+    assert st_stats == 200
+    assert json.loads(b_stats)["decl_count"] > 100000
+
+    st_q, b_q = asyncio.run(_get("/api/v1/loogle", "q=List.map&include_loogle=false&limit=5"))
+    assert st_q == 200
+    doc = json.loads(b_q)
+    assert doc["count"] > 0

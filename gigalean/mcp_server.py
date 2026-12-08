@@ -18,6 +18,7 @@ from typing import Any
 from urllib.parse import parse_qs, urlparse
 
 from .clm_bridge import CLMVerifiedStore
+from .loogle_engine import GigaLeanLoogleEngine
 from .rlm_env import GigaLeanRLMEnv
 from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
 
@@ -120,6 +121,22 @@ MCP_TOOLS: list[dict[str, Any]] = [
         },
     },
     {
+        "name": "gigalean_loogle",
+        "description": "Loogle-compatible Lean 4 declaration & type-signature search across GigaLean's cross-repository declaration index plus optional live Mathlib4 .olean type-unification via loogle.lean-lang.org. Supports '\"substr\"', '|- <conclusion>', '(?a -> ?b) -> List ?a -> List ?b', 'Constant.Name', and comma-separated conjunctions.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "query": {"type": "string", "description": "Loogle query string (e.g. '|- _ * _ = _ * _', '(?a -> ?b) -> List ?a -> List ?b', 'Finset.sum, \"comm\"')."},
+                "repo": {"type": "string", "description": "Optional owner/repo scope filter."},
+                "domain": {"type": "string", "description": "Optional canonical domain slug filter."},
+                "kind": {"type": "string", "enum": ["theorem", "lemma", "def", "abbrev", "structure", "class", "inductive", "axiom", "opaque", "instance"], "description": "Optional declaration kind filter."},
+                "include_loogle": {"type": "boolean", "default": True, "description": "Also query loogle.lean-lang.org/json for compiled Mathlib4 .olean type-unification matches."},
+                "limit": {"type": "integer", "default": 20, "minimum": 1, "maximum": 100},
+            },
+            "required": ["query"],
+        },
+    },
+    {
         "name": "gigalean_vbm_register",
         "description": "Layer 3 VBM (Verified Block Model): persist a Lean-verified synthesis block pinned to exact upstream (repo, path, pinned_sha) dependencies.",
         "inputSchema": {
@@ -209,6 +226,7 @@ class GigaLeanMCPCore:
     def __init__(self, repo_root: Path | str, *, mirror_root: Path | str | None = None) -> None:
         self.repo_root = Path(repo_root).resolve()
         self.env = GigaLeanRLMEnv(self.repo_root, mirror_root=mirror_root)
+        self.loogle = GigaLeanLoogleEngine(self.repo_root)
         self.clm = CLMVerifiedStore(self.repo_root / ".cache" / "clm_store.json")
 
     def call_tool(self, name: str, args: dict[str, Any] | None = None) -> Any:
@@ -247,6 +265,15 @@ class GigaLeanMCPCore:
                 assistant=args.get("assistant"),
                 trust_level=args.get("trust_level"),
                 verified_only=bool(args.get("verified_only", False)),
+            )
+        if name == "gigalean_loogle":
+            return self.loogle.search(
+                str(args["query"]),
+                repo=args.get("repo"),
+                domain=args.get("domain"),
+                kind=args.get("kind"),
+                include_loogle=bool(args.get("include_loogle", True)),
+                limit=int(args.get("limit", 20)),
             )
         if name in ("gigalean_vbm_register", "gigalean_clm_register"):
             title = str(args["statement_title"])
@@ -434,6 +461,26 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 self._send_json(200, resp)
                 return
 
+            if path == "/api/v1/loogle":
+                q = q1("q", "") or ""
+                if not q.strip():
+                    self._send_json(400, {"error": "Missing query parameter 'q'"})
+                    return
+                inc_raw = (q1("include_loogle", "true") or "true").lower()
+                include_loogle = inc_raw not in ("0", "false", "no")
+                res = core.loogle.search(
+                    q,
+                    repo=q1("repo"),
+                    domain=q1("domain"),
+                    kind=q1("kind"),
+                    include_loogle=include_loogle,
+                    limit=int(q1("limit", "25") or "25"),
+                )
+                self._send_json(200, res)
+                return
+            if path == "/api/v1/loogle/stats":
+                self._send_json(200, core.loogle.index_stats())
+                return
             if path == "/api/v1/submissions":
                 try:
                     payload = self._read_json_body()
@@ -551,6 +598,26 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                     self._send_json(200, core.env.megatheorems(repo, fpath))
                 except Exception as exc:
                     self._send_json(502, {"error": str(exc)})
+                return
+            if path == "/api/v1/loogle":
+                q = q1("q", "") or ""
+                if not q.strip():
+                    self._send_json(400, {"error": "Missing query parameter 'q'"})
+                    return
+                inc_raw = (q1("include_loogle", "true") or "true").lower()
+                include_loogle = inc_raw not in ("0", "false", "no")
+                res = core.loogle.search(
+                    q,
+                    repo=q1("repo"),
+                    domain=q1("domain"),
+                    kind=q1("kind"),
+                    include_loogle=include_loogle,
+                    limit=int(q1("limit", "25") or "25"),
+                )
+                self._send_json(200, res)
+                return
+            if path == "/api/v1/loogle/stats":
+                self._send_json(200, core.loogle.index_stats())
                 return
             if path == "/api/v1/submissions":
                 self._send_json(200, {"submissions": list_submissions(core.repo_root)})

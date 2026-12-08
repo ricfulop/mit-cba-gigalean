@@ -15,6 +15,7 @@ if str(REPO_ROOT) not in sys.path:
 
 from gigalean.common import repo_slug
 from gigalean.indexer import build_sqlite_fts
+from gigalean.loogle_engine import GigaLeanLoogleEngine, build_decls_sqlite_fts
 from gigalean.rlm_env import GigaLeanRLMEnv
 
 
@@ -119,7 +120,16 @@ def main() -> None:
     p_fetch.add_argument("--dest", default=".cache/checkouts", help="Checkout destination directory.")
     add_json(p_fetch)
 
-    p_db = sub.add_parser("build-db", help="Force rebuild local SQLite FTS5 cache.")
+    p_loogle = sub.add_parser("loogle", help="Loogle-style type-signature & conclusion search across GigaLean decls + Mathlib Loogle.")
+    p_loogle.add_argument("query")
+    p_loogle.add_argument("--repo", default=None)
+    p_loogle.add_argument("--domain", default=None)
+    p_loogle.add_argument("--kind", default=None)
+    p_loogle.add_argument("--no-upstream", action="store_true", help="Search only GigaLean's local declaration index (skip loogle.lean-lang.org).")
+    p_loogle.add_argument("--limit", type=int, default=20)
+    add_json(p_loogle)
+
+    p_db = sub.add_parser("build-db", help="Force rebuild local SQLite FTS5 cache (files + declarations).")
     add_json(p_db)
 
     p_rlm = sub.add_parser("rlm-demo", help="Print the RLM REPL system prompt & verify live env.")
@@ -192,9 +202,29 @@ def main() -> None:
         _emit(env.megatheorems(args.repo, args.path), args.json)
     elif args.cmd == "fetch":
         _emit(cmd_fetch(env, args), args.json)
+    elif args.cmd == "loogle":
+        eng = GigaLeanLoogleEngine(args.root)
+        res = eng.search(
+            args.query,
+            repo=args.repo,
+            domain=args.domain,
+            kind=args.kind,
+            include_loogle=not args.no_upstream,
+            limit=args.limit,
+        )
+        _emit(res, args.json)
     elif args.cmd == "build-db":
         dbp = build_sqlite_fts(args.root, force=True)
-        _emit({"db_path": str(dbp), "size_bytes": dbp.stat().st_size}, args.json)
+        decls_dbp = build_decls_sqlite_fts(args.root, force=True)
+        _emit(
+            {
+                "db_path": str(dbp),
+                "size_bytes": dbp.stat().st_size,
+                "decls_db_path": str(decls_dbp),
+                "decls_size_bytes": decls_dbp.stat().st_size,
+            },
+            args.json,
+        )
     elif args.cmd == "rlm-demo":
         prompt = env.prompt_summary()
         if args.json:

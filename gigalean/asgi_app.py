@@ -460,6 +460,43 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 await _send_bytes(send, 502, runtime._encode_json({"error": str(exc)}), head_only=head_only)
             return
 
+        if path == "/api/v1/loogle":
+            query = q1("q", "") or ""
+            if not query.strip():
+                await _send_bytes(send, 400, runtime._encode_json({"error": "Missing query parameter 'q'"}), head_only=head_only)
+                return
+            limit = int(q1("limit", "25") or "25")
+            inc_raw = (q1("include_loogle", "true") or "true").lower()
+            include_loogle = inc_raw not in ("0", "false", "no")
+            res = await asyncio.to_thread(
+                runtime.core.loogle.search,
+                query,
+                repo=q1("repo"),
+                domain=q1("domain"),
+                kind=q1("kind"),
+                include_loogle=include_loogle,
+                limit=limit,
+            )
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json(res),
+                cache_control=b"public, max-age=60, s-maxage=300, stale-while-revalidate=600",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/loogle/stats":
+            stats = await asyncio.to_thread(runtime.core.loogle.index_stats)
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json(stats),
+                cache_control=b"public, max-age=60, s-maxage=300",
+                head_only=head_only,
+            )
+            return
+
         if path == "/api/v1/submissions":
             subs = await asyncio.to_thread(list_submissions, runtime.repo_root)
             await _send_bytes(send, 200, runtime._encode_json({"submissions": subs}), cache_control=b"no-store", head_only=head_only)

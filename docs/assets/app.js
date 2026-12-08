@@ -294,6 +294,14 @@
     });
 
     if (viewName === "papers") renderPapers();
+    if (viewName === "loogle") {
+      hydrateLoogleMeta();
+      const q = (opts.query ?? document.getElementById("loogle-q")?.value ?? "").trim();
+      if (opts.query !== undefined && document.getElementById("loogle-q")) {
+        document.getElementById("loogle-q").value = opts.query;
+      }
+      if (q) runLoogleSearch();
+    }
     if (viewName === "modules") {
       const sel = document.getElementById("mod-repo");
       if (opts.repo && sel) sel.value = opts.repo;
@@ -763,6 +771,174 @@
     }
   }
 
+  /* Loogle-Compatible Type & Declaration Search */
+  function looksLikeLoogleQuery(q) {
+    const s = (q || "").trim();
+    return /^(?:\|-|⊢)/.test(s) || /(?:^|[\s,(])(?:\|-|⊢|\?[A-Za-z_]|->|→)/.test(s) || /"[^"]+"/.test(s);
+  }
+
+  async function hydrateLoogleMeta() {
+    if (state.loogleManifest) return;
+    try {
+      const manifest = await fetchJson("index/decls_manifest.json");
+      state.loogleManifest = manifest;
+      const badge = document.getElementById("badge-decls");
+      if (badge && manifest.decl_count) {
+        const n = manifest.decl_count;
+        badge.textContent = n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : `${Math.round(n / 1000)}k`;
+      }
+      const sel = document.getElementById("loogle-repo");
+      if (sel && Array.isArray(manifest.repositories)) {
+        const opts = manifest.repositories
+          .filter((r) => (r.decl_count || 0) > 0)
+          .map((r) => `<option value="${esc(r.repo)}">${esc(r.repo)} (${fmt(r.decl_count)} decls)</option>`)
+          .join("");
+        sel.innerHTML = `<option value="">All ${manifest.repo_count || ""} indexed repos + Mathlib4</option>${opts}`;
+      }
+      const st = document.getElementById("loogle-status");
+      if (st && !(document.getElementById("loogle-q")?.value || "").trim() && manifest.decl_count) {
+        st.textContent = `Ready · ${fmt(manifest.decl_count)} Lean 4 declarations indexed across ${manifest.repo_count} flagship repositories + live Mathlib4 Loogle (.olean) pass-through.`;
+      }
+    } catch {
+      // Optional static manifest not available yet
+    }
+  }
+
+  function renderLoogleHitCard(h) {
+    const isOlean = h.source === "loogle_olean";
+    const shaShort = h.head_sha ? `@${h.head_sha.slice(0, 8)}` : "";
+    const lineTag = h.line ? `:L${h.line}` : "";
+    const sigText = `${h.kind && h.kind !== "declaration" ? `${h.kind} ` : ""}${h.name} ${h.type_sig || ""}`.trim();
+    const canSlice = Boolean(h.repo && h.path);
+    const vbmRef = `${h.repo}:${h.path || h.module || h.name}${h.head_sha ? `@${h.head_sha}` : ""}${h.line ? `#L${h.line}` : ""}`;
+    return `
+    <article class="feed-card">
+      <h3 class="card-title"><a href="${esc(h.url)}" target="_blank" rel="noopener"><code>${esc(h.name)}</code></a></h3>
+      <div class="card-meta">
+        <span class="tag ${isOlean ? "good" : "crimson"}">${isOlean ? "Loogle · Mathlib4 .olean" : "GigaLean Decl"}</span>
+        ${h.kind && h.kind !== "declaration" ? `<span class="tag mono">${esc(h.kind)}</span>` : ""}
+        <span class="tag mono">${esc(h.repo)}${esc(shaShort)}${esc(lineTag)}</span>
+        ${h.sorry_free === false ? `<span class="tag warn">contains sorry</span>` : ""}
+        ${(h.attributes || []).slice(0, 3).map((a) => `<span class="tag mono">@[${esc(a)}]</span>`).join("")}
+      </div>
+      <pre class="code-preview" style="margin:8px 0 8px;max-height:170px;overflow:auto;">${highlightLean(sigText)}</pre>
+      ${h.doc ? `<p class="card-desc" style="font-size:12.5px;margin:0 0 8px;">${esc(h.doc)}</p>` : ""}
+      <div class="card-footer">
+        <div class="footer-left">
+          ${canSlice ? `<button class="act-pill" type="button" data-slice-repo="${esc(h.repo)}" data-slice-path="${esc(h.path)}">Slice Decls (RLM)</button>` : ""}
+          <button class="act-pill" type="button" data-copy-vbm="${esc(vbmRef)}">Copy VBM Ref</button>
+        </div>
+        <div class="footer-right">
+          ${h.module ? `<span class="tag mono" style="font-size:11px;">${esc(h.module)}</span>` : ""}
+          <a class="act-pill" href="${esc(h.url)}" target="_blank" rel="noopener">Source ↗</a>
+        </div>
+      </div>
+    </article>`;
+  }
+
+  async function runLoogleSearch() {
+    const qEl = document.getElementById("loogle-q");
+    const statusEl = document.getElementById("loogle-status");
+    const listEl = document.getElementById("loogle-results");
+    if (!qEl || !statusEl || !listEl) return;
+
+    const q = qEl.value.trim();
+    if (!q) {
+      statusEl.textContent = "Enter a Loogle query (e.g. |- _ * _ = _ * _ or (?a -> ?b) -> List ?a -> List ?b).";
+      listEl.innerHTML = "";
+      return;
+    }
+
+    const repo = document.getElementById("loogle-repo")?.value || "";
+    const kind = document.getElementById("loogle-kind")?.value || "";
+    const includeUpstream = document.getElementById("loogle-include-upstream")?.checked !== false;
+    const reqId = (state.loogleReqId = (state.loogleReqId || 0) + 1);
+
+    statusEl.textContent = `Running Loogle declaration & type-signature search for ${q}...`;
+    listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">Searching GigaLean declaration shards${includeUpstream ? " + Mathlib4 Loogle (.olean)" : ""}…</div>`;
+
+    const apiBase = getApiBase();
+    let data = null;
+
+    if (apiBase) {
+      try {
+        const params = new URLSearchParams({
+          q,
+          limit: "30",
+          include_loogle: includeUpstream ? "true" : "false",
+        });
+        if (repo) params.set("repo", repo);
+        if (kind) params.set("kind", kind);
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), 6500);
+        const resp = await fetch(`${apiBase}/api/v1/loogle?${params.toString()}`, { signal: ctrl.signal });
+        clearTimeout(timer);
+        if (resp.ok) data = await resp.json();
+      } catch {
+        data = null;
+      }
+    }
+
+    // Graceful browser fallback directly to loogle.lean-lang.org if API is unreachable
+    if (!data && includeUpstream) {
+      try {
+        const resp = await fetch(`https://loogle.lean-lang.org/json?q=${encodeURIComponent(q)}`);
+        if (resp.ok) {
+          const raw = await resp.json();
+          const hits = (raw.hits || []).slice(0, 30).map((it) => {
+            const mod = it.module || "";
+            const rel = mod ? `${mod.replace(/\./g, "/")}.lean` : "";
+            const rName = mod.startsWith("Init.") || mod.startsWith("Lean.") || mod.startsWith("Std.")
+              ? "leanprover/lean4"
+              : mod.startsWith("Batteries.")
+                ? "leanprover-community/batteries"
+                : "leanprover-community/mathlib4";
+            return {
+              name: it.name || "",
+              kind: "declaration",
+              type_sig: (it.type || "").trim(),
+              doc: it.doc || "",
+              module: mod,
+              repo: rName,
+              path: rel,
+              url: rel ? `https://github.com/${rName}/blob/${rName.endsWith("mathlib4") ? "master" : "main"}/${rel}` : `https://loogle.lean-lang.org/?q=${encodeURIComponent(q)}`,
+              source: "loogle_olean",
+            };
+          });
+          data = {
+            query: q,
+            count: hits.length,
+            local_count: 0,
+            loogle_count: hits.length,
+            loogle_header: raw.header || raw.error || null,
+            hits,
+          };
+        }
+      } catch {
+        // ignore
+      }
+    }
+
+    if (state.loogleReqId !== reqId) return;
+
+    if (!data) {
+      statusEl.textContent = "Could not reach GigaLean API or Loogle upstream. Try again in a moment.";
+      listEl.innerHTML = "";
+      return;
+    }
+
+    const hits = data.hits || [];
+    const idxStats = data.index_stats || {};
+    const statsNote = idxStats.decl_count ? ` · ${fmt(idxStats.decl_count)} local decls across ${idxStats.repo_count} repos` : "";
+    statusEl.textContent = `Found ${fmt(hits.length)} matching declarations (${data.local_count || 0} GigaLean cross-repo, ${data.loogle_count || 0} Mathlib4 Loogle${statsNote}).${data.loogle_header ? ` ${data.loogle_header}` : ""}`;
+
+    if (!hits.length) {
+      listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">No declarations matched <code>${esc(q)}</code>. Try a broader constant name, <code>|- ...</code> conclusion pattern, or <code>"substring"</code>.</div>`;
+      return;
+    }
+    listEl.innerHTML = hits.map(renderLoogleHitCard).join("");
+  }
+
   /* Repositories View */
   function renderRepos() {
     const q = (document.getElementById("repo-q").value || "").trim().toLowerCase();
@@ -1181,6 +1357,8 @@
       if (state.activeView === "papers") {
         document.getElementById("paper-q").value = state.searchQuery;
         renderPapers();
+      } else if (state.activeView === "loogle" || looksLikeLoogleQuery(state.searchQuery)) {
+        switchView("loogle", { query: state.searchQuery });
       } else if (state.activeView === "repos") {
         document.getElementById("repo-q").value = state.searchQuery;
         renderRepos();
@@ -1230,7 +1408,23 @@
       });
     });
 
-    // Paper, Shard, Repo live filters
+    // Paper, Shard, Repo, Loogle live filters
+    document.getElementById("loogle-form")?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      runLoogleSearch();
+    });
+    ["loogle-repo", "loogle-kind", "loogle-include-upstream"].forEach((id) =>
+      document.getElementById(id)?.addEventListener("change", () => {
+        if ((document.getElementById("loogle-q")?.value || "").trim()) runLoogleSearch();
+      })
+    );
+    document.querySelectorAll("[data-loogle-example]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const qEl = document.getElementById("loogle-q");
+        if (qEl) qEl.value = btn.dataset.loogleExample;
+        runLoogleSearch();
+      });
+    });
     ["paper-q", "paper-domain", "paper-source"].forEach((id) =>
       document.getElementById(id)?.addEventListener("input", renderPapers)
     );
@@ -1409,7 +1603,7 @@
     const hash = (window.location.hash || "").replace("#", "");
     if (hash === "submit") {
       document.getElementById("submit-backdrop").classList.add("open");
-    } else if (["explore", "papers", "modules", "repos", "paper", "saved", "resources", "mcp"].includes(hash)) {
+    } else if (["explore", "loogle", "papers", "modules", "repos", "paper", "saved", "resources", "mcp"].includes(hash)) {
       switchView(hash, { skipHash: true });
     }
 
@@ -1428,8 +1622,9 @@
       document.getElementById("explore-status").textContent = `Could not load api/*.json (${err.message}).`;
     }
 
-    // Non-blocking load of Trending on X feed + live FTS5 API probe
+    // Non-blocking load of Trending on X feed, Loogle decl index metadata, + live FTS5 API probe
     loadTrendingX();
+    hydrateLoogleMeta();
     probeApi();
   }
 

@@ -1,0 +1,1012 @@
+"""Syntax-level Lean 4 declaration & type-signature index + Loogle-compatible query engine.
+
+Supports all Loogle query syntax across GigaLean's cross-repository declaration shards
+(`index/decls/*.jsonl.gz` -> SQLite FTS5 `decls_fts`) AND optional live pass-through to
+`https://loogle.lean-lang.org/json` for compiled Mathlib4 `.olean` type unification:
+
+  - `"substr"`                         : case-insensitive substring match on declaration name
+  - `Constant.Name`                    : constant/identifier appearing in type signature or name
+  - `|- <pattern>` or `⊢ <pattern>`    : match theorem/lemma conclusion (final return type)
+  - `(?a -> ?b) -> List ?a -> List ?b` : structural type pattern with `_` and `?x` wildcards
+  - Comma-separated filters            : conjunction of all clauses (e.g. `List.map, "len", |- _ = _`)
+"""
+
+from __future__ import annotations
+
+import concurrent.futures
+import gzip
+import hashlib
+import json
+import re
+import sqlite3
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+from typing import Any
+
+from .common import github_blob_url, read_json, repo_slug, utcnow_iso
+
+LOOGLE_UPSTREAM_URL = "https://loogle.lean-lang.org/json"
+
+_DECL_START_RE = re.compile(
+    r"^(?P<indent>[ \t]*)(?:(?:private|protected|noncomputable|unsafe|partial|local|scoped)\s+)*"
+    r"(?P<kind>theorem|lemma|def|abbrev|structure|class|inductive|axiom|opaque|instance)\s+"
+    r"(?P<name>[A-Za-z_][A-Za-z0-9_'.]*)"
+)
+_NS_OPEN_RE = re.compile(r"^\s*(?:namespace|section)\s+([A-Za-z_][A-Za-z0-9_'.]*)")
+_NS_END_RE = re.compile(r"^\s*end(?:\s+([A-Za-z_][A-Za-z0-9_'.]*))?\s*$")
+_ATTR_LINE_RE = re.compile(r"^\s*@\[([^\]]+)\]")
+_IDENT_RE = re.compile(r"[A-Za-z_][A-Za-z0-9_'.]*")
+
+_ASCII_TO_UNICODE_OPS: tuple[tuple[str, str], ...] = (
+    ("<->", "↔"),
+    ("->", "→"),
+    ("<-", "←"),
+    ("<=", "≤"),
+    (">=", "≥"),
+    ("!=", "≠"),
+    ("/\\", "∧"),
+    ("\\/", "∨"),
+)
+
+_OP_TOKEN_MAP: dict[str, str] = {
+    "=": "opeq",
+    "≠": "opne",
+    "≤": "ople",
+    "≥": "opge",
+    "<": "oplt",
+    ">": "opgt",
+    "→": "oparrow",
+    "↔": "opiff",
+    "∧": "opand",
+    "∨": "opor",
+    "∀": "opforall",
+    "∃": "opexists",
+    "+": "opadd",
+    "-": "opsub",
+    "*": "opmul",
+    "/": "opdiv",
+    "^": "oppow",
+    "∈": "opmem",
+    "⊆": "opsubset",
+    "∪": "opunion",
+    "∩": "opinter",
+    "∑": "opsum",
+    "∏": "opprod",
+    "∫": "opint",
+}
+
+_MODULE_ROOT_TO_REPO: dict[str, str] = {
+    "Mathlib": "leanprover-community/mathlib4",
+    "Batteries": "leanprover-community/batteries",
+    "Init": "leanprover/lean4",
+    "Lean": "leanprover/lean4",
+    "Std": "leanprover/lean4",
+    "Lake": "leanprover/lean4",
+    "Physlib": "leanprover-community/physlib",
+    "TauCeti": "TauCetiProject/TauCeti",
+    "PaperLib": "google-deepmind/formal-papers",
+    "FLT": "ImperialCollegeLondon/FLT",
+    "PrimeNumberTheoremAnd": "AlexKontorovich/PrimeNumberTheoremAnd",
+    "Carleson": "fpvandoorn/carleson",
+}
+
+
+def normalize_lean_expr(expr: str) -> str:
+    """Normalize ASCII/Unicode Lean operators and collapse whitespace."""
+    out = expr
+    for ascii_op, uni_op in _ASCII_TO_UNICODE_OPS:
+        out = out.replace(ascii_op, uni_op)
+    out = re.sub(r"\bforall\b", "∀", out)
+    out = re.sub(r"\bexists\b", "∃", out)
+    out = re.sub(r"\s+", " ", out).strip()
+    return out
+
+
+def extract_op_tokens(expr: str) -> str:
+    """Emit FTS-indexable operator tokens (op_eq, op_mul, op_le, ...) for symbolic filtering."""
+    norm = normalize_lean_expr(expr)
+    found: list[str] = []
+    seen: set[str] = set()
+    for ch, tok in _OP_TOKEN_MAP.items():
+        if ch in norm and tok not in seen:
+            seen.add(tok)
+            found.append(tok)
+    return " ".join(found)
+
+
+def _strip_leading_binders_and_get_type(header_after_name: str) -> str:
+    """Extract the full type signature cleanly from declaration text after the name."""
+    s = header_after_name.strip()
+    # Cut proof / definition body at top-level `:=` or `where`
+    depth = 0
+    in_str = False
+    cut = len(s)
+    i = 0
+    while i < len(s):
+        ch = s[i]
+        if ch == '"' and (i == 0 or s[i - 1] != "\\"):
+            in_str = not in_str
+            i += 1
+            continue
+        if in_str:
+            i += 1
+            continue
+        if ch in "([{":
+            depth += 1
+        elif ch in ")]}" and depth > 0:
+            depth -= 1
+        elif depth == 0:
+            if s[i : i + 2] == ":=":
+                cut = i
+                break
+            if s[i : i + 5] == "where" and (i == 0 or s[i - 1].isspace()) and (i + 5 == len(s) or s[i + 5].isspace()):
+                cut = i
+                break
+        i += 1
+    return normalize_lean_expr(s[:cut])
+
+
+def extract_conclusion(type_sig: str) -> str:
+    """Extract the conclusion (final return type after binders and top-level arrows `→`)."""
+    s = normalize_lean_expr(type_sig)
+    if not s:
+        return ""
+
+    # Step 1: find the top-level `:` separating binders from the proposition/return type.
+    depth = 0
+    colon_idx = -1
+    for i, ch in enumerate(s):
+        if ch in "([{":
+            depth += 1
+        elif ch in ")]}" and depth > 0:
+            depth -= 1
+        elif depth == 0 and ch == ":":
+            # Avoid `:=` or `::`
+            nxt = s[i + 1 : i + 2]
+            prv = s[i - 1 : i]
+            if nxt not in ("=", ":") and prv != ":":
+                colon_idx = i
+                break
+    body = s[colon_idx + 1 :].strip() if colon_idx >= 0 else s
+
+    # Step 2: peel leading `∀ ...,` quantifiers at top level.
+    while body.startswith("∀"):
+        depth = 0
+        comma_idx = -1
+        for i, ch in enumerate(body):
+            if ch in "([{":
+                depth += 1
+            elif ch in ")]}" and depth > 0:
+                depth -= 1
+            elif depth == 0 and ch == ",":
+                comma_idx = i
+                break
+        if comma_idx < 0:
+            break
+        body = body[comma_idx + 1 :].strip()
+
+    # Step 3: take the segment after the final top-level `→` arrow.
+    depth = 0
+    last_arrow = -1
+    for i, ch in enumerate(body):
+        if ch in "([{":
+            depth += 1
+        elif ch in ")]}" and depth > 0:
+            depth -= 1
+        elif depth == 0 and ch == "→":
+            last_arrow = i
+    if last_arrow >= 0:
+        return body[last_arrow + 1 :].strip()
+    return body
+
+
+def extract_lean_declarations(
+    source: str,
+    *,
+    repo: str,
+    rel_path: str,
+    domain: str = "formalized-papers-general",
+    max_decls: int = 2000,
+) -> list[dict[str, Any]]:
+    """Parse Lean 4 source into compact Loogle-searchable declaration records."""
+    lines = source.splitlines()
+    n_lines = len(lines)
+    decls: list[dict[str, Any]] = []
+    ns_stack: list[tuple[str, str]] = []  # ("namespace"|"section", name)
+    pending_attrs: list[str] = []
+    pending_doc: str = ""
+    in_block_comment = False
+    in_doc_comment = False
+    doc_buf: list[str] = []
+
+    i = 0
+    while i < n_lines and len(decls) < max_decls:
+        raw_line = lines[i]
+        stripped = raw_line.strip()
+
+        # Handle block comments and /-- ... -/ docstrings
+        if in_block_comment:
+            end_pos = raw_line.find("-/")
+            if end_pos >= 0:
+                if in_doc_comment:
+                    doc_buf.append(raw_line[:end_pos].strip())
+                    pending_doc = re.sub(r"\s+", " ", " ".join(doc_buf)).strip()[:220]
+                    doc_buf = []
+                    in_doc_comment = False
+                in_block_comment = False
+            elif in_doc_comment:
+                doc_buf.append(stripped)
+            i += 1
+            continue
+
+        if stripped.startswith("/--"):
+            rest = stripped[3:]
+            end_pos = rest.find("-/")
+            if end_pos >= 0:
+                pending_doc = re.sub(r"\s+", " ", rest[:end_pos]).strip()[:220]
+            else:
+                in_block_comment = True
+                in_doc_comment = True
+                doc_buf = [rest.strip()]
+            i += 1
+            continue
+
+        if stripped.startswith("/-"):
+            if "-/" not in stripped[2:]:
+                in_block_comment = True
+                in_doc_comment = False
+            i += 1
+            continue
+
+        if not stripped or stripped.startswith("--"):
+            if not stripped:
+                pending_attrs = []
+            i += 1
+            continue
+
+        # Track namespace/section nesting for qualified declaration names
+        m_ns = _NS_OPEN_RE.match(raw_line)
+        if m_ns:
+            kw = "namespace" if stripped.startswith("namespace") else "section"
+            ns_stack.append((kw, m_ns.group(1)))
+            pending_attrs = []
+            pending_doc = ""
+            i += 1
+            continue
+
+        m_end = _NS_END_RE.match(raw_line)
+        if m_end and ns_stack:
+            target = m_end.group(1)
+            if not target:
+                ns_stack.pop()
+            else:
+                while ns_stack:
+                    _, top_name = ns_stack.pop()
+                    if top_name == target:
+                        break
+            pending_attrs = []
+            pending_doc = ""
+            i += 1
+            continue
+
+        m_attr = _ATTR_LINE_RE.match(raw_line)
+        if m_attr:
+            pending_attrs.extend(a.strip() for a in m_attr.group(1).split(",") if a.strip())
+            i += 1
+            continue
+
+        m_decl = _DECL_START_RE.match(raw_line)
+        if not m_decl:
+            pending_doc = ""
+            i += 1
+            continue
+
+        kind = m_decl.group("kind")
+        short_name = m_decl.group("name")
+        line_no = i + 1
+        after_name = raw_line[m_decl.end() :]
+
+        # Gather continuation lines until `:=`, `where`, blank line, or next declaration (up to 12 lines)
+        sig_parts = [after_name.split("--", 1)[0]]
+        j = i + 1
+        has_stopper = ":=" in sig_parts[0] or bool(re.search(r"\bwhere\b", sig_parts[0]))
+        while j < n_lines and j < i + 12 and not has_stopper:
+            nxt = lines[j]
+            nxt_s = nxt.strip()
+            if not nxt_s or nxt_s.startswith("--") or nxt_s.startswith("/-") or _DECL_START_RE.match(nxt) or _ATTR_LINE_RE.match(nxt):
+                break
+            code_part = nxt.split("--", 1)[0]
+            sig_parts.append(code_part)
+            if ":=" in code_part or re.search(r"\bwhere\b", code_part):
+                has_stopper = True
+                break
+            j += 1
+
+        # Quick sorry check over the body (next up to 40 lines until next top-level decl)
+        sorry_free = True
+        k = i
+        while k < min(n_lines, i + 40):
+            if k > i and _DECL_START_RE.match(lines[k]):
+                break
+            code_only = lines[k].split("--", 1)[0]
+            if re.search(r"\bsorry\b", code_only):
+                sorry_free = False
+                break
+            k += 1
+
+        type_sig = _strip_leading_binders_and_get_type(" ".join(sig_parts))[:500]
+        conclusion = extract_conclusion(type_sig)[:300]
+
+        ns_prefix = ".".join(name for kw, name in ns_stack if kw == "namespace")
+        qual_name = f"{ns_prefix}.{short_name}" if ns_prefix and "." not in short_name else short_name
+
+        rec: dict[str, Any] = {
+            "n": qual_name,
+            "k": kind,
+            "t": type_sig,
+            "c": conclusion,
+            "r": repo,
+            "p": rel_path,
+            "d": domain,
+            "l": line_no,
+            "sf": 1 if sorry_free else 0,
+        }
+        if pending_attrs:
+            rec["a"] = pending_attrs[:8]
+        if pending_doc:
+            rec["doc"] = pending_doc
+
+        decls.append(rec)
+        pending_attrs = []
+        pending_doc = ""
+        i = max(i + 1, j)
+
+    return decls
+
+
+def write_decl_shards(
+    repo_root: Path,
+    full_name: str,
+    decls: list[dict[str, Any]],
+    *,
+    max_shard_bytes: int = 3_500_000,
+) -> dict[str, Any]:
+    """Write deterministic mtime=0 gzipped JSONL declaration shards for one repo."""
+    out_dir = repo_root / "index" / "decls"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    slug = repo_slug(full_name)
+
+    # Remove old shards for this repo first
+    for old in out_dir.glob(f"{slug}*.jsonl.gz"):
+        old.unlink()
+
+    if not decls:
+        return {"repo": full_name, "decl_count": 0, "shard_files": [], "gz_bytes": 0}
+
+    # Chunk by uncompressed byte budget (~16 MB raw -> ~2.5 MB gz)
+    chunks: list[list[str]] = []
+    cur: list[str] = []
+    cur_bytes = 0
+    raw_limit = max_shard_bytes * 5
+    for rec in decls:
+        line = json.dumps(rec, ensure_ascii=False, separators=(",", ":")) + "\n"
+        b = len(line.encode("utf-8"))
+        if cur and cur_bytes + b > raw_limit:
+            chunks.append(cur)
+            cur = []
+            cur_bytes = 0
+        cur.append(line)
+        cur_bytes += b
+    if cur:
+        chunks.append(cur)
+
+    shard_files: list[str] = []
+    total_gz = 0
+    for idx, lines_chunk in enumerate(chunks, 1):
+        fname = f"{slug}.jsonl.gz" if len(chunks) == 1 else f"{slug}__part{idx:02d}.jsonl.gz"
+        fpath = out_dir / fname
+        payload = "".join(lines_chunk).encode("utf-8")
+        with open(fpath, "wb") as raw_fh:
+            with gzip.GzipFile(filename="", mode="wb", fileobj=raw_fh, compresslevel=6, mtime=0) as gz:
+                gz.write(payload)
+        total_gz += fpath.stat().st_size
+        shard_files.append(f"index/decls/{fname}")
+
+    return {
+        "repo": full_name,
+        "decl_count": len(decls),
+        "shard_files": shard_files,
+        "gz_bytes": total_gz,
+    }
+
+
+def _decls_fingerprint(repo_root: Path) -> str:
+    decls_dir = repo_root / "index" / "decls"
+    if not decls_dir.is_dir():
+        return "empty"
+    h = hashlib.sha256()
+    for p in sorted(decls_dir.glob("*.jsonl.gz")):
+        st = p.stat()
+        h.update(f"{p.name}:{st.st_size}:{int(st.st_mtime)}\n".encode("utf-8"))
+    return h.hexdigest()[:16]
+
+
+def build_decls_sqlite_fts(
+    repo_root: Path,
+    db_path: Path | None = None,
+    *,
+    force: bool = False,
+) -> Path:
+    """Build or refresh `.cache/gigalean_decls.db` FTS5 declaration index from `index/decls/*.jsonl.gz`."""
+    target = Path(db_path) if db_path else (repo_root / ".cache" / "gigalean_decls.db")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    fp = _decls_fingerprint(repo_root)
+
+    if not force and target.is_file():
+        try:
+            with sqlite3.connect(str(target)) as conn:
+                row = conn.execute("SELECT value FROM meta WHERE key = 'fingerprint'").fetchone()
+                if row and row[0] == fp:
+                    return target
+        except Exception:
+            pass
+
+    tmp = target.with_suffix(".db.tmp")
+    if tmp.exists():
+        tmp.unlink()
+
+    conn = sqlite3.connect(str(tmp))
+    try:
+        conn.execute("PRAGMA journal_mode=OFF")
+        conn.execute("PRAGMA synchronous=OFF")
+        conn.execute("PRAGMA temp_store=MEMORY")
+        conn.executescript(
+            """
+            CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+            CREATE VIRTUAL TABLE decls_fts USING fts5(
+                name,
+                kind,
+                type_sig,
+                conclusion,
+                op_tokens,
+                doc,
+                repo,
+                path,
+                domain,
+                line UNINDEXED,
+                sorry_free UNINDEXED,
+                attrs,
+                tokenize='unicode61'
+            );
+            """
+        )
+
+        decls_dir = repo_root / "index" / "decls"
+        batch: list[tuple[Any, ...]] = []
+        total = 0
+        repos_seen: set[str] = set()
+
+        if decls_dir.is_dir():
+            for shard in sorted(decls_dir.glob("*.jsonl.gz")):
+                with gzip.open(shard, "rt", encoding="utf-8") as fh:
+                    for line in fh:
+                        if not line.strip():
+                            continue
+                        rec = json.loads(line)
+                        t_sig = rec.get("t", "")
+                        concl = rec.get("c", "")
+                        ops = extract_op_tokens(t_sig)
+                        repo_name = rec.get("r", "")
+                        if repo_name:
+                            repos_seen.add(repo_name)
+                        batch.append(
+                            (
+                                rec.get("n", ""),
+                                rec.get("k", "theorem"),
+                                t_sig,
+                                concl,
+                                ops,
+                                rec.get("doc", ""),
+                                repo_name,
+                                rec.get("p", ""),
+                                rec.get("d", ""),
+                                int(rec.get("l") or 1),
+                                int(rec.get("sf", 1)),
+                                " ".join(rec.get("a") or []),
+                            )
+                        )
+                        if len(batch) >= 5000:
+                            conn.executemany(
+                                "INSERT INTO decls_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                                batch,
+                            )
+                            total += len(batch)
+                            batch.clear()
+            if batch:
+                conn.executemany(
+                    "INSERT INTO decls_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                    batch,
+                )
+                total += len(batch)
+
+        conn.executemany(
+            "INSERT INTO meta VALUES (?, ?)",
+            [
+                ("fingerprint", fp),
+                ("decl_count", str(total)),
+                ("repo_count", str(len(repos_seen))),
+                ("built_at_utc", utcnow_iso()),
+            ],
+        )
+        conn.commit()
+    finally:
+        conn.close()
+
+    tmp.replace(target)
+    return target
+
+
+def _split_loogle_clauses(query: str) -> list[str]:
+    """Split a Loogle query by top-level commas, preserving quotes and balanced delimiters."""
+    clauses: list[str] = []
+    buf: list[str] = []
+    depth = 0
+    in_quote = False
+    for ch in query:
+        if ch == '"':
+            in_quote = not in_quote
+            buf.append(ch)
+        elif in_quote:
+            buf.append(ch)
+        elif ch in "([{":
+            depth += 1
+            buf.append(ch)
+        elif ch in ")]}" and depth > 0:
+            depth -= 1
+            buf.append(ch)
+        elif ch == "," and depth == 0:
+            part = "".join(buf).strip()
+            if part:
+                clauses.append(part)
+            buf = []
+        else:
+            buf.append(ch)
+    tail = "".join(buf).strip()
+    if tail:
+        clauses.append(tail)
+    return clauses
+
+
+def parse_loogle_query(query: str) -> dict[str, Any]:
+    """Parse a Loogle-syntax query into structured filters for GigaLean declaration search."""
+    clauses = _split_loogle_clauses(query.strip())
+    name_substrings: list[str] = []
+    conclusion_patterns: list[str] = []
+    type_patterns: list[str] = []
+    constants: list[str] = []
+
+    for clause in clauses:
+        if len(clause) >= 2 and clause[0] == '"' and clause[-1] == '"':
+            sub = clause[1:-1].strip()
+            if sub:
+                name_substrings.append(sub)
+            continue
+
+        if clause.startswith("|-") or clause.startswith("⊢"):
+            pat = clause[2:].strip() if clause.startswith("|-") else clause[1:].strip()
+            if pat:
+                conclusion_patterns.append(normalize_lean_expr(pat))
+            continue
+
+        norm = normalize_lean_expr(clause)
+        # Pure identifier / qualified constant name (e.g. `List.map`, `ContinuousOn`)
+        if re.fullmatch(r"[A-Za-z_][A-Za-z0-9_'.]*", norm) and not norm.startswith("?"):
+            constants.append(norm)
+            continue
+
+        # Otherwise treat as a type-signature pattern (e.g. `(?a -> ?b) -> List ?a -> List ?b`, `_ * _ = _`)
+        type_patterns.append(norm)
+
+    return {
+        "raw": query,
+        "name_substrings": name_substrings,
+        "conclusion_patterns": conclusion_patterns,
+        "type_patterns": type_patterns,
+        "constants": constants,
+    }
+
+
+def _pattern_to_regex(pattern: str) -> re.Pattern[str]:
+    """Compile a Loogle wildcard pattern (`_`, `?a`, `?x`) into a regex over normalized Lean types.
+
+    Repeated metavariables like `?a + ?b = ?b + ?a` become backreferences when unambiguous.
+    """
+    norm = normalize_lean_expr(pattern)
+    # Tokenize into metavariables (?ident), wildcards (_), operators/punctuation, identifiers, whitespace
+    token_re = re.compile(r"\?[A-Za-z0-9_]+|(?<![A-Za-z0-9_])_(?![A-Za-z0-9_])|[A-Za-z0-9_'.]+|\s+|.")
+    parts: list[str] = []
+    seen_vars: dict[str, str] = {}
+    group_counter = 0
+
+    for m in token_re.finditer(norm):
+        tok = m.group(0)
+        if tok.isspace():
+            parts.append(r"\s*")
+        elif tok == "_":
+            parts.append(r".+?")
+        elif tok.startswith("?"):
+            if tok in seen_vars:
+                parts.append(f"(?:{seen_vars[tok]}|.+?)")
+            else:
+                group_counter += 1
+                gname = f"mv{group_counter}"
+                seen_vars[tok] = f"(?P={gname})"
+                parts.append(f"(?P<{gname}>[^,:=()\\[\\]{{}}]+?)")
+        elif tok in ("(", ")"):
+            # Parentheses are optional in surface Lean syntax (e.g. `(?a → ?b)` vs `α → β`)
+            parts.append(r"\s*" + re.escape(tok) + r"?\s*")
+        else:
+            parts.append(re.escape(tok))
+
+    regex_str = "".join(parts)
+    return re.compile(regex_str, re.IGNORECASE)
+
+
+def _match_parsed_query(rec: dict[str, Any], parsed: dict[str, Any], compiled_concl: list[re.Pattern[str]], compiled_type: list[re.Pattern[str]]) -> float | None:
+    """Verify candidate declaration against all Loogle clauses; return match score or None."""
+    name = rec["name"]
+    name_low = name.lower()
+    type_sig = rec["type_sig"]
+    type_low = type_sig.lower()
+    concl = rec["conclusion"]
+    score = 0.0
+
+    for sub in parsed["name_substrings"]:
+        sl = sub.lower()
+        if sl not in name_low:
+            return None
+        score += 4.0 if name_low.endswith("." + sl) or name_low == sl else 2.5
+
+    for const in parsed["constants"]:
+        cl = const.lower()
+        short = cl.rsplit(".", 1)[-1]
+        if cl in name_low or cl in type_low:
+            score += 3.0 if cl == name_low or name_low.endswith("." + cl) else 2.0
+        elif short in type_low or short in name_low:
+            score += 1.2
+        else:
+            return None
+
+    for rx in compiled_concl:
+        if not concl or not rx.search(concl):
+            return None
+        score += 3.5
+
+    for rx in compiled_type:
+        if not type_sig or not rx.search(type_sig):
+            return None
+        score += 2.5
+
+    if rec.get("sorry_free", True):
+        score += 0.5
+    return score
+
+
+def _build_fts_narrowing_expr(parsed: dict[str, Any]) -> str | None:
+    """Extract concrete identifiers and operator tokens from parsed Loogle clauses for sub-10ms FTS5 narrowing."""
+    tokens: list[str] = []
+    seen: set[str] = set()
+
+    def _add_tok(tok: str) -> None:
+        clean = tok.strip(".")
+        if len(clean) < 2 or clean.lower() in seen:
+            return
+        seen.add(clean.lower())
+        tokens.append(f'"{clean}"*' if len(clean) >= 3 else f'"{clean}"')
+
+    for sub in parsed["name_substrings"]:
+        for m in re.findall(r"[A-Za-z0-9]+", sub):
+            _add_tok(m)
+
+    for const in parsed["constants"]:
+        # Prefer the short suffix split on underscores so FTS5 unicode61 narrows accurately
+        short = const.rsplit(".", 1)[-1]
+        for m in re.findall(r"[A-Za-z0-9]+", short):
+            _add_tok(m)
+
+    for pat in parsed["conclusion_patterns"] + parsed["type_patterns"]:
+        # Remove ?metavars before extracting identifiers
+        stripped = re.sub(r"\?[A-Za-z0-9_]+", " ", pat)
+        for m in re.findall(r"[A-Za-z][A-Za-z0-9]*", stripped):
+            if m.lower() not in {"type", "prop", "sort", "fun", "let"}:
+                _add_tok(m)
+        for op_tok in extract_op_tokens(pat).split():
+            if op_tok not in seen:
+                seen.add(op_tok)
+                tokens.append(f'"{op_tok}"')
+
+    if not tokens:
+        return None
+    return " AND ".join(tokens[:10])
+
+
+# Lightweight in-memory LRU cache for live Loogle pass-through (512 entries, 10-min TTL)
+_LOOGLE_CACHE: dict[str, tuple[float, dict[str, Any]]] = {}
+_LOOGLE_CACHE_TTL_SEC = 600.0
+_LOOGLE_CACHE_MAX = 512
+
+
+def query_upstream_loogle(query: str, *, limit: int = 20, timeout: float = 5.0) -> dict[str, Any]:
+    """Forward a Loogle query to https://loogle.lean-lang.org/json with TTL caching and graceful fallback."""
+    key = f"{query.strip()}::{limit}"
+    now = time.monotonic()
+    cached = _LOOGLE_CACHE.get(key)
+    if cached and (now - cached[0]) < _LOOGLE_CACHE_TTL_SEC:
+        return cached[1]
+
+    url = f"{LOOGLE_UPSTREAM_URL}?q={urllib.parse.quote(query.strip())}"
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "MIT-CBA-GigaLean/1.0 (+https://gigalean.org)",
+            "Accept": "application/json",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            raw = json.loads(resp.read().decode("utf-8"))
+    except Exception as exc:
+        return {"ok": False, "error": str(exc), "count": 0, "header": None, "hits": []}
+
+    if raw.get("error"):
+        out = {
+            "ok": False,
+            "error": str(raw.get("error")),
+            "suggestions": raw.get("suggestions") or [],
+            "count": 0,
+            "header": raw.get("header"),
+            "hits": [],
+        }
+        return out
+
+    hits: list[dict[str, Any]] = []
+    for item in (raw.get("hits") or [])[: max(1, min(limit, 100))]:
+        mod = str(item.get("module") or "")
+        root_pkg = mod.split(".", 1)[0] if mod else ""
+        repo = _MODULE_ROOT_TO_REPO.get(root_pkg, "leanprover-community/mathlib4")
+        rel_path = (mod.replace(".", "/") + ".lean") if mod else ""
+        type_str = normalize_lean_expr(str(item.get("type") or ""))
+        blob_url = (
+            f"https://github.com/{repo}/blob/master/{rel_path}"
+            if repo == "leanprover-community/mathlib4" and rel_path
+            else f"https://github.com/{repo}/blob/main/{rel_path}"
+            if rel_path
+            else f"https://loogle.lean-lang.org/?q={urllib.parse.quote(query.strip())}"
+        )
+        hits.append(
+            {
+                "name": str(item.get("name") or ""),
+                "kind": "declaration",
+                "type_sig": type_str,
+                "conclusion": extract_conclusion(type_str),
+                "doc": item.get("doc") or "",
+                "module": mod,
+                "repo": repo,
+                "path": rel_path,
+                "domain": "tactics-meta-infrastructure" if root_pkg in ("Init", "Lean", "Std", "Batteries") else "formalized-papers-general",
+                "line": None,
+                "head_sha": None,
+                "sorry_free": True,
+                "attributes": [],
+                "url": blob_url,
+                "source": "loogle_olean",
+            }
+        )
+
+    out = {
+        "ok": True,
+        "count": int(raw.get("count") or len(hits)),
+        "header": raw.get("header"),
+        "hits": hits,
+    }
+    if len(_LOOGLE_CACHE) >= _LOOGLE_CACHE_MAX:
+        oldest_key = min(_LOOGLE_CACHE.items(), key=lambda kv: kv[1][0])[0]
+        _LOOGLE_CACHE.pop(oldest_key, None)
+    _LOOGLE_CACHE[key] = (now, out)
+    return out
+
+
+class GigaLeanLoogleEngine:
+    """Unified Loogle-compatible declaration search across GigaLean shards + optional Loogle pass-through."""
+
+    def __init__(self, repo_root: Path | str, *, db_path: Path | str | None = None) -> None:
+        self.repo_root = Path(repo_root).resolve()
+        self.db_path = Path(db_path).resolve() if db_path else (self.repo_root / ".cache" / "gigalean_decls.db")
+        self._repos_by_name: dict[str, dict[str, Any]] | None = None
+
+    def _repo_map(self) -> dict[str, dict[str, Any]]:
+        if self._repos_by_name is None:
+            doc = read_json(self.repo_root / "api" / "repos.json", {}) or {}
+            self._repos_by_name = {r["full_name"]: r for r in doc.get("repositories", [])}
+        return self._repos_by_name
+
+    def ensure_db(self, *, force: bool = False) -> Path:
+        return build_decls_sqlite_fts(self.repo_root, self.db_path, force=force)
+
+    def index_stats(self) -> dict[str, Any]:
+        db = self.ensure_db()
+        try:
+            with sqlite3.connect(f"file:{db}?mode=ro", uri=True) as conn:
+                meta = dict(conn.execute("SELECT key, value FROM meta").fetchall())
+            return {
+                "decl_count": int(meta.get("decl_count", 0)),
+                "repo_count": int(meta.get("repo_count", 0)),
+                "built_at_utc": meta.get("built_at_utc"),
+            }
+        except Exception:
+            return {"decl_count": 0, "repo_count": 0, "built_at_utc": None}
+
+    def search_local_decls(
+        self,
+        query: str,
+        *,
+        repo: str | None = None,
+        domain: str | None = None,
+        kind: str | None = None,
+        limit: int = 25,
+    ) -> list[dict[str, Any]]:
+        """Run Loogle-syntax search against GigaLean's local SQLite FTS5 declaration index."""
+        db = self.ensure_db()
+        parsed = parse_loogle_query(query)
+        compiled_concl = [_pattern_to_regex(p) for p in parsed["conclusion_patterns"]]
+        compiled_type = [_pattern_to_regex(p) for p in parsed["type_patterns"]]
+        fts_expr = _build_fts_narrowing_expr(parsed)
+
+        clauses: list[str] = []
+        params: list[Any] = []
+        if fts_expr:
+            clauses.append("decls_fts MATCH ?")
+            params.append(fts_expr)
+        if repo:
+            clauses.append("repo = ?")
+            params.append(repo)
+        if domain:
+            clauses.append("domain = ?")
+            params.append(domain)
+        if kind:
+            clauses.append("kind = ?")
+            params.append(kind)
+
+        where = f"WHERE {' AND '.join(clauses)}" if clauses else ""
+        order = "ORDER BY bm25(decls_fts, 6.0, 1.0, 2.5, 4.0, 1.0, 0.5, 0.5, 0.5, 0.5, 0.5)" if fts_expr else ""
+        # Narrow generous candidate pool for exact pattern post-filtering
+        fetch_cap = max(400, min(limit * 20, 2500))
+        sql = f"""
+            SELECT name, kind, type_sig, conclusion, doc, repo, path, domain, line, sorry_free, attrs
+            FROM decls_fts
+            {where}
+            {order}
+            LIMIT ?
+        """
+        params.append(fetch_cap)
+
+        with sqlite3.connect(f"file:{db}?mode=ro", uri=True) as conn:
+            try:
+                rows = conn.execute(sql, params).fetchall()
+            except sqlite3.OperationalError:
+                return []
+
+        repo_map = self._repo_map()
+        scored: list[tuple[float, dict[str, Any]]] = []
+        for row in rows:
+            rec = {
+                "name": row[0],
+                "kind": row[1],
+                "type_sig": row[2],
+                "conclusion": row[3],
+                "doc": row[4],
+                "repo": row[5],
+                "path": row[6],
+                "domain": row[7],
+                "line": int(row[8] or 1),
+                "sorry_free": bool(row[9]),
+                "attributes": [a for a in (row[10] or "").split() if a],
+            }
+            sc = _match_parsed_query(rec, parsed, compiled_concl, compiled_type)
+            if sc is None:
+                continue
+            rmeta = repo_map.get(rec["repo"], {})
+            sha = rmeta.get("head_sha") or rmeta.get("default_branch") or "main"
+            rec["head_sha"] = sha
+            rec["module"] = rec["path"].removesuffix(".lean").replace("/", ".")
+            rec["url"] = f"{github_blob_url(rec['repo'], sha, rec['path'])}#L{rec['line']}"
+            rec["source"] = "gigalean_decls"
+            scored.append((sc, rec))
+
+        scored.sort(key=lambda pair: (-pair[0], len(pair[1]["type_sig"]), pair[1]["name"]))
+        return [r for _, r in scored[: max(1, min(limit, 100))]]
+
+    def search(
+        self,
+        query: str,
+        *,
+        repo: str | None = None,
+        domain: str | None = None,
+        kind: str | None = None,
+        include_loogle: bool = True,
+        limit: int = 25,
+    ) -> dict[str, Any]:
+        """Hybrid Loogle search combining GigaLean's cross-repo declaration index + live Loogle .olean pass-through."""
+        q = query.strip()
+        stats = self.index_stats()
+        if not q:
+            return {
+                "query": q,
+                "parsed": parse_loogle_query(q),
+                "count": 0,
+                "local_count": 0,
+                "loogle_count": 0,
+                "loogle_header": None,
+                "index_stats": stats,
+                "hits": [],
+            }
+
+        should_call_loogle = include_loogle and (
+            not repo or repo in ("leanprover-community/mathlib4", "leanprover-community/batteries", "leanprover/lean4")
+        ) and not domain
+
+        local_hits: list[dict[str, Any]] = []
+        loogle_resp: dict[str, Any] = {"ok": False, "count": 0, "header": None, "hits": []}
+
+        if should_call_loogle:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
+                f_local = ex.submit(self.search_local_decls, q, repo=repo, domain=domain, kind=kind, limit=limit)
+                f_loogle = ex.submit(query_upstream_loogle, q, limit=limit)
+                local_hits = f_local.result()
+                loogle_resp = f_loogle.result()
+        else:
+            local_hits = self.search_local_decls(q, repo=repo, domain=domain, kind=kind, limit=limit)
+
+        # Merge & deduplicate by (repo, name), interleaving GigaLean cross-repo hits and
+        # upstream Mathlib4 .olean Loogle hits so users get both in a single unified list.
+        merged: list[dict[str, Any]] = []
+        seen_keys: set[tuple[str, str]] = set()
+        loogle_hits = [h for h in (loogle_resp.get("hits") or []) if not kind or h.get("kind") == kind]
+
+        def _append_unique(hit: dict[str, Any]) -> bool:
+            k = (hit["repo"].lower(), hit["name"].lower())
+            if k in seen_keys:
+                return False
+            seen_keys.add(k)
+            merged.append(hit)
+            return True
+
+        # Interleave 2 GigaLean cross-repo hits : 1 Loogle .olean hit (or lead with Loogle when local is sparse)
+        li, ui = 0, 0
+        while len(merged) < limit and (li < len(local_hits) or ui < len(loogle_hits)):
+            for _ in range(2):
+                while li < len(local_hits) and len(merged) < limit:
+                    ok = _append_unique(local_hits[li])
+                    li += 1
+                    if ok:
+                        break
+            while ui < len(loogle_hits) and len(merged) < limit:
+                ok = _append_unique(loogle_hits[ui])
+                ui += 1
+                if ok:
+                    break
+
+        return {
+            "query": q,
+            "parsed": parse_loogle_query(q),
+            "count": len(merged[:limit]),
+            "local_count": len(local_hits),
+            "loogle_count": len(loogle_hits),
+            "loogle_total_upstream": int(loogle_resp.get("count") or 0),
+            "loogle_header": loogle_resp.get("header"),
+            "loogle_ok": bool(loogle_resp.get("ok")),
+            "index_stats": stats,
+            "hits": merged[:limit],
+        }

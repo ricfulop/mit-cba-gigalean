@@ -59,6 +59,11 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
             <span class="nav-label">Explore</span>
           </button>
+          <button class="nav-item" type="button" data-nav="loogle">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6v12"/><path d="M4 12h10"/><circle cx="17.5" cy="12" r="3.5"/></svg>
+            <span class="nav-label">Type Search</span>
+            <span class="nav-badge" id="badge-decls">⊢</span>
+          </button>
           <button class="nav-item" type="button" data-nav="papers">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
             <span class="nav-label">Formal Papers</span>
@@ -162,7 +167,7 @@
               <span class="eyebrow-pill">MIT CBA Technical Paper · Dec 7, 2026</span>
               <span class="tag mono" id="live-sync-tag">Syncing api/summary.json...</span>
             </div>
-            <h2>GigaLean.org: Agent Friendly Real Time Inference and Chaining over +1,500,000 Formal Proofs</h2>
+            <h2>GigaLean.org: Agent Friendly Real Time Inference and Chaining over Millions of Formal Proofs</h2>
             <p><strong>Ric Fulop &amp; Neil Gershenfeld</strong> · Daily auto-discovery, 25-domain byte-capped sharding (2,032× compression), 3.29 ms SQLite FTS5 narrowing, index-first RLM declaration slicing (3.87× fewer tokens), and SHA-pinned VBM persistence across 271 proof repositories.</p>
             <div class="spotlight-metrics" id="spotlight-kpis">
               <div class="mini-kpi"><div class="v" id="kpi-lean4">1,576,510</div><div class="k">Lean 4 .lean files</div></div>
@@ -203,6 +208,58 @@
             </div>
             <div class="feed-status"><span id="paper-status">Loading 25,000+ papers...</span></div>
             <div class="feed-list" id="papers-list"></div>
+          </div>
+        </section>
+
+        <!-- VIEW 1B: LOOGLE-COMPATIBLE TYPE & DECLARATION SEARCH -->
+        <section class="view-section" id="view-loogle">
+          <div class="panel-card">
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px;">
+              <div>
+                <h2 style="margin-bottom:4px;">Type &amp; Declaration Search <span class="tag mono" style="vertical-align:middle;margin-left:6px;">Loogle-compatible</span></h2>
+                <p style="margin:0;color:var(--taste-ink-soft);font-size:13.5px;">Search theorem names, constants, type signatures, and conclusions across GigaLean's cross-repository Lean 4 declaration index <strong>plus</strong> live Mathlib4 <code>.olean</code> type unification via <code>loogle.lean-lang.org</code>.</p>
+              </div>
+            </div>
+            <form id="loogle-form" style="margin:12px 0 10px;">
+              <div class="controls-bar" style="margin-bottom:8px;">
+                <input type="search" class="field-input grow" id="loogle-q" style="font-family:var(--taste-mono);font-size:13px;" placeholder='e.g. |- _ * _ = _ * _   or   (?a -> ?b) -> List ?a -> List ?b   or   Finset.sum, "comm"' />
+                <button class="btn primary" type="submit" id="loogle-submit-btn">Search ⊢</button>
+              </div>
+              <div class="controls-bar" style="gap:8px;align-items:center;">
+                <select class="field-select" id="loogle-repo" style="max-width:280px;">
+                  <option value="">All indexed repos + Mathlib4</option>
+                </select>
+                <select class="field-select" id="loogle-kind" style="max-width:160px;">
+                  <option value="">All kinds</option>
+                  <option value="theorem">theorem</option>
+                  <option value="lemma">lemma</option>
+                  <option value="def">def</option>
+                  <option value="abbrev">abbrev</option>
+                  <option value="structure">structure</option>
+                  <option value="class">class</option>
+                  <option value="inductive">inductive</option>
+                  <option value="axiom">axiom</option>
+                </select>
+                <label style="display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--taste-ink-soft);cursor:pointer;user-select:none;">
+                  <input type="checkbox" id="loogle-include-upstream" checked />
+                  Include Mathlib4 Loogle (.olean)
+                </label>
+              </div>
+            </form>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px;">
+              <span style="font-size:11.5px;color:var(--taste-ink-muted);font-weight:600;text-transform:uppercase;letter-spacing:0.04em;">Examples:</span>
+              <button class="act-pill mono" type="button" data-loogle-example="|- _ * _ = _ * _">|- _ * _ = _ * _</button>
+              <button class="act-pill mono" type="button" data-loogle-example="(?a -> ?b) -> List ?a -> List ?b">(?a -&gt; ?b) -&gt; List ?a -&gt; List ?b</button>
+              <button class="act-pill mono" type="button" data-loogle-example='List.map, "length"'>List.map, "length"</button>
+              <button class="act-pill mono" type="button" data-loogle-example="|- ContinuousOn _ _">|- ContinuousOn _ _</button>
+              <button class="act-pill mono" type="button" data-loogle-example='"Riemann", |- _'>"Riemann", |- _</button>
+              <button class="act-pill mono" type="button" data-loogle-example="Finset.sum, |- _ = _">Finset.sum, |- _ = _</button>
+            </div>
+            <div style="font-size:12px;color:var(--taste-ink-soft);padding:8px 12px;border-radius:6px;background:var(--taste-surface);border:1px solid var(--taste-line-soft);margin-bottom:12px;">
+              <strong>Syntax:</strong> <code>"substr"</code> matches declaration names · <code>Constant.Name</code> matches constants in types · <code>|- pattern</code> matches theorem conclusions · <code>_</code> / <code>?a</code> match wildcards · separate multiple filters with commas <code>,</code>.
+            </div>
+            <div class="feed-status"><span id="loogle-status">Enter a Loogle type pattern, constant, or name substring above — or click an example.</span></div>
+            <div class="feed-list" id="loogle-results"></div>
           </div>
         </section>
 
@@ -260,7 +317,7 @@
                 <button class="btn sm" type="button" id="copy-bibtex-btn-2">Copy BibTeX</button>
               </div>
             </div>
-            <h2 style="font-size:23px;line-height:1.25;font-family:var(--taste-serif);">GigaLean.org: Agent Friendly Real Time Inference and Chaining over +1,500,000 Formal Proofs</h2>
+            <h2 style="font-size:23px;line-height:1.25;font-family:var(--taste-serif);">GigaLean.org: Agent Friendly Real Time Inference and Chaining over Millions of Formal Proofs</h2>
             <p style="margin:4px 0 14px;color:var(--taste-ink-soft);font-size:13.5px;"><strong>Ric Fulop</strong> (<code>ricfulop@mit.edu</code>) &amp; <strong>Neil Gershenfeld</strong> · Center for Bits and Atoms, Massachusetts Institute of Technology</p>
 
             <h3>Abstract</h3>

@@ -1,0 +1,289 @@
+{
+  "checked_at_utc": "2026-12-08T04:09:04Z",
+  "repo_count": 25,
+  "decl_count": 527399,
+  "total_gz_bytes": 31111397,
+  "duration_sec": 102.73,
+  "repositories": [
+    {
+      "repo": "leanprover-community/mathlib4",
+      "decl_count": 238351,
+      "shard_files": [
+        "index/decls/leanprover-community__mathlib4__part01.jsonl.gz",
+        "index/decls/leanprover-community__mathlib4__part02.jsonl.gz",
+        "index/decls/leanprover-community__mathlib4__part03.jsonl.gz",
+        "index/decls/leanprover-community__mathlib4__part04.jsonl.gz",
+        "index/decls/leanprover-community__mathlib4__part05.jsonl.gz"
+      ],
+      "gz_bytes": 10542526,
+      "files_parsed": 9375,
+      "head_sha": "9f5e3ee2890d150b4b0cd169c90365256c03287b",
+      "elapsed_sec": 94.41
+    },
+    {
+      "repo": "kim-em/exotic-s4",
+      "decl_count": 33667,
+      "shard_files": [
+        "index/decls/kim-em__exotic-s4.jsonl.gz"
+      ],
+      "gz_bytes": 2322438,
+      "files_parsed": 2167,
+      "head_sha": "b25fcaac56529a4e400c359288e4dd34d2f8a077",
+      "elapsed_sec": 26.91
+    },
+    {
+      "repo": "TauCetiProject/TauCetiRoadmap",
+      "decl_count": 29608,
+      "shard_files": [
+        "index/decls/TauCetiProject__TauCetiRoadmap__part01.jsonl.gz",
+        "index/decls/TauCetiProject__TauCetiRoadmap__part02.jsonl.gz"
+      ],
+      "gz_bytes": 3361370,
+      "files_parsed": 1085,
+      "head_sha": "f5d7192e22afd03119a99cb3df07bdd00febb89b",
+      "elapsed_sec": 24.12
+    },
+    {
+      "repo": "leanprover-community/physlib",
+      "decl_count": 28118,
+      "shard_files": [
+        "index/decls/leanprover-community__physlib.jsonl.gz"
+      ],
+      "gz_bytes": 1627616,
+      "files_parsed": 1752,
+      "head_sha": "d0fd66544a9d230412656f15c2f90395c37bba67",
+      "elapsed_sec": 17.2
+    },
+    {
+      "repo": "leanprover-community/riemann-hypothesis",
+      "decl_count": 24505,
+      "shard_files": [
+        "index/decls/leanprover-community__riemann-hypothesis.jsonl.gz"
+      ],
+      "gz_bytes": 2760892,
+      "files_parsed": 816,
+      "head_sha": "a00e38b8deff48295e52b93edf48168fa7529ce9",
+      "elapsed_sec": 18.92
+    },
+    {
+      "repo": "Verified-zkEVM/ArkLib",
+      "decl_count": 23717,
+      "shard_files": [
+        "index/decls/Verified-zkEVM__ArkLib.jsonl.gz"
+      ],
+      "gz_bytes": 1780704,
+      "files_parsed": 1822,
+      "head_sha": "30b8a9bbe53b192bede1b8e1a2940512073ffa4b",
+      "elapsed_sec": 24.32
+    },
+    {
+      "repo": "lean-dojo/TorchLean",
+      "decl_count": 21578,
+      "shard_files": [
+        "index/decls/lean-dojo__TorchLean.jsonl.gz"
+      ],
+      "gz_bytes": 1728174,
+      "files_parsed": 1464,
+      "head_sha": "71f513f8868bc2e9529fa13a4692b9992d27f0db",
+      "elapsed_sec": 26.91
+    },
+    {
+      "repo": "leanprover/con-leche",
+      "decl_count": 16938,
+      "shard_files": [
+        "index/decls/leanprover__con-leche.jsonl.gz"
+      ],
+      "gz_bytes": 1220523,
+      "files_parsed": 1376,
+      "head_sha": "e43b32ccf03c6528d4cb4802bbd9f340377692e4",
+      "elapsed_sec": 20.87
+    },
+    {
+      "repo": "ricfulop/fuzzy-null-cone-gravity",
+      "decl_count": 16120,
+      "shard_files": [
+        "index/decls/ricfulop__fuzzy-null-cone-gravity.jsonl.gz"
+      ],
+      "gz_bytes": 769715,
+      "files_parsed": 365,
+      "head_sha": "1dcaa9a66d27dddeccf051bb9dc58b0efc1e0bbb",
+      "elapsed_sec": 102.72
+    },
+    {
+      "repo": "teorth/equational_theories",
+      "decl_count": 14473,
+      "shard_files": [
+        "index/decls/teorth__equational_theories.jsonl.gz"
+      ],
+      "gz_bytes": 311727,
+      "files_parsed": 1347,
+      "head_sha": "3cd33898195c4ac283b3e6fa98619110da1d7f72",
+      "elapsed_sec": 46.91
+    },
+    {
+      "repo": "google-deepmind/formal-conjectures",
+      "decl_count": 14462,
+      "shard_files": [
+        "index/decls/google-deepmind__formal-conjectures.jsonl.gz"
+      ],
+      "gz_bytes": 1006140,
+      "files_parsed": 2230,
+      "head_sha": "599cfdfc8758de33186b134b3da34563305b7e9c",
+      "elapsed_sec": 21.73
+    },
+    {
+      "repo": "Verilean/sparkle",
+      "decl_count": 13564,
+      "shard_files": [
+        "index/decls/Verilean__sparkle.jsonl.gz"
+      ],
+      "gz_bytes": 668646,
+      "files_parsed": 1390,
+      "head_sha": "d572f1c82f7793d07c037e976622464e40782517",
+      "elapsed_sec": 18.68
+    },
+    {
+      "repo": "TensorLean/TensorLean",
+      "decl_count": 11917,
+      "shard_files": [
+        "index/decls/TensorLean__TensorLean.jsonl.gz"
+      ],
+      "gz_bytes": 873552,
+      "files_parsed": 176,
+      "head_sha": "2f70cfcd6bdf9ef804e23318dd339e2d5136addd",
+      "elapsed_sec": 14.2
+    },
+    {
+      "repo": "AlexKontorovich/PrimeNumberTheoremAnd",
+      "decl_count": 8934,
+      "shard_files": [
+        "index/decls/AlexKontorovich__PrimeNumberTheoremAnd.jsonl.gz"
+      ],
+      "gz_bytes": 357835,
+      "files_parsed": 235,
+      "head_sha": "471f10c8164d59ed782680c5cd5d884e632e43c9",
+      "elapsed_sec": 3.33
+    },
+    {
+      "repo": "Verified-zkEVM/clean",
+      "decl_count": 7467,
+      "shard_files": [
+        "index/decls/Verified-zkEVM__clean.jsonl.gz"
+      ],
+      "gz_bytes": 406699,
+      "files_parsed": 335,
+      "head_sha": "f8b5502aa4d96a9c06a0e8ae1261e869ecc3fb6f",
+      "elapsed_sec": 6.0
+    },
+    {
+      "repo": "cedar-policy/cedar-spec",
+      "decl_count": 4522,
+      "shard_files": [
+        "index/decls/cedar-policy__cedar-spec.jsonl.gz"
+      ],
+      "gz_bytes": 223149,
+      "files_parsed": 408,
+      "head_sha": "7e39b9363271d6adc71780a793a41dc762c9cd3f",
+      "elapsed_sec": 6.94
+    },
+    {
+      "repo": "ImperialCollegeLondon/FLT",
+      "decl_count": 3029,
+      "shard_files": [
+        "index/decls/ImperialCollegeLondon__FLT.jsonl.gz"
+      ],
+      "gz_bytes": 192299,
+      "files_parsed": 271,
+      "head_sha": "9b206551518fab091d7c5170fece4e0f414646cc",
+      "elapsed_sec": 3.69
+    },
+    {
+      "repo": "QECLean/QECLean",
+      "decl_count": 2903,
+      "shard_files": [
+        "index/decls/QECLean__QECLean.jsonl.gz"
+      ],
+      "gz_bytes": 175773,
+      "files_parsed": 216,
+      "head_sha": "47876ae4e0e204e850ae30993d12a3c22c6e4511",
+      "elapsed_sec": 4.6
+    },
+    {
+      "repo": "fpvandoorn/carleson",
+      "decl_count": 2816,
+      "shard_files": [
+        "index/decls/fpvandoorn__carleson.jsonl.gz"
+      ],
+      "gz_bytes": 135509,
+      "files_parsed": 128,
+      "head_sha": "cda88b755539ed32a86b5af7de69cd04f80750e0",
+      "elapsed_sec": 2.25
+    },
+    {
+      "repo": "mo271/FormalBook",
+      "decl_count": 2520,
+      "shard_files": [
+        "index/decls/mo271__FormalBook.jsonl.gz"
+      ],
+      "gz_bytes": 161337,
+      "files_parsed": 68,
+      "head_sha": "7df264a4d5e57f9036acdf85f7a2702b3ad82a06",
+      "elapsed_sec": 3.2
+    },
+    {
+      "repo": "mit-zardini-lab/leanncd",
+      "decl_count": 2441,
+      "shard_files": [
+        "index/decls/mit-zardini-lab__leanncd.jsonl.gz"
+      ],
+      "gz_bytes": 184783,
+      "files_parsed": 112,
+      "head_sha": "6aa907970b5a133527ce37142153bd8286736c94",
+      "elapsed_sec": 3.18
+    },
+    {
+      "repo": "leanprover-community/batteries",
+      "decl_count": 2319,
+      "shard_files": [
+        "index/decls/leanprover-community__batteries.jsonl.gz"
+      ],
+      "gz_bytes": 104823,
+      "files_parsed": 285,
+      "head_sha": "647da92a5d4481809bf0f1d3fbe6165a219efbe2",
+      "elapsed_sec": 2.93
+    },
+    {
+      "repo": "Timeroot/Lean-QuantumInfo",
+      "decl_count": 2314,
+      "shard_files": [
+        "index/decls/Timeroot__Lean-QuantumInfo.jsonl.gz"
+      ],
+      "gz_bytes": 120336,
+      "files_parsed": 94,
+      "head_sha": "56e83a9288a3c616285038748e273b3c0e1a36bf",
+      "elapsed_sec": 2.46
+    },
+    {
+      "repo": "teorth/pfr",
+      "decl_count": 1009,
+      "shard_files": [
+        "index/decls/teorth__pfr.jsonl.gz"
+      ],
+      "gz_bytes": 67732,
+      "files_parsed": 74,
+      "head_sha": "33488bffbe72da5f8939701e89d1ccc0d6954ce6",
+      "elapsed_sec": 2.5
+    },
+    {
+      "repo": "YaelDillies/cam-combi",
+      "decl_count": 107,
+      "shard_files": [
+        "index/decls/YaelDillies__cam-combi.jsonl.gz"
+      ],
+      "gz_bytes": 7099,
+      "files_parsed": 22,
+      "head_sha": "844be46b115ffc0b8a72bec5e0423cf5397ee67a",
+      "elapsed_sec": 2.34
+    }
+  ]
+}
