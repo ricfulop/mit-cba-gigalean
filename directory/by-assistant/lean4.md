@@ -1,6 +1,6 @@
 # Proof Assistant: `lean4`
 
-- **Repositories:** `452` | **Total Formal Files:** `2,101,579`
+- **Repositories:** `461` | **Total Formal Files:** `2,112,021`
 
 | Repository | Tier | Formal Files | Primary Domain |
 |---|---|---:|---|
@@ -8,33 +8,33 @@
 | [`openai/math`](../by-repo/openai__math.md) | `formalized-papers` | 191,855 | `tactics-meta-infrastructure` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | `community-discovered` | 174,793 | `algebraic-geometry` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | `conjectures-blueprints` | 148,626 | `tactics-meta-infrastructure` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `conjectures-blueprints` | 120,543 | `open-conjectures` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `conjectures-blueprints` | 120,921 | `open-conjectures` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | `community-discovered` | 89,563 | `formalized-papers-general` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | `core-foundation` | 84,024 | `analysis` |
-| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | `community-discovered` | 79,278 | `logic-foundations` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | `community-discovered` | 75,697 | `formalized-papers-general` |
+| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | `community-discovered` | 80,096 | `logic-foundations` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | `community-discovered` | 75,707 | `formalized-papers-general` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | `community-discovered` | 64,216 | `algebraic-geometry` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | `core-foundation` | 62,456 | `algebra` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | `community-discovered` | 60,478 | `number-theory` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | `core-foundation` | 53,922 | `computer-science-verification` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | `community-discovered` | 51,975 | `computer-science-verification` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | `core-foundation` | 54,346 | `computer-science-verification` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | `community-discovered` | 52,818 | `computer-science-verification` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | `formalized-papers` | 42,257 | `formalized-papers-general` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | `conjectures-blueprints` | 38,416 | `algebraic-geometry` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | `formalized-papers` | 37,162 | `formalized-papers-general` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | `formalized-papers` | 35,266 | `formalized-papers-general` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | `community-discovered` | 32,006 | `tactics-meta-infrastructure` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | `community-discovered` | 32,124 | `tactics-meta-infrastructure` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | `formalized-papers` | 30,950 | `formalized-papers-general` |
 | [`anthropics/FlashProve`](../by-repo/anthropics__FlashProve.md) | `community-discovered` | 29,566 | `tactics-meta-infrastructure` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | `formalized-papers` | 26,624 | `formalized-papers-general` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | `formalized-papers` | 24,077 | `formalized-papers-general` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | `core-foundation` | 19,755 | `computer-science-verification` |
-| [`agenticsnz/unsorry`](../by-repo/agenticsnz__unsorry.md) | `community-discovered` | 11,305 | `tensors-ml-gpu` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | `core-foundation` | 19,911 | `computer-science-verification` |
+| [`agenticsnz/unsorry`](../by-repo/agenticsnz__unsorry.md) | `community-discovered` | 11,313 | `tensors-ml-gpu` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | `conjectures-blueprints` | 10,151 | `open-conjectures` |
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | `community-discovered` | 9,582 | `tactics-meta-infrastructure` |
 | [`yang-mills-group/YM`](../by-repo/yang-mills-group__YM.md) | `community-discovered` | 9,564 | `formalized-papers-general` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | `systems-hardware-physics` | 9,449 | `tensors-ml-gpu` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | `core-foundation` | 9,375 | `algebra` |
-| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | `community-discovered` | 8,550 | `tactics-meta-infrastructure` |
+| [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | `community-discovered` | 8,564 | `tactics-meta-infrastructure` |
 | [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | `conjectures-blueprints` | 8,375 | `tactics-meta-infrastructure` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | `community-discovered` | 8,118 | `formalized-papers-general` |
 | [`ajt60gaibb/OpenProblemsInNLA`](../by-repo/ajt60gaibb__OpenProblemsInNLA.md) | `community-discovered` | 8,088 | `tactics-meta-infrastructure` |
@@ -50,6 +50,7 @@
 | [`chainreactors/vulnology`](../by-repo/chainreactors__vulnology.md) | `systems-hardware-physics` | 4,461 | `computer-science-verification` |
 | [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | `systems-hardware-physics` | 4,281 | `tensors-ml-gpu` |
 | [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | `community-discovered` | 4,249 | `formalized-papers-general` |
+| [`eunomia-bpf/bpf-benchmark`](../by-repo/eunomia-bpf__bpf-benchmark.md) | `community-discovered` | 4,160 | `optimization-numerical` |
 | [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | `community-discovered` | 4,027 | `theoretical-physics-quantum-gravity` |
 | [`emberian/dregg`](../by-repo/emberian__dregg.md) | `community-discovered` | 3,656 | `hardware-circuits-zk` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | `community-discovered` | 3,510 | `computer-science-verification` |
@@ -66,16 +67,16 @@
 | [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | `community-discovered` | 2,355 | `computer-science-verification` |
 | [`tristanbuckmaster/navier-stokes`](../by-repo/tristanbuckmaster__navier-stokes.md) | `community-discovered` | 2,271 | `tactics-meta-infrastructure` |
 | [`AxiomMath/MMP`](../by-repo/AxiomMath__MMP.md) | `community-discovered` | 2,269 | `algebraic-geometry` |
-| [`kim-em/exotic-s4`](../by-repo/kim-em__exotic-s4.md) | `conjectures-blueprints` | 2,241 | `geometry-topology` |
+| [`kim-em/exotic-s4`](../by-repo/kim-em__exotic-s4.md) | `conjectures-blueprints` | 2,267 | `geometry-topology` |
 | [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | `community-discovered` | 2,241 | `formalized-papers-general` |
 | [`nikhgarg/AppliedModelingLib`](../by-repo/nikhgarg__AppliedModelingLib.md) | `community-discovered` | 2,232 | `formalized-papers-general` |
 | [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | `conjectures-blueprints` | 2,230 | `combinatorics` |
-| [`linglib-community/linglib`](../by-repo/linglib-community__linglib.md) | `community-discovered` | 2,086 | `tactics-meta-infrastructure` |
+| [`linglib-community/linglib`](../by-repo/linglib-community__linglib.md) | `community-discovered` | 2,094 | `tactics-meta-infrastructure` |
 | [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | `systems-hardware-physics` | 1,822 | `hardware-circuits-zk` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | `formalized-papers` | 1,794 | `formalized-papers-general` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | `conjectures-blueprints` | 1,752 | `theoretical-physics-quantum-gravity` |
 | [`AxiomMath/CFSG-applications`](../by-repo/AxiomMath__CFSG-applications.md) | `community-discovered` | 1,751 | `algebra` |
-| [`Broyojo/python-formalization`](../by-repo/Broyojo__python-formalization.md) | `community-discovered` | 1,670 | `tactics-meta-infrastructure` |
+| [`Broyojo/python-formalization`](../by-repo/Broyojo__python-formalization.md) | `community-discovered` | 1,671 | `tactics-meta-infrastructure` |
 | [`lsernau/grh-lean`](../by-repo/lsernau__grh-lean.md) | `community-discovered` | 1,601 | `number-theory` |
 | [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | `systems-hardware-physics` | 1,464 | `tensors-ml-gpu` |
 | [`Millillion/lasm`](../by-repo/Millillion__lasm.md) | `community-discovered` | 1,425 | `tactics-meta-infrastructure` |
@@ -89,15 +90,18 @@
 | [`AxiomMath/RamanujanPetersson`](../by-repo/AxiomMath__RamanujanPetersson.md) | `community-discovered` | 1,261 | `number-theory` |
 | [`longfellow-zk/longfellow-zk`](../by-repo/longfellow-zk__longfellow-zk.md) | `community-discovered` | 1,214 | `hardware-circuits-zk` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | `formalized-papers` | 1,196 | `formalized-papers-general` |
+| [`lfglabs-dev/verity`](../by-repo/lfglabs-dev__verity.md) | `community-discovered` | 1,121 | `formalized-papers-general` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | `formalized-papers` | 1,110 | `formalized-papers-general` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | `core-foundation` | 1,085 | `formalized-papers-general` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | `core-foundation` | 1,099 | `formalized-papers-general` |
 | [`Verified-zkEVM/PolyFun`](../by-repo/Verified-zkEVM__PolyFun.md) | `community-discovered` | 1,084 | `category-theory` |
 | [`LFDT-Nightstream/SuperNeo-deprecated`](../by-repo/LFDT-Nightstream__SuperNeo-deprecated.md) | `community-discovered` | 1,052 | `theoretical-physics-quantum-gravity` |
 | [`alpha-squared-labs/Lean-Goldbach`](../by-repo/alpha-squared-labs__Lean-Goldbach.md) | `conjectures-blueprints` | 1,026 | `number-theory` |
-| [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | `formalized-papers` | 1,012 | `formalized-papers-general` |
+| [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | `formalized-papers` | 1,014 | `formalized-papers-general` |
 | [`formal-applied-math/formal-mathfin`](../by-repo/formal-applied-math__formal-mathfin.md) | `community-discovered` | 983 | `formalized-papers-general` |
 | [`AxiomMath/Weil`](../by-repo/AxiomMath__Weil.md) | `community-discovered` | 980 | `algebraic-geometry` |
 | [`google-deepmind/formal-papers-2016`](../by-repo/google-deepmind__formal-papers-2016.md) | `formalized-papers` | 963 | `formalized-papers-general` |
+| [`hatter6822/seLe4n`](../by-repo/hatter6822__seLe4n.md) | `community-discovered` | 843 | `tensors-ml-gpu` |
+| [`NethermindEth/LeanCIL`](../by-repo/NethermindEth__LeanCIL.md) | `community-discovered` | 816 | `formalized-papers-general` |
 | [`leanprover-community/riemann-hypothesis`](../by-repo/leanprover-community__riemann-hypothesis.md) | `community-discovered` | 816 | `number-theory` |
 | [`lean-dojo/SymLean`](../by-repo/lean-dojo__SymLean.md) | `community-discovered` | 768 | `tensors-ml-gpu` |
 | [`graydon/millipede`](../by-repo/graydon__millipede.md) | `community-discovered` | 766 | `formalized-papers-general` |
@@ -112,8 +116,8 @@
 | [`dwrensha/compfiles`](../by-repo/dwrensha__compfiles.md) | `community-discovered` | 569 | `formalized-papers-general` |
 | [`lecopivo/SciLean`](../by-repo/lecopivo__SciLean.md) | `systems-hardware-physics` | 568 | `optimization-numerical` |
 | [`dalek-cryptography/curve25519-dalek`](../by-repo/dalek-cryptography__curve25519-dalek.md) | `community-discovered` | 560 | `tactics-meta-infrastructure` |
-| [`tacitresearch/lanes`](../by-repo/tacitresearch__lanes.md) | `systems-hardware-physics` | 545 | `computer-science-verification` |
-| [`lambdaclass/concrete`](../by-repo/lambdaclass__concrete.md) | `community-discovered` | 530 | `tensors-ml-gpu` |
+| [`tacitresearch/lanes`](../by-repo/tacitresearch__lanes.md) | `systems-hardware-physics` | 547 | `computer-science-verification` |
+| [`lambdaclass/concrete`](../by-repo/lambdaclass__concrete.md) | `community-discovered` | 538 | `tensors-ml-gpu` |
 | [`leanprover/con-ron`](../by-repo/leanprover__con-ron.md) | `community-discovered` | 512 | `formalized-papers-general` |
 | [`verse-lab/veil`](../by-repo/verse-lab__veil.md) | `community-discovered` | 509 | `formalized-papers-general` |
 | [`AxiomMath/ClusterAlgebras`](../by-repo/AxiomMath__ClusterAlgebras.md) | `community-discovered` | 505 | `formalized-papers-general` |
@@ -132,18 +136,19 @@
 | [`hhu-adam/Robo`](../by-repo/hhu-adam__Robo.md) | `community-discovered` | 425 | `information-game-theory` |
 | [`AxiomMath/PrimeGapsLib`](../by-repo/AxiomMath__PrimeGapsLib.md) | `community-discovered` | 420 | `number-theory` |
 | [`leanprover/verso-blueprint`](../by-repo/leanprover__verso-blueprint.md) | `community-discovered` | 420 | `formalized-papers-general` |
+| [`cristianoc/TScert`](../by-repo/cristianoc__TScert.md) | `community-discovered` | 414 | `computer-science-verification` |
 | [`leanprover-community/lean-liquid`](../by-repo/leanprover-community__lean-liquid.md) | `conjectures-blueprints` | 412 | `algebraic-geometry` |
 | [`lean-ja/lean-by-example`](../by-repo/lean-ja__lean-by-example.md) | `community-discovered` | 411 | `formalized-papers-general` |
 | [`etheorem/etheorem`](../by-repo/etheorem__etheorem.md) | `community-discovered` | 410 | `computer-science-verification` |
 | [`rhovision-org/quantum-logical-framework`](../by-repo/rhovision-org__quantum-logical-framework.md) | `community-discovered` | 410 | `tactics-meta-infrastructure` |
 | [`cedar-policy/cedar-spec`](../by-repo/cedar-policy__cedar-spec.md) | `systems-hardware-physics` | 408 | `computer-science-verification` |
 | [`Timeroot/Lean-QuantumInfo`](../by-repo/Timeroot__Lean-QuantumInfo.md) | `systems-hardware-physics` | 398 | `theoretical-physics-quantum-gravity` |
+| [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | `core-foundation` | 385 | `computer-science-verification` |
 | [`okcontract/zean`](../by-repo/okcontract__zean.md) | `community-discovered` | 382 | `tactics-meta-infrastructure` |
-| [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | `core-foundation` | 381 | `computer-science-verification` |
 | [`Verilean/ember`](../by-repo/Verilean__ember.md) | `community-discovered` | 380 | `formalized-papers-general` |
+| [`goldbach-proofs-resources/goldbach-grh-circle-toolkit`](../by-repo/goldbach-proofs-resources__goldbach-grh-circle-toolkit.md) | `community-discovered` | 378 | `tactics-meta-infrastructure` |
 | [`OpenPremise/openpremise`](../by-repo/OpenPremise__openpremise.md) | `systems-hardware-physics` | 377 | `computer-science-verification` |
 | [`ricfulop/fuzzy-null-cone-gravity`](../by-repo/ricfulop__fuzzy-null-cone-gravity.md) | `mit-cba` | 373 | `theoretical-physics-quantum-gravity` |
-| [`goldbach-proofs-resources/goldbach-grh-circle-toolkit`](../by-repo/goldbach-proofs-resources__goldbach-grh-circle-toolkit.md) | `community-discovered` | 372 | `tactics-meta-infrastructure` |
 | [`leanprover/lean-eval-leaderboard`](../by-repo/leanprover__lean-eval-leaderboard.md) | `community-discovered` | 372 | `formalized-papers-general` |
 | [`reilabs/lampe`](../by-repo/reilabs__lampe.md) | `systems-hardware-physics` | 366 | `hardware-circuits-zk` |
 | [`conao3/lean-leanfran`](../by-repo/conao3__lean-leanfran.md) | `community-discovered` | 363 | `tactics-meta-infrastructure` |
@@ -175,7 +180,7 @@
 | [`falkara/workspace`](../by-repo/falkara__workspace.md) | `community-discovered` | 258 | `formalized-papers-general` |
 | [`mo271/Zeta5`](../by-repo/mo271__Zeta5.md) | `community-discovered` | 253 | `formalized-papers-general` |
 | [`leanprover-community/aesop`](../by-repo/leanprover-community__aesop.md) | `community-discovered` | 250 | `formalized-papers-general` |
-| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | `core-foundation` | 241 | `formalized-papers-general` |
+| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | `core-foundation` | 242 | `formalized-papers-general` |
 | [`AlexKontorovich/PrimeNumberTheoremAnd`](../by-repo/AlexKontorovich__PrimeNumberTheoremAnd.md) | `conjectures-blueprints` | 235 | `number-theory` |
 | [`loganrjmurphy/LeanEuclid`](../by-repo/loganrjmurphy__LeanEuclid.md) | `community-discovered` | 235 | `geometry-topology` |
 | [`project-numina/LeanGeo`](../by-repo/project-numina__LeanGeo.md) | `community-discovered` | 232 | `formalized-papers-general` |
@@ -192,10 +197,10 @@
 | [`leanprover-community/NNG4`](../by-repo/leanprover-community__NNG4.md) | `community-discovered` | 182 | `information-game-theory` |
 | [`ImperialCollegeLondon/formalising-mathematics-2024`](../by-repo/ImperialCollegeLondon__formalising-mathematics-2024.md) | `community-discovered` | 176 | `formalized-papers-general` |
 | [`TensorLean/TensorLean`](../by-repo/TensorLean__TensorLean.md) | `systems-hardware-physics` | 176 | `tactics-meta-infrastructure` |
-| [`JacobAsmuth/qed`](../by-repo/JacobAsmuth__qed.md) | `community-discovered` | 173 | `formalized-papers-general` |
 | [`josevalim/lynx`](../by-repo/josevalim__lynx.md) | `systems-hardware-physics` | 172 | `tactics-meta-infrastructure` |
 | [`leanprover-community/con-nf`](../by-repo/leanprover-community__con-nf.md) | `community-discovered` | 171 | `logic-foundations` |
 | [`leanprover/human-eval-lean`](../by-repo/leanprover__human-eval-lean.md) | `community-discovered` | 169 | `formalized-papers-general` |
+| [`JacobAsmuth/qed`](../by-repo/JacobAsmuth__qed.md) | `community-discovered` | 166 | `formalized-papers-general` |
 | [`b-mehta/formalising-mathematics-notes`](../by-repo/b-mehta__formalising-mathematics-notes.md) | `community-discovered` | 163 | `formalized-papers-general` |
 | [`stormj-UH/spivak-lean`](../by-repo/stormj-UH__spivak-lean.md) | `community-discovered` | 162 | `formalized-papers-general` |
 | [`VCA-EPFL/graphiti`](../by-repo/VCA-EPFL__graphiti.md) | `systems-hardware-physics` | 150 | `hardware-circuits-zk` |
@@ -219,10 +224,12 @@
 | [`sinhp/HoTTLean`](../by-repo/sinhp__HoTTLean.md) | `community-discovered` | 110 | `formalized-papers-general` |
 | [`Hayata-Yamasaki-Group/lean-quantum`](../by-repo/Hayata-Yamasaki-Group__lean-quantum.md) | `systems-hardware-physics` | 109 | `theoretical-physics-quantum-gravity` |
 | [`naype888-cloud/nava-robertson-schrodinger`](../by-repo/naype888-cloud__nava-robertson-schrodinger.md) | `community-discovered` | 109 | `tactics-meta-infrastructure` |
+| [`scidonia/leanin`](../by-repo/scidonia__leanin.md) | `community-discovered` | 109 | `formalized-papers-general` |
 | [`teorth/analysis`](../by-repo/teorth__analysis.md) | `conjectures-blueprints` | 109 | `analysis` |
 | [`leanprover/SampCert`](../by-repo/leanprover__SampCert.md) | `community-discovered` | 108 | `formalized-papers-general` |
 | [`argumentcomputer/yatima`](../by-repo/argumentcomputer__yatima.md) | `community-discovered` | 106 | `tensors-ml-gpu` |
 | [`rwilliamspbg-ops/Sovereign-Mohawk-Proto`](../by-repo/rwilliamspbg-ops__Sovereign-Mohawk-Proto.md) | `community-discovered` | 106 | `computer-science-verification` |
+| [`epfl-lara/inox`](../by-repo/epfl-lara__inox.md) | `community-discovered` | 105 | `tactics-meta-infrastructure` |
 | [`NyxFoundation/nyxis`](../by-repo/NyxFoundation__nyxis.md) | `community-discovered` | 103 | `computer-science-verification` |
 | [`leanprover/lean-kernel-arena`](../by-repo/leanprover__lean-kernel-arena.md) | `community-discovered` | 101 | `tensors-ml-gpu` |
 | [`kiranandcode/StoryLangLib`](../by-repo/kiranandcode__StoryLangLib.md) | `community-discovered` | 100 | `number-theory` |
@@ -240,10 +247,10 @@
 | [`aeyakovenko/lean-svm`](../by-repo/aeyakovenko__lean-svm.md) | `systems-hardware-physics` | 87 | `hardware-circuits-zk` |
 | [`Verified-zkEVM/rust-lean`](../by-repo/Verified-zkEVM__rust-lean.md) | `community-discovered` | 86 | `tactics-meta-infrastructure` |
 | [`leanprover-community/mathport`](../by-repo/leanprover-community__mathport.md) | `community-discovered` | 84 | `formalized-papers-general` |
+| [`AeneasVerif/kraken`](../by-repo/AeneasVerif__kraken.md) | `community-discovered` | 83 | `formalized-papers-general` |
 | [`google-deepmind/superhuman`](../by-repo/google-deepmind__superhuman.md) | `community-discovered` | 82 | `formalized-papers-general` |
 | [`jinshanmu/CrouzeixConjecture`](../by-repo/jinshanmu__CrouzeixConjecture.md) | `community-discovered` | 82 | `tactics-meta-infrastructure` |
 | [`uwdb/Cosette`](../by-repo/uwdb__Cosette.md) | `community-discovered` | 81 | `computer-science-verification` |
-| [`AeneasVerif/kraken`](../by-repo/AeneasVerif__kraken.md) | `community-discovered` | 80 | `formalized-papers-general` |
 | [`VerifiedQC/Lean-QEC`](../by-repo/VerifiedQC__Lean-QEC.md) | `community-discovered` | 80 | `quantum-computation-info` |
 | [`teorth/sendov`](../by-repo/teorth__sendov.md) | `community-discovered` | 80 | `formalized-papers-general` |
 | [`algebraic-dev/http`](../by-repo/algebraic-dev__http.md) | `community-discovered` | 78 | `tactics-meta-infrastructure` |
@@ -326,6 +333,7 @@
 | [`lean-dojo/LeanCopilot`](../by-repo/lean-dojo__LeanCopilot.md) | `community-discovered` | 25 | `formalized-papers-general` |
 | [`leanprover-community/repl`](../by-repo/leanprover-community__repl.md) | `community-discovered` | 25 | `formalized-papers-general` |
 | [`leanprover-community/tutorials4`](../by-repo/leanprover-community__tutorials4.md) | `community-discovered` | 25 | `formalized-papers-general` |
+| [`nakanoasaservice/uuid58`](../by-repo/nakanoasaservice__uuid58.md) | `community-discovered` | 25 | `linear-representation` |
 | [`Paper-Proof/paperproof`](../by-repo/Paper-Proof__paperproof.md) | `community-discovered` | 23 | `formalized-papers-general` |
 | [`aquariuslab/aquarius`](../by-repo/aquariuslab__aquarius.md) | `community-discovered` | 23 | `tactics-meta-infrastructure` |
 | [`leanprover-community/lean4-metaprogramming-book`](../by-repo/leanprover-community__lean4-metaprogramming-book.md) | `community-discovered` | 23 | `tactics-meta-infrastructure` |
@@ -378,6 +386,7 @@
 | [`dwrensha/Chess.lean`](../by-repo/dwrensha__Chess.lean.md) | `community-discovered` | 12 | `formalized-papers-general` |
 | [`google-deepmind/formal-papers-2004`](../by-repo/google-deepmind__formal-papers-2004.md) | `formalized-papers` | 12 | `formalized-papers-general` |
 | [`leanprover-community/mathlib-changelog`](../by-repo/leanprover-community__mathlib-changelog.md) | `community-discovered` | 12 | `tactics-meta-infrastructure` |
+| [`math-xmum/Brouwer`](../by-repo/math-xmum__Brouwer.md) | `community-discovered` | 12 | `information-game-theory` |
 | [`nasqret/riemann-rev`](../by-repo/nasqret__riemann-rev.md) | `community-discovered` | 12 | `tactics-meta-infrastructure` |
 | [`prove2me/prove2me_workspace`](../by-repo/prove2me__prove2me_workspace.md) | `community-discovered` | 12 | `formalized-papers-general` |
 | [`Verilean/eproof`](../by-repo/Verilean__eproof.md) | `community-discovered` | 11 | `formalized-papers-general` |
