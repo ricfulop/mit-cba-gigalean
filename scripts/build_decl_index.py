@@ -142,7 +142,7 @@ def _index_one_repo(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Build GigaLean Loogle-compatible declaration index.")
+    parser = argparse.ArgumentParser(description="Build GigaLean Lean 4 declaration & type-signature index.")
     parser.add_argument("--root", type=Path, default=REPO_ROOT)
     parser.add_argument("--repos", nargs="*", default=None, help="Specific owner/repo list (defaults to flagship set).")
     parser.add_argument("--max-workers", type=int, default=6)

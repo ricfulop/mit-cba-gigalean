@@ -9,7 +9,7 @@
 - `GET https://api.gigalean.org/api/v1/domains`: 25 canonical formal proof domains with counts and top repos
 - `GET https://api.gigalean.org/api/v1/repos?tier=&domain=&assistant=`: Filterable repository catalog with pinned commit SHAs
 - `GET https://api.gigalean.org/api/v1/search?q=<query>&domain=&repo=&assistant=&tier=&limit=25`: Sub-10ms SQLite FTS5 search over all formal modules
-- `GET https://api.gigalean.org/api/v1/loogle?q=<pattern>&repo=&domain=&kind=&include_loogle=true&limit=25`: Loogle-compatible declaration, type-signature & conclusion (`|- ...`, `(?a -> ?b) -> List ?a -> List ?b`, `"substr"`) search across GigaLean decl shards + live Mathlib4 `.olean` pass-through
+- `GET https://api.gigalean.org/api/v1/loogle?q=<pattern>&repo=&domain=&kind=&include_loogle=true&limit=25`: Lean 4 declaration, type-signature & conclusion (`|- ...`, `(?a -> ?b) -> List ?a -> List ?b`, `"substr"`) search across GigaLean decl shards + live Mathlib4 `.olean` pass-through
 - `GET https://api.gigalean.org/api/v1/loogle/stats`: Indexed Lean 4 declaration count and repository coverage for Loogle-style search
 - `GET https://api.gigalean.org/api/v1/papers?q=&domain=&limit=25`: Search formalized research papers and Isabelle AFP entries
 - `GET https://api.gigalean.org/api/v1/decls?repo=<owner/repo>&path=<relpath>`: Layer 2 RLM declaration slicer (strips proof bodies, reports sorry/axiom counts)

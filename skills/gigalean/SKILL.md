@@ -44,7 +44,7 @@ Fetch live metadata directly from `https://gigalean.org`:
 Never blindly clone multi-gigabyte proof archives or dump full proof bodies into context:
 
 1. **Orient:** Call `gigalean_stats` (or fetch `api/summary.json`) to check pinned SHAs and domain counts.
-2. **Narrow (< 10 ms):** Call `gigalean_search(query, domain?, repo?, limit=20)`, `gigalean_loogle(query, repo?, domain?, kind?, include_loogle=true)` (Loogle-compatible declaration, type-signature & `|-` conclusion search across GigaLean + Mathlib4 `.olean`), or `gigalean_search_papers(query, domain?)`.
+2. **Narrow (< 10 ms):** Call `gigalean_search(query, domain?, repo?, limit=20)`, `gigalean_loogle(query, repo?, domain?, kind?, include_loogle=true)` (Lean 4 declaration, type-signature & `|-` conclusion search across GigaLean + Mathlib4 `.olean`), or `gigalean_search_papers(query, domain?)`.
 3. **Slice Declarations (3.7×–5.5× token savings):** Call `gigalean_read_decls(repo, path)` to extract `theorem`, `lemma`, `def`, `structure`, `axiom`, and `@[megatheorem]` signatures with proof bodies stripped.
 4. **Audit Dependencies & Axioms:** Call `gigalean_imports(repo, path)` to resolve upstream `Mathlib`/`TauCeti`/`PaperLib`/`Physlib` targets and `gigalean_megatheorems(repo, path)` to verify whether any unproved axioms are assumed.
 5. **Verify Locally with Lean 4:** Pair retrieved lemmas with `lake build`, `lean-lsp-mcp`, or `lean4-skills` inside an OpenResearch (`orx`) experiment worktree.

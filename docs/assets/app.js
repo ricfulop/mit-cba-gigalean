@@ -772,7 +772,7 @@
     }
   }
 
-  /* Loogle-Compatible Type & Declaration Search */
+  /* Type & Declaration Search */
   function looksLikeLoogleQuery(q) {
     const s = (q || "").trim();
     return /^(?:\|-|⊢)/.test(s) || /(?:^|[\s,(])(?:\|-|⊢|\?[A-Za-z_]|->|→)/.test(s) || /"[^"]+"/.test(s);

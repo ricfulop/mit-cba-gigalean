@@ -122,7 +122,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "gigalean_loogle",
-        "description": "Loogle-compatible Lean 4 declaration & type-signature search across GigaLean's cross-repository declaration index plus optional live Mathlib4 .olean type-unification via loogle.lean-lang.org. Supports '\"substr\"', '|- <conclusion>', '(?a -> ?b) -> List ?a -> List ?b', 'Constant.Name', and comma-separated conjunctions.",
+        "description": "Lean 4 declaration & type-signature search across GigaLean's cross-repository declaration index plus optional live Mathlib4 .olean type-unification via loogle.lean-lang.org. Supports '\"substr\"', '|- <conclusion>', '(?a -> ?b) -> List ?a -> List ?b', 'Constant.Name', and comma-separated conjunctions.",
         "inputSchema": {
             "type": "object",
             "properties": {

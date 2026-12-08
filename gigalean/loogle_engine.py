@@ -1,4 +1,4 @@
-"""Syntax-level Lean 4 declaration & type-signature index + Loogle-compatible query engine.
+"""Syntax-level Lean 4 declaration & type-signature index + query engine.
 
 Supports all Loogle query syntax across GigaLean's cross-repository declaration shards
 (`index/decls/*.jsonl.gz` -> SQLite FTS5 `decls_fts`) AND optional live pass-through to
@@ -819,7 +819,7 @@ def query_upstream_loogle(query: str, *, limit: int = 20, timeout: float = 5.0) 
 
 
 class GigaLeanLoogleEngine:
-    """Unified Loogle-compatible declaration search across GigaLean shards + optional Loogle pass-through."""
+    """Unified Lean 4 declaration & type-signature search across GigaLean shards + optional Loogle pass-through."""
 
     def __init__(self, repo_root: Path | str, *, db_path: Path | str | None = None) -> None:
         self.repo_root = Path(repo_root).resolve()

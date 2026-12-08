@@ -216,7 +216,7 @@
       "get": {
         "tags": ["Discovery"],
         "operationId": "searchLoogle",
-        "summary": "Loogle-compatible declaration, type-signature, and conclusion pattern search across GigaLean + Mathlib4",
+        "summary": "Lean 4 declaration, type-signature, and conclusion pattern search across GigaLean + Mathlib4",
         "parameters": [
           { "name": "q", "in": "query", "required": true, "schema": { "type": "string", "minLength": 1 }, "description": "Loogle query supporting '\"substr\"', '|- <conclusion>', '(?a -> ?b) -> List ?a -> List ?b', 'Constant.Name', and comma-separated conjunctions." },
           { "name": "repo", "in": "query", "schema": { "type": "string" }, "description": "Optional owner/repo scope filter." },
