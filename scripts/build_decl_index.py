@@ -104,16 +104,32 @@ def _clone_and_parse_repo(
     default_dom = str(repo_meta.get("primary_domain") or repo_meta.get("default_domain") or "formalized-papers-general")
     dom_map = _load_domain_map_for_repo(repo_root, repo_meta)
 
+    total_files = int(repo_meta.get("total_repo_files") or 0)
+    formal_files = int(repo_meta.get("formal_files") or 0)
+    upstream_kb = int(repo_meta.get("upstream_size_kb") or 0)
+    # Use blobless sparse fetch when non-Lean assets dominate (e.g. 21 GB bpf-benchmark);
+    # use direct depth=1 fetch for pure-Lean mega-repos to avoid promisor batch-fetch overhead.
+    use_sparse = (upstream_kb >= 2_000_000 and formal_files < 15_000) or (
+        total_files >= 500 and formal_files > 0 and (formal_files / total_files) < 0.25
+    )
+
     with tempfile.TemporaryDirectory(prefix="gigalean_decls_") as tmpdir:
-        commands = (
-            ["git", "init", "--quiet"],
-            ["git", "remote", "add", "origin", f"https://github.com/{full_name}.git"],
-            ["git", "config", "core.sparseCheckout", "true"],
-            ["git", "sparse-checkout", "init", "--no-cone"],
-            ["git", "sparse-checkout", "set", "--no-cone", "**/*.lean", "*.lean"],
-            ["git", "fetch", "--depth=1", "--no-tags", "--filter=blob:none", "origin", revision],
-            ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
-        )
+        if use_sparse:
+            commands: tuple[list[str], ...] = (
+                ["git", "init", "--quiet"],
+                ["git", "remote", "add", "origin", f"https://github.com/{full_name}.git"],
+                ["git", "config", "core.sparseCheckout", "true"],
+                ["git", "sparse-checkout", "init", "--no-cone"],
+                ["git", "sparse-checkout", "set", "--no-cone", "**/*.lean", "*.lean"],
+                ["git", "fetch", "--depth=1", "--no-tags", "--filter=blob:none", "origin", revision],
+                ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
+            )
+        else:
+            commands = (
+                ["git", "init", "--quiet"],
+                ["git", "fetch", "--depth=1", "--no-tags", f"https://github.com/{full_name}.git", revision],
+                ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
+            )
         for cmd in commands:
             try:
                 res = subprocess.run(cmd, cwd=tmpdir, capture_output=True, text=True, timeout=clone_timeout)

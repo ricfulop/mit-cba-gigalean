@@ -7,6 +7,9 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
+# Install git for in-datacenter incremental declaration indexing on Fly.io /data volume
+RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates && rm -rf /var/lib/apt/lists/*
+
 # Install high-performance ASGI runtime (uvicorn + uvloop + httptools)
 COPY requirements-api.txt ./
 RUN pip install --no-cache-dir -r requirements-api.txt

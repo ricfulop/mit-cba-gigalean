@@ -1007,25 +1007,29 @@ class GigaLeanLoogleEngine:
         compiled_type = [_pattern_to_regex(p) for p in parsed["type_patterns"]]
         fts_expr = _build_fts_narrowing_expr(parsed)
 
+        match_parts: list[str] = []
         clauses: list[str] = []
         params: list[Any] = []
         if fts_expr:
-            clauses.append("decls_fts MATCH ?")
-            params.append(fts_expr)
+            match_parts.append(f"({fts_expr})")
         if repo:
-            clauses.append("decls_fts MATCH ?")
-            params.append(_repo_match(repo))
+            match_parts.append(_repo_match(repo))
             clauses.append("repo = ?")
             params.append(repo)
         if domain:
+            match_parts.append(f'domain : "{domain.replace(chr(34), "")}"')
             clauses.append("domain = ?")
             params.append(domain)
         if kind:
+            match_parts.append(f'kind : "{kind.replace(chr(34), "")}"')
             clauses.append("kind = ?")
             params.append(kind)
+        if match_parts:
+            clauses.insert(0, "decls_fts MATCH ?")
+            params.insert(0, " AND ".join(match_parts))
 
         where = f"WHERE {' AND '.join(clauses)}" if clauses else ""
-        order = "ORDER BY bm25(decls_fts, 6.0, 1.0, 2.5, 4.0, 1.0, 0.5, 0.5, 0.5, 0.5, 0.5)" if fts_expr else ""
+        order = "ORDER BY bm25(decls_fts, 6.0, 1.0, 2.5, 4.0, 1.0, 0.5, 0.5, 0.5, 0.5, 0.5)" if match_parts else ""
         # Narrow generous candidate pool for exact pattern post-filtering
         fetch_cap = max(400, min(limit * 20, 2500))
         sql = f"""
