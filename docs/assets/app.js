@@ -928,6 +928,7 @@
   async function hydrateTypeSearchMeta() {
     if (state.typeSearchManifest) return;
     let manifest = null;
+    let fromLiveApi = false;
     const apiBase = getApiBase();
     if (apiBase) {
       try {
@@ -935,7 +936,10 @@
         const timer = setTimeout(() => ctrl.abort(), 3500);
         const resp = await fetch(`${apiBase}/api/v1/typesearch/stats?include_repos=1`, { signal: ctrl.signal });
         clearTimeout(timer);
-        if (resp.ok) manifest = await resp.json();
+        if (resp.ok) {
+          manifest = await resp.json();
+          fromLiveApi = true;
+        }
       } catch {
         manifest = null;
       }
@@ -948,8 +952,12 @@
       }
     }
     state.typeSearchManifest = manifest;
+    const kpiDecls = document.getElementById("kpi-decls");
+    if (kpiDecls && manifest.decl_count && fromLiveApi) {
+      kpiDecls.textContent = fmt(manifest.decl_count);
+    }
     const badge = document.getElementById("badge-decls");
-    if (badge && manifest.decl_count) {
+    if (badge && manifest.decl_count && fromLiveApi) {
       const n = manifest.decl_count;
       badge.textContent = n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : `${Math.round(n / 1000)}k`;
     }
