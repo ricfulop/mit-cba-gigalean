@@ -1483,7 +1483,7 @@
     const statusEl = document.getElementById("lb-status");
     const listEl = document.getElementById("lb-list");
     if (!state.leaderboard) {
-      if (statusEl) statusEl.textContent = "Loading Missing Lemma / Megatheorem Leaderboard...";
+      if (statusEl) statusEl.textContent = "Loading Missing Lemma Leaderboard...";
       if (listEl) listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">Loading ranked missing lemmas &amp; @[megatheorem] targets…</div>`;
       try {
         const doc = await fetchJson("api/leaderboard.json");
