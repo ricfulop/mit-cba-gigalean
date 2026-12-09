@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Sounio-lang/sounio
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `25efcb6ad2b871abba0e665dcb06aa358bd7986b`
-- **Formal Proof Files:** `507` (out of `24,371` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0a72e1577179e9f36d3c9896dc4295dc057b7534`
+- **Formal Proof Files:** `507` (out of `24,394` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sounio-lang__sounio.jsonl.gz` (6.4 KB)
-- **Upstream Git Size:** `1.74 GB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T02:11:26Z`
+- **Upstream Git Size:** `1.75 GB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T12:12:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch Sounio-lang/sounio --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/OctonionAlgebra.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/OctonionAlgebra.lean)
-- `algebra`: [`formal/lean4/SounioCompositionAlgebra.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/lean4/SounioCompositionAlgebra.lean)
-- `algebra`: [`formal/lean4/SounioForceFieldComplex.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/lean4/SounioForceFieldComplex.lean)
-- `algebraic-geometry`: [`formal/lean4/SounioZeroDivisorBridge.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/lean4/SounioZeroDivisorBridge.lean)
-- `analysis`: [`formal/lean4/SounioPireusAnalyticActionClosure.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/lean4/SounioPireusAnalyticActionClosure.lean)
-- `analysis`: [`formal/lean4/SounioPireusAnalyticActionClosureAxiomAudit.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/lean4/SounioPireusAnalyticActionClosureAxiomAudit.lean)
-- `analysis`: [`formal/lean4/SounioPireusGL4AnalyticActionCensus.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/lean4/SounioPireusGL4AnalyticActionCensus.lean)
-- `category-theory`: [`formal/lean4/SounioSkewCategory.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/lean4/SounioSkewCategory.lean)
-- `combinatorics`: [`formal/OctonionGraph.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/OctonionGraph.lean)
-- `combinatorics`: [`formal/Scheduler/PortMatchingSound.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/Scheduler/PortMatchingSound.lean)
-- `combinatorics`: [`formal/lean4/SounioErdos90PlanarLowerBound.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/lean4/SounioErdos90PlanarLowerBound.lean)
-- `computer-science-verification`: [`formal/Bootstrap/SporosX1FinalParser.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/Bootstrap/SporosX1FinalParser.lean)
-- `computer-science-verification`: [`formal/Sporos/Bytecode.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/Sporos/Bytecode.lean)
-- `computer-science-verification`: [`formal/Sporos/DagHash.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/Sporos/DagHash.lean)
-- `information-game-theory`: [`formal/ChannelAssignmentSemantics.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/ChannelAssignmentSemantics.lean)
-- `linear-representation`: [`formal/CliffordGradeExact.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/CliffordGradeExact.lean)
-- `linear-representation`: [`formal/lean4/SounioPireusMatrixCodeXorEquiv.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/lean4/SounioPireusMatrixCodeXorEquiv.lean)
-- `linear-representation`: [`formal/lean4/SounioPireusMatrixCodeXorEquivAxiomAudit.lean`](https://github.com/Sounio-lang/sounio/blob/25efcb6ad2b871abba0e665dcb06aa358bd7986b/formal/lean4/SounioPireusMatrixCodeXorEquivAxiomAudit.lean)
+- `algebra`: [`formal/OctonionAlgebra.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/OctonionAlgebra.lean)
+- `algebra`: [`formal/lean4/SounioCompositionAlgebra.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/lean4/SounioCompositionAlgebra.lean)
+- `algebra`: [`formal/lean4/SounioForceFieldComplex.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/lean4/SounioForceFieldComplex.lean)
+- `algebraic-geometry`: [`formal/lean4/SounioZeroDivisorBridge.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/lean4/SounioZeroDivisorBridge.lean)
+- `analysis`: [`formal/lean4/SounioPireusAnalyticActionClosure.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/lean4/SounioPireusAnalyticActionClosure.lean)
+- `analysis`: [`formal/lean4/SounioPireusAnalyticActionClosureAxiomAudit.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/lean4/SounioPireusAnalyticActionClosureAxiomAudit.lean)
+- `analysis`: [`formal/lean4/SounioPireusGL4AnalyticActionCensus.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/lean4/SounioPireusGL4AnalyticActionCensus.lean)
+- `category-theory`: [`formal/lean4/SounioSkewCategory.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/lean4/SounioSkewCategory.lean)
+- `combinatorics`: [`formal/OctonionGraph.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/OctonionGraph.lean)
+- `combinatorics`: [`formal/Scheduler/PortMatchingSound.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/Scheduler/PortMatchingSound.lean)
+- `combinatorics`: [`formal/lean4/SounioErdos90PlanarLowerBound.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/lean4/SounioErdos90PlanarLowerBound.lean)
+- `computer-science-verification`: [`formal/Bootstrap/SporosX1FinalParser.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/Bootstrap/SporosX1FinalParser.lean)
+- `computer-science-verification`: [`formal/Sporos/Bytecode.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/Sporos/Bytecode.lean)
+- `computer-science-verification`: [`formal/Sporos/DagHash.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/Sporos/DagHash.lean)
+- `information-game-theory`: [`formal/ChannelAssignmentSemantics.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/ChannelAssignmentSemantics.lean)
+- `linear-representation`: [`formal/CliffordGradeExact.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/CliffordGradeExact.lean)
+- `linear-representation`: [`formal/lean4/SounioPireusMatrixCodeXorEquiv.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/lean4/SounioPireusMatrixCodeXorEquiv.lean)
+- `linear-representation`: [`formal/lean4/SounioPireusMatrixCodeXorEquivAxiomAudit.lean`](https://github.com/Sounio-lang/sounio/blob/0a72e1577179e9f36d3c9896dc4295dc057b7534/formal/lean4/SounioPireusMatrixCodeXorEquivAxiomAudit.lean)

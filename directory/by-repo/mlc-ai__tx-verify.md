@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `399dad554150824bb6e3784d8479808ff0c10e7b`
 - **Formal Proof Files:** `8,118` (out of `8,578` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mlc-ai__tx-verify.jsonl.gz` (80.5 KB)
-- **Upstream Git Size:** `29.74 MB` | **Stars:** `113` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `29.74 MB` | **Stars:** `114` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-28T19:13:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

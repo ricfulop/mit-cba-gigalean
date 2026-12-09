@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e3f3ecbed4fb8618e3882169ee9a0074aeb5fa0a`
 - **Formal Proof Files:** `53,402` (out of `92,132` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hiloopai__silmaril-lean__part01.jsonl.gz`, `index/repos/hiloopai__silmaril-lean__part02.jsonl.gz`, `index/repos/hiloopai__silmaril-lean__part03.jsonl.gz` (559.9 KB)
-- **Upstream Git Size:** `369.54 MB` | **Stars:** `24` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2026-11-05` | **Last Pushed:** `2026-12-09T05:31:40Z`
+- **Upstream Git Size:** `369.31 MB` | **Stars:** `24` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2026-11-05` | **Last Pushed:** `2026-12-09T07:00:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

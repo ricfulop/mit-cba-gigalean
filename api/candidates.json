@@ -1,18 +1,18 @@
 {
-  "checked_at_utc": "2026-12-09T06:26:07Z",
+  "checked_at_utc": "2026-12-09T12:22:34Z",
   "lookback_days": 14,
   "candidate_count": 98,
   "candidates": [
     {
       "full_name": "leanprover-community/riemann-hypothesis",
       "html_url": "https://github.com/leanprover-community/riemann-hypothesis",
-      "stars": 1745,
+      "stars": 1744,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T06:17:42Z",
+      "pushed_at": "2026-12-09T12:15:07Z",
       "description": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
       "suggested_domain": "number-theory",
       "discovery_source": "github_search",
-      "head_sha": "5ea3d394a3024058988004d0097039358ecd562f"
+      "head_sha": "0799eb736d828bc0009fa33d0c82c3e8db1fd56b"
     },
     {
       "full_name": "gmntl/soma",

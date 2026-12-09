@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6bb031d7ecd6f25331359cd20e5d4333f389da9b`
 - **Formal Proof Files:** `6,480` (out of `6,584` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anthropics__formal-math.jsonl.gz` (76.1 KB)
-- **Upstream Git Size:** `31.42 MB` | **Stars:** `2,331` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `31.42 MB` | **Stars:** `2,353` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-02T18:17:04Z`
 - **Notes:** Anthropic public repository of machine-checked Lean 4 research paper formalizations.
 
