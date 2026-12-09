@@ -1,8 +1,19 @@
 {
-  "checked_at_utc": "2026-12-09T04:14:37Z",
+  "checked_at_utc": "2026-12-09T04:52:44Z",
   "lookback_days": 14,
   "candidate_count": 98,
   "candidates": [
+    {
+      "full_name": "leanprover-community/riemann-hypothesis",
+      "html_url": "https://github.com/leanprover-community/riemann-hypothesis",
+      "stars": 1743,
+      "default_branch": "main",
+      "pushed_at": "2026-12-09T04:51:43Z",
+      "description": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
+      "suggested_domain": "number-theory",
+      "discovery_source": "github_search",
+      "head_sha": "34c687074d55bea449aa1c4a77680ef2cea27ee6"
+    },
     {
       "full_name": "gmntl/soma",
       "html_url": "https://github.com/gmntl/soma",
@@ -81,17 +92,6 @@
       "head_sha": "0ab87f003faa756e5dd75c7832d7a4f788f0b931"
     },
     {
-      "full_name": "Lean-MoDS/StatsMLlib",
-      "html_url": "https://github.com/Lean-MoDS/StatsMLlib",
-      "stars": 34,
-      "default_branch": "main",
-      "pushed_at": "2026-11-27T11:31:17Z",
-      "description": "Verified probability, statistics, and learning theory in Lean 4",
-      "suggested_domain": "probability-statistics",
-      "discovery_source": "reservoir_index",
-      "head_sha": "edcd3104f1eaf6b2eba9d2fc7ecb0f09aa7f606f"
-    },
-    {
       "full_name": "SamuelSchlesinger/complexitylib-v1",
       "html_url": "https://github.com/SamuelSchlesinger/complexitylib-v1",
       "stars": 34,
@@ -101,17 +101,6 @@
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "reservoir_index",
       "head_sha": "1d31cd7627ebca5290ae808c15ed74a49d227baa"
-    },
-    {
-      "full_name": "Robby955/FormalSLT",
-      "html_url": "https://github.com/Robby955/FormalSLT",
-      "stars": 34,
-      "default_branch": "main",
-      "pushed_at": "2026-12-03T23:52:15Z",
-      "description": "Machine-checked statistical learning theory in Lean 4: empirical-Bernstein and time-uniform PAC-Bayes, Markov risk, Rademacher/VC, and Dudley chaining.",
-      "suggested_domain": "probability-statistics",
-      "discovery_source": "reservoir_index",
-      "head_sha": "022a6afd84a1eb73c76472586bfa15e97bda4f45"
     },
     {
       "full_name": "marcusrossel/verified-compiler",
@@ -145,17 +134,6 @@
       "suggested_domain": "combinatorics",
       "discovery_source": "reservoir_index",
       "head_sha": "7ef26d9ffddbd9a8ee7a297e23712a7792e6ce93"
-    },
-    {
-      "full_name": "project-numina/kakeya-3d",
-      "html_url": "https://github.com/project-numina/kakeya-3d",
-      "stars": 33,
-      "default_branch": "main",
-      "pushed_at": "2026-12-07T14:41:52Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "reservoir_index",
-      "head_sha": "a26427e3c2fcaf9f98694fbd0d4dd49e41dcf5e3"
     },
     {
       "full_name": "JamesGallicchio/LeanColls",
@@ -244,17 +222,6 @@
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "reservoir_index",
       "head_sha": "75d38a904591d9ae222c5ee99952815ef07b60d9"
-    },
-    {
-      "full_name": "succinctlabs/sp1-lean",
-      "html_url": "https://github.com/succinctlabs/sp1-lean",
-      "stars": 30,
-      "default_branch": "main",
-      "pushed_at": "2026-12-05T00:43:20Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "reservoir_index",
-      "head_sha": "512e944ab2a680593125265694dcbd9b058b4dcb"
     },
     {
       "full_name": "stat-lib/statlib",
@@ -585,17 +552,6 @@
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "reservoir_index",
       "head_sha": "b124ed93a4f5c7c439fd2cce84fa991698a298c5"
-    },
-    {
-      "full_name": "subfish-zhou/goldbach-lean",
-      "html_url": "https://github.com/subfish-zhou/goldbach-lean",
-      "stars": 24,
-      "default_branch": "main",
-      "pushed_at": "2026-12-06T13:39:35Z",
-      "description": "A Lean 4 formalization of Chen's theorem (Goldbach 1+2).",
-      "suggested_domain": "tactics-meta-infrastructure",
-      "discovery_source": "reservoir_index",
-      "head_sha": "9d4c3a4010d42aedd9e7231bf94386019cfffccc"
     },
     {
       "full_name": "logical-intelligence/proofs",
@@ -1060,17 +1016,6 @@
       "head_sha": "7761283d0aed994cd1c7e893786212d2a01d159e"
     },
     {
-      "full_name": "chrisflav/proetale",
-      "html_url": "https://github.com/chrisflav/proetale",
-      "stars": 18,
-      "default_branch": "master",
-      "pushed_at": "2026-11-23T19:21:16Z",
-      "description": "Proétale cohomology in Lean",
-      "suggested_domain": "geometry-topology",
-      "discovery_source": "reservoir_index",
-      "head_sha": "c815a07678fc5937809e6d4c8af78a107b064056"
-    },
-    {
       "full_name": "jsm28/IMOLean",
       "html_url": "https://github.com/jsm28/IMOLean",
       "stars": 18,
@@ -1080,6 +1025,61 @@
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "reservoir_index",
       "head_sha": "e65931e473848e54c077b17fcd6e0a526aa5cd45"
+    },
+    {
+      "full_name": "arthur-adjedj/Leanduction",
+      "html_url": "https://github.com/arthur-adjedj/Leanduction",
+      "stars": 18,
+      "default_branch": "main",
+      "pushed_at": "2026-11-30T06:49:40Z",
+      "description": "Generate good induction principles on nested inductive types",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "reservoir_index",
+      "head_sha": "78c591064b5e0e55277a5f67cab20acc45d9c1bb"
+    },
+    {
+      "full_name": "hanwenzhu/premise-selection",
+      "html_url": "https://github.com/hanwenzhu/premise-selection",
+      "stars": 18,
+      "default_branch": "main",
+      "pushed_at": "2026-12-05T03:56:27Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "reservoir_index",
+      "head_sha": "8396b399e295b73231589f8fa126f898d7878b3a"
+    },
+    {
+      "full_name": "T-Brick/DateTime",
+      "html_url": "https://github.com/T-Brick/DateTime",
+      "stars": 17,
+      "default_branch": "main",
+      "pushed_at": "2026-02-13T20:47:30Z",
+      "description": "DateTime package for Lean 4",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "reservoir_index",
+      "head_sha": "da61e2a33603306a2466f4fbda0d225dc95384d2"
+    },
+    {
+      "full_name": "ValorZard/lean-sdl3",
+      "html_url": "https://github.com/ValorZard/lean-sdl3",
+      "stars": 17,
+      "default_branch": "master",
+      "pushed_at": "2026-02-24T10:40:49Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "reservoir_index",
+      "head_sha": "0134d7bf5538b1f55aba39822e484d9747f0f550"
+    },
+    {
+      "full_name": "argumentcomputer/RustFFI.lean",
+      "html_url": "https://github.com/argumentcomputer/RustFFI.lean",
+      "stars": 17,
+      "default_branch": "main",
+      "pushed_at": "2026-06-21T09:34:28Z",
+      "description": "Template for Lean<->Rust FFI",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "reservoir_index",
+      "head_sha": "af3a8f68d1657d4db9cac43e9bbba0bec1aaf1ad"
     }
   ]
 }
