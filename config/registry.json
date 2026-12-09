@@ -806,6 +806,14 @@
       "proof_assistant": "lean4",
       "default_domain": "algebraic-geometry",
       "notes": "Lean 4 formalization of Grothendieck's generalized Hodge conjecture and the classical Hodge conjecture."
+    },
+    {
+      "full_name": "lamm-mit/FormalGen",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "paper_id": "arXiv:2611.41809",
+      "notes": "MIT LAMM (Lee Marom & Markus J. Buehler, arXiv:2611.41809): FormalGen — agentic Lean 4 formalization and verification of physical mechanisms for compositional design."
     }
   ],
   "auto_discover": [
