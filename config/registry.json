@@ -814,6 +814,13 @@
       "default_domain": "theoretical-physics-quantum-gravity",
       "paper_id": "arXiv:2611.41809",
       "notes": "MIT LAMM (Lee Marom & Markus J. Buehler, arXiv:2611.41809): FormalGen — agentic Lean 4 formalization and verification of physical mechanisms for compositional design."
+    },
+    {
+      "full_name": "google/anneal",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Google Anneal (https://anneal.rs): formal verification for Rust programs (including unsafe Rust) in Lean 4 via mechanized rustc MIR semantics, lean-miri/MiniRust refinement proofs, and auditable receipts."
     }
   ],
   "auto_discover": [

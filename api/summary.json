@@ -57,10 +57,10 @@
     },
     "systems-hardware-physics": {
       "label": "Hardware, Circuits, Tensor/GPU & Applied Physics",
-      "repositories": 33,
-      "formal_files": 28160,
-      "upstream_size_kb": 919397,
-      "index_gz_bytes": 325438
+      "repositories": 34,
+      "formal_files": 29485,
+      "upstream_size_kb": 1230979,
+      "index_gz_bytes": 341194
     },
     "ai-provers": {
       "label": "AI Provers, Autoformalization & Toolchains",
@@ -78,20 +78,20 @@
     },
     "community-discovered": {
       "label": "Auto-Discovered & Community-Submitted Repositories",
-      "repositories": 350,
-      "formal_files": 1121838,
-      "upstream_size_kb": 66950325,
-      "index_gz_bytes": 13030594
+      "repositories": 349,
+      "formal_files": 1120513,
+      "upstream_size_kb": 66638743,
+      "index_gz_bytes": 13014838
     }
   },
   "trust_level_counts": {
     "community": {
-      "repositories": 392,
-      "formal_files": 1336113
+      "repositories": 391,
+      "formal_files": 1334788
     },
     "curated": {
-      "repositories": 89,
-      "formal_files": 610875
+      "repositories": 90,
+      "formal_files": 612200
     },
     "verified_core": {
       "repositories": 16,

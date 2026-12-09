@@ -66,6 +66,7 @@ DEFAULT_FLAGSHIP_REPOS: list[str] = [
     "QECLean/QECLean",
     "mit-zardini-lab/leanncd",
     "cedar-policy/cedar-spec",
+    "google/anneal",
     "leanprover/con-leche",
     "kim-em/exotic-s4",
     "mo271/FormalBook",

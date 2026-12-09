@@ -112,6 +112,18 @@
       desc: "Over 18,300 Lean 4 modules formalizing automata theory, complexity classes, distributed verification, and programming-language metatheory.",
       snippet: `-- 18,341 Lean 4 modules · +54 modules in latest 6-hour sync window`,
     },
+    {
+      id: "google-anneal",
+      title: "Google Anneal: Formal Verification for Rust & Unsafe MIR in Lean 4",
+      repo: "google/anneal",
+      samplePath: "trusted/correspondence/Trusted/Correspondence/Simulation.lean",
+      tier: "systems-hardware-physics",
+      assistant: "lean4",
+      domain: "computer-science-verification",
+      paperId: null,
+      desc: "Google's open-source Lean 4 verifier for Rust programs (anneal.rs): mechanized rustc MIR semantics, kernel-checked lean-miri/MiniRust refinement proofs, sandboxed proof replay, and auditable receipts.",
+      snippet: `def SimulationInv (rp : RefProg) (p : Program) (s : State) (rs : RefState) :\n    Prop := ... -- 1,325 Lean 4 modules · rustc MIR ↔ lean-miri refinement`,
+    },
   ];
 
   const APPLIED_VERTICALS = [
@@ -124,11 +136,11 @@
         "NethermindEth/LeanCIL", "lfglabs-dev/verity", "starkware-libs/formal-proofs"],
     },
     {
-      label: "Verified GPU Kernels & Compilers",
-      description: "Tensor operations, machine learning libraries, and compiler verification.",
+      label: "Verified GPU Kernels, Compilers & Rust",
+      description: "Rust & compiler verification, tensor operations, and machine learning kernels.",
       sampleRepo: "opencompl/lean-mlir",
       samplePath: "LeanMLIR/LeanMLIR/Dialects/LLVM/Basic.lean",
-      repos: ["TensorLean/TensorLean.proof", "lean-dojo/TorchLean", "opencompl/lean-mlir"],
+      repos: ["google/anneal", "opencompl/lean-mlir", "TensorLean/TensorLean.proof", "lean-dojo/TorchLean"],
     },
     {
       label: "Hardware, RTL & Quantum",
