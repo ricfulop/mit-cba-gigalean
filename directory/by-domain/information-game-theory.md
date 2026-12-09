@@ -2,44 +2,44 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `12,678`
-- **Contributing Repositories:** `94`
+- **Total Formal Files:** `11,747`
+- **Contributing Repositories:** `95`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 2,300 | 229,751 | `b74053fd` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,787 | 84,024 | `e40841e3` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,692 | 54,346 | `8fa1788d` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 991 | 53,048 | `87d9ab6f` |
-| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 711 | 2,466 | `04add4b4` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 508 | 19,930 | `133c2960` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 407 | 75,776 | `0c7e575c` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,721 | 55,158 | `85cea444` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 991 | 53,301 | `f19549a3` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 980 | 43,232 | `92f7e90c` |
+| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 555 | 2,475 | `7d814772` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 509 | 20,198 | `d68a4ba7` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 407 | 76,039 | `06d674e7` |
 | [`hhu-adam/Robo`](../by-repo/hhu-adam__Robo.md) | 399 | 425 | `41a43398` |
-| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 315 | 42,257 | `74af66e0` |
+| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 315 | 42,452 | `0104612f` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 302 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 296 | 35,266 | `8c34f76d` |
-| [`matheconlib/matheconlib`](../by-repo/matheconlib__matheconlib.md) | 278 | 403 | `6795adb2` |
-| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 271 | 30,950 | `1e0b6083` |
+| [`matheconlib/matheconlib`](../by-repo/matheconlib__matheconlib.md) | 278 | 405 | `40fe9d46` |
+| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 271 | 30,966 | `09f408b0` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 240 | 26,624 | `d343daaa` |
-| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 232 | 24,077 | `004978f6` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 227 | 32,159 | `1d7f2c61` |
+| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 232 | 24,083 | `16770482` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 227 | 32,272 | `780a0667` |
 | [`AlexKontorovich/RealAnalysisGame`](../by-repo/AlexKontorovich__RealAnalysisGame.md) | 209 | 210 | `930c3833` |
 | [`emilyriehl/ReintroductionToProofs`](../by-repo/emilyriehl__ReintroductionToProofs.md) | 189 | 195 | `cca2b5de` |
 | [`leanprover-community/NNG4`](../by-repo/leanprover-community__NNG4.md) | 169 | 182 | `e32d568d` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 165 | 62,456 | `f98bd9c3` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 165 | 62,726 | `70d97118` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `CFSG` | 2,300 |
-| `InformationTheory` | 1,932 |
+| `InformationTheory` | 1,125 |
 | `Game` | 927 |
 | `Silmaril` | 904 |
-| `MathlibExt` | 734 |
-| `MathlibExtTest` | 722 |
-| `QICLean` | 709 |
+| `MathlibExt` | 744 |
+| `MathlibExtTest` | 726 |
+| `QICLean` | 555 |
 | `LeanPool` | 407 |
 | `GameTheory` | 319 |
 | `D5` | 189 |
@@ -48,23 +48,23 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | `Computational` | 133 |
 | `Perennial` | 129 |
 | `MathEconLibTest` | 95 |
-| `scripts` | 87 |
-| `tests` | 71 |
-| `WantedExt` | 67 |
-| `Domains` | 46 |
-| `Development` | 44 |
+| `scripts` | 86 |
+| `WantedExt` | 74 |
+| `tests` | 73 |
+| `Domains` | 47 |
+| `DomainsTest` | 44 |
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-papers` `PaperLib/InformationTheory/ChannelCapacity/Adversarial.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/InformationTheory/ChannelCapacity/Adversarial.lean)
-- [`google-deepmind/formal-papers` `PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/AvgCapacity.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/AvgCapacity.lean)
-- [`google-deepmind/formal-papers` `PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/Basic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/CodingTools.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/CodingTools.lean)
-- [`google-deepmind/formal-papers` `PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/Elimination.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/Elimination.lean)
-- [`google-deepmind/formal-papers` `PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/MaxCapacity.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/MaxCapacity.lean)
-- [`google-deepmind/formal-papers` `PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/PrefixCode.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/PrefixCode.lean)
-- [`google-deepmind/formal-papers` `PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/Semialgebraic.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/Semialgebraic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/Undecidability.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/InformationTheory/ChannelCapacity/ArbitrarilyVaryingChannel/Undecidability.lean)
-- [`google-deepmind/formal-papers` `PaperLib/InformationTheory/ChannelCapacity/ArimotoBlahut/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/InformationTheory/ChannelCapacity/ArimotoBlahut/Basic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/InformationTheory/ChannelCapacity/ArimotoBlahut/Convergence.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/InformationTheory/ChannelCapacity/ArimotoBlahut/Convergence.lean)
-- [`google-deepmind/formal-papers` `PaperLib/InformationTheory/ChannelCapacity/ArrayChannel/Cooperative.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/PaperLib/InformationTheory/ChannelCapacity/ArrayChannel/Cooperative.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Budget.lean`](https://github.com/TauCetiProject/TauCeti/blob/70d971189362b2c60fdf625255b49f6629e59e4b/TauCeti/ConsumerTheoryDuality/Budget.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Duality.lean`](https://github.com/TauCetiProject/TauCeti/blob/70d971189362b2c60fdf625255b49f6629e59e4b/TauCeti/ConsumerTheoryDuality/Duality.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Expenditure.lean`](https://github.com/TauCetiProject/TauCeti/blob/70d971189362b2c60fdf625255b49f6629e59e4b/TauCeti/ConsumerTheoryDuality/Expenditure.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/IndirectUtility.lean`](https://github.com/TauCetiProject/TauCeti/blob/70d971189362b2c60fdf625255b49f6629e59e4b/TauCeti/ConsumerTheoryDuality/IndirectUtility.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Marshallian.lean`](https://github.com/TauCetiProject/TauCeti/blob/70d971189362b2c60fdf625255b49f6629e59e4b/TauCeti/ConsumerTheoryDuality/Marshallian.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Roy.lean`](https://github.com/TauCetiProject/TauCeti/blob/70d971189362b2c60fdf625255b49f6629e59e4b/TauCeti/ConsumerTheoryDuality/Roy.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Shephard.lean`](https://github.com/TauCetiProject/TauCeti/blob/70d971189362b2c60fdf625255b49f6629e59e4b/TauCeti/ConsumerTheoryDuality/Shephard.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Slutsky.lean`](https://github.com/TauCetiProject/TauCeti/blob/70d971189362b2c60fdf625255b49f6629e59e4b/TauCeti/ConsumerTheoryDuality/Slutsky.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Cooperative/Balanced.lean`](https://github.com/TauCetiProject/TauCeti/blob/70d971189362b2c60fdf625255b49f6629e59e4b/TauCeti/GameTheory/Cooperative/Balanced.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Cooperative/Banzhaf.lean`](https://github.com/TauCetiProject/TauCeti/blob/70d971189362b2c60fdf625255b49f6629e59e4b/TauCeti/GameTheory/Cooperative/Banzhaf.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Cooperative/BondarevaShapley.lean`](https://github.com/TauCetiProject/TauCeti/blob/70d971189362b2c60fdf625255b49f6629e59e4b/TauCeti/GameTheory/Cooperative/BondarevaShapley.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Cooperative/ConvexCore.lean`](https://github.com/TauCetiProject/TauCeti/blob/70d971189362b2c60fdf625255b49f6629e59e4b/TauCeti/GameTheory/Cooperative/ConvexCore.lean)

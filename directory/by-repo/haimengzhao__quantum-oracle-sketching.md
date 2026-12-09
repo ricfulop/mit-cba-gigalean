@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f9989f0b33ec6fb6bc95b1924e799fe6e2c9c72c`
 - **Formal Proof Files:** `1,319` (out of `1,385` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/haimengzhao__quantum-oracle-sketching.jsonl.gz` (14.3 KB)
-- **Upstream Git Size:** `3.08 MB` | **Stars:** `116` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.08 MB` | **Stars:** `117` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-04T09:03:16Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

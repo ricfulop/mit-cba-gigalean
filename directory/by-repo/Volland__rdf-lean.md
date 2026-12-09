@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `64b5fa8488af26fb8a5e35cbfb8645fe0fefccc8`
 - **Formal Proof Files:** `265` (out of `3,586` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Volland__rdf-lean.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `2.41 MB` | **Stars:** `64` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.13 MB` | **Stars:** `64` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-08T14:16:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

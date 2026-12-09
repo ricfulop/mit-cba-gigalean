@@ -2,33 +2,33 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `79,409`
-- **Contributing Repositories:** `136`
+- **Total Formal Files:** `79,567`
+- **Contributing Repositories:** `138`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 26,862 | 229,751 | `b74053fd` |
-| [`agenticsnz/unsorry`](../by-repo/agenticsnz__unsorry.md) | 10,967 | 11,313 | `8694d1e7` |
+| [`agenticsnz/unsorry`](../by-repo/agenticsnz__unsorry.md) | 10,976 | 11,314 | `dcb1d573` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | 9,446 | 9,449 | `b8c4a771` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 9,418 | 53,048 | `87d9ab6f` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 9,418 | 53,301 | `f19549a3` |
 | [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 6,347 | 6,349 | `948dc9e9` |
 | [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 4,272 | 4,281 | `350d93c3` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 174,793 | `7cbf7a0c` |
-| [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | 1,385 | 1,487 | `9231d579` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,065 | 75,776 | `0c7e575c` |
+| [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | 1,385 | 1,487 | `d55dc004` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,065 | 76,039 | `06d674e7` |
 | [`hatter6822/seLe4n`](../by-repo/hatter6822__seLe4n.md) | 803 | 843 | `41abe0ce` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 757 | 3,510 | `5cb57613` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 724 | 60,478 | `6e837e75` |
 | [`brettkoonce/lean4-mlir`](../by-repo/brettkoonce__lean4-mlir.md) | 651 | 660 | `855ff2a5` |
-| [`lambdaclass/concrete`](../by-repo/lambdaclass__concrete.md) | 487 | 549 | `9121d4c1` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 425 | 32,159 | `1d7f2c61` |
+| [`lambdaclass/concrete`](../by-repo/lambdaclass__concrete.md) | 487 | 549 | `75c7c3bc` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 425 | 32,272 | `780a0667` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 379 | 8,118 | `399dad55` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 332 | 10,152 | `6f27eb7e` |
 | [`lean-dojo/SymLean`](../by-repo/lean-dojo__SymLean.md) | 322 | 768 | `27d1ee4c` |
 | [`Verilean/hesper`](../by-repo/Verilean__hesper.md) | 285 | 442 | `38fba720` |
-| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 257 | 42,257 | `74af66e0` |
+| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 258 | 42,452 | `0104612f` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -45,26 +45,26 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `TorchLean` | 1,113 |
 | `LeanPool` | 1,065 |
 | `Development` | 1,049 |
-| `targets` | 844 |
+| `targets` | 853 |
 | `SeLe4n` | 728 |
 | `FA4` | 605 |
 | `IxC` | 573 |
 | `benchmark-goals` | 499 |
 | `Formalism` | 486 |
-| `tests` | 475 |
+| `tests` | 476 |
 | `P2M` | 356 |
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-papers` `scripts/KernelCheck.lean`](https://github.com/google-deepmind/formal-papers/blob/e40841e338ca701766205118b02a9f4339ceef94/scripts/KernelCheck.lean)
-- [`facebookresearch/atlas-lean` `Atlas/CPythonListsort/Code/Correctness/MergeLoRegressionKernel.lean`](https://github.com/facebookresearch/atlas-lean/blob/8fa1788d0d1a5673304e9b51348c29b91c2a435a/Atlas/CPythonListsort/Code/Correctness/MergeLoRegressionKernel.lean)
-- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/BarronApproximation.lean`](https://github.com/facebookresearch/atlas-lean/blob/8fa1788d0d1a5673304e9b51348c29b91c2a435a/CSLibExt/MachineLearning/NeuralNetworks/BarronApproximation.lean)
-- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/BarronInverseApproximation.lean`](https://github.com/facebookresearch/atlas-lean/blob/8fa1788d0d1a5673304e9b51348c29b91c2a435a/CSLibExt/MachineLearning/NeuralNetworks/BarronInverseApproximation.lean)
-- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/BarronSpace.lean`](https://github.com/facebookresearch/atlas-lean/blob/8fa1788d0d1a5673304e9b51348c29b91c2a435a/CSLibExt/MachineLearning/NeuralNetworks/BarronSpace.lean)
-- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassing.lean`](https://github.com/facebookresearch/atlas-lean/blob/8fa1788d0d1a5673304e9b51348c29b91c2a435a/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassing.lean)
-- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingAggregationLimits.lean`](https://github.com/facebookresearch/atlas-lean/blob/8fa1788d0d1a5673304e9b51348c29b91c2a435a/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingAggregationLimits.lean)
-- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingGIN.lean`](https://github.com/facebookresearch/atlas-lean/blob/8fa1788d0d1a5673304e9b51348c29b91c2a435a/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingGIN.lean)
-- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWL.lean`](https://github.com/facebookresearch/atlas-lean/blob/8fa1788d0d1a5673304e9b51348c29b91c2a435a/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWL.lean)
-- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLEquality.lean`](https://github.com/facebookresearch/atlas-lean/blob/8fa1788d0d1a5673304e9b51348c29b91c2a435a/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLEquality.lean)
-- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLEquitable.lean`](https://github.com/facebookresearch/atlas-lean/blob/8fa1788d0d1a5673304e9b51348c29b91c2a435a/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLEquitable.lean)
-- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLStabilization.lean`](https://github.com/facebookresearch/atlas-lean/blob/8fa1788d0d1a5673304e9b51348c29b91c2a435a/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLStabilization.lean)
+- [`facebookresearch/atlas-lean` `Atlas/CPythonListsort/Code/Correctness/MergeLoRegressionKernel.lean`](https://github.com/facebookresearch/atlas-lean/blob/85cea4446146bc0859d9823325e2250a734b1ec1/Atlas/CPythonListsort/Code/Correctness/MergeLoRegressionKernel.lean)
+- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/BarronApproximation.lean`](https://github.com/facebookresearch/atlas-lean/blob/85cea4446146bc0859d9823325e2250a734b1ec1/CSLibExt/MachineLearning/NeuralNetworks/BarronApproximation.lean)
+- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/BarronInverseApproximation.lean`](https://github.com/facebookresearch/atlas-lean/blob/85cea4446146bc0859d9823325e2250a734b1ec1/CSLibExt/MachineLearning/NeuralNetworks/BarronInverseApproximation.lean)
+- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/BarronSpace.lean`](https://github.com/facebookresearch/atlas-lean/blob/85cea4446146bc0859d9823325e2250a734b1ec1/CSLibExt/MachineLearning/NeuralNetworks/BarronSpace.lean)
+- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassing.lean`](https://github.com/facebookresearch/atlas-lean/blob/85cea4446146bc0859d9823325e2250a734b1ec1/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassing.lean)
+- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingAggregationLimits.lean`](https://github.com/facebookresearch/atlas-lean/blob/85cea4446146bc0859d9823325e2250a734b1ec1/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingAggregationLimits.lean)
+- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingGIN.lean`](https://github.com/facebookresearch/atlas-lean/blob/85cea4446146bc0859d9823325e2250a734b1ec1/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingGIN.lean)
+- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWL.lean`](https://github.com/facebookresearch/atlas-lean/blob/85cea4446146bc0859d9823325e2250a734b1ec1/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWL.lean)
+- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLEquality.lean`](https://github.com/facebookresearch/atlas-lean/blob/85cea4446146bc0859d9823325e2250a734b1ec1/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLEquality.lean)
+- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLEquitable.lean`](https://github.com/facebookresearch/atlas-lean/blob/85cea4446146bc0859d9823325e2250a734b1ec1/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLEquitable.lean)
+- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLStabilization.lean`](https://github.com/facebookresearch/atlas-lean/blob/85cea4446146bc0859d9823325e2250a734b1ec1/CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLStabilization.lean)
+- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/NeuralNetworks/ResidualNetworkFlow.lean`](https://github.com/facebookresearch/atlas-lean/blob/85cea4446146bc0859d9823325e2250a734b1ec1/CSLibExt/MachineLearning/NeuralNetworks/ResidualNetworkFlow.lean)

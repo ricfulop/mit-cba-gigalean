@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `74ce9a3595dd2078012c853f479e1e807309bba4`
 - **Formal Proof Files:** `8,078` (out of `10,463` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kumagi__tinylamb.jsonl.gz` (109.9 KB)
-- **Upstream Git Size:** `67.53 MB` | **Stars:** `25` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `69.34 MB` | **Stars:** `25` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T14:10:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

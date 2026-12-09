@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `319ecd5274241200b27bb5b143a59133fd670ea6`
 - **Formal Proof Files:** `9,564` (out of `9,789` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yang-mills-group__YM.jsonl.gz` (111.0 KB)
-- **Upstream Git Size:** `30.04 MB` | **Stars:** `91` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `30.04 MB` | **Stars:** `92` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-25T14:44:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

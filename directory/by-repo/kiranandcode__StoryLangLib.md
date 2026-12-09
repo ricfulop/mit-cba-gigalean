@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `47f83439620bb26a1a3cc2b4856161e9207d15c9`
 - **Formal Proof Files:** `100` (out of `1,029` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kiranandcode__StoryLangLib.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `10.65 MB` | **Stars:** `30` | **License:** `MIT`
+- **Upstream Git Size:** `10.65 MB` | **Stars:** `31` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-26T02:35:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

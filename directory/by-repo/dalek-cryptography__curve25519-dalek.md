@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `015e476fa92ae2b12e4f4e9879ad9942ad95f2b1`
 - **Formal Proof Files:** `560` (out of `738` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dalek-cryptography__curve25519-dalek.jsonl.gz` (6.1 KB)
-- **Upstream Git Size:** `5.67 MB` | **Stars:** `1,222` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `5.67 MB` | **Stars:** `1,223` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-02T16:52:43Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

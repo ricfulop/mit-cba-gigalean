@@ -2,20 +2,20 @@
 
 Formal models of statutes, authorization policy languages, and compliance rules.
 
-- **Total Formal Files:** `80,504`
+- **Total Formal Files:** `84,475`
 - **Contributing Repositories:** `2`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain law-policy-compliance`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 80,096 | 80,096 | `9f8e3685` |
+| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 84,067 | 84,067 | `715f0c4d` |
 | [`cedar-policy/cedar-spec`](../by-repo/cedar-policy__cedar-spec.md) | 408 | 408 | `7e39b936` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `States` | 73,465 |
+| `States` | 77,436 |
 | `UsLaw` | 6,599 |
 | `cedar-lean` | 408 |
 | `Godel` | 29 |

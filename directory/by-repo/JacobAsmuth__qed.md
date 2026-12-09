@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/JacobAsmuth/qed
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8b8e9e69e93117bb72482882ed99aa8f42685dcf`
-- **Formal Proof Files:** `166` (out of `222` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `43034dbc9a96f8ada0dbbb29f8dffda73a480fa4`
+- **Formal Proof Files:** `166` (out of `223` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JacobAsmuth__qed.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `8.02 MB` | **Stars:** `32` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T09:34:29Z`
+- **Upstream Git Size:** `8.08 MB` | **Stars:** `32` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T23:43:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,9 +39,9 @@ python3 scripts/gigalean.py fetch JacobAsmuth/qed --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Qed/Field.lean`](https://github.com/JacobAsmuth/qed/blob/8b8e9e69e93117bb72482882ed99aa8f42685dcf/Qed/Field.lean)
-- `computer-science-verification`: [`Qed/Cloud/Protocol.lean`](https://github.com/JacobAsmuth/qed/blob/8b8e9e69e93117bb72482882ed99aa8f42685dcf/Qed/Cloud/Protocol.lean)
-- `formalized-papers-general`: [`Cli.lean`](https://github.com/JacobAsmuth/qed/blob/8b8e9e69e93117bb72482882ed99aa8f42685dcf/Cli.lean)
-- `formalized-papers-general`: [`Cli/Build.lean`](https://github.com/JacobAsmuth/qed/blob/8b8e9e69e93117bb72482882ed99aa8f42685dcf/Cli/Build.lean)
-- `formalized-papers-general`: [`Cli/Cloud.lean`](https://github.com/JacobAsmuth/qed/blob/8b8e9e69e93117bb72482882ed99aa8f42685dcf/Cli/Cloud.lean)
-- `hardware-circuits-zk`: [`Bench/Pipeline.lean`](https://github.com/JacobAsmuth/qed/blob/8b8e9e69e93117bb72482882ed99aa8f42685dcf/Bench/Pipeline.lean)
+- `algebra`: [`Qed/Field.lean`](https://github.com/JacobAsmuth/qed/blob/43034dbc9a96f8ada0dbbb29f8dffda73a480fa4/Qed/Field.lean)
+- `computer-science-verification`: [`Qed/Cloud/Protocol.lean`](https://github.com/JacobAsmuth/qed/blob/43034dbc9a96f8ada0dbbb29f8dffda73a480fa4/Qed/Cloud/Protocol.lean)
+- `formalized-papers-general`: [`Cli.lean`](https://github.com/JacobAsmuth/qed/blob/43034dbc9a96f8ada0dbbb29f8dffda73a480fa4/Cli.lean)
+- `formalized-papers-general`: [`Cli/Build.lean`](https://github.com/JacobAsmuth/qed/blob/43034dbc9a96f8ada0dbbb29f8dffda73a480fa4/Cli/Build.lean)
+- `formalized-papers-general`: [`Cli/Cloud.lean`](https://github.com/JacobAsmuth/qed/blob/43034dbc9a96f8ada0dbbb29f8dffda73a480fa4/Cli/Cloud.lean)
+- `hardware-circuits-zk`: [`Bench/Pipeline.lean`](https://github.com/JacobAsmuth/qed/blob/43034dbc9a96f8ada0dbbb29f8dffda73a480fa4/Bench/Pipeline.lean)

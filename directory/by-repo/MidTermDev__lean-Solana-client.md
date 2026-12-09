@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/MidTermDev/lean-Solana-client
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a71c0ed98541c99c3c4a7da3cbf9e300630a4a2f`
+- **Pinned Commit (`main`):** `769adbfd2b9e777618b256ccabbd7ff663815a3f`
 - **Formal Proof Files:** `340` (out of `486` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MidTermDev__lean-Solana-client.jsonl.gz` (4.3 KB)
-- **Upstream Git Size:** `6.14 MB` | **Stars:** `25` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T14:23:25Z`
+- **Upstream Git Size:** `6.18 MB` | **Stars:** `26` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T20:06:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -42,13 +42,13 @@ python3 scripts/gigalean.py fetch MidTermDev/lean-Solana-client --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`lib/Crypto/Aes.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/a71c0ed98541c99c3c4a7da3cbf9e300630a4a2f/lib/Crypto/Aes.lean)
-- `computer-science-verification`: [`lib/Crypto/BigModExp.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/a71c0ed98541c99c3c4a7da3cbf9e300630a4a2f/lib/Crypto/BigModExp.lean)
-- `computer-science-verification`: [`lib/Crypto/Blake3.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/a71c0ed98541c99c3c4a7da3cbf9e300630a4a2f/lib/Crypto/Blake3.lean)
-- `formalized-papers-general`: [`client/BlockTile.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/a71c0ed98541c99c3c4a7da3cbf9e300630a4a2f/client/BlockTile.lean)
-- `formalized-papers-general`: [`client/Dashboard.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/a71c0ed98541c99c3c4a7da3cbf9e300630a4a2f/client/Dashboard.lean)
-- `formalized-papers-general`: [`client/Directory.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/a71c0ed98541c99c3c4a7da3cbf9e300630a4a2f/client/Directory.lean)
-- `hardware-circuits-zk`: [`lib/Crypto/Poseidon.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/a71c0ed98541c99c3c4a7da3cbf9e300630a4a2f/lib/Crypto/Poseidon.lean)
-- `hardware-circuits-zk`: [`lib/Solana/ZkProof.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/a71c0ed98541c99c3c4a7da3cbf9e300630a4a2f/lib/Solana/ZkProof.lean)
-- `information-game-theory`: [`lib/Crypto/ReedSolomon.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/a71c0ed98541c99c3c4a7da3cbf9e300630a4a2f/lib/Crypto/ReedSolomon.lean)
-- `tensors-ml-gpu`: [`tests/kernel.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/a71c0ed98541c99c3c4a7da3cbf9e300630a4a2f/tests/kernel.lean)
+- `computer-science-verification`: [`lib/Crypto/Aes.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/769adbfd2b9e777618b256ccabbd7ff663815a3f/lib/Crypto/Aes.lean)
+- `computer-science-verification`: [`lib/Crypto/BigModExp.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/769adbfd2b9e777618b256ccabbd7ff663815a3f/lib/Crypto/BigModExp.lean)
+- `computer-science-verification`: [`lib/Crypto/Blake3.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/769adbfd2b9e777618b256ccabbd7ff663815a3f/lib/Crypto/Blake3.lean)
+- `formalized-papers-general`: [`client/BlockTile.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/769adbfd2b9e777618b256ccabbd7ff663815a3f/client/BlockTile.lean)
+- `formalized-papers-general`: [`client/Dashboard.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/769adbfd2b9e777618b256ccabbd7ff663815a3f/client/Dashboard.lean)
+- `formalized-papers-general`: [`client/Directory.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/769adbfd2b9e777618b256ccabbd7ff663815a3f/client/Directory.lean)
+- `hardware-circuits-zk`: [`lib/Crypto/Poseidon.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/769adbfd2b9e777618b256ccabbd7ff663815a3f/lib/Crypto/Poseidon.lean)
+- `hardware-circuits-zk`: [`lib/Solana/ZkProof.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/769adbfd2b9e777618b256ccabbd7ff663815a3f/lib/Solana/ZkProof.lean)
+- `information-game-theory`: [`lib/Crypto/ReedSolomon.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/769adbfd2b9e777618b256ccabbd7ff663815a3f/lib/Crypto/ReedSolomon.lean)
+- `tensors-ml-gpu`: [`tests/kernel.lean`](https://github.com/MidTermDev/lean-Solana-client/blob/769adbfd2b9e777618b256ccabbd7ff663815a3f/tests/kernel.lean)

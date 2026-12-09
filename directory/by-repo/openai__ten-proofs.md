@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6`
 - **Formal Proof Files:** `23` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/openai__ten-proofs.jsonl.gz` (602 B)
-- **Upstream Git Size:** `2.97 MB` | **Stars:** `222` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.97 MB` | **Stars:** `223` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-08-05T21:09:29Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

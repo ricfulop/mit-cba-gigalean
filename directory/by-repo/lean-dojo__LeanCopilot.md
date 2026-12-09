@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ee9eb62cf3357d0991ce942f718ce0dafc75dc73`
 - **Formal Proof Files:** `25` (out of `54` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-dojo__LeanCopilot.jsonl.gz` (485 B)
-- **Upstream Git Size:** `1.41 MB` | **Stars:** `1,354` | **License:** `MIT`
+- **Upstream Git Size:** `1.41 MB` | **Stars:** `1,356` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-16T22:56:48Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
