@@ -128,37 +128,170 @@
 
   const APPLIED_VERTICALS = [
     {
-      label: "ZK Circuits & Crypto Security",
-      description: "Proof systems, cryptographic primitives, and blockchain verification.",
-      sampleRepo: "Verified-zkEVM/ArkLib",
-      samplePath: "ArkLib/Commitments/Functional/Basic.lean",
-      repos: ["Verified-zkEVM/ArkLib", "Verified-zkEVM/clean", "longfellow-zk/longfellow-zk",
-        "anthropics/FlashProve", "dalek-cryptography/curve25519-dalek", "leanEthereum/leanVM",
-        "ethereum/EthLib", "Verified-zkEVM/VCVio", "NethermindEth/LeanCIL",
-        "lfglabs-dev/verity", "starkware-libs/formal-proofs"],
+      id: "formal-law",
+      label: "Formal Law & Statutes",
+      description: "Machine-checked statutory codes, legislative Acts, and legal cross-reference verification.",
+      sampleRepo: "lexifina/lean-us-law",
+      samplePath: "Godel.lean",
+      repos: [
+        "lexifina/lean-us-law",
+        "richardsondx/lean-canadian-law",
+        "renoirvieir4/lean-brazilian-civil-code",
+      ],
     },
     {
-      label: "Verified Compilers, Systems, Rust & GPU Kernels",
-      description: "Rust, Signal/SQLite & compiler verification, tensor operations, and ML kernels.",
-      sampleRepo: "opencompl/lean-mlir",
-      samplePath: "LeanMLIR/LeanMLIR/Dialects/LLVM/Basic.lean",
-      repos: ["google/anneal", "google-deepmind/code-verification", "opencompl/lean-mlir",
-        "leanprover/KLR", "mlc-ai/tx-verify", "TensorLean/TensorLean.proof",
-        "lean-dojo/TorchLean", "vihren-dev/belay"],
-    },
-    {
-      label: "Hardware, RTL & Quantum",
-      description: "Hardware design, quantum algorithms, and quantum error correction.",
-      sampleRepo: "Verilean/sparkle",
-      samplePath: "Examples/Sparkle16/ISA.lean",
-      repos: ["Verilean/sparkle", "QECLean/QECLean", "Timeroot/Lean-QuantumInfo", "QudeLeap/Lean-QuantumAlg"],
-    },
-    {
-      label: "Formal Law, Policy & Economics",
-      description: "Statutory models, authorization policies, and mathematical economics.",
+      id: "policy-compliance",
+      label: "Policy, Access Control & Compliance",
+      description: "Authorization policy engines, security invariants, and formal compliance claims.",
       sampleRepo: "cedar-policy/cedar-spec",
       samplePath: "cedar-lean/Cedar/Thm/Authorization/Authorizer.lean",
-      repos: ["lexifina/lean-us-law", "cedar-policy/cedar-spec", "OpenPremise/openpremise", "matheconlib/matheconlib"],
+      repos: [
+        "cedar-policy/cedar-spec",
+        "OpenPremise/openpremise",
+      ],
+    },
+    {
+      id: "economics-finance",
+      label: "Economics & Quantitative Finance",
+      description: "Mathematical economics, welfare and game theory, derivatives pricing, and applied decision models.",
+      sampleRepo: "matheconlib/matheconlib",
+      samplePath: "ApiStability.lean",
+      repos: [
+        "matheconlib/matheconlib",
+        "formal-applied-math/formal-mathfin",
+        "nikhgarg/AppliedModelingLib",
+      ],
+    },
+    {
+      id: "quantum-computing",
+      label: "Quantum Computing & QEC",
+      description: "Quantum algorithms, quantum information theory, stabilizer codes, and fault-tolerant error correction.",
+      sampleRepo: "Timeroot/Lean-QuantumInfo",
+      samplePath: "QuantumLib.lean",
+      repos: [
+        "QudeLeap/Lean-QuantumAlg",
+        "LionSR/QICLean",
+        "Timeroot/Lean-QuantumInfo",
+        "QECLean/QECLean",
+        "QECLean/bb-distance-lean",
+        "google-deepmind/formal-quantum-computation",
+        "Hayata-Yamasaki-Group/lean-quantum",
+        "rhovision-org/quantum-logical-framework",
+      ],
+    },
+    {
+      id: "classical-hardware",
+      label: "Classical Hardware, HDL & RTL",
+      description: "Type-safe hardware description languages, RTL synthesis, dataflow circuits, and CPU/ISA verification.",
+      sampleRepo: "Verilean/sparkle",
+      samplePath: "Examples/Sparkle16/ISA.lean",
+      repos: [
+        "Verilean/sparkle",
+        "VCA-EPFL/graphiti",
+        "aquariuslab/computer",
+        "verilog-proof/VerilLean",
+        "matthunz/circuitlib",
+      ],
+    },
+    {
+      id: "materials-physics-control",
+      label: "Materials Science, Physical Mechanisms & Control",
+      description: "Compositional physical mechanism certificates (MIT LAMM FormalGen), scientific computing, fluid PDEs, and control co-design.",
+      sampleRepo: "lamm-mit/FormalGen",
+      samplePath: "examples/compositions/bamboo_radial_gradient/certificate.lean",
+      repos: [
+        "lamm-mit/FormalGen",
+        "lecopivo/SciLean",
+        "AnandGokhale/LeanForControl",
+        "mit-zardini-lab/leanncd",
+        "openai/NavierStokesAndEuler",
+        "physical-superintelligence/oqp-batch-2026",
+      ],
+    },
+    {
+      id: "theoretical-physics",
+      label: "Theoretical Physics & Quantum Gravity",
+      description: "High-energy physics, null-cone quantum gravity, 2D entanglement area laws, and renormalization group flows.",
+      sampleRepo: "ricfulop/fuzzy-null-cone-gravity",
+      samplePath: "exploratory/bmn_3mat_kms_bootstrap/bmn3_su2_su3_theorems.lean",
+      repos: [
+        "leanprover-community/physlib",
+        "ricfulop/fuzzy-null-cone-gravity",
+        "AxiomMath/AreaLaw2D",
+        "MathePhysics/4D_Wilson_Loop_RG",
+        "Pauli-Group/Hegemon",
+      ],
+    },
+    {
+      id: "zk-cryptography",
+      label: "Zero-Knowledge Proofs & Cryptography",
+      description: "SNARK/STARK/IOP soundness, AI inference ZK proofs, identity proofs, and elliptic-curve primitives.",
+      sampleRepo: "Verified-zkEVM/ArkLib",
+      samplePath: "ArkLib/Commitments/Functional/Basic.lean",
+      repos: [
+        "anthropics/FlashProve",
+        "Verified-zkEVM/VCVio",
+        "Verified-zkEVM/ArkLib",
+        "longfellow-zk/longfellow-zk",
+        "dalek-cryptography/curve25519-dalek",
+        "succinctlabs/sp1-lean",
+        "reilabs/lampe",
+        "Verified-zkEVM/clean",
+        "starkware-libs/formal-proofs",
+      ],
+    },
+    {
+      id: "blockchain-vms",
+      label: "Blockchain, Smart Contracts & VMs",
+      description: "Ethereum and Solana VM semantics, EVM assembly, smart-contract compilers, and consensus primitives.",
+      sampleRepo: "leanEthereum/leanVM",
+      samplePath: "formal/Statement/Corollaries.lean",
+      repos: [
+        "Verified-zkEVM/evm-asm",
+        "leanEthereum/leanVM",
+        "ethereum/EthLib",
+        "lfglabs-dev/verity",
+        "NethermindEth/LeanCIL",
+        "MidTermDev/lean-Solana-client",
+        "aeyakovenko/lean-svm",
+      ],
+    },
+    {
+      id: "tensors-gpu-ml",
+      label: "Tensors, GPU Kernels & Verified ML",
+      description: "MLIR tensor compilers, CUDA/GPU kernel proofs, tensor networks, autograd, and statistical learning theory.",
+      sampleRepo: "opencompl/lean-mlir",
+      samplePath: "LeanMLIR/LeanMLIR/Dialects/LLVM/Basic.lean",
+      repos: [
+        "opencompl/lean-mlir",
+        "mlc-ai/tx-verify",
+        "TensorLean/TensorLean.proof",
+        "TensorLean/TensorLean",
+        "LionSR/TNLean",
+        "lean-dojo/TorchLean",
+        "Robby955/FormalSLT",
+        "Verilean/hesper",
+        "Lean-MoDS/StatsMLlib",
+        "leanprover/KLR",
+      ],
+    },
+    {
+      id: "systems-compilers-security",
+      label: "Systems, Compilers, Rust & Security",
+      description: "Rust/MIR refinement, Signal/SQLite machine-code proofs, microkernels, eBPF, storage, and vulnerability semantics.",
+      sampleRepo: "google/anneal",
+      samplePath: "trusted/correspondence/Trusted/Correspondence/Simulation.lean",
+      repos: [
+        "google-deepmind/code-verification",
+        "chainreactors/vulnology",
+        "eunomia-bpf/bpf-benchmark",
+        "mit-pdos/perennial",
+        "strata-org/Strata",
+        "google/anneal",
+        "hatter6822/seLe4n",
+        "tacitresearch/lanes",
+        "vihren-dev/belay",
+      ],
     },
   ];
 
@@ -171,6 +304,8 @@
     papers: null,
     shardCache: new Map(),
     activeView: "explore",
+    exploreSort: "size",
+    verticalsSort: "size",
     tierFilter: "",
     searchQuery: "",
     apiBase: localStorage.getItem("gigalean_api_base") || "",
@@ -352,6 +487,7 @@
       btn.classList.toggle("active", btn.dataset.nav === viewName && !btn.dataset.mcpFocus);
     });
 
+    if (viewName === "verticals") renderAppliedVerticals();
     if (viewName === "papers") renderPapers();
     if (viewName === "leaderboard") loadLeaderboard();
     if (viewName === "typesearch") {
@@ -509,49 +645,112 @@
       .join("");
 
     renderRepos();
+    renderAppliedVerticals();
     renderExplore();
   }
 
-  function renderAppliedVerticals(tier, query) {
-    const showcase = document.getElementById("applied-verticals");
-    if (query) {
-      showcase.hidden = true;
+  function renderAppliedVerticals() {
+    const cardsEl = document.getElementById("applied-vertical-cards");
+    const statusEl = document.getElementById("verticals-status");
+    const badgeEl = document.getElementById("badge-verticals");
+    if (!cardsEl) return;
+
+    const filterQ = (document.getElementById("verticals-q")?.value || "").trim().toLowerCase();
+    const sortMode = state.verticalsSort === "repos" ? "repos" : "size";
+
+    const items = APPLIED_VERTICALS.map((v) => {
+      const featured = v.repos
+        .map((name) => state.reposByName.get(name))
+        .filter((r) => r?.shard_files?.length);
+      const files = featured.reduce((total, r) => total + (r.formal_files || 0), 0);
+      return { ...v, featured, files, repoCount: featured.length };
+    }).filter((v) => v.repoCount > 0);
+
+    if (badgeEl) badgeEl.textContent = String(items.length);
+
+    const filtered = filterQ
+      ? items.filter(
+          (v) =>
+            v.label.toLowerCase().includes(filterQ) ||
+            v.description.toLowerCase().includes(filterQ) ||
+            v.featured.some((r) => r.full_name.toLowerCase().includes(filterQ))
+        )
+      : items;
+
+    filtered.sort((a, b) =>
+      sortMode === "repos"
+        ? b.repoCount - a.repoCount || b.files - a.files || a.label.localeCompare(b.label)
+        : b.files - a.files || b.repoCount - a.repoCount || a.label.localeCompare(b.label)
+    );
+
+    const totalFiles = filtered.reduce((acc, v) => acc + v.files, 0);
+    const uniqueRepos = new Set(filtered.flatMap((v) => v.featured.map((r) => r.full_name))).size;
+    const maxMetric = Math.max(1, ...filtered.map((v) => (sortMode === "repos" ? v.repoCount : v.files)));
+
+    if (statusEl) {
+      statusEl.textContent = `Showing ${filtered.length} applied & commercial vertical subcategories · ${fmt(totalFiles)} Lean files across ${uniqueRepos} featured repositories · sorted by ${sortMode === "repos" ? "repository count" : "size"}`;
+    }
+
+    if (!filtered.length) {
+      cardsEl.innerHTML = `<div class="panel-card" style="grid-column:1 / -1;">No applied vertical matched <strong>${esc(filterQ)}</strong>.</div>`;
       return;
     }
-    const cards = APPLIED_VERTICALS.flatMap(({ label, description, repos, sampleRepo, samplePath }) => {
-      const featured = repos.map((name) => state.reposByName.get(name))
-        .filter((r) => r?.shard_files?.length && (!tier || r.tier === tier));
-      if (!featured.length) return [];
-      const files = featured.reduce((total, r) => total + r.formal_files, 0);
-      const hasSampleRepo = featured.some((r) => r.full_name === sampleRepo);
-      return `
+
+    cardsEl.innerHTML = filtered
+      .map(({ label, description, featured, files, repoCount, sampleRepo, samplePath }) => {
+        const hasSampleRepo = featured.some((r) => r.full_name === sampleRepo);
+        const metricVal = sortMode === "repos" ? repoCount : files;
+        const barW = Math.max(3, (100 * metricVal) / maxMetric).toFixed(1);
+        const badgeText = sortMode === "repos" ? `${fmt(repoCount)} repos` : `${fmt(files)}`;
+        const sortedRepos = [...featured].sort((a, b) => (b.formal_files || 0) - (a.formal_files || 0));
+        return `
         <article class="domain-card">
           <div>
-            <h3 class="domain-card-title">${esc(label)}</h3>
+            <div class="domain-card-head">
+              <h3 class="domain-card-title">${esc(label)}</h3>
+              <span class="domain-count">${badgeText}</span>
+            </div>
+            <div class="bar-track" style="margin:8px 0 8px;"><div class="bar-fill" style="width:${barW}%"></div></div>
             <p class="domain-card-desc">${esc(description)}</p>
-            <p class="domain-meta-row">${fmt(files)} Lean files across ${featured.length} featured repositories</p>
           </div>
-          <div class="domain-card-actions">
-            ${featured.map((r) => `
-              <button class="act-pill" type="button" data-open-shard="${esc(r.full_name)}"
-                aria-label="Browse module shards for ${esc(r.full_name)}">${esc(r.full_name.split("/")[1])}</button>
-            `).join("")}
-            ${hasSampleRepo ? `<button class="act-pill" type="button" data-slice-repo="${esc(sampleRepo)}"
-              data-slice-path="${esc(samplePath)}">Inspect proof</button>` : ""}
+          <div>
+            <div class="domain-meta-row" style="margin-bottom:8px;">
+              <span>${fmt(files)} Lean files</span>
+              <span>·</span>
+              <span>${fmt(repoCount)} featured ${repoCount === 1 ? "repo" : "repos"}</span>
+            </div>
+            <div class="domain-card-actions">
+              ${sortedRepos
+                .map(
+                  (r) => `
+                <button class="act-pill" type="button" data-open-shard="${esc(r.full_name)}"
+                  title="${esc(r.full_name)} (${fmt(r.formal_files)} files)"
+                  aria-label="Browse module shards for ${esc(r.full_name)}">${esc(r.full_name.split("/")[1])}</button>
+              `
+                )
+                .join("")}
+              ${
+                hasSampleRepo
+                  ? `<button class="act-pill" type="button" data-slice-repo="${esc(sampleRepo)}"
+                data-slice-path="${esc(samplePath)}">Inspect proof</button>`
+                  : ""
+              }
+            </div>
           </div>
         </article>`;
-    });
-    document.getElementById("applied-vertical-cards").innerHTML = cards.join("");
-    showcase.hidden = !cards.length;
+      })
+      .join("");
   }
 
-  /* Explore Feed (Curated highlights + live search via FTS5 API or client-side index) */
+  /* Explore Feed (All formal proof domains sorted by size or repo count + live search) */
   async function renderExplore() {
     const feedEl = document.getElementById("explore-feed");
     const statusEl = document.getElementById("explore-status");
+    const sortControlsEl = document.getElementById("explore-sort-controls");
     const q = state.searchQuery.trim();
     const tier = state.tierFilter;
-    renderAppliedVerticals(tier, q);
+
+    if (sortControlsEl) sortControlsEl.style.display = q ? "none" : "inline-flex";
 
     if (q) {
       // If local/hosted FTS5 API is connected, run sub-10ms live FTS5 search!
@@ -612,35 +811,50 @@
       return;
     }
 
-    // Default Explore feed: 22 auto-classified formal proof domains with direct links to content
+    // Default Explore feed: all auto-classified formal proof domains (including applied & commercial)
     const allDomains = state.taxonomy.domains || [];
     const tierRepos = tier ? state.repos.filter((r) => r.tier === tier) : state.repos;
     const tierCountsByDomain = new Map();
+    const tierReposByDomain = new Map();
     if (tier) {
       for (const r of tierRepos) {
         const dc = r.domain_counts || {};
         for (const [slug, cnt] of Object.entries(dc)) {
-          if (cnt > 0) tierCountsByDomain.set(slug, (tierCountsByDomain.get(slug) || 0) + cnt);
+          if (cnt > 0) {
+            tierCountsByDomain.set(slug, (tierCountsByDomain.get(slug) || 0) + cnt);
+            tierReposByDomain.set(slug, (tierReposByDomain.get(slug) || 0) + 1);
+          }
         }
       }
     }
 
+    const sortMode = state.exploreSort === "repos" ? "repos" : "size";
     const domains = allDomains
       .map((d) => ({
         ...d,
         active_files: tier ? tierCountsByDomain.get(d.slug) || 0 : d.formal_files || 0,
+        active_repos: tier ? tierReposByDomain.get(d.slug) || 0 : d.repo_count || 0,
       }))
       .filter((d) => d.active_files > 0)
-      .sort((a, b) => b.active_files - a.active_files);
+      .sort((a, b) =>
+        sortMode === "repos"
+          ? b.active_repos - a.active_repos || b.active_files - a.active_files || a.label.localeCompare(b.label)
+          : b.active_files - a.active_files || b.active_repos - a.active_repos || a.label.localeCompare(b.label)
+      );
 
     const grand = Math.max(1, domains.reduce((acc, d) => acc + d.active_files, 0));
-    const maxCount = Math.max(1, ...domains.map((d) => d.active_files));
+    const maxMetric = Math.max(
+      1,
+      ...domains.map((d) => (sortMode === "repos" ? d.active_repos : d.active_files))
+    );
 
-    statusEl.textContent = `Explore ${domains.length} formal proof domains${tier ? ` in "${tier}"` : ""} · ${fmt(grand)} indexed modules`;
+    statusEl.textContent = `Explore ${domains.length} formal proof domains${tier ? ` in "${tier}"` : ""} · ${fmt(grand)} indexed modules · sorted by ${sortMode === "repos" ? "number of repos" : "size"}`;
     feedEl.innerHTML = `<div class="domain-grid">${domains
       .map((d) => {
         const pct = ((100 * d.active_files) / grand).toFixed(1);
-        const barW = Math.max(3, (100 * d.active_files) / maxCount).toFixed(1);
+        const metricVal = sortMode === "repos" ? d.active_repos : d.active_files;
+        const barW = Math.max(3, (100 * metricVal) / maxMetric).toFixed(1);
+        const badgeText = sortMode === "repos" ? `${fmt(d.active_repos)} repos` : fmt(d.active_files);
         const topRepo = (d.top_repos || [])[0]?.repo || "";
         const sample = (d.sample_modules || []).find((m) => m.repo && m.path);
         const dirUrl = `${FORGEJO_REPO}/src/branch/main/directory/by-domain/${encodeURIComponent(d.slug)}.md`;
@@ -651,16 +865,16 @@
               <h3 class="domain-card-title">
                 <a href="#papers" data-domain-jump="${esc(d.slug)}">${esc(d.label)}</a>
               </h3>
-              <span class="domain-count">${fmt(d.active_files)}</span>
+              <span class="domain-count">${badgeText}</span>
             </div>
             <div class="bar-track" style="margin:8px 0 8px;"><div class="bar-fill" style="width:${barW}%"></div></div>
             <p class="domain-card-desc">${esc(d.description || "")}</p>
           </div>
           <div>
             <div class="domain-meta-row" style="margin-bottom:8px;">
-              <span>${pct}% of corpus</span>
+              <span>${sortMode === "repos" ? `${fmt(d.active_files)} files (${pct}%)` : `${pct}% of corpus`}</span>
               <span>·</span>
-              <span>${d.repo_count || 0} repos</span>
+              <span>${fmt(d.active_repos)} repos</span>
               ${topRepo ? `<span>·</span><span class="tag mono" style="padding:1px 7px;">${esc(topRepo.split("/")[1])}</span>` : ""}
             </div>
             <div class="domain-card-actions">
@@ -2098,6 +2312,10 @@
         renderLeaderboard();
       } else if (state.activeView === "typesearch" || looksLikeTypeSearchQuery(state.searchQuery)) {
         switchView("typesearch", { query: state.searchQuery });
+      } else if (state.activeView === "verticals") {
+        const vQ = document.getElementById("verticals-q");
+        if (vQ) vQ.value = state.searchQuery;
+        renderAppliedVerticals();
       } else if (state.activeView === "repos") {
         document.getElementById("repo-q").value = state.searchQuery;
         renderRepos();
@@ -2144,6 +2362,35 @@
           switchView("explore");
           renderExplore();
         }
+      });
+    });
+
+    // Explore domain sort toggle (Size vs. Repos)
+    document.querySelectorAll("[data-explore-sort]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const mode = btn.dataset.exploreSort === "repos" ? "repos" : "size";
+        state.exploreSort = mode;
+        document.querySelectorAll("[data-explore-sort]").forEach((b) => {
+          const isAct = b.dataset.exploreSort === mode;
+          b.classList.toggle("active", isAct);
+          b.setAttribute("aria-pressed", isAct ? "true" : "false");
+        });
+        renderExplore();
+      });
+    });
+
+    // Applied Verticals filter & sort toggle (Size vs. Repos)
+    document.getElementById("verticals-q")?.addEventListener("input", renderAppliedVerticals);
+    document.querySelectorAll("[data-verticals-sort]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const mode = btn.dataset.verticalsSort === "repos" ? "repos" : "size";
+        state.verticalsSort = mode;
+        document.querySelectorAll("[data-verticals-sort]").forEach((b) => {
+          const isAct = b.dataset.verticalsSort === mode;
+          b.classList.toggle("active", isAct);
+          b.setAttribute("aria-pressed", isAct ? "true" : "false");
+        });
+        renderAppliedVerticals();
       });
     });
 
@@ -2404,7 +2651,7 @@
     const hash = rawHash === "loogle" ? "typesearch" : rawHash === "megatheorems" ? "leaderboard" : rawHash;
     if (hash === "submit") {
       document.getElementById("submit-backdrop").classList.add("open");
-    } else if (["explore", "typesearch", "leaderboard", "papers", "modules", "repos", "stats", "paper", "saved", "resources", "mcp"].includes(hash)) {
+    } else if (["explore", "verticals", "typesearch", "leaderboard", "papers", "modules", "repos", "stats", "paper", "saved", "resources", "mcp"].includes(hash)) {
       switchView(hash, { skipHash: true });
     }
 

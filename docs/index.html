@@ -59,6 +59,11 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
             <span class="nav-label">Explore</span>
           </button>
+          <button class="nav-item" type="button" data-nav="verticals">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            <span class="nav-label">Applied Verticals</span>
+            <span class="nav-badge" id="badge-verticals">11</span>
+          </button>
           <button class="nav-item" type="button" data-nav="typesearch">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6v12"/><path d="M4 12h10"/><circle cx="17.5" cy="12" r="3.5"/></svg>
             <span class="nav-label">Type Search</span>
@@ -191,6 +196,7 @@
             </div>
             <div class="spotlight-actions">
               <button class="btn primary sm" type="button" data-nav="mcp">Connect OpenResearch / MCP</button>
+              <button class="btn sm" type="button" data-nav="verticals">Applied Verticals</button>
               <button class="btn sm" type="button" data-nav="leaderboard">Missing Lemma Leaderboard</button>
               <button class="btn sm" type="button" data-nav="typesearch">Type Search</button>
               <button class="btn sm" type="button" data-nav="stats">Growth Stats</button>
@@ -199,16 +205,38 @@
             </div>
           </article>
 
-          <section class="applied-verticals" id="applied-verticals" aria-labelledby="applied-verticals-title" hidden>
-            <h2 id="applied-verticals-title">Applied &amp; Commercial Verticals</h2>
-            <div class="domain-grid" id="applied-vertical-cards"></div>
-          </section>
-
           <div class="feed-status">
             <span id="explore-status">Loading curated formal proof feed...</span>
-            <span id="api-mode-badge" class="tag mono">Static CDN mode</span>
+            <div class="feed-status-right">
+              <div class="sort-toggle" id="explore-sort-controls" role="group" aria-label="Sort proof domains">
+                <span class="sort-toggle-label">Sort:</span>
+                <button class="sort-pill active" type="button" data-explore-sort="size" aria-pressed="true">Size</button>
+                <button class="sort-pill" type="button" data-explore-sort="repos" aria-pressed="false">Repos</button>
+              </div>
+              <span id="api-mode-badge" class="tag mono">Static CDN mode</span>
+            </div>
           </div>
           <div class="feed-list" id="explore-feed"></div>
+        </section>
+
+        <!-- VIEW 1B: APPLIED & COMMERCIAL VERTICALS -->
+        <section class="view-section" id="view-verticals" aria-labelledby="applied-verticals-title">
+          <div class="panel-card" style="margin-bottom:14px;">
+            <h2 id="applied-verticals-title" style="margin:0 0 6px;">Applied &amp; Commercial Verticals</h2>
+            <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Dedicated Lean 4 vertical subcategories spanning formal law, policy &amp; access control, economics &amp; finance, quantum computing, classical hardware/RTL, materials science (FormalGen), theoretical physics, ZK proofs, blockchain VMs, GPU/ML kernels, and systems security.</p>
+            <div class="controls-bar">
+              <input type="search" class="field-input grow" id="verticals-q" placeholder="Filter verticals or repositories (e.g. law, policy, econ, quantum, hardware, FormalGen, zk, rust)..." aria-label="Filter applied and commercial verticals" />
+              <div class="sort-toggle" id="verticals-sort-controls" role="group" aria-label="Sort applied verticals">
+                <span class="sort-toggle-label">Sort:</span>
+                <button class="sort-pill active" type="button" data-verticals-sort="size" aria-pressed="true">Size</button>
+                <button class="sort-pill" type="button" data-verticals-sort="repos" aria-pressed="false">Repos</button>
+              </div>
+            </div>
+          </div>
+          <div class="feed-status">
+            <span id="verticals-status">Loading applied &amp; commercial verticals...</span>
+          </div>
+          <div class="domain-grid" id="applied-vertical-cards"></div>
         </section>
 
         <!-- VIEW 2: FORMALIZED PAPERS -->
