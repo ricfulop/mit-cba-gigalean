@@ -263,17 +263,13 @@
               </div>
             </div>
             <div class="seg-tabs" role="tablist" style="margin-bottom:12px;">
-              <button class="seg-tab active" type="button" data-res-tab="all" role="tab" aria-selected="true">All Researchers</button>
+              <button class="seg-tab active" type="button" data-res-tab="researcher" role="tab" aria-selected="true">Researchers</button>
+              <button class="seg-tab" type="button" data-res-tab="org" role="tab" aria-selected="false">Labs &amp; Orgs</button>
               <button class="seg-tab" type="button" data-res-tab="claimed" role="tab" aria-selected="false" hidden>Claimed Profiles</button>
               <button class="seg-tab" type="button" data-res-tab="following" role="tab" aria-selected="false">Following Feed</button>
             </div>
             <div class="controls-bar" id="researchers-filter-bar">
-              <input type="search" class="field-input grow" id="researchers-q" placeholder="Search researchers by name, @handle, affiliation, repo, or arXiv ID (e.g. Markus Buehler, MIT, Tao, FormalGen)..." />
-              <select class="field-select" id="researchers-type">
-                <option value="">All entities</option>
-                <option value="researcher">Researchers</option>
-                <option value="org">Labs &amp; Orgs</option>
-              </select>
+              <input type="search" class="field-input grow" id="researchers-q" placeholder="Search researchers or labs by name, @handle, affiliation, repo, or arXiv ID..." />
               <select class="field-select" id="researchers-sort">
                 <option value="files">Sort: Proof Size</option>
                 <option value="decls">Sort: Declarations</option>

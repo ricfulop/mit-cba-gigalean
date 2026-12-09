@@ -329,7 +329,7 @@
     profilesList: [],
     profilesByHandle: new Map(),
     repoResearchers: {},
-    researchersTab: "all",
+    researchersTab: "researcher",
     activeProfileHandle: "",
     activeProfileTab: "repos",
     oauthProviders: { github: { enabled: false }, orcid: { enabled: false } },
@@ -2464,11 +2464,11 @@
         });
         tab.classList.add("active");
         tab.setAttribute("aria-selected", "true");
-        state.researchersTab = tab.dataset.resTab || "all";
+        state.researchersTab = tab.dataset.resTab || "researcher";
         renderResearchers();
       });
     });
-    ["researchers-q", "researchers-type", "researchers-sort"].forEach((id) =>
+    ["researchers-q", "researchers-sort"].forEach((id) =>
       document.getElementById(id)?.addEventListener("input", renderResearchers)
     );
     document.getElementById("researchers-my-profile-btn")?.addEventListener("click", () => {
@@ -2944,9 +2944,9 @@
     const show = Number(claimedCount || 0) >= MIN_CLAIMED_PROFILES_FOR_TAB;
     tab.hidden = !show;
     if (!show && state.researchersTab === "claimed") {
-      state.researchersTab = "all";
+      state.researchersTab = "researcher";
       document.querySelectorAll("[data-res-tab]").forEach((t) => {
-        const active = t.dataset.resTab === "all";
+        const active = t.dataset.resTab === "researcher";
         t.classList.toggle("active", active);
         t.setAttribute("aria-selected", active ? "true" : "false");
       });
@@ -2973,7 +2973,10 @@
     if (feedEl) feedEl.style.display = "none";
 
     const q = (document.getElementById("researchers-q")?.value || "").trim();
-    const etype = document.getElementById("researchers-type")?.value || "";
+    const etype =
+      state.researchersTab === "researcher" || state.researchersTab === "org"
+        ? state.researchersTab
+        : "";
     const sort = document.getElementById("researchers-sort")?.value || "files";
     const claimedOnly = state.researchersTab === "claimed";
 
@@ -3035,7 +3038,13 @@
       items = items.slice(0, 60);
     }
 
-    statusEl.textContent = `Showing ${items.length} of ${fmt(total)} researcher profiles${claimedOnly ? " (claimed)" : ""}${q ? ` matching "${q}"` : ""}`;
+    const entityLabel =
+      state.researchersTab === "org"
+        ? "labs & orgs"
+        : claimedOnly
+        ? "claimed researcher profiles"
+        : "researchers";
+    statusEl.textContent = `Showing ${items.length} of ${fmt(total)} ${entityLabel}${q ? ` matching "${q}"` : ""}`;
     if (!items.length) {
       listEl.innerHTML = `<div class="panel-card" style="grid-column:1 / -1;">No researchers matched your filter. <button class="btn primary sm" type="button" data-open-profile-modal style="margin-left:8px;">Create Profile</button></div>`;
       return;
