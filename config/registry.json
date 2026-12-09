@@ -673,6 +673,139 @@
       "proof_assistant": "lean4",
       "default_domain": "information-game-theory",
       "notes": "Lean 4 library for machine-checked mathematical economics (utility, equilibrium, welfare, game theory)."
+    },
+    {
+      "full_name": "manolesc/ExoticFourSphere",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "geometry-topology",
+      "notes": "Alpöge/Claude Lean 4 formalization of the disproof of the smooth 4D Poincaré conjecture."
+    },
+    {
+      "full_name": "subfish-zhou/goldbach-lean",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Lean 4 formalization of Chen's theorem (Goldbach 1+2)."
+    },
+    {
+      "full_name": "Goldbach-Proofs/binary-goldbach-chowla",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Lean 4 formalized proof of the binary Corradi-Kátai conjecture for positive integer targets."
+    },
+    {
+      "full_name": "project-numina/kakeya-3d",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "analysis",
+      "notes": "Lean 4 formalization of the 3D Kakeya conjecture."
+    },
+    {
+      "full_name": "google/gemini-math",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "open-conjectures",
+      "notes": "Google Gemini mathematical formalizations in Lean 4."
+    },
+    {
+      "full_name": "Uncharted-Intelligence/leaner",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Fast Lean 4 proof checker and verification suite."
+    },
+    {
+      "full_name": "kanicoro0/triangle-square-dissection",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "geometry-topology",
+      "notes": "Lean 4 proof that an equilateral triangle and a square cannot be dissected into three or fewer pieces."
+    },
+    {
+      "full_name": "Robby955/FormalSLT",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "probability-statistics",
+      "notes": "Machine-checked statistical learning theory in Lean 4 (empirical-Bernstein, PAC-Bayes, Rademacher/VC, Dudley chaining)."
+    },
+    {
+      "full_name": "Lean-MoDS/StatsMLlib",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "probability-statistics",
+      "notes": "Verified probability, statistics, and learning theory in Lean 4."
+    },
+    {
+      "full_name": "succinctlabs/sp1-lean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Succinct Labs SP1 zkVM formalization in Lean 4."
+    },
+    {
+      "full_name": "apnelson1/Matroid",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "notes": "Comprehensive Lean 4 formalization of matroid theory."
+    },
+    {
+      "full_name": "todd866/nine-fourths",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "optimization-numerical",
+      "notes": "Machine-checked Lean 4 theory of measurement, matrix multiplication (ω = 9/4), clocks, and turbulence."
+    },
+    {
+      "full_name": "apgoucher/z2_eq_bm4",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "logic-foundations",
+      "notes": "Lean 4 proof of ordinal equality between the Bashicu matrix system and proof-theoretic ordinal of second-order arithmetic."
+    },
+    {
+      "full_name": "chrisflav/proetale",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "algebraic-geometry",
+      "notes": "Proétale cohomology formalization in Lean 4."
+    },
+    {
+      "full_name": "kbuzzard/ClassFieldTheory",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Clay Summer School Lean 4 formalization of Class Field Theory."
+    },
+    {
+      "full_name": "Miyamoto-Renya/ABC-RESEARCH",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Lean 4 / Mathlib formalization of Effective Baker's Theorem (Archimedean & p-adic) and ABC research."
+    },
+    {
+      "full_name": "jsm28/AperiodicMonotilesLean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "geometry-topology",
+      "notes": "Lean 4 formalization of aperiodic monotiles papers."
+    },
+    {
+      "full_name": "SamuelSchlesinger/shannon-1948-formalization",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "information-game-theory",
+      "notes": "Lean 4 formalization of Claude Shannon's 1948 paper defining information entropy."
+    },
+    {
+      "full_name": "hodge-computer/statement",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "algebraic-geometry",
+      "notes": "Lean 4 formalization of Grothendieck's generalized Hodge conjecture and the classical Hodge conjecture."
     }
   ],
   "auto_discover": [

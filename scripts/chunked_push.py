@@ -8,6 +8,7 @@ import stat
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -137,10 +138,22 @@ def chunked_commit_and_push(
             env["GIT_ASKPASS"] = str(askpass)
             env["GIT_TERMINAL_PROMPT"] = "0"
 
+        def _push_with_retry(*push_args: str, attempts: int = 4) -> None:
+            for attempt in range(1, attempts + 1):
+                try:
+                    _git(root, *push_args, env=env)
+                    return
+                except RuntimeError as exc:
+                    if attempt == attempts:
+                        raise
+                    delay = 2 * attempt
+                    print(f"Push failed (attempt {attempt}/{attempts}), retrying in {delay}s: {exc}", file=sys.stderr)
+                    time.sleep(delay)
+
         for i, sha in enumerate(created_shas, 1):
-            _git(root, "push", "-q", remote, f"{sha}:refs/heads/{branch}", env=env)
+            _push_with_retry("push", "-q", remote, f"{sha}:refs/heads/{branch}")
             print(f"Pushed batch {i}/{len(created_shas)}: {sha[:10]}")
-        _git(root, "push", "-q", remote, branch, env=env)
+        _push_with_retry("push", "-q", remote, branch)
 
     return created_shas
 
