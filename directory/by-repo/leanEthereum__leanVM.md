@@ -1,13 +1,13 @@
 # leanEthereum/leanVM
 
 - **Upstream URL:** https://github.com/leanEthereum/leanVM
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `7ae421fbc928e4e561daef4afee31d809a3e180d`
 - **Formal Proof Files:** `3,009` (out of `3,976` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanEthereum__leanVM.jsonl.gz` (31.8 KB)
-- **Upstream Git Size:** `505.56 MB` | **Stars:** `215` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T09:54:31Z`
-- **Notes:** Auto-discovered active Lean 4 repository from watched organization.
+- **Upstream Git Size:** `505.57 MB` | **Stars:** `215` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T14:17:31Z`
+- **Notes:** Minimal formally verified zkVM for Ethereum written in Lean 4.
 
 ## Agent Commands
 ```bash

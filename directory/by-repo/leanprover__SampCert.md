@@ -1,13 +1,13 @@
 # leanprover/SampCert
 
 - **Upstream URL:** https://github.com/leanprover/SampCert
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `a2c53bb5ff790e729e252958060699b7eff898b9`
 - **Formal Proof Files:** `108` (out of `134` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__SampCert.jsonl.gz` (1.5 KB)
 - **Upstream Git Size:** `1.20 MB` | **Stars:** `113` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-09-25T17:48:58Z`
-- **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
+- **Notes:** AWS / Lean FRO formally verified differential privacy samplers in Lean 4.
 
 ## Agent Commands
 ```bash

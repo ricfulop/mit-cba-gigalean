@@ -1,13 +1,13 @@
 # dalek-cryptography/curve25519-dalek
 
 - **Upstream URL:** https://github.com/dalek-cryptography/curve25519-dalek
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `015e476fa92ae2b12e4f4e9879ad9942ad95f2b1`
 - **Formal Proof Files:** `560` (out of `738` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dalek-cryptography__curve25519-dalek.jsonl.gz` (6.1 KB)
 - **Upstream Git Size:** `5.67 MB` | **Stars:** `1,223` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-02T16:52:43Z`
-- **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
+- **Notes:** Pure-Rust Curve25519 and Ristretto cryptographic library with Lean 4 formal verification proofs.
 
 ## Agent Commands
 ```bash

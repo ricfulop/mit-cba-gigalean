@@ -1,13 +1,13 @@
 # leanprover/con-ron
 
 - **Upstream URL:** https://github.com/leanprover/con-ron
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`master`):** `27711c4d1d27fbde2db91f499705f6bb8f504dde`
 - **Formal Proof Files:** `513` (out of `741` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__con-ron.jsonl.gz` (5.6 KB)
 - **Upstream Git Size:** `54.20 MB` | **Stars:** `53` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T10:37:05Z`
-- **Notes:** Auto-discovered active Lean 4 repository from watched organization.
+- **Notes:** Official Lean FRO Rust port of the con-leche verified external Lean 4 kernel checker.
 
 ## Agent Commands
 ```bash

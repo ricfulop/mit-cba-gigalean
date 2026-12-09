@@ -2,21 +2,22 @@
 
 Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.
 
-- **Total Formal Files:** `3,581`
-- **Contributing Repositories:** `48`
+- **Total Formal Files:** `4,237`
+- **Contributing Repositories:** `52`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain quantum-computation-info`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,562 | 174,793 | `7cbf7a0c` |
+| [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 650 | 93,940 | `0c663552` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 352 | 80,049 | `9a8c2bb5` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 243 | 60,478 | `6e837e75` |
 | [`QECLean/QECLean`](../by-repo/QECLean__QECLean.md) | 214 | 216 | `47876ae4` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 192 | 2,479 | `3dd75e73` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 177 | 229,751 | `b74053fd` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 100 | 37,167 | `92213b67` |
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 81 | 1,766 | `66800825` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 81 | 1,772 | `7f5e6236` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 79 | 35,266 | `8c34f76d` |
 | [`VerifiedQC/Lean-QEC`](../by-repo/VerifiedQC__Lean-QEC.md) | 78 | 80 | `3ecc5028` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 63 | 24,061 | `fef2817d` |
@@ -26,19 +27,19 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 38 | 38,416 | `31c5631b` |
 | [`google-deepmind/formal-quantum-computation`](../by-repo/google-deepmind__formal-quantum-computation.md) | 37 | 67 | `489edc70` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 36 | 56,310 | `61d6c891` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 32 | 32,399 | `f7f3747f` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 20 | 125,116 | `2c7d810f` |
-| [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 16 | 6,480 | `6bb031d7` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 32 | 32,438 | `229585c2` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 20 | 125,632 | `14262421` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Formalism` | 893 |
 | `Development` | 595 |
+| `CFSG` | 461 |
+| `Theory` | 355 |
 | `LeanPool` | 352 |
 | `QEC` | 201 |
 | `QICLean` | 192 |
-| `CFSG` | 177 |
 | `P2M` | 121 |
 | `Theorems` | 121 |
 | `QuantumInfo` | 81 |
@@ -52,7 +53,6 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | `PhyslibExt` | 13 |
 | `PhyslibExtTest` | 13 |
 | `proofs` | 13 |
-| `MonopoleEquations` | 13 |
 
 ## Sample Indexed Modules
 

@@ -2,8 +2,8 @@
 
 Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.
 
-- **Total Formal Files:** `13,169`
-- **Contributing Repositories:** `109`
+- **Total Formal Files:** `14,531`
+- **Contributing Repositories:** `125`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain hardware-circuits-zk`
 
 ## Contributing Repositories
@@ -11,7 +11,8 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 |---|---:|---:|---|
 | [`emberian/dregg`](../by-repo/emberian__dregg.md) | 2,998 | 3,656 | `83908efd` |
 | [`leanEthereum/leanVM`](../by-repo/leanEthereum__leanVM.md) | 2,566 | 3,009 | `7ae421fb` |
-| [`Verilean/sparkle`](../by-repo/Verilean__sparkle.md) | 1,012 | 1,390 | `d572f1c8` |
+| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,025 | 2,383 | `3e97b03d` |
+| [`Verilean/sparkle`](../by-repo/Verilean__sparkle.md) | 1,012 | 1,390 | `c1b4246c` |
 | [`longfellow-zk/longfellow-zk`](../by-repo/longfellow-zk__longfellow-zk.md) | 963 | 1,214 | `fde2947a` |
 | [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | 946 | 1,836 | `c8594ce3` |
 | [`succinctlabs/sp1-lean`](../by-repo/succinctlabs__sp1-lean.md) | 396 | 396 | `512e944a` |
@@ -23,21 +24,21 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 224 | 3,510 | `5cb57613` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 204 | 6,480 | `6bb031d7` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 178 | 80,049 | `9a8c2bb5` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 175 | 21,279 | `67f8b0db` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 175 | 21,296 | `da791cb3` |
 | [`Verified-zkEVM/riscv-zkvm`](../by-repo/Verified-zkEVM__riscv-zkvm.md) | 170 | 226 | `b878729f` |
 | [`VCA-EPFL/graphiti`](../by-repo/VCA-EPFL__graphiti.md) | 150 | 150 | `6fde142e` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 148 | 37,167 | `92213b67` |
-| [`eunomia-bpf/bpf-benchmark`](../by-repo/eunomia-bpf__bpf-benchmark.md) | 135 | 4,160 | `6cb38cea` |
-| [`lambdaclass/vr1cs_lean`](../by-repo/lambdaclass__vr1cs_lean.md) | 108 | 122 | `b8ead21c` |
+| [`lindy-labs/aegis`](../by-repo/lindy-labs__aegis.md) | 148 | 152 | `cf8bdbd2` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `formal` | 3,846 |
 | `metatheory` | 2,201 |
+| `EthLib` | 985 |
 | `orb` | 772 |
 | `ArkLib` | 758 |
-| `Tests` | 548 |
+| `Tests` | 549 |
 | `SP1Clean` | 343 |
 | `Clean` | 328 |
 | `IP` | 294 |
@@ -47,12 +48,11 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | `RiscvZkvm` | 167 |
 | `ArkLibTest` | 161 |
 | `lattices` | 158 |
+| `Aegis` | 145 |
 | `Graphiti` | 142 |
 | `testing` | 136 |
 | `kprog` | 135 |
 | `Aiur` | 129 |
-| `Tools` | 122 |
-| `Lampe` | 101 |
 
 ## Sample Indexed Modules
 

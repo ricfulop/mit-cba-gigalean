@@ -1,13 +1,13 @@
 # leanprover-community/iris-lean
 
 - **Upstream URL:** https://github.com/leanprover-community/iris-lean
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`master`):** `75ee3f3d592baa81922247313addbab4c7f49912`
 - **Formal Proof Files:** `350` (out of `393` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__iris-lean.jsonl.gz` (4.0 KB)
 - **Upstream Git Size:** `6.24 MB` | **Stars:** `267` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-04T16:05:20Z`
-- **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
+- **Notes:** Lean 4 port of Iris higher-order concurrent separation logic.
 
 ## Agent Commands
 ```bash

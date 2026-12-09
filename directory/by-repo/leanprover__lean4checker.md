@@ -1,13 +1,13 @@
 # leanprover/lean4checker
 
 - **Upstream URL:** https://github.com/leanprover/lean4checker
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`master`):** `91a7f0e8e9dffe927089f5a6edcfeeb8a0e07709`
 - **Formal Proof Files:** `16` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__lean4checker.jsonl.gz` (338 B)
 - **Upstream Git Size:** `160.0 KB` | **Stars:** `37` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc8` | **Last Pushed:** `2026-03-25T00:16:56Z`
-- **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
+- **Notes:** Official Lean FRO environment replay checker verifying compiled Lean 4 modules against the kernel.
 
 ## Agent Commands
 ```bash

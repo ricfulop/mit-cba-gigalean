@@ -1,13 +1,13 @@
 # openai/NavierStokesAndEuler
 
 - **Upstream URL:** https://github.com/openai/NavierStokesAndEuler
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `f9e8bc5b38b6e212696e8a30e3e91517af887bbd`
 - **Formal Proof Files:** `2,659` (out of `2,669` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/openai__NavierStokesAndEuler.jsonl.gz` (28.5 KB)
 - **Upstream Git Size:** `8.17 MB` | **Stars:** `2,158` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-10T15:14:13Z`
-- **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
+- **Notes:** OpenAI Lean 4 certificates accompanying Navier-Stokes and Euler fluid dynamics results.
 
 ## Agent Commands
 ```bash

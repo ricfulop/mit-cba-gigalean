@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c7f2ae616ff42665bd1276db36ebde765a94a302`
 - **Formal Proof Files:** `4,514` (out of `4,543` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leochlon__tiny-bayes.jsonl.gz` (30.3 KB)
-- **Upstream Git Size:** `86.36 MB` | **Stars:** `28` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `86.36 MB` | **Stars:** `29` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-11-18T16:37:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

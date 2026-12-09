@@ -1,13 +1,13 @@
 # mit-pdos/perennial
 
 - **Upstream URL:** https://github.com/mit-pdos/perennial
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`lean`):** `b6b17e76e333029a66ffa514db87ef647f953e96`
 - **Formal Proof Files:** `2,988` (out of `3,560` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mit-pdos__perennial.jsonl.gz` (34.2 KB)
-- **Upstream Git Size:** `59.82 MB` | **Stars:** `276` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T10:31:24Z`
-- **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
+- **Upstream Git Size:** `59.92 MB` | **Stars:** `276` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T13:23:55Z`
+- **Notes:** MIT PDOS verification framework for concurrent crash-safe storage and distributed systems.
 
 ## Agent Commands
 ```bash

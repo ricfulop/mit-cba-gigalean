@@ -1,13 +1,13 @@
 # leanprover/KLR
 
 - **Upstream URL:** https://github.com/leanprover/KLR
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `7ccd18c174b2f4bd896bb6025eae7ded1386fa7d`
 - **Formal Proof Files:** `123` (out of `223` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__KLR.jsonl.gz` (1.4 KB)
 - **Upstream Git Size:** `2.02 MB` | **Stars:** `53` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-03-26T00:23:08Z`
-- **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
+- **Notes:** AWS / Lean FRO formalization of ML accelerator kernel languages (NKI / KLR) in Lean 4.
 
 ## Agent Commands
 ```bash

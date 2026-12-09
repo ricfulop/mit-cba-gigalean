@@ -1,13 +1,13 @@
 # starkware-libs/formal-proofs
 
 - **Upstream URL:** https://github.com/starkware-libs/formal-proofs
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`master`):** `d0dd8279612a248cbc6bf6d286030bf0bb2a37ff`
 - **Formal Proof Files:** `278` (out of `312` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/starkware-libs__formal-proofs.jsonl.gz` (3.5 KB)
 - **Upstream Git Size:** `1.06 MB` | **Stars:** `78` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.13.0-rc3` | **Last Pushed:** `2026-06-04T19:14:00Z`
-- **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
+- **Notes:** StarkWare formal verification proofs for STARK cryptographic protocols in Lean 4.
 
 ## Agent Commands
 ```bash

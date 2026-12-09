@@ -1,13 +1,13 @@
 # google-deepmind/superhuman
 
 - **Upstream URL:** https://github.com/google-deepmind/superhuman
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `cec5818b73529a492d37c2cdc09e45d21dd368a0`
 - **Formal Proof Files:** `82` (out of `158` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__superhuman.jsonl.gz` (1.2 KB)
 - **Upstream Git Size:** `18.02 MB` | **Stars:** `849` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-03T04:18:37Z`
-- **Notes:** Auto-discovered active Lean 4 repository from watched organization.
+- **Notes:** Google DeepMind formal Lean 4 proofs and artifacts.
 
 ## Agent Commands
 ```bash

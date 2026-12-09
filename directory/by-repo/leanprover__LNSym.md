@@ -1,13 +1,13 @@
 # leanprover/LNSym
 
 - **Upstream URL:** https://github.com/leanprover/LNSym
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `9dbef107d4ffc5d1e9b0816c5b3f70d97c4de57e`
 - **Formal Proof Files:** `214` (out of `266` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__LNSym.jsonl.gz` (2.8 KB)
 - **Upstream Git Size:** `488.40 MB` | **Stars:** `131` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-29T00:09:47Z`
-- **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
+- **Notes:** AWS / Lean FRO Armv8 native code symbolic simulator and cryptographic binary verifier in Lean 4.
 
 ## Agent Commands
 ```bash
