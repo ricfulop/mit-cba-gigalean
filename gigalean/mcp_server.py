@@ -19,6 +19,7 @@ from typing import Any
 from urllib.parse import parse_qs, urlparse
 
 from .clm_bridge import CLMVerifiedStore
+from .leaderboard import GigaLeanLeaderboard
 from .loogle_engine import GigaLeanLoogleEngine
 from .rlm_env import GigaLeanRLMEnv
 from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
@@ -191,6 +192,22 @@ MCP_TOOLS: list[dict[str, Any]] = [
         },
     },
     {
+        "name": "gigalean_leaderboard",
+        "description": "Query the Missing Lemma & @[megatheorem] Leaderboard highlighting the highest-impact sorrys, PaperLib @[megatheorem] axioms, and blueprint axioms ranked by downstream fan-out for autonomous proving fleets.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "kind": {"type": "string", "enum": ["megatheorem", "sorry", "axiom"], "description": "Optional target kind filter."},
+                "domain": {"type": "string", "description": "Optional canonical domain slug (e.g. 'number-theory', 'algebraic-geometry')."},
+                "repo": {"type": "string", "description": "Optional owner/repo filter (e.g. 'google-deepmind/formal-papers', 'ImperialCollegeLondon/FLT')."},
+                "query": {"type": "string", "description": "Optional text filter across declaration name, type signature, path, and doc."},
+                "sort": {"type": "string", "enum": ["impact", "fanout", "refs", "shortest"], "default": "impact"},
+                "limit": {"type": "integer", "minimum": 1, "maximum": 100, "default": 25},
+                "offset": {"type": "integer", "minimum": 0, "default": 0},
+            },
+        },
+    },
+    {
         "name": "gigalean_submit_proof",
         "description": "Submit a new Lean 4 proof snippet or formal repository to the MIT CBA GigaLean intake queue with static axiom/sorry audit and formalization.yaml generation.",
         "inputSchema": {
@@ -229,6 +246,12 @@ MCP_RESOURCES: list[dict[str, Any]] = [
         "mimeType": "application/json",
     },
     {
+        "uri": "gigalean://api/leaderboard.json",
+        "name": "GigaLean Missing Lemma & Megatheorem Leaderboard",
+        "description": "Ranked high-impact sorrys, PaperLib @[megatheorem] axioms, and blueprint axioms with pinned SHAs and downstream fan-out.",
+        "mimeType": "application/json",
+    },
+    {
         "uri": "gigalean://skills/gigalean/SKILL.md",
         "name": "GigaLean Agent Skill (OpenResearch / Lean 4)",
         "description": "Portable SKILL.md teaching research & proving agents how to chain GigaLean with OpenResearch and Lean 4.",
@@ -244,6 +267,7 @@ class GigaLeanMCPCore:
         self.repo_root = Path(repo_root).resolve()
         self.env = GigaLeanRLMEnv(self.repo_root, mirror_root=mirror_root)
         self.loogle = GigaLeanLoogleEngine(self.repo_root)
+        self.leaderboard = GigaLeanLeaderboard(self.repo_root)
         vbm_env = os.environ.get("GIGALEAN_VBM_DB", "").strip()
         vbm_path = Path(vbm_env).resolve() if vbm_env else (self.repo_root / ".cache" / "clm_store.json")
         self.clm = CLMVerifiedStore(vbm_path)
@@ -315,6 +339,16 @@ class GigaLeanMCPCore:
                 retracted = self.clm.retract_affected(seeds, reason="Upstream SHA changed in api/changes.json")
                 return {"affected": affected, "retracted": retracted, "stats": self.clm.stats()}
             return {"affected": affected, "retracted": [], "stats": self.clm.stats()}
+        if name == "gigalean_leaderboard":
+            return self.leaderboard.query(
+                kind=args.get("kind"),
+                domain=args.get("domain"),
+                repo=args.get("repo"),
+                q=args.get("query") or args.get("q"),
+                sort=str(args.get("sort", "impact")),
+                limit=int(args.get("limit", 25)),
+                offset=int(args.get("offset", 0)),
+            )
         if name == "gigalean_submit_proof":
             ok, errors, record = save_submission(self.repo_root, args)
             if not ok:
@@ -330,6 +364,7 @@ class GigaLeanMCPCore:
         mapping = {
             "gigalean://llms.txt": (self.repo_root / "llms.txt", "text/markdown"),
             "gigalean://api/summary.json": (self.repo_root / "api" / "summary.json", "application/json"),
+            "gigalean://api/leaderboard.json": (self.repo_root / "api" / "leaderboard.json", "application/json"),
             "gigalean://skills/gigalean/SKILL.md": (self.repo_root / "skills" / "gigalean" / "SKILL.md", "text/markdown"),
         }
         if uri not in mapping:
@@ -505,6 +540,18 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 inc_repos = (q1("include_repos", "0") or "0").lower() in ("1", "true", "yes")
                 self._send_json(200, core.loogle.index_stats(include_repos=inc_repos))
                 return
+            if path == "/api/v1/leaderboard":
+                res = core.leaderboard.query(
+                    kind=q1("kind"),
+                    domain=q1("domain"),
+                    repo=q1("repo"),
+                    q=q1("q"),
+                    sort=q1("sort", "impact") or "impact",
+                    limit=int(q1("limit", "50") or "50"),
+                    offset=int(q1("offset", "0") or "0"),
+                )
+                self._send_json(200, res)
+                return
             if path == "/api/v1/submissions":
                 try:
                     payload = self._read_json_body()
@@ -643,6 +690,18 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
             if path in {"/api/v1/typesearch/stats", "/api/v1/loogle/stats"}:
                 inc_repos = (q1("include_repos", "0") or "0").lower() in ("1", "true", "yes")
                 self._send_json(200, core.loogle.index_stats(include_repos=inc_repos))
+                return
+            if path == "/api/v1/leaderboard":
+                res = core.leaderboard.query(
+                    kind=q1("kind"),
+                    domain=q1("domain"),
+                    repo=q1("repo"),
+                    q=q1("q"),
+                    sort=q1("sort", "impact") or "impact",
+                    limit=int(q1("limit", "50") or "50"),
+                    offset=int(q1("offset", "0") or "0"),
+                )
+                self._send_json(200, res)
                 return
             if path == "/api/v1/submissions":
                 self._send_json(200, {"submissions": list_submissions(core.repo_root)})

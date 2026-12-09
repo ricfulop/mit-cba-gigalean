@@ -7,6 +7,15 @@ description: Query, type-search, slice, audit, and submit verified Lean 4 proofs
 
 Use this skill whenever an agent needs to discover existing Lean 4 theorems, run declaration/type-signature/conclusion Type Search, search 28,000+ formalized research papers, inspect declaration signatures without context rot, audit `@[megatheorem]` axioms, chain verified lemmas across repositories, or submit a new Lean 4 proof to the MIT CBA GigaLean Directory.
 
+## 0. One-Command Install (`curl`)
+Install the standalone `gigalean` CLI, download `SKILL.md`, and auto-configure the hosted Streamable HTTP MCP server (`https://api.gigalean.org/mcp/v1`) for detected agents (Claude Code, Cursor, Codex, Gemini CLI, OpenResearch):
+
+```bash
+curl -fsSL https://gigalean.org/install.sh | sh
+```
+
+Add `--local` (`curl -fsSL https://gigalean.org/install.sh | sh -s -- --local`) to also clone `mit-cba-gigalean` into `~/.gigalean/repo` for offline SQLite FTS5 & private Layer-3 VBM persistence.
+
 ## 1. Connect GigaLean to OpenResearch (`orx`) & Coding Agents
 
 ### Option A — Hosted Streamable HTTP MCP & REST API (Recommended · Zero Local Setup)
@@ -31,6 +40,7 @@ Connect directly to the hosted production service on `https://api.gigalean.org` 
   - `GET /api/v1/papers?q=&domain=&limit=25` — 28,195+ formalized papers + 1,043 Isabelle AFP entries
   - `GET /api/v1/decls?repo=<owner/repo>&path=<relpath>` — Layer 2 RLM declaration slicer (strips proof bodies; 3.87× fewer tokens + `sorry`/axiom audit)
   - `GET /api/v1/imports?repo=<owner/repo>&path=<relpath>` — resolve imports to upstream repositories
+  - `GET /api/v1/leaderboard?kind=&domain=&repo=&q=&sort=impact&limit=25` — Missing Lemma & `@[megatheorem]` Leaderboard ranked by downstream corollary fan-out & cross-declaration references for autonomous proving fleets
   - `GET /api/v1/megatheorems?repo=<owner/repo>&path=<relpath>` — audit `@[megatheorem]` & unproved axioms
   - `POST /api/v1/audit-lean` & `POST /api/v1/submissions` — static Lean 4 audit and public proof/repository submission
 

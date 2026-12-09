@@ -33,8 +33,8 @@ from .common import github_blob_url, read_json, repo_slug, utcnow_iso
 LOOGLE_UPSTREAM_URL = "https://loogle.lean-lang.org/json"
 
 _DECL_START_RE = re.compile(
-    r"^(?P<indent>[ \t]*)(?:(?:private|protected|noncomputable|unsafe|partial|local|scoped)\s+)*"
-    r"(?P<kind>theorem|lemma|def|abbrev|structure|class|inductive|axiom|opaque|instance)\s+"
+    r"^(?P<indent>[ \t]*)(?:(?:public|private|protected|noncomputable|unsafe|partial|local|scoped)\s+)*"
+    r"(?P<kind>theorem|lemma|def|abbrev|structure|class|inductive|axiom|opaque|instance|megatheorem)\s+"
     r"(?P<name>[A-Za-z_][A-Za-z0-9_'.]*)"
 )
 _NS_OPEN_RE = re.compile(r"^\s*(?:namespace|section)\s+([A-Za-z_][A-Za-z0-9_'.]*)")

@@ -15,6 +15,7 @@ if str(REPO_ROOT) not in sys.path:
 
 from gigalean.common import repo_slug
 from gigalean.indexer import build_sqlite_fts
+from gigalean.leaderboard import GigaLeanLeaderboard
 from gigalean.loogle_engine import GigaLeanLoogleEngine, build_decls_sqlite_fts
 from gigalean.rlm_env import GigaLeanRLMEnv
 
@@ -129,6 +130,16 @@ def main() -> None:
     p_ts.add_argument("--limit", type=int, default=20)
     add_json(p_ts)
 
+    p_lb = sub.add_parser("leaderboard", help="Query Missing Lemma / @[megatheorem] Leaderboard targets.")
+    p_lb.add_argument("--kind", choices=["megatheorem", "sorry", "axiom"], default=None)
+    p_lb.add_argument("--domain", default=None)
+    p_lb.add_argument("--repo", default=None)
+    p_lb.add_argument("--query", "-q", default=None)
+    p_lb.add_argument("--sort", choices=["impact", "fanout", "refs", "shortest"], default="impact")
+    p_lb.add_argument("--limit", type=int, default=20)
+    p_lb.add_argument("--offset", type=int, default=0)
+    add_json(p_lb)
+
     p_db = sub.add_parser("build-db", help="Force rebuild local SQLite FTS5 cache (files + declarations).")
     add_json(p_db)
 
@@ -211,6 +222,18 @@ def main() -> None:
             kind=args.kind,
             include_loogle=not args.no_upstream,
             limit=args.limit,
+        )
+        _emit(res, args.json)
+    elif args.cmd == "leaderboard":
+        lb = GigaLeanLeaderboard(args.root)
+        res = lb.query(
+            kind=args.kind,
+            domain=args.domain,
+            repo=args.repo,
+            q=args.query,
+            sort=args.sort,
+            limit=args.limit,
+            offset=args.offset,
         )
         _emit(res, args.json)
     elif args.cmd == "build-db":

@@ -163,6 +163,11 @@
     submitKind: "proof_snippet",
     paperPage: 1,
     modPage: 1,
+    lbPage: 1,
+    lbKind: "",
+    lbSort: "impact",
+    leaderboard: null,
+    leaderboardById: new Map(),
     growthData: null,
     statsMode: "linear",
     liveLean4Files: 2113370,
@@ -332,6 +337,7 @@
     });
 
     if (viewName === "papers") renderPapers();
+    if (viewName === "leaderboard") loadLeaderboard();
     if (viewName === "typesearch") {
       hydrateTypeSearchMeta();
       const q = (opts.query ?? document.getElementById("typesearch-q")?.value ?? "").trim();
@@ -363,7 +369,7 @@
   function highlightLean(src) {
     const safe = esc(src);
     return safe.replace(
-      /(--[^\n]*)|\b(theorem|lemma|def|abbrev|structure|class|inductive|axiom|instance|import|by|where|noncomputable|private|protected)\b/g,
+      /(--[^\n]*)|\b(theorem|lemma|megatheorem|def|abbrev|structure|class|inductive|axiom|instance|import|by|where|noncomputable|public|private|protected|sorry)\b/g,
       (match, comment, kw) => {
         if (comment) return `<span class="cm">${comment}</span>`;
         if (kw) return `<span class="kw">${kw}</span>`;
@@ -1123,6 +1129,255 @@
     listEl.innerHTML = hits.map(renderTypeSearchHitCard).join("");
   }
 
+  /* Missing Lemma / Megatheorem Leaderboard */
+  async function hydrateLeaderboardBadge() {
+    if (state.leaderboard) return;
+    try {
+      const doc = await fetchJson("api/leaderboard.json");
+      state.leaderboard = doc;
+      state.leaderboardById = new Map((doc.entries || []).map((e) => [e.id, e]));
+      const badge = document.getElementById("badge-leaderboard");
+      if (badge && doc.summary?.total_entries) {
+        badge.textContent = fmt(doc.summary.total_entries);
+      }
+      if (state.activeView === "leaderboard") {
+        populateLeaderboardFilters();
+        renderLeaderboard();
+      }
+    } catch {
+      // ignore on non-leaderboard views
+    }
+  }
+
+  function populateLeaderboardFilters() {
+    const doc = state.leaderboard;
+    if (!doc) return;
+    const s = doc.summary || {};
+    const set = (id, val) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = val;
+    };
+    set("lb-kpi-mega", fmt(s.megatheorem_count || 0));
+    set("lb-kpi-cor", fmt(s.total_downstream_corollaries || 0));
+    set("lb-kpi-sorry", fmt(s.sorry_count || 0));
+    set("lb-kpi-repos", fmt(s.repos_represented || 0));
+    set("badge-leaderboard", fmt(s.total_entries || 0));
+    set(
+      "lb-updated-tag",
+      doc.generated_at_utc ? `Synced ${doc.generated_at_utc.replace("T", " ").replace("Z", " UTC")}` : "SHA-pinned"
+    );
+    set(
+      "lb-corpus-note",
+      s.corpus_sorry_total
+        ? `${fmt(s.corpus_sorry_total)} sorrys & ${fmt(s.paperlib_corollaries_indexed || s.total_downstream_corollaries || 0)} corollaries audited`
+        : ""
+    );
+    set("lb-methodology", doc.methodology || "");
+
+    const domSel = document.getElementById("lb-domain");
+    if (domSel && domSel.options.length <= 1 && Array.isArray(doc.domains)) {
+      domSel.innerHTML =
+        `<option value="">All ${doc.domains.length} domains</option>` +
+        doc.domains
+          .map((d) => `<option value="${esc(d.domain)}">${esc(d.label)} (${fmt(d.entries)})</option>`)
+          .join("");
+    }
+
+    const repoSel = document.getElementById("lb-repo");
+    if (repoSel && repoSel.options.length <= 1 && Array.isArray(doc.repos)) {
+      repoSel.innerHTML =
+        `<option value="">All ${doc.repos.length} repositories</option>` +
+        doc.repos
+          .map((r) => `<option value="${esc(r.repo)}">${esc(r.repo)} (${fmt(r.entries)})</option>`)
+          .join("");
+    }
+  }
+
+  async function loadLeaderboard() {
+    const statusEl = document.getElementById("lb-status");
+    const listEl = document.getElementById("lb-list");
+    if (!state.leaderboard) {
+      if (statusEl) statusEl.textContent = "Loading Missing Lemma / Megatheorem Leaderboard...";
+      if (listEl) listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">Loading ranked missing lemmas &amp; @[megatheorem] targets…</div>`;
+      try {
+        const doc = await fetchJson("api/leaderboard.json");
+        state.leaderboard = doc;
+        state.leaderboardById = new Map((doc.entries || []).map((e) => [e.id, e]));
+      } catch (err) {
+        if (statusEl) statusEl.textContent = `Could not load api/leaderboard.json (${err.message}).`;
+        if (listEl) listEl.innerHTML = "";
+        return;
+      }
+    }
+    populateLeaderboardFilters();
+    renderLeaderboard();
+  }
+
+  function renderLeaderboardCard(e, displayRank) {
+    const shaShort = e.head_sha ? `@${e.head_sha.slice(0, 8)}` : "";
+    const rankCls = displayRank === 1 ? "top-1" : displayRank <= 3 ? "top-3" : "";
+    const kindBadge =
+      e.kind === "megatheorem"
+        ? `<span class="tag mega">@[megatheorem]</span>`
+        : e.kind === "axiom"
+          ? `<span class="tag axiom-tag">blueprint axiom</span>`
+          : `<span class="tag warn">sorry · ${esc(e.decl_kind || "theorem")}</span>`;
+
+    const fanoutParts = [];
+    if (e.downstream_corollaries > 0) fanoutParts.push(`${fmt(e.downstream_corollaries)} corollaries`);
+    if (e.downstream_files > 0) fanoutParts.push(`${fmt(e.downstream_files)} files`);
+    if (!fanoutParts.length && e.downstream_refs > 0) fanoutParts.push(`${fmt(e.downstream_refs)} indexed refs`);
+    const fanoutTag = fanoutParts.length ? `<span class="tag good">Unlocks ${esc(fanoutParts.join(" · "))}</span>` : "";
+
+    const declKeyword = e.decl_kind || (e.kind === "megatheorem" ? "megatheorem" : e.kind === "axiom" ? "axiom" : "theorem");
+    const sigText = `${declKeyword} ${e.name} ${e.type_sig || ""}`.trim();
+
+    return `
+    <article class="feed-card">
+      <div class="lb-card-head">
+        <div class="lb-title-wrap">
+          <span class="lb-rank ${rankCls}">#${displayRank}</span>
+          <h3 class="card-title" style="margin:0;"><a href="${esc(e.url)}" target="_blank" rel="noopener"><code>${esc(e.name)}</code></a></h3>
+        </div>
+        <span class="lb-score-pill" title="Downstream fan-out &amp; blueprint impact score">Impact ${Number(e.impact_score || 0).toFixed(1)}</span>
+      </div>
+      <div class="card-meta">
+        ${kindBadge}
+        ${fanoutTag}
+        <span class="tag mono">${esc(e.repo)}${esc(shaShort)}:L${e.line || 1}</span>
+        <span class="tag">${esc(e.domain_label || e.domain || "")}</span>
+      </div>
+      <pre class="code-preview" style="margin:8px 0 6px;max-height:165px;overflow:auto;">${highlightLean(sigText)}</pre>
+      ${e.doc ? `<p class="card-desc" style="font-size:12.5px;margin:0 0 4px;">${esc(e.doc)}</p>` : ""}
+      ${e.impact_reason ? `<div class="lb-reason">${esc(e.impact_reason)}</div>` : ""}
+      <div class="card-footer">
+        <div class="footer-left">
+          <button class="act-pill" type="button" data-slice-repo="${esc(e.repo)}" data-slice-path="${esc(e.path)}">Slice Decls (RLM)</button>
+          <button class="act-pill" type="button" data-lb-copy-spec="${esc(e.id)}">Copy Agent Spec</button>
+          <button class="act-pill" type="button" data-lb-claim="${esc(e.id)}">Claim / Submit Proof</button>
+        </div>
+        <div class="footer-right">
+          <button class="act-pill" type="button" data-copy-vbm="${esc(e.vbm_ref || "")}">Copy VBM Ref</button>
+          <a class="act-pill" href="${esc(e.url)}" target="_blank" rel="noopener">Source ↗</a>
+        </div>
+      </div>
+    </article>`;
+  }
+
+  function renderLeaderboard() {
+    const doc = state.leaderboard;
+    const statusEl = document.getElementById("lb-status");
+    const listEl = document.getElementById("lb-list");
+    const pagerEl = document.getElementById("lb-pager");
+    if (!doc || !statusEl || !listEl) return;
+
+    const q = (document.getElementById("lb-q")?.value || "").trim().toLowerCase();
+    const dom = document.getElementById("lb-domain")?.value || "";
+    const repo = document.getElementById("lb-repo")?.value || "";
+    const sort = document.getElementById("lb-sort")?.value || state.lbSort || "impact";
+    state.lbSort = sort;
+
+    // Keep Fleet Feed curl command synchronized with active filters
+    const fleetCmdEl = document.getElementById("lb-fleet-cmd");
+    if (fleetCmdEl) {
+      const qs = new URLSearchParams();
+      if (state.lbKind) qs.set("kind", state.lbKind);
+      if (dom) qs.set("domain", dom);
+      if (repo) qs.set("repo", repo);
+      if (q) qs.set("q", q);
+      if (sort && sort !== "impact") qs.set("sort", sort);
+      qs.set("limit", "25");
+      fleetCmdEl.textContent = `curl -s "https://api.gigalean.org/api/v1/leaderboard?${qs.toString()}"`;
+    }
+
+    const terms = q ? q.split(/\s+/).filter(Boolean) : [];
+    let items = (doc.entries || []).filter((e) => {
+      if (state.lbKind && e.kind !== state.lbKind) return false;
+      if (dom && e.domain !== dom) return false;
+      if (repo && e.repo !== repo) return false;
+      if (terms.length) {
+        const hay = `${e.name} ${e.repo} ${e.path} ${e.domain} ${e.domain_label || ""} ${e.doc || ""} ${e.type_sig || ""}`.toLowerCase();
+        if (!terms.every((t) => hay.includes(t))) return false;
+      }
+      return true;
+    });
+
+    if (sort === "fanout") {
+      items.sort(
+        (a, b) =>
+          (b.downstream_corollaries + b.downstream_files) - (a.downstream_corollaries + a.downstream_files) ||
+          b.downstream_refs - a.downstream_refs ||
+          b.impact_score - a.impact_score
+      );
+    } else if (sort === "refs") {
+      items.sort((a, b) => b.downstream_refs - a.downstream_refs || b.impact_score - a.impact_score);
+    } else if (sort === "shortest") {
+      items.sort((a, b) => (a.type_sig || "").length - (b.type_sig || "").length || b.impact_score - a.impact_score);
+    } else {
+      items.sort((a, b) => (a.rank || 999999) - (b.rank || 999999) || b.impact_score - a.impact_score);
+    }
+
+    const pageSize = 25;
+    const totalPages = Math.max(1, Math.ceil(items.length / pageSize));
+    state.lbPage = Math.max(1, Math.min(state.lbPage, totalPages));
+    const offset = (state.lbPage - 1) * pageSize;
+    const slice = items.slice(offset, offset + pageSize);
+
+    const kindDesc =
+      state.lbKind === "megatheorem"
+        ? "@[megatheorem] axioms"
+        : state.lbKind === "sorry"
+          ? "high-impact sorrys"
+          : state.lbKind === "axiom"
+            ? "blueprint axioms"
+            : "missing-lemma & @[megatheorem] targets";
+    statusEl.textContent = `Showing ${fmt(slice.length)} of ${fmt(items.length)} ${kindDesc} (ranked by ${sort}).`;
+
+    if (!slice.length) {
+      listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">No leaderboard targets matched the current filters.</div>`;
+      if (pagerEl) pagerEl.innerHTML = "";
+      return;
+    }
+
+    listEl.innerHTML = slice.map((e, i) => renderLeaderboardCard(e, offset + i + 1)).join("");
+    renderPager(pagerEl, items.length, pageSize, state.lbPage, (p) => {
+      state.lbPage = p;
+      renderLeaderboard();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  function openClaimModalForTarget(entry) {
+    const backdrop = document.getElementById("submit-backdrop");
+    if (!backdrop || !entry) return;
+    // Switch to proof snippet tab
+    document.querySelector('[data-submit-kind="proof_snippet"]')?.click();
+    const setVal = (id, val) => {
+      const el = document.getElementById(id);
+      if (el) el.value = val;
+    };
+    setVal("sub-title", `Discharge ${entry.short_name || entry.name} (${entry.repo})`);
+    const domSel = document.getElementById("sub-domain");
+    if (domSel && entry.domain) {
+      const opt = Array.from(domSel.options).find((o) => o.value === entry.domain);
+      if (opt) domSel.value = entry.domain;
+    }
+    const kindWord = entry.decl_kind === "lemma" ? "lemma" : "theorem";
+    const skeleton = [
+      `-- Discharges ${entry.kind}: ${entry.name}`,
+      `-- Upstream target: ${entry.vbm_ref || entry.url}`,
+      `import Mathlib`,
+      ``,
+      `${kindWord} ${entry.short_name || entry.name} ${entry.type_sig || ": True"} := by`,
+      `  -- paste verified, sorry-free Lean 4 proof here`,
+    ].join("\n");
+    setVal("sub-code", skeleton);
+    setVal("sub-notes", `Discharges ${entry.kind} at ${entry.vbm_ref || entry.url}`);
+    updateLiveLeanAudit();
+    document.getElementById("submit-result")?.classList.remove("visible");
+    backdrop.classList.add("open");
+  }
+
   /* Stats & Growth Telemetry View */
   async function renderStatsView() {
     const subEl = document.getElementById("stats-subtitle");
@@ -1820,6 +2075,11 @@
       if (state.activeView === "papers") {
         document.getElementById("paper-q").value = state.searchQuery;
         renderPapers();
+      } else if (state.activeView === "leaderboard") {
+        const lbQ = document.getElementById("lb-q");
+        if (lbQ) lbQ.value = state.searchQuery;
+        state.lbPage = 1;
+        renderLeaderboard();
       } else if (state.activeView === "typesearch" || looksLikeTypeSearchQuery(state.searchQuery)) {
         switchView("typesearch", { query: state.searchQuery });
       } else if (state.activeView === "repos") {
@@ -1869,6 +2129,31 @@
           renderExplore();
         }
       });
+    });
+
+    // Leaderboard filters, kind tabs, sort, and fleet API copy
+    document.querySelectorAll("[data-lb-kind]").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll("[data-lb-kind]").forEach((t) => {
+          t.classList.remove("active");
+          t.setAttribute("aria-selected", "false");
+        });
+        tab.classList.add("active");
+        tab.setAttribute("aria-selected", "true");
+        state.lbKind = tab.dataset.lbKind || "";
+        state.lbPage = 1;
+        renderLeaderboard();
+      });
+    });
+    ["lb-q", "lb-domain", "lb-repo", "lb-sort"].forEach((id) =>
+      document.getElementById(id)?.addEventListener("input", () => {
+        state.lbPage = 1;
+        renderLeaderboard();
+      })
+    );
+    document.getElementById("lb-copy-api-btn")?.addEventListener("click", () => {
+      const cmd = document.getElementById("lb-fleet-cmd")?.textContent || 'curl -s "https://api.gigalean.org/api/v1/leaderboard?limit=25"';
+      copyText(cmd, "Fleet API command copied");
     });
 
     // Paper, Shard, Repo, Type Search live filters
@@ -2048,6 +2333,36 @@
         showToast("Removed from Saved Library");
         return;
       }
+      const lbSpecBtn = e.target.closest("[data-lb-copy-spec]");
+      if (lbSpecBtn) {
+        const entry = state.leaderboardById.get(lbSpecBtn.dataset.lbCopySpec);
+        if (entry) {
+          const spec = {
+            task: `Prove ${entry.kind} ${entry.name} without sorry or custom axioms`,
+            repo: entry.repo,
+            head_sha: entry.head_sha,
+            path: entry.path,
+            line: entry.line,
+            declaration: entry.name,
+            kind: entry.kind,
+            type_sig: entry.type_sig,
+            downstream_corollaries: entry.downstream_corollaries,
+            downstream_files: entry.downstream_files,
+            downstream_refs: entry.downstream_refs,
+            vbm_ref: entry.vbm_ref,
+            source_url: entry.url,
+            submit_endpoint: "POST https://api.gigalean.org/api/v1/submissions",
+          };
+          copyText(JSON.stringify(spec, null, 2), "Proving-fleet JSON spec copied");
+        }
+        return;
+      }
+      const lbClaimBtn = e.target.closest("[data-lb-claim]");
+      if (lbClaimBtn) {
+        const entry = state.leaderboardById.get(lbClaimBtn.dataset.lbClaim);
+        if (entry) openClaimModalForTarget(entry);
+        return;
+      }
       const vbmBtn = e.target.closest("[data-copy-vbm]");
       if (vbmBtn) {
         copyText(vbmBtn.dataset.copyVbm, "Pinned SHA reference copied");
@@ -2068,12 +2383,12 @@
     updateSavedBadge();
     bindEvents();
 
-    // Handle deep links (#paper, #mcp, #typesearch, #submit, etc.)
+    // Handle deep links (#paper, #mcp, #typesearch, #leaderboard, #submit, etc.)
     const rawHash = (window.location.hash || "").replace("#", "");
-    const hash = rawHash === "loogle" ? "typesearch" : rawHash;
+    const hash = rawHash === "loogle" ? "typesearch" : rawHash === "megatheorems" ? "leaderboard" : rawHash;
     if (hash === "submit") {
       document.getElementById("submit-backdrop").classList.add("open");
-    } else if (["explore", "typesearch", "papers", "modules", "repos", "stats", "paper", "saved", "resources", "mcp"].includes(hash)) {
+    } else if (["explore", "typesearch", "leaderboard", "papers", "modules", "repos", "stats", "paper", "saved", "resources", "mcp"].includes(hash)) {
       switchView(hash, { skipHash: true });
     }
 
@@ -2093,8 +2408,9 @@
       document.getElementById("explore-status").textContent = `Could not load api/*.json (${err.message}).`;
     }
 
-    // Non-blocking load of Trending on X feed, Type Search decl index metadata, + live FTS5 API probe
+    // Non-blocking load of Trending on X feed, Leaderboard badge, Type Search decl index metadata, + live FTS5 API probe
     loadTrendingX();
+    hydrateLeaderboardBadge();
     hydrateTypeSearchMeta();
     probeApi();
   }

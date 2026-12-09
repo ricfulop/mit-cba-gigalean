@@ -14,13 +14,15 @@
 - `GET https://api.gigalean.org/api/v1/papers?q=&domain=&limit=25`: Search formalized research papers and Isabelle AFP entries
 - `GET https://api.gigalean.org/api/v1/decls?repo=<owner/repo>&path=<relpath>`: Layer 2 RLM declaration slicer (strips proof bodies, reports sorry/axiom counts)
 - `GET https://api.gigalean.org/api/v1/imports?repo=<owner/repo>&path=<relpath>`: Resolve Lean 4 imports back to upstream GigaLean repositories
+- `GET https://api.gigalean.org/api/v1/leaderboard?kind=&domain=&repo=&q=&sort=impact&limit=25`: Missing Lemma & `@[megatheorem]` Leaderboard ranked by downstream corollary fan-out and cross-declaration references for proving fleets
 - `GET https://api.gigalean.org/api/v1/megatheorems?repo=<owner/repo>&path=<relpath>`: Audit `@[megatheorem]` declarations and axioms
 - `GET https://api.gigalean.org/api/v1/vbm/audit`: Audit Layer 3 Verified Block Model (VBM) blocks against upstream SHA changes
 
-## Streamable HTTP MCP & Agent Skill
+## Streamable HTTP MCP, One-Command Install & Agent Skill
+- One-command setup (CLI + MCP + SKILL.md): `curl -fsSL https://gigalean.org/install.sh | sh` (pass `--local` for local clone + private Layer-3 VBM)
 - [MCP Discovery Manifest](https://gigalean.org/.well-known/mcp.json): Machine-readable MCP 2025-11-25 server metadata (`stdio` + Streamable HTTP)
 - [Agent Skill Guide](https://gigalean.org/skills/gigalean/SKILL.md): End-to-end RLM–VBM workflow instructions for coding & research agents
-- `POST https://api.gigalean.org/mcp/v1` (and `GET https://api.gigalean.org/mcp/v1` for server info): JSON-RPC 2.0 Streamable HTTP MCP endpoint exposing 12 tools: `gigalean_stats`, `gigalean_search`, `gigalean_type_search`, `gigalean_search_papers`, `gigalean_read_decls`, `gigalean_imports`, `gigalean_megatheorems`, `gigalean_domains`, `gigalean_repos`, `gigalean_vbm_register`, `gigalean_vbm_audit`, `gigalean_submit_proof`
+- `POST https://api.gigalean.org/mcp/v1` (and `GET https://api.gigalean.org/mcp/v1` for server info): JSON-RPC 2.0 Streamable HTTP MCP endpoint exposing 13 tools: `gigalean_stats`, `gigalean_search`, `gigalean_type_search`, `gigalean_leaderboard`, `gigalean_search_papers`, `gigalean_read_decls`, `gigalean_imports`, `gigalean_megatheorems`, `gigalean_domains`, `gigalean_repos`, `gigalean_vbm_register`, `gigalean_vbm_audit`, `gigalean_submit_proof`
 
 ## Proof & Repository Submissions
 - `POST https://api.gigalean.org/api/v1/submissions`: Submit a new Lean 4 proof snippet or formal repository (runs static sorry/axiom audit and returns generated `formalization.yaml`)
@@ -30,6 +32,7 @@
 
 ## Static Read-Only Index & Shards (https://gigalean.org)
 - [Summary Totals](api/summary.json): Live Lean 4 & grand totals, tier & trust counts, compression metrics, and deltas
+- [Missing Lemma & Megatheorem Leaderboard](api/leaderboard.json): Ranked high-impact sorrys, PaperLib `@[megatheorem]` axioms, and blueprint axioms with downstream fan-out
 - [Repository Catalog](api/repos.json): Every linked repo with exact pinned commit SHA, Lean toolchain, trust level, and domain counts
 - [Domain Taxonomy](api/taxonomy.json): 26-domain autoclassified breakdown with subareas and sample modules
 - [Latest Sync Changes](api/changes.json): Newly updated commits, file deltas, and added repositories

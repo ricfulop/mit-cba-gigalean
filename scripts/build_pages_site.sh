@@ -62,6 +62,11 @@ cat > "$OUT_DIR/_headers" <<'EOF'
   Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=60, s-maxage=300
 
+/install.sh
+  Access-Control-Allow-Origin: *
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=60, s-maxage=300
+
 /skills/*
   Access-Control-Allow-Origin: *
   Content-Type: text/markdown; charset=utf-8

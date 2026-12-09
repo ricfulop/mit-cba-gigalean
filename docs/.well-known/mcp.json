@@ -15,6 +15,9 @@
       "local_default": "http://127.0.0.1:8420/mcp/v1"
     }
   },
+  "install_command": "curl -fsSL https://gigalean.org/install.sh | sh",
+  "install_script": "https://gigalean.org/install.sh",
+  "leaderboard_url": "https://api.gigalean.org/api/v1/leaderboard",
   "skill_url": "https://gigalean.org/skills/gigalean/SKILL.md",
   "llms_txt": "https://gigalean.org/llms.txt",
   "openapi": "https://gigalean.org/api/openapi.json",

@@ -501,6 +501,26 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             )
             return
 
+        if path == "/api/v1/leaderboard":
+            res = await asyncio.to_thread(
+                runtime.core.leaderboard.query,
+                kind=q1("kind"),
+                domain=q1("domain"),
+                repo=q1("repo"),
+                q=q1("q"),
+                sort=q1("sort", "impact") or "impact",
+                limit=int(q1("limit", "50") or "50"),
+                offset=int(q1("offset", "0") or "0"),
+            )
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json(res),
+                cache_control=b"public, max-age=60, s-maxage=300, stale-while-revalidate=600",
+                head_only=head_only,
+            )
+            return
+
         if path == "/api/v1/submissions":
             subs = await asyncio.to_thread(list_submissions, runtime.repo_root)
             await _send_bytes(send, 200, runtime._encode_json({"submissions": subs}), cache_control=b"no-store", head_only=head_only)

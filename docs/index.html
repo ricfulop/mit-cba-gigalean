@@ -64,6 +64,11 @@
             <span class="nav-label">Type Search</span>
             <span class="nav-badge" id="badge-decls">74.5M</span>
           </button>
+          <button class="nav-item" type="button" data-nav="leaderboard" title="Missing Lemma / Megatheorem Leaderboard">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 6H4a2 2 0 0 0 0 4h3M17 6h3a2 2 0 0 1 0 4h-3"/></svg>
+            <span class="nav-label">Missing Lemma / Megatheorem Leaderboard</span>
+            <span class="nav-badge" id="badge-leaderboard">383</span>
+          </button>
           <button class="nav-item" type="button" data-nav="papers">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
             <span class="nav-label">Formal Papers</span>
@@ -179,8 +184,14 @@
               <div class="mini-kpi"><div class="v" id="kpi-papers">28,195</div><div class="k">Formalized papers</div></div>
               <div class="mini-kpi"><div class="v">3.29 ms</div><div class="k">FTS5 median query</div></div>
             </div>
+            <div class="install-bar" aria-label="One-line CLI, MCP, and Agent Skill install command">
+              <span class="install-bar-label">Quick Install</span>
+              <code class="install-bar-cmd" id="hero-install-cmd">curl -fsSL https://gigalean.org/install.sh | sh</code>
+              <button class="btn sm" type="button" data-copy-target="hero-install-cmd">Copy</button>
+            </div>
             <div class="spotlight-actions">
               <button class="btn primary sm" type="button" data-nav="mcp">Connect OpenResearch / MCP</button>
+              <button class="btn sm" type="button" data-nav="leaderboard">Missing Lemma Leaderboard</button>
               <button class="btn sm" type="button" data-nav="typesearch">Type Search</button>
               <button class="btn sm" type="button" data-nav="stats">Growth Stats</button>
               <button class="btn sm" type="button" data-nav="papers">Formal Papers</button>
@@ -272,6 +283,69 @@
             </div>
             <div class="feed-status"><span id="typesearch-status">Enter a type pattern, constant, or declaration name substring above — or click an example.</span></div>
             <div class="feed-list" id="typesearch-results"></div>
+          </div>
+        </section>
+
+        <!-- VIEW 1C: MISSING LEMMA / MEGATHEOREM LEADERBOARD -->
+        <section class="view-section" id="view-leaderboard">
+          <div class="panel-card">
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px;">
+              <div>
+                <div class="spotlight-eyebrow" style="margin-bottom:6px;">
+                  <span class="eyebrow-pill">Proving Fleet Targets · SHA-Pinned</span>
+                  <span class="tag mono" id="lb-updated-tag">Loading api/leaderboard.json...</span>
+                </div>
+                <h2 style="margin-bottom:4px;">Missing Lemma / Megatheorem Leaderboard</h2>
+                <p style="margin:0;color:var(--taste-ink-soft);font-size:13.5px;">Highest-impact unproved <code>sorry</code> lemmas, PaperLib <code>@[megatheorem]</code> axioms, and blueprint axioms ranked by downstream corollary fan-out and cross-declaration references. Built as a direct target feed for autonomous proving fleets like <a href="https://lefttosolve.com/" target="_blank" rel="noopener">Left to Solve</a>, OpenResearch, and Lean 4 agents.</p>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <a class="btn sm" href="api/leaderboard.json" target="_blank" rel="noopener">JSON Feed ↗</a>
+                <button class="btn primary sm" type="button" id="lb-copy-api-btn">Copy Fleet API</button>
+              </div>
+            </div>
+
+            <div class="stats-kpi-grid" id="lb-kpi-grid">
+              <div class="mini-kpi"><div class="v" id="lb-kpi-mega">197</div><div class="k">@[megatheorem] axioms</div></div>
+              <div class="mini-kpi"><div class="v" id="lb-kpi-cor">1,938</div><div class="k">Corollaries unlocked</div></div>
+              <div class="mini-kpi"><div class="v" id="lb-kpi-sorry">178</div><div class="k">Flagship sorry targets</div></div>
+              <div class="mini-kpi"><div class="v" id="lb-kpi-repos">17</div><div class="k">Blueprint &amp; applied repos</div></div>
+            </div>
+
+            <div class="lb-fleet-bar">
+              <span class="lb-fleet-label">Fleet Feed</span>
+              <code id="lb-fleet-cmd">curl -s "https://api.gigalean.org/api/v1/leaderboard?kind=megatheorem&amp;limit=25"</code>
+              <button class="act-pill" type="button" data-copy-target="lb-fleet-cmd">Copy</button>
+              <span class="tag mono" style="margin-left:auto;">MCP: gigalean_leaderboard</span>
+            </div>
+
+            <div class="lb-tabs-row">
+              <div class="seg-tabs" role="tablist" id="lb-kind-tabs" style="margin-bottom:0;">
+                <button class="seg-tab active" type="button" data-lb-kind="" role="tab" aria-selected="true">All Targets</button>
+                <button class="seg-tab" type="button" data-lb-kind="megatheorem" role="tab" aria-selected="false">@[megatheorem]</button>
+                <button class="seg-tab" type="button" data-lb-kind="sorry" role="tab" aria-selected="false">High-Impact sorry</button>
+                <button class="seg-tab" type="button" data-lb-kind="axiom" role="tab" aria-selected="false">Blueprint Axioms</button>
+              </div>
+              <select class="field-select" id="lb-sort" aria-label="Sort leaderboard">
+                <option value="impact">Sort: Impact Score</option>
+                <option value="fanout">Sort: Downstream Fan-out</option>
+                <option value="refs">Sort: Indexed References</option>
+                <option value="shortest">Sort: Shortest Signature</option>
+              </select>
+            </div>
+
+            <div class="controls-bar" style="margin-top:10px;">
+              <input type="search" class="field-input grow" id="lb-q" placeholder="Filter by theorem name, repo, domain, or Lean type signature (e.g. Mazur, FourColor, Riemann, FLT)..." />
+              <select class="field-select" id="lb-domain" style="max-width:210px;"><option value="">All domains</option></select>
+              <select class="field-select" id="lb-repo" style="max-width:240px;"><option value="">All repositories</option></select>
+            </div>
+
+            <div class="feed-status">
+              <span id="lb-status">Loading leaderboard targets...</span>
+              <span class="tag mono" id="lb-corpus-note"></span>
+            </div>
+            <div class="feed-list" id="lb-list"></div>
+            <nav class="pager-bar" id="lb-pager" aria-label="Leaderboard pagination"></nav>
+            <p style="font-size:12px;color:var(--taste-ink-soft);margin:12px 0 0;" id="lb-methodology"></p>
           </div>
         </section>
 
@@ -629,6 +703,21 @@
             </div>
             <p style="color:var(--taste-ink-soft);font-size:13.5px;margin:6px 0 14px;">Connect GigaLean directly to <strong>alphaXiv OpenResearch (<code>orx</code>)</strong>, Claude Code, Cursor, Codex, Gemini CLI, <strong>Lean 4 (<code>lean-lsp-mcp</code>, <code>lean4-skills</code>, Lake)</strong>, and autonomous theorem provers with zero-latency SQLite FTS5 search and RLM declaration slicing.</p>
 
+            <h3>0. One-Command Install (CLI + MCP Server + Agent Skill)</h3>
+            <p style="font-size:13px;color:var(--taste-ink-soft);margin:0 0 8px;">Installs the zero-dependency <code>gigalean</code> CLI into <code>~/.local/bin</code>, downloads <code>SKILL.md</code>, and auto-configures the hosted Streamable HTTP MCP server (<code>https://api.gigalean.org/mcp/v1</code>) for detected agents (Claude Code, Cursor, Codex, Gemini CLI, OpenResearch):</p>
+            <div class="code-block-wrap">
+              <button class="copy-btn" type="button" data-copy-target="code-curl-install">Copy</button>
+              <pre class="code-block" id="code-curl-install"># Hosted zero-clone setup (recommended — CLI + MCP + SKILL.md)
+curl -fsSL https://gigalean.org/install.sh | sh
+
+# Optional: also clone mit-cba-gigalean locally for offline FTS5 &amp; private Layer-3 VBM
+curl -fsSL https://gigalean.org/install.sh | sh -s -- --local
+
+# Verify installation &amp; pull top missing-lemma targets immediately
+gigalean doctor
+gigalean leaderboard --kind megatheorem --limit 10</pre>
+            </div>
+
             <h3>1. Connect to OpenResearch (<code>orx</code>), Claude Code, Cursor &amp; Codex via MCP</h3>
             <div class="code-block-wrap">
               <button class="copy-btn" type="button" data-copy-target="code-mcp-stdio">Copy</button>
@@ -662,13 +751,14 @@ python3 scripts/gigalean.py typesearch '|- _ * _ = _ * _' --json
 python3 scripts/gigalean_mcp.py --transport http --host 127.0.0.1 --port 8420</pre>
             </div>
 
-            <h3>3. Available MCP Tools (12 Tools at <code>POST https://api.gigalean.org/mcp/v1</code>)</h3>
+            <h3>3. Available MCP Tools (13 Tools at <code>POST https://api.gigalean.org/mcp/v1</code>)</h3>
             <div class="data-table-wrap" style="margin-bottom:14px;">
               <table class="data-table">
                 <thead>
                   <tr><th>MCP Tool</th><th>REST Equivalent</th><th>Purpose</th></tr>
                 </thead>
                 <tbody>
+                  <tr><td><code>gigalean_leaderboard</code></td><td><code>GET /api/v1/leaderboard</code></td><td>Missing Lemma &amp; <code>@[megatheorem]</code> Leaderboard ranked by downstream corollary fan-out &amp; references for proving fleets</td></tr>
                   <tr><td><code>gigalean_type_search</code></td><td><code>GET /api/v1/typesearch</code></td><td>Type Search: Lean 4 declaration, type-signature &amp; <code>|-</code> conclusion search across GigaLean decls + Mathlib4 <code>.olean</code> pass-through</td></tr>
                   <tr><td><code>gigalean_search</code></td><td><code>GET /api/v1/search</code></td><td>Sub-10ms SQLite FTS5 search across 2.08M+ formal modules with domain/repo/tier filters</td></tr>
                   <tr><td><code>gigalean_search_papers</code></td><td><code>GET /api/v1/papers</code></td><td>Search 28,170+ formalized research papers and 1,043 Isabelle AFP entries</td></tr>
@@ -806,9 +896,9 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
   <!-- Mobile Bottom Navigation -->
   <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
     <button class="mob-tab active" type="button" data-nav="explore">Explore</button>
+    <button class="mob-tab" type="button" data-nav="leaderboard">Targets</button>
     <button class="mob-tab" type="button" data-nav="papers">Papers</button>
     <button class="mob-tab" type="button" data-nav="modules">Shards</button>
-    <button class="mob-tab" type="button" data-nav="paper">Paper</button>
     <button class="mob-tab" type="button" data-nav="mcp">MCP/API</button>
   </nav>
 
