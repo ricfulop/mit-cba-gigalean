@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-09T14:27:23Z",
+  "checked_at_utc": "2026-12-09T18:18:39Z",
   "lookback_days": 14,
   "candidate_count": 98,
   "candidates": [
@@ -774,17 +774,6 @@
       "head_sha": "806615d0fb470c96ed723ee17aaaac866bdecb51"
     },
     {
-      "full_name": "quantum-atlas-ai/qatlib",
-      "html_url": "https://github.com/quantum-atlas-ai/qatlib",
-      "stars": 9,
-      "default_branch": "main",
-      "pushed_at": "2026-12-09T13:48:56Z",
-      "description": "The Lean 4 Library for Quantum Computing and Quantum Information",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "43e13863ef3ed59de9af12f74894ee49e0882654"
-    },
-    {
       "full_name": "ObuchiYuki/quadratic-mc-gap",
       "html_url": "https://github.com/ObuchiYuki/quadratic-mc-gap",
       "stars": 8,
@@ -822,7 +811,7 @@
       "html_url": "https://github.com/LeanMachineLearning/LMLExplore",
       "stars": 5,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T14:17:09Z",
+      "pushed_at": "2026-12-09T17:51:17Z",
       "description": "Lean Machine Learning: AI-generated companion library",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "lean_zulip",
@@ -844,6 +833,20 @@
       "zulip_topic": "Cross-file reductions & DAG for Alpöge's 41 statements",
       "zulip_mentions": 1,
       "head_sha": "cf33598912f22fb27710f3dc09dba2623aa1c0af"
+    },
+    {
+      "full_name": "uzum4ke/ConcurrentGames",
+      "html_url": "https://github.com/uzum4ke/ConcurrentGames",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T01:58:59Z",
+      "description": "",
+      "suggested_domain": "computer-science-verification",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "CSLib",
+      "zulip_topic": "Defining and formalizing Counter Automata and Counter Nets",
+      "zulip_mentions": 1,
+      "head_sha": "b986bea6d9f7307bcb43112c5e06e25cda1e4162"
     },
     {
       "full_name": "fgdorais/lean4-mpn",
@@ -878,14 +881,14 @@
       "html_url": "https://github.com/fractastical/leanbio",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T12:48:08Z",
+      "pushed_at": "2026-12-09T16:35:47Z",
       "description": "Candidate laws of biology, machine-checked in Lean 4 (Apache 2.0; Physlib conventions)",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "lean_zulip",
       "zulip_channel": "Physlib",
       "zulip_topic": "Project: Formalizing Bio with LeanBio",
       "zulip_mentions": 1,
-      "head_sha": "9544739cbb0d76bc9a4d67156910bddb52090cb5"
+      "head_sha": "9a53f4d1e9b8dcd3f7f110174f7f3bbb7744253f"
     },
     {
       "full_name": "wcook04/proof-reader",
