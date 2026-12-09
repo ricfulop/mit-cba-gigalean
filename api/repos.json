@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-09T05:40:42Z",
-  "repository_count": 497,
+  "checked_at_utc": "2026-12-09T06:25:22Z",
+  "repository_count": 499,
   "repositories": [
     {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -25,7 +25,7 @@
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 650843,
+      "upstream_size_kb": 653846,
       "total_repo_files": 14168,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -193,16 +193,16 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "d5573ad059a8028aea4cb19c15fa53e5197803b2",
-      "pushed_at": "2026-12-09T05:39:15Z",
+      "pushed_at": "2026-12-09T06:24:21Z",
       "stars": 382,
-      "open_issues": 1978,
+      "open_issues": 2003,
       "license": "Apache-2.0",
       "description": "An AIs-welcome Lean library downstream of Mathlib: AI handle the implementation and review, humans write the roadmaps and review rubrics",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": true,
-      "upstream_size_kb": 1255096,
+      "upstream_size_kb": 1255750,
       "total_repo_files": 63889,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -508,94 +508,94 @@
       "notes": "Meta FAIR large-scale formalized mathematics corpus in Lean 4.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "4a549d620365067009f840c9cc29fc736321a842",
-      "pushed_at": "2026-12-09T05:39:32Z",
+      "head_sha": "eea4f53f54cef087767d9070ee81ec1544f3061e",
+      "pushed_at": "2026-12-09T06:24:12Z",
       "stars": 362,
-      "open_issues": 6251,
+      "open_issues": 6225,
       "license": "NOASSERTION",
       "description": "Large scale formalized mathematics",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": true,
-      "upstream_size_kb": 12161218,
-      "total_repo_files": 295088,
+      "upstream_size_kb": 12177048,
+      "total_repo_files": 295260,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 56102,
+      "sync_status": "cloned_fresh",
+      "formal_files": 56175,
       "shard_files": [
         "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
         "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
         "index/repos/facebookresearch__atlas-lean__part03.jsonl.gz"
       ],
-      "index_gz_bytes": 857796,
+      "index_gz_bytes": 858964,
       "domain_counts": {
-        "algebra": 4953,
+        "algebra": 4958,
         "algebraic-geometry": 3064,
-        "analysis": 3705,
+        "analysis": 3711,
         "category-theory": 1636,
-        "combinatorics": 5709,
-        "computer-science-verification": 8443,
-        "formalized-papers-general": 7826,
-        "geometry-topology": 2312,
+        "combinatorics": 5713,
+        "computer-science-verification": 8447,
+        "formalized-papers-general": 7851,
+        "geometry-topology": 2313,
         "hardware-circuits-zk": 89,
-        "information-game-theory": 1802,
+        "information-game-theory": 1804,
         "linear-representation": 1660,
         "logic-foundations": 486,
-        "measure-dynamics": 789,
-        "number-theory": 7112,
+        "measure-dynamics": 794,
+        "number-theory": 7119,
         "optimization-numerical": 174,
-        "probability-statistics": 3809,
+        "probability-statistics": 3819,
         "quantum-computation-info": 36,
         "tactics-meta-infrastructure": 141,
         "tensors-ml-gpu": 54,
-        "theoretical-physics-quantum-gravity": 2302
+        "theoretical-physics-quantum-gravity": 2306
       },
       "method_counts": {
-        "keyword": 5904,
-        "namespace": 42392,
-        "repo_prior": 7806
+        "keyword": 5920,
+        "namespace": 42424,
+        "repo_prior": 7831
       },
       "top_subareas": [
         {
           "domain": "computer-science-verification",
           "subarea": "CSLibExt",
-          "count": 3492
+          "count": 3493
         },
         {
           "domain": "number-theory",
           "subarea": "MathlibExt",
-          "count": 3098
+          "count": 3101
         },
         {
           "domain": "computer-science-verification",
           "subarea": "CSLibExtTest",
-          "count": 2993
+          "count": 2994
         },
         {
           "domain": "number-theory",
           "subarea": "MathlibExtTest",
-          "count": 2830
+          "count": 2833
         },
         {
           "domain": "combinatorics",
           "subarea": "MathlibExt",
-          "count": 2568
+          "count": 2570
         },
         {
           "domain": "combinatorics",
           "subarea": "MathlibExtTest",
-          "count": 2282
+          "count": 2284
         },
         {
           "domain": "algebra",
           "subarea": "MathlibExt",
-          "count": 2180
+          "count": 2182
         },
         {
           "domain": "analysis",
           "subarea": "MathlibExt",
-          "count": 1898
+          "count": 1901
         },
         {
           "domain": "formalized-papers-general",
@@ -615,12 +615,12 @@
         {
           "domain": "algebra",
           "subarea": "MathlibExtTest",
-          "count": 1542
+          "count": 1544
         },
         {
           "domain": "formalized-papers-general",
           "subarea": "Domains",
-          "count": 1386
+          "count": 1393
         },
         {
           "domain": "probability-statistics",
@@ -630,12 +630,12 @@
         {
           "domain": "formalized-papers-general",
           "subarea": "DomainsTest",
-          "count": 1365
+          "count": 1372
         },
         {
           "domain": "analysis",
           "subarea": "MathlibExtTest",
-          "count": 1347
+          "count": 1350
         },
         {
           "domain": "probability-statistics",
@@ -645,7 +645,7 @@
         {
           "domain": "formalized-papers-general",
           "subarea": "WantedExt",
-          "count": 1159
+          "count": 1164
         },
         {
           "domain": "geometry-topology",
@@ -665,7 +665,7 @@
         {
           "domain": "information-game-theory",
           "subarea": "MathlibExt",
-          "count": 795
+          "count": 796
         },
         {
           "domain": "algebraic-geometry",
@@ -675,7 +675,7 @@
         {
           "domain": "information-game-theory",
           "subarea": "MathlibExtTest",
-          "count": 746
+          "count": 747
         },
         {
           "domain": "theoretical-physics-quantum-gravity",
@@ -809,9 +809,9 @@
           "CSLibExt/Bioinformatics/Motifs/PatternCount/MarkovSource.lean",
           "CSLibExt/Bioinformatics/StatisticalGenetics/PoissonClassEM.lean",
           "CSLibExt/Biology/ComputationalBiology/GeneralMarkovFlattening.lean",
+          "CSLibExt/Crypto/CircularRegression.lean",
           "CSLibExt/Crypto/Framework/GenericGroup/RandomEncoding.lean",
-          "CSLibExt/Crypto/Framework/ProbabilisticOracleProgram.lean",
-          "CSLibExt/Crypto/Framework/RandomOracle.lean"
+          "CSLibExt/Crypto/Framework/ProbabilisticOracleProgram.lean"
         ],
         "quantum-computation-info": [
           "CSLibExt/Coding/PauliGroup.lean",
@@ -861,7 +861,7 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "b2c4f738f3933a9eb0929fd7f27a98fd92eaa729",
-      "pushed_at": "2026-12-09T02:35:36Z",
+      "pushed_at": "2026-12-09T05:43:03Z",
       "stars": 1421,
       "open_issues": 6,
       "license": "Apache-2.0",
@@ -1178,49 +1178,49 @@
       "notes": "Frontier theoretical computer science modules extending cslib in Lean 4.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "8b179db979ebd63eecb58cfe8768084cf18834aa",
-      "pushed_at": "2026-12-09T05:38:37Z",
+      "head_sha": "37170d4ba5a9086abf1b2e83a681fdbc6953e68a",
+      "pushed_at": "2026-12-09T06:24:16Z",
       "stars": 92,
-      "open_issues": 981,
+      "open_issues": 989,
       "license": "Apache-2.0",
       "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 375015,
-      "total_repo_files": 21634,
+      "upstream_size_kb": 375773,
+      "total_repo_files": 21661,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 21104,
+      "formal_files": 21131,
       "shard_files": [
         "index/repos/cslib-community__cslib-frontier.jsonl.gz"
       ],
-      "index_gz_bytes": 279357,
+      "index_gz_bytes": 279816,
       "domain_counts": {
-        "algebra": 591,
+        "algebra": 595,
         "algebraic-geometry": 30,
         "analysis": 282,
         "combinatorics": 788,
-        "computer-science-verification": 15692,
+        "computer-science-verification": 15705,
         "geometry-topology": 164,
         "hardware-circuits-zk": 175,
         "information-game-theory": 511,
-        "linear-representation": 298,
+        "linear-representation": 304,
         "logic-foundations": 526,
         "measure-dynamics": 32,
         "number-theory": 177,
         "optimization-numerical": 52,
         "probability-statistics": 741,
         "quantum-computation-info": 8,
-        "tactics-meta-infrastructure": 755,
+        "tactics-meta-infrastructure": 759,
         "tensors-ml-gpu": 13,
         "theoretical-physics-quantum-gravity": 269
       },
       "method_counts": {
-        "keyword": 4844,
-        "namespace": 12285,
-        "repo_prior": 3975
+        "keyword": 4851,
+        "namespace": 12299,
+        "repo_prior": 3981
       },
       "top_subareas": [
         {
@@ -1231,12 +1231,12 @@
         {
           "domain": "computer-science-verification",
           "subarea": "CslibFrontierTests",
-          "count": 4440
+          "count": 4443
         },
         {
           "domain": "computer-science-verification",
           "subarea": "Crypto",
-          "count": 1672
+          "count": 1676
         },
         {
           "domain": "computer-science-verification",
@@ -1251,7 +1251,7 @@
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "Foundations",
-          "count": 630
+          "count": 632
         },
         {
           "domain": "probability-statistics",
@@ -1266,7 +1266,7 @@
         {
           "domain": "algebra",
           "subarea": "Foundations",
-          "count": 393
+          "count": 395
         },
         {
           "domain": "logic-foundations",
@@ -1276,7 +1276,7 @@
         {
           "domain": "computer-science-verification",
           "subarea": "CslibFrontierResults",
-          "count": 336
+          "count": 342
         },
         {
           "domain": "information-game-theory",
@@ -1294,14 +1294,14 @@
           "count": 225
         },
         {
+          "domain": "linear-representation",
+          "subarea": "Foundations",
+          "count": 217
+        },
+        {
           "domain": "analysis",
           "subarea": "Foundations",
           "count": 216
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "Foundations",
-          "count": 214
         },
         {
           "domain": "information-game-theory",
@@ -1311,7 +1311,7 @@
         {
           "domain": "algebra",
           "subarea": "CslibFrontierTests",
-          "count": 176
+          "count": 178
         },
         {
           "domain": "computer-science-verification",
@@ -1513,7 +1513,7 @@
       "head_sha": "81afe3a0946c01d15986110352287a067ed4f2e4",
       "pushed_at": "2026-12-09T00:10:37Z",
       "stars": 4796,
-      "open_issues": 3279,
+      "open_issues": 3280,
       "license": "Apache-2.0",
       "description": "The math library of Lean 4",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
@@ -2042,10 +2042,10 @@
       "notes": "Human-steered target theorem roadmaps for TauCeti.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "a0d9a083e92c5500a96b7518a37352202780fd4c",
-      "pushed_at": "2026-12-09T04:33:32Z",
+      "head_sha": "07aa0bddf3c4c87a4c9a1eb7bee9fb8595803c3d",
+      "pushed_at": "2026-12-09T06:14:49Z",
       "stars": 66,
-      "open_issues": 555,
+      "open_issues": 556,
       "license": "Apache-2.0",
       "description": "Human-controlled roadmaps for Tau Ceti, an AIs-welcome Lean library downstream of Mathlib.",
       "lean_toolchain": "leanprover/lean4:v4.36.0-rc2",
@@ -2055,7 +2055,7 @@
       "upstream_size_kb": 209459,
       "total_repo_files": 5185,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
+      "sync_status": "cloned_fresh",
       "formal_files": 1115,
       "shard_files": [
         "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
@@ -2770,7 +2770,7 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "40fe9d461b669398ae7cce420f06d4780eba7d3b",
-      "pushed_at": "2026-12-09T05:31:49Z",
+      "pushed_at": "2026-12-09T06:08:42Z",
       "stars": 65,
       "open_issues": 311,
       "license": "Apache-2.0",
@@ -2779,7 +2779,7 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 4633,
+      "upstream_size_kb": 4645,
       "total_repo_files": 512,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -2980,7 +2980,7 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 16157,
+      "upstream_size_kb": 16159,
       "total_repo_files": 445,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -3367,18 +3367,18 @@
       "notes": "Job decomposition and tracking formalizations for TauCetiRoadmap.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "8c9d71c3a18f38aff5e7b2d65b7966b6dd968946",
-      "pushed_at": "2026-12-09T05:37:50Z",
+      "head_sha": "ac4b39d2bab8e35cdc96e054e34d5323daf13421",
+      "pushed_at": "2026-12-09T06:22:22Z",
       "stars": 3,
-      "open_issues": 709,
+      "open_issues": 706,
       "license": "Unknown",
       "description": "Job board for TauCetiRoadmapWorker: one issue per roadmap-planning job; packages and reviews live here until a draft PR opens on TauCetiRoadmap",
       "lean_toolchain": null,
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 272229,
-      "total_repo_files": 26627,
+      "upstream_size_kb": 272289,
+      "total_repo_files": 26668,
       "truncated": false,
       "sync_status": "cloned_fresh",
       "formal_files": 247,
@@ -3767,7 +3767,7 @@
       "default_branch": "main",
       "head_sha": "231fff3d84657fd4e36282e32c099d048bbe6b68",
       "pushed_at": "2026-12-05T01:03:57Z",
-      "stars": 19098,
+      "stars": 19101,
       "open_issues": 0,
       "license": "Apache-2.0",
       "description": "",
@@ -9536,38 +9536,38 @@
       "notes": "Machine-checked Lean 4 theory of measurement, matrix multiplication (ω = 9/4), clocks, and turbulence.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "bfeff9857e8c64f052a3f016fe3d84b1a76f82d0",
-      "pushed_at": "2026-12-09T05:12:47Z",
+      "head_sha": "77feda1a28282d37964be0e8c6586bb2e6718afa",
+      "pushed_at": "2026-12-09T05:52:16Z",
       "stars": 8,
-      "open_issues": 1,
+      "open_issues": 0,
       "license": "MIT",
       "description": "A machine-checked theory of measurement: matrix multiplication (ω = 9/4), clocks, turbulence, Landauer, Einstein and Jacobson in Lean 4",
       "lean_toolchain": null,
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 44057,
-      "total_repo_files": 1068,
+      "upstream_size_kb": 44179,
+      "total_repo_files": 1076,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 562,
+      "sync_status": "cloned_fresh",
+      "formal_files": 569,
       "shard_files": [
         "index/repos/todd866__nine-fourths.jsonl.gz"
       ],
-      "index_gz_bytes": 7659,
+      "index_gz_bytes": 7760,
       "domain_counts": {
         "optimization-numerical": 1,
-        "tactics-meta-infrastructure": 561
+        "tactics-meta-infrastructure": 568
       },
       "method_counts": {
-        "namespace": 561,
+        "namespace": 568,
         "repo_prior": 1
       },
       "top_subareas": [
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "lean",
-          "count": 561
+          "count": 568
         },
         {
           "domain": "optimization-numerical",
@@ -12610,21 +12610,21 @@
       "notes": "Crowdsourced Lean 4 open-problem registry and verified agent submissions powering lefttosolve.com.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e",
-      "pushed_at": "2026-12-09T05:39:23Z",
+      "head_sha": "30ad0dff9d6c3806a8ddfe749bc23dd07d7d137d",
+      "pushed_at": "2026-12-09T06:23:55Z",
       "stars": 343,
-      "open_issues": 61215,
+      "open_issues": 61444,
       "license": "Apache-2.0",
       "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
       "lean_toolchain": null,
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 2379569,
-      "total_repo_files": 124525,
+      "upstream_size_kb": 2438290,
+      "total_repo_files": 124859,
       "truncated": false,
       "sync_status": "api_trees_fresh",
-      "formal_files": 123807,
+      "formal_files": 124141,
       "shard_files": [
         "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
         "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -12632,71 +12632,71 @@
         "index/repos/lefttosolve2__open-math-agents__part04.jsonl.gz",
         "index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz"
       ],
-      "index_gz_bytes": 912218,
+      "index_gz_bytes": 915727,
       "domain_counts": {
         "algebra": 83,
         "algebraic-geometry": 30,
         "analysis": 440,
         "category-theory": 4,
-        "combinatorics": 29937,
+        "combinatorics": 30073,
         "computer-science-verification": 10,
-        "geometry-topology": 711,
+        "geometry-topology": 724,
         "hardware-circuits-zk": 6,
         "information-game-theory": 70,
         "linear-representation": 35,
         "logic-foundations": 18,
         "measure-dynamics": 88,
-        "number-theory": 1211,
-        "open-conjectures": 90693,
+        "number-theory": 1214,
+        "open-conjectures": 90874,
         "optimization-numerical": 28,
         "probability-statistics": 101,
         "quantum-computation-info": 20,
-        "theoretical-physics-quantum-gravity": 322
+        "theoretical-physics-quantum-gravity": 323
       },
       "method_counts": {
-        "keyword": 33114,
-        "repo_prior": 90693
+        "keyword": 33267,
+        "repo_prior": 90874
       },
       "top_subareas": [
         {
           "domain": "open-conjectures",
           "subarea": "statements",
-          "count": 38000
+          "count": 38063
         },
         {
           "domain": "open-conjectures",
           "subarea": "proofs",
-          "count": 36625
+          "count": 36713
         },
         {
           "domain": "combinatorics",
           "subarea": "proofs",
-          "count": 15973
+          "count": 15998
         },
         {
           "domain": "combinatorics",
           "subarea": "reductions",
-          "count": 13739
+          "count": 13850
         },
         {
           "domain": "open-conjectures",
           "subarea": "reductions",
-          "count": 10135
+          "count": 10156
         },
         {
           "domain": "number-theory",
           "subarea": "proofs",
-          "count": 587
+          "count": 588
         },
         {
           "domain": "number-theory",
           "subarea": "reductions",
-          "count": 569
+          "count": 571
         },
         {
           "domain": "geometry-topology",
           "subarea": "reductions",
-          "count": 411
+          "count": 424
         },
         {
           "domain": "geometry-topology",
@@ -12731,7 +12731,7 @@
         {
           "domain": "theoretical-physics-quantum-gravity",
           "subarea": "reductions",
-          "count": 90
+          "count": 91
         },
         {
           "domain": "open-conjectures",
@@ -12784,7 +12784,7 @@
           "count": 30
         }
       ],
-      "paper_count": 2761,
+      "paper_count": 2763,
       "sample_paths_by_domain": {
         "algebra": [
           "proofs/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField.lean",
@@ -12821,8 +12821,8 @@
           "proofs/ChebyshevBias.knapowski_turan_natural_density_false.R1.H1.R1.H2.lean",
           "proofs/ChebyshevBias.knapowski_turan_natural_density_false.R1.H3.lean",
           "proofs/ChebyshevBias.knapowski_turan_natural_density_false.lean",
-          "proofs/Conway99Graph.conway99Graph.R1.H2.R1.H2.lean",
-          "proofs/Conway99Graph.conway99Graph.R1.H2.lean"
+          "proofs/Conway99Graph.conway99Graph.R1.H2.R1.H1.lean",
+          "proofs/Conway99Graph.conway99Graph.R1.H2.R1.H2.lean"
         ],
         "computer-science-verification": [
           "proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.R1.H1.lean",
@@ -13521,7 +13521,7 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "c413381fe43ac9856be7bc2033d170a82df9c7de",
-      "pushed_at": "2026-12-09T05:35:09Z",
+      "pushed_at": "2026-12-09T06:19:10Z",
       "stars": 222,
       "open_issues": 375,
       "license": "MIT",
@@ -14636,10 +14636,10 @@
       "notes": "Lean 4 formalization of the claimed Khovanov-homology disproof of the smooth 4D Poincare conjecture.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "f2a9b49a68150291ae323e0a7606404087336062",
-      "pushed_at": "2026-12-09T05:33:54Z",
+      "head_sha": "b56217f64c5681eaf7d9e74b8f0c94be21de1b5b",
+      "pushed_at": "2026-12-09T06:20:31Z",
       "stars": 8,
-      "open_issues": 27,
+      "open_issues": 23,
       "license": "Apache-2.0",
       "description": "Racing to a Lean formalization of the claimed Khovanov-homology disproof of the smooth 4D Poincaré conjecture",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
@@ -14647,21 +14647,21 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "upstream_size_kb": 16095,
-      "total_repo_files": 2757,
+      "total_repo_files": 2765,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 2519,
+      "sync_status": "cloned_fresh",
+      "formal_files": 2527,
       "shard_files": [
         "index/repos/kim-em__exotic-s4.jsonl.gz"
       ],
-      "index_gz_bytes": 30824,
+      "index_gz_bytes": 30923,
       "domain_counts": {
         "algebra": 151,
         "algebraic-geometry": 2,
         "category-theory": 13,
         "combinatorics": 87,
         "computer-science-verification": 3,
-        "geometry-topology": 2160,
+        "geometry-topology": 2168,
         "hardware-circuits-zk": 1,
         "information-game-theory": 2,
         "linear-representation": 23,
@@ -14673,15 +14673,15 @@
         "theoretical-physics-quantum-gravity": 12
       },
       "method_counts": {
-        "keyword": 960,
+        "keyword": 961,
         "namespace": 51,
-        "repo_prior": 1508
+        "repo_prior": 1515
       },
       "top_subareas": [
         {
           "domain": "geometry-topology",
           "subarea": "ExoticS4",
-          "count": 2157
+          "count": 2165
         },
         {
           "domain": "algebra",
@@ -14881,10 +14881,10 @@
       "notes": "Open mathematical conjectures (Erdos, OEIS, arXiv, Millennium problems) formalized in Lean 4.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "229a18e3cec74062d72c96c4e0c066b7efb389ed",
-      "pushed_at": "2026-12-09T05:31:51Z",
+      "head_sha": "201c9bd9bc22d19467c3c8c980ab5b27c527f964",
+      "pushed_at": "2026-12-09T06:00:28Z",
       "stars": 1499,
-      "open_issues": 2962,
+      "open_issues": 2977,
       "license": "Apache-2.0",
       "description": "A collection of formalized statements of conjectures in Lean.",
       "lean_toolchain": "leanprover/lean4:v4.33.1",
@@ -14894,7 +14894,7 @@
       "upstream_size_kb": 16577,
       "total_repo_files": 2330,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
+      "sync_status": "cloned_fresh",
       "formal_files": 2235,
       "shard_files": [
         "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
@@ -15198,8 +15198,8 @@
       "default_branch": "master",
       "head_sha": "a710980296f52359659be8abd30a2b1b3b254713",
       "pushed_at": "2026-12-08T13:37:43Z",
-      "stars": 943,
-      "open_issues": 150,
+      "stars": 944,
+      "open_issues": 151,
       "license": "Apache-2.0",
       "description": "A project to digitalise results from physics into Lean.",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
@@ -18157,16 +18157,16 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "000a6693bc6593710a76ba307e1807808316cced",
-      "pushed_at": "2026-12-09T05:16:58Z",
+      "pushed_at": "2026-12-09T06:07:56Z",
       "stars": 362,
-      "open_issues": 45,
+      "open_issues": 47,
       "license": "Apache-2.0",
       "description": "Formally Verified Arguments of Knowledge in Lean",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 96499,
+      "upstream_size_kb": 96621,
       "total_repo_files": 2237,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -18867,29 +18867,29 @@
       "notes": "Google Anneal (https://anneal.rs): formal verification for Rust programs (including unsafe Rust) in Lean 4 via mechanized rustc MIR semantics, lean-miri/MiniRust refinement proofs, and auditable receipts.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "dc381042ef080d70cc195b0c86a35ec5544324cf",
-      "pushed_at": "2026-12-09T05:35:30Z",
-      "stars": 1144,
-      "open_issues": 531,
+      "head_sha": "0ef10512a88fe44ba100e777f0c740f15961f475",
+      "pushed_at": "2026-12-09T06:21:25Z",
+      "stars": 1217,
+      "open_issues": 536,
       "license": "Apache-2.0",
       "description": "Formal verification for Rust programs in Lean 4",
       "lean_toolchain": null,
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 311582,
-      "total_repo_files": 3189,
+      "upstream_size_kb": 311927,
+      "total_repo_files": 3190,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 1325,
+      "sync_status": "cloned_fresh",
+      "formal_files": 1326,
       "shard_files": [
         "index/repos/google__anneal.jsonl.gz"
       ],
-      "index_gz_bytes": 15756,
+      "index_gz_bytes": 15759,
       "domain_counts": {
         "algebra": 8,
         "combinatorics": 1,
-        "computer-science-verification": 1242,
+        "computer-science-verification": 1243,
         "hardware-circuits-zk": 5,
         "information-game-theory": 1,
         "linear-representation": 2,
@@ -18903,7 +18903,7 @@
       "method_counts": {
         "keyword": 124,
         "namespace": 48,
-        "repo_prior": 1153
+        "repo_prior": 1154
       },
       "top_subareas": [
         {
@@ -18914,7 +18914,7 @@
         {
           "domain": "computer-science-verification",
           "subarea": "theory",
-          "count": 416
+          "count": 417
         },
         {
           "domain": "computer-science-verification",
@@ -20295,7 +20295,7 @@
       "default_branch": "main",
       "head_sha": "6d255d5dcb2ecf30fdbe3d6a91edb3d5ff33c6a2",
       "pushed_at": "2026-12-08T10:56:23Z",
-      "stars": 285,
+      "stars": 286,
       "open_issues": 6,
       "license": "Apache-2.0",
       "description": "Formal verification framework for NVIDIA GPU kernels at the  PTX level.",
@@ -20368,7 +20368,7 @@
       "default_branch": "main",
       "head_sha": "b2d6fb4eda6891ee310338b7bd16d54a274c2b67",
       "pushed_at": "2026-12-08T19:08:59Z",
-      "stars": 368,
+      "stars": 369,
       "open_issues": 2,
       "license": "Apache-2.0",
       "description": "Formally verify Erlang/Elixir programs through embedded LEAN proofs",
@@ -20654,8 +20654,8 @@
       "notes": "Native Lean 4 to Solana sBPF optimizing compiler toolchain.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "1fe172b4b8e8959407492b2c1daf0a0897f6810f",
-      "pushed_at": "2026-12-09T03:33:51Z",
+      "head_sha": "f9d273734ea44841b317e5e6ab724ab0d59399f1",
+      "pushed_at": "2026-12-09T06:15:51Z",
       "stars": 76,
       "open_issues": 2,
       "license": "Apache-2.0",
@@ -20667,7 +20667,7 @@
       "upstream_size_kb": 1526,
       "total_repo_files": 135,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
+      "sync_status": "cloned_fresh",
       "formal_files": 110,
       "shard_files": [
         "index/repos/aeyakovenko__lean-svm.jsonl.gz"
@@ -21666,7 +21666,7 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "73098b0e1685e8f178775e0c2ae681f750b53b05",
-      "pushed_at": "2026-12-09T02:52:47Z",
+      "pushed_at": "2026-12-09T06:10:33Z",
       "stars": 8,
       "open_issues": 1,
       "license": "Apache-2.0",
@@ -21917,7 +21917,7 @@
       "default_branch": "main",
       "head_sha": "799bc92db370e77e7138e37a970d0d50b731a3c3",
       "pushed_at": "2026-12-09T03:48:01Z",
-      "stars": 317,
+      "stars": 322,
       "open_issues": 79,
       "license": "Apache-2.0",
       "description": "The proof registry",
@@ -22149,7 +22149,7 @@
       "default_branch": "main",
       "head_sha": "9217eba52368cd368dbaf2632afbbd0f4f0ddbb2",
       "pushed_at": "2026-12-07T16:54:03Z",
-      "stars": 10,
+      "stars": 11,
       "open_issues": 0,
       "license": "Apache-2.0",
       "description": "",
@@ -22914,7 +22914,7 @@
       "head_sha": "bb22e148cc0d008c4361d193949c2e829779471a",
       "pushed_at": "2026-12-08T13:58:52Z",
       "stars": 713,
-      "open_issues": 189,
+      "open_issues": 190,
       "license": "NOASSERTION",
       "description": "Mathematical Components",
       "lean_toolchain": null,
@@ -24092,7 +24092,7 @@
       "default_branch": "main",
       "head_sha": "715f0c4dc28b577fc60adf6a6a27e456bdeb356d",
       "pushed_at": "2026-12-08T18:35:32Z",
-      "stars": 246,
+      "stars": 250,
       "open_issues": 1,
       "license": "CC0-1.0",
       "description": "US federal and state law in force, in Lean 4 · Part of global law",
@@ -24165,20 +24165,20 @@
       "notes": "Auto-discovered Lean 4 library indexed in official Lean Reservoir.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "fca8be0db6cb3de27567f9d9fb3236449aa93e58",
-      "pushed_at": "2026-12-09T05:38:30Z",
+      "head_sha": "5dacdd42b82465a066b4616bab894f698fc5dbde",
+      "pushed_at": "2026-12-09T06:07:27Z",
       "stars": 161,
-      "open_issues": 13,
+      "open_issues": 12,
       "license": "Apache-2.0",
       "description": "",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": true,
-      "upstream_size_kb": 516945,
-      "total_repo_files": 78881,
+      "upstream_size_kb": 517056,
+      "total_repo_files": 78882,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
+      "sync_status": "cloned_fresh",
       "formal_files": 77047,
       "shard_files": [
         "index/repos/LeanPool__lean-pool__part01.jsonl.gz",
@@ -25454,50 +25454,50 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "dev",
-      "head_sha": "be0029c96d50397081c076538b7e4c99489bea44",
-      "pushed_at": "2026-12-09T05:39:16Z",
+      "head_sha": "a96daf82a8910e39cb9cb70a8033a438a15ec894",
+      "pushed_at": "2026-12-09T06:24:15Z",
       "stars": 21,
-      "open_issues": 7349,
+      "open_issues": 7353,
       "license": "Apache-2.0",
       "description": "A library for discovering truth: questions, computation, reusable proofs, and an open frontier.",
       "lean_toolchain": "leanprover/lean4:v4.35.0",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 2764161,
-      "total_repo_files": 105568,
+      "upstream_size_kb": 2764814,
+      "total_repo_files": 105613,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 32320,
+      "sync_status": "cloned_fresh",
+      "formal_files": 32335,
       "shard_files": [
         "index/repos/the-omega-institute__trureturing__part01.jsonl.gz",
         "index/repos/the-omega-institute__trureturing__part02.jsonl.gz"
       ],
-      "index_gz_bytes": 527786,
+      "index_gz_bytes": 528062,
       "domain_counts": {
         "algebra": 2088,
         "algebraic-geometry": 71,
         "analysis": 1675,
         "category-theory": 31,
-        "combinatorics": 7244,
+        "combinatorics": 7245,
         "computer-science-verification": 291,
-        "geometry-topology": 1404,
+        "geometry-topology": 1408,
         "hardware-circuits-zk": 8,
         "information-game-theory": 227,
-        "linear-representation": 403,
+        "linear-representation": 405,
         "logic-foundations": 74,
         "measure-dynamics": 268,
         "number-theory": 2537,
-        "optimization-numerical": 240,
+        "optimization-numerical": 242,
         "probability-statistics": 1083,
         "quantum-computation-info": 28,
         "tactics-meta-infrastructure": 7771,
         "tensors-ml-gpu": 425,
-        "theoretical-physics-quantum-gravity": 6452
+        "theoretical-physics-quantum-gravity": 6458
       },
       "method_counts": {
-        "keyword": 16448,
-        "namespace": 8101,
+        "keyword": 16458,
+        "namespace": 8106,
         "repo_prior": 7771
       },
       "top_subareas": [
@@ -25514,7 +25514,7 @@
         {
           "domain": "theoretical-physics-quantum-gravity",
           "subarea": "D5",
-          "count": 4977
+          "count": 4980
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -25534,12 +25534,12 @@
         {
           "domain": "theoretical-physics-quantum-gravity",
           "subarea": "Reg",
-          "count": 1475
+          "count": 1478
         },
         {
           "domain": "geometry-topology",
           "subarea": "D5",
-          "count": 1347
+          "count": 1351
         },
         {
           "domain": "analysis",
@@ -25549,7 +25549,7 @@
         {
           "domain": "combinatorics",
           "subarea": "Reg",
-          "count": 1126
+          "count": 1127
         },
         {
           "domain": "probability-statistics",
@@ -25584,7 +25584,7 @@
         {
           "domain": "linear-representation",
           "subarea": "D5",
-          "count": 324
+          "count": 325
         },
         {
           "domain": "measure-dynamics",
@@ -25604,17 +25604,17 @@
         {
           "domain": "optimization-numerical",
           "subarea": "D5",
-          "count": 165
+          "count": 166
         },
         {
           "domain": "linear-representation",
           "subarea": "Reg",
-          "count": 79
+          "count": 80
         },
         {
           "domain": "optimization-numerical",
           "subarea": "Reg",
-          "count": 75
+          "count": 76
         },
         {
           "domain": "tensors-ml-gpu",
@@ -26681,7 +26681,7 @@
       "default_branch": "master",
       "head_sha": "cd12e61c77a520e39ae3633db4383a506ef93d22",
       "pushed_at": "2026-12-09T04:09:01Z",
-      "stars": 10775,
+      "stars": 10776,
       "open_issues": 2059,
       "license": "Apache-2.0",
       "description": "Lean 4 programming language and theorem prover",
@@ -29809,7 +29809,7 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "7ae421fbc928e4e561daef4afee31d809a3e180d",
-      "pushed_at": "2026-12-09T05:35:42Z",
+      "pushed_at": "2026-12-09T06:23:54Z",
       "stars": 214,
       "open_issues": 171,
       "license": "Apache-2.0",
@@ -29818,7 +29818,7 @@
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 511135,
+      "upstream_size_kb": 511118,
       "total_repo_files": 3976,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -30011,8 +30011,8 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "lean",
-      "head_sha": "61b3c582c99d3912f7c03587e813dab141ee12b7",
-      "pushed_at": "2026-12-09T05:29:06Z",
+      "head_sha": "277a05ad8dddd13cb113b04cac36d699359b4229",
+      "pushed_at": "2026-12-09T05:47:30Z",
       "stars": 276,
       "open_issues": 47,
       "license": "NOASSERTION",
@@ -30022,36 +30022,36 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "upstream_size_kb": 61228,
-      "total_repo_files": 3557,
+      "total_repo_files": 3560,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 2985,
+      "sync_status": "cloned_fresh",
+      "formal_files": 2988,
       "shard_files": [
         "index/repos/mit-pdos__perennial.jsonl.gz"
       ],
-      "index_gz_bytes": 34963,
+      "index_gz_bytes": 34990,
       "domain_counts": {
         "algebra": 35,
         "combinatorics": 2,
-        "computer-science-verification": 2746,
+        "computer-science-verification": 2748,
         "formalized-papers-general": 39,
         "hardware-circuits-zk": 2,
         "information-game-theory": 129,
-        "logic-foundations": 14,
+        "logic-foundations": 15,
         "number-theory": 15,
         "probability-statistics": 2,
         "tensors-ml-gpu": 1
       },
       "method_counts": {
-        "keyword": 352,
+        "keyword": 353,
         "namespace": 46,
-        "repo_prior": 2587
+        "repo_prior": 2589
       },
       "top_subareas": [
         {
           "domain": "computer-science-verification",
           "subarea": "Perennial",
-          "count": 2737
+          "count": 2739
         },
         {
           "domain": "information-game-theory",
@@ -30069,14 +30069,14 @@
           "count": 35
         },
         {
-          "domain": "number-theory",
+          "domain": "logic-foundations",
           "subarea": "Perennial",
           "count": 15
         },
         {
-          "domain": "logic-foundations",
+          "domain": "number-theory",
           "subarea": "Perennial",
-          "count": 14
+          "count": 15
         },
         {
           "domain": "computer-science-verification",
@@ -30535,6 +30535,323 @@
           "lean/Lib/Adelic/Adeles/LocalFactors.lean",
           "lean/Lib/Adelic/Adeles/SemilocalProducts.lean",
           "lean/Lib/Adelic/Adeles/StrongApproximation.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Verified-zkEVM/VCVio",
+      "html_url": "https://github.com/Verified-zkEVM/VCVio",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "reservoir_index",
+      "proof_assistant": "lean4",
+      "default_domain": "probability-statistics",
+      "primary_domain": "computer-science-verification",
+      "paper_style": null,
+      "notes": "Auto-discovered Lean 4 library indexed in official Lean Reservoir.",
+      "auto_discovered": true,
+      "default_branch": "main",
+      "head_sha": "28871c55bf70bed7c03b47ee487c647ec2d0291b",
+      "pushed_at": "2026-12-09T06:16:11Z",
+      "stars": 188,
+      "open_issues": 87,
+      "license": "Apache-2.0",
+      "description": "A Lean library for machine-checked cryptographic proofs.",
+      "lean_toolchain": "leanprover/lean4:v4.36.0",
+      "has_lean_toolchain": true,
+      "has_lakefile": true,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 83830,
+      "total_repo_files": 2799,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 2482,
+      "shard_files": [
+        "index/repos/Verified-zkEVM__VCVio.jsonl.gz"
+      ],
+      "index_gz_bytes": 32706,
+      "domain_counts": {
+        "algebra": 52,
+        "algebraic-geometry": 110,
+        "analysis": 4,
+        "category-theory": 15,
+        "combinatorics": 93,
+        "computer-science-verification": 1001,
+        "formalized-papers-general": 111,
+        "geometry-topology": 1,
+        "hardware-circuits-zk": 3,
+        "information-game-theory": 8,
+        "linear-representation": 1,
+        "logic-foundations": 51,
+        "measure-dynamics": 64,
+        "number-theory": 9,
+        "probability-statistics": 650,
+        "tactics-meta-infrastructure": 68,
+        "tensors-ml-gpu": 9,
+        "theoretical-physics-quantum-gravity": 232
+      },
+      "method_counts": {
+        "keyword": 1775,
+        "namespace": 234,
+        "repo_prior": 473
+      },
+      "top_subareas": [
+        {
+          "domain": "computer-science-verification",
+          "subarea": "VCVio",
+          "count": 410
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "HashSig",
+          "count": 366
+        },
+        {
+          "domain": "probability-statistics",
+          "subarea": "VCVio",
+          "count": 292
+        },
+        {
+          "domain": "probability-statistics",
+          "subarea": "VCVioTest",
+          "count": 208
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "HashSigTest",
+          "count": 145
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "Examples",
+          "count": 108
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "VCVio",
+          "count": 104
+        },
+        {
+          "domain": "algebraic-geometry",
+          "subarea": "VCVio",
+          "count": 97
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "HashSig",
+          "count": 94
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "VCVioTest",
+          "count": 55
+        },
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "ToMathlib",
+          "count": 44
+        },
+        {
+          "domain": "probability-statistics",
+          "subarea": "Interop",
+          "count": 41
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "LatticeCrypto",
+          "count": 41
+        },
+        {
+          "domain": "probability-statistics",
+          "subarea": "Extern",
+          "count": 34
+        },
+        {
+          "domain": "logic-foundations",
+          "subarea": "VCVio",
+          "count": 33
+        },
+        {
+          "domain": "algebra",
+          "subarea": "VCVioTest",
+          "count": 32
+        },
+        {
+          "domain": "probability-statistics",
+          "subarea": "scripts",
+          "count": 29
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "VCVioTest",
+          "count": 27
+        },
+        {
+          "domain": "measure-dynamics",
+          "subarea": "VCVio",
+          "count": 25
+        },
+        {
+          "domain": "measure-dynamics",
+          "subarea": "ToMathlib",
+          "count": 23
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "HashSig",
+          "count": 20
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "LatticeCryptoTest",
+          "count": 17
+        },
+        {
+          "domain": "logic-foundations",
+          "subarea": "VCVioTest",
+          "count": 17
+        },
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "VCVio",
+          "count": 16
+        },
+        {
+          "domain": "measure-dynamics",
+          "subarea": "VCVioTest",
+          "count": 15
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "algebra": [
+          "Extern/Falcon/Expm/Polynomial.lean",
+          "LatticeCrypto/Ring/Core.lean",
+          "LatticeCrypto/Ring/IntegralLift.lean",
+          "LatticeCrypto/Ring/Kernel.lean",
+          "LatticeCrypto/Ring/NTTCert.lean",
+          "LatticeCrypto/Ring/NTTLoop.lean"
+        ],
+        "algebraic-geometry": [
+          "VCVio/Schemes/BLS/AGM/Adversary.lean",
+          "VCVio/Schemes/BLS/AGM/Reductions.lean",
+          "VCVio/Schemes/BLS/Abort.lean",
+          "VCVio/Schemes/BLS/Aggregate/Algebra.lean",
+          "VCVio/Schemes/BLS/Aggregate/Averaging.lean",
+          "VCVio/Schemes/BLS/Aggregate/Basic.lean"
+        ],
+        "analysis": [
+          "ToMathlib/Analysis/MeanInequalities.lean",
+          "ToMathlib/Analysis/SumIntegralComparisons.lean",
+          "VCVio/Schemes/PointerChainPuzzle/AsymptoticHiding.lean",
+          "VCVioTest/PointerChainPuzzle/AsymptoticHiding.lean"
+        ],
+        "category-theory": [
+          "ToMathlib/OrderEnrichedCategory.lean",
+          "VCVio/EvalDist/Monad/Basic.lean",
+          "VCVio/EvalDist/Monad/Bool.lean",
+          "VCVio/EvalDist/Monad/Branch.lean",
+          "VCVio/EvalDist/Monad/DependentTable.lean",
+          "VCVio/EvalDist/Monad/Disagreement/Measure.lean"
+        ],
+        "combinatorics": [
+          "HashSig/SLHDSA/Graph/Children.lean",
+          "HashSig/SLHDSA/Graph/Encoding.lean",
+          "HashSig/SLHDSA/Graph/Fors/Dependencies.lean",
+          "HashSig/SLHDSA/Graph/Fors/Program.lean",
+          "HashSig/SLHDSA/Graph/Fors/Schedule.lean",
+          "HashSig/SLHDSA/Graph/Input.lean"
+        ],
+        "computer-science-verification": [
+          "Extern/MLDSA/SecurityCMA.lean",
+          "HashSig.lean",
+          "HashSig/GXMSS/Chain.lean",
+          "HashSig/GXMSS/Completeness.lean",
+          "HashSig/GXMSS/EncodingCompleteness.lean",
+          "HashSig/GXMSS/HashInstance.lean"
+        ],
+        "formalized-papers-general": [
+          "Examples/BR93.lean",
+          "Examples/CommitmentScheme.lean",
+          "Examples/CommitmentScheme/Binding.lean",
+          "Examples/CommitmentScheme/Common.lean",
+          "Examples/CommitmentScheme/Extractability.lean",
+          "Examples/CommitmentScheme/Hiding.lean"
+        ],
+        "geometry-topology": [
+          "ToMathlib/Topology/Algebra/InfiniteSum/Option.lean"
+        ],
+        "hardware-circuits-zk": [
+          "Extern/Falcon/FPR/AddPipeline.lean",
+          "scripts/VCVioInitSweepTestFixtures/Clean/Good.lean",
+          "scripts/VCVioInitSweepTestFixtures/Clean/Negatives.lean"
+        ],
+        "information-game-theory": [
+          "VCVio/Schemes/BLS/Aggregate/GameIdentification.lean",
+          "VCVio/Schemes/BLS/GameIdentification.lean",
+          "VCVio/Schemes/OOPS/AGM/Game.lean",
+          "VCVio/Schemes/Proximity/Game.lean",
+          "VCVio/Schemes/SynchronizedPS/Game.lean",
+          "VCVioTest/GroupModel/Game.lean"
+        ],
+        "linear-representation": [
+          "VCVioTest/PRFCacheRepresentation.lean"
+        ],
+        "logic-foundations": [
+          "ToMathlib/Logic/Basic.lean",
+          "VCVio/ProgramLogic/Notation.lean",
+          "VCVio/ProgramLogic/NotationCore.lean",
+          "VCVio/ProgramLogic/Prob.lean",
+          "VCVio/ProgramLogic/Relational/Basic.lean",
+          "VCVio/ProgramLogic/Relational/Examples.lean"
+        ],
+        "measure-dynamics": [
+          "ToMathlib/MeasureTheory/Integral/AbsDiff.lean",
+          "ToMathlib/MeasureTheory/Integral/Bounds.lean",
+          "ToMathlib/MeasureTheory/Integral/Countable.lean",
+          "ToMathlib/MeasureTheory/Integral/Quadratic.lean",
+          "ToMathlib/MeasureTheory/MeasurableSpace/TypeTags.lean",
+          "ToMathlib/MeasureTheory/Measure/Bool.lean"
+        ],
+        "number-theory": [
+          "HashSig/SLHDSA/SHAKE128s/Proof/ActualWork/Price/Arithmetic.lean",
+          "HashSigTest/GXMSS/IntervalSourcePartition.lean",
+          "HashSigTest/SLHDSA/SufPartition.lean",
+          "LatticeCrypto/Falcon/Arithmetic.lean",
+          "LatticeCrypto/Falcon/Concrete/SmallPrimeNTT.lean",
+          "LatticeCrypto/MLDSA/Arithmetic.lean"
+        ],
+        "probability-statistics": [
+          "Examples.lean",
+          "Extern.lean",
+          "Extern/Falcon/ApproxArith.lean",
+          "Extern/Falcon/Expm/CertificateCore.lean",
+          "Extern/Falcon/Expm/Certificates.lean",
+          "Extern/Falcon/Expm/FixedPoint.lean"
+        ],
+        "tactics-meta-infrastructure": [
+          "ToMathlib/Control/Except.lean",
+          "ToMathlib/Control/Functor/Prod.lean",
+          "ToMathlib/Control/Monad/Algebra.lean",
+          "ToMathlib/Control/Monad/Fold.lean",
+          "ToMathlib/Control/Monad/RelWP.lean",
+          "ToMathlib/Control/Monad/RelationalAlgebra.lean"
+        ],
+        "tensors-ml-gpu": [
+          "VCVio/EvalDist/Kernel.lean",
+          "VCVio/Interaction/UC/ReactiveKernel.lean",
+          "VCVio/ProgramLogic/Relational/KernelHandler.lean",
+          "VCVio/ProgramLogic/Relational/WiringKernel.lean",
+          "VCVioTest/KernelSemantics.lean",
+          "VCVioTest/OracleComp/SupportKernel.lean"
+        ],
+        "theoretical-physics-quantum-gravity": [
+          "HashSig/SLHDSA/SHAKE128s/Quantum/Budget.lean",
+          "HashSig/SLHDSA/SHAKE128s/Quantum/Canonical/Comparison/Adversary.lean",
+          "HashSig/SLHDSA/SHAKE128s/Quantum/Canonical/Comparison/ArrivalBudget.lean",
+          "HashSig/SLHDSA/SHAKE128s/Quantum/Canonical/Comparison/AverageHybrid.lean",
+          "HashSig/SLHDSA/SHAKE128s/Quantum/Canonical/Comparison/Experiment.lean",
+          "HashSig/SLHDSA/SHAKE128s/Quantum/Canonical/Comparison/GameLaw.lean"
         ]
       }
     },
@@ -31138,323 +31455,6 @@
       }
     },
     {
-      "full_name": "Verified-zkEVM/VCVio",
-      "html_url": "https://github.com/Verified-zkEVM/VCVio",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "reservoir_index",
-      "proof_assistant": "lean4",
-      "default_domain": "probability-statistics",
-      "primary_domain": "computer-science-verification",
-      "paper_style": null,
-      "notes": "Auto-discovered Lean 4 library indexed in official Lean Reservoir.",
-      "auto_discovered": true,
-      "default_branch": "main",
-      "head_sha": "a41b5be59c11d664002f6b885da940ec95a9c199",
-      "pushed_at": "2026-12-09T05:37:35Z",
-      "stars": 188,
-      "open_issues": 89,
-      "license": "Apache-2.0",
-      "description": "A Lean library for machine-checked cryptographic proofs.",
-      "lean_toolchain": "leanprover/lean4:v4.36.0",
-      "has_lean_toolchain": true,
-      "has_lakefile": true,
-      "has_formalization_yaml": false,
-      "upstream_size_kb": 83810,
-      "total_repo_files": 2774,
-      "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 2460,
-      "shard_files": [
-        "index/repos/Verified-zkEVM__VCVio.jsonl.gz"
-      ],
-      "index_gz_bytes": 32439,
-      "domain_counts": {
-        "algebra": 52,
-        "algebraic-geometry": 110,
-        "analysis": 4,
-        "category-theory": 15,
-        "combinatorics": 93,
-        "computer-science-verification": 1000,
-        "formalized-papers-general": 111,
-        "geometry-topology": 1,
-        "hardware-circuits-zk": 3,
-        "information-game-theory": 8,
-        "linear-representation": 1,
-        "logic-foundations": 51,
-        "measure-dynamics": 64,
-        "number-theory": 9,
-        "probability-statistics": 650,
-        "tactics-meta-infrastructure": 68,
-        "tensors-ml-gpu": 9,
-        "theoretical-physics-quantum-gravity": 211
-      },
-      "method_counts": {
-        "keyword": 1753,
-        "namespace": 234,
-        "repo_prior": 473
-      },
-      "top_subareas": [
-        {
-          "domain": "computer-science-verification",
-          "subarea": "VCVio",
-          "count": 410
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "HashSig",
-          "count": 365
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "VCVio",
-          "count": 292
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "VCVioTest",
-          "count": 208
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "HashSigTest",
-          "count": 145
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Examples",
-          "count": 108
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "VCVio",
-          "count": 104
-        },
-        {
-          "domain": "algebraic-geometry",
-          "subarea": "VCVio",
-          "count": 97
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "HashSig",
-          "count": 74
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "VCVioTest",
-          "count": 55
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "ToMathlib",
-          "count": 44
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "Interop",
-          "count": 41
-        },
-        {
-          "domain": "combinatorics",
-          "subarea": "LatticeCrypto",
-          "count": 41
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "Extern",
-          "count": 34
-        },
-        {
-          "domain": "logic-foundations",
-          "subarea": "VCVio",
-          "count": 33
-        },
-        {
-          "domain": "algebra",
-          "subarea": "VCVioTest",
-          "count": 32
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "scripts",
-          "count": 29
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "VCVioTest",
-          "count": 27
-        },
-        {
-          "domain": "measure-dynamics",
-          "subarea": "VCVio",
-          "count": 25
-        },
-        {
-          "domain": "measure-dynamics",
-          "subarea": "ToMathlib",
-          "count": 23
-        },
-        {
-          "domain": "combinatorics",
-          "subarea": "HashSig",
-          "count": 20
-        },
-        {
-          "domain": "combinatorics",
-          "subarea": "LatticeCryptoTest",
-          "count": 17
-        },
-        {
-          "domain": "logic-foundations",
-          "subarea": "VCVioTest",
-          "count": 17
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "VCVio",
-          "count": 16
-        },
-        {
-          "domain": "measure-dynamics",
-          "subarea": "VCVioTest",
-          "count": 15
-        }
-      ],
-      "paper_count": 0,
-      "sample_paths_by_domain": {
-        "algebra": [
-          "Extern/Falcon/Expm/Polynomial.lean",
-          "LatticeCrypto/Ring/Core.lean",
-          "LatticeCrypto/Ring/IntegralLift.lean",
-          "LatticeCrypto/Ring/Kernel.lean",
-          "LatticeCrypto/Ring/NTTCert.lean",
-          "LatticeCrypto/Ring/NTTLoop.lean"
-        ],
-        "algebraic-geometry": [
-          "VCVio/Schemes/BLS/AGM/Adversary.lean",
-          "VCVio/Schemes/BLS/AGM/Reductions.lean",
-          "VCVio/Schemes/BLS/Abort.lean",
-          "VCVio/Schemes/BLS/Aggregate/Algebra.lean",
-          "VCVio/Schemes/BLS/Aggregate/Averaging.lean",
-          "VCVio/Schemes/BLS/Aggregate/Basic.lean"
-        ],
-        "analysis": [
-          "ToMathlib/Analysis/MeanInequalities.lean",
-          "ToMathlib/Analysis/SumIntegralComparisons.lean",
-          "VCVio/Schemes/PointerChainPuzzle/AsymptoticHiding.lean",
-          "VCVioTest/PointerChainPuzzle/AsymptoticHiding.lean"
-        ],
-        "category-theory": [
-          "ToMathlib/OrderEnrichedCategory.lean",
-          "VCVio/EvalDist/Monad/Basic.lean",
-          "VCVio/EvalDist/Monad/Bool.lean",
-          "VCVio/EvalDist/Monad/Branch.lean",
-          "VCVio/EvalDist/Monad/DependentTable.lean",
-          "VCVio/EvalDist/Monad/Disagreement/Measure.lean"
-        ],
-        "combinatorics": [
-          "HashSig/SLHDSA/Graph/Children.lean",
-          "HashSig/SLHDSA/Graph/Encoding.lean",
-          "HashSig/SLHDSA/Graph/Fors/Dependencies.lean",
-          "HashSig/SLHDSA/Graph/Fors/Program.lean",
-          "HashSig/SLHDSA/Graph/Fors/Schedule.lean",
-          "HashSig/SLHDSA/Graph/Input.lean"
-        ],
-        "computer-science-verification": [
-          "Extern/MLDSA/SecurityCMA.lean",
-          "HashSig.lean",
-          "HashSig/GXMSS/Chain.lean",
-          "HashSig/GXMSS/Completeness.lean",
-          "HashSig/GXMSS/EncodingCompleteness.lean",
-          "HashSig/GXMSS/HashInstance.lean"
-        ],
-        "formalized-papers-general": [
-          "Examples/BR93.lean",
-          "Examples/CommitmentScheme.lean",
-          "Examples/CommitmentScheme/Binding.lean",
-          "Examples/CommitmentScheme/Common.lean",
-          "Examples/CommitmentScheme/Extractability.lean",
-          "Examples/CommitmentScheme/Hiding.lean"
-        ],
-        "geometry-topology": [
-          "ToMathlib/Topology/Algebra/InfiniteSum/Option.lean"
-        ],
-        "hardware-circuits-zk": [
-          "Extern/Falcon/FPR/AddPipeline.lean",
-          "scripts/VCVioInitSweepTestFixtures/Clean/Good.lean",
-          "scripts/VCVioInitSweepTestFixtures/Clean/Negatives.lean"
-        ],
-        "information-game-theory": [
-          "VCVio/Schemes/BLS/Aggregate/GameIdentification.lean",
-          "VCVio/Schemes/BLS/GameIdentification.lean",
-          "VCVio/Schemes/OOPS/AGM/Game.lean",
-          "VCVio/Schemes/Proximity/Game.lean",
-          "VCVio/Schemes/SynchronizedPS/Game.lean",
-          "VCVioTest/GroupModel/Game.lean"
-        ],
-        "linear-representation": [
-          "VCVioTest/PRFCacheRepresentation.lean"
-        ],
-        "logic-foundations": [
-          "ToMathlib/Logic/Basic.lean",
-          "VCVio/ProgramLogic/Notation.lean",
-          "VCVio/ProgramLogic/NotationCore.lean",
-          "VCVio/ProgramLogic/Prob.lean",
-          "VCVio/ProgramLogic/Relational/Basic.lean",
-          "VCVio/ProgramLogic/Relational/Examples.lean"
-        ],
-        "measure-dynamics": [
-          "ToMathlib/MeasureTheory/Integral/AbsDiff.lean",
-          "ToMathlib/MeasureTheory/Integral/Bounds.lean",
-          "ToMathlib/MeasureTheory/Integral/Countable.lean",
-          "ToMathlib/MeasureTheory/Integral/Quadratic.lean",
-          "ToMathlib/MeasureTheory/MeasurableSpace/TypeTags.lean",
-          "ToMathlib/MeasureTheory/Measure/Bool.lean"
-        ],
-        "number-theory": [
-          "HashSig/SLHDSA/SHAKE128s/Proof/ActualWork/Price/Arithmetic.lean",
-          "HashSigTest/GXMSS/IntervalSourcePartition.lean",
-          "HashSigTest/SLHDSA/SufPartition.lean",
-          "LatticeCrypto/Falcon/Arithmetic.lean",
-          "LatticeCrypto/Falcon/Concrete/SmallPrimeNTT.lean",
-          "LatticeCrypto/MLDSA/Arithmetic.lean"
-        ],
-        "probability-statistics": [
-          "Examples.lean",
-          "Extern.lean",
-          "Extern/Falcon/ApproxArith.lean",
-          "Extern/Falcon/Expm/CertificateCore.lean",
-          "Extern/Falcon/Expm/Certificates.lean",
-          "Extern/Falcon/Expm/FixedPoint.lean"
-        ],
-        "tactics-meta-infrastructure": [
-          "ToMathlib/Control/Except.lean",
-          "ToMathlib/Control/Functor/Prod.lean",
-          "ToMathlib/Control/Monad/Algebra.lean",
-          "ToMathlib/Control/Monad/Fold.lean",
-          "ToMathlib/Control/Monad/RelWP.lean",
-          "ToMathlib/Control/Monad/RelationalAlgebra.lean"
-        ],
-        "tensors-ml-gpu": [
-          "VCVio/EvalDist/Kernel.lean",
-          "VCVio/Interaction/UC/ReactiveKernel.lean",
-          "VCVio/ProgramLogic/Relational/KernelHandler.lean",
-          "VCVio/ProgramLogic/Relational/WiringKernel.lean",
-          "VCVioTest/KernelSemantics.lean",
-          "VCVioTest/OracleComp/SupportKernel.lean"
-        ],
-        "theoretical-physics-quantum-gravity": [
-          "HashSig/SLHDSA/SHAKE128s/Quantum/Budget.lean",
-          "HashSig/SLHDSA/SHAKE128s/Quantum/Canonical/Comparison/Adversary.lean",
-          "HashSig/SLHDSA/SHAKE128s/Quantum/Canonical/Comparison/ArrivalBudget.lean",
-          "HashSig/SLHDSA/SHAKE128s/Quantum/Canonical/Comparison/AverageHybrid.lean",
-          "HashSig/SLHDSA/SHAKE128s/Quantum/Canonical/Comparison/Experiment.lean",
-          "HashSig/SLHDSA/SHAKE128s/Quantum/Canonical/Comparison/GameLaw.lean"
-        ]
-      }
-    },
-    {
       "full_name": "ethereum/EthLib",
       "html_url": "https://github.com/ethereum/EthLib",
       "tier": "community-discovered",
@@ -31651,7 +31651,7 @@
       "default_branch": "main",
       "head_sha": "ad53419de079eb8f95f60313473374624a348546",
       "pushed_at": "2026-11-20T13:33:18Z",
-      "stars": 482,
+      "stars": 483,
       "open_issues": 9,
       "license": "Unknown",
       "description": "",
@@ -32436,7 +32436,7 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 187548,
+      "upstream_size_kb": 187619,
       "total_repo_files": 2975,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -32937,7 +32937,7 @@
       "default_branch": "main",
       "head_sha": "72fead102f663d5c7a407964a13dc0cf9d977207",
       "pushed_at": "2026-11-25T20:45:04Z",
-      "stars": 1323,
+      "stars": 1324,
       "open_issues": 13,
       "license": "Apache-2.0",
       "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
@@ -35462,7 +35462,7 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "9e64cf120ce2e31b771c25fc77b963e3e908c537",
-      "pushed_at": "2026-12-09T04:04:25Z",
+      "pushed_at": "2026-12-09T05:41:07Z",
       "stars": 21,
       "open_issues": 15,
       "license": "GPL-3.0",
@@ -35584,7 +35584,7 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 23302,
+      "upstream_size_kb": 23303,
       "total_repo_files": 1424,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -36211,7 +36211,7 @@
       "default_branch": "main",
       "head_sha": "3b788e97279253f0fe925c74255aa281d9b0831c",
       "pushed_at": "2026-12-09T04:27:58Z",
-      "stars": 147,
+      "stars": 148,
       "open_issues": 3,
       "license": "Apache-2.0",
       "description": "Not Only Compiler. A typed assembly framework for machine-code generation, optimization, and formal verification in Lean 4.",
@@ -36330,9 +36330,9 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "5f57cef68c7b46332f66be491109c697ab51aa0d",
-      "pushed_at": "2026-12-07T00:38:55Z",
+      "pushed_at": "2026-12-09T06:23:30Z",
       "stars": 49,
-      "open_issues": 11,
+      "open_issues": 12,
       "license": "Apache-2.0",
       "description": "Computable Polynomials in Lean.",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
@@ -37021,16 +37021,16 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "75c7c3bc5696d4ee6e8c20af8ad671dcd349d907",
-      "pushed_at": "2026-12-09T05:05:25Z",
+      "pushed_at": "2026-12-09T06:17:29Z",
       "stars": 354,
-      "open_issues": 97,
+      "open_issues": 98,
       "license": "Apache-2.0",
       "description": "Experimental systems language with linear ownership, explicit capabilities, and Lean-checked proofs for supported code.",
       "lean_toolchain": "leanprover/lean4:v4.35.0",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 89708,
+      "upstream_size_kb": 85391,
       "total_repo_files": 5673,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -38254,7 +38254,7 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 19584,
+      "upstream_size_kb": 19548,
       "total_repo_files": 866,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -38701,10 +38701,10 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 194088,
+      "upstream_size_kb": 194077,
       "total_repo_files": 2211,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 460,
       "shard_files": [
         "index/repos/opencompl__veir.jsonl.gz"
@@ -40117,14 +40117,14 @@
       "head_sha": "7f1a5618d8ee438a94bdda9113ccf58e6b85caad",
       "pushed_at": "2026-12-09T05:13:52Z",
       "stars": 25,
-      "open_issues": 39,
+      "open_issues": 40,
       "license": "NOASSERTION",
       "description": "Pure-Mathlib Lean 4.36.0 Farey/Sobolev & GreedyHittingSet library + fast GRH incremental dev/verification toolkit (Apache-2.0)",
       "lean_toolchain": null,
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 4884,
+      "upstream_size_kb": 4938,
       "total_repo_files": 1284,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -46259,7 +46259,7 @@
       "default_branch": "main",
       "head_sha": "001a342caddfff4f3e8de38de5cdc0bea174703c",
       "pushed_at": "2026-12-08T21:14:43Z",
-      "stars": 143,
+      "stars": 144,
       "open_issues": 1,
       "license": "NOASSERTION",
       "description": "Canadian federal law in Lean 4: every Act and regulation as structural data, cross-references checked by the Lean kernel, in English and French.",
@@ -46594,7 +46594,7 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 3575,
+      "upstream_size_kb": 3655,
       "total_repo_files": 702,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -48222,7 +48222,7 @@
       "head_sha": "51c1c938e70590860f429519e0bf2a17e418eead",
       "pushed_at": "2026-12-08T20:46:39Z",
       "stars": 103,
-      "open_issues": 11,
+      "open_issues": 12,
       "license": "Apache-2.0",
       "description": "Solver for higher-order functional programs, used by Stainless",
       "lean_toolchain": null,
@@ -50061,7 +50061,7 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "58b530af382b0739e72531ff0a153f284b792873",
-      "pushed_at": "2026-12-09T05:37:21Z",
+      "pushed_at": "2026-12-09T06:22:23Z",
       "stars": 102,
       "open_issues": 84,
       "license": "MIT",
@@ -50070,7 +50070,7 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 116878,
+      "upstream_size_kb": 117830,
       "total_repo_files": 245,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -50372,9 +50372,9 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "3ecc50283caaa257c9da3a000ab57c5401039e2e",
-      "pushed_at": "2026-12-09T03:27:20Z",
+      "pushed_at": "2026-12-09T06:20:52Z",
       "stars": 18,
-      "open_issues": 7,
+      "open_issues": 8,
       "license": "Apache-2.0",
       "description": "",
       "lean_toolchain": "leanprover/lean4:v4.30.0",
@@ -51122,6 +51122,63 @@
           "PFR/ForMathlib/Entropy/Kernel/Basic.lean",
           "PFR/ForMathlib/Entropy/Kernel/Group.lean",
           "PFR/ForMathlib/Entropy/Kernel/RuzsaDist.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "takoeight0821/malgo",
+      "html_url": "https://github.com/takoeight0821/malgo",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
+      "auto_discovered": true,
+      "default_branch": "master",
+      "head_sha": "b05375e430bbe5974c55c127c6a4cced0ddeff66",
+      "pushed_at": "2026-12-09T05:20:48Z",
+      "stars": 46,
+      "open_issues": 12,
+      "license": "BSD-3-Clause",
+      "description": "A statically typed functional programming language.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 46549,
+      "total_repo_files": 1091,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 72,
+      "shard_files": [
+        "index/repos/takoeight0821__malgo.jsonl.gz"
+      ],
+      "index_gz_bytes": 935,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 72
+      },
+      "method_counts": {
+        "namespace": 72
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 72
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/Main.lean",
+          "lean/Malgo.lean",
+          "lean/Malgo/Backend/Go.lean",
+          "lean/Malgo/Backend/Go/Runtime.lean",
+          "lean/Malgo/Backend/Go/Toolchain.lean",
+          "lean/Malgo/Backend/OptMode.lean"
         ]
       }
     },
@@ -55572,7 +55629,7 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 46761,
+      "upstream_size_kb": 46762,
       "total_repo_files": 387,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -57130,7 +57187,7 @@
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 77737,
+      "upstream_size_kb": 77815,
       "total_repo_files": 442,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -57412,7 +57469,7 @@
       "upstream_size_kb": 1852,
       "total_repo_files": 232,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 25,
       "shard_files": [
         "index/repos/nakanoasaservice__uuid58.jsonl.gz"
@@ -58302,7 +58359,7 @@
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 2052,
+      "upstream_size_kb": 2197,
       "total_repo_files": 214,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -63679,6 +63736,58 @@
       "sample_paths_by_domain": {
         "algebra": [
           "Hex.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "stefanpenner/git-mq",
+      "html_url": "https://github.com/stefanpenner/git-mq",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
+      "auto_discovered": true,
+      "default_branch": "main",
+      "head_sha": "dcee3b06d23da27e12be7a2fa1b7f80aa641c673",
+      "pushed_at": "2026-12-09T05:12:44Z",
+      "stars": 13,
+      "open_issues": 1,
+      "license": "MIT",
+      "description": "Local PRs, stacked worktrees, and a merge queue in Git refs — for coding agents.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 402,
+      "total_repo_files": 51,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 1,
+      "shard_files": [
+        "index/repos/stefanpenner__git-mq.jsonl.gz"
+      ],
+      "index_gz_bytes": 159,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 1
+      },
+      "method_counts": {
+        "namespace": 1
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "formal",
+          "count": 1
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "formal/lean/MergeQueue.lean"
         ]
       }
     }
