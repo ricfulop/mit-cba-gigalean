@@ -138,22 +138,43 @@ def chunked_commit_and_push(
             env["GIT_ASKPASS"] = str(askpass)
             env["GIT_TERMINAL_PROMPT"] = "0"
 
-        def _push_with_retry(*push_args: str, attempts: int = 4) -> None:
+        def _rebase_onto_remote() -> list[str]:
+            _git(root, "fetch", "-q", remote, branch, env=env)
+            remote_ref = f"{remote}/{branch}"
+            try:
+                _git(root, "rebase", "-q", remote_ref, env=env)
+            except RuntimeError:
+                _git(root, "rebase", "--abort", check=False, env=env)
+                # In rebase, 'theirs' keeps the newly generated sync commit on conflict.
+                _git(root, "rebase", "-q", "-X", "theirs", remote_ref, env=env)
+            revs = _git(root, "rev-list", "--reverse", f"{remote_ref}..HEAD", env=env).stdout.splitlines()
+            return [r.strip() for r in revs if r.strip()]
+
+        # Rebase before pushing in case concurrent commits landed on main during the sync run.
+        created_shas = _rebase_onto_remote() or created_shas
+
+        def _push_batches(shas: list[str], attempts: int = 4) -> list[str]:
+            current = list(shas)
             for attempt in range(1, attempts + 1):
                 try:
-                    _git(root, *push_args, env=env)
-                    return
+                    for i, sha in enumerate(current, 1):
+                        _git(root, "push", "-q", remote, f"{sha}:refs/heads/{branch}", env=env)
+                        print(f"Pushed batch {i}/{len(current)}: {sha[:10]}")
+                    _git(root, "push", "-q", remote, branch, env=env)
+                    return current
                 except RuntimeError as exc:
                     if attempt == attempts:
                         raise
                     delay = 2 * attempt
-                    print(f"Push failed (attempt {attempt}/{attempts}), retrying in {delay}s: {exc}", file=sys.stderr)
+                    print(f"Push failed (attempt {attempt}/{attempts}), rebasing & retrying in {delay}s: {exc}", file=sys.stderr)
                     time.sleep(delay)
+                    if "fetch first" in str(exc) or "non-fast-forward" in str(exc):
+                        current = _rebase_onto_remote()
+                        if not current:
+                            return []
+            return current
 
-        for i, sha in enumerate(created_shas, 1):
-            _push_with_retry("push", "-q", remote, f"{sha}:refs/heads/{branch}")
-            print(f"Pushed batch {i}/{len(created_shas)}: {sha[:10]}")
-        _push_with_retry("push", "-q", remote, branch)
+        created_shas = _push_batches(created_shas)
 
     return created_shas
 
