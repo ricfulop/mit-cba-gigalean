@@ -2,7 +2,7 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `41,407`
+- **Total Formal Files:** `41,408`
 - **Contributing Repositories:** `135`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
@@ -28,7 +28,7 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 341 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 335 | 24,083 | `16770482` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 308 | 10,153 | `20b230e9` |
-| [`opencompl/veir`](../by-repo/opencompl__veir.md) | 307 | 459 | `e3d76e42` |
+| [`opencompl/veir`](../by-repo/opencompl__veir.md) | 308 | 460 | `eaaabafb` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -49,7 +49,7 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | `MathlibExtTest` | 441 |
 | `D5` | 324 |
 | `receipts` | 308 |
-| `Veir` | 217 |
+| `Veir` | 218 |
 | `Foundations` | 215 |
 | `StacksFrontier` | 204 |
 | `stacks` | 152 |

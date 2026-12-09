@@ -18,7 +18,7 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 1,077 | 42,309 | `d4a7bca5` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 938 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 842 | 35,266 | `8c34f76d` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 741 | 21,103 | `6575dd0f` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 741 | 21,104 | `8b179db9` |
 | [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 650 | 2,460 | `a41b5be5` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 647 | 30,966 | `09f408b0` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 568 | 24,083 | `16770482` |

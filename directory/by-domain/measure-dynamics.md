@@ -26,7 +26,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 214 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 174 | 24,083 | `16770482` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 167 | 38,416 | `31c5631b` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 88 | 123,805 | `276917c5` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 88 | 123,807 | `9ab00f36` |
 | [`Verified-zkEVM/PolyFun`](../by-repo/Verified-zkEVM__PolyFun.md) | 82 | 1,084 | `ecbda703` |
 | [`AnandGokhale/LeanForControl`](../by-repo/AnandGokhale__LeanForControl.md) | 79 | 126 | `32cb3828` |
 

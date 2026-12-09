@@ -21,7 +21,7 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,537 | 32,320 | `be0029c9` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 2,232 | 10,153 | `20b230e9` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 1,607 | 229,751 | `b74053fd` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 1,211 | 123,805 | `276917c5` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 1,211 | 123,807 | `9ab00f36` |
 | [`AxiomMath/CollatzPositiveDensity`](../by-repo/AxiomMath__CollatzPositiveDensity.md) | 1,046 | 1,050 | `c2e1f71e` |
 | [`lsernau/grh-lean`](../by-repo/lsernau__grh-lean.md) | 1,046 | 1,601 | `72fead10` |
 | [`alpha-squared-labs/Lean-Goldbach`](../by-repo/alpha-squared-labs__Lean-Goldbach.md) | 1,025 | 1,026 | `a6bda044` |

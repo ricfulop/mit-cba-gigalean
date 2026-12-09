@@ -25,7 +25,7 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 380 | 35,266 | `8c34f76d` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 379 | 42,309 | `d4a7bca5` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 373 | 37,162 | `6ef2753c` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 322 | 123,805 | `276917c5` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 322 | 123,807 | `9ab00f36` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 312 | 30,966 | `09f408b0` |
 | [`QECLean/bb-distance-lean`](../by-repo/QECLean__bb-distance-lean.md) | 301 | 351 | `a83cafad` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 299 | 2,479 | `3dd75e73` |

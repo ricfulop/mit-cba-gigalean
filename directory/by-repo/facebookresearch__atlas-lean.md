@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `56,102` (out of `295,088` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/facebookresearch__atlas-lean__part01.jsonl.gz`, `index/repos/facebookresearch__atlas-lean__part02.jsonl.gz`, `index/repos/facebookresearch__atlas-lean__part03.jsonl.gz` (837.7 KB)
 - **Upstream Git Size:** `11.60 GB` | **Stars:** `362` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T05:33:57Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T05:39:32Z`
 - **Notes:** Meta FAIR large-scale formalized mathematics corpus in Lean 4.
 
 ## Agent Commands

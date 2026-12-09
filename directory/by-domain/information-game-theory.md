@@ -14,7 +14,7 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 991 | 53,402 | `e3f3ecbe` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 985 | 43,506 | `b2c4f738` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 555 | 2,479 | `3dd75e73` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 511 | 21,103 | `6575dd0f` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 511 | 21,104 | `8b179db9` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 413 | 77,047 | `fca8be0d` |
 | [`hhu-adam/Robo`](../by-repo/hhu-adam__Robo.md) | 399 | 425 | `41a43398` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 315 | 42,309 | `d4a7bca5` |

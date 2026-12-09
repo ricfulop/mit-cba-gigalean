@@ -27,7 +27,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`google-deepmind/formal-quantum-computation`](../by-repo/google-deepmind__formal-quantum-computation.md) | 37 | 67 | `489edc70` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 36 | 56,102 | `4a549d62` |
 | [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 28 | 32,320 | `be0029c9` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 20 | 123,805 | `276917c5` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 20 | 123,807 | `9ab00f36` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 16 | 6,480 | `6bb031d7` |
 
 ## Top Auto-Classified Subareas

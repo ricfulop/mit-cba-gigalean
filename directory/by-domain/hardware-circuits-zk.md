@@ -23,7 +23,7 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 224 | 3,510 | `5cb57613` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 204 | 6,480 | `6bb031d7` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 178 | 77,047 | `fca8be0d` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 175 | 21,103 | `6575dd0f` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 175 | 21,104 | `8b179db9` |
 | [`Verified-zkEVM/riscv-zkvm`](../by-repo/Verified-zkEVM__riscv-zkvm.md) | 170 | 226 | `b878729f` |
 | [`VCA-EPFL/graphiti`](../by-repo/VCA-EPFL__graphiti.md) | 150 | 150 | `6fde142e` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 148 | 37,162 | `6ef2753c` |

@@ -28,7 +28,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 627 | 60,478 | `6e837e75` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 567 | 5,528 | `15f9d0d3` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 541 | 2,479 | `3dd75e73` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 440 | 123,805 | `276917c5` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 440 | 123,807 | `9ab00f36` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |

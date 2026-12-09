@@ -2,7 +2,7 @@
 
 Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.
 
-- **Total Formal Files:** `95,990`
+- **Total Formal Files:** `95,991`
 - **Contributing Repositories:** `180`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain computer-science-verification`
 
@@ -10,7 +10,7 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 37,764 | 53,402 | `e3f3ecbe` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 15,691 | 21,103 | `6575dd0f` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 15,692 | 21,104 | `8b179db9` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 8,443 | 56,102 | `4a549d62` |
 | [`chainreactors/vulnology`](../by-repo/chainreactors__vulnology.md) | 4,235 | 4,461 | `5aaa33bf` |
 | [`mit-pdos/perennial`](../by-repo/mit-pdos__perennial.md) | 2,746 | 2,985 | `61b3c582` |
@@ -42,7 +42,7 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 | `Vulnology` | 2,450 |
 | `WantedExt` | 1,817 |
 | `formal` | 1,747 |
-| `Crypto` | 1,686 |
+| `Crypto` | 1,687 |
 | `QuantumAlg` | 1,664 |
 | `Algorithms` | 1,522 |
 | `VulnologyTests` | 1,505 |

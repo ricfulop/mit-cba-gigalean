@@ -1,11 +1,11 @@
 {
   "name": "MIT CBA GigaLean Repository",
   "slug": "mit-cba-gigalean",
-  "checked_at_utc": "2026-12-09T05:35:28Z",
-  "lean4_total_files": 2135619,
+  "checked_at_utc": "2026-12-09T05:40:42Z",
+  "lean4_total_files": 2135623,
   "cross_assistant_total_files": 10847,
-  "grand_total_formal_files": 2146466,
-  "total_all_repo_files": 3425856,
+  "grand_total_formal_files": 2146470,
+  "total_all_repo_files": 3425870,
   "total_repositories": 497,
   "lean4_repositories": 493,
   "cross_assistant_repositories": 4,
@@ -16,15 +16,15 @@
   "megatheorem_decl_files": 194,
   "megatheorem_corollary_files": 244,
   "domain_count": 26,
-  "index_gz_bytes": 26427882,
-  "repos_index_gz_bytes": 25601487,
-  "papers_index_gz_bytes": 826395,
-  "upstream_size_kb_lean4": 92814267,
-  "upstream_size_kb_all": 106247558,
+  "index_gz_bytes": 26427935,
+  "repos_index_gz_bytes": 25601559,
+  "papers_index_gz_bytes": 826376,
+  "upstream_size_kb_lean4": 92813807,
+  "upstream_size_kb_all": 106247098,
   "classifier_method_counts": {
-    "keyword": 513647,
+    "keyword": 513649,
     "namespace": 755269,
-    "repo_prior": 877535
+    "repo_prior": 877537
   },
   "tier_counts": {
     "mit-cba": {
@@ -37,9 +37,9 @@
     "core-foundation": {
       "label": "Core Lean 4 Foundations & AI-Scale Libraries",
       "repositories": 15,
-      "formal_files": 199079,
+      "formal_files": 199080,
       "upstream_size_kb": 16113164,
-      "index_gz_bytes": 2717273
+      "index_gz_bytes": 2717288
     },
     "formalized-papers": {
       "label": "Formalized Research Papers Archives",
@@ -51,9 +51,9 @@
     "conjectures-blueprints": {
       "label": "Open Conjectures, Domain Libraries & Blueprints",
       "repositories": 30,
-      "formal_files": 361425,
-      "upstream_size_kb": 5793589,
-      "index_gz_bytes": 3113465
+      "formal_files": 361427,
+      "upstream_size_kb": 5793511,
+      "index_gz_bytes": 3113507
     },
     "systems-hardware-physics": {
       "label": "Hardware, Circuits, Tensor/GPU & Applied Physics",
@@ -79,23 +79,23 @@
     "community-discovered": {
       "label": "Auto-Discovered & Community-Submitted Repositories",
       "repositories": 349,
-      "formal_files": 1120513,
-      "upstream_size_kb": 66638743,
-      "index_gz_bytes": 13014838
+      "formal_files": 1120514,
+      "upstream_size_kb": 66638361,
+      "index_gz_bytes": 13014853
     }
   },
   "trust_level_counts": {
     "community": {
       "repositories": 391,
-      "formal_files": 1334788
+      "formal_files": 1334789
     },
     "curated": {
       "repositories": 90,
-      "formal_files": 612200
+      "formal_files": 612202
     },
     "verified_core": {
       "repositories": 16,
-      "formal_files": 199478
+      "formal_files": 199479
     }
   },
   "assistant_counts": {
@@ -105,7 +105,7 @@
     },
     "lean4": {
       "repositories": 493,
-      "formal_files": 2135619
+      "formal_files": 2135623
     },
     "metamath": {
       "repositories": 1,
@@ -126,14 +126,14 @@
     "algebra": 261254,
     "algebraic-geometry": 189943,
     "number-theory": 129690,
-    "open-conjectures": 97633,
-    "computer-science-verification": 95990,
+    "open-conjectures": 97634,
+    "computer-science-verification": 95991,
     "law-policy-compliance": 84475,
-    "combinatorics": 81295,
+    "combinatorics": 81296,
     "tensors-ml-gpu": 79795,
     "analysis": 55781,
     "geometry-topology": 51089,
-    "linear-representation": 41407,
+    "linear-representation": 41408,
     "probability-statistics": 30949,
     "theoretical-physics-quantum-gravity": 26087,
     "optimization-numerical": 20312,
@@ -149,11 +149,11 @@
     "metamath-foundations": 8
   },
   "crawl_stats": {
-    "duration_sec": 104.03,
+    "duration_sec": 122.24,
     "status_counts": {
       "api_trees_fresh": 1,
-      "cached_sha_hit": 480,
-      "cloned_fresh": 17,
+      "cached_sha_hit": 492,
+      "cloned_fresh": 5,
       "filtered_duplicate": 1,
       "filtered_empty": 17
     },
@@ -161,10 +161,10 @@
   },
   "truncated_repositories": [],
   "deltas_since_previous": {
-    "lean4_files_delta": 1484,
-    "grand_total_delta": 1484,
-    "repos_delta": 1,
-    "papers_delta": 2,
+    "lean4_files_delta": 4,
+    "grand_total_delta": 4,
+    "repos_delta": 0,
+    "papers_delta": 0,
     "megatheorem_decl_delta": 0,
     "megatheorem_corollary_delta": 0
   }

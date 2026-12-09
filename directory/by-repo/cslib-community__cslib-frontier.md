@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/cslib-community/cslib-frontier
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6575dd0f09f589107343bcb31a93fbab21d6b275`
-- **Formal Proof Files:** `21,103` (out of `21,633` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `8b179db979ebd63eecb58cfe8768084cf18834aa`
+- **Formal Proof Files:** `21,104` (out of `21,634` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cslib-community__cslib-frontier.jsonl.gz` (272.8 KB)
 - **Upstream Git Size:** `366.23 MB` | **Stars:** `92` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-09T05:33:12Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-09T05:38:37Z`
 - **Notes:** Frontier theoretical computer science modules extending cslib in Lean 4.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch cslib-community/cslib-frontier --dest .cache/c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 15,691 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 15,692 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 788 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 755 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 741 |
@@ -42,7 +42,7 @@ python3 scripts/gigalean.py fetch cslib-community/cslib-frontier --dest .cache/c
 |---|---|---:|
 | `computer-science-verification` | `Computability` | 6,339 |
 | `computer-science-verification` | `CslibFrontierTests` | 4,440 |
-| `computer-science-verification` | `Crypto` | 1,671 |
+| `computer-science-verification` | `Crypto` | 1,672 |
 | `computer-science-verification` | `Algorithms` | 1,504 |
 | `computer-science-verification` | `DataStructure` | 760 |
 | `tactics-meta-infrastructure` | `Foundations` | 630 |
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch cslib-community/cslib-frontier --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CslibFrontier/DataStructure/Memory/Field.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/DataStructure/Memory/Field.lean)
-- `algebra`: [`CslibFrontier/DataStructure/StateTransition/Module.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/DataStructure/StateTransition/Module.lean)
-- `algebra`: [`CslibFrontier/Foundations/Algebra/AperiodicMonoid.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/Foundations/Algebra/AperiodicMonoid.lean)
-- `algebraic-geometry`: [`CslibFrontier/DataStructure/Dictionary/WordRAM/SubconstantRedundancy/SchemeSampler.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/DataStructure/Dictionary/WordRAM/SubconstantRedundancy/SchemeSampler.lean)
-- `algebraic-geometry`: [`CslibFrontier/Foundations/AlgebraicGeometry/AlgebraicSard.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/Foundations/AlgebraicGeometry/AlgebraicSard.lean)
-- `algebraic-geometry`: [`CslibFrontier/Foundations/AlgebraicGeometry/EllipticCurve/Decidable.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/Foundations/AlgebraicGeometry/EllipticCurve/Decidable.lean)
-- `analysis`: [`CslibFrontier/Foundations/Analysis/Asymptotics/CostBound.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/Foundations/Analysis/Asymptotics/CostBound.lean)
-- `analysis`: [`CslibFrontier/Foundations/Analysis/Asymptotics/CostBoundCombinators.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/Foundations/Analysis/Asymptotics/CostBoundCombinators.lean)
-- `analysis`: [`CslibFrontier/Foundations/Analysis/Asymptotics/Eventually.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/Foundations/Analysis/Asymptotics/Eventually.lean)
-- `combinatorics`: [`CslibFrontier/Crypto/Computational/Lattice/GIVP.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/Crypto/Computational/Lattice/GIVP.lean)
-- `combinatorics`: [`CslibFrontier/Crypto/Computational/Lattice/GIVP/Concrete.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/Crypto/Computational/Lattice/GIVP/Concrete.lean)
-- `combinatorics`: [`CslibFrontier/Crypto/Computational/Lattice/MR07Shorten.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/Crypto/Computational/Lattice/MR07Shorten.lean)
-- `computer-science-verification`: [`CslibFrontier.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier.lean)
-- `computer-science-verification`: [`CslibFrontier/Algorithms/Algebra/CantorZassenhaus.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/Algorithms/Algebra/CantorZassenhaus.lean)
-- `computer-science-verification`: [`CslibFrontier/Algorithms/BranchAndBound/Basic.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/Algorithms/BranchAndBound/Basic.lean)
-- `geometry-topology`: [`CslibFrontier/Foundations/BooleanAnalysis/AffineDegree.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/Foundations/BooleanAnalysis/AffineDegree.lean)
-- `geometry-topology`: [`CslibFrontier/Foundations/Geometry/ArcHomotopy.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/Foundations/Geometry/ArcHomotopy.lean)
-- `geometry-topology`: [`CslibFrontier/Foundations/Geometry/ArcStar.lean`](https://github.com/cslib-community/cslib-frontier/blob/6575dd0f09f589107343bcb31a93fbab21d6b275/CslibFrontier/Foundations/Geometry/ArcStar.lean)
+- `algebra`: [`CslibFrontier/DataStructure/Memory/Field.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/DataStructure/Memory/Field.lean)
+- `algebra`: [`CslibFrontier/DataStructure/StateTransition/Module.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/DataStructure/StateTransition/Module.lean)
+- `algebra`: [`CslibFrontier/Foundations/Algebra/AperiodicMonoid.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/Foundations/Algebra/AperiodicMonoid.lean)
+- `algebraic-geometry`: [`CslibFrontier/DataStructure/Dictionary/WordRAM/SubconstantRedundancy/SchemeSampler.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/DataStructure/Dictionary/WordRAM/SubconstantRedundancy/SchemeSampler.lean)
+- `algebraic-geometry`: [`CslibFrontier/Foundations/AlgebraicGeometry/AlgebraicSard.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/Foundations/AlgebraicGeometry/AlgebraicSard.lean)
+- `algebraic-geometry`: [`CslibFrontier/Foundations/AlgebraicGeometry/EllipticCurve/Decidable.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/Foundations/AlgebraicGeometry/EllipticCurve/Decidable.lean)
+- `analysis`: [`CslibFrontier/Foundations/Analysis/Asymptotics/CostBound.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/Foundations/Analysis/Asymptotics/CostBound.lean)
+- `analysis`: [`CslibFrontier/Foundations/Analysis/Asymptotics/CostBoundCombinators.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/Foundations/Analysis/Asymptotics/CostBoundCombinators.lean)
+- `analysis`: [`CslibFrontier/Foundations/Analysis/Asymptotics/Eventually.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/Foundations/Analysis/Asymptotics/Eventually.lean)
+- `combinatorics`: [`CslibFrontier/Crypto/Computational/Lattice/GIVP.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/Crypto/Computational/Lattice/GIVP.lean)
+- `combinatorics`: [`CslibFrontier/Crypto/Computational/Lattice/GIVP/Concrete.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/Crypto/Computational/Lattice/GIVP/Concrete.lean)
+- `combinatorics`: [`CslibFrontier/Crypto/Computational/Lattice/MR07Shorten.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/Crypto/Computational/Lattice/MR07Shorten.lean)
+- `computer-science-verification`: [`CslibFrontier.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier.lean)
+- `computer-science-verification`: [`CslibFrontier/Algorithms/Algebra/CantorZassenhaus.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/Algorithms/Algebra/CantorZassenhaus.lean)
+- `computer-science-verification`: [`CslibFrontier/Algorithms/BranchAndBound/Basic.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/Algorithms/BranchAndBound/Basic.lean)
+- `geometry-topology`: [`CslibFrontier/Foundations/BooleanAnalysis/AffineDegree.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/Foundations/BooleanAnalysis/AffineDegree.lean)
+- `geometry-topology`: [`CslibFrontier/Foundations/Geometry/ArcHomotopy.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/Foundations/Geometry/ArcHomotopy.lean)
+- `geometry-topology`: [`CslibFrontier/Foundations/Geometry/ArcStar.lean`](https://github.com/cslib-community/cslib-frontier/blob/8b179db979ebd63eecb58cfe8768084cf18834aa/CslibFrontier/Foundations/Geometry/ArcStar.lean)

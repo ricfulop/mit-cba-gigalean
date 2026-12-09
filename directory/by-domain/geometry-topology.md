@@ -22,7 +22,7 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,404 | 32,320 | `be0029c9` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 1,388 | 229,751 | `b74053fd` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,057 | 9,384 | `81afe3a0` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 711 | 123,805 | `276917c5` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 711 | 123,807 | `9ab00f36` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 661 | 38,416 | `31c5631b` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 410 | 42,309 | `d4a7bca5` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 387 | 37,162 | `6ef2753c` |

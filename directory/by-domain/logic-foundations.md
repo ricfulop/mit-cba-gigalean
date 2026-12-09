@@ -13,7 +13,7 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | [`benbrastmckie/BimodalLogic`](../by-repo/benbrastmckie__BimodalLogic.md) | 1,086 | 1,292 | `10c926c4` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 967 | 43,506 | `b2c4f738` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 602 | 77,047 | `fca8be0d` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 526 | 21,103 | `6575dd0f` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 526 | 21,104 | `8b179db9` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 486 | 56,102 | `4a549d62` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 354 | 63,772 | `d5573ad0` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 330 | 10,651 | `114d6650` |

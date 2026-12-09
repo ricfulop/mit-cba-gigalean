@@ -2,14 +2,14 @@
 
 Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.
 
-- **Total Formal Files:** `81,295`
+- **Total Formal Files:** `81,296`
 - **Contributing Repositories:** `138`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain combinatorics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 29,936 | 123,805 | `276917c5` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 29,937 | 123,807 | `9ab00f36` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 9,984 | 174,793 | `7cbf7a0c` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 7,744 | 43,506 | `b2c4f738` |
 | [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,244 | 32,320 | `be0029c9` |
@@ -19,7 +19,7 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,319 | 63,772 | `d5573ad0` |
 | [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,190 | 2,235 | `229a18e3` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 907 | 42,309 | `d4a7bca5` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 788 | 21,103 | `6575dd0f` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 788 | 21,104 | `8b179db9` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 771 | 10,153 | `20b230e9` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 711 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 648 | 35,266 | `8c34f76d` |
@@ -33,7 +33,7 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `proofs` | 15,972 |
+| `proofs` | 15,973 |
 | `reductions` | 13,739 |
 | `Combinatorics` | 9,256 |
 | `Development` | 7,889 |
