@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `51` | **Total Formal Files:** `416,368`
+- **Repositories:** `51` | **Total Formal Files:** `416,375`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -25,7 +25,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`google-deepmind/formal-papers-2012`](../by-repo/google-deepmind__formal-papers-2012.md) | `lean4` | `community` | 728 | `formalized-papers-general` | `bb9de96ca1` |
 | [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | `lean4` | `community` | 726 | `formalized-papers-general` | `75d5e89d3d` |
 | [`google-deepmind/formal-papers-2010`](../by-repo/google-deepmind__formal-papers-2010.md) | `lean4` | `community` | 658 | `formalized-papers-general` | `51564705e8` |
-| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 562 | `tactics-meta-infrastructure` | `bfeff9857e` |
+| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 569 | `tactics-meta-infrastructure` | `77feda1a28` |
 | [`google-deepmind/formal-papers-2009`](../by-repo/google-deepmind__formal-papers-2009.md) | `lean4` | `community` | 489 | `formalized-papers-general` | `3a9c8002c3` |
 | [`google-deepmind/formal-papers-2011`](../by-repo/google-deepmind__formal-papers-2011.md) | `lean4` | `community` | 454 | `formalized-papers-general` | `57dc3db1d9` |
 | [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | `lean4` | `curated` | 335 | `theoretical-physics-quantum-gravity` | `7768136b2e` |
