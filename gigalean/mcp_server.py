@@ -21,6 +21,7 @@ from urllib.parse import parse_qs, urlparse
 from .clm_bridge import CLMVerifiedStore
 from .leaderboard import GigaLeanLeaderboard
 from .loogle_engine import GigaLeanLoogleEngine
+from .profiles import GigaLeanProfileStore
 from .rlm_env import GigaLeanRLMEnv
 from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
 
@@ -230,6 +231,32 @@ MCP_TOOLS: list[dict[str, Any]] = [
             "required": ["title", "author"],
         },
     },
+    {
+        "name": "gigalean_search_researchers",
+        "description": "Search GigaLean researcher profiles (@handle) by name, handle, affiliation, repo, or arXiv paper ID, ranked by formal Lean 4 files, declarations, repos, or followers.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "query": {"type": "string", "default": "", "description": "Optional search string across handle, display name, affiliation, bio, repos, and connected accounts."},
+                "entity_type": {"type": "string", "enum": ["researcher", "lab", "org"], "description": "Optional filter by entity type."},
+                "claimed_only": {"type": "boolean", "default": False},
+                "sort": {"type": "string", "enum": ["files", "decls", "repos", "followers", "papers", "recent"], "default": "files"},
+                "limit": {"type": "integer", "minimum": 1, "maximum": 100, "default": 25},
+                "offset": {"type": "integer", "minimum": 0, "default": 0},
+            },
+        },
+    },
+    {
+        "name": "gigalean_get_researcher",
+        "description": "Fetch a researcher's full GigaLean profile (@handle) including connected services (GitHub, ORCID, alphaXiv, OpenAlex, Scholar), attributed Lean 4 repositories, formalized papers, and follower/following graph.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "handle": {"type": "string", "description": "Researcher handle (with or without leading @, e.g. 'markus-j-buehler', 'ricfulop', 'kbuzzard')."},
+            },
+            "required": ["handle"],
+        },
+    },
 ]
 
 MCP_RESOURCES: list[dict[str, Any]] = [
@@ -268,6 +295,7 @@ class GigaLeanMCPCore:
         self.env = GigaLeanRLMEnv(self.repo_root, mirror_root=mirror_root)
         self.loogle = GigaLeanLoogleEngine(self.repo_root)
         self.leaderboard = GigaLeanLeaderboard(self.repo_root)
+        self.profiles = GigaLeanProfileStore(self.repo_root)
         vbm_env = os.environ.get("GIGALEAN_VBM_DB", "").strip()
         vbm_path = Path(vbm_env).resolve() if vbm_env else (self.repo_root / ".cache" / "clm_store.json")
         self.clm = CLMVerifiedStore(vbm_path)
@@ -358,6 +386,20 @@ class GigaLeanMCPCore:
                 "submission": record,
                 "formalization_yaml": render_formalization_yaml(record),
             }
+        if name == "gigalean_search_researchers":
+            return self.profiles.list_profiles(
+                q=str(args.get("query") or args.get("q") or ""),
+                entity_type=args.get("entity_type"),
+                claimed_only=bool(args.get("claimed_only", False)),
+                sort=str(args.get("sort", "files")),
+                limit=int(args.get("limit", 25)),
+                offset=int(args.get("offset", 0)),
+            )
+        if name == "gigalean_get_researcher":
+            prof = self.profiles.get_profile(str(args["handle"]))
+            if not prof:
+                return {"found": False, "handle": str(args["handle"])}
+            return {"found": True, "profile": prof}
         raise ValueError(f"Unknown tool: {name}")
 
     def read_resource(self, uri: str) -> dict[str, Any]:

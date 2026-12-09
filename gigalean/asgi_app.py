@@ -18,7 +18,7 @@ import sqlite3
 from collections import OrderedDict
 from pathlib import Path
 from typing import Any, Awaitable, Callable
-from urllib.parse import parse_qs
+from urllib.parse import parse_qs, quote, unquote
 
 from .common import github_blob_url, raw_github_url, read_json
 from .mcp_server import GigaLeanMCPCore, MCP_PROTOCOL_VERSION, MCP_TOOLS, SERVER_INFO
@@ -219,8 +219,8 @@ class ProductionGigaLeanRuntime:
 
 _CORS_HEADERS: list[tuple[bytes, bytes]] = [
     (b"access-control-allow-origin", b"*"),
-    (b"access-control-allow-methods", b"GET, HEAD, POST, OPTIONS"),
-    (b"access-control-allow-headers", b"Content-Type, Authorization, Mcp-Session-Id, MCP-Protocol-Version"),
+    (b"access-control-allow-methods", b"GET, HEAD, POST, DELETE, OPTIONS"),
+    (b"access-control-allow-headers", b"Content-Type, Authorization, X-GigaLean-Handle, Mcp-Session-Id, MCP-Protocol-Version"),
     (b"x-content-type-options", b"nosniff"),
 ]
 
@@ -300,8 +300,50 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             vals = qs.get(key)
             return vals[0] if vals else default
 
+        def header_val(name_lower: bytes) -> str:
+            for hk, hv in scope.get("headers") or ():
+                if hk.lower() == name_lower:
+                    return hv.decode("utf-8", errors="ignore").strip()
+            return ""
+
+        def bearer_token() -> str:
+            auth = header_val(b"authorization")
+            if auth.lower().startswith("bearer "):
+                return auth[7:].strip()
+            return ""
+
+        def resolve_actor_handle(payload: dict[str, Any] | None = None) -> str:
+            tok = bearer_token()
+            if tok:
+                sp = runtime.core.profiles.get_session_profile(tok)
+                if sp:
+                    return str(sp["handle"])
+            if payload and payload.get("follower"):
+                return str(payload["follower"])
+            if q1("follower"):
+                return str(q1("follower"))
+            hdr_h = header_val(b"x-gigalean-handle")
+            if hdr_h:
+                return hdr_h
+            return ""
+
         if method == "OPTIONS":
             await _send_bytes(send, 204, b"", b"text/plain", b"public, max-age=86400", head_only=True)
+            return
+
+        if method == "DELETE":
+            norm_path = path.rstrip("/")
+            m_unfollow = re.fullmatch(r"/api/v1/profiles/([^/]+)/follow", norm_path)
+            if m_unfollow:
+                target_h = unquote(m_unfollow.group(1))
+                actor = resolve_actor_handle()
+                ok, err, res = await asyncio.to_thread(runtime.core.profiles.unfollow, actor, target_h)
+                if not ok:
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": err}))
+                    return
+                await _send_bytes(send, 200, runtime._encode_json({"ok": True, **res}))
+                return
+            await _send_bytes(send, 404, runtime._encode_json({"error": f"Unknown DELETE route: {path}"}))
             return
 
         if method == "POST":
@@ -349,6 +391,84 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             if norm_path == "/api/v1/audit-lean":
                 code = str(payload.get("lean_code") or "")
                 await _send_bytes(send, 200, runtime._encode_json({"ok": True, "audit": audit_lean_code(code)}))
+                return
+
+            if norm_path == "/api/v1/profiles":
+                auto_enrich = bool(payload.get("auto_enrich", True))
+                ok, errors, res = await asyncio.to_thread(
+                    runtime.core.profiles.create_or_claim_profile,
+                    payload,
+                    auto_enrich=auto_enrich,
+                )
+                if not ok or not res:
+                    await _send_bytes(send, 422, runtime._encode_json({"ok": False, "errors": errors}))
+                    return
+                token = await asyncio.to_thread(runtime.core.profiles.create_session, res["profile"]["handle"], "web")
+                await _send_bytes(
+                    send,
+                    201,
+                    runtime._encode_json({"ok": True, **res, "session_token": token}),
+                )
+                return
+
+            m_conn = re.fullmatch(r"/api/v1/profiles/([^/]+)/connect", norm_path)
+            if m_conn:
+                target_h = unquote(m_conn.group(1))
+                services = payload.get("services") if isinstance(payload.get("services"), dict) else {
+                    k: str(payload[k]) for k in ("github", "orcid", "openalex", "scholar", "alphaxiv", "x", "linkedin", "website") if payload.get(k)
+                }
+                auto_enrich = bool(payload.get("auto_enrich", True))
+                log = await asyncio.to_thread(
+                    runtime.core.profiles.connect_services,
+                    target_h,
+                    services,
+                    auto_enrich=auto_enrich,
+                )
+                prof = await asyncio.to_thread(runtime.core.profiles.get_profile, target_h)
+                if not prof:
+                    await _send_bytes(send, 404, runtime._encode_json({"ok": False, "error": f"Profile @{target_h} not found"}))
+                    return
+                await _send_bytes(send, 200, runtime._encode_json({"ok": True, "profile": prof, "enrichment": log}))
+                return
+
+            m_claim = re.fullmatch(r"/api/v1/profiles/([^/]+)/claim-proof", norm_path)
+            if m_claim:
+                target_h = unquote(m_claim.group(1))
+                ok, err, prof = await asyncio.to_thread(
+                    runtime.core.profiles.claim_proof_attribution,
+                    target_h,
+                    repo=str(payload.get("repo") or ""),
+                    paper_id=str(payload.get("paper_id") or ""),
+                    path=str(payload.get("path") or ""),
+                    role=str(payload.get("role") or "formalizer"),
+                    evidence=str(payload.get("evidence") or ""),
+                )
+                if not ok:
+                    await _send_bytes(send, 422, runtime._encode_json({"ok": False, "error": err}))
+                    return
+                await _send_bytes(send, 200, runtime._encode_json({"ok": True, "profile": prof}))
+                return
+
+            m_follow = re.fullmatch(r"/api/v1/profiles/([^/]+)/follow", norm_path)
+            if m_follow:
+                target_h = unquote(m_follow.group(1))
+                actor = resolve_actor_handle(payload)
+                ok, err, res = await asyncio.to_thread(runtime.core.profiles.follow, actor, target_h)
+                if not ok:
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": err}))
+                    return
+                await _send_bytes(send, 200, runtime._encode_json({"ok": True, **res}))
+                return
+
+            m_unfollow_post = re.fullmatch(r"/api/v1/profiles/([^/]+)/unfollow", norm_path)
+            if m_unfollow_post:
+                target_h = unquote(m_unfollow_post.group(1))
+                actor = resolve_actor_handle(payload)
+                ok, err, res = await asyncio.to_thread(runtime.core.profiles.unfollow, actor, target_h)
+                if not ok:
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": err}))
+                    return
+                await _send_bytes(send, 200, runtime._encode_json({"ok": True, **res}))
                 return
 
             await _send_bytes(send, 404, runtime._encode_json({"error": f"Unknown POST route: {path}"}))
@@ -524,6 +644,127 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
         if path == "/api/v1/submissions":
             subs = await asyncio.to_thread(list_submissions, runtime.repo_root)
             await _send_bytes(send, 200, runtime._encode_json({"submissions": subs}), cache_control=b"no-store", head_only=head_only)
+            return
+
+        # Researcher profiles, proof attribution, follow graph, and OAuth routes
+        if path == "/api/v1/profiles":
+            res = await asyncio.to_thread(
+                runtime.core.profiles.list_profiles,
+                q=q1("q", "") or "",
+                entity_type=q1("entity_type"),
+                claimed_only=(q1("claimed", "0") or "0").lower() in ("1", "true", "yes"),
+                sort=q1("sort", "files") or "files",
+                limit=int(q1("limit", "50") or "50"),
+                offset=int(q1("offset", "0") or "0"),
+            )
+            await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store", head_only=head_only)
+            return
+
+        if path == "/api/v1/profiles/repo-index":
+            idx = await asyncio.to_thread(runtime.core.profiles.get_repo_researcher_index)
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json({"repo_researchers": idx}),
+                cache_control=b"public, max-age=30, s-maxage=120",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/attributions":
+            attrs = await asyncio.to_thread(
+                runtime.core.profiles.get_attributions,
+                repo=q1("repo", "") or "",
+                paper_id=q1("paper_id", "") or "",
+            )
+            await _send_bytes(send, 200, runtime._encode_json({"researchers": attrs}), cache_control=b"no-store", head_only=head_only)
+            return
+
+        m_feed = re.fullmatch(r"/api/v1/profiles/([^/]+)/following-feed", path.rstrip("/"))
+        if m_feed:
+            fh = unquote(m_feed.group(1))
+            feed = await asyncio.to_thread(
+                runtime.core.profiles.following_feed,
+                fh,
+                limit=int(q1("limit", "40") or "40"),
+            )
+            await _send_bytes(send, 200, runtime._encode_json(feed), cache_control=b"no-store", head_only=head_only)
+            return
+
+        m_prof = re.fullmatch(r"/api/v1/profiles/([^/]+)", path.rstrip("/"))
+        if m_prof:
+            target_h = unquote(m_prof.group(1))
+            viewer = q1("viewer") or resolve_actor_handle()
+            prof = await asyncio.to_thread(runtime.core.profiles.get_profile, target_h, viewer_handle=viewer or None)
+            if not prof:
+                await _send_bytes(send, 404, runtime._encode_json({"error": f"Profile @{target_h} not found"}), head_only=head_only)
+                return
+            await _send_bytes(send, 200, runtime._encode_json({"profile": prof}), cache_control=b"no-store", head_only=head_only)
+            return
+
+        if path == "/api/v1/auth/providers":
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json({"providers": runtime.core.profiles.oauth_providers_status()}),
+                cache_control=b"public, max-age=60",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/auth/me":
+            tok = bearer_token()
+            prof = await asyncio.to_thread(runtime.core.profiles.get_session_profile, tok) if tok else None
+            if not prof:
+                await _send_bytes(send, 401, runtime._encode_json({"authenticated": False}), cache_control=b"no-store", head_only=head_only)
+                return
+            await _send_bytes(send, 200, runtime._encode_json({"authenticated": True, "profile": prof}), cache_control=b"no-store", head_only=head_only)
+            return
+
+        if path in {"/api/v1/auth/github", "/api/v1/auth/orcid"}:
+            prov = "github" if path.endswith("/github") else "orcid"
+            ok, dest_or_err = await asyncio.to_thread(
+                runtime.core.profiles.build_oauth_authorize_url,
+                prov,
+                claim_handle=q1("claim", "") or "",
+                redirect_url=q1("redirect", "https://gigalean.org") or "https://gigalean.org",
+            )
+            if not ok:
+                await _send_bytes(send, 501, runtime._encode_json({"ok": False, "error": dest_or_err}), cache_control=b"no-store", head_only=head_only)
+                return
+            await _send_bytes(
+                send,
+                302,
+                b"",
+                b"text/plain",
+                b"no-store",
+                head_only=True,
+                extra_headers=[(b"location", dest_or_err.encode("ascii"))],
+            )
+            return
+
+        if path in {"/api/v1/auth/github/callback", "/api/v1/auth/orcid/callback"}:
+            prov = "github" if "/github/" in path else "orcid"
+            ok, err, res = await asyncio.to_thread(
+                runtime.core.profiles.complete_oauth_callback,
+                prov,
+                q1("code", "") or "",
+                q1("state", "") or "",
+            )
+            if not ok:
+                await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": err}), cache_control=b"no-store", head_only=head_only)
+                return
+            base_redir = str(res.get("redirect_url") or "https://gigalean.org").rstrip("/")
+            target_url = f"{base_redir}/@{quote(res['handle'])}#auth_token={quote(res['token'])}&auth_handle={quote(res['handle'])}"
+            await _send_bytes(
+                send,
+                302,
+                b"",
+                b"text/plain",
+                b"no-store",
+                head_only=True,
+                extra_headers=[(b"location", target_url.encode("ascii"))],
+            )
             return
 
         if path in ("/api/v1/vbm/audit", "/api/v1/clm/audit"):

@@ -64,6 +64,11 @@
             <span class="nav-label">Applied Verticals</span>
             <span class="nav-badge" id="badge-verticals">11</span>
           </button>
+          <button class="nav-item" type="button" data-nav="researchers">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <span class="nav-label">Researchers</span>
+            <span class="nav-badge" id="badge-researchers">361</span>
+          </button>
           <button class="nav-item" type="button" data-nav="typesearch">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6v12"/><path d="M4 12h10"/><circle cx="17.5" cy="12" r="3.5"/></svg>
             <span class="nav-label">Type Search</span>
@@ -114,6 +119,10 @@
         <button class="btn primary" type="button" style="width:100%;" data-open-submit>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
           <span class="nav-label">Submit Proof</span>
+        </button>
+        <button class="btn" type="button" id="rail-profile-btn" style="width:100%;margin-top:8px;" data-open-profile-modal>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span class="nav-label" id="rail-profile-label">Create Profile</span>
         </button>
       </div>
 
@@ -196,6 +205,7 @@
             </div>
             <div class="spotlight-actions">
               <button class="btn primary sm" type="button" data-nav="mcp">Connect OpenResearch / MCP</button>
+              <button class="btn sm" type="button" data-nav="researchers">Researchers</button>
               <button class="btn sm" type="button" data-nav="verticals">Applied Verticals</button>
               <button class="btn sm" type="button" data-nav="leaderboard">Missing Lemma Leaderboard</button>
               <button class="btn sm" type="button" data-nav="typesearch">Type Search</button>
@@ -237,6 +247,57 @@
             <span id="verticals-status">Loading applied &amp; commercial verticals...</span>
           </div>
           <div class="domain-grid" id="applied-vertical-cards"></div>
+        </section>
+
+        <!-- VIEW 1C: RESEARCHERS DIRECTORY & FOLLOWING FEED -->
+        <section class="view-section" id="view-researchers" aria-labelledby="researchers-title">
+          <div class="panel-card" style="margin-bottom:14px;">
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px;">
+              <div>
+                <h2 id="researchers-title" style="margin:0 0 6px;">Researchers &amp; Proof Authors</h2>
+                <p style="margin:0;color:var(--taste-ink-soft);font-size:13.5px;">AlphaXiv-style <code>@handle</code> researcher profiles linked directly to Lean 4 repositories, declarations, and formalized papers. Connect GitHub, ORCID, alphaXiv, OpenAlex, or Google Scholar to auto-build your profile and follow other researchers.</p>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button class="btn primary sm" type="button" data-open-profile-modal>+ Create / Claim Profile</button>
+                <button class="btn sm" type="button" id="researchers-my-profile-btn" style="display:none;">My Profile</button>
+              </div>
+            </div>
+            <div class="seg-tabs" role="tablist" style="margin-bottom:12px;">
+              <button class="seg-tab active" type="button" data-res-tab="all" role="tab" aria-selected="true">All Researchers</button>
+              <button class="seg-tab" type="button" data-res-tab="claimed" role="tab" aria-selected="false">Claimed Profiles</button>
+              <button class="seg-tab" type="button" data-res-tab="following" role="tab" aria-selected="false">Following Feed</button>
+            </div>
+            <div class="controls-bar" id="researchers-filter-bar">
+              <input type="search" class="field-input grow" id="researchers-q" placeholder="Search researchers by name, @handle, affiliation, repo, or arXiv ID (e.g. Markus Buehler, MIT, Tao, FormalGen)..." />
+              <select class="field-select" id="researchers-type">
+                <option value="">All entities</option>
+                <option value="researcher">Researchers</option>
+                <option value="org">Labs &amp; Orgs</option>
+              </select>
+              <select class="field-select" id="researchers-sort">
+                <option value="files">Sort: Proof Size</option>
+                <option value="decls">Sort: Declarations</option>
+                <option value="repos">Sort: Repositories</option>
+                <option value="followers">Sort: Followers</option>
+                <option value="papers">Sort: Papers</option>
+              </select>
+            </div>
+          </div>
+          <div class="feed-status">
+            <span id="researchers-status">Loading researcher directory...</span>
+          </div>
+          <div class="researcher-grid" id="researchers-list"></div>
+          <div class="feed-list" id="following-feed-list" style="display:none;"></div>
+        </section>
+
+        <!-- VIEW 1D: INDIVIDUAL RESEARCHER PROFILE (https://gigalean.org/@handle) -->
+        <section class="view-section" id="view-profile" aria-labelledby="profile-display-name">
+          <div style="margin-bottom:10px;">
+            <button class="btn sm" type="button" data-nav="researchers">← All Researchers</button>
+          </div>
+          <div id="profile-detail-root">
+            <div class="panel-card">Loading researcher profile...</div>
+          </div>
         </section>
 
         <!-- VIEW 2: FORMALIZED PAPERS -->
@@ -1040,6 +1101,138 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
       </form>
 
       <div class="submit-result" id="submit-result"></div>
+    </div>
+  </div>
+
+  <!-- CREATE / CLAIM RESEARCHER PROFILE & CONNECT SERVICES MODAL -->
+  <div class="backdrop" id="profile-backdrop" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <h2 id="profile-modal-title">Create or Claim Your Researcher Profile</h2>
+          <p class="modal-sub">Connect your GitHub, ORCID, alphaXiv, Google Scholar, or OpenAlex accounts to automatically populate your <code>gigalean.org/@handle</code> profile and link your Lean 4 proofs &amp; papers.</p>
+        </div>
+        <button class="icon-btn" type="button" id="close-profile-modal" aria-label="Close profile dialog">✕</button>
+      </div>
+
+      <div class="oauth-bar" id="profile-oauth-bar">
+        <button class="btn tinted sm" type="button" id="oauth-github-btn">Connect via GitHub OAuth</button>
+        <button class="btn tinted sm" type="button" id="oauth-orcid-btn">Connect via ORCID OAuth</button>
+        <span class="form-hint" id="oauth-status-hint" style="margin:0;">Or connect public accounts below to auto-build immediately</span>
+      </div>
+
+      <form id="profile-builder-form">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="prof-handle">GigaLean Handle * (gigalean.org/@handle)</label>
+            <input class="field-input" id="prof-handle" required placeholder="e.g. markus-j-buehler or ricfulop" />
+          </div>
+          <div class="form-field">
+            <label for="prof-name">Display Name</label>
+            <input class="field-input" id="prof-name" placeholder="Auto-filled from GitHub / ORCID / alphaXiv if blank" />
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="prof-affiliation">Affiliation / Lab</label>
+            <input class="field-input" id="prof-affiliation" placeholder="e.g. MIT Center for Bits and Atoms" />
+          </div>
+          <div class="form-field">
+            <label for="prof-type">Profile Type</label>
+            <select class="field-select" id="prof-type">
+              <option value="researcher">Individual Researcher</option>
+              <option value="lab">Research Lab</option>
+              <option value="org">Organization / Project</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="prof-bio">Bio</label>
+          <textarea class="field-textarea" id="prof-bio" rows="2" placeholder="Auto-filled from GitHub, ORCID, or alphaXiv when left blank..."></textarea>
+        </div>
+
+        <div class="modal-section-title">Connect Services (Auto-Enriches Profile &amp; Links Proofs)</div>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="prof-github">GitHub Username or URL</label>
+            <input class="field-input" id="prof-github" placeholder="e.g. ricfulop or https://github.com/lamm-mit" />
+          </div>
+          <div class="form-field">
+            <label for="prof-orcid">ORCID iD (auto-matches arXiv papers via OpenAlex)</label>
+            <input class="field-input" id="prof-orcid" placeholder="e.g. 0000-0002-4173-9659" />
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="prof-alphaxiv">alphaXiv Profile</label>
+            <input class="field-input" id="prof-alphaxiv" placeholder="e.g. @markus-j-buehler or alphaxiv.org/@..." />
+          </div>
+          <div class="form-field">
+            <label for="prof-scholar">Google Scholar URL or User ID</label>
+            <input class="field-input" id="prof-scholar" placeholder="https://scholar.google.com/citations?user=..." />
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="prof-x">X / Twitter Handle</label>
+            <input class="field-input" id="prof-x" placeholder="e.g. @username" />
+          </div>
+          <div class="form-field">
+            <label for="prof-website">Personal / Lab Website</label>
+            <input class="field-input" id="prof-website" placeholder="https://..." />
+          </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-top:14px;">
+          <button class="btn" type="button" id="cancel-profile-btn">Cancel</button>
+          <button class="btn primary" type="submit" id="save-profile-btn">Auto-Build &amp; Save Profile</button>
+        </div>
+      </form>
+      <div class="submit-result" id="profile-modal-result"></div>
+    </div>
+  </div>
+
+  <!-- LINK PROOF / REPO TO PROFILE MODAL -->
+  <div class="backdrop" id="claim-proof-backdrop" role="dialog" aria-modal="true" aria-labelledby="claim-proof-title">
+    <div class="modal" style="max-width:560px;">
+      <div class="modal-head">
+        <div>
+          <h2 id="claim-proof-title">Link a Proof, Repo, or Paper to Your Profile</h2>
+          <p class="modal-sub">Attribute a Lean 4 repository or arXiv paper you authored or formalized to <strong id="claim-proof-handle-lbl">@handle</strong>.</p>
+        </div>
+        <button class="icon-btn" type="button" id="close-claim-proof-modal" aria-label="Close dialog">✕</button>
+      </div>
+      <form id="claim-proof-form">
+        <div class="form-field">
+          <label for="claim-repo">GitHub Repository (owner/repo)</label>
+          <input class="field-input" id="claim-repo" placeholder="e.g. lamm-mit/FormalGen or leanprover-community/mathlib4" />
+        </div>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="claim-paper">Paper ID (optional)</label>
+            <input class="field-input" id="claim-paper" placeholder="e.g. arXiv:2611.41809" />
+          </div>
+          <div class="form-field">
+            <label for="claim-role">Your Role</label>
+            <select class="field-select" id="claim-role">
+              <option value="formalizer">Lean Formalizer</option>
+              <option value="paper_author">Paper Author</option>
+              <option value="git_author">Git Contributor</option>
+              <option value="repo_owner">Repository Owner</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="claim-evidence">Verification / Provenance Note</label>
+          <input class="field-input" id="claim-evidence" placeholder="e.g. Lead author on arXiv:2611.41809 / commit author" />
+        </div>
+        <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:12px;">
+          <button class="btn primary" type="submit">Link to Profile</button>
+        </div>
+      </form>
+      <div class="submit-result" id="claim-proof-result"></div>
     </div>
   </div>
 

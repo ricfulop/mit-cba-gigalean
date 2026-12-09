@@ -1,0 +1,1793 @@
+"""Researcher profiles, proof-to-researcher attribution, connected services, OAuth, and follow graph.
+
+Provides AlphaXiv-style `@handle` researcher profiles for MIT CBA GigaLean:
+- Persistent SQLite WAL storage (`/data/gigalean_profiles.db` on Fly.io or `.cache/gigalean_profiles.db`)
+- Auto-seeding from `api/profiles.json` + `api/repos.json` + `index/papers.jsonl.gz`
+- Service connectors that automatically build & enrich profiles:
+  * GitHub (public API + optional GitHub OAuth) -> avatar, bio, affiliation, X, website, auto-matched Lean 4 repos
+  * ORCID (public API + optional ORCID OAuth) -> verified name, bio, affiliation, works
+  * OpenAlex (open scholarly API) -> institution, h-index, citations, arXiv works auto-matched to formalized papers
+  * alphaXiv (`https://www.alphaxiv.org/@handle`) -> OG bio/name import + profile cross-link
+  * Google Scholar, X, LinkedIn, Personal/Lab Website -> verified/linked badges
+- Multi-role proof attribution (`repo_owner`, `git_author`, `lean_header_author`, `paper_author`, `formalizer`, `submitter`)
+- Social follow graph + personalized "Following" proof feed
+"""
+
+from __future__ import annotations
+
+import gzip
+import hashlib
+import html as html_lib
+import json
+import os
+import re
+import secrets
+import sqlite3
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any
+
+from .common import read_json, utcnow_iso
+
+_HANDLE_CLEAN_RE = re.compile(r"[^a-z0-9._-]+")
+_HANDLE_VALID_RE = re.compile(r"^[a-z0-9][a-z0-9._-]{1,48}$")
+_ORCID_RE = re.compile(r"\b(\d{4}-\d{4}-\d{4}-\d{3}[\dX])\b", re.I)
+_ARXIV_ID_RE = re.compile(r"(?:arxiv\.org/(?:abs|pdf)/|arxiv[:\s]*)(\d{4}\.\d{4,5})", re.I)
+_OPENALEX_ID_RE = re.compile(r"\b(A\d{5,})\b")
+_SCHOLAR_ID_RE = re.compile(r"[?&]user=([A-Za-z0-9_-]+)")
+_ALPHAXIV_HANDLE_RE = re.compile(r"alphaxiv\.org/@?([A-Za-z0-9._-]+)", re.I)
+_GITHUB_LOGIN_RE = re.compile(r"(?:github\.com/)?@?([A-Za-z0-9](?:[A-Za-z0-9-]{0,38}))/?$", re.I)
+
+VALID_ROLES = frozenset(
+    {"repo_owner", "git_author", "lean_header_author", "paper_author", "formalizer", "submitter"}
+)
+VALID_PROVIDERS = frozenset(
+    {"github", "orcid", "openalex", "scholar", "alphaxiv", "x", "linkedin", "website"}
+)
+
+
+def normalize_handle(raw: str) -> str:
+    """Normalize a display name or handle into a URL-safe lowercase `@handle` slug."""
+    s = str(raw or "").strip().lstrip("@").lower()
+    s = re.sub(r"\s+", "-", s)
+    s = _HANDLE_CLEAN_RE.sub("-", s)
+    s = re.sub(r"-{2,}", "-", s).strip("-._")
+    if len(s) < 2:
+        return ""
+    return s[:48]
+
+
+def _default_db_path(repo_root: Path) -> Path:
+    env_p = os.environ.get("GIGALEAN_PROFILES_DB", "").strip()
+    if env_p:
+        return Path(env_p).resolve()
+    data_dir = Path("/data")
+    if data_dir.is_dir() and os.access(data_dir, os.W_OK):
+        return data_dir / "gigalean_profiles.db"
+    return (repo_root / ".cache" / "gigalean_profiles.db").resolve()
+
+
+def _http_get_json(url: str, *, headers: dict[str, str] | None = None, timeout: float = 8.0) -> dict[str, Any] | None:
+    hdrs = {"User-Agent": "GigaLean-Profiles/1.0 (+https://gigalean.org)", "Accept": "application/json"}
+    if headers:
+        hdrs.update(headers)
+    req = urllib.request.Request(url, headers=hdrs)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8", errors="replace"))
+    except Exception:
+        return None
+
+
+def _http_get_text(url: str, *, headers: dict[str, str] | None = None, timeout: float = 8.0, max_bytes: int = 128_000) -> str:
+    hdrs = {"User-Agent": "Mozilla/5.0 (compatible; GigaLean/1.0; +https://gigalean.org)"}
+    if headers:
+        hdrs.update(headers)
+    req = urllib.request.Request(url, headers=hdrs)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.read(max_bytes).decode("utf-8", errors="replace")
+    except Exception:
+        return ""
+
+
+def _http_post_form_json(
+    url: str,
+    form: dict[str, str],
+    *,
+    headers: dict[str, str] | None = None,
+    timeout: float = 10.0,
+) -> dict[str, Any] | None:
+    data = urllib.parse.urlencode(form).encode("utf-8")
+    hdrs = {
+        "User-Agent": "GigaLean-Profiles/1.0 (+https://gigalean.org)",
+        "Accept": "application/json",
+        "Content-Type": "application/x-www-form-urlencoded",
+    }
+    if headers:
+        hdrs.update(headers)
+    req = urllib.request.Request(url, data=data, headers=hdrs, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8", errors="replace"))
+    except Exception:
+        return None
+
+
+def _hash_token(token: str) -> str:
+    return hashlib.sha256(token.encode("utf-8")).hexdigest()
+
+
+def _parse_github_login(raw: str) -> str:
+    val = str(raw or "").strip().rstrip("/")
+    if not val:
+        return ""
+    m = _GITHUB_LOGIN_RE.search(val)
+    return m.group(1) if m else ""
+
+
+def _parse_orcid(raw: str) -> str:
+    m = _ORCID_RE.search(str(raw or "").strip())
+    return m.group(1).upper() if m else ""
+
+
+def _parse_alphaxiv(raw: str) -> str:
+    val = str(raw or "").strip().rstrip("/")
+    if not val:
+        return ""
+    m = _ALPHAXIV_HANDLE_RE.search(val)
+    if m:
+        return normalize_handle(m.group(1))
+    return normalize_handle(val)
+
+
+def _parse_scholar_id(raw: str) -> tuple[str, str]:
+    val = str(raw or "").strip()
+    if not val:
+        return "", ""
+    m = _SCHOLAR_ID_RE.search(val)
+    if m:
+        uid = m.group(1)
+        return uid, f"https://scholar.google.com/citations?user={uid}"
+    if re.fullmatch(r"[A-Za-z0-9_-]{8,24}", val):
+        return val, f"https://scholar.google.com/citations?user={val}"
+    if val.startswith(("http://", "https://")):
+        return val, val
+    return "", ""
+
+
+def _parse_openalex_id(raw: str) -> str:
+    m = _OPENALEX_ID_RE.search(str(raw or "").strip())
+    return m.group(1) if m else ""
+
+
+def _normalize_url(raw: str, prefix: str = "https://") -> str:
+    val = str(raw or "").strip()
+    if not val:
+        return ""
+    if val.startswith(("http://", "https://")):
+        return val
+    return f"{prefix}{val.lstrip('/')}"
+
+
+def _fetch_github_profile(login: str) -> dict[str, Any] | None:
+    if not login:
+        return None
+    headers: dict[str, str] = {"Accept": "application/vnd.github+json"}
+    tok = os.environ.get("GITHUB_TOKEN", "").strip()
+    if tok:
+        headers["Authorization"] = f"Bearer {tok}"
+    return _http_get_json(f"https://api.github.com/users/{urllib.parse.quote(login)}", headers=headers)
+
+
+def _fetch_orcid_profile(orcid: str) -> dict[str, Any] | None:
+    if not orcid:
+        return None
+    data = _http_get_json(
+        f"https://pub.orcid.org/v3.0/{urllib.parse.quote(orcid)}",
+        headers={"Accept": "application/json"},
+    )
+    if not data:
+        return None
+    person = data.get("person") or {}
+    name_obj = person.get("name") or {}
+    given = (name_obj.get("given-names") or {}).get("value") or ""
+    family = (name_obj.get("family-name") or {}).get("value") or ""
+    credit = (name_obj.get("credit-name") or {}).get("value") or ""
+    display_name = (credit or f"{given} {family}").strip()
+    bio = (person.get("biography") or {}).get("content") or ""
+
+    affiliation = ""
+    employments = ((data.get("activities-summary") or {}).get("employments") or {}).get("affiliation-group") or []
+    for grp in employments:
+        summaries = grp.get("summaries") or []
+        for s in summaries:
+            emp = s.get("employment-summary") or {}
+            org_name = (emp.get("organization") or {}).get("name") or ""
+            role_title = emp.get("role-title") or ""
+            if org_name:
+                affiliation = f"{role_title}, {org_name}".strip(", ") if role_title else org_name
+                break
+        if affiliation:
+            break
+
+    urls = []
+    for row in (person.get("researcher-urls") or {}).get("researcher-url") or []:
+        u = (row.get("url") or {}).get("value") or ""
+        if u:
+            urls.append({"name": row.get("url-name") or "", "url": u})
+
+    return {
+        "orcid": orcid,
+        "display_name": display_name,
+        "bio": bio,
+        "affiliation": affiliation,
+        "urls": urls,
+    }
+
+
+def _fetch_openalex_author(*, orcid: str = "", openalex_id: str = "", name: str = "") -> dict[str, Any] | None:
+    url = ""
+    if openalex_id:
+        url = f"https://api.openalex.org/authors/{urllib.parse.quote(openalex_id)}?mailto=gigalean@cba.mit.edu"
+    elif orcid:
+        url = f"https://api.openalex.org/authors/https://orcid.org/{urllib.parse.quote(orcid)}?mailto=gigalean@cba.mit.edu"
+    elif name and len(name.strip()) >= 4:
+        q = urllib.parse.urlencode({"search": name.strip(), "per-page": "1", "mailto": "gigalean@cba.mit.edu"})
+        resp = _http_get_json(f"https://api.openalex.org/authors?{q}")
+        results = (resp or {}).get("results") or []
+        if not results:
+            return None
+        author = results[0]
+        return _summarize_openalex_author(author)
+    if not url:
+        return None
+    author = _http_get_json(url)
+    if not author or not author.get("id"):
+        return None
+    return _summarize_openalex_author(author)
+
+
+def _summarize_openalex_author(author: dict[str, Any]) -> dict[str, Any]:
+    oa_id = _parse_openalex_id(author.get("id") or "")
+    insts = author.get("affiliations") or author.get("last_known_institutions") or []
+    affiliation = ""
+    if insts:
+        first = insts[0]
+        inst_obj = first.get("institution") if isinstance(first, dict) and "institution" in first else first
+        if isinstance(inst_obj, dict):
+            affiliation = str(inst_obj.get("display_name") or "")
+    stats = author.get("summary_stats") or {}
+    orcid_raw = str(author.get("orcid") or "")
+    return {
+        "openalex_id": oa_id,
+        "openalex_url": f"https://openalex.org/{oa_id}" if oa_id else "",
+        "display_name": str(author.get("display_name") or ""),
+        "orcid": _parse_orcid(orcid_raw),
+        "affiliation": affiliation,
+        "works_count": int(author.get("works_count") or 0),
+        "cited_by_count": int(author.get("cited_by_count") or 0),
+        "h_index": int(stats.get("h_index") or 0),
+    }
+
+
+def _fetch_openalex_arxiv_ids(openalex_id: str, limit: int = 100) -> list[str]:
+    """Fetch arXiv IDs authored by an OpenAlex author (for cross-matching GigaLean formalized papers)."""
+    if not openalex_id:
+        return []
+    q = urllib.parse.urlencode(
+        {
+            "filter": f"author.id:{openalex_id}",
+            "per-page": str(min(200, max(1, limit))),
+            "select": "id,doi,ids,primary_location,locations",
+            "mailto": "gigalean@cba.mit.edu",
+        }
+    )
+    resp = _http_get_json(f"https://api.openalex.org/works?{q}", timeout=10.0)
+    if not resp:
+        return []
+    found: list[str] = []
+    seen: set[str] = set()
+    for work in resp.get("results") or []:
+        blob_parts = [str(work.get("doi") or "")]
+        ids_obj = work.get("ids") or {}
+        blob_parts.extend(str(v) for v in ids_obj.values() if v)
+        for loc in work.get("locations") or []:
+            if isinstance(loc, dict):
+                blob_parts.append(str(loc.get("landing_page_url") or ""))
+                blob_parts.append(str(loc.get("pdf_url") or ""))
+        for m in _ARXIV_ID_RE.finditer(" ".join(blob_parts)):
+            aid = f"arXiv:{m.group(1)}"
+            if aid not in seen:
+                seen.add(aid)
+                found.append(aid)
+    return found
+
+
+def _fetch_alphaxiv_og(handle: str) -> dict[str, str]:
+    """Fetch public OpenGraph metadata from https://www.alphaxiv.org/@<handle>."""
+    if not handle:
+        return {}
+    raw = _http_get_text(f"https://www.alphaxiv.org/@{urllib.parse.quote(handle)}", timeout=7.0)
+    if not raw:
+        return {}
+    out: dict[str, str] = {}
+    m_title = re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)["\']', raw, re.I)
+    if m_title:
+        title = html_lib.unescape(m_title.group(1)).strip()
+        title = re.sub(r"\s+on\s+alphaXiv\s*$", "", title, flags=re.I)
+        if title and title.lower() != "alphaxiv":
+            out["display_name"] = title
+    m_desc = re.search(r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)["\']', raw, re.I)
+    if m_desc:
+        desc = html_lib.unescape(m_desc.group(1)).strip()
+        if desc and "interactive, discussion-oriented" not in desc.lower():
+            out["bio"] = desc[:600]
+    return out
+
+
+class GigaLeanProfileStore:
+    """SQLite-backed researcher profile, proof attribution, connected-service, and follow store."""
+
+    def __init__(self, repo_root: Path | str, db_path: Path | str | None = None) -> None:
+        self.repo_root = Path(repo_root).resolve()
+        self.db_path = Path(db_path).resolve() if db_path else _default_db_path(self.repo_root)
+        self.db_path.parent.mkdir(parents=True, exist_ok=True)
+        self._repo_cache: dict[str, dict[str, Any]] | None = None
+        self._paper_by_id: dict[str, list[dict[str, Any]]] | None = None
+        self._init_schema()
+        self.ensure_seeded()
+
+    def _connect(self) -> sqlite3.Connection:
+        conn = sqlite3.connect(str(self.db_path), timeout=15.0)
+        conn.row_factory = sqlite3.Row
+        conn.execute("PRAGMA journal_mode=WAL")
+        conn.execute("PRAGMA busy_timeout=10000")
+        conn.execute("PRAGMA foreign_keys=ON")
+        return conn
+
+    def _init_schema(self) -> None:
+        with self._connect() as conn:
+            conn.executescript(
+                """
+                CREATE TABLE IF NOT EXISTS profiles (
+                    handle TEXT PRIMARY KEY,
+                    display_name TEXT NOT NULL DEFAULT '',
+                    bio TEXT NOT NULL DEFAULT '',
+                    affiliation TEXT NOT NULL DEFAULT '',
+                    location TEXT NOT NULL DEFAULT '',
+                    avatar_url TEXT NOT NULL DEFAULT '',
+                    website_url TEXT NOT NULL DEFAULT '',
+                    entity_type TEXT NOT NULL DEFAULT 'researcher',
+                    claimed INTEGER NOT NULL DEFAULT 0,
+                    verified_level TEXT NOT NULL DEFAULT 'unclaimed',
+                    metrics_json TEXT NOT NULL DEFAULT '{}',
+                    created_at TEXT NOT NULL,
+                    updated_at TEXT NOT NULL
+                );
+                CREATE TABLE IF NOT EXISTS connected_accounts (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    profile_handle TEXT NOT NULL REFERENCES profiles(handle) ON DELETE CASCADE,
+                    provider TEXT NOT NULL,
+                    external_id TEXT NOT NULL DEFAULT '',
+                    external_handle TEXT NOT NULL DEFAULT '',
+                    external_url TEXT NOT NULL DEFAULT '',
+                    meta_json TEXT NOT NULL DEFAULT '{}',
+                    verified INTEGER NOT NULL DEFAULT 0,
+                    synced_at TEXT NOT NULL,
+                    UNIQUE(profile_handle, provider)
+                );
+                CREATE INDEX IF NOT EXISTS idx_conn_provider_ext
+                    ON connected_accounts(provider, external_handle);
+                CREATE TABLE IF NOT EXISTS proof_attributions (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    profile_handle TEXT NOT NULL REFERENCES profiles(handle) ON DELETE CASCADE,
+                    role TEXT NOT NULL DEFAULT 'repo_owner',
+                    repo TEXT NOT NULL DEFAULT '',
+                    path TEXT NOT NULL DEFAULT '',
+                    paper_id TEXT NOT NULL DEFAULT '',
+                    file_count INTEGER NOT NULL DEFAULT 0,
+                    decl_count INTEGER NOT NULL DEFAULT 0,
+                    verified INTEGER NOT NULL DEFAULT 0,
+                    evidence TEXT NOT NULL DEFAULT '',
+                    updated_at TEXT NOT NULL,
+                    UNIQUE(profile_handle, role, repo, path, paper_id)
+                );
+                CREATE INDEX IF NOT EXISTS idx_attr_profile ON proof_attributions(profile_handle);
+                CREATE INDEX IF NOT EXISTS idx_attr_repo ON proof_attributions(repo);
+                CREATE INDEX IF NOT EXISTS idx_attr_paper ON proof_attributions(paper_id);
+                CREATE TABLE IF NOT EXISTS follows (
+                    follower_handle TEXT NOT NULL REFERENCES profiles(handle) ON DELETE CASCADE,
+                    following_handle TEXT NOT NULL REFERENCES profiles(handle) ON DELETE CASCADE,
+                    created_at TEXT NOT NULL,
+                    PRIMARY KEY (follower_handle, following_handle)
+                );
+                CREATE INDEX IF NOT EXISTS idx_follows_following ON follows(following_handle);
+                CREATE TABLE IF NOT EXISTS sessions (
+                    token_hash TEXT PRIMARY KEY,
+                    profile_handle TEXT NOT NULL REFERENCES profiles(handle) ON DELETE CASCADE,
+                    provider TEXT NOT NULL DEFAULT 'local',
+                    created_at TEXT NOT NULL,
+                    expires_at TEXT NOT NULL
+                );
+                CREATE TABLE IF NOT EXISTS oauth_states (
+                    state TEXT PRIMARY KEY,
+                    provider TEXT NOT NULL,
+                    claim_handle TEXT NOT NULL DEFAULT '',
+                    redirect_url TEXT NOT NULL DEFAULT '',
+                    created_at TEXT NOT NULL
+                );
+                """
+            )
+
+    def _repo_map(self) -> dict[str, dict[str, Any]]:
+        if self._repo_cache is None:
+            doc = read_json(self.repo_root / "api" / "repos.json", {}) or {}
+            self._repo_cache = {r["full_name"]: r for r in doc.get("repositories", [])}
+        return self._repo_cache
+
+    def _papers_by_id(self) -> dict[str, list[dict[str, Any]]]:
+        if self._paper_by_id is None:
+            out: dict[str, list[dict[str, Any]]] = {}
+            p = self.repo_root / "index" / "papers.jsonl.gz"
+            if p.is_file():
+                try:
+                    with gzip.open(p, "rt", encoding="utf-8") as fh:
+                        for line in fh:
+                            if not line.strip():
+                                continue
+                            row = json.loads(line)
+                            pid = str(row.get("paper_id") or "")
+                            if pid:
+                                out.setdefault(pid, []).append(row)
+                except Exception:
+                    pass
+            self._paper_by_id = out
+        return self._paper_by_id
+
+    def ensure_seeded(self) -> None:
+        """Seed database from `api/profiles.json` (and `api/repos.json` owners) when empty."""
+        with self._connect() as conn:
+            row = conn.execute("SELECT COUNT(*) AS n FROM profiles").fetchone()
+            if row and int(row["n"]) > 0:
+                return
+
+        seed_doc = read_json(self.repo_root / "api" / "profiles.json", {}) or {}
+        seeded_profiles = seed_doc.get("profiles") or []
+        if seeded_profiles:
+            self.import_snapshot(seeded_profiles)
+            return
+
+        # Fallback: seed directly from api/repos.json owners if api/profiles.json doesn't exist yet
+        now = utcnow_iso()
+        repos = list(self._repo_map().values())
+        by_owner: dict[str, list[dict[str, Any]]] = {}
+        for r in repos:
+            if int(r.get("formal_files") or 0) <= 0:
+                continue
+            owner = str(r["full_name"]).split("/")[0]
+            by_owner.setdefault(owner, []).append(r)
+
+        with self._connect() as conn:
+            for owner, rlist in by_owner.items():
+                handle = normalize_handle(owner)
+                if not handle:
+                    continue
+                conn.execute(
+                    """
+                    INSERT OR IGNORE INTO profiles
+                      (handle, display_name, avatar_url, entity_type, claimed, verified_level, created_at, updated_at)
+                    VALUES (?, ?, ?, 'researcher', 0, 'unclaimed', ?, ?)
+                    """,
+                    (handle, owner, f"https://github.com/{owner}.png?size=160", now, now),
+                )
+                conn.execute(
+                    """
+                    INSERT OR IGNORE INTO connected_accounts
+                      (profile_handle, provider, external_id, external_handle, external_url, verified, synced_at)
+                    VALUES (?, 'github', ?, ?, ?, 0, ?)
+                    """,
+                    (handle, owner, owner, f"https://github.com/{owner}", now),
+                )
+                for r in rlist:
+                    conn.execute(
+                        """
+                        INSERT OR IGNORE INTO proof_attributions
+                          (profile_handle, role, repo, path, paper_id, file_count, decl_count, verified, evidence, updated_at)
+                        VALUES (?, 'repo_owner', ?, '', '', ?, 0, 1, 'GitHub repository owner', ?)
+                        """,
+                        (handle, r["full_name"], int(r.get("formal_files") or 0), now),
+                    )
+
+    def import_snapshot(self, profiles_list: list[dict[str, Any]]) -> int:
+        """Upsert pre-built researcher profiles from a snapshot list without overwriting user-claimed data."""
+        now = utcnow_iso()
+        count = 0
+        with self._connect() as conn:
+            for item in profiles_list:
+                handle = normalize_handle(item.get("handle") or "")
+                if not handle:
+                    continue
+                existing = conn.execute("SELECT claimed FROM profiles WHERE handle = ?", (handle,)).fetchone()
+                if existing and int(existing["claimed"]) == 1:
+                    # Preserve user-edited bio/name/affiliation on claimed profiles; still merge new attributions
+                    pass
+                else:
+                    conn.execute(
+                        """
+                        INSERT INTO profiles
+                          (handle, display_name, bio, affiliation, location, avatar_url, website_url,
+                           entity_type, claimed, verified_level, metrics_json, created_at, updated_at)
+                        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                        ON CONFLICT(handle) DO UPDATE SET
+                          display_name = CASE WHEN excluded.display_name != '' THEN excluded.display_name ELSE profiles.display_name END,
+                          bio = CASE WHEN excluded.bio != '' THEN excluded.bio ELSE profiles.bio END,
+                          affiliation = CASE WHEN excluded.affiliation != '' THEN excluded.affiliation ELSE profiles.affiliation END,
+                          location = CASE WHEN excluded.location != '' THEN excluded.location ELSE profiles.location END,
+                          avatar_url = CASE WHEN excluded.avatar_url != '' THEN excluded.avatar_url ELSE profiles.avatar_url END,
+                          website_url = CASE WHEN excluded.website_url != '' THEN excluded.website_url ELSE profiles.website_url END,
+                          entity_type = excluded.entity_type,
+                          metrics_json = CASE WHEN excluded.metrics_json != '{}' THEN excluded.metrics_json ELSE profiles.metrics_json END,
+                          updated_at = excluded.updated_at
+                        """,
+                        (
+                            handle,
+                            str(item.get("display_name") or handle),
+                            str(item.get("bio") or ""),
+                            str(item.get("affiliation") or ""),
+                            str(item.get("location") or ""),
+                            str(item.get("avatar_url") or ""),
+                            str(item.get("website_url") or ""),
+                            str(item.get("entity_type") or "researcher"),
+                            int(bool(item.get("claimed", False))),
+                            str(item.get("verified_level") or "unclaimed"),
+                            json.dumps(item.get("metrics") or {}),
+                            now,
+                            now,
+                        ),
+                    )
+                for acc in item.get("connected_accounts") or []:
+                    prov = str(acc.get("provider") or "").lower()
+                    if prov not in VALID_PROVIDERS:
+                        continue
+                    conn.execute(
+                        """
+                        INSERT INTO connected_accounts
+                          (profile_handle, provider, external_id, external_handle, external_url, meta_json, verified, synced_at)
+                        VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                        ON CONFLICT(profile_handle, provider) DO UPDATE SET
+                          external_id = CASE WHEN excluded.external_id != '' THEN excluded.external_id ELSE connected_accounts.external_id END,
+                          external_handle = CASE WHEN excluded.external_handle != '' THEN excluded.external_handle ELSE connected_accounts.external_handle END,
+                          external_url = CASE WHEN excluded.external_url != '' THEN excluded.external_url ELSE connected_accounts.external_url END,
+                          verified = MAX(connected_accounts.verified, excluded.verified),
+                          synced_at = excluded.synced_at
+                        """,
+                        (
+                            handle,
+                            prov,
+                            str(acc.get("external_id") or ""),
+                            str(acc.get("external_handle") or ""),
+                            str(acc.get("external_url") or ""),
+                            json.dumps(acc.get("meta") or {}),
+                            int(bool(acc.get("verified", False))),
+                            now,
+                        ),
+                    )
+                for attr in item.get("attributions") or []:
+                    role = str(attr.get("role") or "repo_owner")
+                    if role not in VALID_ROLES:
+                        role = "contributor" if role == "contributor" else "formalizer"
+                        if role not in VALID_ROLES:
+                            role = "formalizer"
+                    conn.execute(
+                        """
+                        INSERT INTO proof_attributions
+                          (profile_handle, role, repo, path, paper_id, file_count, decl_count, verified, evidence, updated_at)
+                        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                        ON CONFLICT(profile_handle, role, repo, path, paper_id) DO UPDATE SET
+                          file_count = MAX(proof_attributions.file_count, excluded.file_count),
+                          decl_count = MAX(proof_attributions.decl_count, excluded.decl_count),
+                          verified = MAX(proof_attributions.verified, excluded.verified),
+                          evidence = CASE WHEN excluded.evidence != '' THEN excluded.evidence ELSE proof_attributions.evidence END,
+                          updated_at = excluded.updated_at
+                        """,
+                        (
+                            handle,
+                            role,
+                            str(attr.get("repo") or ""),
+                            str(attr.get("path") or ""),
+                            str(attr.get("paper_id") or ""),
+                            int(attr.get("file_count") or 0),
+                            int(attr.get("decl_count") or 0),
+                            int(bool(attr.get("verified", False))),
+                            str(attr.get("evidence") or ""),
+                            now,
+                        ),
+                    )
+                count += 1
+        return count
+
+    def _hydrate_profile_row(self, conn: sqlite3.Connection, row: sqlite3.Row, *, include_details: bool = False) -> dict[str, Any]:
+        handle = row["handle"]
+        accounts = [
+            {
+                "provider": r["provider"],
+                "external_id": r["external_id"],
+                "external_handle": r["external_handle"],
+                "external_url": r["external_url"],
+                "verified": bool(r["verified"]),
+                "synced_at": r["synced_at"],
+            }
+            for r in conn.execute(
+                "SELECT provider, external_id, external_handle, external_url, verified, synced_at "
+                "FROM connected_accounts WHERE profile_handle = ? ORDER BY provider ASC",
+                (handle,),
+            ).fetchall()
+        ]
+        attrs = conn.execute(
+            "SELECT role, repo, path, paper_id, file_count, decl_count, verified, evidence, updated_at "
+            "FROM proof_attributions WHERE profile_handle = ? ORDER BY file_count DESC, decl_count DESC, repo ASC",
+            (handle,),
+        ).fetchall()
+
+        repo_map = self._repo_map()
+        repo_entries: dict[str, dict[str, Any]] = {}
+        paper_entries: dict[str, dict[str, Any]] = {}
+        roles_seen: set[str] = set()
+        total_files = 0
+        total_decls = 0
+
+        for a in attrs:
+            role = a["role"]
+            roles_seen.add(role)
+            rname = a["repo"]
+            pid = a["paper_id"]
+            fc = int(a["file_count"] or 0)
+            dc = int(a["decl_count"] or 0)
+            rmeta = repo_map.get(rname) if rname else None
+            if rmeta and fc == 0:
+                fc = int(rmeta.get("formal_files") or 0)
+            if rname:
+                if rname not in repo_entries:
+                    repo_entries[rname] = {
+                        "repo": rname,
+                        "roles": [role],
+                        "file_count": fc,
+                        "decl_count": dc,
+                        "verified": bool(a["verified"]),
+                        "evidence": a["evidence"],
+                        "primary_domain": (rmeta or {}).get("primary_domain") or "",
+                        "tier": (rmeta or {}).get("tier") or "",
+                        "stars": int((rmeta or {}).get("stars") or 0),
+                        "pushed_at": (rmeta or {}).get("pushed_at") or "",
+                        "html_url": (rmeta or {}).get("html_url") or f"https://github.com/{rname}",
+                        "head_sha": (rmeta or {}).get("head_sha") or "",
+                    }
+                    total_files += fc
+                    total_decls += dc
+                else:
+                    if role not in repo_entries[rname]["roles"]:
+                        repo_entries[rname]["roles"].append(role)
+                    repo_entries[rname]["verified"] = repo_entries[rname]["verified"] or bool(a["verified"])
+            if pid:
+                if pid not in paper_entries:
+                    paper_entries[pid] = {
+                        "paper_id": pid,
+                        "repo": rname,
+                        "roles": [role],
+                        "file_count": fc,
+                        "verified": bool(a["verified"]),
+                        "evidence": a["evidence"],
+                        "url": f"https://arxiv.org/abs/{pid.split(':', 1)[1]}" if pid.startswith("arXiv:") else ((rmeta or {}).get("html_url") or ""),
+                    }
+                elif role not in paper_entries[pid]["roles"]:
+                    paper_entries[pid]["roles"].append(role)
+
+        followers_count = int(
+            conn.execute("SELECT COUNT(*) FROM follows WHERE following_handle = ?", (handle,)).fetchone()[0]
+        )
+        following_count = int(
+            conn.execute("SELECT COUNT(*) FROM follows WHERE follower_handle = ?", (handle,)).fetchone()[0]
+        )
+
+        try:
+            metrics = json.loads(row["metrics_json"] or "{}")
+        except Exception:
+            metrics = {}
+
+        out: dict[str, Any] = {
+            "handle": handle,
+            "profile_url": f"https://gigalean.org/@{handle}",
+            "display_name": row["display_name"] or handle,
+            "bio": row["bio"] or "",
+            "affiliation": row["affiliation"] or "",
+            "location": row["location"] or "",
+            "avatar_url": row["avatar_url"] or "",
+            "website_url": row["website_url"] or "",
+            "entity_type": row["entity_type"] or "researcher",
+            "claimed": bool(row["claimed"]),
+            "verified_level": row["verified_level"] or "unclaimed",
+            "metrics": metrics,
+            "roles": sorted(roles_seen),
+            "stats": {
+                "formal_files": total_files,
+                "decl_count": total_decls,
+                "repo_count": len(repo_entries),
+                "paper_count": len(paper_entries),
+                "followers_count": followers_count,
+                "following_count": following_count,
+            },
+            "connected_accounts": accounts,
+            "top_repos": sorted(repo_entries.values(), key=lambda x: (-x["file_count"], x["repo"]))[: (50 if include_details else 5)],
+            "updated_at": row["updated_at"],
+        }
+
+        if include_details:
+            out["repositories"] = sorted(repo_entries.values(), key=lambda x: (-x["file_count"], x["repo"]))
+            out["papers"] = sorted(paper_entries.values(), key=lambda x: (-x["file_count"], x["paper_id"]))
+            out["attributions"] = [
+                {
+                    "role": a["role"],
+                    "repo": a["repo"],
+                    "path": a["path"],
+                    "paper_id": a["paper_id"],
+                    "file_count": int(a["file_count"] or 0),
+                    "decl_count": int(a["decl_count"] or 0),
+                    "verified": bool(a["verified"]),
+                    "evidence": a["evidence"],
+                }
+                for a in attrs
+            ]
+            followers = [
+                {
+                    "handle": r["handle"],
+                    "display_name": r["display_name"] or r["handle"],
+                    "affiliation": r["affiliation"] or "",
+                    "avatar_url": r["avatar_url"] or "",
+                }
+                for r in conn.execute(
+                    """
+                    SELECT p.handle, p.display_name, p.affiliation, p.avatar_url
+                    FROM follows f JOIN profiles p ON p.handle = f.follower_handle
+                    WHERE f.following_handle = ?
+                    ORDER BY f.created_at DESC LIMIT 100
+                    """,
+                    (handle,),
+                ).fetchall()
+            ]
+            following = [
+                {
+                    "handle": r["handle"],
+                    "display_name": r["display_name"] or r["handle"],
+                    "affiliation": r["affiliation"] or "",
+                    "avatar_url": r["avatar_url"] or "",
+                }
+                for r in conn.execute(
+                    """
+                    SELECT p.handle, p.display_name, p.affiliation, p.avatar_url
+                    FROM follows f JOIN profiles p ON p.handle = f.following_handle
+                    WHERE f.follower_handle = ?
+                    ORDER BY f.created_at DESC LIMIT 100
+                    """,
+                    (handle,),
+                ).fetchall()
+            ]
+            out["followers"] = followers
+            out["following"] = following
+
+        return out
+
+    def get_profile(self, handle: str, *, viewer_handle: str | None = None) -> dict[str, Any] | None:
+        norm = normalize_handle(handle)
+        if not norm:
+            return None
+        with self._connect() as conn:
+            row = conn.execute("SELECT * FROM profiles WHERE handle = ?", (norm,)).fetchone()
+            if not row:
+                # Also try lookup by connected external handle (e.g. github login or alphaxiv handle)
+                acc = conn.execute(
+                    "SELECT profile_handle FROM connected_accounts WHERE LOWER(external_handle) = ? LIMIT 1",
+                    (norm,),
+                ).fetchone()
+                if acc:
+                    row = conn.execute("SELECT * FROM profiles WHERE handle = ?", (acc["profile_handle"],)).fetchone()
+            if not row:
+                return None
+            prof = self._hydrate_profile_row(conn, row, include_details=True)
+            if viewer_handle:
+                vh = normalize_handle(viewer_handle)
+                if vh:
+                    f = conn.execute(
+                        "SELECT 1 FROM follows WHERE follower_handle = ? AND following_handle = ?",
+                        (vh, prof["handle"]),
+                    ).fetchone()
+                    prof["viewer_is_following"] = bool(f)
+            return prof
+
+    def list_profiles(
+        self,
+        *,
+        q: str = "",
+        entity_type: str | None = None,
+        claimed_only: bool = False,
+        sort: str = "files",
+        limit: int = 50,
+        offset: int = 0,
+    ) -> dict[str, Any]:
+        ql = str(q or "").strip().lower()
+        limit = max(1, min(200, int(limit)))
+        offset = max(0, int(offset))
+
+        with self._connect() as conn:
+            sql = """
+                SELECT
+                    p.*,
+                    COALESCE((SELECT SUM(sub.fc) FROM (SELECT MAX(file_count) AS fc FROM proof_attributions WHERE profile_handle = p.handle AND repo != '' GROUP BY repo) sub), 0) AS total_files,
+                    COALESCE((SELECT SUM(sub.dc) FROM (SELECT MAX(decl_count) AS dc FROM proof_attributions WHERE profile_handle = p.handle AND repo != '' GROUP BY repo) sub), 0) AS total_decls,
+                    (SELECT COUNT(DISTINCT repo) FROM proof_attributions WHERE profile_handle = p.handle AND repo != '') AS total_repos,
+                    (SELECT COUNT(DISTINCT paper_id) FROM proof_attributions WHERE profile_handle = p.handle AND paper_id != '') AS total_papers,
+                    (SELECT COUNT(*) FROM follows WHERE following_handle = p.handle) AS total_followers
+                FROM profiles p
+                WHERE 1=1
+            """
+            params: list[Any] = []
+            if entity_type and entity_type in ("researcher", "lab", "org"):
+                sql += " AND p.entity_type = ?"
+                params.append(entity_type)
+            if claimed_only:
+                sql += " AND p.claimed = 1"
+            if ql:
+                like = f"%{ql}%"
+                sql += """
+                    AND (
+                        LOWER(p.handle) LIKE ?
+                        OR LOWER(p.display_name) LIKE ?
+                        OR LOWER(p.affiliation) LIKE ?
+                        OR LOWER(p.bio) LIKE ?
+                        OR EXISTS (
+                            SELECT 1 FROM proof_attributions a
+                            WHERE a.profile_handle = p.handle
+                              AND (LOWER(a.repo) LIKE ? OR LOWER(a.paper_id) LIKE ?)
+                        )
+                        OR EXISTS (
+                            SELECT 1 FROM connected_accounts c
+                            WHERE c.profile_handle = p.handle
+                              AND (LOWER(c.external_handle) LIKE ? OR LOWER(c.external_id) LIKE ?)
+                        )
+                    )
+                """
+                params.extend([like] * 8)
+
+            total_row = conn.execute(f"SELECT COUNT(*) FROM ({sql})", params).fetchone()
+            total = int(total_row[0]) if total_row else 0
+
+            order_clause = {
+                "repos": "total_repos DESC, total_files DESC, p.handle ASC",
+                "decls": "total_decls DESC, total_files DESC, p.handle ASC",
+                "followers": "total_followers DESC, p.claimed DESC, total_files DESC, p.handle ASC",
+                "papers": "total_papers DESC, total_files DESC, p.handle ASC",
+                "recent": "p.updated_at DESC, total_files DESC",
+            }.get(sort, "total_files DESC, total_repos DESC, p.handle ASC")
+
+            rows = conn.execute(f"{sql} ORDER BY {order_clause} LIMIT ? OFFSET ?", [*params, limit, offset]).fetchall()
+            items = [self._hydrate_profile_row(conn, r, include_details=False) for r in rows]
+
+            stats_row = conn.execute(
+                """
+                SELECT
+                    COUNT(*) AS total_profiles,
+                    SUM(CASE WHEN claimed = 1 THEN 1 ELSE 0 END) AS claimed_profiles,
+                    (SELECT COUNT(*) FROM proof_attributions) AS total_attributions,
+                    (SELECT COUNT(*) FROM follows) AS total_follows
+                FROM profiles
+                """
+            ).fetchone()
+
+        return {
+            "total": total,
+            "limit": limit,
+            "offset": offset,
+            "sort": sort,
+            "summary": {
+                "total_profiles": int(stats_row["total_profiles"] or 0),
+                "claimed_profiles": int(stats_row["claimed_profiles"] or 0),
+                "total_attributions": int(stats_row["total_attributions"] or 0),
+                "total_follows": int(stats_row["total_follows"] or 0),
+            },
+            "profiles": items,
+        }
+
+    def create_or_claim_profile(
+        self,
+        payload: dict[str, Any],
+        *,
+        verified_provider: str | None = None,
+        auto_enrich: bool = True,
+    ) -> tuple[bool, list[str], dict[str, Any] | None]:
+        """Create or claim a researcher profile and auto-build it from connected external services."""
+        raw_handle = (
+            payload.get("handle")
+            or _parse_alphaxiv(payload.get("alphaxiv") or "")
+            or _parse_github_login(payload.get("github") or "")
+            or payload.get("display_name")
+            or ""
+        )
+        handle = normalize_handle(raw_handle)
+        if not handle or not _HANDLE_VALID_RE.match(handle):
+            return False, ["Provide a valid profile handle (2–48 lowercase letters, digits, hyphens, dots, or underscores)."], None
+
+        now = utcnow_iso()
+        display_name = str(payload.get("display_name") or "").strip()[:120]
+        bio = str(payload.get("bio") or "").strip()[:800]
+        affiliation = str(payload.get("affiliation") or "").strip()[:180]
+        location = str(payload.get("location") or "").strip()[:120]
+        avatar_url = str(payload.get("avatar_url") or "").strip()[:400]
+        website_url = _normalize_url(payload.get("website") or payload.get("website_url") or "")[:400]
+        entity_type = str(payload.get("entity_type") or "researcher").strip().lower()
+        if entity_type not in ("researcher", "lab", "org"):
+            entity_type = "researcher"
+
+        verified_level = "claimed"
+        if verified_provider == "github":
+            verified_level = "github_verified"
+        elif verified_provider == "orcid":
+            verified_level = "orcid_verified"
+
+        with self._connect() as conn:
+            existing = conn.execute("SELECT * FROM profiles WHERE handle = ?", (handle,)).fetchone()
+            if existing:
+                new_vl = existing["verified_level"]
+                if verified_level in ("github_verified", "orcid_verified") or new_vl == "unclaimed":
+                    new_vl = verified_level
+                conn.execute(
+                    """
+                    UPDATE profiles SET
+                        display_name = CASE WHEN ? != '' THEN ? ELSE display_name END,
+                        bio = CASE WHEN ? != '' THEN ? ELSE bio END,
+                        affiliation = CASE WHEN ? != '' THEN ? ELSE affiliation END,
+                        location = CASE WHEN ? != '' THEN ? ELSE location END,
+                        avatar_url = CASE WHEN ? != '' THEN ? ELSE avatar_url END,
+                        website_url = CASE WHEN ? != '' THEN ? ELSE website_url END,
+                        entity_type = ?,
+                        claimed = 1,
+                        verified_level = ?,
+                        updated_at = ?
+                    WHERE handle = ?
+                    """,
+                    (
+                        display_name, display_name,
+                        bio, bio,
+                        affiliation, affiliation,
+                        location, location,
+                        avatar_url, avatar_url,
+                        website_url, website_url,
+                        entity_type,
+                        new_vl,
+                        now,
+                        handle,
+                    ),
+                )
+            else:
+                conn.execute(
+                    """
+                    INSERT INTO profiles
+                      (handle, display_name, bio, affiliation, location, avatar_url, website_url,
+                       entity_type, claimed, verified_level, metrics_json, created_at, updated_at)
+                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1, ?, '{}', ?, ?)
+                    """,
+                    (
+                        handle,
+                        display_name or handle,
+                        bio,
+                        affiliation,
+                        location,
+                        avatar_url,
+                        website_url,
+                        entity_type,
+                        verified_level,
+                        now,
+                        now,
+                    ),
+                )
+
+        # Connect & auto-enrich any provided external services
+        service_inputs: dict[str, str] = {}
+        for key in ("github", "orcid", "openalex", "scholar", "alphaxiv", "x", "linkedin", "website"):
+            val = str(payload.get(key) or "").strip()
+            if val:
+                service_inputs[key] = val
+        services_obj = payload.get("services")
+        if isinstance(services_obj, dict):
+            for k, v in services_obj.items():
+                if k in VALID_PROVIDERS and str(v or "").strip():
+                    service_inputs[k] = str(v).strip()
+
+        enrichment_log: list[dict[str, Any]] = []
+        if service_inputs:
+            enrichment_log = self.connect_services(
+                handle,
+                service_inputs,
+                verified_provider=verified_provider,
+                auto_enrich=auto_enrich,
+            )
+
+        prof = self.get_profile(handle)
+        return True, [], {"profile": prof, "enrichment": enrichment_log}
+
+    def connect_services(
+        self,
+        handle: str,
+        services: dict[str, str],
+        *,
+        verified_provider: str | None = None,
+        auto_enrich: bool = True,
+    ) -> list[dict[str, Any]]:
+        """Attach external services to a profile and auto-populate metadata + proof attributions."""
+        norm = normalize_handle(handle)
+        if not norm:
+            return []
+        now = utcnow_iso()
+        log: list[dict[str, Any]] = []
+
+        # Track fields discovered from connected services (fill only if blank or upgraded)
+        discovered_name = ""
+        discovered_bio = ""
+        discovered_aff = ""
+        discovered_loc = ""
+        discovered_avatar = ""
+        discovered_website = ""
+        discovered_metrics: dict[str, Any] = {}
+        matched_repos: list[tuple[str, str, int, int, str]] = []
+        matched_papers: list[tuple[str, str, str, int, int, str]] = []
+
+        with self._connect() as conn:
+            prof_row = conn.execute("SELECT * FROM profiles WHERE handle = ?", (norm,)).fetchone()
+            if not prof_row:
+                return []
+
+            # 1. GitHub connector
+            if services.get("github"):
+                gh_login = _parse_github_login(services["github"])
+                if gh_login:
+                    gh_url = f"https://github.com/{gh_login}"
+                    gh_verified = 1 if verified_provider == "github" else 0
+                    gh_meta: dict[str, Any] = {}
+                    if auto_enrich:
+                        gh_data = _fetch_github_profile(gh_login)
+                        if gh_data and gh_data.get("login"):
+                            gh_login = str(gh_data["login"])
+                            gh_url = str(gh_data.get("html_url") or gh_url)
+                            discovered_name = discovered_name or str(gh_data.get("name") or "")
+                            discovered_bio = discovered_bio or str(gh_data.get("bio") or "")
+                            discovered_aff = discovered_aff or str(gh_data.get("company") or "").lstrip("@")
+                            discovered_loc = discovered_loc or str(gh_data.get("location") or "")
+                            discovered_avatar = discovered_avatar or str(gh_data.get("avatar_url") or "")
+                            if gh_data.get("blog"):
+                                discovered_website = discovered_website or _normalize_url(str(gh_data["blog"]))
+                            if gh_data.get("twitter_username") and not services.get("x"):
+                                services = {**services, "x": str(gh_data["twitter_username"])}
+                            gh_meta = {
+                                "public_repos": gh_data.get("public_repos", 0),
+                                "followers": gh_data.get("followers", 0),
+                                "type": gh_data.get("type", "User"),
+                            }
+                    if not discovered_avatar:
+                        discovered_avatar = f"https://github.com/{gh_login}.png?size=160"
+
+                    conn.execute(
+                        """
+                        INSERT INTO connected_accounts
+                          (profile_handle, provider, external_id, external_handle, external_url, meta_json, verified, synced_at)
+                        VALUES (?, 'github', ?, ?, ?, ?, ?, ?)
+                        ON CONFLICT(profile_handle, provider) DO UPDATE SET
+                          external_id=excluded.external_id, external_handle=excluded.external_handle,
+                          external_url=excluded.external_url, meta_json=excluded.meta_json,
+                          verified=MAX(connected_accounts.verified, excluded.verified), synced_at=excluded.synced_at
+                        """,
+                        (norm, gh_login.lower(), gh_login, gh_url, json.dumps(gh_meta), gh_verified, now),
+                    )
+                    # Auto-match GigaLean repos owned by this GitHub login
+                    gh_low = gh_login.lower()
+                    repo_matches = 0
+                    for rname, rmeta in self._repo_map().items():
+                        owner = rname.split("/")[0].lower()
+                        if owner == gh_low and int(rmeta.get("formal_files") or 0) > 0:
+                            matched_repos.append(
+                                (rname, "repo_owner", int(rmeta.get("formal_files") or 0), gh_verified or 1, f"GitHub owner @{gh_login}")
+                            )
+                            repo_matches += 1
+                    log.append({"provider": "github", "handle": gh_login, "matched_repos": repo_matches, "enriched": bool(gh_meta)})
+
+            # 2. ORCID connector
+            orcid_val = _parse_orcid(services.get("orcid") or "")
+            if orcid_val:
+                orcid_url = f"https://orcid.org/{orcid_val}"
+                orcid_verified = 1 if verified_provider == "orcid" else 0
+                orcid_meta: dict[str, Any] = {}
+                if auto_enrich:
+                    od = _fetch_orcid_profile(orcid_val)
+                    if od:
+                        discovered_name = discovered_name or od.get("display_name", "")
+                        discovered_bio = discovered_bio or od.get("bio", "")
+                        discovered_aff = discovered_aff or od.get("affiliation", "")
+                        orcid_meta = {"urls": od.get("urls", [])[:5]}
+                conn.execute(
+                    """
+                    INSERT INTO connected_accounts
+                      (profile_handle, provider, external_id, external_handle, external_url, meta_json, verified, synced_at)
+                    VALUES (?, 'orcid', ?, ?, ?, ?, ?, ?)
+                    ON CONFLICT(profile_handle, provider) DO UPDATE SET
+                      external_id=excluded.external_id, external_handle=excluded.external_handle,
+                      external_url=excluded.external_url, meta_json=excluded.meta_json,
+                      verified=MAX(connected_accounts.verified, excluded.verified), synced_at=excluded.synced_at
+                    """,
+                    (norm, orcid_val, orcid_val, orcid_url, json.dumps(orcid_meta), orcid_verified, now),
+                )
+                log.append({"provider": "orcid", "orcid": orcid_val, "enriched": bool(orcid_meta)})
+
+            # 3. alphaXiv connector
+            if services.get("alphaxiv"):
+                ax_handle = _parse_alphaxiv(services["alphaxiv"])
+                if ax_handle:
+                    ax_url = f"https://www.alphaxiv.org/@{ax_handle}"
+                    ax_meta: dict[str, Any] = {}
+                    if auto_enrich:
+                        og = _fetch_alphaxiv_og(ax_handle)
+                        if og:
+                            discovered_name = discovered_name or og.get("display_name", "")
+                            discovered_bio = discovered_bio or og.get("bio", "")
+                            ax_meta = og
+                    conn.execute(
+                        """
+                        INSERT INTO connected_accounts
+                          (profile_handle, provider, external_id, external_handle, external_url, meta_json, verified, synced_at)
+                        VALUES (?, 'alphaxiv', ?, ?, ?, ?, 0, ?)
+                        ON CONFLICT(profile_handle, provider) DO UPDATE SET
+                          external_id=excluded.external_id, external_handle=excluded.external_handle,
+                          external_url=excluded.external_url, meta_json=excluded.meta_json, synced_at=excluded.synced_at
+                        """,
+                        (norm, ax_handle, f"@{ax_handle}", ax_url, json.dumps(ax_meta), now),
+                    )
+                    log.append({"provider": "alphaxiv", "handle": f"@{ax_handle}", "enriched": bool(ax_meta)})
+
+            # 4. Google Scholar connector
+            if services.get("scholar"):
+                sid, surl = _parse_scholar_id(services["scholar"])
+                if surl:
+                    conn.execute(
+                        """
+                        INSERT INTO connected_accounts
+                          (profile_handle, provider, external_id, external_handle, external_url, meta_json, verified, synced_at)
+                        VALUES (?, 'scholar', ?, ?, ?, '{}', 0, ?)
+                        ON CONFLICT(profile_handle, provider) DO UPDATE SET
+                          external_id=excluded.external_id, external_handle=excluded.external_handle,
+                          external_url=excluded.external_url, synced_at=excluded.synced_at
+                        """,
+                        (norm, sid, sid, surl, now),
+                    )
+                    log.append({"provider": "scholar", "url": surl})
+
+            # 5. OpenAlex connector (direct ID, via ORCID, or via display name when scholarly service linked)
+            oa_id_in = _parse_openalex_id(services.get("openalex") or "")
+            should_query_oa = auto_enrich and bool(oa_id_in or orcid_val or services.get("scholar") or services.get("alphaxiv"))
+            if should_query_oa:
+                lookup_name = discovered_name or prof_row["display_name"] or ""
+                oa = _fetch_openalex_author(
+                    orcid=orcid_val,
+                    openalex_id=oa_id_in,
+                    name="" if (orcid_val or oa_id_in) else lookup_name,
+                )
+                if oa and oa.get("openalex_id"):
+                    discovered_name = discovered_name or oa.get("display_name", "")
+                    discovered_aff = discovered_aff or oa.get("affiliation", "")
+                    discovered_metrics.update(
+                        {
+                            "openalex_id": oa["openalex_id"],
+                            "h_index": oa["h_index"],
+                            "works_count": oa["works_count"],
+                            "cited_by_count": oa["cited_by_count"],
+                        }
+                    )
+                    conn.execute(
+                        """
+                        INSERT INTO connected_accounts
+                          (profile_handle, provider, external_id, external_handle, external_url, meta_json, verified, synced_at)
+                        VALUES (?, 'openalex', ?, ?, ?, ?, ?, ?)
+                        ON CONFLICT(profile_handle, provider) DO UPDATE SET
+                          external_id=excluded.external_id, external_handle=excluded.external_handle,
+                          external_url=excluded.external_url, meta_json=excluded.meta_json,
+                          verified=MAX(connected_accounts.verified, excluded.verified), synced_at=excluded.synced_at
+                        """,
+                        (
+                            norm,
+                            oa["openalex_id"],
+                            oa["openalex_id"],
+                            oa["openalex_url"],
+                            json.dumps(discovered_metrics),
+                            1 if orcid_val else 0,
+                            now,
+                        ),
+                    )
+                    # Auto-match arXiv works against GigaLean's formalized papers index!
+                    arxiv_ids = _fetch_openalex_arxiv_ids(oa["openalex_id"], limit=100)
+                    papers_idx = self._papers_by_id()
+                    matched_p = 0
+                    for aid in arxiv_ids:
+                        for pentry in papers_idx.get(aid, []):
+                            matched_papers.append(
+                                (
+                                    aid,
+                                    str(pentry.get("repo") or ""),
+                                    "paper_author",
+                                    int(pentry.get("file_count") or 0),
+                                    1 if orcid_val else 0,
+                                    f"OpenAlex {oa['openalex_id']} ↔ {aid}",
+                                )
+                            )
+                            matched_p += 1
+                    log.append(
+                        {
+                            "provider": "openalex",
+                            "openalex_id": oa["openalex_id"],
+                            "h_index": oa["h_index"],
+                            "matched_formalized_papers": matched_p,
+                        }
+                    )
+
+            # 6. X, LinkedIn, Website badges
+            if services.get("x"):
+                xh = str(services["x"]).strip().rstrip("/")
+                xh = re.sub(r"^https?://(?:www\.)?(?:x|twitter)\.com/", "", xh, flags=re.I).lstrip("@")
+                if xh:
+                    conn.execute(
+                        """
+                        INSERT INTO connected_accounts
+                          (profile_handle, provider, external_id, external_handle, external_url, meta_json, verified, synced_at)
+                        VALUES (?, 'x', ?, ?, ?, '{}', 0, ?)
+                        ON CONFLICT(profile_handle, provider) DO UPDATE SET
+                          external_id=excluded.external_id, external_handle=excluded.external_handle,
+                          external_url=excluded.external_url, synced_at=excluded.synced_at
+                        """,
+                        (norm, xh.lower(), f"@{xh}", f"https://x.com/{xh}", now),
+                    )
+                    log.append({"provider": "x", "handle": f"@{xh}"})
+
+            if services.get("linkedin"):
+                li = _normalize_url(services["linkedin"])
+                li_slug = li.rstrip("/").split("/")[-1]
+                conn.execute(
+                    """
+                    INSERT INTO connected_accounts
+                      (profile_handle, provider, external_id, external_handle, external_url, meta_json, verified, synced_at)
+                    VALUES (?, 'linkedin', ?, ?, ?, '{}', 0, ?)
+                    ON CONFLICT(profile_handle, provider) DO UPDATE SET
+                      external_id=excluded.external_id, external_handle=excluded.external_handle,
+                      external_url=excluded.external_url, synced_at=excluded.synced_at
+                    """,
+                    (norm, li_slug, li_slug, li, now),
+                )
+                log.append({"provider": "linkedin", "url": li})
+
+            if services.get("website") or discovered_website:
+                wurl = _normalize_url(services.get("website") or discovered_website)
+                if wurl:
+                    conn.execute(
+                        """
+                        INSERT INTO connected_accounts
+                          (profile_handle, provider, external_id, external_handle, external_url, meta_json, verified, synced_at)
+                        VALUES (?, 'website', ?, ?, ?, '{}', 0, ?)
+                        ON CONFLICT(profile_handle, provider) DO UPDATE SET
+                          external_id=excluded.external_id, external_handle=excluded.external_handle,
+                          external_url=excluded.external_url, synced_at=excluded.synced_at
+                        """,
+                        (norm, wurl, urllib.parse.urlparse(wurl).netloc or wurl, wurl, now),
+                    )
+
+            # Apply discovered metadata to any blank fields on profile
+            try:
+                cur_metrics = json.loads(prof_row["metrics_json"] or "{}")
+            except Exception:
+                cur_metrics = {}
+            cur_metrics.update(discovered_metrics)
+
+            conn.execute(
+                """
+                UPDATE profiles SET
+                    display_name = CASE WHEN (display_name = '' OR display_name = handle) AND ? != '' THEN ? ELSE display_name END,
+                    bio = CASE WHEN bio = '' AND ? != '' THEN ? ELSE bio END,
+                    affiliation = CASE WHEN affiliation = '' AND ? != '' THEN ? ELSE affiliation END,
+                    location = CASE WHEN location = '' AND ? != '' THEN ? ELSE location END,
+                    avatar_url = CASE WHEN avatar_url = '' AND ? != '' THEN ? ELSE avatar_url END,
+                    website_url = CASE WHEN website_url = '' AND ? != '' THEN ? ELSE website_url END,
+                    metrics_json = ?,
+                    updated_at = ?
+                WHERE handle = ?
+                """,
+                (
+                    discovered_name, discovered_name,
+                    discovered_bio, discovered_bio,
+                    discovered_aff, discovered_aff,
+                    discovered_loc, discovered_loc,
+                    discovered_avatar, discovered_avatar,
+                    discovered_website, discovered_website,
+                    json.dumps(cur_metrics),
+                    now,
+                    norm,
+                ),
+            )
+
+            # Insert auto-matched proof attributions
+            for rname, role, fc, ver, ev in matched_repos:
+                conn.execute(
+                    """
+                    INSERT INTO proof_attributions
+                      (profile_handle, role, repo, path, paper_id, file_count, decl_count, verified, evidence, updated_at)
+                    VALUES (?, ?, ?, '', '', ?, 0, ?, ?, ?)
+                    ON CONFLICT(profile_handle, role, repo, path, paper_id) DO UPDATE SET
+                      file_count=MAX(proof_attributions.file_count, excluded.file_count),
+                      verified=MAX(proof_attributions.verified, excluded.verified),
+                      updated_at=excluded.updated_at
+                    """,
+                    (norm, role, rname, fc, ver, ev, now),
+                )
+            for pid, rname, role, fc, ver, ev in matched_papers:
+                conn.execute(
+                    """
+                    INSERT INTO proof_attributions
+                      (profile_handle, role, repo, path, paper_id, file_count, decl_count, verified, evidence, updated_at)
+                    VALUES (?, ?, ?, '', ?, ?, 0, ?, ?, ?)
+                    ON CONFLICT(profile_handle, role, repo, path, paper_id) DO UPDATE SET
+                      file_count=MAX(proof_attributions.file_count, excluded.file_count),
+                      verified=MAX(proof_attributions.verified, excluded.verified),
+                      updated_at=excluded.updated_at
+                    """,
+                    (norm, role, rname, pid, fc, ver, ev, now),
+                )
+
+        return log
+
+    def claim_proof_attribution(
+        self,
+        handle: str,
+        *,
+        repo: str = "",
+        paper_id: str = "",
+        path: str = "",
+        role: str = "formalizer",
+        evidence: str = "",
+    ) -> tuple[bool, str, dict[str, Any] | None]:
+        norm = normalize_handle(handle)
+        if not norm:
+            return False, "Invalid profile handle", None
+        role = role if role in VALID_ROLES else "formalizer"
+        repo = str(repo or "").strip()
+        paper_id = str(paper_id or "").strip()
+        path = str(path or "").strip()
+        if not repo and not paper_id:
+            return False, "Provide at least a 'repo' (owner/name) or 'paper_id' (e.g. arXiv:2611.41809).", None
+
+        rmeta = self._repo_map().get(repo) if repo else None
+        fc = int((rmeta or {}).get("formal_files") or 0)
+        if paper_id and not repo:
+            entries = self._papers_by_id().get(paper_id) or []
+            if entries:
+                repo = str(entries[0].get("repo") or "")
+                fc = int(entries[0].get("file_count") or 0)
+
+        now = utcnow_iso()
+        with self._connect() as conn:
+            row = conn.execute("SELECT handle FROM profiles WHERE handle = ?", (norm,)).fetchone()
+            if not row:
+                return False, f"Profile @{norm} not found", None
+            # Check if connected GitHub matches repo owner for automatic verification
+            verified = 0
+            if repo:
+                owner = repo.split("/")[0].lower()
+                gh = conn.execute(
+                    "SELECT verified FROM connected_accounts WHERE profile_handle = ? AND provider = 'github' AND LOWER(external_handle) = ?",
+                    (norm, owner),
+                ).fetchone()
+                if gh:
+                    verified = 1
+            conn.execute(
+                """
+                INSERT INTO proof_attributions
+                  (profile_handle, role, repo, path, paper_id, file_count, decl_count, verified, evidence, updated_at)
+                VALUES (?, ?, ?, ?, ?, ?, 0, ?, ?, ?)
+                ON CONFLICT(profile_handle, role, repo, path, paper_id) DO UPDATE SET
+                  file_count=MAX(proof_attributions.file_count, excluded.file_count),
+                  verified=MAX(proof_attributions.verified, excluded.verified),
+                  evidence=CASE WHEN excluded.evidence != '' THEN excluded.evidence ELSE proof_attributions.evidence END,
+                  updated_at=excluded.updated_at
+                """,
+                (norm, role, repo, path, paper_id, fc, verified, evidence or "Researcher-claimed attribution", now),
+            )
+        return True, "", self.get_profile(norm)
+
+    def follow(self, follower_handle: str, target_handle: str) -> tuple[bool, str, dict[str, Any]]:
+        fh = normalize_handle(follower_handle)
+        th = normalize_handle(target_handle)
+        if not fh or not th:
+            return False, "Both follower and target handles are required.", {}
+        if fh == th:
+            return False, "A profile cannot follow itself.", {}
+        now = utcnow_iso()
+        with self._connect() as conn:
+            for h in (fh, th):
+                if not conn.execute("SELECT 1 FROM profiles WHERE handle = ?", (h,)).fetchone():
+                    return False, f"Profile @{h} not found.", {}
+            conn.execute(
+                "INSERT OR IGNORE INTO follows (follower_handle, following_handle, created_at) VALUES (?, ?, ?)",
+                (fh, th, now),
+            )
+            followers_count = int(
+                conn.execute("SELECT COUNT(*) FROM follows WHERE following_handle = ?", (th,)).fetchone()[0]
+            )
+            following_count = int(
+                conn.execute("SELECT COUNT(*) FROM follows WHERE follower_handle = ?", (fh,)).fetchone()[0]
+            )
+        return True, "", {
+            "following": True,
+            "follower": fh,
+            "target": th,
+            "target_followers_count": followers_count,
+            "follower_following_count": following_count,
+        }
+
+    def unfollow(self, follower_handle: str, target_handle: str) -> tuple[bool, str, dict[str, Any]]:
+        fh = normalize_handle(follower_handle)
+        th = normalize_handle(target_handle)
+        if not fh or not th:
+            return False, "Both follower and target handles are required.", {}
+        with self._connect() as conn:
+            conn.execute(
+                "DELETE FROM follows WHERE follower_handle = ? AND following_handle = ?",
+                (fh, th),
+            )
+            followers_count = int(
+                conn.execute("SELECT COUNT(*) FROM follows WHERE following_handle = ?", (th,)).fetchone()[0]
+            )
+            following_count = int(
+                conn.execute("SELECT COUNT(*) FROM follows WHERE follower_handle = ?", (fh,)).fetchone()[0]
+            )
+        return True, "", {
+            "following": False,
+            "follower": fh,
+            "target": th,
+            "target_followers_count": followers_count,
+            "follower_following_count": following_count,
+        }
+
+    def following_feed(self, follower_handle: str, *, limit: int = 40) -> dict[str, Any]:
+        """Return recent attributed Lean 4 repos and formalized papers from followed researchers."""
+        fh = normalize_handle(follower_handle)
+        if not fh:
+            return {"follower": "", "following_count": 0, "items": []}
+        limit = max(1, min(100, int(limit)))
+        repo_map = self._repo_map()
+        with self._connect() as conn:
+            followed = [
+                r["following_handle"]
+                for r in conn.execute(
+                    "SELECT following_handle FROM follows WHERE follower_handle = ? ORDER BY created_at DESC",
+                    (fh,),
+                ).fetchall()
+            ]
+            if not followed:
+                return {"follower": fh, "following_count": 0, "items": []}
+
+            placeholders = ",".join("?" for _ in followed)
+            rows = conn.execute(
+                f"""
+                SELECT a.profile_handle, p.display_name, p.avatar_url, p.affiliation,
+                       a.role, a.repo, a.path, a.paper_id, a.file_count, a.decl_count, a.verified, a.evidence
+                FROM proof_attributions a
+                JOIN profiles p ON p.handle = a.profile_handle
+                WHERE a.profile_handle IN ({placeholders})
+                """,
+                followed,
+            ).fetchall()
+
+        # Group by (repo, paper_id) so co-authors appear cleanly on one card
+        grouped: dict[tuple[str, str], dict[str, Any]] = {}
+        for r in rows:
+            key = (r["repo"], r["paper_id"])
+            rmeta = repo_map.get(r["repo"]) if r["repo"] else None
+            pushed_at = (rmeta or {}).get("pushed_at") or ""
+            fc = int(r["file_count"] or (rmeta or {}).get("formal_files") or 0)
+            researcher = {
+                "handle": r["profile_handle"],
+                "display_name": r["display_name"] or r["profile_handle"],
+                "avatar_url": r["avatar_url"] or "",
+                "affiliation": r["affiliation"] or "",
+                "role": r["role"],
+                "verified": bool(r["verified"]),
+            }
+            if key not in grouped:
+                grouped[key] = {
+                    "repo": r["repo"],
+                    "paper_id": r["paper_id"],
+                    "path": r["path"],
+                    "file_count": fc,
+                    "decl_count": int(r["decl_count"] or 0),
+                    "primary_domain": (rmeta or {}).get("primary_domain") or "",
+                    "tier": (rmeta or {}).get("tier") or "",
+                    "description": (rmeta or {}).get("description") or (rmeta or {}).get("notes") or "",
+                    "pushed_at": pushed_at,
+                    "html_url": (rmeta or {}).get("html_url") or (f"https://github.com/{r['repo']}" if r["repo"] else ""),
+                    "head_sha": (rmeta or {}).get("head_sha") or "",
+                    "researchers": [researcher],
+                }
+            else:
+                if not any(x["handle"] == researcher["handle"] for x in grouped[key]["researchers"]):
+                    grouped[key]["researchers"].append(researcher)
+
+        items = sorted(
+            grouped.values(),
+            key=lambda x: (x["pushed_at"] or "", x["file_count"]),
+            reverse=True,
+        )[:limit]
+        return {"follower": fh, "following_count": len(followed), "items": items}
+
+    def get_attributions(self, *, repo: str = "", paper_id: str = "") -> list[dict[str, Any]]:
+        """Look up attributed researchers for a given repo and/or paper_id."""
+        with self._connect() as conn:
+            clauses: list[str] = []
+            params: list[Any] = []
+            if repo:
+                clauses.append("a.repo = ?")
+                params.append(repo)
+            if paper_id:
+                clauses.append("a.paper_id = ?")
+                params.append(paper_id)
+            if not clauses:
+                return []
+            rows = conn.execute(
+                f"""
+                SELECT p.handle, p.display_name, p.avatar_url, p.affiliation, p.claimed, p.verified_level,
+                       a.role, a.verified, a.evidence
+                FROM proof_attributions a
+                JOIN profiles p ON p.handle = a.profile_handle
+                WHERE {' OR '.join(clauses)}
+                ORDER BY a.verified DESC, p.claimed DESC, p.handle ASC
+                """,
+                params,
+            ).fetchall()
+        dedup: dict[str, dict[str, Any]] = {}
+        for r in rows:
+            h = r["handle"]
+            if h not in dedup:
+                dedup[h] = {
+                    "handle": h,
+                    "display_name": r["display_name"] or h,
+                    "avatar_url": r["avatar_url"] or "",
+                    "affiliation": r["affiliation"] or "",
+                    "claimed": bool(r["claimed"]),
+                    "verified_level": r["verified_level"],
+                    "roles": [r["role"]],
+                    "verified": bool(r["verified"]),
+                    "evidence": r["evidence"],
+                }
+            elif r["role"] not in dedup[h]["roles"]:
+                dedup[h]["roles"].append(r["role"])
+        return list(dedup.values())
+
+    def get_repo_researcher_index(self) -> dict[str, list[dict[str, Any]]]:
+        """Compact repo -> researchers map for fast UI badge rendering across 500+ repos."""
+        with self._connect() as conn:
+            rows = conn.execute(
+                """
+                SELECT a.repo, p.handle, p.display_name, p.avatar_url, a.role, a.verified
+                FROM proof_attributions a
+                JOIN profiles p ON p.handle = a.profile_handle
+                WHERE a.repo != ''
+                ORDER BY a.verified DESC, p.claimed DESC, p.handle ASC
+                """
+            ).fetchall()
+        out: dict[str, list[dict[str, Any]]] = {}
+        for r in rows:
+            lst = out.setdefault(r["repo"], [])
+            if any(x["handle"] == r["handle"] for x in lst):
+                continue
+            if len(lst) >= 5:
+                continue
+            lst.append(
+                {
+                    "handle": r["handle"],
+                    "display_name": r["display_name"] or r["handle"],
+                    "avatar_url": r["avatar_url"] or "",
+                    "role": r["role"],
+                    "verified": bool(r["verified"]),
+                }
+            )
+        return out
+
+    # --- OAuth 2.0 (GitHub & ORCID) + Session Management ---
+
+    def oauth_providers_status(self) -> dict[str, Any]:
+        return {
+            "github": {
+                "enabled": bool(os.environ.get("GITHUB_OAUTH_CLIENT_ID") and os.environ.get("GITHUB_OAUTH_CLIENT_SECRET")),
+                "start_url": "/api/v1/auth/github",
+            },
+            "orcid": {
+                "enabled": bool(os.environ.get("ORCID_OAUTH_CLIENT_ID") and os.environ.get("ORCID_OAUTH_CLIENT_SECRET")),
+                "start_url": "/api/v1/auth/orcid",
+            },
+        }
+
+    def create_session(self, profile_handle: str, provider: str = "local") -> str:
+        norm = normalize_handle(profile_handle)
+        token = secrets.token_urlsafe(32)
+        now = datetime.now(timezone.utc)
+        expires = now + timedelta(days=30)
+        with self._connect() as conn:
+            conn.execute(
+                "INSERT INTO sessions (token_hash, profile_handle, provider, created_at, expires_at) VALUES (?, ?, ?, ?, ?)",
+                (_hash_token(token), norm, provider, now.strftime("%Y-%m-%dT%H:%M:%SZ"), expires.strftime("%Y-%m-%dT%H:%M:%SZ")),
+            )
+        return token
+
+    def get_session_profile(self, token: str) -> dict[str, Any] | None:
+        if not token:
+            return None
+        th = _hash_token(token)
+        now_iso = utcnow_iso()
+        with self._connect() as conn:
+            row = conn.execute(
+                "SELECT profile_handle, provider, expires_at FROM sessions WHERE token_hash = ?",
+                (th,),
+            ).fetchone()
+            if not row or str(row["expires_at"]) < now_iso:
+                return None
+            handle = row["profile_handle"]
+        prof = self.get_profile(handle)
+        if prof:
+            prof["session_provider"] = row["provider"]
+        return prof
+
+    def build_oauth_authorize_url(
+        self,
+        provider: str,
+        *,
+        claim_handle: str = "",
+        redirect_url: str = "https://gigalean.org",
+    ) -> tuple[bool, str]:
+        api_origin = os.environ.get("GIGALEAN_PUBLIC_API_URL", "https://api.gigalean.org").rstrip("/")
+        state = secrets.token_urlsafe(24)
+        now = utcnow_iso()
+
+        if provider == "github":
+            cid = os.environ.get("GITHUB_OAUTH_CLIENT_ID", "").strip()
+            csec = os.environ.get("GITHUB_OAUTH_CLIENT_SECRET", "").strip()
+            if not cid or not csec:
+                return False, "GitHub OAuth is not configured on this API instance (set GITHUB_OAUTH_CLIENT_ID and GITHUB_OAUTH_CLIENT_SECRET)."
+            with self._connect() as conn:
+                conn.execute(
+                    "INSERT INTO oauth_states (state, provider, claim_handle, redirect_url, created_at) VALUES (?, 'github', ?, ?, ?)",
+                    (state, normalize_handle(claim_handle), redirect_url, now),
+                )
+            qs = urllib.parse.urlencode(
+                {
+                    "client_id": cid,
+                    "redirect_uri": f"{api_origin}/api/v1/auth/github/callback",
+                    "scope": "read:user user:email",
+                    "state": state,
+                }
+            )
+            return True, f"https://github.com/login/oauth/authorize?{qs}"
+
+        if provider == "orcid":
+            cid = os.environ.get("ORCID_OAUTH_CLIENT_ID", "").strip()
+            csec = os.environ.get("ORCID_OAUTH_CLIENT_SECRET", "").strip()
+            if not cid or not csec:
+                return False, "ORCID OAuth is not configured on this API instance (set ORCID_OAUTH_CLIENT_ID and ORCID_OAUTH_CLIENT_SECRET)."
+            with self._connect() as conn:
+                conn.execute(
+                    "INSERT INTO oauth_states (state, provider, claim_handle, redirect_url, created_at) VALUES (?, 'orcid', ?, ?, ?)",
+                    (state, normalize_handle(claim_handle), redirect_url, now),
+                )
+            qs = urllib.parse.urlencode(
+                {
+                    "client_id": cid,
+                    "response_type": "code",
+                    "scope": "/authenticate",
+                    "redirect_uri": f"{api_origin}/api/v1/auth/orcid/callback",
+                    "state": state,
+                }
+            )
+            return True, f"https://orcid.org/oauth/authorize?{qs}"
+
+        return False, f"Unsupported OAuth provider: {provider}"
+
+    def complete_oauth_callback(self, provider: str, code: str, state: str) -> tuple[bool, str, dict[str, Any]]:
+        if not code or not state:
+            return False, "Missing OAuth code or state.", {}
+        with self._connect() as conn:
+            st = conn.execute(
+                "SELECT provider, claim_handle, redirect_url FROM oauth_states WHERE state = ? AND provider = ?",
+                (state, provider),
+            ).fetchone()
+            if not st:
+                return False, "Invalid or expired OAuth state.", {}
+            conn.execute("DELETE FROM oauth_states WHERE state = ?", (state,))
+            claim_handle = st["claim_handle"] or ""
+            redirect_url = st["redirect_url"] or "https://gigalean.org"
+
+        api_origin = os.environ.get("GIGALEAN_PUBLIC_API_URL", "https://api.gigalean.org").rstrip("/")
+
+        if provider == "github":
+            tok_resp = _http_post_form_json(
+                "https://github.com/login/oauth/access_token",
+                {
+                    "client_id": os.environ.get("GITHUB_OAUTH_CLIENT_ID", ""),
+                    "client_secret": os.environ.get("GITHUB_OAUTH_CLIENT_SECRET", ""),
+                    "code": code,
+                    "redirect_uri": f"{api_origin}/api/v1/auth/github/callback",
+                },
+            )
+            access_token = (tok_resp or {}).get("access_token")
+            if not access_token:
+                return False, "GitHub OAuth token exchange failed.", {}
+            user = _http_get_json(
+                "https://api.github.com/user",
+                headers={"Authorization": f"Bearer {access_token}", "Accept": "application/vnd.github+json"},
+            )
+            if not user or not user.get("login"):
+                return False, "Could not fetch GitHub user profile.", {}
+            login = str(user["login"])
+            target_handle = claim_handle or normalize_handle(login)
+            ok, errs, res = self.create_or_claim_profile(
+                {
+                    "handle": target_handle,
+                    "display_name": user.get("name") or login,
+                    "bio": user.get("bio") or "",
+                    "affiliation": str(user.get("company") or "").lstrip("@"),
+                    "location": user.get("location") or "",
+                    "avatar_url": user.get("avatar_url") or "",
+                    "website": user.get("blog") or "",
+                    "github": login,
+                    "x": user.get("twitter_username") or "",
+                },
+                verified_provider="github",
+                auto_enrich=True,
+            )
+            if not ok or not res:
+                return False, "; ".join(errs), {}
+            session_token = self.create_session(target_handle, provider="github")
+            return True, "", {"handle": target_handle, "token": session_token, "redirect_url": redirect_url}
+
+        if provider == "orcid":
+            tok_resp = _http_post_form_json(
+                "https://orcid.org/oauth/token",
+                {
+                    "client_id": os.environ.get("ORCID_OAUTH_CLIENT_ID", ""),
+                    "client_secret": os.environ.get("ORCID_OAUTH_CLIENT_SECRET", ""),
+                    "grant_type": "authorization_code",
+                    "code": code,
+                    "redirect_uri": f"{api_origin}/api/v1/auth/orcid/callback",
+                },
+            )
+            orcid_id = _parse_orcid((tok_resp or {}).get("orcid") or "")
+            if not orcid_id:
+                return False, "ORCID OAuth token exchange failed.", {}
+            name = str((tok_resp or {}).get("name") or "")
+            target_handle = claim_handle or normalize_handle(name) or normalize_handle(f"orcid-{orcid_id}")
+            ok, errs, res = self.create_or_claim_profile(
+                {
+                    "handle": target_handle,
+                    "display_name": name or target_handle,
+                    "orcid": orcid_id,
+                },
+                verified_provider="orcid",
+                auto_enrich=True,
+            )
+            if not ok or not res:
+                return False, "; ".join(errs), {}
+            session_token = self.create_session(target_handle, provider="orcid")
+            return True, "", {"handle": target_handle, "token": session_token, "redirect_url": redirect_url}
+
+        return False, f"Unsupported provider: {provider}", {}

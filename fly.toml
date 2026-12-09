@@ -14,6 +14,7 @@ primary_region = "ewr"
   GIGALEAN_DECL_CACHE_MAX = "4096"
   GIGALEAN_DECLS_DB = "/data/gigalean_decls.db"
   GIGALEAN_VBM_DB = "/data/vbm_store.db"
+  GIGALEAN_PROFILES_DB = "/data/gigalean_profiles.db"
   GIGALEAN_SUBMISSIONS_DIR = "/data/submissions/pending"
 
 [mounts]

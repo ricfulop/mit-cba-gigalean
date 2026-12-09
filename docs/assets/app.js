@@ -323,6 +323,16 @@
     statsMode: "linear",
     liveLean4Files: 2113370,
     liveDeclCount: 74452934,
+    myHandle: localStorage.getItem("gigalean_my_handle") || "",
+    sessionToken: localStorage.getItem("gigalean_session_token") || "",
+    followingSet: new Set(JSON.parse(localStorage.getItem("gigalean_following") || "[]")),
+    profilesList: [],
+    profilesByHandle: new Map(),
+    repoResearchers: {},
+    researchersTab: "all",
+    activeProfileHandle: "",
+    activeProfileTab: "repos",
+    oauthProviders: { github: { enabled: false }, orcid: { enabled: false } },
   };
 
   function loadSaved() {
@@ -371,7 +381,8 @@
   }
 
   async function fetchRel(rel) {
-    for (const prefix of ["./", "../"]) {
+    const prefixes = window.location.pathname.startsWith("/@") ? ["/", "./", "../"] : ["./", "/", "../"];
+    for (const prefix of prefixes) {
       try {
         const resp = await fetch(prefix + rel);
         if (resp.ok) return resp;
@@ -484,10 +495,14 @@
     if (target) target.classList.add("active");
 
     document.querySelectorAll("[data-nav]").forEach((btn) => {
-      btn.classList.toggle("active", btn.dataset.nav === viewName && !btn.dataset.mcpFocus);
+      const isActive =
+        (btn.dataset.nav === viewName && !btn.dataset.mcpFocus) ||
+        (viewName === "profile" && btn.dataset.nav === "researchers");
+      btn.classList.toggle("active", isActive);
     });
 
     if (viewName === "verticals") renderAppliedVerticals();
+    if (viewName === "researchers") renderResearchers();
     if (viewName === "papers") renderPapers();
     if (viewName === "leaderboard") loadLeaderboard();
     if (viewName === "typesearch") {
@@ -512,7 +527,18 @@
       setTimeout(() => document.getElementById("openresearch-anchor")?.scrollIntoView({ behavior: "smooth" }), 50);
     }
     if (!opts.skipHash) {
-      history.replaceState(null, "", `#${viewName}`);
+      if (viewName === "profile" && opts.handle) {
+        const cleanPath = `/@${encodeURIComponent(opts.handle)}`;
+        if (window.location.protocol.startsWith("http")) {
+          history.pushState({ view: "profile", handle: opts.handle }, "", cleanPath);
+        } else {
+          history.replaceState(null, "", `#@${opts.handle}`);
+        }
+      } else if (window.location.pathname.startsWith("/@")) {
+        history.pushState({ view: viewName }, "", `/#${viewName}`);
+      } else {
+        history.replaceState(null, "", `#${viewName}`);
+      }
     }
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
@@ -889,6 +915,31 @@
       .join("")}</div>`;
   }
 
+  function renderAuthorChips(repoName) {
+    if (!repoName) return "";
+    const list = state.repoResearchers[repoName];
+    if (!list || !list.length) return "";
+    const roleLabel = {
+      paper_author: "Author",
+      formalizer: "Formalizer",
+      repo_owner: "Owner",
+      git_author: "Contributor",
+      lean_header_author: "Author",
+      submitter: "Submitter",
+    };
+    return `<div class="author-chips-row">${list
+      .slice(0, 4)
+      .map(
+        (r) => `
+      <button class="author-chip" type="button" data-open-profile="${esc(r.handle)}" title="Open @${esc(r.handle)} researcher profile">
+        ${r.avatar_url ? `<img src="${esc(r.avatar_url)}" alt="" loading="lazy" />` : ""}
+        <span>${esc(r.display_name || r.handle)}</span>
+        <span style="color:var(--taste-ink-soft);font-weight:500;">${esc(roleLabel[r.role] || r.role || "")}</span>
+      </button>`
+      )
+      .join("")}</div>`;
+  }
+
   function renderFtsHitCard(h) {
     const sha = (h.head_sha || "").slice(0, 8);
     const id = `${h.repo}:${h.path}`;
@@ -902,6 +953,7 @@
         <span class="tag mono">${esc(h.repo)}@${esc(sha)}</span>
         ${h.paper_id ? `<span class="tag good mono">${esc(h.paper_id)}</span>` : ""}
       </div>
+      ${renderAuthorChips(h.repo)}
       <p class="card-desc" style="font-family:var(--taste-mono);font-size:12.5px;color:var(--taste-ink-soft);">${esc(h.path)}</p>
       <div class="card-footer">
         <div class="footer-left">
@@ -929,6 +981,7 @@
         <span class="tag mono">SHA ${esc(sha)}</span>
         <span>${fmt(r.formal_files)} formal files</span>
       </div>
+      ${renderAuthorChips(r.full_name)}
       <p class="card-desc">${esc(r.notes || r.description || "Tracked formal mathematics repository in MIT CBA GigaLean.")}</p>
       <div class="card-footer">
         <div class="footer-left">
@@ -954,6 +1007,7 @@
         ${p.subarea ? `<span class="tag">${esc(p.subarea)}</span>` : ""}
         <span>${fmt(p.file_count)} formal files</span>
       </div>
+      ${renderAuthorChips(p.repo)}
       <div class="card-footer">
         <div class="footer-left">
           <a class="act-pill" href="${esc(p.url)}" target="_blank" rel="noopener">Open Lean Proof ↗</a>
@@ -1241,6 +1295,7 @@
         ${h.sorry_free === false ? `<span class="tag warn">contains sorry</span>` : ""}
         ${(h.attributes || []).slice(0, 3).map((a) => `<span class="tag mono">@[${esc(a)}]</span>`).join("")}
       </div>
+      ${renderAuthorChips(h.repo)}
       <pre class="code-preview" style="margin:8px 0 8px;max-height:170px;overflow:auto;">${highlightLean(sigText)}</pre>
       ${h.doc ? `<p class="card-desc" style="font-size:12.5px;margin:0 0 8px;">${esc(h.doc)}</p>` : ""}
       <div class="card-footer">
@@ -1911,6 +1966,7 @@
           <td>
             <a href="${esc(r.html_url)}" target="_blank" rel="noopener"><strong><code>${esc(r.full_name)}</code></strong></a>
             ${r.lean_toolchain ? `<div style="font-size:11px;color:var(--taste-ink-soft);">${esc(r.lean_toolchain)}</div>` : ""}
+            ${renderAuthorChips(r.full_name)}
           </td>
           <td><span class="tag">${esc(r.tier)}</span></td>
           <td><code>${esc(r.proof_assistant)}</code></td>
@@ -2316,6 +2372,10 @@
         const vQ = document.getElementById("verticals-q");
         if (vQ) vQ.value = state.searchQuery;
         renderAppliedVerticals();
+      } else if (state.activeView === "researchers") {
+        const rQ = document.getElementById("researchers-q");
+        if (rQ) rQ.value = state.searchQuery;
+        renderResearchers();
       } else if (state.activeView === "repos") {
         document.getElementById("repo-q").value = state.searchQuery;
         renderRepos();
@@ -2393,6 +2453,52 @@
         renderAppliedVerticals();
       });
     });
+
+    // Researchers directory filters, tabs & profile modals
+    document.querySelectorAll("[data-res-tab]").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll("[data-res-tab]").forEach((t) => {
+          t.classList.remove("active");
+          t.setAttribute("aria-selected", "false");
+        });
+        tab.classList.add("active");
+        tab.setAttribute("aria-selected", "true");
+        state.researchersTab = tab.dataset.resTab || "all";
+        renderResearchers();
+      });
+    });
+    ["researchers-q", "researchers-type", "researchers-sort"].forEach((id) =>
+      document.getElementById(id)?.addEventListener("input", renderResearchers)
+    );
+    document.getElementById("researchers-my-profile-btn")?.addEventListener("click", () => {
+      if (state.myHandle) openProfile(state.myHandle);
+    });
+
+    const profileBackdrop = document.getElementById("profile-backdrop");
+    document.querySelectorAll("[data-open-profile-modal]").forEach((btn) =>
+      btn.addEventListener("click", () => {
+        if (btn.id === "rail-profile-btn" && state.myHandle) {
+          openProfile(state.myHandle);
+          return;
+        }
+        openProfileModal();
+      })
+    );
+    document.getElementById("close-profile-modal")?.addEventListener("click", () => profileBackdrop?.classList.remove("open"));
+    document.getElementById("cancel-profile-btn")?.addEventListener("click", () => profileBackdrop?.classList.remove("open"));
+    profileBackdrop?.addEventListener("click", (e) => {
+      if (e.target === profileBackdrop) profileBackdrop.classList.remove("open");
+    });
+    document.getElementById("profile-builder-form")?.addEventListener("submit", handleProfileFormSubmit);
+    document.getElementById("oauth-github-btn")?.addEventListener("click", () => startOAuthFlow("github"));
+    document.getElementById("oauth-orcid-btn")?.addEventListener("click", () => startOAuthFlow("orcid"));
+
+    const claimBackdrop = document.getElementById("claim-proof-backdrop");
+    document.getElementById("close-claim-proof-modal")?.addEventListener("click", () => claimBackdrop?.classList.remove("open"));
+    claimBackdrop?.addEventListener("click", (e) => {
+      if (e.target === claimBackdrop) claimBackdrop.classList.remove("open");
+    });
+    document.getElementById("claim-proof-form")?.addEventListener("submit", handleClaimProofSubmit);
 
     // Leaderboard filters, kind tabs, sort, and fleet API copy
     document.querySelectorAll("[data-lb-kind]").forEach((tab) => {
@@ -2547,6 +2653,8 @@
       if (e.key === "Escape") {
         submitBackdrop.classList.remove("open");
         drawerBackdrop.classList.remove("open");
+        document.getElementById("profile-backdrop")?.classList.remove("open");
+        document.getElementById("claim-proof-backdrop")?.classList.remove("open");
       }
     });
 
@@ -2631,6 +2739,37 @@
         copyText(vbmBtn.dataset.copyVbm, "Pinned SHA reference copied");
         return;
       }
+      const openProfBtn = e.target.closest("[data-open-profile]");
+      if (openProfBtn) {
+        e.preventDefault();
+        openProfile(openProfBtn.dataset.openProfile);
+        return;
+      }
+      const followBtn = e.target.closest("[data-follow-handle]");
+      if (followBtn) {
+        e.preventDefault();
+        toggleFollow(followBtn.dataset.followHandle);
+        return;
+      }
+      const editProfBtn = e.target.closest("[data-edit-profile]");
+      if (editProfBtn) {
+        e.preventDefault();
+        openProfileModal(editProfBtn.dataset.editProfile);
+        return;
+      }
+      const claimProofBtn = e.target.closest("[data-open-claim-proof]");
+      if (claimProofBtn) {
+        e.preventDefault();
+        openClaimProofModal(claimProofBtn.dataset.openClaimProof);
+        return;
+      }
+      const profTabBtn = e.target.closest("[data-profile-tab]");
+      if (profTabBtn) {
+        state.activeProfileTab = profTabBtn.dataset.profileTab || "repos";
+        const cur = state.profilesByHandle.get(state.activeProfileHandle);
+        if (cur) renderProfileDetail(cur);
+        return;
+      }
       const domJump = e.target.closest("[data-domain-jump]");
       if (domJump) {
         e.preventDefault();
@@ -2638,20 +2777,887 @@
         switchView("papers");
       }
     });
+
+    window.addEventListener("popstate", () => {
+      const m = /^\/@([^/]+)/.exec(window.location.pathname);
+      if (m) {
+        openProfile(decodeURIComponent(m[1]), { skipHash: true });
+      }
+    });
+  }
+
+  /* =====================================================================
+     RESEARCHER PROFILES, CONNECTED SERVICES, PROOF ATTRIBUTION & FOLLOWS
+     ===================================================================== */
+  const SERVICE_META = {
+    github: { label: "GitHub", prefix: "" },
+    orcid: { label: "ORCID", prefix: "" },
+    alphaxiv: { label: "alphaXiv", prefix: "" },
+    openalex: { label: "OpenAlex", prefix: "" },
+    scholar: { label: "Google Scholar", prefix: "" },
+    x: { label: "X", prefix: "" },
+    linkedin: { label: "LinkedIn", prefix: "" },
+    website: { label: "Website", prefix: "" },
+  };
+
+  function persistMyIdentity() {
+    if (state.myHandle) localStorage.setItem("gigalean_my_handle", state.myHandle);
+    if (state.sessionToken) localStorage.setItem("gigalean_session_token", state.sessionToken);
+    localStorage.setItem("gigalean_following", JSON.stringify([...state.followingSet]));
+    const lbl = document.getElementById("rail-profile-label");
+    if (lbl) lbl.textContent = state.myHandle ? `@${state.myHandle}` : "Create Profile";
+    const myBtn = document.getElementById("researchers-my-profile-btn");
+    if (myBtn) {
+      myBtn.style.display = state.myHandle ? "" : "none";
+      myBtn.textContent = state.myHandle ? `@${state.myHandle}` : "My Profile";
+    }
+  }
+
+  function avatarHtml(prof, large = false) {
+    const cls = large ? "researcher-avatar-lg" : "researcher-avatar";
+    if (prof.avatar_url) {
+      return `<img class="${cls}" src="${esc(prof.avatar_url)}" alt="${esc(prof.display_name || prof.handle)}" loading="lazy" />`;
+    }
+    const initials = String(prof.display_name || prof.handle || "?")
+      .split(/[\s._-]+/)
+      .filter(Boolean)
+      .slice(0, 2)
+      .map((s) => s[0].toUpperCase())
+      .join("");
+    return `<span class="${cls} researcher-avatar-fallback">${esc(initials || "G")}</span>`;
+  }
+
+  function verifiedBadgeHtml(prof) {
+    if (prof.verified_level === "orcid_verified") return `<span class="tag good">ORCID Verified</span>`;
+    if (prof.verified_level === "github_verified") return `<span class="tag good">GitHub Verified</span>`;
+    if (prof.claimed) return `<span class="tag good">Claimed</span>`;
+    if (prof.entity_type === "org") return `<span class="tag">Org / Lab</span>`;
+    return `<span class="tag">Auto-indexed</span>`;
+  }
+
+  function renderServicePills(accounts) {
+    if (!accounts || !accounts.length) return "";
+    return `<div class="service-pills">${accounts
+      .map((a) => {
+        const meta = SERVICE_META[a.provider] || { label: a.provider };
+        const text = a.external_handle && a.provider !== "website" && a.provider !== "scholar"
+          ? `${meta.label}: ${a.external_handle}`
+          : meta.label;
+        const url = a.external_url || "#";
+        return `<a class="service-pill" href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}${a.verified ? " ✓" : ""} ↗</a>`;
+      })
+      .join("")}</div>`;
+  }
+
+  function profileStatsFromSeed(p) {
+    if (p.stats) return p.stats;
+    const attrs = p.attributions || [];
+    const seenR = new Set();
+    const seenP = new Set();
+    let files = 0;
+    let decls = 0;
+    for (const a of attrs) {
+      if (a.repo && !seenR.has(a.repo)) {
+        seenR.add(a.repo);
+        files += Number(a.file_count || 0);
+        decls += Number(a.decl_count || 0);
+      }
+      if (a.paper_id) seenP.add(a.paper_id);
+    }
+    return {
+      formal_files: files,
+      decl_count: decls,
+      repo_count: seenR.size,
+      paper_count: seenP.size,
+      followers_count: 0,
+      following_count: 0,
+    };
+  }
+
+  async function loadProfilesBootstrap() {
+    // 1. Load static snapshot for instant zero-backend rendering + repo->researcher chips
+    try {
+      const snap = await fetchJson("api/profiles.json");
+      if (snap && Array.isArray(snap.profiles)) {
+        state.profilesList = snap.profiles.map((p) => ({ ...p, stats: profileStatsFromSeed(p) }));
+        state.profilesByHandle = new Map(state.profilesList.map((p) => [p.handle, p]));
+        state.repoResearchers = snap.repo_researchers || {};
+        const badge = document.getElementById("badge-researchers");
+        if (badge) badge.textContent = String(snap.profile_count || state.profilesList.length);
+      }
+    } catch {
+      // ok if static snapshot missing
+    }
+
+    // 2. Hydrate live from api.gigalean.org (picks up newly created profiles, follows & claims)
+    const apiBase = getApiBase();
+    if (apiBase) {
+      try {
+        const [idxResp, provResp] = await Promise.all([
+          fetch(`${apiBase}/api/v1/profiles/repo-index`),
+          fetch(`${apiBase}/api/v1/auth/providers`),
+        ]);
+        if (idxResp.ok) {
+          const d = await idxResp.json();
+          if (d && d.repo_researchers) state.repoResearchers = { ...state.repoResearchers, ...d.repo_researchers };
+        }
+        if (provResp.ok) {
+          const pd = await provResp.json();
+          if (pd && pd.providers) state.oauthProviders = pd.providers;
+        }
+        if (state.myHandle) {
+          const meResp = await fetch(`${apiBase}/api/v1/profiles/${encodeURIComponent(state.myHandle)}`);
+          if (meResp.ok) {
+            const md = await meResp.json();
+            if (md.profile && Array.isArray(md.profile.following)) {
+              state.followingSet = new Set(md.profile.following.map((x) => x.handle));
+              persistMyIdentity();
+            }
+          }
+        }
+      } catch {
+        // stay with static snapshot
+      }
+    }
+
+    // Re-render repos / researchers / active profile with live attribution chips
+    renderRepos();
+    if (state.activeView === "researchers") renderResearchers();
+    if (state.activeView === "profile" && state.activeProfileHandle) {
+      openProfile(state.activeProfileHandle, { skipHash: true });
+    }
+  }
+
+  async function renderResearchers() {
+    const listEl = document.getElementById("researchers-list");
+    const feedEl = document.getElementById("following-feed-list");
+    const filterBar = document.getElementById("researchers-filter-bar");
+    const statusEl = document.getElementById("researchers-status");
+    if (!listEl || !statusEl) return;
+
+    if (state.researchersTab === "following") {
+      listEl.style.display = "none";
+      if (filterBar) filterBar.style.display = "none";
+      if (feedEl) feedEl.style.display = "flex";
+      await renderFollowingFeed();
+      return;
+    }
+
+    listEl.style.display = "grid";
+    if (filterBar) filterBar.style.display = "flex";
+    if (feedEl) feedEl.style.display = "none";
+
+    const q = (document.getElementById("researchers-q")?.value || "").trim();
+    const etype = document.getElementById("researchers-type")?.value || "";
+    const sort = document.getElementById("researchers-sort")?.value || "files";
+    const claimedOnly = state.researchersTab === "claimed";
+
+    let items = [];
+    let total = 0;
+
+    // Prefer live API so newly claimed/created profiles & follower counts show immediately
+    const apiBase = getApiBase();
+    let loadedFromApi = false;
+    if (apiBase) {
+      try {
+        const params = new URLSearchParams({ sort, limit: "60" });
+        if (q) params.set("q", q);
+        if (etype) params.set("entity_type", etype);
+        if (claimedOnly) params.set("claimed", "1");
+        const resp = await fetch(`${apiBase}/api/v1/profiles?${params.toString()}`);
+        if (resp.ok) {
+          const data = await resp.json();
+          items = data.profiles || [];
+          total = data.total ?? items.length;
+          loadedFromApi = true;
+          const badge = document.getElementById("badge-researchers");
+          if (badge && data.summary?.total_profiles) badge.textContent = String(data.summary.total_profiles);
+          items.forEach((p) => state.profilesByHandle.set(p.handle, p));
+        }
+      } catch {
+        // fallback below
+      }
+    }
+
+    if (!loadedFromApi) {
+      const ql = q.toLowerCase();
+      items = state.profilesList.filter((p) => {
+        if (claimedOnly && !p.claimed) return false;
+        if (etype && p.entity_type !== etype) return false;
+        if (!ql) return true;
+        return (
+          p.handle.toLowerCase().includes(ql) ||
+          (p.display_name || "").toLowerCase().includes(ql) ||
+          (p.affiliation || "").toLowerCase().includes(ql) ||
+          (p.bio || "").toLowerCase().includes(ql) ||
+          (p.attributions || []).some((a) => (a.repo || "").toLowerCase().includes(ql) || (a.paper_id || "").toLowerCase().includes(ql))
+        );
+      });
+      items.sort((a, b) => {
+        const sa = a.stats || profileStatsFromSeed(a);
+        const sb = b.stats || profileStatsFromSeed(b);
+        if (sort === "repos") return sb.repo_count - sa.repo_count || sb.formal_files - sa.formal_files;
+        if (sort === "decls") return sb.decl_count - sa.decl_count || sb.formal_files - sa.formal_files;
+        if (sort === "followers") return sb.followers_count - sa.followers_count || sb.formal_files - sa.formal_files;
+        if (sort === "papers") return sb.paper_count - sa.paper_count || sb.formal_files - sa.formal_files;
+        return sb.formal_files - sa.formal_files || sb.repo_count - sa.repo_count;
+      });
+      total = items.length;
+      items = items.slice(0, 60);
+    }
+
+    statusEl.textContent = `Showing ${items.length} of ${fmt(total)} researcher profiles${claimedOnly ? " (claimed)" : ""}${q ? ` matching "${q}"` : ""}`;
+    if (!items.length) {
+      listEl.innerHTML = `<div class="panel-card" style="grid-column:1 / -1;">No researchers matched your filter. <button class="btn primary sm" type="button" data-open-profile-modal style="margin-left:8px;">Create Profile</button></div>`;
+      return;
+    }
+
+    listEl.innerHTML = items
+      .map((p) => {
+        const st = p.stats || profileStatsFromSeed(p);
+        const isFollowing = state.followingSet.has(p.handle);
+        const isMe = state.myHandle && state.myHandle === p.handle;
+        return `
+        <article class="researcher-card">
+          <div>
+            <div class="researcher-card-head">
+              <div class="researcher-ident">
+                ${avatarHtml(p, false)}
+                <div style="min-width:0;">
+                  <button class="researcher-name-btn" type="button" data-open-profile="${esc(p.handle)}">${esc(p.display_name || p.handle)}</button>
+                  <div class="researcher-handle">@${esc(p.handle)}</div>
+                  ${p.affiliation ? `<div class="researcher-affil">${esc(p.affiliation)}</div>` : ""}
+                </div>
+              </div>
+              <div style="display:flex;gap:6px;align-items:center;flex-shrink:0;">
+                ${verifiedBadgeHtml(p)}
+                ${
+                  isMe
+                    ? `<button class="btn sm" type="button" data-edit-profile="${esc(p.handle)}">Edit</button>`
+                    : `<button class="btn sm ${isFollowing ? "following-active" : "tinted"}" type="button" data-follow-handle="${esc(p.handle)}">${isFollowing ? "Following ✓" : "+ Follow"}</button>`
+                }
+              </div>
+            </div>
+            ${p.bio ? `<p class="domain-card-desc" style="margin:8px 0 6px;">${esc(p.bio.slice(0, 180))}${p.bio.length > 180 ? "…" : ""}</p>` : ""}
+            ${renderServicePills((p.connected_accounts || []).slice(0, 4))}
+          </div>
+          <div>
+            <div class="domain-meta-row" style="margin:8px 0;">
+              <span><strong>${fmt(st.formal_files)}</strong> files</span>
+              ${st.decl_count ? `<span>·</span><span><strong>${fmt(st.decl_count)}</strong> decls</span>` : ""}
+              <span>·</span>
+              <span><strong>${fmt(st.repo_count)}</strong> ${st.repo_count === 1 ? "repo" : "repos"}</span>
+              ${st.followers_count ? `<span>·</span><span><strong>${fmt(st.followers_count)}</strong> followers</span>` : ""}
+            </div>
+            <div class="domain-card-actions">
+              <button class="act-pill" type="button" data-open-profile="${esc(p.handle)}">Open /@${esc(p.handle)}</button>
+              ${(p.top_repos || p.attributions || [])
+                .slice(0, 2)
+                .filter((r) => r.repo)
+                .map((r) => `<button class="act-pill" type="button" data-open-shard="${esc(r.repo)}">${esc(r.repo.split("/")[1])}</button>`)
+                .join("")}
+            </div>
+          </div>
+        </article>`;
+      })
+      .join("");
+  }
+
+  async function renderFollowingFeed() {
+    const feedEl = document.getElementById("following-feed-list");
+    const statusEl = document.getElementById("researchers-status");
+    if (!feedEl) return;
+
+    if (!state.myHandle) {
+      statusEl.textContent = "Create or claim your profile to follow researchers and track their latest Lean 4 proofs.";
+      feedEl.innerHTML = `
+        <div class="panel-card" style="text-align:center;padding:28px 20px;">
+          <h3 style="margin:0 0 8px;">Follow Researchers Working on Lean 4 Proofs</h3>
+          <p style="margin:0 0 14px;color:var(--taste-ink-soft);font-size:13.5px;">Create your <code>gigalean.org/@handle</code> profile (connecting GitHub, ORCID, or alphaXiv) to follow mathematicians and AI formalization teams across GigaLean.</p>
+          <button class="btn primary" type="button" data-open-profile-modal>+ Create / Claim Your Profile</button>
+        </div>`;
+      return;
+    }
+
+    statusEl.textContent = `Loading Following Feed for @${state.myHandle}...`;
+    let items = [];
+    const apiBase = getApiBase();
+    if (apiBase) {
+      try {
+        const resp = await fetch(`${apiBase}/api/v1/profiles/${encodeURIComponent(state.myHandle)}/following-feed?limit=40`);
+        if (resp.ok) {
+          const data = await resp.json();
+          items = data.items || [];
+        }
+      } catch {
+        // fallback below
+      }
+    }
+
+    if (!items.length && state.followingSet.size > 0) {
+      // Static fallback from followed profiles' attributions
+      for (const h of state.followingSet) {
+        const prof = state.profilesByHandle.get(h);
+        if (!prof) continue;
+        for (const a of prof.attributions || prof.top_repos || []) {
+          if (!a.repo) continue;
+          const rm = state.reposByName.get(a.repo) || {};
+          items.push({
+            repo: a.repo,
+            paper_id: a.paper_id || "",
+            file_count: a.file_count || rm.formal_files || 0,
+            primary_domain: rm.primary_domain || "",
+            description: rm.notes || rm.description || "",
+            pushed_at: rm.pushed_at || "",
+            html_url: rm.html_url || `https://github.com/${a.repo}`,
+            head_sha: rm.head_sha || "",
+            researchers: [{ handle: prof.handle, display_name: prof.display_name, avatar_url: prof.avatar_url, role: a.role || "repo_owner" }],
+          });
+        }
+      }
+    }
+
+    if (!items.length) {
+      statusEl.textContent = `@${state.myHandle} is following ${state.followingSet.size} researchers.`;
+      feedEl.innerHTML = `
+        <div class="panel-card" style="text-align:center;padding:24px;">
+          <p style="margin:0 0 10px;color:var(--taste-ink-soft);">You're not following any researchers yet. Click <strong>+ Follow</strong> on any researcher profile (like <code>@markus-j-buehler</code>, <code>@teorth</code>, or <code>@kbuzzard</code>) to build your personalized Lean 4 proof feed.</p>
+          <button class="btn sm" type="button" data-open-profile="markus-j-buehler">View @markus-j-buehler</button>
+          <button class="btn sm" type="button" data-open-profile="teorth" style="margin-left:6px;">View @teorth</button>
+          <button class="btn sm" type="button" data-open-profile="kbuzzard" style="margin-left:6px;">View @kbuzzard</button>
+        </div>`;
+      return;
+    }
+
+    statusEl.textContent = `Following Feed for @${state.myHandle} · ${items.length} proofs & repositories from ${state.followingSet.size} followed researchers`;
+    feedEl.innerHTML = items
+      .map(
+        (it) => `
+      <article class="feed-card">
+        <div class="author-chips-row" style="margin-top:0;margin-bottom:8px;">
+          ${(it.researchers || [])
+            .map(
+              (r) => `
+            <button class="author-chip" type="button" data-open-profile="${esc(r.handle)}">
+              ${r.avatar_url ? `<img src="${esc(r.avatar_url)}" alt="" />` : ""}
+              <span>${esc(r.display_name || r.handle)}</span>
+              <span style="color:var(--taste-ink-soft);">@${esc(r.handle)}</span>
+            </button>`
+            )
+            .join("")}
+        </div>
+        <h3 class="card-title"><a href="${esc(it.html_url)}" target="_blank" rel="noopener">${esc(it.repo || it.paper_id)}</a></h3>
+        <div class="card-meta">
+          ${it.primary_domain ? `<span class="tag crimson">${esc(it.primary_domain)}</span>` : ""}
+          ${it.paper_id ? `<span class="tag good mono">${esc(it.paper_id)}</span>` : ""}
+          <span><strong>${fmt(it.file_count)}</strong> Lean files</span>
+          ${it.pushed_at ? `<span>· updated ${esc(it.pushed_at.slice(0, 10))}</span>` : ""}
+        </div>
+        ${it.description ? `<p class="card-desc">${esc(it.description)}</p>` : ""}
+        <div class="card-footer">
+          <div class="footer-left">
+            ${it.repo ? `<button class="act-pill" type="button" data-open-shard="${esc(it.repo)}">Browse Shards</button>` : ""}
+            ${arxivLinks(it.paper_id)}
+          </div>
+          <div class="footer-right">
+            <a class="act-pill" href="${esc(it.html_url)}" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+      </article>`
+      )
+      .join("");
+  }
+
+  async function openProfile(rawHandle, opts = {}) {
+    const handle = String(rawHandle || "").replace(/^@/, "").trim().toLowerCase();
+    if (!handle) return;
+    state.activeProfileHandle = handle;
+    state.activeProfileTab = "repos";
+    switchView("profile", { handle, skipHash: opts.skipHash });
+
+    const root = document.getElementById("profile-detail-root");
+    if (root) root.innerHTML = `<div class="panel-card">Loading <code>@${esc(handle)}</code>...</div>`;
+
+    let prof = null;
+    const apiBase = getApiBase();
+    if (apiBase) {
+      try {
+        const viewerQs = state.myHandle ? `?viewer=${encodeURIComponent(state.myHandle)}` : "";
+        const resp = await fetch(`${apiBase}/api/v1/profiles/${encodeURIComponent(handle)}${viewerQs}`);
+        if (resp.ok) {
+          const data = await resp.json();
+          prof = data.profile || null;
+        }
+      } catch {
+        // fallback to static cache
+      }
+    }
+
+    if (!prof) {
+      const cached = state.profilesByHandle.get(handle);
+      if (cached) {
+        prof = {
+          ...cached,
+          stats: profileStatsFromSeed(cached),
+          repositories: (cached.attributions || [])
+            .filter((a) => a.repo)
+            .map((a) => {
+              const rm = state.reposByName.get(a.repo) || {};
+              return {
+                repo: a.repo,
+                roles: [a.role],
+                file_count: a.file_count || rm.formal_files || 0,
+                decl_count: a.decl_count || 0,
+                verified: a.verified,
+                evidence: a.evidence || "",
+                primary_domain: rm.primary_domain || "",
+                html_url: rm.html_url || `https://github.com/${a.repo}`,
+              };
+            }),
+          papers: (cached.attributions || [])
+            .filter((a) => a.paper_id)
+            .map((a) => ({
+              paper_id: a.paper_id,
+              repo: a.repo,
+              roles: [a.role],
+              file_count: a.file_count || 0,
+              verified: a.verified,
+              evidence: a.evidence || "",
+            })),
+          followers: [],
+          following: [],
+        };
+      }
+    }
+
+    if (!prof) {
+      if (root) {
+        root.innerHTML = `
+          <div class="panel-card">
+            <h2 style="margin-top:0;">@${esc(handle)} isn't on GigaLean yet</h2>
+            <p style="color:var(--taste-ink-soft);">Want to claim <code>gigalean.org/@${esc(handle)}</code> and automatically build your profile from GitHub, ORCID, or alphaXiv?</p>
+            <button class="btn primary" type="button" data-edit-profile="${esc(handle)}">Claim @${esc(handle)}</button>
+          </div>`;
+      }
+      return;
+    }
+
+    state.profilesByHandle.set(prof.handle, prof);
+    if (prof.viewer_is_following === true) state.followingSet.add(prof.handle);
+    if (prof.viewer_is_following === false) state.followingSet.delete(prof.handle);
+    renderProfileDetail(prof);
+  }
+
+  function renderProfileDetail(prof) {
+    const root = document.getElementById("profile-detail-root");
+    if (!root) return;
+    const st = prof.stats || profileStatsFromSeed(prof);
+    const isMe = state.myHandle && state.myHandle === prof.handle;
+    const isFollowing = state.followingSet.has(prof.handle);
+    const metrics = prof.metrics || {};
+    const tab = state.activeProfileTab || "repos";
+
+    let tabBody = "";
+    if (tab === "repos") {
+      const repos = prof.repositories || prof.top_repos || [];
+      tabBody = repos.length
+        ? `<div class="feed-list">${repos
+            .map(
+              (r) => `
+            <article class="feed-card">
+              <h3 class="card-title"><a href="${esc(r.html_url || `https://github.com/${r.repo}`)}" target="_blank" rel="noopener">${esc(r.repo)}</a></h3>
+              <div class="card-meta">
+                ${(r.roles || []).map((role) => `<span class="tag good">${esc(role.replace(/_/g, " "))}</span>`).join("")}
+                ${r.primary_domain ? `<span class="tag crimson">${esc(r.primary_domain)}</span>` : ""}
+                <span><strong>${fmt(r.file_count)}</strong> Lean files</span>
+                ${r.decl_count ? `<span>· <strong>${fmt(r.decl_count)}</strong> declarations</span>` : ""}
+              </div>
+              ${r.evidence ? `<p class="card-desc" style="font-size:12.5px;color:var(--taste-ink-soft);">Attribution: ${esc(r.evidence)}</p>` : ""}
+              <div class="card-footer">
+                <div class="footer-left">
+                  <button class="act-pill" type="button" data-open-shard="${esc(r.repo)}">Browse Shards</button>
+                  <button class="act-pill" type="button" data-ts-repo-jump="${esc(r.repo)}">Search Declarations</button>
+                </div>
+                <div class="footer-right">
+                  <a class="act-pill" href="${esc(r.html_url || `https://github.com/${r.repo}`)}" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+              </div>
+            </article>`
+            )
+            .join("")}</div>`
+        : `<div class="panel-card">No attributed Lean 4 repositories yet. <button class="btn sm tinted" type="button" data-open-claim-proof="${esc(prof.handle)}" style="margin-left:8px;">+ Link a Proof or Repo</button></div>`;
+    } else if (tab === "papers") {
+      const papers = prof.papers || [];
+      tabBody = papers.length
+        ? `<div class="feed-list">${papers
+            .map(
+              (p) => `
+            <article class="feed-card">
+              <h3 class="card-title">${esc(p.paper_id)}</h3>
+              <div class="card-meta">
+                ${(p.roles || []).map((role) => `<span class="tag good">${esc(role.replace(/_/g, " "))}</span>`).join("")}
+                ${p.repo ? `<span class="tag mono">${esc(p.repo)}</span>` : ""}
+                <span><strong>${fmt(p.file_count)}</strong> formal files</span>
+              </div>
+              ${p.evidence ? `<p class="card-desc" style="font-size:12.5px;color:var(--taste-ink-soft);">${esc(p.evidence)}</p>` : ""}
+              <div class="card-footer">
+                <div class="footer-left">
+                  ${arxivLinks(p.paper_id)}
+                  ${p.repo ? `<button class="act-pill" type="button" data-open-shard="${esc(p.repo)}">Inspect Lean Proof</button>` : ""}
+                </div>
+              </div>
+            </article>`
+            )
+            .join("")}</div>`
+        : `<div class="panel-card">No linked formalized papers yet. Connect an <strong>ORCID</strong> or <strong>OpenAlex</strong> account to automatically match all arXiv papers against GigaLean's 28,000+ formalized papers.</div>`;
+    } else if (tab === "following" || tab === "followers") {
+      const people = tab === "following" ? prof.following || [] : prof.followers || [];
+      tabBody = people.length
+        ? `<div class="researcher-grid">${people
+            .map(
+              (u) => `
+            <article class="researcher-card">
+              <div class="researcher-card-head">
+                <div class="researcher-ident">
+                  ${avatarHtml(u, false)}
+                  <div>
+                    <button class="researcher-name-btn" type="button" data-open-profile="${esc(u.handle)}">${esc(u.display_name || u.handle)}</button>
+                    <div class="researcher-handle">@${esc(u.handle)}</div>
+                    ${u.affiliation ? `<div class="researcher-affil">${esc(u.affiliation)}</div>` : ""}
+                  </div>
+                </div>
+                <button class="act-pill" type="button" data-open-profile="${esc(u.handle)}">View</button>
+              </div>
+            </article>`
+            )
+            .join("")}</div>`
+        : `<div class="panel-card">No ${tab} yet.</div>`;
+    }
+
+    root.innerHTML = `
+      <article class="panel-card" style="margin-bottom:14px;">
+        <div class="profile-hero-top">
+          <div class="profile-hero-left">
+            ${avatarHtml(prof, true)}
+            <div style="min-width:0;">
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                <h2 id="profile-display-name" style="margin:0;font-size:22px;">${esc(prof.display_name || prof.handle)}</h2>
+                ${verifiedBadgeHtml(prof)}
+              </div>
+              <div class="researcher-handle" style="margin-top:3px;">gigalean.org/@${esc(prof.handle)}</div>
+              ${prof.affiliation ? `<div style="font-size:13.5px;margin-top:5px;font-weight:500;">${esc(prof.affiliation)}${prof.location ? ` · <span style="color:var(--taste-ink-soft);font-weight:400;">${esc(prof.location)}</span>` : ""}</div>` : ""}
+              ${prof.bio ? `<p style="margin:8px 0 0;font-size:13.5px;line-height:1.55;color:var(--taste-ink-soft);">${esc(prof.bio)}</p>` : ""}
+              ${
+                metrics.h_index || metrics.cited_by_count
+                  ? `<div class="card-meta" style="margin-top:8px;">
+                      ${metrics.h_index ? `<span class="tag mono">h-index ${fmt(metrics.h_index)}</span>` : ""}
+                      ${metrics.works_count ? `<span class="tag mono">${fmt(metrics.works_count)} works</span>` : ""}
+                      ${metrics.cited_by_count ? `<span class="tag mono">${fmt(metrics.cited_by_count)} citations</span>` : ""}
+                    </div>`
+                  : ""
+              }
+              ${renderServicePills(prof.connected_accounts || [])}
+            </div>
+          </div>
+          <div class="profile-hero-actions">
+            ${
+              isMe
+                ? `<button class="btn primary sm" type="button" data-edit-profile="${esc(prof.handle)}">Edit / Connect Services</button>
+                   <button class="btn sm tinted" type="button" data-open-claim-proof="${esc(prof.handle)}">+ Link Proof</button>`
+                : `<button class="btn sm ${isFollowing ? "following-active" : "primary"}" type="button" data-follow-handle="${esc(prof.handle)}">${isFollowing ? "Following ✓" : "+ Follow"}</button>
+                   ${!prof.claimed ? `<button class="btn sm tinted" type="button" data-edit-profile="${esc(prof.handle)}">Claim Profile</button>` : ""}`
+            }
+            <button class="btn sm" type="button" data-copy-vbm="https://gigalean.org/@${esc(prof.handle)}">Share URL</button>
+          </div>
+        </div>
+
+        <div class="profile-kpi-grid">
+          <div class="mini-kpi"><div class="v">${fmt(st.formal_files)}</div><div class="k">Lean 4 files</div></div>
+          <div class="mini-kpi"><div class="v">${fmt(st.decl_count)}</div><div class="k">Declarations</div></div>
+          <div class="mini-kpi"><div class="v">${fmt(st.repo_count)}</div><div class="k">Repositories</div></div>
+          <div class="mini-kpi"><div class="v">${fmt(st.paper_count)}</div><div class="k">Papers</div></div>
+          <div class="mini-kpi"><div class="v">${fmt(st.followers_count)}</div><div class="k">Followers</div></div>
+        </div>
+
+        <div class="seg-tabs" role="tablist">
+          <button class="seg-tab ${tab === "repos" ? "active" : ""}" type="button" data-profile-tab="repos">Proofs &amp; Repos (${fmt(st.repo_count)})</button>
+          <button class="seg-tab ${tab === "papers" ? "active" : ""}" type="button" data-profile-tab="papers">Formalized Papers (${fmt(st.paper_count)})</button>
+          <button class="seg-tab ${tab === "following" ? "active" : ""}" type="button" data-profile-tab="following">Following (${fmt(st.following_count)})</button>
+          <button class="seg-tab ${tab === "followers" ? "active" : ""}" type="button" data-profile-tab="followers">Followers (${fmt(st.followers_count)})</button>
+        </div>
+      </article>
+      ${tabBody}
+    `;
+
+    root.querySelectorAll("[data-ts-repo-jump]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const repoSel = document.getElementById("typesearch-repo");
+        if (repoSel) repoSel.value = btn.dataset.tsRepoJump;
+        switchView("typesearch");
+      });
+    });
+  }
+
+  async function toggleFollow(targetHandle) {
+    const th = String(targetHandle || "").replace(/^@/, "").toLowerCase();
+    if (!th) return;
+    if (!state.myHandle) {
+      showToast("Create your profile first so you can follow researchers!");
+      openProfileModal();
+      return;
+    }
+    if (state.myHandle === th) {
+      showToast("You can't follow your own profile.");
+      return;
+    }
+    const currentlyFollowing = state.followingSet.has(th);
+    const apiBase = getApiBase();
+    if (apiBase) {
+      try {
+        const endpoint = currentlyFollowing
+          ? `${apiBase}/api/v1/profiles/${encodeURIComponent(th)}/unfollow`
+          : `${apiBase}/api/v1/profiles/${encodeURIComponent(th)}/follow`;
+        const headers = { "Content-Type": "application/json", "X-GigaLean-Handle": state.myHandle };
+        if (state.sessionToken) headers.Authorization = `Bearer ${state.sessionToken}`;
+        const resp = await fetch(endpoint, {
+          method: "POST",
+          headers,
+          body: JSON.stringify({ follower: state.myHandle }),
+        });
+        if (resp.ok) {
+          const data = await resp.json();
+          if (data.following) state.followingSet.add(th);
+          else state.followingSet.delete(th);
+          persistMyIdentity();
+          showToast(data.following ? `Now following @${th}` : `Unfollowed @${th}`);
+          if (state.activeView === "profile" && state.activeProfileHandle === th) {
+            openProfile(th, { skipHash: true });
+          } else {
+            renderResearchers();
+          }
+          return;
+        }
+      } catch {
+        // fallback locally
+      }
+    }
+    if (currentlyFollowing) state.followingSet.delete(th);
+    else state.followingSet.add(th);
+    persistMyIdentity();
+    showToast(currentlyFollowing ? `Unfollowed @${th}` : `Following @${th}`);
+    if (state.activeView === "profile" && state.activeProfileHandle === th) {
+      openProfile(th, { skipHash: true });
+    } else {
+      renderResearchers();
+    }
+  }
+
+  function openProfileModal(prefillHandle = "") {
+    const backdrop = document.getElementById("profile-backdrop");
+    if (!backdrop) return;
+    const existing = prefillHandle ? state.profilesByHandle.get(prefillHandle.toLowerCase()) : null;
+    const setVal = (id, v) => {
+      const el = document.getElementById(id);
+      if (el) el.value = v || "";
+    };
+    setVal("prof-handle", prefillHandle || state.myHandle || "");
+    setVal("prof-name", existing?.display_name || "");
+    setVal("prof-affiliation", existing?.affiliation || "");
+    setVal("prof-bio", existing?.bio || "");
+    setVal("prof-type", existing?.entity_type || "researcher");
+
+    const accByProv = new Map((existing?.connected_accounts || []).map((a) => [a.provider, a]));
+    setVal("prof-github", accByProv.get("github")?.external_handle || "");
+    setVal("prof-orcid", accByProv.get("orcid")?.external_id || "");
+    setVal("prof-alphaxiv", accByProv.get("alphaxiv")?.external_handle || "");
+    setVal("prof-scholar", accByProv.get("scholar")?.external_url || "");
+    setVal("prof-x", accByProv.get("x")?.external_handle || "");
+    setVal("prof-website", existing?.website_url || accByProv.get("website")?.external_url || "");
+
+    const resEl = document.getElementById("profile-modal-result");
+    if (resEl) {
+      resEl.className = "submit-result";
+      resEl.innerHTML = "";
+    }
+    const ghBtn = document.getElementById("oauth-github-btn");
+    const orcidBtn = document.getElementById("oauth-orcid-btn");
+    if (ghBtn) ghBtn.title = state.oauthProviders.github?.enabled ? "Sign in & verify via GitHub OAuth" : "Enable GITHUB_OAUTH_CLIENT_ID on Fly.io for one-click OAuth";
+    if (orcidBtn) orcidBtn.title = state.oauthProviders.orcid?.enabled ? "Sign in & verify via ORCID OAuth" : "Enable ORCID_OAUTH_CLIENT_ID on Fly.io for one-click OAuth";
+
+    backdrop.classList.add("open");
+  }
+
+  function startOAuthFlow(provider) {
+    const apiBase = getApiBase();
+    const claim = (document.getElementById("prof-handle")?.value || "").trim();
+    if (!state.oauthProviders?.[provider]?.enabled) {
+      showToast(`${provider.toUpperCase()} OAuth activates once client credentials are set — use the auto-build form below right now!`);
+      return;
+    }
+    const qs = new URLSearchParams({ redirect: window.location.origin });
+    if (claim) qs.set("claim", claim);
+    window.location.href = `${apiBase}/api/v1/auth/${provider}?${qs.toString()}`;
+  }
+
+  async function handleProfileFormSubmit(e) {
+    e.preventDefault();
+    const btn = document.getElementById("save-profile-btn");
+    const resEl = document.getElementById("profile-modal-result");
+    const payload = {
+      handle: (document.getElementById("prof-handle")?.value || "").trim(),
+      display_name: (document.getElementById("prof-name")?.value || "").trim(),
+      affiliation: (document.getElementById("prof-affiliation")?.value || "").trim(),
+      bio: (document.getElementById("prof-bio")?.value || "").trim(),
+      entity_type: document.getElementById("prof-type")?.value || "researcher",
+      github: (document.getElementById("prof-github")?.value || "").trim(),
+      orcid: (document.getElementById("prof-orcid")?.value || "").trim(),
+      alphaxiv: (document.getElementById("prof-alphaxiv")?.value || "").trim(),
+      scholar: (document.getElementById("prof-scholar")?.value || "").trim(),
+      x: (document.getElementById("prof-x")?.value || "").trim(),
+      website: (document.getElementById("prof-website")?.value || "").trim(),
+      auto_enrich: true,
+    };
+
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = "Building profile & matching proofs...";
+    }
+    try {
+      const apiBase = getApiBase();
+      const resp = await fetch(`${apiBase}/api/v1/profiles`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const data = await resp.json();
+      if (!resp.ok || !data.ok) {
+        if (resEl) {
+          resEl.className = "submit-result visible";
+          resEl.innerHTML = `<strong style="color:var(--taste-accent);">Error:</strong> ${esc((data.errors || [data.error || "Could not save profile"]).join(" "))}`;
+        }
+        return;
+      }
+      const prof = data.profile;
+      state.myHandle = prof.handle;
+      if (data.session_token) state.sessionToken = data.session_token;
+      state.profilesByHandle.set(prof.handle, prof);
+      persistMyIdentity();
+
+      const summaryBits = (data.enrichment || []).map((x) => {
+        if (x.provider === "github") return `GitHub @${x.handle} (${x.matched_repos || 0} repos matched)`;
+        if (x.provider === "openalex") return `OpenAlex ${x.openalex_id} (${x.matched_formalized_papers || 0} papers matched)`;
+        if (x.provider === "orcid") return `ORCID ${x.orcid}`;
+        if (x.provider === "alphaxiv") return `alphaXiv ${x.handle}`;
+        return x.provider;
+      });
+      document.getElementById("profile-backdrop")?.classList.remove("open");
+      showToast(`Profile @${prof.handle} ready!${summaryBits.length ? " Synced: " + summaryBits.join(", ") : ""}`);
+      openProfile(prof.handle);
+    } catch (err) {
+      if (resEl) {
+        resEl.className = "submit-result visible";
+        resEl.innerHTML = `<strong style="color:var(--taste-accent);">Network error:</strong> ${esc(err.message)}`;
+      }
+    } finally {
+      if (btn) {
+        btn.disabled = false;
+        btn.textContent = "Auto-Build & Save Profile";
+      }
+    }
+  }
+
+  function openClaimProofModal(handle) {
+    const h = String(handle || state.myHandle || "").replace(/^@/, "");
+    if (!h) {
+      openProfileModal();
+      return;
+    }
+    const lbl = document.getElementById("claim-proof-handle-lbl");
+    if (lbl) lbl.textContent = `@${h}`;
+    const form = document.getElementById("claim-proof-form");
+    if (form) form.dataset.targetHandle = h;
+    const resEl = document.getElementById("claim-proof-result");
+    if (resEl) {
+      resEl.className = "submit-result";
+      resEl.innerHTML = "";
+    }
+    document.getElementById("claim-proof-backdrop")?.classList.add("open");
+  }
+
+  async function handleClaimProofSubmit(e) {
+    e.preventDefault();
+    const form = e.currentTarget;
+    const handle = form.dataset.targetHandle || state.myHandle;
+    const resEl = document.getElementById("claim-proof-result");
+    const payload = {
+      repo: (document.getElementById("claim-repo")?.value || "").trim(),
+      paper_id: (document.getElementById("claim-paper")?.value || "").trim(),
+      role: document.getElementById("claim-role")?.value || "formalizer",
+      evidence: (document.getElementById("claim-evidence")?.value || "").trim(),
+    };
+    try {
+      const apiBase = getApiBase();
+      const resp = await fetch(`${apiBase}/api/v1/profiles/${encodeURIComponent(handle)}/claim-proof`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const data = await resp.json();
+      if (!resp.ok || !data.ok) {
+        if (resEl) {
+          resEl.className = "submit-result visible";
+          resEl.innerHTML = `<strong style="color:var(--taste-accent);">Error:</strong> ${esc(data.error || "Could not link proof")}`;
+        }
+        return;
+      }
+      document.getElementById("claim-proof-backdrop")?.classList.remove("open");
+      showToast(`Linked proof to @${handle}!`);
+      openProfile(handle, { skipHash: true });
+    } catch (err) {
+      if (resEl) {
+        resEl.className = "submit-result visible";
+        resEl.innerHTML = `<strong style="color:var(--taste-accent);">Error:</strong> ${esc(err.message)}`;
+      }
+    }
   }
 
   /* Bootstrap */
   async function init() {
     initTheme();
     updateSavedBadge();
+    persistMyIdentity();
     bindEvents();
 
-    // Handle deep links (#paper, #mcp, #typesearch, #leaderboard, #submit, etc.)
+    // Capture OAuth callback token from URL hash (#auth_token=...&auth_handle=...)
+    const rawHashFull = (window.location.hash || "").replace(/^#/, "");
+    if (rawHashFull.includes("auth_token=")) {
+      const hp = new URLSearchParams(rawHashFull);
+      const tok = hp.get("auth_token");
+      const ah = hp.get("auth_handle");
+      if (tok && ah) {
+        state.sessionToken = tok;
+        state.myHandle = ah;
+        persistMyIdentity();
+        showToast(`Signed in as @${ah}`);
+        history.replaceState(null, "", `/@${encodeURIComponent(ah)}`);
+      }
+    }
+
+    // Handle /@handle clean profile URLs & deep links (#@handle, #researchers, #verticals, etc.)
+    const pathProfileMatch = /^\/@([^/]+)\/?$/.exec(window.location.pathname);
     const rawHash = (window.location.hash || "").replace("#", "");
     const hash = rawHash === "loogle" ? "typesearch" : rawHash === "megatheorems" ? "leaderboard" : rawHash;
-    if (hash === "submit") {
+    let initialProfileHandle = pathProfileMatch ? decodeURIComponent(pathProfileMatch[1]) : "";
+    if (!initialProfileHandle && rawHash.startsWith("@")) {
+      initialProfileHandle = decodeURIComponent(rawHash.slice(1));
+    }
+
+    if (initialProfileHandle) {
+      state.activeProfileHandle = initialProfileHandle.toLowerCase();
+      switchView("profile", { handle: state.activeProfileHandle, skipHash: true });
+    } else if (hash === "submit") {
       document.getElementById("submit-backdrop").classList.add("open");
-    } else if (["explore", "verticals", "typesearch", "leaderboard", "papers", "modules", "repos", "stats", "paper", "saved", "resources", "mcp"].includes(hash)) {
+    } else if (["explore", "verticals", "researchers", "typesearch", "leaderboard", "papers", "modules", "repos", "stats", "paper", "saved", "resources", "mcp"].includes(hash)) {
       switchView(hash, { skipHash: true });
     }
 
@@ -2671,7 +3677,8 @@
       document.getElementById("explore-status").textContent = `Could not load api/*.json (${err.message}).`;
     }
 
-    // Non-blocking load of Trending on X feed, Leaderboard badge, Type Search decl index metadata, + live FTS5 API probe
+    // Load researcher profiles, repo attribution index, Trending on X, Leaderboard, Type Search, + live API probe
+    loadProfilesBootstrap();
     loadTrendingX();
     hydrateLeaderboardBadge();
     hydrateTypeSearchMeta();
