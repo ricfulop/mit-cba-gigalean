@@ -336,37 +336,46 @@ def _parse_s2_author_id(raw: str) -> str:
     return m.group(1) if m else ""
 
 
-def _fetch_serpapi_scholar_author(author_id: str) -> dict[str, Any] | None:
-    """Fetch a Google Scholar author profile via SerpAPI when SERPAPI_API_KEY is configured."""
-    api_key = os.environ.get("SERPAPI_API_KEY", "").strip()
-    if not api_key or not author_id:
-        return None
-    qs = urllib.parse.urlencode(
-        {
-            "engine": "google_scholar_author",
-            "author_id": author_id,
-            "hl": "en",
-            "num": "100",
-            "api_key": api_key,
-        }
-    )
-    data = _http_get_json(f"https://serpapi.com/search.json?{qs}", timeout=12.0)
+def _parse_scholar_response(author_id: str, data: dict[str, Any], source: str) -> dict[str, Any] | None:
+    """Normalize Google Scholar author JSON from either SearchAPI.io or SerpAPI."""
     if not data or not isinstance(data.get("author"), dict):
         return None
     author = data["author"]
-    cited_table = (data.get("cited_by") or {}).get("table") or []
+    cited_table = (data.get("cited_by") or {}).get("table")
     cited_by_count = 0
     h_index = 0
     i10_index = 0
-    for row in cited_table:
-        if not isinstance(row, dict):
-            continue
-        if "citations" in row and isinstance(row["citations"], dict):
-            cited_by_count = int(row["citations"].get("all") or 0)
-        elif "h_index" in row and isinstance(row["h_index"], dict):
-            h_index = int(row["h_index"].get("all") or 0)
-        elif "i10_index" in row and isinstance(row["i10_index"], dict):
-            i10_index = int(row["i10_index"].get("all") or 0)
+
+    def _to_int(v: Any) -> int:
+        try:
+            return int(str(v or "0").replace(",", "").strip())
+        except Exception:
+            return 0
+
+    # Format A: SearchAPI.io -> {"headers": [...], "rows": [["Citations", "3341", ...], ["h-index", "31", ...], ...]}
+    if isinstance(cited_table, dict) and isinstance(cited_table.get("rows"), list):
+        for row in cited_table["rows"]:
+            if not isinstance(row, list) or len(row) < 2:
+                continue
+            label = str(row[0] or "").strip().lower()
+            val = _to_int(row[1])
+            if "citation" in label:
+                cited_by_count = val
+            elif "h-index" in label or "h_index" in label:
+                h_index = val
+            elif "i10" in label:
+                i10_index = val
+    # Format B: SerpAPI -> [{"citations": {"all": ...}}, {"h_index": {"all": ...}}, {"i10_index": {"all": ...}}]
+    elif isinstance(cited_table, list):
+        for row in cited_table:
+            if not isinstance(row, dict):
+                continue
+            if "citations" in row and isinstance(row["citations"], dict):
+                cited_by_count = _to_int(row["citations"].get("all"))
+            elif "h_index" in row and isinstance(row["h_index"], dict):
+                h_index = _to_int(row["h_index"].get("all"))
+            elif "i10_index" in row and isinstance(row["i10_index"], dict):
+                i10_index = _to_int(row["i10_index"].get("all"))
 
     interests = [
         str(x.get("title") or "").strip()
@@ -382,9 +391,11 @@ def _fetch_serpapi_scholar_author(author_id: str) -> dict[str, Any] | None:
             continue
         title = str(art.get("title") or "").strip()
         pub_str = str(art.get("publication") or "").strip()
+        authors_str = str(art.get("authors") or "").strip()
         link = str(art.get("link") or "").strip()
         year = str(art.get("year") or "").strip()
-        cites = int(((art.get("cited_by") or {}).get("value")) or 0) if isinstance(art.get("cited_by"), dict) else 0
+        cb = art.get("cited_by")
+        cites = _to_int(cb.get("total") if isinstance(cb, dict) and "total" in cb else (cb.get("value") if isinstance(cb, dict) else 0))
         aid = ""
         m_ax = _ARXIV_ID_RE.search(f"{pub_str} {link} {title}")
         if m_ax:
@@ -393,7 +404,17 @@ def _fetch_serpapi_scholar_author(author_id: str) -> dict[str, Any] | None:
                 seen_ax.add(aid)
                 arxiv_ids.append(aid)
         if title:
-            pubs.append({"title": title, "year": year, "venue": pub_str, "cited_by": cites, "arxiv_id": aid, "url": link})
+            pubs.append(
+                {
+                    "title": title,
+                    "authors": authors_str,
+                    "year": year,
+                    "venue": pub_str,
+                    "cited_by": cites,
+                    "arxiv_id": aid,
+                    "url": link,
+                }
+            )
 
     co_authors = [
         {
@@ -405,6 +426,7 @@ def _fetch_serpapi_scholar_author(author_id: str) -> dict[str, Any] | None:
         if isinstance(ca, dict) and ca.get("name")
     ]
     return {
+        "source": source,
         "scholar_id": author_id,
         "display_name": str(author.get("name") or "").strip(),
         "affiliation": str(author.get("affiliations") or "").strip(),
@@ -419,6 +441,44 @@ def _fetch_serpapi_scholar_author(author_id: str) -> dict[str, Any] | None:
         "arxiv_ids": arxiv_ids,
         "co_authors": co_authors,
     }
+
+
+def _fetch_serpapi_scholar_author(author_id: str) -> dict[str, Any] | None:
+    """Fetch a Google Scholar author profile via SearchAPI.io or SerpAPI."""
+    if not author_id:
+        return None
+    searchapi_key = os.environ.get("SEARCHAPI_API_KEY", "").strip()
+    serpapi_key = os.environ.get("SERPAPI_API_KEY", "").strip()
+    if not searchapi_key and not serpapi_key:
+        return None
+
+    attempts: list[tuple[str, str, str]] = []
+    if searchapi_key:
+        attempts.append(("searchapi", "https://www.searchapi.io/api/v1/search", searchapi_key))
+    if serpapi_key:
+        is_hex64 = len(serpapi_key) == 64 and all(c in "0123456789abcdefABCDEF" for c in serpapi_key)
+        if is_hex64:
+            attempts.append(("serpapi", "https://serpapi.com/search.json", serpapi_key))
+            attempts.append(("searchapi", "https://www.searchapi.io/api/v1/search", serpapi_key))
+        else:
+            attempts.append(("searchapi", "https://www.searchapi.io/api/v1/search", serpapi_key))
+            attempts.append(("serpapi", "https://serpapi.com/search.json", serpapi_key))
+
+    for source, base_url, key in attempts:
+        qs = urllib.parse.urlencode(
+            {
+                "engine": "google_scholar_author",
+                "author_id": author_id,
+                "hl": "en",
+                "num": "100",
+                "api_key": key,
+            }
+        )
+        data = _http_get_json(f"{base_url}?{qs}", timeout=14.0)
+        parsed = _parse_scholar_response(author_id, data or {}, source)
+        if parsed:
+            return parsed
+    return None
 
 
 def _fetch_semantic_scholar_author(
@@ -2155,7 +2215,7 @@ class GigaLeanProfileStore:
                 "start_url": "/api/v1/auth/orcid",
             },
             "scholar_serpapi": {
-                "enabled": bool(os.environ.get("SERPAPI_API_KEY")),
+                "enabled": bool(os.environ.get("SEARCHAPI_API_KEY") or os.environ.get("SERPAPI_API_KEY")),
             },
             "semanticscholar": {
                 "enabled": True,

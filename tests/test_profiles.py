@@ -8,7 +8,7 @@ from pathlib import Path
 
 from gigalean.asgi_app import create_asgi_app
 from gigalean.mcp_server import GigaLeanMCPCore
-from gigalean.profiles import GigaLeanProfileStore, normalize_handle, parse_bibtex_entries
+from gigalean.profiles import GigaLeanProfileStore, _parse_scholar_response, normalize_handle, parse_bibtex_entries
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -224,3 +224,29 @@ def test_scholar_bibtex_parser_and_import_endpoint(tmp_path: Path, monkeypatch) 
     assert "scholar_serpapi" in provs["providers"]
     assert provs["providers"]["semanticscholar"]["enabled"] is True
     assert provs["providers"]["openalex"]["enabled"] is True
+
+    # Verify SearchAPI.io cited_by.table.rows normalization
+    parsed = _parse_scholar_response(
+        "N-PCwJ4AAAAJ",
+        {
+            "author": {
+                "name": "Ric Fulop",
+                "affiliations": "Massachusetts Institute of Technology",
+                "interests": [{"title": "Materials"}, {"title": "Manufacturing"}],
+            },
+            "cited_by": {
+                "table": {
+                    "headers": ["", "All", "Since 2021"],
+                    "rows": [["Citations", "3341", "2347"], ["h-index", "31", "26"], ["i10-index", "64", "55"]],
+                }
+            },
+            "articles": [{"title": "Fabricating multi-part assemblies", "year": 2017, "cited_by": {"total": 585}}],
+        },
+        "searchapi",
+    )
+    assert parsed is not None
+    assert parsed["h_index"] == 31
+    assert parsed["i10_index"] == 64
+    assert parsed["cited_by_count"] == 3341
+    assert parsed["interests"] == ["Materials", "Manufacturing"]
+    assert parsed["publications"][0]["cited_by"] == 585
