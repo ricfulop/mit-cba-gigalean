@@ -2850,11 +2850,9 @@
     return `<div class="service-pills">${accounts
       .map((a) => {
         const meta = SERVICE_META[a.provider] || { label: a.provider };
-        const text = a.external_handle && a.provider !== "website" && a.provider !== "scholar"
-          ? `${meta.label}: ${a.external_handle}`
-          : meta.label;
+        const tip = a.external_handle ? `${meta.label}: ${a.external_handle}` : meta.label;
         const url = a.external_url || "#";
-        return `<a class="service-pill" href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}${a.verified ? " ✓" : ""} ↗</a>`;
+        return `<a class="service-pill" href="${esc(url)}" target="_blank" rel="noopener" title="${esc(tip)}">${esc(meta.label)}${a.verified ? " ✓" : ""} ↗</a>`;
       })
       .join("")}</div>`;
   }
@@ -3382,21 +3380,8 @@
                 <h2 id="profile-display-name" style="margin:0;font-size:22px;">${esc(prof.display_name || prof.handle)}</h2>
                 ${verifiedBadgeHtml(prof)}
               </div>
-              <div class="researcher-handle" style="margin-top:3px;">gigalean.org/@${esc(prof.handle)}</div>
-              ${prof.affiliation ? `<div style="font-size:13.5px;margin-top:5px;font-weight:500;">${esc(prof.affiliation)}${prof.location ? ` · <span style="color:var(--taste-ink-soft);font-weight:400;">${esc(prof.location)}</span>` : ""}</div>` : ""}
-              ${prof.bio ? `<p style="margin:8px 0 0;font-size:13.5px;line-height:1.55;color:var(--taste-ink-soft);">${esc(prof.bio)}</p>` : ""}
-              ${
-                metrics.h_index || metrics.cited_by_count || (metrics.interests || []).length
-                  ? `<div class="card-meta" style="margin-top:8px;">
-                      ${metrics.h_index ? `<span class="tag mono">h-index ${fmt(metrics.h_index)}</span>` : ""}
-                      ${metrics.i10_index ? `<span class="tag mono">i10-index ${fmt(metrics.i10_index)}</span>` : ""}
-                      ${metrics.works_count ? `<span class="tag mono">${fmt(metrics.works_count)} works</span>` : ""}
-                      ${metrics.cited_by_count ? `<span class="tag mono">${fmt(metrics.cited_by_count)} citations</span>` : ""}
-                      ${(metrics.interests || []).slice(0, 4).map((t) => `<span class="tag">${esc(t)}</span>`).join("")}
-                    </div>`
-                  : ""
-              }
-              ${renderServicePills(prof.connected_accounts || [])}
+              <div class="researcher-handle" style="margin-top:2px;">gigalean.org/@${esc(prof.handle)}</div>
+              ${prof.affiliation ? `<div style="font-size:13.5px;margin-top:4px;font-weight:500;">${esc(prof.affiliation)}${prof.location ? ` · <span style="color:var(--taste-ink-soft);font-weight:400;">${esc(prof.location)}</span>` : ""}</div>` : ""}
             </div>
           </div>
           <div class="profile-hero-actions">
@@ -3408,6 +3393,24 @@
                    ${!prof.claimed ? `<button class="btn sm tinted" type="button" data-edit-profile="${esc(prof.handle)}">Claim Profile</button>` : ""}`
             }
             <button class="btn sm" type="button" data-copy-vbm="https://gigalean.org/@${esc(prof.handle)}">Share URL</button>
+          </div>
+        </div>
+
+        <div class="profile-hero-body">
+          ${prof.bio ? `<p class="profile-bio">${esc(prof.bio)}</p>` : ""}
+          <div class="profile-meta-strip">
+            ${
+              metrics.h_index || metrics.cited_by_count || (metrics.interests || []).length
+                ? `<div class="profile-metrics-inline">
+                    ${metrics.h_index ? `<span class="tag mono">h-index ${fmt(metrics.h_index)}</span>` : ""}
+                    ${metrics.i10_index ? `<span class="tag mono">i10-index ${fmt(metrics.i10_index)}</span>` : ""}
+                    ${metrics.works_count ? `<span class="tag mono">${fmt(metrics.works_count)} works</span>` : ""}
+                    ${metrics.cited_by_count ? `<span class="tag mono">${fmt(metrics.cited_by_count)} citations</span>` : ""}
+                    ${(metrics.interests || []).slice(0, 4).map((t) => `<span class="tag">${esc(t)}</span>`).join("")}
+                  </div>`
+                : ""
+            }
+            ${renderServicePills(prof.connected_accounts || [])}
           </div>
         </div>
 
