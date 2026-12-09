@@ -1206,6 +1206,706 @@
       "proof_assistant": "lean4",
       "default_domain": "number-theory",
       "notes": "Formalization of algebraic and p-adic modular forms in Lean 4."
+    },
+    {
+      "full_name": "leanprover-community/riemann-hypothesis",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community."
+    },
+    {
+      "full_name": "gmntl/soma",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "⚗️ | Soma is a general-purpose dependently-typed functional programming language powered by Interaction Nets."
+    },
+    {
+      "full_name": "haskell-spec/haskell-spec",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Formal specification of the Haskell Language Report"
+    },
+    {
+      "full_name": "PnVDiscord/software-foundations-lean",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "📚 (WIP) Rewriting Software Foundations in Lean 4"
+    },
+    {
+      "full_name": "Beneficial-AI-Foundation/vericoding",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "tools and benchmarks for verified coding"
+    },
+    {
+      "full_name": "nomeata/lean-calcify",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist."
+    },
+    {
+      "full_name": "KislyjKisel/Raylib.lean",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Raylib bindings for Lean4"
+    },
+    {
+      "full_name": "palladin/lean-cloud",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Cloud programming for Lean"
+    },
+    {
+      "full_name": "marcusrossel/verified-compiler",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "A toy example of a verified compiler."
+    },
+    {
+      "full_name": "ionathanch/MutualInduction",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "information-game-theory",
+      "notes": "A mutual induction tactic for Lean 4."
+    },
+    {
+      "full_name": "YaelDillies/apap",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "notes": "Formalisation of the Kelley-Meka bound on Roth numbers"
+    },
+    {
+      "full_name": "JamesGallicchio/LeanColls",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "WIP collections library for Lean 4"
+    },
+    {
+      "full_name": "predictable-machines/lean4-json-schema",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean 4 JSON Schema library — types, validation, correctness proofs, and deriving handlers"
+    },
+    {
+      "full_name": "rahul3613/ProofNet-lean4",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "ProofNet dataset ported into Lean 4"
+    },
+    {
+      "full_name": "lenianiva/Prismriver",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "(Mirror) A Music formalization library and DSL in Lean 4"
+    },
+    {
+      "full_name": "opencompl/fp-lean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Floating Point Semantics Mechanization for Lean"
+    },
+    {
+      "full_name": "palladin/lean-linq",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Type-safe, deeply-embedded SQL query DSL for Lean 4 — LINQ-style pipelines and query! comprehensions compiling to parameterized SQL for SQLite, PostgreSQL, and SQL Server"
+    },
+    {
+      "full_name": "girving/ray",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "analysis",
+      "notes": "Formalizing results about the Mandelbrot set in Lean"
+    },
+    {
+      "full_name": "stat-lib/statlib",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "probability-statistics",
+      "notes": "LEAN library supporting statistics formalization"
+    },
+    {
+      "full_name": "kim-em/llm",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Interfacing with Large Language Models (remote and local) from Lean."
+    },
+    {
+      "full_name": "T-Brick/lean2wasm",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Tool for compiling Lean to WASM"
+    },
+    {
+      "full_name": "SAIRcompetition/equational-theories-lean-stage2",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "This repository hosts the SAIR Mathematics Distillation Challenge: Equational Theories Stage 2, providing Lean 4 problem sets, judging tools, and submission harnesses for generating machine-checkable proof certificates."
+    },
+    {
+      "full_name": "0art0/lean-slides",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "A tool to auto-generate and render slides from Markdown comments in the Lean editor."
+    },
+    {
+      "full_name": "paulch42/lean-spec",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Program Specification in Lean 4"
+    },
+    {
+      "full_name": "girving/interval",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "optimization-numerical",
+      "notes": "Conservative floating point interval arithmetic in Lean"
+    },
+    {
+      "full_name": "abdoo8080/lean-cvc5",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "A Foreign Function Interface (FFI) to cvc5 solver in Lean."
+    },
+    {
+      "full_name": "madvorak/read-lean",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "How to read Lean"
+    },
+    {
+      "full_name": "mortarsanjaya/IMOSLLean4",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "Formalization of IMO shortlist problems in Lean 4"
+    },
+    {
+      "full_name": "samth/waterfall",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Small, configurable proof search for inductive Lean goals"
+    },
+    {
+      "full_name": "mrdouglasny/OSforGFF",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "A Lean 4 formalization of the Gaussian Free Field in d=4 and proof of the Osterwalder-Schrader axioms"
+    },
+    {
+      "full_name": "Vilin97/Autoformalization",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "OpenClaw-style theorem proving"
+    },
+    {
+      "full_name": "mathlib-initiative/literature-links",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "A small JSON format that records correspondences between mathematical documents, such as a book passage and a Lean declaration."
+    },
+    {
+      "full_name": "vltanh/lean4-analysis-tao",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Formalization of \"Analysis I\" by Terence Tao"
+    },
+    {
+      "full_name": "Beneficial-AI-Foundation/FloatSpec",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Formally Verified Float Implementation with lean4"
+    },
+    {
+      "full_name": "alok/LeanPlot",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Plotting for Lean 4: a zero-dependency figure/layout core with deterministic SVG and anti-aliased PNG backends"
+    },
+    {
+      "full_name": "alexjbest/leaff",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Leaff is a diff tool for Lean environments"
+    },
+    {
+      "full_name": "palladin/lean-eff",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "LeanEff is a small Lean 4 extensible-effects library"
+    },
+    {
+      "full_name": "Seasawher/mdgen",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Tool to generate markdown files from lean files."
+    },
+    {
+      "full_name": "Seasawher/mathlib4-help",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "List of the output of #help command of mathlib4, including list of all tactics, commands...etc"
+    },
+    {
+      "full_name": "pitmonticone/ItaLean2025",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Repository hosting the resources for the conference \"ItaLean 2025\", held in Bologna, Italy, December 9–12, 2025."
+    },
+    {
+      "full_name": "FormalSAT/trestle",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist."
+    },
+    {
+      "full_name": "ATOMSLab/LeanLJ",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "Lennard Jones in Lean"
+    },
+    {
+      "full_name": "auto-res/lean-rademacher",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "probability-statistics",
+      "notes": "Lean Formalization of Generalization Error Bound by Rademacher Complexity"
+    },
+    {
+      "full_name": "JoshuaPurtell/lithe",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "simple web service in lean4"
+    },
+    {
+      "full_name": "Anderssorby/SDL.lean",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "SDL2 bindings for lean"
+    },
+    {
+      "full_name": "hargoniX/socket.lean",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "sockets for Lean 4"
+    },
+    {
+      "full_name": "logical-intelligence/proofs",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist."
+    },
+    {
+      "full_name": "JulsDE/MRiscX",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "A certified RISC-V Interpreter with Hoare-logic in Lean"
+    },
+    {
+      "full_name": "Qiuzhen-CFSG/CFSG",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "notes": "Lean formalization of CFSG"
+    },
+    {
+      "full_name": "PeterKementzey/graph-library-for-lean4",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "notes": "Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist."
+    },
+    {
+      "full_name": "lindy-labs/aegis",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Verify Cairo contracts in Lean 4"
+    },
+    {
+      "full_name": "Trequetrum/lean4game-logic",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "logic-foundations",
+      "notes": "Make/Encode some basic logic puzzles"
+    },
+    {
+      "full_name": "fpvandoorn/LeanCourse25",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist."
+    },
+    {
+      "full_name": "hargoniX/Leanwuzla",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Connecting bv_decide to SMTLIB."
+    },
+    {
+      "full_name": "Luka-O/polya-enumeration-theorem",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "A Lean 4 formalization of Pólya enumeration theorem."
+    },
+    {
+      "full_name": "davidturturean/erdos-870",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "open-conjectures",
+      "notes": "Erdős Problem #870: paper and sorry-free, axiom-clean Lean 4 formalization."
+    },
+    {
+      "full_name": "VCA-EPFL/leanses",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean lens implementation with custom notation."
+    },
+    {
+      "full_name": "oOo0oOo/LeanDoomed",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Simple Raycasting Example in Lean4 using SDL3"
+    },
+    {
+      "full_name": "dwrensha/Rupert.lean",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "geometry-topology",
+      "notes": "Formalization of the Rupert Problem for convex polyhedra."
+    },
+    {
+      "full_name": "iasakura/lean-yjs",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Lean-Yjs: Formal Verification of Yjs Integration Algorithm"
+    },
+    {
+      "full_name": "sorrachai/FAA2025",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "This is the repository for the course \"Formalizing Analysis of Algorithms\", Autumn 2025."
+    },
+    {
+      "full_name": "etheorem/leanp2p",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist."
+    },
+    {
+      "full_name": "bergmannjg/regex",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "A PCRE2 compatible regular expression engine written in Lean 4."
+    },
+    {
+      "full_name": "ISTA-PLV/coinductive",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Co-inductive datatypes for Lean"
+    },
+    {
+      "full_name": "cslib-community/fad",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Functional Algorithms Design"
+    },
+    {
+      "full_name": "arthurpaulino/NumLean",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "linear-representation",
+      "notes": "A Lean 4 package for heavy numerical computations"
+    },
+    {
+      "full_name": "arthurpaulino/LeanMySQL",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "A MySQL API for Lean 4"
+    },
+    {
+      "full_name": "ImperialCollegeLondon/IUM",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean formalisation of parts of Imperial College London's Introduction to University Mathematics course"
+    },
+    {
+      "full_name": "ElifUskuplu/Stlc_deBruijn",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "Simply Typed Lambda Calculus with de Bruijn indices"
+    },
+    {
+      "full_name": "NethermindEth/CertiPlonk",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "A framework for extracting and formally verifying constraint systems from the Plonky3 zkDSL in Lean."
+    },
+    {
+      "full_name": "rupakm/leslie",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist."
+    },
+    {
+      "full_name": "draperlaboratory/ELFSage",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "A toy ELF parser/validator"
+    },
+    {
+      "full_name": "PierreSenellart/provenance-lean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Database provenance in Lean 4: the semiring framework, an annotated relational algebra with difference and aggregation, ProvSQL's provenance-aware query rewriting, and HAVING provenance"
+    },
+    {
+      "full_name": "nimarasekh/Formalization-SoSe25",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Teaching Material for Course on Formalization Summer Semester 2025 at Uni Greifswald"
+    },
+    {
+      "full_name": "siddhartha-gadgil/MetaExamples",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Examples using MetaProgramming for writing tactics etc."
+    },
+    {
+      "full_name": "siddhartha-gadgil/lean-loris",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Experiments with some ways of automating reasoning in lean 4"
+    },
+    {
+      "full_name": "b-mehta/ABC-Exceptions",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Exceptions to the ABC conjecture in Lean"
+    },
+    {
+      "full_name": "adomani/MA4N1_Theorem_proving_with_Lean",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "MA4N1 Theorem Proving with Lean"
+    },
+    {
+      "full_name": "kovach/etch",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist."
+    },
+    {
+      "full_name": "leanprover-cookbook/lean-metaprogramming-recipes",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "A cookbook for Metaprogramming in Lean4 containing code snippets to help you code!"
+    },
+    {
+      "full_name": "PierreSenellart/descriptive-complexity",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Descriptive complexity in Lean 4: machine-model-free NP-completeness via first-order reductions, and the polynomial hierarchy via second-order alternation"
+    },
+    {
+      "full_name": "FWuermse/lean-postgres",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist."
+    },
+    {
+      "full_name": "codyroux/traat-lean",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean formalization of selected lemmas from \"Term Rewriting and All That\""
+    },
+    {
+      "full_name": "nomeata/lean-wf-induct",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist."
+    },
+    {
+      "full_name": "digama0/ast_export",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "AST export from Lean 4"
+    },
+    {
+      "full_name": "yangky11/lean4-example",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist."
+    },
+    {
+      "full_name": "jsm28/IMOLean",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "Suggested conventions and examples for Lean formalization of IMO problem statements"
+    },
+    {
+      "full_name": "arthur-adjedj/Leanduction",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Generate good induction principles on nested inductive types"
+    },
+    {
+      "full_name": "hanwenzhu/premise-selection",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist."
+    },
+    {
+      "full_name": "T-Brick/DateTime",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "DateTime package for Lean 4"
+    },
+    {
+      "full_name": "ValorZard/lean-sdl3",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist."
+    },
+    {
+      "full_name": "argumentcomputer/RustFFI.lean",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Template for Lean<->Rust FFI"
+    },
+    {
+      "full_name": "awodey/joyal",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "category-theory",
+      "notes": "Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist."
+    },
+    {
+      "full_name": "tydeu/lean4-partax",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Lean 4 library of tools for parsing and compiling syntax and parser definitions."
+    },
+    {
+      "full_name": "CharlesHoskinson/proof-zk-recovery",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "ZK recovery contract: design, audits, and prototyping (private)"
+    },
+    {
+      "full_name": "lean-dojo/PDEAtlas",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "analysis",
+      "notes": "LeanPDE PDEAtlas: formalization of partial differential equations in Lean 4 (discovered via Lean Zulip)."
+    },
+    {
+      "full_name": "lean-dojo/BlowupZoo",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "analysis",
+      "notes": "LeanPDE BlowupZoo: formalization of PDE blowup results in Lean 4 (discovered via Lean Zulip)."
+    },
+    {
+      "full_name": "teal-sea/zeta-lab",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Lean 4 verification of the Riemann hypothesis up to 10^8 (discovered via Lean Zulip)."
+    },
+    {
+      "full_name": "adithya-urban/lean4-dns-compress",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Formally verified DNS name compression in Lean 4 (discovered via Lean Zulip)."
+    },
+    {
+      "full_name": "AnirudhG07/paralever",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Paralever: proving parallel sequential program properties in Lean 4 (discovered via Lean Zulip)."
     }
   ],
   "auto_discover": [

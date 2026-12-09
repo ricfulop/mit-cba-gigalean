@@ -322,12 +322,24 @@ def _collect_candidates(
         except Exception as exc:
             print(f"[candidates] zulip sweep warning: {exc}", file=sys.stderr)
 
-    ordered = sorted(
-        seen.values(),
-        key=lambda c: (-c["stars"], -(c.get("zulip_mentions") or 0), c.get("pushed_at") or "", c["full_name"]),
-    )
+    def _sort_key(c: dict[str, Any]) -> tuple[int, int, str, str]:
+        return (-c["stars"], -(c.get("zulip_mentions") or 0), c.get("pushed_at") or "", c["full_name"])
+
     if max_candidates > 0:
-        ordered = ordered[:max_candidates]
+        # Reserve up to 25 slots for fresh Lean Zulip announcements so low-star new repos aren't crowded out
+        zulip_slots = min(25, max_candidates // 4) if include_zulip else 0
+        zulip_items = sorted(
+            [c for c in seen.values() if c.get("discovery_source") == "lean_zulip"],
+            key=lambda c: (-(c.get("zulip_mentions") or 0), -c["stars"], c["full_name"]),
+        )[:zulip_slots]
+        picked_keys = {c["full_name"].lower() for c in zulip_items}
+        rest_items = sorted(
+            [c for c in seen.values() if c["full_name"].lower() not in picked_keys],
+            key=_sort_key,
+        )[: max(0, max_candidates - len(zulip_items))]
+        ordered = sorted(zulip_items + rest_items, key=_sort_key)
+    else:
+        ordered = sorted(seen.values(), key=_sort_key)
 
     if verify_remote and ordered:
         verified: list[dict[str, Any]] = []
