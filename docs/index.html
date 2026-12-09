@@ -1176,14 +1176,27 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
         </div>
         <div class="form-grid">
           <div class="form-field">
+            <label for="prof-s2">Semantic Scholar URL or Author ID (optional)</label>
+            <input class="field-input" id="prof-s2" placeholder="Auto-matched by name, or paste semanticscholar.org/author/..." />
+          </div>
+          <div class="form-field">
             <label for="prof-x">X / Twitter Handle</label>
             <input class="field-input" id="prof-x" placeholder="e.g. @username" />
           </div>
-          <div class="form-field">
-            <label for="prof-website">Personal / Lab Website</label>
-            <input class="field-input" id="prof-website" placeholder="https://..." />
-          </div>
         </div>
+        <div class="form-field">
+          <label for="prof-website">Personal / Lab Website</label>
+          <input class="field-input" id="prof-website" placeholder="https://..." />
+        </div>
+
+        <details style="margin-top:10px;border:1px solid var(--taste-line-soft);border-radius:10px;padding:10px 12px;background:var(--taste-surface);">
+          <summary style="cursor:pointer;font-size:12.5px;font-weight:700;color:var(--taste-ink);">Import Publications from Google Scholar BibTeX (.bib) — 100% Exact, Zero API Key</summary>
+          <p class="form-hint" style="margin:6px 0 8px;">On your Google Scholar profile click <strong>Select All → Export → BibTeX</strong>, then upload the <code>.bib</code> file or paste it below. GigaLean imports your papers and auto-links every matching Lean 4 formalization.</p>
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
+            <input type="file" id="prof-bib-file" accept=".bib,.bibtex,.txt" style="font-size:12px;" />
+          </div>
+          <textarea class="field-textarea" id="prof-bibtex" rows="4" placeholder="@article{buehler2026formalgen,&#10;  title={FormalGen: Agentic formalization...},&#10;  author={Marom, Lee and Buehler, Markus J},&#10;  journal={arXiv preprint arXiv:2611.41809},&#10;  year={2026}&#10;}"></textarea>
+        </details>
 
         <div style="display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-top:14px;">
           <button class="btn" type="button" id="cancel-profile-btn">Cancel</button>

@@ -415,7 +415,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             if m_conn:
                 target_h = unquote(m_conn.group(1))
                 services = payload.get("services") if isinstance(payload.get("services"), dict) else {
-                    k: str(payload[k]) for k in ("github", "orcid", "openalex", "scholar", "alphaxiv", "x", "linkedin", "website") if payload.get(k)
+                    k: str(payload[k]) for k in ("github", "orcid", "openalex", "semanticscholar", "scholar", "alphaxiv", "x", "linkedin", "website") if payload.get(k)
                 }
                 auto_enrich = bool(payload.get("auto_enrich", True))
                 log = await asyncio.to_thread(
@@ -429,6 +429,17 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     await _send_bytes(send, 404, runtime._encode_json({"ok": False, "error": f"Profile @{target_h} not found"}))
                     return
                 await _send_bytes(send, 200, runtime._encode_json({"ok": True, "profile": prof, "enrichment": log}))
+                return
+
+            m_bib = re.fullmatch(r"/api/v1/profiles/([^/]+)/import-bibtex", norm_path)
+            if m_bib:
+                target_h = unquote(m_bib.group(1))
+                bibtex_text = str(payload.get("bibtex") or "")
+                ok, err, res = await asyncio.to_thread(runtime.core.profiles.import_bibtex, target_h, bibtex_text)
+                if not ok:
+                    await _send_bytes(send, 422, runtime._encode_json({"ok": False, "error": err}))
+                    return
+                await _send_bytes(send, 200, runtime._encode_json({"ok": True, **res}))
                 return
 
             m_claim = re.fullmatch(r"/api/v1/profiles/([^/]+)/claim-proof", norm_path)

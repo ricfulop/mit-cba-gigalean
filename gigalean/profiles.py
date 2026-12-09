@@ -45,8 +45,10 @@ VALID_ROLES = frozenset(
     {"repo_owner", "git_author", "lean_header_author", "paper_author", "formalizer", "submitter"}
 )
 VALID_PROVIDERS = frozenset(
-    {"github", "orcid", "openalex", "scholar", "alphaxiv", "x", "linkedin", "website"}
+    {"github", "orcid", "openalex", "semanticscholar", "scholar", "alphaxiv", "x", "linkedin", "website"}
 )
+_S2_ID_RE = re.compile(r"(?:semanticscholar\.org/author/[^/]+/)?(\d{5,15})", re.I)
+_EPRINT_ARXIV_RE = re.compile(r"\b(\d{4}\.\d{4,5})(?:v\d+)?\b")
 
 
 def normalize_handle(raw: str) -> str:
@@ -327,6 +329,321 @@ def _fetch_alphaxiv_og(handle: str) -> dict[str, str]:
         if desc and "interactive, discussion-oriented" not in desc.lower():
             out["bio"] = desc[:600]
     return out
+
+
+def _parse_s2_author_id(raw: str) -> str:
+    m = _S2_ID_RE.search(str(raw or "").strip())
+    return m.group(1) if m else ""
+
+
+def _fetch_serpapi_scholar_author(author_id: str) -> dict[str, Any] | None:
+    """Fetch a Google Scholar author profile via SerpAPI when SERPAPI_API_KEY is configured."""
+    api_key = os.environ.get("SERPAPI_API_KEY", "").strip()
+    if not api_key or not author_id:
+        return None
+    qs = urllib.parse.urlencode(
+        {
+            "engine": "google_scholar_author",
+            "author_id": author_id,
+            "hl": "en",
+            "num": "100",
+            "api_key": api_key,
+        }
+    )
+    data = _http_get_json(f"https://serpapi.com/search.json?{qs}", timeout=12.0)
+    if not data or not isinstance(data.get("author"), dict):
+        return None
+    author = data["author"]
+    cited_table = (data.get("cited_by") or {}).get("table") or []
+    cited_by_count = 0
+    h_index = 0
+    i10_index = 0
+    for row in cited_table:
+        if not isinstance(row, dict):
+            continue
+        if "citations" in row and isinstance(row["citations"], dict):
+            cited_by_count = int(row["citations"].get("all") or 0)
+        elif "h_index" in row and isinstance(row["h_index"], dict):
+            h_index = int(row["h_index"].get("all") or 0)
+        elif "i10_index" in row and isinstance(row["i10_index"], dict):
+            i10_index = int(row["i10_index"].get("all") or 0)
+
+    interests = [
+        str(x.get("title") or "").strip()
+        for x in (author.get("interests") or [])
+        if isinstance(x, dict) and x.get("title")
+    ][:12]
+
+    pubs: list[dict[str, Any]] = []
+    arxiv_ids: list[str] = []
+    seen_ax: set[str] = set()
+    for art in (data.get("articles") or [])[:100]:
+        if not isinstance(art, dict):
+            continue
+        title = str(art.get("title") or "").strip()
+        pub_str = str(art.get("publication") or "").strip()
+        link = str(art.get("link") or "").strip()
+        year = str(art.get("year") or "").strip()
+        cites = int(((art.get("cited_by") or {}).get("value")) or 0) if isinstance(art.get("cited_by"), dict) else 0
+        aid = ""
+        m_ax = _ARXIV_ID_RE.search(f"{pub_str} {link} {title}")
+        if m_ax:
+            aid = f"arXiv:{m_ax.group(1)}"
+            if aid not in seen_ax:
+                seen_ax.add(aid)
+                arxiv_ids.append(aid)
+        if title:
+            pubs.append({"title": title, "year": year, "venue": pub_str, "cited_by": cites, "arxiv_id": aid, "url": link})
+
+    co_authors = [
+        {
+            "name": str(ca.get("name") or "").strip(),
+            "affiliation": str(ca.get("affiliations") or "").strip(),
+            "scholar_id": str(ca.get("author_id") or "").strip(),
+        }
+        for ca in (data.get("co_authors") or [])[:15]
+        if isinstance(ca, dict) and ca.get("name")
+    ]
+    return {
+        "scholar_id": author_id,
+        "display_name": str(author.get("name") or "").strip(),
+        "affiliation": str(author.get("affiliations") or "").strip(),
+        "avatar_url": str(author.get("thumbnail") or "").strip(),
+        "website": str(author.get("website") or "").strip(),
+        "interests": interests,
+        "cited_by_count": cited_by_count,
+        "h_index": h_index,
+        "i10_index": i10_index,
+        "works_count": len(pubs),
+        "publications": pubs,
+        "arxiv_ids": arxiv_ids,
+        "co_authors": co_authors,
+    }
+
+
+def _fetch_semantic_scholar_author(
+    *,
+    author_id: str = "",
+    name: str = "",
+    affiliation: str = "",
+) -> dict[str, Any] | None:
+    """Query the free Semantic Scholar Graph API for author metrics & arXiv publication IDs."""
+    headers: dict[str, str] = {"Accept": "application/json"}
+    s2_key = os.environ.get("SEMANTIC_SCHOLAR_API_KEY", "").strip()
+    if s2_key:
+        headers["x-api-key"] = s2_key
+
+    fields = "authorId,name,affiliations,homepage,paperCount,citationCount,hIndex,url,papers.title,papers.year,papers.venue,papers.externalIds"
+    author: dict[str, Any] | None = None
+
+    if author_id:
+        qs = urllib.parse.urlencode({"fields": fields})
+        author = _http_get_json(
+            f"https://api.semanticscholar.org/graph/v1/author/{urllib.parse.quote(author_id)}?{qs}",
+            headers=headers,
+            timeout=9.0,
+        )
+    elif name and len(name.strip()) >= 4:
+        qs = urllib.parse.urlencode({"query": name.strip(), "fields": fields, "limit": "5"})
+        resp = _http_get_json(
+            f"https://api.semanticscholar.org/graph/v1/author/search?{qs}",
+            headers=headers,
+            timeout=9.0,
+        )
+        cands = (resp or {}).get("data") or []
+        if cands:
+            aff_low = affiliation.strip().lower()
+            if aff_low:
+                aff_tokens = [t for t in re.split(r"[^a-z0-9]+", aff_low) if len(t) >= 3]
+                best = None
+                best_score = -1
+                for c in cands:
+                    c_aff = " ".join(str(x) for x in (c.get("affiliations") or [])).lower()
+                    overlap = sum(1 for t in aff_tokens if t in c_aff)
+                    score = overlap * 1000 + int(c.get("hIndex") or 0) * 10 + int(c.get("paperCount") or 0)
+                    if score > best_score:
+                        best_score = score
+                        best = c
+                author = best
+            else:
+                author = max(cands, key=lambda c: (int(c.get("hIndex") or 0), int(c.get("citationCount") or 0)))
+
+    if not author or not author.get("authorId"):
+        return None
+
+    aid_str = str(author["authorId"])
+    affs = author.get("affiliations") or []
+    arxiv_ids: list[str] = []
+    seen_ax: set[str] = set()
+    pubs: list[dict[str, Any]] = []
+    for p in (author.get("papers") or [])[:100]:
+        if not isinstance(p, dict):
+            continue
+        ext = p.get("externalIds") or {}
+        ax_raw = str(ext.get("ArXiv") or "").strip()
+        ax_id = ""
+        if ax_raw:
+            m = _EPRINT_ARXIV_RE.search(ax_raw)
+            if m:
+                ax_id = f"arXiv:{m.group(1)}"
+                if ax_id not in seen_ax:
+                    seen_ax.add(ax_id)
+                    arxiv_ids.append(ax_id)
+        title = str(p.get("title") or "").strip()
+        if title:
+            pubs.append(
+                {
+                    "title": title,
+                    "year": str(p.get("year") or ""),
+                    "venue": str(p.get("venue") or ""),
+                    "arxiv_id": ax_id,
+                }
+            )
+    return {
+        "author_id": aid_str,
+        "url": str(author.get("url") or f"https://www.semanticscholar.org/author/{aid_str}"),
+        "display_name": str(author.get("name") or "").strip(),
+        "affiliation": str(affs[0]).strip() if affs else "",
+        "homepage": str(author.get("homepage") or "").strip(),
+        "works_count": int(author.get("paperCount") or 0),
+        "cited_by_count": int(author.get("citationCount") or 0),
+        "h_index": int(author.get("hIndex") or 0),
+        "arxiv_ids": arxiv_ids,
+        "publications": pubs[:80],
+    }
+
+
+def _clean_bibtex_value(raw: str) -> str:
+    s = str(raw or "").strip()
+    while len(s) >= 2 and ((s[0] == "{" and s[-1] == "}") or (s[0] == '"' and s[-1] == '"')):
+        s = s[1:-1].strip()
+    s = re.sub(r"[{}]", "", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def parse_bibtex_entries(bibtex_text: str) -> list[dict[str, Any]]:
+    """Parse Google Scholar / standard BibTeX entries into structured publication dicts with arXiv IDs."""
+    text = str(bibtex_text or "").strip()
+    if not text:
+        return []
+    entries: list[dict[str, Any]] = []
+    i = 0
+    n = len(text)
+    while i < n:
+        at = text.find("@", i)
+        if at < 0:
+            break
+        m_head = re.match(r"@([A-Za-z]+)\s*([{(])", text[at:])
+        if not m_head:
+            i = at + 1
+            continue
+        entry_type = m_head.group(1).lower()
+        open_ch = m_head.group(2)
+        close_ch = "}" if open_ch == "{" else ")"
+        pos = at + m_head.end()
+        depth = 1
+        start_body = pos
+        while pos < n and depth > 0:
+            ch = text[pos]
+            if ch == open_ch:
+                depth += 1
+            elif ch == close_ch:
+                depth -= 1
+            pos += 1
+        body = text[start_body : pos - 1].strip()
+        i = pos
+        if entry_type in ("comment", "preamble", "string") or not body:
+            continue
+
+        comma_idx = body.find(",")
+        if comma_idx < 0:
+            continue
+        cite_key = body[:comma_idx].strip()
+        fields_str = body[comma_idx + 1 :]
+
+        # Parse key = {value} | "value" | bareword pairs respecting nested braces
+        fields: dict[str, str] = {}
+        fp = 0
+        fn = len(fields_str)
+        while fp < fn:
+            while fp < fn and fields_str[fp] in " \t\r\n,":
+                fp += 1
+            if fp >= fn:
+                break
+            eq = fields_str.find("=", fp)
+            if eq < 0:
+                break
+            key = fields_str[fp:eq].strip().lower()
+            vp = eq + 1
+            while vp < fn and fields_str[vp] in " \t\r\n":
+                vp += 1
+            if vp >= fn:
+                break
+            if fields_str[vp] == "{":
+                bdepth = 1
+                vstart = vp + 1
+                vp += 1
+                while vp < fn and bdepth > 0:
+                    if fields_str[vp] == "{":
+                        bdepth += 1
+                    elif fields_str[vp] == "}":
+                        bdepth -= 1
+                    vp += 1
+                val = fields_str[vstart : vp - 1]
+            elif fields_str[vp] == '"':
+                vstart = vp + 1
+                vp += 1
+                while vp < fn:
+                    if fields_str[vp] == '"' and fields_str[vp - 1] != "\\":
+                        break
+                    vp += 1
+                val = fields_str[vstart:vp]
+                vp += 1
+            else:
+                vstart = vp
+                while vp < fn and fields_str[vp] not in ",\r\n}":
+                    vp += 1
+                val = fields_str[vstart:vp]
+            if key:
+                fields[key] = _clean_bibtex_value(val)
+            fp = vp
+
+        title = fields.get("title", "")
+        if not title:
+            continue
+        venue = fields.get("journal") or fields.get("booktitle") or fields.get("publisher") or ""
+        year = fields.get("year", "")
+        authors = fields.get("author", "")
+        doi = fields.get("doi", "")
+        url = fields.get("url", "")
+        eprint = fields.get("eprint", "")
+        archive_prefix = fields.get("archiveprefix", "").lower()
+
+        arxiv_id = ""
+        if eprint and (archive_prefix == "arxiv" or _EPRINT_ARXIV_RE.fullmatch(eprint.strip())):
+            m_ep = _EPRINT_ARXIV_RE.search(eprint)
+            if m_ep:
+                arxiv_id = f"arXiv:{m_ep.group(1)}"
+        if not arxiv_id:
+            blob = f"{venue} {doi} {url} {fields.get('note', '')} {eprint}"
+            m_ax = _ARXIV_ID_RE.search(blob)
+            if m_ax:
+                arxiv_id = f"arXiv:{m_ax.group(1)}"
+
+        entries.append(
+            {
+                "cite_key": cite_key,
+                "entry_type": entry_type,
+                "title": title,
+                "authors": authors,
+                "year": year,
+                "venue": venue,
+                "doi": doi,
+                "url": url,
+                "arxiv_id": arxiv_id,
+            }
+        )
+    return entries
 
 
 class GigaLeanProfileStore:
@@ -995,7 +1312,7 @@ class GigaLeanProfileStore:
 
         # Connect & auto-enrich any provided external services
         service_inputs: dict[str, str] = {}
-        for key in ("github", "orcid", "openalex", "scholar", "alphaxiv", "x", "linkedin", "website"):
+        for key in ("github", "orcid", "openalex", "semanticscholar", "scholar", "alphaxiv", "x", "linkedin", "website"):
             val = str(payload.get(key) or "").strip()
             if val:
                 service_inputs[key] = val
@@ -1013,6 +1330,18 @@ class GigaLeanProfileStore:
                 verified_provider=verified_provider,
                 auto_enrich=auto_enrich,
             )
+
+        bibtex_raw = str(payload.get("bibtex") or "").strip()
+        if bibtex_raw:
+            bib_ok, _, bib_res = self.import_bibtex(handle, bibtex_raw)
+            if bib_ok and bib_res:
+                enrichment_log.append(
+                    {
+                        "provider": "scholar_bibtex",
+                        "imported_entries": bib_res["imported_count"],
+                        "matched_formalized_papers": bib_res["matched_formalized_count"],
+                    }
+                )
 
         prof = self.get_profile(handle)
         return True, [], {"profile": prof, "enrichment": enrichment_log}
@@ -1153,26 +1482,81 @@ class GigaLeanProfileStore:
                     )
                     log.append({"provider": "alphaxiv", "handle": f"@{ax_handle}", "enriched": bool(ax_meta)})
 
-            # 4. Google Scholar connector
+            # 4. Google Scholar connector (exact pull via SerpAPI when SERPAPI_API_KEY is set)
             if services.get("scholar"):
                 sid, surl = _parse_scholar_id(services["scholar"])
                 if surl:
+                    scholar_meta: dict[str, Any] = {}
+                    scholar_matched_p = 0
+                    if auto_enrich and sid:
+                        gs = _fetch_serpapi_scholar_author(sid)
+                        if gs:
+                            discovered_name = discovered_name or gs.get("display_name", "")
+                            discovered_aff = discovered_aff or gs.get("affiliation", "")
+                            discovered_avatar = discovered_avatar or gs.get("avatar_url", "")
+                            if gs.get("website"):
+                                discovered_website = discovered_website or _normalize_url(gs["website"])
+                            discovered_metrics.update(
+                                {
+                                    "scholar_id": sid,
+                                    "h_index": max(int(discovered_metrics.get("h_index") or 0), gs["h_index"]),
+                                    "i10_index": gs["i10_index"],
+                                    "cited_by_count": max(int(discovered_metrics.get("cited_by_count") or 0), gs["cited_by_count"]),
+                                    "works_count": max(int(discovered_metrics.get("works_count") or 0), gs["works_count"]),
+                                }
+                            )
+                            if gs.get("interests"):
+                                discovered_metrics["interests"] = gs["interests"]
+                            if gs.get("publications"):
+                                discovered_metrics["imported_publications"] = gs["publications"][:80]
+                            if gs.get("co_authors"):
+                                discovered_metrics["co_authors"] = gs["co_authors"]
+                            scholar_meta = {
+                                "h_index": gs["h_index"],
+                                "i10_index": gs["i10_index"],
+                                "cited_by_count": gs["cited_by_count"],
+                                "interests": gs["interests"],
+                                "source": "serpapi",
+                            }
+                            papers_idx = self._papers_by_id()
+                            for aid in gs.get("arxiv_ids") or []:
+                                for pentry in papers_idx.get(aid, []):
+                                    matched_papers.append(
+                                        (
+                                            aid,
+                                            str(pentry.get("repo") or ""),
+                                            "paper_author",
+                                            int(pentry.get("file_count") or 0),
+                                            1,
+                                            f"Google Scholar ({sid}) ↔ {aid}",
+                                        )
+                                    )
+                                    scholar_matched_p += 1
                     conn.execute(
                         """
                         INSERT INTO connected_accounts
                           (profile_handle, provider, external_id, external_handle, external_url, meta_json, verified, synced_at)
-                        VALUES (?, 'scholar', ?, ?, ?, '{}', 0, ?)
+                        VALUES (?, 'scholar', ?, ?, ?, ?, 0, ?)
                         ON CONFLICT(profile_handle, provider) DO UPDATE SET
                           external_id=excluded.external_id, external_handle=excluded.external_handle,
-                          external_url=excluded.external_url, synced_at=excluded.synced_at
+                          external_url=excluded.external_url, meta_json=excluded.meta_json, synced_at=excluded.synced_at
                         """,
-                        (norm, sid, sid, surl, now),
+                        (norm, sid, sid, surl, json.dumps(scholar_meta), now),
                     )
-                    log.append({"provider": "scholar", "url": surl})
+                    log.append(
+                        {
+                            "provider": "scholar",
+                            "url": surl,
+                            "serpapi_enriched": bool(scholar_meta),
+                            "matched_formalized_papers": scholar_matched_p,
+                        }
+                    )
 
             # 5. OpenAlex connector (direct ID, via ORCID, or via display name when scholarly service linked)
             oa_id_in = _parse_openalex_id(services.get("openalex") or "")
-            should_query_oa = auto_enrich and bool(oa_id_in or orcid_val or services.get("scholar") or services.get("alphaxiv"))
+            should_query_oa = auto_enrich and bool(
+                oa_id_in or orcid_val or services.get("scholar") or services.get("alphaxiv") or services.get("semanticscholar")
+            )
             if should_query_oa:
                 lookup_name = discovered_name or prof_row["display_name"] or ""
                 oa = _fetch_openalex_author(
@@ -1186,9 +1570,9 @@ class GigaLeanProfileStore:
                     discovered_metrics.update(
                         {
                             "openalex_id": oa["openalex_id"],
-                            "h_index": oa["h_index"],
-                            "works_count": oa["works_count"],
-                            "cited_by_count": oa["cited_by_count"],
+                            "h_index": max(int(discovered_metrics.get("h_index") or 0), oa["h_index"]),
+                            "works_count": max(int(discovered_metrics.get("works_count") or 0), oa["works_count"]),
+                            "cited_by_count": max(int(discovered_metrics.get("cited_by_count") or 0), oa["cited_by_count"]),
                         }
                     )
                     conn.execute(
@@ -1234,6 +1618,76 @@ class GigaLeanProfileStore:
                             "openalex_id": oa["openalex_id"],
                             "h_index": oa["h_index"],
                             "matched_formalized_papers": matched_p,
+                        }
+                    )
+
+            # 5b. Semantic Scholar connector (free open scholarly API; pulls h-index, citations & arXiv IDs)
+            s2_id_in = _parse_s2_author_id(services.get("semanticscholar") or "")
+            should_query_s2 = auto_enrich and bool(
+                s2_id_in or services.get("scholar") or services.get("orcid") or services.get("alphaxiv")
+            )
+            if should_query_s2:
+                lookup_name = discovered_name or prof_row["display_name"] or ""
+                lookup_aff = discovered_aff or prof_row["affiliation"] or ""
+                s2 = _fetch_semantic_scholar_author(
+                    author_id=s2_id_in,
+                    name="" if s2_id_in else lookup_name,
+                    affiliation=lookup_aff,
+                )
+                if s2 and s2.get("author_id"):
+                    discovered_name = discovered_name or s2.get("display_name", "")
+                    discovered_aff = discovered_aff or s2.get("affiliation", "")
+                    if s2.get("homepage"):
+                        discovered_website = discovered_website or _normalize_url(s2["homepage"])
+                    discovered_metrics.update(
+                        {
+                            "semantic_scholar_id": s2["author_id"],
+                            "h_index": max(int(discovered_metrics.get("h_index") or 0), s2["h_index"]),
+                            "works_count": max(int(discovered_metrics.get("works_count") or 0), s2["works_count"]),
+                            "cited_by_count": max(int(discovered_metrics.get("cited_by_count") or 0), s2["cited_by_count"]),
+                        }
+                    )
+                    if s2.get("publications") and not discovered_metrics.get("imported_publications"):
+                        discovered_metrics["imported_publications"] = s2["publications"][:80]
+                    conn.execute(
+                        """
+                        INSERT INTO connected_accounts
+                          (profile_handle, provider, external_id, external_handle, external_url, meta_json, verified, synced_at)
+                        VALUES (?, 'semanticscholar', ?, ?, ?, ?, 0, ?)
+                        ON CONFLICT(profile_handle, provider) DO UPDATE SET
+                          external_id=excluded.external_id, external_handle=excluded.external_handle,
+                          external_url=excluded.external_url, meta_json=excluded.meta_json, synced_at=excluded.synced_at
+                        """,
+                        (
+                            norm,
+                            s2["author_id"],
+                            s2["author_id"],
+                            s2["url"],
+                            json.dumps({"h_index": s2["h_index"], "cited_by_count": s2["cited_by_count"]}),
+                            now,
+                        ),
+                    )
+                    papers_idx = self._papers_by_id()
+                    s2_matched_p = 0
+                    for aid in s2.get("arxiv_ids") or []:
+                        for pentry in papers_idx.get(aid, []):
+                            matched_papers.append(
+                                (
+                                    aid,
+                                    str(pentry.get("repo") or ""),
+                                    "paper_author",
+                                    int(pentry.get("file_count") or 0),
+                                    0,
+                                    f"Semantic Scholar ({s2['author_id']}) ↔ {aid}",
+                                )
+                            )
+                            s2_matched_p += 1
+                    log.append(
+                        {
+                            "provider": "semanticscholar",
+                            "author_id": s2["author_id"],
+                            "h_index": s2["h_index"],
+                            "matched_formalized_papers": s2_matched_p,
                         }
                     )
 
@@ -1605,6 +2059,89 @@ class GigaLeanProfileStore:
             )
         return out
 
+    def import_bibtex(self, handle: str, bibtex_text: str) -> tuple[bool, str, dict[str, Any]]:
+        """Import publications from a Google Scholar / BibTeX export and cross-match against formalized papers."""
+        norm = normalize_handle(handle)
+        if not norm:
+            return False, "Invalid profile handle.", {}
+        entries = parse_bibtex_entries(bibtex_text)
+        if not entries:
+            return False, "No valid BibTeX entries found. Export BibTeX from Google Scholar (Select All → Export → BibTeX) and paste or upload the .bib file.", {}
+
+        now = utcnow_iso()
+        papers_idx = self._papers_by_id()
+        matched_formalized: list[dict[str, Any]] = []
+        stored_pubs: list[dict[str, Any]] = []
+
+        with self._connect() as conn:
+            row = conn.execute("SELECT metrics_json FROM profiles WHERE handle = ?", (norm,)).fetchone()
+            if not row:
+                return False, f"Profile @{norm} not found.", {}
+
+            for e in entries[:150]:
+                aid = e.get("arxiv_id") or ""
+                formalized_repo = ""
+                if aid and aid in papers_idx:
+                    for pentry in papers_idx[aid]:
+                        rname = str(pentry.get("repo") or "")
+                        fc = int(pentry.get("file_count") or 0)
+                        if not formalized_repo:
+                            formalized_repo = rname
+                        conn.execute(
+                            """
+                            INSERT INTO proof_attributions
+                              (profile_handle, role, repo, path, paper_id, file_count, decl_count, verified, evidence, updated_at)
+                            VALUES (?, 'paper_author', ?, '', ?, ?, 0, 0, ?, ?)
+                            ON CONFLICT(profile_handle, role, repo, path, paper_id) DO UPDATE SET
+                              file_count=MAX(proof_attributions.file_count, excluded.file_count),
+                              updated_at=excluded.updated_at
+                            """,
+                            (norm, rname, aid, fc, f"Google Scholar BibTeX import ({aid})", now),
+                        )
+                        matched_formalized.append({"paper_id": aid, "repo": rname, "file_count": fc, "title": e["title"]})
+                stored_pubs.append(
+                    {
+                        "title": e["title"],
+                        "year": e["year"],
+                        "venue": e["venue"],
+                        "authors": e["authors"],
+                        "arxiv_id": aid,
+                        "doi": e["doi"],
+                        "url": e["url"] or (f"https://arxiv.org/abs/{aid.split(':', 1)[1]}" if aid.startswith("arXiv:") else ""),
+                        "formalized_repo": formalized_repo,
+                    }
+                )
+
+            try:
+                cur_metrics = json.loads(row["metrics_json"] or "{}")
+            except Exception:
+                cur_metrics = {}
+            existing_pubs = cur_metrics.get("imported_publications") or []
+            seen_titles = {str(p.get("title") or "").strip().lower() for p in existing_pubs if isinstance(p, dict)}
+            merged_pubs = list(existing_pubs)
+            for sp in stored_pubs:
+                tl = sp["title"].strip().lower()
+                if tl and tl not in seen_titles:
+                    merged_pubs.append(sp)
+                    seen_titles.add(tl)
+            merged_pubs.sort(key=lambda x: (bool(x.get("formalized_repo")), str(x.get("year") or "")), reverse=True)
+            cur_metrics["imported_publications"] = merged_pubs[:120]
+            cur_metrics["works_count"] = max(int(cur_metrics.get("works_count") or 0), len(merged_pubs))
+
+            conn.execute(
+                "UPDATE profiles SET metrics_json = ?, updated_at = ? WHERE handle = ?",
+                (json.dumps(cur_metrics), now, norm),
+            )
+
+        prof = self.get_profile(norm)
+        return True, "", {
+            "imported_count": len(entries),
+            "stored_publications_count": len(merged_pubs),
+            "matched_formalized_count": len(matched_formalized),
+            "matched_formalized": matched_formalized,
+            "profile": prof,
+        }
+
     # --- OAuth 2.0 (GitHub & ORCID) + Session Management ---
 
     def oauth_providers_status(self) -> dict[str, Any]:
@@ -1616,6 +2153,15 @@ class GigaLeanProfileStore:
             "orcid": {
                 "enabled": bool(os.environ.get("ORCID_OAUTH_CLIENT_ID") and os.environ.get("ORCID_OAUTH_CLIENT_SECRET")),
                 "start_url": "/api/v1/auth/orcid",
+            },
+            "scholar_serpapi": {
+                "enabled": bool(os.environ.get("SERPAPI_API_KEY")),
+            },
+            "semanticscholar": {
+                "enabled": True,
+            },
+            "openalex": {
+                "enabled": True,
             },
         }
 

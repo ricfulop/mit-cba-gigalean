@@ -2491,6 +2491,14 @@
       if (e.target === profileBackdrop) profileBackdrop.classList.remove("open");
     });
     document.getElementById("profile-builder-form")?.addEventListener("submit", handleProfileFormSubmit);
+    document.getElementById("prof-bib-file")?.addEventListener("change", async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const text = await file.text();
+      const ta = document.getElementById("prof-bibtex");
+      if (ta) ta.value = text;
+      showToast(`Loaded ${file.name} (${fmt(text.length)} chars)`);
+    });
     document.getElementById("oauth-github-btn")?.addEventListener("click", () => startOAuthFlow("github"));
     document.getElementById("oauth-orcid-btn")?.addEventListener("click", () => startOAuthFlow("orcid"));
 
@@ -2795,6 +2803,7 @@
     orcid: { label: "ORCID", prefix: "" },
     alphaxiv: { label: "alphaXiv", prefix: "" },
     openalex: { label: "OpenAlex", prefix: "" },
+    semanticscholar: { label: "Semantic Scholar", prefix: "" },
     scholar: { label: "Google Scholar", prefix: "" },
     x: { label: "X", prefix: "" },
     linkedin: { label: "LinkedIn", prefix: "" },
@@ -3289,7 +3298,8 @@
         : `<div class="panel-card">No attributed Lean 4 repositories yet. <button class="btn sm tinted" type="button" data-open-claim-proof="${esc(prof.handle)}" style="margin-left:8px;">+ Link a Proof or Repo</button></div>`;
     } else if (tab === "papers") {
       const papers = prof.papers || [];
-      tabBody = papers.length
+      const importedPubs = (metrics.imported_publications || []).slice(0, 60);
+      const formalizedHtml = papers.length
         ? `<div class="feed-list">${papers
             .map(
               (p) => `
@@ -3310,7 +3320,34 @@
             </article>`
             )
             .join("")}</div>`
-        : `<div class="panel-card">No linked formalized papers yet. Connect an <strong>ORCID</strong> or <strong>OpenAlex</strong> account to automatically match all arXiv papers against GigaLean's 28,000+ formalized papers.</div>`;
+        : `<div class="panel-card" style="margin-bottom:12px;">No linked formalized papers yet. Connect <strong>Google Scholar</strong> (URL or <code>.bib</code> export), <strong>ORCID</strong>, or <strong>Semantic Scholar</strong> to auto-match papers against GigaLean's 28,000+ formalized papers.</div>`;
+
+      const pubsHtml = importedPubs.length
+        ? `<h3 style="margin:18px 0 10px;font-size:16px;">Imported Scholar / Semantic Scholar Publications (${fmt(importedPubs.length)})</h3>
+           <div class="feed-list">${importedPubs
+             .map(
+               (pub) => `
+             <article class="feed-card">
+               <h3 class="card-title">${pub.url ? `<a href="${esc(pub.url)}" target="_blank" rel="noopener">${esc(pub.title)}</a>` : esc(pub.title)}</h3>
+               <div class="card-meta">
+                 ${pub.formalized_repo ? `<span class="tag good">Formalized in Lean 4</span>` : ""}
+                 ${pub.arxiv_id ? `<span class="tag mono">${esc(pub.arxiv_id)}</span>` : ""}
+                 ${pub.year ? `<span class="tag">${esc(pub.year)}</span>` : ""}
+                 ${pub.venue ? `<span class="tag">${esc(pub.venue.slice(0, 60))}</span>` : ""}
+                 ${pub.cited_by ? `<span>${fmt(pub.cited_by)} citations</span>` : ""}
+               </div>
+               ${pub.authors ? `<p class="card-desc" style="font-size:12.5px;color:var(--taste-ink-soft);">${esc(pub.authors)}</p>` : ""}
+               <div class="card-footer">
+                 <div class="footer-left">
+                   ${arxivLinks(pub.arxiv_id)}
+                   ${pub.formalized_repo ? `<button class="act-pill" type="button" data-open-shard="${esc(pub.formalized_repo)}">Inspect Lean Proof</button>` : ""}
+                 </div>
+               </div>
+             </article>`
+             )
+             .join("")}</div>`
+        : "";
+      tabBody = formalizedHtml + pubsHtml;
     } else if (tab === "following" || tab === "followers") {
       const people = tab === "following" ? prof.following || [] : prof.followers || [];
       tabBody = people.length
@@ -3349,11 +3386,13 @@
               ${prof.affiliation ? `<div style="font-size:13.5px;margin-top:5px;font-weight:500;">${esc(prof.affiliation)}${prof.location ? ` · <span style="color:var(--taste-ink-soft);font-weight:400;">${esc(prof.location)}</span>` : ""}</div>` : ""}
               ${prof.bio ? `<p style="margin:8px 0 0;font-size:13.5px;line-height:1.55;color:var(--taste-ink-soft);">${esc(prof.bio)}</p>` : ""}
               ${
-                metrics.h_index || metrics.cited_by_count
+                metrics.h_index || metrics.cited_by_count || (metrics.interests || []).length
                   ? `<div class="card-meta" style="margin-top:8px;">
                       ${metrics.h_index ? `<span class="tag mono">h-index ${fmt(metrics.h_index)}</span>` : ""}
+                      ${metrics.i10_index ? `<span class="tag mono">i10-index ${fmt(metrics.i10_index)}</span>` : ""}
                       ${metrics.works_count ? `<span class="tag mono">${fmt(metrics.works_count)} works</span>` : ""}
                       ${metrics.cited_by_count ? `<span class="tag mono">${fmt(metrics.cited_by_count)} citations</span>` : ""}
+                      ${(metrics.interests || []).slice(0, 4).map((t) => `<span class="tag">${esc(t)}</span>`).join("")}
                     </div>`
                   : ""
               }
@@ -3472,8 +3511,10 @@
     setVal("prof-orcid", accByProv.get("orcid")?.external_id || "");
     setVal("prof-alphaxiv", accByProv.get("alphaxiv")?.external_handle || "");
     setVal("prof-scholar", accByProv.get("scholar")?.external_url || "");
+    setVal("prof-s2", accByProv.get("semanticscholar")?.external_url || "");
     setVal("prof-x", accByProv.get("x")?.external_handle || "");
     setVal("prof-website", existing?.website_url || accByProv.get("website")?.external_url || "");
+    setVal("prof-bibtex", "");
 
     const resEl = document.getElementById("profile-modal-result");
     if (resEl) {
@@ -3514,8 +3555,10 @@
       orcid: (document.getElementById("prof-orcid")?.value || "").trim(),
       alphaxiv: (document.getElementById("prof-alphaxiv")?.value || "").trim(),
       scholar: (document.getElementById("prof-scholar")?.value || "").trim(),
+      semanticscholar: (document.getElementById("prof-s2")?.value || "").trim(),
       x: (document.getElementById("prof-x")?.value || "").trim(),
       website: (document.getElementById("prof-website")?.value || "").trim(),
+      bibtex: (document.getElementById("prof-bibtex")?.value || "").trim(),
       auto_enrich: true,
     };
 
@@ -3547,6 +3590,9 @@
       const summaryBits = (data.enrichment || []).map((x) => {
         if (x.provider === "github") return `GitHub @${x.handle} (${x.matched_repos || 0} repos matched)`;
         if (x.provider === "openalex") return `OpenAlex ${x.openalex_id} (${x.matched_formalized_papers || 0} papers matched)`;
+        if (x.provider === "semanticscholar") return `Semantic Scholar (${x.matched_formalized_papers || 0} papers matched)`;
+        if (x.provider === "scholar_bibtex") return `BibTeX (${x.imported_entries} pubs, ${x.matched_formalized_papers} formalized)`;
+        if (x.provider === "scholar") return x.serpapi_enriched ? `Google Scholar (${x.matched_formalized_papers || 0} formalized)` : "Google Scholar linked";
         if (x.provider === "orcid") return `ORCID ${x.orcid}`;
         if (x.provider === "alphaxiv") return `alphaXiv ${x.handle}`;
         return x.provider;

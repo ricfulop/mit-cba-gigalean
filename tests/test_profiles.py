@@ -8,7 +8,7 @@ from pathlib import Path
 
 from gigalean.asgi_app import create_asgi_app
 from gigalean.mcp_server import GigaLeanMCPCore
-from gigalean.profiles import GigaLeanProfileStore, normalize_handle
+from gigalean.profiles import GigaLeanProfileStore, normalize_handle, parse_bibtex_entries
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -160,3 +160,67 @@ def test_asgi_and_mcp_profile_endpoints(tmp_path: Path, monkeypatch) -> None:
     assert mcp_res["profile"]["handle"] == "markus-j-buehler"
     mcp_list = core.call_tool("gigalean_search_researchers", {"query": "FormalGen", "limit": 10})
     assert any(p["handle"] == "markus-j-buehler" for p in mcp_list["profiles"])
+
+
+def test_scholar_bibtex_parser_and_import_endpoint(tmp_path: Path, monkeypatch) -> None:
+    sample_bib = """
+@article{marom2026formalgen,
+  title={{FormalGen}: Agentic formalization and verification of physical mechanisms for compositional design},
+  author={Marom, Lee and Buehler, Markus J},
+  journal={arXiv preprint arXiv:2611.41809},
+  year={2026}
+}
+
+@inproceedings{doe2025verified,
+  title={Verified Circuits in Lean 4},
+  author={Doe, Jane},
+  booktitle={Proceedings of ITP},
+  eprint={2501.00001},
+  archivePrefix={arXiv},
+  year={2025}
+}
+"""
+    entries = parse_bibtex_entries(sample_bib)
+    assert len(entries) == 2
+    assert entries[0]["arxiv_id"] == "arXiv:2611.41809"
+    assert entries[0]["title"].startswith("FormalGen:")
+    assert entries[1]["arxiv_id"] == "arXiv:2501.00001"
+
+    monkeypatch.setenv("GIGALEAN_PROFILES_DB", str(tmp_path / "bib_profiles.db"))
+    app = create_asgi_app(REPO_ROOT)
+
+    st, created = asyncio.run(
+        _asgi_req(
+            app,
+            "POST",
+            "/api/v1/profiles",
+            body={
+                "handle": "scholar-tester",
+                "display_name": "Scholar Tester",
+                "scholar": "https://scholar.google.com/citations?user=AbCdEfGhIjKl",
+                "auto_enrich": False,
+            },
+        )
+    )
+    assert st == 201 and created["ok"] is True
+
+    st, imp = asyncio.run(
+        _asgi_req(
+            app,
+            "POST",
+            "/api/v1/profiles/scholar-tester/import-bibtex",
+            body={"bibtex": sample_bib},
+        )
+    )
+    assert st == 200 and imp["ok"] is True
+    assert imp["imported_count"] == 2
+    assert imp["matched_formalized_count"] >= 1
+    assert any(m["repo"] == "lamm-mit/FormalGen" for m in imp["matched_formalized"])
+    assert any(p["paper_id"] == "arXiv:2611.41809" for p in imp["profile"]["papers"])
+    assert len(imp["profile"]["metrics"]["imported_publications"]) == 2
+
+    st, provs = asyncio.run(_asgi_req(app, "GET", "/api/v1/auth/providers"))
+    assert st == 200
+    assert "scholar_serpapi" in provs["providers"]
+    assert provs["providers"]["semanticscholar"]["enabled"] is True
+    assert provs["providers"]["openalex"]["enabled"] is True
