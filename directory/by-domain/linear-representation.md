@@ -2,7 +2,7 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `41,408`
+- **Total Formal Files:** `41,416`
 - **Contributing Repositories:** `135`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
@@ -14,8 +14,8 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 4,992 | 89,563 | `88fe48fb` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 4,540 | 174,793 | `7cbf7a0c` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 2,272 | 60,478 | `6e837e75` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,660 | 56,102 | `4a549d62` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,567 | 77,047 | `fca8be0d` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,660 | 56,175 | `eea4f53f` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,567 | 77,047 | `5dacdd42` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,541 | 43,506 | `b2c4f738` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 732 | 38,416 | `31c5631b` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 537 | 42,309 | `d4a7bca5` |
@@ -24,7 +24,7 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 466 | 37,162 | `6ef2753c` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 444 | 9,384 | `81afe3a0` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 433 | 30,966 | `09f408b0` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 403 | 32,320 | `be0029c9` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 405 | 32,335 | `a96daf82` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 341 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 335 | 24,083 | `16770482` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 308 | 10,153 | `20b230e9` |
@@ -47,10 +47,10 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | `v1` | 537 |
 | `DedekindZetaZeroFree` | 449 |
 | `MathlibExtTest` | 441 |
-| `D5` | 324 |
+| `D5` | 325 |
 | `receipts` | 308 |
+| `Foundations` | 218 |
 | `Veir` | 218 |
-| `Foundations` | 215 |
 | `StacksFrontier` | 204 |
 | `stacks` | 152 |
 

@@ -2,7 +2,7 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `20,312`
+- **Total Formal Files:** `20,314`
 - **Contributing Repositories:** `111`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
@@ -14,7 +14,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,416 | `31c5631b` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 174,793 | `7cbf7a0c` |
 | [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 1,548 | 4,662 | `00dccfaf` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,461 | 77,047 | `fca8be0d` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,461 | 77,047 | `5dacdd42` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 646 | 42,309 | `d4a7bca5` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 568 | 37,162 | `6ef2753c` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 561 | 229,751 | `b74053fd` |
@@ -23,11 +23,11 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 409 | 26,624 | `d343daaa` |
 | [`Sounio-lang/sounio`](../by-repo/Sounio-lang__sounio.md) | 379 | 507 | `25efcb6a` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 364 | 24,083 | `16770482` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 240 | 32,320 | `be0029c9` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 242 | 32,335 | `a96daf82` |
 | [`lecopivo/SciLean`](../by-repo/lecopivo__SciLean.md) | 227 | 568 | `95f8119a` |
 | [`input-output-hk/Lean-blaster`](../by-repo/input-output-hk__Lean-blaster.md) | 217 | 261 | `dbf0194d` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 187 | 60,478 | `6e837e75` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 174 | 56,102 | `4a549d62` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 174 | 56,175 | `eea4f53f` |
 | [`lean-dojo/SymLean`](../by-repo/lean-dojo__SymLean.md) | 133 | 768 | `27d1ee4c` |
 
 ## Top Auto-Classified Subareas
@@ -42,7 +42,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `NumericalAnalysis` | 1,364 |
 | `CFSG` | 561 |
 | `formal` | 378 |
-| `D5` | 165 |
+| `D5` | 166 |
 | `SciLean` | 160 |
 | `Tests` | 159 |
 | `CompanionTheory` | 134 |
@@ -51,7 +51,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `Formalism` | 98 |
 | `P2M` | 89 |
 | `Theorems` | 89 |
-| `Reg` | 75 |
+| `Reg` | 76 |
 | `ResolutionCharZero` | 68 |
 
 ## Sample Indexed Modules

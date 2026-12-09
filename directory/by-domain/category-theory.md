@@ -11,7 +11,7 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 |---|---:|---:|---|
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 5,990 | 64,216 | `0fda2261` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,958 | 63,772 | `d5573ad0` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,636 | 56,102 | `4a549d62` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,636 | 56,175 | `eea4f53f` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 1,195 | 229,751 | `b74053fd` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,184 | 9,384 | `81afe3a0` |
 | [`Verified-zkEVM/PolyFun`](../by-repo/Verified-zkEVM__PolyFun.md) | 651 | 1,084 | `ecbda703` |
@@ -19,7 +19,7 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 230 | 10,651 | `114d6650` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 213 | 174,793 | `7cbf7a0c` |
 | [`AxiomMath/Weil`](../by-repo/AxiomMath__Weil.md) | 153 | 980 | `27cdb204` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 137 | 77,047 | `fca8be0d` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 137 | 77,047 | `5dacdd42` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 122 | 60,478 | `6e837e75` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 83 | 42,309 | `d4a7bca5` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 82 | 35,266 | `8c34f76d` |

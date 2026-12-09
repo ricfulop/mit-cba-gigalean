@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `cd12e61c77a520e39ae3633db4383a506ef93d22`
 - **Formal Proof Files:** `8,577` (out of `15,875` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__lean4.jsonl.gz` (91.7 KB)
-- **Upstream Git Size:** `7.71 GB` | **Stars:** `10,775` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `7.71 GB` | **Stars:** `10,776` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `build/release/stage1` | **Last Pushed:** `2026-12-09T04:09:01Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

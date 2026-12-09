@@ -2,7 +2,7 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `346,745`
+- **Total Formal Files:** `346,770`
 - **Contributing Repositories:** `244`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
@@ -10,14 +10,14 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 77,009 | 89,563 | `88fe48fb` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 36,970 | 77,047 | `fca8be0d` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 36,970 | 77,047 | `5dacdd42` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 34,473 | 42,309 | `d4a7bca5` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 30,215 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 28,858 | 35,266 | `8c34f76d` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 25,362 | 30,966 | `09f408b0` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 21,833 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 19,711 | 24,083 | `16770482` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 7,826 | 56,102 | `4a549d62` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 7,851 | 56,175 | `eea4f53f` |
 | [`yang-mills-group/YM`](../by-repo/yang-mills-group__YM.md) | 7,569 | 9,564 | `319ecd52` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 5,552 | 8,118 | `399dad55` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 4,665 | 5,694 | `836e7da9` |
@@ -43,11 +43,11 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `v1` | 1,855 |
 | `stacks` | 1,852 |
 | `generated` | 1,394 |
-| `Domains` | 1,386 |
-| `DomainsTest` | 1,365 |
+| `Domains` | 1,393 |
+| `DomainsTest` | 1,372 |
 | `tests` | 1,173 |
 | `examples` | 1,168 |
-| `WantedExt` | 1,159 |
+| `WantedExt` | 1,164 |
 | `BusyBeaver` | 1,101 |
 | `EthLib` | 985 |
 | `papers` | 984 |
