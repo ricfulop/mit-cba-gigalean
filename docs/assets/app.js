@@ -381,7 +381,8 @@
   }
 
   async function fetchRel(rel) {
-    const prefixes = window.location.pathname.startsWith("/@") ? ["/", "./", "../"] : ["./", "/", "../"];
+    const decPath = decodeURIComponent(window.location.pathname || "");
+    const prefixes = decPath.startsWith("/@") ? ["/", "./", "../"] : ["./", "/", "../"];
     for (const prefix of prefixes) {
       try {
         const resp = await fetch(prefix + rel);
@@ -534,7 +535,7 @@
         } else {
           history.replaceState(null, "", `#@${opts.handle}`);
         }
-      } else if (window.location.pathname.startsWith("/@")) {
+      } else if (decodeURIComponent(window.location.pathname || "").startsWith("/@")) {
         history.pushState({ view: viewName }, "", `/#${viewName}`);
       } else {
         history.replaceState(null, "", `#${viewName}`);
@@ -2779,9 +2780,9 @@
     });
 
     window.addEventListener("popstate", () => {
-      const m = /^\/@([^/]+)/.exec(window.location.pathname);
+      const m = /^\/@([^/]+)/.exec(decodeURIComponent(window.location.pathname || ""));
       if (m) {
-        openProfile(decodeURIComponent(m[1]), { skipHash: true });
+        openProfile(m[1], { skipHash: true });
       }
     });
   }
@@ -3643,11 +3644,12 @@
       }
     }
 
-    // Handle /@handle clean profile URLs & deep links (#@handle, #researchers, #verticals, etc.)
-    const pathProfileMatch = /^\/@([^/]+)\/?$/.exec(window.location.pathname);
+    // Handle /@handle (and Cloudflare-encoded /%40handle) clean profile URLs & deep links
+    const decPath = decodeURIComponent(window.location.pathname || "");
+    const pathProfileMatch = /^\/@([^/]+)\/?$/.exec(decPath);
     const rawHash = (window.location.hash || "").replace("#", "");
     const hash = rawHash === "loogle" ? "typesearch" : rawHash === "megatheorems" ? "leaderboard" : rawHash;
-    let initialProfileHandle = pathProfileMatch ? decodeURIComponent(pathProfileMatch[1]) : "";
+    let initialProfileHandle = pathProfileMatch ? pathProfileMatch[1] : "";
     if (!initialProfileHandle && rawHash.startsWith("@")) {
       initialProfileHandle = decodeURIComponent(rawHash.slice(1));
     }
