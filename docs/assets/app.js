@@ -2936,6 +2936,23 @@
     }
   }
 
+  const MIN_CLAIMED_PROFILES_FOR_TAB = 12;
+
+  function updateClaimedProfilesTab(claimedCount) {
+    const tab = document.querySelector('[data-res-tab="claimed"]');
+    if (!tab) return;
+    const show = Number(claimedCount || 0) >= MIN_CLAIMED_PROFILES_FOR_TAB;
+    tab.hidden = !show;
+    if (!show && state.researchersTab === "claimed") {
+      state.researchersTab = "all";
+      document.querySelectorAll("[data-res-tab]").forEach((t) => {
+        const active = t.dataset.resTab === "all";
+        t.classList.toggle("active", active);
+        t.setAttribute("aria-selected", active ? "true" : "false");
+      });
+    }
+  }
+
   async function renderResearchers() {
     const listEl = document.getElementById("researchers-list");
     const feedEl = document.getElementById("following-feed-list");
@@ -2980,6 +2997,9 @@
           loadedFromApi = true;
           const badge = document.getElementById("badge-researchers");
           if (badge && data.summary?.total_profiles) badge.textContent = String(data.summary.total_profiles);
+          if (data.summary && typeof data.summary.claimed_profiles === "number") {
+            updateClaimedProfilesTab(data.summary.claimed_profiles);
+          }
           items.forEach((p) => state.profilesByHandle.set(p.handle, p));
         }
       } catch {
@@ -2988,6 +3008,7 @@
     }
 
     if (!loadedFromApi) {
+      updateClaimedProfilesTab(state.profilesList.filter((p) => p.claimed).length);
       const ql = q.toLowerCase();
       items = state.profilesList.filter((p) => {
         if (claimedOnly && !p.claimed) return false;
