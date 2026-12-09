@@ -24,7 +24,13 @@ Center for Bits and Atoms, Massachusetts Institute of Technology}
 \maketitle
 
 \begin{abstract}
-Between May and December 2026, AI and human--AI teams resolved 32 of the 100 most-studied open mathematical problems---more than in 1992--2025 combined---and settled 88 of 95 top-300 resolutions at an estimated human research equivalent of \$1B--\$3B~\citep{binder2026mathocalypse}. Concurrently, Lean~4 underwent a Q4~2026 phase transition: commit-tree telemetry across 452 Lean~4 repositories reveals a $468.9\times$ expansion since January 2022, accelerating from an 85.2\% organic CAGR to a 26.5-day doubling time (+19,733 files/day in Q4) while Core Foundations shrank from 51.6\% to 1.9\% of formal code---leaving 98.1\% scattered across Frontier/Agent, Paper, and Community repositories spanning math, GPU/ML kernels, hardware/ZK circuits, quantum error correction, and statutory law. Without a shared real-time index, clone inflation, 100k-object REST truncation, multi-gigabyte monorepos, and context rot stall autonomous provers. We present MIT CBA GigaLean (\url{https://gigalean.org}, \url{https://api.gigalean.org}), a three-layer directory, RLM/Type Search inference engine, and SHA-pinned Verified Block Model (VBM) bridge. At our December 8, 2026 snapshot (15:11:14~UTC), GigaLean indexes 2,124,217 formal files across 468 repositories (2,113,370 Lean~4 modules across 464 repos), 28,195 formalized papers across 26 canonical domains, and 74.45 million Lean~4 declarations (454 repos) with zero truncations, compressing 98.89\,GiB of git history into 25.04\,MiB of shards ($4{,}044.2\times$) served via OpenAPI~3.1.0 and 12 MCP tools at 2.74\,ms median file FTS5 latency and 13.33\,ms portable / 196.30\,ms full-corpus Type Search.
+The rapid growth of machine-generated formal mathematics has created a problem of discovery and reuse. Mathematical results that previously resided primarily in established libraries such as Mathlib are increasingly distributed across hundreds of independently developed Lean repositories.
+
+We introduce GigaLean, an open infrastructure for searching, retrieving, and composing formal mathematical results across repositories. As of December 8, 2026, GigaLean indexes 2.12 million formal source files, 74.45 million Lean declarations, and a catalog of 28,195 papers across 468 repositories.
+
+The system combines automated repository discovery, declaration-level search, recursive language model interfaces, and provenance tracking for the reuse of formally verified results. Local benchmarks yield median file and declaration search latencies of 2.74\,ms and 196\,ms, respectively. Extracting declaration signatures rather than complete source files reduces the character count by a factor of 3.87 across six representative modules.
+
+GigaLean is publicly accessible at \url{https://gigalean.org} and provides programmatic interfaces for automated theorem provers and research agents.
 \end{abstract}
 
 \section{Introduction}
