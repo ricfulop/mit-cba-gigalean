@@ -2,7 +2,7 @@
 
 **A continually auto-updated, auto-classified, agent-searchable megarepo and 3-layer RLM–VBM inference substrate linking the global Lean 4 & formal proof ecosystem.**
 
-> **Last Sync:** `2026-12-09T05:35:28Z` · **Tracked Repositories:** `497` · **Auto-Classified Domains:** `26` · **Search Index:** `25.20 MB` (`3,596x` smaller than Lean 4 upstream git history)
+> **Last Sync:** `2026-12-09T05:40:42Z` · **Tracked Repositories:** `497` · **Auto-Classified Domains:** `26` · **Search Index:** `25.20 MB` (`3,596x` smaller than Lean 4 upstream git history)
 
 ---
 
@@ -10,13 +10,13 @@
 
 | Headline Metric | Exact Count | Delta (Prev Sync) | Notes |
 |---|---:|---:|---|
-| **Lean 4 `.lean` Files** | **2,135,619** | `+1,484` | Across 493 Lean 4 repositories (`truncated: false`) |
-| **Grand Total Formal Proof Files** | **2,146,466** | `+1,484` | Lean 4 + Isabelle AFP + Rocq MathComp + Metamath |
-| **Tracked Repositories** | **497** | `+1` | Incl. 42 `google-deepmind/formal-papers-*` period archives |
-| **Distinct Formalized Papers** | **28,233** | `+2` | Plus **1,043** Isabelle AFP entries |
+| **Lean 4 `.lean` Files** | **2,135,623** | `+4` | Across 493 Lean 4 repositories (`truncated: false`) |
+| **Grand Total Formal Proof Files** | **2,146,470** | `+4` | Lean 4 + Isabelle AFP + Rocq MathComp + Metamath |
+| **Tracked Repositories** | **497** | `0` | Incl. 42 `google-deepmind/formal-papers-*` period archives |
+| **Distinct Formalized Papers** | **28,233** | `0` | Plus **1,043** Isabelle AFP entries |
 | **MIT CBA Lean 4 Files** | **399** | — | [`ricfulop/fuzzy-null-cone-gravity`](directory/by-repo/ricfulop__fuzzy-null-cone-gravity.md) |
 | **PaperLib `@[megatheorem]` Axioms** | **194** | `0` | `244` corollary files tagged |
-| **All Repository Files (Any Ext.)** | **3,425,856** | — | Untruncated `git ls-tree` across all linked heads |
+| **All Repository Files (Any Ext.)** | **3,425,870** | — | Untruncated `git ls-tree` across all linked heads |
 | **Upstream Source Mirror Footprint** | **88.51 GB** (Lean 4) | — | **101.33 GB** all 497 repos; compressed index is **25.20 MB** |
 
 ## MIT CBA Original Formalizations
@@ -44,14 +44,14 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 | [Algebra, Rings, Groups & Fields](directory/by-domain/algebra.md) (`algebra`) | 261,254 | 12.17% | 210 | [`by-domain/algebra.md`](directory/by-domain/algebra.md) |
 | [Algebraic Geometry & Commutative Algebra](directory/by-domain/algebraic-geometry.md) (`algebraic-geometry`) | 189,943 | 8.85% | 75 | [`by-domain/algebraic-geometry.md`](directory/by-domain/algebraic-geometry.md) |
 | [Number Theory](directory/by-domain/number-theory.md) (`number-theory`) | 129,690 | 6.04% | 171 | [`by-domain/number-theory.md`](directory/by-domain/number-theory.md) |
-| [Open Mathematical Conjectures](directory/by-domain/open-conjectures.md) (`open-conjectures`) | 97,633 | 4.55% | 6 | [`by-domain/open-conjectures.md`](directory/by-domain/open-conjectures.md) |
-| [Computer Science, Complexity & Verification](directory/by-domain/computer-science-verification.md) (`computer-science-verification`) | 95,990 | 4.47% | 180 | [`by-domain/computer-science-verification.md`](directory/by-domain/computer-science-verification.md) |
+| [Open Mathematical Conjectures](directory/by-domain/open-conjectures.md) (`open-conjectures`) | 97,634 | 4.55% | 6 | [`by-domain/open-conjectures.md`](directory/by-domain/open-conjectures.md) |
+| [Computer Science, Complexity & Verification](directory/by-domain/computer-science-verification.md) (`computer-science-verification`) | 95,991 | 4.47% | 180 | [`by-domain/computer-science-verification.md`](directory/by-domain/computer-science-verification.md) |
 | [Law, Policy & Compliance](directory/by-domain/law-policy-compliance.md) (`law-policy-compliance`) | 84,475 | 3.94% | 2 | [`by-domain/law-policy-compliance.md`](directory/by-domain/law-policy-compliance.md) |
-| [Combinatorics & Graph Theory](directory/by-domain/combinatorics.md) (`combinatorics`) | 81,295 | 3.79% | 138 | [`by-domain/combinatorics.md`](directory/by-domain/combinatorics.md) |
+| [Combinatorics & Graph Theory](directory/by-domain/combinatorics.md) (`combinatorics`) | 81,296 | 3.79% | 138 | [`by-domain/combinatorics.md`](directory/by-domain/combinatorics.md) |
 | [Tensors, GPU Kernels & Verified ML](directory/by-domain/tensors-ml-gpu.md) (`tensors-ml-gpu`) | 79,795 | 3.72% | 143 | [`by-domain/tensors-ml-gpu.md`](directory/by-domain/tensors-ml-gpu.md) |
 | [Analysis & PDEs](directory/by-domain/analysis.md) (`analysis`) | 55,781 | 2.60% | 121 | [`by-domain/analysis.md`](directory/by-domain/analysis.md) |
 | [Geometry & Topology](directory/by-domain/geometry-topology.md) (`geometry-topology`) | 51,089 | 2.38% | 119 | [`by-domain/geometry-topology.md`](directory/by-domain/geometry-topology.md) |
-| [Linear Algebra & Representation Theory](directory/by-domain/linear-representation.md) (`linear-representation`) | 41,407 | 1.93% | 135 | [`by-domain/linear-representation.md`](directory/by-domain/linear-representation.md) |
+| [Linear Algebra & Representation Theory](directory/by-domain/linear-representation.md) (`linear-representation`) | 41,408 | 1.93% | 135 | [`by-domain/linear-representation.md`](directory/by-domain/linear-representation.md) |
 | [Probability & Statistics](directory/by-domain/probability-statistics.md) (`probability-statistics`) | 30,949 | 1.44% | 124 | [`by-domain/probability-statistics.md`](directory/by-domain/probability-statistics.md) |
 | [Theoretical Physics & Quantum Gravity](directory/by-domain/theoretical-physics-quantum-gravity.md) (`theoretical-physics-quantum-gravity`) | 26,087 | 1.22% | 99 | [`by-domain/theoretical-physics-quantum-gravity.md`](directory/by-domain/theoretical-physics-quantum-gravity.md) |
 | [Optimization & Numerical Analysis](directory/by-domain/optimization-numerical.md) (`optimization-numerical`) | 20,312 | 0.95% | 111 | [`by-domain/optimization-numerical.md`](directory/by-domain/optimization-numerical.md) |
@@ -66,7 +66,7 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 | [Rocq / Coq Mathematical Components](directory/by-domain/rocq-mathcomp.md) (`rocq-mathcomp`) | 57 | 0.00% | 2 | [`by-domain/rocq-mathcomp.md`](directory/by-domain/rocq-mathcomp.md) |
 | [Metamath Formal Database](directory/by-domain/metamath-foundations.md) (`metamath-foundations`) | 8 | 0.00% | 1 | [`by-domain/metamath-foundations.md`](directory/by-domain/metamath-foundations.md) |
 
-**Classification signals:** `namespace` = `755,269` · `keyword` = `513,647` · `repo_prior` = `877,535`
+**Classification signals:** `namespace` = `755,269` · `keyword` = `513,649` · `repo_prior` = `877,537`
 
 ## Linked Repositories by Tier
 
@@ -76,14 +76,14 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 |---|---|---|---|---:|---|---|---|
 | [`ricfulop/fuzzy-null-cone-gravity`](https://github.com/ricfulop/fuzzy-null-cone-gravity) | `lean4` | `verified_core` | 399 | 321 | `theoretical-physics-quantum-gravity` | [`e1a5371a`](https://github.com/ricfulop/fuzzy-null-cone-gravity/tree/e1a5371acde35916647287d1f7bb888ba358bde7) | [`card`](directory/by-repo/ricfulop__fuzzy-null-cone-gravity.md) |
 
-### Core Lean 4 Foundations & AI-Scale Libraries (15 repos · 199,079 formal files)
+### Core Lean 4 Foundations & AI-Scale Libraries (15 repos · 199,080 formal files)
 
 | Repository | Assistant | Trust | Formal Files | Papers | Primary Domain | Pinned Head | Directory |
 |---|---|---|---|---:|---|---|---|
 | [`TauCetiProject/TauCeti`](https://github.com/TauCetiProject/TauCeti) | `lean4` | `verified_core` | 63,772 | — | `algebra` | [`d5573ad0`](https://github.com/TauCetiProject/TauCeti/tree/d5573ad059a8028aea4cb19c15fa53e5197803b2) | [`card`](directory/by-repo/TauCetiProject__TauCeti.md) |
 | [`facebookresearch/atlas-lean`](https://github.com/facebookresearch/atlas-lean) | `lean4` | `verified_core` | 56,102 | — | `computer-science-verification` | [`4a549d62`](https://github.com/facebookresearch/atlas-lean/tree/4a549d620365067009f840c9cc29fc736321a842) | [`card`](directory/by-repo/facebookresearch__atlas-lean.md) |
 | [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers) | `lean4` | `verified_core` | 43,506 | — | `analysis` | [`b2c4f738`](https://github.com/google-deepmind/formal-papers/tree/b2c4f738f3933a9eb0929fd7f27a98fd92eaa729) | [`card`](directory/by-repo/google-deepmind__formal-papers.md) |
-| [`cslib-community/cslib-frontier`](https://github.com/cslib-community/cslib-frontier) | `lean4` | `verified_core` | 21,103 | — | `computer-science-verification` | [`6575dd0f`](https://github.com/cslib-community/cslib-frontier/tree/6575dd0f09f589107343bcb31a93fbab21d6b275) | [`card`](directory/by-repo/cslib-community__cslib-frontier.md) |
+| [`cslib-community/cslib-frontier`](https://github.com/cslib-community/cslib-frontier) | `lean4` | `verified_core` | 21,104 | — | `computer-science-verification` | [`8b179db9`](https://github.com/cslib-community/cslib-frontier/tree/8b179db979ebd63eecb58cfe8768084cf18834aa) | [`card`](directory/by-repo/cslib-community__cslib-frontier.md) |
 | [`leanprover-community/mathlib4`](https://github.com/leanprover-community/mathlib4) | `lean4` | `verified_core` | 9,384 | — | `algebra` | [`81afe3a0`](https://github.com/leanprover-community/mathlib4/tree/81afe3a0946c01d15986110352287a067ed4f2e4) | [`card`](directory/by-repo/leanprover-community__mathlib4.md) |
 | [`leanprover/con-leche`](https://github.com/leanprover/con-leche) | `lean4` | `verified_core` | 1,376 | — | `tactics-meta-infrastructure` | [`e43b32cc`](https://github.com/leanprover/con-leche/tree/e43b32ccf03c6528d4cb4802bbd9f340377692e4) | [`card`](directory/by-repo/leanprover__con-leche.md) |
 | [`TauCetiProject/TauCetiRoadmap`](https://github.com/TauCetiProject/TauCetiRoadmap) | `lean4` | `verified_core` | 1,115 | — | `formalized-papers-general` | [`a0d9a083`](https://github.com/TauCetiProject/TauCetiRoadmap/tree/a0d9a083e92c5500a96b7518a37352202780fd4c) | [`card`](directory/by-repo/TauCetiProject__TauCetiRoadmap.md) |
@@ -92,7 +92,7 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 | [`matheconlib/matheconlib`](https://github.com/matheconlib/matheconlib) | `lean4` | `verified_core` | 405 | — | `information-game-theory` | [`40fe9d46`](https://github.com/matheconlib/matheconlib/tree/40fe9d461b669398ae7cce420f06d4780eba7d3b) | [`card`](directory/by-repo/matheconlib__matheconlib.md) |
 | [`leanprover/cslib`](https://github.com/leanprover/cslib) | `lean4` | `verified_core` | 385 | — | `computer-science-verification` | [`dbd650f2`](https://github.com/leanprover/cslib/tree/dbd650f23646d1be49110c87a54e1f882eefb1c7) | [`card`](directory/by-repo/leanprover__cslib.md) |
 | [`leanprover-community/batteries`](https://github.com/leanprover-community/batteries) | `lean4` | `verified_core` | 285 | — | `tactics-meta-infrastructure` | [`647da92a`](https://github.com/leanprover-community/batteries/tree/647da92a5d4481809bf0f1d3fbe6165a219efbe2) | [`card`](directory/by-repo/leanprover-community__batteries.md) |
-| [`TauCetiProject/TauCetiRoadmapJobs`](https://github.com/TauCetiProject/TauCetiRoadmapJobs) | `lean4` | `verified_core` | 247 | — | `formalized-papers-general` | [`bacda050`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/tree/bacda0508d43c133ea71334f1125b65614d56128) | [`card`](directory/by-repo/TauCetiProject__TauCetiRoadmapJobs.md) |
+| [`TauCetiProject/TauCetiRoadmapJobs`](https://github.com/TauCetiProject/TauCetiRoadmapJobs) | `lean4` | `verified_core` | 247 | — | `formalized-papers-general` | [`8c9d71c3`](https://github.com/TauCetiProject/TauCetiRoadmapJobs/tree/8c9d71c3a18f38aff5e7b2d65b7966b6dd968946) | [`card`](directory/by-repo/TauCetiProject__TauCetiRoadmapJobs.md) |
 | [`Lean-MoDS/StatsMLlib`](https://github.com/Lean-MoDS/StatsMLlib) | `lean4` | `verified_core` | 153 | — | `probability-statistics` | [`edcd3104`](https://github.com/Lean-MoDS/StatsMLlib/tree/edcd3104f1eaf6b2eba9d2fc7ecb0f09aa7f606f) | [`card`](directory/by-repo/Lean-MoDS__StatsMLlib.md) |
 | [`mathlib-initiative/formalization.yaml`](https://github.com/mathlib-initiative/formalization.yaml) | `lean4` | `verified_core` | 0 | — | `tactics-meta-infrastructure` | [`99c678e5`](https://github.com/mathlib-initiative/formalization.yaml/tree/99c678e569c7c4c0772db297c5ddd5e4c9b6322e) | [`card`](directory/by-repo/mathlib-initiative__formalization.yaml.md) |
 
@@ -152,12 +152,12 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 | [`google-deepmind/formal-papers-1970s`](https://github.com/google-deepmind/formal-papers-1970s) | `lean4` | `community` | 1 | — | `formalized-papers-general` | [`640173bf`](https://github.com/google-deepmind/formal-papers-1970s/tree/640173bfe124f8ce6b0a716c3c02bd80e28f110c) | [`card`](directory/by-repo/google-deepmind__formal-papers-1970s.md) |
 | [`google-deepmind/formal-papers-pre1500`](https://github.com/google-deepmind/formal-papers-pre1500) | `lean4` | `community` | 1 | — | `formalized-papers-general` | [`70c4fe22`](https://github.com/google-deepmind/formal-papers-pre1500/tree/70c4fe221e5936c65c13b730ff1c67ae245c5d7b) | [`card`](directory/by-repo/google-deepmind__formal-papers-pre1500.md) |
 
-### Open Conjectures, Domain Libraries & Blueprints (30 repos · 361,425 formal files)
+### Open Conjectures, Domain Libraries & Blueprints (30 repos · 361,427 formal files)
 
 | Repository | Assistant | Trust | Formal Files | Papers | Primary Domain | Pinned Head | Directory |
 |---|---|---|---|---:|---|---|---|
 | [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) | `lean4` | `curated` | 148,626 | — | `tactics-meta-infrastructure` | [`4db4bf95`](https://github.com/open-goat/pequalnp-proofs/tree/4db4bf951404b36631eab8311508cfb712268273) | [`card`](directory/by-repo/open-goat__pequalnp-proofs.md) |
-| [`lefttosolve2/open-math-agents`](https://github.com/lefttosolve2/open-math-agents) | `lean4` | `curated` | 123,805 | 2,761 | `open-conjectures` | [`276917c5`](https://github.com/lefttosolve2/open-math-agents/tree/276917c5a9ad151686f1828b1576afe624ce6b14) | [`card`](directory/by-repo/lefttosolve2__open-math-agents.md) |
+| [`lefttosolve2/open-math-agents`](https://github.com/lefttosolve2/open-math-agents) | `lean4` | `curated` | 123,807 | 2,761 | `open-conjectures` | [`9ab00f36`](https://github.com/lefttosolve2/open-math-agents/tree/9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e) | [`card`](directory/by-repo/lefttosolve2__open-math-agents.md) |
 | [`CBirkbeck/resolutionOfSingularities`](https://github.com/CBirkbeck/resolutionOfSingularities) | `lean4` | `curated` | 38,416 | — | `algebraic-geometry` | [`31c5631b`](https://github.com/CBirkbeck/resolutionOfSingularities/tree/31c5631b817735908d72adef5215744094d0782a) | [`card`](directory/by-repo/CBirkbeck__resolutionOfSingularities.md) |
 | [`isitsolved/lean-receipts`](https://github.com/isitsolved/lean-receipts) | `lean4` | `curated` | 10,153 | 1 | `open-conjectures` | [`20b230e9`](https://github.com/isitsolved/lean-receipts/tree/20b230e9d4e29d4cccf962e930f7f454679607cb) | [`card`](directory/by-repo/isitsolved__lean-receipts.md) |
 | [`1337isnot1337/solved-conjectures`](https://github.com/1337isnot1337/solved-conjectures) | `lean4` | `curated` | 8,375 | — | `tactics-meta-infrastructure` | [`c413381f`](https://github.com/1337isnot1337/solved-conjectures/tree/c413381fe43ac9856be7bc2033d170a82df9c7de) | [`card`](directory/by-repo/1337isnot1337__solved-conjectures.md) |
@@ -187,7 +187,7 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 | [`AxiomMath/gdm-formal-conjectures`](https://github.com/AxiomMath/gdm-formal-conjectures) | `lean4` | `curated` | 5 | — | `open-conjectures` | [`7944bd15`](https://github.com/AxiomMath/gdm-formal-conjectures/tree/7944bd15b135bc0cecfca5d65798dd92ea707259) | [`card`](directory/by-repo/AxiomMath__gdm-formal-conjectures.md) |
 | [`teorth/erdosproblems`](https://github.com/teorth/erdosproblems) | `lean4` | `curated` | 0 | — | `open-conjectures` | [`b61e2a6f`](https://github.com/teorth/erdosproblems/tree/b61e2a6fff7d59646405fc108dd0fd0027d462cb) | [`card`](directory/by-repo/teorth__erdosproblems.md) |
 
-### Hardware, Circuits, Tensor/GPU & Applied Physics (33 repos · 28,160 formal files)
+### Hardware, Circuits, Tensor/GPU & Applied Physics (34 repos · 29,485 formal files)
 
 | Repository | Assistant | Trust | Formal Files | Papers | Primary Domain | Pinned Head | Directory |
 |---|---|---|---|---:|---|---|---|
@@ -197,6 +197,7 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 | [`Verified-zkEVM/ArkLib`](https://github.com/Verified-zkEVM/ArkLib) | `lean4` | `curated` | 1,836 | — | `hardware-circuits-zk` | [`000a6693`](https://github.com/Verified-zkEVM/ArkLib/tree/000a6693bc6593710a76ba307e1807808316cced) | [`card`](directory/by-repo/Verified-zkEVM__ArkLib.md) |
 | [`lean-dojo/TorchLean`](https://github.com/lean-dojo/TorchLean) | `lean4` | `curated` | 1,487 | — | `tensors-ml-gpu` | [`41562cf0`](https://github.com/lean-dojo/TorchLean/tree/41562cf021e8419ecc57f18065d2d4485a5444a6) | [`card`](directory/by-repo/lean-dojo__TorchLean.md) |
 | [`Verilean/sparkle`](https://github.com/Verilean/sparkle) | `lean4` | `curated` | 1,390 | — | `hardware-circuits-zk` | [`d572f1c8`](https://github.com/Verilean/sparkle/tree/d572f1c82f7793d07c037e976622464e40782517) | [`card`](directory/by-repo/Verilean__sparkle.md) |
+| [`google/anneal`](https://github.com/google/anneal) | `lean4` | `curated` | 1,325 | — | `computer-science-verification` | [`dc381042`](https://github.com/google/anneal/tree/dc381042ef080d70cc195b0c86a35ec5544324cf) | [`card`](directory/by-repo/google__anneal.md) |
 | [`lecopivo/SciLean`](https://github.com/lecopivo/SciLean) | `lean4` | `curated` | 568 | — | `optimization-numerical` | [`95f8119a`](https://github.com/lecopivo/SciLean/tree/95f8119a2884e9c41f82136523bd5568ea7075c5) | [`card`](directory/by-repo/lecopivo__SciLean.md) |
 | [`tacitresearch/lanes`](https://github.com/tacitresearch/lanes) | `lean4` | `curated` | 559 | — | `computer-science-verification` | [`a6d0d024`](https://github.com/tacitresearch/lanes/tree/a6d0d024455cfcac16c82f6db32f829a63dace6d) | [`card`](directory/by-repo/tacitresearch__lanes.md) |
 | [`Verilean/hesper`](https://github.com/Verilean/hesper) | `lean4` | `curated` | 442 | — | `tensors-ml-gpu` | [`38fba720`](https://github.com/Verilean/hesper/tree/38fba72000a0d39a0421c5911378df9d28f6aca9) | [`card`](directory/by-repo/Verilean__hesper.md) |
@@ -252,7 +253,7 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 | [`math-comp/math-comp`](https://github.com/math-comp/math-comp) | `rocq` | `curated` | 150 | — | `algebra` | [`bb22e148`](https://github.com/math-comp/math-comp/tree/bb22e148cc0d008c4361d193949c2e829779471a) | [`card`](directory/by-repo/math-comp__math-comp.md) |
 | [`metamath/set.mm`](https://github.com/metamath/set.mm) | `metamath` | `curated` | 9 | — | `metamath-foundations` | [`22572c1d`](https://github.com/metamath/set.mm/tree/22572c1dcbf0cdafb706813109f3791d853c9309) | [`card`](directory/by-repo/metamath__set.mm.md) |
 
-### Auto-Discovered & Community-Submitted Repositories (350 repos · 1,121,838 formal files)
+### Auto-Discovered & Community-Submitted Repositories (349 repos · 1,120,514 formal files)
 
 | Repository | Assistant | Trust | Formal Files | Papers | Primary Domain | Pinned Head | Directory |
 |---|---|---|---|---:|---|---|---|
@@ -304,7 +305,6 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 | [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean) | `lean4` | `community` | 1,601 | — | `number-theory` | [`72fead10`](https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207) | [`card`](directory/by-repo/lsernau__grh-lean.md) |
 | [`Millillion/lasm`](https://github.com/Millillion/lasm) | `lean4` | `community` | 1,425 | — | `tactics-meta-infrastructure` | [`28871816`](https://github.com/Millillion/lasm/tree/28871816e5abeaa8c53b45af9865334bb51db575) | [`card`](directory/by-repo/Millillion__lasm.md) |
 | [`google-deepmind/cryptids`](https://github.com/google-deepmind/cryptids) | `lean4` | `community` | 1,351 | — | `formalized-papers-general` | [`ba39ee6b`](https://github.com/google-deepmind/cryptids/tree/ba39ee6b0ce16cdaf8e7db58997e9859a854385a) | [`card`](directory/by-repo/google-deepmind__cryptids.md) |
-| [`google/anneal`](https://github.com/google/anneal) | `lean4` | `community` | 1,325 | — | `computer-science-verification` | [`dc381042`](https://github.com/google/anneal/tree/dc381042ef080d70cc195b0c86a35ec5544324cf) | [`card`](directory/by-repo/google__anneal.md) |
 | [`haimengzhao/quantum-oracle-sketching`](https://github.com/haimengzhao/quantum-oracle-sketching) | `lean4` | `community` | 1,319 | — | `tactics-meta-infrastructure` | [`f9989f0b`](https://github.com/haimengzhao/quantum-oracle-sketching/tree/f9989f0b33ec6fb6bc95b1924e799fe6e2c9c72c) | [`card`](directory/by-repo/haimengzhao__quantum-oracle-sketching.md) |
 | [`benbrastmckie/BimodalLogic`](https://github.com/benbrastmckie/BimodalLogic) | `lean4` | `community` | 1,292 | — | `logic-foundations` | [`10c926c4`](https://github.com/benbrastmckie/BimodalLogic/tree/10c926c48599319bf8048927aed749b83af77ad5) | [`card`](directory/by-repo/benbrastmckie__BimodalLogic.md) |
 | [`AxiomMath/RamanujanPetersson`](https://github.com/AxiomMath/RamanujanPetersson) | `lean4` | `community` | 1,261 | — | `number-theory` | [`370925d3`](https://github.com/AxiomMath/RamanujanPetersson/tree/370925d38490a88e5e8c302ea3a9086279eb8f2b) | [`card`](directory/by-repo/AxiomMath__RamanujanPetersson.md) |
@@ -335,7 +335,7 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 | [`yangky11/miniF2F-lean4`](https://github.com/yangky11/miniF2F-lean4) | `lean4` | `community` | 492 | — | `formalized-papers-general` | [`5746b7d6`](https://github.com/yangky11/miniF2F-lean4/tree/5746b7d6c47855ce1294bed87329618ff7f1bc31) | [`card`](directory/by-repo/yangky11__miniF2F-lean4.md) |
 | [`leanprover/verso`](https://github.com/leanprover/verso) | `lean4` | `community` | 491 | — | `formalized-papers-general` | [`b9736f99`](https://github.com/leanprover/verso/tree/b9736f9980458b626c6619603ed310d4160de114) | [`card`](directory/by-repo/leanprover__verso.md) |
 | [`isitsolved/journal`](https://github.com/isitsolved/journal) | `lean4` | `community` | 462 | 242 | `combinatorics` | [`85898838`](https://github.com/isitsolved/journal/tree/858988389aa526c2845e89d01874663d9cf61f20) | [`card`](directory/by-repo/isitsolved__journal.md) |
-| [`opencompl/veir`](https://github.com/opencompl/veir) | `lean4` | `community` | 459 | — | `linear-representation` | [`e3d76e42`](https://github.com/opencompl/veir/tree/e3d76e4266925bce300fdfa38e9f9f22141c7261) | [`card`](directory/by-repo/opencompl__veir.md) |
+| [`opencompl/veir`](https://github.com/opencompl/veir) | `lean4` | `community` | 460 | — | `linear-representation` | [`eaaabafb`](https://github.com/opencompl/veir/tree/eaaabafbb1d789fca2f3063a763fb8d4cc601400) | [`card`](directory/by-repo/opencompl__veir.md) |
 | [`Verified-zkEVM/leanerVM`](https://github.com/Verified-zkEVM/leanerVM) | `lean4` | `community` | 436 | — | `computer-science-verification` | [`4bdd4e5a`](https://github.com/Verified-zkEVM/leanerVM/tree/4bdd4e5a4c6e19536508fc9b9ca4038f6d979999) | [`card`](directory/by-repo/Verified-zkEVM__leanerVM.md) |
 | [`AxiomMath/Mordell`](https://github.com/AxiomMath/Mordell) | `lean4` | `community` | 432 | — | `formalized-papers-general` | [`56788499`](https://github.com/AxiomMath/Mordell/tree/5678849972bbad0fb58362c61b553f413a33c86a) | [`card`](directory/by-repo/AxiomMath__Mordell.md) |
 | [`hhu-adam/Robo`](https://github.com/hhu-adam/Robo) | `lean4` | `community` | 425 | — | `information-game-theory` | [`41a43398`](https://github.com/hhu-adam/Robo/tree/41a43398e9a764ed433a9b0b1b61788afef9280f) | [`card`](directory/by-repo/hhu-adam__Robo.md) |
@@ -513,7 +513,7 @@ Browse the full taxonomy in [`directory/`](directory/README.md) or query via `py
 | [`lean-dojo/LeanCopilot`](https://github.com/lean-dojo/LeanCopilot) | `lean4` | `community` | 25 | — | `formalized-papers-general` | [`ee9eb62c`](https://github.com/lean-dojo/LeanCopilot/tree/ee9eb62cf3357d0991ce942f718ce0dafc75dc73) | [`card`](directory/by-repo/lean-dojo__LeanCopilot.md) |
 | [`leanprover-community/repl`](https://github.com/leanprover-community/repl) | `lean4` | `community` | 25 | — | `formalized-papers-general` | [`7cd717a5`](https://github.com/leanprover-community/repl/tree/7cd717a51e67c03a812db605c9a3478b3c1d6bce) | [`card`](directory/by-repo/leanprover-community__repl.md) |
 | [`leanprover-community/tutorials4`](https://github.com/leanprover-community/tutorials4) | `lean4` | `community` | 25 | — | `formalized-papers-general` | [`201d65c5`](https://github.com/leanprover-community/tutorials4/tree/201d65c5588d6bbd1e93d02d6bd0c90efa814dfe) | [`card`](directory/by-repo/leanprover-community__tutorials4.md) |
-| [`nakanoasaservice/uuid58`](https://github.com/nakanoasaservice/uuid58) | `lean4` | `community` | 25 | — | `linear-representation` | [`18fd08ac`](https://github.com/nakanoasaservice/uuid58/tree/18fd08acbf07b46b0cffa53aa2c74ae539e88dc5) | [`card`](directory/by-repo/nakanoasaservice__uuid58.md) |
+| [`nakanoasaservice/uuid58`](https://github.com/nakanoasaservice/uuid58) | `lean4` | `community` | 25 | — | `linear-representation` | [`a990432b`](https://github.com/nakanoasaservice/uuid58/tree/a990432b71167c031ecd0f1a430968b05193aa8e) | [`card`](directory/by-repo/nakanoasaservice__uuid58.md) |
 | [`Paper-Proof/paperproof`](https://github.com/Paper-Proof/paperproof) | `lean4` | `community` | 23 | — | `formalized-papers-general` | [`86dd2b80`](https://github.com/Paper-Proof/paperproof/tree/86dd2b804aec63768b6f2359f570c912abfdbf06) | [`card`](directory/by-repo/Paper-Proof__paperproof.md) |
 | [`aquariuslab/aquarius`](https://github.com/aquariuslab/computer) | `lean4` | `community` | 23 | — | `tactics-meta-infrastructure` | [`18f4c6b9`](https://github.com/aquariuslab/computer/tree/18f4c6b995152a4cb0d3f2e21909726e010c0312) | [`card`](directory/by-repo/aquariuslab__aquarius.md) |
 | [`aquariuslab/computer`](https://github.com/aquariuslab/computer) | `lean4` | `community` | 23 | — | `tactics-meta-infrastructure` | [`18f4c6b9`](https://github.com/aquariuslab/computer/tree/18f4c6b995152a4cb0d3f2e21909726e010c0312) | [`card`](directory/by-repo/aquariuslab__computer.md) |
