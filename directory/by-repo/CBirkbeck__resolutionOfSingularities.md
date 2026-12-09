@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `31c5631b817735908d72adef5215744094d0782a`
 - **Formal Proof Files:** `38,416` (out of `38,439` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CBirkbeck__resolutionOfSingularities__part01.jsonl.gz`, `index/repos/CBirkbeck__resolutionOfSingularities__part02.jsonl.gz` (560.2 KB)
-- **Upstream Git Size:** `135.46 MB` | **Stars:** `19` | **License:** `Unknown`
+- **Upstream Git Size:** `135.46 MB` | **Stars:** `20` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-08T09:32:13Z`
 - **Notes:** Lean 4 formalization of Resolution of Singularities in algebraic geometry.
 
