@@ -557,10 +557,10 @@
     },
     {
       "full_name": "lexifina/lean-us-law",
-      "tier": "community-discovered",
+      "tier": "systems-hardware-physics",
       "proof_assistant": "lean4",
       "default_domain": "law-policy-compliance",
-      "notes": "US federal and state statutory law in force formalized in Lean 4."
+      "notes": "US federal and state statutory law in force formalized in Lean 4 (84,000+ modules, 3.67M+ declarations)."
     },
     {
       "full_name": "chainreactors/vulnology",
@@ -821,6 +821,391 @@
       "proof_assistant": "lean4",
       "default_domain": "computer-science-verification",
       "notes": "Google Anneal (https://anneal.rs): formal verification for Rust programs (including unsafe Rust) in Lean 4 via mechanized rustc MIR semantics, lean-miri/MiniRust refinement proofs, and auditable receipts."
+    },
+    {
+      "full_name": "Verified-zkEVM/VCVio",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Machine-checked cryptographic proofs and oracle computation library in Lean 4."
+    },
+    {
+      "full_name": "ethereum/EthLib",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Formally verified Ethereum protocol primitives written in Lean 4."
+    },
+    {
+      "full_name": "starkware-libs/formal-proofs",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "StarkWare formal verification proofs for STARK cryptographic protocols in Lean 4."
+    },
+    {
+      "full_name": "leanprover/lean4",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Official Lean 4 programming language, standard library (Init/Std), kernel, and theorem prover."
+    },
+    {
+      "full_name": "leanprover-community/aesop",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Canonical white-box best-first proof search tactic automation for Lean 4."
+    },
+    {
+      "full_name": "leanprover/verso",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Official Lean 4 documentation, manual, and formal proof blueprint authoring toolchain."
+    },
+    {
+      "full_name": "leanprover/con-ron",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Official Lean FRO Rust port of the con-leche verified external Lean 4 kernel checker."
+    },
+    {
+      "full_name": "leanprover/lean4checker",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Official Lean FRO environment replay checker verifying compiled Lean 4 modules against the kernel."
+    },
+    {
+      "full_name": "longfellow-zk/longfellow-zk",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Google Longfellow Zero-Knowledge library for Identity Proofs with Lean 4 circuit and soundness verification."
+    },
+    {
+      "full_name": "dalek-cryptography/curve25519-dalek",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Pure-Rust Curve25519 and Ristretto cryptographic library with Lean 4 formal verification proofs."
+    },
+    {
+      "full_name": "anthropics/FlashProve",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Anthropic research prototype for zero-knowledge proofs of AI inference formalized in Lean 4."
+    },
+    {
+      "full_name": "google-deepmind/code-verification",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Google DeepMind machine-code level formal verification of Signal security properties in Lean 4."
+    },
+    {
+      "full_name": "strata-org/Strata",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Strata formal verification intermediate language and verification framework in Lean 4."
+    },
+    {
+      "full_name": "mit-pdos/perennial",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "MIT PDOS verification framework for concurrent crash-safe storage and distributed systems."
+    },
+    {
+      "full_name": "leanprover-community/iris-lean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Lean 4 port of Iris higher-order concurrent separation logic."
+    },
+    {
+      "full_name": "leanEthereum/leanVM",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "Minimal formally verified zkVM for Ethereum written in Lean 4."
+    },
+    {
+      "full_name": "leanprover/LNSym",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "AWS / Lean FRO Armv8 native code symbolic simulator and cryptographic binary verifier in Lean 4."
+    },
+    {
+      "full_name": "leanprover/SampCert",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "AWS / Lean FRO formally verified differential privacy samplers in Lean 4."
+    },
+    {
+      "full_name": "leanprover/KLR",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "tensors-ml-gpu",
+      "notes": "AWS / Lean FRO formalization of ML accelerator kernel languages (NKI / KLR) in Lean 4."
+    },
+    {
+      "full_name": "mlc-ai/tx-verify",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "tensors-ml-gpu",
+      "notes": "MLC AI formal verification of tensor programs and compiler transformations in Lean 4."
+    },
+    {
+      "full_name": "openai/NavierStokesAndEuler",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "analysis",
+      "notes": "OpenAI Lean 4 certificates accompanying Navier-Stokes and Euler fluid dynamics results."
+    },
+    {
+      "full_name": "anthropics/fermats-last-theorem",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Anthropic large-scale Lean 4 formalization of Fermat's Last Theorem."
+    },
+    {
+      "full_name": "AxiomMath/CFSG",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "notes": "AxiomMath Lean 4 formalization of the Classification of Finite Simple Groups (229,000+ files)."
+    },
+    {
+      "full_name": "AxiomMath/Stacks",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "algebraic-geometry",
+      "notes": "AxiomMath Lean 4 formalization of the Stacks Project in algebraic geometry (64,000+ files)."
+    },
+    {
+      "full_name": "google-deepmind/superhuman",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "Google DeepMind formal Lean 4 proofs and artifacts."
+    },
+    {
+      "full_name": "google-deepmind/alphaproof-nexus-results",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "Lean 4 math proofs generated by Google DeepMind AlphaProof Nexus with natural-language explanations."
+    },
+    {
+      "full_name": "vihren-dev/belay",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Belay: Lean 4 formal verification of SQLite schema migrations (discovered via Lean Zulip)."
+    },
+    {
+      "full_name": "kim-em/hex-dev",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "notes": "Development monorepo for Hex: verified computational algebra in Lean 4 (Scott Morrison / Lean FRO)."
+    },
+    {
+      "full_name": "leanprover/hex-lll",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "notes": "Verified LLL lattice basis reduction in Lean 4 for the Hex computational algebra project."
+    },
+    {
+      "full_name": "flamingoponderado/flapjack",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Flapjack: porting CakeML's Pancake verified low-level systems language to Lean 4."
+    },
+    {
+      "full_name": "leanprover/sos",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Lean FRO implementation of Harrison's sum-of-squares decision procedure for nonlinear real arithmetic."
+    },
+    {
+      "full_name": "WuProver/GroebnerTactic",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Gröbner basis polynomial decision tactics for Lean 4."
+    },
+    {
+      "full_name": "verse-lab/colean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Verse Lab coinductive types library and verification primitives for Lean 4."
+    },
+    {
+      "full_name": "verse-lab/loom2",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Verse Lab Loom2 weakest-precondition and program verification framework in Lean 4."
+    },
+    {
+      "full_name": "lunsong/JaxProof",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "tensors-ml-gpu",
+      "notes": "JaxProof: JAX numerical code generation and formal verification in Lean 4."
+    },
+    {
+      "full_name": "lecopivo/NumLean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "optimization-numerical",
+      "notes": "Library for verified numerical linear algebra in Lean 4."
+    },
+    {
+      "full_name": "yang-mills-group/OpenAI-YM-20261028",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "OpenAI construction of pure Yang-Mills theory formalized in Lean 4 (Oct 28, 2026)."
+    },
+    {
+      "full_name": "harmonic-ai/IMO2025",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "notes": "Harmonic AI Lean 4 formal proofs for IMO 2025."
+    },
+    {
+      "full_name": "wcook04/plectis-erdos",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "open-conjectures",
+      "notes": "Papers, Lean 4 proofs, and persistent research records for eight Erdős problems."
+    },
+    {
+      "full_name": "sciencraft/LeanCat",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "category-theory",
+      "notes": "LeanCat: Lean 4 formalization benchmark for category theory."
+    },
+    {
+      "full_name": "ctchou/AutomataTheory",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Formalization of automata theory in Lean 4."
+    },
+    {
+      "full_name": "jcreedcmu/Noperthedron",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "geometry-topology",
+      "notes": "Machine-checked Lean 4 proof that the Noperthedron lacks Rupert's property."
+    },
+    {
+      "full_name": "digama0/ConZF",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "logic-foundations",
+      "notes": "Mario Carneiro's proof of the consistency of ZF set theory in axiom-free Lean 4."
+    },
+    {
+      "full_name": "kim-em/KnuthClaudeLean",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "notes": "Scott Morrison's Lean 4 formalization of Donald Knuth's 'Claude's Cycles' paper."
+    },
+    {
+      "full_name": "Paul-Lez/HodgeConjecture",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "algebraic-geometry",
+      "notes": "Lean 4 formalization project around the Hodge Conjecture."
+    },
+    {
+      "full_name": "m4lvin/lean4-pdl",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "logic-foundations",
+      "notes": "Propositional Dynamic Logic and Craig Interpolation formalized in Lean 4."
+    },
+    {
+      "full_name": "deancureton/MovingSofa",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "geometry-topology",
+      "notes": "Lean 4 autoformalization of Jineon Baek's solution to the moving sofa problem."
+    },
+    {
+      "full_name": "frenzymath/FormalPantheon",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Living archive of formalized mathematics project results in Lean 4."
+    },
+    {
+      "full_name": "felixpernegger/pibase-lean",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "geometry-topology",
+      "notes": "Lean 4 formalization of pi-Base (Counterexamples in Topology)."
+    },
+    {
+      "full_name": "vlad902/dart-lean",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "notes": "Lean 4 formalization of the Database of Ring Theory (DaRT)."
+    },
+    {
+      "full_name": "MichaelStollBayreuth/RatpointsLean",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Verified Lean 4 model of ratpoints for finding rational points on hyperelliptic curves."
+    },
+    {
+      "full_name": "MichaelStollBayreuth/HyperellipticCurves",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "algebraic-geometry",
+      "notes": "Lean 4 formalization of the Chabauty-Coleman bound for odd-degree hyperelliptic curves."
+    },
+    {
+      "full_name": "kay-akiyama/srg266-nonexistence-lean",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "notes": "Machine-checked Lean 4 proof of the nonexistence of strongly regular graph SRG(266, 45, 0, 9)."
+    },
+    {
+      "full_name": "tejasvi/lean4body",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "Programs, certificates, and Lean 4 formalization for the unique central configuration of the 4-body problem."
+    },
+    {
+      "full_name": "ANR-FALSE/PadicModForms",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Formalization of algebraic and p-adic modular forms in Lean 4."
     }
   ],
   "auto_discover": [

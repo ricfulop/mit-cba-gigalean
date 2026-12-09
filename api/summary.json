@@ -36,10 +36,10 @@
     },
     "core-foundation": {
       "label": "Core Lean 4 Foundations & AI-Scale Libraries",
-      "repositories": 15,
-      "formal_files": 200350,
-      "upstream_size_kb": 16789353,
-      "index_gz_bytes": 2734957
+      "repositories": 20,
+      "formal_files": 210197,
+      "upstream_size_kb": 24955592,
+      "index_gz_bytes": 2844647
     },
     "formalized-papers": {
       "label": "Formalized Research Papers Archives",
@@ -50,24 +50,24 @@
     },
     "conjectures-blueprints": {
       "label": "Open Conjectures, Domain Libraries & Blueprints",
-      "repositories": 30,
-      "formal_files": 362780,
-      "upstream_size_kb": 5775441,
-      "index_gz_bytes": 3125023
+      "repositories": 34,
+      "formal_files": 719884,
+      "upstream_size_kb": 19075574,
+      "index_gz_bytes": 7367299
     },
     "systems-hardware-physics": {
       "label": "Hardware, Circuits, Tensor/GPU & Applied Physics",
-      "repositories": 34,
-      "formal_files": 29500,
-      "upstream_size_kb": 1234844,
-      "index_gz_bytes": 341388
+      "repositories": 50,
+      "formal_files": 176783,
+      "upstream_size_kb": 4117683,
+      "index_gz_bytes": 1554124
     },
     "ai-provers": {
       "label": "AI Provers, Autoformalization & Toolchains",
-      "repositories": 14,
-      "formal_files": 8387,
-      "upstream_size_kb": 213586,
-      "index_gz_bytes": 94133
+      "repositories": 16,
+      "formal_files": 8540,
+      "upstream_size_kb": 233962,
+      "index_gz_bytes": 96870
     },
     "cross-assistant": {
       "label": "Cross-Assistant Reference Libraries",
@@ -78,24 +78,24 @@
     },
     "community-discovered": {
       "label": "Auto-Discovered & Community-Submitted Repositories",
-      "repositories": 355,
-      "formal_files": 1124389,
-      "upstream_size_kb": 66798105,
-      "index_gz_bytes": 13051139
+      "repositories": 328,
+      "formal_files": 610002,
+      "upstream_size_kb": 42428518,
+      "index_gz_bytes": 7483700
     }
   },
   "trust_level_counts": {
     "community": {
-      "repositories": 397,
-      "formal_files": 1338626
+      "repositories": 370,
+      "formal_files": 824239
     },
     "curated": {
-      "repositories": 90,
-      "formal_files": 613587
+      "repositories": 112,
+      "formal_files": 1118127
     },
     "verified_core": {
-      "repositories": 16,
-      "formal_files": 200755
+      "repositories": 21,
+      "formal_files": 210602
     }
   },
   "assistant_counts": {
