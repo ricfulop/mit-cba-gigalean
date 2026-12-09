@@ -1,13 +1,13 @@
 # Verified-zkEVM/VCVio
 
 - **Upstream URL:** https://github.com/Verified-zkEVM/VCVio
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `28871c55bf70bed7c03b47ee487c647ec2d0291b`
 - **Formal Proof Files:** `2,482` (out of `2,799` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verified-zkEVM__VCVio.jsonl.gz` (31.9 KB)
 - **Upstream Git Size:** `81.91 MB` | **Stars:** `188` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T10:38:31Z`
-- **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T14:16:48Z`
+- **Notes:** Machine-checked cryptographic proofs and oracle computation library in Lean 4.
 
 ## Agent Commands
 ```bash

@@ -1,13 +1,13 @@
 # google-deepmind/code-verification
 
 - **Upstream URL:** https://github.com/google-deepmind/code-verification
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `4cdd81c5efb0751f32b1871545e1c4cb3158473e`
 - **Formal Proof Files:** `9,582` (out of `10,520` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__code-verification.jsonl.gz` (97.7 KB)
-- **Upstream Git Size:** `201.87 MB` | **Stars:** `340` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `201.87 MB` | **Stars:** `342` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-08T23:34:21Z`
-- **Notes:** Auto-discovered active Lean 4 repository from watched organization.
+- **Notes:** Google DeepMind machine-code level formal verification of Signal security properties in Lean 4.
 
 ## Agent Commands
 ```bash

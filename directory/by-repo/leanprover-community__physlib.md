@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/physlib
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `66800825a20dfce44286973e44bbd8961c4eccde`
-- **Formal Proof Files:** `1,766` (out of `1,908` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/leanprover-community__physlib.jsonl.gz` (25.3 KB)
-- **Upstream Git Size:** `22.78 MB` | **Stars:** `946` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T10:55:37Z`
+- **Pinned Commit (`master`):** `7f5e6236f4c26b70d43dd6634fd6f104909884d5`
+- **Formal Proof Files:** `1,772` (out of `1,915` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/leanprover-community__physlib.jsonl.gz` (25.4 KB)
+- **Upstream Git Size:** `22.81 MB` | **Stars:** `946` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T13:27:30Z`
 - **Notes:** PhysLib (formerly HEPLean): theoretical physics formalization library in Lean 4.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch leanprover-community/physlib --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 918 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 924 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 266 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 260 |
 | [`algebra`](../by-domain/algebra.md) | 161 |
@@ -36,7 +36,7 @@ python3 scripts/gigalean.py fetch leanprover-community/physlib --dest .cache/che
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `theoretical-physics-quantum-gravity` | `PhyslibAlpha` | 313 |
+| `theoretical-physics-quantum-gravity` | `PhyslibAlpha` | 319 |
 | `probability-statistics` | `PhyslibAlpha` | 207 |
 | `tactics-meta-infrastructure` | `PhyslibAlpha` | 164 |
 | `algebra` | `PhyslibAlpha` | 148 |
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch leanprover-community/physlib --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean)
-- `algebra`: [`Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean)
-- `algebra`: [`Physlib/ClassicalFieldTheory/Local/Variation.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/ClassicalFieldTheory/Local/Variation.lean)
-- `analysis`: [`Physlib/FluidDynamics/CauchyFlow/Basic.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/FluidDynamics/CauchyFlow/Basic.lean)
-- `analysis`: [`Physlib/FluidDynamics/CauchyFlow/BodyForce.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/FluidDynamics/CauchyFlow/BodyForce.lean)
-- `analysis`: [`Physlib/FluidDynamics/CauchyFlow/Inviscid.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/FluidDynamics/CauchyFlow/Inviscid.lean)
-- `combinatorics`: [`Physlib/LatticeQFT/Basic.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/LatticeQFT/Basic.lean)
-- `formalized-papers-general`: [`PhyslibAlpha/ProbabilisticTheory/Examples/GBit.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/PhyslibAlpha/ProbabilisticTheory/Examples/GBit.lean)
-- `formalized-papers-general`: [`PhyslibAlpha/ProbabilisticTheory/Examples/NormCone.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/PhyslibAlpha/ProbabilisticTheory/Examples/NormCone.lean)
-- `formalized-papers-general`: [`PhyslibAlpha/ProbabilisticTheory/Examples/Qubit.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/PhyslibAlpha/ProbabilisticTheory/Examples/Qubit.lean)
-- `geometry-topology`: [`Physlib/SpaceAndTime/Space/EuclideanGroup/Action.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/SpaceAndTime/Space/EuclideanGroup/Action.lean)
-- `geometry-topology`: [`Physlib/SpaceAndTime/Space/EuclideanGroup/AffineGroup.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/SpaceAndTime/Space/EuclideanGroup/AffineGroup.lean)
-- `geometry-topology`: [`Physlib/SpaceAndTime/Space/EuclideanGroup/Basic.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/SpaceAndTime/Space/EuclideanGroup/Basic.lean)
-- `linear-representation`: [`Physlib/Particles/BeyondTheStandardModel/TwoHDM/GramMatrix.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/Particles/BeyondTheStandardModel/TwoHDM/GramMatrix.lean)
-- `linear-representation`: [`Physlib/SpaceAndTime/Space/Derivatives/MatrixDiv.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/SpaceAndTime/Space/Derivatives/MatrixDiv.lean)
-- `linear-representation`: [`Physlib/SpaceAndTime/Time/MatrixDerivatives.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/SpaceAndTime/Time/MatrixDerivatives.lean)
-- `measure-dynamics`: [`Physlib/FluidDynamics/FluidFlow/Basic.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/FluidDynamics/FluidFlow/Basic.lean)
-- `measure-dynamics`: [`Physlib/FluidDynamics/FluidFlow/Continuity.lean`](https://github.com/leanprover-community/physlib/blob/66800825a20dfce44286973e44bbd8961c4eccde/Physlib/FluidDynamics/FluidFlow/Continuity.lean)
+- `algebra`: [`Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean)
+- `algebra`: [`Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean)
+- `algebra`: [`Physlib/ClassicalFieldTheory/Local/Variation.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/ClassicalFieldTheory/Local/Variation.lean)
+- `analysis`: [`Physlib/FluidDynamics/CauchyFlow/Basic.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/FluidDynamics/CauchyFlow/Basic.lean)
+- `analysis`: [`Physlib/FluidDynamics/CauchyFlow/BodyForce.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/FluidDynamics/CauchyFlow/BodyForce.lean)
+- `analysis`: [`Physlib/FluidDynamics/CauchyFlow/Inviscid.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/FluidDynamics/CauchyFlow/Inviscid.lean)
+- `combinatorics`: [`Physlib/LatticeQFT/Basic.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/LatticeQFT/Basic.lean)
+- `formalized-papers-general`: [`PhyslibAlpha/ProbabilisticTheory/Examples/GBit.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/PhyslibAlpha/ProbabilisticTheory/Examples/GBit.lean)
+- `formalized-papers-general`: [`PhyslibAlpha/ProbabilisticTheory/Examples/NormCone.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/PhyslibAlpha/ProbabilisticTheory/Examples/NormCone.lean)
+- `formalized-papers-general`: [`PhyslibAlpha/ProbabilisticTheory/Examples/Qubit.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/PhyslibAlpha/ProbabilisticTheory/Examples/Qubit.lean)
+- `geometry-topology`: [`Physlib/SpaceAndTime/Space/EuclideanGroup/Action.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/SpaceAndTime/Space/EuclideanGroup/Action.lean)
+- `geometry-topology`: [`Physlib/SpaceAndTime/Space/EuclideanGroup/AffineGroup.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/SpaceAndTime/Space/EuclideanGroup/AffineGroup.lean)
+- `geometry-topology`: [`Physlib/SpaceAndTime/Space/EuclideanGroup/Basic.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/SpaceAndTime/Space/EuclideanGroup/Basic.lean)
+- `linear-representation`: [`Physlib/Particles/BeyondTheStandardModel/TwoHDM/GramMatrix.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/Particles/BeyondTheStandardModel/TwoHDM/GramMatrix.lean)
+- `linear-representation`: [`Physlib/SpaceAndTime/Space/Derivatives/MatrixDiv.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/SpaceAndTime/Space/Derivatives/MatrixDiv.lean)
+- `linear-representation`: [`Physlib/SpaceAndTime/Time/MatrixDerivatives.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/SpaceAndTime/Time/MatrixDerivatives.lean)
+- `measure-dynamics`: [`Physlib/FluidDynamics/FluidFlow/Basic.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/FluidDynamics/FluidFlow/Basic.lean)
+- `measure-dynamics`: [`Physlib/FluidDynamics/FluidFlow/Continuity.lean`](https://github.com/leanprover-community/physlib/blob/7f5e6236f4c26b70d43dd6634fd6f104909884d5/Physlib/FluidDynamics/FluidFlow/Continuity.lean)

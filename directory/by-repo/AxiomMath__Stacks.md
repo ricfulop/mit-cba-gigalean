@@ -1,13 +1,13 @@
 # AxiomMath/Stacks
 
 - **Upstream URL:** https://github.com/AxiomMath/Stacks
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `0fda22615cc667db43a1f335ab21abba659c976e`
 - **Formal Proof Files:** `64,216` (out of `64,227` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__Stacks__part01.jsonl.gz`, `index/repos/AxiomMath__Stacks__part02.jsonl.gz`, `index/repos/AxiomMath__Stacks__part03.jsonl.gz` (789.8 KB)
 - **Upstream Git Size:** `391.81 MB` | **Stars:** `163` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-05T14:43:19Z`
-- **Notes:** Auto-discovered active Lean 4 repository from watched organization.
+- **Notes:** AxiomMath Lean 4 formalization of the Stacks Project in algebraic geometry (64,000+ files).
 
 ## Agent Commands
 ```bash

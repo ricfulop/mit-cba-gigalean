@@ -1,13 +1,13 @@
 # AxiomMath/CFSG
 
 - **Upstream URL:** https://github.com/AxiomMath/CFSG
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `b74053fde8c09f763d5537cedc5270ef8a8676b0`
 - **Formal Proof Files:** `229,751` (out of `265,495` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__CFSG__part01.jsonl.gz`, `index/repos/AxiomMath__CFSG__part02.jsonl.gz`, `index/repos/AxiomMath__CFSG__part03.jsonl.gz`, `index/repos/AxiomMath__CFSG__part04.jsonl.gz`, `index/repos/AxiomMath__CFSG__part05.jsonl.gz`, `index/repos/AxiomMath__CFSG__part06.jsonl.gz`, `index/repos/AxiomMath__CFSG__part07.jsonl.gz`, `index/repos/AxiomMath__CFSG__part08.jsonl.gz`, `index/repos/AxiomMath__CFSG__part09.jsonl.gz`, `index/repos/AxiomMath__CFSG__part10.jsonl.gz` (2.02 MB)
 - **Upstream Git Size:** `12.07 GB` | **Stars:** `182` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-01T22:09:29Z`
-- **Notes:** Auto-discovered active Lean 4 repository from watched organization.
+- **Notes:** AxiomMath Lean 4 formalization of the Classification of Finite Simple Groups (229,000+ files).
 
 ## Agent Commands
 ```bash

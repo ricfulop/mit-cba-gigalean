@@ -1,13 +1,13 @@
 # longfellow-zk/longfellow-zk
 
 - **Upstream URL:** https://github.com/longfellow-zk/longfellow-zk
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `fde2947ad7d3b9a7ea603711da63739faf26ae21`
 - **Formal Proof Files:** `1,214` (out of `3,892` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/longfellow-zk__longfellow-zk.jsonl.gz` (14.3 KB)
 - **Upstream Git Size:** `63.17 MB` | **Stars:** `1,342` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-29T13:59:31Z`
-- **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
+- **Notes:** Google Longfellow Zero-Knowledge library for Identity Proofs with Lean 4 circuit and soundness verification.
 
 ## Agent Commands
 ```bash
