@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `070b9714df4b44ade0f29bc90f80e4e588ff3e7d`
 - **Formal Proof Files:** `44` (out of `271` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zizorobotics__pvsnp.jsonl.gz` (621 B)
-- **Upstream Git Size:** `1.09 MB` | **Stars:** `26` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.09 MB` | **Stars:** `27` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T00:08:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
