@@ -1,6 +1,6 @@
 {
   "domain_count": 26,
-  "total_formal_files": 2146451,
+  "total_formal_files": 2146455,
   "domains": [
     {
       "slug": "tactics-meta-infrastructure",
@@ -1321,12 +1321,12 @@
       "slug": "open-conjectures",
       "label": "Open Mathematical Conjectures",
       "description": "Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.",
-      "formal_files": 97633,
+      "formal_files": 97634,
       "repo_count": 6,
       "top_repos": [
         {
           "repo": "lefttosolve2/open-math-agents",
-          "count": 90692
+          "count": 90693
         },
         {
           "repo": "isitsolved/lean-receipts",
@@ -1356,7 +1356,7 @@
         },
         {
           "subarea": "proofs",
-          "count": 36624
+          "count": 36625
         },
         {
           "subarea": "reductions",
@@ -1436,91 +1436,91 @@
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H1.lean",
           "module": "proofs.ABC.abc.R1.H1",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.R1.H2.R1.H1",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R1.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.R1.H2.R1.H2.R1.H1",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R2.H1.lean",
           "module": "proofs.ABC.abc.R1.H2.R2.H1",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R2.H2.lean",
           "module": "proofs.ABC.abc.R1.H2.R2.H2",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R2.H1.lean",
           "module": "proofs.ABC.abc.R2.H1",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R2.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.R2.H2.R1.H1",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H1.lean",
           "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H1",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2.lean",
           "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.quality.R1.H1.lean",
           "module": "proofs.ABC.abc.variants.quality.R1.H1",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.R1.H1.lean",
           "module": "proofs.AgohGiuga.agoh_giuga.R1.H1.R1.H1",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.R1.H2.lean",
           "module": "proofs.AgohGiuga.agoh_giuga.R1.H1.R1.H2",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.lean",
           "module": "proofs.AgohGiuga.agoh_giuga.R1.H1",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/AgohGiuga.agoh_giuga.R1.H2.R1.H1.lean",
           "module": "proofs.AgohGiuga.agoh_giuga.R1.H2.R1.H1",
-          "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14"
+          "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e"
         }
       ]
     },
@@ -1528,7 +1528,7 @@
       "slug": "computer-science-verification",
       "label": "Computer Science, Complexity & Verification",
       "description": "Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.",
-      "formal_files": 95990,
+      "formal_files": 95991,
       "repo_count": 180,
       "top_repos": [
         {
@@ -1537,7 +1537,7 @@
         },
         {
           "repo": "cslib-community/cslib-frontier",
-          "count": 15691
+          "count": 15692
         },
         {
           "repo": "facebookresearch/atlas-lean",
@@ -1651,7 +1651,7 @@
         },
         {
           "subarea": "Crypto",
-          "count": 1686
+          "count": 1687
         },
         {
           "subarea": "QuantumAlg",
@@ -1922,12 +1922,12 @@
       "slug": "combinatorics",
       "label": "Combinatorics & Graph Theory",
       "description": "Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.",
-      "formal_files": 81295,
+      "formal_files": 81296,
       "repo_count": 138,
       "top_repos": [
         {
           "repo": "lefttosolve2/open-math-agents",
-          "count": 29936
+          "count": 29937
         },
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
@@ -2009,7 +2009,7 @@
       "top_subareas": [
         {
           "subarea": "proofs",
-          "count": 15972
+          "count": 15973
         },
         {
           "subarea": "reductions",
@@ -2974,7 +2974,7 @@
       "slug": "linear-representation",
       "label": "Linear Algebra & Representation Theory",
       "description": "Matrices, spectral theory, Lie/group representations, and quantum groups.",
-      "formal_files": 41407,
+      "formal_files": 41408,
       "repo_count": 135,
       "top_repos": [
         {
@@ -3055,7 +3055,7 @@
         },
         {
           "repo": "opencompl/veir",
-          "count": 307
+          "count": 308
         }
       ],
       "top_subareas": [
@@ -3125,7 +3125,7 @@
         },
         {
           "subarea": "Veir",
-          "count": 217
+          "count": 218
         },
         {
           "subarea": "Foundations",

@@ -2,7 +2,7 @@
 
 Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs, GitHub search, and accepted community submissions.
 
-- **Repositories:** `350` | **Total Formal Files:** `1,121,838`
+- **Repositories:** `349` | **Total Formal Files:** `1,120,514`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -54,7 +54,6 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`lsernau/grh-lean`](../by-repo/lsernau__grh-lean.md) | `lean4` | `community` | 1,601 | `number-theory` | `72fead102f` |
 | [`Millillion/lasm`](../by-repo/Millillion__lasm.md) | `lean4` | `community` | 1,425 | `tactics-meta-infrastructure` | `28871816e5` |
 | [`google-deepmind/cryptids`](../by-repo/google-deepmind__cryptids.md) | `lean4` | `community` | 1,351 | `formalized-papers-general` | `ba39ee6b0c` |
-| [`google/anneal`](../by-repo/google__anneal.md) | `lean4` | `community` | 1,325 | `computer-science-verification` | `dc381042ef` |
 | [`haimengzhao/quantum-oracle-sketching`](../by-repo/haimengzhao__quantum-oracle-sketching.md) | `lean4` | `community` | 1,319 | `tactics-meta-infrastructure` | `f9989f0b33` |
 | [`benbrastmckie/BimodalLogic`](../by-repo/benbrastmckie__BimodalLogic.md) | `lean4` | `community` | 1,292 | `logic-foundations` | `10c926c485` |
 | [`AxiomMath/RamanujanPetersson`](../by-repo/AxiomMath__RamanujanPetersson.md) | `lean4` | `community` | 1,261 | `number-theory` | `370925d384` |
@@ -85,7 +84,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`yangky11/miniF2F-lean4`](../by-repo/yangky11__miniF2F-lean4.md) | `lean4` | `community` | 492 | `formalized-papers-general` | `5746b7d6c4` |
 | [`leanprover/verso`](../by-repo/leanprover__verso.md) | `lean4` | `community` | 491 | `formalized-papers-general` | `b9736f9980` |
 | [`isitsolved/journal`](../by-repo/isitsolved__journal.md) | `lean4` | `community` | 462 | `combinatorics` | `858988389a` |
-| [`opencompl/veir`](../by-repo/opencompl__veir.md) | `lean4` | `community` | 459 | `linear-representation` | `e3d76e4266` |
+| [`opencompl/veir`](../by-repo/opencompl__veir.md) | `lean4` | `community` | 460 | `linear-representation` | `eaaabafbb1` |
 | [`Verified-zkEVM/leanerVM`](../by-repo/Verified-zkEVM__leanerVM.md) | `lean4` | `community` | 436 | `computer-science-verification` | `4bdd4e5a4c` |
 | [`AxiomMath/Mordell`](../by-repo/AxiomMath__Mordell.md) | `lean4` | `community` | 432 | `formalized-papers-general` | `5678849972` |
 | [`hhu-adam/Robo`](../by-repo/hhu-adam__Robo.md) | `lean4` | `community` | 425 | `information-game-theory` | `41a43398e9` |
@@ -263,7 +262,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`lean-dojo/LeanCopilot`](../by-repo/lean-dojo__LeanCopilot.md) | `lean4` | `community` | 25 | `formalized-papers-general` | `ee9eb62cf3` |
 | [`leanprover-community/repl`](../by-repo/leanprover-community__repl.md) | `lean4` | `community` | 25 | `formalized-papers-general` | `7cd717a51e` |
 | [`leanprover-community/tutorials4`](../by-repo/leanprover-community__tutorials4.md) | `lean4` | `community` | 25 | `formalized-papers-general` | `201d65c558` |
-| [`nakanoasaservice/uuid58`](../by-repo/nakanoasaservice__uuid58.md) | `lean4` | `community` | 25 | `linear-representation` | `18fd08acbf` |
+| [`nakanoasaservice/uuid58`](../by-repo/nakanoasaservice__uuid58.md) | `lean4` | `community` | 25 | `linear-representation` | `a990432b71` |
 | [`Paper-Proof/paperproof`](../by-repo/Paper-Proof__paperproof.md) | `lean4` | `community` | 23 | `formalized-papers-general` | `86dd2b804a` |
 | [`aquariuslab/aquarius`](../by-repo/aquariuslab__aquarius.md) | `lean4` | `community` | 23 | `tactics-meta-infrastructure` | `18f4c6b995` |
 | [`aquariuslab/computer`](../by-repo/aquariuslab__computer.md) | `lean4` | `community` | 23 | `tactics-meta-infrastructure` | `18f4c6b995` |

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "checked_at_utc": "2026-12-09T05:35:28Z",
-  "total_formal_files": 2146466,
-  "lean4_total_files": 2135619,
+  "checked_at_utc": "2026-12-09T05:40:42Z",
+  "total_formal_files": 2146470,
+  "lean4_total_files": 2135623,
   "total_papers": 29412,
   "papers_shard": "index/papers.jsonl.gz",
   "shards": [
@@ -87,8 +87,8 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14",
-      "formal_files": 123805,
+      "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e",
+      "formal_files": 123807,
       "files": [
         "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
         "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -347,8 +347,8 @@
       "trust_level": "verified_core",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "6575dd0f09f589107343bcb31a93fbab21d6b275",
-      "formal_files": 21103,
+      "head_sha": "8b179db979ebd63eecb58cfe8768084cf18834aa",
+      "formal_files": 21104,
       "files": [
         "index/repos/cslib-community__cslib-frontier.jsonl.gz"
       ]
@@ -1099,9 +1099,9 @@
     },
     {
       "repo": "google/anneal",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
+      "tier": "systems-hardware-physics",
+      "trust_level": "curated",
+      "discovery_source": "curated",
       "proof_assistant": "lean4",
       "head_sha": "dc381042ef080d70cc195b0c86a35ec5544324cf",
       "formal_files": 1325,
@@ -1703,8 +1703,8 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "e3d76e4266925bce300fdfa38e9f9f22141c7261",
-      "formal_files": 459,
+      "head_sha": "eaaabafbb1d789fca2f3063a763fb8d4cc601400",
+      "formal_files": 460,
       "files": [
         "index/repos/opencompl__veir.jsonl.gz"
       ]
@@ -2363,7 +2363,7 @@
       "trust_level": "verified_core",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "bacda0508d43c133ea71334f1125b65614d56128",
+      "head_sha": "8c9d71c3a18f38aff5e7b2d65b7966b6dd968946",
       "formal_files": 247,
       "files": [
         "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
@@ -4367,7 +4367,7 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "18fd08acbf07b46b0cffa53aa2c74ae539e88dc5",
+      "head_sha": "a990432b71167c031ecd0f1a430968b05193aa8e",
       "formal_files": 25,
       "files": [
         "index/repos/nakanoasaservice__uuid58.jsonl.gz"

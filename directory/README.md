@@ -1,6 +1,6 @@
 # MIT CBA GigaLean Directory
 
-Untruncated, auto-classified directory of **2,146,466** formal files (**2,135,619** `.lean`) as of `2026-12-09T05:35:28Z`.
+Untruncated, auto-classified directory of **2,146,470** formal files (**2,135,623** `.lean`) as of `2026-12-09T05:40:42Z`.
 
 ## Browse Views
 - **By Domain:** `directory/by-domain/<domain-slug>.md`
@@ -16,14 +16,14 @@ Untruncated, auto-classified directory of **2,146,466** formal files (**2,135,61
 | [Algebra, Rings, Groups & Fields](by-domain/algebra.md) | 261,254 | 210 |
 | [Algebraic Geometry & Commutative Algebra](by-domain/algebraic-geometry.md) | 189,943 | 75 |
 | [Number Theory](by-domain/number-theory.md) | 129,690 | 171 |
-| [Open Mathematical Conjectures](by-domain/open-conjectures.md) | 97,633 | 6 |
-| [Computer Science, Complexity & Verification](by-domain/computer-science-verification.md) | 95,990 | 180 |
+| [Open Mathematical Conjectures](by-domain/open-conjectures.md) | 97,634 | 6 |
+| [Computer Science, Complexity & Verification](by-domain/computer-science-verification.md) | 95,991 | 180 |
 | [Law, Policy & Compliance](by-domain/law-policy-compliance.md) | 84,475 | 2 |
-| [Combinatorics & Graph Theory](by-domain/combinatorics.md) | 81,295 | 138 |
+| [Combinatorics & Graph Theory](by-domain/combinatorics.md) | 81,296 | 138 |
 | [Tensors, GPU Kernels & Verified ML](by-domain/tensors-ml-gpu.md) | 79,795 | 143 |
 | [Analysis & PDEs](by-domain/analysis.md) | 55,781 | 121 |
 | [Geometry & Topology](by-domain/geometry-topology.md) | 51,089 | 119 |
-| [Linear Algebra & Representation Theory](by-domain/linear-representation.md) | 41,407 | 135 |
+| [Linear Algebra & Representation Theory](by-domain/linear-representation.md) | 41,408 | 135 |
 | [Probability & Statistics](by-domain/probability-statistics.md) | 30,949 | 124 |
 | [Theoretical Physics & Quantum Gravity](by-domain/theoretical-physics-quantum-gravity.md) | 26,087 | 99 |
 | [Optimization & Numerical Analysis](by-domain/optimization-numerical.md) | 20,312 | 111 |
