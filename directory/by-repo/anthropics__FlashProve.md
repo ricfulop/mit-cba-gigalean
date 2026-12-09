@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9e2bdd8ff5bf9c62f18263d7dac189b0400b260c`
 - **Formal Proof Files:** `29,566` (out of `30,873` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anthropics__FlashProve__part01.jsonl.gz`, `index/repos/anthropics__FlashProve__part02.jsonl.gz` (273.1 KB)
-- **Upstream Git Size:** `170.38 MB` | **Stars:** `1,125` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `170.38 MB` | **Stars:** `1,126` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-30T21:00:23Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `65748d8228a752e9773e5724c298d0efd81ee39d`
 - **Formal Proof Files:** `6` (out of `116` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__lean4web.jsonl.gz` (267 B)
-- **Upstream Git Size:** `4.91 MB` | **Stars:** `173` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.91 MB` | **Stars:** `174` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-06T12:34:30Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Halley-Lab/hee
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `12b9c5c0c7ac43bb24bcb13904f505481f34c9b9`
-- **Formal Proof Files:** `21` (out of `210` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `6d7b4f808fa68054bb284aa5152e60d072fd3361`
+- **Formal Proof Files:** `21` (out of `213` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Halley-Lab__hee.jsonl.gz` (593 B)
-- **Upstream Git Size:** `1.77 MB` | **Stars:** `62` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T17:48:17Z`
+- **Upstream Git Size:** `2.00 MB` | **Stars:** `62` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T03:54:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,12 +33,12 @@ python3 scripts/gigalean.py fetch Halley-Lab/hee --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`docs/examples/merge-tariff/problem.lean`](https://github.com/Halley-Lab/hee/blob/12b9c5c0c7ac43bb24bcb13904f505481f34c9b9/docs/examples/merge-tariff/problem.lean)
-- `formalized-papers-general`: [`docs/examples/merge-tariff/proof.lean`](https://github.com/Halley-Lab/hee/blob/12b9c5c0c7ac43bb24bcb13904f505481f34c9b9/docs/examples/merge-tariff/proof.lean)
-- `formalized-papers-general`: [`docs/examples/pentagon-flip-trap/disproof.lean`](https://github.com/Halley-Lab/hee/blob/12b9c5c0c7ac43bb24bcb13904f505481f34c9b9/docs/examples/pentagon-flip-trap/disproof.lean)
-- `number-theory`: [`problems/collatz-conjecture/problem.lean`](https://github.com/Halley-Lab/hee/blob/12b9c5c0c7ac43bb24bcb13904f505481f34c9b9/problems/collatz-conjecture/problem.lean)
-- `number-theory`: [`problems/exponential-quadratic-divisibility/problem.lean`](https://github.com/Halley-Lab/hee/blob/12b9c5c0c7ac43bb24bcb13904f505481f34c9b9/problems/exponential-quadratic-divisibility/problem.lean)
-- `quantum-computation-info`: [`problems/isotropic-bloch-recovery/problem.lean`](https://github.com/Halley-Lab/hee/blob/12b9c5c0c7ac43bb24bcb13904f505481f34c9b9/problems/isotropic-bloch-recovery/problem.lean)
-- `tactics-meta-infrastructure`: [`problems/balanced-shuffle-square-gap/problem.lean`](https://github.com/Halley-Lab/hee/blob/12b9c5c0c7ac43bb24bcb13904f505481f34c9b9/problems/balanced-shuffle-square-gap/problem.lean)
-- `tactics-meta-infrastructure`: [`problems/blind-double-buffer-crossbar/problem.lean`](https://github.com/Halley-Lab/hee/blob/12b9c5c0c7ac43bb24bcb13904f505481f34c9b9/problems/blind-double-buffer-crossbar/problem.lean)
-- `tactics-meta-infrastructure`: [`problems/central-binomial-plus-one-square/problem.lean`](https://github.com/Halley-Lab/hee/blob/12b9c5c0c7ac43bb24bcb13904f505481f34c9b9/problems/central-binomial-plus-one-square/problem.lean)
+- `formalized-papers-general`: [`docs/examples/merge-tariff/problem.lean`](https://github.com/Halley-Lab/hee/blob/6d7b4f808fa68054bb284aa5152e60d072fd3361/docs/examples/merge-tariff/problem.lean)
+- `formalized-papers-general`: [`docs/examples/merge-tariff/proof.lean`](https://github.com/Halley-Lab/hee/blob/6d7b4f808fa68054bb284aa5152e60d072fd3361/docs/examples/merge-tariff/proof.lean)
+- `formalized-papers-general`: [`docs/examples/pentagon-flip-trap/disproof.lean`](https://github.com/Halley-Lab/hee/blob/6d7b4f808fa68054bb284aa5152e60d072fd3361/docs/examples/pentagon-flip-trap/disproof.lean)
+- `number-theory`: [`problems/collatz-conjecture/problem.lean`](https://github.com/Halley-Lab/hee/blob/6d7b4f808fa68054bb284aa5152e60d072fd3361/problems/collatz-conjecture/problem.lean)
+- `number-theory`: [`problems/exponential-quadratic-divisibility/problem.lean`](https://github.com/Halley-Lab/hee/blob/6d7b4f808fa68054bb284aa5152e60d072fd3361/problems/exponential-quadratic-divisibility/problem.lean)
+- `quantum-computation-info`: [`problems/isotropic-bloch-recovery/problem.lean`](https://github.com/Halley-Lab/hee/blob/6d7b4f808fa68054bb284aa5152e60d072fd3361/problems/isotropic-bloch-recovery/problem.lean)
+- `tactics-meta-infrastructure`: [`problems/balanced-shuffle-square-gap/problem.lean`](https://github.com/Halley-Lab/hee/blob/6d7b4f808fa68054bb284aa5152e60d072fd3361/problems/balanced-shuffle-square-gap/problem.lean)
+- `tactics-meta-infrastructure`: [`problems/blind-double-buffer-crossbar/problem.lean`](https://github.com/Halley-Lab/hee/blob/6d7b4f808fa68054bb284aa5152e60d072fd3361/problems/blind-double-buffer-crossbar/problem.lean)
+- `tactics-meta-infrastructure`: [`problems/central-binomial-plus-one-square/problem.lean`](https://github.com/Halley-Lab/hee/blob/6d7b4f808fa68054bb284aa5152e60d072fd3361/problems/central-binomial-plus-one-square/problem.lean)

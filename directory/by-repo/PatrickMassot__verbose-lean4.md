@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `ea52f4bf6c60d986cb3fa2a5b7d7a8429b886eed`
 - **Formal Proof Files:** `55` (out of `73` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PatrickMassot__verbose-lean4.jsonl.gz` (747 B)
-- **Upstream Git Size:** `2.16 MB` | **Stars:** `182` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.16 MB` | **Stars:** `183` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-10-07T09:17:03Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
