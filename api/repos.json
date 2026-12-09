@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-09T05:35:28Z",
+  "checked_at_utc": "2026-12-09T05:40:42Z",
   "repository_count": 497,
   "repositories": [
     {
@@ -193,9 +193,9 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "d5573ad059a8028aea4cb19c15fa53e5197803b2",
-      "pushed_at": "2026-12-09T05:30:47Z",
+      "pushed_at": "2026-12-09T05:39:15Z",
       "stars": 382,
-      "open_issues": 1977,
+      "open_issues": 1978,
       "license": "Apache-2.0",
       "description": "An AIs-welcome Lean library downstream of Mathlib: AI handle the implementation and review, humans write the roadmaps and review rubrics",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
@@ -509,7 +509,7 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "4a549d620365067009f840c9cc29fc736321a842",
-      "pushed_at": "2026-12-09T05:33:57Z",
+      "pushed_at": "2026-12-09T05:39:32Z",
       "stars": 362,
       "open_issues": 6251,
       "license": "NOASSERTION",
@@ -521,7 +521,7 @@
       "upstream_size_kb": 12161218,
       "total_repo_files": 295088,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 56102,
       "shard_files": [
         "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
@@ -1178,10 +1178,10 @@
       "notes": "Frontier theoretical computer science modules extending cslib in Lean 4.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "6575dd0f09f589107343bcb31a93fbab21d6b275",
-      "pushed_at": "2026-12-09T05:33:12Z",
+      "head_sha": "8b179db979ebd63eecb58cfe8768084cf18834aa",
+      "pushed_at": "2026-12-09T05:38:37Z",
       "stars": 92,
-      "open_issues": 983,
+      "open_issues": 981,
       "license": "Apache-2.0",
       "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
@@ -1189,20 +1189,20 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "upstream_size_kb": 375015,
-      "total_repo_files": 21633,
+      "total_repo_files": 21634,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 21103,
+      "formal_files": 21104,
       "shard_files": [
         "index/repos/cslib-community__cslib-frontier.jsonl.gz"
       ],
-      "index_gz_bytes": 279342,
+      "index_gz_bytes": 279357,
       "domain_counts": {
         "algebra": 591,
         "algebraic-geometry": 30,
         "analysis": 282,
         "combinatorics": 788,
-        "computer-science-verification": 15691,
+        "computer-science-verification": 15692,
         "geometry-topology": 164,
         "hardware-circuits-zk": 175,
         "information-game-theory": 511,
@@ -1218,7 +1218,7 @@
         "theoretical-physics-quantum-gravity": 269
       },
       "method_counts": {
-        "keyword": 4843,
+        "keyword": 4844,
         "namespace": 12285,
         "repo_prior": 3975
       },
@@ -1236,7 +1236,7 @@
         {
           "domain": "computer-science-verification",
           "subarea": "Crypto",
-          "count": 1671
+          "count": 1672
         },
         {
           "domain": "computer-science-verification",
@@ -2045,7 +2045,7 @@
       "head_sha": "a0d9a083e92c5500a96b7518a37352202780fd4c",
       "pushed_at": "2026-12-09T04:33:32Z",
       "stars": 66,
-      "open_issues": 554,
+      "open_issues": 555,
       "license": "Apache-2.0",
       "description": "Human-controlled roadmaps for Tau Ceti, an AIs-welcome Lean library downstream of Mathlib.",
       "lean_toolchain": "leanprover/lean4:v4.36.0-rc2",
@@ -3367,10 +3367,10 @@
       "notes": "Job decomposition and tracking formalizations for TauCetiRoadmap.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "bacda0508d43c133ea71334f1125b65614d56128",
-      "pushed_at": "2026-12-09T05:33:10Z",
+      "head_sha": "8c9d71c3a18f38aff5e7b2d65b7966b6dd968946",
+      "pushed_at": "2026-12-09T05:37:50Z",
       "stars": 3,
-      "open_issues": 715,
+      "open_issues": 709,
       "license": "Unknown",
       "description": "Job board for TauCetiRoadmapWorker: one issue per roadmap-planning job; packages and reviews live here until a draft PR opens on TauCetiRoadmap",
       "lean_toolchain": null,
@@ -3378,7 +3378,7 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "upstream_size_kb": 272229,
-      "total_repo_files": 26619,
+      "total_repo_files": 26627,
       "truncated": false,
       "sync_status": "cloned_fresh",
       "formal_files": 247,
@@ -12610,10 +12610,10 @@
       "notes": "Crowdsourced Lean 4 open-problem registry and verified agent submissions powering lefttosolve.com.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "276917c5a9ad151686f1828b1576afe624ce6b14",
-      "pushed_at": "2026-12-09T05:34:01Z",
+      "head_sha": "9ab00f36a5a9083dcf53a505b45093fd5eaa9e3e",
+      "pushed_at": "2026-12-09T05:39:23Z",
       "stars": 343,
-      "open_issues": 61186,
+      "open_issues": 61215,
       "license": "Apache-2.0",
       "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
       "lean_toolchain": null,
@@ -12621,10 +12621,10 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "upstream_size_kb": 2379569,
-      "total_repo_files": 124523,
+      "total_repo_files": 124525,
       "truncated": false,
       "sync_status": "api_trees_fresh",
-      "formal_files": 123805,
+      "formal_files": 123807,
       "shard_files": [
         "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
         "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -12632,13 +12632,13 @@
         "index/repos/lefttosolve2__open-math-agents__part04.jsonl.gz",
         "index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz"
       ],
-      "index_gz_bytes": 912176,
+      "index_gz_bytes": 912218,
       "domain_counts": {
         "algebra": 83,
         "algebraic-geometry": 30,
         "analysis": 440,
         "category-theory": 4,
-        "combinatorics": 29936,
+        "combinatorics": 29937,
         "computer-science-verification": 10,
         "geometry-topology": 711,
         "hardware-circuits-zk": 6,
@@ -12647,15 +12647,15 @@
         "logic-foundations": 18,
         "measure-dynamics": 88,
         "number-theory": 1211,
-        "open-conjectures": 90692,
+        "open-conjectures": 90693,
         "optimization-numerical": 28,
         "probability-statistics": 101,
         "quantum-computation-info": 20,
         "theoretical-physics-quantum-gravity": 322
       },
       "method_counts": {
-        "keyword": 33113,
-        "repo_prior": 90692
+        "keyword": 33114,
+        "repo_prior": 90693
       },
       "top_subareas": [
         {
@@ -12666,12 +12666,12 @@
         {
           "domain": "open-conjectures",
           "subarea": "proofs",
-          "count": 36624
+          "count": 36625
         },
         {
           "domain": "combinatorics",
           "subarea": "proofs",
-          "count": 15972
+          "count": 15973
         },
         {
           "domain": "combinatorics",
@@ -13521,7 +13521,7 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "c413381fe43ac9856be7bc2033d170a82df9c7de",
-      "pushed_at": "2026-12-09T04:33:03Z",
+      "pushed_at": "2026-12-09T05:35:09Z",
       "stars": 222,
       "open_issues": 375,
       "license": "MIT",
@@ -14639,7 +14639,7 @@
       "head_sha": "f2a9b49a68150291ae323e0a7606404087336062",
       "pushed_at": "2026-12-09T05:33:54Z",
       "stars": 8,
-      "open_issues": 26,
+      "open_issues": 27,
       "license": "Apache-2.0",
       "description": "Racing to a Lean formalization of the claimed Khovanov-homology disproof of the smooth 4D Poincaré conjecture",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
@@ -14649,7 +14649,7 @@
       "upstream_size_kb": 16095,
       "total_repo_files": 2757,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2519,
       "shard_files": [
         "index/repos/kim-em__exotic-s4.jsonl.gz"
@@ -14884,14 +14884,14 @@
       "head_sha": "229a18e3cec74062d72c96c4e0c066b7efb389ed",
       "pushed_at": "2026-12-09T05:31:51Z",
       "stars": 1499,
-      "open_issues": 2952,
+      "open_issues": 2962,
       "license": "Apache-2.0",
       "description": "A collection of formalized statements of conjectures in Lean.",
       "lean_toolchain": "leanprover/lean4:v4.33.1",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 16655,
+      "upstream_size_kb": 16577,
       "total_repo_files": 2330,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -18169,7 +18169,7 @@
       "upstream_size_kb": 96499,
       "total_repo_files": 2237,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1836,
       "shard_files": [
         "index/repos/Verified-zkEVM__ArkLib.jsonl.gz"
@@ -18851,6 +18851,236 @@
         ],
         "theoretical-physics-quantum-gravity": [
           "Tools/VedMemCausalProbe.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "google/anneal",
+      "html_url": "https://github.com/google/anneal",
+      "tier": "systems-hardware-physics",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "primary_domain": "computer-science-verification",
+      "paper_style": null,
+      "notes": "Google Anneal (https://anneal.rs): formal verification for Rust programs (including unsafe Rust) in Lean 4 via mechanized rustc MIR semantics, lean-miri/MiniRust refinement proofs, and auditable receipts.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "dc381042ef080d70cc195b0c86a35ec5544324cf",
+      "pushed_at": "2026-12-09T05:35:30Z",
+      "stars": 1144,
+      "open_issues": 531,
+      "license": "Apache-2.0",
+      "description": "Formal verification for Rust programs in Lean 4",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 311582,
+      "total_repo_files": 3189,
+      "truncated": false,
+      "sync_status": "cached_sha_hit",
+      "formal_files": 1325,
+      "shard_files": [
+        "index/repos/google__anneal.jsonl.gz"
+      ],
+      "index_gz_bytes": 15756,
+      "domain_counts": {
+        "algebra": 8,
+        "combinatorics": 1,
+        "computer-science-verification": 1242,
+        "hardware-circuits-zk": 5,
+        "information-game-theory": 1,
+        "linear-representation": 2,
+        "measure-dynamics": 2,
+        "number-theory": 5,
+        "probability-statistics": 7,
+        "tactics-meta-infrastructure": 48,
+        "tensors-ml-gpu": 2,
+        "theoretical-physics-quantum-gravity": 2
+      },
+      "method_counts": {
+        "keyword": 124,
+        "namespace": 48,
+        "repo_prior": 1153
+      },
+      "top_subareas": [
+        {
+          "domain": "computer-science-verification",
+          "subarea": "vendor",
+          "count": 595
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "theory",
+          "count": 416
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "tests",
+          "count": 115
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "correspondence",
+          "count": 52
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "ci",
+          "count": 40
+        },
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "trusted",
+          "count": 35
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "trusted",
+          "count": 17
+        },
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "experimental",
+          "count": 13
+        },
+        {
+          "domain": "algebra",
+          "subarea": "theory",
+          "count": 8
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "tools",
+          "count": 7
+        },
+        {
+          "domain": "probability-statistics",
+          "subarea": "vendor",
+          "count": 7
+        },
+        {
+          "domain": "number-theory",
+          "subarea": "theory",
+          "count": 5
+        },
+        {
+          "domain": "hardware-circuits-zk",
+          "subarea": "vendor",
+          "count": 5
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "tests",
+          "count": 2
+        },
+        {
+          "domain": "linear-representation",
+          "subarea": "tests",
+          "count": 2
+        },
+        {
+          "domain": "tensors-ml-gpu",
+          "subarea": "theory",
+          "count": 1
+        },
+        {
+          "domain": "information-game-theory",
+          "subarea": "theory",
+          "count": 1
+        },
+        {
+          "domain": "measure-dynamics",
+          "subarea": "theory",
+          "count": 1
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "theory",
+          "count": 1
+        },
+        {
+          "domain": "tensors-ml-gpu",
+          "subarea": "trusted",
+          "count": 1
+        },
+        {
+          "domain": "measure-dynamics",
+          "subarea": "vendor",
+          "count": 1
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "algebra": [
+          "theory/Anneal/Interop/AssuranceAlgebra.lean",
+          "theory/Anneal/RepAlgebra.lean",
+          "theory/Anneal/RepAlgebra/Canaries.lean",
+          "theory/Anneal/RepAlgebra/Core.lean",
+          "theory/Anneal/RepAlgebra/Dst.lean",
+          "theory/Anneal/RepAlgebra/MemoryBridge.lean"
+        ],
+        "combinatorics": [
+          "theory/Anneal/PureLift/LoanGraph.lean"
+        ],
+        "computer-science-verification": [
+          "ci/fixtures/canaries/Pass2CanaryClaims.lean",
+          "ci/fixtures/canaries/Pass2CanaryFixtures.lean",
+          "ci/fixtures/canaries/Pass2CanaryProofs.lean",
+          "ci/fixtures/guard_mutation/AllocContractsSanity.lean",
+          "ci/fixtures/guard_mutation/AllocRefutations.lean",
+          "ci/fixtures/guard_mutation/AllocZstPinRefutations.lean"
+        ],
+        "hardware-circuits-zk": [
+          "vendor/lean-miri/Miri/Input/CompilerCallPipeline.lean",
+          "vendor/lean-miri/Miri/Input/CompilerLifecyclePipeline.lean",
+          "vendor/lean-miri/Miri/Interpreter/Native/Pipeline.lean",
+          "vendor/lean-miri/Miri/TreeBorrows/RetagPipeline.lean",
+          "vendor/lean-miri/Miri/TreeBorrows/RetagPipelineEffectful.lean"
+        ],
+        "information-game-theory": [
+          "theory/Anneal/MediaDsp/EntropyMath.lean"
+        ],
+        "linear-representation": [
+          "tests/corpora/spin/Proof.lean",
+          "tests/corpora/spin/Spec.lean"
+        ],
+        "measure-dynamics": [
+          "theory/Anneal/MirSymExec/V2/Canaries/CoreControlFlow.lean",
+          "vendor/lean-miri/Miri/Interpreter/ControlFlow.lean"
+        ],
+        "number-theory": [
+          "theory/Anneal/Backend/CongruenceDagCtx.lean",
+          "theory/Anneal/GaloisCodec.lean",
+          "theory/Anneal/GaloisCodec/Canaries.lean",
+          "theory/Anneal/GaloisCodec/Laws.lean",
+          "theory/Anneal/GaloisCodec/Transmute.lean"
+        ],
+        "probability-statistics": [
+          "vendor/lean-miri/Miri/Input/CompilerCovariance.lean",
+          "vendor/lean-miri/Miri/Input/CompilerRandomDispatch.lean",
+          "vendor/lean-miri/Miri/Input/EvalWindowsRandomConstruction.lean",
+          "vendor/lean-miri/Miri/Interpreter/RandomDispatchMachine.lean",
+          "vendor/lean-miri/Miri/Interpreter/RandomMemory.lean",
+          "vendor/lean-miri/Miri/Interpreter/UnixRandomDispatch.lean"
+        ],
+        "tactics-meta-infrastructure": [
+          "experimental/anneal-cpp/lean/Anneal/CppEquiv.lean",
+          "experimental/anneal-cpp/lean/Anneal/CppEquivCanaries.lean",
+          "experimental/anneal-cpp/lean/Anneal/Framework/MixedBinaryCanary.lean",
+          "experimental/anneal-cpp/lean/Anneal/PureLift/CppBridge.lean",
+          "experimental/anneal-cpp/lean/Anneal/SafeTwin/Refines.lean",
+          "experimental/anneal-cpp/lean/Anneal/SafeTwin/SymBridge.lean"
+        ],
+        "tensors-ml-gpu": [
+          "theory/Anneal/Backend/MiniSSA.lean",
+          "trusted/audit/TrustedBoundary/KernelAudit.lean"
+        ],
+        "theoretical-physics-quantum-gravity": [
+          "tests/audit/tests/fixtures/KernelPhysicsControls.lean",
+          "tests/audit/tests/fixtures/kernel_physics_census.lean"
         ]
       }
     },
@@ -20426,7 +20656,7 @@
       "default_branch": "main",
       "head_sha": "1fe172b4b8e8959407492b2c1daf0a0897f6810f",
       "pushed_at": "2026-12-09T03:33:51Z",
-      "stars": 75,
+      "stars": 76,
       "open_issues": 2,
       "license": "Apache-2.0",
       "description": "Native Lean 4 to Solana sBPF optimizing compiler toolchain",
@@ -21321,7 +21551,7 @@
       "upstream_size_kb": 8330,
       "total_repo_files": 94,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 9,
       "shard_files": [
         "index/repos/lamm-mit__FormalGen.jsonl.gz"
@@ -21687,7 +21917,7 @@
       "default_branch": "main",
       "head_sha": "799bc92db370e77e7138e37a970d0d50b731a3c3",
       "pushed_at": "2026-12-09T03:48:01Z",
-      "stars": 315,
+      "stars": 317,
       "open_issues": 79,
       "license": "Apache-2.0",
       "description": "The proof registry",
@@ -23862,7 +24092,7 @@
       "default_branch": "main",
       "head_sha": "715f0c4dc28b577fc60adf6a6a27e456bdeb356d",
       "pushed_at": "2026-12-08T18:35:32Z",
-      "stars": 245,
+      "stars": 246,
       "open_issues": 1,
       "license": "CC0-1.0",
       "description": "US federal and state law in force, in Lean 4 · Part of global law",
@@ -23936,7 +24166,7 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "fca8be0db6cb3de27567f9d9fb3236449aa93e58",
-      "pushed_at": "2026-12-09T05:34:17Z",
+      "pushed_at": "2026-12-09T05:38:30Z",
       "stars": 161,
       "open_issues": 13,
       "license": "Apache-2.0",
@@ -23948,7 +24178,7 @@
       "upstream_size_kb": 516945,
       "total_repo_files": 78881,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 77047,
       "shard_files": [
         "index/repos/LeanPool__lean-pool__part01.jsonl.gz",
@@ -24900,10 +25130,10 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 378794,
+      "upstream_size_kb": 378412,
       "total_repo_files": 92132,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 53402,
       "shard_files": [
         "index/repos/hiloopai__silmaril-lean__part01.jsonl.gz",
@@ -25225,9 +25455,9 @@
       "auto_discovered": true,
       "default_branch": "dev",
       "head_sha": "be0029c96d50397081c076538b7e4c99489bea44",
-      "pushed_at": "2026-12-09T05:33:04Z",
+      "pushed_at": "2026-12-09T05:39:16Z",
       "stars": 21,
-      "open_issues": 7345,
+      "open_issues": 7349,
       "license": "Apache-2.0",
       "description": "A library for discovering truth: questions, computation, reusable proofs, and an open frontier.",
       "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -25237,7 +25467,7 @@
       "upstream_size_kb": 2764161,
       "total_repo_files": 105568,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 32320,
       "shard_files": [
         "index/repos/the-omega-institute__trureturing__part01.jsonl.gz",
@@ -29579,7 +29809,7 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "7ae421fbc928e4e561daef4afee31d809a3e180d",
-      "pushed_at": "2026-12-09T05:18:42Z",
+      "pushed_at": "2026-12-09T05:35:42Z",
       "stars": 214,
       "open_issues": 171,
       "license": "Apache-2.0",
@@ -30921,7 +31151,7 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "a41b5be59c11d664002f6b885da940ec95a9c199",
-      "pushed_at": "2026-12-09T05:24:49Z",
+      "pushed_at": "2026-12-09T05:37:35Z",
       "stars": 188,
       "open_issues": 89,
       "license": "Apache-2.0",
@@ -30933,7 +31163,7 @@
       "upstream_size_kb": 83810,
       "total_repo_files": 2774,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2460,
       "shard_files": [
         "index/repos/Verified-zkEVM__VCVio.jsonl.gz"
@@ -33295,236 +33525,6 @@
       }
     },
     {
-      "full_name": "google/anneal",
-      "html_url": "https://github.com/google/anneal",
-      "tier": "systems-hardware-physics",
-      "trust_level": "curated",
-      "discovery_source": "curated",
-      "proof_assistant": "lean4",
-      "default_domain": "computer-science-verification",
-      "primary_domain": "computer-science-verification",
-      "paper_style": null,
-      "notes": "Google Anneal (https://anneal.rs): formal verification for Rust programs (including unsafe Rust) in Lean 4 via mechanized rustc MIR semantics, lean-miri/MiniRust refinement proofs, and auditable receipts.",
-      "auto_discovered": false,
-      "default_branch": "main",
-      "head_sha": "dc381042ef080d70cc195b0c86a35ec5544324cf",
-      "pushed_at": "2026-12-09T05:30:37Z",
-      "stars": 1131,
-      "open_issues": 530,
-      "license": "Apache-2.0",
-      "description": "Formal verification for Rust programs in Lean 4",
-      "lean_toolchain": null,
-      "has_lean_toolchain": false,
-      "has_lakefile": false,
-      "has_formalization_yaml": false,
-      "upstream_size_kb": 311582,
-      "total_repo_files": 3189,
-      "truncated": false,
-      "sync_status": "cloned_fresh",
-      "formal_files": 1325,
-      "shard_files": [
-        "index/repos/google__anneal.jsonl.gz"
-      ],
-      "index_gz_bytes": 15756,
-      "domain_counts": {
-        "algebra": 8,
-        "combinatorics": 1,
-        "computer-science-verification": 1242,
-        "hardware-circuits-zk": 5,
-        "information-game-theory": 1,
-        "linear-representation": 2,
-        "measure-dynamics": 2,
-        "number-theory": 5,
-        "probability-statistics": 7,
-        "tactics-meta-infrastructure": 48,
-        "tensors-ml-gpu": 2,
-        "theoretical-physics-quantum-gravity": 2
-      },
-      "method_counts": {
-        "keyword": 124,
-        "namespace": 48,
-        "repo_prior": 1153
-      },
-      "top_subareas": [
-        {
-          "domain": "computer-science-verification",
-          "subarea": "vendor",
-          "count": 595
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "theory",
-          "count": 416
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "tests",
-          "count": 115
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "correspondence",
-          "count": 52
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "ci",
-          "count": 40
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "trusted",
-          "count": 35
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "trusted",
-          "count": 17
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "experimental",
-          "count": 13
-        },
-        {
-          "domain": "algebra",
-          "subarea": "theory",
-          "count": 8
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "tools",
-          "count": 7
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "vendor",
-          "count": 7
-        },
-        {
-          "domain": "number-theory",
-          "subarea": "theory",
-          "count": 5
-        },
-        {
-          "domain": "hardware-circuits-zk",
-          "subarea": "vendor",
-          "count": 5
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "tests",
-          "count": 2
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "tests",
-          "count": 2
-        },
-        {
-          "domain": "tensors-ml-gpu",
-          "subarea": "theory",
-          "count": 1
-        },
-        {
-          "domain": "information-game-theory",
-          "subarea": "theory",
-          "count": 1
-        },
-        {
-          "domain": "measure-dynamics",
-          "subarea": "theory",
-          "count": 1
-        },
-        {
-          "domain": "combinatorics",
-          "subarea": "theory",
-          "count": 1
-        },
-        {
-          "domain": "tensors-ml-gpu",
-          "subarea": "trusted",
-          "count": 1
-        },
-        {
-          "domain": "measure-dynamics",
-          "subarea": "vendor",
-          "count": 1
-        }
-      ],
-      "paper_count": 0,
-      "sample_paths_by_domain": {
-        "algebra": [
-          "theory/Anneal/Interop/AssuranceAlgebra.lean",
-          "theory/Anneal/RepAlgebra.lean",
-          "theory/Anneal/RepAlgebra/Canaries.lean",
-          "theory/Anneal/RepAlgebra/Core.lean",
-          "theory/Anneal/RepAlgebra/Dst.lean",
-          "theory/Anneal/RepAlgebra/MemoryBridge.lean"
-        ],
-        "combinatorics": [
-          "theory/Anneal/PureLift/LoanGraph.lean"
-        ],
-        "computer-science-verification": [
-          "ci/fixtures/canaries/Pass2CanaryClaims.lean",
-          "ci/fixtures/canaries/Pass2CanaryFixtures.lean",
-          "ci/fixtures/canaries/Pass2CanaryProofs.lean",
-          "ci/fixtures/guard_mutation/AllocContractsSanity.lean",
-          "ci/fixtures/guard_mutation/AllocRefutations.lean",
-          "ci/fixtures/guard_mutation/AllocZstPinRefutations.lean"
-        ],
-        "hardware-circuits-zk": [
-          "vendor/lean-miri/Miri/Input/CompilerCallPipeline.lean",
-          "vendor/lean-miri/Miri/Input/CompilerLifecyclePipeline.lean",
-          "vendor/lean-miri/Miri/Interpreter/Native/Pipeline.lean",
-          "vendor/lean-miri/Miri/TreeBorrows/RetagPipeline.lean",
-          "vendor/lean-miri/Miri/TreeBorrows/RetagPipelineEffectful.lean"
-        ],
-        "information-game-theory": [
-          "theory/Anneal/MediaDsp/EntropyMath.lean"
-        ],
-        "linear-representation": [
-          "tests/corpora/spin/Proof.lean",
-          "tests/corpora/spin/Spec.lean"
-        ],
-        "measure-dynamics": [
-          "theory/Anneal/MirSymExec/V2/Canaries/CoreControlFlow.lean",
-          "vendor/lean-miri/Miri/Interpreter/ControlFlow.lean"
-        ],
-        "number-theory": [
-          "theory/Anneal/Backend/CongruenceDagCtx.lean",
-          "theory/Anneal/GaloisCodec.lean",
-          "theory/Anneal/GaloisCodec/Canaries.lean",
-          "theory/Anneal/GaloisCodec/Laws.lean",
-          "theory/Anneal/GaloisCodec/Transmute.lean"
-        ],
-        "probability-statistics": [
-          "vendor/lean-miri/Miri/Input/CompilerCovariance.lean",
-          "vendor/lean-miri/Miri/Input/CompilerRandomDispatch.lean",
-          "vendor/lean-miri/Miri/Input/EvalWindowsRandomConstruction.lean",
-          "vendor/lean-miri/Miri/Interpreter/RandomDispatchMachine.lean",
-          "vendor/lean-miri/Miri/Interpreter/RandomMemory.lean",
-          "vendor/lean-miri/Miri/Interpreter/UnixRandomDispatch.lean"
-        ],
-        "tactics-meta-infrastructure": [
-          "experimental/anneal-cpp/lean/Anneal/CppEquiv.lean",
-          "experimental/anneal-cpp/lean/Anneal/CppEquivCanaries.lean",
-          "experimental/anneal-cpp/lean/Anneal/Framework/MixedBinaryCanary.lean",
-          "experimental/anneal-cpp/lean/Anneal/PureLift/CppBridge.lean",
-          "experimental/anneal-cpp/lean/Anneal/SafeTwin/Refines.lean",
-          "experimental/anneal-cpp/lean/Anneal/SafeTwin/SymBridge.lean"
-        ],
-        "tensors-ml-gpu": [
-          "theory/Anneal/Backend/MiniSSA.lean",
-          "trusted/audit/TrustedBoundary/KernelAudit.lean"
-        ],
-        "theoretical-physics-quantum-gravity": [
-          "tests/audit/tests/fixtures/KernelPhysicsControls.lean",
-          "tests/audit/tests/fixtures/kernel_physics_census.lean"
-        ]
-      }
-    },
-    {
       "full_name": "haimengzhao/quantum-oracle-sketching",
       "html_url": "https://github.com/haimengzhao/quantum-oracle-sketching",
       "tier": "community-discovered",
@@ -35587,7 +35587,7 @@
       "upstream_size_kb": 23302,
       "total_repo_files": 1424,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 818,
       "shard_files": [
         "index/repos/NethermindEth__LeanCIL.jsonl.gz"
@@ -38691,10 +38691,10 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "e3d76e4266925bce300fdfa38e9f9f22141c7261",
-      "pushed_at": "2026-12-09T05:32:34Z",
+      "head_sha": "eaaabafbb1d789fca2f3063a763fb8d4cc601400",
+      "pushed_at": "2026-12-09T05:39:26Z",
       "stars": 159,
-      "open_issues": 132,
+      "open_issues": 131,
       "license": "NOASSERTION",
       "description": "Verified Intermediate Representation",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
@@ -38702,14 +38702,14 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "upstream_size_kb": 194088,
-      "total_repo_files": 2208,
+      "total_repo_files": 2211,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 459,
+      "formal_files": 460,
       "shard_files": [
         "index/repos/opencompl__veir.jsonl.gz"
       ],
-      "index_gz_bytes": 5534,
+      "index_gz_bytes": 5549,
       "domain_counts": {
         "algebra": 2,
         "analysis": 14,
@@ -38717,7 +38717,7 @@
         "combinatorics": 6,
         "computer-science-verification": 22,
         "information-game-theory": 1,
-        "linear-representation": 307,
+        "linear-representation": 308,
         "measure-dynamics": 9,
         "tactics-meta-infrastructure": 95,
         "tensors-ml-gpu": 2
@@ -38725,13 +38725,13 @@
       "method_counts": {
         "keyword": 44,
         "namespace": 109,
-        "repo_prior": 306
+        "repo_prior": 307
       },
       "top_subareas": [
         {
           "domain": "linear-representation",
           "subarea": "Veir",
-          "count": 217
+          "count": 218
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -39853,7 +39853,7 @@
       "default_branch": "main",
       "head_sha": "4fcc0e6a5dea5a0987ab46fb2087604425f0ab61",
       "pushed_at": "2026-12-09T01:09:53Z",
-      "stars": 202,
+      "stars": 203,
       "open_issues": 598,
       "license": "NOASSERTION",
       "description": "コード例で学ぶ Lean 言語",
@@ -40127,7 +40127,7 @@
       "upstream_size_kb": 4884,
       "total_repo_files": 1284,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 398,
       "shard_files": [
         "index/repos/goldbach-proofs-resources__goldbach-grh-circle-toolkit.jsonl.gz"
@@ -46259,7 +46259,7 @@
       "default_branch": "main",
       "head_sha": "001a342caddfff4f3e8de38de5cdc0bea174703c",
       "pushed_at": "2026-12-08T21:14:43Z",
-      "stars": 142,
+      "stars": 143,
       "open_issues": 1,
       "license": "NOASSERTION",
       "description": "Canadian federal law in Lean 4: every Act and regulation as structural data, cross-references checked by the Lean kernel, in English and French.",
@@ -50061,7 +50061,7 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "58b530af382b0739e72531ff0a153f284b792873",
-      "pushed_at": "2026-12-09T05:31:44Z",
+      "pushed_at": "2026-12-09T05:37:21Z",
       "stars": 102,
       "open_issues": 84,
       "license": "MIT",
@@ -55575,7 +55575,7 @@
       "upstream_size_kb": 46761,
       "total_repo_files": 387,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 31,
       "shard_files": [
         "index/repos/jongwony__epistemic-protocols.jsonl.gz"
@@ -57399,10 +57399,10 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "18fd08acbf07b46b0cffa53aa2c74ae539e88dc5",
-      "pushed_at": "2026-12-09T00:05:10Z",
+      "head_sha": "a990432b71167c031ecd0f1a430968b05193aa8e",
+      "pushed_at": "2026-12-09T05:36:05Z",
       "stars": 48,
-      "open_issues": 1,
+      "open_issues": 0,
       "license": "MIT",
       "description": "Shorten UUIDs to 22-character Base58 strings. Stable spec, 200+ shared test vectors, libraries for JS, Go, Python, Rust, Java, Swift, C#, PHP, Ruby, Dart, and PostgreSQL.",
       "lean_toolchain": null,
@@ -57412,7 +57412,7 @@
       "upstream_size_kb": 1852,
       "total_repo_files": 232,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
+      "sync_status": "cloned_fresh",
       "formal_files": 25,
       "shard_files": [
         "index/repos/nakanoasaservice__uuid58.jsonl.gz"
@@ -58305,7 +58305,7 @@
       "upstream_size_kb": 2052,
       "total_repo_files": 214,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 21,
       "shard_files": [
         "index/repos/Halley-Lab__hee.jsonl.gz"
