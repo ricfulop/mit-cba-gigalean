@@ -2,14 +2,14 @@
 
 Lean 4 verification for GPU kernels (TensorLean, TorchLean, Hesper), digital/HDL/ZK circuits (Sparkle, Clean, ArkLib), quantum info/QEC, and scientific computing.
 
-- **Repositories:** `32` | **Total Formal Files:** `28,147`
+- **Repositories:** `33` | **Total Formal Files:** `28,160`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | `lean4` | `curated` | 9,449 | `tensors-ml-gpu` | `b8c4a77131` |
 | [`chainreactors/vulnology`](../by-repo/chainreactors__vulnology.md) | `lean4` | `curated` | 4,461 | `computer-science-verification` | `5aaa33bf76` |
 | [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | `lean4` | `curated` | 4,281 | `tensors-ml-gpu` | `350d93c3b4` |
-| [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | `lean4` | `curated` | 1,832 | `hardware-circuits-zk` | `fb060db4f5` |
+| [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | `lean4` | `curated` | 1,836 | `hardware-circuits-zk` | `000a6693bc` |
 | [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | `lean4` | `curated` | 1,487 | `tensors-ml-gpu` | `41562cf021` |
 | [`Verilean/sparkle`](../by-repo/Verilean__sparkle.md) | `lean4` | `curated` | 1,390 | `hardware-circuits-zk` | `d572f1c82f` |
 | [`lecopivo/SciLean`](../by-repo/lecopivo__SciLean.md) | `lean4` | `curated` | 568 | `optimization-numerical` | `95f8119a28` |
@@ -37,4 +37,5 @@ Lean 4 verification for GPU kernels (TensorLean, TorchLean, Hesper), digital/HDL
 | [`reilabs/proven-zk`](../by-repo/reilabs__proven-zk.md) | `lean4` | `curated` | 14 | `hardware-circuits-zk` | `fd156e1a0a` |
 | [`verilog-proof/VerilLean`](../by-repo/verilog-proof__VerilLean.md) | `lean4` | `curated` | 14 | `hardware-circuits-zk` | `d13650b8b8` |
 | [`matthunz/circuitlib`](../by-repo/matthunz__circuitlib.md) | `lean4` | `curated` | 11 | `hardware-circuits-zk` | `29a1d820c2` |
+| [`lamm-mit/FormalGen`](../by-repo/lamm-mit__FormalGen.md) | `lean4` | `curated` | 9 | `tactics-meta-infrastructure` | `84c9d2a565` |
 | [`math-inc/ZkLinalg`](../by-repo/math-inc__ZkLinalg.md) | `lean4` | `curated` | 2 | `hardware-circuits-zk` | `ba8d295cd7` |
