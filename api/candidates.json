@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-08T04:11:52Z",
+  "checked_at_utc": "2026-12-09T00:30:59Z",
   "lookback_days": 14,
   "candidate_count": 98,
   "candidates": [
@@ -114,17 +114,6 @@
       "head_sha": "022a6afd84a1eb73c76472586bfa15e97bda4f45"
     },
     {
-      "full_name": "Shreyas4991/Algolean",
-      "html_url": "https://github.com/Shreyas4991/Algolean",
-      "stars": 34,
-      "default_branch": "main",
-      "pushed_at": "2026-12-07T00:39:38Z",
-      "description": "Algorithms and Complexity Library using the lightweight query combinator framework called \"Prog\"",
-      "suggested_domain": "computer-science-verification",
-      "discovery_source": "reservoir_index",
-      "head_sha": "f1aca31d48a41b548852430c66d4f29bf06970ac"
-    },
-    {
       "full_name": "marcusrossel/verified-compiler",
       "html_url": "https://github.com/marcusrossel/verified-compiler",
       "stars": 33,
@@ -145,17 +134,6 @@
       "suggested_domain": "information-game-theory",
       "discovery_source": "reservoir_index",
       "head_sha": "a4a2f5e938f8e22f4dde83f3bc93e7c3be2d51d0"
-    },
-    {
-      "full_name": "math-xmum/Brouwer",
-      "html_url": "https://github.com/math-xmum/Brouwer",
-      "stars": 33,
-      "default_branch": "main",
-      "pushed_at": "2026-12-02T01:35:51Z",
-      "description": "This repo is about the proof of the Nash Equilibrium through Scarf and Brouwer by Mathlib.",
-      "suggested_domain": "optimization-numerical",
-      "discovery_source": "reservoir_index",
-      "head_sha": "7ad618b835be4eec62dd38b8bb11c8764ae2da1d"
     },
     {
       "full_name": "YaelDillies/apap",
@@ -1080,6 +1058,28 @@
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "reservoir_index",
       "head_sha": "7761283d0aed994cd1c7e893786212d2a01d159e"
+    },
+    {
+      "full_name": "chrisflav/proetale",
+      "html_url": "https://github.com/chrisflav/proetale",
+      "stars": 18,
+      "default_branch": "master",
+      "pushed_at": "2026-11-23T19:21:16Z",
+      "description": "Proétale cohomology in Lean",
+      "suggested_domain": "geometry-topology",
+      "discovery_source": "reservoir_index",
+      "head_sha": "c815a07678fc5937809e6d4c8af78a107b064056"
+    },
+    {
+      "full_name": "jsm28/IMOLean",
+      "html_url": "https://github.com/jsm28/IMOLean",
+      "stars": 18,
+      "default_branch": "main",
+      "pushed_at": "2026-11-29T16:08:42Z",
+      "description": "Suggested conventions and examples for Lean formalization of IMO problem statements",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "reservoir_index",
+      "head_sha": "e65931e473848e54c077b17fcd6e0a526aa5cd45"
     }
   ]
 }

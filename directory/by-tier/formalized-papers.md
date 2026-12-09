@@ -2,20 +2,20 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `46` | **Total Formal Files:** `412,939`
+- **Repositories:** `46` | **Total Formal Files:** `413,156`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`openai/math`](../by-repo/openai__math.md) | `lean4` | `curated` | 191,855 | `tactics-meta-infrastructure` | `231fff3d84` |
-| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | `lean4` | `community` | 42,257 | `formalized-papers-general` | `74af66e0ef` |
+| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | `lean4` | `community` | 42,452 | `formalized-papers-general` | `0104612f47` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | `lean4` | `community` | 37,162 | `formalized-papers-general` | `6ef2753ce1` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | `lean4` | `community` | 35,266 | `formalized-papers-general` | `8c34f76dd2` |
-| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | `lean4` | `community` | 30,950 | `formalized-papers-general` | `1e0b608323` |
+| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | `lean4` | `community` | 30,966 | `formalized-papers-general` | `09f408b0d6` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | `lean4` | `community` | 26,624 | `formalized-papers-general` | `d343daaa9e` |
-| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | `lean4` | `community` | 24,077 | `formalized-papers-general` | `004978f6b3` |
+| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | `lean4` | `community` | 24,083 | `formalized-papers-general` | `1677048264` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | `lean4` | `curated` | 6,480 | `formalized-papers-general` | `6bb031d7ec` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | `lean4` | `community` | 5,694 | `formalized-papers-general` | `836e7da9aa` |
-| [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | `lean4` | `community` | 2,581 | `formalized-papers-general` | `3345dc9d42` |
+| [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | `lean4` | `community` | 2,581 | `formalized-papers-general` | `233093ccfc` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | `lean4` | `community` | 1,794 | `formalized-papers-general` | `e4ec360a2c` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | `lean4` | `community` | 1,196 | `formalized-papers-general` | `0683f27b32` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | `lean4` | `community` | 1,110 | `formalized-papers-general` | `f11405880c` |

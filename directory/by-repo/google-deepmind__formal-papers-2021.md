@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2021
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `004978f6b3c53f11d0c073f7d55999ab54f90b82`
-- **Formal Proof Files:** `24,077` (out of `40,810` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2021.jsonl.gz` (415.8 KB)
-- **Upstream Git Size:** `99.30 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T18:57:37Z`
+- **Pinned Commit (`main`):** `16770482645c3814650c1301413608f9ae120c46`
+- **Formal Proof Files:** `24,083` (out of `40,816` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2021.jsonl.gz` (416.1 KB)
+- **Upstream Git Size:** `101.35 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T23:23:45Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -18,14 +18,14 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2021 --dest .cac
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 19,709 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 19,711 |
 | [`analysis`](../by-domain/analysis.md) | 629 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 568 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 485 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 486 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 364 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 335 |
-| [`number-theory`](../by-domain/number-theory.md) | 324 |
-| [`algebra`](../by-domain/algebra.md) | 312 |
+| [`number-theory`](../by-domain/number-theory.md) | 325 |
+| [`algebra`](../by-domain/algebra.md) | 313 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 232 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 226 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 204 |
@@ -35,7 +35,7 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2021 --dest .cac
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 102 |
 | [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 63 |
 | [`category-theory`](../by-domain/category-theory.md) | 51 |
-| [`logic-foundations`](../by-domain/logic-foundations.md) | 41 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 42 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 32 |
 
 ## Top Subareas
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2021 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`arxiv/2101.00101/Papers/arxiv_2101_00101/StepAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.00101/Papers/arxiv_2101_00101/StepAlgebra.lean)
-- `algebra`: [`arxiv/2101.00103/Papers/arxiv_2101_00103/BooleanTrivial.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.00103/Papers/arxiv_2101_00103/BooleanTrivial.lean)
-- `algebra`: [`arxiv/2101.00302/Papers/arxiv_2101_00302/MomentRankAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.00302/Papers/arxiv_2101_00302/MomentRankAlgebra.lean)
-- `algebraic-geometry`: [`arxiv/2101.01970/Papers/arxiv_2101_01970/MonteCarloScheme.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.01970/Papers/arxiv_2101_01970/MonteCarloScheme.lean)
-- `algebraic-geometry`: [`arxiv/2101.03446/Papers/arxiv_2101_03446/Schemes.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.03446/Papers/arxiv_2101_03446/Schemes.lean)
-- `algebraic-geometry`: [`arxiv/2101.04412/Papers/arxiv_2101_04412/DirectIntegralScheme.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.04412/Papers/arxiv_2101_04412/DirectIntegralScheme.lean)
-- `analysis`: [`arxiv/2101.00748/Papers/arxiv_2101_00748/SphereFourier.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.00748/Papers/arxiv_2101_00748/SphereFourier.lean)
-- `analysis`: [`arxiv/2101.01485/Papers/arxiv_2101_01485/HilbertBox.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.01485/Papers/arxiv_2101_01485/HilbertBox.lean)
-- `analysis`: [`arxiv/2101.01778/Papers/arxiv_2101_01778/FellerSemigroup.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.01778/Papers/arxiv_2101_01778/FellerSemigroup.lean)
-- `category-theory`: [`arxiv/2102.01174/Papers/arxiv_2102_01174/CategoryBounds.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2102.01174/Papers/arxiv_2102_01174/CategoryBounds.lean)
-- `category-theory`: [`arxiv/2102.01529/Papers/arxiv_2102_01529/FdCStarCategory.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2102.01529/Papers/arxiv_2102_01529/FdCStarCategory.lean)
-- `category-theory`: [`arxiv/2102.05597/Papers/arxiv_2102_05597/AbelianCayley.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2102.05597/Papers/arxiv_2102_05597/AbelianCayley.lean)
-- `combinatorics`: [`arxiv/2101.00715/Papers/arxiv_2101_00715/NormHypergraph.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.00715/Papers/arxiv_2101_00715/NormHypergraph.lean)
-- `combinatorics`: [`arxiv/2101.00715/Papers/arxiv_2101_00715/ProjectiveNormHypergraph.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.00715/Papers/arxiv_2101_00715/ProjectiveNormHypergraph.lean)
-- `combinatorics`: [`arxiv/2101.00715/Papers/arxiv_2101_00715/TuranInterpolation.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.00715/Papers/arxiv_2101_00715/TuranInterpolation.lean)
-- `computer-science-verification`: [`arxiv/2101.01567/Papers/arxiv_2101_01567/Automaton.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.01567/Papers/arxiv_2101_01567/Automaton.lean)
-- `computer-science-verification`: [`arxiv/2101.01970/Papers/arxiv_2101_01970/ConsensusDynamics.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.01970/Papers/arxiv_2101_01970/ConsensusDynamics.lean)
-- `computer-science-verification`: [`arxiv/2101.03314/Papers/arxiv_2101_03314/TwoPhaseProtocol.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/004978f6b3c53f11d0c073f7d55999ab54f90b82/arxiv/2101.03314/Papers/arxiv_2101_03314/TwoPhaseProtocol.lean)
+- `algebra`: [`arxiv/2101.00101/Papers/arxiv_2101_00101/StepAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.00101/Papers/arxiv_2101_00101/StepAlgebra.lean)
+- `algebra`: [`arxiv/2101.00103/Papers/arxiv_2101_00103/BooleanTrivial.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.00103/Papers/arxiv_2101_00103/BooleanTrivial.lean)
+- `algebra`: [`arxiv/2101.00302/Papers/arxiv_2101_00302/MomentRankAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.00302/Papers/arxiv_2101_00302/MomentRankAlgebra.lean)
+- `algebraic-geometry`: [`arxiv/2101.01970/Papers/arxiv_2101_01970/MonteCarloScheme.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.01970/Papers/arxiv_2101_01970/MonteCarloScheme.lean)
+- `algebraic-geometry`: [`arxiv/2101.03446/Papers/arxiv_2101_03446/Schemes.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.03446/Papers/arxiv_2101_03446/Schemes.lean)
+- `algebraic-geometry`: [`arxiv/2101.04412/Papers/arxiv_2101_04412/DirectIntegralScheme.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.04412/Papers/arxiv_2101_04412/DirectIntegralScheme.lean)
+- `analysis`: [`arxiv/2101.00748/Papers/arxiv_2101_00748/SphereFourier.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.00748/Papers/arxiv_2101_00748/SphereFourier.lean)
+- `analysis`: [`arxiv/2101.01485/Papers/arxiv_2101_01485/HilbertBox.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.01485/Papers/arxiv_2101_01485/HilbertBox.lean)
+- `analysis`: [`arxiv/2101.01778/Papers/arxiv_2101_01778/FellerSemigroup.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.01778/Papers/arxiv_2101_01778/FellerSemigroup.lean)
+- `category-theory`: [`arxiv/2102.01174/Papers/arxiv_2102_01174/CategoryBounds.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2102.01174/Papers/arxiv_2102_01174/CategoryBounds.lean)
+- `category-theory`: [`arxiv/2102.01529/Papers/arxiv_2102_01529/FdCStarCategory.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2102.01529/Papers/arxiv_2102_01529/FdCStarCategory.lean)
+- `category-theory`: [`arxiv/2102.05597/Papers/arxiv_2102_05597/AbelianCayley.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2102.05597/Papers/arxiv_2102_05597/AbelianCayley.lean)
+- `combinatorics`: [`arxiv/2101.00715/Papers/arxiv_2101_00715/NormHypergraph.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.00715/Papers/arxiv_2101_00715/NormHypergraph.lean)
+- `combinatorics`: [`arxiv/2101.00715/Papers/arxiv_2101_00715/ProjectiveNormHypergraph.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.00715/Papers/arxiv_2101_00715/ProjectiveNormHypergraph.lean)
+- `combinatorics`: [`arxiv/2101.00715/Papers/arxiv_2101_00715/TuranInterpolation.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.00715/Papers/arxiv_2101_00715/TuranInterpolation.lean)
+- `computer-science-verification`: [`arxiv/2101.01567/Papers/arxiv_2101_01567/Automaton.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.01567/Papers/arxiv_2101_01567/Automaton.lean)
+- `computer-science-verification`: [`arxiv/2101.01970/Papers/arxiv_2101_01970/ConsensusDynamics.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.01970/Papers/arxiv_2101_01970/ConsensusDynamics.lean)
+- `computer-science-verification`: [`arxiv/2101.03314/Papers/arxiv_2101_03314/TwoPhaseProtocol.lean`](https://github.com/google-deepmind/formal-papers-2021/blob/16770482645c3814650c1301413608f9ae120c46/arxiv/2101.03314/Papers/arxiv_2101_03314/TwoPhaseProtocol.lean)

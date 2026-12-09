@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2019
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3345dc9d42e49acc6b62889c2b99f7de6d555683`
+- **Pinned Commit (`main`):** `233093ccfc78f56ff5f4b5bc43c34b43f297d1b3`
 - **Formal Proof Files:** `2,581` (out of `4,434` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2019.jsonl.gz` (45.4 KB)
-- **Upstream Git Size:** `14.26 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T18:15:30Z`
+- **Upstream Git Size:** `14.27 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T19:22:22Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2019 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`arxiv/1901.09540/Papers/arxiv_1901_09540/FiniteFieldTheorems.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1901.09540/Papers/arxiv_1901_09540/FiniteFieldTheorems.lean)
-- `algebra`: [`arxiv/1901.10722/Papers/arxiv_1901_10722/GroupReduction.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1901.10722/Papers/arxiv_1901_10722/GroupReduction.lean)
-- `algebra`: [`arxiv/1901.10722/Papers/arxiv_1901_10722/GroupTreeBuild.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1901.10722/Papers/arxiv_1901_10722/GroupTreeBuild.lean)
-- `algebraic-geometry`: [`arxiv/1904.12229/Papers/arxiv_1904_12229/ToricSurface.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1904.12229/Papers/arxiv_1904_12229/ToricSurface.lean)
-- `algebraic-geometry`: [`arxiv/1909.06781/Papers/arxiv_1909_06781/Scheme.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1909.06781/Papers/arxiv_1909_06781/Scheme.lean)
-- `algebraic-geometry`: [`arxiv/1909.13023/Papers/arxiv_1909_13023/ClassicalSchemes.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1909.13023/Papers/arxiv_1909_13023/ClassicalSchemes.lean)
-- `analysis`: [`arxiv/1901.06004/Papers/arxiv_1901_06004/DiagAndLaplace.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1901.06004/Papers/arxiv_1901_06004/DiagAndLaplace.lean)
-- `analysis`: [`arxiv/1902.03810/Papers/arxiv_1902_03810/AsymptoticFences.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1902.03810/Papers/arxiv_1902_03810/AsymptoticFences.lean)
-- `analysis`: [`arxiv/1902.03810/Papers/arxiv_1902_03810/AsymptoticNormality.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1902.03810/Papers/arxiv_1902_03810/AsymptoticNormality.lean)
-- `category-theory`: [`arxiv/1903.08837/Papers/arxiv_1903_08837/MonotoneFunctor.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1903.08837/Papers/arxiv_1903_08837/MonotoneFunctor.lean)
-- `category-theory`: [`arxiv/1905.02072/Papers/arxiv_1905_02072/Categories.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1905.02072/Papers/arxiv_1905_02072/Categories.lean)
-- `category-theory`: [`arxiv/1906.11166/Papers/arxiv_1906_11166/PolynomialFunctors.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1906.11166/Papers/arxiv_1906_11166/PolynomialFunctors.lean)
-- `combinatorics`: [`arxiv/1901.00833/Papers/arxiv_1901_00833/CensoredPermutationTest.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1901.00833/Papers/arxiv_1901_00833/CensoredPermutationTest.lean)
-- `combinatorics`: [`arxiv/1901.04802/Papers/arxiv_1901_04802/C4Ramsey.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1901.04802/Papers/arxiv_1901_04802/C4Ramsey.lean)
-- `combinatorics`: [`arxiv/1901.04802/Papers/arxiv_1901_04802/C5Ramsey.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1901.04802/Papers/arxiv_1901_04802/C5Ramsey.lean)
-- `computer-science-verification`: [`arxiv/1901.09665/Papers/arxiv_1901_09665/FiniteGoodTuring.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1901.09665/Papers/arxiv_1901_09665/FiniteGoodTuring.lean)
-- `computer-science-verification`: [`arxiv/1901.09665/Papers/arxiv_1901_09665/SuperpopulationGoodTuring.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1901.09665/Papers/arxiv_1901_09665/SuperpopulationGoodTuring.lean)
-- `computer-science-verification`: [`arxiv/1901.10565/Papers/arxiv_1901_10565/Automaton.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/3345dc9d42e49acc6b62889c2b99f7de6d555683/arxiv/1901.10565/Papers/arxiv_1901_10565/Automaton.lean)
+- `algebra`: [`arxiv/1901.09540/Papers/arxiv_1901_09540/FiniteFieldTheorems.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1901.09540/Papers/arxiv_1901_09540/FiniteFieldTheorems.lean)
+- `algebra`: [`arxiv/1901.10722/Papers/arxiv_1901_10722/GroupReduction.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1901.10722/Papers/arxiv_1901_10722/GroupReduction.lean)
+- `algebra`: [`arxiv/1901.10722/Papers/arxiv_1901_10722/GroupTreeBuild.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1901.10722/Papers/arxiv_1901_10722/GroupTreeBuild.lean)
+- `algebraic-geometry`: [`arxiv/1904.12229/Papers/arxiv_1904_12229/ToricSurface.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1904.12229/Papers/arxiv_1904_12229/ToricSurface.lean)
+- `algebraic-geometry`: [`arxiv/1909.06781/Papers/arxiv_1909_06781/Scheme.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1909.06781/Papers/arxiv_1909_06781/Scheme.lean)
+- `algebraic-geometry`: [`arxiv/1909.13023/Papers/arxiv_1909_13023/ClassicalSchemes.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1909.13023/Papers/arxiv_1909_13023/ClassicalSchemes.lean)
+- `analysis`: [`arxiv/1901.06004/Papers/arxiv_1901_06004/DiagAndLaplace.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1901.06004/Papers/arxiv_1901_06004/DiagAndLaplace.lean)
+- `analysis`: [`arxiv/1902.03810/Papers/arxiv_1902_03810/AsymptoticFences.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1902.03810/Papers/arxiv_1902_03810/AsymptoticFences.lean)
+- `analysis`: [`arxiv/1902.03810/Papers/arxiv_1902_03810/AsymptoticNormality.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1902.03810/Papers/arxiv_1902_03810/AsymptoticNormality.lean)
+- `category-theory`: [`arxiv/1903.08837/Papers/arxiv_1903_08837/MonotoneFunctor.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1903.08837/Papers/arxiv_1903_08837/MonotoneFunctor.lean)
+- `category-theory`: [`arxiv/1905.02072/Papers/arxiv_1905_02072/Categories.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1905.02072/Papers/arxiv_1905_02072/Categories.lean)
+- `category-theory`: [`arxiv/1906.11166/Papers/arxiv_1906_11166/PolynomialFunctors.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1906.11166/Papers/arxiv_1906_11166/PolynomialFunctors.lean)
+- `combinatorics`: [`arxiv/1901.00833/Papers/arxiv_1901_00833/CensoredPermutationTest.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1901.00833/Papers/arxiv_1901_00833/CensoredPermutationTest.lean)
+- `combinatorics`: [`arxiv/1901.04802/Papers/arxiv_1901_04802/C4Ramsey.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1901.04802/Papers/arxiv_1901_04802/C4Ramsey.lean)
+- `combinatorics`: [`arxiv/1901.04802/Papers/arxiv_1901_04802/C5Ramsey.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1901.04802/Papers/arxiv_1901_04802/C5Ramsey.lean)
+- `computer-science-verification`: [`arxiv/1901.09665/Papers/arxiv_1901_09665/FiniteGoodTuring.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1901.09665/Papers/arxiv_1901_09665/FiniteGoodTuring.lean)
+- `computer-science-verification`: [`arxiv/1901.09665/Papers/arxiv_1901_09665/SuperpopulationGoodTuring.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1901.09665/Papers/arxiv_1901_09665/SuperpopulationGoodTuring.lean)
+- `computer-science-verification`: [`arxiv/1901.10565/Papers/arxiv_1901_10565/Automaton.lean`](https://github.com/google-deepmind/formal-papers-2019/blob/233093ccfc78f56ff5f4b5bc43c34b43f297d1b3/arxiv/1901.10565/Papers/arxiv_1901_10565/Automaton.lean)

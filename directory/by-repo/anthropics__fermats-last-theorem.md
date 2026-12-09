@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6e837e75355538c7f80bab5b956861e86c4eacc2`
 - **Formal Proof Files:** `60,478` (out of `62,651` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anthropics__fermats-last-theorem__part01.jsonl.gz`, `index/repos/anthropics__fermats-last-theorem__part02.jsonl.gz`, `index/repos/anthropics__fermats-last-theorem__part03.jsonl.gz` (1.22 MB)
-- **Upstream Git Size:** `227.12 MB` | **Stars:** `1,345` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `227.12 MB` | **Stars:** `1,347` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-24T14:06:42Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
