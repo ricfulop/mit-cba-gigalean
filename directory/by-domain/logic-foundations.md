@@ -2,7 +2,7 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `10,195`
+- **Total Formal Files:** `10,196`
 - **Contributing Repositories:** `88`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
@@ -12,9 +12,9 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 3,872 | 53,402 | `e3f3ecbe` |
 | [`benbrastmckie/BimodalLogic`](../by-repo/benbrastmckie__BimodalLogic.md) | 1,086 | 1,292 | `10c926c4` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 967 | 43,506 | `b2c4f738` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 602 | 77,047 | `fca8be0d` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 526 | 21,104 | `8b179db9` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 486 | 56,102 | `4a549d62` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 602 | 77,047 | `5dacdd42` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 526 | 21,131 | `37170d4b` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 486 | 56,175 | `eea4f53f` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 354 | 63,772 | `d5573ad0` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 330 | 10,651 | `114d6650` |
 | [`FormalizedFormalLogic/Foundation`](../by-repo/FormalizedFormalLogic__Foundation.md) | 208 | 327 | `1a233b4f` |
@@ -24,7 +24,7 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | [`linglib-community/linglib`](../by-repo/linglib-community__linglib.md) | 131 | 2,093 | `f7250d88` |
 | [`eunomia-bpf/bpf-benchmark`](../by-repo/eunomia-bpf__bpf-benchmark.md) | 118 | 4,160 | `6cb38cea` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 92 | 42,309 | `d4a7bca5` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 74 | 32,320 | `be0029c9` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 74 | 32,335 | `a96daf82` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 71 | 30,966 | `09f408b0` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 66 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 61 | 35,266 | `8c34f76d` |

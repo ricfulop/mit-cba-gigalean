@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9217eba52368cd368dbaf2632afbbd0f4f0ddbb2`
 - **Formal Proof Files:** `16` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google__gemini-math.jsonl.gz` (419 B)
-- **Upstream Git Size:** `1.60 MB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.60 MB` | **Stars:** `11` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T16:54:03Z`
 - **Notes:** Google Gemini mathematical formalizations in Lean 4.
 

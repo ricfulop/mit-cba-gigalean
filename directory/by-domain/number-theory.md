@@ -2,7 +2,7 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `129,690`
+- **Total Formal Files:** `129,700`
 - **Contributing Repositories:** `171`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
@@ -11,17 +11,17 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 |---|---:|---:|---|
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 39,061 | 60,478 | `6e837e75` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 30,425 | 174,793 | `7cbf7a0c` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 7,440 | 77,047 | `fca8be0d` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 7,112 | 56,102 | `4a549d62` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 7,440 | 77,047 | `5dacdd42` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 7,119 | 56,175 | `eea4f53f` |
 | [`subfish-zhou/goldbach-lean`](../by-repo/subfish-zhou__goldbach-lean.md) | 6,962 | 7,347 | `9d4c3a40` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 5,630 | 89,563 | `88fe48fb` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 5,065 | 63,772 | `d5573ad0` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 3,182 | 5,528 | `15f9d0d3` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 2,549 | 43,506 | `b2c4f738` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,537 | 32,320 | `be0029c9` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,537 | 32,335 | `a96daf82` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 2,232 | 10,153 | `20b230e9` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 1,607 | 229,751 | `b74053fd` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 1,211 | 123,807 | `9ab00f36` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 1,214 | 124,141 | `30ad0dff` |
 | [`AxiomMath/CollatzPositiveDensity`](../by-repo/AxiomMath__CollatzPositiveDensity.md) | 1,046 | 1,050 | `c2e1f71e` |
 | [`lsernau/grh-lean`](../by-repo/lsernau__grh-lean.md) | 1,046 | 1,601 | `72fead10` |
 | [`alpha-squared-labs/Lean-Goldbach`](../by-repo/alpha-squared-labs__Lean-Goldbach.md) | 1,025 | 1,026 | `a6bda044` |
@@ -41,8 +41,8 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | `stacks` | 5,565 |
 | `research` | 5,239 |
 | `ReciprocityTheory` | 3,635 |
-| `MathlibExt` | 3,098 |
-| `MathlibExtTest` | 2,830 |
+| `MathlibExt` | 3,101 |
+| `MathlibExtTest` | 2,833 |
 | `DedekindZetaZeroFree` | 2,740 |
 | `receipts` | 2,232 |
 | `D5` | 2,039 |

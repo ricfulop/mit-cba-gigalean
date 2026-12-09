@@ -2,8 +2,8 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `480,125`
-- **Contributing Repositories:** `199`
+- **Total Formal Files:** `480,209`
+- **Contributing Repositories:** `201`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
 ## Contributing Repositories
@@ -15,7 +15,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | [`pyca/verified-garbage`](../by-repo/pyca__verified-garbage.md) | 18,341 | 18,344 | `5e994175` |
 | [`kumagi/tinylamb`](../by-repo/kumagi__tinylamb.md) | 8,078 | 8,078 | `74ce9a35` |
 | [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | 7,975 | 8,577 | `cd12e61c` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,771 | 32,320 | `be0029c9` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,771 | 32,335 | `a96daf82` |
 | [`ajt60gaibb/OpenProblemsInNLA`](../by-repo/ajt60gaibb__OpenProblemsInNLA.md) | 7,706 | 8,088 | `a80a92e7` |
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | 7,685 | 9,582 | `4cdd81c5` |
 | [`Uncharted-Intelligence/leaner`](../by-repo/Uncharted-Intelligence__leaner.md) | 7,379 | 7,443 | `73098b0e` |
@@ -33,7 +33,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `lean` | 414,347 |
+| `lean` | 414,426 |
 | `compiler` | 7,330 |
 | `tests` | 5,898 |
 | `D5` | 5,467 |

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e1a5371acde35916647287d1f7bb888ba358bde7`
 - **Formal Proof Files:** `399` (out of `14,168` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ricfulop__fuzzy-null-cone-gravity.jsonl.gz` (14.0 KB)
-- **Upstream Git Size:** `635.59 MB` | **Stars:** `0` | **License:** `MIT`
+- **Upstream Git Size:** `638.52 MB` | **Stars:** `0` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T04:49:01Z`
 - **Notes:** MIT CBA fuzzy-sphere completion of algebraic null-cone quantum gravity: manuscripts 1-4 and 24 exploratory Lean 4 formalizations.
 
