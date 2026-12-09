@@ -260,9 +260,9 @@ code, pre { font-family: var(--taste-mono); }
 .nav-item.subtle:hover { color: var(--taste-ink); }
 
 .rail-logos {
-  margin-top: 10px;
-  padding: 12px 6px 4px;
-  border-top: 1px solid var(--taste-line-soft);
+  margin-bottom: 10px;
+  padding: 2px 6px 10px;
+  border-bottom: 1px solid var(--taste-line-soft);
 }
 
 .rail-logos-row {
