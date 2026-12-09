@@ -1,48 +1,114 @@
 {
   "is_baseline": false,
-  "checked_at_utc": "2026-12-09T05:40:42Z",
-  "lean4_files_delta": 4,
-  "grand_total_delta": 4,
-  "repos_delta": 0,
-  "papers_delta": 0,
+  "checked_at_utc": "2026-12-09T06:25:22Z",
+  "lean4_files_delta": 563,
+  "grand_total_delta": 563,
+  "repos_delta": 2,
+  "papers_delta": 2,
   "megatheorem_decl_delta": 0,
   "megatheorem_corollary_delta": 0,
-  "added_repos": [],
+  "added_repos": [
+    "stefanpenner/git-mq",
+    "takoeight0821/malgo"
+  ],
   "updated_repos": [
     {
-      "repo": "TauCetiProject/TauCetiRoadmapJobs",
-      "prev_sha": "bacda0508d",
-      "curr_sha": "8c9d71c3a1",
+      "repo": "LeanPool/lean-pool",
+      "prev_sha": "fca8be0db6",
+      "curr_sha": "5dacdd42b8",
       "file_delta": 0,
-      "pushed_at": "2026-12-09T05:37:50Z"
+      "pushed_at": "2026-12-09T06:07:27Z"
+    },
+    {
+      "repo": "TauCetiProject/TauCetiRoadmap",
+      "prev_sha": "a0d9a083e9",
+      "curr_sha": "07aa0bddf3",
+      "file_delta": 0,
+      "pushed_at": "2026-12-09T06:14:49Z"
+    },
+    {
+      "repo": "TauCetiProject/TauCetiRoadmapJobs",
+      "prev_sha": "8c9d71c3a1",
+      "curr_sha": "ac4b39d2ba",
+      "file_delta": 0,
+      "pushed_at": "2026-12-09T06:22:22Z"
+    },
+    {
+      "repo": "Verified-zkEVM/VCVio",
+      "prev_sha": "a41b5be59c",
+      "curr_sha": "28871c55bf",
+      "file_delta": 22,
+      "pushed_at": "2026-12-09T06:16:11Z"
+    },
+    {
+      "repo": "aeyakovenko/lean-svm",
+      "prev_sha": "1fe172b4b8",
+      "curr_sha": "f9d273734e",
+      "file_delta": 0,
+      "pushed_at": "2026-12-09T06:15:51Z"
     },
     {
       "repo": "cslib-community/cslib-frontier",
-      "prev_sha": "6575dd0f09",
-      "curr_sha": "8b179db979",
+      "prev_sha": "8b179db979",
+      "curr_sha": "37170d4ba5",
+      "file_delta": 27,
+      "pushed_at": "2026-12-09T06:24:16Z"
+    },
+    {
+      "repo": "facebookresearch/atlas-lean",
+      "prev_sha": "4a549d6203",
+      "curr_sha": "eea4f53f54",
+      "file_delta": 73,
+      "pushed_at": "2026-12-09T06:24:12Z"
+    },
+    {
+      "repo": "google-deepmind/formal-conjectures",
+      "prev_sha": "229a18e3ce",
+      "curr_sha": "201c9bd9bc",
+      "file_delta": 0,
+      "pushed_at": "2026-12-09T06:00:28Z"
+    },
+    {
+      "repo": "google/anneal",
+      "prev_sha": "dc381042ef",
+      "curr_sha": "0ef10512a8",
       "file_delta": 1,
-      "pushed_at": "2026-12-09T05:38:37Z"
+      "pushed_at": "2026-12-09T06:21:25Z"
+    },
+    {
+      "repo": "kim-em/exotic-s4",
+      "prev_sha": "f2a9b49a68",
+      "curr_sha": "b56217f64c",
+      "file_delta": 8,
+      "pushed_at": "2026-12-09T06:20:31Z"
     },
     {
       "repo": "lefttosolve2/open-math-agents",
-      "prev_sha": "276917c5a9",
-      "curr_sha": "9ab00f36a5",
-      "file_delta": 2,
-      "pushed_at": "2026-12-09T05:39:23Z"
+      "prev_sha": "9ab00f36a5",
+      "curr_sha": "30ad0dff9d",
+      "file_delta": 334,
+      "pushed_at": "2026-12-09T06:23:55Z"
     },
     {
-      "repo": "nakanoasaservice/uuid58",
-      "prev_sha": "18fd08acbf",
-      "curr_sha": "a990432b71",
-      "file_delta": 0,
-      "pushed_at": "2026-12-09T05:36:05Z"
+      "repo": "mit-pdos/perennial",
+      "prev_sha": "61b3c582c9",
+      "curr_sha": "277a05ad8d",
+      "file_delta": 3,
+      "pushed_at": "2026-12-09T05:47:30Z"
     },
     {
-      "repo": "opencompl/veir",
-      "prev_sha": "e3d76e4266",
-      "curr_sha": "eaaabafbb1",
-      "file_delta": 1,
-      "pushed_at": "2026-12-09T05:39:26Z"
+      "repo": "the-omega-institute/trureturing",
+      "prev_sha": "be0029c96d",
+      "curr_sha": "a96daf82a8",
+      "file_delta": 15,
+      "pushed_at": "2026-12-09T06:24:15Z"
+    },
+    {
+      "repo": "todd866/nine-fourths",
+      "prev_sha": "bfeff9857e",
+      "curr_sha": "77feda1a28",
+      "file_delta": 7,
+      "pushed_at": "2026-12-09T05:52:16Z"
     }
   ],
   "has_material_change": true
