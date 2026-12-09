@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c62c2f292c6420f31a12e738ebebdfed50f6f840`
 - **Formal Proof Files:** `189` (out of `258` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verified-optimization__CvxLean.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `23.01 MB` | **Stars:** `86` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `23.01 MB` | **Stars:** `87` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.8.0-rc1` | **Last Pushed:** `2024-05-31T12:43:00Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ricfulop/fuzzy-null-cone-gravity
 - **Tier:** [`mit-cba`](../by-tier/mit-cba.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e1a5371acde35916647287d1f7bb888ba358bde7`
-- **Formal Proof Files:** `399` (out of `14,168` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/ricfulop__fuzzy-null-cone-gravity.jsonl.gz` (14.0 KB)
-- **Upstream Git Size:** `638.52 MB` | **Stars:** `0` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T04:49:01Z`
+- **Pinned Commit (`main`):** `9a33928b676bd7ec4837b9d476d052d52b399371`
+- **Formal Proof Files:** `405` (out of `14,425` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/ricfulop__fuzzy-null-cone-gravity.jsonl.gz` (14.2 KB)
+- **Upstream Git Size:** `642.96 MB` | **Stars:** `0` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T06:42:47Z`
 - **Notes:** MIT CBA fuzzy-sphere completion of algebraic null-cone quantum gravity: manuscripts 1-4 and 24 exploratory Lean 4 formalizations.
 
 ## Agent Commands
@@ -18,12 +18,12 @@ python3 scripts/gigalean.py fetch ricfulop/fuzzy-null-cone-gravity --dest .cache
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 399 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 405 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `theoretical-physics-quantum-gravity` | `artifacts` | 53 |
+| `theoretical-physics-quantum-gravity` | `artifacts` | 56 |
 | `theoretical-physics-quantum-gravity` | `Paper 1: Null-Cone UV Completion` | 6 |
 | `theoretical-physics-quantum-gravity` | `Exploratory: wave15_audit_x15b_one_loop` | 5 |
 | `theoretical-physics-quantum-gravity` | `Exploratory: wave25_XC1_P4_global_base_audit` | 3 |
@@ -46,6 +46,6 @@ python3 scripts/gigalean.py fetch ricfulop/fuzzy-null-cone-gravity --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`artifacts/wave28-A-mtheory-g2-moduli-axiverse-sm-2026-12-06/lean/Wave28TrackA.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e1a5371acde35916647287d1f7bb888ba358bde7/artifacts/wave28-A-mtheory-g2-moduli-axiverse-sm-2026-12-06/lean/Wave28TrackA.lean)
-- `theoretical-physics-quantum-gravity`: [`artifacts/wave28-B2-large-h11-pfv-kklt-axiverse-sm-2026-12-06/lean/Wave28TrackB2.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e1a5371acde35916647287d1f7bb888ba358bde7/artifacts/wave28-B2-large-h11-pfv-kklt-axiverse-sm-2026-12-06/lean/Wave28TrackB2.lean)
-- `theoretical-physics-quantum-gravity`: [`artifacts/wave28-C-asymptotic-safety-nonlocal-smatrix-positivity-2026-12-06/Certificate.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e1a5371acde35916647287d1f7bb888ba358bde7/artifacts/wave28-C-asymptotic-safety-nonlocal-smatrix-positivity-2026-12-06/Certificate.lean)
+- `theoretical-physics-quantum-gravity`: [`artifacts/wave28-A-mtheory-g2-moduli-axiverse-sm-2026-12-06/lean/Wave28TrackA.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/9a33928b676bd7ec4837b9d476d052d52b399371/artifacts/wave28-A-mtheory-g2-moduli-axiverse-sm-2026-12-06/lean/Wave28TrackA.lean)
+- `theoretical-physics-quantum-gravity`: [`artifacts/wave28-B2-large-h11-pfv-kklt-axiverse-sm-2026-12-06/lean/Wave28TrackB2.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/9a33928b676bd7ec4837b9d476d052d52b399371/artifacts/wave28-B2-large-h11-pfv-kklt-axiverse-sm-2026-12-06/lean/Wave28TrackB2.lean)
+- `theoretical-physics-quantum-gravity`: [`artifacts/wave28-C-asymptotic-safety-nonlocal-smatrix-positivity-2026-12-06/Certificate.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/9a33928b676bd7ec4837b9d476d052d52b399371/artifacts/wave28-C-asymptotic-safety-nonlocal-smatrix-positivity-2026-12-06/Certificate.lean)

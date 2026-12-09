@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c1a92e7877bb037d1e3cce802dc5c84007bbcc35`
 - **Formal Proof Files:** `52` (out of `69` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Clap-lang__clap-lean.jsonl.gz` (760 B)
-- **Upstream Git Size:** `36.47 MB` | **Stars:** `16` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-12-07T16:20:14Z`
+- **Upstream Git Size:** `36.49 MB` | **Stars:** `16` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-12-09T09:45:36Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

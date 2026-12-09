@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `7a951aa3b1a70a8b310c676e524740b7114975c3`
 - **Formal Proof Files:** `81` (out of `410` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/uwdb__Cosette.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `5.69 MB` | **Stars:** `688` | **License:** `BSD-2-Clause`
+- **Upstream Git Size:** `5.69 MB` | **Stars:** `689` | **License:** `BSD-2-Clause`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2024-12-18T06:03:06Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

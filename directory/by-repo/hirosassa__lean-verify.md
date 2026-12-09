@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `36f077613b91593a5558240e5afe455f36459f9d`
 - **Formal Proof Files:** `2` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hirosassa__lean-verify.jsonl.gz` (221 B)
-- **Upstream Git Size:** `32.0 KB` | **Stars:** `68` | **License:** `MIT`
+- **Upstream Git Size:** `32.0 KB` | **Stars:** `70` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-29T04:46:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

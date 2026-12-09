@@ -1,0 +1,48 @@
+# renoirvieir4/lean-brazilian-civil-code
+
+- **Upstream URL:** https://github.com/renoirvieir4/lean-brazilian-civil-code
+- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `ce16e739e439e5550ac527cfebf26cc8c0b99098`
+- **Formal Proof Files:** `85` (out of `5,940` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/renoirvieir4__lean-brazilian-civil-code.jsonl.gz` (1.0 KB)
+- **Upstream Git Size:** `13.28 MB` | **Stars:** `17` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-09T04:35:46Z`
+- **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
+
+## Agent Commands
+```bash
+python3 scripts/gigalean.py search "<query>" --repo renoirvieir4/lean-brazilian-civil-code
+python3 scripts/gigalean.py fetch renoirvieir4/lean-brazilian-civil-code --dest .cache/checkouts
+```
+
+## Auto-Classified Domains
+| Domain | Files |
+|---|---:|
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 67 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 11 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 5 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2 |
+
+## Top Subareas
+| Domain | Subarea | Files |
+|---|---|---:|
+| `logic-foundations` | `BrLaw` | 65 |
+| `tactics-meta-infrastructure` | `BrLaw` | 11 |
+| `tensors-ml-gpu` | `BrLaw` | 5 |
+| `formalized-papers-general` | `examples` | 2 |
+| `logic-foundations` | `Root` | 1 |
+| `logic-foundations` | `tools` | 1 |
+
+## Sample Module Links (Pinned SHA)
+
+- `formalized-papers-general`: [`examples/Search.lean`](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/ce16e739e439e5550ac527cfebf26cc8c0b99098/examples/Search.lean)
+- `formalized-papers-general`: [`examples/Use.lean`](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/ce16e739e439e5550ac527cfebf26cc8c0b99098/examples/Use.lean)
+- `logic-foundations`: [`BrLaw.lean`](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/ce16e739e439e5550ac527cfebf26cc8c0b99098/BrLaw.lean)
+- `logic-foundations`: [`BrLaw/Bill/Amended.lean`](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/ce16e739e439e5550ac527cfebf26cc8c0b99098/BrLaw/Bill/Amended.lean)
+- `logic-foundations`: [`BrLaw/Bill/Basic.lean`](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/ce16e739e439e5550ac527cfebf26cc8c0b99098/BrLaw/Bill/Basic.lean)
+- `tactics-meta-infrastructure`: [`BrLaw/Bill/Data/I01.lean`](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/ce16e739e439e5550ac527cfebf26cc8c0b99098/BrLaw/Bill/Data/I01.lean)
+- `tactics-meta-infrastructure`: [`BrLaw/Bill/Data/I02.lean`](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/ce16e739e439e5550ac527cfebf26cc8c0b99098/BrLaw/Bill/Data/I02.lean)
+- `tactics-meta-infrastructure`: [`BrLaw/Bill/Data/I03.lean`](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/ce16e739e439e5550ac527cfebf26cc8c0b99098/BrLaw/Bill/Data/I03.lean)
+- `tensors-ml-gpu`: [`BrLaw/Kernel/Basic.lean`](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/ce16e739e439e5550ac527cfebf26cc8c0b99098/BrLaw/Kernel/Basic.lean)
+- `tensors-ml-gpu`: [`BrLaw/Kernel/Fault.lean`](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/ce16e739e439e5550ac527cfebf26cc8c0b99098/BrLaw/Kernel/Fault.lean)
+- `tensors-ml-gpu`: [`BrLaw/Kernel/Norm.lean`](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/ce16e739e439e5550ac527cfebf26cc8c0b99098/BrLaw/Kernel/Norm.lean)
