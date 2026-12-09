@@ -1,13 +1,13 @@
 # mlc-ai/tx-verify
 
 - **Upstream URL:** https://github.com/mlc-ai/tx-verify
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `399dad554150824bb6e3784d8479808ff0c10e7b`
 - **Formal Proof Files:** `8,118` (out of `8,578` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mlc-ai__tx-verify.jsonl.gz` (80.5 KB)
 - **Upstream Git Size:** `29.74 MB` | **Stars:** `114` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-28T19:13:16Z`
-- **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
+- **Notes:** MLC AI formal verification of tensor programs and compiler transformations in Lean 4.
 
 ## Agent Commands
 ```bash
