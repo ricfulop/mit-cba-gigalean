@@ -2,7 +2,7 @@
 
 Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.
 
-- **Total Formal Files:** `12,519`
+- **Total Formal Files:** `12,534`
 - **Contributing Repositories:** `114`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain measure-dynamics`
 
@@ -11,9 +11,9 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 |---|---:|---:|---|
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,988 | 43,506 | `b2c4f738` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 1,987 | 63,772 | `d5573ad0` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,776 | 76,039 | `30972c24` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,788 | 77,047 | `fca8be0d` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 995 | 8,118 | `399dad55` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 786 | 56,037 | `69a6d2a0` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 789 | 56,102 | `4a549d62` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 524 | 60,478 | `6e837e75` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 492 | 174,793 | `7cbf7a0c` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 382 | 9,384 | `81afe3a0` |
@@ -21,12 +21,12 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 314 | 42,309 | `d4a7bca5` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 295 | 37,162 | `6ef2753c` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 287 | 30,966 | `09f408b0` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 268 | 32,317 | `60157564` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 268 | 32,320 | `be0029c9` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 242 | 35,266 | `8c34f76d` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 214 | 26,624 | `d343daaa` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 174 | 24,083 | `16770482` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 167 | 38,416 | `31c5631b` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 88 | 123,467 | `c05f0248` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 88 | 123,805 | `276917c5` |
 | [`Verified-zkEVM/PolyFun`](../by-repo/Verified-zkEVM__PolyFun.md) | 82 | 1,084 | `ecbda703` |
 | [`AnandGokhale/LeanForControl`](../by-repo/AnandGokhale__LeanForControl.md) | 79 | 126 | `32cb3828` |
 
@@ -35,7 +35,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 |---|---:|
 | `MeasureTheory` | 2,545 |
 | `Dynamics` | 1,811 |
-| `LeanPool` | 1,776 |
+| `LeanPool` | 1,788 |
 | `Kernels` | 510 |
 | `Lemmas` | 464 |
 | `CFSG` | 364 |
@@ -47,9 +47,9 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | `Formalism` | 193 |
 | `MathlibExtTest` | 189 |
 | `Desingularization` | 156 |
-| `Domains` | 113 |
-| `DomainsTest` | 112 |
-| `WantedExt` | 96 |
+| `Domains` | 114 |
+| `DomainsTest` | 113 |
+| `WantedExt` | 97 |
 | `LeanForControl` | 76 |
 | `Clever` | 64 |
 | `PolyFun` | 55 |

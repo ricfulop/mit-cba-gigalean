@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `799bc92db370e77e7138e37a970d0d50b731a3c3`
 - **Formal Proof Files:** `135` (out of `1,088` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stubbi__qed.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `27.61 MB` | **Stars:** `307` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `27.61 MB` | **Stars:** `315` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T03:48:01Z`
 - **Notes:** QED formal proof registry and Lean 4 verification tooling.
 

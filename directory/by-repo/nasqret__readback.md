@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d6037a4f286931709082cf88f557e998da296da3`
 - **Formal Proof Files:** `8` (out of `234` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nasqret__readback.jsonl.gz` (274 B)
-- **Upstream Git Size:** `5.57 MB` | **Stars:** `18` | **License:** `0BSD`
+- **Upstream Git Size:** `5.57 MB` | **Stars:** `19` | **License:** `0BSD`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-03T01:15:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

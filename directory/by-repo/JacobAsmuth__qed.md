@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `166` (out of `223` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JacobAsmuth__qed.jsonl.gz` (2.0 KB)
 - **Upstream Git Size:** `8.25 MB` | **Stars:** `32` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T23:43:38Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T05:30:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

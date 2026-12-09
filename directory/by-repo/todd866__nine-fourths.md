@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `562` (out of `1,068` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/todd866__nine-fourths.jsonl.gz` (7.5 KB)
 - **Upstream Git Size:** `43.02 MB` | **Stars:** `8` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T00:49:49Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T05:12:47Z`
 - **Notes:** Machine-checked Lean 4 theory of measurement, matrix multiplication (ω = 9/4), clocks, and turbulence.
 
 ## Agent Commands

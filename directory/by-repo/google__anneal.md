@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google/anneal
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3d35a2007ad761f933ecd4e4a934f183e44ab422`
+- **Pinned Commit (`main`):** `dc381042ef080d70cc195b0c86a35ec5544324cf`
 - **Formal Proof Files:** `1,325` (out of `3,189` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google__anneal.jsonl.gz` (15.4 KB)
-- **Upstream Git Size:** `304.28 MB` | **Stars:** `1,063` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T04:47:52Z`
+- **Upstream Git Size:** `304.28 MB` | **Stars:** `1,131` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T05:30:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch google/anneal --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`theory/Anneal/Interop/AssuranceAlgebra.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/theory/Anneal/Interop/AssuranceAlgebra.lean)
-- `algebra`: [`theory/Anneal/RepAlgebra.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/theory/Anneal/RepAlgebra.lean)
-- `algebra`: [`theory/Anneal/RepAlgebra/Canaries.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/theory/Anneal/RepAlgebra/Canaries.lean)
-- `combinatorics`: [`theory/Anneal/PureLift/LoanGraph.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/theory/Anneal/PureLift/LoanGraph.lean)
-- `computer-science-verification`: [`ci/fixtures/canaries/Pass2CanaryClaims.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/ci/fixtures/canaries/Pass2CanaryClaims.lean)
-- `computer-science-verification`: [`ci/fixtures/canaries/Pass2CanaryFixtures.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/ci/fixtures/canaries/Pass2CanaryFixtures.lean)
-- `computer-science-verification`: [`ci/fixtures/canaries/Pass2CanaryProofs.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/ci/fixtures/canaries/Pass2CanaryProofs.lean)
-- `hardware-circuits-zk`: [`vendor/lean-miri/Miri/Input/CompilerCallPipeline.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/vendor/lean-miri/Miri/Input/CompilerCallPipeline.lean)
-- `hardware-circuits-zk`: [`vendor/lean-miri/Miri/Input/CompilerLifecyclePipeline.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/vendor/lean-miri/Miri/Input/CompilerLifecyclePipeline.lean)
-- `hardware-circuits-zk`: [`vendor/lean-miri/Miri/Interpreter/Native/Pipeline.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/vendor/lean-miri/Miri/Interpreter/Native/Pipeline.lean)
-- `information-game-theory`: [`theory/Anneal/MediaDsp/EntropyMath.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/theory/Anneal/MediaDsp/EntropyMath.lean)
-- `linear-representation`: [`tests/corpora/spin/Proof.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/tests/corpora/spin/Proof.lean)
-- `linear-representation`: [`tests/corpora/spin/Spec.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/tests/corpora/spin/Spec.lean)
-- `measure-dynamics`: [`theory/Anneal/MirSymExec/V2/Canaries/CoreControlFlow.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/theory/Anneal/MirSymExec/V2/Canaries/CoreControlFlow.lean)
-- `measure-dynamics`: [`vendor/lean-miri/Miri/Interpreter/ControlFlow.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/vendor/lean-miri/Miri/Interpreter/ControlFlow.lean)
-- `number-theory`: [`theory/Anneal/Backend/CongruenceDagCtx.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/theory/Anneal/Backend/CongruenceDagCtx.lean)
-- `number-theory`: [`theory/Anneal/GaloisCodec.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/theory/Anneal/GaloisCodec.lean)
-- `number-theory`: [`theory/Anneal/GaloisCodec/Canaries.lean`](https://github.com/google/anneal/blob/3d35a2007ad761f933ecd4e4a934f183e44ab422/theory/Anneal/GaloisCodec/Canaries.lean)
+- `algebra`: [`theory/Anneal/Interop/AssuranceAlgebra.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/theory/Anneal/Interop/AssuranceAlgebra.lean)
+- `algebra`: [`theory/Anneal/RepAlgebra.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/theory/Anneal/RepAlgebra.lean)
+- `algebra`: [`theory/Anneal/RepAlgebra/Canaries.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/theory/Anneal/RepAlgebra/Canaries.lean)
+- `combinatorics`: [`theory/Anneal/PureLift/LoanGraph.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/theory/Anneal/PureLift/LoanGraph.lean)
+- `computer-science-verification`: [`ci/fixtures/canaries/Pass2CanaryClaims.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/ci/fixtures/canaries/Pass2CanaryClaims.lean)
+- `computer-science-verification`: [`ci/fixtures/canaries/Pass2CanaryFixtures.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/ci/fixtures/canaries/Pass2CanaryFixtures.lean)
+- `computer-science-verification`: [`ci/fixtures/canaries/Pass2CanaryProofs.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/ci/fixtures/canaries/Pass2CanaryProofs.lean)
+- `hardware-circuits-zk`: [`vendor/lean-miri/Miri/Input/CompilerCallPipeline.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/vendor/lean-miri/Miri/Input/CompilerCallPipeline.lean)
+- `hardware-circuits-zk`: [`vendor/lean-miri/Miri/Input/CompilerLifecyclePipeline.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/vendor/lean-miri/Miri/Input/CompilerLifecyclePipeline.lean)
+- `hardware-circuits-zk`: [`vendor/lean-miri/Miri/Interpreter/Native/Pipeline.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/vendor/lean-miri/Miri/Interpreter/Native/Pipeline.lean)
+- `information-game-theory`: [`theory/Anneal/MediaDsp/EntropyMath.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/theory/Anneal/MediaDsp/EntropyMath.lean)
+- `linear-representation`: [`tests/corpora/spin/Proof.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/tests/corpora/spin/Proof.lean)
+- `linear-representation`: [`tests/corpora/spin/Spec.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/tests/corpora/spin/Spec.lean)
+- `measure-dynamics`: [`theory/Anneal/MirSymExec/V2/Canaries/CoreControlFlow.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/theory/Anneal/MirSymExec/V2/Canaries/CoreControlFlow.lean)
+- `measure-dynamics`: [`vendor/lean-miri/Miri/Interpreter/ControlFlow.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/vendor/lean-miri/Miri/Interpreter/ControlFlow.lean)
+- `number-theory`: [`theory/Anneal/Backend/CongruenceDagCtx.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/theory/Anneal/Backend/CongruenceDagCtx.lean)
+- `number-theory`: [`theory/Anneal/GaloisCodec.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/theory/Anneal/GaloisCodec.lean)
+- `number-theory`: [`theory/Anneal/GaloisCodec/Canaries.lean`](https://github.com/google/anneal/blob/dc381042ef080d70cc195b0c86a35ec5544324cf/theory/Anneal/GaloisCodec/Canaries.lean)

@@ -2,7 +2,7 @@
 
 Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.
 
-- **Total Formal Files:** `51,040`
+- **Total Formal Files:** `51,089`
 - **Contributing Repositories:** `119`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain geometry-topology`
 
@@ -15,14 +15,14 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 3,986 | 43,506 | `b2c4f738` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 3,216 | 64,216 | `0fda2261` |
 | [`kanicoro0/triangle-square-dissection`](../by-repo/kanicoro0__triangle-square-dissection.md) | 2,420 | 2,553 | `561802fb` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,309 | 56,037 | `69a6d2a0` |
-| [`kim-em/exotic-s4`](../by-repo/kim-em__exotic-s4.md) | 2,153 | 2,510 | `27ecfeee` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,127 | 76,039 | `30972c24` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,312 | 56,102 | `4a549d62` |
+| [`kim-em/exotic-s4`](../by-repo/kim-em__exotic-s4.md) | 2,160 | 2,519 | `f2a9b49a` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,143 | 77,047 | `fca8be0d` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 1,897 | 60,478 | `6e837e75` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,404 | 32,317 | `60157564` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,404 | 32,320 | `be0029c9` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 1,388 | 229,751 | `b74053fd` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,057 | 9,384 | `81afe3a0` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 688 | 123,467 | `c05f0248` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 711 | 123,805 | `276917c5` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 661 | 38,416 | `31c5631b` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 410 | 42,309 | `d4a7bca5` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 387 | 37,162 | `6ef2753c` |
@@ -40,8 +40,8 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | `AlgebraicTopology` | 2,472 |
 | `PolygonDissection` | 2,418 |
 | `Formalism` | 2,186 |
-| `ExoticS4` | 2,150 |
-| `LeanPool` | 2,127 |
+| `ExoticS4` | 2,157 |
+| `LeanPool` | 2,143 |
 | `Development` | 1,830 |
 | `CFSG` | 1,388 |
 | `D5` | 1,347 |
@@ -52,7 +52,7 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | `Desingularization` | 619 |
 | `MathlibExtTest` | 575 |
 | `GroundTheory` | 495 |
-| `reductions` | 389 |
+| `reductions` | 411 |
 
 ## Sample Indexed Modules
 

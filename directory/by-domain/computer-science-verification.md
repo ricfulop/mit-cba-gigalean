@@ -2,28 +2,28 @@
 
 Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.
 
-- **Total Formal Files:** `95,847`
+- **Total Formal Files:** `95,990`
 - **Contributing Repositories:** `180`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain computer-science-verification`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 37,759 | 53,397 | `bfebff16` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 15,677 | 21,086 | `3beffbc7` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 8,324 | 56,037 | `69a6d2a0` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 37,764 | 53,402 | `e3f3ecbe` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 15,691 | 21,103 | `6575dd0f` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 8,443 | 56,102 | `4a549d62` |
 | [`chainreactors/vulnology`](../by-repo/chainreactors__vulnology.md) | 4,235 | 4,461 | `5aaa33bf` |
 | [`mit-pdos/perennial`](../by-repo/mit-pdos__perennial.md) | 2,746 | 2,985 | `61b3c582` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 2,272 | 3,510 | `5cb57613` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 1,664 | 6,307 | `971dc8be` |
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | 1,644 | 9,582 | `4cdd81c5` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,414 | 76,039 | `30972c24` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,418 | 77,047 | `fca8be0d` |
 | [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,267 | 2,377 | `c8e3e7c8` |
-| [`google/anneal`](../by-repo/google__anneal.md) | 1,242 | 1,325 | `3d35a200` |
+| [`google/anneal`](../by-repo/google__anneal.md) | 1,242 | 1,325 | `dc381042` |
 | [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 1,199 | 4,027 | `b3a9582e` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 1,024 | 10,651 | `114d6650` |
 | [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | 1,013 | 2,241 | `396f2b63` |
-| [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 1,000 | 2,436 | `e4d06a35` |
+| [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 1,000 | 2,460 | `a41b5be5` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 888 | 8,118 | `399dad55` |
 | [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 835 | 8,375 | `c413381f` |
 | [`linglib-community/linglib`](../by-repo/linglib-community__linglib.md) | 673 | 2,093 | `f7250d88` |
@@ -33,20 +33,20 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Silmaril` | 36,488 |
+| `Silmaril` | 36,493 |
 | `Computability` | 7,241 |
-| `CslibFrontierTests` | 4,427 |
-| `CSLibExt` | 3,375 |
-| `CSLibExtTest` | 2,991 |
+| `CslibFrontierTests` | 4,440 |
+| `CSLibExt` | 3,492 |
+| `CSLibExtTest` | 2,993 |
 | `Perennial` | 2,737 |
 | `Vulnology` | 2,450 |
 | `WantedExt` | 1,817 |
 | `formal` | 1,747 |
-| `Crypto` | 1,685 |
+| `Crypto` | 1,686 |
 | `QuantumAlg` | 1,664 |
 | `Algorithms` | 1,522 |
 | `VulnologyTests` | 1,505 |
-| `LeanPool` | 1,414 |
+| `LeanPool` | 1,418 |
 | `EthLib` | 1,267 |
 | `tests` | 1,012 |
 | `LibsignalBinary` | 921 |
