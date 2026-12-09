@@ -1,18 +1,18 @@
 {
-  "checked_at_utc": "2026-12-09T12:22:34Z",
+  "checked_at_utc": "2026-12-09T13:53:28Z",
   "lookback_days": 14,
   "candidate_count": 98,
   "candidates": [
     {
       "full_name": "leanprover-community/riemann-hypothesis",
       "html_url": "https://github.com/leanprover-community/riemann-hypothesis",
-      "stars": 1744,
+      "stars": 1746,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T12:15:07Z",
+      "pushed_at": "2026-12-09T13:35:28Z",
       "description": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
       "suggested_domain": "number-theory",
       "discovery_source": "github_search",
-      "head_sha": "0799eb736d828bc0009fa33d0c82c3e8db1fd56b"
+      "head_sha": "41374949cb6bd8023f260aca9563cdaf606e4c73"
     },
     {
       "full_name": "gmntl/soma",
@@ -155,7 +155,7 @@
       "description": "Lean 4 JSON Schema library — types, validation, correctness proofs, and deriving handlers",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "reservoir_index",
-      "head_sha": "1e692da5de9872f48f43cb80d08f2488904cfdf5"
+      "head_sha": "731341725391922d94ffa3717415c8dd755697c7"
     },
     {
       "full_name": "rahul3613/ProofNet-lean4",
@@ -189,17 +189,6 @@
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "reservoir_index",
       "head_sha": "bf6fa4c4e981e9a18052517370f66699f2261cf4"
-    },
-    {
-      "full_name": "sciencraft/LeanCat",
-      "html_url": "https://github.com/sciencraft/LeanCat",
-      "stars": 30,
-      "default_branch": "main",
-      "pushed_at": "2026-10-26T03:49:54Z",
-      "description": "Lean4 benchmark on 1 category.",
-      "suggested_domain": "category-theory",
-      "discovery_source": "reservoir_index",
-      "head_sha": "4e136a13e5d0b94829c813e6f612fd991e670096"
     },
     {
       "full_name": "palladin/lean-linq",
@@ -378,6 +367,20 @@
       "head_sha": "67dc1cea2c192d4dd5a19d9106e8621df0dde9fb"
     },
     {
+      "full_name": "mathlib-initiative/literature-links",
+      "html_url": "https://github.com/mathlib-initiative/literature-links",
+      "stars": 27,
+      "default_branch": "main",
+      "pushed_at": "2026-12-09T03:21:43Z",
+      "description": "A small JSON format that records correspondences between mathematical documents, such as a book passage and a Lean declaration.",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "AI authored projects",
+      "zulip_topic": "Reading Anthropic’s papers alongside their Lean",
+      "zulip_mentions": 2,
+      "head_sha": "b8fe712ccde96579ae2442c0e55761c527d544c7"
+    },
+    {
       "full_name": "vltanh/lean4-analysis-tao",
       "html_url": "https://github.com/vltanh/lean4-analysis-tao",
       "stars": 27,
@@ -398,17 +401,6 @@
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "reservoir_index",
       "head_sha": "158263e983ec3925e02b10f5b312498bf414e0f1"
-    },
-    {
-      "full_name": "kim-em/hex-dev",
-      "html_url": "https://github.com/kim-em/hex-dev",
-      "stars": 27,
-      "default_branch": "main",
-      "pushed_at": "2026-12-01T12:34:50Z",
-      "description": "Development monorepo for Hex: verified computational algebra in Lean 4 (polynomial factoring, LLL, and friends). Released aggregate: https://github.com/leanprover/hex",
-      "suggested_domain": "algebra",
-      "discovery_source": "reservoir_index",
-      "head_sha": "ef203c60248b506cbb1e31c2754ab6ee6fda64c7"
     },
     {
       "full_name": "alok/LeanPlot",
@@ -442,17 +434,6 @@
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "reservoir_index",
       "head_sha": "7adc93de965c30d02b8a8035c2c7efd0dcc75337"
-    },
-    {
-      "full_name": "ctchou/AutomataTheory",
-      "html_url": "https://github.com/ctchou/AutomataTheory",
-      "stars": 26,
-      "default_branch": "main",
-      "pushed_at": "2026-12-02T01:38:16Z",
-      "description": "Automata theory in Lean",
-      "suggested_domain": "computer-science-verification",
-      "discovery_source": "reservoir_index",
-      "head_sha": "f196548710ce1ba8e7d4aa73b1cf846248ecfcb8"
     },
     {
       "full_name": "Seasawher/mdgen",
@@ -585,17 +566,6 @@
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "reservoir_index",
       "head_sha": "0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7"
-    },
-    {
-      "full_name": "jcreedcmu/Noperthedron",
-      "html_url": "https://github.com/jcreedcmu/Noperthedron",
-      "stars": 23,
-      "default_branch": "main",
-      "pushed_at": "2026-12-03T10:43:37Z",
-      "description": "The Noperthedron does not have Rupert Property: a proof in Lean4",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "reservoir_index",
-      "head_sha": "5c4867547a043fb9485a9fa718d13e3d350508d9"
     },
     {
       "full_name": "PeterKementzey/graph-library-for-lean4",
@@ -1080,6 +1050,39 @@
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "reservoir_index",
       "head_sha": "af3a8f68d1657d4db9cac43e9bbba0bec1aaf1ad"
+    },
+    {
+      "full_name": "awodey/joyal",
+      "html_url": "https://github.com/awodey/joyal",
+      "stars": 17,
+      "default_branch": "main",
+      "pushed_at": "2026-09-17T20:48:18Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "reservoir_index",
+      "head_sha": "204ed6b16da16c9d58dddb9ff187cd410df8a8c8"
+    },
+    {
+      "full_name": "tydeu/lean4-partax",
+      "html_url": "https://github.com/tydeu/lean4-partax",
+      "stars": 17,
+      "default_branch": "master",
+      "pushed_at": "2026-11-06T07:56:48Z",
+      "description": "Lean 4 library of tools for parsing and compiling syntax and parser definitions.",
+      "suggested_domain": "computer-science-verification",
+      "discovery_source": "reservoir_index",
+      "head_sha": "cae09f613655da2ecae3f4e079fd8f9928159157"
+    },
+    {
+      "full_name": "CharlesHoskinson/proof-zk-recovery",
+      "html_url": "https://github.com/CharlesHoskinson/proof-zk-recovery",
+      "stars": 17,
+      "default_branch": "main",
+      "pushed_at": "2026-11-16T11:18:20Z",
+      "description": "ZK recovery contract: design, audits, and prototyping (private)",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "reservoir_index",
+      "head_sha": "7f54c35fce466039bc0c2adfe9c86693ef7bc4ac"
     }
   ]
 }
