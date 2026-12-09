@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-09T00:30:59Z",
+  "checked_at_utc": "2026-12-09T04:14:37Z",
   "lookback_days": 14,
   "candidate_count": 98,
   "candidates": [
@@ -507,7 +507,7 @@
       "description": "List of the output of #help command of mathlib4, including list of all tactics, commands...etc",
       "suggested_domain": "tactics-meta-infrastructure",
       "discovery_source": "reservoir_index",
-      "head_sha": "c75608c240164f1410a85410f8113745426a3e5f"
+      "head_sha": "d59980cf61c74b685def09ed57cc4cdf070841f4"
     },
     {
       "full_name": "pitmonticone/ItaLean2025",
