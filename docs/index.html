@@ -182,7 +182,7 @@
               <div class="mini-kpi"><div class="v" id="kpi-decls">74,452,934</div><div class="k">Lean 4 declarations</div></div>
               <div class="mini-kpi"><div class="v" id="kpi-lean4">2,113,370</div><div class="k">Lean 4 .lean files</div></div>
               <div class="mini-kpi"><div class="v" id="kpi-papers">28,195</div><div class="k">Formalized papers</div></div>
-              <div class="mini-kpi"><div class="v">3.29 ms</div><div class="k">FTS5 median query</div></div>
+              <div class="mini-kpi"><div class="v">2.74 ms</div><div class="k">FTS5 median query</div></div>
             </div>
             <div class="install-bar" aria-label="One-line CLI, MCP, and Agent Skill install command">
               <span class="install-bar-label">Quick Install</span>
@@ -478,8 +478,8 @@
             <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
               <span class="eyebrow-pill">MIT Center for Bits and Atoms · December 8, 2026</span>
               <div style="display:flex;gap:8px;flex-wrap:wrap;">
-                <a class="btn primary sm" href="paper/gigalean_paper.pdf?v=20261208" target="_blank" rel="noopener">Open Full PDF (15 pages)</a>
-                <a class="btn sm" href="paper/gigalean_paper.pdf?v=20261208" download="gigalean_paper.pdf">Download PDF</a>
+                <a class="btn primary sm" href="paper/gigalean_paper.pdf?v=20261208-1511" target="_blank" rel="noopener">Open Full PDF (15 pages)</a>
+                <a class="btn sm" href="paper/gigalean_paper.pdf?v=20261208-1511" download="gigalean_paper.pdf">Download PDF</a>
                 <button class="btn sm" type="button" id="copy-bibtex-btn-2">Copy BibTeX</button>
               </div>
             </div>
@@ -487,25 +487,25 @@
             <p style="margin:4px 0 14px;color:var(--taste-ink-soft);font-size:13.5px;"><strong>Ric Fulop</strong> (<code>ricfulop@mit.edu</code>) &amp; <strong>Neil Gershenfeld</strong> · Center for Bits and Atoms, Massachusetts Institute of Technology</p>
 
             <h3>Abstract</h3>
-            <p style="font-size:14px;line-height:1.65;">Autonomous mathematical discovery has crossed a historic inflection point. Between May and December 2026, AI systems and human–AI teams resolved 32 of the 100 most-studied open mathematical problems, exceeding the 31 solved across the 34 years from 1992 through 2025 combined, and settled 88 of 95 resolved top-300 problems at an estimated equivalent human research cost of $1B–$3B. Concurrently, formal verification in Lean 4 has undergone a Q4 2026 phase transition across open-problem agent fleets, arXiv formalizations, tensor/GPU kernels, hardware/HDL and ZK circuits, quantum error correction, and statutory legal codes. Empirical commit-tree telemetry across all 452 Lean 4 repositories reveals a 468.9× cumulative expansion from 4,467 <code>.lean</code> files in January 2022 to 2,094,489 files on December 8, 2026: after compounding at an 85.2% organic CAGR (≈410-day doubling time) during 2022–2025, Q4 2026 accelerated 15.5× to a 26.5-day doubling time (+1,933,813 files in 98 days, +19,733 files/day), shrinking Core Foundations from 51.6% to 1.9% while 98.1% sits outside Core. We present MIT CBA GigaLean (<code>https://gigalean.org</code> and <code>https://api.gigalean.org</code>), a continually auto-updated, auto-classified, clone-deduplicated, agent-searchable directory, OpenAPI 3.1.0 / 12-tool MCP service, and three-layer inference system linking 456 proof repositories. At our audited December 8, 2026 shard snapshot (04:36:39 UTC), GigaLean indexes 2,097,115 formal proof files (2,086,268 Lean 4 <code>.lean</code> files plus 10,847 Isabelle/HOL, Rocq, and Metamath modules) and 28,178 distinct formalized papers across 25 canonical domains with zero truncated trees, compressing 75.31 GiB of upstream git history (62.50 GiB Lean 4) into 24.81 MiB (26.02 MB) of byte-capped shards (2,579.2× over Lean 4 and 3,107.9× overall) served at 6.19 ms median SQLite FTS5 query latency alongside a 527,399-declaration syntax-level Type Search engine (72.66 ms median).</p>
+            <p style="font-size:14px;line-height:1.65;">Between May and December 2026, AI and human–AI teams resolved 32 of the 100 most-studied open mathematical problems—more than in 1992–2025 combined—and settled 88 of 95 top-300 resolutions at an estimated human research equivalent of $1B–$3B. Concurrently, Lean 4 underwent a Q4 2026 phase transition: commit-tree telemetry across 452 Lean 4 repositories reveals a 468.9× expansion since January 2022, accelerating from an 85.2% organic CAGR to a 26.5-day doubling time (+19,733 files/day in Q4) while Core Foundations shrank from 51.6% to 1.9% of formal code—leaving 98.1% scattered across Frontier/Agent, Paper, and Community repositories spanning math, GPU/ML kernels, hardware/ZK circuits, quantum error correction, and statutory law. Without a shared real-time index, clone inflation, 100k-object REST truncation, multi-gigabyte monorepos, and context rot stall autonomous provers. We present MIT CBA GigaLean (<code>https://gigalean.org</code>, <code>https://api.gigalean.org</code>), a three-layer directory, RLM/Type Search inference engine, and SHA-pinned Verified Block Model (VBM) bridge. At our December 8, 2026 snapshot (15:11:14 UTC), GigaLean indexes 2,124,217 formal files across 468 repositories (2,113,370 Lean 4 modules across 464 repos), 28,195 formalized papers across 26 canonical domains, and 74.45 million Lean 4 declarations (454 repos) with zero truncations, compressing 98.89 GiB of git history into 25.04 MiB of shards (4,044.2×) served via OpenAPI 3.1.0 and 12 MCP tools at 2.74 ms median file FTS5 latency and 13.33 ms portable / 196.30 ms full-corpus Type Search.</p>
 
-            <h3>Empirical Benchmarks (Table 4 · 04:36:39 UTC)</h3>
+            <h3>Empirical Benchmarks (Table 4 · 15:11:14 UTC)</h3>
             <div class="data-table-wrap">
               <table class="data-table">
                 <thead><tr><th>Metric</th><th class="num">Measured Result</th><th>Condition / Scope</th></tr></thead>
                 <tbody>
-                  <tr><td>Cached SHA sync (456 repos)</td><td class="num"><strong>68.13 s</strong></td><td>412 reclassified, 44 SHA hits, 0 truncations</td></tr>
-                  <tr><td>Local SQLite FTS5 cold build</td><td class="num"><strong>32.03 s</strong></td><td>2,097,115 files + 29,221 papers (741.2 MiB)</td></tr>
-                  <tr><td>Index compression vs. Lean 4</td><td class="num"><strong>2,579.2×</strong></td><td>24.81 MiB shards vs. 62.50 GiB upstream</td></tr>
-                  <tr><td>Index compression vs. all 456</td><td class="num"><strong>3,107.9×</strong></td><td>24.81 MiB shards vs. 75.31 GiB upstream</td></tr>
-                  <tr><td>Shard ceiling (517 shards)</td><td class="num"><strong>537,386 B max</strong></td><td>Under 650 KB cap (750 KB proxy limit)</td></tr>
-                  <tr><td>FTS5 latency (all 50 queries)</td><td class="num"><strong>6.19 ms p50 / 21.44 ms p95</strong></td><td>Mean 11.11 ms, max 128.66 ms (Riemann)</td></tr>
-                  <tr><td>FTS5 latency (global, n = 20)</td><td class="num"><strong>8.74 ms p50 / 55.07 ms p95</strong></td><td>Unfiltered over 2,097,115 files</td></tr>
-                  <tr><td>FTS5 latency (domain, n = 15)</td><td class="num"><strong>9.32 ms p50 / 18.73 ms p95</strong></td><td>Filtered across 25 canonical domains</td></tr>
-                  <tr><td>FTS5 paper catalog (n = 15)</td><td class="num"><strong>4.50 ms p50 / 5.87 ms p95</strong></td><td>29,221 paper &amp; AFP entries</td></tr>
-                  <tr><td>Type Search build (527k decls)</td><td class="num"><strong>102.73 s extract</strong></td><td>25 repos; 29.67 MiB → 326.6 MiB DB</td></tr>
-                  <tr><td>Type Search latency (n = 10)</td><td class="num"><strong>72.66 ms p50 / 164.41 ms p95</strong></td><td>Mean 81.62 ms over 527,399 declarations</td></tr>
-                  <tr><td>RLM decl. slice (6 files)</td><td class="num"><strong>3.87× aggregate</strong></td><td>183,119 raw chars → 47,337 slice chars (2.4×–9.7×)</td></tr>
+                  <tr><td>Delta reclassify sync (468 repos)</td><td class="num"><strong>3.19 s</strong></td><td>2 repos reclassified, 0 truncations</td></tr>
+                  <tr><td>Local SQLite FTS5 cold build</td><td class="num"><strong>23.47 s</strong></td><td>2,124,217 files + 29,238 papers (749.6 MiB)</td></tr>
+                  <tr><td>Index compression vs. Lean 4</td><td class="num"><strong>3,520.3×</strong></td><td>25.04 MiB shards vs. 86.08 GiB upstream</td></tr>
+                  <tr><td>Index compression vs. all 468</td><td class="num"><strong>4,044.2×</strong></td><td>25.04 MiB shards vs. 98.89 GiB upstream</td></tr>
+                  <tr><td>Shard ceiling (530 shards)</td><td class="num"><strong>537,386 B max</strong></td><td>Under 650 KB cap (750 KB proxy limit)</td></tr>
+                  <tr><td>FTS5 latency (all 50 queries)</td><td class="num"><strong>2.74 ms p50 / 10.94 ms p95</strong></td><td>Mean 5.55 ms, max 82.92 ms (Riemann)</td></tr>
+                  <tr><td>FTS5 latency (global, n = 20)</td><td class="num"><strong>3.20 ms p50 / 32.21 ms p95</strong></td><td>Unfiltered over 2,124,217 files</td></tr>
+                  <tr><td>FTS5 latency (domain, n = 15)</td><td class="num"><strong>3.63 ms p50 / 10.07 ms p95</strong></td><td>Filtered across 26 canonical domains</td></tr>
+                  <tr><td>FTS5 paper catalog (n = 15)</td><td class="num"><strong>1.54 ms p50 / 2.28 ms p95</strong></td><td>29,238 paper &amp; AFP entries</td></tr>
+                  <tr><td>Type Search portable (4.37M decls)</td><td class="num"><strong>13.33 ms p50 / 120.98 ms p95</strong></td><td>31 repos; 76.12 MiB → 1.43 GiB (n = 10)</td></tr>
+                  <tr><td>Type Search full (74.45M decls)</td><td class="num"><strong>196.30 ms p50 / 646.81 ms p95</strong></td><td>454 repos; 42.33 GiB; min 9.01 ms (n = 10)</td></tr>
+                  <tr><td>RLM decl. slice (6 files)</td><td class="num"><strong>3.87× aggregate</strong></td><td>183,084 raw → 47,337 slice chars (2.4×–9.6×)</td></tr>
                 </tbody>
               </table>
             </div>
@@ -517,28 +517,28 @@
                 <figcaption class="fig-cap"><strong>Figure 1.</strong> More top-100 mathematical problems were resolved in seven months of 2026 (32) than in the previous 34 years combined (31), while 42 of 95 top-300 claims still lack formal or peer verification.</figcaption>
               </figure>
               <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig_economics_lean_growth.svg" alt="Figure 2: AI inference cost reduction and 2.08M Lean 4 corpus scale" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 2.</strong> AI inference cuts discovery cost by three orders of magnitude ($110 solve / $940 Lean proof vs. $30k human paper) while indexed Lean 4 code scales past 2.08 million modules across 452 Lean 4 repositories.</figcaption>
+                <img src="assets/figs/fig_economics_lean_growth.svg?v=20261208-1511" alt="Figure 2: AI inference cost reduction and 2.11M Lean 4 corpus scale" loading="lazy" />
+                <figcaption class="fig-cap"><strong>Figure 2.</strong> AI inference cuts discovery cost by three orders of magnitude ($110 solve / $940 Lean proof vs. $30k human paper) while indexed Lean 4 code scales past 2.11 million modules across 464 Lean 4 repositories.</figcaption>
               </figure>
               <figure class="fig-box" style="margin:0;">
                 <img src="assets/figs/fig_lean4_phase_transition.svg" alt="Figure 3: Empirical commit-tree telemetry across 452 Lean 4 repositories showing Q4 2026 acceleration and cohort inversion" loading="lazy" />
                 <figcaption class="fig-cap"><strong>Figure 3.</strong> Empirical commit-tree telemetry across 452 Lean 4 repositories reveals a 15.5× Q4 2026 acceleration (85.2% CAGR / 410d doubling → 26.5d doubling, +19,733 files/day) and structural cohort inversion (Core falling from 51.6% to 1.9%).</figcaption>
               </figure>
               <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig2_corpus_scale.svg" alt="Figure 4: Autoclassification across 25 domains and storage compression" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 4.</strong> Autoclassification maps 60.5% of 2,097,115 modules into 25 domains while byte-capped sharding compresses 75.31 GiB of upstream history to 24.81 MiB (2,579.2× Lean 4 / 3,107.9× overall).</figcaption>
+                <img src="assets/figs/fig2_corpus_scale.svg?v=20261208-1511" alt="Figure 4: Autoclassification across 26 domains and storage compression" loading="lazy" />
+                <figcaption class="fig-cap"><strong>Figure 4.</strong> Autoclassification maps 59.9% of 2,124,217 modules into 26 domains while byte-capped sharding compresses 98.89 GiB of upstream history to 25.04 MiB (3,520.3× Lean 4 / 4,044.2× overall).</figcaption>
               </figure>
               <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig3_papers_timeline.svg" alt="Figure 5: Annual formalized paper output timeline" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 5.</strong> Annual formalized paper output jumps 3.9× in 2021 (710 → 2,788) and reaches 4,912 papers (42,257 Lean 4 modules) for 2026 alone across 28,178 cataloged formalized papers.</figcaption>
+                <img src="assets/figs/fig3_papers_timeline.svg?v=20261208-1511" alt="Figure 5: Annual formalized paper output timeline" loading="lazy" />
+                <figcaption class="fig-cap"><strong>Figure 5.</strong> Annual formalized paper output jumps 3.9× in 2021 (710 → 2,788) and reaches 4,912 papers (42,257 Lean 4 modules) for 2026 alone across 28,195 cataloged formalized papers.</figcaption>
               </figure>
               <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig1_architecture.png" alt="Figure 6: Three-layer GigaLean architecture (Daily Auto-Sync, Index-First RLM Slicing + Type Search, SHA-Pinned VBM Persistence)" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 6.</strong> GigaLean separates daily auto-discovery, clone deduplication, &amp; byte-capped sharding (Layer 1), index-first RLM slicing, 527k-decl Type Search, &amp; 12-tool MCP (Layer 2), and SHA-pinned Verified Block Model (VBM) fast-loop persistence with atomic retraction cascades (Layer 3).</figcaption>
+                <img src="assets/figs/fig1_architecture.png?v=20261208-1511" alt="Figure 6: Three-layer GigaLean architecture (Daily Auto-Sync, Index-First RLM Slicing + Type Search, SHA-Pinned VBM Persistence)" loading="lazy" />
+                <figcaption class="fig-cap"><strong>Figure 6.</strong> GigaLean separates daily auto-discovery, clone deduplication, &amp; byte-capped sharding (Layer 1), index-first RLM slicing, 74.45M-decl Type Search, &amp; 12-tool MCP (Layer 2), and SHA-pinned Verified Block Model (VBM) fast-loop persistence with atomic retraction cascades (Layer 3).</figcaption>
               </figure>
               <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig4_query_latency.svg" alt="Figure 7: SQLite FTS5 latency at 2.10M scale and RLM declaration slicing reduction" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 7.</strong> Warm SQLite FTS5 maintains 6.19 ms median latency at 2.10M-file scale while RLM declaration slicing shrinks module payloads 2.4×–9.7× (3.87× aggregate).</figcaption>
+                <img src="assets/figs/fig4_query_latency.svg?v=20261208-1511" alt="Figure 7: SQLite FTS5 latency at 2.12M scale and RLM declaration slicing reduction" loading="lazy" />
+                <figcaption class="fig-cap"><strong>Figure 7.</strong> Warm SQLite FTS5 maintains 2.74 ms median latency at 2.12M-file scale while RLM declaration slicing shrinks module payloads 2.4×–9.6× (3.87× aggregate).</figcaption>
               </figure>
             </div>
           </div>
