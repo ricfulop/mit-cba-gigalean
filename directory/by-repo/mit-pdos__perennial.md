@@ -5,7 +5,7 @@
 - **Pinned Commit (`lean`):** `61b3c582c99d3912f7c03587e813dab141ee12b7`
 - **Formal Proof Files:** `2,985` (out of `3,557` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mit-pdos__perennial.jsonl.gz` (34.1 KB)
-- **Upstream Git Size:** `59.75 MB` | **Stars:** `275` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `59.79 MB` | **Stars:** `276` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T00:23:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dc6f83e02dd88e30c25332aa0d83cd56d0697509`
 - **Formal Proof Files:** `1,121` (out of `2,596` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lfglabs-dev__verity.jsonl.gz` (14.4 KB)
-- **Upstream Git Size:** `48.63 MB` | **Stars:** `179` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-08T21:18:15Z`
+- **Upstream Git Size:** `48.78 MB` | **Stars:** `179` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-09T03:34:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `75ee3f3d592baa81922247313addbab4c7f49912`
 - **Formal Proof Files:** `350` (out of `393` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__iris-lean.jsonl.gz` (4.0 KB)
-- **Upstream Git Size:** `6.24 MB` | **Stars:** `266` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.24 MB` | **Stars:** `267` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-04T16:05:20Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

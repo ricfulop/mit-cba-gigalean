@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `c8e3e7c805d18562d7a5c0f70a011bab1a81594b`
 - **Formal Proof Files:** `2,377` (out of `42,265` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ethereum__EthLib.jsonl.gz` (25.8 KB)
-- **Upstream Git Size:** `100.81 MB` | **Stars:** `130` | **License:** `CC0-1.0`
+- **Upstream Git Size:** `101.16 MB` | **Stars:** `130` | **License:** `CC0-1.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T00:13:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
