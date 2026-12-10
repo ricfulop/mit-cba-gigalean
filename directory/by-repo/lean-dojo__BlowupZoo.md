@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `77376db6254b9391b0542e4c39844b3f4fc4c974`
 - **Formal Proof Files:** `24,452` (out of `43,332` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-dojo__BlowupZoo.jsonl.gz` (225.1 KB)
-- **Upstream Git Size:** `727.78 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `727.78 MB` | **Stars:** `8` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T06:52:40Z`
 - **Notes:** LeanPDE BlowupZoo: formalization of PDE blowup results in Lean 4 (discovered via Lean Zulip).
 

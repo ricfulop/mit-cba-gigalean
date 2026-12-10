@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/xingsixue123/Group-Evolution
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ae146953574dfb22e36f229edda662270af00d99`
-- **Formal Proof Files:** `2,308` (out of `11,273` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f4fbb3db5cc115a3a60021d183420e2cd3bedd97`
+- **Formal Proof Files:** `2,308` (out of `11,275` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xingsixue123__Group-Evolution.jsonl.gz` (23.2 KB)
-- **Upstream Git Size:** `32.22 MB` | **Stars:** `9` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-02T16:24:07Z`
+- **Upstream Git Size:** `32.66 MB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T04:34:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -37,18 +37,18 @@ python3 scripts/gigalean.py fetch xingsixue123/Group-Evolution --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`open_problem/base_image/check/TrustedCheck.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/open_problem/base_image/check/TrustedCheck.lean)
-- `algebra`: [`open_problem/base_image/proj/BatchedBandits.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/open_problem/base_image/proj/BatchedBandits.lean)
-- `algebra`: [`open_problem/harness/image/check/TrustedCheck.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/open_problem/harness/image/check/TrustedCheck.lean)
-- `combinatorics`: [`tcsexam_lite/evasiveness-graph-properties/image/check/TrustedCheck.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/tcsexam_lite/evasiveness-graph-properties/image/check/TrustedCheck.lean)
-- `combinatorics`: [`tcsexam_lite/evasiveness-graph-properties/image/pool/Pool.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/tcsexam_lite/evasiveness-graph-properties/image/pool/Pool.lean)
-- `combinatorics`: [`tcsexam_lite/evasiveness-graph-properties/image/pool/Pool/Prelude.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/tcsexam_lite/evasiveness-graph-properties/image/pool/Pool/Prelude.lean)
-- `optimization-numerical`: [`open_problem/run_r1/pool_repo/Pool/P0044/Minimax.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/open_problem/run_r1/pool_repo/Pool/P0044/Minimax.lean)
-- `optimization-numerical`: [`open_problem/run_r1/pool_repo/Pool/P0071/Regret.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/open_problem/run_r1/pool_repo/Pool/P0071/Regret.lean)
-- `optimization-numerical`: [`open_problem/run_r1/pool_repo/Pool/P0116/Regret.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/open_problem/run_r1/pool_repo/Pool/P0116/Regret.lean)
-- `probability-statistics`: [`open_problem/run_r1/pool_repo/Pool/P0023/Concentration.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/open_problem/run_r1/pool_repo/Pool/P0023/Concentration.lean)
-- `probability-statistics`: [`open_problem/run_r1/prs/P0023/a1/files/Concentration.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/open_problem/run_r1/prs/P0023/a1/files/Concentration.lean)
-- `probability-statistics`: [`open_problem/run_r1/prs/P0023/a2/files/Concentration.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/open_problem/run_r1/prs/P0023/a2/files/Concentration.lean)
-- `theoretical-physics-quantum-gravity`: [`tcsexam_lite/quantum-crypto-algorithmica/image/check/TrustedCheck.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/tcsexam_lite/quantum-crypto-algorithmica/image/check/TrustedCheck.lean)
-- `theoretical-physics-quantum-gravity`: [`tcsexam_lite/quantum-crypto-algorithmica/image/pool/Pool.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/tcsexam_lite/quantum-crypto-algorithmica/image/pool/Pool.lean)
-- `theoretical-physics-quantum-gravity`: [`tcsexam_lite/quantum-crypto-algorithmica/image/pool/Pool/Prelude.lean`](https://github.com/xingsixue123/Group-Evolution/blob/ae146953574dfb22e36f229edda662270af00d99/tcsexam_lite/quantum-crypto-algorithmica/image/pool/Pool/Prelude.lean)
+- `algebra`: [`open_problem/base_image/check/TrustedCheck.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/open_problem/base_image/check/TrustedCheck.lean)
+- `algebra`: [`open_problem/base_image/proj/BatchedBandits.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/open_problem/base_image/proj/BatchedBandits.lean)
+- `algebra`: [`open_problem/harness/image/check/TrustedCheck.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/open_problem/harness/image/check/TrustedCheck.lean)
+- `combinatorics`: [`tcsexam_lite/evasiveness-graph-properties/image/check/TrustedCheck.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/tcsexam_lite/evasiveness-graph-properties/image/check/TrustedCheck.lean)
+- `combinatorics`: [`tcsexam_lite/evasiveness-graph-properties/image/pool/Pool.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/tcsexam_lite/evasiveness-graph-properties/image/pool/Pool.lean)
+- `combinatorics`: [`tcsexam_lite/evasiveness-graph-properties/image/pool/Pool/Prelude.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/tcsexam_lite/evasiveness-graph-properties/image/pool/Pool/Prelude.lean)
+- `optimization-numerical`: [`open_problem/run_r1/pool_repo/Pool/P0044/Minimax.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/open_problem/run_r1/pool_repo/Pool/P0044/Minimax.lean)
+- `optimization-numerical`: [`open_problem/run_r1/pool_repo/Pool/P0071/Regret.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/open_problem/run_r1/pool_repo/Pool/P0071/Regret.lean)
+- `optimization-numerical`: [`open_problem/run_r1/pool_repo/Pool/P0116/Regret.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/open_problem/run_r1/pool_repo/Pool/P0116/Regret.lean)
+- `probability-statistics`: [`open_problem/run_r1/pool_repo/Pool/P0023/Concentration.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/open_problem/run_r1/pool_repo/Pool/P0023/Concentration.lean)
+- `probability-statistics`: [`open_problem/run_r1/prs/P0023/a1/files/Concentration.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/open_problem/run_r1/prs/P0023/a1/files/Concentration.lean)
+- `probability-statistics`: [`open_problem/run_r1/prs/P0023/a2/files/Concentration.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/open_problem/run_r1/prs/P0023/a2/files/Concentration.lean)
+- `theoretical-physics-quantum-gravity`: [`tcsexam_lite/quantum-crypto-algorithmica/image/check/TrustedCheck.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/tcsexam_lite/quantum-crypto-algorithmica/image/check/TrustedCheck.lean)
+- `theoretical-physics-quantum-gravity`: [`tcsexam_lite/quantum-crypto-algorithmica/image/pool/Pool.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/tcsexam_lite/quantum-crypto-algorithmica/image/pool/Pool.lean)
+- `theoretical-physics-quantum-gravity`: [`tcsexam_lite/quantum-crypto-algorithmica/image/pool/Pool/Prelude.lean`](https://github.com/xingsixue123/Group-Evolution/blob/f4fbb3db5cc115a3a60021d183420e2cd3bedd97/tcsexam_lite/quantum-crypto-algorithmica/image/pool/Pool/Prelude.lean)

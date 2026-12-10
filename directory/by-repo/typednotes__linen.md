@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,662` (out of `1,825` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/typednotes__linen.jsonl.gz` (19.2 KB)
 - **Upstream Git Size:** `7.98 MB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T22:46:14Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T05:48:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

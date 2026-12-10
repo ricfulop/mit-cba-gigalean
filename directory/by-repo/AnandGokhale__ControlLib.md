@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d52a19c6934c1e41c9aa3ad7e1f27f0ebc7b84eb`
 - **Formal Proof Files:** `150` (out of `195` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AnandGokhale__ControlLib.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `12.95 MB` | **Stars:** `38` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T01:14:39Z`
+- **Upstream Git Size:** `13.03 MB` | **Stars:** `38` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T03:14:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

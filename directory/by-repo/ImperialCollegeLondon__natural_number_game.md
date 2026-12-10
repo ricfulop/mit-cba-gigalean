@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `6b30156c5025760d1ed8753de3b44a075e2f8a51`
 - **Formal Proof Files:** `105` (out of `129` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ImperialCollegeLondon__natural_number_game.jsonl.gz` (1023 B)
-- **Upstream Git Size:** `632.0 KB` | **Stars:** `307` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `632.0 KB` | **Stars:** `308` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2024-03-09T11:20:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

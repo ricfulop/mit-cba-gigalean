@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/manman4/OEIS_04
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ec6eed11761ce5ea02a1e33ee96c8d2bd983945f`
-- **Formal Proof Files:** `121` (out of `678` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `9c998e5e70b98d1f8a5ee4421f08080be08aee74`
+- **Formal Proof Files:** `121` (out of `690` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/manman4__OEIS_04.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `4.95 MB` | **Stars:** `65` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T00:54:19Z`
+- **Upstream Git Size:** `4.97 MB` | **Stars:** `65` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T06:20:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch manman4/OEIS_04 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`403/403114/A403114Lean/A403114Lean/GraphEightEncoding.lean`](https://github.com/manman4/OEIS_04/blob/ec6eed11761ce5ea02a1e33ee96c8d2bd983945f/403/403114/A403114Lean/A403114Lean/GraphEightEncoding.lean)
-- `combinatorics`: [`403/403114/A403114Lean/A403114Lean/Ramsey.lean`](https://github.com/manman4/OEIS_04/blob/ec6eed11761ce5ea02a1e33ee96c8d2bd983945f/403/403114/A403114Lean/A403114Lean/Ramsey.lean)
-- `formalized-papers-general`: [`401/401948/A401948Lean/A401948Lean.lean`](https://github.com/manman4/OEIS_04/blob/ec6eed11761ce5ea02a1e33ee96c8d2bd983945f/401/401948/A401948Lean/A401948Lean.lean)
-- `formalized-papers-general`: [`401/401948/A401948Lean/A401948Lean/AxiomAudit.lean`](https://github.com/manman4/OEIS_04/blob/ec6eed11761ce5ea02a1e33ee96c8d2bd983945f/401/401948/A401948Lean/A401948Lean/AxiomAudit.lean)
-- `formalized-papers-general`: [`401/401948/A401948Lean/A401948Lean/Classification.lean`](https://github.com/manman4/OEIS_04/blob/ec6eed11761ce5ea02a1e33ee96c8d2bd983945f/401/401948/A401948Lean/A401948Lean/Classification.lean)
-- `number-theory`: [`401/401948/A401948Lean/A401948Lean/PartitionCount.lean`](https://github.com/manman4/OEIS_04/blob/ec6eed11761ce5ea02a1e33ee96c8d2bd983945f/401/401948/A401948Lean/A401948Lean/PartitionCount.lean)
-- `number-theory`: [`401/401948/A401948Lean/A401948Lean/PartitionDP.lean`](https://github.com/manman4/OEIS_04/blob/ec6eed11761ce5ea02a1e33ee96c8d2bd983945f/401/401948/A401948Lean/A401948Lean/PartitionDP.lean)
+- `combinatorics`: [`403/403114/A403114Lean/A403114Lean/GraphEightEncoding.lean`](https://github.com/manman4/OEIS_04/blob/9c998e5e70b98d1f8a5ee4421f08080be08aee74/403/403114/A403114Lean/A403114Lean/GraphEightEncoding.lean)
+- `combinatorics`: [`403/403114/A403114Lean/A403114Lean/Ramsey.lean`](https://github.com/manman4/OEIS_04/blob/9c998e5e70b98d1f8a5ee4421f08080be08aee74/403/403114/A403114Lean/A403114Lean/Ramsey.lean)
+- `formalized-papers-general`: [`401/401948/A401948Lean/A401948Lean.lean`](https://github.com/manman4/OEIS_04/blob/9c998e5e70b98d1f8a5ee4421f08080be08aee74/401/401948/A401948Lean/A401948Lean.lean)
+- `formalized-papers-general`: [`401/401948/A401948Lean/A401948Lean/AxiomAudit.lean`](https://github.com/manman4/OEIS_04/blob/9c998e5e70b98d1f8a5ee4421f08080be08aee74/401/401948/A401948Lean/A401948Lean/AxiomAudit.lean)
+- `formalized-papers-general`: [`401/401948/A401948Lean/A401948Lean/Classification.lean`](https://github.com/manman4/OEIS_04/blob/9c998e5e70b98d1f8a5ee4421f08080be08aee74/401/401948/A401948Lean/A401948Lean/Classification.lean)
+- `number-theory`: [`401/401948/A401948Lean/A401948Lean/PartitionCount.lean`](https://github.com/manman4/OEIS_04/blob/9c998e5e70b98d1f8a5ee4421f08080be08aee74/401/401948/A401948Lean/A401948Lean/PartitionCount.lean)
+- `number-theory`: [`401/401948/A401948Lean/A401948Lean/PartitionDP.lean`](https://github.com/manman4/OEIS_04/blob/9c998e5e70b98d1f8a5ee4421f08080be08aee74/401/401948/A401948Lean/A401948Lean/PartitionDP.lean)

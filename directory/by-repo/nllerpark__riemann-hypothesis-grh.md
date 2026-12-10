@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `23eb7558cc9aa972633b9162986d71a7971cc830`
 - **Formal Proof Files:** `1,254` (out of `1,356` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nllerpark__riemann-hypothesis-grh.jsonl.gz` (18.8 KB)
-- **Upstream Git Size:** `12.02 MB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `12.02 MB` | **Stars:** `10` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-09T00:58:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

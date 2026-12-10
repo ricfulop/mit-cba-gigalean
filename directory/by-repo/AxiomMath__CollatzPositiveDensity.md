@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c2e1f71e5ac8f54292d633cda70d23853c4e2c42`
 - **Formal Proof Files:** `1,050` (out of `1,061` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__CollatzPositiveDensity.jsonl.gz` (10.6 KB)
-- **Upstream Git Size:** `5.64 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `5.64 MB` | **Stars:** `6` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-10-23T12:41:51Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
