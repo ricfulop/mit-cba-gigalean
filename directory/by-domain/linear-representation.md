@@ -2,8 +2,8 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `55,762`
-- **Contributing Repositories:** `165`
+- **Total Formal Files:** `57,008`
+- **Contributing Repositories:** `240`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
 ## Contributing Repositories
@@ -26,7 +26,7 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 469 | 36,963 | `6ef9c759` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 444 | 9,390 | `58222e86` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 431 | 30,783 | `d677a8a3` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 414 | 32,731 | `989a44b3` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 414 | 32,749 | `ed6f4108` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 340 | 26,496 | `135d736e` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 335 | 23,885 | `aeb45a5b` |
 
@@ -52,7 +52,7 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | `D5` | 330 |
 | `receipts` | 308 |
 | `Foundations` | 221 |
-| `Veir` | 220 |
+| `Formal` | 221 |
 
 ## Sample Indexed Modules
 

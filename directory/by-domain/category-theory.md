@@ -2,8 +2,8 @@
 
 Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.
 
-- **Total Formal Files:** `16,261`
-- **Contributing Repositories:** `103`
+- **Total Formal Files:** `16,466`
+- **Contributing Repositories:** `140`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain category-theory`
 
 ## Contributing Repositories
@@ -15,9 +15,9 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 1,195 | 229,751 | `b74053fd` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,184 | 9,390 | `58222e86` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 954 | 93,940 | `0c663552` |
-| [`Verified-zkEVM/PolyFun`](../by-repo/Verified-zkEVM__PolyFun.md) | 653 | 1,086 | `d75250c3` |
+| [`Verified-zkEVM/PolyFun`](../by-repo/Verified-zkEVM__PolyFun.md) | 656 | 1,090 | `65606163` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 407 | 43,527 | `45734188` |
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 230 | 10,651 | `114d6650` |
+| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 230 | 10,651 | `ed291c36` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 213 | 174,793 | `7cbf7a0c` |
 | [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 170 | 14,801 | `55d2a079` |
 | [`AxiomMath/Weil`](../by-repo/AxiomMath__Weil.md) | 153 | 980 | `27cdb204` |
@@ -38,8 +38,8 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | `CFSG` | 1,987 |
 | `MathlibExt` | 1,082 |
 | `MathlibExtTest` | 444 |
-| `PolyFun` | 375 |
-| `PolyFunTest` | 232 |
+| `PolyFun` | 377 |
+| `PolyFunTest` | 233 |
 | `Development` | 190 |
 | `Qatlib` | 170 |
 | `Weil` | 153 |

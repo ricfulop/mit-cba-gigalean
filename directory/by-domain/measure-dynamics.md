@@ -2,13 +2,14 @@
 
 Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.
 
-- **Total Formal Files:** `14,757`
-- **Contributing Repositories:** `139`
+- **Total Formal Files:** `20,167`
+- **Contributing Repositories:** `197`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain measure-dynamics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
+| [`mahdi-jfri/MinCostFlowAlmostLinear`](../by-repo/mahdi-jfri__MinCostFlowAlmostLinear.md) | 4,645 | 4,794 | `f9954ce0` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,068 | 65,807 | `16b31b06` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,988 | 43,527 | `45734188` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,829 | 81,648 | `22c3ab5d` |
@@ -23,17 +24,17 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 309 | 41,808 | `b2d9128b` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 294 | 36,963 | `6ef9c759` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 287 | 30,783 | `d677a8a3` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 268 | 32,731 | `989a44b3` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 268 | 32,749 | `ed6f4108` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 242 | 35,128 | `1e81b725` |
 | [`Apsiape/fixed-noise-ergodicity`](../by-repo/Apsiape__fixed-noise-ergodicity.md) | 222 | 322 | `7d7eeb1a` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 214 | 26,496 | `135d736e` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 173 | 23,885 | `aeb45a5b` |
-| [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 167 | 38,417 | `35194a3e` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `MeasureTheory` | 2,613 |
+| `MinCostFlow` | 4,638 |
+| `MeasureTheory` | 2,617 |
 | `LeanPool` | 1,829 |
 | `Dynamics` | 1,824 |
 | `CFSG` | 794 |
@@ -52,7 +53,6 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | `DomainsTest` | 170 |
 | `Desingularization` | 156 |
 | `lean-lower` | 125 |
-| `Qatlib` | 113 |
 
 ## Sample Indexed Modules
 

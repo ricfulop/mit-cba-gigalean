@@ -2,8 +2,8 @@
 
 Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.
 
-- **Total Formal Files:** `193,492`
-- **Contributing Repositories:** `87`
+- **Total Formal Files:** `194,308`
+- **Contributing Repositories:** `118`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebraic-geometry`
 
 ## Contributing Repositories
@@ -20,15 +20,15 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | [`AxiomMath/Weil`](../by-repo/AxiomMath__Weil.md) | 632 | 980 | `27cdb204` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 615 | 43,527 | `45734188` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 550 | 89,563 | `88fe48fb` |
+| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 348 | 5,577 | `dc6a2d3e` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 318 | 81,648 | `22c3ab5d` |
 | [`AxiomMath/RamanujanPetersson`](../by-repo/AxiomMath__RamanujanPetersson.md) | 303 | 1,261 | `370925d3` |
 | [`leanprover-community/lean-liquid`](../by-repo/leanprover-community__lean-liquid.md) | 275 | 412 | `ee479587` |
+| [`CBirkbeck/LeanBridge`](../by-repo/CBirkbeck__LeanBridge.md) | 212 | 3,917 | `b923caea` |
 | [`Paul-Lez/HodgeConjecture`](../by-repo/Paul-Lez__HodgeConjecture.md) | 201 | 461 | `2ead7131` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 176 | 9,390 | `58222e86` |
 | [`MichaelStollBayreuth/HyperellipticCurves`](../by-repo/MichaelStollBayreuth__HyperellipticCurves.md) | 169 | 326 | `6099617c` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 156 | 41,808 | `b2d9128b` |
-| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 139 | 30,783 | `d677a8a3` |
-| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 132 | 36,963 | `6ef9c759` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -52,7 +52,7 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | `WantedExt` | 458 |
 | `ResolutionCharZero` | 368 |
 | `CompanionTheory` | 350 |
-| `LeanPool` | 318 |
+| `Formal` | 348 |
 
 ## Sample Indexed Modules
 

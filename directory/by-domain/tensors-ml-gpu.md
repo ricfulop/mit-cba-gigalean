@@ -2,18 +2,18 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `86,108`
-- **Contributing Repositories:** `168`
+- **Total Formal Files:** `83,300`
+- **Contributing Repositories:** `232`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 26,862 | 229,751 | `b74053fd` |
-| [`agenticsnz/unsorry`](../by-repo/agenticsnz__unsorry.md) | 10,976 | 11,315 | `943b5158` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | 9,446 | 9,449 | `b8c4a771` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 9,436 | 53,865 | `65b8ac4c` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 9,436 | 53,880 | `cbfc8add` |
 | [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 6,347 | 6,349 | `948dc9e9` |
+| [`lexifina/lean-tax-models`](../by-repo/lexifina__lean-tax-models.md) | 5,736 | 5,873 | `29d07f17` |
 | [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 4,284 | 4,293 | `ca8abbac` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 3,745 | 93,940 | `0c663552` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 174,793 | `7cbf7a0c` |
@@ -26,18 +26,18 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 724 | 60,478 | `6e837e75` |
 | [`brettkoonce/lean4-mlir`](../by-repo/brettkoonce__lean4-mlir.md) | 651 | 660 | `855ff2a5` |
 | [`lambdaclass/concrete`](../by-repo/lambdaclass__concrete.md) | 494 | 560 | `738819ae` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 426 | 32,731 | `989a44b3` |
+| [`VeriInfra-Lab/VeriTile`](../by-repo/VeriInfra-Lab__VeriTile.md) | 463 | 1,005 | `2aa5cfa2` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 426 | 32,749 | `ed6f4108` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 379 | 8,118 | `399dad55` |
-| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 332 | 10,158 | `9efc487a` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Certificates` | 17,377 |
 | `CFSG` | 11,053 |
-| `packages` | 9,346 |
 | `Silmaril` | 9,323 |
 | `SSA` | 9,253 |
+| `global` | 5,667 |
 | `TNLean` | 4,282 |
 | `Theory` | 2,114 |
 | `DeepGEMM` | 2,086 |
@@ -47,12 +47,12 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `LeanPool` | 1,067 |
 | `Development` | 1,049 |
 | `vendor` | 1,032 |
-| `experiments` | 864 |
-| `targets` | 853 |
+| `experiments` | 866 |
 | `SeLe4n` | 733 |
 | `FA4` | 605 |
 | `IxC` | 573 |
-| `benchmark-goals` | 499 |
+| `tests` | 493 |
+| `Formalism` | 486 |
 
 ## Sample Indexed Modules
 

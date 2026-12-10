@@ -2,8 +2,8 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `13,021`
-- **Contributing Repositories:** `117`
+- **Total Formal Files:** `14,955`
+- **Contributing Repositories:** `184`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
 ## Contributing Repositories
@@ -11,10 +11,11 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 |---|---:|---:|---|
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 2,300 | 229,751 | `b74053fd` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,818 | 56,865 | `37b55093` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 991 | 53,865 | `65b8ac4c` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 991 | 53,880 | `cbfc8add` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 985 | 43,527 | `45734188` |
+| [`elazarg/GameTheory`](../by-repo/elazarg__GameTheory.md) | 807 | 1,247 | `8aab006e` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 555 | 2,479 | `3dd75e73` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 511 | 21,419 | `ea63db54` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 511 | 21,408 | `4ba0a7ee` |
 | [`google-research/symmetric-q-stability-lean`](../by-repo/google-research__symmetric-q-stability-lean.md) | 507 | 546 | `d891d0d7` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 413 | 81,648 | `22c3ab5d` |
 | [`hhu-adam/Robo`](../by-repo/hhu-adam__Robo.md) | 399 | 425 | `41a43398` |
@@ -23,36 +24,35 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | [`matheconlib/matheconlib`](../by-repo/matheconlib__matheconlib.md) | 282 | 409 | `f26d9352` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 277 | 35,128 | `1e81b725` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 270 | 30,783 | `d677a8a3` |
+| [`spitters/CatCrypt-core`](../by-repo/spitters__CatCrypt-core.md) | 267 | 2,150 | `6055c8d3` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 240 | 26,496 | `135d736e` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 229 | 23,885 | `aeb45a5b` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 227 | 32,731 | `989a44b3` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 227 | 32,749 | `ed6f4108` |
 | [`AlexKontorovich/RealAnalysisGame`](../by-repo/AlexKontorovich__RealAnalysisGame.md) | 209 | 210 | `930c3833` |
-| [`emilyriehl/ReintroductionToProofs`](../by-repo/emilyriehl__ReintroductionToProofs.md) | 189 | 195 | `cca2b5de` |
-| [`argotorg/EquiVM`](../by-repo/argotorg__EquiVM.md) | 187 | 11,224 | `7c9c36da` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `CFSG` | 2,311 |
+| `Game` | 1,158 |
 | `InformationTheory` | 1,140 |
-| `Game` | 1,031 |
+| `GameTheory` | 1,122 |
 | `Silmaril` | 904 |
 | `MathlibExt` | 800 |
 | `MathlibExtTest` | 750 |
 | `QICLean` | 555 |
 | `browse` | 477 |
 | `LeanPool` | 413 |
-| `GameTheory` | 319 |
+| `CatCryptCore` | 267 |
 | `D5` | 189 |
 | `CslibFrontierTests` | 188 |
 | `Benchmarks` | 188 |
+| `game` | 164 |
 | `Qatlib` | 150 |
 | `Computational` | 143 |
 | `MathEconLib` | 139 |
 | `Perennial` | 129 |
 | `MathEconLibTest` | 97 |
-| `scripts` | 86 |
-| `WantedExt` | 77 |
 
 ## Sample Indexed Modules
 

@@ -2,21 +2,21 @@
 
 Formal models of statutes, authorization policy languages, and compliance rules.
 
-- **Total Formal Files:** `100,282`
+- **Total Formal Files:** `100,448`
 - **Contributing Repositories:** `10`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain law-policy-compliance`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 84,067 | 84,067 | `407d507d` |
+| [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 84,152 | 84,152 | `07d1dc15` |
 | [`andrewkoumoudjian/lean-qc-law`](../by-repo/andrewkoumoudjian__lean-qc-law.md) | 12,275 | 12,275 | `5ae47a69` |
-| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,283 | 2,283 | `a1a398a8` |
+| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,283 | 2,283 | `ba985a0e` |
 | [`CoyStan/lean-mexican-law`](../by-repo/CoyStan__lean-mexican-law.md) | 605 | 605 | `582f99c6` |
-| [`lukaskawerau/lean4germanlaw`](../by-repo/lukaskawerau__lean4germanlaw.md) | 460 | 460 | `940bb68a` |
+| [`lukaskawerau/lean4germanlaw`](../by-repo/lukaskawerau__lean4germanlaw.md) | 541 | 541 | `a1f72b08` |
 | [`cedar-policy/cedar-spec`](../by-repo/cedar-policy__cedar-spec.md) | 408 | 408 | `b182068f` |
 | [`richardsondx/lean-ontario-law`](../by-repo/richardsondx__lean-ontario-law.md) | 82 | 82 | `8d4c8136` |
-| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 53 | 53 | `64c1230e` |
+| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 53 | 53 | `adea568e` |
 | [`hristovassilev/lean-montreal-law`](../by-repo/hristovassilev__lean-montreal-law.md) | 26 | 26 | `286f1991` |
 | [`thoriqakbar0/hukum-id-lean`](../by-repo/thoriqakbar0__hukum-id-lean.md) | 23 | 23 | `1d82d9c4` |
 
@@ -28,14 +28,15 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 | `UsLaw` | 6,599 |
 | `lean` | 2,283 |
 | `MxLaw` | 604 |
-| `GermanLegalLean` | 458 |
+| `GermanLegalLean` | 539 |
 | `cedar-lean` | 408 |
+| `Logic` | 84 |
 | `Gen` | 79 |
 | `CnLaw` | 51 |
 | `Godel` | 29 |
 | `MontrealLaw` | 24 |
+| `Root` | 14 |
 | `HukumID` | 14 |
-| `Root` | 13 |
 | `BillLint` | 6 |
 | `app` | 6 |
 | `OnLaw` | 2 |
@@ -44,15 +45,15 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 
 ## Sample Indexed Modules
 
-- [`lexifina/lean-us-law` `Godel.lean`](https://github.com/lexifina/lean-us-law/blob/407d507d653929d1910c9fc911715ef5b090d2ec/Godel.lean)
-- [`lexifina/lean-us-law` `Godel/Kernel/Meta.lean`](https://github.com/lexifina/lean-us-law/blob/407d507d653929d1910c9fc911715ef5b090d2ec/Godel/Kernel/Meta.lean)
-- [`lexifina/lean-us-law` `Godel/Kernel/Search.lean`](https://github.com/lexifina/lean-us-law/blob/407d507d653929d1910c9fc911715ef5b090d2ec/Godel/Kernel/Search.lean)
-- [`lexifina/lean-us-law` `Godel/Kernel/Semantics.lean`](https://github.com/lexifina/lean-us-law/blob/407d507d653929d1910c9fc911715ef5b090d2ec/Godel/Kernel/Semantics.lean)
-- [`lexifina/lean-us-law` `Godel/Kernel/Syntax.lean`](https://github.com/lexifina/lean-us-law/blob/407d507d653929d1910c9fc911715ef5b090d2ec/Godel/Kernel/Syntax.lean)
-- [`lexifina/lean-us-law` `Godel/Kernel/Weight.lean`](https://github.com/lexifina/lean-us-law/blob/407d507d653929d1910c9fc911715ef5b090d2ec/Godel/Kernel/Weight.lean)
-- [`lexifina/lean-us-law` `Godel/Kernel/World.lean`](https://github.com/lexifina/lean-us-law/blob/407d507d653929d1910c9fc911715ef5b090d2ec/Godel/Kernel/World.lean)
-- [`lexifina/lean-us-law` `Godel/Loophole.lean`](https://github.com/lexifina/lean-us-law/blob/407d507d653929d1910c9fc911715ef5b090d2ec/Godel/Loophole.lean)
-- [`lexifina/lean-us-law` `Godel/Paths.lean`](https://github.com/lexifina/lean-us-law/blob/407d507d653929d1910c9fc911715ef5b090d2ec/Godel/Paths.lean)
-- [`lexifina/lean-us-law` `Godel/Readings/Constitution.lean`](https://github.com/lexifina/lean-us-law/blob/407d507d653929d1910c9fc911715ef5b090d2ec/Godel/Readings/Constitution.lean)
-- [`lexifina/lean-us-law` `Godel/Readings/Holdings.lean`](https://github.com/lexifina/lean-us-law/blob/407d507d653929d1910c9fc911715ef5b090d2ec/Godel/Readings/Holdings.lean)
-- [`lexifina/lean-us-law` `Godel/Readings/Laws.lean`](https://github.com/lexifina/lean-us-law/blob/407d507d653929d1910c9fc911715ef5b090d2ec/Godel/Readings/Laws.lean)
+- [`lexifina/lean-us-law` `Godel.lean`](https://github.com/lexifina/lean-us-law/blob/07d1dc154aefdea4e156a0fdb794ed8ac71d43cc/Godel.lean)
+- [`lexifina/lean-us-law` `Godel/Kernel/Meta.lean`](https://github.com/lexifina/lean-us-law/blob/07d1dc154aefdea4e156a0fdb794ed8ac71d43cc/Godel/Kernel/Meta.lean)
+- [`lexifina/lean-us-law` `Godel/Kernel/Search.lean`](https://github.com/lexifina/lean-us-law/blob/07d1dc154aefdea4e156a0fdb794ed8ac71d43cc/Godel/Kernel/Search.lean)
+- [`lexifina/lean-us-law` `Godel/Kernel/Semantics.lean`](https://github.com/lexifina/lean-us-law/blob/07d1dc154aefdea4e156a0fdb794ed8ac71d43cc/Godel/Kernel/Semantics.lean)
+- [`lexifina/lean-us-law` `Godel/Kernel/Syntax.lean`](https://github.com/lexifina/lean-us-law/blob/07d1dc154aefdea4e156a0fdb794ed8ac71d43cc/Godel/Kernel/Syntax.lean)
+- [`lexifina/lean-us-law` `Godel/Kernel/Weight.lean`](https://github.com/lexifina/lean-us-law/blob/07d1dc154aefdea4e156a0fdb794ed8ac71d43cc/Godel/Kernel/Weight.lean)
+- [`lexifina/lean-us-law` `Godel/Kernel/World.lean`](https://github.com/lexifina/lean-us-law/blob/07d1dc154aefdea4e156a0fdb794ed8ac71d43cc/Godel/Kernel/World.lean)
+- [`lexifina/lean-us-law` `Godel/Loophole.lean`](https://github.com/lexifina/lean-us-law/blob/07d1dc154aefdea4e156a0fdb794ed8ac71d43cc/Godel/Loophole.lean)
+- [`lexifina/lean-us-law` `Godel/Paths.lean`](https://github.com/lexifina/lean-us-law/blob/07d1dc154aefdea4e156a0fdb794ed8ac71d43cc/Godel/Paths.lean)
+- [`lexifina/lean-us-law` `Godel/Readings/Constitution.lean`](https://github.com/lexifina/lean-us-law/blob/07d1dc154aefdea4e156a0fdb794ed8ac71d43cc/Godel/Readings/Constitution.lean)
+- [`lexifina/lean-us-law` `Godel/Readings/Holdings.lean`](https://github.com/lexifina/lean-us-law/blob/07d1dc154aefdea4e156a0fdb794ed8ac71d43cc/Godel/Readings/Holdings.lean)
+- [`lexifina/lean-us-law` `Godel/Readings/Laws.lean`](https://github.com/lexifina/lean-us-law/blob/07d1dc154aefdea4e156a0fdb794ed8ac71d43cc/Godel/Readings/Laws.lean)

@@ -2,8 +2,8 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `489,001`
-- **Contributing Repositories:** `268`
+- **Total Formal Files:** `519,484`
+- **Contributing Repositories:** `414`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
 ## Contributing Repositories
@@ -16,43 +16,43 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | [`Beneficial-AI-Foundation/vericoding`](../by-repo/Beneficial-AI-Foundation__vericoding.md) | 8,682 | 8,683 | `b265a3b2` |
 | [`kumagi/tinylamb`](../by-repo/kumagi__tinylamb.md) | 8,078 | 8,078 | `74ce9a35` |
 | [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | 7,980 | 8,582 | `97fe6dd8` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,799 | 32,731 | `989a44b3` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,799 | 32,749 | `ed6f4108` |
 | [`ajt60gaibb/OpenProblemsInNLA`](../by-repo/ajt60gaibb__OpenProblemsInNLA.md) | 7,706 | 8,088 | `a80a92e7` |
 | [`Uncharted-Intelligence/leaner`](../by-repo/Uncharted-Intelligence__leaner.md) | 7,379 | 7,443 | `73098b0e` |
 | [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 6,967 | 8,375 | `c413381f` |
+| [`ShouqiaoW/erdos`](../by-repo/ShouqiaoW__erdos.md) | 5,492 | 5,492 | `b43def81` |
 | [`physical-superintelligence/oqp-batch-2026`](../by-repo/physical-superintelligence__oqp-batch-2026.md) | 5,230 | 5,230 | `e5dd29ca` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 4,374 | 229,751 | `b74053fd` |
+| [`wcook04/proof-reader`](../by-repo/wcook04__proof-reader.md) | 4,179 | 4,251 | `d4bdb434` |
+| [`VladimirReshetnikov/ProveIt`](../by-repo/VladimirReshetnikov__ProveIt.md) | 4,155 | 109,462 | `acba2504` |
+| [`qedavid/solverz`](../by-repo/qedavid__solverz.md) | 3,612 | 3,705 | `ef1a05f5` |
 | [`MathePhysics/4D_Wilson_Loop_RG`](../by-repo/MathePhysics__4D_Wilson_Loop_RG.md) | 2,915 | 2,934 | `b93a9b93` |
+| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 2,738 | 5,577 | `dc6a2d3e` |
 | [`AxiomMath/erh-totally-real`](../by-repo/AxiomMath__erh-totally-real.md) | 2,613 | 2,613 | `c578e9b1` |
-| [`tristanbuckmaster/navier-stokes`](../by-repo/tristanbuckmaster__navier-stokes.md) | 2,271 | 2,271 | `ad53419d` |
-| [`wcook04/plectis-erdos`](../by-repo/wcook04__plectis-erdos.md) | 1,905 | 2,374 | `a501de95` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,732 | 9,390 | `58222e86` |
-| [`Broyojo/python-formalization`](../by-repo/Broyojo__python-formalization.md) | 1,701 | 1,701 | `69eba850` |
-| [`haimengzhao/quantum-oracle-sketching`](../by-repo/haimengzhao__quantum-oracle-sketching.md) | 1,319 | 1,319 | `f9989f0b` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `lean` | 419,478 |
+| `lean` | 422,941 |
 | `compiler` | 7,330 |
-| `benchmarks` | 7,161 |
-| `tests` | 5,910 |
+| `benchmarks` | 7,254 |
+| `tests` | 6,385 |
 | `D5` | 5,476 |
 | `Certificates` | 4,374 |
+| `papers` | 4,180 |
+| `lib` | 4,155 |
+| `problems` | 3,622 |
 | `oqp02-three-copy-werner` | 3,619 |
+| `1038` | 3,194 |
 | `LEAN` | 2,915 |
+| `research` | 2,758 |
+| `Lean` | 2,529 |
 | `Reg` | 2,321 |
-| `Lean` | 1,958 |
+| `390` | 1,846 |
 | `vericoded` | 1,503 |
 | `linear-systems-and-elimination` | 1,424 |
 | `Data` | 1,281 |
 | `arithmetic-and-complexity` | 1,207 |
-| `matrix-functions-and-stability` | 1,037 |
-| `oqp12-vacuum-bell-correlations` | 1,017 |
-| `library` | 899 |
-| `ConPanqueque` | 799 |
-| `tensor-computations` | 787 |
-| `Foundations` | 715 |
 
 ## Sample Indexed Modules
 

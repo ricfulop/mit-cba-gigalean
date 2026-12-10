@@ -2,8 +2,8 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `144,105`
-- **Contributing Repositories:** `203`
+- **Total Formal Files:** `152,933`
+- **Contributing Repositories:** `319`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
 ## Contributing Repositories
@@ -19,16 +19,16 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 4,614 | 93,940 | `0c663552` |
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 4,550 | 12,734 | `5b7e1288` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 3,182 | 5,528 | `15f9d0d3` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,552 | 32,731 | `989a44b3` |
+| [`CBirkbeck/LeanBridge`](../by-repo/CBirkbeck__LeanBridge.md) | 3,148 | 3,917 | `b923caea` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,552 | 32,749 | `ed6f4108` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 2,549 | 43,527 | `45734188` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 2,232 | 10,158 | `9efc487a` |
+| [`CBirkbeck/AINTLIB`](../by-repo/CBirkbeck__AINTLIB.md) | 1,786 | 2,826 | `c3bc9bfa` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 1,607 | 229,751 | `b74053fd` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 1,254 | 128,162 | `0614bbb6` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 1,260 | 128,698 | `1d01ed5b` |
 | [`AxiomMath/CollatzPositiveDensity`](../by-repo/AxiomMath__CollatzPositiveDensity.md) | 1,046 | 1,050 | `c2e1f71e` |
 | [`lsernau/grh-lean`](../by-repo/lsernau__grh-lean.md) | 1,046 | 1,601 | `72fead10` |
 | [`alpha-squared-labs/Lean-Goldbach`](../by-repo/alpha-squared-labs__Lean-Goldbach.md) | 1,025 | 1,026 | `a6bda044` |
-| [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 936 | 5,271 | `2062b0e6` |
-| [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 874 | 38,417 | `35194a3e` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -37,22 +37,22 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | `P2M` | 19,007 |
 | `Theorems` | 19,005 |
 | `LeanPool` | 10,599 |
-| `NumberTheory` | 8,061 |
+| `NumberTheory` | 8,224 |
 | `stacks` | 5,565 |
 | `research` | 5,241 |
 | `CFSG` | 4,426 |
 | `ReciprocityTheory` | 3,635 |
 | `RestrictedDigits` | 3,307 |
+| `LeanBridge` | 3,138 |
 | `MathlibExt` | 3,127 |
 | `MathlibExtTest` | 2,859 |
 | `DedekindZetaZeroFree` | 2,740 |
 | `receipts` | 2,232 |
 | `D5` | 2,049 |
+| `projects` | 1,786 |
 | `Theory` | 1,713 |
 | `MathlibNt` | 1,669 |
 | `Definitions` | 1,047 |
-| `MordellLang` | 1,042 |
-| `CollatzPosDens` | 1,041 |
 
 ## Sample Indexed Modules
 
