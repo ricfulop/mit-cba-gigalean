@@ -44,7 +44,7 @@ def negotiate_mcp_protocol_version(requested: str | None) -> str:
 
 SERVER_INFO = {
     "name": "mit-cba-gigalean",
-    "version": "1.0.0",
+    "version": "1.2.0",
     "websiteUrl": "https://gigalean.org",
 }
 

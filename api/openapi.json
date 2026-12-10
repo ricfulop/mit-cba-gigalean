@@ -2,9 +2,9 @@
   "openapi": "3.1.0",
   "info": {
     "title": "MIT CBA GigaLean Directory API",
-    "version": "1.1.0",
-    "summary": "Continually auto-updated, auto-classified Lean 4 & formal proof index (2.08M+ files, 28k+ papers), Type Search (Lean 4 declarations + Mathlib4 .olean pass-through), RLM declaration slicer, VBM provenance store, and proof submission API.",
-    "description": "Production REST, static CDN, Type Search (declaration/type/conclusion FTS5 + optional live Mathlib4 .olean pass-through), proof submission, and 12-tool Streamable HTTP MCP (2025-11-25) API for the MIT Center for Bits and Atoms GigaLean Directory.",
+    "version": "1.2.0",
+    "summary": "Continually auto-updated, auto-classified Lean 4 & formal proof index (2.38M+ files, 28k+ papers), Type Search (75M+ Lean 4 declarations + Mathlib4 .olean pass-through), Researcher Profiles & Proof Attribution, Live Trending feed, RLM declaration slicer, VBM provenance store, and proof submission API.",
+    "description": "Production REST, static CDN, Type Search (declaration/type/conclusion FTS5 + optional live Mathlib4 .olean pass-through), Researcher Profiles & Connected Services, Live Trending Repos & Proofs, proof submission, and 14-tool Streamable HTTP MCP (2025-11-25) API for the MIT Center for Bits and Atoms GigaLean Directory.",
     "contact": {
       "name": "MIT Center for Bits and Atoms — GigaLean",
       "url": "https://gigalean.org",

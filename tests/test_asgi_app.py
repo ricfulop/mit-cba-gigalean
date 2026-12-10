@@ -162,8 +162,8 @@ def test_openapi_typed_schemas_and_llms_txt_routes() -> None:
     assert "affected" in vbm_doc and "stats" in vbm_doc
     assert "active_blocks" in vbm_doc["stats"]
 
-    # Ensure OpenAPI 1.1.0 includes Type Search, candidate watchlist, decls manifest, and fixed count schemas
-    assert spec["info"]["version"] == "1.1.0"
+    # Ensure OpenAPI 1.2.0 includes Type Search, candidate watchlist, decls manifest, and fixed count schemas
+    assert spec["info"]["version"] == "1.2.0"
     for expected_path in (
         "/api/v1/typesearch",
         "/api/v1/typesearch/stats",
