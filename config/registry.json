@@ -1906,6 +1906,188 @@
       "proof_assistant": "lean4",
       "default_domain": "computer-science-verification",
       "notes": "Paralever: proving parallel sequential program properties in Lean 4 (discovered via Lean Zulip)."
+    },
+    {
+      "full_name": "Apsiape/explicit-game-exponential-entanglement",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): An explicit nonlocal game of quantum value one that needs exponential entanglement (Nidhal Mghirbi and Seth Douglas): manuscript, LaTeX source and machine checks."
+    },
+    {
+      "full_name": "Apsiape/perfect-play-arithmetical-hierarchy",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "logic-foundations",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): A trace costs one quantifier: manuscript, LaTeX source, finite checks and Lean core"
+    },
+    {
+      "full_name": "Apsiape/work-price-of-letting-go",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The thermodynamics of deadlines: one law for the work cost of acting in time (Seth Douglas and Nidhal Mghirbi): manuscript, LaTeX source and machine checks."
+    },
+    {
+      "full_name": "Apsiape/uncomputable-dimension-exponent",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "logic-foundations",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The uncomputable price of precision (Seth Douglas and Nidhal Mghirbi): manuscript, LaTeX source and machine checks."
+    },
+    {
+      "full_name": "Apsiape/fixed-noise-ergodicity",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "measure-dynamics",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Forgetting under noise is undecidable (Douglas, Mghirbi, 2026): source and preprint"
+    },
+    {
+      "full_name": "Apsiape/kaplansky-conjectures-hyperbolic-groups",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Kaplansky’s conjectures fail for torsion-free hyperbolic groups in positive characteristic (Nidhal Mghirbi and Seth Douglas): paper, sources, verification scripts and Lean formalization."
+    },
+    {
+      "full_name": "Apsiape/configuration-lamps",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Amenable groups with nearly exponential sofic profile, and quantum channels that need nearly linear memory (Seth Douglas and Nidhal Mghirbi): preprint and verification artifacts."
+    },
+    {
+      "full_name": "Apsiape/domain-nonembedding",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Group algebras that are domains but embed in no division ring (Mghirbi, Douglas)"
+    },
+    {
+      "full_name": "Apsiape/houghton-sofic-profile",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Houghton’s group H3 has superpolynomial sofic profile (Seth Douglas and Nidhal Mghirbi): preprint and verification artifacts."
+    },
+    {
+      "full_name": "Apsiape/undecidable-phase-diagram",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): An uncomputable phase diagram at positive temperature for one classical lattice model (Douglas, Mghirbi)"
+    },
+    {
+      "full_name": "Apsiape/hyperbolic-group-not-sofic",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Non-soficity of OpenAI’s torsion-free hyperbolic group (Seth Douglas and Nidhal Mghirbi): note and Lean formalization."
+    },
+    {
+      "full_name": "Apsiape/undecidable-quantum-storage",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Undecidable quantum storage with seven elementary gates (Douglas and Mghirbi, preprint)"
+    },
+    {
+      "full_name": "Apsiape/thermal-undecidability",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Spontaneous magnetization and thermal decay are undecidable at positive temperature: manuscript, LaTeX source and machine checks"
+    },
+    {
+      "full_name": "Apsiape/robust-spectral-gap-undecidability",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Spectral-gap undecidability survives every small translation-invariant perturbation of the same range in three dimensions"
+    },
+    {
+      "full_name": "Apsiape/answering-in-real-time",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The work cost of answering in real time (Seth Douglas and Nidhal Mghirbi): manuscript, source and machine checks."
+    },
+    {
+      "full_name": "Apsiape/i3322-exact-wall",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The I3322 quantum value is attained spatially but not in finite dimension (Seth Douglas): paper and independently replayable certificates."
+    },
+    {
+      "full_name": "Apsiape/price-of-keeping-time",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The price of keeping time (Seth Douglas and Nidhal Mghirbi): manuscript, source and machine checks."
+    },
+    {
+      "full_name": "Apsiape/save-work-by-waiting",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Only quantum channels save work by waiting (Seth Douglas and Nidhal Mghirbi): manuscript, source and machine checks."
+    },
+    {
+      "full_name": "Apsiape/complexness-networks",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The resource theory of complexness references in real quantum networks (Seth Douglas): paper and Lean 4/Mathlib verification."
+    },
+    {
+      "full_name": "Apsiape/price-of-time-order",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The price of time order (Seth Douglas and Nidhal Mghirbi): manuscript, source and machine checks."
+    },
+    {
+      "full_name": "Apsiape/frame-bus",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The frame bus: exact amplification and catalysis of complexness references in real quantum networks (Seth Douglas): paper with machine-verified cores."
+    },
+    {
+      "full_name": "Apsiape/two-query-unitary-synthesis",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The clean two-query threshold for unitary synthesis (Seth Douglas): manuscript, proofs and scoped verification."
+    },
+    {
+      "full_name": "Apsiape/closed-quantum-process-memory-paper",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Bath dimension and initial entropy for closed repeated use of a quantum channel (Seth Douglas): manuscript and reproducibility materials."
+    },
+    {
+      "full_name": "Apsiape/closed-schur-channel-compression",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Closed mixed-apparatus compression of Schur channels: exact–approximate separation and scheduled delivery (Seth Douglas): manuscript, TeX, reproducibility scripts and partial Lean coverage."
+    },
+    {
+      "full_name": "Apsiape/causal-quantum-memory",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Causal quantum-channel simulation: memory beyond entropy (Seth Douglas and Nidhal Mghirbi): preprint and verification artifacts."
+    },
+    {
+      "full_name": "Apsiape/finite-question-recovery",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Quantum recovery from finitely many sharp questions (Seth Douglas): manuscript and reproducibility materials."
     }
   ],
   "auto_discover": [

@@ -330,6 +330,7 @@
     profilesByHandle: new Map(),
     repoResearchers: {},
     researchersTab: "researcher",
+    researchersPage: 1,
     activeProfileHandle: "",
     activeProfileTab: "repos",
     oauthProviders: { github: { enabled: false }, orcid: { enabled: false } },
@@ -2465,11 +2466,15 @@
         tab.classList.add("active");
         tab.setAttribute("aria-selected", "true");
         state.researchersTab = tab.dataset.resTab || "researcher";
+        state.researchersPage = 1;
         renderResearchers();
       });
     });
     ["researchers-q", "researchers-sort"].forEach((id) =>
-      document.getElementById(id)?.addEventListener("input", renderResearchers)
+      document.getElementById(id)?.addEventListener("input", () => {
+        state.researchersPage = 1;
+        renderResearchers();
+      })
     );
     document.getElementById("researchers-my-profile-btn")?.addEventListener("click", () => {
       if (state.myHandle) openProfile(state.myHandle);
@@ -2955,6 +2960,7 @@
 
   async function renderResearchers() {
     const listEl = document.getElementById("researchers-list");
+    const pagerEl = document.getElementById("researchers-pager");
     const feedEl = document.getElementById("following-feed-list");
     const filterBar = document.getElementById("researchers-filter-bar");
     const statusEl = document.getElementById("researchers-status");
@@ -2962,6 +2968,7 @@
 
     if (state.researchersTab === "following") {
       listEl.style.display = "none";
+      if (pagerEl) pagerEl.innerHTML = "";
       if (filterBar) filterBar.style.display = "none";
       if (feedEl) feedEl.style.display = "flex";
       await renderFollowingFeed();
@@ -2979,6 +2986,9 @@
         : "";
     const sort = document.getElementById("researchers-sort")?.value || "files";
     const claimedOnly = state.researchersTab === "claimed";
+    const pageSize = 30;
+    const currentPage = Math.max(1, state.researchersPage || 1);
+    const offset = (currentPage - 1) * pageSize;
 
     let items = [];
     let total = 0;
@@ -2988,7 +2998,7 @@
     let loadedFromApi = false;
     if (apiBase) {
       try {
-        const params = new URLSearchParams({ sort, limit: "60" });
+        const params = new URLSearchParams({ sort, limit: String(pageSize), offset: String(offset) });
         if (q) params.set("q", q);
         if (etype) params.set("entity_type", etype);
         if (claimedOnly) params.set("claimed", "1");
@@ -3004,6 +3014,11 @@
             updateClaimedProfilesTab(data.summary.claimed_profiles);
           }
           items.forEach((p) => state.profilesByHandle.set(p.handle, p));
+          const maxPage = Math.max(1, Math.ceil(total / pageSize));
+          if (currentPage > maxPage) {
+            state.researchersPage = maxPage;
+            return renderResearchers();
+          }
         }
       } catch {
         // fallback below
@@ -3035,7 +3050,11 @@
         return sb.formal_files - sa.formal_files || sb.repo_count - sa.repo_count;
       });
       total = items.length;
-      items = items.slice(0, 60);
+      const maxPage = Math.max(1, Math.ceil(total / pageSize));
+      const clampedPage = Math.max(1, Math.min(currentPage, maxPage));
+      state.researchersPage = clampedPage;
+      const startIdx = (clampedPage - 1) * pageSize;
+      items = items.slice(startIdx, startIdx + pageSize);
     }
 
     const entityLabel =
@@ -3044,11 +3063,22 @@
         : claimedOnly
         ? "claimed researcher profiles"
         : "researchers";
-    statusEl.textContent = `Showing ${items.length} of ${fmt(total)} ${entityLabel}${q ? ` matching "${q}"` : ""}`;
+    const startNum = total ? (state.researchersPage - 1) * pageSize + 1 : 0;
+    const endNum = total ? startNum + items.length - 1 : 0;
+    statusEl.textContent = total
+      ? `Showing ${fmt(startNum)}–${fmt(endNum)} of ${fmt(total)} ${entityLabel}${q ? ` matching "${q}"` : ""}`
+      : `Showing 0 of 0 ${entityLabel}${q ? ` matching "${q}"` : ""}`;
     if (!items.length) {
       listEl.innerHTML = `<div class="panel-card" style="grid-column:1 / -1;">No researchers matched your filter. <button class="btn primary sm" type="button" data-open-profile-modal style="margin-left:8px;">Create Profile</button></div>`;
+      if (pagerEl) pagerEl.innerHTML = "";
       return;
     }
+
+    renderPager(pagerEl, total, pageSize, state.researchersPage, (nextPage) => {
+      state.researchersPage = nextPage;
+      renderResearchers();
+      document.getElementById("view-researchers")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
 
     listEl.innerHTML = items
       .map((p) => {
