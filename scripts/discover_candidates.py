@@ -138,12 +138,17 @@ def _extract_zulip_github_mentions(
 
 
 def _is_lean_repo_metadata(row: dict[str, Any]) -> bool:
-    """Return True if GitHub repository metadata indicates a Lean formalization repository."""
+    """Return True if GitHub repository metadata indicates a Lean or hybrid-Lean formalization repository."""
     lang = str(row.get("language") or "").strip().lower()
     if lang == "lean":
         return True
     topics = {str(t).strip().lower() for t in (row.get("topics") or [])}
     if topics & {"lean", "lean4", "lean-4", "mathlib", "mathlib4"}:
+        return True
+    desc = str(row.get("description") or "").lower()
+    name = str(row.get("name") or "").lower()
+    hay = f"{name} {desc}"
+    if any(k in hay for k in ("lean 4", "lean4", "mathlib", "formally verified", "formal verification")):
         return True
     return False
 

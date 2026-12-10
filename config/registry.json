@@ -679,7 +679,7 @@
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "geometry-topology",
-      "notes": "Alpöge/Claude Lean 4 formalization of the disproof of the smooth 4D Poincaré conjecture."
+      "notes": "Alp\u00f6ge/Claude Lean 4 formalization of the disproof of the smooth 4D Poincar\u00e9 conjecture."
     },
     {
       "full_name": "subfish-zhou/goldbach-lean",
@@ -693,7 +693,7 @@
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "number-theory",
-      "notes": "Lean 4 formalized proof of the binary Corradi-Kátai conjecture for positive integer targets."
+      "notes": "Lean 4 formalized proof of the binary Corradi-K\u00e1tai conjecture for positive integer targets."
     },
     {
       "full_name": "project-numina/kakeya-3d",
@@ -756,7 +756,7 @@
       "tier": "formalized-papers",
       "proof_assistant": "lean4",
       "default_domain": "optimization-numerical",
-      "notes": "Machine-checked Lean 4 theory of measurement, matrix multiplication (ω = 9/4), clocks, and turbulence."
+      "notes": "Machine-checked Lean 4 theory of measurement, matrix multiplication (\u03c9 = 9/4), clocks, and turbulence."
     },
     {
       "full_name": "apgoucher/z2_eq_bm4",
@@ -770,7 +770,7 @@
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "algebraic-geometry",
-      "notes": "Proétale cohomology formalization in Lean 4."
+      "notes": "Pro\u00e9tale cohomology formalization in Lean 4."
     },
     {
       "full_name": "kbuzzard/ClassFieldTheory",
@@ -813,7 +813,7 @@
       "proof_assistant": "lean4",
       "default_domain": "theoretical-physics-quantum-gravity",
       "paper_id": "arXiv:2611.41809",
-      "notes": "MIT LAMM (Lee Marom & Markus J. Buehler, arXiv:2611.41809): FormalGen — agentic Lean 4 formalization and verification of physical mechanisms for compositional design."
+      "notes": "MIT LAMM (Lee Marom & Markus J. Buehler, arXiv:2611.41809): FormalGen \u2014 agentic Lean 4 formalization and verification of physical mechanisms for compositional design."
     },
     {
       "full_name": "google/anneal",
@@ -1044,7 +1044,7 @@
       "tier": "core-foundation",
       "proof_assistant": "lean4",
       "default_domain": "tactics-meta-infrastructure",
-      "notes": "Gröbner basis polynomial decision tactics for Lean 4."
+      "notes": "Gr\u00f6bner basis polynomial decision tactics for Lean 4."
     },
     {
       "full_name": "verse-lab/colean",
@@ -1093,7 +1093,7 @@
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "open-conjectures",
-      "notes": "Papers, Lean 4 proofs, and persistent research records for eight Erdős problems."
+      "notes": "Papers, Lean 4 proofs, and persistent research records for eight Erd\u0151s problems."
     },
     {
       "full_name": "sciencraft/LeanCat",
@@ -1212,14 +1212,14 @@
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "number-theory",
-      "notes": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community."
+      "notes": "Lean formalization of the Riemann Hypothesis (Alp\u00f6ge, 2026-11-20) being cleaned up by members of the Lean community."
     },
     {
       "full_name": "gmntl/soma",
       "tier": "systems-hardware-physics",
       "proof_assistant": "lean4",
       "default_domain": "computer-science-verification",
-      "notes": "⚗️ | Soma is a general-purpose dependently-typed functional programming language powered by Interaction Nets."
+      "notes": "\u2697\ufe0f | Soma is a general-purpose dependently-typed functional programming language powered by Interaction Nets."
     },
     {
       "full_name": "haskell-spec/haskell-spec",
@@ -1233,7 +1233,7 @@
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "default_domain": "formalized-papers-general",
-      "notes": "📚 (WIP) Rewriting Software Foundations in Lean 4"
+      "notes": "\ud83d\udcda (WIP) Rewriting Software Foundations in Lean 4"
     },
     {
       "full_name": "Beneficial-AI-Foundation/vericoding",
@@ -1296,7 +1296,7 @@
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "default_domain": "formalized-papers-general",
-      "notes": "Lean 4 JSON Schema library — types, validation, correctness proofs, and deriving handlers"
+      "notes": "Lean 4 JSON Schema library \u2014 types, validation, correctness proofs, and deriving handlers"
     },
     {
       "full_name": "rahul3613/ProofNet-lean4",
@@ -1324,7 +1324,7 @@
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "default_domain": "formalized-papers-general",
-      "notes": "Type-safe, deeply-embedded SQL query DSL for Lean 4 — LINQ-style pipelines and query! comprehensions compiling to parameterized SQL for SQLite, PostgreSQL, and SQL Server"
+      "notes": "Type-safe, deeply-embedded SQL query DSL for Lean 4 \u2014 LINQ-style pipelines and query! comprehensions compiling to parameterized SQL for SQLite, PostgreSQL, and SQL Server"
     },
     {
       "full_name": "girving/ray",
@@ -1485,7 +1485,7 @@
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "default_domain": "formalized-papers-general",
-      "notes": "Repository hosting the resources for the conference \"ItaLean 2025\", held in Bologna, Italy, December 9–12, 2025."
+      "notes": "Repository hosting the resources for the conference \"ItaLean 2025\", held in Bologna, Italy, December 9\u201312, 2025."
     },
     {
       "full_name": "FormalSAT/trestle",
@@ -1590,14 +1590,14 @@
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "formalized-papers-general",
-      "notes": "A Lean 4 formalization of Pólya enumeration theorem."
+      "notes": "A Lean 4 formalization of P\u00f3lya enumeration theorem."
     },
     {
       "full_name": "davidturturean/erdos-870",
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "open-conjectures",
-      "notes": "Erdős Problem #870: paper and sorry-free, axiom-clean Lean 4 formalization."
+      "notes": "Erd\u0151s Problem #870: paper and sorry-free, axiom-clean Lean 4 formalization."
     },
     {
       "full_name": "VCA-EPFL/leanses",
@@ -1947,7 +1947,7 @@
       "tier": "formalized-papers",
       "proof_assistant": "lean4",
       "default_domain": "algebra",
-      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Kaplansky’s conjectures fail for torsion-free hyperbolic groups in positive characteristic (Nidhal Mghirbi and Seth Douglas): paper, sources, verification scripts and Lean formalization."
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Kaplansky\u2019s conjectures fail for torsion-free hyperbolic groups in positive characteristic (Nidhal Mghirbi and Seth Douglas): paper, sources, verification scripts and Lean formalization."
     },
     {
       "full_name": "Apsiape/configuration-lamps",
@@ -1968,7 +1968,7 @@
       "tier": "formalized-papers",
       "proof_assistant": "lean4",
       "default_domain": "algebra",
-      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Houghton’s group H3 has superpolynomial sofic profile (Seth Douglas and Nidhal Mghirbi): preprint and verification artifacts."
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Houghton\u2019s group H3 has superpolynomial sofic profile (Seth Douglas and Nidhal Mghirbi): preprint and verification artifacts."
     },
     {
       "full_name": "Apsiape/undecidable-phase-diagram",
@@ -1982,7 +1982,7 @@
       "tier": "formalized-papers",
       "proof_assistant": "lean4",
       "default_domain": "algebra",
-      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Non-soficity of OpenAI’s torsion-free hyperbolic group (Seth Douglas and Nidhal Mghirbi): note and Lean formalization."
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Non-soficity of OpenAI\u2019s torsion-free hyperbolic group (Seth Douglas and Nidhal Mghirbi): note and Lean formalization."
     },
     {
       "full_name": "Apsiape/undecidable-quantum-storage",
@@ -2073,7 +2073,7 @@
       "tier": "formalized-papers",
       "proof_assistant": "lean4",
       "default_domain": "quantum-computation-info",
-      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Closed mixed-apparatus compression of Schur channels: exact–approximate separation and scheduled delivery (Seth Douglas): manuscript, TeX, reproducibility scripts and partial Lean coverage."
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Closed mixed-apparatus compression of Schur channels: exact\u2013approximate separation and scheduled delivery (Seth Douglas): manuscript, TeX, reproducibility scripts and partial Lean coverage."
     },
     {
       "full_name": "Apsiape/causal-quantum-memory",
@@ -2193,7 +2193,7 @@
       "tier": "systems-hardware-physics",
       "proof_assistant": "lean4",
       "default_domain": "law-policy-compliance",
-      "notes": "Montréal municipal law formalized and audited in Lean 4."
+      "notes": "Montr\u00e9al municipal law formalized and audited in Lean 4."
     },
     {
       "full_name": "lukaskawerau/lean4germanlaw",
@@ -2221,7 +2221,7 @@
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "combinatorics",
-      "notes": "Unconditional Lean 4 + Mathlib proofs for the Erdős Matching Conjecture (three disjoint edges)."
+      "notes": "Unconditional Lean 4 + Mathlib proofs for the Erd\u0151s Matching Conjecture (three disjoint edges)."
     },
     {
       "full_name": "madoka-wizard/fifth-dimension-subgroup",
@@ -2236,6 +2236,55 @@
       "proof_assistant": "lean4",
       "default_domain": "combinatorics",
       "notes": "Lean 4 formalization of the complexity of counting unlabeled graphs."
+    },
+    {
+      "full_name": "lanyonai/AdvectionDiffusion",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "optimization-numerical",
+      "notes": "Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 + C solvers for 1D/2D/3D linear and anisotropic advection-diffusion PDEs."
+    },
+    {
+      "full_name": "lanyonai/MaxwellEquations",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1D/2D/3D Maxwell and perfectly hyperbolic Maxwell equations."
+    },
+    {
+      "full_name": "lanyonai/GeneralRelativisticMaxwell",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1D/2D/3D general relativistic Maxwell equations in curved spacetime."
+    },
+    {
+      "full_name": "lanyonai/BurgersEquation",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "optimization-numerical",
+      "notes": "Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 + C solvers for 1D/2D/3D inviscid and anisotropic viscous Burgers' equations."
+    },
+    {
+      "full_name": "lanyonai/ElectrostaticVlasov",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1x1v\u20133x3v (2D\u20136D phase space) electrostatic Vlasov plasma equations."
+    },
+    {
+      "full_name": "lanyonai/CompressibleEuler",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "optimization-numerical",
+      "notes": "Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1D/2D/3D isothermal and full compressible Euler fluid equations."
+    },
+    {
+      "full_name": "lanyonai/IdealMHD",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1D/2D/3D ideal magnetohydrodynamics (with hyperbolic divergence cleaning)."
     }
   ],
   "auto_discover": [
@@ -2268,8 +2317,8 @@
       "type": "reservoir_index",
       "repo": "leanprover/reservoir-index",
       "branch": "master",
-      "min_stars": 10,
-      "max_repos": 200,
+      "min_stars": 3,
+      "max_repos": 600,
       "exclude": [
         "TomasOrtega/RH",
         "Tomodovodoo/Riemann",
@@ -2359,6 +2408,81 @@
           "org": "cedar-policy",
           "min_stars": 20,
           "require_keyword_match": true
+        },
+        {
+          "org": "lanyonai",
+          "min_stars": 0,
+          "include_all_non_fork": true
+        },
+        {
+          "org": "lamm-mit",
+          "min_stars": 0,
+          "require_keyword_match": true
+        },
+        {
+          "org": "google",
+          "min_stars": 20,
+          "require_keyword_match": true
+        },
+        {
+          "org": "google-research",
+          "min_stars": 10,
+          "require_keyword_match": true
+        },
+        {
+          "org": "HarmonicInc",
+          "min_stars": 0
+        },
+        {
+          "org": "FormalLand",
+          "min_stars": 5
+        },
+        {
+          "org": "NethermindEth",
+          "min_stars": 5,
+          "require_keyword_match": true
+        },
+        {
+          "org": "reilabs",
+          "min_stars": 0
+        },
+        {
+          "org": "argumentcomputer",
+          "min_stars": 5,
+          "require_keyword_match": true
+        },
+        {
+          "org": "leanprover-contrib",
+          "min_stars": 3
+        },
+        {
+          "org": "ImperialCollegeLondon",
+          "min_stars": 10,
+          "require_keyword_match": true
+        },
+        {
+          "org": "hiloopai",
+          "min_stars": 0
+        },
+        {
+          "org": "strata-org",
+          "min_stars": 0
+        },
+        {
+          "org": "opencompl",
+          "min_stars": 5
+        },
+        {
+          "org": "AeneasVerif",
+          "min_stars": 5
+        },
+        {
+          "org": "lean-dojo",
+          "min_stars": 5
+        },
+        {
+          "org": "LeanPool",
+          "min_stars": 0
         }
       ],
       "exclude": [
@@ -2381,57 +2505,99 @@
       "type": "github_search",
       "queries": [
         {
-          "q": "language:Lean fork:false archived:false created:>={since_days_30} stars:>=8",
+          "q": "language:Lean fork:false archived:false created:>={since_days_30} stars:>=5",
           "sort": "stars",
-          "min_stars": 8,
-          "per_page": 50
+          "min_stars": 5,
+          "per_page": 100
         },
         {
-          "q": "language:Lean fork:false archived:false pushed:>={since_days_14} stars:>=20",
+          "q": "language:Lean fork:false archived:false pushed:>={since_days_14} stars:>=10",
           "sort": "updated",
-          "min_stars": 20,
-          "per_page": 50
-        },
-        {
-          "q": "topic:lean4 fork:false archived:false created:>={since_days_30} stars:>=10",
-          "sort": "stars",
           "min_stars": 10,
-          "per_page": 30
+          "per_page": 100
         },
         {
-          "q": "language:Lean fork:false archived:false stars:>=40",
+          "q": "language:Lean fork:false archived:false stars:>=300",
+          "sort": "stars",
+          "min_stars": 300,
+          "per_page": 100
+        },
+        {
+          "q": "language:Lean fork:false archived:false stars:100..299",
+          "sort": "stars",
+          "min_stars": 100,
+          "per_page": 100
+        },
+        {
+          "q": "language:Lean fork:false archived:false stars:40..99",
           "sort": "stars",
           "min_stars": 40,
+          "per_page": 100
+        },
+        {
+          "q": "language:Lean fork:false archived:false stars:15..39",
+          "sort": "stars",
+          "min_stars": 15,
+          "per_page": 100
+        },
+        {
+          "q": "topic:lean4 fork:false archived:false stars:>=8",
+          "sort": "stars",
+          "min_stars": 8,
+          "per_page": 100
+        },
+        {
+          "q": "topic:lean-4 fork:false archived:false stars:>=5",
+          "sort": "stars",
+          "min_stars": 5,
+          "per_page": 100
+        },
+        {
+          "q": "(\"Lean 4\" OR \"lean4\" OR \"mathlib4\") (\"formally verified\" OR \"formal verification\" OR \"formalization\" OR \"machine-checked\" OR \"verified solver\") fork:false archived:false stars:>=15",
+          "sort": "stars",
+          "min_stars": 15,
+          "per_page": 100
+        },
+        {
+          "q": "(\"Lean 4\" OR \"lean4\") (physics OR pde OR maxwell OR fluid OR quantum OR materials OR compiler OR rust OR kernel) fork:false archived:false stars:>=10",
+          "sort": "stars",
+          "min_stars": 10,
+          "per_page": 100
+        },
+        {
+          "q": "language:Lean fork:false archived:false (tensor OR gpu OR cuda OR mlir OR autograd) stars:>=5",
+          "sort": "stars",
+          "min_stars": 5,
           "per_page": 50
         },
         {
-          "q": "language:Lean fork:false archived:false (tensor OR gpu OR cuda OR mlir OR autograd) stars:>=10",
+          "q": "language:Lean fork:false archived:false (circuit OR hardware OR verilog OR rtl OR hdl) stars:>=5",
           "sort": "stars",
-          "min_stars": 10,
-          "per_page": 30
+          "min_stars": 5,
+          "per_page": 50
         },
         {
-          "q": "language:Lean fork:false archived:false (circuit OR hardware OR verilog OR rtl OR hdl) stars:>=10",
+          "q": "language:Lean fork:false archived:false (zk OR snark OR stark OR r1cs OR zkevm) stars:>=5",
           "sort": "stars",
-          "min_stars": 10,
-          "per_page": 30
+          "min_stars": 5,
+          "per_page": 50
         },
         {
-          "q": "language:Lean fork:false archived:false (zk OR snark OR stark OR r1cs OR zkevm) stars:>=10",
+          "q": "language:Lean fork:false archived:false (physics OR quantum OR qubit OR qec OR relativity OR maxwell OR vlasov OR euler OR mhd) stars:>=5",
           "sort": "stars",
-          "min_stars": 10,
-          "per_page": 30
+          "min_stars": 5,
+          "per_page": 50
         },
         {
-          "q": "language:Lean fork:false archived:false (physics OR quantum OR qubit OR qec OR relativity) stars:>=10",
+          "q": "language:Lean fork:false archived:false (law OR statute OR tax OR policy OR finance OR economics) stars:>=5",
           "sort": "stars",
-          "min_stars": 10,
-          "per_page": 30
+          "min_stars": 5,
+          "per_page": 50
         }
       ],
-      "min_stars": 8,
-      "max_repos": 250,
-      "per_page": 50,
+      "min_stars": 5,
+      "max_repos": 800,
+      "per_page": 100,
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
@@ -2446,6 +2612,30 @@
         "rohanarun/alpoge-rh-replay",
         "tamnd/riemann-lean"
       ]
+    },
+    {
+      "type": "community_feeds",
+      "enable_zulip": true,
+      "zulip_lookback_days": 21,
+      "zulip_max_verify": 50,
+      "enable_hn": true,
+      "hn_lookback_days": 30,
+      "min_stars_hn": 5,
+      "max_repos": 60,
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "exclude": [
+        "TomasOrtega/RH",
+        "Tomodovodoo/Riemann",
+        "homeowmorphism/riemann-hypothesis-original",
+        "jsmorph/rh",
+        "leanprover-community/leanprover-community.github.io",
+        "ricfulop/mit-cba-gigalean",
+        "ricfulop/mit-cba-gigalean-corpus",
+        "rohanarun/alpoge-rh-replay",
+        "tamnd/riemann-lean"
+      ],
+      "notes": "Auto-discovered Lean 4 repository from Lean Zulip channels or Hacker News."
     }
   ]
 }

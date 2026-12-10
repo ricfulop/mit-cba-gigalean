@@ -497,9 +497,15 @@ def discover_repos(
                                 topics = [str(t) for t in (row.get("topics") or [])]
                                 hay = f"{row.get('name', '')} {desc} {' '.join(topics)}".lower()
                                 if req_kw:
-                                    is_lean = lang == "lean" or any(k in hay for k in ("lean4", "lean 4", "formal-"))
+                                    is_lean = lang == "lean" or any(
+                                        k in hay for k in ("lean4", "lean 4", "formal-", "formally verified", "mathlib")
+                                    )
+                                elif org_spec.get("include_all_non_fork"):
+                                    is_lean = True
                                 else:
-                                    is_lean = lang == "lean" or "lean" in hay
+                                    is_lean = lang == "lean" or any(
+                                        k in hay for k in ("lean", "formally verified", "mathlib")
+                                    )
                                 if not is_lean:
                                     continue
                                 dom = infer_repo_default_domain(fn, desc, topics)
@@ -571,6 +577,121 @@ def discover_repos(
                             added_here += 1
                             if added_here >= max_repos:
                                 break
+
+                elif rtype == "community_feeds":
+                    # Auto-admit Lean 4 repositories discovered on Lean Zulip channels & Hacker News
+                    # (including hybrid C/Rust/Python+Lean repos that GitHub `language:Lean` misses).
+                    excl = set(rule.get("exclude", []))
+                    tier = str(rule.get("tier", "community-discovered"))
+                    assistant = str(rule.get("proof_assistant", "lean4"))
+                    max_repos = int(rule.get("max_repos", 60))
+                    min_stars_hn = int(rule.get("min_stars_hn", 5))
+                    added_here = 0
+
+                    # 1. Lean Zulip web-public channels
+                    if rule.get("enable_zulip", True):
+                        try:
+                            from scripts.discover_candidates import discover_from_zulip_channels
+
+                            z_cands = discover_from_zulip_channels(
+                                lookback_days=int(rule.get("zulip_lookback_days", 21)),
+                                max_verify=int(rule.get("zulip_max_verify", 50)),
+                                skip_lower={x.lower() for x in (set(targets.keys()) | excl)},
+                            )
+                            for cand in z_cands:
+                                fn = cand.get("full_name", "")
+                                if not fn or fn in targets or fn in excl:
+                                    continue
+                                targets[fn] = {
+                                    "full_name": fn,
+                                    "tier": tier,
+                                    "proof_assistant": assistant,
+                                    "default_domain": cand.get("suggested_domain") or "formalized-papers-general",
+                                    "notes": f"Auto-discovered via Lean Zulip (#{cand.get('zulip_channel', 'announcements')}).",
+                                    "auto_discovered": True,
+                                    "discovery_source": "lean_zulip",
+                                }
+                                added_here += 1
+                                if added_here >= max_repos:
+                                    break
+                        except Exception as z_exc:
+                            print(f"[gigalean] zulip auto-discovery warning: {z_exc}", file=sys.stderr)
+
+                    # 2. Hacker News stories linking to GitHub repos mentioning Lean / formal verification
+                    if rule.get("enable_hn", True) and added_here < max_repos:
+                        cutoff_i = int((datetime.now(timezone.utc) - timedelta(days=int(rule.get("hn_lookback_days", 30)))).timestamp())
+                        hn_queries = [
+                            "lean github.com",
+                            "lean4 github.com",
+                            "formally verified github.com",
+                            "mathlib github.com",
+                        ]
+                        hn_seen: set[str] = set()
+                        for hq in hn_queries:
+                            if added_here >= max_repos:
+                                break
+                            try:
+                                qs = urllib.parse.urlencode(
+                                    {
+                                        "query": hq,
+                                        "tags": "story",
+                                        "numericFilters": f"created_at_i>{cutoff_i},points>10",
+                                        "hitsPerPage": "40",
+                                    }
+                                )
+                                req = urllib.request.Request(
+                                    f"https://hn.algolia.com/api/v1/search_by_date?{qs}",
+                                    headers={"User-Agent": "MIT-CBA-GigaLean/1.2 (+https://gigalean.org)"},
+                                )
+                                with urllib.request.urlopen(req, timeout=8.0) as resp:
+                                    hdata = json.loads(resp.read().decode("utf-8", errors="replace"))
+                            except Exception:
+                                continue
+                            for hit in hdata.get("hits") or []:
+                                if added_here >= max_repos:
+                                    break
+                                surl = str(hit.get("url") or "")
+                                if "github.com/" not in surl.lower():
+                                    continue
+                                try:
+                                    segs = [s for s in urllib.parse.urlparse(surl).path.strip("/").split("/") if s]
+                                    if len(segs) < 2:
+                                        continue
+                                    cand_fn = f"{segs[0]}/{segs[1].removesuffix('.git')}"
+                                except Exception:
+                                    continue
+                                key = cand_fn.lower()
+                                if key in hn_seen or any(t.lower() == key for t in targets) or any(e.lower() == key for e in excl):
+                                    continue
+                                hn_seen.add(key)
+                                try:
+                                    row = gh_api_json(f"repos/{cand_fn}")
+                                except Exception:
+                                    continue
+                                if not isinstance(row, dict) or not row.get("full_name"):
+                                    continue
+                                if row.get("fork") or row.get("private") or row.get("archived"):
+                                    continue
+                                if int(row.get("stargazers_count") or 0) < min_stars_hn:
+                                    continue
+                                fn = str(row["full_name"])
+                                gh_meta_cache[fn] = row
+                                desc = (row.get("description") or "").strip()
+                                topics = [str(t) for t in (row.get("topics") or [])]
+                                hay = f"{fn} {desc} {' '.join(topics)} {hit.get('title') or ''}".lower()
+                                lang = (row.get("language") or "").lower()
+                                if lang != "lean" and not any(k in hay for k in ("lean", "mathlib", "formally verified")):
+                                    continue
+                                targets[fn] = {
+                                    "full_name": fn,
+                                    "tier": tier,
+                                    "proof_assistant": assistant,
+                                    "default_domain": infer_repo_default_domain(fn, desc, topics),
+                                    "notes": f"Auto-discovered via Hacker News ({hit.get('points', 0)} pts).",
+                                    "auto_discovered": True,
+                                    "discovery_source": "hacker_news",
+                                }
+                                added_here += 1
             except Exception as exc:
                 print(f"[gigalean] discovery rule {rtype!r} warning: {exc}", file=sys.stderr)
 
