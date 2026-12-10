@@ -59,7 +59,7 @@ def test_ensure_seeded_merges_updated_snapshot_without_overwriting_claimed(tmp_p
     db_path = tmp_path / "profiles.db"
     store = GigaLeanProfileStore(repo_root=tmp_path, db_path=db_path)
     store.ensure_seeded()
-    assert store.summary()["total_profiles"] == 1
+    assert store.list_profiles()["total"] == 1
 
     # Simulate user claiming @alice and editing bio/display_name
     with store._connect() as conn:
@@ -133,7 +133,7 @@ def test_ensure_seeded_merges_updated_snapshot_without_overwriting_claimed(tmp_p
     # Re-open store against the same persistent DB -> should auto-import snap2!
     store2 = GigaLeanProfileStore(repo_root=tmp_path, db_path=db_path)
     store2.ensure_seeded()
-    assert store2.summary()["total_profiles"] == 2
+    assert store2.list_profiles()["total"] == 2
 
     alice = store2.get_profile("alice")
     assert alice is not None
