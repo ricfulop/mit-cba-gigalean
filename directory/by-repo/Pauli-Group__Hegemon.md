@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b3a9582e3288cf582b8a65a9a67d2609dfe6b6ba`
 - **Formal Proof Files:** `4,027` (out of `6,434` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Pauli-Group__Hegemon.jsonl.gz` (48.9 KB)
-- **Upstream Git Size:** `874.88 MB` | **Stars:** `18` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T12:27:30Z`
+- **Upstream Git Size:** `876.06 MB` | **Stars:** `18` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T22:31:42Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

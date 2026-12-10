@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `41562cf021e8419ecc57f18065d2d4485a5444a6`
 - **Formal Proof Files:** `1,487` (out of `1,797` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-dojo__TorchLean.jsonl.gz` (18.0 KB)
-- **Upstream Git Size:** `74.10 MB` | **Stars:** `241` | **License:** `MIT`
+- **Upstream Git Size:** `74.10 MB` | **Stars:** `242` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T01:00:06Z`
 - **Notes:** Unified Lean 4 framework for verified tensors, autograd, neural networks, and CUDA execution.
 

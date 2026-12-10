@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `cff01285931648054c4fe6817baed0ccd45c0372`
 - **Formal Proof Files:** `89` (out of `200` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__mathematics_in_lean.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `65.43 MB` | **Stars:** `651` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `65.43 MB` | **Stars:** `652` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-10-28T20:18:43Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `88f1ea7f380f907adb5bf8729a78906cdc39abe2`
 - **Formal Proof Files:** `743` (out of `866` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LayerZero-Labs__jolt-qed.jsonl.gz` (8.9 KB)
-- **Upstream Git Size:** `9.86 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-30T14:08:52Z`
+- **Upstream Git Size:** `9.99 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-10T19:50:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

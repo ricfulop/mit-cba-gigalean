@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/argotorg/EquiVM
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `85eef132d1eae674e8f5dd57bc1408f78d51f282`
+- **Pinned Commit (`main`):** `dbf255f9491464e4c79a5c8caa0647e1b7d218eb`
 - **Formal Proof Files:** `11,296` (out of `13,046` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argotorg__EquiVM.jsonl.gz` (102.8 KB)
-- **Upstream Git Size:** `95.10 MB` | **Stars:** `31` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-12-10T16:57:59Z`
+- **Upstream Git Size:** `95.16 MB` | **Stars:** `31` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-12-10T21:03:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch argotorg/EquiVM --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Benchmarks/CompoundIII/Comet/AssetMembershipFieldEvm.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Benchmarks/CompoundIII/Comet/AssetMembershipFieldEvm.lean)
-- `algebra`: [`Benchmarks/CompoundIII/Comet/ConstructorAssetFields.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Benchmarks/CompoundIII/Comet/ConstructorAssetFields.lean)
-- `algebra`: [`Benchmarks/CompoundIII/Comet/PackedFields.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Benchmarks/CompoundIII/Comet/PackedFields.lean)
-- `analysis`: [`Benchmarks/UniswapV4PoolManager/IsOperator.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Benchmarks/UniswapV4PoolManager/IsOperator.lean)
-- `analysis`: [`Benchmarks/UniswapV4PoolManager/SetOperator.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Benchmarks/UniswapV4PoolManager/SetOperator.lean)
-- `computer-science-verification`: [`ABI.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/ABI.lean)
-- `computer-science-verification`: [`ABI/CalldataTests.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/ABI/CalldataTests.lean)
-- `computer-science-verification`: [`ABI/Decode.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/ABI/Decode.lean)
-- `formalized-papers-general`: [`Examples/Ballot/Bytecode.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Examples/Ballot/Bytecode.lean)
-- `formalized-papers-general`: [`Examples/Ballot/Chairperson.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Examples/Ballot/Chairperson.lean)
-- `formalized-papers-general`: [`Examples/Ballot/Common.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Examples/Ballot/Common.lean)
-- `hardware-circuits-zk`: [`Benchmarks/UniswapV4PoolManager/PoolLookupMemory.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Benchmarks/UniswapV4PoolManager/PoolLookupMemory.lean)
-- `hardware-circuits-zk`: [`Tests/Pipeline/Vault/Balances.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Tests/Pipeline/Vault/Balances.lean)
-- `hardware-circuits-zk`: [`Tests/Pipeline/Vault/Bytecode.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Tests/Pipeline/Vault/Bytecode.lean)
-- `information-game-theory`: [`Benchmarks/Auction/ABI.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Benchmarks/Auction/ABI.lean)
-- `information-game-theory`: [`Benchmarks/Auction/AddressDecoder.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Benchmarks/Auction/AddressDecoder.lean)
-- `information-game-theory`: [`Benchmarks/Auction/AddressEvent.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Benchmarks/Auction/AddressEvent.lean)
-- `linear-representation`: [`Benchmarks/UniswapV4PoolManager/WordSignedRepresentation.lean`](https://github.com/argotorg/EquiVM/blob/85eef132d1eae674e8f5dd57bc1408f78d51f282/Benchmarks/UniswapV4PoolManager/WordSignedRepresentation.lean)
+- `algebra`: [`Benchmarks/CompoundIII/Comet/AssetMembershipFieldEvm.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Benchmarks/CompoundIII/Comet/AssetMembershipFieldEvm.lean)
+- `algebra`: [`Benchmarks/CompoundIII/Comet/ConstructorAssetFields.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Benchmarks/CompoundIII/Comet/ConstructorAssetFields.lean)
+- `algebra`: [`Benchmarks/CompoundIII/Comet/PackedFields.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Benchmarks/CompoundIII/Comet/PackedFields.lean)
+- `analysis`: [`Benchmarks/UniswapV4PoolManager/IsOperator.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Benchmarks/UniswapV4PoolManager/IsOperator.lean)
+- `analysis`: [`Benchmarks/UniswapV4PoolManager/SetOperator.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Benchmarks/UniswapV4PoolManager/SetOperator.lean)
+- `computer-science-verification`: [`ABI.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/ABI.lean)
+- `computer-science-verification`: [`ABI/CalldataTests.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/ABI/CalldataTests.lean)
+- `computer-science-verification`: [`ABI/Decode.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/ABI/Decode.lean)
+- `formalized-papers-general`: [`Examples/Ballot/Bytecode.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Examples/Ballot/Bytecode.lean)
+- `formalized-papers-general`: [`Examples/Ballot/Chairperson.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Examples/Ballot/Chairperson.lean)
+- `formalized-papers-general`: [`Examples/Ballot/Common.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Examples/Ballot/Common.lean)
+- `hardware-circuits-zk`: [`Benchmarks/UniswapV4PoolManager/PoolLookupMemory.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Benchmarks/UniswapV4PoolManager/PoolLookupMemory.lean)
+- `hardware-circuits-zk`: [`Tests/Pipeline/Vault/Balances.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Tests/Pipeline/Vault/Balances.lean)
+- `hardware-circuits-zk`: [`Tests/Pipeline/Vault/Bytecode.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Tests/Pipeline/Vault/Bytecode.lean)
+- `information-game-theory`: [`Benchmarks/Auction/ABI.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Benchmarks/Auction/ABI.lean)
+- `information-game-theory`: [`Benchmarks/Auction/AddressDecoder.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Benchmarks/Auction/AddressDecoder.lean)
+- `information-game-theory`: [`Benchmarks/Auction/AddressEvent.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Benchmarks/Auction/AddressEvent.lean)
+- `linear-representation`: [`Benchmarks/UniswapV4PoolManager/WordSignedRepresentation.lean`](https://github.com/argotorg/EquiVM/blob/dbf255f9491464e4c79a5c8caa0647e1b7d218eb/Benchmarks/UniswapV4PoolManager/WordSignedRepresentation.lean)
