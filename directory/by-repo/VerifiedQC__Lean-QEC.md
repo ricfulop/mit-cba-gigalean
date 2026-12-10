@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `80` (out of `162` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VerifiedQC__Lean-QEC.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `6.38 MB` | **Stars:** `19` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-10T01:44:41Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-10T23:34:49Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

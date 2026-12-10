@@ -2,8 +2,8 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `28,993`
-- **Contributing Repositories:** `238`
+- **Total Formal Files:** `28,998`
+- **Contributing Repositories:** `240`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
@@ -56,15 +56,15 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/IterativeRefinement.lean`](https://github.com/TauCetiProject/TauCeti/blob/e24311e0a1d79f7b9fc426440f23c0669ffa3e6c/TauCeti/NumericalAnalysis/BackwardError/IterativeRefinement.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/OneSidedSteps.lean`](https://github.com/TauCetiProject/TauCeti/blob/e24311e0a1d79f7b9fc426440f23c0669ffa3e6c/TauCeti/NumericalAnalysis/BackwardError/OneSidedSteps.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/OrthogonalSimilarity.lean`](https://github.com/TauCetiProject/TauCeti/blob/e24311e0a1d79f7b9fc426440f23c0669ffa3e6c/TauCeti/NumericalAnalysis/BackwardError/OrthogonalSimilarity.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/Residual.lean`](https://github.com/TauCetiProject/TauCeti/blob/e24311e0a1d79f7b9fc426440f23c0669ffa3e6c/TauCeti/NumericalAnalysis/BackwardError/Residual.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BoundaryElement/LayerPotential.lean`](https://github.com/TauCetiProject/TauCeti/blob/e24311e0a1d79f7b9fc426440f23c0669ffa3e6c/TauCeti/NumericalAnalysis/BoundaryElement/LayerPotential.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/ConservationLaws/ConservativeScheme.lean`](https://github.com/TauCetiProject/TauCeti/blob/e24311e0a1d79f7b9fc426440f23c0669ffa3e6c/TauCeti/NumericalAnalysis/ConservationLaws/ConservativeScheme.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/ConservationLaws/EntropyStableFlux.lean`](https://github.com/TauCetiProject/TauCeti/blob/e24311e0a1d79f7b9fc426440f23c0669ffa3e6c/TauCeti/NumericalAnalysis/ConservationLaws/EntropyStableFlux.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/ConservationLaws/GridFunction.lean`](https://github.com/TauCetiProject/TauCeti/blob/e24311e0a1d79f7b9fc426440f23c0669ffa3e6c/TauCeti/NumericalAnalysis/ConservationLaws/GridFunction.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/ConservationLaws/MonotoneScheme.lean`](https://github.com/TauCetiProject/TauCeti/blob/e24311e0a1d79f7b9fc426440f23c0669ffa3e6c/TauCeti/NumericalAnalysis/ConservationLaws/MonotoneScheme.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/ConservationLaws/RankineHugoniot.lean`](https://github.com/TauCetiProject/TauCeti/blob/e24311e0a1d79f7b9fc426440f23c0669ffa3e6c/TauCeti/NumericalAnalysis/ConservationLaws/RankineHugoniot.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/Enclosure/ProjectionConstants.lean`](https://github.com/TauCetiProject/TauCeti/blob/e24311e0a1d79f7b9fc426440f23c0669ffa3e6c/TauCeti/NumericalAnalysis/Enclosure/ProjectionConstants.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/Extrapolation/Richardson.lean`](https://github.com/TauCetiProject/TauCeti/blob/e24311e0a1d79f7b9fc426440f23c0669ffa3e6c/TauCeti/NumericalAnalysis/Extrapolation/Richardson.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/IterativeRefinement.lean`](https://github.com/TauCetiProject/TauCeti/blob/fd6b18ab4dabd8983d8c8e1adfd7fe974cef65e1/TauCeti/NumericalAnalysis/BackwardError/IterativeRefinement.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/OneSidedSteps.lean`](https://github.com/TauCetiProject/TauCeti/blob/fd6b18ab4dabd8983d8c8e1adfd7fe974cef65e1/TauCeti/NumericalAnalysis/BackwardError/OneSidedSteps.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/OrthogonalSimilarity.lean`](https://github.com/TauCetiProject/TauCeti/blob/fd6b18ab4dabd8983d8c8e1adfd7fe974cef65e1/TauCeti/NumericalAnalysis/BackwardError/OrthogonalSimilarity.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/Residual.lean`](https://github.com/TauCetiProject/TauCeti/blob/fd6b18ab4dabd8983d8c8e1adfd7fe974cef65e1/TauCeti/NumericalAnalysis/BackwardError/Residual.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BoundaryElement/LayerPotential.lean`](https://github.com/TauCetiProject/TauCeti/blob/fd6b18ab4dabd8983d8c8e1adfd7fe974cef65e1/TauCeti/NumericalAnalysis/BoundaryElement/LayerPotential.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/ConservationLaws/ConservativeScheme.lean`](https://github.com/TauCetiProject/TauCeti/blob/fd6b18ab4dabd8983d8c8e1adfd7fe974cef65e1/TauCeti/NumericalAnalysis/ConservationLaws/ConservativeScheme.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/ConservationLaws/EntropyStableFlux.lean`](https://github.com/TauCetiProject/TauCeti/blob/fd6b18ab4dabd8983d8c8e1adfd7fe974cef65e1/TauCeti/NumericalAnalysis/ConservationLaws/EntropyStableFlux.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/ConservationLaws/GridFunction.lean`](https://github.com/TauCetiProject/TauCeti/blob/fd6b18ab4dabd8983d8c8e1adfd7fe974cef65e1/TauCeti/NumericalAnalysis/ConservationLaws/GridFunction.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/ConservationLaws/MonotoneScheme.lean`](https://github.com/TauCetiProject/TauCeti/blob/fd6b18ab4dabd8983d8c8e1adfd7fe974cef65e1/TauCeti/NumericalAnalysis/ConservationLaws/MonotoneScheme.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/ConservationLaws/RankineHugoniot.lean`](https://github.com/TauCetiProject/TauCeti/blob/fd6b18ab4dabd8983d8c8e1adfd7fe974cef65e1/TauCeti/NumericalAnalysis/ConservationLaws/RankineHugoniot.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/Enclosure/ProjectionConstants.lean`](https://github.com/TauCetiProject/TauCeti/blob/fd6b18ab4dabd8983d8c8e1adfd7fe974cef65e1/TauCeti/NumericalAnalysis/Enclosure/ProjectionConstants.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/Extrapolation/Richardson.lean`](https://github.com/TauCetiProject/TauCeti/blob/fd6b18ab4dabd8983d8c8e1adfd7fe974cef65e1/TauCeti/NumericalAnalysis/Extrapolation/Richardson.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `07d1dc154aefdea4e156a0fdb794ed8ac71d43cc`
 - **Formal Proof Files:** `84,152` (out of `85,023` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lexifina__lean-us-law__part01.jsonl.gz`, `index/repos/lexifina__lean-us-law__part02.jsonl.gz`, `index/repos/lexifina__lean-us-law__part03.jsonl.gz`, `index/repos/lexifina__lean-us-law__part04.jsonl.gz` (549.1 KB)
-- **Upstream Git Size:** `1.00 GB` | **Stars:** `312` | **License:** `CC0-1.0`
+- **Upstream Git Size:** `1.00 GB` | **Stars:** `316` | **License:** `CC0-1.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-10T02:46:42Z`
 - **Notes:** US federal and state statutory law in force formalized in Lean 4 (84,000+ modules, 3.67M+ declarations).
 

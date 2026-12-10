@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `36` (out of `476` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OVVO-Financial__NNS.jsonl.gz` (549 B)
 - **Upstream Git Size:** `1.25 GB` | **Stars:** `116` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T17:59:28Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T23:21:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

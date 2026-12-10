@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nasqret/riemann-rev
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e850ece13598e93b4cf975d220f98a097b7b3458`
-- **Formal Proof Files:** `12` (out of `3,779` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `92c6eca5cfb6c94dbfd96c9341a747e55a8d41d2`
+- **Formal Proof Files:** `12` (out of `3,800` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nasqret__riemann-rev.jsonl.gz` (383 B)
 - **Upstream Git Size:** `216.43 MB` | **Stars:** `100` | **License:** `0BSD`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T20:56:34Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T23:37:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch nasqret/riemann-rev --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`lean-mathlib/AtlasZeta.lean`](https://github.com/nasqret/riemann-rev/blob/e850ece13598e93b4cf975d220f98a097b7b3458/lean-mathlib/AtlasZeta.lean)
-- `number-theory`: [`references/archive-bridges/DirichletBridge.lean`](https://github.com/nasqret/riemann-rev/blob/e850ece13598e93b4cf975d220f98a097b7b3458/references/archive-bridges/DirichletBridge.lean)
-- `number-theory`: [`references/archive-bridges/EndpointAudit.lean`](https://github.com/nasqret/riemann-rev/blob/e850ece13598e93b4cf975d220f98a097b7b3458/references/archive-bridges/EndpointAudit.lean)
-- `tactics-meta-infrastructure`: [`lean/Atlas.lean`](https://github.com/nasqret/riemann-rev/blob/e850ece13598e93b4cf975d220f98a097b7b3458/lean/Atlas.lean)
-- `tactics-meta-infrastructure`: [`lean/Atlas/Architecture.lean`](https://github.com/nasqret/riemann-rev/blob/e850ece13598e93b4cf975d220f98a097b7b3458/lean/Atlas/Architecture.lean)
-- `tactics-meta-infrastructure`: [`lean/Atlas/Audit.lean`](https://github.com/nasqret/riemann-rev/blob/e850ece13598e93b4cf975d220f98a097b7b3458/lean/Atlas/Audit.lean)
+- `number-theory`: [`lean-mathlib/AtlasZeta.lean`](https://github.com/nasqret/riemann-rev/blob/92c6eca5cfb6c94dbfd96c9341a747e55a8d41d2/lean-mathlib/AtlasZeta.lean)
+- `number-theory`: [`references/archive-bridges/DirichletBridge.lean`](https://github.com/nasqret/riemann-rev/blob/92c6eca5cfb6c94dbfd96c9341a747e55a8d41d2/references/archive-bridges/DirichletBridge.lean)
+- `number-theory`: [`references/archive-bridges/EndpointAudit.lean`](https://github.com/nasqret/riemann-rev/blob/92c6eca5cfb6c94dbfd96c9341a747e55a8d41d2/references/archive-bridges/EndpointAudit.lean)
+- `tactics-meta-infrastructure`: [`lean/Atlas.lean`](https://github.com/nasqret/riemann-rev/blob/92c6eca5cfb6c94dbfd96c9341a747e55a8d41d2/lean/Atlas.lean)
+- `tactics-meta-infrastructure`: [`lean/Atlas/Architecture.lean`](https://github.com/nasqret/riemann-rev/blob/92c6eca5cfb6c94dbfd96c9341a747e55a8d41d2/lean/Atlas/Architecture.lean)
+- `tactics-meta-infrastructure`: [`lean/Atlas/Audit.lean`](https://github.com/nasqret/riemann-rev/blob/92c6eca5cfb6c94dbfd96c9341a747e55a8d41d2/lean/Atlas/Audit.lean)

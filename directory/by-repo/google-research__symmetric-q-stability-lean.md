@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d891d0d792fccc54fb9d4cd7a61ac6756678141d`
 - **Formal Proof Files:** `546` (out of `776` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-research__symmetric-q-stability-lean.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `5.59 MB` | **Stars:** `30` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `5.59 MB` | **Stars:** `31` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-09T20:44:15Z`
 - **Notes:** Google Research (Javanmard, Mirrokni, Woodruff, arXiv:2612.11578): sorry-free, native_decide-free Lean 4 proof of Yu's symmetric q-stability conjecture for q in [1/2, 9] and the balanced Courtade-Kumar inequality.
 

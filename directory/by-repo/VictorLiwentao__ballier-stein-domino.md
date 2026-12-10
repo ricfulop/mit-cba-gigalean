@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `272a2f9acaa641b9e822541d70d20014c942b7ee`
 - **Formal Proof Files:** `28` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VictorLiwentao__ballier-stein-domino.jsonl.gz` (535 B)
-- **Upstream Git Size:** `335.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `754.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-10T22:13:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A non-virtually-free group with decidable domino problem.
 
