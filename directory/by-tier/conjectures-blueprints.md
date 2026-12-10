@@ -2,13 +2,13 @@
 
 Open problem corpora, formal physics libraries, and large collaborative proof blueprints.
 
-- **Repositories:** `68` | **Total Formal Files:** `873,059`
+- **Repositories:** `68` | **Total Formal Files:** `873,295`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | `lean4` | `curated` | 229,751 | `algebra` | `b74053fde8` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | `lean4` | `curated` | 148,626 | `tactics-meta-infrastructure` | `4db4bf9514` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `lean4` | `curated` | 127,857 | `open-conjectures` | `d4a2472124` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `lean4` | `curated` | 128,092 | `open-conjectures` | `31dc72cc59` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | `lean4` | `curated` | 93,940 | `algebra` | `0c6635528a` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | `lean4` | `curated` | 64,216 | `algebraic-geometry` | `0fda22615c` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | `lean4` | `curated` | 60,478 | `number-theory` | `6e837e7535` |
@@ -23,7 +23,7 @@ Open problem corpora, formal physics libraries, and large collaborative proof bl
 | [`manolesc/ExoticFourSphere`](../by-repo/manolesc__ExoticFourSphere.md) | `lean4` | `curated` | 6,421 | `geometry-topology` | `5845c7a2c1` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | `lean4` | `curated` | 5,271 | `algebra` | `2062b0e6c9` |
 | [`openai/NavierStokesAndEuler`](../by-repo/openai__NavierStokesAndEuler.md) | `lean4` | `curated` | 2,659 | `analysis` | `f9e8bc5b38` |
-| [`kim-em/exotic-s4`](../by-repo/kim-em__exotic-s4.md) | `lean4` | `curated` | 2,601 | `geometry-topology` | `4675c8f25c` |
+| [`kim-em/exotic-s4`](../by-repo/kim-em__exotic-s4.md) | `lean4` | `curated` | 2,602 | `geometry-topology` | `ddab9cb6e0` |
 | [`wcook04/plectis-erdos`](../by-repo/wcook04__plectis-erdos.md) | `lean4` | `curated` | 2,374 | `tactics-meta-infrastructure` | `a501de9567` |
 | [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | `lean4` | `curated` | 2,261 | `combinatorics` | `17acd0f27d` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | `lean4` | `curated` | 1,772 | `theoretical-physics-quantum-gravity` | `7f5e6236f4` |

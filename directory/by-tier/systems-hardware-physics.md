@@ -2,7 +2,7 @@
 
 Lean 4 verification for GPU kernels (TensorLean, TorchLean, Hesper), digital/HDL/ZK circuits (Sparkle, Clean, ArkLib), quantum info/QEC, and scientific computing.
 
-- **Repositories:** `77` | **Total Formal Files:** `190,017`
+- **Repositories:** `77` | **Total Formal Files:** `190,018`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -48,7 +48,7 @@ Lean 4 verification for GPU kernels (TensorLean, TorchLean, Hesper), digital/HDL
 | [`AnirudhG07/paralever`](../by-repo/AnirudhG07__paralever.md) | `lean4` | `curated` | 169 | `computer-science-verification` | `818459c96f` |
 | [`lindy-labs/aegis`](../by-repo/lindy-labs__aegis.md) | `lean4` | `curated` | 152 | `hardware-circuits-zk` | `cf8bdbd2e3` |
 | [`VCA-EPFL/graphiti`](../by-repo/VCA-EPFL__graphiti.md) | `lean4` | `curated` | 150 | `hardware-circuits-zk` | `6fde142e1d` |
-| [`aeyakovenko/lean-svm`](../by-repo/aeyakovenko__lean-svm.md) | `lean4` | `curated` | 137 | `hardware-circuits-zk` | `d579958087` |
+| [`aeyakovenko/lean-svm`](../by-repo/aeyakovenko__lean-svm.md) | `lean4` | `curated` | 138 | `hardware-circuits-zk` | `30c1fb2661` |
 | [`leanprover/KLR`](../by-repo/leanprover__KLR.md) | `lean4` | `curated` | 123 | `tensors-ml-gpu` | `7ccd18c174` |
 | [`lambdaclass/vr1cs_lean`](../by-repo/lambdaclass__vr1cs_lean.md) | `lean4` | `curated` | 122 | `hardware-circuits-zk` | `b8ead21c28` |
 | [`Hayata-Yamasaki-Group/lean-quantum`](../by-repo/Hayata-Yamasaki-Group__lean-quantum.md) | `lean4` | `curated` | 109 | `theoretical-physics-quantum-gravity` | `a1256b75b8` |

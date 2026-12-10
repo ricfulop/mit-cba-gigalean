@@ -26,7 +26,7 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 469 | 36,963 | `6ef9c759` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 444 | 9,390 | `58222e86` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 431 | 30,783 | `d677a8a3` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 414 | 32,661 | `e8ecae09` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 414 | 32,723 | `901d9bef` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 340 | 26,496 | `135d736e` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 335 | 23,885 | `aeb45a5b` |
 

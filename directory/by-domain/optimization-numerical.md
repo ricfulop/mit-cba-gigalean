@@ -26,7 +26,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`Sounio-lang/sounio`](../by-repo/Sounio-lang__sounio.md) | 380 | 508 | `2281fe54` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 363 | 23,885 | `aeb45a5b` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 359 | 93,940 | `0c663552` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 242 | 32,661 | `e8ecae09` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 242 | 32,723 | `901d9bef` |
 | [`lecopivo/SciLean`](../by-repo/lecopivo__SciLean.md) | 227 | 568 | `95f8119a` |
 | [`input-output-hk/Lean-blaster`](../by-repo/input-output-hk__Lean-blaster.md) | 217 | 261 | `dbf0194d` |
 

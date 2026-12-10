@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-10T00:35:32Z",
+  "checked_at_utc": "2026-12-10T01:13:05Z",
   "lookback_days": 14,
   "candidate_count": 98,
   "candidates": [
@@ -877,20 +877,6 @@
       "head_sha": "2a6fb4b8859e176160888db68dc349d6c5e776b5"
     },
     {
-      "full_name": "fgdorais/lean4-scalar-arrays",
-      "html_url": "https://github.com/fgdorais/lean4-scalar-arrays",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-08T21:59:57Z",
-      "description": "Packed arrays for scalar types in Lean 4",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "AI authored projects",
-      "zulip_topic": "Verified and reasonably fast MPN implementation",
-      "zulip_mentions": 1,
-      "head_sha": "c9c100c7a8ba88f155ea967101d4f86548b0bb0b"
-    },
-    {
       "full_name": "fractastical/leanbio",
       "html_url": "https://github.com/fractastical/leanbio",
       "stars": 3,
@@ -903,6 +889,20 @@
       "zulip_topic": "Project: Formalizing Bio with LeanBio",
       "zulip_mentions": 1,
       "head_sha": "23c38ad2d4b9c46a6f1b0158faae973751545635"
+    },
+    {
+      "full_name": "fgdorais/lean4-scalar-arrays",
+      "html_url": "https://github.com/fgdorais/lean4-scalar-arrays",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-10T01:01:28Z",
+      "description": "Packed arrays for scalar types in Lean 4",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "AI authored projects",
+      "zulip_topic": "Verified and reasonably fast MPN implementation",
+      "zulip_mentions": 1,
+      "head_sha": "c9c100c7a8ba88f155ea967101d4f86548b0bb0b"
     },
     {
       "full_name": "wcook04/proof-reader",

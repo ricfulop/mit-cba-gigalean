@@ -12,7 +12,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 26,862 | 229,751 | `b74053fd` |
 | [`agenticsnz/unsorry`](../by-repo/agenticsnz__unsorry.md) | 10,976 | 11,315 | `943b5158` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | 9,446 | 9,449 | `b8c4a771` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 9,436 | 53,861 | `761c0821` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 9,436 | 53,865 | `65b8ac4c` |
 | [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 6,347 | 6,349 | `948dc9e9` |
 | [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 4,284 | 4,293 | `ca8abbac` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 3,745 | 93,940 | `0c663552` |
@@ -26,7 +26,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 724 | 60,478 | `6e837e75` |
 | [`brettkoonce/lean4-mlir`](../by-repo/brettkoonce__lean4-mlir.md) | 651 | 660 | `855ff2a5` |
 | [`lambdaclass/concrete`](../by-repo/lambdaclass__concrete.md) | 494 | 560 | `738819ae` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 426 | 32,661 | `e8ecae09` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 426 | 32,723 | `901d9bef` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 379 | 8,118 | `399dad55` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 332 | 10,158 | `9efc487a` |
 

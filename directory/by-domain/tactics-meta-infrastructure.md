@@ -2,8 +2,8 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `484,915`
-- **Contributing Repositories:** `236`
+- **Total Formal Files:** `487,817`
+- **Contributing Repositories:** `261`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
 ## Contributing Repositories
@@ -16,7 +16,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | [`Beneficial-AI-Foundation/vericoding`](../by-repo/Beneficial-AI-Foundation__vericoding.md) | 8,682 | 8,683 | `b265a3b2` |
 | [`kumagi/tinylamb`](../by-repo/kumagi__tinylamb.md) | 8,078 | 8,078 | `74ce9a35` |
 | [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | 7,980 | 8,582 | `97fe6dd8` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,793 | 32,661 | `e8ecae09` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,793 | 32,723 | `901d9bef` |
 | [`ajt60gaibb/OpenProblemsInNLA`](../by-repo/ajt60gaibb__OpenProblemsInNLA.md) | 7,706 | 8,088 | `a80a92e7` |
 | [`Uncharted-Intelligence/leaner`](../by-repo/Uncharted-Intelligence__leaner.md) | 7,379 | 7,443 | `73098b0e` |
 | [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 6,967 | 8,375 | `c413381f` |
@@ -33,7 +33,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `lean` | 416,889 |
+| `lean` | 419,328 |
 | `compiler` | 7,330 |
 | `benchmarks` | 7,161 |
 | `tests` | 5,910 |
