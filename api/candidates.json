@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-10T12:24:41Z",
+  "checked_at_utc": "2026-12-10T18:20:41Z",
   "lookback_days": 14,
   "candidate_count": 35,
   "candidates": [
@@ -227,26 +227,37 @@
       "head_sha": "b3c812e5e314ef30d940f6a2bed8a9a5b00289da"
     },
     {
-      "full_name": "jeffgurd888/thet-logos",
-      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "full_name": "zksecurity/CompStark",
+      "html_url": "https://github.com/zksecurity/CompStark",
       "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-10T11:33:24Z",
-      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
-      "suggested_domain": "category-theory",
+      "default_branch": "main",
+      "pushed_at": "2026-12-10T11:46:29Z",
+      "description": "Fast, formally verified STARKs in Lean 4",
+      "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "49097ced66ebc5e7b87612ac6d513cb19e7182e4"
+      "head_sha": "ac82a70bc0df5d2fcebc24425586b32a580397c0"
     },
     {
       "full_name": "Th0rgal/lean-native",
       "html_url": "https://github.com/Th0rgal/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-10T12:22:07Z",
+      "pushed_at": "2026-12-10T17:37:14Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "95f5ca9608d0d9904e58d7c761e6820519228bcc"
+      "head_sha": "653b3fffd9c4e6d5a96144920b5e0a738c0b5d25"
+    },
+    {
+      "full_name": "jeffgurd888/thet-logos",
+      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "stars": 3,
+      "default_branch": "master",
+      "pushed_at": "2026-12-10T17:41:31Z",
+      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
+      "suggested_domain": "category-theory",
+      "discovery_source": "github_search",
+      "head_sha": "f3a2f8a70119133c08a58dd82144afd2bf038573"
     },
     {
       "full_name": "addison-jpg/pnp-general",
@@ -315,17 +326,6 @@
       "head_sha": "7275c2bc14686a95f6893be897fbcd1696e4a852"
     },
     {
-      "full_name": "Th0rgal/lean-infer",
-      "html_url": "https://github.com/Th0rgal/lean-infer",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-09T14:15:44Z",
-      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "a01b6bf5450ca0478ebe98ddbab03244e27c493e"
-    },
-    {
       "full_name": "mischa-thisness/physproof-system",
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
@@ -352,11 +352,22 @@
       "html_url": "https://github.com/Justus42/matmul-rank-n2m",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-10T12:16:23Z",
+      "pushed_at": "2026-12-10T17:45:12Z",
       "description": "Exact tensor rank of small matrix multiplication formats ⟨n,2,m⟩: Lean proofs and verified schemes. AI-assisted research.",
       "suggested_domain": "linear-representation",
       "discovery_source": "github_search",
-      "head_sha": "6f624b127b7e8616c1fcba730262d57f75bba0bb"
+      "head_sha": "f36b12a553b8a7b52d5cae4dc57ebffddd289a11"
+    },
+    {
+      "full_name": "Th0rgal/lean-infer",
+      "html_url": "https://github.com/Th0rgal/lean-infer",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-10T18:03:58Z",
+      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "9d32eb451a657673e22f4396344758d88d2c1402"
     },
     {
       "full_name": "KellyJDavis/RiemannHypothesis",
@@ -385,20 +396,6 @@
       "zulip_topic": "Filtered Mathlib4 dependency graph for premise selection",
       "zulip_mentions": 1,
       "head_sha": "a98274d1c114e99d7c76cdd6633c94e958735c0d"
-    },
-    {
-      "full_name": "justincasher/physlib-web-demo",
-      "html_url": "https://github.com/justincasher/physlib-web-demo",
-      "stars": 0,
-      "default_branch": "main",
-      "pushed_at": "2026-12-07T18:19:24Z",
-      "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Physlib",
-      "zulip_topic": "Physlib website update",
-      "zulip_mentions": 1,
-      "head_sha": "b196eb1e87e590d6b86a41ae79a64035fd84b6c1"
     }
   ]
 }

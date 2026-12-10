@@ -1,13 +1,13 @@
 {
   "domain_count": 26,
-  "total_formal_files": 2729043,
+  "total_formal_files": 2736166,
   "domains": [
     {
       "slug": "tactics-meta-infrastructure",
       "label": "Tactics, Meta-Programming & Core Infrastructure",
       "description": "Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.",
-      "formal_files": 520454,
-      "repo_count": 421,
+      "formal_files": 521248,
+      "repo_count": 423,
       "top_repos": [
         {
           "repo": "openai/math",
@@ -35,11 +35,11 @@
         },
         {
           "repo": "leanprover/lean4",
-          "count": 7980
+          "count": 7984
         },
         {
           "repo": "the-omega-institute/trureturing",
-          "count": 7813
+          "count": 7818
         },
         {
           "repo": "ajt60gaibb/OpenProblemsInNLA",
@@ -93,7 +93,7 @@
       "top_subareas": [
         {
           "subarea": "lean",
-          "count": 423095
+          "count": 423911
         },
         {
           "subarea": "compiler",
@@ -105,7 +105,7 @@
         },
         {
           "subarea": "tests",
-          "count": 6527
+          "count": 6530
         },
         {
           "subarea": "D5",
@@ -145,11 +145,11 @@
         },
         {
           "subarea": "Lean",
-          "count": 2529
+          "count": 2530
         },
         {
           "subarea": "Reg",
-          "count": 2329
+          "count": 2334
         },
         {
           "subarea": "390",
@@ -165,7 +165,7 @@
         },
         {
           "subarea": "Data",
-          "count": 1282
+          "count": 1287
         },
         {
           "subarea": "arithmetic-and-complexity",
@@ -177,91 +177,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/Complex/Basic.lean",
           "module": "TauCeti.Basic.Complex.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/Complex/BigOperators.lean",
           "module": "TauCeti.Basic.Complex.BigOperators",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/Complex/ConjZPow.lean",
           "module": "TauCeti.Basic.Complex.ConjZPow",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/Complex/IZPow.lean",
           "module": "TauCeti.Basic.Complex.IZPow",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/Complex/OfRealSub.lean",
           "module": "TauCeti.Basic.Complex.OfRealSub",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/ENNReal/Real.lean",
           "module": "TauCeti.Basic.ENNReal.Real",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/ExistsUnique.lean",
           "module": "TauCeti.Basic.ExistsUnique",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/NNReal/Interval.lean",
           "module": "TauCeti.Basic.NNReal.Interval",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/NNReal/MonotoneAdditive.lean",
           "module": "TauCeti.Basic.NNReal.MonotoneAdditive",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/NNReal/Pointwise.lean",
           "module": "TauCeti.Basic.NNReal.Pointwise",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/Opposite.lean",
           "module": "TauCeti.Basic.Opposite",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/PEquiv.lean",
           "module": "TauCeti.Basic.PEquiv",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/Real/ConjExponents.lean",
           "module": "TauCeti.Basic.Real.ConjExponents",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/Real/Sign.lean",
           "module": "TauCeti.Basic.Real.Sign",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Basic/Rel/Separated.lean",
           "module": "TauCeti.Basic.Rel.Separated",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -269,8 +269,8 @@
       "slug": "formalized-papers-general",
       "label": "Formalized Research Papers (General / Multi-Domain)",
       "description": "Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.",
-      "formal_files": 432199,
-      "repo_count": 617,
+      "formal_files": 434530,
+      "repo_count": 619,
       "top_repos": [
         {
           "repo": "AxiomMath/LeanEval-solutions",
@@ -278,7 +278,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 37619
+          "count": 38685
         },
         {
           "repo": "google-deepmind/formal-papers-2026",
@@ -360,7 +360,7 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 37609
+          "count": 38675
         },
         {
           "subarea": "Solution",
@@ -380,7 +380,7 @@
         },
         {
           "subarea": "Examples",
-          "count": 5124
+          "count": 5166
         },
         {
           "subarea": "Kernels",
@@ -440,91 +440,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti.lean",
           "module": "TauCeti",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/AdditiveGroup/SchematicClosureNotHopf.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.AdditiveGroup.SchematicClosureNotHopf",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/RootSubgroup.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.RootSubgroup",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/ShortRootSubgroup.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.ShortRootSubgroup",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/SplitForm.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.AntidiagonalSpecialOrthogonal.SplitForm",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/RootProduct.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.Chevalley.RootProduct",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/SimpleCoordinates.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.Chevalley.SimpleCoordinates",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/DeligneTorus/MumfordTate/MixedTate.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.MixedTate",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/DeligneTorus/MumfordTate/TautologicalSquare.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.DeligneTorus.MumfordTate.TautologicalSquare",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/DiagonalizableGroup/Formal.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.DiagonalizableGroup.Formal",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/GeneralLinear/Conjugation/GLTwo.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.GeneralLinear.Conjugation.GLTwo",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/GeneralLinear/DiagonalTorusClosure.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.GeneralLinear.DiagonalTorusClosure",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/IntegralModel/GeneralLinear.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.IntegralModel.GeneralLinear",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/QuadraticOrthogonal/Basic.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.QuadraticOrthogonal.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Examples/Algebra/AlgebraicGroup/Solvable/LieKolchinSpecialOrthogonalTwo.lean",
           "module": "TauCeti.Examples.Algebra.AlgebraicGroup.Solvable.LieKolchinSpecialOrthogonalTwo",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -532,8 +532,8 @@
       "slug": "algebra",
       "label": "Algebra, Rings, Groups & Fields",
       "description": "Abstract algebra, groups, rings, fields, order theory, and equational theories.",
-      "formal_files": 353819,
-      "repo_count": 401,
+      "formal_files": 353930,
+      "repo_count": 402,
       "top_repos": [
         {
           "repo": "AxiomMath/CFSG",
@@ -545,7 +545,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 14418
+          "count": 14456
         },
         {
           "repo": "CBirkbeck/resolutionOfSingularities",
@@ -589,7 +589,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 3014
+          "count": 3018
         },
         {
           "repo": "leanprover-community/mathlib4",
@@ -627,7 +627,7 @@
         },
         {
           "subarea": "Algebra",
-          "count": 17442
+          "count": 17465
         },
         {
           "subarea": "Desingularization",
@@ -639,7 +639,7 @@
         },
         {
           "subarea": "RingTheory",
-          "count": 6567
+          "count": 6575
         },
         {
           "subarea": "DartLean",
@@ -663,7 +663,7 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 3014
+          "count": 3018
         },
         {
           "subarea": "Development",
@@ -671,7 +671,7 @@
         },
         {
           "subarea": "GroupTheory",
-          "count": 2724
+          "count": 2726
         },
         {
           "subarea": "Stellmacher",
@@ -703,91 +703,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/AddCircle.lean",
           "module": "TauCeti.Algebra.AddCircle",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/AddCircle/FloorDiff.lean",
           "module": "TauCeti.Algebra.AddCircle.FloorDiff",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/AddCircle/Fract.lean",
           "module": "TauCeti.Algebra.AddCircle.Fract",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/AlbertAlgebra/Basic.lean",
           "module": "TauCeti.Algebra.AlbertAlgebra.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/AlbertAlgebra/Compact.lean",
           "module": "TauCeti.Algebra.AlbertAlgebra.Compact",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/AlbertAlgebra/Compact/Determinant.lean",
           "module": "TauCeti.Algebra.AlbertAlgebra.Compact.Determinant",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/AlbertAlgebra/Compact/Jordan.lean",
           "module": "TauCeti.Algebra.AlbertAlgebra.Compact.Jordan",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/AlbertAlgebra/Derivation/Basic.lean",
           "module": "TauCeti.Algebra.AlbertAlgebra.Derivation.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/AlbertAlgebra/Derivation/Finrank.lean",
           "module": "TauCeti.Algebra.AlbertAlgebra.Derivation.Finrank",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/AlbertAlgebra/Determinant.lean",
           "module": "TauCeti.Algebra.AlbertAlgebra.Determinant",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/AlbertAlgebra/Jordan.lean",
           "module": "TauCeti.Algebra.AlbertAlgebra.Jordan",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/AlbertAlgebra/OctonionDerivation.lean",
           "module": "TauCeti.Algebra.AlbertAlgebra.OctonionDerivation",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/Algebra/AutomorphismGroup.lean",
           "module": "TauCeti.Algebra.Algebra.AutomorphismGroup",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/Algebra/Basic.lean",
           "module": "TauCeti.Algebra.Algebra.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Algebra/Algebra/Bilinear.lean",
           "module": "TauCeti.Algebra.Algebra.Bilinear",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -795,8 +795,8 @@
       "slug": "computer-science-verification",
       "label": "Computer Science, Complexity & Verification",
       "description": "Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.",
-      "formal_files": 231885,
-      "repo_count": 369,
+      "formal_files": 231961,
+      "repo_count": 370,
       "top_repos": [
         {
           "repo": "VladimirReshetnikov/ProveIt",
@@ -804,15 +804,15 @@
         },
         {
           "repo": "hiloopai/silmaril-lean",
-          "count": 38290
+          "count": 38424
         },
         {
           "repo": "cslib-community/cslib-frontier",
-          "count": 15118
+          "count": 14890
         },
         {
           "repo": "argotorg/EquiVM",
-          "count": 9907
+          "count": 9949
         },
         {
           "repo": "facebookresearch/atlas-lean",
@@ -860,11 +860,11 @@
         },
         {
           "repo": "ethereum/EthLib",
-          "count": 1275
+          "count": 1276
         },
         {
           "repo": "google/anneal",
-          "count": 1243
+          "count": 1246
         },
         {
           "repo": "Pauli-Group/Hegemon",
@@ -882,15 +882,15 @@
       "top_subareas": [
         {
           "subarea": "Computability",
-          "count": 100525
+          "count": 100539
         },
         {
           "subarea": "Silmaril",
-          "count": 37000
+          "count": 37132
         },
         {
           "subarea": "Benchmarks",
-          "count": 9984
+          "count": 10025
         },
         {
           "subarea": "Flapjack",
@@ -898,7 +898,7 @@
         },
         {
           "subarea": "CslibFrontierTests",
-          "count": 3816
+          "count": 3641
         },
         {
           "subarea": "CSLibExt",
@@ -926,11 +926,11 @@
         },
         {
           "subarea": "tests",
-          "count": 1945
+          "count": 1948
         },
         {
           "subarea": "Crypto",
-          "count": 1825
+          "count": 1849
         },
         {
           "subarea": "WantedExt",
@@ -966,91 +966,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/AlgebraicCircuit/Basic.lean",
           "module": "TauCeti.Computability.AlgebraicCircuit.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/AlgebraicCircuit/MulComplexity.lean",
           "module": "TauCeti.Computability.AlgebraicCircuit.MulComplexity",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/AlgebraicCircuit/Valiant.lean",
           "module": "TauCeti.Computability.AlgebraicCircuit.Valiant",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/Approximation/CEDegree.lean",
           "module": "TauCeti.Computability.Approximation.CEDegree",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/Approximation/CEOracle.lean",
           "module": "TauCeti.Computability.Approximation.CEOracle",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/Approximation/Instability.lean",
           "module": "TauCeti.Computability.Approximation.Instability",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/Approximation/Jump.lean",
           "module": "TauCeti.Computability.Approximation.Jump",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/Approximation/Limit.lean",
           "module": "TauCeti.Computability.Approximation.Limit",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/Approximation/Modulus.lean",
           "module": "TauCeti.Computability.Approximation.Modulus",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/AutomaticSequence.lean",
           "module": "TauCeti.Computability.AutomaticSequence",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/AutomaticSequence/BoundedDigits.lean",
           "module": "TauCeti.Computability.AutomaticSequence.BoundedDigits",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/AutomaticSequence/Cobham.lean",
           "module": "TauCeti.Computability.AutomaticSequence.Cobham",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/AutomaticSequence/Kernel.lean",
           "module": "TauCeti.Computability.AutomaticSequence.Kernel",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/AutomaticSequence/LocalPeriod.lean",
           "module": "TauCeti.Computability.AutomaticSequence.LocalPeriod",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/AutomaticSequence/PowerBase.lean",
           "module": "TauCeti.Computability.AutomaticSequence.PowerBase",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -1058,8 +1058,8 @@
       "slug": "algebraic-geometry",
       "label": "Algebraic Geometry & Commutative Algebra",
       "description": "Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.",
-      "formal_files": 194590,
-      "repo_count": 119,
+      "formal_files": 194630,
+      "repo_count": 120,
       "top_repos": [
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
@@ -1079,7 +1079,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 3574
+          "count": 3577
         },
         {
           "repo": "facebookresearch/atlas-lean",
@@ -1115,7 +1115,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 318
+          "count": 325
         },
         {
           "repo": "AxiomMath/RamanujanPetersson",
@@ -1161,7 +1161,7 @@
         },
         {
           "subarea": "AlgebraicGeometry",
-          "count": 4518
+          "count": 4521
         },
         {
           "subarea": "GroundTheory",
@@ -1229,91 +1229,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianScheme/AbelianVariety.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianScheme.AbelianVariety",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianScheme/BaseChange.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianScheme.BaseChange",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Basic.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Frobenius.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Frobenius",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianScheme/InfinitesimalRigidity.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianScheme.InfinitesimalRigidity",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Basic.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Fiber.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Fiber",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Quotient.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Quotient",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Torsor.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Torsor",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Product.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Product",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Reduction.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Reduction",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianScheme/RelativeDimension.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianScheme.RelativeDimension",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Retract.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Retract",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Rigidity.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Rigidity",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicGeometry/AbelianVariety/Albanese.lean",
           "module": "TauCeti.AlgebraicGeometry.AbelianVariety.Albanese",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -1321,8 +1321,8 @@
       "slug": "number-theory",
       "label": "Number Theory",
       "description": "Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.",
-      "formal_files": 153387,
-      "repo_count": 325,
+      "formal_files": 153693,
+      "repo_count": 326,
       "top_repos": [
         {
           "repo": "anthropics/fermats-last-theorem",
@@ -1334,7 +1334,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 10599
+          "count": 10602
         },
         {
           "repo": "subfish-zhou/goldbach-lean",
@@ -1350,7 +1350,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 5329
+          "count": 5361
         },
         {
           "repo": "Qiuzhen-CFSG/CFSG",
@@ -1370,7 +1370,7 @@
         },
         {
           "repo": "the-omega-institute/trureturing",
-          "count": 2552
+          "count": 2555
         },
         {
           "repo": "google-deepmind/formal-papers",
@@ -1390,7 +1390,7 @@
         },
         {
           "repo": "lefttosolve2/open-math-agents",
-          "count": 1287
+          "count": 1292
         },
         {
           "repo": "AxiomMath/CollatzPositiveDensity",
@@ -1420,11 +1420,11 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 10599
+          "count": 10602
         },
         {
           "subarea": "NumberTheory",
-          "count": 8309
+          "count": 8341
         },
         {
           "subarea": "stacks",
@@ -1468,7 +1468,7 @@
         },
         {
           "subarea": "D5",
-          "count": 2049
+          "count": 2050
         },
         {
           "subarea": "projects",
@@ -1492,91 +1492,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/AbcConjecture.lean",
           "module": "TauCeti.NumberTheory.AbcConjecture",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/AbelSummation.lean",
           "module": "TauCeti.NumberTheory.AbelSummation",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/AddCharacter/Binary.lean",
           "module": "TauCeti.NumberTheory.AddCharacter.Binary",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/AddCharacter/Classification.lean",
           "module": "TauCeti.NumberTheory.AddCharacter.Classification",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/AddCharacter/FiniteField.lean",
           "module": "TauCeti.NumberTheory.AddCharacter.FiniteField",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/AddCharacter/LSeries.lean",
           "module": "TauCeti.NumberTheory.AddCharacter.LSeries",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/AddCharacter/LiftTrace.lean",
           "module": "TauCeti.NumberTheory.AddCharacter.LiftTrace",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/AddCharacter/Nondegenerate.lean",
           "module": "TauCeti.NumberTheory.AddCharacter.Nondegenerate",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/AddCharacter/Trace.lean",
           "module": "TauCeti.NumberTheory.AddCharacter.Trace",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/Admissible/PrimeGaps.lean",
           "module": "TauCeti.NumberTheory.Admissible.PrimeGaps",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/Admissible/Sets.lean",
           "module": "TauCeti.NumberTheory.Admissible.Sets",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/Admissible/Tuples.lean",
           "module": "TauCeti.NumberTheory.Admissible.Tuples",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/Admissible/WTrick.lean",
           "module": "TauCeti.NumberTheory.Admissible.WTrick",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/AlgebraicWeight/AnalyticCoefficients.lean",
           "module": "TauCeti.NumberTheory.AlgebraicWeight.AnalyticCoefficients",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumberTheory/AlgebraicWeight/CoefficientModule.lean",
           "module": "TauCeti.NumberTheory.AlgebraicWeight.CoefficientModule",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -1584,12 +1584,12 @@
       "slug": "open-conjectures",
       "label": "Open Mathematical Conjectures",
       "description": "Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.",
-      "formal_files": 103498,
+      "formal_files": 104470,
       "repo_count": 9,
       "top_repos": [
         {
           "repo": "lefttosolve2/open-math-agents",
-          "count": 96360
+          "count": 97330
         },
         {
           "repo": "isitsolved/lean-receipts",
@@ -1597,7 +1597,7 @@
         },
         {
           "repo": "google-deepmind/formal-conjectures",
-          "count": 780
+          "count": 782
         },
         {
           "repo": "1337isnot1337/solved-conjectures",
@@ -1627,15 +1627,15 @@
       "top_subareas": [
         {
           "subarea": "statements",
-          "count": 40052
+          "count": 40350
         },
         {
           "subarea": "proofs",
-          "count": 38857
+          "count": 39358
         },
         {
           "subarea": "reductions",
-          "count": 11041
+          "count": 11155
         },
         {
           "subarea": "receipts",
@@ -1679,7 +1679,7 @@
         },
         {
           "subarea": "Paper",
-          "count": 46
+          "count": 47
         },
         {
           "subarea": "arXiv:2605.02731",
@@ -1711,91 +1711,91 @@
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H1.lean",
           "module": "proofs.ABC.abc.R1.H1",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.R1.H2.R1.H1",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R1.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.R1.H2.R1.H2.R1.H1",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R2.H1.lean",
           "module": "proofs.ABC.abc.R1.H2.R2.H1",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R2.H2.lean",
           "module": "proofs.ABC.abc.R1.H2.R2.H2",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R2.H1.lean",
           "module": "proofs.ABC.abc.R2.H1",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R2.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.R2.H2.R1.H1",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H1.lean",
           "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H1",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2.lean",
           "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.quality.R1.H1.lean",
           "module": "proofs.ABC.abc.variants.quality.R1.H1",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.quality.R1.H2.R1.H1.R1.H1.lean",
           "module": "proofs.ABC.abc.variants.quality.R1.H2.R1.H1.R1.H1",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.R1.H1.lean",
           "module": "proofs.AgohGiuga.agoh_giuga.R1.H1.R1.H1",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.R1.H2.lean",
           "module": "proofs.AgohGiuga.agoh_giuga.R1.H1.R1.H2",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.lean",
           "module": "proofs.AgohGiuga.agoh_giuga.R1.H1",
-          "head_sha": "d1d731ec393733f32b077c6d0ef93ecc0de5dfa8"
+          "head_sha": "fcb071960512f9420bb2a9f748e42a7be84acb24"
         }
       ]
     },
@@ -1803,7 +1803,7 @@
       "slug": "law-policy-compliance",
       "label": "Law, Policy & Compliance",
       "description": "Formal models of statutes, authorization policy languages, and compliance rules.",
-      "formal_files": 101079,
+      "formal_files": 101745,
       "repo_count": 10,
       "top_repos": [
         {
@@ -1820,11 +1820,11 @@
         },
         {
           "repo": "lukaskawerau/lean4germanlaw",
-          "count": 1163
+          "count": 1649
         },
         {
           "repo": "CoyStan/lean-mexican-law",
-          "count": 605
+          "count": 779
         },
         {
           "repo": "cedar-policy/cedar-spec",
@@ -1836,7 +1836,7 @@
         },
         {
           "repo": "YinkaiYu/lean-cn-law",
-          "count": 60
+          "count": 66
         },
         {
           "repo": "hristovassilev/lean-montreal-law",
@@ -1866,11 +1866,11 @@
         },
         {
           "subarea": "GermanLegalLean",
-          "count": 1161
+          "count": 1647
         },
         {
           "subarea": "MxLaw",
-          "count": 604
+          "count": 777
         },
         {
           "subarea": "cedar-lean",
@@ -1886,7 +1886,7 @@
         },
         {
           "subarea": "CnLaw",
-          "count": 58
+          "count": 64
         },
         {
           "subarea": "Godel",
@@ -1898,7 +1898,7 @@
         },
         {
           "subarea": "Root",
-          "count": 14
+          "count": 15
         },
         {
           "subarea": "HukumID",
@@ -2019,11 +2019,274 @@
       ]
     },
     {
+      "slug": "combinatorics",
+      "label": "Combinatorics & Graph Theory",
+      "description": "Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.",
+      "formal_files": 100266,
+      "repo_count": 273,
+      "top_repos": [
+        {
+          "repo": "lefttosolve2/open-math-agents",
+          "count": 32139
+        },
+        {
+          "repo": "CocoSgt/riemann-hypothesis-lean",
+          "count": 9984
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "count": 7750
+        },
+        {
+          "repo": "the-omega-institute/trureturing",
+          "count": 7471
+        },
+        {
+          "repo": "lisresearchgroup/math-rsi",
+          "count": 6716
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "count": 5554
+        },
+        {
+          "repo": "LeanPool/lean-pool",
+          "count": 4956
+        },
+        {
+          "repo": "AxiomMath/CFSG",
+          "count": 2909
+        },
+        {
+          "repo": "VladimirReshetnikov/ProveIt",
+          "count": 2185
+        },
+        {
+          "repo": "duckki/graphql-lean",
+          "count": 1560
+        },
+        {
+          "repo": "Qiuzhen-CFSG/CFSG",
+          "count": 1504
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "count": 1406
+        },
+        {
+          "repo": "google-deepmind/formal-conjectures",
+          "count": 1239
+        },
+        {
+          "repo": "kim-em/hex-dev",
+          "count": 959
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2026",
+          "count": 899
+        },
+        {
+          "repo": "isitsolved/lean-receipts",
+          "count": 772
+        },
+        {
+          "repo": "cslib-community/cslib-frontier",
+          "count": 748
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2025",
+          "count": 716
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2024",
+          "count": 650
+        },
+        {
+          "repo": "google-deepmind/formal-papers-2023",
+          "count": 612
+        }
+      ],
+      "top_subareas": [
+        {
+          "subarea": "proofs",
+          "count": 16872
+        },
+        {
+          "subarea": "reductions",
+          "count": 15041
+        },
+        {
+          "subarea": "Combinatorics",
+          "count": 11533
+        },
+        {
+          "subarea": "Development",
+          "count": 7889
+        },
+        {
+          "subarea": "plugins",
+          "count": 6676
+        },
+        {
+          "subarea": "D5",
+          "count": 6322
+        },
+        {
+          "subarea": "LeanPool",
+          "count": 4956
+        },
+        {
+          "subarea": "CFSG",
+          "count": 3466
+        },
+        {
+          "subarea": "MathlibExt",
+          "count": 2587
+        },
+        {
+          "subarea": "MathlibExtTest",
+          "count": 2302
+        },
+        {
+          "subarea": "Formalism",
+          "count": 1885
+        },
+        {
+          "subarea": "ErdosProblems",
+          "count": 1406
+        },
+        {
+          "subarea": "Proofs",
+          "count": 1242
+        },
+        {
+          "subarea": "Reg",
+          "count": 1149
+        },
+        {
+          "subarea": "Theory",
+          "count": 908
+        },
+        {
+          "subarea": "HexGraphIso",
+          "count": 850
+        },
+        {
+          "subarea": "receipts",
+          "count": 771
+        },
+        {
+          "subarea": "WantedExt",
+          "count": 537
+        },
+        {
+          "subarea": "Foundations",
+          "count": 396
+        },
+        {
+          "subarea": "MyLeanRepo",
+          "count": 390
+        }
+      ],
+      "sample_modules": [
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/AP/Three/Behrend.lean",
+          "module": "TauCeti.Combinatorics.Additive.AP.Three.Behrend",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/AP/Three/DensityIncrement.lean",
+          "module": "TauCeti.Combinatorics.Additive.AP.Three.DensityIncrement",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/AP/Three/Fourier.lean",
+          "module": "TauCeti.Combinatorics.Additive.AP.Three.Fourier",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/AP/Three/Meshulam.lean",
+          "module": "TauCeti.Combinatorics.Additive.AP.Three.Meshulam",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/AP/Three/PolynomialMethod.lean",
+          "module": "TauCeti.Combinatorics.Additive.AP.Three.PolynomialMethod",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/AvoidingSubset.lean",
+          "module": "TauCeti.Combinatorics.Additive.AvoidingSubset",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/Expansion.lean",
+          "module": "TauCeti.Combinatorics.Additive.Expansion",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/Fourier/Bogolyubov.lean",
+          "module": "TauCeti.Combinatorics.Additive.Fourier.Bogolyubov",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/Fourier/CharSum.lean",
+          "module": "TauCeti.Combinatorics.Additive.Fourier.CharSum",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/Fourier/Fiber.lean",
+          "module": "TauCeti.Combinatorics.Additive.Fourier.Fiber",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/FreeIntegers.lean",
+          "module": "TauCeti.Combinatorics.Additive.FreeIntegers",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/GeneralizedProgression.lean",
+          "module": "TauCeti.Combinatorics.Additive.GeneralizedProgression",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/GowersNorm/BoxNorm.lean",
+          "module": "TauCeti.Combinatorics.Additive.GowersNorm.BoxNorm",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/GowersNorm/DiscreteCube.lean",
+          "module": "TauCeti.Combinatorics.Additive.GowersNorm.DiscreteCube",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/Combinatorics/Additive/GowersNorm/Integrability.lean",
+          "module": "TauCeti.Combinatorics.Additive.GowersNorm.Integrability",
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
+        }
+      ]
+    },
+    {
       "slug": "analysis",
       "label": "Analysis & PDEs",
       "description": "Real, complex, functional, harmonic, and PDE analysis.",
-      "formal_files": 100089,
-      "repo_count": 226,
+      "formal_files": 100196,
+      "repo_count": 227,
       "top_repos": [
         {
           "repo": "lean-dojo/BlowupZoo",
@@ -2031,7 +2294,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 10742
+          "count": 10775
         },
         {
           "repo": "google-deepmind/formal-papers",
@@ -2039,7 +2302,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 8573
+          "count": 8581
         },
         {
           "repo": "lean-dojo/PDEAtlas",
@@ -2071,7 +2334,7 @@
         },
         {
           "repo": "the-omega-institute/trureturing",
-          "count": 1757
+          "count": 1769
         },
         {
           "repo": "VladimirReshetnikov/ProveIt",
@@ -2109,7 +2372,7 @@
       "top_subareas": [
         {
           "subarea": "Analysis",
-          "count": 22618
+          "count": 22651
         },
         {
           "subarea": "NavierStokes",
@@ -2117,7 +2380,7 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 8573
+          "count": 8581
         },
         {
           "subarea": "PDE",
@@ -2157,7 +2420,7 @@
         },
         {
           "subarea": "D5",
-          "count": 1272
+          "count": 1276
         },
         {
           "subarea": "CompanionTheory",
@@ -2193,354 +2456,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/Action.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.Action",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/Complex.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.Complex",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/Equivalence.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.Equivalence",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/Evertse.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.Evertse",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/Extension.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.Extension",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/FiniteOrder.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.FiniteOrder",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/Frobenius.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.Frobenius",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/Inertia.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.Inertia",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/LinearForms.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.LinearForms",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/Nonarchimedean.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.Nonarchimedean",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/Place.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.Place",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/RamificationComparison.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.RamificationComparison",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/Rpow.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.Rpow",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/Transport.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.Transport",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Analysis/AbsoluteValue/ValuationSubring.lean",
           "module": "TauCeti.Analysis.AbsoluteValue.ValuationSubring",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        }
-      ]
-    },
-    {
-      "slug": "combinatorics",
-      "label": "Combinatorics & Graph Theory",
-      "description": "Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.",
-      "formal_files": 99687,
-      "repo_count": 272,
-      "top_repos": [
-        {
-          "repo": "lefttosolve2/open-math-agents",
-          "count": 31744
-        },
-        {
-          "repo": "CocoSgt/riemann-hypothesis-lean",
-          "count": 9984
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "count": 7750
-        },
-        {
-          "repo": "the-omega-institute/trureturing",
-          "count": 7447
-        },
-        {
-          "repo": "lisresearchgroup/math-rsi",
-          "count": 6716
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "count": 5554
-        },
-        {
-          "repo": "LeanPool/lean-pool",
-          "count": 4865
-        },
-        {
-          "repo": "AxiomMath/CFSG",
-          "count": 2909
-        },
-        {
-          "repo": "VladimirReshetnikov/ProveIt",
-          "count": 2185
-        },
-        {
-          "repo": "duckki/graphql-lean",
-          "count": 1560
-        },
-        {
-          "repo": "Qiuzhen-CFSG/CFSG",
-          "count": 1504
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "count": 1397
-        },
-        {
-          "repo": "google-deepmind/formal-conjectures",
-          "count": 1212
-        },
-        {
-          "repo": "kim-em/hex-dev",
-          "count": 959
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2026",
-          "count": 899
-        },
-        {
-          "repo": "cslib-community/cslib-frontier",
-          "count": 781
-        },
-        {
-          "repo": "isitsolved/lean-receipts",
-          "count": 772
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2025",
-          "count": 716
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2024",
-          "count": 650
-        },
-        {
-          "repo": "google-deepmind/formal-papers-2023",
-          "count": 612
-        }
-      ],
-      "top_subareas": [
-        {
-          "subarea": "proofs",
-          "count": 16672
-        },
-        {
-          "subarea": "reductions",
-          "count": 14846
-        },
-        {
-          "subarea": "Combinatorics",
-          "count": 11524
-        },
-        {
-          "subarea": "Development",
-          "count": 7889
-        },
-        {
-          "subarea": "plugins",
-          "count": 6676
-        },
-        {
-          "subarea": "D5",
-          "count": 6302
-        },
-        {
-          "subarea": "LeanPool",
-          "count": 4865
-        },
-        {
-          "subarea": "CFSG",
-          "count": 3466
-        },
-        {
-          "subarea": "MathlibExt",
-          "count": 2587
-        },
-        {
-          "subarea": "MathlibExtTest",
-          "count": 2302
-        },
-        {
-          "subarea": "Formalism",
-          "count": 1885
-        },
-        {
-          "subarea": "ErdosProblems",
-          "count": 1404
-        },
-        {
-          "subarea": "Proofs",
-          "count": 1242
-        },
-        {
-          "subarea": "Reg",
-          "count": 1145
-        },
-        {
-          "subarea": "Theory",
-          "count": 908
-        },
-        {
-          "subarea": "HexGraphIso",
-          "count": 850
-        },
-        {
-          "subarea": "receipts",
-          "count": 771
-        },
-        {
-          "subarea": "WantedExt",
-          "count": 537
-        },
-        {
-          "subarea": "Foundations",
-          "count": 420
-        },
-        {
-          "subarea": "MyLeanRepo",
-          "count": 390
-        }
-      ],
-      "sample_modules": [
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/AP/Three/Behrend.lean",
-          "module": "TauCeti.Combinatorics.Additive.AP.Three.Behrend",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/AP/Three/DensityIncrement.lean",
-          "module": "TauCeti.Combinatorics.Additive.AP.Three.DensityIncrement",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/AP/Three/Fourier.lean",
-          "module": "TauCeti.Combinatorics.Additive.AP.Three.Fourier",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/AP/Three/Meshulam.lean",
-          "module": "TauCeti.Combinatorics.Additive.AP.Three.Meshulam",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/AP/Three/PolynomialMethod.lean",
-          "module": "TauCeti.Combinatorics.Additive.AP.Three.PolynomialMethod",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/AvoidingSubset.lean",
-          "module": "TauCeti.Combinatorics.Additive.AvoidingSubset",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/Expansion.lean",
-          "module": "TauCeti.Combinatorics.Additive.Expansion",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/Fourier/Bogolyubov.lean",
-          "module": "TauCeti.Combinatorics.Additive.Fourier.Bogolyubov",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/Fourier/CharSum.lean",
-          "module": "TauCeti.Combinatorics.Additive.Fourier.CharSum",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/Fourier/Fiber.lean",
-          "module": "TauCeti.Combinatorics.Additive.Fourier.Fiber",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/FreeIntegers.lean",
-          "module": "TauCeti.Combinatorics.Additive.FreeIntegers",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/GeneralizedProgression.lean",
-          "module": "TauCeti.Combinatorics.Additive.GeneralizedProgression",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/GowersNorm/BoxNorm.lean",
-          "module": "TauCeti.Combinatorics.Additive.GowersNorm.BoxNorm",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/GowersNorm/DiscreteCube.lean",
-          "module": "TauCeti.Combinatorics.Additive.GowersNorm.DiscreteCube",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/Combinatorics/Additive/GowersNorm/Integrability.lean",
-          "module": "TauCeti.Combinatorics.Additive.GowersNorm.Integrability",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -2548,8 +2548,8 @@
       "slug": "geometry-topology",
       "label": "Geometry & Topology",
       "description": "Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.",
-      "formal_files": 86183,
-      "repo_count": 227,
+      "formal_files": 86272,
+      "repo_count": 228,
       "top_repos": [
         {
           "repo": "qinz1yang/differential-geometry",
@@ -2557,7 +2557,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 14204
+          "count": 14220
         },
         {
           "repo": "manolesc/ExoticFourSphere",
@@ -2585,15 +2585,15 @@
         },
         {
           "repo": "kim-em/exotic-s4",
-          "count": 2244
+          "count": 2261
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 2155
+          "count": 2176
         },
         {
           "repo": "facebookresearch/atlas-lean",
-          "count": 2006
+          "count": 2008
         },
         {
           "repo": "anthropics/fermats-last-theorem",
@@ -2601,7 +2601,7 @@
         },
         {
           "repo": "the-omega-institute/trureturing",
-          "count": 1748
+          "count": 1755
         },
         {
           "repo": "AxiomMath/CFSG",
@@ -2625,7 +2625,7 @@
         },
         {
           "repo": "lefttosolve2/open-math-agents",
-          "count": 765
+          "count": 772
         },
         {
           "repo": "CBirkbeck/resolutionOfSingularities",
@@ -2639,11 +2639,11 @@
         },
         {
           "subarea": "Geometry",
-          "count": 10639
+          "count": 10651
         },
         {
           "subarea": "Topology",
-          "count": 5024
+          "count": 5026
         },
         {
           "subarea": "MonopoleEquations",
@@ -2667,7 +2667,7 @@
         },
         {
           "subarea": "ExoticS4",
-          "count": 2241
+          "count": 2258
         },
         {
           "subarea": "Formalism",
@@ -2675,7 +2675,7 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 2155
+          "count": 2176
         },
         {
           "subarea": "Theory",
@@ -2687,11 +2687,11 @@
         },
         {
           "subarea": "D5",
-          "count": 1690
+          "count": 1697
         },
         {
           "subarea": "MathlibExt",
-          "count": 1134
+          "count": 1135
         },
         {
           "subarea": "affinecore",
@@ -2719,91 +2719,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Basic.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Circle.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Circle",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Continuity.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Continuity",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Cube.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Cube",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Basic.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Commutativity.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Commutativity",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Length.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Length",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Cup/Relative.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Cup.Relative",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Excision.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Excision",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Flow.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Flow",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Homotopy.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Homotopy",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Relative.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Relative",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Reverse.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Reverse",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Suspension/Basic.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Suspension.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/AlgebraicTopology/AlexanderSpanier/Suspension/Relative.lean",
           "module": "TauCeti.AlgebraicTopology.AlexanderSpanier.Suspension.Relative",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -2811,7 +2811,7 @@
       "slug": "tensors-ml-gpu",
       "label": "Tensors, GPU Kernels & Verified ML",
       "description": "GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.",
-      "formal_files": 83983,
+      "formal_files": 84018,
       "repo_count": 236,
       "top_repos": [
         {
@@ -2824,7 +2824,7 @@
         },
         {
           "repo": "hiloopai/silmaril-lean",
-          "count": 9436
+          "count": 9444
         },
         {
           "repo": "TensorLean/TensorLean.proof",
@@ -2852,7 +2852,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 1067
+          "count": 1070
         },
         {
           "repo": "deancureton/MovingSofa",
@@ -2906,7 +2906,7 @@
         },
         {
           "subarea": "Silmaril",
-          "count": 9323
+          "count": 9331
         },
         {
           "subarea": "SSA",
@@ -2942,7 +2942,7 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 1067
+          "count": 1070
         },
         {
           "subarea": "Development",
@@ -2974,7 +2974,7 @@
         },
         {
           "subarea": "tests",
-          "count": 495
+          "count": 501
         }
       ],
       "sample_modules": [
@@ -2982,91 +2982,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/MachineLearning/NeuralNetworks/BarronApproximation.lean",
           "module": "CSLibExt.MachineLearning.NeuralNetworks.BarronApproximation",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/MachineLearning/NeuralNetworks/BarronInverseApproximation.lean",
           "module": "CSLibExt.MachineLearning.NeuralNetworks.BarronInverseApproximation",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/MachineLearning/NeuralNetworks/BarronSpace.lean",
           "module": "CSLibExt.MachineLearning.NeuralNetworks.BarronSpace",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassing.lean",
           "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassing",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingAggregationLimits.lean",
           "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingAggregationLimits",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingGIN.lean",
           "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingGIN",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWL.lean",
           "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingWL",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLEquality.lean",
           "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingWLEquality",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLEquitable.lean",
           "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingWLEquitable",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/MachineLearning/NeuralNetworks/GraphMessagePassingWLStabilization.lean",
           "module": "CSLibExt.MachineLearning.NeuralNetworks.GraphMessagePassingWLStabilization",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/MachineLearning/NeuralNetworks/ResidualNetworkFlow.lean",
           "module": "CSLibExt.MachineLearning.NeuralNetworks.ResidualNetworkFlow",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/MachineLearning/NeuralTangentKernel.lean",
           "module": "CSLibExt.MachineLearning.NeuralTangentKernel",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExtTest/MachineLearning/NeuralNetworks/BarronApproximationTests.lean",
           "module": "CSLibExtTest.MachineLearning.NeuralNetworks.BarronApproximationTests",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExtTest/MachineLearning/NeuralNetworks/BarronInverseApproximation.lean",
           "module": "CSLibExtTest.MachineLearning.NeuralNetworks.BarronInverseApproximation",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExtTest/MachineLearning/NeuralNetworks/BarronSpaceTests.lean",
           "module": "CSLibExtTest.MachineLearning.NeuralNetworks.BarronSpaceTests",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         }
       ]
     },
@@ -3074,8 +3074,8 @@
       "slug": "linear-representation",
       "label": "Linear Algebra & Representation Theory",
       "description": "Matrices, spectral theory, Lie/group representations, and quantum groups.",
-      "formal_files": 56616,
-      "repo_count": 242,
+      "formal_files": 56885,
+      "repo_count": 243,
       "top_repos": [
         {
           "repo": "Qiuzhen-CFSG/CFSG",
@@ -3087,7 +3087,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 6751
+          "count": 6765
         },
         {
           "repo": "AxiomMath/LeanEval-solutions",
@@ -3103,7 +3103,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 1580
+          "count": 1584
         },
         {
           "repo": "google-deepmind/formal-papers",
@@ -3169,7 +3169,7 @@
         },
         {
           "subarea": "LinearAlgebra",
-          "count": 5075
+          "count": 5087
         },
         {
           "subarea": "cfsg",
@@ -3177,7 +3177,7 @@
         },
         {
           "subarea": "RepresentationTheory",
-          "count": 3577
+          "count": 3579
         },
         {
           "subarea": "Development",
@@ -3185,7 +3185,7 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 1580
+          "count": 1584
         },
         {
           "subarea": "Formalism",
@@ -3228,16 +3228,16 @@
           "count": 308
         },
         {
+          "subarea": "workspaces",
+          "count": 246
+        },
+        {
           "subarea": "Formal",
           "count": 221
         },
         {
           "subarea": "Veir",
           "count": 220
-        },
-        {
-          "subarea": "Foundations",
-          "count": 210
         }
       ],
       "sample_modules": [
@@ -3245,91 +3245,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.AffineEquiv",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/AffineGroup/Basic.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.AffineGroup.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/AffineGroup/MultipleTransitivity.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.AffineGroup.MultipleTransitivity",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/AffineGroup/OneDimensional.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.AffineGroup.OneDimensional",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.AffineGroup.SemidirectProduct",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/AffineGroup/Subgroups.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.AffineGroup.Subgroups",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/AffineMap.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.AffineMap",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/Basic.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/Basis.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.Basis",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/Centroid.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.Centroid",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/Codimension.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.Codimension",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/FiniteDimensional.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.FiniteDimensional",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/Generic.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.Generic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/Independent.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.Independent",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/LinearAlgebra/AffineSpace/MarkingStabilizer.lean",
           "module": "TauCeti.LinearAlgebra.AffineSpace.MarkingStabilizer",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -3337,8 +3337,8 @@
       "slug": "theoretical-physics-quantum-gravity",
       "label": "Theoretical Physics & Quantum Gravity",
       "description": "Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.",
-      "formal_files": 52610,
-      "repo_count": 198,
+      "formal_files": 52712,
+      "repo_count": 199,
       "top_repos": [
         {
           "repo": "quantum-atlas-ai/qatlib",
@@ -3350,7 +3350,7 @@
         },
         {
           "repo": "the-omega-institute/trureturing",
-          "count": 6574
+          "count": 6597
         },
         {
           "repo": "Jiyuan-Tan/CausalSmith",
@@ -3374,7 +3374,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 1008
+          "count": 1034
         },
         {
           "repo": "leanprover-community/physlib",
@@ -3382,7 +3382,7 @@
         },
         {
           "repo": "zblore/csd-lean4",
-          "count": 763
+          "count": 769
         },
         {
           "repo": "LFDT-Nightstream/SuperNeo-deprecated",
@@ -3390,7 +3390,7 @@
         },
         {
           "repo": "FloatingPragma/observer-patch-holography",
-          "count": 721
+          "count": 729
         },
         {
           "repo": "lean-dojo/BlowupZoo",
@@ -3406,7 +3406,7 @@
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
-          "count": 447
+          "count": 459
         },
         {
           "repo": "anthropics/formal-math",
@@ -3432,7 +3432,7 @@
         },
         {
           "subarea": "D5",
-          "count": 5054
+          "count": 5071
         },
         {
           "subarea": "CausalSmith",
@@ -3448,7 +3448,7 @@
         },
         {
           "subarea": "Reg",
-          "count": 1520
+          "count": 1526
         },
         {
           "subarea": ".agent",
@@ -3464,7 +3464,7 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 1008
+          "count": 1034
         },
         {
           "subarea": "Development",
@@ -3472,7 +3472,7 @@
         },
         {
           "subarea": "CsdLean4",
-          "count": 751
+          "count": 757
         },
         {
           "subarea": "PhyslibExtTest",
@@ -3484,7 +3484,7 @@
         },
         {
           "subarea": "model",
-          "count": 602
+          "count": 610
         },
         {
           "subarea": "DeGregorio",
@@ -3508,91 +3508,91 @@
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave28-A-mtheory-g2-moduli-axiverse-sm-2026-12-06/lean/Wave28TrackA.lean",
           "module": "artifacts.wave28-A-mtheory-g2-moduli-axiverse-sm-2026-12-06.lean.Wave28TrackA",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave28-B2-large-h11-pfv-kklt-axiverse-sm-2026-12-06/lean/Wave28TrackB2.lean",
           "module": "artifacts.wave28-B2-large-h11-pfv-kklt-axiverse-sm-2026-12-06.lean.Wave28TrackB2",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave28-C-asymptotic-safety-nonlocal-smatrix-positivity-2026-12-06/Certificate.lean",
           "module": "artifacts.wave28-C-asymptotic-safety-nonlocal-smatrix-positivity-2026-12-06.Certificate",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave29-G-global-ftheory-large-h11-pfv-closure-2026-12-06/lean/Wave29TrackG.lean",
           "module": "artifacts.wave29-G-global-ftheory-large-h11-pfv-closure-2026-12-06.lean.Wave29TrackG",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave29-NS-nonsusy-10d-strings-tadpole-sm-2026-12-06/lean/Wave29TrackNS.lean",
           "module": "artifacts.wave29-NS-nonsusy-10d-strings-tadpole-sm-2026-12-06.lean.Wave29TrackNS",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave29-route1-dark-dimension-dynamical-de-2026-12-06/RouteI.lean",
           "module": "artifacts.wave29-route1-dark-dimension-dynamical-de-2026-12-06.RouteI",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave29-route2-inverse-design-smt-milp-2026-12-06/lean/Wave29Route2InverseDesign.lean",
           "module": "artifacts.wave29-route2-inverse-design-smt-milp-2026-12-06.lean.Wave29Route2InverseDesign",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave29-route3a-nonpert-gravity-sm-bootstrap-2026-12-06/Certificate.lean",
           "module": "artifacts.wave29-route3a-nonpert-gravity-sm-bootstrap-2026-12-06.Certificate",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave29-route3b-deformed-corner-typeii1-sewing-2026-12-06/lean/Wave29Route3B.lean",
           "module": "artifacts.wave29-route3b-deformed-corner-typeii1-sewing-2026-12-06.lean.Wave29Route3B",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave30-N3-compact-b3-eq-2-g2-existence-2026-12-06/lean/Audit.lean",
           "module": "artifacts.wave30-N3-compact-b3-eq-2-g2-existence-2026-12-06.lean.Audit",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave30-Q-string-quintessence-fifth-force-alpha-2026-12-06/lean/Wave30TrackQStringQuintessence.lean",
           "module": "artifacts.wave30-Q-string-quintessence-fifth-force-alpha-2026-12-06.lean.Wave30TrackQStringQuintessence",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave31-A-vacuum-energy-sequestering-unimodular-uv-2026-12-06/lean/Wave31TrackA.lean",
           "module": "artifacts.wave31-A-vacuum-energy-sequestering-unimodular-uv-2026-12-06.lean.Wave31TrackA",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave31-AB-cross-axis-sequestered-4d-toe-synthesis-2026-12-06/lean/Wave31ABCrossAxis.lean",
           "module": "artifacts.wave31-AB-cross-axis-sequestered-4d-toe-synthesis-2026-12-06.lean.Wave31ABCrossAxis",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave32-N1-strong-coupling-ftheory-n1-closure-2026-12-06/lean/Wave32N1StrongFtheory.lean",
           "module": "artifacts.wave32-N1-strong-coupling-ftheory-n1-closure-2026-12-06.lean.Wave32N1StrongFtheory",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         },
         {
           "repo": "ricfulop/fuzzy-null-cone-gravity",
           "path": "artifacts/wave33-A-cardinal-rg-gr-standard-model-2026-12-06/lean/Wave33TrackA.lean",
           "module": "artifacts.wave33-A-cardinal-rg-gr-standard-model-2026-12-06.lean.Wave33TrackA",
-          "head_sha": "b2ac9714176dbbc3a8415a0509b8a2edc3650be9"
+          "head_sha": "af3a873cf942618a11eb3af8f24d527ebe325524"
         }
       ]
     },
@@ -3600,8 +3600,8 @@
       "slug": "probability-statistics",
       "label": "Probability & Statistics",
       "description": "Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.",
-      "formal_files": 35156,
-      "repo_count": 222,
+      "formal_files": 35214,
+      "repo_count": 223,
       "top_repos": [
         {
           "repo": "leochlon/tiny-bayes",
@@ -3613,7 +3613,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 4387
+          "count": 4404
         },
         {
           "repo": "facebookresearch/atlas-lean",
@@ -3621,11 +3621,11 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 2378
+          "count": 2390
         },
         {
           "repo": "the-omega-institute/trureturing",
-          "count": 1124
+          "count": 1128
         },
         {
           "repo": "google-deepmind/formal-papers-2026",
@@ -3641,7 +3641,7 @@
         },
         {
           "repo": "cslib-community/cslib-frontier",
-          "count": 718
+          "count": 715
         },
         {
           "repo": "CBirkbeck/AINTLIB",
@@ -3687,11 +3687,11 @@
       "top_subareas": [
         {
           "subarea": "Probability",
-          "count": 6730
+          "count": 6745
         },
         {
           "subarea": "LeanPool",
-          "count": 4387
+          "count": 4404
         },
         {
           "subarea": "pinn",
@@ -3715,7 +3715,7 @@
         },
         {
           "subarea": "D5",
-          "count": 669
+          "count": 671
         },
         {
           "subarea": "projects",
@@ -3735,7 +3735,7 @@
         },
         {
           "subarea": "Reg",
-          "count": 455
+          "count": 457
         },
         {
           "subarea": "YM",
@@ -3771,91 +3771,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/MarkovDiffusionOperators/Basic.lean",
           "module": "TauCeti.MarkovDiffusionOperators.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Probability/Approximation/Poisson/Basic.lean",
           "module": "TauCeti.Probability.Approximation.Poisson.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Probability/Bandit/HalvingSchedule.lean",
           "module": "TauCeti.Probability.Bandit.HalvingSchedule",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Probability/Bandit/MedianElimination.lean",
           "module": "TauCeti.Probability.Bandit.MedianElimination",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Probability/Bandit/Policy.lean",
           "module": "TauCeti.Probability.Bandit.Policy",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Probability/Bandit/SequentialHalving.lean",
           "module": "TauCeti.Probability.Bandit.SequentialHalving",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Probability/BreuerMajor/FractionalGaussianNoise.lean",
           "module": "TauCeti.Probability.BreuerMajor.FractionalGaussianNoise",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Probability/BrownianMotion/Basic.lean",
           "module": "TauCeti.Probability.BrownianMotion.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Probability/BrownianMotion/Bridge/Basic.lean",
           "module": "TauCeti.Probability.BrownianMotion.Bridge.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Probability/BrownianMotion/Bridge/Standard.lean",
           "module": "TauCeti.Probability.BrownianMotion.Bridge.Standard",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Probability/BrownianMotion/Countable.lean",
           "module": "TauCeti.Probability.BrownianMotion.Countable",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Probability/BrownianMotion/CubicVariation.lean",
           "module": "TauCeti.Probability.BrownianMotion.CubicVariation",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Probability/BrownianMotion/EndpointQuadraticVariation.lean",
           "module": "TauCeti.Probability.BrownianMotion.EndpointQuadraticVariation",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Probability/BrownianMotion/ExponentialMartingale.lean",
           "module": "TauCeti.Probability.BrownianMotion.ExponentialMartingale",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Probability/BrownianMotion/Filtered.lean",
           "module": "TauCeti.Probability.BrownianMotion.Filtered",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -3863,8 +3863,8 @@
       "slug": "optimization-numerical",
       "label": "Optimization & Numerical Analysis",
       "description": "Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.",
-      "formal_files": 28098,
-      "repo_count": 199,
+      "formal_files": 28150,
+      "repo_count": 201,
       "top_repos": [
         {
           "repo": "eunomia-bpf/bpf-benchmark",
@@ -3872,7 +3872,7 @@
         },
         {
           "repo": "k3nfalt/longtails",
-          "count": 3653
+          "count": 3672
         },
         {
           "repo": "google-deepmind/formal-papers",
@@ -3896,7 +3896,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 1466
+          "count": 1467
         },
         {
           "repo": "google-deepmind/formal-papers-2026",
@@ -3954,7 +3954,7 @@
         },
         {
           "subarea": "LongTails",
-          "count": 3644
+          "count": 3663
         },
         {
           "subarea": "Desingularization",
@@ -3978,7 +3978,7 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 1466
+          "count": 1467
         },
         {
           "subarea": "NumericalAnalysis",
@@ -4034,91 +4034,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/BackwardError/IterativeRefinement.lean",
           "module": "TauCeti.NumericalAnalysis.BackwardError.IterativeRefinement",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/BackwardError/OneSidedSteps.lean",
           "module": "TauCeti.NumericalAnalysis.BackwardError.OneSidedSteps",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/BackwardError/OrthogonalSimilarity.lean",
           "module": "TauCeti.NumericalAnalysis.BackwardError.OrthogonalSimilarity",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/BackwardError/Residual.lean",
           "module": "TauCeti.NumericalAnalysis.BackwardError.Residual",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/BoundaryElement/LayerPotential.lean",
           "module": "TauCeti.NumericalAnalysis.BoundaryElement.LayerPotential",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/ConservationLaws/ConservativeScheme.lean",
           "module": "TauCeti.NumericalAnalysis.ConservationLaws.ConservativeScheme",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/ConservationLaws/EntropyStableFlux.lean",
           "module": "TauCeti.NumericalAnalysis.ConservationLaws.EntropyStableFlux",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/ConservationLaws/GridFunction.lean",
           "module": "TauCeti.NumericalAnalysis.ConservationLaws.GridFunction",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/ConservationLaws/MonotoneScheme.lean",
           "module": "TauCeti.NumericalAnalysis.ConservationLaws.MonotoneScheme",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/ConservationLaws/RankineHugoniot.lean",
           "module": "TauCeti.NumericalAnalysis.ConservationLaws.RankineHugoniot",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/Enclosure/ProjectionConstants.lean",
           "module": "TauCeti.NumericalAnalysis.Enclosure.ProjectionConstants",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/Extrapolation/Richardson.lean",
           "module": "TauCeti.NumericalAnalysis.Extrapolation.Richardson",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/FiniteDifference/CFL.lean",
           "module": "TauCeti.NumericalAnalysis.FiniteDifference.CFL",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/FiniteDifference/FivePoint.lean",
           "module": "TauCeti.NumericalAnalysis.FiniteDifference.FivePoint",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/NumericalAnalysis/FiniteElement/AffineScaling.lean",
           "module": "TauCeti.NumericalAnalysis.FiniteElement.AffineScaling",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -4126,7 +4126,7 @@
       "slug": "measure-dynamics",
       "label": "Measure Theory & Dynamical Systems",
       "description": "Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.",
-      "formal_files": 20235,
+      "formal_files": 20267,
       "repo_count": 199,
       "top_repos": [
         {
@@ -4135,7 +4135,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 2096
+          "count": 2099
         },
         {
           "repo": "google-deepmind/formal-papers",
@@ -4143,7 +4143,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 1829
+          "count": 1846
         },
         {
           "repo": "mlc-ai/tx-verify",
@@ -4191,7 +4191,7 @@
         },
         {
           "repo": "the-omega-institute/trureturing",
-          "count": 268
+          "count": 272
         },
         {
           "repo": "google-deepmind/formal-papers-2024",
@@ -4217,15 +4217,15 @@
         },
         {
           "subarea": "MeasureTheory",
-          "count": 2644
+          "count": 2646
         },
         {
           "subarea": "LeanPool",
-          "count": 1829
+          "count": 1846
         },
         {
           "subarea": "Dynamics",
-          "count": 1825
+          "count": 1826
         },
         {
           "subarea": "CFSG",
@@ -4253,7 +4253,7 @@
         },
         {
           "subarea": "D5",
-          "count": 256
+          "count": 260
         },
         {
           "subarea": "P2M",
@@ -4297,91 +4297,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Annulus/RotationalInvariantCurve.lean",
           "module": "TauCeti.Dynamics.Annulus.RotationalInvariantCurve",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Billiard/Chain.lean",
           "module": "TauCeti.Dynamics.Billiard.Chain",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Billiard/Circle.lean",
           "module": "TauCeti.Dynamics.Billiard.Circle",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Billiard/Circle/Basic.lean",
           "module": "TauCeti.Dynamics.Billiard.Circle.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Billiard/Circle/Polygon.lean",
           "module": "TauCeti.Dynamics.Billiard.Circle.Polygon",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Billiard/ClosedCylinder.lean",
           "module": "TauCeti.Dynamics.Billiard.ClosedCylinder",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Billiard/Continuous.lean",
           "module": "TauCeti.Dynamics.Billiard.Continuous",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Billiard/ConvexTable.lean",
           "module": "TauCeti.Dynamics.Billiard.ConvexTable",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Billiard/ConvexTable/BilliardMap.lean",
           "module": "TauCeti.Dynamics.Billiard.ConvexTable.BilliardMap",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Billiard/ConvexTable/ChordLength.lean",
           "module": "TauCeti.Dynamics.Billiard.ConvexTable.ChordLength",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Billiard/ConvexTable/ClosedCylinder.lean",
           "module": "TauCeti.Dynamics.Billiard.ConvexTable.ClosedCylinder",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Billiard/ConvexTable/Comparison.lean",
           "module": "TauCeti.Dynamics.Billiard.ConvexTable.Comparison",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Billiard/ConvexTable/CosCoordinates.lean",
           "module": "TauCeti.Dynamics.Billiard.ConvexTable.CosCoordinates",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Billiard/ConvexTable/Euclidean.lean",
           "module": "TauCeti.Dynamics.Billiard.ConvexTable.Euclidean",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Dynamics/Billiard/ConvexTable/ExactPrimitive.lean",
           "module": "TauCeti.Dynamics.Billiard.ConvexTable.ExactPrimitive",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -4389,8 +4389,8 @@
       "slug": "hardware-circuits-zk",
       "label": "Hardware, Circuit Design & ZK Systems",
       "description": "Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.",
-      "formal_files": 18308,
-      "repo_count": 187,
+      "formal_files": 18312,
+      "repo_count": 186,
       "top_repos": [
         {
           "repo": "emberian/dregg",
@@ -4402,7 +4402,7 @@
         },
         {
           "repo": "ethereum/EthLib",
-          "count": 1025
+          "count": 1023
         },
         {
           "repo": "Verilean/sparkle",
@@ -4450,7 +4450,7 @@
         },
         {
           "repo": "hiloopai/silmaril-lean",
-          "count": 282
+          "count": 286
         },
         {
           "repo": "LionSR/QICLean",
@@ -4484,7 +4484,7 @@
         },
         {
           "subarea": "EthLib",
-          "count": 985
+          "count": 983
         },
         {
           "subarea": "Complexitylib",
@@ -4500,7 +4500,7 @@
         },
         {
           "subarea": "Tests",
-          "count": 714
+          "count": 718
         },
         {
           "subarea": "LeanModels",
@@ -4528,7 +4528,7 @@
         },
         {
           "subarea": "Silmaril",
-          "count": 281
+          "count": 285
         },
         {
           "subarea": "LeanRV64D",
@@ -4560,91 +4560,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "Domains/Biology/Epidemiology/AirTravelTransportOperator.lean",
           "module": "Domains.Biology.Epidemiology.AirTravelTransportOperator",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "DomainsTest/Biology/Epidemiology/AirTravelTransportOperator.lean",
           "module": "DomainsTest.Biology.Epidemiology.AirTravelTransportOperator",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/Circuits/ACInjectionLossBalance.lean",
           "module": "PhyslibExt.Circuits.ACInjectionLossBalance",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/Circuits/ACVoltageCertificate.lean",
           "module": "PhyslibExt.Circuits.ACVoltageCertificate",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/Circuits/ArcPortSigns.lean",
           "module": "PhyslibExt.Circuits.ArcPortSigns",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/Circuits/BalancedFaultCurrent.lean",
           "module": "PhyslibExt.Circuits.BalancedFaultCurrent",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/Circuits/BalancedThreePhase.lean",
           "module": "PhyslibExt.Circuits.BalancedThreePhase",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/Circuits/BoxTerminalFlux.lean",
           "module": "PhyslibExt.Circuits.BoxTerminalFlux",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/Circuits/CurrentLimitedACLift.lean",
           "module": "PhyslibExt.Circuits.CurrentLimitedACLift",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/Circuits/DCDispatchCertificate.lean",
           "module": "PhyslibExt.Circuits.DCDispatchCertificate",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/Circuits/DCDispatchEncoding.lean",
           "module": "PhyslibExt.Circuits.DCDispatchEncoding",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/Circuits/DCFlowNetworkBridge.lean",
           "module": "PhyslibExt.Circuits.DCFlowNetworkBridge",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/Circuits/DCMotorEnergyBridge.lean",
           "module": "PhyslibExt.Circuits.DCMotorEnergyBridge",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/Circuits/DistributedLineEnergy.lean",
           "module": "PhyslibExt.Circuits.DistributedLineEnergy",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/Circuits/FluxPortSignBridge.lean",
           "module": "PhyslibExt.Circuits.FluxPortSignBridge",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         }
       ]
     },
@@ -4652,8 +4652,8 @@
       "slug": "category-theory",
       "label": "Category Theory & Homological Algebra",
       "description": "Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.",
-      "formal_files": 16425,
-      "repo_count": 142,
+      "formal_files": 16458,
+      "repo_count": 143,
       "top_repos": [
         {
           "repo": "AxiomMath/Stacks",
@@ -4661,7 +4661,7 @@
         },
         {
           "repo": "TauCetiProject/TauCeti",
-          "count": 2040
+          "count": 2045
         },
         {
           "repo": "facebookresearch/atlas-lean",
@@ -4705,7 +4705,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 137
+          "count": 142
         },
         {
           "repo": "anthropics/fermats-last-theorem",
@@ -4743,7 +4743,7 @@
         },
         {
           "subarea": "CategoryTheory",
-          "count": 3561
+          "count": 3566
         },
         {
           "subarea": "CFSG",
@@ -4779,7 +4779,7 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 137
+          "count": 142
         },
         {
           "subarea": "StacksCore",
@@ -4794,15 +4794,15 @@
           "count": 99
         },
         {
+          "subarea": "Silmaril",
+          "count": 55
+        },
+        {
           "subarea": "P2M",
           "count": 52
         },
         {
           "subarea": "Theorems",
-          "count": 52
-        },
-        {
-          "subarea": "Silmaril",
           "count": 52
         },
         {
@@ -4823,91 +4823,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/Basic.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/Cohomology.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.Cohomology",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/Curved/Basic.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.Curved.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/Curved/Opposite.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.Curved.Opposite",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/Curved/Unit.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.Curved.Unit",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/DG/Basic.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.DG.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/DG/Inverse.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.DG.Inverse",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/FullSubcategory/Basic.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.FullSubcategory.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/FullSubcategory/HomotopyCategory.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.FullSubcategory.HomotopyCategory",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/Functor/Basic.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.Functor.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/Functor/Comp.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.Functor.Comp",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/Functor/Component.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.Functor.Component",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/Functor/HomotopyCategory.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.Functor.HomotopyCategory",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/Functor/QuasiEquivalence.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.Functor.QuasiEquivalence",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/CategoryTheory/AInfinity/Hochschild/Basic.lean",
           "module": "TauCeti.CategoryTheory.AInfinity.Hochschild.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -4915,8 +4915,8 @@
       "slug": "information-game-theory",
       "label": "Information Theory & Game Theory",
       "description": "Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.",
-      "formal_files": 14905,
-      "repo_count": 184,
+      "formal_files": 14984,
+      "repo_count": 186,
       "top_repos": [
         {
           "repo": "AxiomMath/CFSG",
@@ -4947,12 +4947,12 @@
           "count": 507
         },
         {
-          "repo": "cslib-community/cslib-frontier",
-          "count": 469
+          "repo": "LeanPool/lean-pool",
+          "count": 484
         },
         {
-          "repo": "LeanPool/lean-pool",
-          "count": 413
+          "repo": "cslib-community/cslib-frontier",
+          "count": 469
         },
         {
           "repo": "hhu-adam/Robo",
@@ -5010,7 +5010,7 @@
         },
         {
           "subarea": "InformationTheory",
-          "count": 1146
+          "count": 1147
         },
         {
           "subarea": "GameTheory",
@@ -5033,12 +5033,12 @@
           "count": 555
         },
         {
-          "subarea": "browse",
-          "count": 477
+          "subarea": "LeanPool",
+          "count": 484
         },
         {
-          "subarea": "LeanPool",
-          "count": 413
+          "subarea": "browse",
+          "count": 477
         },
         {
           "subarea": "CatCryptCore",
@@ -5054,7 +5054,7 @@
         },
         {
           "subarea": "game",
-          "count": 164
+          "count": 165
         },
         {
           "subarea": "Qatlib",
@@ -5086,91 +5086,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/ConsumerTheoryDuality/Budget.lean",
           "module": "TauCeti.ConsumerTheoryDuality.Budget",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/ConsumerTheoryDuality/Duality.lean",
           "module": "TauCeti.ConsumerTheoryDuality.Duality",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/ConsumerTheoryDuality/Expenditure.lean",
           "module": "TauCeti.ConsumerTheoryDuality.Expenditure",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/ConsumerTheoryDuality/IndirectUtility.lean",
           "module": "TauCeti.ConsumerTheoryDuality.IndirectUtility",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/ConsumerTheoryDuality/Marshallian.lean",
           "module": "TauCeti.ConsumerTheoryDuality.Marshallian",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/ConsumerTheoryDuality/Roy.lean",
           "module": "TauCeti.ConsumerTheoryDuality.Roy",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/ConsumerTheoryDuality/Shephard.lean",
           "module": "TauCeti.ConsumerTheoryDuality.Shephard",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/ConsumerTheoryDuality/Slutsky.lean",
           "module": "TauCeti.ConsumerTheoryDuality.Slutsky",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/GameTheory/Cooperative/Balanced.lean",
           "module": "TauCeti.GameTheory.Cooperative.Balanced",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/GameTheory/Cooperative/Banzhaf.lean",
           "module": "TauCeti.GameTheory.Cooperative.Banzhaf",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/GameTheory/Cooperative/BondarevaShapley.lean",
           "module": "TauCeti.GameTheory.Cooperative.BondarevaShapley",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/GameTheory/Cooperative/ConvexCore.lean",
           "module": "TauCeti.GameTheory.Cooperative.ConvexCore",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/GameTheory/Cooperative/Core.lean",
           "module": "TauCeti.GameTheory.Cooperative.Core",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/GameTheory/Cooperative/ExtremePoints.lean",
           "module": "TauCeti.GameTheory.Cooperative.ExtremePoints",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/GameTheory/Cooperative/Imputation.lean",
           "module": "TauCeti.GameTheory.Cooperative.Imputation",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -5178,12 +5178,12 @@
       "slug": "logic-foundations",
       "label": "Logic, Set Theory & Model Theory",
       "description": "Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.",
-      "formal_files": 12975,
+      "formal_files": 13357,
       "repo_count": 165,
       "top_repos": [
         {
           "repo": "hiloopai/silmaril-lean",
-          "count": 3872
+          "count": 4227
         },
         {
           "repo": "VladimirReshetnikov/ProveIt",
@@ -5199,7 +5199,7 @@
         },
         {
           "repo": "LeanPool/lean-pool",
-          "count": 608
+          "count": 635
         },
         {
           "repo": "facebookresearch/atlas-lean",
@@ -5265,7 +5265,7 @@
       "top_subareas": [
         {
           "subarea": "Silmaril",
-          "count": 3861
+          "count": 4216
         },
         {
           "subarea": "SetTheory",
@@ -5281,7 +5281,7 @@
         },
         {
           "subarea": "LeanPool",
-          "count": 608
+          "count": 635
         },
         {
           "subarea": "ModelTheory",
@@ -5349,91 +5349,91 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/Basic.lean",
           "module": "TauCeti.Logic.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/ChainConnected.lean",
           "module": "TauCeti.Logic.ChainConnected",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/Embedding/Basic.lean",
           "module": "TauCeti.Logic.Embedding.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/Encodable/Basic.lean",
           "module": "TauCeti.Logic.Encodable.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/Equiv/Basic.lean",
           "module": "TauCeti.Logic.Equiv.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/Equiv/BitFlip.lean",
           "module": "TauCeti.Logic.Equiv.BitFlip",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/Equiv/Fin/Basic.lean",
           "module": "TauCeti.Logic.Equiv.Fin.Basic",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/Equiv/Fin/ProdFin.lean",
           "module": "TauCeti.Logic.Equiv.Fin.ProdFin",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/Equiv/Fin/Rotate.lean",
           "module": "TauCeti.Logic.Equiv.Fin.Rotate",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/Equiv/List.lean",
           "module": "TauCeti.Logic.Equiv.List",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/Equiv/Option.lean",
           "module": "TauCeti.Logic.Equiv.Option",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/Equiv/PartialEquiv.lean",
           "module": "TauCeti.Logic.Equiv.PartialEquiv",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/Equiv/Pi.lean",
           "module": "TauCeti.Logic.Equiv.Pi",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/Equiv/Prod.lean",
           "module": "TauCeti.Logic.Equiv.Prod",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         },
         {
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Logic/Equiv/Set.lean",
           "module": "TauCeti.Logic.Equiv.Set",
-          "head_sha": "ba0390d8fd9facf55f1932147519a0b3d99fe411"
+          "head_sha": "dfc51369fece4ab1f97325cd589e1cb30b9400b9"
         }
       ]
     },
@@ -5628,8 +5628,8 @@
       "slug": "quantum-computation-info",
       "label": "Quantum Computing, Information & Error Correction",
       "description": "Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.",
-      "formal_files": 4937,
-      "repo_count": 70,
+      "formal_files": 4943,
+      "repo_count": 71,
       "top_repos": [
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
@@ -5799,91 +5799,91 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/Coding/PauliGroup.lean",
           "module": "CSLibExt.Coding.PauliGroup",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/Coding/ShorCode.lean",
           "module": "CSLibExt.Coding.ShorCode",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/Coding/ShorCodeDistance.lean",
           "module": "CSLibExt.Coding.ShorCodeDistance",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/Coding/StabilizerCode.lean",
           "module": "CSLibExt.Coding.StabilizerCode",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExt/TheoryOfComputation/StabilizerGroup.lean",
           "module": "CSLibExt.TheoryOfComputation.StabilizerGroup",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExtTest/Coding/PauliGroupTests.lean",
           "module": "CSLibExtTest.Coding.PauliGroupTests",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExtTest/Coding/ShorCodeDistanceTests.lean",
           "module": "CSLibExtTest.Coding.ShorCodeDistanceTests",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExtTest/Coding/ShorCodeTests.lean",
           "module": "CSLibExtTest.Coding.ShorCodeTests",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExtTest/Coding/StabilizerCodeTests.lean",
           "module": "CSLibExtTest.Coding.StabilizerCodeTests",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "CSLibExtTest/TheoryOfComputation/StabilizerGroup.lean",
           "module": "CSLibExtTest.TheoryOfComputation.StabilizerGroup",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/QuantumInfo/AbsolutelyMaximallyEntangled.lean",
           "module": "PhyslibExt.QuantumInfo.AbsolutelyMaximallyEntangled",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/QuantumInfo/ChannelRepresentations.lean",
           "module": "PhyslibExt.QuantumInfo.ChannelRepresentations",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/QuantumInfo/ChannelTopology.lean",
           "module": "PhyslibExt.QuantumInfo.ChannelTopology",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/QuantumInfo/Channels.lean",
           "module": "PhyslibExt.QuantumInfo.Channels",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         },
         {
           "repo": "facebookresearch/atlas-lean",
           "path": "PhyslibExt/QuantumInfo/CircuitBridge.lean",
           "module": "PhyslibExt.QuantumInfo.CircuitBridge",
-          "head_sha": "193dc7e0a9d8ba7eeeb7f8f630453b0c635b74b0"
+          "head_sha": "6cbb5cee9160586b76304b2c5d0d7b64793c0f86"
         }
       ]
     },
@@ -6272,49 +6272,49 @@
           "repo": "metamath/set.mm",
           "path": "big-unifier.mm",
           "module": "big-unifier",
-          "head_sha": "d4351fbe07b75c3b9a2ea67ae61e8e86dff0215f"
+          "head_sha": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20"
         },
         {
           "repo": "metamath/set.mm",
           "path": "demo0.mm",
           "module": "demo0",
-          "head_sha": "d4351fbe07b75c3b9a2ea67ae61e8e86dff0215f"
+          "head_sha": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20"
         },
         {
           "repo": "metamath/set.mm",
           "path": "hol.mm",
           "module": "hol",
-          "head_sha": "d4351fbe07b75c3b9a2ea67ae61e8e86dff0215f"
+          "head_sha": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20"
         },
         {
           "repo": "metamath/set.mm",
           "path": "iset.mm",
           "module": "iset",
-          "head_sha": "d4351fbe07b75c3b9a2ea67ae61e8e86dff0215f"
+          "head_sha": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20"
         },
         {
           "repo": "metamath/set.mm",
           "path": "miu.mm",
           "module": "miu",
-          "head_sha": "d4351fbe07b75c3b9a2ea67ae61e8e86dff0215f"
+          "head_sha": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20"
         },
         {
           "repo": "metamath/set.mm",
           "path": "nf.mm",
           "module": "nf",
-          "head_sha": "d4351fbe07b75c3b9a2ea67ae61e8e86dff0215f"
+          "head_sha": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20"
         },
         {
           "repo": "metamath/set.mm",
           "path": "ql.mm",
           "module": "ql",
-          "head_sha": "d4351fbe07b75c3b9a2ea67ae61e8e86dff0215f"
+          "head_sha": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20"
         },
         {
           "repo": "metamath/set.mm",
           "path": "set.mm",
           "module": "set",
-          "head_sha": "d4351fbe07b75c3b9a2ea67ae61e8e86dff0215f"
+          "head_sha": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20"
         }
       ]
     }
