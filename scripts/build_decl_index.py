@@ -272,6 +272,26 @@ def main() -> None:
 
     t0 = time.monotonic()
 
+    # Safety guard: if targeting an existing populated DB with --repos, always run incrementally
+    # so we never accidentally overwrite a multi-million-declaration DB with flagship shards.
+    if not args.incremental and not args.all_repos and args.db_path and args.db_path.is_file():
+        try:
+            with sqlite3.connect(str(args.db_path), timeout=10) as _chk:
+                _has_state = _chk.execute(
+                    "SELECT 1 FROM sqlite_master WHERE type='table' AND name='repo_state'"
+                ).fetchone()
+                if _has_state:
+                    _existing_cnt = int(_chk.execute("SELECT COUNT(*) FROM repo_state").fetchone()[0] or 0)
+                    if _existing_cnt > 0:
+                        print(
+                            f"[safety] Existing DB {args.db_path} has {_existing_cnt} repos; "
+                            "enabling --incremental automatically to preserve existing declarations.",
+                            flush=True,
+                        )
+                        args.incremental = True
+        except sqlite3.Error:
+            pass
+
     if args.incremental or args.all_repos:
         db_path = (args.db_path or (repo_root / ".cache" / "gigalean_decls_full.db")).resolve()
         _seed_db_from_existing_shards(repo_root, db_path)
@@ -359,10 +379,16 @@ def main() -> None:
                             flush=True,
                         )
 
-        # Checkpoint WAL into single self-contained DB file for fast upload/mmap
-        with sqlite3.connect(str(db_path), timeout=60, isolation_level=None) as conn:
-            conn.execute("PRAGMA wal_checkpoint(TRUNCATE)")
-            conn.execute("PRAGMA journal_mode=DELETE")
+        # Checkpoint WAL cleanly (ignore journal_mode lock if live API readers are attached)
+        try:
+            with sqlite3.connect(str(db_path), timeout=60, isolation_level=None) as conn:
+                conn.execute("PRAGMA wal_checkpoint(PASSIVE)")
+                try:
+                    conn.execute("PRAGMA journal_mode=DELETE")
+                except sqlite3.OperationalError:
+                    pass
+        except sqlite3.OperationalError:
+            pass
 
         manifest = _export_manifest_from_db(db_path, time.monotonic() - t0)
         print(
