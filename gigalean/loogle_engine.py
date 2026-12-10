@@ -1080,9 +1080,12 @@ class GigaLeanLoogleEngine:
 
         rows: list[tuple[Any, ...]] = []
         seen_row_keys: set[tuple[str, str, str, int]] = set()
+        query_timeout = max(0.2, float(os.environ.get("GIGALEAN_SQLITE_QUERY_TIMEOUT_SEC", "3.0") or "3.0"))
+        deadline_mono = time.monotonic() + query_timeout
         with sqlite3.connect(f"file:{db}?mode=ro", uri=True) as conn:
             conn.execute("PRAGMA mmap_size=536870912")
             conn.execute("PRAGMA cache_size=-65536")
+            conn.set_progress_handler(lambda: 1 if time.monotonic() > deadline_mono else 0, 10000)
             if name_tokens:
                 name_match_parts = [f"({' AND '.join(name_tokens[:4])})", *filter_match_parts]
                 name_clauses = ["decls_fts MATCH ?", *clauses[1 if match_parts else 0 :]]
@@ -1108,7 +1111,8 @@ class GigaLeanLoogleEngine:
                         seen_row_keys.add(rk)
                         rows.append(r)
             except sqlite3.OperationalError:
-                return []
+                pass
+            conn.set_progress_handler(None, 0)
             has_repo_state = conn.execute(
                 "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'repo_state'"
             ).fetchone()

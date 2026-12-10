@@ -801,8 +801,81 @@ class GigaLeanProfileStore:
                     key TEXT PRIMARY KEY,
                     value TEXT NOT NULL
                 );
+                CREATE TABLE IF NOT EXISTS scholar_cache (
+                    scholar_id TEXT PRIMARY KEY,
+                    payload_json TEXT NOT NULL,
+                    fetched_at_ts REAL NOT NULL
+                );
+                CREATE TABLE IF NOT EXISTS api_quota_usage (
+                    quota_key TEXT NOT NULL,
+                    day_utc TEXT NOT NULL,
+                    count INTEGER NOT NULL DEFAULT 0,
+                    PRIMARY KEY (quota_key, day_utc)
+                );
                 """
             )
+
+    def _fetch_scholar_with_guard(
+        self,
+        conn: sqlite3.Connection,
+        scholar_id: str,
+    ) -> tuple[dict[str, Any] | None, dict[str, Any]]:
+        """Fetch Google Scholar via paid SearchAPI/SerpAPI with 72h SQLite cache & daily global cap."""
+        sid = str(scholar_id or "").strip()
+        if not sid:
+            return None, {"cached": False, "quota_capped": False}
+        cache_hours = max(0.0, float(os.environ.get("GIGALEAN_SCHOLAR_CACHE_HOURS", "72") or "72"))
+        daily_cap = max(0, int(os.environ.get("GIGALEAN_SCHOLAR_DAILY_CAP", "100") or "100"))
+        now_ts = datetime.now(timezone.utc).timestamp()
+
+        if cache_hours > 0:
+            row = conn.execute(
+                "SELECT payload_json, fetched_at_ts FROM scholar_cache WHERE scholar_id = ?",
+                (sid,),
+            ).fetchone()
+            if row and (now_ts - float(row[1] or 0.0)) < cache_hours * 3600.0:
+                try:
+                    cached_obj = json.loads(row[0])
+                    if isinstance(cached_obj, dict):
+                        return cached_obj, {"cached": True, "quota_capped": False}
+                except Exception:
+                    pass
+
+        # If no paid key is configured, skip quota accounting cleanly
+        if not (os.environ.get("SEARCHAPI_API_KEY", "").strip() or os.environ.get("SERPAPI_API_KEY", "").strip()):
+            return None, {"cached": False, "quota_capped": False}
+
+        day_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        if daily_cap > 0:
+            qrow = conn.execute(
+                "SELECT count FROM api_quota_usage WHERE quota_key = 'scholar_paid' AND day_utc = ?",
+                (day_utc,),
+            ).fetchone()
+            used = int(qrow[0]) if qrow else 0
+            if used >= daily_cap:
+                return None, {"cached": False, "quota_capped": True, "daily_cap": daily_cap}
+
+            conn.execute(
+                """
+                INSERT INTO api_quota_usage (quota_key, day_utc, count) VALUES ('scholar_paid', ?, 1)
+                ON CONFLICT(quota_key, day_utc) DO UPDATE SET count = count + 1
+                """,
+                (day_utc,),
+            )
+
+        gs = _fetch_serpapi_scholar_author(sid)
+        if gs:
+            conn.execute(
+                """
+                INSERT INTO scholar_cache (scholar_id, payload_json, fetched_at_ts)
+                VALUES (?, ?, ?)
+                ON CONFLICT(scholar_id) DO UPDATE SET
+                  payload_json = excluded.payload_json,
+                  fetched_at_ts = excluded.fetched_at_ts
+                """,
+                (sid, json.dumps(gs), now_ts),
+            )
+        return gs, {"cached": False, "quota_capped": False}
 
     def _repo_map(self) -> dict[str, dict[str, Any]]:
         if self._repo_cache is None:
@@ -1589,14 +1662,15 @@ class GigaLeanProfileStore:
                     )
                     log.append({"provider": "alphaxiv", "handle": f"@{ax_handle}", "enriched": bool(ax_meta)})
 
-            # 4. Google Scholar connector (exact pull via SerpAPI when SERPAPI_API_KEY is set)
+            # 4. Google Scholar connector (exact pull via SearchAPI/SerpAPI with 72h cache + daily global budget)
             if services.get("scholar"):
                 sid, surl = _parse_scholar_id(services["scholar"])
                 if surl:
                     scholar_meta: dict[str, Any] = {}
                     scholar_matched_p = 0
+                    scholar_guard_flags: dict[str, Any] = {}
                     if auto_enrich and sid:
-                        gs = _fetch_serpapi_scholar_author(sid)
+                        gs, scholar_guard_flags = self._fetch_scholar_with_guard(conn, sid)
                         if gs:
                             discovered_name = discovered_name or gs.get("display_name", "")
                             discovered_aff = discovered_aff or gs.get("affiliation", "")

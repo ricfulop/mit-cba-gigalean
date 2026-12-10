@@ -19,6 +19,7 @@ import sqlite3
 import subprocess
 import sys
 import threading
+import time
 from collections import OrderedDict
 from pathlib import Path
 from typing import Any, Awaitable, Callable
@@ -32,6 +33,153 @@ REPO_ROOT = Path(os.environ.get("GIGALEAN_ROOT", Path(__file__).resolve().parent
 MIRROR_ROOT = os.environ.get("GIGALEAN_MIRROR_ROOT") or None
 MAX_POST_BYTES = int(os.environ.get("GIGALEAN_MAX_POST_BYTES", str(512 * 1024)))
 DECL_CACHE_MAX = int(os.environ.get("GIGALEAN_DECL_CACHE_MAX", "2048"))
+MAX_QUERY_CHARS = int(os.environ.get("GIGALEAN_MAX_QUERY_CHARS", "300"))
+MAX_LIMIT = int(os.environ.get("GIGALEAN_MAX_LIMIT", "100"))
+MAX_OFFSET = int(os.environ.get("GIGALEAN_MAX_OFFSET", "2000"))
+
+
+class TieredRateLimiter:
+    """In-memory bounded-LRU token-bucket rate limiter with OpenResearch-friendly defaults.
+
+    Tiers:
+    - exempt: /health, /api/v1/health, OPTIONS
+    - api_key: callers presenting a valid X-GigaLean-Key (or Bearer key in GIGALEAN_API_KEYS)
+               or coming from an IP in GIGALEAN_ALLOWLIST_IPS
+    - read: GET APIs, search, typesearch, POST /mcp/v1 (generous: 180 req/min, burst 60)
+    - vbm: POST /api/v1/vbm/register (OpenResearch provenance: 60 req/min, burst 20)
+    - write: POST/DELETE profile/enrichment/submission endpoints (strict: 12 req/min, burst 6)
+    """
+
+    MAX_BUCKETS = 10000
+
+    def __init__(self) -> None:
+        self.enabled = os.environ.get("GIGALEAN_RATE_LIMIT_ENABLED", "1").strip().lower() not in (
+            "0",
+            "false",
+            "no",
+            "off",
+        )
+        self.api_keys = {
+            k.strip() for k in os.environ.get("GIGALEAN_API_KEYS", "").split(",") if k.strip()
+        }
+        self.allowlist_ips = {
+            ip.strip() for ip in os.environ.get("GIGALEAN_ALLOWLIST_IPS", "").split(",") if ip.strip()
+        }
+        self.tiers: dict[str, tuple[float, float]] = {
+            "read": (
+                max(1.0, float(os.environ.get("GIGALEAN_RATE_LIMIT_READ_RPM", "180") or "180")),
+                max(1.0, float(os.environ.get("GIGALEAN_RATE_LIMIT_READ_BURST", "60") or "60")),
+            ),
+            "vbm": (
+                max(1.0, float(os.environ.get("GIGALEAN_RATE_LIMIT_VBM_RPM", "60") or "60")),
+                max(1.0, float(os.environ.get("GIGALEAN_RATE_LIMIT_VBM_BURST", "20") or "20")),
+            ),
+            "write": (
+                max(1.0, float(os.environ.get("GIGALEAN_RATE_LIMIT_WRITE_RPM", "12") or "12")),
+                max(1.0, float(os.environ.get("GIGALEAN_RATE_LIMIT_WRITE_BURST", "6") or "6")),
+            ),
+            "api_key": (
+                max(10.0, float(os.environ.get("GIGALEAN_RATE_LIMIT_APIKEY_RPM", "1200") or "1200")),
+                max(10.0, float(os.environ.get("GIGALEAN_RATE_LIMIT_APIKEY_BURST", "200") or "200")),
+            ),
+        }
+        self._lock = threading.Lock()
+        self._buckets: OrderedDict[tuple[str, str], tuple[float, float]] = OrderedDict()
+
+    @staticmethod
+    def classify_tier(method: str, path: str) -> str:
+        norm = path.rstrip("/") or "/"
+        if method == "OPTIONS" or norm in {"/health", "/api/v1/health"}:
+            return "exempt"
+        if method == "POST" and norm == "/api/v1/vbm/register":
+            return "vbm"
+        if method == "POST" and norm in {"/mcp", "/mcp/v1", "/api/v1/audit-lean"}:
+            return "read"
+        if method in {"POST", "DELETE", "PUT", "PATCH"} and norm.startswith("/api/v1/"):
+            return "write"
+        if norm.startswith("/api/") or norm in {"/mcp", "/mcp/v1"}:
+            return "read"
+        return "exempt"
+
+    def check(
+        self,
+        *,
+        client_ip: str,
+        method: str,
+        path: str,
+        api_key: str = "",
+        cost: float = 1.0,
+    ) -> tuple[bool, dict[str, Any]]:
+        tier = self.classify_tier(method, path)
+        if not self.enabled or tier == "exempt":
+            return True, {"tier": "exempt", "limit": 0, "remaining": 0, "retry_after": 0}
+
+        identity = client_ip or "unknown"
+        if api_key and api_key in self.api_keys:
+            tier = "api_key"
+            identity = f"key:{api_key[:12]}"
+        elif client_ip and client_ip in self.allowlist_ips:
+            tier = "api_key"
+            identity = f"allow:{client_ip}"
+
+        rpm, burst = self.tiers[tier]
+        refill_per_sec = rpm / 60.0
+        now = time.monotonic()
+        bkey = (tier, identity)
+
+        with self._lock:
+            prev = self._buckets.get(bkey)
+            if prev is None:
+                tokens = burst
+                last_ts = now
+            else:
+                tokens, last_ts = prev
+                tokens = min(burst, tokens + max(0.0, now - last_ts) * refill_per_sec)
+                self._buckets.move_to_end(bkey)
+
+            allowed = tokens >= cost
+            if allowed:
+                tokens -= cost
+                retry_after = 0
+            else:
+                deficit = max(0.0, cost - tokens)
+                retry_after = max(1, int(deficit / max(refill_per_sec, 1e-6)) + 1)
+
+            self._buckets[bkey] = (tokens, now)
+            while len(self._buckets) > self.MAX_BUCKETS:
+                self._buckets.popitem(last=False)
+
+        return allowed, {
+            "tier": tier,
+            "limit": int(rpm),
+            "remaining": max(0, int(tokens)),
+            "retry_after": retry_after,
+            "reset_sec": max(1, int((burst - tokens) / max(refill_per_sec, 1e-6))) if tokens < burst else 0,
+        }
+
+
+def _extract_client_ip(scope: dict[str, Any], header_val: Callable[[bytes], str]) -> str:
+    cf_ip = header_val(b"cf-connecting-ip")
+    if cf_ip:
+        return cf_ip
+    fly_ip = header_val(b"fly-client-ip")
+    if fly_ip:
+        return fly_ip
+    xff = header_val(b"x-forwarded-for")
+    if xff:
+        return xff.split(",")[0].strip()
+    client = scope.get("client")
+    if isinstance(client, (list, tuple)) and client:
+        return str(client[0])
+    return "unknown"
+
+
+def _clamp_int(raw: str | None, default: int, lo: int, hi: int) -> int:
+    try:
+        val = int(raw if raw is not None and str(raw).strip() != "" else default)
+    except (TypeError, ValueError):
+        val = default
+    return max(lo, min(val, hi))
 
 _TOKEN_RE = re.compile(r"[A-Za-z0-9_]+")
 
@@ -296,6 +444,8 @@ class ProductionGigaLeanRuntime:
         self._domains_bytes = self._encode_json({"domains": self.core.env.domains()})
         self._repos_by_name = self.core.env._repo_map()
         self._trending_cache: tuple[float, dict[str, Any]] | None = None
+        self._ts_stats_cache: dict[bool, tuple[float, dict[str, Any]]] = {}
+        self.rate_limiter = TieredRateLimiter()
         self.decl_autosync = DeclAutoSyncManager(self.repo_root, self.core.loogle.db_path)
         self._mcp_info_bytes = self._encode_json(
             {
@@ -369,6 +519,20 @@ class ProductionGigaLeanRuntime:
             self._ro_conn = conn
         return self._ro_conn
 
+    def typesearch_stats_cached(self, *, include_repos: bool = False) -> dict[str, Any]:
+        """Cache `/api/v1/typesearch/stats` in RAM for 30s while keeping `auto_sync` live."""
+        ttl = 30.0
+        now = time.monotonic()
+        cached = self._ts_stats_cache.get(include_repos)
+        if cached is not None and (now - cached[0]) < ttl:
+            out = dict(cached[1])
+        else:
+            fresh = self.core.loogle.index_stats(include_repos=include_repos)
+            self._ts_stats_cache[include_repos] = (now, fresh)
+            out = dict(fresh)
+        out["auto_sync"] = self.decl_autosync.status()
+        return out
+
     def search_fast(
         self,
         query: str,
@@ -394,13 +558,22 @@ class ProductionGigaLeanRuntime:
         if tier:
             clauses.append("tier = ?")
             params.append(tier)
-        params.append(max(1, min(100, int(limit))))
+        params.append(max(1, min(MAX_LIMIT, int(limit))))
 
         sql = (
             "SELECT repo, path, module, ext, domain, subarea, paper_id, tier, assistant, bm25(files_fts) AS rank "
             f"FROM files_fts WHERE {' AND '.join(clauses)} ORDER BY rank LIMIT ?"
         )
-        rows = self._get_ro_conn().execute(sql, params).fetchall()
+        conn = self._get_ro_conn()
+        timeout_sec = max(0.2, float(os.environ.get("GIGALEAN_SQLITE_QUERY_TIMEOUT_SEC", "3.0") or "3.0"))
+        deadline = time.monotonic() + timeout_sec
+        conn.set_progress_handler(lambda: 1 if time.monotonic() > deadline else 0, 10000)
+        try:
+            rows = conn.execute(sql, params).fetchall()
+        except sqlite3.OperationalError:
+            rows = []
+        finally:
+            conn.set_progress_handler(None, 0)
         rmap = self._repos_by_name
         results: list[dict[str, Any]] = []
         for r_name, path, module, ext, dom, sub, pid, t, a, rank in rows:
@@ -489,7 +662,7 @@ class ProductionGigaLeanRuntime:
 _CORS_HEADERS: list[tuple[bytes, bytes]] = [
     (b"access-control-allow-origin", b"*"),
     (b"access-control-allow-methods", b"GET, HEAD, POST, DELETE, OPTIONS"),
-    (b"access-control-allow-headers", b"Content-Type, Authorization, X-GigaLean-Handle, Mcp-Session-Id, MCP-Protocol-Version"),
+    (b"access-control-allow-headers", b"Content-Type, Authorization, X-GigaLean-Handle, X-GigaLean-Key, Mcp-Session-Id, MCP-Protocol-Version"),
     (b"x-content-type-options", b"nosniff"),
 ]
 
@@ -602,6 +775,50 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             await _send_bytes(send, 204, b"", b"text/plain", b"public, max-age=86400", head_only=True)
             return
 
+        # Tiered per-IP / API-key rate limiting (exempts /health & /api/v1/health; generous for OpenResearch)
+        client_ip = _extract_client_ip(scope, header_val)
+        req_api_key = header_val(b"x-gigalean-key") or bearer_token()
+        rl_ok, rl_meta = runtime.rate_limiter.check(
+            client_ip=client_ip,
+            method=method,
+            path=path,
+            api_key=req_api_key,
+        )
+        rl_headers: list[tuple[bytes, bytes]] = []
+        if rl_meta.get("tier") != "exempt" and rl_meta.get("limit"):
+            rl_headers = [
+                (b"x-ratelimit-limit", str(rl_meta["limit"]).encode("ascii")),
+                (b"x-ratelimit-remaining", str(rl_meta["remaining"]).encode("ascii")),
+                (b"x-ratelimit-tier", str(rl_meta["tier"]).encode("ascii")),
+            ]
+        if not rl_ok:
+            retry_after = int(rl_meta.get("retry_after") or 1)
+            await _send_bytes(
+                send,
+                429,
+                runtime._encode_json(
+                    {
+                        "error": "Rate limit exceeded. Slow down or pass an X-GigaLean-Key header; for bulk downloads use https://gigalean.org/api/ and /index/ static CDN shards.",
+                        "tier": rl_meta.get("tier"),
+                        "retry_after_sec": retry_after,
+                    }
+                ),
+                extra_headers=[*rl_headers, (b"retry-after", str(retry_after).encode("ascii"))],
+                head_only=head_only,
+            )
+            return
+
+        orig_send = send
+
+        async def send_with_rl(message: dict[str, Any]) -> None:
+            if rl_headers and message.get("type") == "http.response.start":
+                hdrs = list(message.get("headers") or [])
+                hdrs.extend(rl_headers)
+                message = {**message, "headers": hdrs}
+            await orig_send(message)
+
+        send = send_with_rl
+
         if method == "DELETE":
             norm_path = path.rstrip("/")
             m_unfollow = re.fullmatch(r"/api/v1/profiles/([^/]+)/follow", norm_path)
@@ -631,6 +848,23 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
 
             if norm_path in {"/mcp", "/mcp/v1"}:
                 if isinstance(payload, list):
+                    max_batch = max(1, int(os.environ.get("GIGALEAN_MCP_MAX_BATCH", "20") or "20"))
+                    if len(payload) > max_batch:
+                        await _send_bytes(
+                            send,
+                            400,
+                            runtime._encode_json(
+                                {
+                                    "jsonrpc": "2.0",
+                                    "id": None,
+                                    "error": {
+                                        "code": -32600,
+                                        "message": f"Batch size {len(payload)} exceeds maximum allowed ({max_batch}).",
+                                    },
+                                }
+                            ),
+                        )
+                        return
                     responses = [
                         r
                         for r in (await asyncio.to_thread(runtime.core.handle_jsonrpc, item) for item in payload)
@@ -804,7 +1038,10 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             if not query.strip():
                 await _send_bytes(send, 400, runtime._encode_json({"error": "Missing query parameter 'q'"}), head_only=head_only)
                 return
-            limit = int(q1("limit", "25") or "25")
+            if len(query) > MAX_QUERY_CHARS:
+                await _send_bytes(send, 400, runtime._encode_json({"error": f"Query too long (max {MAX_QUERY_CHARS} chars)"}), head_only=head_only)
+                return
+            limit = _clamp_int(q1("limit"), 25, 1, MAX_LIMIT)
             hits = await asyncio.to_thread(
                 runtime.search_fast,
                 query,
@@ -824,8 +1061,12 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             return
 
         if path == "/api/v1/papers":
-            limit = int(q1("limit", "25") or "25")
-            hits = await asyncio.to_thread(runtime.papers_fast, q1("q", "") or "", domain=q1("domain"), limit=limit)
+            pq = q1("q", "") or ""
+            if len(pq) > MAX_QUERY_CHARS:
+                await _send_bytes(send, 400, runtime._encode_json({"error": f"Query too long (max {MAX_QUERY_CHARS} chars)"}), head_only=head_only)
+                return
+            limit = _clamp_int(q1("limit"), 25, 1, MAX_LIMIT)
+            hits = await asyncio.to_thread(runtime.papers_fast, pq, domain=q1("domain"), limit=limit)
             await _send_bytes(
                 send,
                 200,
@@ -870,7 +1111,10 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             if not query.strip():
                 await _send_bytes(send, 400, runtime._encode_json({"error": "Missing query parameter 'q'"}), head_only=head_only)
                 return
-            limit = int(q1("limit", "25") or "25")
+            if len(query) > MAX_QUERY_CHARS:
+                await _send_bytes(send, 400, runtime._encode_json({"error": f"Query too long (max {MAX_QUERY_CHARS} chars)"}), head_only=head_only)
+                return
+            limit = _clamp_int(q1("limit"), 25, 1, MAX_LIMIT)
             inc_raw = (q1("include_upstream") or q1("include_loogle") or "true").lower()
             include_upstream = inc_raw not in ("0", "false", "no")
             res = await asyncio.to_thread(
@@ -893,8 +1137,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
 
         if path in {"/api/v1/typesearch/stats", "/api/v1/loogle/stats"}:
             inc_repos = (q1("include_repos", "0") or "0").lower() in ("1", "true", "yes")
-            stats = await asyncio.to_thread(runtime.core.loogle.index_stats, include_repos=inc_repos)
-            stats["auto_sync"] = runtime.decl_autosync.status()
+            stats = await asyncio.to_thread(runtime.typesearch_stats_cached, include_repos=inc_repos)
             await _send_bytes(
                 send,
                 200,
@@ -910,10 +1153,10 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 kind=q1("kind"),
                 domain=q1("domain"),
                 repo=q1("repo"),
-                q=q1("q"),
+                q=(q1("q") or "")[:MAX_QUERY_CHARS] or None,
                 sort=q1("sort", "impact") or "impact",
-                limit=int(q1("limit", "50") or "50"),
-                offset=int(q1("offset", "0") or "0"),
+                limit=_clamp_int(q1("limit"), 50, 1, MAX_LIMIT),
+                offset=_clamp_int(q1("offset"), 0, 0, MAX_OFFSET),
             )
             await _send_bytes(
                 send,
