@@ -74,6 +74,7 @@ class ProductionGigaLeanRuntime:
         self._summary_bytes = self._encode_json(self.core.env.stats())
         self._domains_bytes = self._encode_json({"domains": self.core.env.domains()})
         self._repos_by_name = self.core.env._repo_map()
+        self._trending_cache: tuple[float, dict[str, Any]] | None = None
         self._mcp_info_bytes = self._encode_json(
             {
                 "name": SERVER_INFO["name"],
@@ -84,6 +85,52 @@ class ProductionGigaLeanRuntime:
                 "docs": "https://gigalean.org/#mcp",
             }
         )
+
+    def get_trending(
+        self,
+        *,
+        category: str | None = None,
+        domain: str | None = None,
+        limit: int = 25,
+    ) -> dict[str, Any]:
+        tpath = self.repo_root / "api" / "trending.json"
+        mtime = tpath.stat().st_mtime if tpath.is_file() else -1.0
+        if self._trending_cache is None or self._trending_cache[0] != mtime:
+            doc = read_json(tpath, {}) if tpath.is_file() else {}
+            if not isinstance(doc, dict):
+                doc = {}
+            self._trending_cache = (mtime, doc)
+        doc = self._trending_cache[1]
+        lim = max(1, min(int(limit or 25), 100))
+        dom_filter = (domain or "").strip().lower()
+
+        def _filter(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+            out = items
+            if dom_filter:
+                out = [x for x in out if str(x.get("domain") or "").lower() == dom_filter]
+            return out[:lim]
+
+        overall = _filter(list(doc.get("overall") or []))
+        stars = _filter(list(doc.get("stars") or []))
+        proofs = _filter(list(doc.get("proofs") or []))
+        res: dict[str, Any] = {
+            "generated_at_utc": doc.get("generated_at_utc", ""),
+            "window_24h_hours": doc.get("window_24h_hours", 0.0),
+            "window_long_hours": doc.get("window_long_hours", 0.0),
+            "snapshots_analyzed": doc.get("snapshots_analyzed", 0),
+            "total_repos_scored": doc.get("total_repos_scored", 0),
+            "hn_matches": doc.get("hn_matches", 0),
+            "methodology": doc.get("methodology", ""),
+            "overall": overall,
+            "stars": stars,
+            "proofs": proofs,
+        }
+        if category:
+            cat = category.strip().lower()
+            if cat in {"overall", "stars", "proofs"}:
+                res["category"] = cat
+                res["items"] = res[cat]
+        return res
 
     @staticmethod
     def _encode_json(obj: Any) -> bytes:
@@ -642,6 +689,21 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 sort=q1("sort", "impact") or "impact",
                 limit=int(q1("limit", "50") or "50"),
                 offset=int(q1("offset", "0") or "0"),
+            )
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json(res),
+                cache_control=b"public, max-age=60, s-maxage=300, stale-while-revalidate=600",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/trending":
+            res = runtime.get_trending(
+                category=q1("category"),
+                domain=q1("domain"),
+                limit=int(q1("limit", "25") or "25"),
             )
             await _send_bytes(
                 send,

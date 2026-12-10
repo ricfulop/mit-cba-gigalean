@@ -959,14 +959,19 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
 
       <div class="rail-card trending-card">
         <h3>
-          <span style="display:inline-flex;align-items:center;gap:7px;">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            Trending on X
+          <span style="display:inline-flex;align-items:center;gap:6px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+            Trending
           </span>
-          <a href="https://x.com/search?q=(%22Lean%204%22%20OR%20mathlib4)%20(lemma%20OR%20proof%20OR%20theorem)&f=live" target="_blank" rel="noopener">Live ↗</a>
+          <span class="trend-window-tag" id="rail-trending-window" title="Computed automatically on every sync from 24h/72h star velocity, active Lean 4 proof growth, and commit cadence">24h live</span>
         </h3>
-        <div class="trending-scroll" id="rail-trending-x" aria-label="Trending Lean 4 and formal proof activity on X">
-          <div style="font-size:12.5px;color:var(--taste-ink-soft);padding:8px 0;">Loading Lean 4 X activity...</div>
+        <div class="trending-tabs" id="rail-trending-tabs" role="tablist" aria-label="Trending category">
+          <button class="trend-tab active" type="button" data-trend-tab="overall" role="tab" aria-selected="true">All</button>
+          <button class="trend-tab" type="button" data-trend-tab="stars" role="tab" aria-selected="false">Stars</button>
+          <button class="trend-tab" type="button" data-trend-tab="proofs" role="tab" aria-selected="false">Active Proofs</button>
+        </div>
+        <div class="trending-scroll" id="rail-trending" aria-label="Trending repositories and active Lean 4 formalizations on GigaLean">
+          <div style="font-size:12.5px;color:var(--taste-ink-soft);padding:8px 0;">Loading trending repos &amp; proofs...</div>
         </div>
       </div>
 

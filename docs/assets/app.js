@@ -3788,61 +3788,175 @@
       document.getElementById("explore-status").textContent = `Could not load api/*.json (${err.message}).`;
     }
 
-    // Load researcher profiles, repo attribution index, Trending on X, Leaderboard, Type Search, + live API probe
+    // Load researcher profiles, repo attribution index, Trending Repos & Proofs, Leaderboard, Type Search, + live API probe
     loadProfilesBootstrap();
-    loadTrendingX();
+    loadTrending();
     hydrateLeaderboardBadge();
     hydrateTypeSearchMeta();
     probeApi();
   }
 
-  async function loadTrendingX() {
-    const el = document.getElementById("rail-trending-x");
-    if (!el) return;
-    try {
-      const doc = await fetchJson("api/trending_x.json");
-      const items = doc.items || [];
-      if (!items.length) {
-        el.innerHTML = `<div style="font-size:12px;color:var(--taste-ink-soft);padding:6px 0;">No X activity items yet.</div>`;
-        return;
-      }
-      el.innerHTML = items
-        .map(
-          (item) => `
-        <div class="x-item">
-          <div class="x-item-head">
-            <span class="x-author" title="${esc(item.author)}">${esc(item.author)}</span>
-            <span class="x-tag">${esc(item.tag || "Lean 4")}</span>
+  let trendingDocCache = null;
+  let trendingActiveTab = "overall";
+
+  function fmtCompactDelta(n) {
+    const abs = Math.abs(n || 0);
+    if (abs >= 1000000) return `${(abs / 1000000).toFixed(1)}M`;
+    if (abs >= 10000) return `${(abs / 1000).toFixed(1)}k`;
+    return fmt(abs);
+  }
+
+  function renderTrending(tab) {
+    const el = document.getElementById("rail-trending");
+    if (!el || !trendingDocCache) return;
+    trendingActiveTab = tab || trendingActiveTab || "overall";
+
+    const tabsEl = document.getElementById("rail-trending-tabs");
+    if (tabsEl) {
+      tabsEl.querySelectorAll("[data-trend-tab]").forEach((btn) => {
+        const active = btn.dataset.trendTab === trendingActiveTab;
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-selected", active ? "true" : "false");
+      });
+    }
+
+    const winEl = document.getElementById("rail-trending-window");
+    if (winEl && trendingDocCache.window_24h_hours) {
+      const h = Math.round(trendingDocCache.window_24h_hours);
+      winEl.textContent = h > 0 ? `${h}h live` : "Live";
+    }
+
+    const items = (trendingDocCache[trendingActiveTab] || []).slice(0, 14);
+    if (!items.length) {
+      el.innerHTML = `<div style="font-size:12px;color:var(--taste-ink-soft);padding:6px 0;">No trending items yet.</div>`;
+      return;
+    }
+
+    el.innerHTML = items
+      .map((item) => {
+        const s24 = Number(item.stars_delta_24h || 0);
+        const s7d = Number(item.stars_delta_7d || 0);
+        const f24 = Number(item.files_delta_24h || 0);
+        const f7d = Number(item.files_delta_7d || 0);
+        const pushes = Number(item.updates_72h || 0);
+
+        let badgeText = "";
+        let badgeClass = "trend-badge";
+        if (trendingActiveTab === "proofs") {
+          if (f24 > 0) {
+            badgeText = `+${fmtCompactDelta(f24)} files`;
+            badgeClass = "trend-badge trend-badge-proof";
+          } else if (f7d > 0) {
+            badgeText = `+${fmtCompactDelta(f7d)} files`;
+            badgeClass = "trend-badge trend-badge-proof";
+          } else if (pushes > 0) {
+            badgeText = `${pushes} pushes`;
+            badgeClass = "trend-badge trend-badge-proof";
+          }
+        } else if (s24 > 0) {
+          badgeText = `+${fmtCompactDelta(s24)}★`;
+          badgeClass = "trend-badge trend-badge-star";
+        } else if (s7d > 0) {
+          badgeText = `+${fmtCompactDelta(s7d)}★ / 72h`;
+          badgeClass = "trend-badge trend-badge-star";
+        } else if (f24 > 0) {
+          badgeText = `+${fmtCompactDelta(f24)} files`;
+          badgeClass = "trend-badge trend-badge-proof";
+        } else if (pushes > 0) {
+          badgeText = `${pushes} pushes`;
+          badgeClass = "trend-badge trend-badge-proof";
+        } else if (item.signals && item.signals.length) {
+          badgeText = item.signals[0];
+        }
+
+        const subParts = [];
+        if (item.stars > 0) subParts.push(`${fmtCompactDelta(item.stars)}★`);
+        if (item.formal_files > 0) subParts.push(`${fmtCompactDelta(item.formal_files)} files`);
+        if (trendingActiveTab !== "proofs" && f24 > 0) {
+          subParts.push(`+${fmtCompactDelta(f24)} new`);
+        } else if (trendingActiveTab === "proofs" && s24 > 0) {
+          subParts.push(`+${fmtCompactDelta(s24)}★`);
+        } else if (pushes >= 2 && !badgeText.includes("pushes")) {
+          subParts.push(`${pushes} pushes`);
+        }
+        if (item.domain_label) subParts.push(item.domain_label);
+
+        const repoName = item.name || (item.repo || "").split("/")[1] || item.repo;
+        const rHandle = item.researcher_handle || (item.owner || "").toLowerCase();
+
+        return `
+        <div class="trend-item">
+          <div class="trend-item-head">
+            <button class="trend-repo-btn" type="button" data-open-shard="${esc(item.repo)}" title="${esc(item.repo)}">${esc(repoName)}</button>
+            ${badgeText ? `<span class="${badgeClass}">${esc(badgeText)}</span>` : ""}
           </div>
-          <div class="x-handle">${esc(item.handle || "")}${item.time ? ` · ${esc(item.time)}` : ""}</div>
-          <p class="x-text">${esc(item.summary || "")}</p>
-          <div class="x-actions">
-            <a class="x-link" href="${esc(item.x_url)}" target="_blank" rel="noopener">Open on X ↗</a>
+          <div class="trend-meta">
             ${
-              item.gigalean_query
-                ? `<button class="x-query-btn" type="button" data-quick-query="${esc(item.gigalean_query)}">Search proofs →</button>`
+              rHandle
+                ? `<button class="trend-handle-btn" type="button" data-open-profile="${esc(rHandle)}" title="View @${esc(rHandle)} profile">@${esc(rHandle)}</button>`
                 : ""
             }
+            ${subParts.length ? `<span class="trend-stats">${esc(subParts.join(" · "))}</span>` : ""}
           </div>
-        </div>`
-        )
-        .join("");
+          ${item.description ? `<p class="trend-desc">${esc(item.description)}</p>` : ""}
+          <div class="trend-actions">
+            <button class="trend-inspect-btn" type="button" data-open-shard="${esc(item.repo)}">Inspect proofs →</button>
+            <span class="trend-ext-links">
+              ${
+                item.hn_url && item.hn_points > 0
+                  ? `<a class="trend-link" href="${esc(item.hn_url)}" target="_blank" rel="noopener">HN ${fmt(item.hn_points)} ↗</a>`
+                  : ""
+              }
+              <a class="trend-link" href="${esc(item.html_url)}" target="_blank" rel="noopener">GitHub ↗</a>
+            </span>
+          </div>
+        </div>`;
+      })
+      .join("");
+  }
 
-      // Bind the newly rendered quick-query buttons
-      el.querySelectorAll("[data-quick-query]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const q = btn.dataset.quickQuery;
-          const searchInput = document.getElementById("global-search-input");
-          const clearBtn = document.getElementById("global-search-clear");
-          if (searchInput) searchInput.value = q;
-          state.searchQuery = q;
-          clearBtn?.classList.add("visible");
-          switchView("explore");
-          renderExplore();
-        });
+  async function loadTrending() {
+    const el = document.getElementById("rail-trending");
+    if (!el) return;
+
+    const tabsEl = document.getElementById("rail-trending-tabs");
+    if (tabsEl && !tabsEl.dataset.bound) {
+      tabsEl.dataset.bound = "1";
+      tabsEl.querySelectorAll("[data-trend-tab]").forEach((btn) => {
+        btn.addEventListener("click", () => renderTrending(btn.dataset.trendTab));
       });
+    }
+
+    // 1. Instant render from static CDN snapshot
+    try {
+      const staticDoc = await fetchJson("api/trending.json");
+      if (staticDoc && (staticDoc.overall || staticDoc.stars || staticDoc.proofs)) {
+        trendingDocCache = staticDoc;
+        renderTrending(trendingActiveTab);
+      }
     } catch {
-      el.innerHTML = `<div style="font-size:12px;color:var(--taste-ink-soft);padding:6px 0;">Browse live <a href="https://x.com/search?q=%22Lean%204%22%20(lemma%20OR%20proof)&f=live" target="_blank" rel="noopener">Lean 4 discussions on X ↗</a></div>`;
+      // fall through to live API
+    }
+
+    // 2. Hydrate freshest velocity snapshot from api.gigalean.org
+    const apiBase = getApiBase();
+    if (apiBase) {
+      try {
+        const resp = await fetch(`${apiBase}/api/v1/trending?limit=25`);
+        if (resp.ok) {
+          const liveDoc = await resp.json();
+          if (liveDoc && (liveDoc.overall?.length || liveDoc.stars?.length || liveDoc.proofs?.length)) {
+            trendingDocCache = liveDoc;
+            renderTrending(trendingActiveTab);
+          }
+        }
+      } catch {
+        // keep static render
+      }
+    }
+
+    if (!trendingDocCache) {
+      el.innerHTML = `<div style="font-size:12px;color:var(--taste-ink-soft);padding:6px 0;">Unable to load trending repos right now.</div>`;
     }
   }
 

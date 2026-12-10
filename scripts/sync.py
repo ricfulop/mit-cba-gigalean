@@ -23,6 +23,7 @@ def main() -> None:
     parser.add_argument("--only", action="append", default=None, help="Restrict sync to specific owner/repo.")
     parser.add_argument("--skip-megatheorems", action="store_true", help="Skip GitHub Code Search megatheorem query.")
     parser.add_argument("--skip-discovery", action="store_true", help="Skip auto-discovery rules (curated + accepted submissions only).")
+    parser.add_argument("--skip-trending", action="store_true", help="Skip regenerating api/trending.json after render.")
     args = parser.parse_args()
 
     only_set = set(args.only) if args.only else None
@@ -36,6 +37,15 @@ def main() -> None:
         skip_discovery=args.skip_discovery,
     )
     render_all(args.root.resolve())
+    if not args.skip_trending:
+        try:
+            from scripts.build_trending import build_trending
+            from gigalean.common import write_json
+
+            t_doc = build_trending(args.root.resolve())
+            write_json(args.root.resolve() / "api" / "trending.json", t_doc)
+        except Exception as exc:
+            print(f"[warn] trending refresh skipped: {exc}", file=sys.stderr)
 
     print("=== MIT CBA GigaLean Sync Complete ===")
     print(f"Checked UTC      : {summary['checked_at_utc']}")
