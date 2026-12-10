@@ -244,13 +244,19 @@ def build_profiles_snapshot(
     repo_root: Path,
     *,
     fetch_github: bool = True,
-    max_gh_lookups: int = 160,
+    max_gh_lookups: int = 800,
     max_workers: int = 10,
 ) -> dict[str, Any]:
     repos_doc = read_json(repo_root / "api" / "repos.json", {}) or {}
     repos = [r for r in repos_doc.get("repositories", []) if int(r.get("formal_files") or 0) > 0]
     repo_map = {r["full_name"]: r for r in repos}
     decl_counts = _fetch_decl_counts(repo_root)
+    prev_doc = read_json(repo_root / "api" / "profiles.json", {}) or {}
+    prev_by_handle = {
+        str(p.get("handle") or "").lower(): p
+        for p in (prev_doc.get("profiles") or [])
+        if p.get("handle")
+    }
 
     # Index sample paper_ids per repo (up to 5 per repo for direct repo-owner paper attribution when single-paper)
     papers_by_repo: dict[str, list[str]] = {}
@@ -298,14 +304,24 @@ def build_profiles_snapshot(
         if not handle:
             continue
         gm = gh_meta.get(owner) or {}
-        gh_type = str(gm.get("type") or "User")
-        entity_type = "org" if gh_type.lower() == "organization" else "researcher"
-        display_name = str(gm.get("name") or owner).strip()
-        bio = str(gm.get("bio") or "").strip()
-        affiliation = str(gm.get("company") or "").strip().lstrip("@")
-        location = str(gm.get("location") or "").strip()
-        avatar_url = str(gm.get("avatar_url") or f"https://github.com/{owner}.png?size=160")
-        blog = str(gm.get("blog") or "").strip()
+        prev = prev_by_handle.get(handle) or {}
+        if gm:
+            gh_type = str(gm.get("type") or "User")
+            entity_type = "org" if gh_type.lower() == "organization" else "researcher"
+            display_name = str(gm.get("name") or prev.get("display_name") or owner).strip()
+            bio = str(gm.get("bio") or prev.get("bio") or "").strip()
+            affiliation = str(gm.get("company") or prev.get("affiliation") or "").strip().lstrip("@")
+            location = str(gm.get("location") or prev.get("location") or "").strip()
+            avatar_url = str(gm.get("avatar_url") or prev.get("avatar_url") or f"https://github.com/{owner}.png?size=160")
+            blog = str(gm.get("blog") or prev.get("website_url") or "").strip()
+        else:
+            entity_type = str(prev.get("entity_type") or "researcher")
+            display_name = str(prev.get("display_name") or owner).strip()
+            bio = str(prev.get("bio") or "").strip()
+            affiliation = str(prev.get("affiliation") or "").strip().lstrip("@")
+            location = str(prev.get("location") or "").strip()
+            avatar_url = str(prev.get("avatar_url") or f"https://github.com/{owner}.png?size=160")
+            blog = str(prev.get("website_url") or "").strip()
         if blog and not blog.startswith(("http://", "https://")):
             blog = f"https://{blog}"
 
@@ -319,6 +335,10 @@ def build_profiles_snapshot(
             }
         ]
         tw = str(gm.get("twitter_username") or "").strip().lstrip("@")
+        if not tw and not gm:
+            prev_x = next((c for c in (prev.get("connected_accounts") or []) if c.get("provider") == "x"), None)
+            if prev_x:
+                tw = str(prev_x.get("external_handle") or prev_x.get("external_id") or "").strip().lstrip("@")
         if tw:
             conns.append(
                 {
@@ -505,7 +525,7 @@ def main() -> None:
     parser.add_argument("--root", type=Path, default=REPO_ROOT)
     parser.add_argument("--out", type=Path, default=None)
     parser.add_argument("--no-github", action="store_true", help="Skip live GitHub user metadata fetches.")
-    parser.add_argument("--max-gh-lookups", type=int, default=160)
+    parser.add_argument("--max-gh-lookups", type=int, default=800)
     args = parser.parse_args()
 
     root = args.root.resolve()

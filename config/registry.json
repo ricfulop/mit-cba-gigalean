@@ -2096,6 +2096,146 @@
       "default_domain": "information-game-theory",
       "paper_id": "arXiv:2612.11578",
       "notes": "Google Research (Javanmard, Mirrokni, Woodruff, arXiv:2612.11578): sorry-free, native_decide-free Lean 4 proof of Yu's symmetric q-stability conjecture for q in [1/2, 9] and the balanced Courtade-Kumar inequality."
+    },
+    {
+      "full_name": "opencompl/sail-riscv-lean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "OpenCompl Sail RISC-V ISA formalization in Lean 4."
+    },
+    {
+      "full_name": "fractastical/delphi",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "LeanBio / Delphi: formal verification and knowledge graphs for biology in Lean 4."
+    },
+    {
+      "full_name": "kitproj/go2lean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Translate Go programs to Lean 4 for formal verification."
+    },
+    {
+      "full_name": "tin0d0/grav-smatrix-bootstrap-lean",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "Machine-verified non-perturbative Quantum Gravity S-matrix bootstrap in Lean 4."
+    },
+    {
+      "full_name": "tribrach-dev/specpack-http",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "HTTP specification formalization and verification pack in Lean 4."
+    },
+    {
+      "full_name": "aeeravsar/curve448",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "hardware-circuits-zk",
+      "notes": "no_std, zero-unsafe Rust Curve448 (X448, Ed448) implementation with Lean 4 formal verification."
+    },
+    {
+      "full_name": "Volland/hareL4",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Pure Lean 4 formalization and verification of Harel statecharts."
+    },
+    {
+      "full_name": "vjeux/lean-bench",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Performance benchmark suite for Lean 4 toolchains across 20 Lean programs."
+    },
+    {
+      "full_name": "richardsondx/lean-ontario-law",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "law-policy-compliance",
+      "notes": "Ontario law formalized in Lean 4: consolidated statutes in force."
+    },
+    {
+      "full_name": "YinkaiYu/lean-cn-law",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "law-policy-compliance",
+      "notes": "Open-source Lean 4 formalization and machine-checked statutory models of Chinese law."
+    },
+    {
+      "full_name": "andrewkoumoudjian/lean-qc-law",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "law-policy-compliance",
+      "notes": "Quebec statutory law formalized in Lean 4."
+    },
+    {
+      "full_name": "CoyStan/lean-mexican-law",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "law-policy-compliance",
+      "notes": "Mexican statutory law structure and extracted citations in Lean 4."
+    },
+    {
+      "full_name": "thoriqakbar0/hukum-id-lean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "law-policy-compliance",
+      "notes": "Versioned Indonesian statutory law and tax rules formalized in Lean 4."
+    },
+    {
+      "full_name": "hristovassilev/lean-montreal-law",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "law-policy-compliance",
+      "notes": "Montréal municipal law formalized and audited in Lean 4."
+    },
+    {
+      "full_name": "lukaskawerau/lean4germanlaw",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "law-policy-compliance",
+      "notes": "German statutory law formalized in Lean 4."
+    },
+    {
+      "full_name": "michalasobczak/nomystria-polskie-prawo-lean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "law-policy-compliance",
+      "notes": "Polish Constitution and 1,176 Polish statutes formalized in Lean 4."
+    },
+    {
+      "full_name": "flamingoponderado/con-panqueque",
+      "tier": "core-foundation",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Pancake / CakeML port of con-leche (verified external Lean 4 kernel checker)."
+    },
+    {
+      "full_name": "bence-muk/emc-three-disjoint",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "notes": "Unconditional Lean 4 + Mathlib proofs for the Erdős Matching Conjecture (three disjoint edges)."
+    },
+    {
+      "full_name": "madoka-wizard/fifth-dimension-subgroup",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "notes": "Lean 4 proof of the fifth dimension subgroup theorem for all groups."
+    },
+    {
+      "full_name": "FromOceans/counting-unlabeled-graphs",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "notes": "Lean 4 formalization of the complexity of counting unlabeled graphs."
     }
   ],
   "auto_discover": [

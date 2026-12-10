@@ -34,6 +34,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 scripts/sync.py --max-workers 8
+          python3 scripts/build_profiles_index.py --max-gh-lookups 800 || true
           python3 scripts/discover_candidates.py
           python3 scripts/build_growth_timeline.py || true
 

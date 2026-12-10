@@ -797,6 +797,10 @@ class GigaLeanProfileStore:
                     redirect_url TEXT NOT NULL DEFAULT '',
                     created_at TEXT NOT NULL
                 );
+                CREATE TABLE IF NOT EXISTS seed_meta (
+                    key TEXT PRIMARY KEY,
+                    value TEXT NOT NULL
+                );
                 """
             )
 
@@ -826,16 +830,39 @@ class GigaLeanProfileStore:
         return self._paper_by_id
 
     def ensure_seeded(self) -> None:
-        """Seed database from `api/profiles.json` (and `api/repos.json` owners) when empty."""
-        with self._connect() as conn:
-            row = conn.execute("SELECT COUNT(*) AS n FROM profiles").fetchone()
-            if row and int(row["n"]) > 0:
-                return
+        """Seed or incrementally sync database from `api/profiles.json` (and `api/repos.json` owners).
 
+        Re-runs idempotent `import_snapshot` whenever `api/profiles.json` updates so newly indexed
+        researchers, labs, and proof attributions appear automatically without overwriting claimed profiles.
+        """
         seed_doc = read_json(self.repo_root / "api" / "profiles.json", {}) or {}
         seeded_profiles = seed_doc.get("profiles") or []
+        sig = (
+            f"{seed_doc.get('generated_at_utc', '')}:"
+            f"{seed_doc.get('profile_count', len(seeded_profiles))}:"
+            f"{seed_doc.get('attribution_count', 0)}"
+        )
+
+        with self._connect() as conn:
+            row = conn.execute("SELECT COUNT(*) AS n FROM profiles").fetchone()
+            existing_count = int(row["n"]) if row else 0
+            meta_row = conn.execute(
+                "SELECT value FROM seed_meta WHERE key = 'profiles_snapshot_sig'"
+            ).fetchone()
+            stored_sig = str(meta_row["value"]) if meta_row else ""
+
         if seeded_profiles:
-            self.import_snapshot(seeded_profiles)
+            if existing_count == 0 or stored_sig != sig:
+                self.import_snapshot(seeded_profiles)
+                with self._connect() as conn:
+                    conn.execute(
+                        "INSERT INTO seed_meta (key, value) VALUES ('profiles_snapshot_sig', ?) "
+                        "ON CONFLICT(key) DO UPDATE SET value = excluded.value",
+                        (sig,),
+                    )
+            return
+
+        if existing_count > 0:
             return
 
         # Fallback: seed directly from api/repos.json owners if api/profiles.json doesn't exist yet
@@ -889,7 +916,8 @@ class GigaLeanProfileStore:
                 if not handle:
                     continue
                 existing = conn.execute("SELECT claimed FROM profiles WHERE handle = ?", (handle,)).fetchone()
-                if existing and int(existing["claimed"]) == 1:
+                is_claimed_existing = bool(existing and int(existing["claimed"]) == 1)
+                if is_claimed_existing:
                     # Preserve user-edited bio/name/affiliation on claimed profiles; still merge new attributions
                     pass
                 else:
@@ -930,29 +958,48 @@ class GigaLeanProfileStore:
                     prov = str(acc.get("provider") or "").lower()
                     if prov not in VALID_PROVIDERS:
                         continue
-                    conn.execute(
-                        """
-                        INSERT INTO connected_accounts
-                          (profile_handle, provider, external_id, external_handle, external_url, meta_json, verified, synced_at)
-                        VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-                        ON CONFLICT(profile_handle, provider) DO UPDATE SET
-                          external_id = CASE WHEN excluded.external_id != '' THEN excluded.external_id ELSE connected_accounts.external_id END,
-                          external_handle = CASE WHEN excluded.external_handle != '' THEN excluded.external_handle ELSE connected_accounts.external_handle END,
-                          external_url = CASE WHEN excluded.external_url != '' THEN excluded.external_url ELSE connected_accounts.external_url END,
-                          verified = MAX(connected_accounts.verified, excluded.verified),
-                          synced_at = excluded.synced_at
-                        """,
-                        (
-                            handle,
-                            prov,
-                            str(acc.get("external_id") or ""),
-                            str(acc.get("external_handle") or ""),
-                            str(acc.get("external_url") or ""),
-                            json.dumps(acc.get("meta") or {}),
-                            int(bool(acc.get("verified", False))),
-                            now,
-                        ),
-                    )
+                    if is_claimed_existing:
+                        conn.execute(
+                            """
+                            INSERT OR IGNORE INTO connected_accounts
+                              (profile_handle, provider, external_id, external_handle, external_url, meta_json, verified, synced_at)
+                            VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                            """,
+                            (
+                                handle,
+                                prov,
+                                str(acc.get("external_id") or ""),
+                                str(acc.get("external_handle") or ""),
+                                str(acc.get("external_url") or ""),
+                                json.dumps(acc.get("meta") or {}),
+                                int(bool(acc.get("verified", False))),
+                                now,
+                            ),
+                        )
+                    else:
+                        conn.execute(
+                            """
+                            INSERT INTO connected_accounts
+                              (profile_handle, provider, external_id, external_handle, external_url, meta_json, verified, synced_at)
+                            VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                            ON CONFLICT(profile_handle, provider) DO UPDATE SET
+                              external_id = CASE WHEN excluded.external_id != '' THEN excluded.external_id ELSE connected_accounts.external_id END,
+                              external_handle = CASE WHEN excluded.external_handle != '' THEN excluded.external_handle ELSE connected_accounts.external_handle END,
+                              external_url = CASE WHEN excluded.external_url != '' THEN excluded.external_url ELSE connected_accounts.external_url END,
+                              verified = MAX(connected_accounts.verified, excluded.verified),
+                              synced_at = excluded.synced_at
+                            """,
+                            (
+                                handle,
+                                prov,
+                                str(acc.get("external_id") or ""),
+                                str(acc.get("external_handle") or ""),
+                                str(acc.get("external_url") or ""),
+                                json.dumps(acc.get("meta") or {}),
+                                int(bool(acc.get("verified", False))),
+                                now,
+                            ),
+                        )
                 for attr in item.get("attributions") or []:
                     role = str(attr.get("role") or "repo_owner")
                     if role not in VALID_ROLES:
