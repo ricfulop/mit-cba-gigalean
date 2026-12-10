@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `ee4795874a99ea5f9d85bd0b364425f07b932377`
 - **Formal Proof Files:** `412` (out of `439` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__lean-liquid.jsonl.gz` (5.4 KB)
-- **Upstream Git Size:** `7.21 MB` | **Stars:** `258` | **License:** `Unknown`
+- **Upstream Git Size:** `7.21 MB` | **Stars:** `259` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-02T07:08:06Z`
 - **Notes:** Liquid Tensor Experiment: condensed mathematics formalized in Lean.
 

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `250` (out of `258` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__aesop.jsonl.gz` (2.9 KB)
 - **Upstream Git Size:** `4.66 MB` | **Stars:** `426` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-03T00:15:46Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-09T18:19:42Z`
 - **Notes:** Canonical white-box best-first proof search tactic automation for Lean 4.
 
 ## Agent Commands

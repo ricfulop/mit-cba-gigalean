@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/teal-sea/zeta-lab
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c892d73ef108c1d835b758a380de9c2651332f08`
+- **Pinned Commit (`main`):** `5b2d81b4c89a41466d02d666f70aea4e1d047b53`
 - **Formal Proof Files:** `761` (out of `8,486` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teal-sea__zeta-lab.jsonl.gz` (9.1 KB)
-- **Upstream Git Size:** `159.36 MB` | **Stars:** `8` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-01T21:58:41Z`
+- **Upstream Git Size:** `159.36 MB` | **Stars:** `10` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T15:33:18Z`
 - **Notes:** Lean 4 verification of the Riemann hypothesis up to 10^8 (discovered via Lean Zulip).
 
 ## Agent Commands
@@ -42,18 +42,18 @@ python3 scripts/gigalean.py fetch teal-sea/zeta-lab --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`hunts/frontier_math/zeta23ext/Zeta23Ext/EForm3/FarField.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/frontier_math/zeta23ext/Zeta23Ext/EForm3/FarField.lean)
-- `algebra`: [`hunts/frontier_math/zeta23ext/Zeta23Ext/RetentionAlgebra.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/frontier_math/zeta23ext/Zeta23Ext/RetentionAlgebra.lean)
-- `analysis`: [`hunts/cycle_moments/SpectralJensen.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/cycle_moments/SpectralJensen.lean)
-- `analysis`: [`hunts/frontier_math/zeta23ext/Zeta23Ext/EForm2/Fourier.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/frontier_math/zeta23ext/Zeta23Ext/EForm2/Fourier.lean)
-- `combinatorics`: [`hunts/frontier_math/law_d_incidence.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/frontier_math/law_d_incidence.lean)
-- `combinatorics`: [`hunts/frontier_math/zeta23ext/Zeta23Ext/GridIncidence.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/frontier_math/zeta23ext/Zeta23Ext/GridIncidence.lean)
-- `number-theory`: [`hunts/ainta_seven_point/lean-four-point/FourPointCand.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/ainta_seven_point/lean-four-point/FourPointCand.lean)
-- `number-theory`: [`hunts/ainta_seven_point/lean-four-point/FourPointCand/Base.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/ainta_seven_point/lean-four-point/FourPointCand/Base.lean)
-- `number-theory`: [`hunts/ainta_seven_point/lean-four-point/FourPointCand/Boxes.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/ainta_seven_point/lean-four-point/FourPointCand/Boxes.lean)
-- `optimization-numerical`: [`hunts/reversal_minimax/Symmetry.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/reversal_minimax/Symmetry.lean)
-- `probability-statistics`: [`hunts/frontier_math/zeta23ext/Zeta23Ext/TruncEst/Poisson.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/frontier_math/zeta23ext/Zeta23Ext/TruncEst/Poisson.lean)
-- `tactics-meta-infrastructure`: [`hunts/ainta_seven_point/lean/CertRoute.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/ainta_seven_point/lean/CertRoute.lean)
-- `tactics-meta-infrastructure`: [`hunts/gabcke_remainder/lean/Coefficients.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/gabcke_remainder/lean/Coefficients.lean)
-- `tactics-meta-infrastructure`: [`hunts/hardy_first_zero/lean/CheckAxioms.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/hardy_first_zero/lean/CheckAxioms.lean)
-- `tensors-ml-gpu`: [`hunts/frontier_math/zeta23ext/Zeta23Ext/TruncEst/Kernel.lean`](https://github.com/teal-sea/zeta-lab/blob/c892d73ef108c1d835b758a380de9c2651332f08/hunts/frontier_math/zeta23ext/Zeta23Ext/TruncEst/Kernel.lean)
+- `algebra`: [`hunts/frontier_math/zeta23ext/Zeta23Ext/EForm3/FarField.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/frontier_math/zeta23ext/Zeta23Ext/EForm3/FarField.lean)
+- `algebra`: [`hunts/frontier_math/zeta23ext/Zeta23Ext/RetentionAlgebra.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/frontier_math/zeta23ext/Zeta23Ext/RetentionAlgebra.lean)
+- `analysis`: [`hunts/cycle_moments/SpectralJensen.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/cycle_moments/SpectralJensen.lean)
+- `analysis`: [`hunts/frontier_math/zeta23ext/Zeta23Ext/EForm2/Fourier.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/frontier_math/zeta23ext/Zeta23Ext/EForm2/Fourier.lean)
+- `combinatorics`: [`hunts/frontier_math/law_d_incidence.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/frontier_math/law_d_incidence.lean)
+- `combinatorics`: [`hunts/frontier_math/zeta23ext/Zeta23Ext/GridIncidence.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/frontier_math/zeta23ext/Zeta23Ext/GridIncidence.lean)
+- `number-theory`: [`hunts/ainta_seven_point/lean-four-point/FourPointCand.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/ainta_seven_point/lean-four-point/FourPointCand.lean)
+- `number-theory`: [`hunts/ainta_seven_point/lean-four-point/FourPointCand/Base.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/ainta_seven_point/lean-four-point/FourPointCand/Base.lean)
+- `number-theory`: [`hunts/ainta_seven_point/lean-four-point/FourPointCand/Boxes.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/ainta_seven_point/lean-four-point/FourPointCand/Boxes.lean)
+- `optimization-numerical`: [`hunts/reversal_minimax/Symmetry.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/reversal_minimax/Symmetry.lean)
+- `probability-statistics`: [`hunts/frontier_math/zeta23ext/Zeta23Ext/TruncEst/Poisson.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/frontier_math/zeta23ext/Zeta23Ext/TruncEst/Poisson.lean)
+- `tactics-meta-infrastructure`: [`hunts/ainta_seven_point/lean/CertRoute.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/ainta_seven_point/lean/CertRoute.lean)
+- `tactics-meta-infrastructure`: [`hunts/gabcke_remainder/lean/Coefficients.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/gabcke_remainder/lean/Coefficients.lean)
+- `tactics-meta-infrastructure`: [`hunts/hardy_first_zero/lean/CheckAxioms.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/hardy_first_zero/lean/CheckAxioms.lean)
+- `tensors-ml-gpu`: [`hunts/frontier_math/zeta23ext/Zeta23Ext/TruncEst/Kernel.lean`](https://github.com/teal-sea/zeta-lab/blob/5b2d81b4c89a41466d02d666f70aea4e1d047b53/hunts/frontier_math/zeta23ext/Zeta23Ext/TruncEst/Kernel.lean)

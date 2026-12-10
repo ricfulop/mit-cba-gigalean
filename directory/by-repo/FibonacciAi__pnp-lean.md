@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b75efe5e6115ed09064ddc7d46923b491370e2f6`
 - **Formal Proof Files:** `12` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FibonacciAi__pnp-lean.jsonl.gz` (376 B)
-- **Upstream Git Size:** `36.0 KB` | **Stars:** `30` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `36.0 KB` | **Stars:** `29` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-11-26T17:25:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
