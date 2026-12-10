@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `75ec09bfd0798ce61bde17611e55001581b3170d`
 - **Formal Proof Files:** `128` (out of `707` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/midspiral__LemmaScript.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `3.77 MB` | **Stars:** `234` | **License:** `MIT`
+- **Upstream Git Size:** `3.87 MB` | **Stars:** `236` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-10T06:23:27Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

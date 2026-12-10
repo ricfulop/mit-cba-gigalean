@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `78928abc9054b31d0bea85985496490baae95244`
 - **Formal Proof Files:** `38` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verse-lab__loom.jsonl.gz` (649 B)
-- **Upstream Git Size:** `1008.0 KB` | **Stars:** `178` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-11-23T09:24:28Z`
+- **Upstream Git Size:** `1009.0 KB` | **Stars:** `178` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-10T10:25:59Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

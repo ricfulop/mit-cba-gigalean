@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0b9ca22d512230ca1932f08ebb459f676438c64d`
 - **Formal Proof Files:** `30` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/blanchette__logical_verification_2023.jsonl.gz` (561 B)
-- **Upstream Git Size:** `7.54 MB` | **Stars:** `124` | **License:** `Unknown`
+- **Upstream Git Size:** `7.54 MB` | **Stars:** `125` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2023-11-22T09:00:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

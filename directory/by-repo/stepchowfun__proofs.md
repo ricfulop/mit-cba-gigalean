@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d61d3506af0485a8cc48eeb357b216e426eae3b8`
 - **Formal Proof Files:** `6` (out of `96` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stepchowfun__proofs.jsonl.gz` (285 B)
-- **Upstream Git Size:** `1.79 MB` | **Stars:** `315` | **License:** `MIT`
+- **Upstream Git Size:** `1.79 MB` | **Stars:** `316` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-07T06:19:38Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

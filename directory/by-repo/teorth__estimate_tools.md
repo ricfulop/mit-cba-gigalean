@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `5e96894c15547821647e1fbacc5cd73c97facc1b`
 - **Formal Proof Files:** `17` (out of `52` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teorth__estimate_tools.jsonl.gz` (382 B)
-- **Upstream Git Size:** `879.0 KB` | **Stars:** `78` | **License:** `Unknown`
+- **Upstream Git Size:** `879.0 KB` | **Stars:** `79` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.20.0-rc5` | **Last Pushed:** `2026-06-28T18:44:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

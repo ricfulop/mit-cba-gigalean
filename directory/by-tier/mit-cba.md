@@ -2,8 +2,8 @@
 
 Kernel-verified Lean 4 formalizations authored at MIT Center for Bits and Atoms.
 
-- **Repositories:** `1` | **Total Formal Files:** `439`
+- **Repositories:** `1` | **Total Formal Files:** `447`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
-| [`ricfulop/fuzzy-null-cone-gravity`](../by-repo/ricfulop__fuzzy-null-cone-gravity.md) | `lean4` | `verified_core` | 439 | `theoretical-physics-quantum-gravity` | `4b25cbf212` |
+| [`ricfulop/fuzzy-null-cone-gravity`](../by-repo/ricfulop__fuzzy-null-cone-gravity.md) | `lean4` | `verified_core` | 447 | `theoretical-physics-quantum-gravity` | `b2ac971417` |

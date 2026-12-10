@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4fd3312611a978902b0b8854bb859b05e9786129`
 - **Formal Proof Files:** `1,348` (out of `2,513` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teorth__equational_theories.jsonl.gz` (10.2 KB)
-- **Upstream Git Size:** `161.75 MB` | **Stars:** `574` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `161.75 MB` | **Stars:** `576` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-09T14:15:58Z`
 - **Notes:** Terence Tao's collaborative Lean 4 implication graph across 4,694 magma equations.
 

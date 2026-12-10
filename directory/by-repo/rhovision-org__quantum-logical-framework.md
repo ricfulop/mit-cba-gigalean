@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4c95b1860d11f976ac64905f29e12f7a8667be13`
 - **Formal Proof Files:** `419` (out of `1,326` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rhovision-org__quantum-logical-framework.jsonl.gz` (4.9 KB)
-- **Upstream Git Size:** `28.99 MB` | **Stars:** `15` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2026-12-09T17:02:44Z`
+- **Upstream Git Size:** `29.53 MB` | **Stars:** `15` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2026-12-10T12:20:30Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

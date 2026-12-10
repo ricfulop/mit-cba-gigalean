@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `38fba72000a0d39a0421c5911378df9d28f6aca9`
 - **Formal Proof Files:** `442` (out of `721` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verilean__hesper.jsonl.gz` (5.5 KB)
-- **Upstream Git Size:** `6.60 MB` | **Stars:** `54` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.60 MB` | **Stars:** `55` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-08-30T05:26:05Z`
 - **Notes:** Verified GPU programming framework for Lean 4.
 

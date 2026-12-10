@@ -2,7 +2,7 @@
 
 Formal models of statutes, authorization policy languages, and compliance rules.
 
-- **Total Formal Files:** `100,657`
+- **Total Formal Files:** `101,079`
 - **Contributing Repositories:** `10`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain law-policy-compliance`
 
@@ -11,12 +11,12 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 |---|---:|---:|---|
 | [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 84,152 | 84,152 | `07d1dc15` |
 | [`andrewkoumoudjian/lean-qc-law`](../by-repo/andrewkoumoudjian__lean-qc-law.md) | 12,275 | 12,275 | `5ae47a69` |
-| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,283 | 2,283 | `5e456a33` |
-| [`lukaskawerau/lean4germanlaw`](../by-repo/lukaskawerau__lean4germanlaw.md) | 748 | 748 | `e78a5656` |
+| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,283 | 2,283 | `71f15ee4` |
+| [`lukaskawerau/lean4germanlaw`](../by-repo/lukaskawerau__lean4germanlaw.md) | 1,163 | 1,163 | `4b2b9c79` |
 | [`CoyStan/lean-mexican-law`](../by-repo/CoyStan__lean-mexican-law.md) | 605 | 605 | `582f99c6` |
 | [`cedar-policy/cedar-spec`](../by-repo/cedar-policy__cedar-spec.md) | 408 | 408 | `b182068f` |
 | [`richardsondx/lean-ontario-law`](../by-repo/richardsondx__lean-ontario-law.md) | 84 | 84 | `a2ca1d57` |
-| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 53 | 53 | `adea568e` |
+| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 60 | 60 | `4e63972b` |
 | [`hristovassilev/lean-montreal-law`](../by-repo/hristovassilev__lean-montreal-law.md) | 26 | 26 | `286f1991` |
 | [`thoriqakbar0/hukum-id-lean`](../by-repo/thoriqakbar0__hukum-id-lean.md) | 23 | 23 | `1d82d9c4` |
 
@@ -27,12 +27,12 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 | `QcLaw` | 12,267 |
 | `UsLaw` | 6,599 |
 | `lean` | 2,283 |
-| `GermanLegalLean` | 746 |
+| `GermanLegalLean` | 1,161 |
 | `MxLaw` | 604 |
 | `cedar-lean` | 408 |
 | `Logic` | 84 |
 | `Gen` | 81 |
-| `CnLaw` | 51 |
+| `CnLaw` | 58 |
 | `Godel` | 29 |
 | `MontrealLaw` | 24 |
 | `Root` | 14 |

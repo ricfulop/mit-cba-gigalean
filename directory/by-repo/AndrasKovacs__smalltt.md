@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `ea99b0f478e50dcb81ea19e40bfb4262339b22aa`
 - **Formal Proof Files:** `13` (out of `89` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AndrasKovacs__smalltt.jsonl.gz` (261 B)
-- **Upstream Git Size:** `3.14 MB` | **Stars:** `610` | **License:** `MIT`
+- **Upstream Git Size:** `3.14 MB` | **Stars:** `611` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-02-02T17:16:19Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

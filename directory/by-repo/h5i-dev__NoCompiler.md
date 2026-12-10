@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `749` (out of `2,460` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/h5i-dev__NoCompiler.jsonl.gz` (8.2 KB)
 - **Upstream Git Size:** `87.53 MB` | **Stars:** `174` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T05:01:02Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T12:13:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fb2393de3461db35eda4c714e3fd21187e92ec90`
 - **Formal Proof Files:** `106` (out of `287` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/project-numina__kimina-lean-server.jsonl.gz` (941 B)
-- **Upstream Git Size:** `1.38 MB` | **Stars:** `221` | **License:** `MIT`
+- **Upstream Git Size:** `1.38 MB` | **Stars:** `222` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-01-11T14:41:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

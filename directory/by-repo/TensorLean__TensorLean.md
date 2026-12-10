@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6d255d5dcb2ecf30fdbe3d6a91edb3d5ff33c6a2`
 - **Formal Proof Files:** `176` (out of `190` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TensorLean__TensorLean.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `3.63 MB` | **Stars:** `294` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.63 MB` | **Stars:** `299` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-08T10:56:23Z`
 - **Notes:** Formal verification framework for NVIDIA GPU kernels (FlashAttention, DeepGEMM, PTX) in Lean 4.
 
