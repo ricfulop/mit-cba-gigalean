@@ -2,8 +2,8 @@
 
 Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.
 
-- **Total Formal Files:** `14,502`
-- **Contributing Repositories:** `134`
+- **Total Formal Files:** `14,728`
+- **Contributing Repositories:** `135`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain measure-dynamics`
 
 ## Contributing Repositories
@@ -23,12 +23,12 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 309 | 41,808 | `b2d9128b` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 294 | 36,963 | `6ef9c759` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 287 | 30,783 | `d677a8a3` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 268 | 32,661 | `e8ecae09` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 268 | 32,723 | `901d9bef` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 242 | 35,128 | `1e81b725` |
+| [`Apsiape/fixed-noise-ergodicity`](../by-repo/Apsiape__fixed-noise-ergodicity.md) | 222 | 322 | `7d7eeb1a` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 214 | 26,496 | `135d736e` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 173 | 23,885 | `aeb45a5b` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 167 | 38,417 | `35194a3e` |
-| [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 113 | 14,801 | `55d2a079` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -51,8 +51,8 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | `Domains` | 171 |
 | `DomainsTest` | 170 |
 | `Desingularization` | 156 |
+| `lean-lower` | 125 |
 | `Qatlib` | 113 |
-| `WantedExt` | 104 |
 
 ## Sample Indexed Modules
 

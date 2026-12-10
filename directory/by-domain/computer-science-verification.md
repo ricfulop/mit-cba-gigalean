@@ -2,15 +2,15 @@
 
 Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.
 
-- **Total Formal Files:** `129,280`
-- **Contributing Repositories:** `224`
+- **Total Formal Files:** `129,338`
+- **Contributing Repositories:** `226`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain computer-science-verification`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 38,187 | 53,861 | `761c0821` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 15,905 | 21,397 | `6023a362` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 38,191 | 53,865 | `65b8ac4c` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 15,926 | 21,418 | `c3ce4002` |
 | [`argotorg/EquiVM`](../by-repo/argotorg__EquiVM.md) | 9,907 | 11,224 | `7c9c36da` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 8,506 | 56,865 | `37b55093` |
 | [`google-deepmind/code-verification`](../by-repo/google-deepmind__code-verification.md) | 8,080 | 8,360 | `72cffaef` |
@@ -33,11 +33,11 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Silmaril` | 36,898 |
+| `Silmaril` | 36,902 |
 | `Benchmarks` | 9,984 |
-| `Computability` | 7,293 |
+| `Computability` | 7,297 |
 | `Flapjack` | 7,166 |
-| `CslibFrontierTests` | 4,536 |
+| `CslibFrontierTests` | 4,543 |
 | `CSLibExt` | 3,523 |
 | `Computational` | 3,175 |
 | `CSLibExtTest` | 3,023 |
@@ -46,7 +46,7 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 | `packages` | 2,257 |
 | `WantedExt` | 1,817 |
 | `lax` | 1,797 |
-| `Crypto` | 1,756 |
+| `Crypto` | 1,765 |
 | `formal` | 1,753 |
 | `QuantumAlg` | 1,664 |
 | `LibsignalBinary` | 1,660 |

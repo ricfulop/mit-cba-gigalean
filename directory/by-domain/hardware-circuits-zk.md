@@ -2,7 +2,7 @@
 
 Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.
 
-- **Total Formal Files:** `14,943`
+- **Total Formal Files:** `14,944`
 - **Contributing Repositories:** `126`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain hardware-circuits-zk`
 
@@ -18,14 +18,14 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | [`succinctlabs/sp1-lean`](../by-repo/succinctlabs__sp1-lean.md) | 396 | 396 | `512e944a` |
 | [`reilabs/lampe`](../by-repo/reilabs__lampe.md) | 336 | 366 | `3d7668f7` |
 | [`Verified-zkEVM/clean`](../by-repo/Verified-zkEVM__clean.md) | 310 | 338 | `3c965285` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 282 | 53,861 | `761c0821` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 282 | 53,865 | `65b8ac4c` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 266 | 2,479 | `3dd75e73` |
 | [`blueshift-gg/xark`](../by-repo/blueshift-gg__xark.md) | 256 | 268 | `666558a9` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 224 | 3,510 | `5cb57613` |
 | [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 223 | 14,801 | `55d2a079` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 204 | 6,480 | `6bb031d7` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 178 | 81,648 | `22c3ab5d` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 171 | 21,397 | `6023a362` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 171 | 21,418 | `c3ce4002` |
 | [`Verified-zkEVM/riscv-zkvm`](../by-repo/Verified-zkEVM__riscv-zkvm.md) | 170 | 226 | `b878729f` |
 | [`VCA-EPFL/graphiti`](../by-repo/VCA-EPFL__graphiti.md) | 150 | 150 | `6fde142e` |
 | [`lindy-labs/aegis`](../by-repo/lindy-labs__aegis.md) | 148 | 152 | `cf8bdbd2` |

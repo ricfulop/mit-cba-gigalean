@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `134` (out of `182` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__nerodia.jsonl.gz` (1.7 KB)
 - **Upstream Git Size:** `570.0 KB` | **Stars:** `25` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-07T16:34:28Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T00:56:24Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

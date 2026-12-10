@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `270` (out of `340` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/momonpya__eggshell.jsonl.gz` (3.7 KB)
 - **Upstream Git Size:** `75.50 MB` | **Stars:** `29` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-10T00:28:11Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-10T01:05:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

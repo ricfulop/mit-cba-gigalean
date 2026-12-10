@@ -2,8 +2,8 @@
 
 Abstract algebra, groups, rings, fields, order theory, and equational theories.
 
-- **Total Formal Files:** `338,189`
-- **Contributing Repositories:** `248`
+- **Total Formal Files:** `338,192`
+- **Contributing Repositories:** `249`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebra`
 
 ## Contributing Repositories
@@ -23,12 +23,12 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 3,358 | 5,271 | `2062b0e6` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 3,014 | 81,648 | `22c3ab5d` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 2,797 | 9,390 | `58222e86` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,104 | 32,661 | `e8ecae09` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,104 | 32,723 | `901d9bef` |
 | [`AxiomMath/CFSG-applications`](../by-repo/AxiomMath__CFSG-applications.md) | 1,435 | 1,751 | `15cab20a` |
 | [`teorth/equational_theories`](../by-repo/teorth__equational_theories.md) | 1,348 | 1,348 | `4fd33126` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 1,052 | 5,528 | `15f9d0d3` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 707 | 89,563 | `88fe48fb` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 603 | 21,397 | `6023a362` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 603 | 21,418 | `c3ce4002` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |

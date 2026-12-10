@@ -2,8 +2,8 @@
 
 Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.
 
-- **Total Formal Files:** `4,699`
-- **Contributing Repositories:** `53`
+- **Total Formal Files:** `4,710`
+- **Contributing Repositories:** `55`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain quantum-computation-info`
 
 ## Contributing Repositories
@@ -28,7 +28,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 38 | 38,417 | `35194a3e` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 38 | 56,865 | `37b55093` |
 | [`google-deepmind/formal-quantum-computation`](../by-repo/google-deepmind__formal-quantum-computation.md) | 37 | 67 | `489edc70` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 32 | 32,661 | `e8ecae09` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 32 | 32,723 | `901d9bef` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
