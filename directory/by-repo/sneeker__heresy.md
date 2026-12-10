@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a700cf81bc53431977499d90d98d68e9b0f9bbb8`
 - **Formal Proof Files:** `15` (out of `122` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sneeker__heresy.jsonl.gz` (312 B)
-- **Upstream Git Size:** `602.0 KB` | **Stars:** `121` | **License:** `Unknown`
+- **Upstream Git Size:** `602.0 KB` | **Stars:** `140` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-11-23T13:39:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

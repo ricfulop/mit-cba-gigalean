@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `adea568e78dc1e2bb7ea66c68d27353c13cbac1b`
 - **Formal Proof Files:** `53` (out of `211` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YinkaiYu__lean-cn-law.jsonl.gz` (890 B)
-- **Upstream Git Size:** `5.99 MB` | **Stars:** `11` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `5.99 MB` | **Stars:** `12` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T01:50:59Z`
 - **Notes:** Open-source Lean 4 formalization and machine-checked statutory models of Chinese law.
 
