@@ -2,7 +2,7 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `341,161`
+- **Total Formal Files:** `341,166`
 - **Contributing Repositories:** `312`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
@@ -45,7 +45,7 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `DomainsTest` | 1,426 |
 | `generated` | 1,394 |
 | `examples` | 1,222 |
-| `tests` | 1,203 |
+| `tests` | 1,205 |
 | `WantedExt` | 1,173 |
 | `BusyBeaver` | 1,101 |
 | `papers` | 984 |
