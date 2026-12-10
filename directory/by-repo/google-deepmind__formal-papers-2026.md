@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2026
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b2d9128b4da902729bf0aec3df36784667cc8305`
-- **Formal Proof Files:** `41,808` (out of `70,865` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c246d1e245a0861a8d634a5f65ae431adfae14a0`
+- **Formal Proof Files:** `41,808` (out of `70,866` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2026__part01.jsonl.gz`, `index/repos/google-deepmind__formal-papers-2026__part02.jsonl.gz` (731.2 KB)
-- **Upstream Git Size:** `216.50 MB` | **Stars:** `44` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T20:01:04Z`
+- **Upstream Git Size:** `216.68 MB` | **Stars:** `44` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T14:01:40Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2026 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`arxiv/2601.00135/Papers/arxiv_2601_00135/CyclicRingEquidist.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.00135/Papers/arxiv_2601_00135/CyclicRingEquidist.lean)
-- `algebra`: [`arxiv/2601.00135/Papers/arxiv_2601_00135/CyclicRings.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.00135/Papers/arxiv_2601_00135/CyclicRings.lean)
-- `algebra`: [`arxiv/2601.00135/Papers/arxiv_2601_00135/FiniteFields.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.00135/Papers/arxiv_2601_00135/FiniteFields.lean)
-- `algebraic-geometry`: [`arxiv/2601.01962/Papers/arxiv_2601_01962/JohnsonScheme.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.01962/Papers/arxiv_2601_01962/JohnsonScheme.lean)
-- `algebraic-geometry`: [`arxiv/2601.07240/Papers/arxiv_2601_07240/ToricCodeParams.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.07240/Papers/arxiv_2601_07240/ToricCodeParams.lean)
-- `algebraic-geometry`: [`arxiv/2601.07776/Papers/arxiv_2601_07776/BraidVariety.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.07776/Papers/arxiv_2601_07776/BraidVariety.lean)
-- `analysis`: [`arxiv/2601.00135/Papers/arxiv_2601_00135/FiniteFieldFourier.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.00135/Papers/arxiv_2601_00135/FiniteFieldFourier.lean)
-- `analysis`: [`arxiv/2601.00284/Papers/arxiv_2601_00284/IsometricSpectralFilter.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.00284/Papers/arxiv_2601_00284/IsometricSpectralFilter.lean)
-- `analysis`: [`arxiv/2601.00284/Papers/arxiv_2601_00284/MeasurableSpectral.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.00284/Papers/arxiv_2601_00284/MeasurableSpectral.lean)
-- `category-theory`: [`arxiv/2601.02746/Papers/arxiv_2601_02746/CoreAdjunction.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.02746/Papers/arxiv_2601_02746/CoreAdjunction.lean)
-- `category-theory`: [`arxiv/2601.07760/Papers/arxiv_2601_07760/RbfKanUniversal.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.07760/Papers/arxiv_2601_07760/RbfKanUniversal.lean)
-- `category-theory`: [`arxiv/2601.10830/Papers/arxiv_2601_10830/ProductAbelian.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.10830/Papers/arxiv_2601_10830/ProductAbelian.lean)
-- `combinatorics`: [`arxiv/2601.00621/Papers/arxiv_2601_00621/ExtremalPlanarCycles.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.00621/Papers/arxiv_2601_00621/ExtremalPlanarCycles.lean)
-- `combinatorics`: [`arxiv/2601.00621/Papers/arxiv_2601_00621/PlanarBridgeSurgery.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.00621/Papers/arxiv_2601_00621/PlanarBridgeSurgery.lean)
-- `combinatorics`: [`arxiv/2601.00621/Papers/arxiv_2601_00621/PlanarCycleSurgery.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.00621/Papers/arxiv_2601_00621/PlanarCycleSurgery.lean)
-- `computer-science-verification`: [`arxiv/2601.02540/Papers/arxiv_2601_02540/ConcreteSAT.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.02540/Papers/arxiv_2601_02540/ConcreteSAT.lean)
-- `computer-science-verification`: [`arxiv/2601.03243/Papers/arxiv_2601_03243/ModHash.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.03243/Papers/arxiv_2601_03243/ModHash.lean)
-- `computer-science-verification`: [`arxiv/2601.04407/Papers/arxiv_2601_04407/DistributedTransmissionLine.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/b2d9128b4da902729bf0aec3df36784667cc8305/arxiv/2601.04407/Papers/arxiv_2601_04407/DistributedTransmissionLine.lean)
+- `algebra`: [`arxiv/2601.00135/Papers/arxiv_2601_00135/CyclicRingEquidist.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.00135/Papers/arxiv_2601_00135/CyclicRingEquidist.lean)
+- `algebra`: [`arxiv/2601.00135/Papers/arxiv_2601_00135/CyclicRings.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.00135/Papers/arxiv_2601_00135/CyclicRings.lean)
+- `algebra`: [`arxiv/2601.00135/Papers/arxiv_2601_00135/FiniteFields.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.00135/Papers/arxiv_2601_00135/FiniteFields.lean)
+- `algebraic-geometry`: [`arxiv/2601.01962/Papers/arxiv_2601_01962/JohnsonScheme.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.01962/Papers/arxiv_2601_01962/JohnsonScheme.lean)
+- `algebraic-geometry`: [`arxiv/2601.07240/Papers/arxiv_2601_07240/ToricCodeParams.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.07240/Papers/arxiv_2601_07240/ToricCodeParams.lean)
+- `algebraic-geometry`: [`arxiv/2601.07776/Papers/arxiv_2601_07776/BraidVariety.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.07776/Papers/arxiv_2601_07776/BraidVariety.lean)
+- `analysis`: [`arxiv/2601.00135/Papers/arxiv_2601_00135/FiniteFieldFourier.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.00135/Papers/arxiv_2601_00135/FiniteFieldFourier.lean)
+- `analysis`: [`arxiv/2601.00284/Papers/arxiv_2601_00284/IsometricSpectralFilter.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.00284/Papers/arxiv_2601_00284/IsometricSpectralFilter.lean)
+- `analysis`: [`arxiv/2601.00284/Papers/arxiv_2601_00284/MeasurableSpectral.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.00284/Papers/arxiv_2601_00284/MeasurableSpectral.lean)
+- `category-theory`: [`arxiv/2601.02746/Papers/arxiv_2601_02746/CoreAdjunction.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.02746/Papers/arxiv_2601_02746/CoreAdjunction.lean)
+- `category-theory`: [`arxiv/2601.07760/Papers/arxiv_2601_07760/RbfKanUniversal.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.07760/Papers/arxiv_2601_07760/RbfKanUniversal.lean)
+- `category-theory`: [`arxiv/2601.10830/Papers/arxiv_2601_10830/ProductAbelian.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.10830/Papers/arxiv_2601_10830/ProductAbelian.lean)
+- `combinatorics`: [`arxiv/2601.00621/Papers/arxiv_2601_00621/ExtremalPlanarCycles.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.00621/Papers/arxiv_2601_00621/ExtremalPlanarCycles.lean)
+- `combinatorics`: [`arxiv/2601.00621/Papers/arxiv_2601_00621/PlanarBridgeSurgery.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.00621/Papers/arxiv_2601_00621/PlanarBridgeSurgery.lean)
+- `combinatorics`: [`arxiv/2601.00621/Papers/arxiv_2601_00621/PlanarCycleSurgery.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.00621/Papers/arxiv_2601_00621/PlanarCycleSurgery.lean)
+- `computer-science-verification`: [`arxiv/2601.02540/Papers/arxiv_2601_02540/ConcreteSAT.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.02540/Papers/arxiv_2601_02540/ConcreteSAT.lean)
+- `computer-science-verification`: [`arxiv/2601.03243/Papers/arxiv_2601_03243/ModHash.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.03243/Papers/arxiv_2601_03243/ModHash.lean)
+- `computer-science-verification`: [`arxiv/2601.04407/Papers/arxiv_2601_04407/DistributedTransmissionLine.lean`](https://github.com/google-deepmind/formal-papers-2026/blob/c246d1e245a0861a8d634a5f65ae431adfae14a0/arxiv/2601.04407/Papers/arxiv_2601_04407/DistributedTransmissionLine.lean)

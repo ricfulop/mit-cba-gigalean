@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5845c7a2c1838138f1b73a862cb7225736977f77`
 - **Formal Proof Files:** `6,421` (out of `6,429` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/manolesc__ExoticFourSphere.jsonl.gz` (90.1 KB)
-- **Upstream Git Size:** `16.17 MB` | **Stars:** `11` | **License:** `Unknown`
+- **Upstream Git Size:** `16.17 MB` | **Stars:** `12` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-07T15:28:22Z`
 - **Notes:** Alpöge/Claude Lean 4 formalization of the disproof of the smooth 4D Poincaré conjecture.
 
