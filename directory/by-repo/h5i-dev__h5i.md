@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `bbc61a6cad593df71261056dc59ad127513c36ee`
 - **Formal Proof Files:** `152` (out of `917` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/h5i-dev__h5i.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `89.81 MB` | **Stars:** `1,060` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `89.81 MB` | **Stars:** `1,061` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-09T22:08:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
