@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-09T18:18:39Z",
+  "checked_at_utc": "2026-12-10T00:35:32Z",
   "lookback_days": 14,
   "candidate_count": 98,
   "candidates": [
@@ -59,26 +59,26 @@
       "head_sha": "f53f84223b48457ac922836b661227309d9340c3"
     },
     {
-      "full_name": "informatica-unica/pl-lean",
-      "html_url": "https://github.com/informatica-unica/pl-lean",
-      "stars": 17,
-      "default_branch": "main",
-      "pushed_at": "2026-12-02T13:00:24Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "reservoir_index",
-      "head_sha": "35065e7707a93e38d638580f8cba6e5a3a7f63bc"
-    },
-    {
       "full_name": "input-output-hk/PlutusCoreBlaster",
       "html_url": "https://github.com/input-output-hk/PlutusCoreBlaster",
       "stars": 17,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T15:50:23Z",
+      "pushed_at": "2026-12-09T10:09:07Z",
       "description": "Plutus Core, CEK Machine in Lean 4, tailored for Blaster usage",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "reservoir_index",
       "head_sha": "6f02ac5b143ebc17bb5e0fffb10bd9951c129d63"
+    },
+    {
+      "full_name": "informatica-unica/pl-lean",
+      "html_url": "https://github.com/informatica-unica/pl-lean",
+      "stars": 17,
+      "default_branch": "main",
+      "pushed_at": "2026-12-09T13:24:51Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "reservoir_index",
+      "head_sha": "35065e7707a93e38d638580f8cba6e5a3a7f63bc"
     },
     {
       "full_name": "arthurpaulino/FxyLang",
@@ -224,28 +224,6 @@
       "head_sha": "dfc1bc40e27c165db9488eb6373f369a8434981f"
     },
     {
-      "full_name": "amarmaduke/lean-subst",
-      "html_url": "https://github.com/amarmaduke/lean-subst",
-      "stars": 16,
-      "default_branch": "main",
-      "pushed_at": "2026-12-04T23:04:37Z",
-      "description": "Lean4 library for substitution inspired by autosubst",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "reservoir_index",
-      "head_sha": "6c58747db14e9e33ebc4ff6fb46a31d7612e5b7c"
-    },
-    {
-      "full_name": "fgdorais/lean4-unicode-basic",
-      "html_url": "https://github.com/fgdorais/lean4-unicode-basic",
-      "stars": 16,
-      "default_branch": "main",
-      "pushed_at": "2026-12-05T17:40:37Z",
-      "description": "Basic Unicode support for Lean 4",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "reservoir_index",
-      "head_sha": "d9c0f9b562d9f81e922ff02098cd8700679c8c40"
-    },
-    {
       "full_name": "lambdaclass/truth_research",
       "html_url": "https://github.com/lambdaclass/truth_research",
       "stars": 16,
@@ -255,6 +233,28 @@
       "suggested_domain": "computer-science-verification",
       "discovery_source": "reservoir_index",
       "head_sha": "f34ebd15084ec5ffaaad3b28a489bca0b8032406"
+    },
+    {
+      "full_name": "fgdorais/lean4-unicode-basic",
+      "html_url": "https://github.com/fgdorais/lean4-unicode-basic",
+      "stars": 16,
+      "default_branch": "main",
+      "pushed_at": "2026-12-08T21:04:36Z",
+      "description": "Basic Unicode support for Lean 4",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "reservoir_index",
+      "head_sha": "d9c0f9b562d9f81e922ff02098cd8700679c8c40"
+    },
+    {
+      "full_name": "amarmaduke/lean-subst",
+      "html_url": "https://github.com/amarmaduke/lean-subst",
+      "stars": 16,
+      "default_branch": "main",
+      "pushed_at": "2026-12-09T21:16:36Z",
+      "description": "Lean4 library for substitution inspired by autosubst",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "reservoir_index",
+      "head_sha": "6c58747db14e9e33ebc4ff6fb46a31d7612e5b7c"
     },
     {
       "full_name": "tydeu/lean4-itertools",
@@ -334,17 +334,6 @@
       "head_sha": "0beba0375b154a28ac53dea13f9da32e37ba29ba"
     },
     {
-      "full_name": "bergmannjg/leanCurl",
-      "html_url": "https://github.com/bergmannjg/leanCurl",
-      "stars": 15,
-      "default_branch": "main",
-      "pushed_at": "2026-11-19T08:41:48Z",
-      "description": "Lean 4 bindings to libcurl",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "reservoir_index",
-      "head_sha": "92fe5dbf245d0235ffa1c71c0be7fdc68fdd49a3"
-    },
-    {
       "full_name": "Lean-zh/protobuf",
       "html_url": "https://github.com/Lean-zh/protobuf",
       "stars": 15,
@@ -398,6 +387,17 @@
       "suggested_domain": "algebra",
       "discovery_source": "reservoir_index",
       "head_sha": "42ddc48f459c4953e48754f5a510227dd2b43731"
+    },
+    {
+      "full_name": "bergmannjg/leanCurl",
+      "html_url": "https://github.com/bergmannjg/leanCurl",
+      "stars": 15,
+      "default_branch": "main",
+      "pushed_at": "2026-12-08T09:24:18Z",
+      "description": "Lean 4 bindings to libcurl",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "reservoir_index",
+      "head_sha": "92fe5dbf245d0235ffa1c71c0be7fdc68fdd49a3"
     },
     {
       "full_name": "arthurpaulino/LeanREPL",
@@ -532,17 +532,6 @@
       "head_sha": "1651a1ae9f51979811c934203503a2c383c79d3e"
     },
     {
-      "full_name": "strata-org/specimen",
-      "html_url": "https://github.com/strata-org/specimen",
-      "stars": 14,
-      "default_branch": "main",
-      "pushed_at": "2026-12-03T17:58:47Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "reservoir_index",
-      "head_sha": "aa16e820649ecb8b7eb7931dbfde8276d33d1d2a"
-    },
-    {
       "full_name": "imbrem/debruijn-ssa",
       "html_url": "https://github.com/imbrem/debruijn-ssa",
       "stars": 14,
@@ -554,15 +543,51 @@
       "head_sha": "316bd9a6511d165b5d1d0042956a72e0f5547091"
     },
     {
+      "full_name": "madvorak/duality",
+      "html_url": "https://github.com/madvorak/duality",
+      "stars": 14,
+      "default_branch": "main",
+      "pushed_at": "2026-12-08T02:03:47Z",
+      "description": "Duality theory in linear optimization and its extensions",
+      "suggested_domain": "optimization-numerical",
+      "discovery_source": "reservoir_index",
+      "head_sha": "99e264cc44894ad5920465e1289924c2ab435160"
+    },
+    {
       "full_name": "b-mehta/PrimeCert",
       "html_url": "https://github.com/b-mehta/PrimeCert",
       "stars": 14,
       "default_branch": "master",
-      "pushed_at": "2026-12-07T21:29:03Z",
+      "pushed_at": "2026-12-09T08:33:04Z",
       "description": "Formal prime certificates in Lean 4",
       "suggested_domain": "number-theory",
       "discovery_source": "reservoir_index",
       "head_sha": "4ea925fb4fb292dc74072231fd81c35569111dcf"
+    },
+    {
+      "full_name": "strata-org/specimen",
+      "html_url": "https://github.com/strata-org/specimen",
+      "stars": 14,
+      "default_branch": "main",
+      "pushed_at": "2026-12-09T15:56:15Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "reservoir_index",
+      "head_sha": "aa16e820649ecb8b7eb7931dbfde8276d33d1d2a"
+    },
+    {
+      "full_name": "safken-lab/optlean4",
+      "html_url": "https://github.com/safken-lab/optlean4",
+      "stars": 13,
+      "default_branch": "main",
+      "pushed_at": "2026-11-30T15:22:24Z",
+      "description": "A reusable, rigorously verified mathematical optimization library in Lean 4, built directly on Mathlib.",
+      "suggested_domain": "optimization-numerical",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Machine Learning for Theorem Proving",
+      "zulip_topic": "Optimization Algorithms",
+      "zulip_mentions": 1,
+      "head_sha": "65735be085013a63f169c7f2d0708aabe291d41b"
     },
     {
       "full_name": "lecopivo/lean4-karray",
@@ -607,17 +632,6 @@
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "reservoir_index",
       "head_sha": "28c407ebf50260e291ef3bb7910a390f819e6e75"
-    },
-    {
-      "full_name": "madvorak/duality",
-      "html_url": "https://github.com/madvorak/duality",
-      "stars": 13,
-      "default_branch": "main",
-      "pushed_at": "2026-11-17T09:02:30Z",
-      "description": "Duality theory in linear optimization and its extensions",
-      "suggested_domain": "optimization-numerical",
-      "discovery_source": "reservoir_index",
-      "head_sha": "99e264cc44894ad5920465e1289924c2ab435160"
     },
     {
       "full_name": "siddhartha-gadgil/LeanLangur",
@@ -695,6 +709,20 @@
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "reservoir_index",
       "head_sha": "fceb9439545a6af74f6a178cae26bb8e0a9a36b9"
+    },
+    {
+      "full_name": "fractastical/delphi",
+      "html_url": "https://github.com/fractastical/delphi",
+      "stars": 12,
+      "default_branch": "main",
+      "pushed_at": "2026-12-09T21:16:27Z",
+      "description": "formal verification and knowledge graphs for agentic scientific discovery",
+      "suggested_domain": "optimization-numerical",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Physlib",
+      "zulip_topic": "Project: Formalizing Bio with LeanBio",
+      "zulip_mentions": 1,
+      "head_sha": "4fbf89149c3b28b653477de2e44f41b87d211ee7"
     },
     {
       "full_name": "YnirPaz/PCF-Theory",
@@ -821,20 +849,6 @@
       "head_sha": "f491c741634a3d9a8c7685264feb12bacf04bf8d"
     },
     {
-      "full_name": "riccardobrasca/statements_12_07",
-      "html_url": "https://github.com/riccardobrasca/statements_12_07",
-      "stars": 4,
-      "default_branch": "main",
-      "pushed_at": "2026-12-08T00:58:03Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "AI authored projects",
-      "zulip_topic": "Cross-file reductions & DAG for Alpöge's 41 statements",
-      "zulip_mentions": 1,
-      "head_sha": "cf33598912f22fb27710f3dc09dba2623aa1c0af"
-    },
-    {
       "full_name": "uzum4ke/ConcurrentGames",
       "html_url": "https://github.com/uzum4ke/ConcurrentGames",
       "stars": 3,
@@ -881,14 +895,14 @@
       "html_url": "https://github.com/fractastical/leanbio",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T16:35:47Z",
+      "pushed_at": "2026-12-09T21:17:25Z",
       "description": "Candidate laws of biology, machine-checked in Lean 4 (Apache 2.0; Physlib conventions)",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "lean_zulip",
       "zulip_channel": "Physlib",
       "zulip_topic": "Project: Formalizing Bio with LeanBio",
       "zulip_mentions": 1,
-      "head_sha": "9a53f4d1e9b8dcd3f7f110174f7f3bbb7744253f"
+      "head_sha": "23c38ad2d4b9c46a6f1b0158faae973751545635"
     },
     {
       "full_name": "wcook04/proof-reader",
@@ -917,20 +931,6 @@
       "zulip_topic": "Lindelöf hypothesis (62a) follows from RH",
       "zulip_mentions": 2,
       "head_sha": "0d9a889d268627f2a6dd3c57868320712ca1f1bb"
-    },
-    {
-      "full_name": "rwst/AoP-lean",
-      "html_url": "https://github.com/rwst/AoP-lean",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-08T11:53:49Z",
-      "description": "Lean4 formalizations of documents of the Assumptions of Physics project",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Physlib",
-      "zulip_topic": "Quantum Hilbert space type",
-      "zulip_mentions": 2,
-      "head_sha": "b5d7dafec06bca4b83cd14e0aa76d76dfe99d906"
     },
     {
       "full_name": "TaifengYi/Bol-loops-are-not-quadratic",
@@ -979,7 +979,7 @@
       "html_url": "https://github.com/felixpernegger/FCArchive",
       "stars": 0,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T16:56:59Z",
+      "pushed_at": "2026-12-09T19:11:37Z",
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "lean_zulip",
@@ -993,14 +993,14 @@
       "html_url": "https://github.com/flamingoponderado/con-panqueque",
       "stars": 0,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T14:17:03Z",
+      "pushed_at": "2026-12-09T22:19:59Z",
       "description": "A port of con-leche (a verified Lean 4 kernel checker) to Pancake, via Flapjack",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "lean_zulip",
       "zulip_channel": "AI authored projects",
       "zulip_topic": "con-pastel: a CakeML port of con-leche",
       "zulip_mentions": 2,
-      "head_sha": "38f93cdb35e67d9c715d20c03daaaf28e7e3d726"
+      "head_sha": "45644e2e8d79c1793e8e37a598b8ee11249799b8"
     },
     {
       "full_name": "PSchwahn/IncidenceGeometry",
@@ -1143,18 +1143,18 @@
       "head_sha": "c1850c6c6ef8c360e2b62b5403c3eb3c3e69f94b"
     },
     {
-      "full_name": "cghart/alpoge-statements-audit",
-      "html_url": "https://github.com/cghart/alpoge-statements-audit",
+      "full_name": "bence-muk/emc-three-disjoint",
+      "html_url": "https://github.com/bence-muk/emc-three-disjoint",
       "stars": 0,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:37:57Z",
-      "description": "Formal Lean 4 audit, zero-sorry conditional reductions (2,212 verified constants), mathematical study guide, and falsification suite for Levent Alpöge's statements_only.tar.gz",
-      "suggested_domain": "number-theory",
+      "pushed_at": "2026-12-09T17:22:58Z",
+      "description": "Unconditional Lean 4 + Mathlib proofs for Erdős Matching Conjecture (families with no three pairwise disjoint sets), together with the sharp p-biased theorem ( p ≤ 1 / 3 ) and its corollaries for Csóka's conjecture and fractional matchings. Preprint, build logs and nanoda crosscheck included.",
+      "suggested_domain": "combinatorics",
       "discovery_source": "lean_zulip",
       "zulip_channel": "AI authored projects",
-      "zulip_topic": "Cross-file reductions & DAG for Alpöge's 41 statements",
+      "zulip_topic": "Erdős Matching Conjecture: no three pairwise disjoint sets",
       "zulip_mentions": 1,
-      "head_sha": "806f5356a815ddc7129f8642623032f2be81c4a2"
+      "head_sha": "bb5bce14e0ce6e09da767f16950c9037cb50c616"
     }
   ]
 }
