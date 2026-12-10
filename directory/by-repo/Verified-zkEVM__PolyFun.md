@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Verified-zkEVM/PolyFun
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d75250c38db8b188a092cb114d31508b59668c1f`
-- **Formal Proof Files:** `1,086` (out of `1,208` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Verified-zkEVM__PolyFun.jsonl.gz` (13.6 KB)
-- **Upstream Git Size:** `9.02 MB` | **Stars:** `22` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T01:34:05Z`
+- **Pinned Commit (`main`):** `65606163d1a40f66f518eb01d4a87556bbf5a598`
+- **Formal Proof Files:** `1,090` (out of `1,212` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Verified-zkEVM__PolyFun.jsonl.gz` (13.7 KB)
+- **Upstream Git Size:** `9.23 MB` | **Stars:** `22` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T02:03:29Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -18,9 +18,9 @@ python3 scripts/gigalean.py fetch Verified-zkEVM/PolyFun --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`category-theory`](../by-domain/category-theory.md) | 653 |
+| [`category-theory`](../by-domain/category-theory.md) | 656 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 131 |
-| [`algebra`](../by-domain/algebra.md) | 83 |
+| [`algebra`](../by-domain/algebra.md) | 84 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 82 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 58 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 29 |
@@ -35,10 +35,10 @@ python3 scripts/gigalean.py fetch Verified-zkEVM/PolyFun --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `category-theory` | `PolyFun` | 375 |
-| `category-theory` | `PolyFunTest` | 232 |
+| `category-theory` | `PolyFun` | 377 |
+| `category-theory` | `PolyFunTest` | 233 |
 | `tactics-meta-infrastructure` | `PolyFun` | 93 |
-| `algebra` | `PolyFunTest` | 65 |
+| `algebra` | `PolyFunTest` | 66 |
 | `measure-dynamics` | `PolyFun` | 55 |
 | `formalized-papers-general` | `Examples` | 51 |
 | `computer-science-verification` | `PolyFun` | 25 |
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch Verified-zkEVM/PolyFun --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`PolyFun/PFunctor/Cofree/Polynomial.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/PolyFun/PFunctor/Cofree/Polynomial.lean)
-- `algebra`: [`PolyFun/PFunctor/Free/Polynomial.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/PolyFun/PFunctor/Free/Polynomial.lean)
-- `algebra`: [`PolyFun/PFunctor/PatternRunsOnMatter/Module.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/PolyFun/PFunctor/PatternRunsOnMatter/Module.lean)
-- `category-theory`: [`ComplexityBackends.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/ComplexityBackends.lean)
-- `category-theory`: [`ComplexityBackends/CslibSingleTape/Adequacy.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/ComplexityBackends/CslibSingleTape/Adequacy.lean)
-- `category-theory`: [`ComplexityBackends/CslibSingleTape/Backend.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/ComplexityBackends/CslibSingleTape/Backend.lean)
-- `computer-science-verification`: [`PolyFun/Complexity/SecondOrderPolynomial.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/PolyFun/Complexity/SecondOrderPolynomial.lean)
-- `computer-science-verification`: [`PolyFun/Complexity/SecondOrderPolynomial/NatPolynomial.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/PolyFun/Complexity/SecondOrderPolynomial/NatPolynomial.lean)
-- `computer-science-verification`: [`PolyFun/Interaction/Concurrent/Control.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/PolyFun/Interaction/Concurrent/Control.lean)
-- `formalized-papers-general`: [`Examples/IO/Console.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/Examples/IO/Console.lean)
-- `formalized-papers-general`: [`Examples/IO/Storage.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/Examples/IO/Storage.lean)
-- `formalized-papers-general`: [`Examples/Parliament.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/Examples/Parliament.lean)
-- `geometry-topology`: [`PolyFun/PFunctor/Lens/BangW/Euclidean.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/PolyFun/PFunctor/Lens/BangW/Euclidean.lean)
-- `geometry-topology`: [`PolyFunTest/PFunctor/Lens/EuclideanGather.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/PolyFunTest/PFunctor/Lens/EuclideanGather.lean)
-- `information-game-theory`: [`PolyFun/PFunctor/Dynamical/Game.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/PolyFun/PFunctor/Dynamical/Game.lean)
-- `information-game-theory`: [`PolyFunTest/PFunctor/Dynamical/GameExamples.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/PolyFunTest/PFunctor/Dynamical/GameExamples.lean)
-- `information-game-theory`: [`scripts/PolyFunAxiomSweepTestFixtures/Tainted/Mutual.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/scripts/PolyFunAxiomSweepTestFixtures/Tainted/Mutual.lean)
-- `linear-representation`: [`PolyFun/PFunctor/Comonoid/StateTensor.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/d75250c38db8b188a092cb114d31508b59668c1f/PolyFun/PFunctor/Comonoid/StateTensor.lean)
+- `algebra`: [`PolyFun/PFunctor/Cofree/Polynomial.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/PolyFun/PFunctor/Cofree/Polynomial.lean)
+- `algebra`: [`PolyFun/PFunctor/Free/Polynomial.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/PolyFun/PFunctor/Free/Polynomial.lean)
+- `algebra`: [`PolyFun/PFunctor/PatternRunsOnMatter/Module.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/PolyFun/PFunctor/PatternRunsOnMatter/Module.lean)
+- `category-theory`: [`ComplexityBackends.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/ComplexityBackends.lean)
+- `category-theory`: [`ComplexityBackends/CslibSingleTape/Adequacy.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/ComplexityBackends/CslibSingleTape/Adequacy.lean)
+- `category-theory`: [`ComplexityBackends/CslibSingleTape/Backend.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/ComplexityBackends/CslibSingleTape/Backend.lean)
+- `computer-science-verification`: [`PolyFun/Complexity/SecondOrderPolynomial.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/PolyFun/Complexity/SecondOrderPolynomial.lean)
+- `computer-science-verification`: [`PolyFun/Complexity/SecondOrderPolynomial/NatPolynomial.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/PolyFun/Complexity/SecondOrderPolynomial/NatPolynomial.lean)
+- `computer-science-verification`: [`PolyFun/Interaction/Concurrent/Control.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/PolyFun/Interaction/Concurrent/Control.lean)
+- `formalized-papers-general`: [`Examples/IO/Console.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/Examples/IO/Console.lean)
+- `formalized-papers-general`: [`Examples/IO/Storage.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/Examples/IO/Storage.lean)
+- `formalized-papers-general`: [`Examples/Parliament.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/Examples/Parliament.lean)
+- `geometry-topology`: [`PolyFun/PFunctor/Lens/BangW/Euclidean.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/PolyFun/PFunctor/Lens/BangW/Euclidean.lean)
+- `geometry-topology`: [`PolyFunTest/PFunctor/Lens/EuclideanGather.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/PolyFunTest/PFunctor/Lens/EuclideanGather.lean)
+- `information-game-theory`: [`PolyFun/PFunctor/Dynamical/Game.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/PolyFun/PFunctor/Dynamical/Game.lean)
+- `information-game-theory`: [`PolyFunTest/PFunctor/Dynamical/GameExamples.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/PolyFunTest/PFunctor/Dynamical/GameExamples.lean)
+- `information-game-theory`: [`scripts/PolyFunAxiomSweepTestFixtures/Tainted/Mutual.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/scripts/PolyFunAxiomSweepTestFixtures/Tainted/Mutual.lean)
+- `linear-representation`: [`PolyFun/PFunctor/Comonoid/StateTensor.lean`](https://github.com/Verified-zkEVM/PolyFun/blob/65606163d1a40f66f518eb01d4a87556bbf5a598/PolyFun/PFunctor/Comonoid/StateTensor.lean)

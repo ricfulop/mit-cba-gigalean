@@ -2,8 +2,8 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `341,298`
-- **Contributing Repositories:** `316`
+- **Total Formal Files:** `433,418`
+- **Contributing Repositories:** `610`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
@@ -17,42 +17,42 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 25,206 | 30,783 | `d677a8a3` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 21,716 | 26,496 | `135d736e` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 19,546 | 23,885 | `aeb45a5b` |
+| [`chenson2018/finite-integral-ra`](../by-repo/chenson2018__finite-integral-ra.md) | 17,147 | 17,165 | `e350b2a3` |
+| [`eureka-aii/eureka`](../by-repo/eureka-aii__eureka.md) | 10,819 | 11,143 | `dd287680` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 8,015 | 56,865 | `37b55093` |
+| [`Queuingtheorydotcom/11SquaresFormalized`](../by-repo/Queuingtheorydotcom__11SquaresFormalized.md) | 7,861 | 7,928 | `cdc746ed` |
+| [`Beneficial-AI-Foundation/vericoding-benchmark`](../by-repo/Beneficial-AI-Foundation__vericoding-benchmark.md) | 7,767 | 7,807 | `387cd699` |
+| [`Visio-Vanitas/buchstab-switching`](../by-repo/Visio-Vanitas__buchstab-switching.md) | 6,836 | 7,134 | `9ec62da6` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 5,552 | 8,118 | `399dad55` |
+| [`M32026/3d-sticky-kakeya`](../by-repo/M32026__3d-sticky-kakeya.md) | 5,038 | 6,122 | `f9d15cd6` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 4,636 | 5,671 | `8a6ed789` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 4,331 | 6,480 | `6bb031d7` |
+| [`mit-pdos/xv6iris`](../by-repo/mit-pdos__xv6iris.md) | 2,999 | 3,035 | `5cb9df99` |
 | [`Verified-zkEVM/evm-asm`](../by-repo/Verified-zkEVM__evm-asm.md) | 2,771 | 3,120 | `7e65e4d0` |
-| [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 2,753 | 4,662 | `00dccfaf` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,131 | 65,807 | `16b31b06` |
-| [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | 2,102 | 2,569 | `a150999e` |
-| [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | 1,487 | 1,794 | `e4ec360a` |
-| [`leanprover/lean-eval`](../by-repo/leanprover__lean-eval.md) | 1,425 | 2,463 | `063acb7e` |
-| [`nikhgarg/AppliedModelingLib`](../by-repo/nikhgarg__AppliedModelingLib.md) | 1,401 | 2,232 | `194edcc9` |
-| [`google-deepmind/cryptids`](../by-repo/google-deepmind__cryptids.md) | 1,207 | 1,368 | `8823464b` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `cfsg` | 75,157 |
 | `LeanPool` | 37,607 |
+| `Solution` | 8,095 |
+| `packages` | 8,044 |
+| `specs` | 7,141 |
+| `k2` | 6,815 |
+| `Examples` | 5,098 |
 | `Kernels` | 4,982 |
-| `Examples` | 3,469 |
+| `Catalog` | 4,541 |
+| `Challenges` | 4,509 |
+| `Sqpack` | 4,453 |
+| `MyLeanRepo` | 4,048 |
+| `ElevenSquare` | 3,398 |
+| `solutions` | 2,786 |
 | `EvmAsm` | 2,756 |
 | `lattices` | 2,681 |
+| `Xv6` | 2,126 |
+| `Complexitylib` | 2,056 |
+| `Tests` | 1,934 |
 | `v1` | 1,855 |
-| `stacks` | 1,852 |
-| `Domains` | 1,448 |
-| `DomainsTest` | 1,426 |
-| `generated` | 1,394 |
-| `examples` | 1,224 |
-| `tests` | 1,205 |
-| `WantedExt` | 1,173 |
-| `BusyBeaver` | 1,101 |
-| `papers` | 984 |
-| `eth` | 801 |
-| `Tests` | 749 |
-| `Verified` | 688 |
-| `lean4` | 674 |
 
 ## Sample Indexed Modules
 
