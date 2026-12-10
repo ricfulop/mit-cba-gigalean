@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `554b68e71ada4b4af7d48e860179a67400fc4ec7`
 - **Formal Proof Files:** `109` (out of `125` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teorth__analysis.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `2.89 MB` | **Stars:** `2,022` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.89 MB` | **Stars:** `2,023` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-29T00:57:26Z`
 - **Notes:** Terence Tao's Lean 4 Analysis textbook companion formalization.
 
