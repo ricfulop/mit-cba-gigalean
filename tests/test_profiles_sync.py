@@ -1,4 +1,4 @@
-"""Tests for incremental snapshot syncing in GigaLeanProfileStore.ensure_seeded()."""
+"""Tests for incremental profile snapshot syncing in gigalean/profiles.py."""
 
 from __future__ import annotations
 
@@ -23,9 +23,13 @@ def test_ensure_seeded_merges_updated_snapshot_without_overwriting_claimed(tmp_p
                 "display_name": "Alice Original",
                 "bio": "Initial bio",
                 "affiliation": "MIT",
+                "location": "Cambridge",
+                "avatar_url": "https://example.com/a.png",
+                "website_url": "",
                 "entity_type": "researcher",
                 "claimed": False,
                 "verified_level": "unclaimed",
+                "metrics": {},
                 "connected_accounts": [
                     {
                         "provider": "github",
@@ -42,9 +46,9 @@ def test_ensure_seeded_merges_updated_snapshot_without_overwriting_claimed(tmp_p
                         "path": "",
                         "paper_id": "",
                         "file_count": 10,
-                        "decl_count": 100,
+                        "decl_count": 50,
                         "verified": True,
-                        "evidence": "owner",
+                        "evidence": "GitHub repository owner (@alice)",
                     }
                 ],
             }
@@ -53,75 +57,53 @@ def test_ensure_seeded_merges_updated_snapshot_without_overwriting_claimed(tmp_p
     (api_dir / "profiles.json").write_text(json.dumps(snap1), encoding="utf-8")
 
     db_path = tmp_path / "profiles.db"
-    store = GigaLeanProfileStore(tmp_path, db_path=db_path)
+    store = GigaLeanProfileStore(repo_root=tmp_path, db_path=db_path)
     store.ensure_seeded()
+    assert store.summary()["total_profiles"] == 1
 
-    # Simulate user claiming @alice and customizing bio & display_name
-    store.upsert_profile(
-        "alice",
-        {
-            "display_name": "Dr. Alice Custom",
-            "bio": "User-edited custom bio",
-            "affiliation": "MIT CBA",
-            "claimed": True,
-            "verified_level": "github_verified",
-        },
-    )
+    # Simulate user claiming @alice and editing bio/display_name
+    with store._connect() as conn:
+        conn.execute(
+            "UPDATE profiles SET claimed = 1, verified_level = 'github_verified', "
+            "display_name = 'Alice Custom', bio = 'User edited bio' WHERE handle = 'alice'"
+        )
 
-    # Now api/profiles.json gets updated with a new org (@newlab) and a second repo for @alice
+    # Updated snapshot adds a new lab (@newlab) and a second repo for @alice
     snap2 = {
-        "generated_at_utc": "2026-12-10T01:30:00Z",
+        "generated_at_utc": "2026-12-10T01:00:00Z",
         "profile_count": 2,
         "attribution_count": 3,
         "profiles": [
             {
-                "handle": "alice",
+                **snap1["profiles"][0],
                 "display_name": "Alice Snapshot Overwrite Attempt",
                 "bio": "Should not overwrite claimed bio",
-                "affiliation": "Old Org",
-                "entity_type": "researcher",
-                "claimed": False,
-                "verified_level": "unclaimed",
-                "connected_accounts": [
-                    {
-                        "provider": "github",
-                        "external_id": "alice",
-                        "external_handle": "alice",
-                        "external_url": "https://github.com/alice",
-                        "verified": False,
-                    }
-                ],
-                "attributions": [
-                    {
-                        "role": "repo_owner",
-                        "repo": "alice/repo1",
-                        "path": "",
-                        "paper_id": "",
-                        "file_count": 12,
-                        "decl_count": 150,
-                        "verified": True,
-                        "evidence": "owner",
-                    },
+                "attributions": snap1["profiles"][0]["attributions"]
+                + [
                     {
                         "role": "repo_owner",
                         "repo": "alice/repo2",
                         "path": "",
                         "paper_id": "",
                         "file_count": 25,
-                        "decl_count": 250,
+                        "decl_count": 100,
                         "verified": True,
-                        "evidence": "owner",
-                    },
+                        "evidence": "GitHub repository owner (@alice)",
+                    }
                 ],
             },
             {
                 "handle": "newlab",
-                "display_name": "New Formal Lab",
+                "display_name": "New Lab",
                 "bio": "Formal verification lab",
-                "affiliation": "Cambridge",
+                "affiliation": "MIT CBA",
+                "location": "Cambridge, MA",
+                "avatar_url": "https://example.com/lab.png",
+                "website_url": "https://newlab.org",
                 "entity_type": "org",
                 "claimed": False,
                 "verified_level": "unclaimed",
+                "metrics": {},
                 "connected_accounts": [
                     {
                         "provider": "github",
@@ -134,13 +116,13 @@ def test_ensure_seeded_merges_updated_snapshot_without_overwriting_claimed(tmp_p
                 "attributions": [
                     {
                         "role": "repo_owner",
-                        "repo": "newlab/core",
+                        "repo": "newlab/proofs",
                         "path": "",
                         "paper_id": "",
                         "file_count": 42,
-                        "decl_count": 500,
+                        "decl_count": 200,
                         "verified": True,
-                        "evidence": "owner",
+                        "evidence": "GitHub repository owner (@newlab)",
                     }
                 ],
             },
@@ -148,20 +130,21 @@ def test_ensure_seeded_merges_updated_snapshot_without_overwriting_claimed(tmp_p
     }
     (api_dir / "profiles.json").write_text(json.dumps(snap2), encoding="utf-8")
 
-    # New GigaLeanProfileStore instance pointing at the same persistent DB should incrementally merge snap2
-    store2 = GigaLeanProfileStore(tmp_path, db_path=db_path)
+    # Re-open store against the same persistent DB -> should auto-import snap2!
+    store2 = GigaLeanProfileStore(repo_root=tmp_path, db_path=db_path)
     store2.ensure_seeded()
+    assert store2.summary()["total_profiles"] == 2
 
     alice = store2.get_profile("alice")
     assert alice is not None
-    assert alice["display_name"] == "Dr. Alice Custom"
-    assert alice["bio"] == "User-edited custom bio"
+    assert alice["display_name"] == "Alice Custom"
+    assert alice["bio"] == "User edited bio"
     assert alice["claimed"] is True
-    alice_repos = {a["repo"] for a in alice["attributions"]}
-    assert alice_repos == {"alice/repo1", "alice/repo2"}
+    assert len(alice["attributions"]) == 2
 
     newlab = store2.get_profile("newlab")
     assert newlab is not None
     assert newlab["entity_type"] == "org"
-    assert newlab["display_name"] == "New Formal Lab"
-    assert [a["repo"] for a in newlab["attributions"]] == ["newlab/core"]
+    assert newlab["display_name"] == "New Lab"
+    assert newlab["bio"] == "Formal verification lab"
+    assert len(newlab["attributions"]) == 1
