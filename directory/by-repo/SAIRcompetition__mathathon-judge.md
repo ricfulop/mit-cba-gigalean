@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4d6098d263275ff1cb0308908a693e776c116f53`
 - **Formal Proof Files:** `86` (out of `357` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SAIRcompetition__mathathon-judge.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `2.26 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.26 MB` | **Stars:** `4` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-14T03:52:41Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 

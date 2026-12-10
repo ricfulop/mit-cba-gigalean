@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `48aa36cc90afdf41b5cd64b92ebd5d2676a0c8fa`
 - **Formal Proof Files:** `806` (out of `894` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gdanezis__lean-dag.jsonl.gz` (9.2 KB)
-- **Upstream Git Size:** `22.86 MB` | **Stars:** `13` | **License:** `MIT`
+- **Upstream Git Size:** `22.86 MB` | **Stars:** `14` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-11-28T06:58:57Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

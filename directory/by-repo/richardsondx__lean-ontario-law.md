@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/richardsondx/lean-ontario-law
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a2ca1d571a1fe6fc2a5986057e3df4a8ddcc936e`
-- **Formal Proof Files:** `84` (out of `146` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `560dff10283443a7f5847fc14bda3a6a9c0ccd5e`
+- **Formal Proof Files:** `84` (out of `147` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/richardsondx__lean-ontario-law.jsonl.gz` (775 B)
 - **Upstream Git Size:** `4.96 MB` | **Stars:** `14` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-10T03:12:18Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-10T15:04:36Z`
 - **Notes:** Ontario law formalized in Lean 4: consolidated statutes in force.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch richardsondx/lean-ontario-law --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `law-policy-compliance`: [`Gen/en-regulations-01.lean`](https://github.com/richardsondx/lean-ontario-law/blob/a2ca1d571a1fe6fc2a5986057e3df4a8ddcc936e/Gen/en-regulations-01.lean)
-- `law-policy-compliance`: [`Gen/en-regulations-02.lean`](https://github.com/richardsondx/lean-ontario-law/blob/a2ca1d571a1fe6fc2a5986057e3df4a8ddcc936e/Gen/en-regulations-02.lean)
-- `law-policy-compliance`: [`Gen/en-regulations-03.lean`](https://github.com/richardsondx/lean-ontario-law/blob/a2ca1d571a1fe6fc2a5986057e3df4a8ddcc936e/Gen/en-regulations-03.lean)
+- `law-policy-compliance`: [`Gen/en-regulations-01.lean`](https://github.com/richardsondx/lean-ontario-law/blob/560dff10283443a7f5847fc14bda3a6a9c0ccd5e/Gen/en-regulations-01.lean)
+- `law-policy-compliance`: [`Gen/en-regulations-02.lean`](https://github.com/richardsondx/lean-ontario-law/blob/560dff10283443a7f5847fc14bda3a6a9c0ccd5e/Gen/en-regulations-02.lean)
+- `law-policy-compliance`: [`Gen/en-regulations-03.lean`](https://github.com/richardsondx/lean-ontario-law/blob/560dff10283443a7f5847fc14bda3a6a9c0ccd5e/Gen/en-regulations-03.lean)

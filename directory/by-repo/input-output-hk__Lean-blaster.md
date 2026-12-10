@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `261` (out of `281` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/input-output-hk__Lean-blaster.jsonl.gz` (2.9 KB)
 - **Upstream Git Size:** `8.40 MB` | **Stars:** `66` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-10T11:50:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-10T13:15:23Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `196e6980742ad8f3910b2d385b2464407fb75bb2`
 - **Formal Proof Files:** `23` (out of `859` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wieslawsoltes__LeanUI.jsonl.gz` (625 B)
-- **Upstream Git Size:** `15.08 MB` | **Stars:** `76` | **License:** `MIT`
+- **Upstream Git Size:** `15.08 MB` | **Stars:** `77` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T14:30:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

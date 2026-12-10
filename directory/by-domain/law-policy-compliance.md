@@ -2,7 +2,7 @@
 
 Formal models of statutes, authorization policy languages, and compliance rules.
 
-- **Total Formal Files:** `101,079`
+- **Total Formal Files:** `101,745`
 - **Contributing Repositories:** `10`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain law-policy-compliance`
 
@@ -11,14 +11,14 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 |---|---:|---:|---|
 | [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 84,152 | 84,152 | `07d1dc15` |
 | [`andrewkoumoudjian/lean-qc-law`](../by-repo/andrewkoumoudjian__lean-qc-law.md) | 12,275 | 12,275 | `5ae47a69` |
-| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,283 | 2,283 | `71f15ee4` |
-| [`lukaskawerau/lean4germanlaw`](../by-repo/lukaskawerau__lean4germanlaw.md) | 1,163 | 1,163 | `4b2b9c79` |
-| [`CoyStan/lean-mexican-law`](../by-repo/CoyStan__lean-mexican-law.md) | 605 | 605 | `582f99c6` |
+| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,283 | 2,283 | `49e632aa` |
+| [`lukaskawerau/lean4germanlaw`](../by-repo/lukaskawerau__lean4germanlaw.md) | 1,649 | 1,649 | `5ceb1940` |
+| [`CoyStan/lean-mexican-law`](../by-repo/CoyStan__lean-mexican-law.md) | 779 | 779 | `d6b6c292` |
 | [`cedar-policy/cedar-spec`](../by-repo/cedar-policy__cedar-spec.md) | 408 | 408 | `b182068f` |
-| [`richardsondx/lean-ontario-law`](../by-repo/richardsondx__lean-ontario-law.md) | 84 | 84 | `a2ca1d57` |
-| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 60 | 60 | `4e63972b` |
+| [`richardsondx/lean-ontario-law`](../by-repo/richardsondx__lean-ontario-law.md) | 84 | 84 | `560dff10` |
+| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 66 | 66 | `0f662cbc` |
 | [`hristovassilev/lean-montreal-law`](../by-repo/hristovassilev__lean-montreal-law.md) | 26 | 26 | `286f1991` |
-| [`thoriqakbar0/hukum-id-lean`](../by-repo/thoriqakbar0__hukum-id-lean.md) | 23 | 23 | `1d82d9c4` |
+| [`thoriqakbar0/hukum-id-lean`](../by-repo/thoriqakbar0__hukum-id-lean.md) | 23 | 23 | `1c3cf33b` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -27,15 +27,15 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 | `QcLaw` | 12,267 |
 | `UsLaw` | 6,599 |
 | `lean` | 2,283 |
-| `GermanLegalLean` | 1,161 |
-| `MxLaw` | 604 |
+| `GermanLegalLean` | 1,647 |
+| `MxLaw` | 777 |
 | `cedar-lean` | 408 |
 | `Logic` | 84 |
 | `Gen` | 81 |
-| `CnLaw` | 58 |
+| `CnLaw` | 64 |
 | `Godel` | 29 |
 | `MontrealLaw` | 24 |
-| `Root` | 14 |
+| `Root` | 15 |
 | `HukumID` | 14 |
 | `BillLint` | 6 |
 | `app` | 6 |

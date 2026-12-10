@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `36a7230205ca1d5d980e04272631b15f6a21e65d`
 - **Formal Proof Files:** `215` (out of `870` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fanlong__compcert4lean.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `101.94 MB` | **Stars:** `18` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `101.94 MB` | **Stars:** `19` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-10T10:46:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

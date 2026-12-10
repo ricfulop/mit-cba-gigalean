@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4f0c2887128b6c669509df8647fd8c98012e28af`
 - **Formal Proof Files:** `12` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dwrensha__Chess.lean.jsonl.gz` (282 B)
-- **Upstream Git Size:** `69.0 KB` | **Stars:** `41` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `69.0 KB` | **Stars:** `42` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-02-14T23:53:24Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

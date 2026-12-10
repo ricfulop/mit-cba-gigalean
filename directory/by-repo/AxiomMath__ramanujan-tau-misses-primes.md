@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `58669f754852dbd4b7afa061b0272bd93ecf35b4`
 - **Formal Proof Files:** `2` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__ramanujan-tau-misses-primes.jsonl.gz` (188 B)
-- **Upstream Git Size:** `115.0 KB` | **Stars:** `12` | **License:** `MIT`
+- **Upstream Git Size:** `115.0 KB` | **Stars:** `13` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-11T07:54:19Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/HuggingMath/TheoremOS
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e2dcbf326e353254eabb61fe004f808fa0b90a37`
+- **Pinned Commit (`main`):** `2e42b6db7d5295846b1ab1d95ebe52053a019730`
 - **Formal Proof Files:** `406` (out of `1,598` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HuggingMath__TheoremOS.jsonl.gz` (6.1 KB)
-- **Upstream Git Size:** `43.07 MB` | **Stars:** `52` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T11:59:45Z`
+- **Upstream Git Size:** `43.27 MB` | **Stars:** `52` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T12:58:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -36,14 +36,14 @@ python3 scripts/gigalean.py fetch HuggingMath/TheoremOS --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`in-progress/szemeredi/workers/solver/generated/szemeredi/Challenge.lean`](https://github.com/HuggingMath/TheoremOS/blob/e2dcbf326e353254eabb61fe004f808fa0b90a37/in-progress/szemeredi/workers/solver/generated/szemeredi/Challenge.lean)
-- `combinatorics`: [`in-progress/szemeredi/workers/solver/generated/szemeredi/Submission.lean`](https://github.com/HuggingMath/TheoremOS/blob/e2dcbf326e353254eabb61fe004f808fa0b90a37/in-progress/szemeredi/workers/solver/generated/szemeredi/Submission.lean)
-- `combinatorics`: [`in-progress/szemeredi/workers/solver/generated/szemeredi/Submission/Helpers.lean`](https://github.com/HuggingMath/TheoremOS/blob/e2dcbf326e353254eabb61fe004f808fa0b90a37/in-progress/szemeredi/workers/solver/generated/szemeredi/Submission/Helpers.lean)
-- `formalized-papers-general`: [`docs/examples/anderson-step-potential/AndersonStepPotential.lean`](https://github.com/HuggingMath/TheoremOS/blob/e2dcbf326e353254eabb61fe004f808fa0b90a37/docs/examples/anderson-step-potential/AndersonStepPotential.lean)
-- `formalized-papers-general`: [`docs/examples/dfa-state-merging/DFAStateMerging.lean`](https://github.com/HuggingMath/TheoremOS/blob/e2dcbf326e353254eabb61fe004f808fa0b90a37/docs/examples/dfa-state-merging/DFAStateMerging.lean)
-- `formalized-papers-general`: [`docs/examples/dimitrov-degree-bound/DimitrovDegreeBound.lean`](https://github.com/HuggingMath/TheoremOS/blob/e2dcbf326e353254eabb61fe004f808fa0b90a37/docs/examples/dimitrov-degree-bound/DimitrovDegreeBound.lean)
-- `tactics-meta-infrastructure`: [`accepted/annals_equiangular_lines_fixed_angle/Submission.lean`](https://github.com/HuggingMath/TheoremOS/blob/e2dcbf326e353254eabb61fe004f808fa0b90a37/accepted/annals_equiangular_lines_fixed_angle/Submission.lean)
-- `tactics-meta-infrastructure`: [`accepted/annals_equiangular_lines_fixed_angle/Submission/Helpers.lean`](https://github.com/HuggingMath/TheoremOS/blob/e2dcbf326e353254eabb61fe004f808fa0b90a37/accepted/annals_equiangular_lines_fixed_angle/Submission/Helpers.lean)
-- `tactics-meta-infrastructure`: [`accepted/annals_fractional_expectation_thresholds/Submission.lean`](https://github.com/HuggingMath/TheoremOS/blob/e2dcbf326e353254eabb61fe004f808fa0b90a37/accepted/annals_fractional_expectation_thresholds/Submission.lean)
-- `theoretical-physics-quantum-gravity`: [`submitted/annals_lorentzian_polynomials/Submission.lean`](https://github.com/HuggingMath/TheoremOS/blob/e2dcbf326e353254eabb61fe004f808fa0b90a37/submitted/annals_lorentzian_polynomials/Submission.lean)
-- `theoretical-physics-quantum-gravity`: [`submitted/annals_lorentzian_polynomials/Submission/Helpers.lean`](https://github.com/HuggingMath/TheoremOS/blob/e2dcbf326e353254eabb61fe004f808fa0b90a37/submitted/annals_lorentzian_polynomials/Submission/Helpers.lean)
+- `combinatorics`: [`in-progress/szemeredi/workers/solver/generated/szemeredi/Challenge.lean`](https://github.com/HuggingMath/TheoremOS/blob/2e42b6db7d5295846b1ab1d95ebe52053a019730/in-progress/szemeredi/workers/solver/generated/szemeredi/Challenge.lean)
+- `combinatorics`: [`in-progress/szemeredi/workers/solver/generated/szemeredi/Submission.lean`](https://github.com/HuggingMath/TheoremOS/blob/2e42b6db7d5295846b1ab1d95ebe52053a019730/in-progress/szemeredi/workers/solver/generated/szemeredi/Submission.lean)
+- `combinatorics`: [`in-progress/szemeredi/workers/solver/generated/szemeredi/Submission/Helpers.lean`](https://github.com/HuggingMath/TheoremOS/blob/2e42b6db7d5295846b1ab1d95ebe52053a019730/in-progress/szemeredi/workers/solver/generated/szemeredi/Submission/Helpers.lean)
+- `formalized-papers-general`: [`docs/examples/anderson-step-potential/AndersonStepPotential.lean`](https://github.com/HuggingMath/TheoremOS/blob/2e42b6db7d5295846b1ab1d95ebe52053a019730/docs/examples/anderson-step-potential/AndersonStepPotential.lean)
+- `formalized-papers-general`: [`docs/examples/dfa-state-merging/DFAStateMerging.lean`](https://github.com/HuggingMath/TheoremOS/blob/2e42b6db7d5295846b1ab1d95ebe52053a019730/docs/examples/dfa-state-merging/DFAStateMerging.lean)
+- `formalized-papers-general`: [`docs/examples/dimitrov-degree-bound/DimitrovDegreeBound.lean`](https://github.com/HuggingMath/TheoremOS/blob/2e42b6db7d5295846b1ab1d95ebe52053a019730/docs/examples/dimitrov-degree-bound/DimitrovDegreeBound.lean)
+- `tactics-meta-infrastructure`: [`accepted/annals_equiangular_lines_fixed_angle/Submission.lean`](https://github.com/HuggingMath/TheoremOS/blob/2e42b6db7d5295846b1ab1d95ebe52053a019730/accepted/annals_equiangular_lines_fixed_angle/Submission.lean)
+- `tactics-meta-infrastructure`: [`accepted/annals_equiangular_lines_fixed_angle/Submission/Helpers.lean`](https://github.com/HuggingMath/TheoremOS/blob/2e42b6db7d5295846b1ab1d95ebe52053a019730/accepted/annals_equiangular_lines_fixed_angle/Submission/Helpers.lean)
+- `tactics-meta-infrastructure`: [`accepted/annals_fractional_expectation_thresholds/Submission.lean`](https://github.com/HuggingMath/TheoremOS/blob/2e42b6db7d5295846b1ab1d95ebe52053a019730/accepted/annals_fractional_expectation_thresholds/Submission.lean)
+- `theoretical-physics-quantum-gravity`: [`submitted/annals_lorentzian_polynomials/Submission.lean`](https://github.com/HuggingMath/TheoremOS/blob/2e42b6db7d5295846b1ab1d95ebe52053a019730/submitted/annals_lorentzian_polynomials/Submission.lean)
+- `theoretical-physics-quantum-gravity`: [`submitted/annals_lorentzian_polynomials/Submission/Helpers.lean`](https://github.com/HuggingMath/TheoremOS/blob/2e42b6db7d5295846b1ab1d95ebe52053a019730/submitted/annals_lorentzian_polynomials/Submission/Helpers.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `aee7df5576a9d996407731c1dffa3b9ccd5be67f`
 - **Formal Proof Files:** `39` (out of `96` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sinhp__Poly.jsonl.gz` (724 B)
-- **Upstream Git Size:** `1.46 MB` | **Stars:** `31` | **License:** `Unknown`
+- **Upstream Git Size:** `1.46 MB` | **Stars:** `32` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-07-10T17:17:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

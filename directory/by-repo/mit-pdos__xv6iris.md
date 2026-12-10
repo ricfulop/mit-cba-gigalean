@@ -5,8 +5,8 @@
 - **Pinned Commit (`lean`):** `5cb9df992c45829f6210b3e4176962d7b7a4c408`
 - **Formal Proof Files:** `3,035` (out of `3,516` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mit-pdos__xv6iris.jsonl.gz` (24.6 KB)
-- **Upstream Git Size:** `766.09 MB` | **Stars:** `61` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-12-02T19:57:37Z`
+- **Upstream Git Size:** `768.58 MB` | **Stars:** `61` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-12-10T15:57:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

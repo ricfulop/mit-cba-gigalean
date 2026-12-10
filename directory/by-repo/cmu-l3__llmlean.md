@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dd16b8c85eff4bb59f89741fb2d25893614f67ed`
 - **Formal Proof Files:** `66` (out of `144` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cmu-l3__llmlean.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `42.47 MB` | **Stars:** `227` | **License:** `MIT`
+- **Upstream Git Size:** `42.47 MB` | **Stars:** `228` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-28T01:07:48Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

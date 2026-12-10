@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e4c029f1412ae3d47116ccf0b3b9ed7001372afb`
 - **Formal Proof Files:** `1,441` (out of `1,601` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__cryptids.jsonl.gz` (20.5 KB)
-- **Upstream Git Size:** `20.69 MB` | **Stars:** `79` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc4` | **Last Pushed:** `2026-12-10T09:12:21Z`
+- **Upstream Git Size:** `20.74 MB` | **Stars:** `79` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc4` | **Last Pushed:** `2026-12-10T17:05:59Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

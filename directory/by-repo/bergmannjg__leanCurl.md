@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `92fe5dbf245d0235ffa1c71c0be7fdc68fdd49a3`
 - **Formal Proof Files:** `24` (out of `61` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bergmannjg__leanCurl.jsonl.gz` (463 B)
-- **Upstream Git Size:** `145.0 KB` | **Stars:** `15` | **License:** `MIT`
+- **Upstream Git Size:** `145.0 KB` | **Stars:** `16` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T09:14:34Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -28,4 +28,4 @@ Neural theorem provers, Lean REPL environments, corpora extractors, and cross-pr
 | [`InternLM/InternLM-Math`](../by-repo/InternLM__InternLM-Math.md) | `lean4` | `curated` | 1 | `ai-provers-benchmarks` | `eaead17b7b` |
 | [`Goedel-LM/Goedel-Prover`](../by-repo/Goedel-LM__Goedel-Prover.md) | `lean4` | `curated` | 0 | `ai-provers-benchmarks` | `d80349d93a` |
 | [`deepseek-ai/DeepSeek-Prover-V2`](../by-repo/deepseek-ai__DeepSeek-Prover-V2.md) | `lean4` | `curated` | 0 | `ai-provers-benchmarks` | `e598a57ea3` |
-| [`harmonic-ai/aristotle`](../by-repo/harmonic-ai__aristotle.md) | `lean4` | `curated` | 0 | `ai-provers-benchmarks` | `6762c164c4` |
+| [`harmonic-ai/aristotle`](../by-repo/harmonic-ai__aristotle.md) | `lean4` | `curated` | 0 | `ai-provers-benchmarks` | `5295730630` |

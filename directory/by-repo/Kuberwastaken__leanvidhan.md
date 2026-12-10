@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Kuberwastaken/leanvidhan
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `916227780c92c812d123f451aedf8a84af05f155`
+- **Pinned Commit (`main`):** `975935594953f67d63bd28db667ba424a9fe552f`
 - **Formal Proof Files:** `181` (out of `1,123` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Kuberwastaken__leanvidhan.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `7.87 MB` | **Stars:** `79` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T11:34:53Z`
+- **Upstream Git Size:** `7.93 MB` | **Stars:** `140` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T13:22:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch Kuberwastaken/leanvidhan --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Audit.lean`](https://github.com/Kuberwastaken/leanvidhan/blob/916227780c92c812d123f451aedf8a84af05f155/Audit.lean)
-- `tactics-meta-infrastructure`: [`Leanvidhan.lean`](https://github.com/Kuberwastaken/leanvidhan/blob/916227780c92c812d123f451aedf8a84af05f155/Leanvidhan.lean)
-- `tactics-meta-infrastructure`: [`Leanvidhan/Acts.lean`](https://github.com/Kuberwastaken/leanvidhan/blob/916227780c92c812d123f451aedf8a84af05f155/Leanvidhan/Acts.lean)
-- `tensors-ml-gpu`: [`Leanvidhan/Kernel/Cite.lean`](https://github.com/Kuberwastaken/leanvidhan/blob/916227780c92c812d123f451aedf8a84af05f155/Leanvidhan/Kernel/Cite.lean)
-- `tensors-ml-gpu`: [`Leanvidhan/Kernel/History.lean`](https://github.com/Kuberwastaken/leanvidhan/blob/916227780c92c812d123f451aedf8a84af05f155/Leanvidhan/Kernel/History.lean)
-- `tensors-ml-gpu`: [`Leanvidhan/Kernel/Search.lean`](https://github.com/Kuberwastaken/leanvidhan/blob/916227780c92c812d123f451aedf8a84af05f155/Leanvidhan/Kernel/Search.lean)
+- `tactics-meta-infrastructure`: [`Audit.lean`](https://github.com/Kuberwastaken/leanvidhan/blob/975935594953f67d63bd28db667ba424a9fe552f/Audit.lean)
+- `tactics-meta-infrastructure`: [`Leanvidhan.lean`](https://github.com/Kuberwastaken/leanvidhan/blob/975935594953f67d63bd28db667ba424a9fe552f/Leanvidhan.lean)
+- `tactics-meta-infrastructure`: [`Leanvidhan/Acts.lean`](https://github.com/Kuberwastaken/leanvidhan/blob/975935594953f67d63bd28db667ba424a9fe552f/Leanvidhan/Acts.lean)
+- `tensors-ml-gpu`: [`Leanvidhan/Kernel/Cite.lean`](https://github.com/Kuberwastaken/leanvidhan/blob/975935594953f67d63bd28db667ba424a9fe552f/Leanvidhan/Kernel/Cite.lean)
+- `tensors-ml-gpu`: [`Leanvidhan/Kernel/History.lean`](https://github.com/Kuberwastaken/leanvidhan/blob/975935594953f67d63bd28db667ba424a9fe552f/Leanvidhan/Kernel/History.lean)
+- `tensors-ml-gpu`: [`Leanvidhan/Kernel/Search.lean`](https://github.com/Kuberwastaken/leanvidhan/blob/975935594953f67d63bd28db667ba424a9fe552f/Leanvidhan/Kernel/Search.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `eaead17b7b95670f0592f5b818080fb6762f3fdf`
 - **Formal Proof Files:** `1` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/InternLM__InternLM-Math.jsonl.gz` (145 B)
-- **Upstream Git Size:** `1.85 MB` | **Stars:** `553` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.85 MB` | **Stars:** `554` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2024-10-22T16:18:00Z`
 - **Notes:** InternLM-Math & Lean-GitHub open formal reasoning toolchain.
 

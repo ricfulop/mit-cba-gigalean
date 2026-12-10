@@ -8,4 +8,4 @@ Large peer-reviewed formalization archives in Isabelle/HOL, Rocq/Coq, and Metama
 |---|---|---|---:|---|---|
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | `isabelle` | `curated` | 10,651 | `isabelle-afp` | `ed291c3698` |
 | [`math-comp/math-comp`](../by-repo/math-comp__math-comp.md) | `rocq` | `curated` | 150 | `algebra` | `e42f9e4bde` |
-| [`metamath/set.mm`](../by-repo/metamath__set.mm.md) | `metamath` | `curated` | 9 | `metamath-foundations` | `d4351fbe07` |
+| [`metamath/set.mm`](../by-repo/metamath__set.mm.md) | `metamath` | `curated` | 9 | `metamath-foundations` | `4117c0ced2` |

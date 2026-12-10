@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fcd6bc23e398c2a8bec9d1da5e17bcf610f89f9a`
 - **Formal Proof Files:** `35` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/girving__series.jsonl.gz` (574 B)
-- **Upstream Git Size:** `302.0 KB` | **Stars:** `15` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `302.0 KB` | **Stars:** `16` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-29T03:05:36Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
