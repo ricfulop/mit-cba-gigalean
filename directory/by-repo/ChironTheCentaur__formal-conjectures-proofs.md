@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `366` (out of `483` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ChironTheCentaur__formal-conjectures-proofs.jsonl.gz` (5.4 KB)
 - **Upstream Git Size:** `8.73 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-10T22:21:37Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-10T23:37:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (14 entries) — Cramér (1936) Prime Gap and Mean-Square Prime Gap Bounds under the Riemann Hypothesis.
 
 ## Agent Commands

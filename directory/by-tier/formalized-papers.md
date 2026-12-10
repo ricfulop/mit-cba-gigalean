@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `79` | **Total Formal Files:** `434,039`
+- **Repositories:** `79` | **Total Formal Files:** `434,040`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -28,7 +28,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`Apsiape/explicit-game-exponential-entanglement`](../by-repo/Apsiape__explicit-game-exponential-entanglement.md) | `lean4` | `curated` | 727 | `tactics-meta-infrastructure` | `238e4c2a7b` |
 | [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | `lean4` | `community` | 726 | `formalized-papers-general` | `75d5e89d3d` |
 | [`google-deepmind/formal-papers-2010`](../by-repo/google-deepmind__formal-papers-2010.md) | `lean4` | `community` | 658 | `formalized-papers-general` | `51564705e8` |
-| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 613 | `tactics-meta-infrastructure` | `c7ac8473e6` |
+| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 614 | `tactics-meta-infrastructure` | `2420722da9` |
 | [`google-deepmind/formal-papers-2009`](../by-repo/google-deepmind__formal-papers-2009.md) | `lean4` | `community` | 489 | `formalized-papers-general` | `3a9c8002c3` |
 | [`Apsiape/perfect-play-arithmetical-hierarchy`](../by-repo/Apsiape__perfect-play-arithmetical-hierarchy.md) | `lean4` | `curated` | 480 | `tactics-meta-infrastructure` | `b4bf52f9c9` |
 | [`google-deepmind/formal-papers-2011`](../by-repo/google-deepmind__formal-papers-2011.md) | `lean4` | `community` | 454 | `formalized-papers-general` | `57dc3db1d9` |

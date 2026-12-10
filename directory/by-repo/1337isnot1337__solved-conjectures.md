@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8,382` (out of `21,208` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/1337isnot1337__solved-conjectures.jsonl.gz` (87.3 KB)
 - **Upstream Git Size:** `124.19 MB` | **Stars:** `229` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T19:07:45Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T23:26:46Z`
 - **Notes:** AI-curated Lean 4 formalizations of solved mathematical conjectures.
 
 ## Agent Commands
