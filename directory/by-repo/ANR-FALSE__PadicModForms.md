@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `0e7837fda416f52913166337d7e51fc0d0ffb3ba`
 - **Formal Proof Files:** `64` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ANR-FALSE__PadicModForms.jsonl.gz` (950 B)
-- **Upstream Git Size:** `1.11 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.11 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-02T21:42:48Z`
 - **Notes:** Formalization of algebraic and p-adic modular forms in Lean 4.
 

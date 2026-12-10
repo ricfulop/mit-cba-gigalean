@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/cedar-policy/cedar-spec
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7e39b9363271d6adc71780a793a41dc762c9cd3f`
+- **Pinned Commit (`main`):** `b182068fb59ab06789b565e177156b7abceeafce`
 - **Formal Proof Files:** `408` (out of `905` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cedar-policy__cedar-spec.jsonl.gz` (4.3 KB)
 - **Upstream Git Size:** `11.10 MB` | **Stars:** `241` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `cedar-lean/lean-toolchain` | **Last Pushed:** `2026-12-08T19:28:27Z`
+- **Lean Toolchain:** `cedar-lean/lean-toolchain` | **Last Pushed:** `2026-12-09T19:10:37Z`
 - **Notes:** AWS Cedar authorization policy language definitional specification and Lean 4 proofs.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch cedar-policy/cedar-spec --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `law-policy-compliance`: [`cedar-lean/Cedar.lean`](https://github.com/cedar-policy/cedar-spec/blob/7e39b9363271d6adc71780a793a41dc762c9cd3f/cedar-lean/Cedar.lean)
-- `law-policy-compliance`: [`cedar-lean/Cedar/Data.lean`](https://github.com/cedar-policy/cedar-spec/blob/7e39b9363271d6adc71780a793a41dc762c9cd3f/cedar-lean/Cedar/Data.lean)
-- `law-policy-compliance`: [`cedar-lean/Cedar/Data/Int64.lean`](https://github.com/cedar-policy/cedar-spec/blob/7e39b9363271d6adc71780a793a41dc762c9cd3f/cedar-lean/Cedar/Data/Int64.lean)
+- `law-policy-compliance`: [`cedar-lean/Cedar.lean`](https://github.com/cedar-policy/cedar-spec/blob/b182068fb59ab06789b565e177156b7abceeafce/cedar-lean/Cedar.lean)
+- `law-policy-compliance`: [`cedar-lean/Cedar/Data.lean`](https://github.com/cedar-policy/cedar-spec/blob/b182068fb59ab06789b565e177156b7abceeafce/cedar-lean/Cedar/Data.lean)
+- `law-policy-compliance`: [`cedar-lean/Cedar/Data/Int64.lean`](https://github.com/cedar-policy/cedar-spec/blob/b182068fb59ab06789b565e177156b7abceeafce/cedar-lean/Cedar/Data/Int64.lean)
