@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-10T18:20:41Z",
+  "checked_at_utc": "2026-12-10T22:52:08Z",
   "lookback_days": 14,
-  "candidate_count": 35,
+  "candidate_count": 33,
   "candidates": [
     {
       "full_name": "agenticsnz/unsorry",
@@ -12,7 +12,7 @@
       "description": "Autonomous agents proving theorems in Lean 4 - SETI@Home but for maths proofs using LLMs. Git is the queue, the kernel is the gate, no sorry survives.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "reservoir_index",
-      "head_sha": "ed6ea5dfbab56c15f12a86c1a2ee8d756904f946"
+      "head_sha": "08724dfbcfbbf0ead040c3593bd1a4ef8f64e00c"
     },
     {
       "full_name": "ixaxaar/monoid.space",
@@ -52,11 +52,11 @@
       "html_url": "https://github.com/LightLikeProject/lightlike",
       "stars": 5,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T22:30:04Z",
+      "pushed_at": "2026-12-10T21:05:25Z",
       "description": "The mathematics of fundamental physics in Lean 4: general relativity, cosmology, quantum gravity. Kernel-checked results with their sources, and precisely stated open problems. Built on Mathlib and Physlib. Open to contributors and their AI agents.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "55b606fe6ea9367b577db87f143069a9e5e3c2ef"
+      "head_sha": "d1b22247ce335cbf54c73394fb6c0d606ee89295"
     },
     {
       "full_name": "qedia/quantum-formal-verification",
@@ -172,17 +172,6 @@
       "head_sha": "1a18d49c881894e3db5fa68ab3cf286294c3f089"
     },
     {
-      "full_name": "0thernes/schur-clifford-frontier",
-      "html_url": "https://github.com/0thernes/schur-clifford-frontier",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-06T12:41:48Z",
-      "description": "Zero-Mathlib Lean 4.35.0 proofs & 6-engine exact verification resolving four Clifford-ceiling open problems and reducing the 32,768 four-qubit Galois cocycles to 21 AGL(4,2)-orbits.",
-      "suggested_domain": "quantum-computation-info",
-      "discovery_source": "github_search",
-      "head_sha": "6f8e36014836e59b9215745f6368eeb8dea819f2"
-    },
-    {
       "full_name": "QuantuLabs/basalt",
       "html_url": "https://github.com/QuantuLabs/basalt",
       "stars": 3,
@@ -216,17 +205,6 @@
       "head_sha": "0efc798d53bcafe78ddbaa3790bee47e56d9d5cb"
     },
     {
-      "full_name": "brandonrdug/holonics",
-      "html_url": "https://github.com/brandonrdug/holonics",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-10T08:18:27Z",
-      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "b3c812e5e314ef30d940f6a2bed8a9a5b00289da"
-    },
-    {
       "full_name": "zksecurity/CompStark",
       "html_url": "https://github.com/zksecurity/CompStark",
       "stars": 3,
@@ -238,26 +216,37 @@
       "head_sha": "ac82a70bc0df5d2fcebc24425586b32a580397c0"
     },
     {
-      "full_name": "Th0rgal/lean-native",
-      "html_url": "https://github.com/Th0rgal/lean-native",
+      "full_name": "brandonrdug/holonics",
+      "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-10T17:37:14Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
+      "pushed_at": "2026-12-10T20:57:28Z",
+      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "653b3fffd9c4e6d5a96144920b5e0a738c0b5d25"
+      "head_sha": "47db8f19427d4a2ba029ec4cba530852f26f46a2"
     },
     {
       "full_name": "jeffgurd888/thet-logos",
       "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-10T17:41:31Z",
+      "pushed_at": "2026-12-10T22:32:06Z",
       "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "f3a2f8a70119133c08a58dd82144afd2bf038573"
+      "head_sha": "38020d8a26f189d3d4886bfd626503e19a64bb5d"
+    },
+    {
+      "full_name": "Th0rgal/lean-native",
+      "html_url": "https://github.com/Th0rgal/lean-native",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-10T22:40:31Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "18cadaf1d1293aff7d1ecf823a314507ec3d9e38"
     },
     {
       "full_name": "addison-jpg/pnp-general",
@@ -341,33 +330,22 @@
       "html_url": "https://github.com/lilalittle/asymmetric-tensor",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-10T08:12:29Z",
+      "pushed_at": "2026-12-10T20:20:20Z",
       "description": "Lean 4 formalization of the asymmetric metric-tensor and the thermodynamic equation of state, by Binyamin Tsadik Bair-Mosheh",
       "suggested_domain": "geometry-topology",
       "discovery_source": "github_search",
-      "head_sha": "ca6ff98694e772755ee06cdeebb2abe15f95d28b"
-    },
-    {
-      "full_name": "Justus42/matmul-rank-n2m",
-      "html_url": "https://github.com/Justus42/matmul-rank-n2m",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-10T17:45:12Z",
-      "description": "Exact tensor rank of small matrix multiplication formats ⟨n,2,m⟩: Lean proofs and verified schemes. AI-assisted research.",
-      "suggested_domain": "linear-representation",
-      "discovery_source": "github_search",
-      "head_sha": "f36b12a553b8a7b52d5cae4dc57ebffddd289a11"
+      "head_sha": "02617fb634d5f106eee3da2daedf8ab296c72378"
     },
     {
       "full_name": "Th0rgal/lean-infer",
       "html_url": "https://github.com/Th0rgal/lean-infer",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-10T18:03:58Z",
+      "pushed_at": "2026-12-10T22:43:18Z",
       "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "9d32eb451a657673e22f4396344758d88d2c1402"
+      "head_sha": "13432a5c37febf804d3b5efa6782dbfa11415a55"
     },
     {
       "full_name": "KellyJDavis/RiemannHypothesis",

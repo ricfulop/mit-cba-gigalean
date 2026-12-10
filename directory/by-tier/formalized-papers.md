@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `78` | **Total Formal Files:** `430,944`
+- **Repositories:** `79` | **Total Formal Files:** `434,039`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -16,6 +16,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | `lean4` | `curated` | 12,734 | `number-theory` | `5b7e1288f0` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | `lean4` | `curated` | 6,480 | `formalized-papers-general` | `6bb031d7ec` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | `lean4` | `community` | 5,671 | `formalized-papers-general` | `8a6ed7899a` |
+| [`NousResearch/math-and-science`](../by-repo/NousResearch__math-and-science.md) | `lean4` | `curated` | 3,088 | `tactics-meta-infrastructure` | `37014c8528` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | `lean4` | `community` | 2,569 | `formalized-papers-general` | `a150999e55` |
 | [`kanicoro0/triangle-square-dissection`](../by-repo/kanicoro0__triangle-square-dissection.md) | `lean4` | `curated` | 2,553 | `geometry-topology` | `561802fbc8` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | `lean4` | `community` | 1,794 | `formalized-papers-general` | `e4ec360a2c` |
@@ -27,7 +28,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`Apsiape/explicit-game-exponential-entanglement`](../by-repo/Apsiape__explicit-game-exponential-entanglement.md) | `lean4` | `curated` | 727 | `tactics-meta-infrastructure` | `238e4c2a7b` |
 | [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | `lean4` | `community` | 726 | `formalized-papers-general` | `75d5e89d3d` |
 | [`google-deepmind/formal-papers-2010`](../by-repo/google-deepmind__formal-papers-2010.md) | `lean4` | `community` | 658 | `formalized-papers-general` | `51564705e8` |
-| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 606 | `tactics-meta-infrastructure` | `4ef5d73cb4` |
+| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 613 | `tactics-meta-infrastructure` | `c7ac8473e6` |
 | [`google-deepmind/formal-papers-2009`](../by-repo/google-deepmind__formal-papers-2009.md) | `lean4` | `community` | 489 | `formalized-papers-general` | `3a9c8002c3` |
 | [`Apsiape/perfect-play-arithmetical-hierarchy`](../by-repo/Apsiape__perfect-play-arithmetical-hierarchy.md) | `lean4` | `curated` | 480 | `tactics-meta-infrastructure` | `b4bf52f9c9` |
 | [`google-deepmind/formal-papers-2011`](../by-repo/google-deepmind__formal-papers-2011.md) | `lean4` | `community` | 454 | `formalized-papers-general` | `57dc3db1d9` |
