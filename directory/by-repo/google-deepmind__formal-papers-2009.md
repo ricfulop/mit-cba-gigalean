@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `489` (out of `860` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2009.jsonl.gz` (8.9 KB)
 - **Upstream Git Size:** `1.47 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T18:16:24Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T18:07:21Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
