@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `4d0b254baf648ec35faaf90aacaf67778848da01`
 - **Formal Proof Files:** `17` (out of `311` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__theorem_proving_in_lean4.jsonl.gz` (430 B)
-- **Upstream Git Size:** `38.35 MB` | **Stars:** `310` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `38.35 MB` | **Stars:** `311` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-23T10:17:01Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
