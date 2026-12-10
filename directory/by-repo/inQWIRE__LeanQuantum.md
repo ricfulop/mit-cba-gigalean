@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `44fc4eb1f4ba512e659deacd3468fda0a764d162`
 - **Formal Proof Files:** `31` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/inQWIRE__LeanQuantum.jsonl.gz` (548 B)
-- **Upstream Git Size:** `126.0 KB` | **Stars:** `29` | **License:** `MIT`
+- **Upstream Git Size:** `126.0 KB` | **Stars:** `30` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-07-14T20:25:20Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e2d7f755afb5c24fad20214375b2c84a13aaf753`
 - **Formal Proof Files:** `893` (out of `941` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SamuelSchlesinger__leanlings.jsonl.gz` (9.2 KB)
-- **Upstream Git Size:** `900.0 KB` | **Stars:** `35` | **License:** `MIT`
+- **Upstream Git Size:** `900.0 KB` | **Stars:** `36` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-10T13:56:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

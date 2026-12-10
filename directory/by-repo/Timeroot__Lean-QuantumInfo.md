@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Timeroot/Lean-QuantumInfo
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8a30df3999b89a89ac9dcb3484e6770b9d908c9a`
+- **Pinned Commit (`main`):** `94d3fdd8458f2b63c6893d66b1dc62ee12263044`
 - **Formal Proof Files:** `410` (out of `439` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Timeroot__Lean-QuantumInfo.jsonl.gz` (5.5 KB)
-- **Upstream Git Size:** `10.75 MB` | **Stars:** `154` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-08T14:37:59Z`
+- **Upstream Git Size:** `10.79 MB` | **Stars:** `154` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-10T20:55:40Z`
 - **Notes:** Quantum information theory, channels, and entanglement in Lean 4.
 
 ## Agent Commands
@@ -41,19 +41,19 @@ python3 scripts/gigalean.py fetch Timeroot/Lean-QuantumInfo --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`QuantumLib/LeanQIT/Protocols/StateMerging/DirectProtocol.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/LeanQIT/Protocols/StateMerging/DirectProtocol.lean)
-- `formalized-papers-general`: [`QuantumLib/LeanQEC/Examples/BB54.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/LeanQEC/Examples/BB54.lean)
-- `formalized-papers-general`: [`QuantumLib/LeanQEC/Examples/BB72.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/LeanQEC/Examples/BB72.lean)
-- `formalized-papers-general`: [`QuantumLib/LeanQEC/Examples/Planar.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/LeanQEC/Examples/Planar.lean)
-- `information-game-theory`: [`QuantumLib/LeanQIT/Information/Entropy/MutualInformationDPI.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/LeanQIT/Information/Entropy/MutualInformationDPI.lean)
-- `linear-representation`: [`QuantumLib/CliffordProject/Chapters/WeylRepresentation.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/CliffordProject/Chapters/WeylRepresentation.lean)
-- `linear-representation`: [`QuantumLib/CliffordProject/Tools/MatrixAlgebra.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/CliffordProject/Tools/MatrixAlgebra.lean)
-- `quantum-computation-info`: [`QuantumLib/LeanQEC/Stabilizer/Basic.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/LeanQEC/Stabilizer/Basic.lean)
-- `quantum-computation-info`: [`QuantumLib/LeanQEC/Stabilizer/BivariateBicycle.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/LeanQEC/Stabilizer/BivariateBicycle.lean)
-- `quantum-computation-info`: [`QuantumLib/LeanQEC/Stabilizer/CSS.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/LeanQEC/Stabilizer/CSS.lean)
-- `tactics-meta-infrastructure`: [`QuantumLib/LeanQIT/Util/SDP/HermitianPSDTraceDuality.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/LeanQIT/Util/SDP/HermitianPSDTraceDuality.lean)
-- `tactics-meta-infrastructure`: [`QuantumLib/LeanQIT/Util/SDP/PSDCone.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/LeanQIT/Util/SDP/PSDCone.lean)
-- `tactics-meta-infrastructure`: [`QuantumLib/LeanQIT/Util/SDP/StrongDuality.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/LeanQIT/Util/SDP/StrongDuality.lean)
-- `theoretical-physics-quantum-gravity`: [`QuantumLib.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib.lean)
-- `theoretical-physics-quantum-gravity`: [`QuantumLib/CliffordProject.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/CliffordProject.lean)
-- `theoretical-physics-quantum-gravity`: [`QuantumLib/CliffordProject/Chapters/Clifford.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/8a30df3999b89a89ac9dcb3484e6770b9d908c9a/QuantumLib/CliffordProject/Chapters/Clifford.lean)
+- `computer-science-verification`: [`QuantumLib/LeanQIT/Protocols/StateMerging/DirectProtocol.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/LeanQIT/Protocols/StateMerging/DirectProtocol.lean)
+- `formalized-papers-general`: [`QuantumLib/LeanQEC/Examples/BB54.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/LeanQEC/Examples/BB54.lean)
+- `formalized-papers-general`: [`QuantumLib/LeanQEC/Examples/BB72.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/LeanQEC/Examples/BB72.lean)
+- `formalized-papers-general`: [`QuantumLib/LeanQEC/Examples/Planar.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/LeanQEC/Examples/Planar.lean)
+- `information-game-theory`: [`QuantumLib/LeanQIT/Information/Entropy/MutualInformationDPI.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/LeanQIT/Information/Entropy/MutualInformationDPI.lean)
+- `linear-representation`: [`QuantumLib/CliffordProject/Chapters/WeylRepresentation.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/CliffordProject/Chapters/WeylRepresentation.lean)
+- `linear-representation`: [`QuantumLib/CliffordProject/Tools/MatrixAlgebra.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/CliffordProject/Tools/MatrixAlgebra.lean)
+- `quantum-computation-info`: [`QuantumLib/LeanQEC/Stabilizer/Basic.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/LeanQEC/Stabilizer/Basic.lean)
+- `quantum-computation-info`: [`QuantumLib/LeanQEC/Stabilizer/BivariateBicycle.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/LeanQEC/Stabilizer/BivariateBicycle.lean)
+- `quantum-computation-info`: [`QuantumLib/LeanQEC/Stabilizer/CSS.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/LeanQEC/Stabilizer/CSS.lean)
+- `tactics-meta-infrastructure`: [`QuantumLib/LeanQIT/Util/SDP/HermitianPSDTraceDuality.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/LeanQIT/Util/SDP/HermitianPSDTraceDuality.lean)
+- `tactics-meta-infrastructure`: [`QuantumLib/LeanQIT/Util/SDP/PSDCone.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/LeanQIT/Util/SDP/PSDCone.lean)
+- `tactics-meta-infrastructure`: [`QuantumLib/LeanQIT/Util/SDP/StrongDuality.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/LeanQIT/Util/SDP/StrongDuality.lean)
+- `theoretical-physics-quantum-gravity`: [`QuantumLib.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib.lean)
+- `theoretical-physics-quantum-gravity`: [`QuantumLib/CliffordProject.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/CliffordProject.lean)
+- `theoretical-physics-quantum-gravity`: [`QuantumLib/CliffordProject/Chapters/Clifford.lean`](https://github.com/Timeroot/Lean-QuantumInfo/blob/94d3fdd8458f2b63c6893d66b1dc62ee12263044/QuantumLib/CliffordProject/Chapters/Clifford.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `d7aa531d0fd9b8e5089dc2ae2375e069d4dab1bc`
 - **Formal Proof Files:** `22` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ATOMSLab__LFSE2024.jsonl.gz` (455 B)
-- **Upstream Git Size:** `15.51 MB` | **Stars:** `63` | **License:** `Unknown`
+- **Upstream Git Size:** `15.51 MB` | **Stars:** `64` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.16.0-rc1` | **Last Pushed:** `2025-01-06T05:42:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

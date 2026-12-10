@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `436` (out of `556` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verified-zkEVM__leanerVM.jsonl.gz` (5.1 KB)
 - **Upstream Git Size:** `137.72 MB` | **Stars:** `11` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-26T19:04:59Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-10T19:04:32Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

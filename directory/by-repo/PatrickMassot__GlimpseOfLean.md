@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `7dc816910638406f4232d23977bbcc59a335393c`
 - **Formal Proof Files:** `28` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PatrickMassot__GlimpseOfLean.jsonl.gz` (601 B)
-- **Upstream Git Size:** `320.0 KB` | **Stars:** `446` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `320.0 KB` | **Stars:** `448` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-04-17T14:06:59Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

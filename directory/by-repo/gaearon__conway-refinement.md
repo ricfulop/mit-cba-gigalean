@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `860ddaf65f944ef5ec1ee8d4fb20a3d05457b217`
 - **Formal Proof Files:** `146` (out of `222` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gaearon__conway-refinement.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `1.45 MB` | **Stars:** `58` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.45 MB` | **Stars:** `60` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-11-19T02:18:21Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
