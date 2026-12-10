@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/YinkaiYu/lean-cn-law
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `64c1230ebb9d631a93f8ba939053f04a4ab0a063`
+- **Pinned Commit (`main`):** `adea568e78dc1e2bb7ea66c68d27353c13cbac1b`
 - **Formal Proof Files:** `53` (out of `211` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YinkaiYu__lean-cn-law.jsonl.gz` (890 B)
 - **Upstream Git Size:** `5.99 MB` | **Stars:** `11` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T21:49:23Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T01:50:59Z`
 - **Notes:** Open-source Lean 4 formalization and machine-checked statutory models of Chinese law.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch YinkaiYu/lean-cn-law --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `law-policy-compliance`: [`CnLaw.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/64c1230ebb9d631a93f8ba939053f04a4ab0a063/CnLaw.lean)
-- `law-policy-compliance`: [`CnLaw/AxiomAudit.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/64c1230ebb9d631a93f8ba939053f04a4ab0a063/CnLaw/AxiomAudit.lean)
-- `law-policy-compliance`: [`CnLaw/Generated/BridePriceRules.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/64c1230ebb9d631a93f8ba939053f04a4ab0a063/CnLaw/Generated/BridePriceRules.lean)
+- `law-policy-compliance`: [`CnLaw.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/adea568e78dc1e2bb7ea66c68d27353c13cbac1b/CnLaw.lean)
+- `law-policy-compliance`: [`CnLaw/AxiomAudit.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/adea568e78dc1e2bb7ea66c68d27353c13cbac1b/CnLaw/AxiomAudit.lean)
+- `law-policy-compliance`: [`CnLaw/Generated/BridePriceRules.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/adea568e78dc1e2bb7ea66c68d27353c13cbac1b/CnLaw/Generated/BridePriceRules.lean)
