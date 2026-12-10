@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-10T03:03:56Z",
+  "checked_at_utc": "2026-12-10T04:15:03Z",
   "lookback_days": 14,
   "candidate_count": 41,
   "candidates": [
@@ -12,7 +12,7 @@
       "description": "Autonomous agents proving theorems in Lean 4 - SETI@Home but for maths proofs using LLMs. Git is the queue, the kernel is the gate, no sorry survives.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "reservoir_index",
-      "head_sha": "943b5158c3890378e3d41754b47a45a9382f8261"
+      "head_sha": "9ad8e07867680e0c2bd00bdcba967d24eb58e46d"
     },
     {
       "full_name": "ixaxaar/monoid.space",
@@ -422,11 +422,11 @@
       "html_url": "https://github.com/Th0rgal/lean-native",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-10T02:10:35Z",
+      "pushed_at": "2026-12-10T04:07:51Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "7794c3ead57ff076b656cc97e1bd81e23b641bf9"
+      "head_sha": "a6e6131e90837df4680935eb57303b6b89cb2255"
     },
     {
       "full_name": "KellyJDavis/RiemannHypothesis",
