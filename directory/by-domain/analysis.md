@@ -2,15 +2,15 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `89,866`
-- **Contributing Repositories:** `144`
+- **Total Formal Files:** `89,907`
+- **Contributing Repositories:** `146`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | 22,166 | 24,452 | `77376db6` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 10,679 | 65,751 | `a2251059` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 10,692 | 65,807 | `16b31b06` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,698 | 43,527 | `45734188` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 8,573 | 81,648 | `22c3ab5d` |
 | [`lean-dojo/PDEAtlas`](../by-repo/lean-dojo__PDEAtlas.md) | 6,676 | 6,939 | `69b65dd0` |
@@ -18,7 +18,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 3,751 | 56,865 | `37b55093` |
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 3,078 | 12,734 | `5b7e1288` |
 | [`openai/NavierStokesAndEuler`](../by-repo/openai__NavierStokesAndEuler.md) | 2,318 | 2,659 | `f9e8bc5b` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,722 | 32,723 | `901d9bef` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,722 | 32,731 | `989a44b3` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 1,189 | 41,808 | `b2d9128b` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 1,015 | 36,963 | `6ef9c759` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 1,014 | 35,128 | `1e81b725` |
@@ -33,7 +33,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Analysis` | 21,293 |
+| `Analysis` | 21,306 |
 | `NavierStokes` | 18,618 |
 | `LeanPool` | 8,573 |
 | `PDE` | 6,550 |
@@ -56,15 +56,15 @@ Real, complex, functional, harmonic, and PDE analysis.
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Action.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/Analysis/AbsoluteValue/Action.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Complex.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/Analysis/AbsoluteValue/Complex.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Equivalence.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/Analysis/AbsoluteValue/Equivalence.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Evertse.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/Analysis/AbsoluteValue/Evertse.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Extension.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/Analysis/AbsoluteValue/Extension.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/FiniteOrder.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/Analysis/AbsoluteValue/FiniteOrder.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Frobenius.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/Analysis/AbsoluteValue/Frobenius.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Inertia.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/Analysis/AbsoluteValue/Inertia.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/LinearForms.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/Analysis/AbsoluteValue/LinearForms.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Nonarchimedean.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/Analysis/AbsoluteValue/Nonarchimedean.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Place.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/Analysis/AbsoluteValue/Place.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/RamificationComparison.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/Analysis/AbsoluteValue/RamificationComparison.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Action.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/Analysis/AbsoluteValue/Action.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Complex.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/Analysis/AbsoluteValue/Complex.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Equivalence.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/Analysis/AbsoluteValue/Equivalence.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Evertse.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/Analysis/AbsoluteValue/Evertse.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Extension.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/Analysis/AbsoluteValue/Extension.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/FiniteOrder.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/Analysis/AbsoluteValue/FiniteOrder.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Frobenius.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/Analysis/AbsoluteValue/Frobenius.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Inertia.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/Analysis/AbsoluteValue/Inertia.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/LinearForms.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/Analysis/AbsoluteValue/LinearForms.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Nonarchimedean.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/Analysis/AbsoluteValue/Nonarchimedean.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/Place.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/Analysis/AbsoluteValue/Place.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Analysis/AbsoluteValue/RamificationComparison.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/Analysis/AbsoluteValue/RamificationComparison.lean)

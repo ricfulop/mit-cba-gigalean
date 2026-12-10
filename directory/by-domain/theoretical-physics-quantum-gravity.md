@@ -2,8 +2,8 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `44,819`
-- **Contributing Repositories:** `121`
+- **Total Formal Files:** `44,827`
+- **Contributing Repositories:** `123`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
@@ -11,13 +11,13 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 |---|---:|---:|---|
 | [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 9,878 | 14,801 | `55d2a079` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | 7,618 | 9,477 | `3456e5e7` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 6,533 | 32,723 | `901d9bef` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 6,535 | 32,731 | `989a44b3` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 3,725 | 6,307 | `971dc8be` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,340 | 56,865 | `37b55093` |
 | [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 2,252 | 4,027 | `b3a9582e` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,601 | 174,793 | `7cbf7a0c` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,008 | 81,648 | `22c3ab5d` |
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 924 | 1,772 | `7f5e6236` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 924 | 1,772 | `1c42c609` |
 | [`LFDT-Nightstream/SuperNeo-deprecated`](../by-repo/LFDT-Nightstream__SuperNeo-deprecated.md) | 732 | 1,052 | `96fddfbc` |
 | [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | 718 | 24,452 | `77376db6` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 713 | 60,478 | `6e837e75` |
@@ -28,17 +28,17 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 384 | 35,128 | `1e81b725` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 374 | 36,963 | `6ef9c759` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 374 | 41,808 | `b2d9128b` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 340 | 128,092 | `31dc72cc` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 340 | 128,162 | `0614bbb6` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Qatlib` | 9,873 |
 | `YM` | 7,602 |
-| `D5` | 5,022 |
+| `D5` | 5,023 |
 | `QuantumAlg` | 3,724 |
 | `formal` | 1,910 |
-| `Reg` | 1,511 |
+| `Reg` | 1,512 |
 | `.agent` | 1,096 |
 | `PhyslibExt` | 1,069 |
 | `LeanPool` | 1,008 |

@@ -2,8 +2,8 @@
 
 Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.
 
-- **Total Formal Files:** `4,710`
-- **Contributing Repositories:** `55`
+- **Total Formal Files:** `4,715`
+- **Contributing Repositories:** `56`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain quantum-computation-info`
 
 ## Contributing Repositories
@@ -18,7 +18,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 192 | 2,479 | `3dd75e73` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 177 | 229,751 | `b74053fd` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 100 | 36,963 | `6ef9c759` |
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 81 | 1,772 | `7f5e6236` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 81 | 1,772 | `1c42c609` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 79 | 35,128 | `1e81b725` |
 | [`VerifiedQC/Lean-QEC`](../by-repo/VerifiedQC__Lean-QEC.md) | 78 | 80 | `3ecc5028` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 63 | 23,885 | `aeb45a5b` |
@@ -28,7 +28,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 38 | 38,417 | `35194a3e` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 38 | 56,865 | `37b55093` |
 | [`google-deepmind/formal-quantum-computation`](../by-repo/google-deepmind__formal-quantum-computation.md) | 37 | 67 | `489edc70` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 32 | 32,723 | `901d9bef` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 32 | 32,731 | `989a44b3` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `751e1840aa75683c46ae9d152db77dccbf36a67a`
 - **Formal Proof Files:** `1` (out of `90` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stefanpenner__git-mq.jsonl.gz` (159 B)
-- **Upstream Git Size:** `1.04 MB` | **Stars:** `51` | **License:** `MIT`
+- **Upstream Git Size:** `1.04 MB` | **Stars:** `54` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T00:53:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

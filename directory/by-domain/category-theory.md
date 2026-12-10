@@ -2,7 +2,7 @@
 
 Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.
 
-- **Total Formal Files:** `16,259`
+- **Total Formal Files:** `16,261`
 - **Contributing Repositories:** `103`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain category-theory`
 
@@ -10,12 +10,12 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 5,990 | 64,216 | `0fda2261` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,022 | 65,751 | `a2251059` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,022 | 65,807 | `16b31b06` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,643 | 56,865 | `37b55093` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 1,195 | 229,751 | `b74053fd` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,184 | 9,390 | `58222e86` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 954 | 93,940 | `0c663552` |
-| [`Verified-zkEVM/PolyFun`](../by-repo/Verified-zkEVM__PolyFun.md) | 651 | 1,084 | `ecbda703` |
+| [`Verified-zkEVM/PolyFun`](../by-repo/Verified-zkEVM__PolyFun.md) | 653 | 1,086 | `d75250c3` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 407 | 43,527 | `45734188` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 230 | 10,651 | `114d6650` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 213 | 174,793 | `7cbf7a0c` |
@@ -56,15 +56,15 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/CategoryTheory/AInfinity/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Cohomology.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/CategoryTheory/AInfinity/Cohomology.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Curved/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/CategoryTheory/AInfinity/Curved/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Curved/Opposite.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/CategoryTheory/AInfinity/Curved/Opposite.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Curved/Unit.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/CategoryTheory/AInfinity/Curved/Unit.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/DG/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/CategoryTheory/AInfinity/DG/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/DG/Inverse.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/CategoryTheory/AInfinity/DG/Inverse.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/FullSubcategory/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/CategoryTheory/AInfinity/FullSubcategory/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/FullSubcategory/HomotopyCategory.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/CategoryTheory/AInfinity/FullSubcategory/HomotopyCategory.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Functor/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/CategoryTheory/AInfinity/Functor/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Functor/Comp.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/CategoryTheory/AInfinity/Functor/Comp.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Functor/Component.lean`](https://github.com/TauCetiProject/TauCeti/blob/a2251059e5999591264a2e4b653b6c0882f4d26c/TauCeti/CategoryTheory/AInfinity/Functor/Component.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/CategoryTheory/AInfinity/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Cohomology.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/CategoryTheory/AInfinity/Cohomology.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Curved/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/CategoryTheory/AInfinity/Curved/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Curved/Opposite.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/CategoryTheory/AInfinity/Curved/Opposite.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Curved/Unit.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/CategoryTheory/AInfinity/Curved/Unit.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/DG/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/CategoryTheory/AInfinity/DG/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/DG/Inverse.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/CategoryTheory/AInfinity/DG/Inverse.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/FullSubcategory/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/CategoryTheory/AInfinity/FullSubcategory/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/FullSubcategory/HomotopyCategory.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/CategoryTheory/AInfinity/FullSubcategory/HomotopyCategory.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Functor/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/CategoryTheory/AInfinity/Functor/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Functor/Comp.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/CategoryTheory/AInfinity/Functor/Comp.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/CategoryTheory/AInfinity/Functor/Component.lean`](https://github.com/TauCetiProject/TauCeti/blob/16b31b06e47435421738cd4cb7300402e23d6531/TauCeti/CategoryTheory/AInfinity/Functor/Component.lean)

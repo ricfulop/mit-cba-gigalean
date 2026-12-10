@@ -2,8 +2,8 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `86,088`
-- **Contributing Repositories:** `166`
+- **Total Formal Files:** `86,108`
+- **Contributing Repositories:** `168`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
@@ -26,7 +26,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 724 | 60,478 | `6e837e75` |
 | [`brettkoonce/lean4-mlir`](../by-repo/brettkoonce__lean4-mlir.md) | 651 | 660 | `855ff2a5` |
 | [`lambdaclass/concrete`](../by-repo/lambdaclass__concrete.md) | 494 | 560 | `738819ae` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 426 | 32,723 | `901d9bef` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 426 | 32,731 | `989a44b3` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 379 | 8,118 | `399dad55` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 332 | 10,158 | `9efc487a` |
 

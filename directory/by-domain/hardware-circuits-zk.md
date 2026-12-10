@@ -2,8 +2,8 @@
 
 Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.
 
-- **Total Formal Files:** `14,944`
-- **Contributing Repositories:** `126`
+- **Total Formal Files:** `15,123`
+- **Contributing Repositories:** `128`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain hardware-circuits-zk`
 
 ## Contributing Repositories
@@ -11,7 +11,7 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 |---|---:|---:|---|
 | [`emberian/dregg`](../by-repo/emberian__dregg.md) | 2,998 | 3,656 | `83908efd` |
 | [`leanEthereum/leanVM`](../by-repo/leanEthereum__leanVM.md) | 2,566 | 3,009 | `c2212e53` |
-| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,025 | 2,383 | `c30c67f8` |
+| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,025 | 2,383 | `b813bb65` |
 | [`Verilean/sparkle`](../by-repo/Verilean__sparkle.md) | 1,012 | 1,390 | `c1b4246c` |
 | [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | 965 | 1,857 | `d83ce8aa` |
 | [`longfellow-zk/longfellow-zk`](../by-repo/longfellow-zk__longfellow-zk.md) | 963 | 1,214 | `fde2947a` |
@@ -25,10 +25,10 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 223 | 14,801 | `55d2a079` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 204 | 6,480 | `6bb031d7` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 178 | 81,648 | `22c3ab5d` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 171 | 21,418 | `c3ce4002` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 171 | 21,419 | `ea63db54` |
 | [`Verified-zkEVM/riscv-zkvm`](../by-repo/Verified-zkEVM__riscv-zkvm.md) | 170 | 226 | `b878729f` |
+| [`opencompl/sail-riscv-lean`](../by-repo/opencompl__sail-riscv-lean.md) | 158 | 161 | `51c635c4` |
 | [`VCA-EPFL/graphiti`](../by-repo/VCA-EPFL__graphiti.md) | 150 | 150 | `6fde142e` |
-| [`lindy-labs/aegis`](../by-repo/lindy-labs__aegis.md) | 148 | 152 | `cf8bdbd2` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -49,10 +49,10 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | `RiscvZkvm` | 167 |
 | `ArkLibTest` | 162 |
 | `lattices` | 158 |
+| `LeanRV64D` | 157 |
 | `Aegis` | 145 |
 | `Graphiti` | 142 |
 | `testing` | 136 |
-| `kprog` | 135 |
 
 ## Sample Indexed Modules
 
