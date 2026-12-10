@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-10T01:13:05Z",
+  "checked_at_utc": "2026-12-10T01:37:57Z",
   "lookback_days": 14,
   "candidate_count": 98,
   "candidates": [
@@ -711,20 +711,6 @@
       "head_sha": "fceb9439545a6af74f6a178cae26bb8e0a9a36b9"
     },
     {
-      "full_name": "fractastical/delphi",
-      "html_url": "https://github.com/fractastical/delphi",
-      "stars": 12,
-      "default_branch": "main",
-      "pushed_at": "2026-12-09T21:16:27Z",
-      "description": "formal verification and knowledge graphs for agentic scientific discovery",
-      "suggested_domain": "optimization-numerical",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Physlib",
-      "zulip_topic": "Project: Formalizing Bio with LeanBio",
-      "zulip_mentions": 1,
-      "head_sha": "4fbf89149c3b28b653477de2e44f41b87d211ee7"
-    },
-    {
       "full_name": "YnirPaz/PCF-Theory",
       "html_url": "https://github.com/YnirPaz/PCF-Theory",
       "stars": 12,
@@ -833,6 +819,17 @@
       "suggested_domain": "computer-science-verification",
       "discovery_source": "github_search",
       "head_sha": "ae63e1a4c2c0bba744d0c69f91014ec2b43cfce7"
+    },
+    {
+      "full_name": "zblore/csd-lean4",
+      "html_url": "https://github.com/zblore/csd-lean4",
+      "stars": 7,
+      "default_branch": "main",
+      "pushed_at": "2026-12-09T22:14:22Z",
+      "description": "Lean 4 formalisation of a deterministic reconstruction of finite-dimensional quantum mechanics: the Born rule as a Liouville volume ratio",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "c016ac4b1d6e014577940536f64d75a0428c76b5"
     },
     {
       "full_name": "LeanMachineLearning/LMLExplore",
@@ -989,20 +986,6 @@
       "head_sha": "31b1ed0dd2786126601f882ec44d418d0fc52c55"
     },
     {
-      "full_name": "flamingoponderado/con-panqueque",
-      "html_url": "https://github.com/flamingoponderado/con-panqueque",
-      "stars": 0,
-      "default_branch": "main",
-      "pushed_at": "2026-12-09T22:19:59Z",
-      "description": "A port of con-leche (a verified Lean 4 kernel checker) to Pancake, via Flapjack",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "AI authored projects",
-      "zulip_topic": "con-pastel: a CakeML port of con-leche",
-      "zulip_mentions": 2,
-      "head_sha": "45644e2e8d79c1793e8e37a598b8ee11249799b8"
-    },
-    {
       "full_name": "PSchwahn/IncidenceGeometry",
       "html_url": "https://github.com/PSchwahn/IncidenceGeometry",
       "stars": 0,
@@ -1059,6 +1042,20 @@
       "head_sha": "7e31b488fd1fb3e8d74608a5269d9ee6b7ba8ff4"
     },
     {
+      "full_name": "sugish/gross-lattice-crossings",
+      "html_url": "https://github.com/sugish/gross-lattice-crossings",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-03T04:36:32Z",
+      "description": "In characteristic p, endomorphism counts through degree ⌊(p+4)/15⌋ identify supersingular elliptic curves up to Frobenius. We also bound Gross lattice crossings by norm 400p and study common reductions of CM curves.",
+      "suggested_domain": "number-theory",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "AI authored projects",
+      "zulip_topic": "First sign changes in primitive representation counts for Gr",
+      "zulip_mentions": 1,
+      "head_sha": "551483766ff03a889b43dbd9035305013287c49d"
+    },
+    {
       "full_name": "andrejty942-dot/radial-implosion-constant-viscosity-lean",
       "html_url": "https://github.com/andrejty942-dot/radial-implosion-constant-viscosity-lean",
       "stars": 0,
@@ -1101,6 +1098,20 @@
       "head_sha": "97d300c34f15a0fc2a6f4620fb4ae61b5ca6329e"
     },
     {
+      "full_name": "sehun1024/embedded-notation",
+      "html_url": "https://github.com/sehun1024/embedded-notation",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-05T19:05:47Z",
+      "description": "Lean4 Implementation of Embedded Notations.",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "CSLib",
+      "zulip_topic": "Improving the notations of the lambda calculus",
+      "zulip_mentions": 1,
+      "head_sha": "56742a66feb44f2a6f1580e4f2b74c908ae98a6d"
+    },
+    {
       "full_name": "irreg/lehmer-bound",
       "html_url": "https://github.com/irreg/lehmer-bound",
       "stars": 0,
@@ -1141,20 +1152,6 @@
       "zulip_topic": "Petri nets formalisation",
       "zulip_mentions": 1,
       "head_sha": "c1850c6c6ef8c360e2b62b5403c3eb3c3e69f94b"
-    },
-    {
-      "full_name": "bence-muk/emc-three-disjoint",
-      "html_url": "https://github.com/bence-muk/emc-three-disjoint",
-      "stars": 0,
-      "default_branch": "main",
-      "pushed_at": "2026-12-09T17:22:58Z",
-      "description": "Unconditional Lean 4 + Mathlib proofs for Erdős Matching Conjecture (families with no three pairwise disjoint sets), together with the sharp p-biased theorem ( p ≤ 1 / 3 ) and its corollaries for Csóka's conjecture and fractional matchings. Preprint, build logs and nanoda crosscheck included.",
-      "suggested_domain": "combinatorics",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "AI authored projects",
-      "zulip_topic": "Erdős Matching Conjecture: no three pairwise disjoint sets",
-      "zulip_mentions": 1,
-      "head_sha": "bb5bce14e0ce6e09da767f16950c9037cb50c616"
     }
   ]
 }
