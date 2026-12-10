@@ -1,0 +1,160 @@
+{
+  "snapshot_commit_sha": "87cbe6e",
+  "code_baseline_commit_sha": "4330266",
+  "checked_at_utc": "2026-12-08T15:11:14Z",
+  "growth_timeline_baseline_utc": "2026-12-08T06:15:16Z",
+  "portable_decl_shards_bytes": 79813304,
+  "portable_decl_shard_count": 81,
+  "portable_decl_kind_breakdown": [
+    {
+      "kind": "def",
+      "count": 2254660
+    },
+    {
+      "kind": "abbrev",
+      "count": 1493754
+    },
+    {
+      "kind": "theorem",
+      "count": 470872
+    },
+    {
+      "kind": "lemma",
+      "count": 115135
+    },
+    {
+      "kind": "instance",
+      "count": 13275
+    },
+    {
+      "kind": "structure",
+      "count": 11788
+    },
+    {
+      "kind": "inductive",
+      "count": 4660
+    },
+    {
+      "kind": "class",
+      "count": 2810
+    },
+    {
+      "kind": "opaque",
+      "count": 418
+    },
+    {
+      "kind": "axiom",
+      "count": 213
+    }
+  ],
+  "local_decl_db_built_at_utc": "2026-12-08T16:13:55Z",
+  "local_decl_count": 74452987,
+  "local_decl_repo_count": 454,
+  "hosted_decl_db_built_at_utc": "2026-12-08T19:45:48Z",
+  "hosted_decl_count": 74452934,
+  "hosted_decl_repo_count": 454,
+  "hosted_vs_local_decl_diff": [
+    {
+      "repo": "Sounio-lang/sounio",
+      "local": 18150,
+      "hosted": 17412,
+      "delta": 738
+    },
+    {
+      "repo": "google-deepmind/formal-papers",
+      "local": 4173373,
+      "hosted": 4174083,
+      "delta": -710
+    },
+    {
+      "repo": "plclub/sf-in-lean",
+      "local": 3104,
+      "hosted": 3079,
+      "delta": 25
+    }
+  ],
+  "dedup_commit_sha": "00d21d9",
+  "dedup_removed_repos": [
+    {
+      "repo": "TomasOrtega/RH",
+      "formal_files": 174793
+    },
+    {
+      "repo": "Tomodovodoo/Riemann",
+      "formal_files": 174793
+    },
+    {
+      "repo": "homeowmorphism/riemann-hypothesis-original",
+      "formal_files": 174795
+    },
+    {
+      "repo": "jsmorph/rh",
+      "formal_files": 174793
+    },
+    {
+      "repo": "tamnd/riemann-lean",
+      "formal_files": 174793
+    },
+    {
+      "repo": "rohanarun/alpoge-rh-replay",
+      "formal_files": 832
+    }
+  ],
+  "benchmark_ranges": {
+    "fts5_min_ms": 1.134,
+    "fts5_max_ms": 82.916,
+    "type_search_portable_min_ms": 6.638,
+    "type_search_portable_max_ms": 189.396,
+    "type_search_full_min_ms": 9.014,
+    "type_search_full_max_ms": 809.402
+  },
+  "hardware_and_software": {
+    "machine": "Apple M5 Max",
+    "ram_gib": 128,
+    "os": "macOS 27.0.1 (Build 26A434)",
+    "python": "3.13.7",
+    "sqlite": "3.50.4"
+  },
+  "phase1_eval_b3c0e3f5": {
+    "run_id": "b3c0e3f5-b106-4f8c-b95a-6c3ca670d0d3",
+    "commit": "1be200b",
+    "lean_version": "4.36.0 (611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9)",
+    "artifacts": {
+      "vbm_retraction_results.json": {
+        "bytes": 15732,
+        "sha256": "c06124bec6286f12dc37b5a0e86795ad92023873348a595509b8d0803d13eb68"
+      },
+      "typesearch_200_results.json": {
+        "bytes": 9457,
+        "sha256": "c4d65401dcd22ffef94129d0cb09231e69a1b1d8eec156255c2a9fb21f2f773f"
+      },
+      "decl_slicing_100_results.json": {
+        "bytes": 42526,
+        "sha256": "6c88deaa73dafbec8b785e6cb9dfe567ed01b929a91fe6b05e070931edee4386"
+      }
+    }
+  },
+  "phase3_eval_0968483c": {
+    "run_id": "0968483c-a31a-4c1e-8620-d1376428b7a8",
+    "commit": "e998f21",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "total_tasks": 149,
+    "non_mathlib_tasks": 89,
+    "mathlib_tasks": 60,
+    "total_runs": 745,
+    "total_cost_usd": 144.6462,
+    "elapsed_s": 10133.0,
+    "max_leaked_target_hits": 0,
+    "artifacts": {
+      "five_condition_eval_summary.json": {
+        "bytes": 11314,
+        "sha256": "b4a90146ffad3e15da377ccf901bc2d6dcf802fb6720d31c13efe28d17c5631c"
+      },
+      "five_condition_strata_stats.json": {
+        "bytes": 70304,
+        "sha256": "ae5af6d6f5151b7a77bfe589fd46a9543cee5bdc3358b1376c55b2f42b9c863b"
+      }
+    }
+  }
+}

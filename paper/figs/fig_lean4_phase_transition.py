@@ -39,7 +39,9 @@ def _merge_timeline(gt: dict) -> list[dict]:
 
 def main() -> None:
     use_style()
-    gt = json.loads((ROOT_DIR / "api" / "growth_timeline.json").read_text(encoding="utf-8"))
+    snap_path = ROOT_DIR / "paper" / "snapshot_20261208" / "growth_timeline.json"
+    gt_path = snap_path if snap_path.is_file() else (ROOT_DIR / "api" / "growth_timeline.json")
+    gt = json.loads(gt_path.read_text(encoding="utf-8"))
     pts = _merge_timeline(gt)
     sm = gt["summary_metrics"]
 
@@ -120,7 +122,7 @@ def main() -> None:
     ax_a.text(
         2026.45,
         4.6e5,
-        f"Q4:\n{q4_dbl:.1f}d\ndbl.",
+        f"Sep-Dec:\n{q4_dbl:.1f}d\ndbl.",
         fontsize=5.2,
         color=PALETTE["red"],
         va="center",
@@ -158,7 +160,7 @@ def main() -> None:
             f"Core ({shares['core']:.1f}%)",
             f"Community ({shares['community']:.1f}%)",
             f"Frontier & Agents ({shares['frontier']:.1f}%)",
-            f"DM Formal Papers ({shares['papers']:.1f}%)",
+            f"Formal Papers ({shares['papers']:.1f}%)",
         ],
         colors=["#8C8C8C", PALETTE["cyan"], PALETTE["blue"], PALETTE["orange"]],
         alpha=0.90,
@@ -200,7 +202,7 @@ def main() -> None:
     ax_b.set_xticks([0, 30, 61, 91])
     ax_b.set_xticklabels(["Sep 1", "Oct 1", "Nov 1", "Dec 1"])
     si_ticks(ax_b, "y")
-    ax_b.set_xlabel("Q4 2026 (98 days to Dec 8)")
+    ax_b.set_xlabel("Sep 1 to Dec 8, 2026 (98 days)")
     ax_b.set_ylabel("Cumulative .lean files")
 
     save(fig, str(FIGS_DIR / "fig_lean4_phase_transition"))

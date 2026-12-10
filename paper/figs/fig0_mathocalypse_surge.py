@@ -86,10 +86,10 @@ def main() -> None:
         parse_math=False,
     )
     ax_a.annotate(
-        "32 in 2026\n(> 31 in 1992-2025)",
+        "32 reported in 2026\n(12 unverified; >31 in 1992-2025)",
         xy=(2025.5, 32),
-        xytext=(2004, 29.0),
-        fontsize=5.8,
+        xytext=(2001.5, 29.0),
+        fontsize=5.5,
         fontweight="bold",
         color=PALETTE["blue"],
         ha="center",
@@ -102,7 +102,7 @@ def main() -> None:
     ax_a.set_ylim(0, 38)
     ax_a.set_xticks([1975, 1985, 1995, 2005, 2015, 2026])
     ax_a.set_xlabel("Year")
-    ax_a.set_ylabel("Top-100 problems resolved / yr")
+    ax_a.set_ylabel("Reported top-100 / yr")
     ax_a.legend(loc="upper left", fontsize=6.0, frameon=True, framealpha=0.95, edgecolor="none")
 
     # Panel (b): Cumulative Top-300 resolutions and 2026 verification split
@@ -158,10 +158,10 @@ def main() -> None:
     )
 
     ax_b.annotate(
-        "+95 in 2026 (88 AI)\n~25+ yrs at $1B-$3B equiv.",
+        "+95 reported (88 AI/centaur)\n42 unverified claims",
         xy=(2024.8, 224),
-        xytext=(1999.5, 206),
-        fontsize=5.6,
+        xytext=(1998.5, 206),
+        fontsize=5.5,
         fontweight="bold",
         color="#222222",
         ha="center",
@@ -174,7 +174,7 @@ def main() -> None:
     ax_b.set_ylim(0, 315)
     ax_b.set_xticks([1975, 1985, 1995, 2005, 2015, 2026])
     ax_b.set_xlabel("Year")
-    ax_b.set_ylabel("Cumulative Top-300 resolved")
+    ax_b.set_ylabel("Cumulative reported Top-300")
     ax_b.legend(loc="upper left", fontsize=5.8, frameon=True, framealpha=0.95, edgecolor="none")
 
     save(fig, str(FIGS_DIR / "fig0_mathocalypse_surge"))

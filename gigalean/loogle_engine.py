@@ -766,6 +766,8 @@ def _pattern_to_regex(pattern: str) -> re.Pattern[str]:
     Repeated metavariables like `?a + ?b = ?b + ?a` become backreferences when unambiguous.
     """
     norm = normalize_lean_expr(pattern)
+    # Collapse consecutive standalone `_` wildcards into one to prevent exponential ReDoS backtracking.
+    norm = re.sub(r"(?:(?<![A-Za-z0-9_])_(?![A-Za-z0-9_])(?:\s+|$)){2,}", "_ ", norm).strip()
     # Tokenize into metavariables (?ident), wildcards (_), operators/punctuation, identifiers, whitespace
     token_re = re.compile(r"\?[A-Za-z0-9_]+|(?<![A-Za-z0-9_])_(?![A-Za-z0-9_])|[A-Za-z0-9_'.]+|\s+|.")
     parts: list[str] = []
@@ -775,8 +777,14 @@ def _pattern_to_regex(pattern: str) -> re.Pattern[str]:
     for m in token_re.finditer(norm):
         tok = m.group(0)
         if tok.isspace():
-            parts.append(r"\s*")
+            if not (parts and parts[-1] == r"\s*"):
+                parts.append(r"\s*")
         elif tok == "_":
+            # Avoid back-to-back `.+?` tokens even if punctuation/spaces dropped around wildcards.
+            if parts and parts[-1] == r"\s*" and len(parts) >= 2 and parts[-2] == r".+?":
+                continue
+            if parts and parts[-1] == r".+?":
+                continue
             parts.append(r".+?")
         elif tok.startswith("?"):
             if tok in seen_vars:

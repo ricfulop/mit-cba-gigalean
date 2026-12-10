@@ -5,10 +5,24 @@ from __future__ import annotations
 import hashlib
 import json
 import sqlite3
+import time
 from pathlib import Path
 from typing import Any
 
 from .common import utcnow_iso
+
+
+def _shas_match(pinned_sha: str | None, curr_sha: str | None) -> bool:
+    """Return True when pinned_sha and curr_sha match (allowing >=7-char prefix match from changes.json)."""
+    if not pinned_sha or not curr_sha:
+        return False
+    p = pinned_sha.strip().lower()
+    c = curr_sha.strip().lower()
+    if p == c:
+        return True
+    if min(len(p), len(c)) >= 7 and (p.startswith(c) or c.startswith(p)):
+        return True
+    return False
 
 
 class CLMVerifiedStore:
@@ -46,6 +60,7 @@ class CLMVerifiedStore:
                     PRIMARY KEY (block_id, dep_repo, dep_path)
                 );
                 CREATE INDEX IF NOT EXISTS idx_deps_repo_path ON block_deps(dep_repo, dep_path);
+                CREATE INDEX IF NOT EXISTS idx_blocks_status ON blocks(status);
                 """
             )
 
@@ -154,13 +169,13 @@ class CLMVerifiedStore:
         }
 
     def audit_upstream_changes(self, changes: dict[str, Any] | Path | str) -> dict[str, Any]:
-        """Find active VBM blocks whose upstream GigaLean repository SHA changed in `changes.json`."""
+        """Find active VBM blocks whose upstream GigaLean dependency SHA changed in `changes.json`."""
         if isinstance(changes, (Path, str)):
             p = Path(changes)
             changes_doc = json.loads(p.read_text(encoding="utf-8")) if p.is_file() else {}
         else:
             changes_doc = changes or {}
-        changed_repos = {u["repo"]: u for u in changes_doc.get("updated_repos", [])}
+        changed_repos = {u["repo"]: u for u in changes_doc.get("updated_repos", []) if u.get("repo")}
         if not changed_repos:
             return {"changed_repos": [], "impacted_blocks": []}
         with self._connect() as conn:
@@ -174,29 +189,91 @@ class CLMVerifiedStore:
                 """,
                 list(changed_repos.keys()),
             ).fetchall()
-        impacted = [
-            {
-                "block_id": bid,
-                "dep_repo": dr,
-                "dep_path": dp,
-                "old_pinned_sha": psha,
-                "curr_sha": changed_repos[dr].get("curr_sha"),
-            }
-            for bid, dr, dp, psha in rows
-        ]
+        impacted: list[dict[str, Any]] = []
+        for bid, dr, dp, psha in rows:
+            entry = changed_repos[dr]
+            curr_sha = entry.get("curr_sha")
+            # If pinned_sha already matches curr_sha (exact or >=7-char prefix), this block is unaffected.
+            if curr_sha is not None and _shas_match(psha, str(curr_sha)):
+                continue
+            changed_paths = entry.get("changed_paths")
+            if changed_paths is not None and dp not in set(changed_paths):
+                continue
+            impacted.append(
+                {
+                    "block_id": bid,
+                    "dep_repo": dr,
+                    "dep_path": dp,
+                    "old_pinned_sha": psha,
+                    "curr_sha": curr_sha,
+                }
+            )
         return {"changed_repos": sorted(changed_repos), "impacted_blocks": impacted}
 
-    def retract_affected(self, seed_targets: list[tuple[str, str]], reason: str) -> dict[str, Any]:
-        """Retract blocks referencing any (repo, path) in seed_targets and cascade over clm:* dependencies."""
-        if not seed_targets:
-            return {"retracted_blocks": [], "cascade_hops": 0, "surviving_poisoned": 0}
+    def retract_from_changes(
+        self,
+        changes: dict[str, Any] | Path | str,
+        *,
+        reason: str = "Upstream SHA changed in api/changes.json",
+    ) -> dict[str, Any]:
+        """Detect impacted blocks from `changes.json` and execute atomic cascade retraction."""
+        t0 = time.perf_counter()
+        audit = self.audit_upstream_changes(changes)
+        t_detect = time.perf_counter()
+        impacted_ids = sorted({b["block_id"] for b in audit.get("impacted_blocks", [])})
+        seeds = sorted({(b["dep_repo"], b["dep_path"]) for b in audit.get("impacted_blocks", [])})
+        ret = self.retract_affected([], reason=reason, seed_block_ids=impacted_ids)
+        t_end = time.perf_counter()
+        return {
+            "audit": audit,
+            "seed_targets": [list(s) for s in seeds],
+            "retraction": ret,
+            "detect_ms": round((t_detect - t0) * 1000.0, 4),
+            "retract_ms": round((t_end - t_detect) * 1000.0, 4),
+            "total_ms": round((t_end - t0) * 1000.0, 4),
+        }
+
+    def retract_affected(
+        self,
+        seed_targets: list[tuple[str, str]],
+        reason: str,
+        *,
+        seed_block_ids: list[str] | None = None,
+    ) -> dict[str, Any]:
+        """Retract blocks matching `seed_targets` or exact `seed_block_ids` and cascade over vbm/clm dependencies."""
+        seed_ids = sorted({b for b in (seed_block_ids or []) if b})
+        if not seed_targets and not seed_ids:
+            return {"retracted_blocks": [], "retracted_count": 0, "cascade_hops": 0, "surviving_poisoned": 0}
 
         now = utcnow_iso()
         retracted: list[str] = []
-        frontier: list[tuple[str, str]] = list(seed_targets)
         hops = 0
 
         with self._connect() as conn:
+            initial_retracted: list[str] = []
+            for start in range(0, len(seed_ids), 500):
+                chunk = seed_ids[start : start + 500]
+                placeholders = ",".join("?" for _ in chunk)
+                rows = conn.execute(
+                    f"SELECT block_id FROM blocks WHERE status = 'ACTIVE' AND block_id IN ({placeholders})",
+                    chunk,
+                ).fetchall()
+                for (bid,) in rows:
+                    if bid not in initial_retracted:
+                        initial_retracted.append(bid)
+            if initial_retracted:
+                hops += 1
+                for bid in initial_retracted:
+                    conn.execute(
+                        "UPDATE blocks SET status = 'RETRACTED', retracted_at = ?, retraction_reason = ? WHERE block_id = ?",
+                        (now, reason, bid),
+                    )
+                    retracted.append(bid)
+
+            frontier: list[tuple[str, str]] = list(seed_targets) + [
+                (ns, bid) for bid in initial_retracted for ns in ("vbm", "clm")
+            ]
+
             while frontier:
                 newly_retracted: list[str] = []
                 for dep_repo, dep_path in frontier:

@@ -14,7 +14,7 @@ sys.path.insert(0, str(FIGS_DIR))
 from orx_figstyle import MUTED, PALETTE, TEXT, figure_grid, panel_labels, save, si_ticks, use_style
 
 SHORT_DOMAIN_LABELS = {
-    "formalized-papers-general": "Papers (General)",
+    "formalized-papers-general": "Papers (repo-prior)",
     "tactics-meta-infrastructure": "Tactics & Meta",
     "algebra": "Algebra & Rings",
     "algebraic-geometry": "Algebraic Geometry",
@@ -45,8 +45,13 @@ SHORT_DOMAIN_LABELS = {
 
 def main() -> None:
     use_style()
-    tax = json.loads((ROOT_DIR / "api" / "taxonomy.json").read_text(encoding="utf-8"))
-    summary = json.loads((ROOT_DIR / "api" / "summary.json").read_text(encoding="utf-8"))
+    snap_dir = ROOT_DIR / "paper" / "snapshot_20261208"
+    tax_path = snap_dir / "taxonomy.json" if (snap_dir / "taxonomy.json").is_file() else (ROOT_DIR / "api" / "taxonomy.json")
+    sum_path = snap_dir / "summary.json" if (snap_dir / "summary.json").is_file() else (ROOT_DIR / "api" / "summary.json")
+    man_path = snap_dir / "manifest.json"
+    tax = json.loads(tax_path.read_text(encoding="utf-8"))
+    summary = json.loads(sum_path.read_text(encoding="utf-8"))
+    manifest = json.loads(man_path.read_text(encoding="utf-8")) if man_path.is_file() else {}
     bench = json.loads((ROOT_DIR / "paper" / "benchmark_results.json").read_text(encoding="utf-8"))
 
     domains = tax["domains"]
@@ -64,23 +69,23 @@ def main() -> None:
     counts_a = counts_a[::-1]
     colors_a = colors_a[::-1]
 
-    fig, (ax_a, ax_b) = figure_grid(1, 2, width=TEXT, ratio=0.48)
+    fig, (ax_a, ax_b) = figure_grid(1, 2, width=TEXT, ratio=0.52)
     panel_labels([ax_a, ax_b])
 
-    # Panel (a): Auto-classified domain counts starting strictly at 0
+    # Panel (a): Domain counts separating namespace/keyword assignment from repo-prior fallback
     y_a = np.arange(len(labels_a))
     bars = ax_a.barh(
         y_a,
         counts_a,
-        height=0.68,
+        height=0.66,
         color=colors_a,
         edgecolor="black",
         linewidth=0.4,
     )
     ax_a.set_yticks(y_a, labels_a)
-    ax_a.set_xlim(0, max(counts_a) * 1.24)
+    ax_a.set_xlim(0, max(counts_a) * 1.26)
     si_ticks(ax_a, "x")
-    ax_a.set_xlabel("Indexed formal files")
+    ax_a.set_xlabel("Indexed formal source files")
     ax_a.grid(axis="x")
     ax_a.grid(axis="y", visible=False)
     ax_a.tick_params(axis="y", length=0)
@@ -92,18 +97,24 @@ def main() -> None:
             txt,
             va="center",
             ha="left",
-            fontsize=5.5,
+            fontsize=5.4,
         )
 
-    # Panel (b): Storage footprint across layers (log-scale dot/lollipop plot in MiB)
+    # Panel (b): Storage footprint across 8 distinct artifacts (log scale in MiB)
     st = bench["storage"]
     mib = 1024.0 * 1024.0
+    decl_shards_bytes = manifest.get("portable_decl_shards_bytes", 79813304)
+    ts_p_bytes = bench["type_search"]["decls_sqlite_bytes"]
+    ts_f_bytes = bench["type_search_full"]["decls_sqlite_bytes"]
     items_b = [
-        ("Shard index (.jsonl.gz)", st["index_gz_bytes"] / mib, PALETTE["blue"]),
-        ("Full GigaLean repo", st["megarepo_disk_bytes"] / mib, PALETTE["blue"]),
-        ("Local SQLite FTS5 DB", st["sqlite_fts5_bytes"] / mib, PALETTE["cyan"]),
-        (f"Lean 4 upstream ({summary['lean4_repositories']} repos)", st["upstream_lean4_bytes"] / mib, MUTED),
-        (f"All {summary['total_repositories']} upstream repos", st["upstream_all_bytes"] / mib, MUTED),
+        ("File metadata index", st["index_gz_bytes"] / mib, PALETTE["blue"]),
+        ("Portable decl. shards", decl_shards_bytes / mib, PALETTE["blue"]),
+        ("Full repo checkout", st["megarepo_disk_bytes"] / mib, PALETTE["blue"]),
+        ("File FTS5 SQLite DB", st["sqlite_fts5_bytes"] / mib, PALETTE["cyan"]),
+        ("Portable decl. DB (31)", ts_p_bytes / mib, PALETTE["cyan"]),
+        ("Full decl. DB (454)", ts_f_bytes / mib, PALETTE["orange"]),
+        (f"Lean 4 Git ({summary['lean4_repositories']} repos)", st["upstream_lean4_bytes"] / mib, MUTED),
+        (f"All upstream Git ({summary['total_repositories']})", st["upstream_all_bytes"] / mib, MUTED),
     ]
     labels_b = [it[0] for it in items_b][::-1]
     vals_b = [it[1] for it in items_b][::-1]
@@ -112,14 +123,14 @@ def main() -> None:
 
     for yi, v, col in zip(y_b, vals_b, cols_b):
         ax_b.plot([1.0, v], [yi, yi], color=col if col != MUTED else "#7F7F7F", linewidth=1.6, zorder=2)
-        ax_b.plot([v], [yi], "o", color=col if col != MUTED else "#4D4D4D", markersize=5.0, markeredgecolor="black", markeredgewidth=0.4, zorder=3)
-        lbl = f"{v/1024:.2f} GiB" if v >= 1024.0 else f"{v:.1f} MiB"
-        ax_b.annotate(lbl, xy=(v, yi), xytext=(6, 0), textcoords="offset points", va="center", ha="left", fontsize=5.5)
+        ax_b.plot([v], [yi], "o", color=col if col != MUTED else "#4D4D4D", markersize=4.8, markeredgecolor="black", markeredgewidth=0.4, zorder=3)
+        lbl = f"{v/1024:.2f} GiB" if v >= 1024.0 else f"{v:.1f} MiB" if v >= 100.0 else f"{v:.2f} MiB"
+        ax_b.annotate(lbl, xy=(v, yi), xytext=(5, 0), textcoords="offset points", va="center", ha="left", fontsize=5.3)
 
     ax_b.set_xscale("log")
-    ax_b.set_xlim(1.0, max(vals_b) * 18.0)
+    ax_b.set_xlim(1.0, max(vals_b) * 26.0)
     ax_b.set_yticks(y_b, labels_b)
-    ax_b.set_xlabel("Storage size (MiB, log scale)")
+    ax_b.set_xlabel("Storage footprint (MiB, log scale)")
     ax_b.grid(axis="x")
     ax_b.grid(axis="y", visible=False)
     ax_b.tick_params(axis="y", length=0)

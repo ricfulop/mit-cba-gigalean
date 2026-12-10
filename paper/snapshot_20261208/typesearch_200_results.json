@@ -1,0 +1,378 @@
+{
+  "portable_4_37M": {
+    "stats": {
+      "decl_count": 4367585,
+      "repo_count": 31,
+      "built_at_utc": "2026-12-08T15:46:59Z"
+    },
+    "queries": 200,
+    "non_empty_rate": 0.925,
+    "target_recall_at_25": 0.71,
+    "latency": {
+      "n": 200,
+      "min_ms": 1.898,
+      "p50_ms": 4.32,
+      "mean_ms": 9.512,
+      "p95_ms": 32.121,
+      "p99_ms": 80.258,
+      "max_ms": 92.152
+    },
+    "by_family": {
+      "constant_concl": {
+        "n": 40,
+        "min_ms": 2.251,
+        "p50_ms": 6.086,
+        "mean_ms": 8.598,
+        "p95_ms": 17.642,
+        "p99_ms": 32.379,
+        "max_ms": 35.828
+      },
+      "multi_clause": {
+        "n": 40,
+        "min_ms": 1.898,
+        "p50_ms": 3.461,
+        "mean_ms": 5.193,
+        "p95_ms": 11.286,
+        "p99_ms": 29.63,
+        "max_ms": 41.274
+      },
+      "name_substring": {
+        "n": 40,
+        "min_ms": 3.381,
+        "p50_ms": 6.636,
+        "mean_ms": 8.792,
+        "p95_ms": 23.196,
+        "p99_ms": 27.308,
+        "max_ms": 27.993
+      },
+      "repo_scoped": {
+        "n": 40,
+        "min_ms": 1.936,
+        "p50_ms": 3.22,
+        "mean_ms": 4.576,
+        "p95_ms": 8.841,
+        "p99_ms": 23.45,
+        "max_ms": 31.926
+      },
+      "structural_concl": {
+        "n": 40,
+        "min_ms": 2.178,
+        "p50_ms": 5.409,
+        "mean_ms": 20.399,
+        "p95_ms": 80.465,
+        "p99_ms": 89.512,
+        "max_ms": 92.152
+      }
+    },
+    "sample_records": [
+      {
+        "family": "name_substring",
+        "query": "\"sq_sum_fits_76\"",
+        "scoped_repo": null,
+        "latency_ms": 8.59,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"mask_7_lt_8\"",
+        "scoped_repo": null,
+        "latency_ms": 8.566,
+        "returned": 2,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"table_8_mem_95\"",
+        "scoped_repo": null,
+        "latency_ms": 9.976,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"scaled_score_no_shift\"",
+        "scoped_repo": null,
+        "latency_ms": 6.676,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"toInitialConditions_trajectory_eq_cos\"",
+        "scoped_repo": null,
+        "latency_ms": 6.303,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"toInitialConditions_energy_at_t\"",
+        "scoped_repo": null,
+        "latency_ms": 6.906,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"imo1982_q3a\"",
+        "scoped_repo": null,
+        "latency_ms": 3.472,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"le_normalizer\"",
+        "scoped_repo": null,
+        "latency_ms": 7.003,
+        "returned": 25,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"a2_43_exp_upper\"",
+        "scoped_repo": null,
+        "latency_ms": 15.202,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"digitOnesValue_eq\"",
+        "scoped_repo": null,
+        "latency_ms": 4.018,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"totallyBounded_graphonSpaceI\"",
+        "scoped_repo": null,
+        "latency_ms": 3.983,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"heckeOperator_map_mul_of_mem_normalizer_right\"",
+        "scoped_repo": null,
+        "latency_ms": 23.035,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"isOpen_maximalIdeal_of_isProartinian\"",
+        "scoped_repo": null,
+        "latency_ms": 4.553,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"dot_extreme_neg\"",
+        "scoped_repo": null,
+        "latency_ms": 5.988,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"denseRange_of_integerAlgebraMap\"",
+        "scoped_repo": null,
+        "latency_ms": 6.826,
+        "returned": 1,
+        "target_hit_at_25": true
+      }
+    ]
+  },
+  "full_74_45M": {
+    "stats": {
+      "decl_count": 74452987,
+      "repo_count": 454,
+      "built_at_utc": "2026-12-08T16:13:55Z"
+    },
+    "queries": 200,
+    "non_empty_rate": 0.915,
+    "target_recall_at_25": 0.635,
+    "latency": {
+      "n": 200,
+      "min_ms": 1.807,
+      "p50_ms": 18.486,
+      "mean_ms": 80.723,
+      "p95_ms": 279.692,
+      "p99_ms": 870.774,
+      "max_ms": 1647.834
+    },
+    "by_family": {
+      "constant_concl": {
+        "n": 40,
+        "min_ms": 1.807,
+        "p50_ms": 5.836,
+        "mean_ms": 18.271,
+        "p95_ms": 70.66,
+        "p99_ms": 150.591,
+        "max_ms": 192.637
+      },
+      "multi_clause": {
+        "n": 40,
+        "min_ms": 2.159,
+        "p50_ms": 9.24,
+        "mean_ms": 33.859,
+        "p95_ms": 139.154,
+        "p99_ms": 194.142,
+        "max_ms": 203.335
+      },
+      "name_substring": {
+        "n": 40,
+        "min_ms": 2.399,
+        "p50_ms": 106.337,
+        "mean_ms": 153.279,
+        "p95_ms": 377.951,
+        "p99_ms": 825.033,
+        "max_ms": 826.046
+      },
+      "repo_scoped": {
+        "n": 40,
+        "min_ms": 2.216,
+        "p50_ms": 4.558,
+        "mean_ms": 40.133,
+        "p95_ms": 178.103,
+        "p99_ms": 235.984,
+        "max_ms": 272.365
+      },
+      "structural_concl": {
+        "n": 40,
+        "min_ms": 2.462,
+        "p50_ms": 47.474,
+        "mean_ms": 158.071,
+        "p95_ms": 871.156,
+        "p99_ms": 1348.467,
+        "max_ms": 1647.834
+      }
+    },
+    "sample_records": [
+      {
+        "family": "name_substring",
+        "query": "\"sq_sum_fits_76\"",
+        "scoped_repo": null,
+        "latency_ms": 327.859,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"mask_7_lt_8\"",
+        "scoped_repo": null,
+        "latency_ms": 197.034,
+        "returned": 2,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"table_8_mem_95\"",
+        "scoped_repo": null,
+        "latency_ms": 268.564,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"scaled_score_no_shift\"",
+        "scoped_repo": null,
+        "latency_ms": 77.326,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"toInitialConditions_trajectory_eq_cos\"",
+        "scoped_repo": null,
+        "latency_ms": 48.155,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"toInitialConditions_energy_at_t\"",
+        "scoped_repo": null,
+        "latency_ms": 19.456,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"imo1982_q3a\"",
+        "scoped_repo": null,
+        "latency_ms": 2.399,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"le_normalizer\"",
+        "scoped_repo": null,
+        "latency_ms": 18.498,
+        "returned": 25,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"a2_43_exp_upper\"",
+        "scoped_repo": null,
+        "latency_ms": 266.495,
+        "returned": 2,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"digitOnesValue_eq\"",
+        "scoped_repo": null,
+        "latency_ms": 2.583,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"totallyBounded_graphonSpaceI\"",
+        "scoped_repo": null,
+        "latency_ms": 2.531,
+        "returned": 2,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"heckeOperator_map_mul_of_mem_normalizer_right\"",
+        "scoped_repo": null,
+        "latency_ms": 823.45,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"isOpen_maximalIdeal_of_isProartinian\"",
+        "scoped_repo": null,
+        "latency_ms": 37.436,
+        "returned": 3,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"dot_extreme_neg\"",
+        "scoped_repo": null,
+        "latency_ms": 94.257,
+        "returned": 1,
+        "target_hit_at_25": true
+      },
+      {
+        "family": "name_substring",
+        "query": "\"denseRange_of_integerAlgebraMap\"",
+        "scoped_repo": null,
+        "latency_ms": 17.381,
+        "returned": 3,
+        "target_hit_at_25": true
+      }
+    ]
+  }
+}

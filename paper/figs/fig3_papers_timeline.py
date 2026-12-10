@@ -24,13 +24,13 @@ def main() -> None:
     fig, (ax_a, ax_b) = figure_grid(1, 2, width=TEXT, ratio=0.38)
     panel_labels([ax_a, ax_b])
 
-    bar_colors = [PALETTE["blue"] if y >= 2021 else MUTED for y in years]
+    bar_colors = [PALETTE["blue"] for _ in years]
 
-    # Panel (a): Distinct formalized papers per year
+    # Panel (a): Indexed papers by original source publication year
     ax_a.bar(years, papers, width=0.76, color=bar_colors, edgecolor="black", linewidth=0.35)
     ax_a.set_ylim(0, max(papers) * 1.16)
-    ax_a.set_ylabel("Formalized papers")
-    ax_a.set_xlabel("Source publication year")
+    ax_a.set_ylabel("Indexed papers")
+    ax_a.set_xlabel("Original source publication year")
     ax_a.set_xticks([2005, 2010, 2015, 2020, 2026])
     si_ticks(ax_a, "y")
     ax_a.annotate(
@@ -44,23 +44,12 @@ def main() -> None:
         color=PALETTE["blue"],
         fontweight="bold",
     )
-    y21_idx = int(np.where(years == 2021)[0][0])
-    ax_a.annotate(
-        f"2021:\n{papers[y21_idx]:,}",
-        xy=(2021, papers[y21_idx]),
-        xytext=(-14, 10),
-        textcoords="offset points",
-        ha="center",
-        va="bottom",
-        fontsize=5.5,
-        arrowprops={"arrowstyle": "-", "linewidth": 0.5, "color": "black"},
-    )
 
-    # Panel (b): Total .lean modules per year
+    # Panel (b): Associated .lean files by original source publication year
     ax_b.bar(years, files, width=0.76, color=bar_colors, edgecolor="black", linewidth=0.35)
     ax_b.set_ylim(0, max(files) * 1.16)
-    ax_b.set_ylabel("Indexed .lean modules")
-    ax_b.set_xlabel("Source publication year")
+    ax_b.set_ylabel("Associated .lean files")
+    ax_b.set_xlabel("Original source publication year")
     ax_b.set_xticks([2005, 2010, 2015, 2020, 2026])
     si_ticks(ax_b, "y")
     ax_b.annotate(

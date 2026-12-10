@@ -1,80 +1,116 @@
-% Shared TikZ scaffold for OpenResearch figures.
-\documentclass[border=2pt]{standalone}
+% Conceptual 5-tier scientific architecture: discovery -> retrieval -> verification -> VBM reuse/retraction.
+\documentclass[border=6pt]{standalone}
 \usepackage{tikz}
 \usepackage{amsmath}
-\usetikzlibrary{arrows.meta, positioning, fit, backgrounds, calc, shapes.geometric}
+\usetikzlibrary{arrows.meta, positioning, calc}
 
+\definecolor{orxslate}{HTML}{4A5568}
 \definecolor{orxblue}{HTML}{0072B2}
-\definecolor{orxorange}{HTML}{E69F00}
 \definecolor{orxgreen}{HTML}{009E73}
 \definecolor{orxred}{HTML}{D55E00}
-\definecolor{orxpurple}{HTML}{CC79A7}
 
 \tikzset{
-  orx/.style={
-    font=\sffamily\footnotesize,
-    >={Stealth[round, length=4pt, width=3pt]},
-    line width=0.5pt,
-    node distance=7mm and 14mm,
+  arch/.style={
+    font=\sffamily,
+    >={Stealth[round, length=5.5pt, width=4.2pt]},
+    line width=0.9pt,
   },
-  block/.style={
-    draw=black!55, fill=white, rounded corners=1pt,
-    minimum height=6.5mm, minimum width=15mm, inner sep=3pt, align=center,
+  tier/.style={
+    draw=#1!65,
+    fill=#1!7,
+    rounded corners=4pt,
+    line width=0.85pt,
+    minimum width=9.4cm,
+    minimum height=11.5mm,
+    inner xsep=8pt,
+    inner ysep=5.5pt,
+    align=center,
+    text=black!90,
   },
-  ours/.style={block, draw=orxblue, fill=orxblue!7, line width=0.7pt},
-  muted/.style={block, draw=black!30, fill=black!3, text=black!65},
-  data/.style={
-    draw=black!45, fill=black!4, trapezium, trapezium left angle=72,
-    trapezium right angle=108, trapezium stretches body,
-    minimum height=6mm, inner sep=3pt, align=center,
+  kerneltier/.style={
+    tier=orxgreen,
+    minimum width=7.2cm,
+    minimum height=10.5mm,
   },
-  flow/.style={->, draw=black!65},
-  backflow/.style={->, draw=orxorange, dashed},
-  edgelbl/.style={font=\sffamily\scriptsize, text=black!60, inner sep=1.5pt, fill=white},
-  stage/.style={draw=black!25, dashed, rounded corners=2pt, inner sep=4pt},
-  stagelbl/.style={font=\sffamily\scriptsize\itshape, text=black!55},
+  flow/.style={
+    ->,
+    draw=black!65,
+    line width=0.95pt,
+  },
+  reuseloop/.style={
+    ->,
+    draw=orxgreen!85!black,
+    dashed,
+    dash pattern=on 4pt off 2.5pt,
+    line width=1.15pt,
+  },
+  retractloop/.style={
+    ->,
+    draw=orxred!85!black,
+    dashed,
+    dash pattern=on 4pt off 2.5pt,
+    line width=0.95pt,
+  },
+  sideflow/.style={
+    font=\sffamily\scriptsize,
+    text=black!58,
+    anchor=west,
+    xshift=2.5mm,
+  },
+  looplbl/.style={
+    font=\sffamily\footnotesize\bfseries,
+    fill=white,
+    inner xsep=3pt,
+    inner ysep=2.5pt,
+    rotate=90,
+    align=center,
+  },
 }
 
 \begin{document}
-\begin{tikzpicture}[orx]
+\begin{tikzpicture}[arch]
 
-  % Primary left-to-right pipeline
-  \node[data]                   (up)    {468 Repos\\2.12M files};
-  \node[block, right=of up]     (scan)  {Auto-Discover + Dedup\\26-Dom Shards};
-  \node[ours,  right=of scan]   (rlm)   {GigaLeanRLMEnv\\Index-First REPL};
-  \node[block, right=of rlm]    (vbm)   {VBM Block Store\\\& Pinned Provenance};
+  \node[tier=orxslate] (corpus) {%
+    {\normalsize\bfseries Distributed formal mathematics}\\[2pt]
+    {\footnotesize\color{black!75} Mathlib \textperiodcentered\ Formal papers \textperiodcentered\ Research \textperiodcentered\ Engineering}%
+  };
 
-  \draw[flow] (up)   -- node[edgelbl, above] {SHA/API} (scan);
-  \draw[flow] (scan) -- node[edgelbl, above] {25.0 MiB} (rlm);
-  \draw[flow] (rlm)  -- node[edgelbl, above] {T0 Lean} (vbm);
+  \node[tier=orxblue, below=8.5mm of corpus] (gigalean) {%
+    {\normalsize\bfseries GigaLean}\\[2pt]
+    {\footnotesize\color{black!75} Discovery \textperiodcentered\ Indexing \textperiodcentered\ Provenance}%
+  };
 
-  % Supporting storage, inference, and endpoint row
-  \node[muted, below=8mm of up]    (mirror) {Local Git Mirror\\86.1 GiB LAN};
-  \node[block, below=8mm of scan]  (fts)    {SQLite FTS5 \& Type\\Search (74.5M Decls)};
-  \node[block, below=8mm of rlm]   (sub)    {Recursive Sub-LM\\+ Lean 4 Kernel};
-  \node[data,  below=8mm of vbm]   (agents) {Coding Agents\\MCP (12) / REST / Web};
+  \node[tier=orxblue, below=8.5mm of gigalean] (rlm) {%
+    {\normalsize\bfseries Research agent / RLM}\\[2pt]
+    {\footnotesize\color{black!75} Retrieve \textperiodcentered\ Reason \textperiodcentered\ Compose}%
+  };
 
-  \draw[flow] (mirror) -- (rlm.south west);
-  \draw[flow] (scan)   -- (fts);
-  \draw[flow] (fts)    -- node[edgelbl, below] {2.7 ms p50} (rlm.south);
-  \draw[flow] (rlm)    -- node[edgelbl, right] {3.9$\times$ slice} (sub);
-  \draw[flow] (sub)    -- (rlm);
-  \draw[flow] (vbm)    -- (agents);
-  \draw[flow] (rlm.south east) -- (agents.north west);
+  \node[kerneltier, below=8.5mm of rlm] (kernel) {%
+    {\normalsize\bfseries Lean kernel verification}\\[2pt]
+    {\footnotesize\color{black!75} Pinned environment \textperiodcentered\ Assumption audit}%
+  };
 
-  % Retraction / upstream delta feedback path
-  \draw[backflow] (scan.north) to[out=25, in=155]
-    node[edgelbl, above] {SHA delta / megatheorem retraction} (vbm.north);
+  \node[tier=orxgreen, below=8.5mm of kernel] (vbm) {%
+    {\normalsize\bfseries Verified Block Model}\\[2pt]
+    {\footnotesize\color{black!75} Persistent proofs \textperiodcentered\ Dependencies \textperiodcentered\ Retraction}%
+  };
 
-  % Stage groupings
-  \begin{scope}[on background layer]
-    \node[stage, fit=(scan)(fts)] (s1) {};
-    \node[stage, fit=(rlm)(sub)]  (s2) {};
-    \node[stage, fit=(vbm)(agents)] (s3) {};
-  \end{scope}
-  \node[stagelbl, below=1mm of s1] {Layer 1: Auto-Sync Index};
-  \node[stagelbl, below=1mm of s2] {Layer 2: RLM Inference};
-  \node[stagelbl, below=1mm of s3] {Layer 3: VBM \& Access};
+  \draw[flow] (corpus.south) -- (gigalean.north);
+  \draw[flow] (gigalean.south) -- node[sideflow] {Candidate premises} (rlm.north);
+  \draw[flow] (rlm.south) -- node[sideflow] {Proof draft} (kernel.north);
+  \draw[flow] (kernel.south) -- node[sideflow] {Verified block} (vbm.north);
+
+  % Right-side feedback loop: Verified reuse (VBM -> Research agent / RLM)
+  \coordinate (reuse_br) at ($(vbm.east) + (11mm, 0)$);
+  \coordinate (reuse_tr) at ($(rlm.east) + (11mm, 0)$);
+  \draw[reuseloop] (vbm.east) -- (reuse_br) -- (reuse_tr) -- (rlm.east);
+  \node[looplbl, text=orxgreen!75!black] at ($(reuse_br)!0.5!(reuse_tr)$) {Verified reuse};
+
+  % Left-side invalidation loop: Upstream changes -> Retraction (GigaLean -> VBM)
+  \coordinate (ret_tl) at ($(gigalean.west) - (11mm, 0)$);
+  \coordinate (ret_bl) at ($(vbm.west) - (11mm, 0)$);
+  \draw[retractloop] (gigalean.west) -- (ret_tl) -- (ret_bl) -- (vbm.west);
+  \node[looplbl, font=\sffamily\footnotesize, text=orxred!85!black] at ($(ret_tl)!0.5!(ret_bl)$) {Upstream changes $\rightarrow$ retraction};
 
 \end{tikzpicture}
 \end{document}

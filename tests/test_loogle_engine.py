@@ -209,3 +209,16 @@ def test_loogle_mcp_tool_and_asgi_route() -> None:
     # Legacy alias stays functional
     st_legacy, _ = asyncio.run(_get("/api/v1/loogle/stats"))
     assert st_legacy == 200
+
+
+def test_pattern_to_regex_no_redos_on_consecutive_wildcards() -> None:
+    import time
+    from gigalean.loogle_engine import _pattern_to_regex
+
+    rx = _pattern_to_regex("_ _ _ _ _ _ _ _ Foo _ _ _")
+    t0 = time.perf_counter()
+    hit = rx.search("a" * 120)
+    elapsed_ms = (time.perf_counter() - t0) * 1000.0
+    assert hit is None
+    assert elapsed_ms < 50.0, f"Wildcard regex took too long: {elapsed_ms:.1f} ms"
+    assert _pattern_to_regex("_ _ Foo _").search("bar Foo baz") is not None
