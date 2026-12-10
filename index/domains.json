@@ -1060,7 +1060,7 @@
   },
   "algebra": {
     "label": "Algebra, Rings, Groups & Fields",
-    "formal_files": 338189,
+    "formal_files": 338192,
     "repos": [
       {
         "repo": "AxiomMath/CFSG",
@@ -1379,7 +1379,7 @@
       },
       {
         "repo": "kim-em/exotic-s4",
-        "count": 171,
+        "count": 172,
         "shards": [
           "index/repos/kim-em__exotic-s4.jsonl.gz"
         ]
@@ -2384,6 +2384,13 @@
         ]
       },
       {
+        "repo": "Apsiape/fixed-noise-ergodicity",
+        "count": 2,
+        "shards": [
+          "index/repos/Apsiape__fixed-noise-ergodicity.jsonl.gz"
+        ]
+      },
+      {
         "repo": "AxiomMath/AreaLaw2D",
         "count": 2,
         "shards": [
@@ -2849,7 +2856,7 @@
   },
   "number-theory": {
     "label": "Number Theory",
-    "formal_files": 143905,
+    "formal_files": 143906,
     "repos": [
       {
         "repo": "anthropics/fermats-last-theorem",
@@ -2983,7 +2990,7 @@
       },
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 1253,
+        "count": 1254,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -4302,7 +4309,7 @@
   },
   "probability-statistics": {
     "label": "Probability & Statistics",
-    "formal_files": 32425,
+    "formal_files": 32430,
     "repos": [
       {
         "repo": "leochlon/tiny-bayes",
@@ -4930,6 +4937,13 @@
         ]
       },
       {
+        "repo": "Apsiape/fixed-noise-ergodicity",
+        "count": 5,
+        "shards": [
+          "index/repos/Apsiape__fixed-noise-ergodicity.jsonl.gz"
+        ]
+      },
+      {
         "repo": "PierreSenellart/descriptive-complexity",
         "count": 5,
         "shards": [
@@ -5416,11 +5430,11 @@
   },
   "combinatorics": {
     "label": "Combinatorics & Graph Theory",
-    "formal_files": 86193,
+    "formal_files": 86333,
     "repos": [
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 30906,
+        "count": 30976,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -5453,7 +5467,7 @@
       },
       {
         "repo": "the-omega-institute/trureturing",
-        "count": 7321,
+        "count": 7382,
         "shards": [
           "index/repos/the-omega-institute__trureturing__part01.jsonl.gz",
           "index/repos/the-omega-institute__trureturing__part02.jsonl.gz"
@@ -6073,6 +6087,13 @@
         ]
       },
       {
+        "repo": "Apsiape/fixed-noise-ergodicity",
+        "count": 9,
+        "shards": [
+          "index/repos/Apsiape__fixed-noise-ergodicity.jsonl.gz"
+        ]
+      },
+      {
         "repo": "LFDT-Nightstream/SuperNeo-deprecated",
         "count": 9,
         "shards": [
@@ -6666,7 +6687,7 @@
   },
   "geometry-topology": {
     "label": "Geometry & Topology",
-    "formal_files": 58135,
+    "formal_files": 58138,
     "repos": [
       {
         "repo": "TauCetiProject/TauCeti",
@@ -7441,6 +7462,13 @@
         "count": 4,
         "shards": [
           "index/repos/subfish-zhou__goldbach-lean.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/fixed-noise-ergodicity",
+        "count": 3,
+        "shards": [
+          "index/repos/Apsiape__fixed-noise-ergodicity.jsonl.gz"
         ]
       },
       {
@@ -11122,7 +11150,7 @@
   },
   "measure-dynamics": {
     "label": "Measure Theory & Dynamical Systems",
-    "formal_files": 14502,
+    "formal_files": 14728,
     "repos": [
       {
         "repo": "TauCetiProject/TauCeti",
@@ -11270,6 +11298,13 @@
         ]
       },
       {
+        "repo": "Apsiape/fixed-noise-ergodicity",
+        "count": 222,
+        "shards": [
+          "index/repos/Apsiape__fixed-noise-ergodicity.jsonl.gz"
+        ]
+      },
+      {
         "repo": "google-deepmind/formal-papers-2022",
         "count": 214,
         "shards": [
@@ -11320,7 +11355,7 @@
       },
       {
         "repo": "AnandGokhale/ControlLib",
-        "count": 87,
+        "count": 91,
         "shards": [
           "index/repos/AnandGokhale__ControlLib.jsonl.gz"
         ]
@@ -13088,7 +13123,7 @@
   },
   "information-game-theory": {
     "label": "Information Theory & Game Theory",
-    "formal_files": 12509,
+    "formal_files": 12514,
     "repos": [
       {
         "repo": "AxiomMath/CFSG",
@@ -13581,6 +13616,13 @@
         ]
       },
       {
+        "repo": "Apsiape/fixed-noise-ergodicity",
+        "count": 5,
+        "shards": [
+          "index/repos/Apsiape__fixed-noise-ergodicity.jsonl.gz"
+        ]
+      },
+      {
         "repo": "TauCetiProject/TauCetiRoadmap",
         "count": 5,
         "shards": [
@@ -13943,11 +13985,11 @@
   },
   "computer-science-verification": {
     "label": "Computer Science, Complexity & Verification",
-    "formal_files": 129280,
+    "formal_files": 129338,
     "repos": [
       {
         "repo": "hiloopai/silmaril-lean",
-        "count": 38187,
+        "count": 38191,
         "shards": [
           "index/repos/hiloopai__silmaril-lean__part01.jsonl.gz",
           "index/repos/hiloopai__silmaril-lean__part02.jsonl.gz",
@@ -13956,7 +13998,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 15905,
+        "count": 15926,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -14609,6 +14651,13 @@
         ]
       },
       {
+        "repo": "Apsiape/work-price-of-letting-go",
+        "count": 29,
+        "shards": [
+          "index/repos/Apsiape__work-price-of-letting-go.jsonl.gz"
+        ]
+      },
+      {
         "repo": "Verified-zkEVM/PolyFun",
         "count": 29,
         "shards": [
@@ -15046,6 +15095,13 @@
         "count": 5,
         "shards": [
           "index/repos/leanprover__lean-eval.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/fixed-noise-ergodicity",
+        "count": 4,
+        "shards": [
+          "index/repos/Apsiape__fixed-noise-ergodicity.jsonl.gz"
         ]
       },
       {
@@ -15562,7 +15618,7 @@
   },
   "theoretical-physics-quantum-gravity": {
     "label": "Theoretical Physics & Quantum Gravity",
-    "formal_files": 44812,
+    "formal_files": 44819,
     "repos": [
       {
         "repo": "quantum-atlas-ai/qatlib",
@@ -15580,7 +15636,7 @@
       },
       {
         "repo": "the-omega-institute/trureturing",
-        "count": 6532,
+        "count": 6533,
         "shards": [
           "index/repos/the-omega-institute__trureturing__part01.jsonl.gz",
           "index/repos/the-omega-institute__trureturing__part02.jsonl.gz"
@@ -15671,7 +15727,7 @@
       },
       {
         "repo": "ricfulop/fuzzy-null-cone-gravity",
-        "count": 415,
+        "count": 421,
         "shards": [
           "index/repos/ricfulop__fuzzy-null-cone-gravity.jsonl.gz"
         ]
@@ -16459,11 +16515,11 @@
   },
   "open-conjectures": {
     "label": "Open Mathematical Conjectures",
-    "formal_files": 100764,
+    "formal_files": 100928,
     "repos": [
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 93665,
+        "count": 93829,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -16526,7 +16582,7 @@
   },
   "formalized-papers-general": {
     "label": "Formalized Research Papers (General / Multi-Domain)",
-    "formal_files": 341161,
+    "formal_files": 341166,
     "repos": [
       {
         "repo": "AxiomMath/LeanEval-solutions",
@@ -16834,7 +16890,7 @@
       },
       {
         "repo": "leanprover/verso-blueprint",
-        "count": 418,
+        "count": 422,
         "shards": [
           "index/repos/leanprover__verso-blueprint.jsonl.gz"
         ]
@@ -18095,6 +18151,13 @@
         ]
       },
       {
+        "repo": "AnandGokhale/ControlLib",
+        "count": 9,
+        "shards": [
+          "index/repos/AnandGokhale__ControlLib.jsonl.gz"
+        ]
+      },
+      {
         "repo": "HuggingMath/TheoremOS",
         "count": 9,
         "shards": [
@@ -18141,13 +18204,6 @@
         "count": 9,
         "shards": [
           "index/repos/wcook04__plectis-erdos.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "AnandGokhale/ControlLib",
-        "count": 8,
-        "shards": [
-          "index/repos/AnandGokhale__ControlLib.jsonl.gz"
         ]
       },
       {
@@ -18833,7 +18889,7 @@
   },
   "tactics-meta-infrastructure": {
     "label": "Tactics, Meta-Programming & Core Infrastructure",
-    "formal_files": 484915,
+    "formal_files": 487817,
     "repos": [
       {
         "repo": "openai/math",
@@ -19014,7 +19070,7 @@
       },
       {
         "repo": "linglib-community/linglib",
-        "count": 1065,
+        "count": 1067,
         "shards": [
           "index/repos/linglib-community__linglib.jsonl.gz"
         ]
@@ -19031,6 +19087,13 @@
         "count": 783,
         "shards": [
           "index/repos/Verified-zkEVM__ArkLib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/explicit-game-exponential-entanglement",
+        "count": 727,
+        "shards": [
+          "index/repos/Apsiape__explicit-game-exponential-entanglement.jsonl.gz"
         ]
       },
       {
@@ -19056,7 +19119,7 @@
       },
       {
         "repo": "todd866/nine-fourths",
-        "count": 584,
+        "count": 585,
         "shards": [
           "index/repos/todd866__nine-fourths.jsonl.gz"
         ]
@@ -19069,6 +19132,13 @@
         ]
       },
       {
+        "repo": "Apsiape/perfect-play-arithmetical-hierarchy",
+        "count": 480,
+        "shards": [
+          "index/repos/Apsiape__perfect-play-arithmetical-hierarchy.jsonl.gz"
+        ]
+      },
+      {
         "repo": "TauCetiProject/TauCeti",
         "count": 455,
         "shards": [
@@ -19078,10 +19148,24 @@
         ]
       },
       {
+        "repo": "Apsiape/work-price-of-letting-go",
+        "count": 423,
+        "shards": [
+          "index/repos/Apsiape__work-price-of-letting-go.jsonl.gz"
+        ]
+      },
+      {
         "repo": "rhovision-org/quantum-logical-framework",
         "count": 418,
         "shards": [
           "index/repos/rhovision-org__quantum-logical-framework.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/uncomputable-dimension-exponent",
+        "count": 411,
+        "shards": [
+          "index/repos/Apsiape__uncomputable-dimension-exponent.jsonl.gz"
         ]
       },
       {
@@ -19169,6 +19253,13 @@
         ]
       },
       {
+        "repo": "Apsiape/kaplansky-conjectures-hyperbolic-groups",
+        "count": 199,
+        "shards": [
+          "index/repos/Apsiape__kaplansky-conjectures-hyperbolic-groups.jsonl.gz"
+        ]
+      },
+      {
         "repo": "marcusrossel/lean-egg",
         "count": 195,
         "shards": [
@@ -19217,6 +19308,13 @@
         "count": 135,
         "shards": [
           "index/repos/stubbi__qed.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/configuration-lamps",
+        "count": 134,
+        "shards": [
+          "index/repos/Apsiape__configuration-lamps.jsonl.gz"
         ]
       },
       {
@@ -19292,6 +19390,20 @@
         ]
       },
       {
+        "repo": "Apsiape/domain-nonembedding",
+        "count": 92,
+        "shards": [
+          "index/repos/Apsiape__domain-nonembedding.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/houghton-sofic-profile",
+        "count": 87,
+        "shards": [
+          "index/repos/Apsiape__houghton-sofic-profile.jsonl.gz"
+        ]
+      },
+      {
         "repo": "google-deepmind/formal-papers",
         "count": 85,
         "shards": [
@@ -19314,6 +19426,13 @@
         ]
       },
       {
+        "repo": "Apsiape/undecidable-phase-diagram",
+        "count": 80,
+        "shards": [
+          "index/repos/Apsiape__undecidable-phase-diagram.jsonl.gz"
+        ]
+      },
+      {
         "repo": "algebraic-dev/http",
         "count": 77,
         "shards": [
@@ -19325,6 +19444,13 @@
         "count": 75,
         "shards": [
           "index/repos/tuxxy__sqdh-list-research.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/fixed-noise-ergodicity",
+        "count": 72,
+        "shards": [
+          "index/repos/Apsiape__fixed-noise-ergodicity.jsonl.gz"
         ]
       },
       {
@@ -19377,6 +19503,13 @@
         "count": 64,
         "shards": [
           "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/hyperbolic-group-not-sofic",
+        "count": 62,
+        "shards": [
+          "index/repos/Apsiape__hyperbolic-group-not-sofic.jsonl.gz"
         ]
       },
       {
@@ -19541,6 +19674,13 @@
         ]
       },
       {
+        "repo": "Apsiape/thermal-undecidability",
+        "count": 32,
+        "shards": [
+          "index/repos/Apsiape__thermal-undecidability.jsonl.gz"
+        ]
+      },
+      {
         "repo": "leanprover/LNSym",
         "count": 32,
         "shards": [
@@ -19611,6 +19751,13 @@
         ]
       },
       {
+        "repo": "Apsiape/robust-spectral-gap-undecidability",
+        "count": 26,
+        "shards": [
+          "index/repos/Apsiape__robust-spectral-gap-undecidability.jsonl.gz"
+        ]
+      },
+      {
         "repo": "LeanMachineLearning/LML",
         "count": 25,
         "shards": [
@@ -19636,6 +19783,13 @@
         "count": 25,
         "shards": [
           "index/repos/leanprover__KLR.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/undecidable-quantum-storage",
+        "count": 24,
+        "shards": [
+          "index/repos/Apsiape__undecidable-quantum-storage.jsonl.gz"
         ]
       },
       {
@@ -19851,6 +20005,13 @@
         ]
       },
       {
+        "repo": "Apsiape/answering-in-real-time",
+        "count": 11,
+        "shards": [
+          "index/repos/Apsiape__answering-in-real-time.jsonl.gz"
+        ]
+      },
+      {
         "repo": "exaspec/leanexe",
         "count": 11,
         "shards": [
@@ -19995,6 +20156,27 @@
         "count": 8,
         "shards": [
           "index/repos/wieslawsoltes__LeanUI.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/i3322-exact-wall",
+        "count": 7,
+        "shards": [
+          "index/repos/Apsiape__i3322-exact-wall.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/price-of-keeping-time",
+        "count": 7,
+        "shards": [
+          "index/repos/Apsiape__price-of-keeping-time.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/save-work-by-waiting",
+        "count": 7,
+        "shards": [
+          "index/repos/Apsiape__save-work-by-waiting.jsonl.gz"
         ]
       },
       {
@@ -20201,6 +20383,20 @@
         ]
       },
       {
+        "repo": "Apsiape/complexness-networks",
+        "count": 4,
+        "shards": [
+          "index/repos/Apsiape__complexness-networks.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/price-of-time-order",
+        "count": 4,
+        "shards": [
+          "index/repos/Apsiape__price-of-time-order.jsonl.gz"
+        ]
+      },
+      {
         "repo": "AxiomMath/AreaLaw2D",
         "count": 4,
         "shards": [
@@ -20292,6 +20488,20 @@
         ]
       },
       {
+        "repo": "Apsiape/frame-bus",
+        "count": 3,
+        "shards": [
+          "index/repos/Apsiape__frame-bus.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/two-query-unitary-synthesis",
+        "count": 3,
+        "shards": [
+          "index/repos/Apsiape__two-query-unitary-synthesis.jsonl.gz"
+        ]
+      },
+      {
         "repo": "YaelDillies/apap",
         "count": 3,
         "shards": [
@@ -20324,6 +20534,13 @@
         "count": 3,
         "shards": [
           "index/repos/scidonia__leanin.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/closed-schur-channel-compression",
+        "count": 2,
+        "shards": [
+          "index/repos/Apsiape__closed-schur-channel-compression.jsonl.gz"
         ]
       },
       {
@@ -20408,6 +20625,20 @@
         "count": 1,
         "shards": [
           "index/repos/AlexKontorovich__PrimeNumberTheoremAnd.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/causal-quantum-memory",
+        "count": 1,
+        "shards": [
+          "index/repos/Apsiape__causal-quantum-memory.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/finite-question-recovery",
+        "count": 1,
+        "shards": [
+          "index/repos/Apsiape__finite-question-recovery.jsonl.gz"
         ]
       },
       {
@@ -21780,7 +22011,7 @@
   },
   "hardware-circuits-zk": {
     "label": "Hardware, Circuit Design & ZK Systems",
-    "formal_files": 14943,
+    "formal_files": 14944,
     "repos": [
       {
         "repo": "emberian/dregg",
@@ -21958,7 +22189,7 @@
       },
       {
         "repo": "aeyakovenko/lean-svm",
-        "count": 100,
+        "count": 101,
         "shards": [
           "index/repos/aeyakovenko__lean-svm.jsonl.gz"
         ]
@@ -22708,7 +22939,7 @@
   },
   "quantum-computation-info": {
     "label": "Quantum Computing, Information & Error Correction",
-    "formal_files": 4699,
+    "formal_files": 4710,
     "repos": [
       {
         "repo": "CocoSgt/riemann-hypothesis-lean",
@@ -22930,6 +23161,13 @@
         ]
       },
       {
+        "repo": "Apsiape/undecidable-quantum-storage",
+        "count": 9,
+        "shards": [
+          "index/repos/Apsiape__undecidable-quantum-storage.jsonl.gz"
+        ]
+      },
+      {
         "repo": "cslib-community/cslib-frontier",
         "count": 8,
         "shards": [
@@ -23007,6 +23245,13 @@
         "count": 3,
         "shards": [
           "index/repos/lsernau__grh-lean.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Apsiape/closed-quantum-process-memory-paper",
+        "count": 2,
+        "shards": [
+          "index/repos/Apsiape__closed-quantum-process-memory-paper.jsonl.gz"
         ]
       },
       {
