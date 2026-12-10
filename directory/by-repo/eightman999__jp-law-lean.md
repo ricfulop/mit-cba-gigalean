@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d1d3cffbaba027466f86389ab9224ad44b7d479b`
 - **Formal Proof Files:** `10` (out of `383` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eightman999__jp-law-lean.jsonl.gz` (286 B)
-- **Upstream Git Size:** `51.18 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `51.18 MB` | **Stars:** `13` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T16:36:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

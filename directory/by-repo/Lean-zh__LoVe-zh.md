@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `70789905ad421ce3656b0aad97eef5ac9559e129`
 - **Formal Proof Files:** `97` (out of `105` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Lean-zh__LoVe-zh.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `24.00 MB` | **Stars:** `88` | **License:** `Unknown`
+- **Upstream Git Size:** `24.00 MB` | **Stars:** `89` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-22T05:08:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `275b7dcfa2f951b4c374221435af93f64f49afe0`
 - **Formal Proof Files:** `27` (out of `130` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SamuelSchlesinger__HashMath.jsonl.gz` (448 B)
-- **Upstream Git Size:** `3.19 MB` | **Stars:** `32` | **License:** `Unknown`
+- **Upstream Git Size:** `3.19 MB` | **Stars:** `33` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-03-20T13:39:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b7ddaa9dce723132f3e4c9caccc72d2895654efe`
 - **Formal Proof Files:** `0` (out of `85` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teorth__erdosproblems.jsonl.gz` (20 B)
-- **Upstream Git Size:** `21.50 MB` | **Stars:** `899` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `21.68 MB` | **Stars:** `899` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T17:47:38Z`
 - **Notes:** Collaborative tracking and Lean 4 formalization helpers for Erdos problems.
 

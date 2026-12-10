@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ab1cecc16d91a40d0a2abc9fcae251f1ae9e65db`
 - **Formal Proof Files:** `4` (out of `78` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lamm-mit__Principia.jsonl.gz` (186 B)
-- **Upstream Git Size:** `70.02 MB` | **Stars:** `0` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `70.02 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T17:44:17Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
