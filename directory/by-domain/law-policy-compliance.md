@@ -2,24 +2,45 @@
 
 Formal models of statutes, authorization policy languages, and compliance rules.
 
-- **Total Formal Files:** `84,475`
-- **Contributing Repositories:** `2`
+- **Total Formal Files:** `100,282`
+- **Contributing Repositories:** `10`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain law-policy-compliance`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 84,067 | 84,067 | `407d507d` |
+| [`andrewkoumoudjian/lean-qc-law`](../by-repo/andrewkoumoudjian__lean-qc-law.md) | 12,275 | 12,275 | `5ae47a69` |
+| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,283 | 2,283 | `a1a398a8` |
+| [`CoyStan/lean-mexican-law`](../by-repo/CoyStan__lean-mexican-law.md) | 605 | 605 | `582f99c6` |
+| [`lukaskawerau/lean4germanlaw`](../by-repo/lukaskawerau__lean4germanlaw.md) | 460 | 460 | `940bb68a` |
 | [`cedar-policy/cedar-spec`](../by-repo/cedar-policy__cedar-spec.md) | 408 | 408 | `b182068f` |
+| [`richardsondx/lean-ontario-law`](../by-repo/richardsondx__lean-ontario-law.md) | 82 | 82 | `8d4c8136` |
+| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 53 | 53 | `64c1230e` |
+| [`hristovassilev/lean-montreal-law`](../by-repo/hristovassilev__lean-montreal-law.md) | 26 | 26 | `286f1991` |
+| [`thoriqakbar0/hukum-id-lean`](../by-repo/thoriqakbar0__hukum-id-lean.md) | 23 | 23 | `1d82d9c4` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `States` | 77,436 |
+| `QcLaw` | 12,267 |
 | `UsLaw` | 6,599 |
+| `lean` | 2,283 |
+| `MxLaw` | 604 |
+| `GermanLegalLean` | 458 |
 | `cedar-lean` | 408 |
+| `Gen` | 79 |
+| `CnLaw` | 51 |
 | `Godel` | 29 |
-| `Root` | 3 |
+| `MontrealLaw` | 24 |
+| `HukumID` | 14 |
+| `Root` | 13 |
+| `BillLint` | 6 |
+| `app` | 6 |
+| `OnLaw` | 2 |
+| `test` | 2 |
+| `tools` | 1 |
 
 ## Sample Indexed Modules
 
