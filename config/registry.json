@@ -162,6 +162,13 @@
       "notes": "Anthropic public repository of machine-checked Lean 4 research paper formalizations."
     },
     {
+      "full_name": "NousResearch/math-and-science",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "Nous Research machine-checked Lean 4 formalizations across 11 math & science research projects (deterministic factoring, spectral Turan/Wegner bounds, instanton symbols, Clifford+T synthesis), released with Hermes Proof Finder."
+    },
+    {
       "full_name": "google-deepmind/formal-conjectures",
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
@@ -2333,6 +2340,31 @@
       "notes": "Auto-discovered Lean 4 library indexed in official Lean Reservoir."
     },
     {
+      "type": "palomar_registry",
+      "base_url": "https://data.palomar-registry.org",
+      "site_url": "https://palomar-registry.org",
+      "trust_levels": [
+        "high",
+        "qualified"
+      ],
+      "max_api_pages": 12,
+      "max_repos": 300,
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "exclude": [
+        "TomasOrtega/RH",
+        "Tomodovodoo/Riemann",
+        "homeowmorphism/riemann-hypothesis-original",
+        "jsmorph/rh",
+        "leanprover-community/leanprover-community.github.io",
+        "ricfulop/mit-cba-gigalean",
+        "ricfulop/mit-cba-gigalean-corpus",
+        "rohanarun/alpoge-rh-replay",
+        "tamnd/riemann-lean"
+      ],
+      "notes": "Auto-discovered Lean 4 formalization verified on Palomar Registry (multi-kernel checked at a pinned commit)."
+    },
+    {
       "type": "org_lean",
       "orgs": [
         {
@@ -2483,6 +2515,11 @@
         {
           "org": "LeanPool",
           "min_stars": 0
+        },
+        {
+          "org": "NousResearch",
+          "min_stars": 0,
+          "require_keyword_match": true
         }
       ],
       "exclude": [

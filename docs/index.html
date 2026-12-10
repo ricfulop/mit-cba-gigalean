@@ -487,9 +487,10 @@
             <h2>Linked Proof Repositories (Zero Truncation)</h2>
             <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Every repository is tracked via blobless partial git clones and hybrid Git Trees API fallback with exact pinned commit SHAs synced every six hours on GitHub &amp; MIT CBA Forgejo.</p>
             <div class="controls-bar">
-              <input type="search" class="field-input grow" id="repo-q" placeholder="Filter repositories (e.g. fuzzy, TauCeti, physlib, 2026)..." />
+              <input type="search" class="field-input grow" id="repo-q" placeholder="Filter repositories (e.g. fuzzy, TauCeti, physlib, NousResearch, palomar)..." />
               <select class="field-select" id="repo-tier"><option value="">All tiers</option></select>
               <select class="field-select" id="repo-asst"><option value="">All assistants</option></select>
+              <button class="chip" type="button" id="repo-palomar-btn" aria-pressed="false" title="Show only repositories verified on Palomar Registry (multi-kernel checked)">✓ Palomar Verified</button>
             </div>
             <div class="feed-status"><span id="repo-status"></span></div>
             <div class="data-table-wrap">

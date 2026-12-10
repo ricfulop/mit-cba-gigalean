@@ -679,6 +679,13 @@
       )
       .join("");
 
+    const palomarCount = state.repos.filter((r) => isPalomarVerified(r)).length;
+    const palBtn = document.getElementById("repo-palomar-btn");
+    if (palBtn) {
+      palBtn.textContent = palomarCount ? `✓ Palomar Verified (${fmt(palomarCount)})` : "✓ Palomar Verified";
+      palBtn.style.display = palomarCount ? "" : "none";
+    }
+
     renderRepos();
     renderAppliedVerticals();
     renderExplore();
@@ -949,15 +956,33 @@
       .join("")}</div>`;
   }
 
+  function isPalomarVerified(r) {
+    return Boolean(r && (r.palomar_verified || r.discovery_source === "palomar_registry"));
+  }
+
+  function renderPalomarBadge(r) {
+    if (!isPalomarVerified(r)) return "";
+    const href = r.palomar_url || `https://palomar-registry.org/?q=${encodeURIComponent(r.full_name || "")}`;
+    const n = Number(r.palomar_entries_count || 0);
+    const trust = r.palomar_trust === "qualified" ? "qualified" : "high-trust";
+    const tip =
+      n > 1
+        ? `Multi-kernel verified on Palomar Registry (${n} ${trust} entries)`
+        : `Multi-kernel verified on Palomar Registry (${trust}${r.palomar_latest_id ? ` · ${r.palomar_latest_id}` : ""})`;
+    return `<a class="tag palomar" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(tip)}">✓ Palomar Verified ↗</a>`;
+  }
+
   function renderFtsHitCard(h) {
     const sha = (h.head_sha || "").slice(0, 8);
     const id = `${h.repo}:${h.path}`;
     const saved = isSaved(id);
+    const repoRec = state.reposByName.get(h.repo);
     return `
     <article class="feed-card">
       <h3 class="card-title"><a href="${esc(h.blob_url)}" target="_blank" rel="noopener"><code>${esc(h.module || h.path)}</code></a></h3>
       <div class="card-meta">
         <span class="tag crimson">${esc((h.assistant || "lean4").toUpperCase())}</span>
+        ${renderPalomarBadge(repoRec)}
         <span class="tag">${esc(h.domain)}</span>
         <span class="tag mono">${esc(h.repo)}@${esc(sha)}</span>
         ${h.paper_id ? `<span class="tag good mono">${esc(h.paper_id)}</span>` : ""}
@@ -985,6 +1010,7 @@
       <h3 class="card-title"><a href="${esc(r.html_url)}" target="_blank" rel="noopener">${esc(r.full_name)}</a></h3>
       <div class="card-meta">
         <span class="tag crimson">${esc(r.proof_assistant.toUpperCase())}</span>
+        ${renderPalomarBadge(r)}
         <span class="tag">${esc(r.tier)}</span>
         <span class="tag">${esc(r.primary_domain || "")}</span>
         <span class="tag mono">SHA ${esc(sha)}</span>
@@ -1294,11 +1320,13 @@
     const sigText = `${h.kind && h.kind !== "declaration" ? `${h.kind} ` : ""}${h.name} ${h.type_sig || ""}`.trim();
     const canSlice = Boolean(h.repo && h.path);
     const vbmRef = `${h.repo}:${h.path || h.module || h.name}${h.head_sha ? `@${h.head_sha}` : ""}${h.line ? `#L${h.line}` : ""}`;
+    const repoRec = state.reposByName.get(h.repo);
     return `
     <article class="feed-card">
       <h3 class="card-title"><a href="${esc(h.url)}" target="_blank" rel="noopener"><code>${esc(h.name)}</code></a></h3>
       <div class="card-meta">
         <span class="tag ${isOlean ? "good" : "crimson"}">${isOlean ? "Mathlib4 .olean" : "GigaLean Decl"}</span>
+        ${renderPalomarBadge(repoRec)}
         ${h.kind && h.kind !== "declaration" ? `<span class="tag mono">${esc(h.kind)}</span>` : ""}
         <span class="tag mono">${esc(h.repo)}${esc(shaShort)}${esc(lineTag)}</span>
         ${h.sorry_free === false ? `<span class="tag warn">contains sorry</span>` : ""}
@@ -1956,24 +1984,31 @@
     const q = (document.getElementById("repo-q").value || "").trim().toLowerCase();
     const t = document.getElementById("repo-tier").value;
     const a = document.getElementById("repo-asst").value;
+    const palOnly = Boolean(state.repoPalomarOnly);
     const list = state.repos
       .filter(
         (r) =>
           (!t || r.tier === t) &&
           (!a || r.proof_assistant === a) &&
+          (!palOnly || isPalomarVerified(r)) &&
           (!q ||
             r.full_name.toLowerCase().includes(q) ||
             (r.primary_domain || "").toLowerCase().includes(q) ||
-            (r.notes || "").toLowerCase().includes(q))
+            (r.notes || "").toLowerCase().includes(q) ||
+            (isPalomarVerified(r) && "palomar verified".includes(q)))
       )
       .sort((a, b) => (b.formal_files || 0) - (a.formal_files || 0) || a.full_name.localeCompare(b.full_name));
-    document.getElementById("repo-status").textContent = `Showing ${list.length} of ${state.repos.length} tracked repositories.`;
+    document.getElementById("repo-status").textContent = `Showing ${list.length} of ${state.repos.length} tracked repositories${palOnly ? " (Palomar Verified only)" : ""}.`;
     document.getElementById("repos-body").innerHTML = list
       .map((r) => {
         const sha = (r.head_sha || "").slice(0, 8) || "n/a";
+        const palBadge = renderPalomarBadge(r);
         return `<tr>
           <td>
-            <a href="${esc(r.html_url)}" target="_blank" rel="noopener"><strong><code>${esc(r.full_name)}</code></strong></a>
+            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+              <a href="${esc(r.html_url)}" target="_blank" rel="noopener"><strong><code>${esc(r.full_name)}</code></strong></a>
+              ${palBadge}
+            </div>
             ${r.lean_toolchain ? `<div style="font-size:11px;color:var(--taste-ink-soft);">${esc(r.lean_toolchain)}</div>` : ""}
             ${renderAuthorChips(r.full_name)}
           </td>
@@ -2387,7 +2422,14 @@
         renderResearchers();
       } else if (state.activeView === "repos") {
         document.getElementById("repo-q").value = state.searchQuery;
-        renderRepos();
+        const palomarCount = state.repos.filter((r) => isPalomarVerified(r)).length;
+    const palBtn = document.getElementById("repo-palomar-btn");
+    if (palBtn) {
+      palBtn.textContent = palomarCount ? `✓ Palomar Verified (${fmt(palomarCount)})` : "✓ Palomar Verified";
+      palBtn.style.display = palomarCount ? "" : "none";
+    }
+
+    renderRepos();
       } else {
         switchView("explore");
         renderExplore();
@@ -2578,6 +2620,12 @@
     ["repo-q", "repo-tier", "repo-asst"].forEach((id) =>
       document.getElementById(id)?.addEventListener("input", renderRepos)
     );
+    document.getElementById("repo-palomar-btn")?.addEventListener("click", (e) => {
+      state.repoPalomarOnly = !state.repoPalomarOnly;
+      e.currentTarget.classList.toggle("active", state.repoPalomarOnly);
+      e.currentTarget.setAttribute("aria-pressed", state.repoPalomarOnly ? "true" : "false");
+      renderRepos();
+    });
 
     // Resources live filter
     document.getElementById("resources-q")?.addEventListener("input", (e) => {
@@ -2941,6 +2989,13 @@
     }
 
     // Re-render repos / researchers / active profile with live attribution chips
+    const palomarCount = state.repos.filter((r) => isPalomarVerified(r)).length;
+    const palBtn = document.getElementById("repo-palomar-btn");
+    if (palBtn) {
+      palBtn.textContent = palomarCount ? `✓ Palomar Verified (${fmt(palomarCount)})` : "✓ Palomar Verified";
+      palBtn.style.display = palomarCount ? "" : "none";
+    }
+
     renderRepos();
     if (state.activeView === "researchers") renderResearchers();
     if (state.activeView === "profile" && state.activeProfileHandle) {

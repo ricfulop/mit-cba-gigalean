@@ -273,6 +273,236 @@ def discover_from_reservoir_index(
         return parse_reservoir_metadata_dir(Path(tmpdir), rule)
 
 
+_GITHUB_SLUG_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
+_PALOMAR_META_KEYS = (
+    "palomar_verified",
+    "palomar_trust",
+    "palomar_entries_count",
+    "palomar_latest_id",
+    "palomar_url",
+)
+
+
+def _fetch_json_url(url: str, *, retries: int = 3, timeout: float = 20.0) -> Any:
+    """Fetch public JSON from a non-GitHub endpoint (e.g. Palomar CDN) with retry backoff."""
+    last_err: Exception | None = None
+    headers = {
+        "Accept": "application/json",
+        "User-Agent": "MIT-CBA-GigaLean/1.2 (+https://gigalean.org)",
+    }
+    for attempt in range(retries):
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            last_err = exc
+            if exc.code in (429, 500, 502, 503, 504) and attempt + 1 < retries:
+                time.sleep(1.0 * (2**attempt))
+                continue
+            raise
+        except Exception as exc:
+            last_err = exc
+            if attempt + 1 < retries:
+                time.sleep(0.8 * (2**attempt))
+                continue
+            raise
+    raise RuntimeError(f"JSON fetch failed for {url}: {last_err}")
+
+
+def parse_palomar_entries(
+    entries: list[dict[str, Any]],
+    rule: dict[str, Any],
+) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
+    """Parse Palomar Registry JSON entries into GigaLean repo configs + verification metadata."""
+    allowed_trust = {
+        str(t).lower()
+        for t in (rule.get("trust_levels") or ["high", "qualified"])
+        if t
+    }
+    max_repos = int(rule.get("max_repos", 250))
+    excl_lower = {str(x).lower() for x in (rule.get("exclude") or [])}
+    tier = str(rule.get("tier", "community-discovered"))
+    assistant = str(rule.get("proof_assistant", "lean4"))
+    site_url = str(rule.get("site_url", "https://palomar-registry.org")).rstrip("/")
+
+    # Aggregate entries per canonical GitHub owner/repo (case-insensitive).
+    by_repo: dict[str, dict[str, Any]] = {}
+    seen_entry_ids: set[str] = set()
+
+    for entry in entries:
+        if not isinstance(entry, dict):
+            continue
+        eid = str(entry.get("id") or "").strip()
+        if eid:
+            if eid in seen_entry_ids:
+                continue
+            seen_entry_ids.add(eid)
+        status = str(entry.get("status") or "registered").lower()
+        if status and status != "registered":
+            continue
+        if entry.get("source_omitted"):
+            continue
+        trust_obj = entry.get("trust")
+        trust_level = (
+            str(trust_obj.get("level") or "").lower()
+            if isinstance(trust_obj, dict)
+            else str(trust_obj or "").lower()
+        )
+        if allowed_trust and trust_level and trust_level not in allowed_trust:
+            continue
+
+        src = entry.get("source")
+        raw_repo = str((src or {}).get("repository") or "").strip() if isinstance(src, dict) else ""
+        if not raw_repo or not _GITHUB_SLUG_RE.fullmatch(raw_repo):
+            continue
+        key = raw_repo.lower()
+        if key.startswith("palomararchive/") or key in excl_lower:
+            continue
+
+        published_at = str(entry.get("published_at") or "")
+        version = int(entry.get("version") or 1)
+        title = str(entry.get("title") or "").strip()
+        abstract = str(entry.get("abstract") or "").strip()
+        cls_obj = entry.get("classification") if isinstance(entry.get("classification"), dict) else {}
+        arxiv_cats = [str(x) for x in (cls_obj.get("arxiv") or []) if x]
+        msc_codes = [str(x) for x in (cls_obj.get("msc2020") or []) if x]
+
+        agg = by_repo.get(key)
+        if agg is None:
+            agg = {
+                "full_name": raw_repo,
+                "count": 0,
+                "best_trust": trust_level or "high",
+                "latest_published_at": published_at,
+                "latest_id": eid,
+                "latest_version": version,
+                "titles": [],
+                "abstracts": [],
+                "keywords": [],
+            }
+            by_repo[key] = agg
+
+        agg["count"] += 1
+        if trust_level == "high":
+            agg["best_trust"] = "high"
+        if published_at >= agg["latest_published_at"] and eid:
+            agg["latest_published_at"] = published_at
+            agg["latest_id"] = eid
+            agg["latest_version"] = version
+        if title and len(agg["titles"]) < 3:
+            agg["titles"].append(title)
+        if abstract and len(agg["abstracts"]) < 1:
+            agg["abstracts"].append(abstract[:400])
+        for kw in arxiv_cats + msc_codes:
+            if kw not in agg["keywords"] and len(agg["keywords"]) < 12:
+                agg["keywords"].append(kw)
+
+    palomar_meta_by_lower: dict[str, dict[str, Any]] = {}
+    candidates: list[tuple[int, str, dict[str, Any]]] = []
+
+    for key, agg in by_repo.items():
+        fn = agg["full_name"]
+        latest_id = agg["latest_id"]
+        latest_ver = agg["latest_version"]
+        palomar_url = (
+            f"{site_url}/entry?id={urllib.parse.quote(latest_id)}&version={latest_ver}"
+            if latest_id
+            else f"{site_url}/?q={urllib.parse.quote(fn)}"
+        )
+        pmeta = {
+            "palomar_verified": True,
+            "palomar_trust": agg["best_trust"],
+            "palomar_entries_count": agg["count"],
+            "palomar_latest_id": latest_id or None,
+            "palomar_url": palomar_url,
+        }
+        palomar_meta_by_lower[key] = pmeta
+
+        desc_hint = " ".join(agg["titles"] + agg["abstracts"])
+        dom = infer_repo_default_domain(fn, desc_hint, agg["keywords"])
+        title_snippet = f" — {agg['titles'][0][:120]}" if agg["titles"] else ""
+        cfg = {
+            "full_name": fn,
+            "tier": tier,
+            "proof_assistant": assistant,
+            "default_domain": dom,
+            "notes": f"Palomar Registry verified Lean 4 formalization ({agg['count']} {'entry' if agg['count'] == 1 else 'entries'}){title_snippet}.",
+            "auto_discovered": True,
+            "discovery_source": "palomar_registry",
+            **pmeta,
+        }
+        candidates.append((agg["count"], agg["latest_published_at"], cfg))
+
+    candidates.sort(key=lambda item: item[2]["full_name"].lower())
+    candidates.sort(key=lambda item: (item[0], item[1]), reverse=True)
+    selected = candidates[:max_repos] if max_repos > 0 else candidates
+    return [c[2] for c in selected], palomar_meta_by_lower
+
+
+def discover_from_palomar_registry(
+    rule: dict[str, Any],
+) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
+    """Fetch public CC0 Palomar Registry JSON feeds (recent.json + /api/v1/results pages)."""
+    base_url = str(rule.get("base_url", "https://data.palomar-registry.org")).rstrip("/")
+    max_api_pages = int(rule.get("max_api_pages", 12))
+    max_repos = int(rule.get("max_repos", 300))
+
+    collected: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
+    seen_repos_lower: set[str] = set()
+
+    def _add_batch(batch: Any) -> None:
+        if not isinstance(batch, list):
+            return
+        for item in batch:
+            if not isinstance(item, dict):
+                continue
+            eid = str(item.get("id") or "").strip()
+            if eid and eid in seen_ids:
+                continue
+            if eid:
+                seen_ids.add(eid)
+            collected.append(item)
+            src = item.get("source")
+            if isinstance(src, dict) and src.get("repository"):
+                seen_repos_lower.add(str(src["repository"]).strip().lower())
+
+    recent_doc = _fetch_json_url(f"{base_url}/recent.json")
+    if isinstance(recent_doc, dict):
+        _add_batch(recent_doc.get("entries"))
+
+    if max_api_pages > 0:
+        cursor: str | None = None
+        for page_idx in range(max_api_pages):
+            if max_repos > 0 and len(seen_repos_lower) >= max_repos:
+                break
+            url = f"{base_url}/api/v1/results"
+            if cursor:
+                url = f"{url}?{urllib.parse.urlencode({'cursor': cursor})}"
+            try:
+                if page_idx > 0:
+                    time.sleep(0.25)
+                page_doc = _fetch_json_url(url)
+            except urllib.error.HTTPError as exc:
+                if exc.code == 409:
+                    # Registry revision changed mid-cursor; stop cleanly with collected entries.
+                    break
+                print(f"[gigalean] palomar API page {page_idx + 1} warning: {exc}", file=sys.stderr)
+                break
+            except Exception as exc:
+                print(f"[gigalean] palomar API page {page_idx + 1} warning: {exc}", file=sys.stderr)
+                break
+            if not isinstance(page_doc, dict):
+                break
+            _add_batch(page_doc.get("entries"))
+            cursor = page_doc.get("next")
+            if not cursor:
+                break
+
+    return parse_palomar_entries(collected, rule)
+
+
 def load_accepted_submissions(repo_root: Path, allowed_tiers: set[str]) -> list[dict[str, Any]]:
     """Load accepted community/agent repository submissions from submissions/accepted/."""
     accepted_dir = repo_root / "submissions" / "accepted"
@@ -339,18 +569,21 @@ def load_sticky_discovered_repos(
         tier = str(row.get("tier") or "community-discovered")
         if allowed_tiers and tier not in allowed_tiers:
             tier = "community-discovered"
-        out.append(
-            {
-                "full_name": fn,
-                "tier": tier,
-                "proof_assistant": str(row.get("proof_assistant") or "lean4"),
-                "default_domain": str(row.get("default_domain") or row.get("primary_domain") or "formalized-papers-general"),
-                "paper_style": row.get("paper_style"),
-                "notes": str(row.get("notes") or "Previously auto-discovered Lean 4 repository."),
-                "auto_discovered": True,
-                "discovery_source": str(row.get("discovery_source") or "retained_discovered"),
-            }
-        )
+        sticky_cfg: dict[str, Any] = {
+            "full_name": fn,
+            "tier": tier,
+            "proof_assistant": str(row.get("proof_assistant") or "lean4"),
+            "default_domain": str(row.get("default_domain") or row.get("primary_domain") or "formalized-papers-general"),
+            "paper_style": row.get("paper_style"),
+            "notes": str(row.get("notes") or "Previously auto-discovered Lean 4 repository."),
+            "auto_discovered": True,
+            "discovery_source": str(row.get("discovery_source") or "retained_discovered"),
+        }
+        if row.get("palomar_verified"):
+            for k in _PALOMAR_META_KEYS:
+                if row.get(k) is not None:
+                    sticky_cfg[k] = row[k]
+        out.append(sticky_cfg)
     return out
 
 
@@ -384,6 +617,7 @@ def discover_repos(
                     targets[prev_cfg["full_name"]] = prev_cfg
 
     gh_meta_cache: dict[str, dict[str, Any]] = {}
+    palomar_meta_all: dict[str, dict[str, Any]] = {}
 
     if not skip_discovery:
         for rule in registry.get("auto_discover", []):
@@ -459,6 +693,16 @@ def discover_repos(
                         fn = cfg["full_name"]
                         if fn not in targets:
                             targets[fn] = cfg
+
+                elif rtype == "palomar_registry":
+                    pal_cfgs, pal_meta_by_lower = discover_from_palomar_registry(rule)
+                    palomar_meta_all.update(pal_meta_by_lower)
+                    existing_lower = {k.lower() for k in targets}
+                    for cfg in pal_cfgs:
+                        fn = cfg["full_name"]
+                        if fn.lower() not in existing_lower:
+                            targets[fn] = cfg
+                            existing_lower.add(fn.lower())
 
                 elif rtype == "org_lean":
                     excl = set(rule.get("exclude", []))
@@ -695,6 +939,12 @@ def discover_repos(
             except Exception as exc:
                 print(f"[gigalean] discovery rule {rtype!r} warning: {exc}", file=sys.stderr)
 
+    if palomar_meta_all:
+        for fn, cfg in targets.items():
+            pmeta = palomar_meta_all.get(fn.lower())
+            if pmeta:
+                cfg.update(pmeta)
+
     ordered_cfgs = list(targets.values())
     if only:
         ordered_cfgs = [c for c in ordered_cfgs if c["full_name"] in only]
@@ -761,6 +1011,15 @@ def _scan_and_shard_one(
         repo_cfg.get("discovery_source")
         or ("curated" if not repo_cfg.get("auto_discovered", False) else "auto_discover")
     )
+    palomar_fields: dict[str, Any] = {}
+    if repo_cfg.get("palomar_verified") or (prev_repo or {}).get("palomar_verified"):
+        palomar_fields["palomar_verified"] = True
+        for k in _PALOMAR_META_KEYS[1:]:
+            val = repo_cfg.get(k)
+            if val is None and prev_repo:
+                val = prev_repo.get(k)
+            if val is not None:
+                palomar_fields[k] = val
 
     scan_strategy = str(repo_cfg.get("scan_strategy") or "git")
     was_truncated = False
@@ -808,6 +1067,7 @@ def _scan_and_shard_one(
                     "has_formalization_yaml": bool(rec.get("has_formalization_yaml", False)),
                     "sync_status": "cached_sha_hit",
                     "truncated": was_truncated,
+                    **palomar_fields,
                 }
             )
             return rec, "cached_sha_hit"
@@ -904,6 +1164,7 @@ def _scan_and_shard_one(
             "total_repo_files": total_repo_files,
             "truncated": was_truncated,
             "sync_status": status,
+            **palomar_fields,
             **shard_info,
         }
         return rec, status
@@ -913,6 +1174,7 @@ def _scan_and_shard_one(
             rec = dict(prev_repo)
             rec.setdefault("trust_level", trust_level)
             rec.setdefault("discovery_source", discovery_source)
+            rec.update(palomar_fields)
             rec["sync_status"] = f"cached_on_error: {str(exc)[:100]}"
             return rec, "cached_on_error"
         return {
