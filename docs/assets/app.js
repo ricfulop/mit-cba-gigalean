@@ -532,6 +532,7 @@
     }
     if (viewName === "saved") renderSaved();
     if (viewName === "stats") renderStatsView();
+    if (viewName === "translator") initTranslatorView(opts);
     if (viewName === "mcp" && opts.focus === "openresearch") {
       setTimeout(() => document.getElementById("openresearch-anchor")?.scrollIntoView({ behavior: "smooth" }), 50);
     }
@@ -1338,6 +1339,7 @@
       <div class="card-footer">
         <div class="footer-left">
           ${canSlice ? `<button class="act-pill" type="button" data-slice-repo="${esc(h.repo)}" data-slice-path="${esc(h.path)}">Slice Decls (RLM)</button>` : ""}
+          <button class="act-pill" type="button" data-read-english="${esc(sigText)}">Read in English</button>
           <button class="act-pill" type="button" data-copy-vbm="${esc(vbmRef)}">Copy VBM Ref</button>
         </div>
         <div class="footer-right">
@@ -1575,6 +1577,7 @@
       <div class="card-footer">
         <div class="footer-left">
           <button class="act-pill" type="button" data-slice-repo="${esc(e.repo)}" data-slice-path="${esc(e.path)}">Slice Decls (RLM)</button>
+          <button class="act-pill" type="button" data-read-english="${esc(sigText)}">Read in English</button>
           <button class="act-pill" type="button" data-lb-copy-spec="${esc(e.id)}">Copy Agent Spec</button>
           <button class="act-pill" type="button" data-lb-claim="${esc(e.id)}">Claim / Submit Proof</button>
         </div>
@@ -2174,9 +2177,11 @@
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
           <a class="btn primary sm" href="${esc(blobUrl)}" target="_blank" rel="noopener">View Full File on GitHub ↗</a>
+          <button class="btn sm" type="button" id="drawer-read-english">Read in English</button>
           <button class="btn sm" type="button" id="drawer-copy-slice">Copy Sliced Decls</button>
           <button class="btn sm" type="button" id="drawer-copy-vbm">Copy VBM Pin</button>
         </div>
+        <div id="drawer-english-panel" style="display:none;margin-bottom:16px;"></div>
         ${
           result.imports.length
             ? `<h3 style="margin:0 0 6px;font-family:var(--taste-display);font-size:15px;">Resolved Imports</h3>
@@ -2196,6 +2201,65 @@
       document.getElementById("drawer-copy-vbm")?.addEventListener("click", () =>
         copyText(JSON.stringify({ repo: repoName, path: filePath, pinned_sha: sha }, null, 2), "VBM pinned dependency copied")
       );
+      let drawerEngStyle = "est";
+      const renderDrawerEnglish = () => {
+        const panel = document.getElementById("drawer-english-panel");
+        if (!panel) return;
+        const translatable = (result.declarations || []).filter((d) =>
+          ["theorem", "lemma", "def", "abbrev", "example", "axiom", "megatheorem"].includes(d.kind)
+        );
+        const rows = translatable.slice(0, 30).map((d) => {
+          const rawSig = (d.signature || d.header || `${d.kind} ${d.name}`).replace(/:=\s*by\s*\.\.\.\s*$/, ":= by sorry");
+          const tr = translateLeanSource(rawSig, drawerEngStyle, "declaration");
+          return { decl: d, rawSig, tr };
+        });
+        const okCount = rows.filter((x) => x.tr.ok).length;
+        panel.innerHTML = `
+          <div class="inline-english-box" style="margin:0;">
+            <div class="inline-english-head">
+              <span>Deterministic English Reading (${okCount}/${rows.length} declarations · ${drawerEngStyle.toUpperCase()})</span>
+              <div style="display:flex;gap:6px;align-items:center;">
+                <button class="act-pill" type="button" id="drawer-eng-toggle-style">${drawerEngStyle === "est" ? "Switch to STE" : "Switch to EST"}</button>
+                <button class="act-pill" type="button" id="drawer-eng-hide">Hide</button>
+              </div>
+            </div>
+            ${
+              rows.length
+                ? `<div style="display:flex;flex-direction:column;gap:10px;max-height:320px;overflow:auto;padding-right:4px;">
+                    ${rows
+                      .map(
+                        ({ decl, rawSig, tr }) => `
+                      <div style="padding-bottom:8px;border-bottom:1px solid var(--taste-line-soft);">
+                        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:3px;">
+                          <code style="font-size:12px;font-weight:600;">${esc(decl.kind)} ${esc(decl.name)}</code>
+                          <button class="act-pill" type="button" data-open-translator="${esc(rawSig)}">Open in Translator</button>
+                        </div>
+                        <div class="inline-english-prose" style="font-size:14px;">${esc(tr.ok ? tr.english : `Source signature: ${rawSig}`)}</div>
+                      </div>`
+                      )
+                      .join("")}
+                  </div>`
+                : `<div class="inline-english-note">No theorem/lemma/def declarations found in this file.</div>`
+            }
+          </div>`;
+        panel.style.display = "block";
+        document.getElementById("drawer-eng-toggle-style")?.addEventListener("click", () => {
+          drawerEngStyle = drawerEngStyle === "est" ? "ste" : "est";
+          renderDrawerEnglish();
+        });
+        document.getElementById("drawer-eng-hide")?.addEventListener("click", () => {
+          panel.style.display = "none";
+        });
+      };
+      document.getElementById("drawer-read-english")?.addEventListener("click", () => {
+        const panel = document.getElementById("drawer-english-panel");
+        if (!panel) return;
+        if (panel.style.display === "block") {
+          panel.style.display = "none";
+        } else {
+          renderDrawerEnglish();
+        }
+      });
     } catch (err) {
       bodyEl.innerHTML = `
         <div class="panel-card">
@@ -2205,6 +2269,574 @@
           <a class="btn primary sm" href="${esc(blobUrl)}" target="_blank" rel="noopener">Open Pinned Source on GitHub ↗</a>
         </div>`;
     }
+  }
+
+  /* Deterministic Lean 4 -> English Reader (adapted from Robin Miller / FVLT, Apache-2.0) */
+  const LTE_EXAMPLES = [
+    "theorem equality_symmetry {α : Type} {a b : α} (h : a = b) : b = a := by\n  exact h.symm",
+    "theorem natural_add_zero (n : Nat) : n + 0 = n := by\n  simp",
+    "theorem positive_step : ∀ n : ℕ, n > 0 → n + 1 > 1 := by\n  omega",
+    "lemma swap_and (P Q : Prop) : P ∧ Q ↔ Q ∧ P := by\n  constructor\n  · intro h; exact ⟨h.2, h.1⟩\n  · intro h; exact ⟨h.2, h.1⟩",
+    "theorem witness_three : ∃ n : ℕ, n = 3 := by\n  exact ⟨3, rfl⟩",
+    "theorem prime_two : Nat.Prime 2 := by\n  decide",
+    "def leftTooth (q a : ℕ) : ℂ :=\n  Complex.exp (Complex.I * Real.pi * (a : ℂ) * ((q - 1 : ℕ) : ℂ) / (q : ℂ))",
+    "@[megatheorem]\naxiom spectral_gap_positive (n : ℕ) (h : n > 1) : ∀ ε : ℝ, ε > 0 → ∃ N : ℕ, N ≥ n",
+  ];
+
+  function translateLeanSource(input, style = "est", mode = "declaration") {
+    const notes = [];
+    const addNote = (msg) => {
+      if (!notes.includes(msg)) notes.push(msg);
+    };
+    const fail = (msg) => {
+      throw new Error(msg);
+    };
+    const OPEN = "([{⟨⦃";
+    const CLOSE = ")]}⟩⦄";
+
+    function clean(s) {
+      let out = "";
+      let depth = 0;
+      let quote = false;
+      for (let i = 0; i < s.length; i++) {
+        const a = s[i];
+        const b = s[i + 1];
+        if (depth) {
+          if (a === "/" && b === "-") {
+            depth++;
+            i++;
+          } else if (a === "-" && b === "/") {
+            depth--;
+            i++;
+            if (!depth) out += " ";
+          } else if (a === "\n") {
+            out += "\n";
+          }
+          continue;
+        }
+        if (quote) {
+          out += a;
+          if (a === "\\" && i + 1 < s.length) out += s[++i];
+          else if (a === '"') quote = false;
+          continue;
+        }
+        if (a === '"') {
+          quote = true;
+          out += a;
+          continue;
+        }
+        if (a === "/" && b === "-") {
+          depth = 1;
+          i++;
+          continue;
+        }
+        if (a === "-" && b === "-") {
+          while (i + 1 < s.length && s[i + 1] !== "\n") i++;
+          out += " ";
+          continue;
+        }
+        out += a;
+      }
+      if (depth || quote) fail("Unclosed comment or string.");
+      return out.trim();
+    }
+
+    function scan(s, visit) {
+      const stack = [];
+      let q = false;
+      for (let i = 0; i < s.length; i++) {
+        const c = s[i];
+        if (q) {
+          if (c === "\\") {
+            i++;
+            continue;
+          }
+          if (c === '"') q = false;
+          continue;
+        }
+        if (c === '"') {
+          q = true;
+          continue;
+        }
+        if (OPEN.includes(c)) {
+          stack.push(c);
+          continue;
+        }
+        if (CLOSE.includes(c)) {
+          const a = stack.pop();
+          if (!a || OPEN.indexOf(a) !== CLOSE.indexOf(c)) {
+            fail("Unbalanced delimiters near " + s.slice(Math.max(0, i - 12), i + 12));
+          }
+          continue;
+        }
+        if (!stack.length) {
+          const v = visit(i);
+          if (v !== undefined) return v;
+        }
+      }
+      if (stack.length || q) fail("Unclosed delimiters in statement.");
+      return undefined;
+    }
+
+    function top(s, ops) {
+      return scan(s, (i) => {
+        for (const op of ops) {
+          if (s.startsWith(op, i)) return { i, op };
+        }
+        return undefined;
+      });
+    }
+
+    function bracketEnd(s) {
+      const st = [];
+      let q = false;
+      for (let i = 0; i < s.length; i++) {
+        const c = s[i];
+        if (q) {
+          if (c === "\\") i++;
+          else if (c === '"') q = false;
+          continue;
+        }
+        if (c === '"') {
+          q = true;
+          continue;
+        }
+        if (OPEN.includes(c)) {
+          st.push(c);
+        } else if (CLOSE.includes(c)) {
+          const a = st.pop();
+          if (!a || OPEN.indexOf(a) !== CLOSE.indexOf(c)) fail("Mismatched binder delimiters.");
+          if (!st.length) return i;
+        }
+      }
+      fail("Unclosed binder or expression.");
+    }
+
+    function strip(s) {
+      let cur = s.trim();
+      while (cur.startsWith("(") && bracketEnd(cur) === cur.length - 1) {
+        cur = cur.slice(1, -1).trim();
+      }
+      return cur;
+    }
+
+    const exact = (s) => `‹${s.trim().replace(/\s+/g, " ")}›`;
+
+    function typeWords(t) {
+      const types = {
+        Nat: "natural numbers",
+        "ℕ": "natural numbers",
+        Int: "integers",
+        "ℤ": "integers",
+        Rat: "rational numbers",
+        "ℚ": "rational numbers",
+        Real: "real numbers",
+        "ℝ": "real numbers",
+        Complex: "complex numbers",
+        "ℂ": "complex numbers",
+        Prop: "propositions",
+        Bool: "Boolean values",
+        String: "strings",
+        Unit: "the unit type",
+      };
+      return types[t] || `the Lean type ${exact(t)}`;
+    }
+
+    function splitBinder(raw, delim) {
+      const c = top(raw, [":"]);
+      if (c && raw[c.i + 1] === "=") fail("Default-value binders are not supported.");
+      if (!c) {
+        if (delim === "[") return { names: [], type: raw.trim(), kind: "instance" };
+        return { names: raw.trim().split(/\s+/), type: null, kind: "inferred" };
+      }
+      const ns = raw.slice(0, c.i).trim();
+      const ty = raw.slice(c.i + 1).trim();
+      if (!ty || !ns) fail("Incomplete binder.");
+      if (!/^[\p{L}\p{N}_'₀-₉.\s]+$/u.test(ns)) fail("Unsupported binder pattern: " + ns);
+      return {
+        names: ns.split(/\s+/),
+        type: ty,
+        kind: delim === "[" ? "instance" : delim === "{" || delim === "⦃" ? "implicit" : "explicit",
+      };
+    }
+
+    function quantBinders(s) {
+      let cur = s.trim();
+      const out = [];
+      while (cur && "([{⦃".includes(cur[0])) {
+        const end = bracketEnd(cur);
+        out.push(splitBinder(cur.slice(1, end), cur[0]));
+        cur = cur.slice(end + 1).trim();
+      }
+      if (cur) out.push(splitBinder(cur, "("));
+      if (!out.length) fail("Missing quantified variable.");
+      return out;
+    }
+
+    function termReading(source, depth = 0) {
+      if (depth > 45) fail("Definition expression nested too deeply.");
+      const s = strip(source);
+      if (!s) fail("Missing definition expression.");
+      const atom = { "Complex.I": "the imaginary unit i", "Real.pi": "pi (π)", "Complex.pi": "‹Complex.pi›" };
+      if (Object.prototype.hasOwnProperty.call(atom, s)) return atom[s];
+      if (/^[\p{L}_][\p{L}\p{N}_'₀-₉]*$/u.test(s) || /^[0-9]+(?:\.[0-9]+)?$/.test(s)) return s;
+      const colon = top(s, [":"]);
+      if (colon && s[colon.i + 1] !== "=") {
+        const left = s.slice(0, colon.i).trim();
+        const ty = s.slice(colon.i + 1).trim();
+        if (!left || !ty) fail("Incomplete type ascription.");
+        return `(${termReading(left, depth + 1)}, interpreted in ${typeWords(ty)})`;
+      }
+      if (/[;|=<>≤≥↔→∀∃∧∨]/u.test(s) || /\b(let|if|match|fun|by|do|show|have|calc)\b/u.test(s)) {
+        addNote("A definition subexpression was preserved as source notation.");
+        return exact(s);
+      }
+      for (const group of [[" + ", " - "], [" * ", " / "]]) {
+        let last = null;
+        scan(s, (i) => {
+          for (const op of group) {
+            if (s.startsWith(op, i)) last = { i, op };
+          }
+        });
+        if (last) {
+          const l = s.slice(0, last.i);
+          const r = s.slice(last.i + last.op.length);
+          const w = { " + ": "plus", " - ": "minus", " * ": "multiplied by", " / ": "divided by" };
+          return `(${termReading(l, depth + 1)} ${w[last.op]} ${termReading(r, depth + 1)})`;
+        }
+      }
+      const pow = top(s, [" ^ "]);
+      if (pow) {
+        return `(${termReading(s.slice(0, pow.i), depth + 1)} raised to the power ${termReading(s.slice(pow.i + pow.op.length), depth + 1)})`;
+      }
+      const funcs = {
+        "Complex.exp": "the complex exponential",
+        "Real.exp": "the real exponential",
+        "Real.sin": "the sine",
+        "Real.cos": "the cosine",
+        "Real.tan": "the tangent",
+        "Real.log": "the real logarithm",
+        "Real.sqrt": "the real square root",
+        "Complex.conj": "complex conjugation",
+        "Complex.abs": "complex absolute value",
+      };
+      for (const [fn, words] of Object.entries(funcs)) {
+        if (s.startsWith(fn + " ")) {
+          const arg = s.slice(fn.length).trim();
+          if (arg.startsWith("(") && bracketEnd(arg) === arg.length - 1) return `${words} of ${termReading(arg, depth + 1)}`;
+          if (/^[\p{L}_][\p{L}\p{N}_'₀-₉]*$|^[0-9]+$/u.test(arg)) return `${words} of ${termReading(arg, depth + 1)}`;
+        }
+      }
+      addNote("An unexpanded definition term is retained in ‹Lean source notation›.");
+      return exact(s);
+    }
+
+    function render(src, depth = 0) {
+      if (depth > 55) fail("Expression is nested too deeply.");
+      const s = strip(src);
+      if (!s) fail("Missing proposition.");
+      if (/^(∀|∃[!]?)(?=\s|[({⦃\p{L}_])/u.test(s)) {
+        const q = s.match(/^(∀|∃!?)/u)[0];
+        const r = s.slice(q.length).trim();
+        const comma = top(r, [","]);
+        if (!comma) fail("Quantifier has no top-level comma.");
+        const bs = quantBinders(r.slice(0, comma.i));
+        const body = render(r.slice(comma.i + 1), depth + 1);
+        const intro = bs.map((b) => b.names.join(", ") + (b.type ? ` in ${typeWords(b.type)}` : " (type inferred)")).join("; ");
+        return `${q === "∀" ? "for every " : q === "∃!" ? "there exists a unique " : "there exists "}${intro}, ${q === "∀" ? "" : "such that "}(${body})`;
+      }
+      if (top(s, ["∀", "∃"])) {
+        addNote("An unparenthesized nested quantifier was retained as source notation to avoid misreading its scope.");
+        return `${exact(s)} holds`;
+      }
+      for (const group of [["↔", "<->"], ["→", "->"], ["∨", "\\/"], ["∧", "/\\"]]) {
+        const p = top(s, group);
+        if (p) {
+          const a = render(s.slice(0, p.i), depth + 1);
+          const b = render(s.slice(p.i + p.op.length), depth + 1);
+          if (group[0] === "→") return `if (${a}), then (${b})`;
+          const word = { "↔": "if and only if", "∨": "or", "∧": "and" }[group[0]];
+          return `(${a}) ${word} (${b})`;
+        }
+      }
+      if (s.startsWith("¬")) return `it is not the case that (${render(s.slice(1), depth + 1)})`;
+      if (/(^|\s)(let|if|match|fun|by|do|show|have|calc)(\s|$)/u.test(s) || /[|;]/.test(s)) {
+        addNote("A complex or custom expression was retained as exact source notation.");
+        return `${exact(s)} holds`;
+      }
+      const rels = ["≤", "≥", "≠", "∈", "∉", "⊆", "⊂", "∣", "<=", ">=", "!=", "=", "<", ">"];
+      const p = top(s, rels);
+      if (p) {
+        const l = s.slice(0, p.i).trim();
+        const r = s.slice(p.i + p.op.length).trim();
+        if (!l || !r) fail("Incomplete relation.");
+        if (top(r, rels) || top(l, rels)) {
+          addNote("A chained relation was retained as source notation.");
+          return `${exact(s)} holds`;
+        }
+        const words = {
+          "=": "equals",
+          "≠": "does not equal",
+          "!=": "does not equal",
+          "<": "is less than",
+          ">": "is greater than",
+          "≤": "is less than or equal to",
+          "<=": "is less than or equal to",
+          "≥": "is greater than or equal to",
+          ">=": "is greater than or equal to",
+          "∈": "belongs to",
+          "∉": "does not belong to",
+          "⊆": "is a subset of",
+          "⊂": "is a proper subset of",
+          "∣": "divides",
+        };
+        return `${exact(l)} ${words[p.op]} ${exact(r)}`;
+      }
+      if (s === "True") return "the proposition True holds";
+      if (s === "False") return "the proposition False holds";
+      if (/^Nat\.Prime\s+[\p{L}\p{N}_'₀-₉]+$/u.test(s)) return `${exact(s.slice(10))} is a prime natural number`;
+      addNote("Unexpanded Lean predicates and expressions are retained in ‹source notation›.");
+      return `${exact(s)} holds`;
+    }
+
+    function binderText(b) {
+      const n = b.names.join(", ");
+      if (b.kind === "instance") return `Assume an instance${n ? " " + n : ""} of ${exact(b.type)}.`;
+      if (!b.type) return `Let ${n} be inferred by Lean.`;
+      const t = strip(b.type);
+      if (top(t, ["↔", "→", "∨", "∧", "≤", "≥", "≠", "∈", "∉", "⊆", "⊂", "∣", "=", "<", ">"]) && !/^(Type|Sort)\b/.test(b.type)) {
+        if (top(t, ["↔", "∨", "∧", "≤", "≥", "≠", "∈", "∉", "⊆", "⊂", "∣", "=", "<", ">"]) && !top(t, ["→", "->"])) {
+          return `Assume (${render(t)}) (named ${n}).`;
+        }
+      }
+      return `Let ${n} range over ${typeWords(b.type)}${b.kind === "implicit" ? " (implicit)." : "."}`;
+    }
+
+    try {
+      const rawStr = String(input || "");
+      if (rawStr.length > 50000) fail("Input exceeds 50,000 characters.");
+      let s = clean(rawStr);
+      let name = "";
+      const binders = [];
+      let proof = false;
+      let prop = "";
+      let kind = "proposition";
+      let resultType = null;
+      if (!s) fail("Paste a Lean declaration or proposition.");
+
+      if (mode === "declaration") {
+        const m = s.match(
+          /^(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|public|noncomputable|unsafe|partial)\s+)*(theorem|lemma|example|def|abbrev|axiom|megatheorem)\b\s*/u
+        );
+        if (!m) {
+          fail("Expected one theorem, lemma, example, def, abbrev, axiom, or megatheorem. Remove imports/namespace lines or select Proposition mode.");
+        }
+        kind = m[1];
+        s = s.slice(m[0].length).trim();
+        if (kind !== "example") {
+          const nm = s.match(/^[^\s([{⦃:=]+/u);
+          if (!nm) fail("The declaration needs a name.");
+          name = nm[0];
+          s = s.slice(name.length).trim();
+        } else {
+          name = "example";
+        }
+        while (s && "([{⦃".includes(s[0])) {
+          const end = bracketEnd(s);
+          binders.push(splitBinder(s.slice(1, end), s[0]));
+          s = s.slice(end + 1).trim();
+        }
+        if (kind === "def" || kind === "abbrev") {
+          const assignment = top(s, [":="]);
+          if (!assignment) fail("Expected ':=' and a definition body.");
+          const head = s.slice(0, assignment.i).trim();
+          if (head) {
+            if (!head.startsWith(":")) fail("Unsupported definition signature.");
+            resultType = head.slice(1).trim();
+            if (!resultType) fail("Missing result type.");
+          }
+          prop = s.slice(assignment.i + 2).trim();
+          if (!prop) fail("Missing definition body.");
+          scan(prop, () => undefined);
+          if (/^(by|where)\b/.test(prop)) addNote("Tactic or equation-style definitions require Lean elaboration.");
+          const lines = binders.map(binderText);
+          const args = binders.flatMap((b) => b.names).join(", ");
+          lines.push(`Define ${name}${args ? `(${args})` : ""}${resultType ? ` with result in ${typeWords(resultType)}` : " (result type inferred by Lean)"}.`);
+          lines.push(`Its value is ${termReading(prop)}.`);
+          addNote("Type annotations are preserved; actual coercion insertion and arithmetic instances require elaboration. Natural-number subtraction is truncated at zero.");
+          return {
+            ok: true,
+            name,
+            kind,
+            binders,
+            prop: (resultType ? `: ${resultType} :=\n` : ":=\n") + prop,
+            english: style === "ste" ? lines.join("\n") : lines.join(" "),
+            proof: false,
+            notes,
+          };
+        }
+        if (!s.startsWith(":") || s.startsWith(":=")) fail("Expected ':' and an explicit proposition after the binders.");
+        s = s.slice(1).trim();
+        const assignment = top(s, [":="]);
+        if (assignment) {
+          proof = true;
+          s = s.slice(0, assignment.i).trim();
+        }
+        prop = s;
+      } else {
+        prop = s;
+        if (top(s, [":="])) fail("Proposition mode does not accept a proof or definition.");
+      }
+
+      scan(prop, () => undefined);
+      if (/\b(sorry|admit)\b/u.test(prop)) addNote("The statement contains sorry/admit; no validity is established.");
+      if (kind === "axiom" || kind === "megatheorem") {
+        addNote(`Declared as ${kind}; treated as an assumed statement rather than a kernel-proved theorem.`);
+      }
+      const clause = render(prop);
+      const lines = binders.map(binderText);
+      if (lines.length) {
+        lines.push(`Then ${clause}.`);
+      } else {
+        lines.push(`${clause.charAt(0).toUpperCase() + clause.slice(1)}.`);
+      }
+      return {
+        ok: true,
+        name,
+        kind,
+        binders,
+        prop,
+        english: style === "ste" ? lines.join("\n") : lines.join(" "),
+        proof,
+        notes,
+      };
+    } catch (err) {
+      return { ok: false, error: err.message || String(err), notes };
+    }
+  }
+
+  let translatorReady = false;
+
+  function runTranslatorUI() {
+    const inp = document.getElementById("lte-input");
+    const modeEl = document.getElementById("lte-mode");
+    const styleEl = document.getElementById("lte-style");
+    const statusEl = document.getElementById("lte-status");
+    const engEl = document.getElementById("lte-english");
+    const formalEl = document.getElementById("lte-formal");
+    const notesEl = document.getElementById("lte-notes");
+    const copyBtn = document.getElementById("lte-copy");
+    const kindEl = document.getElementById("lte-kind-badge");
+    if (!inp || !statusEl || !engEl) return;
+
+    const r = translateLeanSource(inp.value, styleEl?.value || "est", modeEl?.value || "declaration");
+    statusEl.className = `translator-status${r.ok ? "" : " err"}`;
+    statusEl.textContent = r.ok
+      ? `Translation complete · ${(styleEl?.value || "est").toUpperCase()}${r.name ? ` · ${r.kind} ${r.name}` : ""}`
+      : "Unable to read this source";
+    engEl.textContent = r.ok ? r.english : r.error;
+    if (formalEl) formalEl.innerHTML = r.ok ? highlightLean(r.prop) : "";
+    if (notesEl) notesEl.textContent = r.ok ? r.notes.join("\n") : "Try a single definition, theorem, lemma, or axiom — or switch Input to Proposition only.";
+    if (copyBtn) copyBtn.disabled = !r.ok;
+    if (kindEl) kindEl.textContent = r.ok ? `${r.kind || "declaration"}` : "error";
+  }
+
+  function initTranslatorView(opts = {}) {
+    const inp = document.getElementById("lte-input");
+    const exSel = document.getElementById("lte-examples");
+    const modeEl = document.getElementById("lte-mode");
+    const styleEl = document.getElementById("lte-style");
+    if (!inp) return;
+
+    if (!translatorReady) {
+      translatorReady = true;
+      const loadSelectedExample = () => {
+        if (modeEl) modeEl.value = "declaration";
+        const idx = Number(exSel?.value || 0);
+        inp.value = LTE_EXAMPLES[idx] || LTE_EXAMPLES[0];
+        runTranslatorUI();
+      };
+      exSel?.addEventListener("change", loadSelectedExample);
+      document.getElementById("lte-load")?.addEventListener("click", loadSelectedExample);
+      document.getElementById("lte-run")?.addEventListener("click", runTranslatorUI);
+      modeEl?.addEventListener("change", runTranslatorUI);
+      styleEl?.addEventListener("change", runTranslatorUI);
+      document.getElementById("lte-clear")?.addEventListener("click", () => {
+        inp.value = "";
+        document.getElementById("lte-english").textContent = "";
+        document.getElementById("lte-formal").textContent = "";
+        document.getElementById("lte-notes").textContent = "";
+        const st = document.getElementById("lte-status");
+        if (st) {
+          st.className = "translator-status";
+          st.textContent = "Paste Lean 4 source to begin.";
+        }
+        const cb = document.getElementById("lte-copy");
+        if (cb) cb.disabled = true;
+        inp.focus();
+      });
+      document.getElementById("lte-copy")?.addEventListener("click", () => {
+        const txt = document.getElementById("lte-english")?.textContent || "";
+        if (txt) copyText(txt, "English reading copied");
+      });
+      inp.addEventListener("keydown", (e) => {
+        if ((e.ctrlKey || e.metaKey) && e.key === "Enter") {
+          e.preventDefault();
+          runTranslatorUI();
+        }
+      });
+    }
+
+    if (opts.source) {
+      if (modeEl) modeEl.value = opts.mode || "declaration";
+      inp.value = opts.source;
+      runTranslatorUI();
+    } else if (!inp.value.trim()) {
+      const idx = Number(exSel?.value || 0);
+      inp.value = LTE_EXAMPLES[idx] || LTE_EXAMPLES[0];
+      runTranslatorUI();
+    }
+  }
+
+  function toggleInlineEnglish(cardEl, rawLean) {
+    if (!cardEl) return;
+    const existing = cardEl.querySelector(".inline-english-box");
+    if (existing) {
+      existing.remove();
+      return;
+    }
+    const cleanLean = String(rawLean || "").replace(/:=\s*by\s*\.\.\.\s*$/, ":= by sorry");
+    let curStyle = "est";
+    const box = document.createElement("div");
+    box.className = "inline-english-box";
+
+    const renderBox = () => {
+      let r = translateLeanSource(cleanLean, curStyle, "declaration");
+      if (!r.ok) {
+        const propFallback = translateLeanSource(cleanLean, curStyle, "proposition");
+        if (propFallback.ok) r = propFallback;
+      }
+      box.innerHTML = `
+        <div class="inline-english-head">
+          <span>English Reading (${curStyle.toUpperCase()} · Deterministic)</span>
+          <div style="display:flex;gap:6px;align-items:center;">
+            <button class="act-pill" type="button" data-inline-toggle-style>${curStyle === "est" ? "STE" : "EST"}</button>
+            <button class="act-pill" type="button" data-open-translator="${esc(cleanLean)}">Open in Translator</button>
+          </div>
+        </div>
+        <div class="inline-english-prose">${esc(r.ok ? r.english : r.error)}</div>
+        ${r.ok && r.notes.length ? `<div class="inline-english-note">${esc(r.notes[0])}</div>` : ""}`;
+      box.querySelector("[data-inline-toggle-style]")?.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        curStyle = curStyle === "est" ? "ste" : "est";
+        renderBox();
+      });
+    };
+
+    renderBox();
+    const footer = cardEl.querySelector(".card-footer");
+    if (footer) cardEl.insertBefore(box, footer);
+    else cardEl.appendChild(box);
   }
 
   /* Proof Submission Modal & Live Client-Side Lean Audit */
@@ -2727,8 +3359,19 @@
       }
     });
 
-    // Delegated dynamic actions (Slice Decls, Browse Shard, Save, Copy SHA, Domain Jump)
+    // Delegated dynamic actions (Slice Decls, Read in English, Open Translator, Browse Shard, Save, Copy SHA, Domain Jump)
     document.addEventListener("click", (e) => {
+      const readEngBtn = e.target.closest("[data-read-english]");
+      if (readEngBtn) {
+        toggleInlineEnglish(readEngBtn.closest(".feed-card"), readEngBtn.dataset.readEnglish || "");
+        return;
+      }
+      const openTransBtn = e.target.closest("[data-open-translator]");
+      if (openTransBtn) {
+        document.getElementById("drawer-backdrop")?.classList.remove("open");
+        switchView("translator", { source: openTransBtn.dataset.openTranslator || "" });
+        return;
+      }
       const sliceBtn = e.target.closest("[data-slice-repo]");
       if (sliceBtn) {
         openSliceDrawer(sliceBtn.dataset.sliceRepo, sliceBtn.dataset.slicePath);
@@ -3819,7 +4462,14 @@
     const decPath = decodeURIComponent(window.location.pathname || "");
     const pathProfileMatch = /^\/@([^/]+)\/?$/.exec(decPath);
     const rawHash = (window.location.hash || "").replace("#", "");
-    const hash = rawHash === "loogle" ? "typesearch" : rawHash === "megatheorems" ? "leaderboard" : rawHash;
+    const hash =
+      rawHash === "loogle"
+        ? "typesearch"
+        : rawHash === "megatheorems"
+          ? "leaderboard"
+          : rawHash === "lean-to-english" || rawHash === "fvlt"
+            ? "translator"
+            : rawHash;
     let initialProfileHandle = pathProfileMatch ? pathProfileMatch[1] : "";
     if (!initialProfileHandle && rawHash.startsWith("@")) {
       initialProfileHandle = decodeURIComponent(rawHash.slice(1));
@@ -3830,7 +4480,7 @@
       switchView("profile", { handle: state.activeProfileHandle, skipHash: true });
     } else if (hash === "submit") {
       document.getElementById("submit-backdrop").classList.add("open");
-    } else if (["explore", "verticals", "researchers", "typesearch", "leaderboard", "papers", "modules", "repos", "stats", "paper", "saved", "resources", "mcp"].includes(hash)) {
+    } else if (["explore", "verticals", "researchers", "typesearch", "translator", "leaderboard", "papers", "modules", "repos", "stats", "paper", "saved", "resources", "mcp"].includes(hash)) {
       switchView(hash, { skipHash: true });
     }
 

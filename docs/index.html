@@ -96,6 +96,11 @@
             <span class="nav-label">Type Search</span>
             <span class="nav-badge" id="badge-decls">74.5M</span>
           </button>
+          <button class="nav-item" type="button" data-nav="translator" title="Deterministic Lean 4 to English mathematical reader & FVLT AI MCP tools">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+            <span class="nav-label">Lean → English</span>
+            <span class="nav-badge">EST/STE</span>
+          </button>
           <button class="nav-item" type="button" data-nav="leaderboard" title="Missing Lemma Leaderboard">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 6H4a2 2 0 0 0 0 4h3M17 6h3a2 2 0 0 1 0 4h-3"/></svg>
             <span class="nav-label">Missing Lemma Leaderboard</span>
@@ -233,6 +238,7 @@
               <button class="btn sm" type="button" data-nav="verticals">Applied Verticals</button>
               <button class="btn sm" type="button" data-nav="leaderboard">Missing Lemma Leaderboard</button>
               <button class="btn sm" type="button" data-nav="typesearch">Type Search</button>
+              <button class="btn sm" type="button" data-nav="translator">Lean → English</button>
               <button class="btn sm" type="button" data-nav="stats">Growth Stats</button>
               <button class="btn sm" type="button" data-nav="papers">Formal Papers</button>
               <button class="btn sm" type="button" data-nav="repos">Explore Repositories</button>
@@ -504,6 +510,148 @@
           </div>
         </section>
 
+        <!-- VIEW 5A: LEAN -> ENGLISH HUMAN READER & FVLT AI MCP TOOLKIT -->
+        <section class="view-section" id="view-translator">
+          <div class="panel-card">
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px;">
+              <div>
+                <span class="eyebrow-pill" style="margin-bottom:6px;">Human Reading · Deterministic Zero-LLM Parser (EST / STE)</span>
+                <h2 style="margin:4px 0 4px;">Lean 4 → English Reader</h2>
+                <p style="margin:0;color:var(--taste-ink-soft);font-size:13.5px;max-width:74ch;">Paste any Lean 4 definition, theorem, lemma, axiom, or <code>@[megatheorem]</code> to read its mathematical meaning in plain English — or click <strong>Read in English</strong> on any declaration inside Type Search, Leaderboard, or the RLM Slice Drawer. Runs 100% locally in your browser (no LLM hallucination; unexpanded terms stay in <code>‹Lean source notation›</code>).</p>
+              </div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <a class="btn sm" href="https://hypatiaa.github.io/FVLT/viewers_latest/lean_to_english.html" target="_blank" rel="noopener">Original FVLT Reader ↗</a>
+                <a class="btn sm" href="https://hypatiaa.github.io/FVLT/tools/fvlt-fourier/" target="_blank" rel="noopener">FVLT Fourier MCP (AI) ↗</a>
+              </div>
+            </div>
+
+            <div class="controls-bar" style="margin-top:12px;">
+              <label class="translator-ctl">
+                <span>Input</span>
+                <select class="field-select" id="lte-mode">
+                  <option value="declaration">Declaration (auto)</option>
+                  <option value="proposition">Proposition only</option>
+                </select>
+              </label>
+              <label class="translator-ctl">
+                <span>Register</span>
+                <select class="field-select" id="lte-style">
+                  <option value="est">EST · Scientific English</option>
+                  <option value="ste">STE · Separate sentences</option>
+                </select>
+              </label>
+              <label class="translator-ctl">
+                <span>Example</span>
+                <select class="field-select" id="lte-examples">
+                  <option value="0">Equality symmetry</option>
+                  <option value="1">Natural numbers (add_zero)</option>
+                  <option value="2">Quantifier &amp; implication</option>
+                  <option value="3">Logical equivalence (swap_and)</option>
+                  <option value="4">Existential witness</option>
+                  <option value="5">Prime theorem (Nat.Prime 2)</option>
+                  <option value="6">FVLT leftTooth definition</option>
+                  <option value="7">GigaLean @[megatheorem] example</option>
+                </select>
+              </label>
+              <button class="btn sm" type="button" id="lte-load">Reload example</button>
+            </div>
+
+            <div class="translator-grid">
+              <div class="translator-pane">
+                <div class="translator-pane-head">
+                  <h3>01 · Lean 4 Source</h3>
+                  <button class="btn sm" type="button" id="lte-clear">Clear</button>
+                </div>
+                <textarea class="translator-textarea" id="lte-input" spellcheck="false" aria-label="Paste Lean 4 source here"></textarea>
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:10px;">
+                  <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                    <button class="btn primary sm" type="button" id="lte-run">Translate to English</button>
+                    <span style="font-size:12px;color:var(--taste-ink-soft);">Ctrl / ⌘ + Enter</span>
+                  </div>
+                  <span class="tag mono" id="lte-kind-badge">declaration</span>
+                </div>
+                <p class="translator-hint">Supports single declarations (<code>theorem</code>, <code>lemma</code>, <code>def</code>, <code>abbrev</code>, <code>example</code>, <code>axiom</code>, <code>megatheorem</code>) with comments, implicit/instance binders, <code>∀</code>, <code>∃</code>, <code>∃!</code>, <code>→</code>, <code>↔</code>, <code>∧</code>, <code>∨</code>, <code>¬</code>, common relations, and arithmetic.</p>
+              </div>
+
+              <div class="translator-pane">
+                <div class="translator-pane-head">
+                  <h3>02 · English Reading</h3>
+                  <button class="btn sm" type="button" id="lte-copy">Copy English</button>
+                </div>
+                <div class="translator-status" id="lte-status" role="status">Ready</div>
+                <div class="translator-output" id="lte-english" aria-live="polite"></div>
+                <h4 style="margin:12px 0 6px;font-size:12.5px;text-transform:uppercase;letter-spacing:0.04em;color:var(--taste-ink-soft);">03 · Original Conclusion / Definition</h4>
+                <pre class="code-preview" id="lte-formal" style="margin:0 0 8px;max-height:160px;overflow:auto;"></pre>
+                <p class="translator-notes" id="lte-notes"></p>
+              </div>
+            </div>
+
+            <details style="margin-top:14px;">
+              <summary style="cursor:pointer;font-size:13px;font-weight:600;color:var(--taste-accent);">Translation scope &amp; FVLT attribution (Apache-2.0)</summary>
+              <p style="margin:8px 0 0;font-size:13px;line-height:1.6;color:var(--taste-ink-soft);">
+                Adapted from Robin Miller's Apache-2.0 source-level Lean → English reader in <a href="https://github.com/hypatiaa/FVLT" target="_blank" rel="noopener"><code>hypatiaa/FVLT</code></a> (<a href="https://hypatiaa.github.io/FVLT/viewers_latest/lean_to_english.html" target="_blank" rel="noopener">original viewer</a>). This is a deterministic source-level reader, not a Lean elaborator: it does not resolve macros, typeclasses, or verify proof terms, and preserves unexpanded syntax verbatim in <code>‹Lean source notation›</code> instead of guessing. For compiled Lean declaration vectors with recorded kernel replay receipts, pair with FVLT's <code>LeanVectorTranslator</code> below.
+              </p>
+            </details>
+          </div>
+
+          <div class="panel-card" style="margin-top:16px;">
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px;">
+              <div>
+                <span class="eyebrow-pill" style="margin-bottom:6px;">For AI Agents · MCP &amp; Deterministic Math Tooling</span>
+                <h2 style="margin:4px 0 4px;">AI Agent Interfaces: GigaLean MCP + FVLT Fourier MCP Toolkit</h2>
+                <p style="margin:0;color:var(--taste-ink-soft);font-size:13.5px;max-width:76ch;">Give autonomous proving and research agents deterministic Lean-to-English translation over GigaLean's 2.8M files, plus pair with Robin Miller's 34-tool <strong>FVLT Fourier MCP</strong> server for exact kernel-replayed theorem translation, Möbius shell matching, Fourier conductor transfer, and Virasoro/Fock analysis.</p>
+              </div>
+            </div>
+
+            <div class="ai-toolkit-grid">
+              <div class="translator-pane">
+                <div class="translator-pane-head">
+                  <h3>A · GigaLean <code>gigalean_lean_to_english</code> (Hosted MCP &amp; REST)</h3>
+                  <span class="tag good mono">LIVE</span>
+                </div>
+                <p style="margin:0 0 10px;font-size:13px;color:var(--taste-ink-soft);">Available directly on <code>https://api.gigalean.org/mcp/v1</code> and <code>/api/v1/translate</code>. Translate raw Lean source OR any SHA-pinned GigaLean file into EST/STE English.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-lte-api">Copy</button>
+                  <pre class="code-block" id="code-lte-api"># Translate raw Lean 4 source via REST
+curl -s -X POST https://api.gigalean.org/api/v1/translate \
+  -H 'Content-Type: application/json' \
+  -d '{"source":"theorem positive_step : ∀ n : ℕ, n > 0 → n + 1 > 1 := by omega","register":"est"}'
+
+# Translate all sliced declarations from any SHA-pinned GigaLean file
+curl -s "https://api.gigalean.org/api/v1/translate?repo=ricfulop/fuzzy-null-cone-gravity&amp;path=paper1/lean4/lean4_path2_uv_completion.lean&amp;register=ste"</pre>
+                </div>
+              </div>
+
+              <div class="translator-pane">
+                <div class="translator-pane-head">
+                  <h3>B · FVLT Fourier MCP Toolkit (34 Tools · Apache-2.0)</h3>
+                  <span class="tag crimson mono">34 MCP tools</span>
+                </div>
+                <p style="margin:0 0 10px;font-size:13px;color:var(--taste-ink-soft);">Connect <a href="https://hypatiaa.github.io/FVLT/tools/fvlt-fourier/" target="_blank" rel="noopener"><strong>FVLT Fourier MCP</strong></a> alongside GigaLean for compiled <code>LeanVectorTranslator</code> (exact declaration vectors + kernel replay receipts), <code>ConductorTransfer</code>, <code>VirasoroReadout</code>, <code>RankShellTransport</code>, <code>LongCoreCharge</code>, <code>SignedCofactorReadout</code>, <code>DirichletLFunction</code>, <code>DualFockCRT</code>, and <code>GarciaPhaseTorus</code>.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-fvlt-mcp">Copy</button>
+                  <pre class="code-block" id="code-fvlt-mcp">{
+  "mcpServers": {
+    "gigalean": {
+      "url": "https://api.gigalean.org/mcp/v1"
+    },
+    "fvlt-fourier": {
+      "command": "python3",
+      "args": ["/path/to/fvlt-fourier/mcp_server.py"]
+    }
+  }
+}</pre>
+                </div>
+                <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+                  <a class="btn primary sm" href="https://hypatiaa.github.io/FVLT/tools/fvlt-fourier/" target="_blank" rel="noopener">FVLT Fourier MCP Docs (34 Tools) ↗</a>
+                  <a class="btn sm" href="https://github.com/hypatiaa/FVLT" target="_blank" rel="noopener">hypatiaa/FVLT on GitHub ↗</a>
+                  <a class="btn sm" href="https://github.com/hypatiaa/FVLT/releases?q=fvlt-fourier-v" target="_blank" rel="noopener">Download Toolkit Releases ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <!-- VIEW 5B: STATS & GROWTH TIMELINE -->
         <section class="view-section" id="view-stats">
           <div class="panel-card">
@@ -767,6 +915,14 @@
                     <div class="res-card-head"><strong>formalization.yaml Schema</strong><span class="tag">Spec</span></div>
                     <p>Standard metadata and axiom-auditing specification supported by GigaLean proof submissions.</p>
                   </a>
+                  <a class="res-card" href="https://hypatiaa.github.io/FVLT/viewers_latest/lean_to_english.html" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>FVLT Lean → English Reader</strong><span class="tag palomar">Human Reading</span></div>
+                    <p>Deterministic source-level Lean 4 to EST/STE English mathematical statement reader (Robin Miller, Apache-2.0), also built directly into GigaLean.</p>
+                  </a>
+                  <a class="res-card" href="https://hypatiaa.github.io/FVLT/tools/fvlt-fourier/" target="_blank" rel="noopener">
+                    <div class="res-card-head"><strong>FVLT Fourier MCP Toolkit</strong><span class="tag crimson">34 MCP Tools</span></div>
+                    <p>34-tool stdio MCP server for AI agents: LeanVectorTranslator, Möbius shell matching, Fourier conductor transfer, Virasoro/Fock &amp; Dirichlet L-functions.</p>
+                  </a>
                 </div>
               </div>
 
@@ -860,13 +1016,14 @@ python3 scripts/gigalean.py typesearch '|- _ * _ = _ * _' --json
 python3 scripts/gigalean_mcp.py --transport http --host 127.0.0.1 --port 8420</pre>
             </div>
 
-            <h3>3. Available MCP Tools (13 Tools at <code>POST https://api.gigalean.org/mcp/v1</code>)</h3>
+            <h3>3. Available MCP Tools (16 Tools at <code>POST https://api.gigalean.org/mcp/v1</code>)</h3>
             <div class="data-table-wrap" style="margin-bottom:14px;">
               <table class="data-table">
                 <thead>
                   <tr><th>MCP Tool</th><th>REST Equivalent</th><th>Purpose</th></tr>
                 </thead>
                 <tbody>
+                  <tr><td><code>gigalean_lean_to_english</code></td><td><code>POST / GET /api/v1/translate</code></td><td>Deterministic zero-LLM Lean 4 → English reader (EST / STE) for raw Lean declarations or SHA-pinned GigaLean files (inspired by FVLT)</td></tr>
                   <tr><td><code>gigalean_leaderboard</code></td><td><code>GET /api/v1/leaderboard</code></td><td>Missing Lemma &amp; <code>@[megatheorem]</code> Leaderboard ranked by downstream corollary fan-out &amp; references for proving fleets</td></tr>
                   <tr><td><code>gigalean_type_search</code></td><td><code>GET /api/v1/typesearch</code></td><td>Type Search: Lean 4 declaration, type-signature &amp; <code>|-</code> conclusion search across GigaLean decls + Mathlib4 <code>.olean</code> pass-through</td></tr>
                   <tr><td><code>gigalean_search</code></td><td><code>GET /api/v1/search</code></td><td>Sub-10ms SQLite FTS5 search across 2.08M+ formal modules with domain/repo/tier filters</td></tr>
@@ -930,6 +1087,9 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
               <a class="act-pill" href="https://reservoir.lean-lang.org/" target="_blank" rel="noopener">Lean Reservoir</a>
               <a class="act-pill" href="https://github.com/leanprover-community/mathlib4" target="_blank" rel="noopener">Mathlib4 Docs</a>
               <a class="act-pill" href="https://lefttosolve.com/" target="_blank" rel="noopener">Left to Solve</a>
+              <a class="act-pill" href="https://palomar-registry.org/" target="_blank" rel="noopener">Palomar Registry</a>
+              <a class="act-pill" href="https://hypatiaa.github.io/FVLT/tools/fvlt-fourier/" target="_blank" rel="noopener">FVLT Fourier MCP (34 Tools)</a>
+              <a class="act-pill" href="https://github.com/hypatiaa/FVLT" target="_blank" rel="noopener">hypatiaa/FVLT</a>
               <a class="act-pill" href="https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean" target="_blank" rel="noopener">MIT CBA Forgejo Repo</a>
             </div>
           </div>

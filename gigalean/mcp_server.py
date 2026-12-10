@@ -20,6 +20,7 @@ from urllib.parse import parse_qs, urlparse
 
 from .clm_bridge import CLMVerifiedStore
 from .leaderboard import GigaLeanLeaderboard
+from .lean_to_english import translate_declarations, translate_lean
 from .loogle_engine import GigaLeanLoogleEngine
 from .profiles import GigaLeanProfileStore
 from .rlm_env import GigaLeanRLMEnv
@@ -257,6 +258,22 @@ MCP_TOOLS: list[dict[str, Any]] = [
             "required": ["handle"],
         },
     },
+    {
+        "name": "gigalean_lean_to_english",
+        "description": "Deterministic zero-LLM Lean 4 -> English mathematical statement reader (EST scientific English or STE separate sentences, adapted from Robin Miller's FVLT Apache-2.0 reader). Pass raw Lean `source` OR a SHA-pinned GigaLean (`repo`, `path`) to translate theorems, lemmas, defs, abbrevs, axioms, or @[megatheorem]s without hallucination.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "source": {"type": "string", "description": "Raw Lean 4 declaration or proposition to translate (optional when repo+path are supplied)."},
+                "repo": {"type": "string", "description": "Optional GigaLean owner/repo to translate sliced declarations from (use with path)."},
+                "path": {"type": "string", "description": "Optional .lean file path inside repo."},
+                "declaration": {"type": "string", "description": "Optional declaration name filter when translating a repo file."},
+                "register": {"type": "string", "enum": ["est", "ste"], "default": "est", "description": "est = flowing scientific English; ste = short separate sentences."},
+                "mode": {"type": "string", "enum": ["declaration", "proposition"], "default": "declaration", "description": "declaration (auto-parse theorem/lemma/def/axiom) or proposition only."},
+                "max_decls": {"type": "integer", "minimum": 1, "maximum": 100, "default": 25},
+            },
+        },
+    },
 ]
 
 MCP_RESOURCES: list[dict[str, Any]] = [
@@ -400,6 +417,31 @@ class GigaLeanMCPCore:
             if not prof:
                 return {"found": False, "handle": str(args["handle"])}
             return {"found": True, "profile": prof}
+        if name == "gigalean_lean_to_english":
+            register = str(args.get("register") or "est")
+            mode = str(args.get("mode") or "declaration")
+            source = str(args.get("source") or "").strip()
+            if source:
+                return translate_lean(source, register=register, mode=mode)
+            repo = str(args.get("repo") or "").strip()
+            fpath = str(args.get("path") or "").strip()
+            if repo and fpath:
+                sliced = self.env.read_decls(repo, fpath)
+                res = translate_declarations(
+                    list(sliced.get("declarations") or []),
+                    register=register,
+                    declaration_filter=args.get("declaration"),
+                    max_decls=int(args.get("max_decls") or 25),
+                )
+                res["repo"] = repo
+                res["path"] = fpath
+                res["head_sha"] = sliced.get("head_sha")
+                res["blob_url"] = sliced.get("blob_url")
+                return res
+            return {
+                "ok": False,
+                "error": "Provide either 'source' (raw Lean 4 declaration/proposition) or both 'repo' and 'path'.",
+            }
         raise ValueError(f"Unknown tool: {name}")
 
     def read_resource(self, uri: str) -> dict[str, Any]:

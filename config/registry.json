@@ -169,6 +169,13 @@
       "notes": "Nous Research machine-checked Lean 4 formalizations across 11 math & science research projects (deterministic factoring, spectral Turan/Wegner bounds, instanton symbols, Clifford+T synthesis), released with Hermes Proof Finder."
     },
     {
+      "full_name": "hypatiaa/FVLT",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "FVLT (Robin Miller, Apache-2.0): arithmetic Fourier analysis, Mobius shell matching, Fock/Virasoro Lean 4 formalizations (~2,003 .lean files), deterministic Lean-to-English reader, and 34-tool FVLT Fourier MCP toolkit."
+    },
+    {
       "full_name": "google-deepmind/formal-conjectures",
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",

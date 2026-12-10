@@ -26,6 +26,7 @@ from typing import Any, Awaitable, Callable
 from urllib.parse import parse_qs, quote, unquote
 
 from .common import github_blob_url, raw_github_url, read_json, utcnow_iso, write_json
+from .lean_to_english import translate_declarations, translate_lean
 from .mcp_server import GigaLeanMCPCore, MCP_PROTOCOL_VERSION, MCP_TOOLS, SERVER_INFO
 from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
 
@@ -93,7 +94,7 @@ class TieredRateLimiter:
             return "exempt"
         if method == "POST" and norm == "/api/v1/vbm/register":
             return "vbm"
-        if method == "POST" and norm in {"/mcp", "/mcp/v1", "/api/v1/audit-lean"}:
+        if method == "POST" and norm in {"/mcp", "/mcp/v1", "/api/v1/audit-lean", "/api/v1/translate"}:
             return "read"
         if method in {"POST", "DELETE", "PUT", "PATCH"} and norm.startswith("/api/v1/"):
             return "write"
@@ -898,6 +899,40 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 await _send_bytes(send, 200, runtime._encode_json({"ok": True, "audit": audit_lean_code(code)}))
                 return
 
+            if norm_path == "/api/v1/translate":
+                reg = str(payload.get("register") or "est")
+                md = str(payload.get("mode") or "declaration")
+                src = str(payload.get("source") or "").strip()
+                if src:
+                    res = translate_lean(src, register=reg, mode=md)
+                    await _send_bytes(send, 200 if res.get("ok") else 422, runtime._encode_json(res))
+                    return
+                repo = str(payload.get("repo") or "").strip()
+                fpath = str(payload.get("path") or "").strip()
+                if repo and fpath:
+                    try:
+                        sliced = await asyncio.to_thread(runtime.read_decls_cached, repo, fpath)
+                        res = translate_declarations(
+                            list(sliced.get("declarations") or []),
+                            register=reg,
+                            declaration_filter=payload.get("declaration"),
+                            max_decls=_clamp_int(str(payload.get("max_decls") or 25), 25, 1, 100),
+                        )
+                        res["repo"] = repo
+                        res["path"] = fpath
+                        res["head_sha"] = sliced.get("head_sha")
+                        res["blob_url"] = sliced.get("blob_url")
+                        await _send_bytes(send, 200, runtime._encode_json(res))
+                    except Exception as exc:
+                        await _send_bytes(send, 502, runtime._encode_json({"ok": False, "error": str(exc)}))
+                    return
+                await _send_bytes(
+                    send,
+                    400,
+                    runtime._encode_json({"ok": False, "error": "Provide 'source' or both 'repo' and 'path'."}),
+                )
+                return
+
             if norm_path == "/api/v1/profiles":
                 auto_enrich = bool(payload.get("auto_enrich", True))
                 ok, errors, res = await asyncio.to_thread(
@@ -1104,6 +1139,52 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 )
             except Exception as exc:
                 await _send_bytes(send, 502, runtime._encode_json({"error": str(exc)}), head_only=head_only)
+            return
+
+        if path == "/api/v1/translate":
+            reg = q1("register", "est") or "est"
+            md = q1("mode", "declaration") or "declaration"
+            src = (q1("source") or "").strip()
+            if src:
+                res = translate_lean(src, register=reg, mode=md)
+                await _send_bytes(
+                    send,
+                    200 if res.get("ok") else 422,
+                    runtime._encode_json(res),
+                    cache_control=b"public, max-age=60",
+                    head_only=head_only,
+                )
+                return
+            repo, fpath = q1("repo"), q1("path")
+            if not repo or not fpath:
+                await _send_bytes(
+                    send,
+                    400,
+                    runtime._encode_json({"ok": False, "error": "Provide 'source' or both 'repo' and 'path'"}),
+                    head_only=head_only,
+                )
+                return
+            try:
+                sliced = await asyncio.to_thread(runtime.read_decls_cached, repo, fpath)
+                res = translate_declarations(
+                    list(sliced.get("declarations") or []),
+                    register=reg,
+                    declaration_filter=q1("declaration"),
+                    max_decls=_clamp_int(q1("max_decls"), 25, 1, 100),
+                )
+                res["repo"] = repo
+                res["path"] = fpath
+                res["head_sha"] = sliced.get("head_sha")
+                res["blob_url"] = sliced.get("blob_url")
+                await _send_bytes(
+                    send,
+                    200,
+                    runtime._encode_json(res),
+                    cache_control=b"public, max-age=300, s-maxage=3600",
+                    head_only=head_only,
+                )
+            except Exception as exc:
+                await _send_bytes(send, 502, runtime._encode_json({"ok": False, "error": str(exc)}), head_only=head_only)
             return
 
         if path in {"/api/v1/typesearch", "/api/v1/loogle"}:
