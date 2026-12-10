@@ -16,6 +16,8 @@ import argparse
 import concurrent.futures
 import gzip
 import json
+import os
+import shutil
 import sqlite3
 import subprocess
 import sys
@@ -239,6 +241,43 @@ def _export_manifest_from_db(db_path: Path, duration_sec: float) -> dict[str, An
     return manifest
 
 
+def order_incremental_targets(
+    targets: list[str],
+    repo_map: dict[str, dict[str, Any]],
+    indexed_shas: dict[str, str],
+) -> tuple[list[str], int, int, int]:
+    """Filter up-to-date repos and prioritize brand-new unindexed repos before SHA updates."""
+    brand_new: list[str] = []
+    updated: list[str] = []
+    skipped = 0
+    for fn in targets:
+        curr_sha = str(repo_map.get(fn, {}).get("head_sha") or "")
+        if fn in indexed_shas:
+            if not curr_sha or indexed_shas[fn] == curr_sha:
+                skipped += 1
+                continue
+            updated.append(fn)
+        else:
+            brand_new.append(fn)
+
+    brand_new.sort(key=lambda fn: (int(repo_map.get(fn, {}).get("formal_files") or 0), fn))
+    updated.sort(key=lambda fn: (int(repo_map.get(fn, {}).get("formal_files") or 0), fn))
+    return brand_new + updated, skipped, len(brand_new), len(updated)
+
+
+def _cleanup_stale_tmp_clones() -> int:
+    """Remove stale `gigalean_decls_*` temporary clone directories left by interrupted runs."""
+    tmp_root = Path(tempfile.gettempdir())
+    removed = 0
+    if not tmp_root.is_dir():
+        return 0
+    for entry in tmp_root.glob("gigalean_decls_*"):
+        if entry.is_dir():
+            shutil.rmtree(entry, ignore_errors=True)
+            removed += 1
+    return removed
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build GigaLean Lean 4 declaration & type-signature index.")
     parser.add_argument("--root", type=Path, default=REPO_ROOT)
@@ -249,7 +288,19 @@ def main() -> None:
     parser.add_argument("--max-workers", type=int, default=8)
     parser.add_argument("--max-files-per-repo", type=int, default=0)
     parser.add_argument("--clone-timeout", type=int, default=420)
+    parser.add_argument("--clean-tmp", action="store_true", help="Clean stale gigalean_decls_* temp dirs before starting.")
+    parser.add_argument("--nice", type=int, default=0, help="Optional POSIX niceness increment for low-priority background runs.")
     args = parser.parse_args()
+
+    if args.nice > 0 and hasattr(os, "nice"):
+        try:
+            os.nice(args.nice)
+        except OSError:
+            pass
+    if args.clean_tmp:
+        cleaned = _cleanup_stale_tmp_clones()
+        if cleaned:
+            print(f"[cleanup] Removed {cleaned} stale gigalean_decls_* temp directories.", flush=True)
 
     repo_root = args.root.resolve()
     repos_doc = read_json(repo_root / "api" / "repos.json", {}) or {}
@@ -298,18 +349,11 @@ def main() -> None:
         init_incremental_decls_db(db_path)
         indexed_shas = get_indexed_repo_shas(db_path)
 
-        todo: list[str] = []
-        skipped = 0
-        for fn in targets:
-            curr_sha = str(repo_map[fn].get("head_sha") or "")
-            if fn in indexed_shas and (not curr_sha or indexed_shas[fn] == curr_sha):
-                skipped += 1
-                continue
-            todo.append(fn)
+        todo, skipped, n_brand_new, n_updated = order_incremental_targets(targets, repo_map, indexed_shas)
 
         print(
             f"Incremental declaration index ({db_path}): {len(targets)} total Lean 4 repos | "
-            f"{skipped} already up-to-date | {len(todo)} to index...",
+            f"{skipped} already up-to-date | {len(todo)} to index ({n_brand_new} brand-new, {n_updated} updated)...",
             flush=True,
         )
 

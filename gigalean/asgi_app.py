@@ -10,17 +10,21 @@ Designed for multi-worker Uvicorn (uvloop + httptools) on Fly.io behind Cloudfla
 from __future__ import annotations
 
 import asyncio
+import fcntl
 import json
 import mimetypes
 import os
 import re
 import sqlite3
+import subprocess
+import sys
+import threading
 from collections import OrderedDict
 from pathlib import Path
 from typing import Any, Awaitable, Callable
 from urllib.parse import parse_qs, quote, unquote
 
-from .common import github_blob_url, raw_github_url, read_json
+from .common import github_blob_url, raw_github_url, read_json, utcnow_iso, write_json
 from .mcp_server import GigaLeanMCPCore, MCP_PROTOCOL_VERSION, MCP_TOOLS, SERVER_INFO
 from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
 
@@ -58,6 +62,222 @@ class _LRUCache:
             self._data.popitem(last=False)
 
 
+class DeclAutoSyncManager:
+    """Self-healing background supervisor that keeps `gigalean_decls.db` synced on boot.
+
+    Uses a non-blocking OS `flock` so only one worker launches the indexer even under
+    multi-worker `uvicorn` (`WEB_CONCURRENCY > 1`). Prioritizes brand-new unindexed repos
+    before SHA-updated repos and runs in a nice(10) child subprocess to avoid Python GIL
+    contention with live API/MCP traffic.
+    """
+
+    def __init__(self, repo_root: Path, decls_db_path: Path) -> None:
+        self.repo_root = Path(repo_root).resolve()
+        self.decls_db_path = Path(decls_db_path).resolve()
+        self.state_dir = self.decls_db_path.parent
+        self.lock_path = self.state_dir / ".decl_autosync.lock"
+        self.state_path = self.state_dir / ".decl_autosync_state.json"
+        self.log_path = self.state_dir / "decl_autosync.log"
+        self.tmp_dir = self.state_dir / "tmp"
+        self.enabled = os.environ.get("GIGALEAN_AUTO_SYNC_DECLS", "0").strip().lower() in (
+            "1",
+            "true",
+            "yes",
+            "on",
+        )
+        self.workers = max(1, min(int(os.environ.get("GIGALEAN_AUTO_SYNC_WORKERS", "2") or "2"), 8))
+        self.startup_delay_sec = max(
+            0.0, float(os.environ.get("GIGALEAN_AUTO_SYNC_STARTUP_DELAY_SEC", "15") or "15")
+        )
+        self.clone_timeout = max(
+            60, int(os.environ.get("GIGALEAN_AUTO_SYNC_CLONE_TIMEOUT", "900") or "900")
+        )
+        self._lock_fh: Any = None
+        self._proc: subprocess.Popen[bytes] | None = None
+        self._stop_evt = threading.Event()
+        self._thread: threading.Thread | None = None
+
+    def _write_state(self, payload: dict[str, Any]) -> None:
+        try:
+            self.state_dir.mkdir(parents=True, exist_ok=True)
+            write_json(self.state_path, payload)
+        except Exception:
+            pass
+
+    @staticmethod
+    def _pid_alive(pid: int | None) -> bool:
+        if not pid or pid <= 0:
+            return False
+        try:
+            os.kill(pid, 0)
+            return True
+        except OSError:
+            return False
+
+    def start(self) -> bool:
+        """Attempt to claim the leader lock and start the background declaration sync thread."""
+        if not self.enabled:
+            return False
+        script_path = self.repo_root / "scripts" / "build_decl_index.py"
+        if not script_path.is_file():
+            return False
+        try:
+            self.state_dir.mkdir(parents=True, exist_ok=True)
+            self.tmp_dir.mkdir(parents=True, exist_ok=True)
+            fh = self.lock_path.open("a+", encoding="utf-8")
+            try:
+                fcntl.flock(fh.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except OSError:
+                fh.close()
+                return False
+            self._lock_fh = fh
+        except Exception:
+            return False
+
+        self._stop_evt.clear()
+        self._thread = threading.Thread(
+            target=self._run_supervisor,
+            name="gigalean-decl-autosync",
+            daemon=True,
+        )
+        self._thread.start()
+        return True
+
+    def _run_supervisor(self) -> None:
+        script_path = self.repo_root / "scripts" / "build_decl_index.py"
+        if self.startup_delay_sec > 0 and self._stop_evt.wait(self.startup_delay_sec):
+            self._release_lock()
+            return
+
+        started_at = utcnow_iso()
+        cmd = [
+            sys.executable,
+            "-u",
+            str(script_path),
+            "--root",
+            str(self.repo_root),
+            "--all",
+            "--incremental",
+            "--clean-tmp",
+            "--nice",
+            "10",
+            "--db-path",
+            str(self.decls_db_path),
+            "--max-workers",
+            str(self.workers),
+            "--clone-timeout",
+            str(self.clone_timeout),
+        ]
+        env = dict(os.environ)
+        env["TMPDIR"] = str(self.tmp_dir)
+        env["PYTHONPATH"] = str(self.repo_root)
+
+        exit_code: int | None = None
+        try:
+            with self.log_path.open("wb") as log_fh:
+                self._proc = subprocess.Popen(
+                    cmd,
+                    cwd=str(self.repo_root),
+                    env=env,
+                    stdin=subprocess.DEVNULL,
+                    stdout=log_fh,
+                    stderr=subprocess.STDOUT,
+                )
+                self._write_state(
+                    {
+                        "enabled": True,
+                        "running": True,
+                        "pid": self._proc.pid,
+                        "workers": self.workers,
+                        "started_at_utc": started_at,
+                        "finished_at_utc": None,
+                        "exit_code": None,
+                        "db_path": str(self.decls_db_path),
+                    }
+                )
+                exit_code = self._proc.wait()
+        except Exception as exc:
+            exit_code = -1
+            try:
+                with self.log_path.open("a", encoding="utf-8") as log_fh:
+                    log_fh.write(f"\n[autosync-error] {exc}\n")
+            except Exception:
+                pass
+        finally:
+            pid = self._proc.pid if self._proc is not None else None
+            self._proc = None
+            self._write_state(
+                {
+                    "enabled": True,
+                    "running": False,
+                    "pid": pid,
+                    "workers": self.workers,
+                    "started_at_utc": started_at,
+                    "finished_at_utc": utcnow_iso(),
+                    "exit_code": exit_code,
+                    "db_path": str(self.decls_db_path),
+                }
+            )
+            self._release_lock()
+
+    def _release_lock(self) -> None:
+        fh = self._lock_fh
+        self._lock_fh = None
+        if fh is not None:
+            try:
+                fcntl.flock(fh.fileno(), fcntl.LOCK_UN)
+            except Exception:
+                pass
+            try:
+                fh.close()
+            except Exception:
+                pass
+
+    def stop(self) -> None:
+        self._stop_evt.set()
+        proc = self._proc
+        if proc is not None and proc.poll() is None:
+            try:
+                proc.terminate()
+                proc.wait(timeout=5.0)
+            except Exception:
+                try:
+                    proc.kill()
+                except Exception:
+                    pass
+        if self._thread is not None and self._thread.is_alive():
+            self._thread.join(timeout=2.0)
+        self._release_lock()
+
+    def status(self) -> dict[str, Any]:
+        doc = read_json(self.state_path, {}) if self.state_path.is_file() else {}
+        if not isinstance(doc, dict):
+            doc = {}
+        pid = doc.get("pid")
+        running = bool(doc.get("running")) and self._pid_alive(int(pid) if isinstance(pid, int) else None)
+        tail: list[str] = []
+        if self.log_path.is_file():
+            try:
+                with self.log_path.open("rb") as fh:
+                    fh.seek(0, os.SEEK_END)
+                    size = fh.tell()
+                    fh.seek(max(0, size - 4096))
+                    lines = fh.read().decode("utf-8", errors="replace").splitlines()
+                    tail = [ln.strip() for ln in lines if ln.strip()][-5:]
+            except Exception:
+                pass
+        return {
+            "enabled": self.enabled,
+            "running": running,
+            "pid": pid if running else None,
+            "workers": int(doc.get("workers") or self.workers),
+            "started_at_utc": doc.get("started_at_utc"),
+            "finished_at_utc": doc.get("finished_at_utc"),
+            "exit_code": doc.get("exit_code"),
+            "log_tail": tail,
+        }
+
+
 class ProductionGigaLeanRuntime:
     """Hot-memory FTS5 reader + cached declaration/metadata dispatcher for ASGI workers."""
 
@@ -75,6 +295,7 @@ class ProductionGigaLeanRuntime:
         self._domains_bytes = self._encode_json({"domains": self.core.env.domains()})
         self._repos_by_name = self.core.env._repo_map()
         self._trending_cache: tuple[float, dict[str, Any]] | None = None
+        self.decl_autosync = DeclAutoSyncManager(self.repo_root, self.core.loogle.db_path)
         self._mcp_info_bytes = self._encode_json(
             {
                 "name": SERVER_INFO["name"],
@@ -324,10 +545,12 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             while True:
                 msg = await receive()
                 if msg["type"] == "lifespan.startup":
-                    # Warm the read-only FTS5 connection on worker boot
+                    # Warm the read-only FTS5 connection on worker boot & resume incremental decl sync
                     runtime._get_ro_conn()
+                    runtime.decl_autosync.start()
                     await send({"type": "lifespan.startup.complete"})
                 elif msg["type"] == "lifespan.shutdown":
+                    runtime.decl_autosync.stop()
                     if runtime._ro_conn is not None:
                         runtime._ro_conn.close()
                         runtime._ro_conn = None
@@ -670,11 +893,12 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
         if path in {"/api/v1/typesearch/stats", "/api/v1/loogle/stats"}:
             inc_repos = (q1("include_repos", "0") or "0").lower() in ("1", "true", "yes")
             stats = await asyncio.to_thread(runtime.core.loogle.index_stats, include_repos=inc_repos)
+            stats["auto_sync"] = runtime.decl_autosync.status()
             await _send_bytes(
                 send,
                 200,
                 runtime._encode_json(stats),
-                cache_control=b"public, max-age=60, s-maxage=300",
+                cache_control=b"public, max-age=15, s-maxage=30",
                 head_only=head_only,
             )
             return

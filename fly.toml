@@ -16,6 +16,10 @@ primary_region = "ewr"
   GIGALEAN_VBM_DB = "/data/vbm_store.db"
   GIGALEAN_PROFILES_DB = "/data/gigalean_profiles.db"
   GIGALEAN_SUBMISSIONS_DIR = "/data/submissions/pending"
+  GIGALEAN_AUTO_SYNC_DECLS = "1"
+  GIGALEAN_AUTO_SYNC_WORKERS = "2"
+  GIGALEAN_AUTO_SYNC_STARTUP_DELAY_SEC = "15"
+  GIGALEAN_AUTO_SYNC_CLONE_TIMEOUT = "900"
 
 [mounts]
   source = "gigalean_data"
