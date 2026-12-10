@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-10T04:15:03Z",
+  "checked_at_utc": "2026-12-10T06:29:00Z",
   "lookback_days": 14,
-  "candidate_count": 41,
+  "candidate_count": 35,
   "candidates": [
     {
       "full_name": "agenticsnz/unsorry",
@@ -48,34 +48,6 @@
       "head_sha": "55b606fe6ea9367b577db87f143069a9e5e3c2ef"
     },
     {
-      "full_name": "YijunYuan/SphericalCompleteness",
-      "html_url": "https://github.com/YijunYuan/SphericalCompleteness",
-      "stars": 4,
-      "default_branch": "master",
-      "pushed_at": "2026-11-22T22:27:14Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "maths",
-      "zulip_topic": "Spherical completeness",
-      "zulip_mentions": 1,
-      "head_sha": "365a829e59d3a1bf6a0d838d14399b3c59f5d0a8"
-    },
-    {
-      "full_name": "n-yamaguchi-0729/ClassFieldTheory",
-      "html_url": "https://github.com/n-yamaguchi-0729/ClassFieldTheory",
-      "stars": 4,
-      "default_branch": "main",
-      "pushed_at": "2026-12-05T03:11:37Z",
-      "description": "Local class field theory and global class field theory for number fields and function fields in Lean 4.",
-      "suggested_domain": "algebra",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "maths",
-      "zulip_topic": "Discussion on formalization of Iwasawa Theory in Lean",
-      "zulip_mentions": 1,
-      "head_sha": "dd6dad148c10d51f94b4d1972d89a4fcaff89314"
-    },
-    {
       "full_name": "the-matter-lab/fqchem",
       "html_url": "https://github.com/the-matter-lab/fqchem",
       "stars": 4,
@@ -118,34 +90,6 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "3b0272b1801913b564815ec0caf0e6ee0eb7df58"
-    },
-    {
-      "full_name": "SAIRcompetition/mathathon-judge",
-      "html_url": "https://github.com/SAIRcompetition/mathathon-judge",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-11-14T03:52:41Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "AI authored projects",
-      "zulip_topic": "Read's operator on ℓ¹",
-      "zulip_mentions": 1,
-      "head_sha": "4d6098d263275ff1cb0308908a693e776c116f53"
-    },
-    {
-      "full_name": "Lorenzobattistela/interaction-combinators-lean",
-      "html_url": "https://github.com/Lorenzobattistela/interaction-combinators-lean",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-11-20T16:55:24Z",
-      "description": "A Lean 4 formalization of Lafont's Interaction Combinators (1997): the universality theorem, machine-checked",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "AI authored projects",
-      "zulip_topic": "interaction nets - interaction combinators",
-      "zulip_mentions": 1,
-      "head_sha": "7400551e918781e674808e0040172118028d2968"
     },
     {
       "full_name": "nil-commits/maynardlean4",
@@ -276,36 +220,33 @@
       "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-10T01:29:44Z",
+      "pushed_at": "2026-12-10T05:08:39Z",
       "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "6c1a6e47d647da9d47625db7bf83d8f4c177ee44"
+      "head_sha": "7b21a4a533f8697a0c18b25c0712c25d6c99b56f"
     },
     {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-10T02:29:20Z",
+      "pushed_at": "2026-12-10T05:46:13Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "b76afb9eb80d558665915857e14220f86c4bc475"
+      "head_sha": "b3c812e5e314ef30d940f6a2bed8a9a5b00289da"
     },
     {
-      "full_name": "zblore/fc-read-l1",
-      "html_url": "https://github.com/zblore/fc-read-l1",
-      "stars": 2,
+      "full_name": "Th0rgal/lean-native",
+      "html_url": "https://github.com/Th0rgal/lean-native",
+      "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-11-19T10:21:43Z",
-      "description": "Lean 4 proof of Read's theorem on ℓ¹ (Śliwa's explicit operator), against Formal Conjectures' Invariant_subspace_problem_l1",
-      "suggested_domain": "open-conjectures",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "AI authored projects",
-      "zulip_topic": "Read's operator on ℓ¹",
-      "zulip_mentions": 1,
-      "head_sha": "e8f632e26409119168b0b57c3e20ab0510c1a914"
+      "pushed_at": "2026-12-10T06:27:13Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "8770da98fc6c8140c9c23551e769ebf617ff44b7"
     },
     {
       "full_name": "addison-jpg/pnp-general",
@@ -400,33 +341,22 @@
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T20:36:17Z",
+      "pushed_at": "2026-12-10T05:04:39Z",
       "description": "Zero-Mathlib Lean 4 (v4.36.0) verified systems stack (322 theorems, 0 sorry): RV64IMW+Sv39 ISA, Stage-3 microkernel, Aeneas+rustc validation, CE-gated Vault RTL, 11/11 killed mutants & SKY130A GDSII",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "70c45449335c3639f96aab1f1c244c1ec4113268"
+      "head_sha": "5d8c7ba274bd4877c326615eb013c3ac647444c2"
     },
     {
       "full_name": "Justus42/matmul-rank-n2m",
       "html_url": "https://github.com/Justus42/matmul-rank-n2m",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T22:40:48Z",
+      "pushed_at": "2026-12-10T06:27:21Z",
       "description": "Exact tensor rank of small matrix multiplication formats ⟨n,2,m⟩: Lean proofs and verified schemes. AI-assisted research.",
       "suggested_domain": "linear-representation",
       "discovery_source": "github_search",
-      "head_sha": "0d1883d64ec43f19f78672648671eb9f363b8ede"
-    },
-    {
-      "full_name": "Th0rgal/lean-native",
-      "html_url": "https://github.com/Th0rgal/lean-native",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-10T04:07:51Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "a6e6131e90837df4680935eb57303b6b89cb2255"
+      "head_sha": "ae6dc5223e23750de5f51745538380cec63c48c6"
     },
     {
       "full_name": "KellyJDavis/RiemannHypothesis",
@@ -441,20 +371,6 @@
       "zulip_topic": "Anthropic employee claims proof of the Riemann Hypothesis?",
       "zulip_mentions": 1,
       "head_sha": "4423fa2dad7e4546c9b97479b76eb8ea57020cbc"
-    },
-    {
-      "full_name": "LizzoLizard/nl242",
-      "html_url": "https://github.com/LizzoLizard/nl242",
-      "stars": 1,
-      "default_branch": "main",
-      "pushed_at": "2026-11-28T07:08:13Z",
-      "description": "Proposed computer-assisted proof that the maximum nonlinearity of a balanced nine-variable Boolean function is 240. Lean 4 and reproducible certificates",
-      "suggested_domain": "combinatorics",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "AI authored projects",
-      "zulip_topic": "Solved a 20-year-old problem: max balanced nl(9) is 240",
-      "zulip_mentions": 1,
-      "head_sha": "396840f7446403304d4aba9b9ed26e0605ba4b1d"
     },
     {
       "full_name": "rbastiaanssen-tech/mathlib4-deduction-topology",
