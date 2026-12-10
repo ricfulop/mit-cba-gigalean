@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `156` (out of `735` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/h5i-dev__h5i.jsonl.gz` (2.0 KB)
 - **Upstream Git Size:** `89.54 MB` | **Stars:** `1,062` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-10T22:21:40Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-10T23:26:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
