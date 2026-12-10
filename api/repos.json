@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-10T00:34:48Z",
-  "repository_count": 640,
+  "checked_at_utc": "2026-12-10T01:12:02Z",
+  "repository_count": 666,
   "repositories": [
     {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -15,8 +15,8 @@
       "notes": "MIT CBA fuzzy-sphere completion of algebraic null-cone quantum gravity: manuscripts 1-4 and 24 exploratory Lean 4 formalizations.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "731667c77a853149b5156509b66de45c74ccb138",
-      "pushed_at": "2026-12-09T22:29:19Z",
+      "head_sha": "f0b67ca4d9c386d2c1652b4971471b94e80cf82e",
+      "pushed_at": "2026-12-10T01:08:49Z",
       "stars": 0,
       "open_issues": 2,
       "license": "MIT",
@@ -26,25 +26,25 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "upstream_size_kb": 661638,
-      "total_repo_files": 14721,
+      "total_repo_files": 14980,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 415,
+      "formal_files": 421,
       "shard_files": [
         "index/repos/ricfulop__fuzzy-null-cone-gravity.jsonl.gz"
       ],
-      "index_gz_bytes": 14748,
+      "index_gz_bytes": 14963,
       "domain_counts": {
-        "theoretical-physics-quantum-gravity": 415
+        "theoretical-physics-quantum-gravity": 421
       },
       "method_counts": {
-        "namespace": 415
+        "namespace": 421
       },
       "top_subareas": [
         {
           "domain": "theoretical-physics-quantum-gravity",
           "subarea": "artifacts",
-          "count": 61
+          "count": 64
         },
         {
           "domain": "theoretical-physics-quantum-gravity",
@@ -167,7 +167,7 @@
           "count": 1
         }
       ],
-      "paper_count": 327,
+      "paper_count": 330,
       "sample_paths_by_domain": {
         "theoretical-physics-quantum-gravity": [
           "artifacts/wave28-A-mtheory-g2-moduli-axiverse-sm-2026-12-06/lean/Wave28TrackA.lean",
@@ -193,19 +193,19 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "a2251059e5999591264a2e4b653b6c0882f4d26c",
-      "pushed_at": "2026-12-10T00:32:14Z",
+      "pushed_at": "2026-12-10T01:10:16Z",
       "stars": 386,
-      "open_issues": 1650,
+      "open_issues": 1653,
       "license": "Apache-2.0",
       "description": "An AIs-welcome Lean library downstream of Mathlib: AI handle the implementation and review, humans write the roadmaps and review rubrics",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": true,
-      "upstream_size_kb": 1279077,
+      "upstream_size_kb": 1279408,
       "total_repo_files": 65868,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 65751,
       "shard_files": [
         "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
@@ -509,19 +509,19 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "37b550938ca511bfa6eb51bc8715f532bc6cfa80",
-      "pushed_at": "2026-12-10T00:32:47Z",
+      "pushed_at": "2026-12-10T01:10:44Z",
       "stars": 365,
-      "open_issues": 6571,
+      "open_issues": 6592,
       "license": "NOASSERTION",
       "description": "Large scale formalized mathematics",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": true,
-      "upstream_size_kb": 13632483,
+      "upstream_size_kb": 13640761,
       "total_repo_files": 303205,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 56865,
       "shard_files": [
         "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
@@ -862,8 +862,8 @@
       "default_branch": "main",
       "head_sha": "4573418837ba257bb7b870b5536c64527b803642",
       "pushed_at": "2026-12-09T21:17:19Z",
-      "stars": 1467,
-      "open_issues": 10,
+      "stars": 1468,
+      "open_issues": 11,
       "license": "Apache-2.0",
       "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
@@ -873,7 +873,7 @@
       "upstream_size_kb": 1111118,
       "total_repo_files": 84668,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 43527,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
@@ -1178,10 +1178,10 @@
       "notes": "Frontier theoretical computer science modules extending cslib in Lean 4.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "6023a362e1277959b1fccd7b5aefcbf9277b92f1",
-      "pushed_at": "2026-12-10T00:29:47Z",
+      "head_sha": "c3ce4002dec8fb6581340ae188784076b5b5392d",
+      "pushed_at": "2026-12-10T01:07:48Z",
       "stars": 95,
-      "open_issues": 1059,
+      "open_issues": 1068,
       "license": "Apache-2.0",
       "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
@@ -1189,20 +1189,20 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "upstream_size_kb": 365369,
-      "total_repo_files": 21925,
+      "total_repo_files": 21946,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 21397,
+      "formal_files": 21418,
       "shard_files": [
         "index/repos/cslib-community__cslib-frontier.jsonl.gz"
       ],
-      "index_gz_bytes": 283951,
+      "index_gz_bytes": 284201,
       "domain_counts": {
         "algebra": 603,
         "algebraic-geometry": 30,
         "analysis": 284,
         "combinatorics": 791,
-        "computer-science-verification": 15905,
+        "computer-science-verification": 15926,
         "geometry-topology": 165,
         "hardware-circuits-zk": 171,
         "information-game-theory": 511,
@@ -1218,25 +1218,25 @@
         "theoretical-physics-quantum-gravity": 271
       },
       "method_counts": {
-        "keyword": 4961,
-        "namespace": 12467,
-        "repo_prior": 3969
+        "keyword": 4973,
+        "namespace": 12471,
+        "repo_prior": 3974
       },
       "top_subareas": [
         {
           "domain": "computer-science-verification",
           "subarea": "Computability",
-          "count": 6388
+          "count": 6392
         },
         {
           "domain": "computer-science-verification",
           "subarea": "CslibFrontierTests",
-          "count": 4536
+          "count": 4543
         },
         {
           "domain": "computer-science-verification",
           "subarea": "Crypto",
-          "count": 1741
+          "count": 1750
         },
         {
           "domain": "computer-science-verification",
@@ -1246,7 +1246,7 @@
         {
           "domain": "computer-science-verification",
           "subarea": "DataStructure",
-          "count": 749
+          "count": 750
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -1511,7 +1511,7 @@
       "auto_discovered": false,
       "default_branch": "master",
       "head_sha": "58222e8614fcdb3cc8bb124d3be262fd9ea9ccb2",
-      "pushed_at": "2026-12-09T21:47:44Z",
+      "pushed_at": "2026-12-10T00:45:50Z",
       "stars": 4809,
       "open_issues": 3279,
       "license": "Apache-2.0",
@@ -1523,7 +1523,7 @@
       "upstream_size_kb": 519895,
       "total_repo_files": 9561,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 9390,
       "shard_files": [
         "index/repos/leanprover-community__mathlib4.jsonl.gz"
@@ -1828,7 +1828,7 @@
       "upstream_size_kb": 8086985,
       "total_repo_files": 15882,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 8582,
       "shard_files": [
         "index/repos/leanprover__lean4.jsonl.gz"
@@ -2631,18 +2631,18 @@
       "notes": "Human-steered target theorem roadmaps for TauCeti.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "7d7c7db3259d18a79452548e89461b82b5a25ad0",
-      "pushed_at": "2026-12-10T00:33:11Z",
+      "head_sha": "280fad0e34c40bbf226df78ccccdd02989c02471",
+      "pushed_at": "2026-12-10T01:10:34Z",
       "stars": 67,
-      "open_issues": 548,
+      "open_issues": 552,
       "license": "Apache-2.0",
       "description": "Human-controlled roadmaps for Tau Ceti, an AIs-welcome Lean library downstream of Mathlib.",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 223318,
-      "total_repo_files": 5311,
+      "upstream_size_kb": 223536,
+      "total_repo_files": 5323,
       "truncated": false,
       "sync_status": "cloned_fresh",
       "formal_files": 1134,
@@ -3718,7 +3718,7 @@
       "upstream_size_kb": 4682,
       "total_repo_files": 516,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 409,
       "shard_files": [
         "index/repos/matheconlib__matheconlib.jsonl.gz"
@@ -4404,18 +4404,18 @@
       "notes": "Job decomposition and tracking formalizations for TauCetiRoadmap.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "4973321f01674934028aca5386b83c61ad05c327",
-      "pushed_at": "2026-12-10T00:30:56Z",
+      "head_sha": "91016fa6115dd10222eb5207f2729c5a6a5e3feb",
+      "pushed_at": "2026-12-10T01:10:04Z",
       "stars": 3,
-      "open_issues": 709,
+      "open_issues": 702,
       "license": "Unknown",
       "description": "Job board for TauCetiRoadmapWorker: one issue per roadmap-planning job; packages and reviews live here until a draft PR opens on TauCetiRoadmap",
       "lean_toolchain": null,
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 273864,
-      "total_repo_files": 27411,
+      "upstream_size_kb": 274050,
+      "total_repo_files": 27440,
       "truncated": false,
       "sync_status": "cloned_fresh",
       "formal_files": 247,
@@ -5466,7 +5466,7 @@
       "default_branch": "main",
       "head_sha": "231fff3d84657fd4e36282e32c099d048bbe6b68",
       "pushed_at": "2026-12-05T01:03:57Z",
-      "stars": 19119,
+      "stars": 19120,
       "open_issues": 0,
       "license": "Apache-2.0",
       "description": "",
@@ -5541,7 +5541,7 @@
       "upstream_size_kb": 221701,
       "total_repo_files": 70865,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 41808,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2026__part01.jsonl.gz",
@@ -5882,7 +5882,7 @@
       "upstream_size_kb": 218364,
       "total_repo_files": 62354,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 36963,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2025__part01.jsonl.gz",
@@ -6223,7 +6223,7 @@
       "upstream_size_kb": 162017,
       "total_repo_files": 59632,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 35128,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2024__part01.jsonl.gz",
@@ -6564,7 +6564,7 @@
       "upstream_size_kb": 162414,
       "total_repo_files": 52220,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 30783,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2023__part01.jsonl.gz",
@@ -6905,7 +6905,7 @@
       "upstream_size_kb": 152456,
       "total_repo_files": 44945,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 26496,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2022__part01.jsonl.gz",
@@ -7246,7 +7246,7 @@
       "upstream_size_kb": 103856,
       "total_repo_files": 40438,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 23885,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
@@ -7847,7 +7847,7 @@
       "default_branch": "main",
       "head_sha": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
       "pushed_at": "2026-12-02T18:17:04Z",
-      "stars": 2377,
+      "stars": 2379,
       "open_issues": 41,
       "license": "Apache-2.0",
       "description": "",
@@ -8196,7 +8196,7 @@
       "upstream_size_kb": 27817,
       "total_repo_files": 9906,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 5671,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
@@ -9707,7 +9707,7 @@
       "upstream_size_kb": 6493,
       "total_repo_files": 1951,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1106,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
@@ -10026,7 +10026,7 @@
       "upstream_size_kb": 3745,
       "total_repo_files": 1758,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1009,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
@@ -10896,6 +10896,63 @@
       }
     },
     {
+      "full_name": "Apsiape/explicit-game-exponential-entanglement",
+      "html_url": "https://github.com/Apsiape/explicit-game-exponential-entanglement",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): An explicit nonlocal game of quantum value one that needs exponential entanglement (Nidhal Mghirbi and Seth Douglas): manuscript, LaTeX source and machine checks.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "238e4c2a7b1e263bda2e2619cb0fa57cdc6be1fa",
+      "pushed_at": "2026-11-15T20:49:19Z",
+      "stars": 1,
+      "open_issues": 0,
+      "license": "NOASSERTION",
+      "description": "An explicit nonlocal game of quantum value one that needs exponential entanglement (Nidhal Mghirbi and Seth Douglas): manuscript, LaTeX source and machine checks.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 36331,
+      "total_repo_files": 806,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 727,
+      "shard_files": [
+        "index/repos/Apsiape__explicit-game-exponential-entanglement.jsonl.gz"
+      ],
+      "index_gz_bytes": 9144,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 727
+      },
+      "method_counts": {
+        "namespace": 727
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 727
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/Audit.lean",
+          "lean/Blueprint.lean",
+          "lean/Blueprint/A/AreaCalculus.lean",
+          "lean/Blueprint/A/AreaDistance.lean",
+          "lean/Blueprint/A/BooleanProducts.lean",
+          "lean/Blueprint/A/Clearing.lean"
+        ]
+      }
+    },
+    {
       "full_name": "google-deepmind/formal-papers-2013",
       "html_url": "https://github.com/google-deepmind/formal-papers-2013",
       "tier": "formalized-papers",
@@ -11509,38 +11566,38 @@
       "notes": "Machine-checked Lean 4 theory of measurement, matrix multiplication (ω = 9/4), clocks, and turbulence.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "b6194aa8d7c1ece2ff43e58782decfe1a198494d",
-      "pushed_at": "2026-12-09T23:58:22Z",
+      "head_sha": "449261f1379f9f8f0bef062bc6a60e0881e17bfe",
+      "pushed_at": "2026-12-10T00:41:20Z",
       "stars": 8,
-      "open_issues": 2,
+      "open_issues": 1,
       "license": "MIT",
       "description": "A machine-checked theory of measurement: matrix multiplication (ω = 9/4), clocks, turbulence, Landauer, Einstein and Jacobson in Lean 4",
       "lean_toolchain": null,
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 45000,
-      "total_repo_files": 1100,
+      "upstream_size_kb": 44029,
+      "total_repo_files": 1101,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 585,
+      "formal_files": 586,
       "shard_files": [
         "index/repos/todd866__nine-fourths.jsonl.gz"
       ],
-      "index_gz_bytes": 8017,
+      "index_gz_bytes": 8027,
       "domain_counts": {
         "optimization-numerical": 1,
-        "tactics-meta-infrastructure": 584
+        "tactics-meta-infrastructure": 585
       },
       "method_counts": {
-        "namespace": 584,
+        "namespace": 585,
         "repo_prior": 1
       },
       "top_subareas": [
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "lean",
-          "count": 584
+          "count": 585
         },
         {
           "domain": "optimization-numerical",
@@ -11853,6 +11910,63 @@
       }
     },
     {
+      "full_name": "Apsiape/perfect-play-arithmetical-hierarchy",
+      "html_url": "https://github.com/Apsiape/perfect-play-arithmetical-hierarchy",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "logic-foundations",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): A trace costs one quantifier: manuscript, LaTeX source, finite checks and Lean core",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "b4bf52f9c94f9fb9fd70713f450edbe2cfd6201b",
+      "pushed_at": "2026-11-24T16:38:31Z",
+      "stars": 1,
+      "open_issues": 0,
+      "license": "MIT",
+      "description": "A trace costs one quantifier: manuscript, LaTeX source, finite checks and Lean core",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 6088,
+      "total_repo_files": 652,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 480,
+      "shard_files": [
+        "index/repos/Apsiape__perfect-play-arithmetical-hierarchy.jsonl.gz"
+      ],
+      "index_gz_bytes": 4864,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 480
+      },
+      "method_counts": {
+        "namespace": 480
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 480
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/Audit.lean",
+          "lean/Challenge.lean",
+          "lean/PaperNames.lean",
+          "lean/Sigma2/ActualCalibration.lean",
+          "lean/Sigma2/ActualRefinement.lean",
+          "lean/Sigma2/AllAxioms.lean"
+        ]
+      }
+    },
+    {
       "full_name": "google-deepmind/formal-papers-2011",
       "html_url": "https://github.com/google-deepmind/formal-papers-2011",
       "tier": "formalized-papers",
@@ -12134,6 +12248,134 @@
       }
     },
     {
+      "full_name": "Apsiape/work-price-of-letting-go",
+      "html_url": "https://github.com/Apsiape/work-price-of-letting-go",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The thermodynamics of deadlines: one law for the work cost of acting in time (Seth Douglas and Nidhal Mghirbi): manuscript, LaTeX source and machine checks.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "c8dc5d267e14108df195ade0f03bb028fd5af11a",
+      "pushed_at": "2026-11-15T20:49:13Z",
+      "stars": 1,
+      "open_issues": 0,
+      "license": "CC-BY-4.0",
+      "description": "The thermodynamics of deadlines: one law for the work cost of acting in time (Seth Douglas and Nidhal Mghirbi): manuscript, LaTeX source and machine checks.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 5479,
+      "total_repo_files": 662,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 452,
+      "shard_files": [
+        "index/repos/Apsiape__work-price-of-letting-go.jsonl.gz"
+      ],
+      "index_gz_bytes": 5427,
+      "domain_counts": {
+        "computer-science-verification": 29,
+        "tactics-meta-infrastructure": 423
+      },
+      "method_counts": {
+        "namespace": 452
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "verification",
+          "count": 423
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "verification",
+          "count": 29
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "computer-science-verification": [
+          "verification/parts/batch/lean/Constants.lean",
+          "verification/parts/batch/lean/ExactIdentities.lean",
+          "verification/parts/batch/lean/Ladder.lean",
+          "verification/parts/batch/lean/NoProgramming.lean",
+          "verification/parts/batch/lean/Permutations.lean",
+          "verification/parts/batch/lean/Sinc.lean"
+        ],
+        "tactics-meta-infrastructure": [
+          "verification/lean/lakefile.lean",
+          "verification/lean/runtime/LeanChecker430.lean",
+          "verification/lean/runtime/LeanExport.lean",
+          "verification/lean/runtime/LeanExport/Basic.lean",
+          "verification/lean/runtime/LeanExport/Json.lean",
+          "verification/lean/runtime/LeanExport/Parse.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/uncomputable-dimension-exponent",
+      "html_url": "https://github.com/Apsiape/uncomputable-dimension-exponent",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "logic-foundations",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The uncomputable price of precision (Seth Douglas and Nidhal Mghirbi): manuscript, LaTeX source and machine checks.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "1adb40286b4bd03786f703be4d9ca640a3fb0c73",
+      "pushed_at": "2026-11-15T20:49:17Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "MIT",
+      "description": "The uncomputable price of precision (Seth Douglas and Nidhal Mghirbi): manuscript, LaTeX source and machine checks.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 6548,
+      "total_repo_files": 717,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 411,
+      "shard_files": [
+        "index/repos/Apsiape__uncomputable-dimension-exponent.jsonl.gz"
+      ],
+      "index_gz_bytes": 4737,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 411
+      },
+      "method_counts": {
+        "namespace": 411
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 411
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/Audit.lean",
+          "lean/Blueprint.lean",
+          "lean/Challenge.lean",
+          "lean/Companion/Analytic.lean",
+          "lean/Companion/HilbertSchmidt.lean",
+          "lean/Companion/Kernel.lean"
+        ]
+      }
+    },
+    {
       "full_name": "AxiomMath/AreaLaw2D",
       "html_url": "https://github.com/AxiomMath/AreaLaw2D",
       "tier": "formalized-papers",
@@ -12356,6 +12598,182 @@
           "AreaLaw/S03_InitialBox.lean",
           "AreaLaw/S03_InitialBox/BufferDiscount.lean",
           "AreaLaw/S03_InitialBox/Filters.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/fixed-noise-ergodicity",
+      "html_url": "https://github.com/Apsiape/fixed-noise-ergodicity",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "measure-dynamics",
+      "primary_domain": "measure-dynamics",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Forgetting under noise is undecidable (Douglas, Mghirbi, 2026): source and preprint",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "7d7eeb1aa76d7ffd2f022105f0fbc36b1eae91f3",
+      "pushed_at": "2026-11-15T23:19:13Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "MIT",
+      "description": "Forgetting under noise is undecidable (Douglas, Mghirbi, 2026): source and preprint",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 11227,
+      "total_repo_files": 608,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 322,
+      "shard_files": [
+        "index/repos/Apsiape__fixed-noise-ergodicity.jsonl.gz"
+      ],
+      "index_gz_bytes": 4324,
+      "domain_counts": {
+        "algebra": 2,
+        "combinatorics": 9,
+        "computer-science-verification": 4,
+        "geometry-topology": 3,
+        "information-game-theory": 5,
+        "measure-dynamics": 222,
+        "probability-statistics": 5,
+        "tactics-meta-infrastructure": 72
+      },
+      "method_counts": {
+        "keyword": 31,
+        "namespace": 75,
+        "repo_prior": 216
+      },
+      "top_subareas": [
+        {
+          "domain": "measure-dynamics",
+          "subarea": "lean-lower",
+          "count": 125
+        },
+        {
+          "domain": "measure-dynamics",
+          "subarea": "lean-natural",
+          "count": 97
+        },
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 72
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "lean-lower",
+          "count": 5
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "lean-natural",
+          "count": 4
+        },
+        {
+          "domain": "information-game-theory",
+          "subarea": "lean-lower",
+          "count": 3
+        },
+        {
+          "domain": "probability-statistics",
+          "subarea": "lean-lower",
+          "count": 3
+        },
+        {
+          "domain": "geometry-topology",
+          "subarea": "lean-lower",
+          "count": 3
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "lean-lower",
+          "count": 2
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "lean-natural",
+          "count": 2
+        },
+        {
+          "domain": "information-game-theory",
+          "subarea": "lean-natural",
+          "count": 2
+        },
+        {
+          "domain": "probability-statistics",
+          "subarea": "lean-natural",
+          "count": 2
+        },
+        {
+          "domain": "algebra",
+          "subarea": "lean-lower",
+          "count": 1
+        },
+        {
+          "domain": "algebra",
+          "subarea": "lean-natural",
+          "count": 1
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "algebra": [
+          "lean-lower/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Defs/Field.lean",
+          "lean-natural/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Defs/Field.lean"
+        ],
+        "combinatorics": [
+          "lean-lower/ForgettingLower/Coherence/Tiling.lean",
+          "lean-lower/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Combinatorics/Contour.lean",
+          "lean-lower/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Combinatorics/EdgeCount.lean",
+          "lean-lower/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Section3/Graph.lean",
+          "lean-lower/deps/ForgettingNaturalRule/ForgettingNaturalRule/Coherence/Tiling.lean",
+          "lean-natural/ForgettingNaturalRule/Coherence/Tiling.lean"
+        ],
+        "computer-science-verification": [
+          "lean-lower/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Compiler/TM0.lean",
+          "lean-lower/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Compiler/Universal.lean",
+          "lean-natural/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Compiler/TM0.lean",
+          "lean-natural/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Compiler/Universal.lean"
+        ],
+        "geometry-topology": [
+          "lean-lower/ForgettingLower/Geometry/Marked.lean",
+          "lean-lower/ForgettingLower/Geometry/Noise.lean",
+          "lean-lower/ForgettingLower/Geometry/Potentials.lean"
+        ],
+        "information-game-theory": [
+          "lean-lower/ForgettingLower/Density/Entropy.lean",
+          "lean-lower/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Defs/TokenGame.lean",
+          "lean-lower/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Section2/TokenGame.lean",
+          "lean-natural/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Defs/TokenGame.lean",
+          "lean-natural/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Section2/TokenGame.lean"
+        ],
+        "measure-dynamics": [
+          "lean-lower/Audit.lean",
+          "lean-lower/Challenge.lean",
+          "lean-lower/ForgettingLower.lean",
+          "lean-lower/ForgettingLower/Audit.lean",
+          "lean-lower/ForgettingLower/Coherence/Edges.lean",
+          "lean-lower/ForgettingLower/Coherence/Pairing.lean"
+        ],
+        "probability-statistics": [
+          "lean-lower/ForgettingLower/Density/Probability.lean",
+          "lean-lower/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Section2/Markov.lean",
+          "lean-lower/deps/UncomputableNoiseDiagram/UncomputableNoiseDiagram/PCA/Markov.lean",
+          "lean-natural/deps/FixedNoiseErgodicity/FixedNoiseErgodicity/Section2/Markov.lean",
+          "lean-natural/deps/UncomputableNoiseDiagram/UncomputableNoiseDiagram/PCA/Markov.lean"
+        ],
+        "tactics-meta-infrastructure": [
+          "lean/Audit.lean",
+          "lean/Challenge.lean",
+          "lean/FixedNoiseErgodicity.lean",
+          "lean/FixedNoiseErgodicity/Audit.lean",
+          "lean/FixedNoiseErgodicity/AuditCommand.lean",
+          "lean/FixedNoiseErgodicity/Basic.lean"
         ]
       }
     },
@@ -12751,6 +13169,296 @@
       }
     },
     {
+      "full_name": "Apsiape/kaplansky-conjectures-hyperbolic-groups",
+      "html_url": "https://github.com/Apsiape/kaplansky-conjectures-hyperbolic-groups",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Kaplansky’s conjectures fail for torsion-free hyperbolic groups in positive characteristic (Nidhal Mghirbi and Seth Douglas): paper, sources, verification scripts and Lean formalization.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "a3b05d9107e6755e6c6e9d75fb078c810da6d45a",
+      "pushed_at": "2026-11-28T23:15:40Z",
+      "stars": 1,
+      "open_issues": 0,
+      "license": "NOASSERTION",
+      "description": "Kaplansky’s conjectures fail for torsion-free hyperbolic groups in positive characteristic (Nidhal Mghirbi and Seth Douglas): paper, sources, verification scripts and Lean formalization.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 2222,
+      "total_repo_files": 250,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 199,
+      "shard_files": [
+        "index/repos/Apsiape__kaplansky-conjectures-hyperbolic-groups.jsonl.gz"
+      ],
+      "index_gz_bytes": 2630,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 199
+      },
+      "method_counts": {
+        "namespace": 199
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 199
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/KaplanskyLean/Audit.lean",
+          "lean/KaplanskyLean/Kaplansky.lean",
+          "lean/KaplanskyLean/Kaplansky/Algebra/Consequences.lean",
+          "lean/KaplanskyLean/Kaplansky/Algebra/Lemmas.lean",
+          "lean/KaplanskyLean/Kaplansky/Challenge.lean",
+          "lean/KaplanskyLean/Kaplansky/Exclusion/Basic.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/configuration-lamps",
+      "html_url": "https://github.com/Apsiape/configuration-lamps",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Amenable groups with nearly exponential sofic profile, and quantum channels that need nearly linear memory (Seth Douglas and Nidhal Mghirbi): preprint and verification artifacts.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "f49330463f020d93ae4a835ec92c354f318d0f67",
+      "pushed_at": "2026-11-28T23:13:59Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "NOASSERTION",
+      "description": "Amenable groups with nearly exponential sofic profile, and quantum channels that need nearly linear memory (Seth Douglas and Nidhal Mghirbi): preprint and verification artifacts.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 9537,
+      "total_repo_files": 217,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 134,
+      "shard_files": [
+        "index/repos/Apsiape__configuration-lamps.jsonl.gz"
+      ],
+      "index_gz_bytes": 1660,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 134
+      },
+      "method_counts": {
+        "namespace": 134
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 134
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/Audit.lean",
+          "lean/Houghton/Analysis/DimensionPerm.lean",
+          "lean/Houghton/Analysis/Hamming.lean",
+          "lean/Houghton/Analysis/PermMatrix.lean",
+          "lean/Houghton/Analysis/S3Pairs.lean",
+          "lean/Houghton/Analysis/SSAFinal.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/domain-nonembedding",
+      "html_url": "https://github.com/Apsiape/domain-nonembedding",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Group algebras that are domains but embed in no division ring (Mghirbi, Douglas)",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "ce1b3932d5bd7de0d0708cbb66a30e2a9c1faf28",
+      "pushed_at": "2026-11-30T16:09:08Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "MIT",
+      "description": "Group algebras that are domains but embed in no division ring (Mghirbi, Douglas)",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 2094,
+      "total_repo_files": 134,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 92,
+      "shard_files": [
+        "index/repos/Apsiape__domain-nonembedding.jsonl.gz"
+      ],
+      "index_gz_bytes": 1352,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 92
+      },
+      "method_counts": {
+        "namespace": 92
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 92
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/Audit.lean",
+          "lean/Challenge.lean",
+          "lean/DomainNonembedding.lean",
+          "lean/DomainNonembedding/CollapsedLines.lean",
+          "lean/DomainNonembedding/DataConstruction.lean",
+          "lean/DomainNonembedding/DivisionRingRank.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/houghton-sofic-profile",
+      "html_url": "https://github.com/Apsiape/houghton-sofic-profile",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Houghton’s group H3 has superpolynomial sofic profile (Seth Douglas and Nidhal Mghirbi): preprint and verification artifacts.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "eff086fc19b973017ab146f26dc6eab8e68a07df",
+      "pushed_at": "2026-11-06T21:58:33Z",
+      "stars": 2,
+      "open_issues": 0,
+      "license": "NOASSERTION",
+      "description": "Houghton’s group H3 has superpolynomial sofic profile (Seth Douglas and Nidhal Mghirbi): preprint and verification artifacts.",
+      "lean_toolchain": "leanprover/lean4:v4.30.0",
+      "has_lean_toolchain": true,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 7474,
+      "total_repo_files": 140,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 87,
+      "shard_files": [
+        "index/repos/Apsiape__houghton-sofic-profile.jsonl.gz"
+      ],
+      "index_gz_bytes": 1200,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 87
+      },
+      "method_counts": {
+        "namespace": 87
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 82
+        },
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "verification",
+          "count": 5
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/Audit.lean",
+          "lean/Houghton.lean",
+          "lean/Houghton/Analysis/DimensionPerm.lean",
+          "lean/Houghton/Analysis/Hamming.lean",
+          "lean/Houghton/Analysis/PermMatrix.lean",
+          "lean/Houghton/Analysis/S3Pairs.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/undecidable-phase-diagram",
+      "html_url": "https://github.com/Apsiape/undecidable-phase-diagram",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): An uncomputable phase diagram at positive temperature for one classical lattice model (Douglas, Mghirbi)",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "3f112474185fb14e02628e04ff7090e931d8661a",
+      "pushed_at": "2026-11-13T18:30:48Z",
+      "stars": 1,
+      "open_issues": 0,
+      "license": "MIT",
+      "description": "An uncomputable phase diagram at positive temperature for one classical lattice model (Douglas, Mghirbi)",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 2571,
+      "total_repo_files": 168,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 80,
+      "shard_files": [
+        "index/repos/Apsiape__undecidable-phase-diagram.jsonl.gz"
+      ],
+      "index_gz_bytes": 1133,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 80
+      },
+      "method_counts": {
+        "namespace": 80
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 80
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/Audit.lean",
+          "lean/Challenge.lean",
+          "lean/Solution.lean",
+          "lean/UndecidablePhaseDiagram.lean",
+          "lean/UndecidablePhaseDiagram/Audit.lean",
+          "lean/UndecidablePhaseDiagram/AuditCommand.lean"
+        ]
+      }
+    },
+    {
       "full_name": "mo271/FormalBook",
       "html_url": "https://github.com/mo271/FormalBook",
       "tier": "formalized-papers",
@@ -12851,6 +13559,249 @@
         ],
         "probability-statistics": [
           "FormalBook/Ch20/BernoulliAMGM.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/hyperbolic-group-not-sofic",
+      "html_url": "https://github.com/Apsiape/hyperbolic-group-not-sofic",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Non-soficity of OpenAI’s torsion-free hyperbolic group (Seth Douglas and Nidhal Mghirbi): note and Lean formalization.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "5424507e4b9a3a1dcef948fac84f5c643d06a6f7",
+      "pushed_at": "2026-11-28T23:10:35Z",
+      "stars": 3,
+      "open_issues": 0,
+      "license": "MIT",
+      "description": "Non-soficity of OpenAI’s torsion-free hyperbolic group (Seth Douglas and Nidhal Mghirbi): note and Lean formalization.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 2236,
+      "total_repo_files": 96,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 62,
+      "shard_files": [
+        "index/repos/Apsiape__hyperbolic-group-not-sofic.jsonl.gz"
+      ],
+      "index_gz_bytes": 963,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 62
+      },
+      "method_counts": {
+        "namespace": 62
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 62
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/Approx252.lean",
+          "lean/Approx252/Check.lean",
+          "lean/Approx252/NonSofic.lean",
+          "lean/Audit.lean",
+          "lean/NonSofic.lean",
+          "lean/NonSofic/Collapse.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/undecidable-quantum-storage",
+      "html_url": "https://github.com/Apsiape/undecidable-quantum-storage",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Undecidable quantum storage with seven elementary gates (Douglas and Mghirbi, preprint)",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "ebad30d0de21c53a2de41c0d98bf8f55c05cda76",
+      "pushed_at": "2026-12-04T00:21:29Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "MIT",
+      "description": "Undecidable quantum storage with seven elementary gates (Douglas and Mghirbi, preprint)",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 10468,
+      "total_repo_files": 346,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 33,
+      "shard_files": [
+        "index/repos/Apsiape__undecidable-quantum-storage.jsonl.gz"
+      ],
+      "index_gz_bytes": 585,
+      "domain_counts": {
+        "quantum-computation-info": 9,
+        "tactics-meta-infrastructure": 24
+      },
+      "method_counts": {
+        "namespace": 24,
+        "repo_prior": 9
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 24
+        },
+        {
+          "domain": "quantum-computation-info",
+          "subarea": "lean-1d",
+          "count": 9
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "quantum-computation-info": [
+          "lean-1d/Flagship1D/Audit.lean",
+          "lean-1d/Flagship1D/Challenge.lean",
+          "lean-1d/Flagship1D/Defs.lean",
+          "lean-1d/Flagship1D/Solution.lean",
+          "lean-1d/Flagship1D/Stage1.lean",
+          "lean-1d/Flagship1D/Stage2.lean"
+        ],
+        "tactics-meta-infrastructure": [
+          "lean/Challenge.lean",
+          "lean/QuantumStorage.lean",
+          "lean/QuantumStorage/BellDecoder.lean",
+          "lean/QuantumStorage/BellExpectation.lean",
+          "lean/QuantumStorage/BellFoundation.lean",
+          "lean/QuantumStorage/BellInsertion.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/thermal-undecidability",
+      "html_url": "https://github.com/Apsiape/thermal-undecidability",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Spontaneous magnetization and thermal decay are undecidable at positive temperature: manuscript, LaTeX source and machine checks",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "eeba997850809822cc339af2c0ee02dd6efb838f",
+      "pushed_at": "2026-11-15T02:16:00Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "MIT",
+      "description": "Spontaneous magnetization and thermal decay are undecidable at positive temperature: manuscript, LaTeX source and machine checks",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 2561,
+      "total_repo_files": 221,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 32,
+      "shard_files": [
+        "index/repos/Apsiape__thermal-undecidability.jsonl.gz"
+      ],
+      "index_gz_bytes": 534,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 32
+      },
+      "method_counts": {
+        "namespace": 32
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 32
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/Challenge.lean",
+          "lean/Solution.lean",
+          "lean/Thermal/Audit.lean",
+          "lean/Thermal/BalanceSource.lean",
+          "lean/Thermal/CoefficientAlgorithm.lean",
+          "lean/Thermal/CoefficientCorrect.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/robust-spectral-gap-undecidability",
+      "html_url": "https://github.com/Apsiape/robust-spectral-gap-undecidability",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Spectral-gap undecidability survives every small translation-invariant perturbation of the same range in three dimensions",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "b9a57c4d71725553d1ab98679fb6c58a90b952e0",
+      "pushed_at": "2026-12-09T05:52:29Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "MIT",
+      "description": "Spectral-gap undecidability survives every small translation-invariant perturbation of the same range in three dimensions",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 5731,
+      "total_repo_files": 77,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 26,
+      "shard_files": [
+        "index/repos/Apsiape__robust-spectral-gap-undecidability.jsonl.gz"
+      ],
+      "index_gz_bytes": 434,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 26
+      },
+      "method_counts": {
+        "namespace": 26
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 26
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/Challenge.lean",
+          "lean/Challenge/Defs.lean",
+          "lean/Challenge/DefsC3a.lean",
+          "lean/Challenge/DefsC3b.lean",
+          "lean/RobustGap/Analysis.lean",
+          "lean/RobustGap/Audit.lean"
         ]
       }
     },
@@ -13366,6 +14317,63 @@
       }
     },
     {
+      "full_name": "Apsiape/answering-in-real-time",
+      "html_url": "https://github.com/Apsiape/answering-in-real-time",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The work cost of answering in real time (Seth Douglas and Nidhal Mghirbi): manuscript, source and machine checks.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "e2c1b204f8b24103eceb82040c855f46c14c93f4",
+      "pushed_at": "2026-11-15T02:15:52Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "CC-BY-4.0",
+      "description": "The work cost of answering in real time (Seth Douglas and Nidhal Mghirbi): manuscript, source and machine checks.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 847,
+      "total_repo_files": 42,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 11,
+      "shard_files": [
+        "index/repos/Apsiape__answering-in-real-time.jsonl.gz"
+      ],
+      "index_gz_bytes": 285,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 11
+      },
+      "method_counts": {
+        "namespace": 11
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "verification",
+          "count": 11
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "verification/lean/Binning.lean",
+          "verification/lean/Converse.lean",
+          "verification/lean/Counting.lean",
+          "verification/lean/Factory.lean",
+          "verification/lean/Gibbs.lean",
+          "verification/lean/HiddenBit.lean"
+        ]
+      }
+    },
+    {
       "full_name": "SamuelSchlesinger/shannon-1948-formalization",
       "html_url": "https://github.com/SamuelSchlesinger/shannon-1948-formalization",
       "tier": "formalized-papers",
@@ -13698,6 +14706,177 @@
       }
     },
     {
+      "full_name": "Apsiape/i3322-exact-wall",
+      "html_url": "https://github.com/Apsiape/i3322-exact-wall",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The I3322 quantum value is attained spatially but not in finite dimension (Seth Douglas): paper and independently replayable certificates.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "d383a33771e6dfc5511714ab3235ef5d83c5df0f",
+      "pushed_at": "2026-11-24T16:38:45Z",
+      "stars": 1,
+      "open_issues": 0,
+      "license": "NOASSERTION",
+      "description": "The I3322 quantum value is attained spatially but not in finite dimension (Seth Douglas): paper and independently replayable certificates.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 8600,
+      "total_repo_files": 733,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 7,
+      "shard_files": [
+        "index/repos/Apsiape__i3322-exact-wall.jsonl.gz"
+      ],
+      "index_gz_bytes": 274,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 7
+      },
+      "method_counts": {
+        "namespace": 7
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 7
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/I3322Kernel/AxiomCheck.lean",
+          "lean/I3322Kernel/I3322Kernel.lean",
+          "lean/I3322Kernel/I3322Kernel/EndpointMargins.lean",
+          "lean/I3322Kernel/I3322Kernel/FiniteClosure.lean",
+          "lean/I3322Kernel/I3322Kernel/QuarterCeiling.lean",
+          "lean/I3322Kernel/I3322Kernel/RateCores.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/price-of-keeping-time",
+      "html_url": "https://github.com/Apsiape/price-of-keeping-time",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The price of keeping time (Seth Douglas and Nidhal Mghirbi): manuscript, source and machine checks.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "101acf87cd8c608d1ab5ee876df090c1bb348d2a",
+      "pushed_at": "2026-11-15T02:15:54Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "CC-BY-4.0",
+      "description": "The price of keeping time (Seth Douglas and Nidhal Mghirbi): manuscript, source and machine checks.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 1871,
+      "total_repo_files": 35,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 7,
+      "shard_files": [
+        "index/repos/Apsiape__price-of-keeping-time.jsonl.gz"
+      ],
+      "index_gz_bytes": 260,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 7
+      },
+      "method_counts": {
+        "namespace": 7
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "verification",
+          "count": 7
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "verification/lean/Constants.lean",
+          "verification/lean/ExactIdentities.lean",
+          "verification/lean/Ladder.lean",
+          "verification/lean/NoProgramming.lean",
+          "verification/lean/Permutations.lean",
+          "verification/lean/Sinc.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/save-work-by-waiting",
+      "html_url": "https://github.com/Apsiape/save-work-by-waiting",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Only quantum channels save work by waiting (Seth Douglas and Nidhal Mghirbi): manuscript, source and machine checks.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "27bc9cc9ade693bd1389572223200a192ecba356",
+      "pushed_at": "2026-11-15T02:15:58Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "CC-BY-4.0",
+      "description": "Only quantum channels save work by waiting (Seth Douglas and Nidhal Mghirbi): manuscript, source and machine checks.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 1654,
+      "total_repo_files": 40,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 7,
+      "shard_files": [
+        "index/repos/Apsiape__save-work-by-waiting.jsonl.gz"
+      ],
+      "index_gz_bytes": 259,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 7
+      },
+      "method_counts": {
+        "namespace": 7
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "verification",
+          "count": 7
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "verification/lean/Constants.lean",
+          "verification/lean/FiniteDevice.lean",
+          "verification/lean/FullReset.lean",
+          "verification/lean/Hadamard.lean",
+          "verification/lean/Qutrit.lean",
+          "verification/lean/WernerHolevo.lean"
+        ]
+      }
+    },
+    {
       "full_name": "google-deepmind/formal-papers-1940s",
       "html_url": "https://github.com/google-deepmind/formal-papers-1940s",
       "tier": "formalized-papers",
@@ -13835,6 +15014,116 @@
       }
     },
     {
+      "full_name": "Apsiape/complexness-networks",
+      "html_url": "https://github.com/Apsiape/complexness-networks",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The resource theory of complexness references in real quantum networks (Seth Douglas): paper and Lean 4/Mathlib verification.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "6c6a88866caec7ecf2d403a0ce3cac591d254b0f",
+      "pushed_at": "2026-10-18T19:05:23Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "NOASSERTION",
+      "description": "The resource theory of complexness references in real quantum networks (Seth Douglas): paper and Lean 4/Mathlib verification.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 912,
+      "total_repo_files": 28,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 4,
+      "shard_files": [
+        "index/repos/Apsiape__complexness-networks.jsonl.gz"
+      ],
+      "index_gz_bytes": 228,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 4
+      },
+      "method_counts": {
+        "namespace": 4
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 4
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/InvisibleSector.lean",
+          "lean/InvisibleSector/ComplexnessNetworks.lean",
+          "lean/InvisibleSector/QuantumFoundations.lean",
+          "lean/axiom_check.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/price-of-time-order",
+      "html_url": "https://github.com/Apsiape/price-of-time-order",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The price of time order (Seth Douglas and Nidhal Mghirbi): manuscript, source and machine checks.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "c53919a0cd0b9e39446cdedefe4fac889dd276bf",
+      "pushed_at": "2026-11-15T02:15:56Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "CC-BY-4.0",
+      "description": "The price of time order (Seth Douglas and Nidhal Mghirbi): manuscript, source and machine checks.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 1310,
+      "total_repo_files": 32,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 4,
+      "shard_files": [
+        "index/repos/Apsiape__price-of-time-order.jsonl.gz"
+      ],
+      "index_gz_bytes": 211,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 4
+      },
+      "method_counts": {
+        "namespace": 4
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "verification",
+          "count": 4
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "verification/lean/Certificate.lean",
+          "verification/lean/ReleaseRank.lean",
+          "verification/lean/Reset.lean",
+          "verification/lean/lakefile.lean"
+        ]
+      }
+    },
+    {
       "full_name": "google-deepmind/formal-papers-1930s",
       "html_url": "https://github.com/google-deepmind/formal-papers-1930s",
       "tier": "formalized-papers",
@@ -13886,6 +15175,114 @@
           "1930/journals/shoda-gruppentheoretischer-matrizen-1930/Papers/shoda_gruppentheoretischer_matrizen_1930/Main.lean",
           "1930/journals/shoda-gruppentheoretischer-matrizen-1930/Papers/shoda_gruppentheoretischer_matrizen_1930/Part1.lean",
           "1930/journals/takahashi-bemerkung-rado-1930/Papers/takahashi_bemerkung_rado_1930/Main.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/frame-bus",
+      "html_url": "https://github.com/Apsiape/frame-bus",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The frame bus: exact amplification and catalysis of complexness references in real quantum networks (Seth Douglas): paper with machine-verified cores.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "889fb365c906a0ef4f20577eb8e422cda728643c",
+      "pushed_at": "2026-11-28T23:12:00Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "NOASSERTION",
+      "description": "The frame bus: exact amplification and catalysis of complexness references in real quantum networks (Seth Douglas): paper with machine-verified cores.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 510,
+      "total_repo_files": 28,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 3,
+      "shard_files": [
+        "index/repos/Apsiape__frame-bus.jsonl.gz"
+      ],
+      "index_gz_bytes": 185,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 3
+      },
+      "method_counts": {
+        "namespace": 3
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 3
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/FrameBus.lean",
+          "lean/FrameBus/Cores.lean",
+          "lean/axiom_check.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/two-query-unitary-synthesis",
+      "html_url": "https://github.com/Apsiape/two-query-unitary-synthesis",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): The clean two-query threshold for unitary synthesis (Seth Douglas): manuscript, proofs and scoped verification.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "d9cf2f445d97d870ede7ffc07666608be837295a",
+      "pushed_at": "2026-11-29T00:03:52Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "NOASSERTION",
+      "description": "The clean two-query threshold for unitary synthesis (Seth Douglas): manuscript, proofs and scoped verification.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 1265,
+      "total_repo_files": 47,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 3,
+      "shard_files": [
+        "index/repos/Apsiape__two-query-unitary-synthesis.jsonl.gz"
+      ],
+      "index_gz_bytes": 202,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 3
+      },
+      "method_counts": {
+        "namespace": 3
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 3
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/TwoQuery.lean",
+          "lean/TwoQuery/Q2Width.lean",
+          "lean/axiom_check.lean"
         ]
       }
     },
@@ -13954,6 +15351,112 @@
         ],
         "linear-representation": [
           "1954/journals/hoffman-taussky-normal-matrices-1954/Papers/hoffman_taussky_normal_matrices_1954/Main.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/closed-quantum-process-memory-paper",
+      "html_url": "https://github.com/Apsiape/closed-quantum-process-memory-paper",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "quantum-computation-info",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Bath dimension and initial entropy for closed repeated use of a quantum channel (Seth Douglas): manuscript and reproducibility materials.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "1942462f082a6ca42484eed3e353cd0462f5bd99",
+      "pushed_at": "2026-11-28T23:21:54Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "NOASSERTION",
+      "description": "Bath dimension and initial entropy for closed repeated use of a quantum channel (Seth Douglas): manuscript and reproducibility materials.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 1405,
+      "total_repo_files": 37,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 2,
+      "shard_files": [
+        "index/repos/Apsiape__closed-quantum-process-memory-paper.jsonl.gz"
+      ],
+      "index_gz_bytes": 194,
+      "domain_counts": {
+        "quantum-computation-info": 2
+      },
+      "method_counts": {
+        "repo_prior": 2
+      },
+      "top_subareas": [
+        {
+          "domain": "quantum-computation-info",
+          "subarea": "ancillary",
+          "count": 2
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "quantum-computation-info": [
+          "ancillary/ActiveBath.lean",
+          "ancillary/BlockAccounting.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/closed-schur-channel-compression",
+      "html_url": "https://github.com/Apsiape/closed-schur-channel-compression",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Closed mixed-apparatus compression of Schur channels: exact–approximate separation and scheduled delivery (Seth Douglas): manuscript, TeX, reproducibility scripts and partial Lean coverage.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "ff9c971e4af24c57b52afc4ee5cc59c1d39501d1",
+      "pushed_at": "2026-09-16T04:53:53Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "NOASSERTION",
+      "description": "Closed mixed-apparatus compression of Schur channels: exact–approximate separation and scheduled delivery (Seth Douglas): manuscript, TeX, reproducibility scripts and partial Lean coverage.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 493,
+      "total_repo_files": 36,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 2,
+      "shard_files": [
+        "index/repos/Apsiape__closed-schur-channel-compression.jsonl.gz"
+      ],
+      "index_gz_bytes": 196,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 2
+      },
+      "method_counts": {
+        "namespace": 2
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "ancillary",
+          "count": 2
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "ancillary/lean/ActiveBath.lean",
+          "ancillary/lean/Inventory.lean"
         ]
       }
     },
@@ -14136,6 +15639,110 @@
         "number-theory": [
           "1913/journals/ramanujan-irregular-numbers-1913/Papers/ramanujan_irregular_numbers_1913/Main.lean",
           "1915/journals/ramanujan-number-of-divisors-1915/Papers/ramanujan_number_of_divisors_1915/Main.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/causal-quantum-memory",
+      "html_url": "https://github.com/Apsiape/causal-quantum-memory",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Causal quantum-channel simulation: memory beyond entropy (Seth Douglas and Nidhal Mghirbi): preprint and verification artifacts.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "7c3022879e49853088f76084dbaf4020ef1aa0fc",
+      "pushed_at": "2026-09-30T21:31:05Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "MIT",
+      "description": "Causal quantum-channel simulation: memory beyond entropy (Seth Douglas and Nidhal Mghirbi): preprint and verification artifacts.",
+      "lean_toolchain": "leanprover/lean4:v4.30.0",
+      "has_lean_toolchain": true,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 10811,
+      "total_repo_files": 28,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 1,
+      "shard_files": [
+        "index/repos/Apsiape__causal-quantum-memory.jsonl.gz"
+      ],
+      "index_gz_bytes": 170,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 1
+      },
+      "method_counts": {
+        "namespace": 1
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "verification",
+          "count": 1
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "verification/lean/Resources.lean"
+        ]
+      }
+    },
+    {
+      "full_name": "Apsiape/finite-question-recovery",
+      "html_url": "https://github.com/Apsiape/finite-question-recovery",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Quantum recovery from finitely many sharp questions (Seth Douglas): manuscript and reproducibility materials.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "ae16614caed81ee27cf2af6d5263bc82833d8297",
+      "pushed_at": "2026-09-15T22:53:46Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "NOASSERTION",
+      "description": "Quantum recovery from finitely many sharp questions (Seth Douglas): manuscript and reproducibility materials.",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 462,
+      "total_repo_files": 30,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 1,
+      "shard_files": [
+        "index/repos/Apsiape__finite-question-recovery.jsonl.gz"
+      ],
+      "index_gz_bytes": 176,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 1
+      },
+      "method_counts": {
+        "namespace": 1
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "verification",
+          "count": 1
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "verification/lean/FiniteQuestionRecovery.lean"
         ]
       }
     },
@@ -14921,8 +16528,8 @@
       "notes": "Crowdsourced Lean 4 open-problem registry and verified agent submissions powering lefttosolve.com.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "d4a24721240c1c06e3e8a545d31daa1126caa411",
-      "pushed_at": "2026-12-10T00:33:38Z",
+      "head_sha": "31dc72cc5935c7f009e12d46b3536e39df3fffd8",
+      "pushed_at": "2026-12-10T01:08:55Z",
       "stars": 349,
       "open_issues": 64377,
       "license": "Apache-2.0",
@@ -14931,11 +16538,11 @@
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 2439734,
-      "total_repo_files": 128583,
+      "upstream_size_kb": 2467079,
+      "total_repo_files": 128818,
       "truncated": false,
       "sync_status": "api_trees_fresh",
-      "formal_files": 127857,
+      "formal_files": 128092,
       "shard_files": [
         "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
         "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -14944,13 +16551,13 @@
         "index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz",
         "index/repos/lefttosolve2__open-math-agents__part06.jsonl.gz"
       ],
-      "index_gz_bytes": 941912,
+      "index_gz_bytes": 943377,
       "domain_counts": {
         "algebra": 84,
         "algebraic-geometry": 30,
         "analysis": 448,
         "category-theory": 4,
-        "combinatorics": 30906,
+        "combinatorics": 30976,
         "computer-science-verification": 10,
         "geometry-topology": 737,
         "hardware-circuits-zk": 6,
@@ -14958,42 +16565,42 @@
         "linear-representation": 36,
         "logic-foundations": 18,
         "measure-dynamics": 92,
-        "number-theory": 1253,
-        "open-conjectures": 93665,
+        "number-theory": 1254,
+        "open-conjectures": 93829,
         "optimization-numerical": 32,
         "probability-statistics": 103,
         "quantum-computation-info": 21,
         "theoretical-physics-quantum-gravity": 340
       },
       "method_counts": {
-        "keyword": 34192,
-        "repo_prior": 93665
+        "keyword": 34263,
+        "repo_prior": 93829
       },
       "top_subareas": [
         {
           "domain": "open-conjectures",
           "subarea": "statements",
-          "count": 39168
+          "count": 39257
         },
         {
           "domain": "open-conjectures",
           "subarea": "proofs",
-          "count": 37783
+          "count": 37829
         },
         {
           "domain": "combinatorics",
           "subarea": "proofs",
-          "count": 16365
+          "count": 16380
         },
         {
           "domain": "combinatorics",
           "subarea": "reductions",
-          "count": 14316
+          "count": 14371
         },
         {
           "domain": "open-conjectures",
           "subarea": "reductions",
-          "count": 10593
+          "count": 10612
         },
         {
           "domain": "number-theory",
@@ -15073,7 +16680,7 @@
         {
           "domain": "number-theory",
           "subarea": "statements",
-          "count": 44
+          "count": 45
         },
         {
           "domain": "measure-dynamics",
@@ -15096,7 +16703,7 @@
           "count": 31
         }
       ],
-      "paper_count": 2846,
+      "paper_count": 2851,
       "sample_paths_by_domain": {
         "algebra": [
           "proofs/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField.lean",
@@ -19117,8 +20724,8 @@
       "notes": "Lean 4 formalization of the claimed Khovanov-homology disproof of the smooth 4D Poincare conjecture.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "4675c8f25ca3b7a996b66b755776e1977e43651b",
-      "pushed_at": "2026-12-10T00:22:02Z",
+      "head_sha": "ddab9cb6e027fae4bfc69e1acb52bc7afed8e95a",
+      "pushed_at": "2026-12-10T01:07:55Z",
       "stars": 8,
       "open_issues": 22,
       "license": "Apache-2.0",
@@ -19127,17 +20734,17 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 15831,
-      "total_repo_files": 2840,
+      "upstream_size_kb": 15993,
+      "total_repo_files": 2841,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 2601,
+      "formal_files": 2602,
       "shard_files": [
         "index/repos/kim-em__exotic-s4.jsonl.gz"
       ],
-      "index_gz_bytes": 31793,
+      "index_gz_bytes": 31802,
       "domain_counts": {
-        "algebra": 171,
+        "algebra": 172,
         "algebraic-geometry": 2,
         "category-theory": 13,
         "combinatorics": 91,
@@ -19155,7 +20762,7 @@
       },
       "method_counts": {
         "keyword": 971,
-        "namespace": 71,
+        "namespace": 72,
         "repo_prior": 1559
       },
       "top_subareas": [
@@ -19167,7 +20774,7 @@
         {
           "domain": "algebra",
           "subarea": "ExoticS4",
-          "count": 171
+          "count": 172
         },
         {
           "domain": "combinatorics",
@@ -19598,17 +21205,17 @@
       "head_sha": "17acd0f27dab86c793fae6345c5faadc56ddcd7d",
       "pushed_at": "2026-12-10T00:09:41Z",
       "stars": 1504,
-      "open_issues": 2912,
+      "open_issues": 2913,
       "license": "Apache-2.0",
       "description": "A collection of formalized statements of conjectures in Lean.",
       "lean_toolchain": "leanprover/lean4:v4.33.1",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 16935,
+      "upstream_size_kb": 16792,
       "total_repo_files": 2356,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2261,
       "shard_files": [
         "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
@@ -21057,19 +22664,19 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "f8cd257ac28e33d5ba1e4c79fd9f4fc47b258507",
-      "pushed_at": "2026-12-10T00:26:09Z",
+      "pushed_at": "2026-12-10T01:04:53Z",
       "stars": 1755,
-      "open_issues": 435,
+      "open_issues": 440,
       "license": "Apache-2.0",
       "description": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 1292903,
+      "upstream_size_kb": 1292897,
       "total_repo_files": 905,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 813,
       "shard_files": [
         "index/repos/leanprover-community__riemann-hypothesis.jsonl.gz"
@@ -25535,7 +27142,7 @@
       "upstream_size_kb": 23389,
       "total_repo_files": 85,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 0,
       "shard_files": [
         "index/repos/teorth__erdosproblems.jsonl.gz"
@@ -25562,7 +27169,7 @@
       "default_branch": "main",
       "head_sha": "407d507d653929d1910c9fc911715ef5b090d2ec",
       "pushed_at": "2026-12-09T23:56:31Z",
-      "stars": 286,
+      "stars": 288,
       "open_issues": 1,
       "license": "CC0-1.0",
       "description": "US federal and state law in force, in Lean 4 · Part of global law",
@@ -25570,10 +27177,10 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 1011944,
+      "upstream_size_kb": 1049493,
       "total_repo_files": 84937,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 84067,
       "shard_files": [
         "index/repos/lexifina__lean-us-law__part01.jsonl.gz",
@@ -25830,7 +27437,7 @@
       "upstream_size_kb": 206717,
       "total_repo_files": 9329,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 8360,
       "shard_files": [
         "index/repos/google-deepmind__code-verification.jsonl.gz"
@@ -26356,7 +27963,7 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "7cf76b2276b59f3a7294831b278c9e08c7c50b94",
-      "pushed_at": "2026-12-10T00:17:07Z",
+      "pushed_at": "2026-12-10T01:00:18Z",
       "stars": 6,
       "open_issues": 20,
       "license": "BSD-3-Clause",
@@ -26365,7 +27972,7 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 225817,
+      "upstream_size_kb": 201877,
       "total_repo_files": 13474,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -26933,19 +28540,19 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "c2212e53beb1cfdc6c42cf9e6e67ff2a7132ec49",
-      "pushed_at": "2026-12-10T00:06:35Z",
-      "stars": 216,
-      "open_issues": 177,
+      "pushed_at": "2026-12-10T00:46:03Z",
+      "stars": 217,
+      "open_issues": 178,
       "license": "Apache-2.0",
       "description": "Minimal zkVM for Ethereum.",
       "lean_toolchain": null,
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 518040,
+      "upstream_size_kb": 518380,
       "total_repo_files": 3976,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 3009,
       "shard_files": [
         "index/repos/leanEthereum__leanVM.jsonl.gz"
@@ -27148,7 +28755,7 @@
       "upstream_size_kb": 61621,
       "total_repo_files": 3580,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 3002,
       "shard_files": [
         "index/repos/mit-pdos__perennial.jsonl.gz"
@@ -27589,7 +29196,7 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "28871c55bf70bed7c03b47ee487c647ec2d0291b",
-      "pushed_at": "2026-12-10T00:09:52Z",
+      "pushed_at": "2026-12-10T00:50:06Z",
       "stars": 188,
       "open_issues": 94,
       "license": "Apache-2.0",
@@ -27598,7 +29205,7 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 83885,
+      "upstream_size_kb": 84020,
       "total_repo_files": 2799,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -27906,19 +29513,19 @@
       "auto_discovered": false,
       "default_branch": "master",
       "head_sha": "c30c67f837a0c6f3d042b68d432ff3afec8b9efd",
-      "pushed_at": "2026-12-10T00:27:16Z",
-      "stars": 130,
-      "open_issues": 37,
+      "pushed_at": "2026-12-10T00:59:04Z",
+      "stars": 131,
+      "open_issues": 39,
       "license": "CC0-1.0",
       "description": "Formally verified Ethereum primitives, written in Lean.",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 115918,
+      "upstream_size_kb": 117709,
       "total_repo_files": 42312,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2383,
       "shard_files": [
         "index/repos/ethereum__EthLib.jsonl.gz"
@@ -28304,7 +29911,7 @@
       "upstream_size_kb": 110372,
       "total_repo_files": 2468,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2274,
       "shard_files": [
         "index/repos/strata-org__Strata.jsonl.gz"
@@ -28568,7 +30175,7 @@
       "upstream_size_kb": 98004,
       "total_repo_files": 2258,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1857,
       "shard_files": [
         "index/repos/Verified-zkEVM__ArkLib.jsonl.gz"
@@ -29268,9 +30875,9 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "c7b7219b19d56c72581f6cd5e09a033d5ce1353c",
-      "pushed_at": "2026-12-10T00:18:40Z",
-      "stars": 2708,
-      "open_issues": 530,
+      "pushed_at": "2026-12-10T01:06:17Z",
+      "stars": 2734,
+      "open_issues": 531,
       "license": "Apache-2.0",
       "description": "Formal verification for Rust programs in Lean 4",
       "lean_toolchain": null,
@@ -29280,7 +30887,7 @@
       "upstream_size_kb": 314643,
       "total_repo_files": 3204,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1326,
       "shard_files": [
         "index/repos/google__anneal.jsonl.gz"
@@ -29948,7 +31555,7 @@
       "upstream_size_kb": 26364,
       "total_repo_files": 1116,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 563,
       "shard_files": [
         "index/repos/tacitresearch__lanes.jsonl.gz"
@@ -30119,7 +31726,7 @@
       "upstream_size_kb": 5810,
       "total_repo_files": 738,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 560,
       "shard_files": [
         "index/repos/dalek-cryptography__curve25519-dalek.jsonl.gz"
@@ -30477,7 +32084,7 @@
       "upstream_size_kb": 11371,
       "total_repo_files": 905,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 408,
       "shard_files": [
         "index/repos/cedar-policy__cedar-spec.jsonl.gz"
@@ -30796,7 +32403,7 @@
       "upstream_size_kb": 6407,
       "total_repo_files": 393,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 350,
       "shard_files": [
         "index/repos/leanprover-community__iris-lean.jsonl.gz"
@@ -31333,7 +32940,7 @@
       "upstream_size_kb": 94140,
       "total_repo_files": 292,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 247,
       "shard_files": [
         "index/repos/QECLean__QECLean.jsonl.gz"
@@ -31926,7 +33533,7 @@
       "upstream_size_kb": 4521,
       "total_repo_files": 282,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 174,
       "shard_files": [
         "index/repos/josevalim__lynx.jsonl.gz"
@@ -32319,42 +33926,42 @@
       "notes": "Native Lean 4 to Solana sBPF optimizing compiler toolchain.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "d5799580873aa8440618d9405cefbefb1560e917",
-      "pushed_at": "2026-12-09T23:46:35Z",
+      "head_sha": "30c1fb2661f6c94f5dc1d9347e959f1d9468c396",
+      "pushed_at": "2026-12-10T01:02:58Z",
       "stars": 79,
-      "open_issues": 9,
+      "open_issues": 10,
       "license": "Apache-2.0",
       "description": "Native Lean 4 to Solana sBPF optimizing compiler toolchain",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 2221,
-      "total_repo_files": 168,
+      "upstream_size_kb": 2278,
+      "total_repo_files": 170,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 137,
+      "formal_files": 138,
       "shard_files": [
         "index/repos/aeyakovenko__lean-svm.jsonl.gz"
       ],
-      "index_gz_bytes": 1870,
+      "index_gz_bytes": 1877,
       "domain_counts": {
         "algebra": 1,
         "category-theory": 1,
         "computer-science-verification": 18,
         "formalized-papers-general": 17,
-        "hardware-circuits-zk": 100
+        "hardware-circuits-zk": 101
       },
       "method_counts": {
         "keyword": 20,
         "namespace": 17,
-        "repo_prior": 100
+        "repo_prior": 101
       },
       "top_subareas": [
         {
           "domain": "hardware-circuits-zk",
           "subarea": "LeanSVM",
-          "count": 81
+          "count": 82
         },
         {
           "domain": "formalized-papers-general",
@@ -34841,7 +36448,7 @@
       "default_branch": "main",
       "head_sha": "84c9d2a565a9c4be022d13d3ca33522b044030e4",
       "pushed_at": "2026-12-01T20:15:01Z",
-      "stars": 70,
+      "stars": 71,
       "open_issues": 4,
       "license": "Apache-2.0",
       "description": "",
@@ -35513,7 +37120,7 @@
       "upstream_size_kb": 28489,
       "total_repo_files": 1107,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 135,
       "shard_files": [
         "index/repos/stubbi__qed.jsonl.gz"
@@ -36639,7 +38246,7 @@
       "upstream_size_kb": 4118,
       "total_repo_files": 222,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 0,
       "shard_files": [
         "index/repos/harmonic-ai__aristotle.jsonl.gz"
@@ -37864,7 +39471,7 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "22c3ab5d9e45ca5399698dc70aaa8e2f835ed7d4",
-      "pushed_at": "2026-12-10T00:32:17Z",
+      "pushed_at": "2026-12-10T00:34:04Z",
       "stars": 161,
       "open_issues": 6,
       "license": "Apache-2.0",
@@ -37876,7 +39483,7 @@
       "upstream_size_kb": 530467,
       "total_repo_files": 83497,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 81648,
       "shard_files": [
         "index/repos/LeanPool__lean-pool__part01.jsonl.gz",
@@ -38201,8 +39808,8 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "761c0821813ba8f31f099d4c21a8da413dcdf412",
-      "pushed_at": "2026-12-09T23:15:04Z",
+      "head_sha": "65b8ac4c15b2affdf132fafc61c94d6554dea8ec",
+      "pushed_at": "2026-12-10T01:05:45Z",
       "stars": 24,
       "open_issues": 399,
       "license": "MIT",
@@ -38212,22 +39819,22 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "upstream_size_kb": 381005,
-      "total_repo_files": 92669,
+      "total_repo_files": 92673,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 53861,
+      "formal_files": 53865,
       "shard_files": [
         "index/repos/hiloopai__silmaril-lean__part01.jsonl.gz",
         "index/repos/hiloopai__silmaril-lean__part02.jsonl.gz",
         "index/repos/hiloopai__silmaril-lean__part03.jsonl.gz"
       ],
-      "index_gz_bytes": 578285,
+      "index_gz_bytes": 578328,
       "domain_counts": {
         "algebra": 192,
         "algebraic-geometry": 8,
         "category-theory": 52,
         "combinatorics": 217,
-        "computer-science-verification": 38187,
+        "computer-science-verification": 38191,
         "formalized-papers-general": 165,
         "geometry-topology": 6,
         "hardware-circuits-zk": 282,
@@ -38243,7 +39850,7 @@
         "theoretical-physics-quantum-gravity": 47
       },
       "method_counts": {
-        "keyword": 18215,
+        "keyword": 18219,
         "namespace": 18812,
         "repo_prior": 16834
       },
@@ -38251,7 +39858,7 @@
         {
           "domain": "computer-science-verification",
           "subarea": "Silmaril",
-          "count": 36898
+          "count": 36902
         },
         {
           "domain": "tensors-ml-gpu",
@@ -38535,8 +40142,8 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "dev",
-      "head_sha": "e8ecae09b0ffd1052a39a16d783d1901ba40fd33",
-      "pushed_at": "2026-12-10T00:32:36Z",
+      "head_sha": "901d9bef867c933fbbc2ee510818e683f635e2a0",
+      "pushed_at": "2026-12-10T01:10:12Z",
       "stars": 21,
       "open_issues": 7420,
       "license": "Apache-2.0",
@@ -38545,22 +40152,22 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 2778156,
-      "total_repo_files": 106423,
+      "upstream_size_kb": 2778463,
+      "total_repo_files": 106492,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 32661,
+      "formal_files": 32723,
       "shard_files": [
         "index/repos/the-omega-institute__trureturing__part01.jsonl.gz",
         "index/repos/the-omega-institute__trureturing__part02.jsonl.gz"
       ],
-      "index_gz_bytes": 533806,
+      "index_gz_bytes": 534600,
       "domain_counts": {
         "algebra": 2104,
         "algebraic-geometry": 71,
         "analysis": 1722,
         "category-theory": 31,
-        "combinatorics": 7321,
+        "combinatorics": 7382,
         "computer-science-verification": 291,
         "geometry-topology": 1443,
         "hardware-circuits-zk": 8,
@@ -38574,18 +40181,18 @@
         "quantum-computation-info": 32,
         "tactics-meta-infrastructure": 7793,
         "tensors-ml-gpu": 426,
-        "theoretical-physics-quantum-gravity": 6532
+        "theoretical-physics-quantum-gravity": 6533
       },
       "method_counts": {
-        "keyword": 16654,
-        "namespace": 8214,
+        "keyword": 16657,
+        "namespace": 8273,
         "repo_prior": 7793
       },
       "top_subareas": [
         {
           "domain": "combinatorics",
           "subarea": "D5",
-          "count": 6187
+          "count": 6246
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -38595,7 +40202,7 @@
         {
           "domain": "theoretical-physics-quantum-gravity",
           "subarea": "D5",
-          "count": 5021
+          "count": 5022
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -38630,7 +40237,7 @@
         {
           "domain": "combinatorics",
           "subarea": "Reg",
-          "count": 1134
+          "count": 1136
         },
         {
           "domain": "probability-statistics",
@@ -38887,7 +40494,7 @@
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 569337,
+      "upstream_size_kb": 569340,
       "total_repo_files": 29455,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -38968,7 +40575,7 @@
       "upstream_size_kb": 57803,
       "total_repo_files": 14914,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 14801,
       "shard_files": [
         "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
@@ -39454,7 +41061,7 @@
       "upstream_size_kb": 90157,
       "total_repo_files": 12962,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 11224,
       "shard_files": [
         "index/repos/argotorg__EquiVM.jsonl.gz"
@@ -40517,7 +42124,7 @@
       "upstream_size_kb": 164616,
       "total_repo_files": 8334,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 5283,
       "shard_files": [
         "index/repos/k3nfalt__longtails.jsonl.gz"
@@ -43718,8 +45325,8 @@
       "notes": "Auto-discovered Lean 4 library indexed in official Lean Reservoir.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "b0f7fb01f738d81efb6958d00666cbff29fa861c",
-      "pushed_at": "2026-12-10T00:28:56Z",
+      "head_sha": "c36429d0649f3d3206a8e868f7f2b57dc3da08bf",
+      "pushed_at": "2026-12-10T01:02:30Z",
       "stars": 37,
       "open_issues": 7,
       "license": "Apache-2.0",
@@ -43728,15 +45335,15 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 186432,
-      "total_repo_files": 2982,
+      "upstream_size_kb": 186446,
+      "total_repo_files": 2984,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 2099,
+      "formal_files": 2101,
       "shard_files": [
         "index/repos/linglib-community__linglib.jsonl.gz"
       ],
-      "index_gz_bytes": 27570,
+      "index_gz_bytes": 27590,
       "domain_counts": {
         "algebra": 85,
         "analysis": 12,
@@ -43750,13 +45357,13 @@
         "measure-dynamics": 18,
         "number-theory": 1,
         "probability-statistics": 42,
-        "tactics-meta-infrastructure": 1065,
+        "tactics-meta-infrastructure": 1067,
         "theoretical-physics-quantum-gravity": 1
       },
       "method_counts": {
         "keyword": 77,
         "namespace": 1305,
-        "repo_prior": 717
+        "repo_prior": 719
       },
       "top_subareas": [
         {
@@ -43772,7 +45379,7 @@
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "Studies",
-          "count": 415
+          "count": 417
         },
         {
           "domain": "logic-foundations",
@@ -44510,8 +46117,8 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "28871816e5abeaa8c53b45af9865334bb51db575",
-      "pushed_at": "2026-12-09T23:37:48Z",
+      "head_sha": "5afa99819dad4f90f0fa881187b71428e4cafcc5",
+      "pushed_at": "2026-12-10T01:10:37Z",
       "stars": 115,
       "open_issues": 14,
       "license": "MIT",
@@ -44523,7 +46130,7 @@
       "upstream_size_kb": 280933,
       "total_repo_files": 4595,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
+      "sync_status": "cloned_fresh",
       "formal_files": 1425,
       "shard_files": [
         "index/repos/Millillion__lasm.jsonl.gz"
@@ -44711,10 +46318,10 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": true,
-      "upstream_size_kb": 19212,
+      "upstream_size_kb": 20726,
       "total_repo_files": 1524,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1368,
       "shard_files": [
         "index/repos/google-deepmind__cryptids.jsonl.gz"
@@ -45410,7 +47017,7 @@
       "upstream_size_kb": 50172,
       "total_repo_files": 2596,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1121,
       "shard_files": [
         "index/repos/lfglabs-dev__verity.jsonl.gz"
@@ -46161,7 +47768,7 @@
       "upstream_size_kb": 44527,
       "total_repo_files": 1244,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1017,
       "shard_files": [
         "index/repos/formal-applied-math__formal-mathfin.jsonl.gz"
@@ -46562,10 +48169,10 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 575,
+      "upstream_size_kb": 723,
       "total_repo_files": 941,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 893,
       "shard_files": [
         "index/repos/SamuelSchlesinger__leanlings.jsonl.gz"
@@ -46704,7 +48311,7 @@
       "upstream_size_kb": 229333,
       "total_repo_files": 1486,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 848,
       "shard_files": [
         "index/repos/hatter6822__seLe4n.jsonl.gz"
@@ -47232,7 +48839,7 @@
       "default_branch": "main",
       "head_sha": "3b788e97279253f0fe925c74255aa281d9b0831c",
       "pushed_at": "2026-12-09T23:01:11Z",
-      "stars": 172,
+      "stars": 173,
       "open_issues": 3,
       "license": "Apache-2.0",
       "description": "Not Only Compiler. A typed assembly framework for machine-code generation, optimization, and formal verification in Lean 4.",
@@ -47352,7 +48959,7 @@
       "default_branch": "main",
       "head_sha": "86af59e4b5ee3ab45308dda2cd0b0ca54613e595",
       "pushed_at": "2026-12-09T06:35:05Z",
-      "stars": 49,
+      "stars": 50,
       "open_issues": 15,
       "license": "Apache-2.0",
       "description": "Computable Polynomials in Lean.",
@@ -47997,7 +49604,7 @@
       "upstream_size_kb": 88579,
       "total_repo_files": 5704,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 560,
       "shard_files": [
         "index/repos/lambdaclass__concrete.jsonl.gz"
@@ -48398,9 +50005,9 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "2281fe543e092575893e94e19017cd16b2bbc8c0",
-      "pushed_at": "2026-12-09T23:18:10Z",
+      "pushed_at": "2026-12-10T00:52:09Z",
       "stars": 13,
-      "open_issues": 27,
+      "open_issues": 28,
       "license": "Apache-2.0",
       "description": "An epistemic systems language for scientific computing — uncertainty, units and effects, with a self-hosted compiler and libraries spanning physics, pharmacology and quantum computing.",
       "lean_toolchain": null,
@@ -48410,7 +50017,7 @@
       "upstream_size_kb": 1834697,
       "total_repo_files": 24419,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 508,
       "shard_files": [
         "index/repos/Sounio-lang__sounio.jsonl.gz"
@@ -49321,7 +50928,7 @@
       "upstream_size_kb": 194462,
       "total_repo_files": 2220,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 462,
       "shard_files": [
         "index/repos/opencompl__veir.jsonl.gz"
@@ -49535,10 +51142,10 @@
       "notes": "Auto-discovered active Lean 4 repository from watched organization.",
       "auto_discovered": true,
       "default_branch": "v4.37.0",
-      "head_sha": "63536004d3a7d3662d5746e19e75d4df89a9764e",
-      "pushed_at": "2026-12-10T00:27:56Z",
+      "head_sha": "b3ebf5ed042e578722997a3dd9251b34414a9352",
+      "pushed_at": "2026-12-10T00:59:42Z",
       "stars": 53,
-      "open_issues": 21,
+      "open_issues": 20,
       "license": "Unknown",
       "description": "Build structured Proof Blueprints with Verso",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
@@ -49546,19 +51153,19 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "upstream_size_kb": 9097,
-      "total_repo_files": 699,
+      "total_repo_files": 703,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 451,
+      "formal_files": 455,
       "shard_files": [
         "index/repos/leanprover__verso-blueprint.jsonl.gz"
       ],
-      "index_gz_bytes": 5867,
+      "index_gz_bytes": 5913,
       "domain_counts": {
         "algebra": 5,
         "combinatorics": 14,
         "computer-science-verification": 4,
-        "formalized-papers-general": 418,
+        "formalized-papers-general": 422,
         "linear-representation": 2,
         "number-theory": 1,
         "tactics-meta-infrastructure": 3,
@@ -49568,18 +51175,18 @@
       "method_counts": {
         "keyword": 28,
         "namespace": 5,
-        "repo_prior": 418
+        "repo_prior": 422
       },
       "top_subareas": [
         {
           "domain": "formalized-papers-general",
           "subarea": "tests",
-          "count": 258
+          "count": 260
         },
         {
           "domain": "formalized-papers-general",
           "subarea": "VersoBlueprint",
-          "count": 136
+          "count": 137
         },
         {
           "domain": "combinatorics",
@@ -49597,13 +51204,13 @@
           "count": 7
         },
         {
-          "domain": "algebra",
-          "subarea": "VersoBlueprint",
-          "count": 4
-        },
-        {
           "domain": "formalized-papers-general",
           "subarea": "VersoBlueprintRuntime",
+          "count": 5
+        },
+        {
+          "domain": "algebra",
+          "subarea": "VersoBlueprint",
           "count": 4
         },
         {
@@ -50107,7 +51714,7 @@
       "upstream_size_kb": 5010,
       "total_repo_files": 1369,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 428,
       "shard_files": [
         "index/repos/goldbach-proofs-resources__goldbach-grh-circle-toolkit.jsonl.gz"
@@ -50223,7 +51830,7 @@
       "upstream_size_kb": 8272,
       "total_repo_files": 448,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 426,
       "shard_files": [
         "index/repos/ethereum__lean-sphincs.jsonl.gz"
@@ -50725,7 +52332,7 @@
       "head_sha": "4fcc0e6a5dea5a0987ab46fb2087604425f0ab61",
       "pushed_at": "2026-12-09T01:09:53Z",
       "stars": 203,
-      "open_issues": 597,
+      "open_issues": 598,
       "license": "NOASSERTION",
       "description": "コード例で学ぶ Lean 言語",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
@@ -51895,10 +53502,10 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 6342,
+      "upstream_size_kb": 6391,
       "total_repo_files": 486,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 340,
       "shard_files": [
         "index/repos/MidTermDev__lean-Solana-client.jsonl.gz"
@@ -52224,7 +53831,7 @@
       "auto_discovered": true,
       "default_branch": "master",
       "head_sha": "1a233b4f9b1ca44146563c55fa36c5567dd9fab9",
-      "pushed_at": "2026-12-10T00:03:24Z",
+      "pushed_at": "2026-12-10T01:01:10Z",
       "stars": 306,
       "open_issues": 41,
       "license": "Apache-2.0",
@@ -52233,7 +53840,7 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 11679,
+      "upstream_size_kb": 11715,
       "total_repo_files": 371,
       "truncated": false,
       "sync_status": "cached_sha_hit",
@@ -53214,7 +54821,7 @@
       "upstream_size_kb": 285823,
       "total_repo_files": 2491,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 301,
       "shard_files": [
         "index/repos/Th0rgal__orb.jsonl.gz"
@@ -53495,7 +55102,7 @@
       "upstream_size_kb": 10480,
       "total_repo_files": 685,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 281,
       "shard_files": [
         "index/repos/falkara__workspace.jsonl.gz"
@@ -53769,7 +55376,7 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "2949224b84225fde7d232d8e81f106ce05f76a84",
-      "pushed_at": "2026-12-10T00:28:11Z",
+      "pushed_at": "2026-12-10T01:05:34Z",
       "stars": 29,
       "open_issues": 0,
       "license": "Apache-2.0",
@@ -53781,7 +55388,7 @@
       "upstream_size_kb": 77308,
       "total_repo_files": 340,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 270,
       "shard_files": [
         "index/repos/momonpya__eggshell.jsonl.gz"
@@ -55159,7 +56766,7 @@
       "upstream_size_kb": 3784,
       "total_repo_files": 448,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 222,
       "shard_files": [
         "index/repos/shenniger__rust-djinn.jsonl.gz"
@@ -55421,7 +57028,7 @@
       "upstream_size_kb": 11499,
       "total_repo_files": 779,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 206,
       "shard_files": [
         "index/repos/jamiebullock__LibXtract.jsonl.gz"
@@ -55969,7 +57576,7 @@
       "upstream_size_kb": 3878,
       "total_repo_files": 198,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 173,
       "shard_files": [
         "index/repos/QECLean__hyperbolic-color-distance-lean.jsonl.gz"
@@ -56544,6 +58151,160 @@
       }
     },
     {
+      "full_name": "AnandGokhale/ControlLib",
+      "html_url": "https://github.com/AnandGokhale/ControlLib",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "default_domain": "measure-dynamics",
+      "primary_domain": "measure-dynamics",
+      "paper_style": null,
+      "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
+      "auto_discovered": true,
+      "default_branch": "main",
+      "head_sha": "d792745f318672be529e2fafbb10bb1805fccf8f",
+      "pushed_at": "2026-12-10T00:56:44Z",
+      "stars": 38,
+      "open_issues": 10,
+      "license": "Apache-2.0",
+      "description": "The intent of this repository is to build a database of control theoretic proofs in lean.",
+      "lean_toolchain": "leanprover/lean4:v4.36.0",
+      "has_lean_toolchain": true,
+      "has_lakefile": true,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 13064,
+      "total_repo_files": 195,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 150,
+      "shard_files": [
+        "index/repos/AnandGokhale__ControlLib.jsonl.gz"
+      ],
+      "index_gz_bytes": 2416,
+      "domain_counts": {
+        "analysis": 31,
+        "formalized-papers-general": 9,
+        "geometry-topology": 2,
+        "information-game-theory": 1,
+        "linear-representation": 13,
+        "logic-foundations": 2,
+        "measure-dynamics": 91,
+        "number-theory": 1
+      },
+      "method_counts": {
+        "keyword": 32,
+        "namespace": 37,
+        "repo_prior": 81
+      },
+      "top_subareas": [
+        {
+          "domain": "measure-dynamics",
+          "subarea": "ControlLib",
+          "count": 88
+        },
+        {
+          "domain": "analysis",
+          "subarea": "ControlLib",
+          "count": 31
+        },
+        {
+          "domain": "linear-representation",
+          "subarea": "ControlLib",
+          "count": 13
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "ControlLib",
+          "count": 9
+        },
+        {
+          "domain": "geometry-topology",
+          "subarea": "ControlLib",
+          "count": 2
+        },
+        {
+          "domain": "logic-foundations",
+          "subarea": "ControlLib",
+          "count": 2
+        },
+        {
+          "domain": "measure-dynamics",
+          "subarea": "Root",
+          "count": 1
+        },
+        {
+          "domain": "information-game-theory",
+          "subarea": "ControlLib",
+          "count": 1
+        },
+        {
+          "domain": "number-theory",
+          "subarea": "ControlLib",
+          "count": 1
+        },
+        {
+          "domain": "measure-dynamics",
+          "subarea": "scripts",
+          "count": 1
+        },
+        {
+          "domain": "measure-dynamics",
+          "subarea": "tests",
+          "count": 1
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "analysis": [
+          "ControlLib/Analysis/AbsolutelyContinuous.lean",
+          "ControlLib/Analysis/Brouwer.lean",
+          "ControlLib/Analysis/Continuity.lean",
+          "ControlLib/Analysis/ConvexAnalysis/BaillonHaddad.lean",
+          "ControlLib/Analysis/ConvexAnalysis/Prox.lean",
+          "ControlLib/Analysis/ConvexAnalysis/Subdifferential.lean"
+        ],
+        "formalized-papers-general": [
+          "ControlLib/Examples/FixedPoint.lean",
+          "ControlLib/Examples/HilbertMetric.lean",
+          "ControlLib/Examples/Interconnection.lean",
+          "ControlLib/Examples/Lipschitz.lean",
+          "ControlLib/Examples/Nonexpansive.lean",
+          "ControlLib/Examples/NonlinearSystems.lean"
+        ],
+        "geometry-topology": [
+          "ControlLib/Contraction/Nonexpansive/AffineAveraging.lean",
+          "ControlLib/MatrixAlgebra/EuclideanCLM.lean"
+        ],
+        "information-game-theory": [
+          "ControlLib/Contraction/Properties/Equilibrium.lean"
+        ],
+        "linear-representation": [
+          "ControlLib/MatrixAlgebra/CayleyHamilton.lean",
+          "ControlLib/MatrixAlgebra/Complexify.lean",
+          "ControlLib/MatrixAlgebra/Exponential.lean",
+          "ControlLib/MatrixAlgebra/Jordan.lean",
+          "ControlLib/MatrixAlgebra/Metzler.lean",
+          "ControlLib/MatrixAlgebra/PerronFrobenius.lean"
+        ],
+        "logic-foundations": [
+          "ControlLib/ODEs/DefsPeanoBaker.lean",
+          "ControlLib/ODEs/PeanoBaker.lean"
+        ],
+        "measure-dynamics": [
+          "ControlLib.lean",
+          "ControlLib/Comparison/ClassK.lean",
+          "ControlLib/Comparison/ClassKInfty.lean",
+          "ControlLib/Comparison/ClassKL.lean",
+          "ControlLib/Comparison/ClassL.lean",
+          "ControlLib/Comparison/ComparisonFunctions.lean"
+        ],
+        "number-theory": [
+          "ControlLib/MatrixAlgebra/QuadraticForm.lean"
+        ]
+      }
+    },
+    {
       "full_name": "gaearon/conway-refinement",
       "html_url": "https://github.com/gaearon/conway-refinement",
       "tier": "community-discovered",
@@ -56687,160 +58448,6 @@
           "ConwayRefinement/HahnSeries/ConvexSubgroup/Restriction.lean",
           "ConwayRefinement/HahnSeries/ConvexSubgroup/Splitting.lean",
           "ConwayRefinement/HahnSeries/ConvexSubgroup/Tests/Restriction.lean"
-        ]
-      }
-    },
-    {
-      "full_name": "AnandGokhale/ControlLib",
-      "html_url": "https://github.com/AnandGokhale/ControlLib",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "default_domain": "measure-dynamics",
-      "primary_domain": "measure-dynamics",
-      "paper_style": null,
-      "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
-      "auto_discovered": true,
-      "default_branch": "main",
-      "head_sha": "743fe74131f82f96c8c858c7e39d2eb0231cc027",
-      "pushed_at": "2026-12-10T00:30:45Z",
-      "stars": 38,
-      "open_issues": 11,
-      "license": "Apache-2.0",
-      "description": "The intent of this repository is to build a database of control theoretic proofs in lean.",
-      "lean_toolchain": "leanprover/lean4:v4.36.0",
-      "has_lean_toolchain": true,
-      "has_lakefile": true,
-      "has_formalization_yaml": false,
-      "upstream_size_kb": 13064,
-      "total_repo_files": 190,
-      "truncated": false,
-      "sync_status": "cloned_fresh",
-      "formal_files": 145,
-      "shard_files": [
-        "index/repos/AnandGokhale__ControlLib.jsonl.gz"
-      ],
-      "index_gz_bytes": 2339,
-      "domain_counts": {
-        "analysis": 31,
-        "formalized-papers-general": 8,
-        "geometry-topology": 2,
-        "information-game-theory": 1,
-        "linear-representation": 13,
-        "logic-foundations": 2,
-        "measure-dynamics": 87,
-        "number-theory": 1
-      },
-      "method_counts": {
-        "keyword": 32,
-        "namespace": 36,
-        "repo_prior": 77
-      },
-      "top_subareas": [
-        {
-          "domain": "measure-dynamics",
-          "subarea": "ControlLib",
-          "count": 84
-        },
-        {
-          "domain": "analysis",
-          "subarea": "ControlLib",
-          "count": 31
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "ControlLib",
-          "count": 13
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "ControlLib",
-          "count": 8
-        },
-        {
-          "domain": "geometry-topology",
-          "subarea": "ControlLib",
-          "count": 2
-        },
-        {
-          "domain": "logic-foundations",
-          "subarea": "ControlLib",
-          "count": 2
-        },
-        {
-          "domain": "measure-dynamics",
-          "subarea": "Root",
-          "count": 1
-        },
-        {
-          "domain": "information-game-theory",
-          "subarea": "ControlLib",
-          "count": 1
-        },
-        {
-          "domain": "number-theory",
-          "subarea": "ControlLib",
-          "count": 1
-        },
-        {
-          "domain": "measure-dynamics",
-          "subarea": "scripts",
-          "count": 1
-        },
-        {
-          "domain": "measure-dynamics",
-          "subarea": "tests",
-          "count": 1
-        }
-      ],
-      "paper_count": 0,
-      "sample_paths_by_domain": {
-        "analysis": [
-          "ControlLib/Analysis/AbsolutelyContinuous.lean",
-          "ControlLib/Analysis/Brouwer.lean",
-          "ControlLib/Analysis/Continuity.lean",
-          "ControlLib/Analysis/ConvexAnalysis/BaillonHaddad.lean",
-          "ControlLib/Analysis/ConvexAnalysis/Prox.lean",
-          "ControlLib/Analysis/ConvexAnalysis/Subdifferential.lean"
-        ],
-        "formalized-papers-general": [
-          "ControlLib/Examples/FixedPoint.lean",
-          "ControlLib/Examples/HilbertMetric.lean",
-          "ControlLib/Examples/Lipschitz.lean",
-          "ControlLib/Examples/Nonexpansive.lean",
-          "ControlLib/Examples/NonlinearSystems.lean",
-          "ControlLib/Examples/Norms.lean"
-        ],
-        "geometry-topology": [
-          "ControlLib/Contraction/Nonexpansive/AffineAveraging.lean",
-          "ControlLib/MatrixAlgebra/EuclideanCLM.lean"
-        ],
-        "information-game-theory": [
-          "ControlLib/Contraction/Properties/Equilibrium.lean"
-        ],
-        "linear-representation": [
-          "ControlLib/MatrixAlgebra/CayleyHamilton.lean",
-          "ControlLib/MatrixAlgebra/Complexify.lean",
-          "ControlLib/MatrixAlgebra/Exponential.lean",
-          "ControlLib/MatrixAlgebra/Jordan.lean",
-          "ControlLib/MatrixAlgebra/Metzler.lean",
-          "ControlLib/MatrixAlgebra/PerronFrobenius.lean"
-        ],
-        "logic-foundations": [
-          "ControlLib/ODEs/DefsPeanoBaker.lean",
-          "ControlLib/ODEs/PeanoBaker.lean"
-        ],
-        "measure-dynamics": [
-          "ControlLib.lean",
-          "ControlLib/Comparison/ClassK.lean",
-          "ControlLib/Comparison/ClassKInfty.lean",
-          "ControlLib/Comparison/ClassKL.lean",
-          "ControlLib/Comparison/ClassL.lean",
-          "ControlLib/Comparison/ComparisonFunctions.lean"
-        ],
-        "number-theory": [
-          "ControlLib/MatrixAlgebra/QuadraticForm.lean"
         ]
       }
     },
@@ -57190,7 +58797,7 @@
       "head_sha": "fb9d8ec0328e77977354d47e3aa881a1cbbe9466",
       "pushed_at": "2026-12-09T23:13:57Z",
       "stars": 215,
-      "open_issues": 8,
+      "open_issues": 9,
       "license": "NOASSERTION",
       "description": "Canadian federal law in Lean 4: every Act and regulation as structural data, cross-references checked by the Lean kernel, in English and French.",
       "lean_toolchain": "leanprover/lean4:v4.23.0",
@@ -57200,7 +58807,7 @@
       "upstream_size_kb": 14108,
       "total_repo_files": 249,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 137,
       "shard_files": [
         "index/repos/richardsondx__lean-canadian-law.jsonl.gz"
@@ -57420,7 +59027,7 @@
       "auto_discovered": true,
       "default_branch": "master",
       "head_sha": "2d8ed9f141a424055603b81673affef32a142eed",
-      "pushed_at": "2026-12-07T16:34:28Z",
+      "pushed_at": "2026-12-10T00:56:24Z",
       "stars": 25,
       "open_issues": 0,
       "license": "Apache-2.0",
@@ -57622,7 +59229,7 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "9ae9043bc3c094c8774cca003a1550e14d4ad27e",
-      "pushed_at": "2026-12-09T04:54:10Z",
+      "pushed_at": "2026-12-10T00:59:32Z",
       "stars": 230,
       "open_issues": 51,
       "license": "MIT",
@@ -57823,8 +59430,8 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "8b9e7e0a0fc7f4e5b79fcf83d032fb4226ca2981",
-      "pushed_at": "2026-12-09T14:30:41Z",
+      "head_sha": "ec6eed11761ce5ea02a1e33ee96c8d2bd983945f",
+      "pushed_at": "2026-12-10T00:54:19Z",
       "stars": 65,
       "open_issues": 0,
       "license": "Unknown",
@@ -57834,9 +59441,9 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "upstream_size_kb": 5066,
-      "total_repo_files": 677,
+      "total_repo_files": 678,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
+      "sync_status": "cloned_fresh",
       "formal_files": 121,
       "shard_files": [
         "index/repos/manman4__OEIS_04.jsonl.gz"
@@ -58147,7 +59754,7 @@
       "upstream_size_kb": 608534,
       "total_repo_files": 857,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 115,
       "shard_files": [
         "index/repos/epfl-lara__inox.jsonl.gz"
@@ -58210,10 +59817,10 @@
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 99210,
+      "upstream_size_kb": 99231,
       "total_repo_files": 8389,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 114,
       "shard_files": [
         "index/repos/icellan__runar.jsonl.gz"
@@ -59355,7 +60962,7 @@
       "upstream_size_kb": 3957,
       "total_repo_files": 376,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 101,
       "shard_files": [
         "index/repos/leanprover__lean-kernel-arena.jsonl.gz"
@@ -60857,7 +62464,7 @@
       "default_branch": "main",
       "head_sha": "ce16e739e439e5550ac527cfebf26cc8c0b99098",
       "pushed_at": "2026-12-09T04:35:46Z",
-      "stars": 84,
+      "stars": 85,
       "open_issues": 0,
       "license": "NOASSERTION",
       "description": "Brazilian Civil Code (Lei 10.406/2002) in Lean 4, indexed and searchable. 44 faults in the law itself: 8 broken or misaimed citations, 22 wording slips, 10 outdated, 4 logic: 1 conflicting definition, 1 conflicting rule, 2 gaps; 0 conflicting figures, 0 circular definitions, 0 vacuous conditions. Reform bill PL 4/2025 linted: 224 findings. EN/PT",
@@ -61125,9 +62732,9 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "d80f8a9a031706bf9295b3238de7e73d9b484df6",
-      "pushed_at": "2026-12-10T00:11:08Z",
+      "pushed_at": "2026-12-10T01:09:34Z",
       "stars": 103,
-      "open_issues": 84,
+      "open_issues": 83,
       "license": "MIT",
       "description": "assembly-level instruction-set semantics in Lean",
       "lean_toolchain": "leanprover/lean4:nightly-2026-09-21",
@@ -61137,7 +62744,7 @@
       "upstream_size_kb": 131568,
       "total_repo_files": 254,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 81,
       "shard_files": [
         "index/repos/AeneasVerif__kraken.jsonl.gz"
@@ -63463,7 +65070,7 @@
       "default_branch": "main",
       "head_sha": "8bbd34e708c66138642a7f1b9a9817d12ea8b893",
       "pushed_at": "2026-12-06T11:38:18Z",
-      "stars": 626,
+      "stars": 627,
       "open_issues": 103,
       "license": "GPL-3.0",
       "description": "Server to host Lean games",
@@ -64724,7 +66331,7 @@
       "upstream_size_kb": 4163,
       "total_repo_files": 420,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 49,
       "shard_files": [
         "index/repos/nconsigny__SPHINCS-.jsonl.gz"
@@ -65742,7 +67349,7 @@
       "upstream_size_kb": 47302,
       "total_repo_files": 395,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 38,
       "shard_files": [
         "index/repos/jongwony__epistemic-protocols.jsonl.gz"
@@ -66742,17 +68349,17 @@
       "notes": "Auto-discovered via daily GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "ee0eae9c0f0a64f28ac19e281467f0edb08df3da",
-      "pushed_at": "2026-12-10T00:01:03Z",
+      "head_sha": "bccf65b85a3cd02443478da94328a87f087a8c8d",
+      "pushed_at": "2026-12-10T00:39:58Z",
       "stars": 38,
-      "open_issues": 2,
+      "open_issues": 3,
       "license": "Unlicense",
       "description": "Aspiring universal programming language. Features: user-definable syntax and types + self-improving optimizer that creates provably correct, hardware-optimal programs from formal specification. Bootstrapped on Barry Jay's reflective tree calculus.",
       "lean_toolchain": null,
       "has_lean_toolchain": false,
       "has_lakefile": false,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 103892,
+      "upstream_size_kb": 105694,
       "total_repo_files": 1608,
       "truncated": false,
       "sync_status": "cloned_fresh",
@@ -67037,7 +68644,7 @@
       "upstream_size_kb": 13140,
       "total_repo_files": 511,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 33,
       "shard_files": [
         "index/repos/leanprover__vscode-lean4.jsonl.gz"
@@ -69466,7 +71073,7 @@
       "upstream_size_kb": 1890,
       "total_repo_files": 232,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 25,
       "shard_files": [
         "index/repos/nakanoasaservice__uuid58.jsonl.gz"
@@ -69764,7 +71371,7 @@
       "upstream_size_kb": 73155,
       "total_repo_files": 823,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 23,
       "shard_files": [
         "index/repos/aquariuslab__aquarius.jsonl.gz"
@@ -69826,7 +71433,7 @@
       "upstream_size_kb": 73155,
       "total_repo_files": 823,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 23,
       "shard_files": [
         "index/repos/aquariuslab__computer.jsonl.gz"
@@ -69961,7 +71568,7 @@
       "head_sha": "b047973f1387b4e4062700c9bd6706f902f3bc01",
       "pushed_at": "2026-12-09T10:09:49Z",
       "stars": 21,
-      "open_issues": 1,
+      "open_issues": 0,
       "license": "Unknown",
       "description": "",
       "lean_toolchain": null,
@@ -70758,7 +72365,7 @@
       "upstream_size_kb": 2437,
       "total_repo_files": 225,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 21,
       "shard_files": [
         "index/repos/kaspanet__docs.jsonl.gz"
@@ -73278,7 +74885,7 @@
       "upstream_size_kb": 849,
       "total_repo_files": 95,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 13,
       "shard_files": [
         "index/repos/dg996__dvns-law.jsonl.gz"
@@ -73774,7 +75381,7 @@
       "upstream_size_kb": 221621,
       "total_repo_files": 3779,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 12,
       "shard_files": [
         "index/repos/nasqret__riemann-rev.jsonl.gz"
@@ -75742,10 +77349,10 @@
       "has_lean_toolchain": true,
       "has_lakefile": true,
       "has_formalization_yaml": false,
-      "upstream_size_kb": 6575,
+      "upstream_size_kb": 6576,
       "total_repo_files": 23,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 5,
       "shard_files": [
         "index/repos/Seasawher__mathlib4-help.jsonl.gz"
@@ -77866,7 +79473,7 @@
       "upstream_size_kb": 4100,
       "total_repo_files": 376,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1,
       "shard_files": [
         "index/repos/Qedium__lean-init-ide.jsonl.gz"
@@ -78009,8 +79616,8 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "e8325f2db423cd9d37ed39500b4a3e548490360a",
-      "pushed_at": "2026-12-10T00:04:06Z",
+      "head_sha": "751e1840aa75683c46ae9d152db77dccbf36a67a",
+      "pushed_at": "2026-12-10T00:53:37Z",
       "stars": 51,
       "open_issues": 1,
       "license": "MIT",
@@ -78020,7 +79627,7 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "upstream_size_kb": 1064,
-      "total_repo_files": 87,
+      "total_repo_files": 90,
       "truncated": false,
       "sync_status": "cloned_fresh",
       "formal_files": 1,
