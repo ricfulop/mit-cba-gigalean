@@ -2088,6 +2088,14 @@
       "proof_assistant": "lean4",
       "default_domain": "quantum-computation-info",
       "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Quantum recovery from finitely many sharp questions (Seth Douglas): manuscript and reproducibility materials."
+    },
+    {
+      "full_name": "google-research/symmetric-q-stability-lean",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "information-game-theory",
+      "paper_id": "arXiv:2612.11578",
+      "notes": "Google Research (Javanmard, Mirrokni, Woodruff, arXiv:2612.11578): sorry-free, native_decide-free Lean 4 proof of Yu's symmetric q-stability conjecture for q in [1/2, 9] and the balanced Courtade-Kumar inequality."
     }
   ],
   "auto_discover": [
