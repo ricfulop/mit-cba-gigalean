@@ -498,6 +498,67 @@ code, pre { font-family: var(--taste-mono); }
   margin-bottom: 8px;
   flex-wrap: wrap;
 }
+
+/* Live API & MCP Status Pill + Mini Uptime Ticks */
+.status-pill {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border-radius: 9999px;
+  border: 1px solid var(--taste-line);
+  background: var(--taste-ground);
+  color: var(--taste-ink-soft);
+  font-family: var(--taste-mono);
+  font-size: 11px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color 140ms var(--taste-ease), color 140ms var(--taste-ease);
+}
+.status-pill:hover {
+  border-color: #10b981;
+  color: var(--taste-ink);
+  text-decoration: none;
+}
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  flex: 0 0 7px;
+  background: #10b981;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.22);
+}
+.status-dot.warn {
+  background: #f59e0b;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.22);
+}
+.status-dot.down {
+  background: #ef4444;
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.24);
+}
+.status-ticks {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 11px;
+}
+.status-ticks.sm {
+  margin-left: auto;
+  height: 10px;
+}
+.st-tick {
+  width: 2.5px;
+  height: 100%;
+  border-radius: 1.5px;
+  background: var(--taste-line);
+}
+.st-tick.up { background: #10b981; }
+.st-tick.warn { background: #f59e0b; }
+.st-tick.down { background: #ef4444; }
+.st-tick.empty { background: var(--taste-line); opacity: 0.45; }
+.rail-status-link { text-decoration: none; }
+.rail-status-link .status-dot { margin: 0 4px 0 5px; }
 .eyebrow-pill {
   display: inline-flex;
   align-items: center;

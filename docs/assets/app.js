@@ -3795,12 +3795,97 @@
       document.getElementById("explore-status").textContent = `Could not load api/*.json (${err.message}).`;
     }
 
-    // Load researcher profiles, repo attribution index, Trending Repos & Proofs, Leaderboard, Type Search, + live API probe
+    // Load researcher profiles, repo attribution index, Trending Repos & Proofs, Live Status ticks, Leaderboard, Type Search, + live API probe
     loadProfilesBootstrap();
     loadTrending();
+    loadLiveStatusBadge();
     hydrateLeaderboardBadge();
     hydrateTypeSearchMeta();
     probeApi();
+  }
+
+  async function loadLiveStatusBadge() {
+    const STATUS_URL = "https://status.gigalean.org/api/v1/endpoints/statuses";
+    const pill = document.getElementById("live-status-pill");
+    const railLink = document.getElementById("rail-status-link");
+    const dots = [document.getElementById("live-status-dot"), document.getElementById("rail-status-dot")].filter(Boolean);
+    const labelEl = document.getElementById("live-status-label");
+    const mainTicks = document.getElementById("live-status-ticks");
+    const railTicks = document.getElementById("rail-status-ticks");
+    if (!pill && !railLink) return;
+
+    const renderTicks = (container, states, count) => {
+      if (!container) return;
+      const padded = states.slice(-count);
+      while (padded.length < count) padded.unshift("empty");
+      container.innerHTML = padded
+        .map((st) => `<span class="st-tick ${st}"></span>`)
+        .join("");
+    };
+
+    try {
+      const resp = await fetch(STATUS_URL, { cache: "no-store" });
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const endpoints = await resp.json();
+      if (!Array.isArray(endpoints) || !endpoints.length) return;
+
+      const totalEps = endpoints.length;
+      let upCount = 0;
+      let coreDown = false;
+      let maxHistory = 0;
+
+      endpoints.forEach((ep) => {
+        const res = Array.isArray(ep.results) ? ep.results : [];
+        if (res.length > maxHistory) maxHistory = res.length;
+        const latest = res[res.length - 1];
+        const ok = latest ? Boolean(latest.success) : true;
+        if (ok) {
+          upCount += 1;
+        } else if (String(ep.group || "").toLowerCase().includes("core")) {
+          coreDown = true;
+        }
+      });
+
+      // Build aggregate per-tick status across the last 7 checks (aligned from newest backward)
+      const tickCount = Math.min(7, Math.max(1, maxHistory));
+      const tickStates = [];
+      for (let back = tickCount - 1; back >= 0; back--) {
+        let checked = 0;
+        let failed = 0;
+        let coreFailed = false;
+        endpoints.forEach((ep) => {
+          const res = Array.isArray(ep.results) ? ep.results : [];
+          const idx = res.length - 1 - back;
+          if (idx >= 0 && res[idx]) {
+            checked += 1;
+            if (!res[idx].success) {
+              failed += 1;
+              if (String(ep.group || "").toLowerCase().includes("core")) coreFailed = true;
+            }
+          }
+        });
+        if (!checked) tickStates.push("empty");
+        else if (coreFailed) tickStates.push("down");
+        else if (failed > 0) tickStates.push("warn");
+        else tickStates.push("up");
+      }
+
+      const overall = coreDown ? "down" : upCount < totalEps ? "warn" : "up";
+      dots.forEach((d) => {
+        d.className = `status-dot ${overall}`;
+      });
+      if (labelEl) {
+        labelEl.textContent = overall === "up" ? "API & MCP" : overall === "warn" ? "Degraded" : "Outage";
+      }
+      renderTicks(mainTicks, tickStates, 7);
+      renderTicks(railTicks, tickStates, 5);
+
+      const summary = `${upCount}/${totalEps} endpoints operational — click to open status.gigalean.org`;
+      if (pill) pill.title = summary;
+      if (railLink) railLink.title = summary;
+    } catch {
+      // Keep default subtle operational pill linking to status.gigalean.org
+    }
   }
 
   let trendingDocCache = null;

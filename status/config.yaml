@@ -1,0 +1,117 @@
+web:
+  port: 8080
+
+storage:
+  type: sqlite
+  path: /data/gatus.db
+
+ui:
+  title: "GigaLean Status — MIT CBA"
+  header: "GigaLean Status"
+  description: "Live uptime & latency monitoring for MIT CBA GigaLean Portal, REST API, MCP Server, Type Search, and Repository Index"
+  logo: "https://gigalean.org/assets/logos/gigalean-mark.svg"
+  link: "https://gigalean.org"
+  dark-mode: false
+  buttons:
+    - name: "Open GigaLean"
+      link: "https://gigalean.org"
+    - name: "OpenAPI Spec"
+      link: "https://api.gigalean.org/api/openapi.json"
+    - name: "GitHub Repo"
+      link: "https://github.com/ricfulop/mit-cba-gigalean"
+
+endpoints:
+  - name: "GigaLean Portal"
+    group: "Core Services"
+    url: "https://gigalean.org/"
+    interval: 60s
+    client:
+      timeout: 10s
+    conditions:
+      - "[STATUS] == 200"
+      - "[BODY] == pat(*GigaLean*)"
+      - "[RESPONSE_TIME] < 3000"
+
+  - name: "REST API Health"
+    group: "Core Services"
+    url: "https://api.gigalean.org/api/v1/health"
+    interval: 60s
+    client:
+      timeout: 10s
+    conditions:
+      - "[STATUS] == 200"
+      - "[BODY].status == ok"
+      - "[RESPONSE_TIME] < 2000"
+
+  - name: "MCP Server (JSON-RPC 2025-11-25)"
+    group: "Core Services"
+    url: "https://api.gigalean.org/mcp/v1"
+    method: POST
+    interval: 60s
+    headers:
+      Content-Type: "application/json"
+      Accept: "application/json, text/event-stream"
+    body: '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name":"gigalean-status","version":"1.0"}}}'
+    client:
+      timeout: 10s
+    conditions:
+      - "[STATUS] == 200"
+      - "[BODY].result.serverInfo.name == mit-cba-gigalean"
+      - "[RESPONSE_TIME] < 2500"
+
+  - name: "Type Search (77M+ Lean 4 Decls)"
+    group: "Search & Intelligence APIs"
+    url: "https://api.gigalean.org/api/v1/typesearch/stats"
+    interval: 60s
+    client:
+      timeout: 15s
+    conditions:
+      - "[STATUS] == 200"
+      - "[BODY].decl_count > 1000000"
+
+  - name: "Full-Text Proof Search (FTS5)"
+    group: "Search & Intelligence APIs"
+    url: "https://api.gigalean.org/api/v1/search?q=Noetherian&limit=3"
+    interval: 60s
+    client:
+      timeout: 10s
+    conditions:
+      - "[STATUS] == 200"
+      - "[RESPONSE_TIME] < 2000"
+
+  - name: "Researcher Profiles API"
+    group: "Search & Intelligence APIs"
+    url: "https://api.gigalean.org/api/v1/profiles?limit=1"
+    interval: 60s
+    client:
+      timeout: 10s
+    conditions:
+      - "[STATUS] == 200"
+      - "[BODY].total > 100"
+
+  - name: "Trending Repos & Proofs API"
+    group: "Search & Intelligence APIs"
+    url: "https://api.gigalean.org/api/v1/trending?limit=3"
+    interval: 60s
+    client:
+      timeout: 10s
+    conditions:
+      - "[STATUS] == 200"
+
+  - name: "GitHub Repository (mit-cba-gigalean)"
+    group: "Repositories & Index"
+    url: "https://github.com/ricfulop/mit-cba-gigalean"
+    interval: 2m
+    client:
+      timeout: 10s
+    conditions:
+      - "[STATUS] == 200"
+
+  - name: "Static Index Manifest (CDN)"
+    group: "Repositories & Index"
+    url: "https://gigalean.org/index/manifest.json"
+    interval: 2m
+    client:
+      timeout: 10s
+    conditions:
+      - "[STATUS] == 200"

@@ -144,6 +144,13 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v6M12 16v6M4.93 10.93l4.24 4.24M14.83 8.83l4.24 4.24M2 12h6M16 12h6"/></svg>
             <span class="nav-label">MCP Server &amp; API</span>
           </button>
+          <a class="nav-item subtle rail-status-link" id="rail-status-link" href="https://status.gigalean.org" target="_blank" rel="noopener" title="Live API, MCP &amp; Repository Status — open status.gigalean.org">
+            <span class="status-dot up" id="rail-status-dot"></span>
+            <span class="nav-label">API Status</span>
+            <span class="status-ticks sm" id="rail-status-ticks" aria-hidden="true">
+              <span class="st-tick up"></span><span class="st-tick up"></span><span class="st-tick up"></span><span class="st-tick up"></span><span class="st-tick up"></span>
+            </span>
+          </a>
           <button class="nav-item subtle" type="button" data-toggle-theme>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2"/></svg>
             <span class="nav-label" id="theme-label">Dark theme</span>
@@ -189,6 +196,13 @@
             <div class="spotlight-eyebrow">
               <span class="eyebrow-pill">MIT CBA · Live Proof Index</span>
               <span class="tag mono" id="live-sync-tag">Syncing api/summary.json...</span>
+              <a class="status-pill" id="live-status-pill" href="https://status.gigalean.org" target="_blank" rel="noopener" title="Live API, MCP &amp; Repository Status — click to open status.gigalean.org">
+                <span class="status-dot up" id="live-status-dot"></span>
+                <span class="status-label" id="live-status-label">API &amp; MCP</span>
+                <span class="status-ticks" id="live-status-ticks" aria-hidden="true">
+                  <span class="st-tick up"></span><span class="st-tick up"></span><span class="st-tick up"></span><span class="st-tick up"></span><span class="st-tick up"></span><span class="st-tick up"></span><span class="st-tick up"></span>
+                </span>
+              </a>
             </div>
             <h2>GigaLean.org: Agent Friendly Real Time Inference and Chaining over Millions of Formal Proofs</h2>
             <p>ms access for agents to all the world's Lean proofs with index-first RLM declaration slicing (3.87× fewer tokens), and SHA-pinned VBM persistence across all proof repositories.</p>
