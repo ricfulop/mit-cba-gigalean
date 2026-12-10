@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/icellan/runar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `467d03bb9aeea718daf951e96ed0bd1d4f2628ed`
-- **Formal Proof Files:** `107` (out of `8,358` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/icellan__runar.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `96.47 MB` | **Stars:** `31` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T11:20:31Z`
+- **Pinned Commit (`main`):** `92f359a9698e50403832e66a81569df1b5347507`
+- **Formal Proof Files:** `114` (out of `8,389` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/icellan__runar.jsonl.gz` (1.6 KB)
+- **Upstream Git Size:** `96.88 MB` | **Stars:** `31` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T23:54:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,25 +18,28 @@ python3 scripts/gigalean.py fetch icellan/runar --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 89 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 95 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 9 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 9 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `runar-verification` | 89 |
+| `formalized-papers-general` | `runar-verification` | 95 |
 | `computer-science-verification` | `runar-verification` | 9 |
 | `hardware-circuits-zk` | `runar-verification` | 9 |
+| `measure-dynamics` | `runar-verification` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`runar-verification/RunarVerification/Crypto/HashBackend.lean`](https://github.com/icellan/runar/blob/467d03bb9aeea718daf951e96ed0bd1d4f2628ed/runar-verification/RunarVerification/Crypto/HashBackend.lean)
-- `computer-science-verification`: [`runar-verification/RunarVerification/Crypto/NistEC.lean`](https://github.com/icellan/runar/blob/467d03bb9aeea718daf951e96ed0bd1d4f2628ed/runar-verification/RunarVerification/Crypto/NistEC.lean)
-- `computer-science-verification`: [`runar-verification/RunarVerification/Crypto/Secp256k1.lean`](https://github.com/icellan/runar/blob/467d03bb9aeea718daf951e96ed0bd1d4f2628ed/runar-verification/RunarVerification/Crypto/Secp256k1.lean)
-- `formalized-papers-general`: [`runar-verification/RunarVerification.lean`](https://github.com/icellan/runar/blob/467d03bb9aeea718daf951e96ed0bd1d4f2628ed/runar-verification/RunarVerification.lean)
-- `formalized-papers-general`: [`runar-verification/RunarVerification/ANF/EntryDischarge.lean`](https://github.com/icellan/runar/blob/467d03bb9aeea718daf951e96ed0bd1d4f2628ed/runar-verification/RunarVerification/ANF/EntryDischarge.lean)
-- `formalized-papers-general`: [`runar-verification/RunarVerification/ANF/EntryModel.lean`](https://github.com/icellan/runar/blob/467d03bb9aeea718daf951e96ed0bd1d4f2628ed/runar-verification/RunarVerification/ANF/EntryModel.lean)
-- `hardware-circuits-zk`: [`runar-verification/RunarVerification/Pipeline.lean`](https://github.com/icellan/runar/blob/467d03bb9aeea718daf951e96ed0bd1d4f2628ed/runar-verification/RunarVerification/Pipeline.lean)
-- `hardware-circuits-zk`: [`runar-verification/RunarVerification/Pipeline/ConsumeArithUpdate.lean`](https://github.com/icellan/runar/blob/467d03bb9aeea718daf951e96ed0bd1d4f2628ed/runar-verification/RunarVerification/Pipeline/ConsumeArithUpdate.lean)
-- `hardware-circuits-zk`: [`runar-verification/RunarVerification/Pipeline/ConsumeCryptoStateful.lean`](https://github.com/icellan/runar/blob/467d03bb9aeea718daf951e96ed0bd1d4f2628ed/runar-verification/RunarVerification/Pipeline/ConsumeCryptoStateful.lean)
+- `computer-science-verification`: [`runar-verification/RunarVerification/Crypto/HashBackend.lean`](https://github.com/icellan/runar/blob/92f359a9698e50403832e66a81569df1b5347507/runar-verification/RunarVerification/Crypto/HashBackend.lean)
+- `computer-science-verification`: [`runar-verification/RunarVerification/Crypto/NistEC.lean`](https://github.com/icellan/runar/blob/92f359a9698e50403832e66a81569df1b5347507/runar-verification/RunarVerification/Crypto/NistEC.lean)
+- `computer-science-verification`: [`runar-verification/RunarVerification/Crypto/Secp256k1.lean`](https://github.com/icellan/runar/blob/92f359a9698e50403832e66a81569df1b5347507/runar-verification/RunarVerification/Crypto/Secp256k1.lean)
+- `formalized-papers-general`: [`runar-verification/RunarVerification.lean`](https://github.com/icellan/runar/blob/92f359a9698e50403832e66a81569df1b5347507/runar-verification/RunarVerification.lean)
+- `formalized-papers-general`: [`runar-verification/RunarVerification/ANF/EntryDischarge.lean`](https://github.com/icellan/runar/blob/92f359a9698e50403832e66a81569df1b5347507/runar-verification/RunarVerification/ANF/EntryDischarge.lean)
+- `formalized-papers-general`: [`runar-verification/RunarVerification/ANF/EntryModel.lean`](https://github.com/icellan/runar/blob/92f359a9698e50403832e66a81569df1b5347507/runar-verification/RunarVerification/ANF/EntryModel.lean)
+- `hardware-circuits-zk`: [`runar-verification/RunarVerification/Pipeline.lean`](https://github.com/icellan/runar/blob/92f359a9698e50403832e66a81569df1b5347507/runar-verification/RunarVerification/Pipeline.lean)
+- `hardware-circuits-zk`: [`runar-verification/RunarVerification/Pipeline/ConsumeArithUpdate.lean`](https://github.com/icellan/runar/blob/92f359a9698e50403832e66a81569df1b5347507/runar-verification/RunarVerification/Pipeline/ConsumeArithUpdate.lean)
+- `hardware-circuits-zk`: [`runar-verification/RunarVerification/Pipeline/ConsumeCryptoStateful.lean`](https://github.com/icellan/runar/blob/92f359a9698e50403832e66a81569df1b5347507/runar-verification/RunarVerification/Pipeline/ConsumeCryptoStateful.lean)
+- `measure-dynamics`: [`runar-verification/RunarVerification/Stack/CompSim/ControlFlow.lean`](https://github.com/icellan/runar/blob/92f359a9698e50403832e66a81569df1b5347507/runar-verification/RunarVerification/Stack/CompSim/ControlFlow.lean)
