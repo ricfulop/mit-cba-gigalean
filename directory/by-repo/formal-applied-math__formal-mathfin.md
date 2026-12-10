@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/formal-applied-math/formal-mathfin
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6`
-- **Formal Proof Files:** `1,031` (out of `1,264` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f2673c31e5c4f80776e6a407ef8521b469dd0bdf`
+- **Formal Proof Files:** `1,031` (out of `1,266` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/formal-applied-math__formal-mathfin.jsonl.gz` (14.6 KB)
-- **Upstream Git Size:** `44.23 MB` | **Stars:** `59` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T05:21:34Z`
+- **Upstream Git Size:** `44.25 MB` | **Stars:** `59` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T11:30:54Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch formal-applied-math/formal-mathfin --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`MathFin/Models/ModelFree/SVI/Certificate/Polynomial.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/MathFin/Models/ModelFree/SVI/Certificate/Polynomial.lean)
-- `algebra`: [`MathFin/Models/ModelFree/SVI/Certificate/PolynomialCertificate.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/MathFin/Models/ModelFree/SVI/Certificate/PolynomialCertificate.lean)
-- `algebra`: [`scripts/replay-module.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/scripts/replay-module.lean)
-- `analysis`: [`MathFin/Choice/Portfolio/PosSemidefCauchySchwarz.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/MathFin/Choice/Portfolio/PosSemidefCauchySchwarz.lean)
-- `analysis`: [`MathFin/Models/BlackScholes/American/Stopping/Classical/ClassicalHeatComparison.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/MathFin/Models/BlackScholes/American/Stopping/Classical/ClassicalHeatComparison.lean)
-- `analysis`: [`MathFin/Models/BlackScholes/American/Stopping/Heat/CompactHeatFlow.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/MathFin/Models/BlackScholes/American/Stopping/Heat/CompactHeatFlow.lean)
-- `combinatorics`: [`MathFin/Models/Binomial/TrinomialMomentMatching.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/MathFin/Models/Binomial/TrinomialMomentMatching.lean)
-- `combinatorics`: [`MathFin/Models/BlackScholes/BasketMomentMatching.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/MathFin/Models/BlackScholes/BasketMomentMatching.lean)
-- `formalized-papers-general`: [`Catedra/MF_OP_008/Challenge.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/Catedra/MF_OP_008/Challenge.lean)
-- `formalized-papers-general`: [`Catedra/MF_OP_008/Solution.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/Catedra/MF_OP_008/Solution.lean)
-- `formalized-papers-general`: [`Catedra/MF_OP_017/Challenge.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/Catedra/MF_OP_017/Challenge.lean)
-- `geometry-topology`: [`MathFin/Models/Rates/AffineTermStructurePDE.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/MathFin/Models/Rates/AffineTermStructurePDE.lean)
-- `geometry-topology`: [`MathFin/Models/StochVol/Heston/CommonAffineCalc.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/MathFin/Models/StochVol/Heston/CommonAffineCalc.lean)
-- `geometry-topology`: [`MathFin/Models/StochVol/Heston/CommonAffineStopped.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/MathFin/Models/StochVol/Heston/CommonAffineStopped.lean)
-- `linear-representation`: [`MathFin/Choice/Utility/VonNeumannMorgensternRepresentation.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/MathFin/Choice/Utility/VonNeumannMorgensternRepresentation.lean)
-- `linear-representation`: [`MathFin/Markets/Microstructure/MatrixMarketMakingRiccati.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/MathFin/Markets/Microstructure/MatrixMarketMakingRiccati.lean)
-- `linear-representation`: [`MathFin/Models/ModelFree/SVI/Certificate/Matrices.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/MathFin/Models/ModelFree/SVI/Certificate/Matrices.lean)
-- `measure-dynamics`: [`MathFin/Models/Binomial/PathMeasure.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6/MathFin/Models/Binomial/PathMeasure.lean)
+- `algebra`: [`MathFin/Models/ModelFree/SVI/Certificate/Polynomial.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/MathFin/Models/ModelFree/SVI/Certificate/Polynomial.lean)
+- `algebra`: [`MathFin/Models/ModelFree/SVI/Certificate/PolynomialCertificate.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/MathFin/Models/ModelFree/SVI/Certificate/PolynomialCertificate.lean)
+- `algebra`: [`scripts/replay-module.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/scripts/replay-module.lean)
+- `analysis`: [`MathFin/Choice/Portfolio/PosSemidefCauchySchwarz.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/MathFin/Choice/Portfolio/PosSemidefCauchySchwarz.lean)
+- `analysis`: [`MathFin/Models/BlackScholes/American/Stopping/Classical/ClassicalHeatComparison.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/MathFin/Models/BlackScholes/American/Stopping/Classical/ClassicalHeatComparison.lean)
+- `analysis`: [`MathFin/Models/BlackScholes/American/Stopping/Heat/CompactHeatFlow.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/MathFin/Models/BlackScholes/American/Stopping/Heat/CompactHeatFlow.lean)
+- `combinatorics`: [`MathFin/Models/Binomial/TrinomialMomentMatching.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/MathFin/Models/Binomial/TrinomialMomentMatching.lean)
+- `combinatorics`: [`MathFin/Models/BlackScholes/BasketMomentMatching.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/MathFin/Models/BlackScholes/BasketMomentMatching.lean)
+- `formalized-papers-general`: [`Catedra/MF_OP_008/Challenge.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/Catedra/MF_OP_008/Challenge.lean)
+- `formalized-papers-general`: [`Catedra/MF_OP_008/Solution.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/Catedra/MF_OP_008/Solution.lean)
+- `formalized-papers-general`: [`Catedra/MF_OP_017/Challenge.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/Catedra/MF_OP_017/Challenge.lean)
+- `geometry-topology`: [`MathFin/Models/Rates/AffineTermStructurePDE.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/MathFin/Models/Rates/AffineTermStructurePDE.lean)
+- `geometry-topology`: [`MathFin/Models/StochVol/Heston/CommonAffineCalc.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/MathFin/Models/StochVol/Heston/CommonAffineCalc.lean)
+- `geometry-topology`: [`MathFin/Models/StochVol/Heston/CommonAffineStopped.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/MathFin/Models/StochVol/Heston/CommonAffineStopped.lean)
+- `linear-representation`: [`MathFin/Choice/Utility/VonNeumannMorgensternRepresentation.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/MathFin/Choice/Utility/VonNeumannMorgensternRepresentation.lean)
+- `linear-representation`: [`MathFin/Markets/Microstructure/MatrixMarketMakingRiccati.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/MathFin/Markets/Microstructure/MatrixMarketMakingRiccati.lean)
+- `linear-representation`: [`MathFin/Models/ModelFree/SVI/Certificate/Matrices.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/MathFin/Models/ModelFree/SVI/Certificate/Matrices.lean)
+- `measure-dynamics`: [`MathFin/Models/Binomial/PathMeasure.lean`](https://github.com/formal-applied-math/formal-mathfin/blob/f2673c31e5c4f80776e6a407ef8521b469dd0bdf/MathFin/Models/Binomial/PathMeasure.lean)

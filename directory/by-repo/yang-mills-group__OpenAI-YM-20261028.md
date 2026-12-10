@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3456e5e75cf8d4cd558955a5c7638fba2d68f464`
 - **Formal Proof Files:** `9,477` (out of `9,508` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yang-mills-group__OpenAI-YM-20261028.jsonl.gz` (107.4 KB)
-- **Upstream Git Size:** `27.51 MB` | **Stars:** `87` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `27.51 MB` | **Stars:** `88` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-11-05T23:01:25Z`
 - **Notes:** OpenAI construction of pure Yang-Mills theory formalized in Lean 4 (Oct 28, 2026).
 

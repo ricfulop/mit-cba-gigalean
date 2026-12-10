@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `750e60d7bfad9c85f46af551946933f2a5dba04d`
 - **Formal Proof Files:** `5,283` (out of `8,334` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/k3nfalt__longtails.jsonl.gz` (58.1 KB)
-- **Upstream Git Size:** `160.76 MB` | **Stars:** `47` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-10T05:38:11Z`
+- **Upstream Git Size:** `160.78 MB` | **Stars:** `47` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-10T10:23:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
