@@ -152,6 +152,7 @@ class DeclAutoSyncManager:
         started_at = utcnow_iso()
         cmd = [
             sys.executable,
+            "-P",
             "-u",
             str(script_path),
             "--root",
