@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-10T22:52:08Z",
+  "checked_at_utc": "2026-12-10T23:44:39Z",
   "lookback_days": 14,
-  "candidate_count": 33,
+  "candidate_count": 34,
   "candidates": [
     {
       "full_name": "agenticsnz/unsorry",
@@ -242,11 +242,11 @@
       "html_url": "https://github.com/Th0rgal/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-10T22:40:31Z",
+      "pushed_at": "2026-12-10T23:43:46Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "18cadaf1d1293aff7d1ecf823a314507ec3d9e38"
+      "head_sha": "578cdd8fe344de35d1b9914ce7b7db7eedcb3a3d"
     },
     {
       "full_name": "addison-jpg/pnp-general",
@@ -326,6 +326,17 @@
       "head_sha": "5d8c7ba274bd4877c326615eb013c3ac647444c2"
     },
     {
+      "full_name": "DJBarker87/aspisZK",
+      "html_url": "https://github.com/DJBarker87/aspisZK",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-10T19:20:06Z",
+      "description": "Aspis ZK: private payments on Solana, verified on chain by a Circle STARK over M31 in a single transaction, with soundness and privacy bounds proved in Lean 4.",
+      "suggested_domain": "computer-science-verification",
+      "discovery_source": "github_search",
+      "head_sha": "a78882d9b3499a7e9d0405899ecfad7384296ddc"
+    },
+    {
       "full_name": "lilalittle/asymmetric-tensor",
       "html_url": "https://github.com/lilalittle/asymmetric-tensor",
       "stars": 2,
@@ -341,11 +352,11 @@
       "html_url": "https://github.com/Th0rgal/lean-infer",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-10T22:43:18Z",
+      "pushed_at": "2026-12-10T23:14:15Z",
       "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "13432a5c37febf804d3b5efa6782dbfa11415a55"
+      "head_sha": "c49888d35070e4d8a3c5d050ce9ac7bbf55358f6"
     },
     {
       "full_name": "KellyJDavis/RiemannHypothesis",
