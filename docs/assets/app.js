@@ -3796,12 +3796,59 @@
     }
 
     // Load researcher profiles, repo attribution index, Trending Repos & Proofs, Live Status ticks, Leaderboard, Type Search, + live API probe
+    bindMobileDrawer();
     loadProfilesBootstrap();
     loadTrending();
     loadLiveStatusBadge();
     hydrateLeaderboardBadge();
     hydrateTypeSearchMeta();
     probeApi();
+  }
+
+  function bindMobileDrawer() {
+    const menuBtn = document.getElementById("mobile-menu-btn");
+    const closeBtn = document.getElementById("mobile-drawer-close");
+    const backdrop = document.getElementById("mobile-drawer-backdrop");
+    const rail = document.getElementById("primary-left-rail");
+    if (!menuBtn || !rail) return;
+
+    const setOpen = (open) => {
+      document.body.classList.toggle("mobile-nav-open", open);
+      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      if (backdrop) backdrop.setAttribute("aria-hidden", open ? "false" : "true");
+      if (open) {
+        closeBtn?.focus({ preventScroll: true });
+      }
+    };
+
+    menuBtn.addEventListener("click", () => {
+      setOpen(!document.body.classList.contains("mobile-nav-open"));
+    });
+    closeBtn?.addEventListener("click", () => {
+      setOpen(false);
+      menuBtn.focus({ preventScroll: true });
+    });
+    backdrop?.addEventListener("click", () => setOpen(false));
+
+    // Close drawer automatically when any nav/action item inside it is tapped
+    rail.addEventListener("click", (e) => {
+      if (!document.body.classList.contains("mobile-nav-open")) return;
+      const interactive = e.target.closest("button[data-nav], a[data-nav], button[data-open-submit], button[data-open-profile-modal], a[href]");
+      if (interactive) setOpen(false);
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && document.body.classList.contains("mobile-nav-open")) {
+        setOpen(false);
+        menuBtn.focus({ preventScroll: true });
+      }
+    });
+
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 820 && document.body.classList.contains("mobile-nav-open")) {
+        setOpen(false);
+      }
+    });
   }
 
   async function loadLiveStatusBadge() {
