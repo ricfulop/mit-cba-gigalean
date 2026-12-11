@@ -71,8 +71,9 @@ def fetch_graphql_meta(repos: list[dict[str, Any]]) -> dict[str, dict[str, Any]]
                 f'{{ nameWithOwner createdAt pushedAt defaultBranchRef {{ name }} }}'
             )
         lines.append("}")
+        query_str = "\n".join(lines)
         proc = subprocess.run(
-            ["gh", "api", "graphql", "-f", f"query={'\n'.join(lines)}"],
+            ["gh", "api", "graphql", "-f", f"query={query_str}"],
             capture_output=True,
             text=True,
             timeout=45,
@@ -243,18 +244,9 @@ def compile_timeline(raw: dict[str, Any], today_str: str) -> dict[str, Any]:
     ]
     milestones = [snapshot(dt) for dt in milestone_dates]
     m_by_date = {m["date"]: m for m in milestones}
-
-    base_2022 = max(1, m_by_date["2022-01-01"]["total_files"])
-    jan_2026 = max(1, m_by_date["2026-01-01"]["total_files"])
-    sep_2026 = max(1, m_by_date["2026-09-01"]["total_files"])
-    nov_2026 = max(1, m_by_date["2026-11-01"]["total_files"])
-    dec_1 = max(1, m_by_date["2026-12-01"]["total_files"])
     now_pt = m_by_date[today_str]
     now_tot = now_pt["total_files"]
-
-    days_sep_now = max(1, (datetime.strptime(today_str, "%Y-%m-%d") - datetime(2026, 9, 1)).days)
-    doubling_q4_days = round(days_sep_now / math.log2(max(1.01, now_tot / sep_2026)), 1)
-    cagr_2022_2025 = round(((m_by_date["2026-01-01"]["total_files"] / base_2022) ** (1 / 4) - 1) * 100, 1)
+    summary_metrics = _compute_summary_metrics(m_by_date, now_pt, today_str)
 
     top_sorted = sorted(meta.items(), key=lambda kv: -(hists[kv[0]][-1][1] if kv[0] in hists else kv[1]["formal_files"]))
     top_surge_repos = []
@@ -283,26 +275,62 @@ def compile_timeline(raw: dict[str, Any], today_str: str) -> dict[str, Any]:
         "exact_git_repos_count": len(hists),
         "exact_git_files_covered": exact_files,
         "exact_git_coverage_pct": round(exact_files / max(1, now_tot) * 100, 1),
-        "summary_metrics": {
-            "growth_2022_to_now_x": round(now_tot / base_2022, 1),
-            "growth_2026_ytd_x": round(now_tot / jan_2026, 1),
-            "cagr_2022_to_2026_jan_pct": cagr_2022_2025,
-            "added_since_2026_09_01": now_tot - sep_2026,
-            "days_since_2026_09_01": days_sep_now,
-            "added_since_2026_11_01": now_tot - nov_2026,
-            "added_since_2026_12_01": now_tot - dec_1,
-            "q4_2026_doubling_time_days": doubling_q4_days,
-            "repos_added_in_2026": now_pt["repo_count"] - m_by_date["2026-01-01"]["repo_count"],
-            "cohort_shares_pct": {
-                "frontier": round(now_pt["frontier"] / max(1, now_tot) * 100, 1),
-                "papers": round(now_pt["papers"] / max(1, now_tot) * 100, 1),
-                "community": round(now_pt["community"] / max(1, now_tot) * 100, 1),
-                "core": round(now_pt["core"] / max(1, now_tot) * 100, 1),
-            },
-        },
+        "summary_metrics": summary_metrics,
         "milestones": milestones,
         "top_surge_repos": top_surge_repos,
         "series": series,
+    }
+
+
+FIXED_MILESTONE_DATES = {
+    "2022-01-01",
+    "2023-01-01",
+    "2024-01-01",
+    "2025-01-01",
+    "2026-01-01",
+    "2026-06-01",
+    "2026-09-01",
+    "2026-10-01",
+    "2026-11-01",
+    "2026-11-15",
+    "2026-12-01",
+}
+
+
+def _compute_summary_metrics(
+    m_by_date: dict[str, dict[str, Any]],
+    now_pt: dict[str, Any],
+    today_str: str,
+) -> dict[str, Any]:
+    now_tot = int(now_pt["total_files"])
+    base_2022 = max(1, int((m_by_date.get("2022-01-01") or {}).get("total_files") or 1))
+    jan_2026_row = m_by_date.get("2026-01-01") or {}
+    jan_2026 = max(1, int(jan_2026_row.get("total_files") or 1))
+    jan_2026_repos = int(jan_2026_row.get("repo_count") or 0)
+    sep_2026 = max(1, int((m_by_date.get("2026-09-01") or {}).get("total_files") or 1))
+    nov_2026 = max(1, int((m_by_date.get("2026-11-01") or {}).get("total_files") or 1))
+    dec_1 = max(1, int((m_by_date.get("2026-12-01") or {}).get("total_files") or 1))
+
+    days_sep_now = max(1, (datetime.strptime(today_str, "%Y-%m-%d") - datetime(2026, 9, 1)).days)
+    doubling_q4_days = round(days_sep_now / math.log2(max(1.01, now_tot / sep_2026)), 1)
+    cagr_2022_2025 = round(((jan_2026 / base_2022) ** (1 / 4) - 1) * 100, 1)
+
+    return {
+        "growth_2022_to_now_x": round(now_tot / base_2022, 1),
+        "growth_2026_ytd_x": round(now_tot / jan_2026, 1),
+        "cagr_2022_to_2026_jan_pct": cagr_2022_2025,
+        "added_since_2026_09_01": now_tot - sep_2026,
+        "days_since_2026_09_01": days_sep_now,
+        "added_since_2026_11_01": now_tot - nov_2026,
+        "added_since_2026_12_01": now_tot - dec_1,
+        "q4_2026_doubling_time_days": doubling_q4_days,
+        "repos_added_in_2026": int(now_pt["repo_count"]) - jan_2026_repos,
+        "cohort_shares_pct": {
+            "frontier": round(int(now_pt["frontier"]) / max(1, now_tot) * 100, 1),
+            "papers": round(int(now_pt["papers"]) / max(1, now_tot) * 100, 1),
+            "community": round(int(now_pt["community"]) / max(1, now_tot) * 100, 1),
+            "core": round(int(now_pt["core"]) / max(1, now_tot) * 100, 1),
+        },
     }
 
 
@@ -372,10 +400,50 @@ def main() -> None:
         else:
             series.append(pt)
         doc["series"] = series
+
+        # Keep fixed historical milestones (plus any 1st-of-month boundaries) and replace/append today's snapshot
+        prev_milestones = doc.get("milestones") or []
+        kept_milestones = [
+            m
+            for m in prev_milestones
+            if m.get("date") in FIXED_MILESTONE_DATES
+            or (str(m.get("date") or "").endswith("-01") and m.get("date") != today_str)
+        ]
+        kept_milestones.append(pt)
+        doc["milestones"] = kept_milestones
+        m_by_date = {m["date"]: m for m in kept_milestones}
+
+        # Recompute summary metrics so KPI cards, subtitle, doubling time, and cohort shares stay fresh
+        doc["summary_metrics"] = _compute_summary_metrics(m_by_date, pt, today_str)
+
+        # Refresh top 12 largest Lean 4 repos while preserving exact launch dates where known
+        prev_top = {t["repo"]: t for t in (doc.get("top_surge_repos") or []) if isinstance(t, dict) and t.get("repo")}
+        repos_sorted = sorted(repos, key=lambda r: -int(r["formal_files"]))
+        top_surge: list[dict[str, Any]] = []
+        for r in repos_sorted[:12]:
+            fn = r["full_name"]
+            old = prev_top.get(fn) or {}
+            launch = old.get("launch_date") or (r.get("created_at") or r.get("pushed_at") or "")[:10]
+            top_surge.append(
+                {
+                    "repo": fn,
+                    "formal_files": int(r["formal_files"]),
+                    "launch_date": launch,
+                    "cohort": classify_cohort(fn),
+                    "primary_domain": r.get("primary_domain", ""),
+                    "stars": int(r.get("stars") or 0),
+                    "exact_git_history": bool(old.get("exact_git_history", False)),
+                }
+            )
+        doc["top_surge_repos"] = top_surge
+
         doc["generated_at_utc"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         doc["snapshot_date"] = today_str
         doc["total_lean4_repos"] = len(repos)
         doc["total_lean4_files"] = tot
+        exact_files = int(doc.get("exact_git_files_covered") or 0)
+        if exact_files:
+            doc["exact_git_coverage_pct"] = round(exact_files / max(1, tot) * 100, 1)
 
     out_path.write_text(json.dumps(doc, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {out_path} ({out_path.stat().st_size:,} bytes) | {doc['total_lean4_files']:,} files | {doc['total_lean4_repos']} repos")

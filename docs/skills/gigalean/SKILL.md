@@ -42,6 +42,7 @@ Connect directly to the hosted production service on `https://api.gigalean.org` 
   - `GET /api/v1/imports?repo=<owner/repo>&path=<relpath>` — resolve imports to upstream repositories
   - `GET /api/v1/leaderboard?kind=&domain=&repo=&q=&sort=impact&limit=25` — Missing Lemma & `@[megatheorem]` Leaderboard ranked by downstream corollary fan-out & cross-declaration references for autonomous proving fleets
   - `GET /api/v1/megatheorems?repo=<owner/repo>&path=<relpath>` — audit `@[megatheorem]` & unproved axioms
+  - `POST /api/v1/translate` & `GET /api/v1/translate` — deterministic zero-LLM Lean 4 → English reader (`EST` / `STE`, raw source or SHA-pinned file)
   - `POST /api/v1/audit-lean` & `POST /api/v1/submissions` — static Lean 4 audit and public proof/repository submission
 
 > **Read-Only vs. Layer-3 VBM Persistence:** Treat hosted `https://api.gigalean.org` as a **shared public service** for read-only discovery (`gigalean_search`, `gigalean_type_search`, `gigalean_search_papers`, `gigalean_read_decls`, `gigalean_imports`, `gigalean_megatheorems`) and public proof submissions (`gigalean_submit_proof`). For private or per-project **Layer-3 VBM** persistence (`gigalean_vbm_register` / `gigalean_vbm_audit`), run GigaLean locally via Option B so your verified block store stays isolated on your own disk.
@@ -84,7 +85,8 @@ Never blindly clone multi-gigabyte proof archives or dump full proof bodies into
 3. **Slice Declarations (3.7×–5.5× token savings):** Call `gigalean_read_decls(repo, path)` to extract `theorem`, `lemma`, `def`, `structure`, `axiom`, and `@[megatheorem]` signatures with proof bodies stripped.
 4. **Audit Dependencies & Axioms:** Call `gigalean_imports(repo, path)` to resolve upstream `Mathlib`/`TauCeti`/`PaperLib`/`Physlib` targets and `gigalean_megatheorems(repo, path)` to verify whether any unproved axioms are assumed.
 5. **Verify Locally with Lean 4:** Pair retrieved lemmas with `lake build`, `lean-lsp-mcp`, or `lean4-skills` inside an OpenResearch (`orx`) experiment worktree.
-6. **Pin & Persist Locally (Layer 3 VBM):** Register verified syntheses in a local `VBMVerifiedStore` (or local `gigalean-local` MCP via `gigalean_vbm_register`) pinned to exact `head_sha` tuples so `gigalean_vbm_audit` detects upstream moves cleanly.
+6. **Differential Model-vs-Code Audit (Executable Software/Kernels):** When your Lean 4 model formalizes a real C, Rust, Python, Go, JS, Java, or Julia program, passing Lean's kernel (`Γ ⊢ p : P`) only proves internal consistency — pair with [**Diffo**](https://github.com/pae-labs/Diffo) (`npx skills add pae-labs/Diffo` / `cargo install --locked diffo-cli`, `arXiv:2612.15219`) to differentially fuzz the executable Lean model against the real implementation on shared inputs before registering a VBM block.
+7. **Pin & Persist Locally (Layer 3 VBM):** Register verified syntheses in a local `VBMVerifiedStore` (or local `gigalean-local` MCP via `gigalean_vbm_register`) pinned to exact `head_sha` tuples so `gigalean_vbm_audit` detects upstream moves cleanly.
 
 ## 3. Pairing with OpenResearch (`orx`) & Lean 4 Tooling
 
@@ -93,6 +95,8 @@ Inside an OpenResearch experiment node (`orx up`):
 - Use hosted `gigalean` MCP (`https://api.gigalean.org/mcp/v1`: `gigalean_search_papers`, `gigalean_search`, `gigalean_type_search`, `gigalean_read_decls`) to locate existing Lean 4 prerequisites across `mathlib4`, `TauCeti`, `PaperLib`, `Physlib`, commercial ZK/ML/law repos, and MIT CBA repos.
 - Use `lean-lsp-mcp` / `lake` to type-check new bridge lemmas in an isolated `orx` git worktree.
 - Cross-check specialized Mathlib4 queries with **LeanSearch** (`leansearch.net`) and **Reservoir** (`reservoir.lean-lang.org`).
+- For executable Lean 4 models of real code (C/Rust/Python/Julia/etc.), run [**Diffo**](https://github.com/pae-labs/Diffo) (`diffo preflight` + `diffo run --mode random --count 10000`) to catch model-vs-implementation bugs before submission.
+- For deterministic Lean theorem prose (`EST`/`STE`) or arithmetic Fourier / Möbius shell computations, use `gigalean_lean_to_english` or pair with the 34-tool [**FVLT Fourier MCP**](https://hypatiaa.github.io/FVLT/tools/fvlt-fourier/) server (`hypatiaa/FVLT`).
 
 ## 4. Submitting New Lean 4 Proofs
 

@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-08T14:40:27Z",
-  "snapshot_date": "2026-12-08",
-  "total_lean4_repos": 464,
-  "total_lean4_files": 2113370,
+  "generated_at_utc": "2026-12-11T02:32:27Z",
+  "snapshot_date": "2026-12-11",
+  "total_lean4_repos": 1412,
+  "total_lean4_files": 2805009,
   "exact_git_repos_count": 41,
   "exact_git_files_covered": 1596905,
-  "exact_git_coverage_pct": 76.2,
+  "exact_git_coverage_pct": 56.9,
   "summary_metrics": {
-    "growth_2022_to_now_x": 468.9,
-    "growth_2026_ytd_x": 39.8,
+    "growth_2022_to_now_x": 627.9,
+    "growth_2026_ytd_x": 53.4,
     "cagr_2022_to_2026_jan_pct": 85.2,
-    "added_since_2026_09_01": 1933813,
-    "days_since_2026_09_01": 98,
-    "added_since_2026_11_01": 1320369,
-    "added_since_2026_12_01": 602526,
-    "q4_2026_doubling_time_days": 26.5,
-    "repos_added_in_2026": 237,
+    "added_since_2026_09_01": 2644333,
+    "days_since_2026_09_01": 101,
+    "added_since_2026_11_01": 2030889,
+    "added_since_2026_12_01": 1313046,
+    "q4_2026_doubling_time_days": 24.5,
+    "repos_added_in_2026": 1197,
     "cohort_shares_pct": {
-      "frontier": 73.4,
-      "papers": 14.2,
-      "community": 10.5,
-      "core": 1.9
+      "frontier": 56.9,
+      "papers": 9.1,
+      "community": 32.5,
+      "core": 1.4
     }
   },
   "milestones": [
@@ -124,13 +124,13 @@
       "papers": 0
     },
     {
-      "date": "2026-12-08",
-      "total_files": 2094489,
-      "repo_count": 452,
-      "core": 40042,
-      "community": 218904,
-      "frontier": 1537320,
-      "papers": 298223
+      "date": "2026-12-11",
+      "total_files": 2805009,
+      "repo_count": 1412,
+      "core": 38926,
+      "community": 912524,
+      "frontier": 1597148,
+      "papers": 256411
     }
   ],
   "top_surge_repos": [
@@ -149,7 +149,7 @@
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 19063,
+      "stars": 19129,
       "exact_git_history": true
     },
     {
@@ -158,7 +158,7 @@
       "launch_date": "2026-11-20",
       "cohort": "frontier",
       "primary_domain": "algebraic-geometry",
-      "stars": 620,
+      "stars": 622,
       "exact_git_history": true
     },
     {
@@ -167,16 +167,34 @@
       "launch_date": "2026-11-22",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 409,
+      "stars": 416,
       "exact_git_history": false
     },
     {
       "repo": "lefttosolve2/open-math-agents",
-      "formal_files": 120270,
+      "formal_files": 134734,
       "launch_date": "2026-11-25",
       "cohort": "frontier",
       "primary_domain": "open-conjectures",
-      "stars": 328,
+      "stars": 357,
+      "exact_git_history": false
+    },
+    {
+      "repo": "VladimirReshetnikov/ProveIt",
+      "formal_files": 109468,
+      "launch_date": "2026-12-10",
+      "cohort": "community",
+      "primary_domain": "computer-science-verification",
+      "stars": 36,
+      "exact_git_history": false
+    },
+    {
+      "repo": "Qiuzhen-CFSG/CFSG",
+      "formal_files": 93940,
+      "launch_date": "2026-10-28",
+      "cohort": "community",
+      "primary_domain": "algebra",
+      "stars": 23,
       "exact_git_history": false
     },
     {
@@ -189,17 +207,8 @@
       "exact_git_history": true
     },
     {
-      "repo": "google-deepmind/formal-papers",
-      "formal_files": 84024,
-      "launch_date": "2026-12-04",
-      "cohort": "papers",
-      "primary_domain": "analysis",
-      "stars": 1298,
-      "exact_git_history": true
-    },
-    {
       "repo": "LeanPool/lean-pool",
-      "formal_files": 75695,
+      "formal_files": 85908,
       "launch_date": "2026-05-09",
       "cohort": "frontier",
       "primary_domain": "formalized-papers-general",
@@ -208,11 +217,20 @@
     },
     {
       "repo": "lexifina/lean-us-law",
-      "formal_files": 73358,
+      "formal_files": 84152,
       "launch_date": "2026-12-05",
       "cohort": "frontier",
-      "primary_domain": "logic-foundations",
-      "stars": 56,
+      "primary_domain": "law-policy-compliance",
+      "stars": 316,
+      "exact_git_history": true
+    },
+    {
+      "repo": "TauCetiProject/TauCeti",
+      "formal_files": 66828,
+      "launch_date": "2026-06-02",
+      "cohort": "frontier",
+      "primary_domain": "algebra",
+      "stars": 390,
       "exact_git_history": true
     },
     {
@@ -221,25 +239,7 @@
       "launch_date": "2026-11-03",
       "cohort": "frontier",
       "primary_domain": "algebraic-geometry",
-      "stars": 161,
-      "exact_git_history": true
-    },
-    {
-      "repo": "TauCetiProject/TauCeti",
-      "formal_files": 62456,
-      "launch_date": "2026-06-02",
-      "cohort": "frontier",
-      "primary_domain": "algebra",
-      "stars": 376,
-      "exact_git_history": true
-    },
-    {
-      "repo": "anthropics/fermats-last-theorem",
-      "formal_files": 60478,
-      "launch_date": "2026-09-03",
-      "cohort": "frontier",
-      "primary_domain": "number-theory",
-      "stars": 1344,
+      "stars": 163,
       "exact_git_history": true
     }
   ],
@@ -1062,6 +1062,15 @@
       "community": 227841,
       "frontier": 1547004,
       "papers": 298225
+    },
+    {
+      "date": "2026-12-11",
+      "total_files": 2805009,
+      "repo_count": 1412,
+      "core": 38926,
+      "community": 912524,
+      "frontier": 1597148,
+      "papers": 256411
     }
   ]
 }

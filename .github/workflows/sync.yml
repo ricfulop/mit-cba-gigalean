@@ -38,7 +38,7 @@ jobs:
           python3 scripts/build_profiles_index.py --max-gh-lookups 800 || true
           python3 scripts/build_trending.py || true
           python3 scripts/discover_candidates.py
-          python3 scripts/build_growth_timeline.py || true
+          python3 scripts/build_growth_timeline.py
 
       - name: Run test suite
         run: python3 -m pytest -q tests/

@@ -1799,9 +1799,22 @@
         return pad.t + ch * (1 - v / maxY);
       };
 
+      const niceStep = (span, target) => {
+        const raw = span / Math.max(1, target);
+        const pow = Math.pow(10, Math.floor(Math.log10(Math.max(1, raw))));
+        const frac = raw / pow;
+        const nice = frac <= 1 ? 1 : frac <= 2 ? 2 : frac <= 2.5 ? 2.5 : frac <= 5 ? 5 : 10;
+        return nice * pow;
+      };
+      const buildLinearTicks = (ceiling, targetCount) => {
+        const step = niceStep(ceiling, targetCount);
+        const ticks = [];
+        for (let v = 0; v <= ceiling; v += step) ticks.push(Math.round(v));
+        return ticks;
+      };
       const yTicks = isLog
-        ? [5000, 10000, 50000, 100000, 500000, 1000000, 2000000]
-        : [0, 500000, 1000000, 1500000, 2000000];
+        ? [5000, 10000, 50000, 100000, 500000, 1000000, 2000000, 5000000, 10000000].filter((v) => v <= maxY * 1.05)
+        : buildLinearTicks(maxY, 5);
       const lastDate = pts[pts.length - 1].date;
       const xTicks =
         mode === "zoom2026"
@@ -1930,16 +1943,19 @@
       if (!svg || !box) return;
       const W = Math.max(240, box.clientWidth || 310);
       const H = 310;
-      const pad = { t: 14, r: 12, b: 26, l: 38 };
+      const pad = { t: 14, r: 12, b: 26, l: 42 };
       const cw = W - pad.l - pad.r;
       const ch = H - pad.t - pad.b;
       const pts = d.series;
       const tMin = parseT(pts[0].date), tMax = parseT(pts[pts.length - 1].date);
       const xOf = (dt) => pad.l + ((parseT(dt) - tMin) / Math.max(1, tMax - tMin)) * cw;
-      const maxR = Math.max(480, Math.ceil((d.total_lean4_repos || 452) / 50) * 50);
+      const maxR = Math.max(480, Math.ceil((d.total_lean4_repos || 452) / 100) * 100);
       const yOf = (r) => pad.t + ch * (1 - r / maxR);
+      const repoStep = maxR <= 500 ? 100 : maxR <= 1200 ? 250 : maxR <= 2500 ? 500 : 1000;
+      const repoTicks = [];
+      for (let v = 0; v <= maxR; v += repoStep) repoTicks.push(v);
       let out = "";
-      for (const tv of [0, 100, 200, 300, 400, d.total_lean4_repos || 452]) {
+      for (const tv of repoTicks) {
         const y = yOf(tv);
         out += `<line x1="${pad.l}" x2="${pad.l + cw}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="var(--taste-line-soft)" stroke-dasharray="2 3" />`;
         out += `<text x="${pad.l - 6}" y="${(y + 3.5).toFixed(1)}" text-anchor="end" fill="var(--taste-ink-muted)" font-size="10.5" font-family="var(--taste-mono)">${tv}</text>`;
