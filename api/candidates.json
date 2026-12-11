@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-11T04:14:22Z",
+  "checked_at_utc": "2026-12-11T06:28:50Z",
   "lookback_days": 14,
-  "candidate_count": 28,
+  "candidate_count": 27,
   "candidates": [
     {
       "full_name": "agenticsnz/unsorry",
@@ -151,11 +151,11 @@
       "html_url": "https://github.com/Th0rgal/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T04:12:08Z",
+      "pushed_at": "2026-12-11T06:28:20Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "8d999c3f094757f998c83ac894afac03778ed99a"
+      "head_sha": "162146b1e2b9e145a8d6d50972e4b979151ec3f5"
     },
     {
       "full_name": "addison-jpg/pnp-general",
@@ -280,20 +280,6 @@
       "zulip_topic": "Anthropic employee claims proof of the Riemann Hypothesis?",
       "zulip_mentions": 1,
       "head_sha": "4423fa2dad7e4546c9b97479b76eb8ea57020cbc"
-    },
-    {
-      "full_name": "Lixiaoyiao/learning-theory-lean",
-      "html_url": "https://github.com/Lixiaoyiao/learning-theory-lean",
-      "stars": 1,
-      "default_branch": "main",
-      "pushed_at": "2026-12-10T06:16:45Z",
-      "description": "Lean 4 formalizations of COLT 2008 & 2024 open problems (17,621 theorems, 0 sorry) and five AI-assisted ML theory preprints.",
-      "suggested_domain": "tactics-meta-infrastructure",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Machine Learning for Theorem Proving",
-      "zulip_topic": "AI-assisted Lean 4 formalizations of COLT 2008 & 2024 open p",
-      "zulip_mentions": 1,
-      "head_sha": "1b627a4fe8d60f539210695f9a0724f1daa75798"
     },
     {
       "full_name": "rbastiaanssen-tech/mathlib4-deduction-topology",
