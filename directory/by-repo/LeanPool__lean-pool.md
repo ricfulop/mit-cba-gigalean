@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LeanPool/lean-pool
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `55c9ff83fbbe92359b010ae5565b378f31467ee6`
-- **Formal Proof Files:** `85,921` (out of `87,781` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/LeanPool__lean-pool__part01.jsonl.gz`, `index/repos/LeanPool__lean-pool__part02.jsonl.gz`, `index/repos/LeanPool__lean-pool__part03.jsonl.gz`, `index/repos/LeanPool__lean-pool__part04.jsonl.gz` (1007.7 KB)
-- **Upstream Git Size:** `792.56 MB` | **Stars:** `161` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T05:50:48Z`
+- **Pinned Commit (`main`):** `771e38b67be114cbdb8cd3ba78503f901cf45b2b`
+- **Formal Proof Files:** `85,929` (out of `87,789` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/LeanPool__lean-pool__part01.jsonl.gz`, `index/repos/LeanPool__lean-pool__part02.jsonl.gz`, `index/repos/LeanPool__lean-pool__part03.jsonl.gz`, `index/repos/LeanPool__lean-pool__part04.jsonl.gz` (1007.8 KB)
+- **Upstream Git Size:** `796.45 MB` | **Stars:** `161` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T12:09:31Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch LeanPool/lean-pool --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 38,694 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 38,699 |
 | [`number-theory`](../by-domain/number-theory.md) | 13,486 |
 | [`analysis`](../by-domain/analysis.md) | 8,581 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 4,956 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 4,404 |
-| [`algebra`](../by-domain/algebra.md) | 3,019 |
+| [`algebra`](../by-domain/algebra.md) | 3,020 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 2,178 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 1,846 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 1,584 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 1,586 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1,467 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,418 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1,070 |
@@ -42,15 +42,15 @@ python3 scripts/gigalean.py fetch LeanPool/lean-pool --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `LeanPool` | 38,684 |
+| `formalized-papers-general` | `LeanPool` | 38,689 |
 | `number-theory` | `LeanPool` | 13,486 |
 | `analysis` | `LeanPool` | 8,581 |
 | `combinatorics` | `LeanPool` | 4,956 |
 | `probability-statistics` | `LeanPool` | 4,404 |
-| `algebra` | `LeanPool` | 3,019 |
+| `algebra` | `LeanPool` | 3,020 |
 | `geometry-topology` | `LeanPool` | 2,178 |
 | `measure-dynamics` | `LeanPool` | 1,846 |
-| `linear-representation` | `LeanPool` | 1,584 |
+| `linear-representation` | `LeanPool` | 1,586 |
 | `optimization-numerical` | `LeanPool` | 1,467 |
 | `computer-science-verification` | `LeanPool` | 1,418 |
 | `tensors-ml-gpu` | `LeanPool` | 1,070 |
@@ -65,21 +65,21 @@ python3 scripts/gigalean.py fetch LeanPool/lean-pool --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanPool/ABCExceptions/ForMathlib/RingTheory.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/ABCExceptions/ForMathlib/RingTheory.lean)
-- `algebra`: [`LeanPool/ABCExceptions/ForMathlib/RingTheory/Radical.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/ABCExceptions/ForMathlib/RingTheory/Radical.lean)
-- `algebra`: [`LeanPool/AaronsonAmbainis/Bridge/Algebra.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/AaronsonAmbainis/Bridge/Algebra.lean)
-- `algebraic-geometry`: [`LeanPool/C179Clock/C179Recovered/PrivateDivisor.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/C179Clock/C179Recovered/PrivateDivisor.lean)
-- `algebraic-geometry`: [`LeanPool/CCDN/Determinant/HypersurfaceLocalDivisor.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/CCDN/Determinant/HypersurfaceLocalDivisor.lean)
-- `algebraic-geometry`: [`LeanPool/CCDN/Hypersurface/ProjectiveVarietyDimensionGrowth.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/CCDN/Hypersurface/ProjectiveVarietyDimensionGrowth.lean)
-- `analysis`: [`LeanPool/ACMax/Spectral/AlgConn.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/ACMax/Spectral/AlgConn.lean)
-- `analysis`: [`LeanPool/ACMax/Spectral/AlgConnK2.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/ACMax/Spectral/AlgConnK2.lean)
-- `analysis`: [`LeanPool/ACMax/Spectral/RayleighLower.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/ACMax/Spectral/RayleighLower.lean)
-- `category-theory`: [`LeanPool/AFormalizationOfBorelDeterminacyInLean/Tree/BodyFunctor.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/AFormalizationOfBorelDeterminacyInLean/Tree/BodyFunctor.lean)
-- `category-theory`: [`LeanPool/CategoryTheoryToolkit.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/CategoryTheoryToolkit.lean)
-- `category-theory`: [`LeanPool/CategoryTheoryToolkit/AbelianCommSqExact.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/CategoryTheoryToolkit/AbelianCommSqExact.lean)
-- `combinatorics`: [`LeanPool/ACMax/Counting/Incidence.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/ACMax/Counting/Incidence.lean)
-- `combinatorics`: [`LeanPool/AldousLyons/MIPRE/Foundations/BipartiteModel.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/AldousLyons/MIPRE/Foundations/BipartiteModel.lean)
-- `combinatorics`: [`LeanPool/AldousLyons/MIPRE/Foundations/CL/Graph.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/AldousLyons/MIPRE/Foundations/CL/Graph.lean)
-- `computer-science-verification`: [`LeanPool/AldousLyons/MIPRE/Background/Introspection/Compiler.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/AldousLyons/MIPRE/Background/Introspection/Compiler.lean)
-- `computer-science-verification`: [`LeanPool/AldousLyons/MIPRE/Background/Introspection/DecisionCompiler.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/AldousLyons/MIPRE/Background/Introspection/DecisionCompiler.lean)
-- `computer-science-verification`: [`LeanPool/AldousLyons/MIPRE/Background/Introspection/DecisionCompilerCutoff.lean`](https://github.com/LeanPool/lean-pool/blob/55c9ff83fbbe92359b010ae5565b378f31467ee6/LeanPool/AldousLyons/MIPRE/Background/Introspection/DecisionCompilerCutoff.lean)
+- `algebra`: [`LeanPool/ABCExceptions/ForMathlib/RingTheory.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/ABCExceptions/ForMathlib/RingTheory.lean)
+- `algebra`: [`LeanPool/ABCExceptions/ForMathlib/RingTheory/Radical.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/ABCExceptions/ForMathlib/RingTheory/Radical.lean)
+- `algebra`: [`LeanPool/AaronsonAmbainis/Bridge/Algebra.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/AaronsonAmbainis/Bridge/Algebra.lean)
+- `algebraic-geometry`: [`LeanPool/C179Clock/C179Recovered/PrivateDivisor.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/C179Clock/C179Recovered/PrivateDivisor.lean)
+- `algebraic-geometry`: [`LeanPool/CCDN/Determinant/HypersurfaceLocalDivisor.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/CCDN/Determinant/HypersurfaceLocalDivisor.lean)
+- `algebraic-geometry`: [`LeanPool/CCDN/Hypersurface/ProjectiveVarietyDimensionGrowth.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/CCDN/Hypersurface/ProjectiveVarietyDimensionGrowth.lean)
+- `analysis`: [`LeanPool/ACMax/Spectral/AlgConn.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/ACMax/Spectral/AlgConn.lean)
+- `analysis`: [`LeanPool/ACMax/Spectral/AlgConnK2.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/ACMax/Spectral/AlgConnK2.lean)
+- `analysis`: [`LeanPool/ACMax/Spectral/RayleighLower.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/ACMax/Spectral/RayleighLower.lean)
+- `category-theory`: [`LeanPool/AFormalizationOfBorelDeterminacyInLean/Tree/BodyFunctor.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/AFormalizationOfBorelDeterminacyInLean/Tree/BodyFunctor.lean)
+- `category-theory`: [`LeanPool/CategoryTheoryToolkit.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/CategoryTheoryToolkit.lean)
+- `category-theory`: [`LeanPool/CategoryTheoryToolkit/AbelianCommSqExact.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/CategoryTheoryToolkit/AbelianCommSqExact.lean)
+- `combinatorics`: [`LeanPool/ACMax/Counting/Incidence.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/ACMax/Counting/Incidence.lean)
+- `combinatorics`: [`LeanPool/AldousLyons/MIPRE/Foundations/BipartiteModel.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/AldousLyons/MIPRE/Foundations/BipartiteModel.lean)
+- `combinatorics`: [`LeanPool/AldousLyons/MIPRE/Foundations/CL/Graph.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/AldousLyons/MIPRE/Foundations/CL/Graph.lean)
+- `computer-science-verification`: [`LeanPool/AldousLyons/MIPRE/Background/Introspection/Compiler.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/AldousLyons/MIPRE/Background/Introspection/Compiler.lean)
+- `computer-science-verification`: [`LeanPool/AldousLyons/MIPRE/Background/Introspection/DecisionCompiler.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/AldousLyons/MIPRE/Background/Introspection/DecisionCompiler.lean)
+- `computer-science-verification`: [`LeanPool/AldousLyons/MIPRE/Background/Introspection/DecisionCompilerCutoff.lean`](https://github.com/LeanPool/lean-pool/blob/771e38b67be114cbdb8cd3ba78503f901cf45b2b/LeanPool/AldousLyons/MIPRE/Background/Introspection/DecisionCompilerCutoff.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hiloopai/silmaril-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fd448eebc56bb9fff701b2f8165b0ce2528d1956`
-- **Formal Proof Files:** `57,817` (out of `96,943` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/hiloopai__silmaril-lean__part01.jsonl.gz`, `index/repos/hiloopai__silmaril-lean__part02.jsonl.gz`, `index/repos/hiloopai__silmaril-lean__part03.jsonl.gz` (607.5 KB)
-- **Upstream Git Size:** `391.92 MB` | **Stars:** `24` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2026-11-05` | **Last Pushed:** `2026-12-11T06:24:36Z`
+- **Pinned Commit (`main`):** `cca2bbf797b2f9ecf3300a17cab343a700f8922b`
+- **Formal Proof Files:** `59,201` (out of `98,391` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/hiloopai__silmaril-lean__part01.jsonl.gz`, `index/repos/hiloopai__silmaril-lean__part02.jsonl.gz`, `index/repos/hiloopai__silmaril-lean__part03.jsonl.gz` (621.8 KB)
+- **Upstream Git Size:** `390.63 MB` | **Stars:** `24` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2026-11-05` | **Last Pushed:** `2026-12-11T12:20:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,14 +18,14 @@ python3 scripts/gigalean.py fetch hiloopai/silmaril-lean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 39,260 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 39,340 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 9,521 |
-| [`logic-foundations`](../by-domain/logic-foundations.md) | 6,535 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 7,829 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 991 |
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 291 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 292 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 224 |
-| [`algebra`](../by-domain/algebra.md) | 199 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 168 |
+| [`algebra`](../by-domain/algebra.md) | 200 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 176 |
 | [`category-theory`](../by-domain/category-theory.md) | 142 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 133 |
 | [`number-theory`](../by-domain/number-theory.md) | 129 |
@@ -40,14 +40,14 @@ python3 scripts/gigalean.py fetch hiloopai/silmaril-lean --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `Silmaril` | 37,892 |
+| `computer-science-verification` | `Silmaril` | 37,922 |
 | `tensors-ml-gpu` | `Silmaril` | 9,408 |
-| `logic-foundations` | `Silmaril` | 6,524 |
+| `logic-foundations` | `Silmaril` | 7,818 |
 | `information-game-theory` | `Silmaril` | 904 |
-| `computer-science-verification` | `tests` | 592 |
+| `computer-science-verification` | `tests` | 642 |
 | `computer-science-verification` | `scripts` | 421 |
 | `computer-science-verification` | `tools` | 345 |
-| `hardware-circuits-zk` | `Silmaril` | 290 |
+| `hardware-circuits-zk` | `Silmaril` | 291 |
 | `combinatorics` | `Silmaril` | 219 |
 | `algebra` | `Silmaril` | 184 |
 | `category-theory` | `Silmaril` | 142 |
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch hiloopai/silmaril-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Silmaril/Cerberus/Bmc/GlobalScalarInit/TypedBranch/Skeleton/Admission/SharedAlgebra/BinaryPowers/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Cerberus/Bmc/GlobalScalarInit/TypedBranch/Skeleton/Admission/SharedAlgebra/BinaryPowers/Defs.lean)
-- `algebra`: [`Silmaril/Cerberus/Bmc/GlobalScalarInit/TypedBranch/Skeleton/Admission/SharedAlgebra/BinaryPowers/Thms.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Cerberus/Bmc/GlobalScalarInit/TypedBranch/Skeleton/Admission/SharedAlgebra/BinaryPowers/Thms.lean)
-- `algebra`: [`Silmaril/Cerberus/Bmc/GlobalScalarInit/TypedBranch/Skeleton/Admission/SharedAlgebra/BindSupport/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Cerberus/Bmc/GlobalScalarInit/TypedBranch/Skeleton/Admission/SharedAlgebra/BindSupport/Defs.lean)
-- `algebraic-geometry`: [`Silmaril/Formats/SExp/Scheme/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Formats/SExp/Scheme/Defs.lean)
-- `algebraic-geometry`: [`Silmaril/Formats/SExp/Scheme/Examples.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Formats/SExp/Scheme/Examples.lean)
-- `algebraic-geometry`: [`Silmaril/Formats/SExp/Scheme/Thms.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Formats/SExp/Scheme/Thms.lean)
-- `category-theory`: [`Silmaril/Calculi/ForspCategory/Alphabet/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Calculi/ForspCategory/Alphabet/Defs.lean)
-- `category-theory`: [`Silmaril/Calculi/ForspCategory/Alphabet/Thms.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Calculi/ForspCategory/Alphabet/Thms.lean)
-- `category-theory`: [`Silmaril/Calculi/ForspCategory/Category/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Calculi/ForspCategory/Category/Defs.lean)
-- `combinatorics`: [`Silmaril/Compile/Category/Lattice.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Compile/Category/Lattice.lean)
-- `combinatorics`: [`Silmaril/Elf/Corpus/SqliteJulianDay/Bag/Graph/Examples.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Elf/Corpus/SqliteJulianDay/Bag/Graph/Examples.lean)
-- `combinatorics`: [`Silmaril/Elf/Corpus/SqliteOneByteVarint/CallGraph/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Elf/Corpus/SqliteOneByteVarint/CallGraph/Defs.lean)
-- `computer-science-verification`: [`Silmaril.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril.lean)
-- `computer-science-verification`: [`Silmaril/Apps/Jq/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Apps/Jq/Defs.lean)
-- `computer-science-verification`: [`Silmaril/Apps/Jq/Examples.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Apps/Jq/Examples.lean)
-- `formalized-papers-general`: [`Silmaril/Compile/Examples/LPS/Cat.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Compile/Examples/LPS/Cat.lean)
-- `formalized-papers-general`: [`Silmaril/Compile/Examples/LPS/Obs.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Compile/Examples/LPS/Obs.lean)
-- `formalized-papers-general`: [`Silmaril/Games/Examples/Counter/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/fd448eebc56bb9fff701b2f8165b0ce2528d1956/Silmaril/Games/Examples/Counter/Defs.lean)
+- `algebra`: [`Silmaril/Cerberus/Bmc/GlobalScalarInit/TypedBranch/Skeleton/Admission/SharedAlgebra/BinaryPowers/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Cerberus/Bmc/GlobalScalarInit/TypedBranch/Skeleton/Admission/SharedAlgebra/BinaryPowers/Defs.lean)
+- `algebra`: [`Silmaril/Cerberus/Bmc/GlobalScalarInit/TypedBranch/Skeleton/Admission/SharedAlgebra/BinaryPowers/Thms.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Cerberus/Bmc/GlobalScalarInit/TypedBranch/Skeleton/Admission/SharedAlgebra/BinaryPowers/Thms.lean)
+- `algebra`: [`Silmaril/Cerberus/Bmc/GlobalScalarInit/TypedBranch/Skeleton/Admission/SharedAlgebra/BindSupport/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Cerberus/Bmc/GlobalScalarInit/TypedBranch/Skeleton/Admission/SharedAlgebra/BindSupport/Defs.lean)
+- `algebraic-geometry`: [`Silmaril/Formats/SExp/Scheme/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Formats/SExp/Scheme/Defs.lean)
+- `algebraic-geometry`: [`Silmaril/Formats/SExp/Scheme/Examples.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Formats/SExp/Scheme/Examples.lean)
+- `algebraic-geometry`: [`Silmaril/Formats/SExp/Scheme/Thms.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Formats/SExp/Scheme/Thms.lean)
+- `category-theory`: [`Silmaril/Calculi/ForspCategory/Alphabet/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Calculi/ForspCategory/Alphabet/Defs.lean)
+- `category-theory`: [`Silmaril/Calculi/ForspCategory/Alphabet/Thms.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Calculi/ForspCategory/Alphabet/Thms.lean)
+- `category-theory`: [`Silmaril/Calculi/ForspCategory/Category/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Calculi/ForspCategory/Category/Defs.lean)
+- `combinatorics`: [`Silmaril/Compile/Category/Lattice.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Compile/Category/Lattice.lean)
+- `combinatorics`: [`Silmaril/Elf/Corpus/SqliteJulianDay/Bag/Graph/Examples.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Elf/Corpus/SqliteJulianDay/Bag/Graph/Examples.lean)
+- `combinatorics`: [`Silmaril/Elf/Corpus/SqliteOneByteVarint/CallGraph/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Elf/Corpus/SqliteOneByteVarint/CallGraph/Defs.lean)
+- `computer-science-verification`: [`Silmaril.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril.lean)
+- `computer-science-verification`: [`Silmaril/Apps/Jq/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Apps/Jq/Defs.lean)
+- `computer-science-verification`: [`Silmaril/Apps/Jq/Examples.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Apps/Jq/Examples.lean)
+- `formalized-papers-general`: [`Silmaril/Compile/Examples/LPS/Cat.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Compile/Examples/LPS/Cat.lean)
+- `formalized-papers-general`: [`Silmaril/Compile/Examples/LPS/Obs.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Compile/Examples/LPS/Obs.lean)
+- `formalized-papers-general`: [`Silmaril/Games/Examples/Counter/Defs.lean`](https://github.com/hiloopai/silmaril-lean/blob/cca2bbf797b2f9ecf3300a17cab343a700f8922b/Silmaril/Games/Examples/Counter/Defs.lean)

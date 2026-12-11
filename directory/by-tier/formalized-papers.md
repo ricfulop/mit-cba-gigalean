@@ -2,12 +2,12 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `85` | **Total Formal Files:** `435,389`
+- **Repositories:** `85` | **Total Formal Files:** `435,413`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`openai/math`](../by-repo/openai__math.md) | `lean4` | `curated` | 191,855 | `tactics-meta-infrastructure` | `231fff3d84` |
-| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | `lean4` | `community` | 41,808 | `formalized-papers-general` | `c246d1e245` |
+| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | `lean4` | `community` | 41,827 | `formalized-papers-general` | `9094c68b63` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | `lean4` | `community` | 36,963 | `formalized-papers-general` | `6ef9c75950` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | `lean4` | `community` | 35,128 | `formalized-papers-general` | `1e81b725a9` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | `lean4` | `community` | 30,783 | `formalized-papers-general` | `d677a8a3c2` |
@@ -29,7 +29,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`Apsiape/explicit-game-exponential-entanglement`](../by-repo/Apsiape__explicit-game-exponential-entanglement.md) | `lean4` | `curated` | 727 | `tactics-meta-infrastructure` | `238e4c2a7b` |
 | [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | `lean4` | `community` | 726 | `formalized-papers-general` | `75d5e89d3d` |
 | [`google-deepmind/formal-papers-2010`](../by-repo/google-deepmind__formal-papers-2010.md) | `lean4` | `community` | 658 | `formalized-papers-general` | `51564705e8` |
-| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 622 | `tactics-meta-infrastructure` | `c45d102789` |
+| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 626 | `tactics-meta-infrastructure` | `d7df76bc3c` |
 | [`google-deepmind/formal-papers-2009`](../by-repo/google-deepmind__formal-papers-2009.md) | `lean4` | `community` | 489 | `formalized-papers-general` | `3a9c8002c3` |
 | [`Apsiape/perfect-play-arithmetical-hierarchy`](../by-repo/Apsiape__perfect-play-arithmetical-hierarchy.md) | `lean4` | `curated` | 480 | `tactics-meta-infrastructure` | `b4bf52f9c9` |
 | [`google-deepmind/formal-papers-2011`](../by-repo/google-deepmind__formal-papers-2011.md) | `lean4` | `community` | 454 | `formalized-papers-general` | `57dc3db1d9` |
@@ -68,7 +68,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`Apsiape/i3322-exact-wall`](../by-repo/Apsiape__i3322-exact-wall.md) | `lean4` | `curated` | 7 | `tactics-meta-infrastructure` | `d383a33771` |
 | [`Apsiape/price-of-keeping-time`](../by-repo/Apsiape__price-of-keeping-time.md) | `lean4` | `curated` | 7 | `tactics-meta-infrastructure` | `101acf87cd` |
 | [`Apsiape/save-work-by-waiting`](../by-repo/Apsiape__save-work-by-waiting.md) | `lean4` | `curated` | 7 | `tactics-meta-infrastructure` | `27bc9cc9ad` |
-| [`pCwOrM/fractal-neural-synthesis`](../by-repo/pCwOrM__fractal-neural-synthesis.md) | `lean4` | `curated` | 6 | `tensors-ml-gpu` | `191edbed7e` |
+| [`pCwOrM/fractal-neural-synthesis`](../by-repo/pCwOrM__fractal-neural-synthesis.md) | `lean4` | `curated` | 7 | `tensors-ml-gpu` | `4f896870c9` |
 | [`google-deepmind/formal-papers-1940s`](../by-repo/google-deepmind__formal-papers-1940s.md) | `lean4` | `community` | 5 | `measure-dynamics` | `4c62903156` |
 | [`google-deepmind/formal-papers-2003`](../by-repo/google-deepmind__formal-papers-2003.md) | `lean4` | `community` | 5 | `formalized-papers-general` | `c2841de89e` |
 | [`Apsiape/complexness-networks`](../by-repo/Apsiape__complexness-networks.md) | `lean4` | `curated` | 4 | `tactics-meta-infrastructure` | `6c6a88866c` |

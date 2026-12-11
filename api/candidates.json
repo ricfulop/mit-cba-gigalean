@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-11T06:28:50Z",
+  "checked_at_utc": "2026-12-11T12:24:41Z",
   "lookback_days": 14,
   "candidate_count": 27,
   "candidates": [
@@ -129,33 +129,33 @@
       "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-11T00:43:35Z",
+      "pushed_at": "2026-12-11T06:56:28Z",
       "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "90cca4d95a386618958af717165feaea2dd9b525"
+      "head_sha": "2a6574f0a58203de4eb0c8eda8c97f5e0652bf81"
     },
     {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T04:04:15Z",
+      "pushed_at": "2026-12-11T10:16:30Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "5458806d274a2187848b5f1223ac2562e185ac2a"
+      "head_sha": "c2348216b9dbd8f787294f8d9118e8d902ba2245"
     },
     {
       "full_name": "Th0rgal/lean-native",
       "html_url": "https://github.com/Th0rgal/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T06:28:20Z",
+      "pushed_at": "2026-12-11T12:23:13Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "162146b1e2b9e145a8d6d50972e4b979151ec3f5"
+      "head_sha": "5f67917de55591c9a1e0f4595cb232a0b9504c2b"
     },
     {
       "full_name": "addison-jpg/pnp-general",
@@ -235,37 +235,37 @@
       "head_sha": "5d8c7ba274bd4877c326615eb013c3ac647444c2"
     },
     {
-      "full_name": "Th0rgal/lean-infer",
-      "html_url": "https://github.com/Th0rgal/lean-infer",
+      "full_name": "lilalittle/asymmetric-tensor",
+      "html_url": "https://github.com/lilalittle/asymmetric-tensor",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T02:02:30Z",
-      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
-      "suggested_domain": "tensors-ml-gpu",
+      "pushed_at": "2026-12-11T12:06:59Z",
+      "description": "Lean 4 formalization of the asymmetric metric-tensor and the thermodynamic equation of state, by Binyamin Tsadik Bair-Mosheh",
+      "suggested_domain": "geometry-topology",
       "discovery_source": "github_search",
-      "head_sha": "071816016ca7753379d47e01b29df3ea14f8b586"
+      "head_sha": "901959fc0a67f90672f6e30b2b90c97c782d923a"
     },
     {
       "full_name": "DJBarker87/aspisZK",
       "html_url": "https://github.com/DJBarker87/aspisZK",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T02:51:03Z",
+      "pushed_at": "2026-12-11T12:15:47Z",
       "description": "Aspis ZK: private payments on Solana, verified on chain by a Circle STARK over M31 in a single transaction, with soundness and privacy bounds proved in Lean 4.",
       "suggested_domain": "computer-science-verification",
       "discovery_source": "github_search",
-      "head_sha": "1b85fbcc3012a1ca8d856d671a4f215c82cd5d79"
+      "head_sha": "91e698f73b8e537366033dc7de9a0c87d5cdc251"
     },
     {
-      "full_name": "lilalittle/asymmetric-tensor",
-      "html_url": "https://github.com/lilalittle/asymmetric-tensor",
+      "full_name": "Th0rgal/lean-infer",
+      "html_url": "https://github.com/Th0rgal/lean-infer",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T03:48:54Z",
-      "description": "Lean 4 formalization of the asymmetric metric-tensor and the thermodynamic equation of state, by Binyamin Tsadik Bair-Mosheh",
-      "suggested_domain": "geometry-topology",
+      "pushed_at": "2026-12-11T12:18:14Z",
+      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
+      "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "f2ffc61fb21adc7775242d294af4c56df60286e2"
+      "head_sha": "8ef3b506727b3b5146fea0764be4eea0ac56d5d4"
     },
     {
       "full_name": "KellyJDavis/RiemannHypothesis",
