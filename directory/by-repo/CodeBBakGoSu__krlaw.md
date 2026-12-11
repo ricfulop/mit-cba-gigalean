@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/CodeBBakGoSu/krlaw
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f4c7e24bbc56328289f14cab49b97f645e247511`
-- **Formal Proof Files:** `170` (out of `350` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `629f8a5a8c52dbd4141e29a3aca14ff0914765af`
+- **Formal Proof Files:** `170` (out of `377` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CodeBBakGoSu__krlaw.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `5.88 MB` | **Stars:** `27` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T09:31:17Z`
+- **Upstream Git Size:** `5.88 MB` | **Stars:** `37` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T03:25:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch CodeBBakGoSu/krlaw --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`KrLaw.lean`](https://github.com/CodeBBakGoSu/krlaw/blob/f4c7e24bbc56328289f14cab49b97f645e247511/KrLaw.lean)
-- `formalized-papers-general`: [`KrLaw/Examples.lean`](https://github.com/CodeBBakGoSu/krlaw/blob/f4c7e24bbc56328289f14cab49b97f645e247511/KrLaw/Examples.lean)
-- `formalized-papers-general`: [`KrLaw/Findings.lean`](https://github.com/CodeBBakGoSu/krlaw/blob/f4c7e24bbc56328289f14cab49b97f645e247511/KrLaw/Findings.lean)
-- `logic-foundations`: [`KrLaw/Logic.lean`](https://github.com/CodeBBakGoSu/krlaw/blob/f4c7e24bbc56328289f14cab49b97f645e247511/KrLaw/Logic.lean)
-- `logic-foundations`: [`KrLaw/LogicFindings.lean`](https://github.com/CodeBBakGoSu/krlaw/blob/f4c7e24bbc56328289f14cab49b97f645e247511/KrLaw/LogicFindings.lean)
+- `formalized-papers-general`: [`KrLaw.lean`](https://github.com/CodeBBakGoSu/krlaw/blob/629f8a5a8c52dbd4141e29a3aca14ff0914765af/KrLaw.lean)
+- `formalized-papers-general`: [`KrLaw/Examples.lean`](https://github.com/CodeBBakGoSu/krlaw/blob/629f8a5a8c52dbd4141e29a3aca14ff0914765af/KrLaw/Examples.lean)
+- `formalized-papers-general`: [`KrLaw/Findings.lean`](https://github.com/CodeBBakGoSu/krlaw/blob/629f8a5a8c52dbd4141e29a3aca14ff0914765af/KrLaw/Findings.lean)
+- `logic-foundations`: [`KrLaw/Logic.lean`](https://github.com/CodeBBakGoSu/krlaw/blob/629f8a5a8c52dbd4141e29a3aca14ff0914765af/KrLaw/Logic.lean)
+- `logic-foundations`: [`KrLaw/LogicFindings.lean`](https://github.com/CodeBBakGoSu/krlaw/blob/629f8a5a8c52dbd4141e29a3aca14ff0914765af/KrLaw/LogicFindings.lean)

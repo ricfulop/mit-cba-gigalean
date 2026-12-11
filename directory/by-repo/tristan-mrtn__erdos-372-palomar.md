@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7a3663422e427f21721e10749740fdbc87168a44`
 - **Formal Proof Files:** `13` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tristan-mrtn__erdos-372-palomar.jsonl.gz` (339 B)
-- **Upstream Git Size:** `63.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `63.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T20:38:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 372: infinitely many n with P(n) > P(n+1) > P(n+2), an elementary proof in Lean 4.
 

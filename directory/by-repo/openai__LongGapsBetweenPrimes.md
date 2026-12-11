@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `03a1190d0bc5502d9f54eeb60ad3e45e22b0df0b`
 - **Formal Proof Files:** `2` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/openai__LongGapsBetweenPrimes.jsonl.gz` (175 B)
-- **Upstream Git Size:** `60.0 KB` | **Stars:** `49` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `60.0 KB` | **Stars:** `50` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-09-03T22:45:19Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

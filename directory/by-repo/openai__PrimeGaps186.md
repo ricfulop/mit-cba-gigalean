@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `61340d0b74163003b32756bb16e91d9209a5e330`
 - **Formal Proof Files:** `2` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/openai__PrimeGaps186.jsonl.gz` (167 B)
-- **Upstream Git Size:** `2.19 MB` | **Stars:** `172` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.19 MB` | **Stars:** `173` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-02T20:53:40Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

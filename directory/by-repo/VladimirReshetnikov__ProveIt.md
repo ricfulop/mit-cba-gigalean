@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/VladimirReshetnikov/ProveIt
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `df31a5243e96932b7344d8e98bc3ce51c8e73ecd`
-- **Formal Proof Files:** `109,468` (out of `411,688` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2`
+- **Formal Proof Files:** `109,468` (out of `411,703` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VladimirReshetnikov__ProveIt__part01.jsonl.gz`, `index/repos/VladimirReshetnikov__ProveIt__part02.jsonl.gz`, `index/repos/VladimirReshetnikov__ProveIt__part03.jsonl.gz`, `index/repos/VladimirReshetnikov__ProveIt__part04.jsonl.gz`, `index/repos/VladimirReshetnikov__ProveIt__part05.jsonl.gz` (1.14 MB)
 - **Upstream Git Size:** `8.79 GB` | **Stars:** `36` | **License:** `MIT-0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-10T23:28:03Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-11T02:07:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch VladimirReshetnikov/ProveIt --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Algebra/BakerCampbellHausdorff/Lean/BCH.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Algebra/BakerCampbellHausdorff/Lean/BCH.lean)
-- `algebra`: [`Algebra/BakerCampbellHausdorff/Lean/BCH/Bernoulli.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Algebra/BakerCampbellHausdorff/Lean/BCH/Bernoulli.lean)
-- `algebra`: [`Algebra/BakerCampbellHausdorff/Lean/BCH/BernoulliNumbers.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Algebra/BakerCampbellHausdorff/Lean/BCH/BernoulliNumbers.lean)
-- `analysis`: [`Analysis/ExponentialIdentities/Lean/ExponentialIdentities.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Analysis/ExponentialIdentities/Lean/ExponentialIdentities.lean)
-- `analysis`: [`Analysis/ExponentialIdentities/Lean/ExponentialIdentities/GelfondSchneider/Denominator.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Analysis/ExponentialIdentities/Lean/ExponentialIdentities/GelfondSchneider/Denominator.lean)
-- `analysis`: [`Analysis/ExponentialIdentities/Lean/ExponentialIdentities/GelfondSchneider/House.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Analysis/ExponentialIdentities/Lean/ExponentialIdentities/GelfondSchneider/House.lean)
-- `combinatorics`: [`Combinatorics/DerivativeExpansions/A290268/Lean/A290268.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Combinatorics/DerivativeExpansions/A290268/Lean/A290268.lean)
-- `combinatorics`: [`Combinatorics/DerivativeExpansions/A290268/Lean/A290268/ClosedForm.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Combinatorics/DerivativeExpansions/A290268/Lean/A290268/ClosedForm.lean)
-- `combinatorics`: [`Combinatorics/DerivativeExpansions/A290268/Lean/A290268/Core.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Combinatorics/DerivativeExpansions/A290268/Lean/A290268/Core.lean)
-- `computer-science-verification`: [`Computability/BusyBeaver/Lean/BusyBeaver.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Computability/BusyBeaver/Lean/BusyBeaver.lean)
-- `computer-science-verification`: [`Computability/BusyBeaver/Lean/BusyBeaver/Audit.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Computability/BusyBeaver/Lean/BusyBeaver/Audit.lean)
-- `computer-science-verification`: [`Computability/BusyBeaver/Lean/BusyBeaver/AuditMathlib.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Computability/BusyBeaver/Lean/BusyBeaver/AuditMathlib.lean)
-- `formalized-papers-general`: [`Optimizations/Analysis_Optimizations.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Optimizations/Analysis_Optimizations.lean)
-- `formalized-papers-general`: [`ProveIt.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/ProveIt.lean)
-- `formalized-papers-general`: [`probe_hankel.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/probe_hankel.lean)
-- `geometry-topology`: [`Geometry/GlobeFlattening/Lean/GlobeFlattening.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Geometry/GlobeFlattening/Lean/GlobeFlattening.lean)
-- `geometry-topology`: [`Geometry/GlobeFlattening/Lean/GlobeFlattening/CoordinateArea.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Geometry/GlobeFlattening/Lean/GlobeFlattening/CoordinateArea.lean)
-- `geometry-topology`: [`Geometry/GlobeFlattening/Lean/GlobeFlattening/CoordinateRectangles.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/df31a5243e96932b7344d8e98bc3ce51c8e73ecd/Geometry/GlobeFlattening/Lean/GlobeFlattening/CoordinateRectangles.lean)
+- `algebra`: [`Algebra/BakerCampbellHausdorff/Lean/BCH.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Algebra/BakerCampbellHausdorff/Lean/BCH.lean)
+- `algebra`: [`Algebra/BakerCampbellHausdorff/Lean/BCH/Bernoulli.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Algebra/BakerCampbellHausdorff/Lean/BCH/Bernoulli.lean)
+- `algebra`: [`Algebra/BakerCampbellHausdorff/Lean/BCH/BernoulliNumbers.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Algebra/BakerCampbellHausdorff/Lean/BCH/BernoulliNumbers.lean)
+- `analysis`: [`Analysis/ExponentialIdentities/Lean/ExponentialIdentities.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Analysis/ExponentialIdentities/Lean/ExponentialIdentities.lean)
+- `analysis`: [`Analysis/ExponentialIdentities/Lean/ExponentialIdentities/GelfondSchneider/Denominator.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Analysis/ExponentialIdentities/Lean/ExponentialIdentities/GelfondSchneider/Denominator.lean)
+- `analysis`: [`Analysis/ExponentialIdentities/Lean/ExponentialIdentities/GelfondSchneider/House.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Analysis/ExponentialIdentities/Lean/ExponentialIdentities/GelfondSchneider/House.lean)
+- `combinatorics`: [`Combinatorics/DerivativeExpansions/A290268/Lean/A290268.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Combinatorics/DerivativeExpansions/A290268/Lean/A290268.lean)
+- `combinatorics`: [`Combinatorics/DerivativeExpansions/A290268/Lean/A290268/ClosedForm.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Combinatorics/DerivativeExpansions/A290268/Lean/A290268/ClosedForm.lean)
+- `combinatorics`: [`Combinatorics/DerivativeExpansions/A290268/Lean/A290268/Core.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Combinatorics/DerivativeExpansions/A290268/Lean/A290268/Core.lean)
+- `computer-science-verification`: [`Computability/BusyBeaver/Lean/BusyBeaver.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Computability/BusyBeaver/Lean/BusyBeaver.lean)
+- `computer-science-verification`: [`Computability/BusyBeaver/Lean/BusyBeaver/Audit.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Computability/BusyBeaver/Lean/BusyBeaver/Audit.lean)
+- `computer-science-verification`: [`Computability/BusyBeaver/Lean/BusyBeaver/AuditMathlib.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Computability/BusyBeaver/Lean/BusyBeaver/AuditMathlib.lean)
+- `formalized-papers-general`: [`Optimizations/Analysis_Optimizations.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Optimizations/Analysis_Optimizations.lean)
+- `formalized-papers-general`: [`ProveIt.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/ProveIt.lean)
+- `formalized-papers-general`: [`probe_hankel.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/probe_hankel.lean)
+- `geometry-topology`: [`Geometry/GlobeFlattening/Lean/GlobeFlattening.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Geometry/GlobeFlattening/Lean/GlobeFlattening.lean)
+- `geometry-topology`: [`Geometry/GlobeFlattening/Lean/GlobeFlattening/CoordinateArea.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Geometry/GlobeFlattening/Lean/GlobeFlattening/CoordinateArea.lean)
+- `geometry-topology`: [`Geometry/GlobeFlattening/Lean/GlobeFlattening/CoordinateRectangles.lean`](https://github.com/VladimirReshetnikov/ProveIt/blob/920392b3e1b0debcf4a07a7b3ed58ead8b1a4aa2/Geometry/GlobeFlattening/Lean/GlobeFlattening/CoordinateRectangles.lean)

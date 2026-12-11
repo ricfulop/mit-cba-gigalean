@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `33e94a056031fc22967346cd5bc6ea477d7ba07d`
 - **Formal Proof Files:** `1,069` (out of `4,165` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aeyakovenko__3sat.jsonl.gz` (16.0 KB)
-- **Upstream Git Size:** `39.39 MB` | **Stars:** `8` | **License:** `Unknown`
+- **Upstream Git Size:** `39.39 MB` | **Stars:** `9` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-02T05:34:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

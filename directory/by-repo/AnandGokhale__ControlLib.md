@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/AnandGokhale/ControlLib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `65ef6ee7be10f735a155d352cde221743a360cbe`
-- **Formal Proof Files:** `171` (out of `218` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3deac24f541fd7c70762be8253044ec32db1a844`
+- **Formal Proof Files:** `171` (out of `219` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AnandGokhale__ControlLib.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `13.92 MB` | **Stars:** `38` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T22:38:07Z`
+- **Upstream Git Size:** `14.16 MB` | **Stars:** `38` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T01:47:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -48,21 +48,21 @@ python3 scripts/gigalean.py fetch AnandGokhale/ControlLib --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`ControlLib/Analysis/AbsolutelyContinuous.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/Analysis/AbsolutelyContinuous.lean)
-- `analysis`: [`ControlLib/Analysis/Brouwer.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/Analysis/Brouwer.lean)
-- `analysis`: [`ControlLib/Analysis/Continuity.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/Analysis/Continuity.lean)
-- `formalized-papers-general`: [`ControlLib/Examples/FixedPoint.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/Examples/FixedPoint.lean)
-- `formalized-papers-general`: [`ControlLib/Examples/Gradient.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/Examples/Gradient.lean)
-- `formalized-papers-general`: [`ControlLib/Examples/HilbertMetric.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/Examples/HilbertMetric.lean)
-- `geometry-topology`: [`ControlLib/Contraction/Nonexpansive/AffineAveraging.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/Contraction/Nonexpansive/AffineAveraging.lean)
-- `geometry-topology`: [`ControlLib/MatrixAlgebra/EuclideanCLM.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/MatrixAlgebra/EuclideanCLM.lean)
-- `information-game-theory`: [`ControlLib/Contraction/Properties/Equilibrium.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/Contraction/Properties/Equilibrium.lean)
-- `linear-representation`: [`ControlLib/MatrixAlgebra/BlockForms.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/MatrixAlgebra/BlockForms.lean)
-- `linear-representation`: [`ControlLib/MatrixAlgebra/CayleyHamilton.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/MatrixAlgebra/CayleyHamilton.lean)
-- `linear-representation`: [`ControlLib/MatrixAlgebra/Complexify.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/MatrixAlgebra/Complexify.lean)
-- `logic-foundations`: [`ControlLib/ODEs/DefsPeanoBaker.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/ODEs/DefsPeanoBaker.lean)
-- `logic-foundations`: [`ControlLib/ODEs/PeanoBaker.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/ODEs/PeanoBaker.lean)
-- `measure-dynamics`: [`ControlLib.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib.lean)
-- `measure-dynamics`: [`ControlLib/Comparison/ClassK.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/Comparison/ClassK.lean)
-- `measure-dynamics`: [`ControlLib/Comparison/ClassKInfty.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/Comparison/ClassKInfty.lean)
-- `number-theory`: [`ControlLib/MatrixAlgebra/QuadraticForm.lean`](https://github.com/AnandGokhale/ControlLib/blob/65ef6ee7be10f735a155d352cde221743a360cbe/ControlLib/MatrixAlgebra/QuadraticForm.lean)
+- `analysis`: [`ControlLib/Analysis/AbsolutelyContinuous.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/Analysis/AbsolutelyContinuous.lean)
+- `analysis`: [`ControlLib/Analysis/Brouwer.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/Analysis/Brouwer.lean)
+- `analysis`: [`ControlLib/Analysis/Continuity.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/Analysis/Continuity.lean)
+- `formalized-papers-general`: [`ControlLib/Examples/FixedPoint.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/Examples/FixedPoint.lean)
+- `formalized-papers-general`: [`ControlLib/Examples/Gradient.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/Examples/Gradient.lean)
+- `formalized-papers-general`: [`ControlLib/Examples/HilbertMetric.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/Examples/HilbertMetric.lean)
+- `geometry-topology`: [`ControlLib/Contraction/Nonexpansive/AffineAveraging.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/Contraction/Nonexpansive/AffineAveraging.lean)
+- `geometry-topology`: [`ControlLib/MatrixAlgebra/EuclideanCLM.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/MatrixAlgebra/EuclideanCLM.lean)
+- `information-game-theory`: [`ControlLib/Contraction/Properties/Equilibrium.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/Contraction/Properties/Equilibrium.lean)
+- `linear-representation`: [`ControlLib/MatrixAlgebra/BlockForms.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/MatrixAlgebra/BlockForms.lean)
+- `linear-representation`: [`ControlLib/MatrixAlgebra/CayleyHamilton.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/MatrixAlgebra/CayleyHamilton.lean)
+- `linear-representation`: [`ControlLib/MatrixAlgebra/Complexify.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/MatrixAlgebra/Complexify.lean)
+- `logic-foundations`: [`ControlLib/ODEs/DefsPeanoBaker.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/ODEs/DefsPeanoBaker.lean)
+- `logic-foundations`: [`ControlLib/ODEs/PeanoBaker.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/ODEs/PeanoBaker.lean)
+- `measure-dynamics`: [`ControlLib.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib.lean)
+- `measure-dynamics`: [`ControlLib/Comparison/ClassK.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/Comparison/ClassK.lean)
+- `measure-dynamics`: [`ControlLib/Comparison/ClassKInfty.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/Comparison/ClassKInfty.lean)
+- `number-theory`: [`ControlLib/MatrixAlgebra/QuadraticForm.lean`](https://github.com/AnandGokhale/ControlLib/blob/3deac24f541fd7c70762be8253044ec32db1a844/ControlLib/MatrixAlgebra/QuadraticForm.lean)

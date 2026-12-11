@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Millillion/lasm
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5afa99819dad4f90f0fa881187b71428e4cafcc5`
+- **Pinned Commit (`main`):** `968525f239c18dce809ce451ef2e0991c87014de`
 - **Formal Proof Files:** `1,425` (out of `4,595` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Millillion__lasm.jsonl.gz` (16.9 KB)
 - **Upstream Git Size:** `274.35 MB` | **Stars:** `115` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-10T01:10:37Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-11T03:53:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -51,20 +51,20 @@ python3 scripts/gigalean.py fetch Millillion/lasm --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`integration/fixtures/RuntimeModulePath.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/integration/fixtures/RuntimeModulePath.lean)
-- `algebra`: [`integration/fixtures/StandaloneModuleData.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/integration/fixtures/StandaloneModuleData.lean)
-- `algebra`: [`library/Lasm/JS/Node/Module.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/library/Lasm/JS/Node/Module.lean)
-- `computer-science-verification`: [`library/Lasm/JS/Node/Crypto.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/library/Lasm/JS/Node/Crypto.lean)
-- `computer-science-verification`: [`library/Lasm/JS/Web/Compression.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/library/Lasm/JS/Web/Compression.lean)
-- `computer-science-verification`: [`library/Lasm/JS/Web/CssParserApi.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/library/Lasm/JS/Web/CssParserApi.lean)
-- `formalized-papers-general`: [`examples/bun-sqlite/Main.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/examples/bun-sqlite/Main.lean)
-- `formalized-papers-general`: [`examples/conduit/Client.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/examples/conduit/Client.lean)
-- `formalized-papers-general`: [`examples/conduit/Conduit.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/examples/conduit/Conduit.lean)
-- `information-game-theory`: [`library/Lasm/JS/Node/DiagnosticsChannel.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/library/Lasm/JS/Node/DiagnosticsChannel.lean)
-- `measure-dynamics`: [`library/Lasm/JS/Web/PerformanceMeasureMemory.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/library/Lasm/JS/Web/PerformanceMeasureMemory.lean)
-- `optimization-numerical`: [`library/Lasm/JS/Web/NVShaderNoperspectiveInterpolation.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/library/Lasm/JS/Web/NVShaderNoperspectiveInterpolation.lean)
-- `optimization-numerical`: [`library/Lasm/JS/Web/OESShaderMultisampleInterpolation.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/library/Lasm/JS/Web/OESShaderMultisampleInterpolation.lean)
-- `optimization-numerical`: [`library/Lasm/JS/Web/Types/NVShaderNoperspectiveInterpolation.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/library/Lasm/JS/Web/Types/NVShaderNoperspectiveInterpolation.lean)
-- `tactics-meta-infrastructure`: [`bench/fixtures/bignum/Main.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/bench/fixtures/bignum/Main.lean)
-- `tactics-meta-infrastructure`: [`bench/fixtures/express/Main.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/bench/fixtures/express/Main.lean)
-- `tactics-meta-infrastructure`: [`bench/fixtures/hello/Main.lean`](https://github.com/Millillion/lasm/blob/5afa99819dad4f90f0fa881187b71428e4cafcc5/bench/fixtures/hello/Main.lean)
+- `algebra`: [`integration/fixtures/RuntimeModulePath.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/integration/fixtures/RuntimeModulePath.lean)
+- `algebra`: [`integration/fixtures/StandaloneModuleData.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/integration/fixtures/StandaloneModuleData.lean)
+- `algebra`: [`library/Lasm/JS/Node/Module.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/library/Lasm/JS/Node/Module.lean)
+- `computer-science-verification`: [`library/Lasm/JS/Node/Crypto.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/library/Lasm/JS/Node/Crypto.lean)
+- `computer-science-verification`: [`library/Lasm/JS/Web/Compression.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/library/Lasm/JS/Web/Compression.lean)
+- `computer-science-verification`: [`library/Lasm/JS/Web/CssParserApi.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/library/Lasm/JS/Web/CssParserApi.lean)
+- `formalized-papers-general`: [`examples/bun-sqlite/Main.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/examples/bun-sqlite/Main.lean)
+- `formalized-papers-general`: [`examples/conduit/Client.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/examples/conduit/Client.lean)
+- `formalized-papers-general`: [`examples/conduit/Conduit.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/examples/conduit/Conduit.lean)
+- `information-game-theory`: [`library/Lasm/JS/Node/DiagnosticsChannel.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/library/Lasm/JS/Node/DiagnosticsChannel.lean)
+- `measure-dynamics`: [`library/Lasm/JS/Web/PerformanceMeasureMemory.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/library/Lasm/JS/Web/PerformanceMeasureMemory.lean)
+- `optimization-numerical`: [`library/Lasm/JS/Web/NVShaderNoperspectiveInterpolation.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/library/Lasm/JS/Web/NVShaderNoperspectiveInterpolation.lean)
+- `optimization-numerical`: [`library/Lasm/JS/Web/OESShaderMultisampleInterpolation.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/library/Lasm/JS/Web/OESShaderMultisampleInterpolation.lean)
+- `optimization-numerical`: [`library/Lasm/JS/Web/Types/NVShaderNoperspectiveInterpolation.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/library/Lasm/JS/Web/Types/NVShaderNoperspectiveInterpolation.lean)
+- `tactics-meta-infrastructure`: [`bench/fixtures/bignum/Main.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/bench/fixtures/bignum/Main.lean)
+- `tactics-meta-infrastructure`: [`bench/fixtures/express/Main.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/bench/fixtures/express/Main.lean)
+- `tactics-meta-infrastructure`: [`bench/fixtures/hello/Main.lean`](https://github.com/Millillion/lasm/blob/968525f239c18dce809ce451ef2e0991c87014de/bench/fixtures/hello/Main.lean)

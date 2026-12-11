@@ -6,6 +6,6 @@ Large peer-reviewed formalization archives in Isabelle/HOL, Rocq/Coq, and Metama
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | `isabelle` | `curated` | 10,651 | `isabelle-afp` | `ed291c3698` |
+| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | `isabelle` | `curated` | 10,651 | `isabelle-afp` | `932bcf9fc0` |
 | [`math-comp/math-comp`](../by-repo/math-comp__math-comp.md) | `rocq` | `curated` | 150 | `algebra` | `e42f9e4bde` |
 | [`metamath/set.mm`](../by-repo/metamath__set.mm.md) | `metamath` | `curated` | 9 | `metamath-foundations` | `4117c0ced2` |

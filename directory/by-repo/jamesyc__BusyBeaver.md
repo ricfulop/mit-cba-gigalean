@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a2f89071346183e54ce0e0c7eeba23c364de9261`
 - **Formal Proof Files:** `10,622` (out of `10,918` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jamesyc__BusyBeaver.jsonl.gz` (121.6 KB)
-- **Upstream Git Size:** `18.35 MB` | **Stars:** `5` | **License:** `MIT`
+- **Upstream Git Size:** `20.47 MB` | **Stars:** `5` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T23:41:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Conditional two-sided ZF independence of the exact 171-state machine.
 

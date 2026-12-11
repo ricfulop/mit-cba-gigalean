@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2e7712ae2f43a26a03790b573e2d788616cef655`
 - **Formal Proof Files:** `105` (out of `214` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RileyBetts__lean-grpc.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `508.0 KB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `508.0 KB` | **Stars:** `10` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-11-07T14:06:33Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

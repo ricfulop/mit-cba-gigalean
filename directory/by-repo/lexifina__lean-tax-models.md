@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `29d07f179e5acff7b4886e99310751d5471aa00a`
 - **Formal Proof Files:** `5,873` (out of `6,716` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lexifina__lean-tax-models.jsonl.gz` (59.1 KB)
-- **Upstream Git Size:** `36.04 MB` | **Stars:** `12` | **License:** `CC0-1.0`
+- **Upstream Git Size:** `36.04 MB` | **Stars:** `13` | **License:** `CC0-1.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-06T15:14:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

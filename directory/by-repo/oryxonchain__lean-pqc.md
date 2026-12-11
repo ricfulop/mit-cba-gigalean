@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2115ca21c3e5cb8f86f830fcf2c514fa69430213`
 - **Formal Proof Files:** `47` (out of `80` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/oryxonchain__lean-pqc.jsonl.gz` (700 B)
-- **Upstream Git Size:** `430.0 KB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `430.0 KB` | **Stars:** `12` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T22:50:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

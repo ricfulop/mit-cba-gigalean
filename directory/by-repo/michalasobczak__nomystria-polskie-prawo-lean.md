@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/michalasobczak/nomystria-polskie-prawo-lean
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `20385142c011702f3b82e79eac27761d51f3a390`
-- **Formal Proof Files:** `2,283` (out of `3,593` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `aa83abd111dc63af066ab6e13d222ff57b562b29`
+- **Formal Proof Files:** `2,283` (out of `3,611` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/michalasobczak__nomystria-polskie-prawo-lean.jsonl.gz` (15.5 KB)
-- **Upstream Git Size:** `36.50 MB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T23:37:21Z`
+- **Upstream Git Size:** `37.22 MB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T04:08:29Z`
 - **Notes:** Polish Constitution and 1,176 Polish statutes formalized in Lean 4.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch michalasobczak/nomystria-polskie-prawo-lean --
 
 ## Sample Module Links (Pinned SHA)
 
-- `law-policy-compliance`: [`lean/Nomystria.lean`](https://github.com/michalasobczak/nomystria-polskie-prawo-lean/blob/20385142c011702f3b82e79eac27761d51f3a390/lean/Nomystria.lean)
-- `law-policy-compliance`: [`lean/Nomystria/Akty/DU_1920_178.lean`](https://github.com/michalasobczak/nomystria-polskie-prawo-lean/blob/20385142c011702f3b82e79eac27761d51f3a390/lean/Nomystria/Akty/DU_1920_178.lean)
-- `law-policy-compliance`: [`lean/Nomystria/Akty/DU_1933_311.lean`](https://github.com/michalasobczak/nomystria-polskie-prawo-lean/blob/20385142c011702f3b82e79eac27761d51f3a390/lean/Nomystria/Akty/DU_1933_311.lean)
+- `law-policy-compliance`: [`lean/Nomystria.lean`](https://github.com/michalasobczak/nomystria-polskie-prawo-lean/blob/aa83abd111dc63af066ab6e13d222ff57b562b29/lean/Nomystria.lean)
+- `law-policy-compliance`: [`lean/Nomystria/Akty/DU_1920_178.lean`](https://github.com/michalasobczak/nomystria-polskie-prawo-lean/blob/aa83abd111dc63af066ab6e13d222ff57b562b29/lean/Nomystria/Akty/DU_1920_178.lean)
+- `law-policy-compliance`: [`lean/Nomystria/Akty/DU_1933_311.lean`](https://github.com/michalasobczak/nomystria-polskie-prawo-lean/blob/aa83abd111dc63af066ab6e13d222ff57b562b29/lean/Nomystria/Akty/DU_1933_311.lean)

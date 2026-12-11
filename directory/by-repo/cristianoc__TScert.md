@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/cristianoc/TScert
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3e7a587eb8981f24f405bcf4e362df385a864160`
+- **Pinned Commit (`main`):** `25055e9f60508d4d37cef7974521632c0a885b25`
 - **Formal Proof Files:** `447` (out of `4,923` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cristianoc__TScert.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `72.02 MB` | **Stars:** `159` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T19:30:25Z`
+- **Upstream Git Size:** `72.04 MB` | **Stars:** `159` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T04:06:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,8 +29,8 @@ python3 scripts/gigalean.py fetch cristianoc/TScert --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`lean/Verification/Paper/EffectLanguage/Model.lean`](https://github.com/cristianoc/TScert/blob/3e7a587eb8981f24f405bcf4e362df385a864160/lean/Verification/Paper/EffectLanguage/Model.lean)
-- `computer-science-verification`: [`lean/Verification/Paper/EffectLanguage/Rules.lean`](https://github.com/cristianoc/TScert/blob/3e7a587eb8981f24f405bcf4e362df385a864160/lean/Verification/Paper/EffectLanguage/Rules.lean)
-- `computer-science-verification`: [`lean/Verification/Paper/TolerantFrames/Bridges/ExitProposals.lean`](https://github.com/cristianoc/TScert/blob/3e7a587eb8981f24f405bcf4e362df385a864160/lean/Verification/Paper/TolerantFrames/Bridges/ExitProposals.lean)
-- `tactics-meta-infrastructure`: [`lean/Main.lean`](https://github.com/cristianoc/TScert/blob/3e7a587eb8981f24f405bcf4e362df385a864160/lean/Main.lean)
-- `tactics-meta-infrastructure`: [`lean/ProposalsExperiment.lean`](https://github.com/cristianoc/TScert/blob/3e7a587eb8981f24f405bcf4e362df385a864160/lean/ProposalsExperiment.lean)
+- `computer-science-verification`: [`lean/Verification/Paper/EffectLanguage/Model.lean`](https://github.com/cristianoc/TScert/blob/25055e9f60508d4d37cef7974521632c0a885b25/lean/Verification/Paper/EffectLanguage/Model.lean)
+- `computer-science-verification`: [`lean/Verification/Paper/EffectLanguage/Rules.lean`](https://github.com/cristianoc/TScert/blob/25055e9f60508d4d37cef7974521632c0a885b25/lean/Verification/Paper/EffectLanguage/Rules.lean)
+- `computer-science-verification`: [`lean/Verification/Paper/TolerantFrames/Bridges/ExitProposals.lean`](https://github.com/cristianoc/TScert/blob/25055e9f60508d4d37cef7974521632c0a885b25/lean/Verification/Paper/TolerantFrames/Bridges/ExitProposals.lean)
+- `tactics-meta-infrastructure`: [`lean/Main.lean`](https://github.com/cristianoc/TScert/blob/25055e9f60508d4d37cef7974521632c0a885b25/lean/Main.lean)
+- `tactics-meta-infrastructure`: [`lean/ProposalsExperiment.lean`](https://github.com/cristianoc/TScert/blob/25055e9f60508d4d37cef7974521632c0a885b25/lean/ProposalsExperiment.lean)

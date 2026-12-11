@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `22` (out of `72` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__lean4-unicode-basic.jsonl.gz` (526 B)
 - **Upstream Git Size:** `21.81 MB` | **Stars:** `16` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-09T23:50:09Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-11T02:15:04Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

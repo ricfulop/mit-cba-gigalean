@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `92c6eca5cfb6c94dbfd96c9341a747e55a8d41d2`
 - **Formal Proof Files:** `12` (out of `3,800` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nasqret__riemann-rev.jsonl.gz` (383 B)
-- **Upstream Git Size:** `216.43 MB` | **Stars:** `100` | **License:** `0BSD`
+- **Upstream Git Size:** `226.00 MB` | **Stars:** `100` | **License:** `0BSD`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T23:37:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

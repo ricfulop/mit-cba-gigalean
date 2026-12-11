@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/NousResearch/math-and-science
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `37014c85289b06c448eabad5d7d0b00dadfdbc60`
-- **Formal Proof Files:** `3,088` (out of `3,456` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `af6482de4ae768cb22ff3fe4e5f168b7066652eb`
+- **Formal Proof Files:** `3,088` (out of `3,457` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NousResearch__math-and-science.jsonl.gz` (35.3 KB)
-- **Upstream Git Size:** `22.98 MB` | **Stars:** `26` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T20:30:36Z`
+- **Upstream Git Size:** `23.58 MB` | **Stars:** `52` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T02:36:09Z`
 - **Notes:** Nous Research machine-checked Lean 4 formalizations across 11 math & science research projects (deterministic factoring, spectral Turan/Wegner bounds, instanton symbols, Clifford+T synthesis), released with Hermes Proof Finder.
 
 ## Agent Commands
@@ -36,6 +36,6 @@ python3 scripts/gigalean.py fetch NousResearch/math-and-science --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`classical_instanton_symbols/lean/Challenge.lean`](https://github.com/NousResearch/math-and-science/blob/37014c85289b06c448eabad5d7d0b00dadfdbc60/classical_instanton_symbols/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`classical_instanton_symbols/lean/src/Lemmas/AIII2Witnesses.lean`](https://github.com/NousResearch/math-and-science/blob/37014c85289b06c448eabad5d7d0b00dadfdbc60/classical_instanton_symbols/lean/src/Lemmas/AIII2Witnesses.lean)
-- `tactics-meta-infrastructure`: [`classical_instanton_symbols/lean/src/Lemmas/AIII3Witnesses.lean`](https://github.com/NousResearch/math-and-science/blob/37014c85289b06c448eabad5d7d0b00dadfdbc60/classical_instanton_symbols/lean/src/Lemmas/AIII3Witnesses.lean)
+- `tactics-meta-infrastructure`: [`classical_instanton_symbols/lean/Challenge.lean`](https://github.com/NousResearch/math-and-science/blob/af6482de4ae768cb22ff3fe4e5f168b7066652eb/classical_instanton_symbols/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`classical_instanton_symbols/lean/src/Lemmas/AIII2Witnesses.lean`](https://github.com/NousResearch/math-and-science/blob/af6482de4ae768cb22ff3fe4e5f168b7066652eb/classical_instanton_symbols/lean/src/Lemmas/AIII2Witnesses.lean)
+- `tactics-meta-infrastructure`: [`classical_instanton_symbols/lean/src/Lemmas/AIII3Witnesses.lean`](https://github.com/NousResearch/math-and-science/blob/af6482de4ae768cb22ff3fe4e5f168b7066652eb/classical_instanton_symbols/lean/src/Lemmas/AIII3Witnesses.lean)

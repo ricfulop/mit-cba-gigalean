@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `3123eb6c0ac95b879a46b490ecda1de0184b14bd`
 - **Formal Proof Files:** `12` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/orlp__polyxor.jsonl.gz` (318 B)
-- **Upstream Git Size:** `188.0 KB` | **Stars:** `84` | **License:** `Zlib`
+- **Upstream Git Size:** `188.0 KB` | **Stars:** `85` | **License:** `Zlib`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-27T09:04:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
