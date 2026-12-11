@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `49` (out of `73` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alexodas__TruncatedSieveFlux.jsonl.gz` (995 B)
 - **Upstream Git Size:** `1.58 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-09T23:42:05Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-11T12:21:02Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Positive linear variance of periodic Möbius rounding errors.
 
 ## Agent Commands

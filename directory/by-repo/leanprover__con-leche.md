@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `1b8e4fc303b165f592d9db11b93bb9dae0224013`
 - **Formal Proof Files:** `1,397` (out of `2,805` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__con-leche.jsonl.gz` (14.6 KB)
-- **Upstream Git Size:** `100.01 MB` | **Stars:** `220` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `100.01 MB` | **Stars:** `221` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T20:17:54Z`
 - **Notes:** Official Lean FRO external Lean kernel checker with a formal proof of consistency.
 

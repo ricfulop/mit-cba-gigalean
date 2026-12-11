@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `65ff1aaf2f1ac93b25833643c6bfc9869c48b70d`
 - **Formal Proof Files:** `321` (out of `34,805` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/judegomila__zeta-explorer.jsonl.gz` (4.8 KB)
-- **Upstream Git Size:** `505.70 MB` | **Stars:** `17` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T17:57:46Z`
+- **Upstream Git Size:** `505.74 MB` | **Stars:** `17` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T07:27:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

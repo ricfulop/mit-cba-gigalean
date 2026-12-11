@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `7fffeb8c80fbe13f989f318c23cbb0dcf2230092`
 - **Formal Proof Files:** `40` (out of `72` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/acmepjz__lean-iwasawa.jsonl.gz` (950 B)
-- **Upstream Git Size:** `5.86 MB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-11-21T13:28:49Z`
+- **Upstream Git Size:** `6.23 MB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-12-11T12:07:08Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

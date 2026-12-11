@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2436f70e7bc29f81b7d1dbba15a5162a71c9fdfe`
 - **Formal Proof Files:** `104` (out of `195` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google__lean-virtio.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `3.94 MB` | **Stars:** `16` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.94 MB` | **Stars:** `20` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-11T01:57:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

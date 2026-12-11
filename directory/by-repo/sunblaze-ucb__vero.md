@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0a7325df9e9e6dbc275c0ad483b3d1cbe38d9b09`
 - **Formal Proof Files:** `975` (out of `1,456` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sunblaze-ucb__vero.jsonl.gz` (11.5 KB)
-- **Upstream Git Size:** `2.08 MB` | **Stars:** `125` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.08 MB` | **Stars:** `126` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T07:52:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e350b2a32888b005719a3cf49a5d8259c373f57b`
 - **Formal Proof Files:** `17,165` (out of `21,821` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chenson2018__finite-integral-ra.jsonl.gz` (110.0 KB)
-- **Upstream Git Size:** `46.15 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-07T09:36:56Z`
+- **Upstream Git Size:** `65.70 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-11T08:18:10Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands

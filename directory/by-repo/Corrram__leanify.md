@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f83b6a322c4f16d16ca21db304a59cee70dbce5c`
 - **Formal Proof Files:** `687` (out of `1,483` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Corrram__leanify.jsonl.gz` (6.9 KB)
-- **Upstream Git Size:** `25.32 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-10T21:52:00Z`
+- **Upstream Git Size:** `26.11 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-11T10:05:43Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `32` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/b-mehta__PrimeCert.jsonl.gz` (530 B)
 - **Upstream Git Size:** `4.10 MB` | **Stars:** `14` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-10T06:31:04Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-11T08:18:07Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

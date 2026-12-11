@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jamesyc/Turing
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b6a874d60f66294ba58f6c507e2739986acfcaa8`
-- **Formal Proof Files:** `10,930` (out of `11,244` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/jamesyc__BusyBeaver.jsonl.gz` (125.1 KB)
-- **Upstream Git Size:** `21.10 MB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T05:36:16Z`
+- **Pinned Commit (`main`):** `c82b9c4b5168ec994175ca488db01ffc7e011950`
+- **Formal Proof Files:** `10,957` (out of `11,274` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/jamesyc__BusyBeaver.jsonl.gz` (125.5 KB)
+- **Upstream Git Size:** `21.99 MB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T08:34:40Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Conditional two-sided ZF independence of the exact 171-state machine.
 
 ## Agent Commands
@@ -18,9 +18,9 @@ python3 scripts/gigalean.py fetch jamesyc/BusyBeaver --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 8,315 |
-| [`logic-foundations`](../by-domain/logic-foundations.md) | 1,286 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 971 |
+| [`number-theory`](../by-domain/number-theory.md) | 8,348 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 1,299 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 952 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 207 |
 | [`algebra`](../by-domain/algebra.md) | 44 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 36 |
@@ -39,8 +39,8 @@ python3 scripts/gigalean.py fetch jamesyc/BusyBeaver --dest .cache/checkouts
 | `number-theory` | `PA196` | 2,022 |
 | `number-theory` | `ZF207` | 1,148 |
 | `number-theory` | `ZF209` | 1,147 |
-| `computer-science-verification` | `Turing` | 880 |
-| `logic-foundations` | `Turing` | 480 |
+| `computer-science-verification` | `Turing` | 858 |
+| `logic-foundations` | `Turing` | 492 |
 | `number-theory` | `ZF192` | 471 |
 | `number-theory` | `ZF186` | 467 |
 | `number-theory` | `ZF180` | 464 |
@@ -50,30 +50,30 @@ python3 scripts/gigalean.py fetch jamesyc/BusyBeaver --dest .cache/checkouts
 | `number-theory` | `Vendor` | 361 |
 | `number-theory` | `I0-451` | 303 |
 | `logic-foundations` | `I0-469` | 259 |
-| `number-theory` | `Turing` | 158 |
+| `number-theory` | `Turing` | 166 |
+| `number-theory` | `.github` | 139 |
 | `number-theory` | `I0-387` | 118 |
-| `number-theory` | `.github` | 115 |
 | `number-theory` | `B279` | 112 |
-| `number-theory` | `I3-276` | 94 |
+| `number-theory` | `I3-276` | 95 |
 | `logic-foundations` | `I0-451` | 87 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`I0-451/ProofSources/I0451/Omega/ConcreteOmegaAlgebra.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/I0-451/ProofSources/I0451/Omega/ConcreteOmegaAlgebra.lean)
-- `algebra`: [`I0-451/ProofSources/I0451/Omega/ConcreteOmegaMulAlgebra.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/I0-451/ProofSources/I0451/Omega/ConcreteOmegaMulAlgebra.lean)
-- `algebra`: [`I3-334/ProofSources/I3_334/Proof/GuardedAlgebra.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/I3-334/ProofSources/I3_334/Proof/GuardedAlgebra.lean)
-- `analysis`: [`I0-387/formalization/I0_387/Source/Hilbert.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/I0-387/formalization/I0_387/Source/Hilbert.lean)
-- `analysis`: [`I0-387/formalization/I0_387/Source/OperatorRows.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/I0-387/formalization/I0_387/Source/OperatorRows.lean)
-- `analysis`: [`I0-451/ProofSources/I0451/Logic/HilbertPremises.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/I0-451/ProofSources/I0451/Logic/HilbertPremises.lean)
-- `category-theory`: [`PA196/ProofSources/PA196/Logic/Relational/SourceAdjunction.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/PA196/ProofSources/PA196/Logic/Relational/SourceAdjunction.lean)
-- `category-theory`: [`PA196/ProofSources/PA196/Logic/Relational/SourceWeakAdjunction.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/PA196/ProofSources/PA196/Logic/Relational/SourceWeakAdjunction.lean)
-- `combinatorics`: [`.github/checks/Imports/BerkeleyGraphCalibration.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/.github/checks/Imports/BerkeleyGraphCalibration.lean)
-- `combinatorics`: [`.github/checks/Imports/ClassGraphEmbedding.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/.github/checks/Imports/ClassGraphEmbedding.lean)
-- `combinatorics`: [`.github/checks/Imports/FunctionalGraph.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/.github/checks/Imports/FunctionalGraph.lean)
-- `computer-science-verification`: [`.github/checks/Imports/ProofCompilerComposition.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/.github/checks/Imports/ProofCompilerComposition.lean)
-- `computer-science-verification`: [`.github/checks/Imports/RegisterCompression.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/.github/checks/Imports/RegisterCompression.lean)
-- `computer-science-verification`: [`.github/checks/Imports/UnaryProtocol.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/.github/checks/Imports/UnaryProtocol.lean)
-- `hardware-circuits-zk`: [`.github/checks/Imports/UnaryHardware.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/.github/checks/Imports/UnaryHardware.lean)
-- `hardware-circuits-zk`: [`I0-469/ProofSources/I0469/DecoderLookup.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/I0-469/ProofSources/I0469/DecoderLookup.lean)
-- `hardware-circuits-zk`: [`I0-469/ProofSources/I0469/DecoderLookupData.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/I0-469/ProofSources/I0469/DecoderLookupData.lean)
-- `information-game-theory`: [`.github/checks/Imports/InternalGame.lean`](https://github.com/jamesyc/BusyBeaver/blob/b6a874d60f66294ba58f6c507e2739986acfcaa8/.github/checks/Imports/InternalGame.lean)
+- `algebra`: [`I0-451/ProofSources/I0451/Omega/ConcreteOmegaAlgebra.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/I0-451/ProofSources/I0451/Omega/ConcreteOmegaAlgebra.lean)
+- `algebra`: [`I0-451/ProofSources/I0451/Omega/ConcreteOmegaMulAlgebra.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/I0-451/ProofSources/I0451/Omega/ConcreteOmegaMulAlgebra.lean)
+- `algebra`: [`I3-334/ProofSources/I3_334/Proof/GuardedAlgebra.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/I3-334/ProofSources/I3_334/Proof/GuardedAlgebra.lean)
+- `analysis`: [`I0-387/formalization/I0_387/Source/Hilbert.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/I0-387/formalization/I0_387/Source/Hilbert.lean)
+- `analysis`: [`I0-387/formalization/I0_387/Source/OperatorRows.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/I0-387/formalization/I0_387/Source/OperatorRows.lean)
+- `analysis`: [`I0-451/ProofSources/I0451/Logic/HilbertPremises.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/I0-451/ProofSources/I0451/Logic/HilbertPremises.lean)
+- `category-theory`: [`PA196/ProofSources/PA196/Logic/Relational/SourceAdjunction.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/PA196/ProofSources/PA196/Logic/Relational/SourceAdjunction.lean)
+- `category-theory`: [`PA196/ProofSources/PA196/Logic/Relational/SourceWeakAdjunction.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/PA196/ProofSources/PA196/Logic/Relational/SourceWeakAdjunction.lean)
+- `combinatorics`: [`.github/checks/Imports/BerkeleyGraphCalibration.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/.github/checks/Imports/BerkeleyGraphCalibration.lean)
+- `combinatorics`: [`.github/checks/Imports/ClassGraphEmbedding.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/.github/checks/Imports/ClassGraphEmbedding.lean)
+- `combinatorics`: [`.github/checks/Imports/FunctionalGraph.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/.github/checks/Imports/FunctionalGraph.lean)
+- `computer-science-verification`: [`.github/checks/Imports/CGB2RelationCompiler.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/.github/checks/Imports/CGB2RelationCompiler.lean)
+- `computer-science-verification`: [`.github/checks/Imports/CheckedSigmaCompiler.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/.github/checks/Imports/CheckedSigmaCompiler.lean)
+- `computer-science-verification`: [`.github/checks/Imports/GenericCompiler.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/.github/checks/Imports/GenericCompiler.lean)
+- `hardware-circuits-zk`: [`.github/checks/Imports/UnaryHardware.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/.github/checks/Imports/UnaryHardware.lean)
+- `hardware-circuits-zk`: [`I0-469/ProofSources/I0469/DecoderLookup.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/I0-469/ProofSources/I0469/DecoderLookup.lean)
+- `hardware-circuits-zk`: [`I0-469/ProofSources/I0469/DecoderLookupData.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/I0-469/ProofSources/I0469/DecoderLookupData.lean)
+- `information-game-theory`: [`.github/checks/Imports/InternalGame.lean`](https://github.com/jamesyc/BusyBeaver/blob/c82b9c4b5168ec994175ca488db01ffc7e011950/.github/checks/Imports/InternalGame.lean)

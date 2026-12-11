@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LionSR/QICLean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3dd75e7331b4fd7d5473d3ab213692556afd15a6`
+- **Pinned Commit (`main`):** `476c99ebf3866f2ef16565926945b9892886720e`
 - **Formal Proof Files:** `2,479` (out of `3,352` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LionSR__QICLean.jsonl.gz` (34.0 KB)
-- **Upstream Git Size:** `43.86 MB` | **Stars:** `15` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-10T20:13:44Z`
+- **Upstream Git Size:** `43.77 MB` | **Stars:** `15` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-11T11:59:17Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch LionSR/QICLean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`QICLean/Algebra.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Algebra.lean)
-- `algebra`: [`QICLean/Algebra/Cohomology.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Algebra/Cohomology.lean)
-- `algebra`: [`QICLean/Algebra/Cohomology/CocycleCohomology.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Algebra/Cohomology/CocycleCohomology.lean)
-- `analysis`: [`QICLean/Analysis/Calculus.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Analysis/Calculus.lean)
-- `analysis`: [`QICLean/Analysis/Calculus/CauchyTransform.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Analysis/Calculus/CauchyTransform.lean)
-- `analysis`: [`QICLean/Analysis/Calculus/DifferentiableInnerAction.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Analysis/Calculus/DifferentiableInnerAction.lean)
-- `combinatorics`: [`QICLean/Channel/FixedPoint/DirectSum/DirectSumBlockPermutation.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Channel/FixedPoint/DirectSum/DirectSumBlockPermutation.lean)
-- `combinatorics`: [`QICLean/Channel/Peripheral/Cycles/DensityBlockFacePermutation.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Channel/Peripheral/Cycles/DensityBlockFacePermutation.lean)
-- `combinatorics`: [`QICLean/Channel/Peripheral/Cycles/DirectSumFacePermutation.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Channel/Peripheral/Cycles/DirectSumFacePermutation.lean)
-- `computer-science-verification`: [`QICLean/Channel/PartialTrace/ProtocolDensityError.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Channel/PartialTrace/ProtocolDensityError.lean)
-- `computer-science-verification`: [`QICLean/Channel/Schwarz/ChoiCompression.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Channel/Schwarz/ChoiCompression.lean)
-- `computer-science-verification`: [`QICLean/Channel/Semigroup/ReducibleQDS/GeneratorCompression.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Channel/Semigroup/ReducibleQDS/GeneratorCompression.lean)
-- `geometry-topology`: [`QICLean/ManyBody/Replica/BandMetric.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/ManyBody/Replica/BandMetric.lean)
-- `geometry-topology`: [`QICLean/ManyBody/Replica/BandMetric/Energy.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/ManyBody/Replica/BandMetric/Energy.lean)
-- `geometry-topology`: [`QICLean/ManyBody/Replica/BandMetric/LeafMeasure.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/ManyBody/Replica/BandMetric/LeafMeasure.lean)
-- `hardware-circuits-zk`: [`QICLean/Circuit.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Circuit.lean)
-- `hardware-circuits-zk`: [`QICLean/Circuit/Algorithm.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Circuit/Algorithm.lean)
-- `hardware-circuits-zk`: [`QICLean/Circuit/Algorithm/PhaseAmplitude.lean`](https://github.com/LionSR/QICLean/blob/3dd75e7331b4fd7d5473d3ab213692556afd15a6/QICLean/Circuit/Algorithm/PhaseAmplitude.lean)
+- `algebra`: [`QICLean/Algebra.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Algebra.lean)
+- `algebra`: [`QICLean/Algebra/Cohomology.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Algebra/Cohomology.lean)
+- `algebra`: [`QICLean/Algebra/Cohomology/CocycleCohomology.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Algebra/Cohomology/CocycleCohomology.lean)
+- `analysis`: [`QICLean/Analysis/Calculus.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Analysis/Calculus.lean)
+- `analysis`: [`QICLean/Analysis/Calculus/CauchyTransform.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Analysis/Calculus/CauchyTransform.lean)
+- `analysis`: [`QICLean/Analysis/Calculus/DifferentiableInnerAction.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Analysis/Calculus/DifferentiableInnerAction.lean)
+- `combinatorics`: [`QICLean/Channel/FixedPoint/DirectSum/DirectSumBlockPermutation.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Channel/FixedPoint/DirectSum/DirectSumBlockPermutation.lean)
+- `combinatorics`: [`QICLean/Channel/Peripheral/Cycles/DensityBlockFacePermutation.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Channel/Peripheral/Cycles/DensityBlockFacePermutation.lean)
+- `combinatorics`: [`QICLean/Channel/Peripheral/Cycles/DirectSumFacePermutation.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Channel/Peripheral/Cycles/DirectSumFacePermutation.lean)
+- `computer-science-verification`: [`QICLean/Channel/PartialTrace/ProtocolDensityError.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Channel/PartialTrace/ProtocolDensityError.lean)
+- `computer-science-verification`: [`QICLean/Channel/Schwarz/ChoiCompression.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Channel/Schwarz/ChoiCompression.lean)
+- `computer-science-verification`: [`QICLean/Channel/Semigroup/ReducibleQDS/GeneratorCompression.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Channel/Semigroup/ReducibleQDS/GeneratorCompression.lean)
+- `geometry-topology`: [`QICLean/ManyBody/Replica/BandMetric.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/ManyBody/Replica/BandMetric.lean)
+- `geometry-topology`: [`QICLean/ManyBody/Replica/BandMetric/Energy.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/ManyBody/Replica/BandMetric/Energy.lean)
+- `geometry-topology`: [`QICLean/ManyBody/Replica/BandMetric/LeafMeasure.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/ManyBody/Replica/BandMetric/LeafMeasure.lean)
+- `hardware-circuits-zk`: [`QICLean/Circuit.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Circuit.lean)
+- `hardware-circuits-zk`: [`QICLean/Circuit/Algorithm.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Circuit/Algorithm.lean)
+- `hardware-circuits-zk`: [`QICLean/Circuit/Algorithm/PhaseAmplitude.lean`](https://github.com/LionSR/QICLean/blob/476c99ebf3866f2ef16565926945b9892886720e/QICLean/Circuit/Algorithm/PhaseAmplitude.lean)
