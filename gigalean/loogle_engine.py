@@ -587,19 +587,42 @@ def build_decls_sqlite_fts(
     fp = _decls_fingerprint(repo_root)
 
     baked = (repo_root / ".cache" / "gigalean_decls.db").resolve()
+    is_volume_target = (
+        target != baked
+        or bool(os.environ.get("GIGALEAN_DECLS_DB", "").strip())
+        or str(target).startswith("/data/")
+    )
     if not force:
-        for candidate in dict.fromkeys((target, baked)):
-            if not candidate.is_file():
-                continue
+        # Guard 1: NEVER rebuild/overwrite an existing persistent volume DB (e.g. 48 GB /data/gigalean_decls.db)
+        # even if a transient WAL checkpoint lock occurs during background incremental indexing.
+        if target.is_file() and target.stat().st_size > 0:
             try:
-                with sqlite3.connect(f"{candidate.as_uri()}?mode=ro", uri=True) as conn:
+                with sqlite3.connect(f"{target.as_uri()}?mode=ro", uri=True, timeout=15.0) as conn:
+                    conn.execute("PRAGMA busy_timeout=15000")
                     meta = dict(conn.execute("SELECT key, value FROM meta"))
-                if candidate == target and meta.get("mode") == "volume" and int(meta.get("decl_count", 0)) > 0:
+                if meta.get("mode") == "volume" and int(meta.get("decl_count", 0)) > 0:
+                    return target
+                if is_volume_target and int(meta.get("decl_count", 0)) > 0:
                     return target
                 if meta.get("fingerprint") == fp:
-                    return candidate
+                    return target
+            except sqlite3.OperationalError:
+                # Transient lock (e.g. `database is locked` during WAL checkpoint) on an existing
+                # volume or large DB must NEVER trigger a destructive static rebuild.
+                if is_volume_target or target.stat().st_size > 50_000_000:
+                    return target
             except (sqlite3.Error, ValueError):
-                continue
+                if target.stat().st_size > 500_000_000:
+                    return target
+
+        if baked != target and baked.is_file():
+            try:
+                with sqlite3.connect(f"{baked.as_uri()}?mode=ro", uri=True, timeout=15.0) as conn:
+                    meta = dict(conn.execute("SELECT key, value FROM meta"))
+                if meta.get("fingerprint") == fp:
+                    return baked
+            except (sqlite3.Error, ValueError):
+                pass
 
     uniq = f"{os.getpid()}.{threading.get_ident()}"
     tmp = target.with_name(f"{target.name}.{uniq}.tmp")
@@ -682,6 +705,13 @@ def build_decls_sqlite_fts(
         conn.close()
 
     try:
+        # Guard 2: Never let a small static-shard rebuild overwrite a much larger existing DB.
+        if not force and target.is_file():
+            existing_sz = target.stat().st_size
+            tmp_sz = tmp.stat().st_size if tmp.exists() else 0
+            if existing_sz > max(50_000_000, tmp_sz * 2):
+                tmp.unlink(missing_ok=True)
+                return target
         tmp.replace(target)
     except Exception:
         if tmp.exists():
@@ -988,7 +1018,8 @@ class GigaLeanLoogleEngine:
     def index_stats(self, *, include_repos: bool = False) -> dict[str, Any]:
         db = self.ensure_db()
         try:
-            with sqlite3.connect(f"file:{db}?mode=ro", uri=True) as conn:
+            with sqlite3.connect(f"file:{db}?mode=ro", uri=True, timeout=15.0) as conn:
+                conn.execute("PRAGMA busy_timeout=15000")
                 meta = dict(conn.execute("SELECT key, value FROM meta").fetchall())
                 out: dict[str, Any] = {
                     "decl_count": int(meta.get("decl_count", 0)),
@@ -1082,7 +1113,8 @@ class GigaLeanLoogleEngine:
         seen_row_keys: set[tuple[str, str, str, int]] = set()
         query_timeout = max(0.2, float(os.environ.get("GIGALEAN_SQLITE_QUERY_TIMEOUT_SEC", "3.0") or "3.0"))
         deadline_mono = time.monotonic() + query_timeout
-        with sqlite3.connect(f"file:{db}?mode=ro", uri=True) as conn:
+        with sqlite3.connect(f"file:{db}?mode=ro", uri=True, timeout=15.0) as conn:
+            conn.execute("PRAGMA busy_timeout=15000")
             conn.execute("PRAGMA mmap_size=536870912")
             conn.execute("PRAGMA cache_size=-65536")
             conn.set_progress_handler(lambda: 1 if time.monotonic() > deadline_mono else 0, 10000)

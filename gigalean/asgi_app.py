@@ -529,8 +529,11 @@ class ProductionGigaLeanRuntime:
             out = dict(cached[1])
         else:
             fresh = self.core.loogle.index_stats(include_repos=include_repos)
-            self._ts_stats_cache[include_repos] = (now, fresh)
-            out = dict(fresh)
+            if int(fresh.get("decl_count") or 0) == 0 and cached is not None and int(cached[1].get("decl_count") or 0) > 0:
+                out = dict(cached[1])
+            else:
+                self._ts_stats_cache[include_repos] = (now, fresh)
+                out = dict(fresh)
         out["auto_sync"] = self.decl_autosync.status()
         return out
 
