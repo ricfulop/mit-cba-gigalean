@@ -1,0 +1,734 @@
+\pdfoutput=1
+\documentclass[11pt]{article}
+\usepackage[margin=2.45cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{setspace}
+\setstretch{1.15}
+\usepackage{lineno}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\usepackage[super,sort&compress,comma]{natbib}
+\setcitestyle{super,open={},close={}}
+\usepackage[hidelinks]{hyperref}
+\usepackage[font=small,labelfont=bf]{caption}
+\DeclareCaptionLabelSeparator{pipe}{ $\mid$ }
+\captionsetup[figure]{name=Fig.,labelsep=pipe}
+\captionsetup[table]{name=Table,labelsep=pipe}
+\setlength{\emergencystretch}{2.5em}
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.75}
+\makeatletter
+\g@addto@macro{\UrlBreaks}{\do\/\do-\do\_\do\.\do\:}
+\renewcommand\@biblabel[1]{#1.}
+\makeatother
+
+\hypersetup{
+  pdftitle={GigaLean: Toward a Global Library of Formal Knowledge},
+  pdfauthor={Ric Fulop, Neil Gershenfeld}
+}
+
+\title{\textbf{GigaLean: Toward a Global Library of Formal Knowledge}}
+\author{Ric Fulop\textsuperscript{1,*} \quad and \quad Neil Gershenfeld\textsuperscript{1}}
+\date{}
+
+\begin{document}
+\maketitle
+\vspace{-1.2em}
+\noindent\textsuperscript{1}Center for Bits and Atoms, Massachusetts Institute of Technology, Cambridge, MA, USA.\\
+\textsuperscript{*}e-mail: \texttt{ricfulop@mit.edu}
+
+\medskip
+\linenumbers
+
+\begin{abstract}
+\noindent
+Automated theorem provers increasingly generate machine-checked mathematics across hundreds of independent Lean~4 repositories rather than a single monolithic library. Between January 2022 and December 2026, tracked public Lean~4 source files grew more than 500-fold to 2.86 million files across 1,480 repositories, accelerating to a 30.5-day doubling time in late 2026 as core libraries shrank from 41.7\% to 1.4\% of the corpus. Because existing retrieval tools index only core packages, provers repeatedly re-derive missing prerequisites at high compute cost. Here we present GigaLean, an open discovery index and verified-memory infrastructure covering 2.87 million formal files, 84.82 million declarations, and 28,366 formalized papers across 1,484 repositories. Across three frontier language models, cross-repository retrieval and persistent Verified Block Models (VBMs) lift non-Mathlib theorem proving from 50.9\% to 78.3\%. On problems missing eight prerequisites, persistent verified memory raises success from 14.7\% unaided to 60.0\% and transfers directly across model families without retraining (64.7\% cross-model success, 100\% kernel-verified causal reliance), breaking even within one downstream task. GigaLean is publicly available at \url{https://gigalean.org}.
+\end{abstract}
+
+% ==========================================================================
+% MAIN TEXT (Target: ~3,200-3,500 words excluding Abstract, Methods, Legends)
+% ==========================================================================
+
+\section*{Introduction}
+
+A formal proof can be checked mechanically, yet it cannot be reused until it can be found. For decades, formal verification advanced through landmark individual projects such as CompCert\cite{leroy2009compcert}, seL4\cite{klein2009sel4}, Flyspeck\cite{hales2017flyspeck}, and the Liquid Tensor Experiment\cite{scholze2022lte}, alongside unified community libraries led by Mathlib\cite{mathlib2020,mathlib4} in Lean~4\cite{deMoura2021lean4}. That centralized model no longer matches how formal knowledge is produced. Machine-assisted proving has moved verification out of single core libraries and into more than a thousand independently maintained public repositories spanning mathematics, software verification, hardware, physics, and statutory law. Finding relevant lemmas, inspecting their assumptions, and composing them into new derivations has become a primary bottleneck for both human mathematicians and automated provers.
+
+Recent progress in automated mathematical discovery makes that bottleneck acute. In an empirical census of roughly 1,100 named open problems tracked since 1975 in zbMATH Open, Binder\cite{binder2026mathocalypse} recorded 32 reported resolutions among the top 100 problems between May and December 2026, exceeding the 31 recorded across 1992--2025, and 95 reported resolutions among the top 300 (88 involving artificial intelligence or human--AI teams and 7 human-only). Yet the underlying status ledger reveals a wide verification gap (Extended Data Fig.~\ref{edfig:mathocalypse}). Within the top-300 surge, 39 claims were checked in Lean~4 and 14 were human-accepted, while 42 remained unverified; within the top-100 increment, 16 were Lean-checked, 4 human-accepted, and 12 unverified. Even when systems achieved full formalization, missing library prerequisites dominated cost. Binder estimated roughly \$300,000 in model inference across typical attempts versus approximately \$7~million overall, attributing a \$170,000 Lean formalization of the Riemann Hypothesis\cite{leanfro2026rh} largely to re-formalizing unavailable background lemmas.
+
+Neural theorem proving has progressed rapidly from early generative provers\cite{polu2020gptf,lample2022htps} to Olympiad-level neuro-symbolic and reinforcement-learning systems such as AlphaGeometry\cite{trinh2024alphageometry}, AlphaProof\cite{hubert2025alphaproof}, and DeepSeek-Prover-V2\cite{ren2025deepseekproverv2}. External retrieval infrastructure, however, remains anchored to core packages or static snapshots (Extended Data Table~\ref{edtab:related}). Loogle\cite{loogle} searches compiled Mathlib and core packages, LeanSearch and LeanSearch~v2\cite{leansearch2024,leansearchv2} embed Mathlib and selected projects, LeanExplore\cite{leanexplore2025} indexes nine listed packages, LeanDojo\cite{leandojo2023} extracts traced benchmarks, TheoremGraph\cite{kurgan2026theoremgraph} maps 25 formal projects alongside arXiv statements, and Lean Reservoir\cite{reservoir} tracks package manifests without declaration search. Meanwhile, large public formal collections including Formal Papers\cite{formalpapers}, TauCeti\cite{tauceti}, Left to Solve\cite{lefttosolve2026}, and the Isabelle Archive of Formal Proofs\cite{afp} sit across separate repositories. Continual-learning provers such as LeanAgent\cite{kumarappan2025leanagent} adapt across repositories by updating a single model's weights, which keeps accumulated skill tied to one architecture.
+
+Here we ask whether machine-verified mathematics can accumulate and transfer independently of model weights through shared cross-repository discovery, bounded-context retrieval, and kernel-checked persistence. We introduce GigaLean, an open infrastructure separating three architectural layers: global repository discovery and provenance tracking, recursive language model (RLM)\cite{zhang2025rlm,volpini2026rlmonkg,zhang2026rlmcg} declaration retrieval and signature slicing, and persistent Verified Block Model (VBM)\cite{fulop2026vbm} storage with revision-pinned dependency retraction. Beyond corpus and microbenchmark evaluations, we test Lean~4.36.0 proving across 27 controlled sweeps (5,580 runs) spanning Claude Opus~5.5, GPT-6.2-Sol, and Gemini~4~Neon on a frozen December~8, 2026 index, measuring repository-cohort discovery, standalone and multi-hop composition, eight-wave knowledge accumulation, cross-model proof transfer, and compute amortization.
+
+\section*{Results}
+
+\subsection*{Rapid growth beyond monolithic libraries}
+
+To measure organic Lean~4 expansion without conflating growth with crawler discovery, we reconstructed \texttt{.lean} file trajectories across all 1,480 Lean~4 repositories in our December~11, 2026 snapshot (2,858,261 files; Fig.~\ref{fig:ecosystem}a,b and Supplementary Table~\ref{suptab:timeline}). Exact first-parent \texttt{git ls-tree} commit snapshots covered 72 of the 75 largest repositories (2,135,850 files, 74.7\%); the remaining repositories (25.3\%, including three late-2026 high-volume repositories that exceeded clone timeouts) were linearly interpolated between GitHub creation and last-push timestamps (Methods). Because this reconstruction tracks surviving repositories present on December~11, early counts remain subject to survivorship and discovery bias.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figs/fig_nmi_main1_ecosystem.pdf}
+\caption{\textbf{Rapid growth, cohort shift, and domain diversification of distributed formal knowledge.} \textbf{a}, Semi-log trajectory across all 1,480 tracked Lean~4 repositories from January~1, 2022 to December~11, 2026 (5,452 to 2,858,261 \texttt{.lean} files; 74.7\% from exact commit trees in 72 large repositories and 25.3\% interpolated from GitHub timestamps), compared with the 2022--2025 exponential baseline (102.6\% CAGR, 358.7-day doubling; dashed extrapolation reaching 178,418 files), the non-agent sensitivity curve excluding Frontier and Agent repositories (1,254,116 files; 4.9-fold in 101 days, 44.1-day doubling), and Core libraries (39,105 files, 1.4\%). \textbf{b}, Stacked cohort totals from September~1 to December~11, 2026 (101 days, $+2.57\times 10^{6}$ \texttt{.lean} files, $+25.4\text{k}$ per day), separating Frontier and Agent corpora (56.1\%), Community repositories (33.5\%), Formal Papers archives (9.0\%), and Core libraries (1.4\%). \textbf{c}, Distribution of 24,784 indexed papers in year-partitioned Formal Papers archives by original source publication year (2004--2026), showing coverage extending directly into current research literature rather than formalization dates. \textbf{d}, Indexed formal source files across eight applied and cross-disciplinary domains beyond pure mathematics (561,541 files on December~11, 2026; Methods).}
+\label{fig:ecosystem}
+\end{figure}
+
+Public formal mathematics underwent a sharp late-2026 acceleration alongside a structural shift away from monolithic libraries. From January~1, 2022 to January~1, 2026, tracked \texttt{.lean} files grew steadily from 5,452 across 95 repositories to 91,776 across 597 repositories (102.6\% CAGR; 358.7-day doubling). Over the 101 days from September~1 to December~11, 2026, the corpus jumped 9.9-fold from 288,257 to 2,858,261 files ($+2.57$ million files; $+25{,}446$ per day), compressing doubling time to 30.5 days (11.8 times faster than 2022--2025 and 16.0 times above its 178,418-file December~11 extrapolation). Over October~1--December~11, doubling compressed further to 28.9 days (12.4 times faster). Across 2022--2026, Lean~4 files expanded 524.3-fold (31.1-fold and $+883$ repositories in 2026 alone). Two checks rule out crawler or bulk-agent artifacts: restricting the reconstruction to the earlier December~8 cohort of 452 repositories showed the same inflection (468.9-fold overall, 26.5-day doubling), and removing all Frontier and Agent repositories (1,604,145 files) leaves 1,254,116 files across Core, Community, and Formal Papers projects that still grew 14.0-fold in 2026 and 4.9-fold over those 101 days (44.1-day doubling; Fig.~\ref{fig:ecosystem}a).
+
+Simultaneously, core libraries ceased to hold most public formal code. The Core cohort (\texttt{mathlib4}, \texttt{lean4}, \texttt{cslib}, \texttt{cslib-frontier}, \texttt{physlib}, and \texttt{batteries}) grew 17.2-fold to 39,105 files yet fell from 41.7\% of tracked files in January 2022 to 1.4\% on December~11, 2026, alongside Frontier and Agent corpora (56.1\%), Community projects (33.5\%), and Formal Papers archives (9.0\%). Querying core libraries alone therefore misses 98.6\% of indexed Lean~4 files.
+
+The December~11 snapshot (2,869,108 files across 1,484 repositories, adding 10,847 files across Isabelle AFP\cite{afp}, Rocq MathComp, Metamath, and one multi-assistant archive) shows formalization spreading into current literature and applied fields (Fig.~\ref{fig:ecosystem}c,d, Extended Data Fig.~\ref{edfig:scale}a, and Supplementary Table~\ref{suptab:tiers}). The catalog indexes 28,366 formalized papers plus 1,043 AFP entries; within year-partitioned Formal Papers archives, source publication dates peak sharply in recent years, reaching 4,843 papers published in 2026 (Fig.~\ref{fig:ecosystem}c). Beyond pure mathematics, eight applied domains account for 561,541 files (Fig.~\ref{fig:ecosystem}d), led by computer science and verification (246,779), statutory law and policy (102,757), tensors, machine learning, and GPU kernels (86,110), theoretical physics (56,476), optimization (30,132), and hardware and zero-knowledge circuits (18,425).
+
+At the declaration level, GigaLean's hosted Lean~4 index reached 84,823,636 parsed declarations across 1,471 repositories on December~11, up from 74,452,987 local declarations across 454 repositories on December~8. Under identical parsing rules, \texttt{mathlib4} contributed 239,154 declarations, placing GigaLean at 355 times Mathlib, 273 times the LeanSearch~v2 Mathlib corpus (310,579)\cite{leansearchv2corpus}, and 219 times TheoremGraph's 25-project graph (388,105)\cite{kurgan2026theoremgraph}. These counts cover surface headers across definitions, abbreviations, structures, theorems, and lemmas (Supplementary Table~\ref{suptab:bench}), including generated helper declarations and repeated results. The largest source, \texttt{open-goat/pequalnp-proofs}, contributed 34.10 million declarations (40.2\%); excluding it leaves 50.72 million declarations across 1,470 repositories (212 times Mathlib). Auxiliary definitions and generated lemmas still supply search targets for downstream proving, while requiring deduplication, provenance tiers, and independent kernel verification.
+
+\subsection*{Architecture, coordination, and system scale}
+
+GigaLean decouples global discovery from formal soundness across three layers (Fig.~\ref{fig:arch}). Layer~1 aggregates repositories from Lean Reservoir\cite{reservoir}, active research organizations, GitHub queries, Lean Zulip feeds, and community submissions, pruning un-forked clone mirrors (874,799 redundant paths removed in the frozen baseline; 10 mirrors filtered on December~11; Supplementary Table~\ref{suptab:timeline}). Deterministic gzipped metadata shards occupy 32.97~MiB (full checkout 126.9~MiB), indexing 146.99~GiB of upstream Git histories (134.18~GiB Lean~4), a 4,566-fold smaller metadata footprint than cloning upstream sources (Extended Data Fig.~\ref{edfig:scale}b and Supplementary Table~\ref{suptab:storage}). Repositories carry provenance tiers (\texttt{verified\_core}, 31 repos; \texttt{curated}, 269; \texttt{community}, 1,184) that guide filtering without implying theorem-level soundness.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.76\linewidth]{figs/fig_nmi_main2_architecture.pdf}
+\caption{\textbf{Decoupled three-layer architecture separating cross-repository discovery, bounded retrieval, kernel verification, and cross-model VBM persistence.} Layer~1 indexes distributed Lean~4 and cross-assistant repositories into deduplicated 33~MiB metadata shards with provenance tiers and an impact-ranked Missing Lemma Leaderboard. Layer~2 exposes bounded-context FTS5 search, syntax Type Search, signature slicing, and deterministic Lean-to-English reading to research agents and RLM interfaces. Assembled proof drafts pass through an external Lean kernel check and transitive axiom audit in a pinned environment before entering Layer~3 (VBM), where compiled verified blocks support cross-model reuse (right loop) while six-hourly upstream revision tracking drives transitive retraction of stale dependents (left loop).}
+\label{fig:arch}
+\end{figure}
+
+Layer~2 provides bounded-context access via Python, CLI, REST, and Model Context Protocol (MCP) endpoints, combining SQLite FTS5 file and paper search with two-phase syntax Type Search (optionally interleaved 2:1 with live Mathlib \texttt{.olean} results from Loogle\cite{loogle}) and declaration signature slicing that strips proof bodies while flagging local \texttt{sorry} or \texttt{axiom} tokens. Three live coordination services complement search: a Missing Lemma Leaderboard ranking 383 high-impact open targets (197 \texttt{@[megatheorem]} axioms supporting 1,938 downstream corollaries, 178 flagship \texttt{sorry}s, and 8 blueprint axioms across 17 repositories) for autonomous proving fleets; 830 attributed researcher and lab profiles (603 researchers, 227 organizations; 1,512 attributions); and a deterministic, zero-LLM Lean-to-English reader paired with differential-testing audits from Diffo\cite{he2026diffo} (18 audited repositories surfacing 143 specification-versus-implementation discrepancies, 37 fixed upstream).
+
+Layer~3 persists kernel-checked derivations in a SQLite Verified Block Model store\cite{fulop2026vbm}. Every candidate proof must elaborate in a pinned Lean environment and pass transitive axiom auditing before storage keyed by statement hash alongside pinned dependency tuples (\texttt{repo}, \texttt{path}, \texttt{pinned\_sha}). Six-hourly tip updates drive fail-closed transitive retraction of affected blocks and downstream dependents whenever pinned upstream paths change or current revisions are absent.
+
+Local microbenchmarks (excluding network transfer and model inference; Extended Data Figs.~\ref{edfig:latency}--\ref{edfig:vbm} and Supplementary Tables~\ref{suptab:bench}--\ref{suptab:vbm}) confirm fast retrieval and exact invalidation. Warm FTS5 search ran at 2.74\,ms median latency (p95 10.94\,ms; $n = 50$). Across 200 stratified known-target Type Search queries (limit 25), scaling from the 4.37M portable index to the frozen 74.45M full index raised median latency from 4.32\,ms to 18.49\,ms (p95 279.69\,ms) while lowering target Recall@25 from 71.0\% to 63.5\% under bounded FTS5 narrowing ($\le 1{,}000$ rows). Across 100 Lean~4 modules (2,113 declarations), signature slicing cut lexical tokens 4.99-fold (characters 5.38-fold) at 0.49\,ms median parse time. Across 300 DAG invalidation trials up to $N = 10{,}000$ blocks, transitive retraction achieved 100\% recall and 0\% false retractions against an independent BFS oracle (1.15--119.50\,ms at $N = 10{,}000$) and retracted the exact two broken blocks in 3.52\,ms during a live Lean~4.36.0 mutation test while preserving a control theorem.
+
+\subsection*{Cross-repository discovery and standalone proving}
+
+To test whether ecosystem expansion directly improves proving, we evaluated 30 late-2026 non-Mathlib formal-paper tasks (13 papers) across four cumulative repository cohorts filtered by GitHub inception date on the frozen December~8 index: \texttt{T0} (January 2024; 106 repos), \texttt{T1} (September 2026; 305 repos), \texttt{T2} (November 2026; 339 repos), and \texttt{T3} (December~8, 2026; 453 repos), versus unaided proving (\textbf{A}) across Claude Opus~5.5, GPT-6.2-Sol, and Gemini~4~Neon (450 runs; Fig.~\ref{fig:disc_comp}a--c and Extended Data Table~\ref{edtab:disc_comp}). Because pre-cutoff cohorts retain December~8 repository heads rather than commit-pinned 2024 trees, \texttt{T0} acts as a conservative upper bound on historical contents.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figs/fig_nmi_main3_discovery_proving.pdf}
+\caption{\textbf{Ecosystem coverage drives formal discovery and lifts non-Mathlib theorem proving across three frontier models.} \textbf{a--c}, Kernel-verified pass rates on 30 late-2026 non-Mathlib formal-paper tasks (450 runs) comparing unaided baselines (\textbf{A}, dashed grey line with 95\% CI band) against RLM + GigaLean retrieval filtered by repository inception cutoff (\texttt{T0}: 2024-01; \texttt{T1}: 2026-09; \texttt{T2}: 2026-11; \texttt{T3}: 2026-12-08) for Claude Opus~5.5 (\textbf{a}), GPT-6.2-Sol (\textbf{b}), and Gemini~4~Neon (\textbf{c}), showing strictly monotonic improvement on every model ($+22.2$\,pp pooled \texttt{T3} vs.\ \textbf{A}, Holm-adjusted $p = 0.0391$). \textbf{d}, Five-condition standalone proving across 149 tasks from 34 papers (2,235 runs; 95\% bootstrap CIs) comparing \textbf{A} (Model only), \textbf{B} (Mathlib search), \textbf{C} (flat GigaLean), \textbf{D} (RLM + GigaLean), and \textbf{E} (RLM + GigaLean + scoped VBM). \textbf{e}, Three-model pooled pass rates split by benchmark stratum (267 non-Mathlib attempts, 180 Hard Mathlib attempts), showing that Mathlib-only search fails outside core libraries (53.6\% vs.\ 50.9\% unaided) whereas cross-repository retrieval and VBM reach 78.3\% ($+27.3$\,pp, Holm $p = 0.0159$; Extended Data Tables~\ref{edtab:disc_comp} and \ref{edtab:stats_cost}).}
+\label{fig:disc_comp}
+\end{figure}
+
+Pooled pass rates increased strictly monotonically across cohorts, rising from 52.2\% unaided (47/90) to 56.7\% (\texttt{T0}), 62.2\% (\texttt{T1}), 66.7\% (\texttt{T2}), and 74.4\% at \texttt{T3} (67/90), a $+22.2$\,pp gain over \textbf{A} (95\% paper-clustered CI $+9.6$ to $+36.7$\,pp, Holm $p = 0.0391$) and $+17.8$\,pp over \texttt{T0} (clustered $p = 0.0391$). All three models improved individually (Sol 80.0\% vs.\ 56.7\%, Neon 73.3\% vs.\ 46.7\%, Opus 70.0\% vs.\ 53.3\%). From \texttt{T0} to \texttt{T3}, non-Mathlib retrieval recall rose from 0.000 to 0.629, cross-repository lemma reuse rose from 21 to 52 (vs.\ 12 unaided), output tokens per solve dropped 59.0\% (22,610 to 9,261), and cost per solve fell from \$0.431 to \$0.303.
+
+We next ran a matched-budget five-condition evaluation (12 turns, 4 Lean checks, 900\,s cap, fail-closed leakage guards; Methods) across 149 standalone tasks from 34 papers: 89 non-Mathlib and 60 Hard Mathlib targets (2,235 runs; Fig.~\ref{fig:disc_comp}d,e and Extended Data Table~\ref{edtab:disc_comp}). Searching Mathlib alone (\textbf{B}) yielded no practical gain over unaided proving (\textbf{A}): 55.7\% versus 55.5\% overall, and 53.6\% versus 50.9\% outside Mathlib. Cross-repository retrieval produced the decisive lift. On the 89 non-Mathlib tasks ($n = 267$), pass rates jumped to 73.4\% with flat GigaLean (\textbf{C}), 74.5\% with RLM retrieval (\textbf{D}), and 78.3\% with precision-scoped VBM (\textbf{E}; 209/267, $+27.3$\,pp over \textbf{A}, 95\% CI $+16.7$ to $+35.8$\,pp, Holm $p = 0.0159$; $+24.7$\,pp over \textbf{B}, clustered $p = 0.0010$). Every model exceeded 74\% outside Mathlib under \textbf{E} (Neon 80.9\%, Sol 79.8\%, Opus 74.2\%). On standalone lemmas, the additional $+4.9$\,pp edge of \textbf{E} over flat \textbf{C} was modest after multiplicity correction (raw clustered $p = 0.0469$, Holm $p = 0.0781$), showing that discovery drives single-theorem gains while persistent memory pays off mainly across multi-step dependencies. Across all 447 paired attempts, \textbf{E} cut output tokens by 13.65\% ($p = 0.0012$) and wall time by 9.01\% ($p = 0.0039$) versus \textbf{D}.
+
+On isolated Hard Mathlib tasks ($n = 60$/model), Gemini~4~Neon rose monotonically across all five arms (66.7\% to 75.0\%; 57.7\% to 78.5\% overall) and Opus~5.5 under \textbf{E} (68.3\% Hard Mathlib; 71.8\% overall) beat \textbf{C} and \textbf{D} while cutting solve cost 23.9\% versus \textbf{D}. GPT-6.2-Sol led non-Mathlib under \textbf{E} (79.8\%) but fell to 51.7\% (31/60) on Hard Mathlib relative to \textbf{C} (66.7\%) and \textbf{D} (63.3\%), traced to unverified Turn-1 submissions below. In a companion 40-chain two-stage suite ($H \rightarrow T$, 27 papers, 480 stages), verified Stage-1 VBM proofs lifted Stage-2 success from 69.2\% to 75.8\% (non-Mathlib: 71.7\% to 85.0\%, $+13.3$\,pp, McNemar $p = 0.0215$, clustered $p = 0.0547$; Neon 87.5\%) while cutting Stage-2 cost 24.6\%, output tokens 33.9\%, and wall time 21.1\% across 82 Stage-1-matched pairs ($p \le 1.02 \times 10^{-5}$).
+
+\subsection*{Knowledge accumulation under fixed weights}
+
+To isolate accumulation under fixed weights and budgets, we stripped eight prerequisite lemmas beneath 25 capstone dependency graphs across 15 papers (12 Mathlib, 13 non-Mathlib), ran eight autonomous proving waves per model (600 wave runs; 496 solved: 173 Opus, 149 Sol, 174 Neon), and evaluated capstones at $K \in \{0, 2, 4, 6, 8\}$ (825 capstone checks, 1,425 suite runs; Fig.~\ref{fig:accum} and Extended Data Table~\ref{edtab:accum_d4}). At each checkpoint, we compared indexing the solved prerequisites as searchable raw formal text (\textbf{D\textsubscript{index}}) against compiling them directly into Lean scope as persistent VBM blocks with structured signature hints (\textbf{E\textsubscript{VBM}}).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figs/fig_nmi_accumulation_centerpiece.pdf}
+\caption{\textbf{Verified mathematical capability compounds under fixed model weights across eight autonomous prerequisite waves.} \textbf{a}, Three-model pooled capstone pass rate ($n = 75$ attempts per wave across 15 source papers; shaded bands show pointwise 95\% paper-clustered bootstrap CIs) comparing fixed unaided models (\textbf{A\textsubscript{fixed}}, 14.7\%), indexing solved prerequisites as searchable raw formal text (\textbf{D\textsubscript{index}}, reaching 46.7\% at $K = 8$), and compiling verified prerequisites into persistent Lean-scope VBM blocks (\textbf{E\textsubscript{VBM}}, reaching 60.0\% at $K = 8$; $+45.3$\,pp vs.\ \textbf{A\textsubscript{fixed}}, clustered $p = 0.0029$; $+13.3$\,pp vs.\ \textbf{D\textsubscript{index}}, clustered $p = 0.0391$, Holm $p = 0.0781$). \textbf{b--d}, Per-model accumulation trajectories for Claude Opus~5.5 (\textbf{b}), GPT-6.2-Sol (\textbf{c}), and Gemini~4~Neon (\textbf{d}), showing consistent gains above both unaided and raw-text baselines on every architecture (600 prerequisite waves + 825 capstone checks; Extended Data Table~\ref{edtab:accum_d4}).}
+\label{fig:accum}
+\end{figure}
+
+From matched $K = 0$ baselines (\textbf{A\textsubscript{fixed}} 14.7\% [11/75]; \textbf{D\textsubscript{index}} and \textbf{E\textsubscript{VBM}} both 16.0\% [12/75]), raw-text search rose to 24.0\%, 29.3\%, 30.7\%, and 46.7\% (35/75) across $K = 2\text{--}8$, whereas persistent VBM rose ahead at every checkpoint to 33.3\%, 36.0\%, 48.0\% (paired $p = 0.0192$ vs.\ \textbf{D\textsubscript{index}}), and 60.0\% at $K = 8$ (45/75: Neon 68.0\%, Sol 60.0\%, Opus 52.0\%). At $K = 8$, persistent VBM delivered $+45.3$\,pp over unaided fixed models (95\% clustered CI $+28.0$ to $+60.5$\,pp, clustered $p = 0.0029$) and $+13.3$\,pp over raw-text search of identical solved prerequisites (95\% CI $+3.6$ to $+23.8$\,pp, McNemar $p = 0.0414$, clustered $p = 0.0391$, Holm $p = 0.0781$), with 45 of 45 solved capstones (100.0\%) relying causally on verified upstream VBM blocks under Lean~4.36.0 re-verification.
+
+\subsection*{Multi-hop persistence and cross-model transfer}
+
+Longer chains magnify the cost of memoryless proving. Across 20 four-hop chains spanning 19 papers (720 runs; Fig.~\ref{fig:transfer}a and Extended Data Table~\ref{edtab:accum_d4}), cold baselines fell from 86.7\% at Hop~1 to 48.3\% (\textbf{C\textsubscript{cold}}) and 50.0\% (\textbf{D\textsubscript{cold}}) at Hop~4, completing only 40.0\% and 38.3\% of full chains. Persistent VBM (\textbf{E\textsubscript{VBM}}) sustained 66.7\% at Hop~4 and 60.0\% full-chain completion (36/60; Gemini~4~Neon 85.0\%), gaining $+21.7$\,pp over \textbf{D\textsubscript{cold}} (95\% CI $+8.8$ to $+36.7$\,pp, clustered $p = 0.0098$, Holm $p = 0.0391$) and $+20.0$\,pp over \textbf{C\textsubscript{cold}} ($p = 0.0156$), with 96.0\% of Hops~2--4 passes (120/125) carrying verified VBM dependencies and downstream cost falling 32.6\%--32.8\% ($p \le 5.0 \times 10^{-11}$).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figs/fig_nmi_main5_transfer.pdf}
+\caption{\textbf{Multi-hop persistence, complementary prerequisite coverage, and weight-free 3$\times$3 cross-model proof transfer.} \textbf{a}, Pooled four-hop proof chain pass rates ($n = 60$ attempts per hop across 19 papers; shaded 95\% paper-clustered CIs), showing cold baselines decaying from 86.7\% to 48.3\%--50.0\% at Hop~4 (38.3\%--40.0\% full chain) while persistent VBM sustains 66.7\% at Hop~4 and 60.0\% full-chain completion ($+21.7$\,pp vs.\ \textbf{D\textsubscript{cold}}, Holm $p = 0.0391$). \textbf{b}, Coverage across the 200 stripped prerequisites: individual models solve 74.5\%--87.0\% and overlap on 64.5\% (129/200), whereas their union reaches 94.0\% (188/200); 18 of 22 (81.8\%) newly solved cross-model capstones received a donor-unique prerequisite. \textbf{c}, Depth-4 Hop-4 3$\times$3 donor-to-recipient transfer matrix ($n = 20$ per cell; deltas vs.\ recipient \textbf{D\textsubscript{cold}}; heavy borders denote self-reuse). \textbf{d}, Eight-wave ($K = 8$) 3$\times$3 cross-model transfer matrix ($n = 25$ per cell; deltas vs.\ recipient \textbf{D\textsubscript{index}}; 64.7\% off-diagonal vs.\ 60.0\% self-VBM, clustered $p = 0.664$; 100.0\% causal kernel-verified reliance on donor proofs; Extended Data Table~\ref{edtab:xfer}).}
+\label{fig:transfer}
+\end{figure}
+
+Because verified blocks live as explicit typed Lean declarations rather than weight updates, we tested all six off-diagonal donor$\rightarrow$recipient pairings across Opus~5.5, GPT-6.2-Sol, and Gemini~4~Neon with zero retraining (Fig.~\ref{fig:transfer}c,d and Extended Data Table~\ref{edtab:xfer}). On eight-wave capstones ($K = 8$), cross-model transfer succeeded on 64.7\% of attempts (97/150), outperforming recipients' own raw-text search by $+18.0$\,pp (95\% CI $+8.3$ to $+25.8$\,pp, McNemar $p = 9.85 \times 10^{-5}$, clustered $p = 0.0127$) and matching self-generated VBM (60.0\%, $+4.7$\,pp, clustered $p = 0.664$). Deleting stored donor proofs and re-running Lean~4.36.0 broke all 142 passing proofs across all nine cells (97/97 cross-model and 45/45 self-reuse; 100.0\% causal dependence). On Depth-4 Hop-4, every off-diagonal pair exceeded recipient cold RLM by $+5$ to $+30$\,pp (Neon$\rightarrow$Opus 75\%, Neon$\rightarrow$Sol 70\%), with 77 of 77 donor-covered passes relying causally on donor blocks.
+
+Prerequisite logs explain why foreign libraries matched or exceeded self-reuse in five of six eight-wave cells even from smaller donors (Fig.~\ref{fig:transfer}b). Individual models solved 74.5\% (Sol, 149/200), 86.5\% (Opus, 173/200), and 87.0\% (Neon, 174/200) of prerequisites and overlapped on 64.5\% (129/200), whereas their union reached 94.0\% (188/200). Although GPT-6.2-Sol cost nearly one-quarter as much as Opus~5.5 (\$0.64 vs.\ \$2.48 per DAG), Sol proved 9 prerequisites missed by Opus and 14 missed by Neon, lifting Opus~5.5 to 68.0\% (17/25, $+16$\,pp above self-VBM) and Gemini~4~Neon to 72.0\% (18/25 vs.\ 68.0\%). Across all six pairings, 18 of 22 (81.8\%) newly solved cross-model capstones occurred on graphs where the donor supplied a prerequisite the recipient had failed to prove.
+
+\subsection*{Economics and prover verification discipline}
+
+To evaluate whether upstream proof synthesis pays back its compute cost, we tracked marginal and all-in amortized costs across the full API-equivalent inference ledgers (Fig.~\ref{fig:econ}a,b and Extended Data Table~\ref{edtab:stats_cost}). Running all 600 prerequisite waves (496 solved) cost \$110.78 (\$1.48/DAG pooled: \$2.48 Opus, \$1.30 Neon, \$0.64 Sol). Downstream at $K = 8$, VBM cut marginal cost per solved capstone 81.8\% below unaided proving (\$3.043 to \$0.554) and 33.9\% below raw-text search (\$0.838 to \$0.554).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figs/fig_nmi_main6_economics_discipline.pdf}
+\caption{\textbf{Cost amortization of shared verified libraries and frontier prover execution discipline.} \textbf{a}, All-in amortized cost per solved capstone $C_{\text{average}}(n)$ across $n = 1\text{--}20$ downstream tasks per dependency graph (\$1.48/DAG upstream build; break-even against unaided \$3.04/solve in 0.99 tasks; sharing GPT-6.2-Sol's \$0.64/DAG library across all three recipient models drops all-in cost 73.1\% immediately to \$0.82/solve and \$0.53/solve at $n = 10$). \textbf{b}, Per-model marginal solve cost and break-even horizon (BE, tasks vs.\ unaided) across Opus~5.5, GPT-6.2-Sol, Gemini~4~Neon, and three-model pooled runs (Extended Data Table~\ref{edtab:stats_cost}). \textbf{c}, Execution friction audited across all 5,580 evaluation runs (1,860 runs per model): failed Turn-1 submissions made with zero \texttt{lean\_check} calls (120 GPT-6.2-Sol, 14 Claude Opus~5.5, 0 Gemini~4~Neon) alongside REPL protocol errors (457 Opus~5.5, 18 Neon, 4 Sol).}
+\label{fig:econ}
+\end{figure}
+
+Including upfront build spend via $C_{\text{average}}(n) = (C_{\text{accum}} + n\,c_{\text{marginal}}) / N_{\text{successful}}(n)$, separate per-model VBM libraries cost \$3.016 per solve on the first downstream task, breaking even against unaided proving in 0.99 tasks pooled (0.38 Neon, 1.46 Sol, 3.08 Opus) and dropping to \$1.047 at $n = 5$ and \$0.801 at $n = 10$ (breaking even in 8.68 tasks even against a hypothetical free-build search library). Sharing a single library across architectures compresses cost immediately: reusing GPT-6.2-Sol's \$16.04 library across all three recipients (50/75 solves, \$24.87 downstream spend) reduced all-in cost to \$0.818 per solve in one round ($-73.1\%$ vs.\ unaided), approaching \$0.529 over 10 reuse rounds.
+
+Auditing all 5,580 traces resolved why models diverged on Hard Mathlib and Depth-4 Hop-1 (Fig.~\ref{fig:econ}c). When promising lemmas appeared in context, GPT-6.2-Sol often submitted unverified Turn-1 tactic blocks without calling \texttt{lean\_check}, recording 387 zero-check submissions (20.8\% of 1,860 runs) and 120 failed Turn-1 attempts, including 11/60 Hard Mathlib tasks under \textbf{E} (explaining its drop from 40/60 under \textbf{C} to 31/60 under \textbf{E}) and 17/80 four-hop \textbf{E\textsubscript{VBM}} attempts. Opus~5.5 accounted for 457 of 479 REPL protocol errors (95.4\%), with 14 failed Turn-1 unverified submissions. Gemini~4~Neon recorded zero unverified submissions (0.0\%) and 18 protocol errors, earning the highest pass count (1,258/1,860) and monotonic gains on every benchmark. Enforcing a kernel check inside \texttt{submit()} whenever budget remains provides an immediate, weight-free fix.
+
+\section*{Discussion}
+
+Most recent gains in automated reasoning come from scaling model weights and reinforcement learning inside closed training loops\cite{hubert2025alphaproof,ren2025deepseekproverv2} or updating one model's weights across repositories\cite{kumarappan2025leanagent}. Our results establish a second scaling axis: external, kernel-verified memory that accumulates across runs and transfers across architectures without retraining. Discovery lifted non-Mathlib proving by 27.3\,pp, persistent memory raised eight-prerequisite capstones from 14.7\% to 60.0\% and sustained four-hop chains at 60.0\% versus 38.3\% cold, and cross-model transfer reached 64.7\% with 100\% causal kernel dependence while cutting total cost 73.1\% in one shared round. Because an inexpensive donor library can supply prerequisites stronger recipients missed (raising three-model coverage from 74.5\%--87.0\% to 94.0\%), heterogeneous proving fleets gain both cost efficiency and wider coverage by sharing one verified store.
+
+More broadly, formal verification is entering the transition that reshaped genomics, structural biology, and open software once shared repositories replaced isolated files. GenBank\cite{benson2018genbank}, the Protein Data Bank\cite{berman2000pdb}, and Software Heritage\cite{dicosmo2017swh} converted scattered outputs into cumulative scientific infrastructure through shared identifiers and provenance; formal proof libraries add mechanical soundness checking before reuse. With public Lean~4 code now doubling roughly monthly across mathematics, software verification, GPU kernels, cryptographic circuits, physics, and statutory law, pairing global discovery with kernel-checked persistence, Lean-to-English reading, researcher attribution, and impact-ranked missing-lemma feeds lets humans and provers build on one cumulative record.
+
+Several methodological and systems boundaries qualify these findings. First, in eight-wave and four-hop benchmarks, \textbf{E\textsubscript{VBM}} couples compiled Lean-scope imports with Turn-1 signature hints and SHA-pinned provenance, whereas \textbf{D\textsubscript{index}} exposes identical proofs only as searchable text. A dedicated compiled-import control without hint asymmetry or VBM metadata (currently underway) is needed to separate pure import availability from signature presentation and provenance caching. Second, after Holm--Bonferroni correction across five pre-specified comparisons (Extended Data Table~\ref{edtab:stats_cost}), discovery ($p = 0.0391$), non-Mathlib proving ($p = 0.0159$), and four-hop persistence ($p = 0.0391$) remain robust, whereas standalone \textbf{E} versus flat \textbf{C} ($p = 0.0781$) and $K = 8$ \textbf{E\textsubscript{VBM}} versus \textbf{D\textsubscript{index}} ($p = 0.0781$) sit near threshold, and suites reuse source papers. Third, discovery cutoffs filter December~8 heads rather than commit-pinned 2024 snapshots; evaluating newly authored, unpublished theorems remains essential to rule out pretraining exposure.
+
+At the systems level, bounded Type Search ($\le 1{,}000$ FTS5 candidates) misses 29.0\%--36.5\% of known targets at full scale, header scanning truncates files past 2,000 declarations, and slicing checks local rather than transitive axioms before kernel submission. Moreover, kernel verification certifies logical derivability relative to a formal statement rather than alignment with an informal specification, shown by 143 discrepancies across 18 Diffo-audited repositories. Six-hourly polling latency, multi-writer concurrency, and automated proof repair\cite{fulop2026vbm} also lie outside single-node benchmarks.
+
+A machine-checked proof becomes durable scientific knowledge when other researchers and models can find it, inspect its assumptions, and compose it without starting over. By decoupling discovery, bounded retrieval, kernel verification, and revision-pinned persistence from static weights, GigaLean turns transient prover inference into shared infrastructure that compounds across architectures and breaks even on first reuse.
+
+% ==========================================================================
+% METHODS
+% ==========================================================================
+\section*{Methods}
+
+\subsection*{Repository discovery, deduplication, and shard generation}
+GigaLean's crawler aggregates public repositories from five sources: sparse metadata indexing of \texttt{leanprover/reservoir-index}\cite{reservoir}, active research organization enumeration, rolling GitHub recency and domain-keyword queries (covering mathematics, tensor/GPU verification, hardware/HDL, zero-knowledge circuits, quantum computing, and legal/policy models), Lean Zulip announcement feeds and external registries, and schema-validated community submissions. Before emitting metadata shards, the deduplicator computes two-segment trailing path sets (\texttt{parent/file.lean}) for auto-discovered repositories containing at least 50 formal files and prunes mirrors whose Jaccard similarity reaches or exceeds 0.85 against a prioritized canonical repository (ordered by curation status, GitHub stars, and file count). This filter pruned six un-forked duplicate mirrors totaling 874,799 redundant paths in the frozen December~8 baseline (Supplementary Table~\ref{suptab:timeline}) and 10 mirrors in the December~11 crawl. Surviving repositories are resolved via \texttt{git ls-remote} and scanned via single-branch blobless partial clones, falling back to the GitHub Git Trees REST API when clone metadata times out. Output metadata shards (\texttt{index/repos/*.jsonl.gz}) are deterministically gzipped (\texttt{mtime = 0}) and split at strict limits of 25,000 rows or 650,000 compressed bytes (530 shards on December~8; 1,553 repo shards totaling 32.97~MiB with \texttt{papers.jsonl.gz} on December~11; maximum shard 537,386 bytes; zero observed tree truncations). Exact snapshot manifests and digests are archived in \texttt{paper/snapshot\_20261208/manifest.json} and \texttt{paper/snapshot\_20261211/manifest.json}.
+
+\subsection*{Domain taxonomy, provenance tiers, and ecosystem metadata}
+Formal source files are assigned to 26 canonical domains by matching module-root namespaces (35.0\% of December~11 assignments), path or identifier keywords (24.3\%), or a repository-level prior fallback (40.7\%). Independently of domain labels, repositories carry one of three provenance tiers: \texttt{verified\_core} (31 foundational and institutional libraries on December~11 vs.\ 13 on December~8), \texttt{curated} (269 vetted formal-paper archives, blueprints, and applied libraries vs.\ 72), and \texttt{community} (1,184 discovered and submitted repositories vs.\ 383). Restricting queries via \texttt{-{}-verified-only} filters to \texttt{verified\_core} repositories and does not perform query-time kernel checking. Alongside file and paper indexes, GigaLean compiles attributed researcher and organization profiles (830 profiles on December~11: 603 researchers and 227 organizations, 1,512 attributions across 1,478 repositories), an impact-ranked Missing Lemma Leaderboard (383 targets across 17 repositories and 19 domains, ranked by downstream corollary fan-out and cross-declaration references), Diffo differential audit receipts (18 audited repositories)\cite{he2026diffo}, and a deterministic AST/signature Lean-to-English translator.
+
+\subsection*{Historical growth reconstruction}
+The longitudinal analysis reconstructs \texttt{.lean} file counts across all 1,480 Lean~4 repositories tracked at 12:23:44~UTC on December~11, 2026 (2,858,261 \texttt{.lean} files). GitHub GraphQL metadata (\texttt{createdAt}, \texttt{pushedAt}, default branch) was retrieved for 1,478 of the 1,480 repositories (falling back to indexed push timestamps for two unavailable records). For 72 of the 75 largest repositories (covering 2,135,850 files, or 74.7\% of the corpus), \texttt{.lean} counts were evaluated directly using \texttt{git ls-tree -r -{}-name-only} over sampled first-parent commits (monthly before 2026, weekly from January to November~14, 2026, and daily thereafter, capped at 60 snapshots per repository and aligned at December~11 to the frozen snapshot count) with piecewise-linear interpolation between sampled commits. Three high-volume late-2026 repositories whose full blobless clones exceeded a 240\,s timeout (\texttt{open-goat/pequalnp-proofs}, created November~22, 2026; \texttt{lefttosolve2/open-math-agents}, created November~25, 2026; \texttt{the-omega-institute/trureturing}, created July~10, 2026) and the remaining 1,405 smaller repositories (25.3\% combined) were linearly interpolated from zero at \texttt{createdAt} to their indexed count at \texttt{pushedAt}. Growth ratios and doubling times (102.6\% CAGR / 358.7-day doubling for 2022--2025; 30.5-day doubling over September~1--December~11; 28.9-day doubling over October~1--December~11) reflect endpoint exponential ratios over the stated intervals rather than formal statistical change-point regression.
+
+\subsection*{Declaration parsing, Type Search, and VBM provenance store}
+The declaration parser scans Lean~4 headers (\texttt{theorem}, \texttt{lemma}, \texttt{def}, \texttt{abbrev}, \texttt{structure}, \texttt{class}, \texttt{inductive}, \texttt{axiom}, \texttt{opaque}, \texttt{instance}, \texttt{megatheorem}) up to 2,000 declarations per file, stripping proof bodies at top-level \texttt{:=} or \texttt{where} to retain type signatures and extracting conclusions after top-level arrows. Portable declaration shards (81 gzipped shards, 76.12~MiB) cover 31 flagship and applied repositories (4,367,585 declarations in a 1.43~GiB SQLite FTS5 store). Full-corpus streaming extraction built the 42.33~GiB frozen December~8 SQLite database (74,452,987 local / 74,452,934 hosted declarations across 454 repositories), and the hosted incremental worker scaled to 84,823,636 declarations across 1,471 repositories by 18:55:27~UTC on December~11, 2026 (archived in \texttt{paper/snapshot\_20261211/typesearch\_per\_repo\_20261211.json}). Type Search executes a two-phase SQLite FTS5 query combining up to 150 \texttt{name:} rows with up to $\min(\max(250, 15\ell), 1000)$ general rows for limit $\ell$, followed by Python pattern scoring and optional 2:1 interleaving with Loogle\cite{loogle}.
+
+Signature slicing retrieves pinned-SHA source files, resolves module imports, strips proof bodies, and flags local \texttt{sorry} and \texttt{axiom} tokens. The VBM bridge stores Lean-verified blocks and dependency edges in SQLite keyed by statement hash. Six-hourly updates check \texttt{api/changes.json} using exact or $\ge 7$-character SHA prefix matching and changed-path scoping, failing closed when current SHAs are absent. Atomic SQLite cascade updates retract impacted blocks and transitive dependents while preserving sibling blocks pinned to unaffected revisions and verifying zero surviving \texttt{ACTIVE} references to retracted rows.
+
+\subsection*{Microbenchmark hardware and scaled systems evaluation}
+Local microbenchmarks executed on an Apple~M5~Max workstation (128~GiB RAM, macOS~27.0.1, Python~3.13.7, SQLite~3.50.4, Lean~4.36.0, 512~MiB SQLite memory map) excluding network transfer and model inference. Original baselines measured 50 warm file/paper queries, 10 Type Search queries per store, and 6 sliced files. Scaled Phase~1 benchmarks evaluated: (1) 200 stratified known-target Type Search queries ($40 \times 5$ families: name substring, constant + conclusion, structural conclusion, multi-clause, and repo-scoped; limit 25) sampled across 10 multi-domain repositories on both the 4.37M portable and 74.45M full indexes; (2) 100 Lean~4 modules ($\ge 1{,}500$ characters, $\ge 4$ declarations, 10 per repository across 10 repositories) tokenized via regular-expression lexical splitting; and (3) 300 deterministic multi-topology DAG invalidation trials ($N \in \{100, 1{,}000, 10{,}000\}$, 20 trials per topology) checked against an independent pure-Python BFS oracle plus a four-module pure-\texttt{Init} Lean~4.36.0 compile-and-retract mutation test.
+
+\subsection*{Theorem-proving protocols, leakage guards, and statistical verification}
+All 27 theorem-proving sweeps ran on an NVIDIA~GB10 ARM64 node (20 cores, 121~GiB RAM, 6 parallel workers, Lean~4.36.0) querying SHA-256-verified frozen December~8 SQLite indexes (\texttt{gigalean.db}, \texttt{gigalean\_decls\_full.db}) across \texttt{claude-opus-5-5}, \texttt{gpt-6.2-sol}, and \texttt{gemini-4-neon-medium} at uniform \texttt{medium} reasoning effort and default provider sampling settings (single deterministic seed per sweep; Supplementary Table~\ref{suptab:datasets}). Fail-closed retrieval guards blocked the \texttt{formal-papers-2026} archive alongside all target file paths, paper identifiers, and normalized statement hashes. Matched task budgets permitted 12 REPL turns, 4 \texttt{lean\_check} invocations (60\,s Lean elaboration timeout each), a 900\,s task wall cap, inline Turn-1 file prefixes in \textbf{D} and \textbf{E}, and strict final kernel verification requiring elaboration with axioms restricted to $\{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}$ while rejecting \texttt{sorryAx} and placeholders.
+
+Before launching the campaign, four prover-harness bugs were fixed and verified against 47 regression tests: pausing 20\,s Python \texttt{SIGALRM} timers around host RPCs so Lean checks receive the full 60\,s budget; checkpointing transient API/rate-limit exits with backoff rather than logging zero-token failures; raising wall timeouts to 900\,s; and replacing truncated VBM hints with structured signature tables while removing an asymmetric 8,192-token cap on the Claude adapter. Scoped \textbf{E} supplied at most three cross-file VBM blocks within 1,600 characters, excluded generic \texttt{Mathlib.*} import matches, and suppressed empty Turn-1 banners.
+
+Five frozen datasets (SHA-256 digests in Supplementary Table~\ref{suptab:datasets}) anchored the 5,580 evaluation runs: cohort discovery (30 tasks, 13 papers, 450 runs), five-condition standalone proving (89 non-Mathlib + 60 median-43-line Hard Mathlib tasks, 34 papers, 2,235 runs), two-stage chains (40 chains, 27 papers, 480 stages), four-hop chains (20 chains, 19 papers, 720 stages + 120 off-diagonal Hop-4 transfer runs), and eight-wave accumulation (25 eight-prerequisite DAGs, 15 papers: 600 prerequisite waves, 825 capstone checks, and 150 off-diagonal transfer runs). Cross-model transfer replayed donor verified blocks directly into recipient Lean scopes and re-verified every passing proof after deleting donor blocks to establish causal dependence. Archival eight-turn Opus baselines (745 runs, 22 papers) remain in Supplementary Table~\ref{suptab:eval}.
+
+Statistical scripts computed exact two-sided McNemar tests, paper-clustered sign-flip permutation tests, 10,000-resample paper-clustered percentile bootstrap 95\% confidence intervals on principal differences, Holm--Bonferroni adjusted $p$-values across the five pre-specified primary comparisons (with all remaining contrasts treated as exploratory; Extended Data Table~\ref{edtab:stats_cost}), paired Wilcoxon signed-rank tests for matched cost, token, and wall-time differences, and amortization break-even horizons using API-equivalent USD token rates (Supplementary Table~\ref{suptab:datasets}). A separate deterministic Python audit verified all 5,580 archived JSONL records, dataset SHA-256 digests, and summary counts with zero discrepancies (0 zero-token rows, 0 leaked targets, 0 accepted unproved submissions, and 20 unproved attempts rejected by the kernel).
+
+\section*{Data availability}
+The frozen December~8, 2026 metadata shards, benchmark datasets, microbenchmark results, 8-turn archival baselines, and full 5,580-row per-attempt JSONL evaluation ledgers, together with the December~11, 2026 corpus snapshot, exact 1,480-repository growth reconstruction, per-repository declaration breakdown, and statistical/amortization ledgers, are archived in the GigaLean GitHub repository (\url{https://github.com/ricfulop/mit-cba-gigalean}), served at \url{https://gigalean.org}, and will be deposited in a permanent Zenodo archive upon publication.
+
+\section*{Code availability}
+Source code for the crawler, deduplicator, domain classifier, growth reconstruction pipeline, SQLite FTS5 and Type Search engines, FastAPI/ASGI web service, MCP server, VBM store bridge, proving evaluation harness, and figure/statistics scripts is available under the MIT License at \url{https://github.com/ricfulop/mit-cba-gigalean}. Hosted REST and MCP endpoints are served at \url{https://api.gigalean.org}.
+
+\section*{Acknowledgements}
+Experiments and manuscript workflows were orchestrated using OpenResearch\cite{openresearch}. Computational tools and coding/writing agents assisted with crawler scripting, figure generation, and manuscript editing under author direction; all quantitative claims, primary references, and empirical outputs were audited by the authors against archived JSONL evaluation ledgers, repository logs, and public sources.
+
+\section*{Competing interests}
+The authors declare no competing interests.
+
+{\raggedright
+\begin{thebibliography}{40}
+\setlength{\itemsep}{2pt}
+\setlength{\parskip}{0pt}
+
+\bibitem{leroy2009compcert}
+Leroy, X. Formal verification of a realistic compiler. \emph{Commun.\ ACM} \textbf{52}, 107--115 (2009). \url{https://doi.org/10.1145/1538788.1538814}
+
+\bibitem{klein2009sel4}
+Klein, G. et~al. seL4: formal verification of an OS kernel. In \emph{Proc.\ 22nd ACM Symp.\ on Operating Systems Principles (SOSP '09)} 207--220 (ACM, 2009). \url{https://doi.org/10.1145/1629575.1629596}
+
+\bibitem{hales2017flyspeck}
+Hales, T. et~al. A formal proof of the Kepler conjecture. \emph{Forum Math.\ Pi} \textbf{5}, e2 (2017). \url{https://doi.org/10.1017/fmp.2017.1}
+
+\bibitem{scholze2022lte}
+Scholze, P. Liquid Tensor Experiment. \emph{Exp.\ Math.} \textbf{31}, 349--354 (2022). \url{https://doi.org/10.1080/10586458.2021.1926016}
+
+\bibitem{mathlib2020}
+The mathlib Community. The Lean mathematical library. In \emph{Proc.\ 9th ACM SIGPLAN Int.\ Conf.\ on Certified Programs and Proofs (CPP 2020)} 367--381 (ACM, 2020). \url{https://doi.org/10.1145/3372885.3373824}
+
+\bibitem{mathlib4}
+The mathlib Community. \texttt{mathlib4}: the math library of Lean~4. GitHub repository \url{https://github.com/leanprover-community/mathlib4} (2026).
+
+\bibitem{deMoura2021lean4}
+de~Moura, L. \& Ullrich, S. The Lean~4 theorem prover and programming language. In \emph{Automated Deduction -- CADE~28} (eds Platzer, A. \& Sutcliffe, G.) \emph{Lect.\ Notes Comput.\ Sci.} \textbf{12699}, 625--635 (Springer, 2021). \url{https://doi.org/10.1007/978-3-030-79876-5_37}
+
+\bibitem{binder2026mathocalypse}
+Binder, D. Quantifying the mathocalypse. \emph{Defenses in Depth} (2~December 2026). \url{https://defensesindepth.bio/quantifying-the-mathocalypse/}
+
+\bibitem{leanfro2026rh}
+Lean FRO \& Mathlib Initiative. Lean verification of the Riemann Hypothesis. \emph{Lean community blog} (21~November 2026). \url{https://leanprover-community.github.io/blog/posts/riemann-hypothesis/}
+
+\bibitem{polu2020gptf}
+Polu, S. \& Sutskever, I. Generative language modeling for automated theorem proving. Preprint at \url{https://arxiv.org/abs/2009.03393} (2020).
+
+\bibitem{lample2022htps}
+Lample, G. et~al. HyperTree proof search for neural theorem proving. \emph{Adv.\ Neural Inf.\ Process.\ Syst.} \textbf{35}, 26337--26349 (2022).
+
+\bibitem{trinh2024alphageometry}
+Trinh, T.~H., Wu, Y., Le, Q.~V., He, H. \& Luong, T. Solving olympiad geometry without human demonstrations. \emph{Nature} \textbf{625}, 476--482 (2024). \url{https://doi.org/10.1038/s41586-023-06747-5}
+
+\bibitem{hubert2025alphaproof}
+Hubert, T. et~al. Olympiad-level formal mathematical reasoning with reinforcement learning. \emph{Nature} \textbf{651}, 607--613 (2026; published online 2025). \url{https://doi.org/10.1038/s41586-025-09833-y}
+
+\bibitem{ren2025deepseekproverv2}
+Ren, Z.~Z. et~al. DeepSeek-Prover-V2: advancing formal mathematical reasoning via reinforcement learning for subgoal decomposition. Preprint at \url{https://arxiv.org/abs/2504.21801} (2025).
+
+\bibitem{loogle}
+Breitner, J. Loogle: pattern-based search tool for Lean~4 and Mathlib. Software and web service \url{https://loogle.lean-lang.org/} and \url{https://github.com/nomeata/loogle} (2023--2026).
+
+\bibitem{leansearch2024}
+Gao, G., Ju, H., Jiang, J., Qin, Z. \& Dong, B. A semantic search engine for Mathlib4. In \emph{Findings of the Association for Computational Linguistics: EMNLP 2024} 8001--8013 (ACL, 2024). \url{https://doi.org/10.18653/v1/2024.findings-emnlp.470}
+
+\bibitem{leansearchv2}
+Gao, G. et~al. LeanSearch v2: global premise retrieval for Lean~4 theorem proving. Preprint at \url{https://arxiv.org/abs/2605.13137} (2026).
+
+\bibitem{leanexplore2025}
+Asher, J. LeanExplore: a search engine for Lean~4 declarations. Preprint at \url{https://arxiv.org/abs/2506.11085} (2025).
+
+\bibitem{leandojo2023}
+Yang, K. et~al. LeanDojo: theorem proving with retrieval-augmented language models. \emph{Adv.\ Neural Inf.\ Process.\ Syst.} \textbf{36} (2023).
+
+\bibitem{kurgan2026theoremgraph}
+Kurgan, S. et~al. TheoremGraph: bridging formal and informal mathematics. Preprint at \url{https://arxiv.org/abs/2606.25363} (2026).
+
+\bibitem{reservoir}
+Lean FRO. Reservoir: official Lean~4 and Lake package registry (\texttt{leanprover/reservoir-index}). \url{https://reservoir.lean-lang.org/} (2026).
+
+\bibitem{formalpapers}
+Google DeepMind. Formal Papers and PaperLib: open collection of machine-checked mathematical and computer science formalizations in Lean~4. GitHub repository \url{https://github.com/google-deepmind/formal-papers} (2026).
+
+\bibitem{tauceti}
+TauCeti Project. \texttt{TauCeti}: an AIs-welcome Lean library downstream of Mathlib. GitHub repository \url{https://github.com/TauCetiProject/TauCeti} (2026).
+
+\bibitem{lefttosolve2026}
+Baud, G. Left to Solve: open math problems stated in Lean~4 for autonomous AI agents. \url{https://lefttosolve.com/} (2026).
+
+\bibitem{afp}
+Archive of Formal Proofs. Isabelle/HOL Archive of Formal Proofs (\texttt{isabelle-prover/mirror-afp-devel}). \url{https://www.isa-afp.org/} (2026).
+
+\bibitem{kumarappan2025leanagent}
+Kumarappan, A. et~al. LeanAgent: lifelong learning for formal theorem proving. In \emph{Proc.\ 13th Int.\ Conf.\ on Learning Representations (ICLR 2025)} (2025); preprint at \url{https://arxiv.org/abs/2410.06209}.
+
+\bibitem{zhang2025rlm}
+Zhang, A.~L., Kraska, T. \& Khattab, O. Recursive language models. Preprint at \url{https://arxiv.org/abs/2512.24601} (2025).
+
+\bibitem{volpini2026rlmonkg}
+Volpini, A. \& Raad, E. RLM-on-KG: heuristics first, LLMs when needed: adaptive retrieval control over mention graphs for scattered evidence. Preprint at \url{https://arxiv.org/abs/2604.17056} (2026).
+
+\bibitem{zhang2026rlmcg}
+Zhang, A.~L., Chakraborty, S. \& Khattab, O. Language model harnesses can be compositional generalizers. Preprint at \url{https://arxiv.org/abs/2611.28298} (2026).
+
+\bibitem{fulop2026vbm}
+Fulop, R. \& Gershenfeld, N. Verified Block Models: continual learning from verifiable computational experience. Preprint and repository at \url{https://github.com/ricfulop/mit-cba-vbm} (MIT Center for Bits and Atoms, 2026).
+
+\bibitem{leansearchv2corpus}
+Gao, G. et~al. LeanSearch v2 Mathlib v4.28.0-rc1 corpus. Dataset at \url{https://huggingface.co/datasets/FrenzyMath/lsv2-mathlib-v4.28.0-rc1-jsonl} (2026).
+
+\bibitem{he2026diffo}
+He, Y., Zhao, Y. \& Chen, H. Diffo: differential auditing of formalizations of code. Preprint at \url{https://arxiv.org/abs/2612.15219} (2026).
+
+\bibitem{benson2018genbank}
+Benson, D.~A. et~al. GenBank. \emph{Nucleic Acids Res.} \textbf{46}, D41--D47 (2018). \url{https://doi.org/10.1093/nar/gkx1094}
+
+\bibitem{berman2000pdb}
+Berman, H.~M. et~al. The Protein Data Bank. \emph{Nucleic Acids Res.} \textbf{28}, 235--242 (2000). \url{https://doi.org/10.1093/nar/28.1.235}
+
+\bibitem{dicosmo2017swh}
+Di~Cosmo, R. \& Zacchiroli, S. Software Heritage: why and how to preserve software source code. In \emph{Proc.\ 14th Int.\ Conf.\ on Digital Preservation (iPRES 2017)} (2017).
+
+\bibitem{openresearch}
+alphaXiv. OpenResearch: the local-first harness and workspace for research agents. GitHub repository \url{https://github.com/alphaXiv/OpenResearch} (2026).
+
+\bibitem{leanexplore_repo}
+LeanExplore. LeanExplore source repository and indexed-project list. \url{https://github.com/lean-explore/lean-explore} (accessed December~11, 2026).
+
+\end{thebibliography}
+}
+
+% ==========================================================================
+% EXTENDED DATA (9 Display Items: 4 Figures + 5 Tables; within NMI 10-item cap)
+% ==========================================================================
+\clearpage
+\nolinenumbers
+\section*{Extended Data}
+Open-problem verification status, full 26-domain and storage distributions, scaled retrieval and VBM retraction microbenchmarks, system comparisons, and complete three-model theorem-proving, transfer, multiplicity, and cost ledgers appear in Extended Data Figs.~\ref{edfig:mathocalypse}--\ref{edfig:vbm} and Extended Data Tables~\ref{edtab:related}--\ref{edtab:stats_cost}. Frozen dataset digests, reconstructed historical Lean~4 milestones, architectural inventories, microbenchmark details, and archival eight-turn baselines appear in Supplementary Tables~\ref{suptab:datasets}--\ref{suptab:eval}.
+\setcounter{figure}{0}
+\setcounter{table}{0}
+\captionsetup[figure]{name=Extended Data Fig.,labelsep=pipe}
+\captionsetup[table]{name=Extended Data Table,labelsep=pipe}
+
+\begin{figure}[ht!]
+\centering
+\includegraphics[width=\linewidth]{figs/fig0_mathocalypse_surge.pdf}
+\caption{\textbf{Reported open-problem resolutions and verification status from Binder\cite{binder2026mathocalypse} (1975--2026).} \textbf{a}, Annual top-100 problems ranked by zbMATH Open mentions split between human-only and AI or human--AI reports; the 32 reported 2026 resolutions comprise 16 Lean-checked, 4 human-accepted, and 12 unverified claims. \textbf{b}, Cumulative top-300 reports rising from 177 (1975--2025) to 272 in 2026 ($+95$: 88 AI/human--AI, 7 human-only), partitioned into human-accepted (14), Lean~4 checked (39), and unverified claims (42). Historical and 2026 categories apply distinct evaluation criteria.}
+\label{edfig:mathocalypse}
+\end{figure}
+
+\begin{figure}[ht!]
+\centering
+\includegraphics[width=\linewidth]{figs/fig2_corpus_scale.pdf}
+\caption{\textbf{Full domain coverage, fallback share, and multi-tier storage footprint (12:23:44~UTC, December~11, 2026).} \textbf{a}, Top auto-classified domains across 2,869,612 assignments over 2,869,108 formal source files, separating namespace/keyword assignments (blue, 59.3\% overall) from Papers (repo-prior) fallback (grey, part of the 40.7\% repository-prior bucket) and the remaining 17 domains (cyan). \textbf{b}, Log-scale comparison of eight separate storage components spanning metadata shards (32.97~MiB), portable declaration shards (76.12~MiB), full repository checkout (126.9~MiB), SQLite stores (1,011.7~MiB file FTS5, 1.43~GiB portable 31-repo, 42.33~GiB frozen December~8 full 454-repo declarations), and upstream Git histories (134.18~GiB Lean~4; 146.99~GiB total).}
+\label{edfig:scale}
+\end{figure}
+
+\begin{figure}[ht!]
+\centering
+\includegraphics[width=0.94\linewidth]{figs/fig4_query_latency.pdf}
+\caption{\textbf{Scaled retrieval latency, bounded Type Search Recall@25, and 100-file signature slicing (frozen December~8 baseline).} \textbf{a}, Warm local SQLite FTS5 latencies across 50 fixed file/paper queries (median 2.74\,ms overall; black bars show subgroup medians; whiskers show 5th--95th percentiles). \textbf{b}, Type Search latency distributions (min--p95 horizontal spans and p50 markers, log scale) across 200 stratified queries ($40 \times 5$ families) comparing the 4.37M portable index (p50 4.32\,ms) and 74.45M full index (p50 18.49\,ms). \textbf{c}, Non-empty hit rate and target \texttt{Recall@25} across the same 200 queries, quantifying recall degradation from 71.0\% (portable) to 63.5\% (full) under bounded FTS5 narrowing. \textbf{d}, Lexical-token reduction per repository across 100 sliced Lean~4 files ($4.99\times$ aggregate token reduction; $5.38\times$ aggregate character reduction; 2,113 declarations).}
+\label{edfig:latency}
+\end{figure}
+
+\begin{figure}[ht!]
+\centering
+\includegraphics[width=\linewidth]{figs/fig5_vbm_retraction.pdf}
+\caption{\textbf{VBM dependency invalidation scaling and Lean~4.36.0 kernel mutation check.} \textbf{a}, Total invalidation latency (p50 with min--p95 ranges across 20 trials per scenario, log--log scale) across $N = 100$, $1{,}000$, and $10{,}000$ stored VBM blocks, achieving 100\% recall and 0\% false retractions across all 300 trials relative to an independent Python BFS oracle. \textbf{b}, Phase breakdown at $N = 10{,}000$ blocks separating SHA/path change detection (cyan) from transitive BFS SQLite updates (blue), labeled with total median latency and retracted block count. Bottom callout summarizes the four-module Lean~4.36.0 kernel mutation test (2/2 kernel-broken blocks retracted in 3.52\,ms; unaffected control block remained \texttt{ACTIVE}).}
+\label{edfig:vbm}
+\end{figure}
+
+\clearpage
+\begin{table}[ht!]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.8pt}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{2.7cm} >{\raggedright\arraybackslash}p{3.2cm} >{\raggedright\arraybackslash}p{3.4cm} >{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{2.4cm} @{}}
+\toprule
+\textbf{System} & \textbf{Indexed Scope} & \textbf{Query Modes} & \textbf{External Provenance} & \textbf{Access Interfaces} \\
+\midrule
+Loogle\cite{loogle} & Mathlib~4 + core libs & Compiled \texttt{.olean} types/names & Upstream package docs & Web UI, JSON API \\
+LeanSearch / v2\cite{leansearch2024,leansearchv2,leansearchv2corpus} & Mathlib-centered (310,579 decls in v2 corpus) & Natural-language semantic & Repository/module links & Web UI, API \\
+LeanExplore\cite{leanexplore2025,leanexplore_repo} & Nine listed Lean~4 projects & Hybrid semantic/keyword & Package/module links & Web UI, API, MCP \\
+LeanDojo\cite{leandojo2023} & Traced Lean repos & Premise-selection benchmarks & Git commit + traced AST & Python toolkit \\
+TheoremGraph\cite{kurgan2026theoremgraph} & 25 Lean projects (388,105 decls) + arXiv & Formal/informal graph & Statement links & HTTP API, MCP \\
+Lean Reservoir\cite{reservoir} & Registered Lake packages & Package metadata search & Lake manifest registry & Web registry, git \\
+\textbf{GigaLean (this work)} & \textbf{1,484 repos (1,471 decl.\ DB; 84.82M decls, 830 profiles)} & \textbf{FTS5, syntax types, Loogle, Lean-to-English} & \textbf{SHA-pinned shards + VBM + Diffo} & \textbf{Web, REST, MCP, Python} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Comparison of GigaLean with existing Lean~4 search, package discovery, and retrieval infrastructure.} Scope and capabilities reflect primary system documentation, datasets, and preprints as of December~11, 2026.}
+\label{edtab:related}
+\end{table}
+
+\begin{table}[ht!]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+\textbf{Cohort Discovery (30 tasks)} & \textbf{A (No Idx)} & \textbf{T0 (24-01)} & \textbf{T1 (26-09)} & \textbf{T2 (26-11)} & \textbf{T3 (26-12)} & \textbf{T3 vs.\ T0 ($p$)} & \textbf{T3 vs.\ A ($p$)} \\
+\midrule
+Claude Opus 5.5 & 16/30 (53.3\%) & 16/30 (53.3\%) & 18/30 (60.0\%) & 20/30 (66.7\%) & 21/30 (70.0\%) & 0.1250 / 0.1875 & 0.1250 / 0.1875 \\
+GPT-6.2-Sol & 17/30 (56.7\%) & 17/30 (56.7\%) & 19/30 (63.3\%) & 20/30 (66.7\%) & 24/30 (80.0\%) & 0.0156 / 0.0625 & 0.0391 / 0.0625 \\
+Gemini 4 Neon & 14/30 (46.7\%) & 18/30 (60.0\%) & 19/30 (63.3\%) & 20/30 (66.7\%) & 22/30 (73.3\%) & 0.2891 / 0.3125 & 0.0078 / 0.0078 \\
+3-Model Pooled & 47/90 (52.2\%) & 51/90 (56.7\%) & 56/90 (62.2\%) & 60/90 (66.7\%) & 67/90 (74.4\%) & 0.0009 / 0.0391 & $3.60 \times 10^{-5}$ / 0.0117 \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Model / Suite Arm} & \textbf{All (149) / S1} & \textbf{Non-Mathlib (89) / S2} & \textbf{Hard Mathlib (60) / Chain} & \textbf{USD/Solve} \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Standalone Five-Condition Suite (149 tasks per model across 34 papers; 2,235 runs; A/B/C/D/E \%):}} \\
+Claude Opus 5.5 (\textbf{A}--\textbf{E}) & 53.0/51.0/63.8/64.4/71.8 & 49.4/47.2/66.3/68.5/74.2 & 58.3/56.7/60.0/58.3/68.3 & \$0.516 (\textbf{E}) \\
+GPT-6.2-Sol (\textbf{A}--\textbf{E}) & 55.7/53.7/72.5/71.8/68.5 & 51.7/51.7/76.4/77.5/79.8 & 61.7/56.7/66.7/63.3/51.7 & \$0.145 (\textbf{E}) \\
+Gemini 4 Neon (\textbf{A}--\textbf{E}) & 57.7/62.4/72.5/73.8/78.5 & 51.7/61.8/77.5/77.5/80.9 & 66.7/63.3/65.0/68.3/75.0 & \$0.301 (\textbf{E}) \\
+\textbf{Pooled}: \textbf{A} Model only & 248/447 (55.5\%) & 136/267 (50.9\%) & 112/180 (62.2\%) & \$0.426 \\
+\textbf{Pooled}: \textbf{B} Mathlib search & 249/447 (55.7\%) & 143/267 (53.6\%) & 106/180 (58.9\%) & \$0.426 \\
+\textbf{Pooled}: \textbf{C} GigaLean flat & 311/447 (69.6\%) & 196/267 (73.4\%) & 115/180 (63.9\%) & \$0.333 \\
+\textbf{Pooled}: \textbf{D} RLM + GigaLean & 313/447 (70.0\%) & 199/267 (74.5\%) & 114/180 (63.3\%) & \$0.371 \\
+\textbf{Pooled}: \textbf{E} RLM + VBM & \textbf{326/447 (72.9\%)} & \textbf{209/267 (78.3\%)} & \textbf{117/180 (65.0\%)} & \textbf{\$0.323} \\
+\addlinespace[2pt]
+\multicolumn{5}{@{}l}{\emph{Two-Stage Chain Suite (40 chains per model across 27 papers; 480 stages; \textbf{D\textsubscript{cold}} / \textbf{E\textsubscript{vbm}}; S2 USD/Solve):}} \\
+Claude Opus 5.5 & 72.5\% / 75.0\% & 70.0\% / 70.0\% & 67.5\% / 67.5\% & \$0.562 / \$0.476 \\
+GPT-6.2-Sol & 72.5\% / 75.0\% & 62.5\% / 70.0\% & 50.0\% / 60.0\% & \$0.165 / \$0.120 \\
+Gemini 4 Neon & 82.5\% / 82.5\% & 75.0\% / 87.5\% & 75.0\% / 80.0\% & \$0.316 / \$0.218 \\
+\textbf{Pooled ($n=120$)} & \textbf{75.8\% / 77.5\%} & \textbf{69.2\% / 75.8\%} & \textbf{64.2\% / 69.2\%} & \textbf{\$0.354 / \$0.267} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Repository-cohort discovery, five-condition standalone proving, and two-stage chain composition across three frontier models.} Top panel $p$-values report exact two-sided McNemar / paper-clustered sign-flip permutation tests. In the standalone suite, non-Mathlib \textbf{E} vs.\ \textbf{A} gained $+27.3$\,pp (Holm $p = 0.0159$); per-model USD/solve for \textbf{A}/\textbf{B}/\textbf{C}/\textbf{D}: Opus \$0.467/\$0.520/\$0.485/\$0.679; Sol \$0.159/\$0.201/\$0.147/\$0.139; Neon \$0.647/\$0.543/\$0.385/\$0.329. In the two-stage suite, pooled counts (\textbf{D\textsubscript{cold}} vs.\ \textbf{E\textsubscript{vbm}}) were 91/120 vs.\ 93/120 (S1), 83/120 vs.\ 91/120 (S2), and 77/120 vs.\ 83/120 (Chain); on non-Mathlib Stage~2, \textbf{E\textsubscript{vbm}} rose from 71.7\% to 85.0\% ($+13.3$\,pp, McNemar $p = 0.0215$, clustered $p = 0.0547$); Stage-1-matched Wilcoxon ($n = 82$): cost $-24.6\%$, tokens $-33.9\%$, wall time $-21.1\%$ ($p \le 1.02 \times 10^{-5}$).}
+\label{edtab:disc_comp}
+\end{table}
+
+\begin{table}[ht!]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\textbf{Eight-Wave Model / Arm} & \textbf{K=0} & \textbf{K=2} & \textbf{K=4} & \textbf{K=6} & \textbf{K=8} & \textbf{K=8 vs.\ D / A ($p$)} \\
+\midrule
+Claude Opus 5.5 (\textbf{A\textsubscript{fixed}}: 3/25, 12.0\%) & & & & & & \\
+\quad \textbf{D\textsubscript{index}} (Raw text) & 3/25 (12.0\%) & 4/25 (16.0\%) & 7/25 (28.0\%) & 6/25 (24.0\%) & 11/25 (44.0\%) & -- \\
+\quad \textbf{E\textsubscript{VBM}} (Persistent) & 3/25 (12.0\%) & 8/25 (32.0\%) & 9/25 (36.0\%) & 13/25 (52.0\%) & 13/25 (52.0\%) & 0.6875 / 0.0063 \\
+GPT-6.2-Sol (\textbf{A\textsubscript{fixed}}: 4/25, 16.0\%) & & & & & & \\
+\quad \textbf{D\textsubscript{index}} (Raw text) & 3/25 (12.0\%) & 7/25 (28.0\%) & 8/25 (32.0\%) & 10/25 (40.0\%) & 11/25 (44.0\%) & -- \\
+\quad \textbf{E\textsubscript{VBM}} (Persistent) & 6/25 (24.0\%) & 9/25 (36.0\%) & 10/25 (40.0\%) & 12/25 (48.0\%) & 15/25 (60.0\%) & 0.3438 / 0.0074 \\
+Gemini 4 Neon (\textbf{A\textsubscript{fixed}}: 4/25, 16.0\%) & & & & & & \\
+\quad \textbf{D\textsubscript{index}} (Raw text) & 6/25 (24.0\%) & 7/25 (28.0\%) & 7/25 (28.0\%) & 7/25 (28.0\%) & 13/25 (52.0\%) & -- \\
+\quad \textbf{E\textsubscript{VBM}} (Persistent) & 3/25 (12.0\%) & 8/25 (32.0\%) & 8/25 (32.0\%) & 11/25 (44.0\%) & 17/25 (68.0\%) & 0.1250 / 0.0002 \\
+\textbf{3-Model Pooled} (\textbf{A\textsubscript{fixed}}: 11/75, 14.7\%) & & & & & & \\
+\quad \textbf{D\textsubscript{index}} (Raw text) & 12/75 (16.0\%) & 18/75 (24.0\%) & 22/75 (29.3\%) & 23/75 (30.7\%) & 35/75 (46.7\%) & -- \\
+\quad \textbf{E\textsubscript{VBM}} (Persistent) & 12/75 (16.0\%) & 25/75 (33.3\%) & 27/75 (36.0\%) & 36/75 (48.0\%) & \textbf{45/75 (60.0\%)} & 0.0414 / $< 10^{-6}$ \\
+\midrule
+\textbf{Depth-4 Model / Arm} & \textbf{Hop 1} & \textbf{Hop 2} & \textbf{Hop 3} & \textbf{Hop 4} & \textbf{H2--H4} & \textbf{4-Hop Chain} \\
+\midrule
+Claude Opus 5.5 (\textbf{C\textsubscript{cold}} / \textbf{D\textsubscript{cold}} / \textbf{E\textsubscript{VBM}}) & 85 / 90 / 90\% & 65 / 75 / 75\% & 55 / 50 / 65\% & 40 / 45 / 60\% & 53.3 / 56.7 / 66.7\% & 30.0 / 40.0 / 60.0\% \\
+GPT-6.2-Sol (\textbf{C\textsubscript{cold}} / \textbf{D\textsubscript{cold}} / \textbf{E\textsubscript{VBM}}) & 85 / 75 / 60\% & 65 / 60 / 60\% & 60 / 55 / 55\% & 45 / 40 / 55\% & 56.7 / 51.7 / 56.7\% & 35.0 / 20.0 / 35.0\% \\
+Gemini 4 Neon (\textbf{C\textsubscript{cold}} / \textbf{D\textsubscript{cold}} / \textbf{E\textsubscript{VBM}}) & 90 / 95 / 95\% & 80 / 75 / 85\% & 65 / 70 / 85\% & 60 / 65 / 85\% & 68.3 / 70.0 / 85.0\% & 55.0 / 55.0 / 85.0\% \\
+\textbf{3-Model Pooled}: \textbf{C\textsubscript{cold}} & 52/60 (86.7\%) & 42/60 (70.0\%) & 36/60 (60.0\%) & 29/60 (48.3\%) & 107/180 (59.4\%) & 24/60 (40.0\%) \\
+\textbf{3-Model Pooled}: \textbf{D\textsubscript{cold}} & 52/60 (86.7\%) & 42/60 (70.0\%) & 35/60 (58.3\%) & 30/60 (50.0\%) & 107/180 (59.4\%) & 23/60 (38.3\%) \\
+\textbf{3-Model Pooled}: \textbf{E\textsubscript{VBM}} & 49/60 (81.7\%) & 44/60 (73.3\%) & 41/60 (68.3\%) & \textbf{40/60 (66.7\%)} & \textbf{125/180 (69.4\%)} & \textbf{36/60 (60.0\%)} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Eight-wave knowledge accumulation scaling curve (25 DAGs) and four-hop chain persistence (20 chains) across three frontier models.} Top panel $p$-values report exact two-sided McNemar tests; at $K = 8$, all 45/45 \textbf{E\textsubscript{VBM}} passes relied causally on verified VBM dependencies. Bottom panel reports hop-level and full-chain completion across 20 four-hop chains per model (19 papers); 120/125 (96.0\%) Hops~2--4 \textbf{E\textsubscript{VBM}} passes carried verified VBM dependencies. Clustered contrasts and Holm-adjusted $p$-values appear in Extended Data Table~\ref{edtab:stats_cost}.}
+\label{edtab:accum_d4}
+\end{table}
+
+\begin{table}[ht!]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+\textbf{Depth-4 Hop-4 Transfer} & \textbf{Pair} & \textbf{Pass} & \textbf{Rate} & \textbf{$\Delta$ vs.\ D} & \textbf{McNemar $p$} & \textbf{Kernel VBM Dep} \\
+\midrule
+Opus 5.5 $\rightarrow$ Opus 5.5 & Self (diagonal) & 12/20 & 60.0\% & $+15.0$\,pp & 0.2500 & 100.0\% \\
+Opus 5.5 $\rightarrow$ GPT-6.2-Sol & Cross-model & 12/20 & 60.0\% & $+20.0$\,pp & 0.3438 & 91.7\% \\
+Opus 5.5 $\rightarrow$ Neon & Cross-model & 15/20 & 75.0\% & $+10.0$\,pp & 0.5000 & 93.3\% \\
+GPT-6.2-Sol $\rightarrow$ Opus 5.5 & Cross-model & 13/20 & 65.0\% & $+20.0$\,pp & 0.1250 & 84.6\% \\
+GPT-6.2-Sol $\rightarrow$ GPT-6.2-Sol & Self (diagonal) & 11/20 & 55.0\% & $+15.0$\,pp & 0.5078 & 100.0\% \\
+GPT-6.2-Sol $\rightarrow$ Neon & Cross-model & 14/20 & 70.0\% & $+5.0$\,pp & 1.0000 & 85.7\% \\
+Neon $\rightarrow$ Opus 5.5 & Cross-model & 15/20 & 75.0\% & $+30.0$\,pp & 0.0312 & 100.0\% \\
+Neon $\rightarrow$ GPT-6.2-Sol & Cross-model & 14/20 & 70.0\% & $+30.0$\,pp & 0.1094 & 100.0\% \\
+Neon $\rightarrow$ Neon & Self (diagonal) & 17/20 & 85.0\% & $+20.0$\,pp & 0.1250 & 100.0\% \\
+\midrule
+\textbf{Scaling K=8 Transfer} & \textbf{Pair} & \textbf{Pass} & \textbf{Rate} & \textbf{$\Delta$ vs.\ D} & \textbf{McNemar $p$} & \textbf{Kernel VBM Dep} \\
+\midrule
+Opus 5.5 $\rightarrow$ Opus 5.5 & Self (diagonal) & 13/25 & 52.0\% & $+8.0$\,pp & 0.6875 & 100.0\% \\
+Opus 5.5 $\rightarrow$ GPT-6.2-Sol & Cross-model & 15/25 & 60.0\% & $+16.0$\,pp & 0.2891 & 100.0\% \\
+Opus 5.5 $\rightarrow$ Neon & Cross-model & 18/25 & 72.0\% & $+20.0$\,pp & 0.1250 & 100.0\% \\
+GPT-6.2-Sol $\rightarrow$ Opus 5.5 & Cross-model & 17/25 & 68.0\% & $+24.0$\,pp & 0.0312 & 100.0\% \\
+GPT-6.2-Sol $\rightarrow$ GPT-6.2-Sol & Self (diagonal) & 15/25 & 60.0\% & $+16.0$\,pp & 0.3438 & 100.0\% \\
+GPT-6.2-Sol $\rightarrow$ Neon & Cross-model & 18/25 & 72.0\% & $+20.0$\,pp & 0.1250 & 100.0\% \\
+Neon $\rightarrow$ Opus 5.5 & Cross-model & 16/25 & 64.0\% & $+20.0$\,pp & 0.1250 & 100.0\% \\
+Neon $\rightarrow$ GPT-6.2-Sol & Cross-model & 13/25 & 52.0\% & $+8.0$\,pp & 0.7744 & 100.0\% \\
+Neon $\rightarrow$ Neon & Self (diagonal) & 17/25 & 68.0\% & $+16.0$\,pp & 0.1250 & 100.0\% \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{3$\times$3 cross-model VBM transfer matrices without retraining.} Diagonal cells report self-reuse; off-diagonal cells replay donor verified blocks into foreign recipients. On eight-wave capstones ($K = 8$), off-diagonal transfer achieved 64.7\% (97/150), outperforming recipient raw-text search by $+18.0$\,pp (95\% clustered CI $+8.3$ to $+25.8$\,pp, clustered $p = 0.0127$) and matching self-VBM (60.0\%, $+4.7$\,pp, clustered $p = 0.664$), with 142/142 (100.0\%) passing proofs breaking upon donor block removal. At Depth-4 Hop-4, 77/77 (100.0\%) donor-covered off-diagonal passes depended causally on donor proofs (77/83 total off-diagonal passes).}
+\label{edtab:xfer}
+\end{table}
+
+\begin{table}[ht!]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{5.8cm} r c r r @{}}
+\toprule
+\textbf{Statistical Contrast (Paper-Clustered Analysis)} & \textbf{Gain (pp)} & \textbf{95\% CI (pp)} & \textbf{Clustered $p$} & \textbf{Holm $p$} \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Five pre-specified primary comparisons (Holm--Bonferroni family):}} \\
+Discovery: \texttt{T3} largest cohort vs.\ unaided \textbf{A} & $+22.2$ & [$+9.6$, $+36.7$] & 0.0117 & 0.0391 \\
+Non-Mathlib standalone: \textbf{E} vs.\ unaided \textbf{A} & $+27.3$ & [$+16.7$, $+35.8$] & 0.0032 & 0.0159 \\
+Non-Mathlib standalone: \textbf{E} vs.\ flat GigaLean \textbf{C} & $+4.9$ & [$+1.4$, $+9.1$] & 0.0469 & 0.0781 \\
+Four-hop chains: \textbf{E\textsubscript{VBM}} vs.\ cold RLM \textbf{D\textsubscript{cold}} & $+21.7$ & [$+8.8$, $+36.7$] & 0.0098 & 0.0391 \\
+Eight-wave capstones ($K=8$): \textbf{E\textsubscript{VBM}} vs.\ raw-text \textbf{D\textsubscript{index}} & $+13.3$ & [$+3.6$, $+23.8$] & 0.0391 & 0.0781 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Selected exploratory comparisons:}} \\
+Discovery: \texttt{T3} largest vs.\ \texttt{T0} earliest cohort & $+17.8$ & [$+5.4$, $+30.6$] & 0.0391 & -- \\
+Standalone overall ($n=447$): \textbf{E} vs.\ unaided \textbf{A} & $+17.4$ & [$+8.1$, $+25.3$] & 0.0038 & -- \\
+Non-Mathlib standalone: \textbf{E} vs.\ Mathlib search \textbf{B} & $+24.7$ & [$+17.3$, $+31.3$] & 0.0010 & -- \\
+Two-stage non-Mathlib Stage~2: \textbf{E\textsubscript{vbm}} vs.\ \textbf{D\textsubscript{cold}} & $+13.3$ & [$+3.3$, $+24.1$] & 0.0547 & -- \\
+Four-hop chains: \textbf{E\textsubscript{VBM}} vs.\ cold flat \textbf{C\textsubscript{cold}} & $+20.0$ & [$+7.6$, $+33.3$] & 0.0156 & -- \\
+Eight-wave capstones ($K=8$): \textbf{E\textsubscript{VBM}} vs.\ unaided \textbf{A\textsubscript{fixed}} & $+45.3$ & [$+28.0$, $+60.5$] & 0.0029 & -- \\
+Eight-wave cross-model transfer vs.\ recipient \textbf{D\textsubscript{index}} & $+18.0$ & [$+8.3$, $+25.8$] & 0.0127 & -- \\
+Eight-wave cross-model transfer vs.\ recipient self-VBM & $+4.7$ & [$-6.1$, $+14.7$] & 0.6640 & -- \\
+\midrule
+\textbf{Cost, Token, and Amortization Measure} & \multicolumn{4}{>{\raggedright\arraybackslash}p{8.4cm}}{\textbf{Observed Value or Amortized Estimate (API-Equivalent USD)}} \\
+\midrule
+Prerequisite library build (600 waves, 496 solved) & \multicolumn{4}{>{\raggedright\arraybackslash}p{8.4cm}}{\$110.78 total (\$1.48/DAG pooled; \$2.48 Opus, \$1.30 Neon, \$0.64 Sol).} \\
+Marginal $K=8$ capstone solve cost & \multicolumn{4}{>{\raggedright\arraybackslash}p{8.4cm}}{\$3.043 unaided, \$0.838 raw-text, \$0.554 VBM ($-81.8\%$ vs.\ \textbf{A}, $-33.9\%$ vs.\ \textbf{D}); per-model VBM: \$0.981 Opus, \$0.523 Neon, \$0.221 Sol.} \\
+All-in amortized VBM (separate per-model builds) & \multicolumn{4}{>{\raggedright\arraybackslash}p{8.4cm}}{\$3.016/solve at $n=1$, \$1.047 at $n=5$, \$0.801 at $n=10$; break-even vs.\ unaided at 0.99 tasks pooled (0.38 Neon, 1.46 Sol, 3.08 Opus); 8.68 tasks vs.\ hypothetical free-build search.} \\
+Shared single Sol library across 3 recipients & \multicolumn{4}{>{\raggedright\arraybackslash}p{8.4cm}}{\$16.04 build + \$24.87 downstream across 50/75 solves = \$0.818/solve all-in immediately ($-73.1\%$ vs.\ unaided), approaching \$0.529 at $n=10$.} \\
+Efficiency gains across discovery and chains & \multicolumn{4}{>{\raggedright\arraybackslash}p{8.4cm}}{Discovery \texttt{T3} vs.\ \textbf{A}: $-59.0\%$ output tokens (9,261 vs.\ 22,610), \$0.303 vs.\ \$0.431/solve. Two-stage matched S1 ($n=82$): cost $-24.6\%$, tokens $-33.9\%$, wall $-21.1\%$. Depth-4 downstream cost: $-32.6\%$ to $-32.8\%$ ($p \le 5.0 \times 10^{-11}$).} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Principal Holm--Bonferroni statistical contrasts, exploratory comparisons, and cost amortization ledger.} Confidence intervals are pointwise 10,000-resample paper-clustered bootstrap intervals; clustered $p$-values use exact paper-clustered sign-flip permutation tests. Amortization curves hold downstream attempt costs and pass rates fixed over reuse rounds $n$.}
+\label{edtab:stats_cost}
+\end{table}
+
+% ==========================================================================
+% SUPPLEMENTARY INFORMATION
+% ==========================================================================
+\clearpage
+\section*{Supplementary Information}
+Supplementary Tables~\ref{suptab:datasets}--\ref{suptab:eval} document frozen dataset digests and evaluation configurations, exact December~11 historical Lean~4 milestones and deduplicated mirrors, audited corpus category and provenance inventories, eight-component storage footprints, scaled retrieval and VBM invalidation microbenchmarks, and archival eight-turn Opus baselines.
+\setcounter{table}{0}
+\captionsetup[table]{name=Supplementary Table,labelsep=pipe}
+
+\begin{table}[ht!]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{4.6cm} >{\raggedright\arraybackslash}p{7.4cm} @{}}
+\toprule
+\textbf{Suite / Artifact} & \textbf{Frozen File and SHA-256 Prefix} & \textbf{Design, Models, and Evaluation Counts} \\
+\midrule
+Cohort discovery & \nolinkurl{gigalean_historical_timeslice_30.jsonl} (\texttt{93501563}) & 30 tasks, 13 papers; four inception cohorts (106, 305, 339, 453 repos) + unaided across 3 models (450 runs). \\
+Standalone proving & \nolinkurl{gigalean_eval_v2_hardmath.jsonl} (\texttt{d17dff50}) & 149 tasks, 34 papers (89 non-Mathlib + 60 Hard Mathlib); 5 conditions $\times$ 3 models (2,235 runs). \\
+Two-stage chains & \nolinkurl{gigalean_cumul_vbm_40.jsonl} (\texttt{a855504f}) & 40 chains, 27 papers; 2 conditions $\times$ 2 stages $\times$ 3 models (480 stages). \\
+Four-hop chains & \nolinkurl{gigalean_deep_chains_20.jsonl} (\texttt{e8169688}) & 20 chains, 19 papers; 3 conditions $\times$ 4 hops $\times$ 3 models (720 stages) + 120 off-diagonal Hop-4 transfer runs. \\
+Eight-wave accumulation & \nolinkurl{gigalean_scaling_curve_25.jsonl} (\texttt{2db300b1}) & 25 graphs, 15 papers (12 Mathlib, 13 non-Mathlib); 600 prereq waves + 825 capstone checks + 150 off-diagonal transfer runs. \\
+Frozen Dec~8 stores & \nolinkurl{gigalean.db} (\texttt{2f530e1a}), \nolinkurl{gigalean_decls_full.db} (\texttt{a1cfaafa}) & SHA-256-verified December~8 SQLite indexes; \texttt{use\_full\_decl\_db = True}. \\
+Models and pricing & \texttt{claude-opus-5-5}, \texttt{gpt-6.2-sol}, \texttt{gemini-4-neon-medium} & Uniform \texttt{medium} reasoning effort; API-equivalent USD per MTok (input / cache-write / cache-read / output): Opus \$4/\$8/\$0.20/\$20; Sol \$2/\$2/\$0.10/\$10; Neon \$2/\$2/\$0.20/\$12. \\
+Verification audit & \nolinkurl{spark_v3_metrics_audit.md}, \nolinkurl{tier1_stats_and_amortization.json} & Deterministic audit across all 5,580 JSONL records: 0 zero-token rows, 0 target leaks, 0 unproved kernel passes, 20 unproved attempts rejected, 479 protocol errors (457 Opus, 18 Neon, 4 Sol). \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Frozen theorem-proving datasets, SHA-256 digests, model configurations, and audit totals.} Same-model transfer diagonals reuse original recipient runs; all 27 sweeps ran on Lean~4.36.0.}
+\label{suptab:datasets}
+\end{table}
+
+\begin{table}[ht!]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+\textbf{Date} & \textbf{Total \texttt{.lean}} & \textbf{Repos} & \textbf{Frontier \& Agents} & \textbf{Formal Papers} & \textbf{Community} & \textbf{Core Cohort} \\
+\midrule
+2022-01-01 & 5{,}452 & 95 & 0 & 0 & 3{,}180 & 2{,}272 \\
+2023-01-01 & 8{,}289 & 140 & 0 & 0 & 5{,}156 & 3{,}133 \\
+2024-01-01 & 17{,}354 & 262 & 2 & 0 & 10{,}360 & 6{,}992 \\
+2025-01-01 & 32{,}657 & 399 & 19 & 0 & 22{,}133 & 10{,}505 \\
+2026-01-01 & 91{,}776 & 597 & 2{,}395 & 0 & 74{,}074 & 15{,}307 \\
+2026-06-01 & 145{,}624 & 761 & 7{,}986 & 0 & 120{,}341 & 17{,}297 \\
+2026-09-01 & 288{,}257 & 873 & 32{,}237 & 0 & 237{,}617 & 18{,}403 \\
+2026-10-01 & 520{,}672 & 927 & 122{,}845 & 0 & 378{,}941 & 18{,}886 \\
+2026-11-01 & 1{,}213{,}756 & 996 & 605{,}007 & 0 & 584{,}115 & 24{,}634 \\
+2026-12-01 & 2{,}145{,}093 & 1{,}174 & 1{,}274{,}775 & 0 & 833{,}713 & 36{,}605 \\
+\textbf{2026-12-11} & \textbf{2{,}858{,}261} & \textbf{1{,}480} & \textbf{1{,}604{,}145} & \textbf{256{,}430} & \textbf{958{,}581} & \textbf{39{,}105} \\
+\midrule
+\multicolumn{7}{@{}p{15.5cm}@{}}{\emph{Duplicate repositories excluded in frozen baseline ($\ge 0.85$ path-suffix Jaccard):} \nolinkurl{homeowmorphism/riemann-hypothesis-original} (174,795), \nolinkurl{TomasOrtega/RH} (174,793), \nolinkurl{Tomodovodoo/Riemann} (174,793), \nolinkurl{jsmorph/rh} (174,793), \nolinkurl{tamnd/riemann-lean} (174,793), and \nolinkurl{rohanarun/alpoge-rh-replay} (832); 874,799 redundant paths pruned (expanding to 10 pruned mirrors in the December~11 crawl).} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Reconstructed historical Lean~4 milestones across all 1,480 tracked Lean~4 repositories (December~11, 2026) and deduplicated clone repositories.} 74.7\% of total files (2,135,850 across 72 of the 75 largest repositories) rest on exact first-parent \texttt{git ls-tree} commit snapshots; the remaining 25.3\% use GitHub GraphQL creation-to-push interpolation. Cohorts track longitudinal accounting groups distinct from Supplementary Table~\ref{suptab:tiers} architectural tiers.}
+\label{suptab:timeline}
+\end{table}
+
+\begin{table}[ht!]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{6.5cm} r r r r @{}}
+\toprule
+\textbf{Architectural Category / Provenance Tier} & \textbf{Repos} & \textbf{Formal Files} & \textbf{Shards (MB)} & \textbf{Upstream Git} \\
+\midrule
+Core \& Institutional Libraries (\texttt{mathlib4}, \texttt{TauCeti}, \texttt{atlas-lean}) & 31 & 215{,}725 & 2.91 & 29.86\,GiB \\
+Formalized Papers Archives (42 periods, \texttt{openai/math}) & 85 & 435{,}413 & 6.35 & 2.42\,GiB \\
+Conjectures \& Blueprints (\texttt{CFSG}, \texttt{FLT}, etc.) & 76 & 888{,}291 & 9.27 & 24.03\,GiB \\
+Hardware, Circuits, Tensor/GPU, Law \& Applied Physics & 121 & 219{,}121 & 2.00 & 6.35\,GiB \\
+AI Provers \& Toolchains (\texttt{DeepSeek}, \texttt{LeanDojo}, \texttt{Seed}) & 26 & 18{,}117 & 0.18 & 0.47\,GiB \\
+Cross-Assistant Archives (Isabelle AFP, Rocq, Metamath) & 3 & 10{,}810 & 0.17 & 12.81\,GiB \\
+Auto-Discovered \& Community Submissions & 1{,}142 & 1{,}081{,}631 & 12.86 & 71.05\,GiB \\
+\midrule
+Provenance tiers (\nolinkurl{verified_core} / \texttt{curated} / \texttt{community}) & \multicolumn{4}{r}{31 (215{,}725) / 269 (1{,}358{,}849) / 1{,}184 (1{,}294{,}534) files} \\
+\midrule
+\textbf{Lean~4 Subtotal (\texttt{.lean} files)} & \textbf{1{,}480} & \textbf{2{,}858{,}261} & \textemdash & \textbf{134.18\,GiB} \\
+\textbf{Grand Total (excl.\ 0.83\,MB \texttt{papers.jsonl.gz})} & \textbf{1{,}484} & \textbf{2{,}869{,}108} & \textbf{33.74} & \textbf{146.99\,GiB} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Audited corpus distribution across architectural categories and provenance tiers (12:23:44~UTC, December~11, 2026).} Adding the 0.83\,MB \texttt{papers.jsonl.gz} catalog yields 34.57\,MB (32.97\,MiB) across 1,553 repository shards plus papers (max shard 537,386 bytes; zero observed tree truncations).}
+\label{suptab:tiers}
+\end{table}
+
+\begin{table}[ht!]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{5.2cm} r >{\raggedright\arraybackslash}p{7.8cm} @{}}
+\toprule
+\textbf{Component} & \textbf{Reported Size} & \textbf{Scope / Contents} \\
+\midrule
+File-and-paper metadata shards (\texttt{.jsonl.gz}) & 32.97\,MiB & 1,553 repo shards + papers covering 2{,}869{,}108 files + 29{,}409 papers \\
+Portable declaration shards (additional) & 76.12\,MiB & 81 gzipped shards (79,813,304\,B) across 31 repositories \\
+Full GigaLean repository checkout & 126.9\,MiB & Metadata shards, portable decl.\ shards, static web assets \\
+Local file/paper FTS5 SQLite database & 1{,}011.7\,MiB & Pre-built local FTS5 file/paper store (0.99\,GiB, 1,484 repos) \\
+Portable declaration SQLite database & 1.43\,GiB & 4{,}367{,}585 syntactic declarations across 31 repositories \\
+Full-corpus declaration SQLite database & 42.33\,GiB & Frozen Dec~8 74.45M-decl store (454 repos); Dec~11 hosted 84.82M (1,471 repos) \\
+Upstream Lean~4 Git history (1,480 repos) & 134.18\,GiB & Source repositories reported by GitHub API \\
+All upstream Git history (1,484 repos) & 146.99\,GiB & Lean~4 + cross-assistant repositories \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Storage footprint across GigaLean metadata, SQLite indexes, and upstream Git histories (December~11, 2026).} Sizes are non-additive across derived caches and reflect archived manifests for December~8 and December~11, 2026.}
+\label{suptab:storage}
+\end{table}
+
+\begin{table}[ht!]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{4.9cm} >{\raggedright\arraybackslash}p{4.1cm} >{\raggedright\arraybackslash}p{5.8cm} @{}}
+\toprule
+\textbf{Measurement} & \textbf{Observed Value} & \textbf{Scope / Condition} \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Portable declaration breakdown (31 repos; 4,367,585 syntactic declarations):}} \\
+\quad \texttt{def} / \texttt{abbrev} & 2{,}254{,}660 (51.62\%) / 1{,}493{,}754 (34.20\%) & Surface header parse (\nolinkurl{max_decls=2000}/file) \\
+\quad \texttt{theorem} / \texttt{lemma} & 470{,}872 (10.78\%) / 115{,}135 (2.64\%) & Syntax-level only; not kernel-checked \\
+\quad \texttt{instance} / \texttt{structure} / \texttt{inductive} & 13{,}275 / 11{,}788 / 4{,}660 & Remaining: 2{,}810 \texttt{class}, 418 \texttt{opaque}, 213 \texttt{axiom} \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Original local microbenchmarks:}} \\
+\quad Delta metadata reclassification & 3.19\,s & 2 updated repos; warm cache, not full crawl \\
+\quad Local file FTS5 SQLite cold build & 23.47\,s & 2{,}124{,}217 files + 29{,}238 papers (749.6\,MiB) \\
+\quad Warm file FTS5 latency ($n=50$) & 2.74\,ms p50 / 10.94\,ms p95 & Mean 5.55\,ms, range 1.13--82.92\,ms (0 empty) \\
+\quad Warm file FTS5 subgroups & 3.20 / 3.63 / 1.54\,ms p50 & Global ($n=20$), domain ($n=15$), paper ($n=15$) \\
+\quad Type Search portable ($n=10$, 4.37M) & 13.33\,ms p50 / 120.98\,ms p95 & Mean 33.30\,ms, range 6.64--189.40\,ms (97.85\,s build) \\
+\quad Type Search full ($n=10$, 74.45M) & 196.30\,ms p50 / 646.81\,ms p95 & Mean 253.64\,ms, range 9.01--809.40\,ms (0 empty) \\
+\quad Declaration signature slice ($n=6$) & $3.87\times$ char reduction & 183{,}084 $\rightarrow$ 47{,}337 chars ($2.43\times$--$9.61\times$, static check) \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Scaled Phase~1 evaluation (frozen December~8 baseline):}} \\
+\quad Type Search portable ($n=200$) & 4.32\,ms p50 / 32.12\,ms p95 & 92.5\% non-empty, 71.0\% Recall@25 (1.90--92.15\,ms) \\
+\quad Type Search full ($n=200$, 454 repos) & 18.49\,ms p50 / 279.69\,ms p95 & 91.5\% non-empty, 63.5\% Recall@25 (1.81--1{,}647.83\,ms) \\
+\quad Declaration slice ($n=100$, 10 repos) & $5.38\times$ char / $4.99\times$ tok & 2{,}113 decls; p50 parse 0.49\,ms; 34 \texttt{sorry}, 0 \texttt{axiom} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Portable syntactic declaration breakdown, local microbenchmarks, and scaled Phase~1 Type Search and declaration slicing results.} Tail percentiles at $n = 10$ are unstable; scaled $n = 200$ Type Search queries ($40 \times 5$ families) and $n = 100$ file slices are archived in \nolinkurl{paper/snapshot_20261208/}.}
+\label{suptab:bench}
+\end{table}
+
+\begin{table}[ht!]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{4.0cm} r r r r r r @{}}
+\toprule
+& \multicolumn{2}{c}{\textbf{$N = 100$ blocks}} & \multicolumn{2}{c}{\textbf{$N = 1{,}000$ blocks}} & \multicolumn{2}{c}{\textbf{$N = 10{,}000$ blocks}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+\textbf{Topology Scenario ($20$ trials)} & \textbf{Retr.} & \textbf{p50 (ms)} & \textbf{Retr.} & \textbf{p50 (ms)} & \textbf{Retr.} & \textbf{p50 / p95 (ms)} \\
+\midrule
+Same-SHA no-op & 0 & 0.59 & 0 & 0.52 & 0 & 1.15 / 1.27 \\
+Leaf change & 14 & 2.38 & 16 & 2.55 & 151 & 10.36 / 11.67 \\
+Hub change & 31 & 3.21 & 26 & 3.09 & 236 & 21.16 / 25.40 \\
+Multi-repo batch change & 34 & 3.39 & 190 & 11.67 & 1{,}876 & 79.99 / 147.66 \\
+Megatheorem discharge & 1 & 1.65 & 141 & 8.71 & 1{,}407 & 119.50 / 166.53 \\
+\midrule
+\multicolumn{7}{@{}p{15.4cm}@{}}{\emph{Oracle consistency across all 300 DAG trials:} 1.00 minimum invalidation recall, 0.00 maximum false-retraction rate, and 0 surviving stale \texttt{ACTIVE} blocks. \emph{Live Lean~4.36.0 kernel mutation check:} mutating \texttt{Upstream} broke \texttt{Mid} and \texttt{Leaf} compilation (\texttt{rc = 1}) while \texttt{Control} compiled (\texttt{rc = 0}); retraction invalidated \texttt{\{mid\_thm, leaf\_thm\}} in 3.52\,ms while preserving \texttt{control\_thm}.} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Controlled VBM dependency invalidation benchmark across graph scales and live Lean~4.36.0 kernel mutation check.} Per-trial distributions are archived in \nolinkurl{paper/snapshot_20261208/vbm_retraction_results.json}.}
+\label{suptab:vbm}
+\end{table}
+
+\begin{table}[ht!]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{@{} >{\raggedright\arraybackslash}p{2.7cm} r r r r r r r r @{}}
+\toprule
+\textbf{Condition} & \textbf{All} & \textbf{Non-ML} & \textbf{Mathlib} & \textbf{ch$\ge$2} & \textbf{USD/s} & \textbf{Out (U+O)/s} & \textbf{Rec.} & \textbf{Reuse / Unpr.} \\
+& ($n{=}149$) & ($n{=}89$) & ($n{=}60$) & (NM, 45) & (NM) & (NM) & Rel.\ (Str.) & (All, $n{=}149$) \\
+\midrule
+\textbf{A}: Model only & 97 (65.1\%) & 42 (47.2\%) & 55 (91.7\%) & 21 (46.7\%) & \$0.414 & 10,384 (34.7k) & 0.0\% (0.0\%) & 9 (6.0\%) / 2 \\
+\textbf{B}: Mathlib search & 88 (59.1\%) & 38 (42.7\%) & 50 (83.3\%) & 18 (40.0\%) & \$0.498 & 12,118 (41.2k) & 1.1\% (1.1\%) & 8 (5.4\%) / 4 \\
+\textbf{C}: GigaLean flat & \textbf{110 (73.8\%)} & 54 (60.7\%) & \textbf{56 (93.3\%)} & 25 (55.6\%) & \$0.437 & 8,909 (38.5k) & 42.0\% (24.0\%) & 38 (25.5\%) / 1 \\
+\textbf{D}: RLM + GigaLean & 98 (65.8\%) & 46 (51.7\%) & 52 (86.7\%) & 22 (48.9\%) & \$0.494 & 9,197 (44.9k) & 51.1\% (44.5\%) & 44 (29.5\%) / \textbf{0} \\
+\textbf{E}: RLM + GigaLean + VBM & 108 (72.5\%) & \textbf{58 (65.2\%)} & 50 (83.3\%) & \textbf{28 (62.2\%)} & \textbf{\$0.372} & \textbf{6,155} (34.8k) & \textbf{55.4\% (47.1\%)} & \textbf{59 (39.6\%)} / \textbf{0} \\
+\midrule
+\multicolumn{9}{@{}p{15.4cm}@{}}{\emph{Paired two-sided contrasts (exact McNemar $p$ / unadjusted 22-paper clustered sign-flip $p$; overall $n{=}149$ vs.\ non-Mathlib $n{=}89$):} \textbf{C vs.\ A}: $0.0146 / 0.0996$ (NM $0.0169 / 0.0806$); \textbf{C vs.\ B}: $2.7\times 10^{-5} / 0.0117$ (NM $0.00086 / 0.0703$); \textbf{D vs.\ C}: $0.0075 / 0.0781$ (NM $0.0574 / 0.1563$); \textbf{E vs.\ A}: $0.0708 / 0.1084$ (NM $0.0025 / 0.0371$); \textbf{E vs.\ B}: $0.00082 / 0.0098$ (NM $8.8\times 10^{-5} / 0.0195$); \textbf{E vs.\ D}: $0.0525 / 0.0508$ (NM $0.0075 / 0.0234$); \textbf{E vs.\ C}: $0.8318 / 0.8281$ (NM $0.4545 / 0.5605$).} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Archival controlled five-condition Lean~4.36.0 theorem-proving outcomes across 149 tasks (Round~1, 745 runs; \texttt{claude-opus-5-5}, 8-turn budget).} Non-ML / NM denotes non-Mathlib tasks; columns 5--8 report non-Mathlib metrics. Costs are API-equivalent estimates over all attempts per solve; Out (U+O)/s reports output-only tokens per solve alongside uncached input + cache-write + output tokens in parentheses.}
+\label{suptab:eval}
+\end{table}
+
+\end{document}

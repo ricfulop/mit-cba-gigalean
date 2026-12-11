@@ -45,7 +45,9 @@ SHORT_DOMAIN_LABELS = {
 
 def main() -> None:
     use_style()
-    snap_dir = ROOT_DIR / "paper" / "snapshot_20261208"
+    snap_11 = ROOT_DIR / "paper" / "snapshot_20261211"
+    snap_08 = ROOT_DIR / "paper" / "snapshot_20261208"
+    snap_dir = snap_11 if (snap_11 / "manifest.json").is_file() else snap_08
     tax_path = snap_dir / "taxonomy.json" if (snap_dir / "taxonomy.json").is_file() else (ROOT_DIR / "api" / "taxonomy.json")
     sum_path = snap_dir / "summary.json" if (snap_dir / "summary.json").is_file() else (ROOT_DIR / "api" / "summary.json")
     man_path = snap_dir / "manifest.json"
@@ -103,18 +105,25 @@ def main() -> None:
     # Panel (b): Storage footprint across 8 distinct artifacts (log scale in MiB)
     st = bench["storage"]
     mib = 1024.0 * 1024.0
+    is_dec11 = snap_dir == snap_11
+    idx_gz_bytes = manifest.get("index_gz_bytes", st["index_gz_bytes"])
     decl_shards_bytes = manifest.get("portable_decl_shards_bytes", 79813304)
-    ts_p_bytes = bench["type_search"]["decls_sqlite_bytes"]
-    ts_f_bytes = bench["type_search_full"]["decls_sqlite_bytes"]
+    repo_disk_bytes = manifest.get("megarepo_disk_bytes", st["megarepo_disk_bytes"])
+    fts_bytes = manifest.get("sqlite_fts5_bytes") or st["sqlite_fts5_bytes"]
+    ts_p_bytes = manifest.get("portable_decl_sqlite_bytes") or bench["type_search"]["decls_sqlite_bytes"]
+    ts_f_bytes = manifest.get("dec8_full_decl_sqlite_bytes") or bench["type_search_full"]["decls_sqlite_bytes"]
+    up_l4_bytes = manifest.get("upstream_lean4_bytes", st["upstream_lean4_bytes"])
+    up_all_bytes = manifest.get("upstream_all_bytes", st["upstream_all_bytes"])
+    full_label = "Full decl. DB (Dec 8)" if is_dec11 else "Full decl. DB (454)"
     items_b = [
-        ("File metadata index", st["index_gz_bytes"] / mib, PALETTE["blue"]),
+        ("File metadata index", idx_gz_bytes / mib, PALETTE["blue"]),
         ("Portable decl. shards", decl_shards_bytes / mib, PALETTE["blue"]),
-        ("Full repo checkout", st["megarepo_disk_bytes"] / mib, PALETTE["blue"]),
-        ("File FTS5 SQLite DB", st["sqlite_fts5_bytes"] / mib, PALETTE["cyan"]),
+        ("Full repo checkout", repo_disk_bytes / mib, PALETTE["blue"]),
+        ("File FTS5 SQLite DB", fts_bytes / mib, PALETTE["cyan"]),
         ("Portable decl. DB (31)", ts_p_bytes / mib, PALETTE["cyan"]),
-        ("Full decl. DB (454)", ts_f_bytes / mib, PALETTE["orange"]),
-        (f"Lean 4 Git ({summary['lean4_repositories']} repos)", st["upstream_lean4_bytes"] / mib, MUTED),
-        (f"All upstream Git ({summary['total_repositories']})", st["upstream_all_bytes"] / mib, MUTED),
+        (full_label, ts_f_bytes / mib, PALETTE["orange"]),
+        (f"Lean 4 Git ({summary['lean4_repositories']:,} repos)", up_l4_bytes / mib, MUTED),
+        (f"All upstream Git ({summary['total_repositories']:,})", up_all_bytes / mib, MUTED),
     ]
     labels_b = [it[0] for it in items_b][::-1]
     vals_b = [it[1] for it in items_b][::-1]

@@ -156,5 +156,215 @@
         "sha256": "ae5af6d6f5151b7a77bfe589fd46a9543cee5bdc3358b1376c55b2f42b9c863b"
       }
     }
+  },
+  "round2_and_cumulative_eval": {
+    "aggregation_commit": "404b83c",
+    "datasets": {
+      "gigalean_eval_v2_hardmath.jsonl": {
+        "bytes": 2107171,
+        "sha256": "d17dff50a0f20ca33fe527128af21c85fb6709e5f2542486e7dc942503b735b8"
+      },
+      "gigalean_eval_v2_hardmath_gold.jsonl": {
+        "bytes": 2163978,
+        "sha256": "9a239cf894e56393d0aca343db47a699e0520bd6f66e63124f493a68f781141f"
+      },
+      "gigalean_cumul_vbm_40.jsonl": {
+        "bytes": 2473172,
+        "sha256": "a855504fd1f4ac27734190589e36a42fea5a14c42667fa807c65601b4216cb4a"
+      },
+      "gigalean_cumul_vbm_40_gold.jsonl": {
+        "bytes": 256416,
+        "sha256": "597b6ffc7535363aabced74d876c16c8363f94b46d0c151226b20360aab7d398"
+      },
+      "gigalean_deep_chains_20.jsonl": {
+        "bytes": 131654,
+        "sha256": "e8169688d9705647aee2e32ee54cef60f464a99602558fb5debe8da2c4e2731c"
+      },
+      "gigalean_deep_chains_20_gold.jsonl": {
+        "bytes": 254233,
+        "sha256": "7cd127b4cad7dcdfa771f5694701c3ade21db56f3b02ca0a20bc98b569a00721"
+      }
+    },
+    "runs": {
+      "full_v2_opus_s1": {
+        "experiment_id": "97e372a6-8cce-478e-b4e9-2ba148f6b0d1",
+        "run_id": "99c6dc62-1af9-47f3-95a5-c6c04c090262",
+        "commit": "c1ae2ca",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "seed": 1,
+        "max_turns": 12,
+        "max_lean_checks": 4,
+        "inline_rlm_context": true,
+        "total_rows": 745,
+        "total_cost_usd": 225.6309,
+        "elapsed_s": 22035.65,
+        "max_leaked_target_hits": 0,
+        "results_jsonl_sha256": "33c5c3e3916ae0a864a9f894ab72459adc2895358959725c2479c1ca9ab745ee"
+      },
+      "full_v2_gpt62_s1": {
+        "experiment_id": "b274c4c6-031a-421d-b414-e5b44da744ed",
+        "run_id": "6fccff5f-2392-451e-a50e-92692c67282a",
+        "commit": "90b4d74",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "seed": 1,
+        "max_turns": 12,
+        "max_lean_checks": 4,
+        "inline_rlm_context": true,
+        "total_rows": 745,
+        "total_cost_usd": 87.9501,
+        "elapsed_s": 32339.6,
+        "max_leaked_target_hits": 0,
+        "results_jsonl_sha256": "0afa236cff2d109ff2f49c752a52692061b84e07bab3b47bfca193fb0ced922d"
+      },
+      "full_v2_opus_e_scoped": {
+        "experiment_id": "086f5d28-1ef5-4f4a-be97-29423efbc503",
+        "run_id": "a7ac93c2-1d05-4055-8e45-9e8f79abd135",
+        "commit": "d1eae63",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "seed": 1,
+        "max_turns": 12,
+        "max_lean_checks": 4,
+        "inline_rlm_context": true,
+        "total_rows": 149,
+        "total_cost_usd": 53.0589,
+        "elapsed_s": 4767.72,
+        "max_leaked_target_hits": 0,
+        "results_jsonl_sha256": "632f56069c6520f199b5928439fa7146ff6b585d09cd82d4811431eeba52f2f5"
+      },
+      "full_v2_gpt62_e_scoped": {
+        "experiment_id": "8da907f1-f652-4bc5-bdb6-48ac5fcb4cdf",
+        "run_id": "152f22a4-3208-44d4-a205-e836a7c4410e",
+        "commit": "25e5475",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "seed": 1,
+        "max_turns": 12,
+        "max_lean_checks": 4,
+        "inline_rlm_context": true,
+        "total_rows": 149,
+        "total_cost_usd": 18.0935,
+        "elapsed_s": 407.21,
+        "max_leaked_target_hits": 0,
+        "results_jsonl_sha256": "0d0bcd2f13f8f7b8cedcf8abf79d28a5aabdbed979e5ea02cdfb7a760cfddf05",
+        "note": "Resumed from 148/149 rows saved by prior run 6e8017ca-d708-4131-8dea-3f0514a4d327 after fixing os.killpg PermissionError timeout race in lean_env.py."
+      },
+      "full_v2_opus_s2": {
+        "experiment_id": "6fe0d3e4-7142-4181-b5d1-fff27eda9371",
+        "run_id": "528a13d9-2dd4-46e6-99f5-6c2357f67519",
+        "commit": "a558d7f",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "seed": 2,
+        "max_turns": 12,
+        "max_lean_checks": 4,
+        "inline_rlm_context": true,
+        "total_rows": 745,
+        "total_cost_usd": 239.1907,
+        "elapsed_s": 24682.0,
+        "max_leaked_target_hits": 0,
+        "results_jsonl_sha256": "ca2e6cd8f50b9e44375ff89b82976b579654f9ada7c48ea8e0223a64cccafdf2"
+      },
+      "cumul_vbm_opus_40": {
+        "experiment_id": "afd3ee5c-e652-46b5-bbd9-3f728faa631d",
+        "run_id": "84a729f5-526f-429d-bfdc-a1e1fe571e86",
+        "commit": "e449fc8",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "seed": 1,
+        "max_turns": 12,
+        "max_lean_checks": 4,
+        "inline_rlm_context": true,
+        "total_rows": 160,
+        "total_cost_usd": 49.5826,
+        "elapsed_s": 4397.3,
+        "max_leaked_target_hits": 0,
+        "results_jsonl_sha256": "7bd6e4af260bb01622f1b8c6ac2cfd8a0f692033b5516ed2accf5f52419b7aca"
+      },
+      "cumul_vbm_gpt62_40": {
+        "experiment_id": "13cb0704-ac1b-41a0-a3ce-4972aab050aa",
+        "run_id": "6ab92aba-a9ed-4b5f-b244-eaf96c4eb87d",
+        "commit": "9050dbd",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "seed": 1,
+        "max_turns": 12,
+        "max_lean_checks": 4,
+        "inline_rlm_context": true,
+        "total_rows": 160,
+        "total_cost_usd": 16.2541,
+        "elapsed_s": 6895.93,
+        "max_leaked_target_hits": 0,
+        "results_jsonl_sha256": "265458d562640bc00aeda56885eb55ec423be0ad68a4da01ee053f8f0f472426"
+      },
+      "deep4_neon": {
+        "experiment_id": "f1798e85-4949-4801-ac25-645989610f2a",
+        "run_id": "9ef51812-c2fb-40ec-b0c2-8cfdf5fa4c6e",
+        "commit": "e5fafe0",
+        "model": "gemini-4-neon-medium",
+        "effort": "medium",
+        "seed": 1,
+        "max_turns": 12,
+        "max_lean_checks": 4,
+        "inline_rlm_context": true,
+        "total_rows": 240,
+        "total_cost_usd": 77.3893,
+        "elapsed_s": 14365.8,
+        "max_leaked_target_hits": 0,
+        "results_jsonl_sha256": "89537a7921a2bb40b37605084cc50a0e8e16e5c70171cbb8736a13ab30de7467"
+      },
+      "deep4_gpt62": {
+        "experiment_id": "ec5e412a-1047-4046-8fbf-5fe511819c28",
+        "run_id": "72a01136-ec6a-4767-892a-39bb9c62f889",
+        "commit": "adaa8d9",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "seed": 1,
+        "max_turns": 12,
+        "max_lean_checks": 4,
+        "inline_rlm_context": true,
+        "total_rows": 240,
+        "total_cost_usd": 24.7618,
+        "elapsed_s": 9999.92,
+        "max_leaked_target_hits": 0,
+        "results_jsonl_sha256": "7e1399e8750237592f4bdd62c2f2de4426f43a4b61a7d03b7b9905a82439d45e"
+      },
+      "deep4_opus": {
+        "experiment_id": "0de1bb4d-6d4c-415c-a6c4-4d7e35e9ebff",
+        "run_id": "9d002a74-c0c2-40c0-8a8c-f807c634811b",
+        "commit": "25b9d29",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "seed": 1,
+        "max_turns": 12,
+        "max_lean_checks": 4,
+        "inline_rlm_context": true,
+        "total_rows": 240,
+        "total_cost_usd": 59.8085,
+        "elapsed_s": 5249.65,
+        "max_leaked_target_hits": 0,
+        "results_jsonl_sha256": "cf60b168a7f8b04f67734c0359f17b8520d38f9d14e3c9eb8948490f872742c6"
+      }
+    },
+    "artifacts": {
+      "five_condition_v2_summary.json": {
+        "bytes": 169238,
+        "sha256": "5f7e8beaa3a36a86794499283d0f9adde77db81d881bfeb83948520ec37cf3fa"
+      },
+      "five_condition_v2_strata_stats.json": {
+        "bytes": 299443,
+        "sha256": "113f2be6918ce8cbe8d669a612d3c848fdaa985fb0f3d4be4002a1a5bb355984"
+      },
+      "cumulative_vbm_40_summary.json": {
+        "bytes": 38785,
+        "sha256": "600a9c22bb7583e4b4f6225f0581f82878364ceb96ee79cf1b17601f32407a5f"
+      },
+      "deep_chains_20_summary.json": {
+        "bytes": 260079,
+        "sha256": "54e23d2502c3c2bc3ad5281da878bd08812f90cc3f027817a06cdae02f0b2c38"
+      }
+    }
   }
 }

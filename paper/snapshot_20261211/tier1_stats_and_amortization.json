@@ -1,0 +1,892 @@
+{
+  "primary_contrasts_holm": {
+    "discovery_t3_vs_a": {
+      "n": 90,
+      "papers": 13,
+      "a_passes": 67,
+      "b_passes": 47,
+      "a_pct": 74.4444,
+      "b_pct": 52.2222,
+      "diff_pp": 22.2222,
+      "cl_ci95": [
+        9.6491,
+        36.6667
+      ],
+      "wins": 22,
+      "losses": 2,
+      "mcnemar_p": 3.5881996154785156e-05,
+      "cluster_p": 0.01171875,
+      "holm_cluster_p": 0.0390625
+    },
+    "r2_non_mathlib_e_vs_a": {
+      "n": 267,
+      "papers": 17,
+      "a_passes": 209,
+      "b_passes": 136,
+      "a_pct": 78.2772,
+      "b_pct": 50.9363,
+      "diff_pp": 27.3408,
+      "cl_ci95": [
+        16.6667,
+        35.8423
+      ],
+      "wins": 85,
+      "losses": 12,
+      "mcnemar_p": 1.0431765969668068e-14,
+      "cluster_p": 0.003173828125,
+      "holm_cluster_p": 0.015869140625
+    },
+    "r2_non_mathlib_e_vs_c": {
+      "n": 267,
+      "papers": 17,
+      "a_passes": 209,
+      "b_passes": 196,
+      "a_pct": 78.2772,
+      "b_pct": 73.4082,
+      "diff_pp": 4.8689,
+      "cl_ci95": [
+        1.3514,
+        9.0615
+      ],
+      "wins": 28,
+      "losses": 15,
+      "mcnemar_p": 0.0659940344557981,
+      "cluster_p": 0.046875,
+      "holm_cluster_p": 0.078125
+    },
+    "depth4_full_e_vs_d": {
+      "n": 60,
+      "papers": 19,
+      "a_passes": 36,
+      "b_passes": 23,
+      "a_pct": 60.0,
+      "b_pct": 38.3333,
+      "diff_pp": 21.6667,
+      "cl_ci95": [
+        8.7719,
+        36.6667
+      ],
+      "wins": 14,
+      "losses": 1,
+      "mcnemar_p": 0.0009765625,
+      "cluster_p": 0.009765625,
+      "holm_cluster_p": 0.0390625
+    },
+    "scaling_k8_e_vs_d": {
+      "n": 75,
+      "papers": 15,
+      "a_passes": 45,
+      "b_passes": 35,
+      "a_pct": 60.0,
+      "b_pct": 46.6667,
+      "diff_pp": 13.3333,
+      "cl_ci95": [
+        3.5714,
+        23.8095
+      ],
+      "wins": 15,
+      "losses": 5,
+      "mcnemar_p": 0.04138946533203125,
+      "cluster_p": 0.0390625,
+      "holm_cluster_p": 0.078125
+    }
+  },
+  "secondary_contrasts_exploratory": {
+    "discovery_t3_vs_t0": {
+      "n": 90,
+      "papers": 13,
+      "a_passes": 67,
+      "b_passes": 51,
+      "a_pct": 74.4444,
+      "b_pct": 56.6667,
+      "diff_pp": 17.7778,
+      "cl_ci95": [
+        5.3763,
+        30.5556
+      ],
+      "wins": 19,
+      "losses": 3,
+      "mcnemar_p": 0.0008554458618164062,
+      "cluster_p": 0.0390625
+    },
+    "discovery_t2_vs_a": {
+      "n": 90,
+      "papers": 13,
+      "a_passes": 60,
+      "b_passes": 47,
+      "a_pct": 66.6667,
+      "b_pct": 52.2222,
+      "diff_pp": 14.4444,
+      "cl_ci95": [
+        5.7143,
+        26.9231
+      ],
+      "wins": 14,
+      "losses": 1,
+      "mcnemar_p": 0.0009765625,
+      "cluster_p": 0.015625
+    },
+    "r2_non_mathlib_e_vs_b": {
+      "n": 267,
+      "papers": 17,
+      "a_passes": 209,
+      "b_passes": 143,
+      "a_pct": 78.2772,
+      "b_pct": 53.5581,
+      "diff_pp": 24.7191,
+      "cl_ci95": [
+        17.316,
+        31.2757
+      ],
+      "wins": 74,
+      "losses": 8,
+      "mcnemar_p": 1.647020623262653e-14,
+      "cluster_p": 0.0009765625
+    },
+    "r2_non_mathlib_e_vs_d": {
+      "n": 267,
+      "papers": 17,
+      "a_passes": 209,
+      "b_passes": 199,
+      "a_pct": 78.2772,
+      "b_pct": 74.5318,
+      "diff_pp": 3.7453,
+      "cl_ci95": [
+        0.0,
+        8.0906
+      ],
+      "wins": 23,
+      "losses": 13,
+      "mcnemar_p": 0.13249816396273673,
+      "cluster_p": 0.11328125
+    },
+    "r2_all_e_vs_a": {
+      "n": 447,
+      "papers": 34,
+      "a_passes": 326,
+      "b_passes": 248,
+      "a_pct": 72.9306,
+      "b_pct": 55.481,
+      "diff_pp": 17.4497,
+      "cl_ci95": [
+        8.0808,
+        25.2525
+      ],
+      "wins": 107,
+      "losses": 29,
+      "mcnemar_p": 1.0531438510885944e-11,
+      "cluster_p": 0.0038498075096245186
+    },
+    "r2_all_e_vs_b": {
+      "n": 447,
+      "papers": 34,
+      "a_passes": 326,
+      "b_passes": 249,
+      "a_pct": 72.9306,
+      "b_pct": 55.7047,
+      "diff_pp": 17.226,
+      "cl_ci95": [
+        10.0575,
+        23.2975
+      ],
+      "wins": 100,
+      "losses": 23,
+      "mcnemar_p": 1.2206923441568707e-12,
+      "cluster_p": 0.0004999750012499375
+    },
+    "r2_all_e_vs_c": {
+      "n": 447,
+      "papers": 34,
+      "a_passes": 326,
+      "b_passes": 311,
+      "a_pct": 72.9306,
+      "b_pct": 69.5749,
+      "diff_pp": 3.3557,
+      "cl_ci95": [
+        -0.7299,
+        7.2993
+      ],
+      "wins": 47,
+      "losses": 32,
+      "mcnemar_p": 0.11466035574580126,
+      "cluster_p": 0.15489225538723064
+    },
+    "r2_all_e_vs_d": {
+      "n": 447,
+      "papers": 34,
+      "a_passes": 326,
+      "b_passes": 313,
+      "a_pct": 72.9306,
+      "b_pct": 70.0224,
+      "diff_pp": 2.9083,
+      "cl_ci95": [
+        -0.7463,
+        6.7538
+      ],
+      "wins": 41,
+      "losses": 28,
+      "mcnemar_p": 0.14803218069275836,
+      "cluster_p": 0.16864156792160392
+    },
+    "opt2_stage2_e_vs_d": {
+      "n": 120,
+      "papers": 27,
+      "a_passes": 91,
+      "b_passes": 83,
+      "a_pct": 75.8333,
+      "b_pct": 69.1667,
+      "diff_pp": 6.6667,
+      "cl_ci95": [
+        0.0,
+        14.2857
+      ],
+      "wins": 14,
+      "losses": 6,
+      "mcnemar_p": 0.11531829833984375,
+      "cluster_p": 0.135986328125
+    },
+    "opt2_non_mathlib_stage2_e_vs_d": {
+      "n": 60,
+      "papers": 14,
+      "a_passes": 51,
+      "b_passes": 43,
+      "a_pct": 85.0,
+      "b_pct": 71.6667,
+      "diff_pp": 13.3333,
+      "cl_ci95": [
+        3.3333,
+        24.0741
+      ],
+      "wins": 9,
+      "losses": 1,
+      "mcnemar_p": 0.021484375,
+      "cluster_p": 0.0546875
+    },
+    "opt2_full_chain_e_vs_d": {
+      "n": 120,
+      "papers": 27,
+      "a_passes": 83,
+      "b_passes": 77,
+      "a_pct": 69.1667,
+      "b_pct": 64.1667,
+      "diff_pp": 5.0,
+      "cl_ci95": [
+        -2.381,
+        12.5
+      ],
+      "wins": 14,
+      "losses": 8,
+      "mcnemar_p": 0.28627872467041016,
+      "cluster_p": 0.294921875
+    },
+    "depth4_full_e_vs_c": {
+      "n": 60,
+      "papers": 19,
+      "a_passes": 36,
+      "b_passes": 24,
+      "a_pct": 60.0,
+      "b_pct": 40.0,
+      "diff_pp": 20.0,
+      "cl_ci95": [
+        7.5758,
+        33.3333
+      ],
+      "wins": 14,
+      "losses": 2,
+      "mcnemar_p": 0.004180908203125,
+      "cluster_p": 0.015625
+    },
+    "depth4_hop4_e_vs_d": {
+      "n": 60,
+      "papers": 19,
+      "a_passes": 40,
+      "b_passes": 30,
+      "a_pct": 66.6667,
+      "b_pct": 50.0,
+      "diff_pp": 16.6667,
+      "cl_ci95": [
+        1.6667,
+        33.3333
+      ],
+      "wins": 13,
+      "losses": 3,
+      "mcnemar_p": 0.021270751953125,
+      "cluster_p": 0.1015625
+    },
+    "depth4_hop4_e_vs_c": {
+      "n": 60,
+      "papers": 19,
+      "a_passes": 40,
+      "b_passes": 29,
+      "a_pct": 66.6667,
+      "b_pct": 48.3333,
+      "diff_pp": 18.3333,
+      "cl_ci95": [
+        3.3333,
+        35.0877
+      ],
+      "wins": 13,
+      "losses": 2,
+      "mcnemar_p": 0.00738525390625,
+      "cluster_p": 0.0703125
+    },
+    "scaling_k8_e_vs_a": {
+      "n": 75,
+      "papers": 15,
+      "a_passes": 45,
+      "b_passes": 11,
+      "a_pct": 60.0,
+      "b_pct": 14.6667,
+      "diff_pp": 45.3333,
+      "cl_ci95": [
+        28.0,
+        60.4938
+      ],
+      "wins": 37,
+      "losses": 3,
+      "mcnemar_p": 1.946500560734421e-08,
+      "cluster_p": 0.0029296875
+    },
+    "scaling_k8_offdiag_vs_d": {
+      "n": 150,
+      "papers": 15,
+      "a_passes": 97,
+      "b_passes": 70,
+      "a_pct": 64.6667,
+      "b_pct": 46.6667,
+      "diff_pp": 18.0,
+      "cl_ci95": [
+        8.3333,
+        25.8333
+      ],
+      "wins": 37,
+      "losses": 10,
+      "mcnemar_p": 9.848878492846325e-05,
+      "cluster_p": 0.0126953125
+    },
+    "scaling_k8_offdiag_vs_self": {
+      "n": 150,
+      "papers": 15,
+      "a_passes": 97,
+      "b_passes": 90,
+      "a_pct": 64.6667,
+      "b_pct": 60.0,
+      "diff_pp": 4.6667,
+      "cl_ci95": [
+        -6.1404,
+        14.7059
+      ],
+      "wins": 22,
+      "losses": 15,
+      "mcnemar_p": 0.3240086000878364,
+      "cluster_p": 0.6640625
+    }
+  },
+  "scaling_pooled_curve_cl_ci": {
+    "A_fixed": {
+      "k_0": {
+        "n": 75,
+        "passes": 11,
+        "papers": 15,
+        "pct": 14.6667,
+        "cl_ci95": [
+          5.0505,
+          29.1667
+        ]
+      }
+    },
+    "D_index_accum": {
+      "k_0": {
+        "n": 75,
+        "passes": 12,
+        "papers": 15,
+        "pct": 16.0,
+        "cl_ci95": [
+          5.3333,
+          31.746
+        ]
+      },
+      "k_2": {
+        "n": 75,
+        "passes": 18,
+        "papers": 15,
+        "pct": 24.0,
+        "cl_ci95": [
+          9.3333,
+          45.098
+        ]
+      },
+      "k_4": {
+        "n": 75,
+        "passes": 22,
+        "papers": 15,
+        "pct": 29.3333,
+        "cl_ci95": [
+          16.6667,
+          45.8333
+        ]
+      },
+      "k_6": {
+        "n": 75,
+        "passes": 23,
+        "papers": 15,
+        "pct": 30.6667,
+        "cl_ci95": [
+          17.4603,
+          46.6667
+        ]
+      },
+      "k_8": {
+        "n": 75,
+        "passes": 35,
+        "papers": 15,
+        "pct": 46.6667,
+        "cl_ci95": [
+          31.9444,
+          60.4938
+        ]
+      }
+    },
+    "E_vbm_accum": {
+      "k_0": {
+        "n": 75,
+        "passes": 12,
+        "papers": 15,
+        "pct": 16.0,
+        "cl_ci95": [
+          6.6667,
+          28.7879
+        ]
+      },
+      "k_2": {
+        "n": 75,
+        "passes": 25,
+        "papers": 15,
+        "pct": 33.3333,
+        "cl_ci95": [
+          18.75,
+          53.9683
+        ]
+      },
+      "k_4": {
+        "n": 75,
+        "passes": 27,
+        "papers": 15,
+        "pct": 36.0,
+        "cl_ci95": [
+          22.619,
+          53.7037
+        ]
+      },
+      "k_6": {
+        "n": 75,
+        "passes": 36,
+        "papers": 15,
+        "pct": 48.0,
+        "cl_ci95": [
+          31.8841,
+          65.2174
+        ]
+      },
+      "k_8": {
+        "n": 75,
+        "passes": 45,
+        "papers": 15,
+        "pct": 60.0,
+        "cl_ci95": [
+          44.4444,
+          75.0
+        ]
+      }
+    }
+  },
+  "depth4_pooled_curve_cl_ci": {
+    "C_cold": {
+      "hop_1": {
+        "n": 60,
+        "passes": 52,
+        "papers": 19,
+        "pct": 86.6667,
+        "cl_ci95": [
+          73.6842,
+          96.6667
+        ]
+      },
+      "hop_2": {
+        "n": 60,
+        "passes": 42,
+        "papers": 19,
+        "pct": 70.0,
+        "cl_ci95": [
+          50.7937,
+          88.3333
+        ]
+      },
+      "hop_3": {
+        "n": 60,
+        "passes": 36,
+        "papers": 19,
+        "pct": 60.0,
+        "cl_ci95": [
+          41.2698,
+          78.9474
+        ]
+      },
+      "hop_4": {
+        "n": 60,
+        "passes": 29,
+        "papers": 19,
+        "pct": 48.3333,
+        "cl_ci95": [
+          30.0,
+          68.4211
+        ]
+      }
+    },
+    "D_cold": {
+      "hop_1": {
+        "n": 60,
+        "passes": 52,
+        "papers": 19,
+        "pct": 86.6667,
+        "cl_ci95": [
+          73.3333,
+          96.6667
+        ]
+      },
+      "hop_2": {
+        "n": 60,
+        "passes": 42,
+        "papers": 19,
+        "pct": 70.0,
+        "cl_ci95": [
+          50.8772,
+          87.7193
+        ]
+      },
+      "hop_3": {
+        "n": 60,
+        "passes": 35,
+        "papers": 19,
+        "pct": 58.3333,
+        "cl_ci95": [
+          41.6667,
+          75.4386
+        ]
+      },
+      "hop_4": {
+        "n": 60,
+        "passes": 30,
+        "papers": 19,
+        "pct": 50.0,
+        "cl_ci95": [
+          31.6667,
+          70.1754
+        ]
+      }
+    },
+    "E_vbm": {
+      "hop_1": {
+        "n": 60,
+        "passes": 49,
+        "papers": 19,
+        "pct": 81.6667,
+        "cl_ci95": [
+          70.0,
+          91.6667
+        ]
+      },
+      "hop_2": {
+        "n": 60,
+        "passes": 44,
+        "papers": 19,
+        "pct": 73.3333,
+        "cl_ci95": [
+          55.5556,
+          89.4737
+        ]
+      },
+      "hop_3": {
+        "n": 60,
+        "passes": 41,
+        "papers": 19,
+        "pct": 68.3333,
+        "cl_ci95": [
+          50.7937,
+          85.9649
+        ]
+      },
+      "hop_4": {
+        "n": 60,
+        "passes": 40,
+        "papers": 19,
+        "pct": 66.6667,
+        "cl_ci95": [
+          49.1228,
+          84.2105
+        ]
+      }
+    }
+  },
+  "amortization": {
+    "per_model": {
+      "opus": {
+        "waves_solved": 173,
+        "waves_total": 200,
+        "wave_total_cost_usd": 62.1206,
+        "accum_cost_per_dag_usd": 2.4848,
+        "A_fixed": {
+          "n": 25,
+          "passes": 3,
+          "pass_rate_pct": 12.0,
+          "total_cost_usd": 7.5944,
+          "marginal_cost_per_dag_usd": 0.303777,
+          "marginal_cost_per_solve_usd": 2.531476
+        },
+        "D_index_accum_k8": {
+          "n": 25,
+          "passes": 11,
+          "pass_rate_pct": 44.0,
+          "total_cost_usd": 12.7133,
+          "marginal_cost_per_dag_usd": 0.508531,
+          "marginal_cost_per_solve_usd": 1.155753
+        },
+        "E_vbm_accum_k8": {
+          "n": 25,
+          "passes": 13,
+          "pass_rate_pct": 52.0,
+          "total_cost_usd": 12.749,
+          "marginal_cost_per_dag_usd": 0.50996,
+          "marginal_cost_per_solve_usd": 0.980693
+        },
+        "breakeven_tasks_vs_A_fixed": 3.081,
+        "breakeven_tasks_vs_D_if_D_zero_build": 27.296
+      },
+      "gpt62": {
+        "waves_solved": 149,
+        "waves_total": 200,
+        "wave_total_cost_usd": 16.0424,
+        "accum_cost_per_dag_usd": 0.6417,
+        "A_fixed": {
+          "n": 25,
+          "passes": 4,
+          "pass_rate_pct": 16.0,
+          "total_cost_usd": 3.8177,
+          "marginal_cost_per_dag_usd": 0.15271,
+          "marginal_cost_per_solve_usd": 0.954435
+        },
+        "D_index_accum_k8": {
+          "n": 25,
+          "passes": 11,
+          "pass_rate_pct": 44.0,
+          "total_cost_usd": 4.0993,
+          "marginal_cost_per_dag_usd": 0.163973,
+          "marginal_cost_per_solve_usd": 0.372666
+        },
+        "E_vbm_accum_k8": {
+          "n": 25,
+          "passes": 15,
+          "pass_rate_pct": 60.0,
+          "total_cost_usd": 3.3154,
+          "marginal_cost_per_dag_usd": 0.132616,
+          "marginal_cost_per_solve_usd": 0.221026
+        },
+        "breakeven_tasks_vs_A_fixed": 1.458,
+        "breakeven_tasks_vs_D_if_D_zero_build": 7.053
+      },
+      "neon": {
+        "waves_solved": 174,
+        "waves_total": 200,
+        "wave_total_cost_usd": 32.6185,
+        "accum_cost_per_dag_usd": 1.3047,
+        "A_fixed": {
+          "n": 25,
+          "passes": 4,
+          "pass_rate_pct": 16.0,
+          "total_cost_usd": 22.0646,
+          "marginal_cost_per_dag_usd": 0.882584,
+          "marginal_cost_per_solve_usd": 5.516151
+        },
+        "D_index_accum_k8": {
+          "n": 25,
+          "passes": 13,
+          "pass_rate_pct": 52.0,
+          "total_cost_usd": 12.5207,
+          "marginal_cost_per_dag_usd": 0.500828,
+          "marginal_cost_per_solve_usd": 0.963131
+        },
+        "E_vbm_accum_k8": {
+          "n": 25,
+          "passes": 17,
+          "pass_rate_pct": 68.0,
+          "total_cost_usd": 8.8853,
+          "marginal_cost_per_dag_usd": 0.355413,
+          "marginal_cost_per_solve_usd": 0.522666
+        },
+        "breakeven_tasks_vs_A_fixed": 0.384,
+        "breakeven_tasks_vs_D_if_D_zero_build": 4.356
+      }
+    },
+    "pooled": {
+      "waves_solved": 496,
+      "waves_total": 600,
+      "wave_total_cost_usd": 110.7815,
+      "accum_cost_per_model_dag_usd": 1.4771,
+      "A_fixed_marginal_per_solve_usd": 3.0433,
+      "D_index_k8_marginal_per_solve_usd": 0.8381,
+      "E_vbm_k8_marginal_per_solve_usd": 0.5544,
+      "E_vs_A_cost_reduction_pct": 81.78,
+      "E_vs_D_cost_reduction_pct": 33.85,
+      "breakeven_tasks_vs_A_fixed": 0.989,
+      "breakeven_tasks_vs_D_if_D_zero_build": 8.679,
+      "E_amortized_at_1_task_per_dag_usd_per_solve": 3.0162,
+      "E_amortized_at_5_tasks_per_dag_usd_per_solve": 1.0468,
+      "E_amortized_at_10_tasks_per_dag_usd_per_solve": 0.8006
+    },
+    "cross_model_sol_donor": {
+      "sol_wave_total_usd": 16.0424,
+      "sol_accum_per_dag_usd": 0.6417,
+      "accum_per_solve_across_3_recipients_usd": 0.3208,
+      "shared_attempts": 75,
+      "shared_solves": 50,
+      "shared_pass_rate_pct": 66.67,
+      "shared_marginal_cost_usd": 24.8715,
+      "shared_marginal_per_solve_usd": 0.4974,
+      "total_all_in_per_solve_across_75_runs_usd": 0.8183
+    },
+    "curves_n1_to_20": {
+      "n_downstream_tasks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "A_fixed_usd_per_solve": [
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433,
+        3.0433
+      ],
+      "D_index_amortized_usd_per_solve": [
+        4.0033,
+        2.4207,
+        1.8932,
+        1.6294,
+        1.4711,
+        1.3656,
+        1.2903,
+        1.2337,
+        1.1898,
+        1.1546,
+        1.1258,
+        1.1019,
+        1.0816,
+        1.0642,
+        1.0491,
+        1.0359,
+        1.0243,
+        1.0139,
+        1.0047,
+        0.9964
+      ],
+      "E_vbm_amortized_usd_per_solve": [
+        3.0162,
+        1.7853,
+        1.375,
+        1.1699,
+        1.0468,
+        0.9647,
+        0.9061,
+        0.8622,
+        0.828,
+        0.8006,
+        0.7782,
+        0.7596,
+        0.7438,
+        0.7303,
+        0.7186,
+        0.7083,
+        0.6993,
+        0.6912,
+        0.684,
+        0.6775
+      ],
+      "Sol_donor_3model_shared_usd_per_solve": [
+        0.8183,
+        0.6579,
+        0.6044,
+        0.5776,
+        0.5616,
+        0.5509,
+        0.5433,
+        0.5375,
+        0.5331,
+        0.5295,
+        0.5266,
+        0.5242,
+        0.5221,
+        0.5203,
+        0.5188,
+        0.5175,
+        0.5163,
+        0.5153,
+        0.5143,
+        0.5135
+      ],
+      "Sol_build_pooled_eval_usd_per_solve": [
+        1.6239,
+        1.0892,
+        0.9109,
+        0.8218,
+        0.7683,
+        0.7327,
+        0.7072,
+        0.6881,
+        0.6733,
+        0.6614,
+        0.6517,
+        0.6436,
+        0.6367,
+        0.6308,
+        0.6257,
+        0.6213,
+        0.6173,
+        0.6139,
+        0.6107,
+        0.6079
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "profiles": {
+    "generated_at_utc": "2026-12-11T12:24:15Z",
+    "profile_count": 830,
+    "attribution_count": 1512,
+    "repos_with_researchers": 1478,
+    "entity_type_counts": {
+      "researcher": 603,
+      "org": 227
+    },
+    "verified_level_counts": {
+      "github_verified": 1,
+      "unclaimed": 829
+    },
+    "with_affiliation_count": 225
+  },
+  "leaderboard": {
+    "generated_at_utc": "2026-12-08T22:33:29Z",
+    "total_entries": 383,
+    "megatheorem_count": 197,
+    "sorry_count": 178,
+    "axiom_count": 8,
+    "total_downstream_corollaries": 1938,
+    "paperlib_corollaries_indexed": 3522,
+    "total_downstream_refs": 3908,
+    "repos_represented": 17,
+    "domains_represented": 19,
+    "corpus_sorry_total": 40829,
+    "corpus_axiom_total": 213
+  },
+  "diffo": {
+    "updated_at_utc": "2026-12-10T23:55:00Z",
+    "total_audited": 18
+  }
+}

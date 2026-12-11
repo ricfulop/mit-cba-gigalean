@@ -1,0 +1,1076 @@
+{
+  "generated_at_utc": "2026-12-11T20:33:08Z",
+  "snapshot_date": "2026-12-11",
+  "total_lean4_repos": 1480,
+  "total_lean4_files": 2858261,
+  "exact_git_repos_count": 72,
+  "exact_git_files_covered": 2135850,
+  "exact_git_coverage_pct": 74.7,
+  "summary_metrics": {
+    "growth_2022_to_now_x": 524.3,
+    "growth_2026_ytd_x": 31.1,
+    "cagr_2022_to_2026_jan_pct": 102.6,
+    "added_since_2026_09_01": 2570004,
+    "days_since_2026_09_01": 101,
+    "added_since_2026_11_01": 1644505,
+    "added_since_2026_12_01": 713168,
+    "q4_2026_doubling_time_days": 30.5,
+    "repos_added_in_2026": 883,
+    "cohort_shares_pct": {
+      "frontier": 56.1,
+      "papers": 9.0,
+      "community": 33.5,
+      "core": 1.4
+    }
+  },
+  "milestones": [
+    {
+      "date": "2022-01-01",
+      "total_files": 5452,
+      "repo_count": 95,
+      "core": 2272,
+      "community": 3180,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2023-01-01",
+      "total_files": 8289,
+      "repo_count": 140,
+      "core": 3133,
+      "community": 5156,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2024-01-01",
+      "total_files": 17354,
+      "repo_count": 262,
+      "core": 6992,
+      "community": 10360,
+      "frontier": 2,
+      "papers": 0
+    },
+    {
+      "date": "2025-01-01",
+      "total_files": 32657,
+      "repo_count": 399,
+      "core": 10505,
+      "community": 22133,
+      "frontier": 19,
+      "papers": 0
+    },
+    {
+      "date": "2026-01-01",
+      "total_files": 91776,
+      "repo_count": 597,
+      "core": 15307,
+      "community": 74074,
+      "frontier": 2395,
+      "papers": 0
+    },
+    {
+      "date": "2026-06-01",
+      "total_files": 145624,
+      "repo_count": 761,
+      "core": 17297,
+      "community": 120341,
+      "frontier": 7986,
+      "papers": 0
+    },
+    {
+      "date": "2026-09-01",
+      "total_files": 288257,
+      "repo_count": 873,
+      "core": 18403,
+      "community": 237617,
+      "frontier": 32237,
+      "papers": 0
+    },
+    {
+      "date": "2026-10-01",
+      "total_files": 520672,
+      "repo_count": 927,
+      "core": 18886,
+      "community": 378941,
+      "frontier": 122845,
+      "papers": 0
+    },
+    {
+      "date": "2026-11-01",
+      "total_files": 1213756,
+      "repo_count": 996,
+      "core": 24634,
+      "community": 584115,
+      "frontier": 605007,
+      "papers": 0
+    },
+    {
+      "date": "2026-11-15",
+      "total_files": 1420807,
+      "repo_count": 1037,
+      "core": 29932,
+      "community": 668880,
+      "frontier": 721995,
+      "papers": 0
+    },
+    {
+      "date": "2026-12-01",
+      "total_files": 2145093,
+      "repo_count": 1174,
+      "core": 36605,
+      "community": 833713,
+      "frontier": 1274775,
+      "papers": 0
+    },
+    {
+      "date": "2026-12-11",
+      "total_files": 2858261,
+      "repo_count": 1480,
+      "core": 39105,
+      "community": 958581,
+      "frontier": 1604145,
+      "papers": 256430
+    }
+  ],
+  "top_surge_repos": [
+    {
+      "repo": "AxiomMath/CFSG",
+      "formal_files": 229751,
+      "launch_date": "2026-10-27",
+      "cohort": "frontier",
+      "primary_domain": "algebra",
+      "stars": 182,
+      "exact_git_history": true
+    },
+    {
+      "repo": "openai/math",
+      "formal_files": 191855,
+      "launch_date": "2026-10-06",
+      "cohort": "frontier",
+      "primary_domain": "tactics-meta-infrastructure",
+      "stars": 19138,
+      "exact_git_history": true
+    },
+    {
+      "repo": "CocoSgt/riemann-hypothesis-lean",
+      "formal_files": 174793,
+      "launch_date": "2026-11-20",
+      "cohort": "frontier",
+      "primary_domain": "algebraic-geometry",
+      "stars": 622,
+      "exact_git_history": true
+    },
+    {
+      "repo": "open-goat/pequalnp-proofs",
+      "formal_files": 148626,
+      "launch_date": "2026-11-22",
+      "cohort": "frontier",
+      "primary_domain": "tactics-meta-infrastructure",
+      "stars": 418,
+      "exact_git_history": false
+    },
+    {
+      "repo": "lefttosolve2/open-math-agents",
+      "formal_files": 138665,
+      "launch_date": "2026-11-25",
+      "cohort": "frontier",
+      "primary_domain": "open-conjectures",
+      "stars": 364,
+      "exact_git_history": false
+    },
+    {
+      "repo": "VladimirReshetnikov/ProveIt",
+      "formal_files": 109468,
+      "launch_date": "2026-05-20",
+      "cohort": "community",
+      "primary_domain": "computer-science-verification",
+      "stars": 36,
+      "exact_git_history": true
+    },
+    {
+      "repo": "Qiuzhen-CFSG/CFSG",
+      "formal_files": 93940,
+      "launch_date": "2026-07-19",
+      "cohort": "community",
+      "primary_domain": "algebra",
+      "stars": 23,
+      "exact_git_history": true
+    },
+    {
+      "repo": "AxiomMath/LeanEval-solutions",
+      "formal_files": 89563,
+      "launch_date": "2026-12-01",
+      "cohort": "frontier",
+      "primary_domain": "formalized-papers-general",
+      "stars": 14,
+      "exact_git_history": true
+    },
+    {
+      "repo": "LeanPool/lean-pool",
+      "formal_files": 85929,
+      "launch_date": "2026-05-09",
+      "cohort": "frontier",
+      "primary_domain": "formalized-papers-general",
+      "stars": 161,
+      "exact_git_history": true
+    },
+    {
+      "repo": "lexifina/lean-us-law",
+      "formal_files": 84152,
+      "launch_date": "2026-12-05",
+      "cohort": "frontier",
+      "primary_domain": "law-policy-compliance",
+      "stars": 334,
+      "exact_git_history": true
+    },
+    {
+      "repo": "TauCetiProject/TauCeti",
+      "formal_files": 67380,
+      "launch_date": "2026-06-02",
+      "cohort": "frontier",
+      "primary_domain": "algebra",
+      "stars": 390,
+      "exact_git_history": true
+    },
+    {
+      "repo": "AxiomMath/Stacks",
+      "formal_files": 64216,
+      "launch_date": "2026-11-03",
+      "cohort": "frontier",
+      "primary_domain": "algebraic-geometry",
+      "stars": 163,
+      "exact_git_history": true
+    }
+  ],
+  "series": [
+    {
+      "date": "2022-01-01",
+      "total_files": 5452,
+      "repo_count": 95,
+      "core": 2272,
+      "community": 3180,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2022-02-01",
+      "total_files": 5675,
+      "repo_count": 99,
+      "core": 2358,
+      "community": 3317,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2022-03-01",
+      "total_files": 5871,
+      "repo_count": 102,
+      "core": 2439,
+      "community": 3432,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2022-04-01",
+      "total_files": 6100,
+      "repo_count": 108,
+      "core": 2529,
+      "community": 3571,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2022-05-01",
+      "total_files": 6335,
+      "repo_count": 112,
+      "core": 2609,
+      "community": 3726,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2022-06-01",
+      "total_files": 6590,
+      "repo_count": 115,
+      "core": 2694,
+      "community": 3896,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2022-07-01",
+      "total_files": 6843,
+      "repo_count": 120,
+      "core": 2783,
+      "community": 4060,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2022-08-01",
+      "total_files": 7095,
+      "repo_count": 125,
+      "core": 2870,
+      "community": 4225,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2022-09-01",
+      "total_files": 7194,
+      "repo_count": 127,
+      "core": 2809,
+      "community": 4385,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2022-10-01",
+      "total_files": 7321,
+      "repo_count": 131,
+      "core": 2758,
+      "community": 4563,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2022-11-01",
+      "total_files": 7596,
+      "repo_count": 134,
+      "core": 2857,
+      "community": 4739,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2022-12-01",
+      "total_files": 7872,
+      "repo_count": 138,
+      "core": 2953,
+      "community": 4919,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2023-01-01",
+      "total_files": 8289,
+      "repo_count": 140,
+      "core": 3133,
+      "community": 5156,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2023-02-01",
+      "total_files": 8906,
+      "repo_count": 146,
+      "core": 3543,
+      "community": 5363,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2023-03-01",
+      "total_files": 9490,
+      "repo_count": 152,
+      "core": 3915,
+      "community": 5575,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2023-04-01",
+      "total_files": 10139,
+      "repo_count": 161,
+      "core": 4327,
+      "community": 5812,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2023-05-01",
+      "total_files": 10791,
+      "repo_count": 171,
+      "core": 4734,
+      "community": 6057,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2023-06-01",
+      "total_files": 11722,
+      "repo_count": 177,
+      "core": 5399,
+      "community": 6323,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2023-07-01",
+      "total_files": 12621,
+      "repo_count": 181,
+      "core": 6028,
+      "community": 6593,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2023-08-01",
+      "total_files": 13201,
+      "repo_count": 195,
+      "core": 6197,
+      "community": 7004,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2023-09-01",
+      "total_files": 13935,
+      "repo_count": 208,
+      "core": 6365,
+      "community": 7570,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2023-10-01",
+      "total_files": 14783,
+      "repo_count": 223,
+      "core": 6516,
+      "community": 8267,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2023-11-01",
+      "total_files": 15614,
+      "repo_count": 233,
+      "core": 6669,
+      "community": 8945,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2023-12-01",
+      "total_files": 16459,
+      "repo_count": 245,
+      "core": 6834,
+      "community": 9625,
+      "frontier": 0,
+      "papers": 0
+    },
+    {
+      "date": "2024-01-01",
+      "total_files": 17354,
+      "repo_count": 262,
+      "core": 6992,
+      "community": 10360,
+      "frontier": 2,
+      "papers": 0
+    },
+    {
+      "date": "2024-02-01",
+      "total_files": 18303,
+      "repo_count": 272,
+      "core": 7152,
+      "community": 11147,
+      "frontier": 4,
+      "papers": 0
+    },
+    {
+      "date": "2024-03-01",
+      "total_files": 19309,
+      "repo_count": 286,
+      "core": 7350,
+      "community": 11953,
+      "frontier": 6,
+      "papers": 0
+    },
+    {
+      "date": "2024-04-01",
+      "total_files": 20437,
+      "repo_count": 299,
+      "core": 7566,
+      "community": 12863,
+      "frontier": 8,
+      "papers": 0
+    },
+    {
+      "date": "2024-05-01",
+      "total_files": 21541,
+      "repo_count": 310,
+      "core": 7784,
+      "community": 13748,
+      "frontier": 9,
+      "papers": 0
+    },
+    {
+      "date": "2024-06-01",
+      "total_files": 22710,
+      "repo_count": 321,
+      "core": 8041,
+      "community": 14658,
+      "frontier": 11,
+      "papers": 0
+    },
+    {
+      "date": "2024-07-01",
+      "total_files": 23813,
+      "repo_count": 327,
+      "core": 8354,
+      "community": 15446,
+      "frontier": 13,
+      "papers": 0
+    },
+    {
+      "date": "2024-08-01",
+      "total_files": 25260,
+      "repo_count": 344,
+      "core": 8716,
+      "community": 16529,
+      "frontier": 15,
+      "papers": 0
+    },
+    {
+      "date": "2024-09-01",
+      "total_files": 26484,
+      "repo_count": 356,
+      "core": 9059,
+      "community": 17408,
+      "frontier": 17,
+      "papers": 0
+    },
+    {
+      "date": "2024-10-01",
+      "total_files": 27740,
+      "repo_count": 371,
+      "core": 9389,
+      "community": 18332,
+      "frontier": 19,
+      "papers": 0
+    },
+    {
+      "date": "2024-11-01",
+      "total_files": 29369,
+      "repo_count": 381,
+      "core": 9725,
+      "community": 19625,
+      "frontier": 19,
+      "papers": 0
+    },
+    {
+      "date": "2024-12-01",
+      "total_files": 31246,
+      "repo_count": 388,
+      "core": 10108,
+      "community": 21119,
+      "frontier": 19,
+      "papers": 0
+    },
+    {
+      "date": "2025-01-01",
+      "total_files": 32657,
+      "repo_count": 399,
+      "core": 10505,
+      "community": 22133,
+      "frontier": 19,
+      "papers": 0
+    },
+    {
+      "date": "2025-02-01",
+      "total_files": 34199,
+      "repo_count": 414,
+      "core": 10924,
+      "community": 23256,
+      "frontier": 19,
+      "papers": 0
+    },
+    {
+      "date": "2025-03-01",
+      "total_files": 35802,
+      "repo_count": 431,
+      "core": 11337,
+      "community": 24446,
+      "frontier": 19,
+      "papers": 0
+    },
+    {
+      "date": "2025-04-01",
+      "total_files": 37632,
+      "repo_count": 445,
+      "core": 11737,
+      "community": 25876,
+      "frontier": 19,
+      "papers": 0
+    },
+    {
+      "date": "2025-05-01",
+      "total_files": 39468,
+      "repo_count": 468,
+      "core": 12122,
+      "community": 27327,
+      "frontier": 19,
+      "papers": 0
+    },
+    {
+      "date": "2025-06-01",
+      "total_files": 41573,
+      "repo_count": 483,
+      "core": 12474,
+      "community": 29000,
+      "frontier": 99,
+      "papers": 0
+    },
+    {
+      "date": "2025-07-01",
+      "total_files": 45025,
+      "repo_count": 492,
+      "core": 12863,
+      "community": 31942,
+      "frontier": 220,
+      "papers": 0
+    },
+    {
+      "date": "2025-08-01",
+      "total_files": 62327,
+      "repo_count": 508,
+      "core": 13263,
+      "community": 48696,
+      "frontier": 368,
+      "papers": 0
+    },
+    {
+      "date": "2025-09-01",
+      "total_files": 65646,
+      "repo_count": 525,
+      "core": 13665,
+      "community": 51215,
+      "frontier": 766,
+      "papers": 0
+    },
+    {
+      "date": "2025-10-01",
+      "total_files": 77357,
+      "repo_count": 552,
+      "core": 14123,
+      "community": 62080,
+      "frontier": 1154,
+      "papers": 0
+    },
+    {
+      "date": "2025-11-01",
+      "total_files": 80880,
+      "repo_count": 563,
+      "core": 14551,
+      "community": 64765,
+      "frontier": 1564,
+      "papers": 0
+    },
+    {
+      "date": "2025-12-01",
+      "total_files": 85104,
+      "repo_count": 579,
+      "core": 14963,
+      "community": 68175,
+      "frontier": 1966,
+      "papers": 0
+    },
+    {
+      "date": "2026-01-01",
+      "total_files": 91776,
+      "repo_count": 597,
+      "core": 15307,
+      "community": 74074,
+      "frontier": 2395,
+      "papers": 0
+    },
+    {
+      "date": "2026-01-15",
+      "total_files": 94162,
+      "repo_count": 602,
+      "core": 15460,
+      "community": 76108,
+      "frontier": 2594,
+      "papers": 0
+    },
+    {
+      "date": "2026-01-29",
+      "total_files": 97481,
+      "repo_count": 612,
+      "core": 15634,
+      "community": 79066,
+      "frontier": 2781,
+      "papers": 0
+    },
+    {
+      "date": "2026-02-12",
+      "total_files": 101676,
+      "repo_count": 628,
+      "core": 15850,
+      "community": 82857,
+      "frontier": 2969,
+      "papers": 0
+    },
+    {
+      "date": "2026-02-26",
+      "total_files": 105429,
+      "repo_count": 643,
+      "core": 16061,
+      "community": 86211,
+      "frontier": 3157,
+      "papers": 0
+    },
+    {
+      "date": "2026-03-12",
+      "total_files": 110156,
+      "repo_count": 665,
+      "core": 16279,
+      "community": 90532,
+      "frontier": 3345,
+      "papers": 0
+    },
+    {
+      "date": "2026-03-26",
+      "total_files": 115117,
+      "repo_count": 685,
+      "core": 16496,
+      "community": 95082,
+      "frontier": 3539,
+      "papers": 0
+    },
+    {
+      "date": "2026-04-09",
+      "total_files": 120943,
+      "repo_count": 696,
+      "core": 16662,
+      "community": 100555,
+      "frontier": 3726,
+      "papers": 0
+    },
+    {
+      "date": "2026-04-23",
+      "total_files": 126012,
+      "repo_count": 715,
+      "core": 16834,
+      "community": 105264,
+      "frontier": 3914,
+      "papers": 0
+    },
+    {
+      "date": "2026-05-07",
+      "total_files": 130987,
+      "repo_count": 723,
+      "core": 17015,
+      "community": 109882,
+      "frontier": 4090,
+      "papers": 0
+    },
+    {
+      "date": "2026-05-21",
+      "total_files": 137582,
+      "repo_count": 742,
+      "core": 17166,
+      "community": 115459,
+      "frontier": 4957,
+      "papers": 0
+    },
+    {
+      "date": "2026-06-04",
+      "total_files": 147378,
+      "repo_count": 765,
+      "core": 17335,
+      "community": 121734,
+      "frontier": 8309,
+      "papers": 0
+    },
+    {
+      "date": "2026-06-18",
+      "total_files": 155848,
+      "repo_count": 775,
+      "core": 17480,
+      "community": 128586,
+      "frontier": 9782,
+      "papers": 0
+    },
+    {
+      "date": "2026-07-02",
+      "total_files": 170365,
+      "repo_count": 796,
+      "core": 17624,
+      "community": 141783,
+      "frontier": 10958,
+      "papers": 0
+    },
+    {
+      "date": "2026-07-16",
+      "total_files": 214347,
+      "repo_count": 812,
+      "core": 17779,
+      "community": 183367,
+      "frontier": 13201,
+      "papers": 0
+    },
+    {
+      "date": "2026-07-30",
+      "total_files": 232569,
+      "repo_count": 838,
+      "core": 17934,
+      "community": 197128,
+      "frontier": 17507,
+      "papers": 0
+    },
+    {
+      "date": "2026-08-13",
+      "total_files": 256702,
+      "repo_count": 856,
+      "core": 18110,
+      "community": 215379,
+      "frontier": 23213,
+      "papers": 0
+    },
+    {
+      "date": "2026-08-27",
+      "total_files": 277212,
+      "repo_count": 869,
+      "core": 18313,
+      "community": 229591,
+      "frontier": 29308,
+      "papers": 0
+    },
+    {
+      "date": "2026-09-10",
+      "total_files": 397283,
+      "repo_count": 890,
+      "core": 18549,
+      "community": 276934,
+      "frontier": 101800,
+      "papers": 0
+    },
+    {
+      "date": "2026-09-15",
+      "total_files": 422089,
+      "repo_count": 900,
+      "core": 18624,
+      "community": 297726,
+      "frontier": 105739,
+      "papers": 0
+    },
+    {
+      "date": "2026-09-20",
+      "total_files": 447470,
+      "repo_count": 906,
+      "core": 18696,
+      "community": 319398,
+      "frontier": 109376,
+      "papers": 0
+    },
+    {
+      "date": "2026-09-25",
+      "total_files": 476876,
+      "repo_count": 913,
+      "core": 18783,
+      "community": 343622,
+      "frontier": 114471,
+      "papers": 0
+    },
+    {
+      "date": "2026-09-30",
+      "total_files": 514456,
+      "repo_count": 927,
+      "core": 18870,
+      "community": 374420,
+      "frontier": 121166,
+      "papers": 0
+    },
+    {
+      "date": "2026-10-05",
+      "total_files": 555145,
+      "repo_count": 929,
+      "core": 18957,
+      "community": 405703,
+      "frontier": 130485,
+      "papers": 0
+    },
+    {
+      "date": "2026-10-10",
+      "total_files": 730350,
+      "repo_count": 943,
+      "core": 19042,
+      "community": 444652,
+      "frontier": 266656,
+      "papers": 0
+    },
+    {
+      "date": "2026-10-15",
+      "total_files": 783574,
+      "repo_count": 955,
+      "core": 19384,
+      "community": 476668,
+      "frontier": 287522,
+      "papers": 0
+    },
+    {
+      "date": "2026-10-20",
+      "total_files": 827047,
+      "repo_count": 966,
+      "core": 20748,
+      "community": 500314,
+      "frontier": 305985,
+      "papers": 0
+    },
+    {
+      "date": "2026-10-25",
+      "total_files": 876408,
+      "repo_count": 979,
+      "core": 22105,
+      "community": 529288,
+      "frontier": 325015,
+      "papers": 0
+    },
+    {
+      "date": "2026-10-30",
+      "total_files": 1191196,
+      "repo_count": 993,
+      "core": 23913,
+      "community": 565525,
+      "frontier": 601758,
+      "papers": 0
+    },
+    {
+      "date": "2026-11-04",
+      "total_files": 1295853,
+      "repo_count": 1006,
+      "core": 25767,
+      "community": 595630,
+      "frontier": 674456,
+      "papers": 0
+    },
+    {
+      "date": "2026-11-09",
+      "total_files": 1347149,
+      "repo_count": 1016,
+      "core": 27662,
+      "community": 629920,
+      "frontier": 689567,
+      "papers": 0
+    },
+    {
+      "date": "2026-11-14",
+      "total_files": 1412352,
+      "repo_count": 1035,
+      "core": 29581,
+      "community": 663037,
+      "frontier": 719734,
+      "papers": 0
+    },
+    {
+      "date": "2026-11-19",
+      "total_files": 1461427,
+      "repo_count": 1056,
+      "core": 31161,
+      "community": 685015,
+      "frontier": 745251,
+      "papers": 0
+    },
+    {
+      "date": "2026-11-21",
+      "total_files": 1652803,
+      "repo_count": 1068,
+      "core": 31856,
+      "community": 694949,
+      "frontier": 925998,
+      "papers": 0
+    },
+    {
+      "date": "2026-11-23",
+      "total_files": 1697327,
+      "repo_count": 1081,
+      "core": 32971,
+      "community": 722203,
+      "frontier": 942153,
+      "papers": 0
+    },
+    {
+      "date": "2026-11-25",
+      "total_files": 1781872,
+      "repo_count": 1106,
+      "core": 34609,
+      "community": 743053,
+      "frontier": 1004210,
+      "papers": 0
+    },
+    {
+      "date": "2026-11-27",
+      "total_files": 1864615,
+      "repo_count": 1130,
+      "core": 35051,
+      "community": 759034,
+      "frontier": 1070530,
+      "papers": 0
+    },
+    {
+      "date": "2026-11-29",
+      "total_files": 1941575,
+      "repo_count": 1152,
+      "core": 35724,
+      "community": 782185,
+      "frontier": 1123666,
+      "papers": 0
+    },
+    {
+      "date": "2026-12-01",
+      "total_files": 2145093,
+      "repo_count": 1174,
+      "core": 36605,
+      "community": 833713,
+      "frontier": 1274775,
+      "papers": 0
+    },
+    {
+      "date": "2026-12-03",
+      "total_files": 2214650,
+      "repo_count": 1250,
+      "core": 37458,
+      "community": 857384,
+      "frontier": 1318461,
+      "papers": 1347
+    },
+    {
+      "date": "2026-12-05",
+      "total_files": 2578067,
+      "repo_count": 1285,
+      "core": 37806,
+      "community": 867354,
+      "frontier": 1386755,
+      "papers": 286152
+    },
+    {
+      "date": "2026-12-07",
+      "total_files": 2750058,
+      "repo_count": 1369,
+      "core": 39965,
+      "community": 896589,
+      "frontier": 1520699,
+      "papers": 292805
+    },
+    {
+      "date": "2026-12-09",
+      "total_files": 2801820,
+      "repo_count": 1455,
+      "core": 41839,
+      "community": 932063,
+      "frontier": 1574205,
+      "papers": 253713
+    },
+    {
+      "date": "2026-12-11",
+      "total_files": 2858261,
+      "repo_count": 1480,
+      "core": 39105,
+      "community": 958581,
+      "frontier": 1604145,
+      "papers": 256430
+    }
+  ]
+}

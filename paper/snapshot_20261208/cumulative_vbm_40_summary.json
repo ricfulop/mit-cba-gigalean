@@ -1,0 +1,1126 @@
+{
+  "completed_runs": [
+    "cumul_vbm_opus_40",
+    "cumul_vbm_gpt62_40"
+  ],
+  "runs": {
+    "cumul_vbm_opus_40": {
+      "arms": {
+        "D_cold": {
+          "overall": {
+            "n_chains": 40,
+            "stage1_passes": 29,
+            "stage1_pass_rate": 0.725,
+            "stage2_passes": 26,
+            "stage2_pass_rate": 0.65,
+            "stage2_pass_ci95": [
+              0.5,
+              0.8
+            ],
+            "chain_passes": 25,
+            "chain_pass_rate": 0.625,
+            "chain_pass_ci95": [
+              0.475,
+              0.775
+            ],
+            "stage1_passed_n": 29,
+            "stage2_conditional_passes": 25,
+            "stage2_conditional_pass_rate": 0.8621,
+            "kernel_verified_vbm_dep_count": 0,
+            "kernel_verified_vbm_dep_rate_among_s2_passes": 0.0,
+            "textual_h_call_count": 1,
+            "stage2_total_cost_usd": 14.9015,
+            "stage2_aux_cost_usd": 0.0,
+            "stage2_cost_per_chain_usd": 0.37254,
+            "stage2_cost_per_solve_usd": 0.57313,
+            "stage2_output_tokens_per_solve": 12778.2,
+            "stage2_uncached_out_per_solve": 47838.6,
+            "stage2_total_tokens_per_solve": 234124.2,
+            "stage2_lean_checks_per_solve": 4.38,
+            "stage2_turns_per_solve": 10.92,
+            "stage2_median_wall_s": 142.21,
+            "chain_total_cost_usd": 24.9842,
+            "chain_cost_per_solve_usd": 0.99937,
+            "chain_output_tokens_per_solve": 22241.4,
+            "stage2_unsubmitted_count": 2,
+            "stage2_unproved_assumptions_count": 0,
+            "protocol_errors": 39,
+            "max_leaked_target_hits": 0
+          },
+          "non_mathlib": {
+            "n_chains": 20,
+            "stage1_passes": 16,
+            "stage1_pass_rate": 0.8,
+            "stage2_passes": 14,
+            "stage2_pass_rate": 0.7,
+            "stage2_pass_ci95": [
+              0.5,
+              0.9
+            ],
+            "chain_passes": 13,
+            "chain_pass_rate": 0.65,
+            "chain_pass_ci95": [
+              0.45,
+              0.85
+            ],
+            "stage1_passed_n": 16,
+            "stage2_conditional_passes": 13,
+            "stage2_conditional_pass_rate": 0.8125,
+            "kernel_verified_vbm_dep_count": 0,
+            "kernel_verified_vbm_dep_rate_among_s2_passes": 0.0,
+            "textual_h_call_count": 1,
+            "stage2_total_cost_usd": 7.7742,
+            "stage2_aux_cost_usd": 0.0,
+            "stage2_cost_per_chain_usd": 0.38871,
+            "stage2_cost_per_solve_usd": 0.5553,
+            "stage2_output_tokens_per_solve": 12337.0,
+            "stage2_uncached_out_per_solve": 46211.9,
+            "stage2_total_tokens_per_solve": 234813.4,
+            "stage2_lean_checks_per_solve": 4.14,
+            "stage2_turns_per_solve": 10.29,
+            "stage2_median_wall_s": 160.03,
+            "chain_total_cost_usd": 13.0533,
+            "chain_cost_per_solve_usd": 1.0041,
+            "chain_output_tokens_per_solve": 22977.9,
+            "stage2_unsubmitted_count": 0,
+            "stage2_unproved_assumptions_count": 0,
+            "protocol_errors": 23,
+            "max_leaked_target_hits": 0
+          },
+          "mathlib": {
+            "n_chains": 20,
+            "stage1_passes": 13,
+            "stage1_pass_rate": 0.65,
+            "stage2_passes": 12,
+            "stage2_pass_rate": 0.6,
+            "stage2_pass_ci95": [
+              0.4,
+              0.8
+            ],
+            "chain_passes": 12,
+            "chain_pass_rate": 0.6,
+            "chain_pass_ci95": [
+              0.4,
+              0.8
+            ],
+            "stage1_passed_n": 13,
+            "stage2_conditional_passes": 12,
+            "stage2_conditional_pass_rate": 0.9231,
+            "kernel_verified_vbm_dep_count": 0,
+            "kernel_verified_vbm_dep_rate_among_s2_passes": 0.0,
+            "textual_h_call_count": 0,
+            "stage2_total_cost_usd": 7.1273,
+            "stage2_aux_cost_usd": 0.0,
+            "stage2_cost_per_chain_usd": 0.35637,
+            "stage2_cost_per_solve_usd": 0.59394,
+            "stage2_output_tokens_per_solve": 13292.9,
+            "stage2_uncached_out_per_solve": 49736.4,
+            "stage2_total_tokens_per_solve": 233320.2,
+            "stage2_lean_checks_per_solve": 4.67,
+            "stage2_turns_per_solve": 11.67,
+            "stage2_median_wall_s": 140.5,
+            "chain_total_cost_usd": 11.9308,
+            "chain_cost_per_solve_usd": 0.99424,
+            "chain_output_tokens_per_solve": 21443.6,
+            "stage2_unsubmitted_count": 2,
+            "stage2_unproved_assumptions_count": 0,
+            "protocol_errors": 16,
+            "max_leaked_target_hits": 0
+          }
+        },
+        "E_vbm": {
+          "overall": {
+            "n_chains": 40,
+            "stage1_passes": 25,
+            "stage1_pass_rate": 0.625,
+            "stage2_passes": 29,
+            "stage2_pass_rate": 0.725,
+            "stage2_pass_ci95": [
+              0.6,
+              0.85
+            ],
+            "chain_passes": 23,
+            "chain_pass_rate": 0.575,
+            "chain_pass_ci95": [
+              0.425,
+              0.725
+            ],
+            "stage1_passed_n": 25,
+            "stage2_conditional_passes": 23,
+            "stage2_conditional_pass_rate": 0.92,
+            "kernel_verified_vbm_dep_count": 21,
+            "kernel_verified_vbm_dep_rate_among_s2_passes": 0.7241,
+            "textual_h_call_count": 22,
+            "stage2_total_cost_usd": 12.6854,
+            "stage2_aux_cost_usd": 0.0,
+            "stage2_cost_per_chain_usd": 0.31713,
+            "stage2_cost_per_solve_usd": 0.43743,
+            "stage2_output_tokens_per_solve": 9174.1,
+            "stage2_uncached_out_per_solve": 37554.8,
+            "stage2_total_tokens_per_solve": 172678.1,
+            "stage2_lean_checks_per_solve": 3.1,
+            "stage2_turns_per_solve": 8.24,
+            "stage2_median_wall_s": 99.93,
+            "chain_total_cost_usd": 24.5984,
+            "chain_cost_per_solve_usd": 1.0695,
+            "chain_output_tokens_per_solve": 23699.2,
+            "stage2_unsubmitted_count": 2,
+            "stage2_unproved_assumptions_count": 0,
+            "protocol_errors": 38,
+            "max_leaked_target_hits": 0
+          },
+          "non_mathlib": {
+            "n_chains": 20,
+            "stage1_passes": 13,
+            "stage1_pass_rate": 0.65,
+            "stage2_passes": 16,
+            "stage2_pass_rate": 0.8,
+            "stage2_pass_ci95": [
+              0.6,
+              0.95
+            ],
+            "chain_passes": 13,
+            "chain_pass_rate": 0.65,
+            "chain_pass_ci95": [
+              0.45,
+              0.85
+            ],
+            "stage1_passed_n": 13,
+            "stage2_conditional_passes": 13,
+            "stage2_conditional_pass_rate": 1.0,
+            "kernel_verified_vbm_dep_count": 13,
+            "kernel_verified_vbm_dep_rate_among_s2_passes": 0.8125,
+            "textual_h_call_count": 13,
+            "stage2_total_cost_usd": 5.7308,
+            "stage2_aux_cost_usd": 0.0,
+            "stage2_cost_per_chain_usd": 0.28654,
+            "stage2_cost_per_solve_usd": 0.35818,
+            "stage2_output_tokens_per_solve": 6602.1,
+            "stage2_uncached_out_per_solve": 31901.6,
+            "stage2_total_tokens_per_solve": 151116.1,
+            "stage2_lean_checks_per_solve": 2.56,
+            "stage2_turns_per_solve": 7.0,
+            "stage2_median_wall_s": 99.93,
+            "chain_total_cost_usd": 11.7675,
+            "chain_cost_per_solve_usd": 0.90519,
+            "chain_output_tokens_per_solve": 19403.8,
+            "stage2_unsubmitted_count": 1,
+            "stage2_unproved_assumptions_count": 0,
+            "protocol_errors": 12,
+            "max_leaked_target_hits": 0
+          },
+          "mathlib": {
+            "n_chains": 20,
+            "stage1_passes": 12,
+            "stage1_pass_rate": 0.6,
+            "stage2_passes": 13,
+            "stage2_pass_rate": 0.65,
+            "stage2_pass_ci95": [
+              0.45,
+              0.85
+            ],
+            "chain_passes": 10,
+            "chain_pass_rate": 0.5,
+            "chain_pass_ci95": [
+              0.3,
+              0.7
+            ],
+            "stage1_passed_n": 12,
+            "stage2_conditional_passes": 10,
+            "stage2_conditional_pass_rate": 0.8333,
+            "kernel_verified_vbm_dep_count": 8,
+            "kernel_verified_vbm_dep_rate_among_s2_passes": 0.6154,
+            "textual_h_call_count": 9,
+            "stage2_total_cost_usd": 6.9546,
+            "stage2_aux_cost_usd": 0.0,
+            "stage2_cost_per_chain_usd": 0.34773,
+            "stage2_cost_per_solve_usd": 0.53497,
+            "stage2_output_tokens_per_solve": 12339.8,
+            "stage2_uncached_out_per_solve": 44512.5,
+            "stage2_total_tokens_per_solve": 199216.0,
+            "stage2_lean_checks_per_solve": 3.77,
+            "stage2_turns_per_solve": 9.77,
+            "stage2_median_wall_s": 127.01,
+            "chain_total_cost_usd": 12.8309,
+            "chain_cost_per_solve_usd": 1.28309,
+            "chain_output_tokens_per_solve": 29283.2,
+            "stage2_unsubmitted_count": 1,
+            "stage2_unproved_assumptions_count": 0,
+            "protocol_errors": 26,
+            "max_leaked_target_hits": 0
+          }
+        }
+      },
+      "paired_E_vbm_vs_D_cold": {
+        "stage2_pass": {
+          "n_common": 40,
+          "e_passes": 29,
+          "d_passes": 26,
+          "e_only": 4,
+          "d_only": 1,
+          "mcnemar_p": 0.375,
+          "paper_cluster_sign_flip_p": 0.375,
+          "non_mathlib": {
+            "n_common": 20,
+            "e_passes": 16,
+            "d_passes": 14,
+            "e_only": 2,
+            "d_only": 0,
+            "mcnemar_p": 0.5,
+            "paper_cluster_sign_flip_p": 0.5
+          },
+          "mathlib": {
+            "n_common": 20,
+            "e_passes": 13,
+            "d_passes": 12,
+            "e_only": 2,
+            "d_only": 1,
+            "mcnemar_p": 1.0,
+            "paper_cluster_sign_flip_p": 1.0
+          }
+        },
+        "chain_pass": {
+          "n_common": 40,
+          "e_passes": 23,
+          "d_passes": 25,
+          "e_only": 2,
+          "d_only": 4,
+          "mcnemar_p": 0.6875,
+          "paper_cluster_sign_flip_p": 0.6875,
+          "non_mathlib": {
+            "n_common": 20,
+            "e_passes": 13,
+            "d_passes": 13,
+            "e_only": 2,
+            "d_only": 2,
+            "mcnemar_p": 1.0,
+            "paper_cluster_sign_flip_p": 1.0
+          },
+          "mathlib": {
+            "n_common": 20,
+            "e_passes": 10,
+            "d_passes": 12,
+            "e_only": 0,
+            "d_only": 2,
+            "mcnemar_p": 0.5,
+            "paper_cluster_sign_flip_p": 0.5
+          }
+        }
+      },
+      "total_stage_rows": 160,
+      "wilcoxon_efficiency": {
+        "matched_s1_passed": {
+          "n": 23,
+          "e_passes": 22,
+          "other_passes": 22,
+          "mean_turns_e": 3.91,
+          "mean_turns_other": 5.35,
+          "cost_usd": {
+            "e_total": 5.2161,
+            "other_total": 7.698,
+            "pct_delta": -32.24,
+            "wilcoxon_p": 0.00145841
+          },
+          "output_tokens": {
+            "e_total": 109816.0,
+            "other_total": 185551.0,
+            "pct_delta": -40.82,
+            "wilcoxon_p": 0.0178728
+          },
+          "wall_s": {
+            "e_total": 1901.7,
+            "other_total": 2796.6,
+            "pct_delta": -32.0,
+            "wilcoxon_p": 0.00387406
+          }
+        },
+        "both_s1_and_s2_passed": {
+          "n": 21,
+          "e_passes": 21,
+          "other_passes": 21,
+          "mean_turns_e": 3.52,
+          "mean_turns_other": 4.86,
+          "cost_usd": {
+            "e_total": 4.3956,
+            "other_total": 6.5341,
+            "pct_delta": -32.73,
+            "wilcoxon_p": 0.00375271
+          },
+          "output_tokens": {
+            "e_total": 91501.0,
+            "other_total": 162973.0,
+            "pct_delta": -43.86,
+            "wilcoxon_p": 0.0194731
+          },
+          "wall_s": {
+            "e_total": 1615.2,
+            "other_total": 2470.3,
+            "pct_delta": -34.62,
+            "wilcoxon_p": 0.00248241
+          }
+        }
+      },
+      "meta": {
+        "run_tag": "cumul_vbm_opus_40",
+        "model": "claude-opus-5-5",
+        "effort": "medium",
+        "seed": 1,
+        "elapsed_s": 4397.3
+      },
+      "results_digest": {
+        "path": "/Users/ricfulop/.local/share/openresearch/files/scratch-d9c7b0d2/gigalean-paper-eval/cumul_vbm_opus_40/results.jsonl",
+        "bytes": 551930,
+        "sha256": "7bd6e4af260bb01622f1b8c6ac2cfd8a0f692033b5516ed2accf5f52419b7aca"
+      }
+    },
+    "cumul_vbm_gpt62_40": {
+      "arms": {
+        "D_cold": {
+          "overall": {
+            "n_chains": 40,
+            "stage1_passes": 32,
+            "stage1_pass_rate": 0.8,
+            "stage2_passes": 29,
+            "stage2_pass_rate": 0.725,
+            "stage2_pass_ci95": [
+              0.575,
+              0.85
+            ],
+            "chain_passes": 27,
+            "chain_pass_rate": 0.675,
+            "chain_pass_ci95": [
+              0.525,
+              0.8
+            ],
+            "stage1_passed_n": 32,
+            "stage2_conditional_passes": 27,
+            "stage2_conditional_pass_rate": 0.8438,
+            "kernel_verified_vbm_dep_count": 0,
+            "kernel_verified_vbm_dep_rate_among_s2_passes": 0.0,
+            "textual_h_call_count": 1,
+            "stage2_total_cost_usd": 4.5857,
+            "stage2_aux_cost_usd": 0.0,
+            "stage2_cost_per_chain_usd": 0.11464,
+            "stage2_cost_per_solve_usd": 0.15813,
+            "stage2_output_tokens_per_solve": 4516.8,
+            "stage2_uncached_out_per_solve": 44842.4,
+            "stage2_total_tokens_per_solve": 367936.4,
+            "stage2_lean_checks_per_solve": 3.76,
+            "stage2_turns_per_solve": 10.59,
+            "stage2_median_wall_s": 217.67,
+            "chain_total_cost_usd": 8.1254,
+            "chain_cost_per_solve_usd": 0.30094,
+            "chain_output_tokens_per_solve": 7765.6,
+            "stage2_unsubmitted_count": 4,
+            "stage2_unproved_assumptions_count": 0,
+            "protocol_errors": 0,
+            "max_leaked_target_hits": 0
+          },
+          "non_mathlib": {
+            "n_chains": 20,
+            "stage1_passes": 17,
+            "stage1_pass_rate": 0.85,
+            "stage2_passes": 15,
+            "stage2_pass_rate": 0.75,
+            "stage2_pass_ci95": [
+              0.55,
+              0.9
+            ],
+            "chain_passes": 13,
+            "chain_pass_rate": 0.65,
+            "chain_pass_ci95": [
+              0.45,
+              0.85
+            ],
+            "stage1_passed_n": 17,
+            "stage2_conditional_passes": 13,
+            "stage2_conditional_pass_rate": 0.7647,
+            "kernel_verified_vbm_dep_count": 0,
+            "kernel_verified_vbm_dep_rate_among_s2_passes": 0.0,
+            "textual_h_call_count": 1,
+            "stage2_total_cost_usd": 2.2161,
+            "stage2_aux_cost_usd": 0.0,
+            "stage2_cost_per_chain_usd": 0.1108,
+            "stage2_cost_per_solve_usd": 0.14774,
+            "stage2_output_tokens_per_solve": 3459.7,
+            "stage2_uncached_out_per_solve": 43015.1,
+            "stage2_total_tokens_per_solve": 383324.4,
+            "stage2_lean_checks_per_solve": 3.27,
+            "stage2_turns_per_solve": 10.8,
+            "stage2_median_wall_s": 217.67,
+            "chain_total_cost_usd": 3.9038,
+            "chain_cost_per_solve_usd": 0.30029,
+            "chain_output_tokens_per_solve": 6434.2,
+            "stage2_unsubmitted_count": 2,
+            "stage2_unproved_assumptions_count": 0,
+            "protocol_errors": 0,
+            "max_leaked_target_hits": 0
+          },
+          "mathlib": {
+            "n_chains": 20,
+            "stage1_passes": 15,
+            "stage1_pass_rate": 0.75,
+            "stage2_passes": 14,
+            "stage2_pass_rate": 0.7,
+            "stage2_pass_ci95": [
+              0.5,
+              0.9
+            ],
+            "chain_passes": 14,
+            "chain_pass_rate": 0.7,
+            "chain_pass_ci95": [
+              0.5,
+              0.9
+            ],
+            "stage1_passed_n": 15,
+            "stage2_conditional_passes": 14,
+            "stage2_conditional_pass_rate": 0.9333,
+            "kernel_verified_vbm_dep_count": 0,
+            "kernel_verified_vbm_dep_rate_among_s2_passes": 0.0,
+            "textual_h_call_count": 0,
+            "stage2_total_cost_usd": 2.3697,
+            "stage2_aux_cost_usd": 0.0,
+            "stage2_cost_per_chain_usd": 0.11848,
+            "stage2_cost_per_solve_usd": 0.16926,
+            "stage2_output_tokens_per_solve": 5649.5,
+            "stage2_uncached_out_per_solve": 46800.2,
+            "stage2_total_tokens_per_solve": 351449.4,
+            "stage2_lean_checks_per_solve": 4.29,
+            "stage2_turns_per_solve": 10.36,
+            "stage2_median_wall_s": 222.05,
+            "chain_total_cost_usd": 4.2216,
+            "chain_cost_per_solve_usd": 0.30154,
+            "chain_output_tokens_per_solve": 9001.9,
+            "stage2_unsubmitted_count": 2,
+            "stage2_unproved_assumptions_count": 0,
+            "protocol_errors": 0,
+            "max_leaked_target_hits": 0
+          }
+        },
+        "E_vbm": {
+          "overall": {
+            "n_chains": 40,
+            "stage1_passes": 26,
+            "stage1_pass_rate": 0.65,
+            "stage2_passes": 28,
+            "stage2_pass_rate": 0.7,
+            "stage2_pass_ci95": [
+              0.55,
+              0.825
+            ],
+            "chain_passes": 24,
+            "chain_pass_rate": 0.6,
+            "chain_pass_ci95": [
+              0.45,
+              0.75
+            ],
+            "stage1_passed_n": 26,
+            "stage2_conditional_passes": 24,
+            "stage2_conditional_pass_rate": 0.9231,
+            "kernel_verified_vbm_dep_count": 24,
+            "kernel_verified_vbm_dep_rate_among_s2_passes": 0.8571,
+            "textual_h_call_count": 24,
+            "stage2_total_cost_usd": 4.039,
+            "stage2_aux_cost_usd": 0.0,
+            "stage2_cost_per_chain_usd": 0.10097,
+            "stage2_cost_per_solve_usd": 0.14425,
+            "stage2_output_tokens_per_solve": 3195.6,
+            "stage2_uncached_out_per_solve": 43447.3,
+            "stage2_total_tokens_per_solve": 361335.3,
+            "stage2_lean_checks_per_solve": 3.5,
+            "stage2_turns_per_solve": 10.21,
+            "stage2_median_wall_s": 217.96,
+            "chain_total_cost_usd": 8.1287,
+            "chain_cost_per_solve_usd": 0.3387,
+            "chain_output_tokens_per_solve": 7252.0,
+            "stage2_unsubmitted_count": 0,
+            "stage2_unproved_assumptions_count": 0,
+            "protocol_errors": 0,
+            "max_leaked_target_hits": 0
+          },
+          "non_mathlib": {
+            "n_chains": 20,
+            "stage1_passes": 13,
+            "stage1_pass_rate": 0.65,
+            "stage2_passes": 15,
+            "stage2_pass_rate": 0.75,
+            "stage2_pass_ci95": [
+              0.55,
+              0.9
+            ],
+            "chain_passes": 12,
+            "chain_pass_rate": 0.6,
+            "chain_pass_ci95": [
+              0.4,
+              0.8
+            ],
+            "stage1_passed_n": 13,
+            "stage2_conditional_passes": 12,
+            "stage2_conditional_pass_rate": 0.9231,
+            "kernel_verified_vbm_dep_count": 12,
+            "kernel_verified_vbm_dep_rate_among_s2_passes": 0.8,
+            "textual_h_call_count": 12,
+            "stage2_total_cost_usd": 1.9899,
+            "stage2_aux_cost_usd": 0.0,
+            "stage2_cost_per_chain_usd": 0.09949,
+            "stage2_cost_per_solve_usd": 0.13266,
+            "stage2_output_tokens_per_solve": 2686.6,
+            "stage2_uncached_out_per_solve": 39592.9,
+            "stage2_total_tokens_per_solve": 359405.1,
+            "stage2_lean_checks_per_solve": 3.0,
+            "stage2_turns_per_solve": 9.93,
+            "stage2_median_wall_s": 252.13,
+            "chain_total_cost_usd": 4.0577,
+            "chain_cost_per_solve_usd": 0.33814,
+            "chain_output_tokens_per_solve": 6368.9,
+            "stage2_unsubmitted_count": 0,
+            "stage2_unproved_assumptions_count": 0,
+            "protocol_errors": 0,
+            "max_leaked_target_hits": 0
+          },
+          "mathlib": {
+            "n_chains": 20,
+            "stage1_passes": 13,
+            "stage1_pass_rate": 0.65,
+            "stage2_passes": 13,
+            "stage2_pass_rate": 0.65,
+            "stage2_pass_ci95": [
+              0.45,
+              0.85
+            ],
+            "chain_passes": 12,
+            "chain_pass_rate": 0.6,
+            "chain_pass_ci95": [
+              0.4,
+              0.8
+            ],
+            "stage1_passed_n": 13,
+            "stage2_conditional_passes": 12,
+            "stage2_conditional_pass_rate": 0.9231,
+            "kernel_verified_vbm_dep_count": 12,
+            "kernel_verified_vbm_dep_rate_among_s2_passes": 0.9231,
+            "textual_h_call_count": 12,
+            "stage2_total_cost_usd": 2.0491,
+            "stage2_aux_cost_usd": 0.0,
+            "stage2_cost_per_chain_usd": 0.10245,
+            "stage2_cost_per_solve_usd": 0.15762,
+            "stage2_output_tokens_per_solve": 3783.0,
+            "stage2_uncached_out_per_solve": 47894.7,
+            "stage2_total_tokens_per_solve": 363562.4,
+            "stage2_lean_checks_per_solve": 4.08,
+            "stage2_turns_per_solve": 10.54,
+            "stage2_median_wall_s": 217.96,
+            "chain_total_cost_usd": 4.0711,
+            "chain_cost_per_solve_usd": 0.33925,
+            "chain_output_tokens_per_solve": 8135.0,
+            "stage2_unsubmitted_count": 0,
+            "stage2_unproved_assumptions_count": 0,
+            "protocol_errors": 0,
+            "max_leaked_target_hits": 0
+          }
+        }
+      },
+      "paired_E_vbm_vs_D_cold": {
+        "stage2_pass": {
+          "n_common": 40,
+          "e_passes": 28,
+          "d_passes": 29,
+          "e_only": 4,
+          "d_only": 5,
+          "mcnemar_p": 1.0,
+          "paper_cluster_sign_flip_p": 1.0,
+          "non_mathlib": {
+            "n_common": 20,
+            "e_passes": 15,
+            "d_passes": 15,
+            "e_only": 3,
+            "d_only": 3,
+            "mcnemar_p": 1.0,
+            "paper_cluster_sign_flip_p": 1.0
+          },
+          "mathlib": {
+            "n_common": 20,
+            "e_passes": 13,
+            "d_passes": 14,
+            "e_only": 1,
+            "d_only": 2,
+            "mcnemar_p": 1.0,
+            "paper_cluster_sign_flip_p": 1.0
+          }
+        },
+        "chain_pass": {
+          "n_common": 40,
+          "e_passes": 24,
+          "d_passes": 27,
+          "e_only": 4,
+          "d_only": 7,
+          "mcnemar_p": 0.548828,
+          "paper_cluster_sign_flip_p": 0.589844,
+          "non_mathlib": {
+            "n_common": 20,
+            "e_passes": 12,
+            "d_passes": 13,
+            "e_only": 3,
+            "d_only": 4,
+            "mcnemar_p": 1.0,
+            "paper_cluster_sign_flip_p": 1.0
+          },
+          "mathlib": {
+            "n_common": 20,
+            "e_passes": 12,
+            "d_passes": 14,
+            "e_only": 1,
+            "d_only": 3,
+            "mcnemar_p": 0.625,
+            "paper_cluster_sign_flip_p": 0.75
+          }
+        }
+      },
+      "total_stage_rows": 160,
+      "wilcoxon_efficiency": {
+        "matched_s1_passed": {
+          "n": 25,
+          "e_passes": 23,
+          "other_passes": 21,
+          "mean_turns_e": 4.84,
+          "mean_turns_other": 6.52,
+          "cost_usd": {
+            "e_total": 1.9069,
+            "other_total": 2.4363,
+            "pct_delta": -21.73,
+            "wilcoxon_p": 0.0080688
+          },
+          "output_tokens": {
+            "e_total": 29583.0,
+            "other_total": 59461.0,
+            "pct_delta": -50.25,
+            "wilcoxon_p": 0.000139892
+          },
+          "wall_s": {
+            "e_total": 3322.5,
+            "other_total": 4618.5,
+            "pct_delta": -28.06,
+            "wilcoxon_p": 0.00963503
+          }
+        },
+        "both_s1_and_s2_passed": {
+          "n": 20,
+          "e_passes": 20,
+          "other_passes": 20,
+          "mean_turns_e": 4.8,
+          "mean_turns_other": 6.55,
+          "cost_usd": {
+            "e_total": 1.5498,
+            "other_total": 1.9456,
+            "pct_delta": -20.34,
+            "wilcoxon_p": 0.0327682
+          },
+          "output_tokens": {
+            "e_total": 23328.0,
+            "other_total": 48613.0,
+            "pct_delta": -52.01,
+            "wilcoxon_p": 0.000707626
+          },
+          "wall_s": {
+            "e_total": 2549.0,
+            "other_total": 3453.6,
+            "pct_delta": -26.19,
+            "wilcoxon_p": 0.0399895
+          }
+        }
+      },
+      "meta": {
+        "run_tag": "cumul_vbm_gpt62_40",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "seed": 1,
+        "elapsed_s": 6895.93
+      },
+      "results_digest": {
+        "path": "/Users/ricfulop/.local/share/openresearch/files/scratch-d9c7b0d2/gigalean-paper-eval/cumul_vbm_gpt62_40/results.jsonl",
+        "bytes": 603934,
+        "sha256": "265458d562640bc00aeda56885eb55ec423be0ad68a4da01ee053f8f0f472426"
+      }
+    }
+  },
+  "pooled_2model": {
+    "arms": {
+      "D_cold": {
+        "overall": {
+          "n_chains": 80,
+          "stage1_passes": 61,
+          "stage1_pass_rate": 0.7625,
+          "stage2_passes": 55,
+          "stage2_pass_rate": 0.6875,
+          "stage2_pass_ci95": [
+            0.5875,
+            0.7875
+          ],
+          "chain_passes": 52,
+          "chain_pass_rate": 0.65,
+          "chain_pass_ci95": [
+            0.55,
+            0.75
+          ],
+          "stage1_passed_n": 61,
+          "stage2_conditional_passes": 52,
+          "stage2_conditional_pass_rate": 0.8525,
+          "kernel_verified_vbm_dep_count": 0,
+          "kernel_verified_vbm_dep_rate_among_s2_passes": 0.0,
+          "textual_h_call_count": 2,
+          "stage2_total_cost_usd": 19.4872,
+          "stage2_aux_cost_usd": 0.0,
+          "stage2_cost_per_chain_usd": 0.24359,
+          "stage2_cost_per_solve_usd": 0.35431,
+          "stage2_output_tokens_per_solve": 8422.2,
+          "stage2_uncached_out_per_solve": 46258.8,
+          "stage2_total_tokens_per_solve": 304679.8,
+          "stage2_lean_checks_per_solve": 4.05,
+          "stage2_turns_per_solve": 10.75,
+          "stage2_median_wall_s": 161.63,
+          "chain_total_cost_usd": 33.1096,
+          "chain_cost_per_solve_usd": 0.63672,
+          "chain_output_tokens_per_solve": 14725.1,
+          "stage2_unsubmitted_count": 6,
+          "stage2_unproved_assumptions_count": 0,
+          "protocol_errors": 39,
+          "max_leaked_target_hits": 0,
+          "kernel_verified_vbm_dep_among_s1_passed_s2_n": 52,
+          "kernel_verified_vbm_dep_among_s1_passed_s2_count": 0,
+          "kernel_verified_vbm_dep_rate_among_s1_passed_s2": 0.0
+        },
+        "non_mathlib": {
+          "n_chains": 40,
+          "stage1_passes": 33,
+          "stage1_pass_rate": 0.825,
+          "stage2_passes": 29,
+          "stage2_pass_rate": 0.725,
+          "stage2_pass_ci95": [
+            0.575,
+            0.85
+          ],
+          "chain_passes": 26,
+          "chain_pass_rate": 0.65,
+          "chain_pass_ci95": [
+            0.5,
+            0.8
+          ],
+          "stage1_passed_n": 33,
+          "stage2_conditional_passes": 26,
+          "stage2_conditional_pass_rate": 0.7879,
+          "kernel_verified_vbm_dep_count": 0,
+          "kernel_verified_vbm_dep_rate_among_s2_passes": 0.0,
+          "textual_h_call_count": 2,
+          "stage2_total_cost_usd": 9.9902,
+          "stage2_aux_cost_usd": 0.0,
+          "stage2_cost_per_chain_usd": 0.24976,
+          "stage2_cost_per_solve_usd": 0.34449,
+          "stage2_output_tokens_per_solve": 7745.3,
+          "stage2_uncached_out_per_solve": 44558.3,
+          "stage2_total_tokens_per_solve": 311629.4,
+          "stage2_lean_checks_per_solve": 3.69,
+          "stage2_turns_per_solve": 10.55,
+          "stage2_median_wall_s": 172.16,
+          "chain_total_cost_usd": 16.9571,
+          "chain_cost_per_solve_usd": 0.6522,
+          "chain_output_tokens_per_solve": 14706.1,
+          "stage2_unsubmitted_count": 2,
+          "stage2_unproved_assumptions_count": 0,
+          "protocol_errors": 23,
+          "max_leaked_target_hits": 0,
+          "kernel_verified_vbm_dep_among_s1_passed_s2_n": 26,
+          "kernel_verified_vbm_dep_among_s1_passed_s2_count": 0,
+          "kernel_verified_vbm_dep_rate_among_s1_passed_s2": 0.0
+        },
+        "mathlib": {
+          "n_chains": 40,
+          "stage1_passes": 28,
+          "stage1_pass_rate": 0.7,
+          "stage2_passes": 26,
+          "stage2_pass_rate": 0.65,
+          "stage2_pass_ci95": [
+            0.5,
+            0.8
+          ],
+          "chain_passes": 26,
+          "chain_pass_rate": 0.65,
+          "chain_pass_ci95": [
+            0.5,
+            0.8
+          ],
+          "stage1_passed_n": 28,
+          "stage2_conditional_passes": 26,
+          "stage2_conditional_pass_rate": 0.9286,
+          "kernel_verified_vbm_dep_count": 0,
+          "kernel_verified_vbm_dep_rate_among_s2_passes": 0.0,
+          "textual_h_call_count": 0,
+          "stage2_total_cost_usd": 9.497,
+          "stage2_aux_cost_usd": 0.0,
+          "stage2_cost_per_chain_usd": 0.23742,
+          "stage2_cost_per_solve_usd": 0.36527,
+          "stage2_output_tokens_per_solve": 9177.2,
+          "stage2_uncached_out_per_solve": 48155.4,
+          "stage2_total_tokens_per_solve": 296928.2,
+          "stage2_lean_checks_per_solve": 4.46,
+          "stage2_turns_per_solve": 10.96,
+          "stage2_median_wall_s": 149.4,
+          "chain_total_cost_usd": 16.1525,
+          "chain_cost_per_solve_usd": 0.62125,
+          "chain_output_tokens_per_solve": 14744.2,
+          "stage2_unsubmitted_count": 4,
+          "stage2_unproved_assumptions_count": 0,
+          "protocol_errors": 16,
+          "max_leaked_target_hits": 0,
+          "kernel_verified_vbm_dep_among_s1_passed_s2_n": 26,
+          "kernel_verified_vbm_dep_among_s1_passed_s2_count": 0,
+          "kernel_verified_vbm_dep_rate_among_s1_passed_s2": 0.0
+        }
+      },
+      "E_vbm": {
+        "overall": {
+          "n_chains": 80,
+          "stage1_passes": 51,
+          "stage1_pass_rate": 0.6375,
+          "stage2_passes": 57,
+          "stage2_pass_rate": 0.7125,
+          "stage2_pass_ci95": [
+            0.6125,
+            0.8125
+          ],
+          "chain_passes": 47,
+          "chain_pass_rate": 0.5875,
+          "chain_pass_ci95": [
+            0.475,
+            0.6875
+          ],
+          "stage1_passed_n": 51,
+          "stage2_conditional_passes": 47,
+          "stage2_conditional_pass_rate": 0.9216,
+          "kernel_verified_vbm_dep_count": 45,
+          "kernel_verified_vbm_dep_rate_among_s2_passes": 0.7895,
+          "textual_h_call_count": 46,
+          "stage2_total_cost_usd": 16.7243,
+          "stage2_aux_cost_usd": 0.0,
+          "stage2_cost_per_chain_usd": 0.20905,
+          "stage2_cost_per_solve_usd": 0.29341,
+          "stage2_output_tokens_per_solve": 6237.3,
+          "stage2_uncached_out_per_solve": 40449.4,
+          "stage2_total_tokens_per_solve": 265351.8,
+          "stage2_lean_checks_per_solve": 3.3,
+          "stage2_turns_per_solve": 9.21,
+          "stage2_median_wall_s": 127.62,
+          "chain_total_cost_usd": 32.7271,
+          "chain_cost_per_solve_usd": 0.69632,
+          "chain_output_tokens_per_solve": 15300.6,
+          "stage2_unsubmitted_count": 2,
+          "stage2_unproved_assumptions_count": 0,
+          "protocol_errors": 38,
+          "max_leaked_target_hits": 0,
+          "kernel_verified_vbm_dep_among_s1_passed_s2_n": 47,
+          "kernel_verified_vbm_dep_among_s1_passed_s2_count": 45,
+          "kernel_verified_vbm_dep_rate_among_s1_passed_s2": 0.9574
+        },
+        "non_mathlib": {
+          "n_chains": 40,
+          "stage1_passes": 26,
+          "stage1_pass_rate": 0.65,
+          "stage2_passes": 31,
+          "stage2_pass_rate": 0.775,
+          "stage2_pass_ci95": [
+            0.65,
+            0.9
+          ],
+          "chain_passes": 25,
+          "chain_pass_rate": 0.625,
+          "chain_pass_ci95": [
+            0.475,
+            0.775
+          ],
+          "stage1_passed_n": 26,
+          "stage2_conditional_passes": 25,
+          "stage2_conditional_pass_rate": 0.9615,
+          "kernel_verified_vbm_dep_count": 25,
+          "kernel_verified_vbm_dep_rate_among_s2_passes": 0.8065,
+          "textual_h_call_count": 25,
+          "stage2_total_cost_usd": 7.7207,
+          "stage2_aux_cost_usd": 0.0,
+          "stage2_cost_per_chain_usd": 0.19302,
+          "stage2_cost_per_solve_usd": 0.24906,
+          "stage2_output_tokens_per_solve": 4707.5,
+          "stage2_uncached_out_per_solve": 35623.2,
+          "stage2_total_tokens_per_solve": 251901.1,
+          "stage2_lean_checks_per_solve": 2.77,
+          "stage2_turns_per_solve": 8.42,
+          "stage2_median_wall_s": 120.65,
+          "chain_total_cost_usd": 15.8251,
+          "chain_cost_per_solve_usd": 0.63301,
+          "chain_output_tokens_per_solve": 13147.0,
+          "stage2_unsubmitted_count": 1,
+          "stage2_unproved_assumptions_count": 0,
+          "protocol_errors": 12,
+          "max_leaked_target_hits": 0,
+          "kernel_verified_vbm_dep_among_s1_passed_s2_n": 25,
+          "kernel_verified_vbm_dep_among_s1_passed_s2_count": 25,
+          "kernel_verified_vbm_dep_rate_among_s1_passed_s2": 1.0
+        },
+        "mathlib": {
+          "n_chains": 40,
+          "stage1_passes": 25,
+          "stage1_pass_rate": 0.625,
+          "stage2_passes": 26,
+          "stage2_pass_rate": 0.65,
+          "stage2_pass_ci95": [
+            0.5,
+            0.8
+          ],
+          "chain_passes": 22,
+          "chain_pass_rate": 0.55,
+          "chain_pass_ci95": [
+            0.4,
+            0.7
+          ],
+          "stage1_passed_n": 25,
+          "stage2_conditional_passes": 22,
+          "stage2_conditional_pass_rate": 0.88,
+          "kernel_verified_vbm_dep_count": 20,
+          "kernel_verified_vbm_dep_rate_among_s2_passes": 0.7692,
+          "textual_h_call_count": 21,
+          "stage2_total_cost_usd": 9.0036,
+          "stage2_aux_cost_usd": 0.0,
+          "stage2_cost_per_chain_usd": 0.22509,
+          "stage2_cost_per_solve_usd": 0.34629,
+          "stage2_output_tokens_per_solve": 8061.4,
+          "stage2_uncached_out_per_solve": 46203.6,
+          "stage2_total_tokens_per_solve": 281389.2,
+          "stage2_lean_checks_per_solve": 3.92,
+          "stage2_turns_per_solve": 10.15,
+          "stage2_median_wall_s": 158.92,
+          "chain_total_cost_usd": 16.902,
+          "chain_cost_per_solve_usd": 0.76827,
+          "chain_output_tokens_per_solve": 17747.8,
+          "stage2_unsubmitted_count": 1,
+          "stage2_unproved_assumptions_count": 0,
+          "protocol_errors": 26,
+          "max_leaked_target_hits": 0,
+          "kernel_verified_vbm_dep_among_s1_passed_s2_n": 22,
+          "kernel_verified_vbm_dep_among_s1_passed_s2_count": 20,
+          "kernel_verified_vbm_dep_rate_among_s1_passed_s2": 0.9091
+        }
+      }
+    },
+    "paired_E_vbm_vs_D_cold": {
+      "stage2_pass": {
+        "n_common": 80,
+        "e_passes": 57,
+        "d_passes": 55,
+        "e_only": 8,
+        "d_only": 6,
+        "mcnemar_p": 0.790527,
+        "paper_cluster_sign_flip_p": 0.835938,
+        "non_mathlib": {
+          "n_common": 40,
+          "e_passes": 31,
+          "d_passes": 29,
+          "e_only": 5,
+          "d_only": 3,
+          "mcnemar_p": 0.726562,
+          "paper_cluster_sign_flip_p": 0.8125
+        },
+        "mathlib": {
+          "n_common": 40,
+          "e_passes": 26,
+          "d_passes": 26,
+          "e_only": 3,
+          "d_only": 3,
+          "mcnemar_p": 1.0,
+          "paper_cluster_sign_flip_p": 1.0
+        }
+      },
+      "chain_pass": {
+        "n_common": 80,
+        "e_passes": 47,
+        "d_passes": 52,
+        "e_only": 6,
+        "d_only": 11,
+        "mcnemar_p": 0.332306,
+        "paper_cluster_sign_flip_p": 0.425781,
+        "non_mathlib": {
+          "n_common": 40,
+          "e_passes": 25,
+          "d_passes": 26,
+          "e_only": 5,
+          "d_only": 6,
+          "mcnemar_p": 1.0,
+          "paper_cluster_sign_flip_p": 1.0
+        },
+        "mathlib": {
+          "n_common": 40,
+          "e_passes": 22,
+          "d_passes": 26,
+          "e_only": 1,
+          "d_only": 5,
+          "mcnemar_p": 0.21875,
+          "paper_cluster_sign_flip_p": 0.5
+        }
+      }
+    },
+    "total_stage_rows": 320,
+    "wilcoxon_efficiency": {
+      "matched_s1_passed": {
+        "n": 48,
+        "e_passes": 45,
+        "other_passes": 43,
+        "mean_turns_e": 4.4,
+        "mean_turns_other": 5.96,
+        "cost_usd": {
+          "e_total": 7.123,
+          "other_total": 10.1343,
+          "pct_delta": -29.71,
+          "wilcoxon_p": 3.5706e-05
+        },
+        "output_tokens": {
+          "e_total": 139399.0,
+          "other_total": 245012.0,
+          "pct_delta": -43.11,
+          "wilcoxon_p": 9.00719e-05
+        },
+        "wall_s": {
+          "e_total": 5224.3,
+          "other_total": 7415.0,
+          "pct_delta": -29.54,
+          "wilcoxon_p": 9.00719e-05
+        }
+      },
+      "both_s1_and_s2_passed": {
+        "n": 41,
+        "e_passes": 41,
+        "other_passes": 41,
+        "mean_turns_e": 4.15,
+        "mean_turns_other": 5.68,
+        "cost_usd": {
+          "e_total": 5.9454,
+          "other_total": 8.4797,
+          "pct_delta": -29.89,
+          "wilcoxon_p": 0.00038445
+        },
+        "output_tokens": {
+          "e_total": 114829.0,
+          "other_total": 211586.0,
+          "pct_delta": -45.73,
+          "wilcoxon_p": 0.000214304
+        },
+        "wall_s": {
+          "e_total": 4164.2,
+          "other_total": 5923.9,
+          "pct_delta": -29.71,
+          "wilcoxon_p": 0.000288144
+        }
+      }
+    }
+  },
+  "dataset_digest": {
+    "path": "/Users/ricfulop/.local/share/openresearch/files/scratch-d9c7b0d2/gigalean-paper-eval/gigalean_cumul_vbm_40.jsonl",
+    "bytes": 2473172,
+    "sha256": "a855504fd1f4ac27734190589e36a42fea5a14c42667fa807c65601b4216cb4a"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "domain_count": 26,
+  "total_formal_files": 2869612,
+  "domains": [
+    {
+      "slug": "tactics-meta-infrastructure",
+      "label": "Tactics, Meta-Programming & Core Infrastructure",
+      "description": "Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.",
+      "formal_files": 537597,
+      "repo_count": 498
+    },
+    {
+      "slug": "formalized-papers-general",
+      "label": "Formalized Research Papers (General / Multi-Domain)",
+      "description": "Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.",
+      "formal_files": 454301,
+      "repo_count": 654
+    },
+    {
+      "slug": "algebra",
+      "label": "Algebra, Rings, Groups & Fields",
+      "description": "Abstract algebra, groups, rings, fields, order theory, and equational theories.",
+      "formal_files": 356173,
+      "repo_count": 486
+    },
+    {
+      "slug": "computer-science-verification",
+      "label": "Computer Science, Complexity & Verification",
+      "description": "Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.",
+      "formal_files": 246779,
+      "repo_count": 432
+    },
+    {
+      "slug": "algebraic-geometry",
+      "label": "Algebraic Geometry & Commutative Algebra",
+      "description": "Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.",
+      "formal_files": 194762,
+      "repo_count": 137
+    },
+    {
+      "slug": "number-theory",
+      "label": "Number Theory",
+      "description": "Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.",
+      "formal_files": 172051,
+      "repo_count": 435
+    },
+    {
+      "slug": "combinatorics",
+      "label": "Combinatorics & Graph Theory",
+      "description": "Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.",
+      "formal_files": 121355,
+      "repo_count": 405
+    },
+    {
+      "slug": "open-conjectures",
+      "label": "Open Mathematical Conjectures",
+      "description": "Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.",
+      "formal_files": 111520,
+      "repo_count": 42
+    },
+    {
+      "slug": "analysis",
+      "label": "Analysis & PDEs",
+      "description": "Real, complex, functional, harmonic, and PDE analysis.",
+      "formal_files": 103639,
+      "repo_count": 316
+    },
+    {
+      "slug": "law-policy-compliance",
+      "label": "Law, Policy & Compliance",
+      "description": "Formal models of statutes, authorization policy languages, and compliance rules.",
+      "formal_files": 102757,
+      "repo_count": 13
+    },
+    {
+      "slug": "geometry-topology",
+      "label": "Geometry & Topology",
+      "description": "Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.",
+      "formal_files": 88463,
+      "repo_count": 278
+    },
+    {
+      "slug": "tensors-ml-gpu",
+      "label": "Tensors, GPU Kernels & Verified ML",
+      "description": "GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.",
+      "formal_files": 86110,
+      "repo_count": 294
+    },
+    {
+      "slug": "linear-representation",
+      "label": "Linear Algebra & Representation Theory",
+      "description": "Matrices, spectral theory, Lie/group representations, and quantum groups.",
+      "formal_files": 59849,
+      "repo_count": 303
+    },
+    {
+      "slug": "theoretical-physics-quantum-gravity",
+      "label": "Theoretical Physics & Quantum Gravity",
+      "description": "Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.",
+      "formal_files": 56476,
+      "repo_count": 248
+    },
+    {
+      "slug": "probability-statistics",
+      "label": "Probability & Statistics",
+      "description": "Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.",
+      "formal_files": 40358,
+      "repo_count": 295
+    },
+    {
+      "slug": "optimization-numerical",
+      "label": "Optimization & Numerical Analysis",
+      "description": "Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.",
+      "formal_files": 30132,
+      "repo_count": 253
+    },
+    {
+      "slug": "logic-foundations",
+      "label": "Logic, Set Theory & Model Theory",
+      "description": "Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.",
+      "formal_files": 21985,
+      "repo_count": 188
+    },
+    {
+      "slug": "measure-dynamics",
+      "label": "Measure Theory & Dynamical Systems",
+      "description": "Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.",
+      "formal_files": 20683,
+      "repo_count": 236
+    },
+    {
+      "slug": "hardware-circuits-zk",
+      "label": "Hardware, Circuit Design & ZK Systems",
+      "description": "Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.",
+      "formal_files": 18425,
+      "repo_count": 204
+    },
+    {
+      "slug": "category-theory",
+      "label": "Category Theory & Homological Algebra",
+      "description": "Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.",
+      "formal_files": 17410,
+      "repo_count": 152
+    },
+    {
+      "slug": "information-game-theory",
+      "label": "Information Theory & Game Theory",
+      "description": "Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.",
+      "formal_files": 15460,
+      "repo_count": 229
+    },
+    {
+      "slug": "isabelle-afp",
+      "label": "Isabelle/HOL Archive of Formal Proofs",
+      "description": "Isabelle/HOL AFP entries not matched into a narrower subject token domain.",
+      "formal_files": 6930,
+      "repo_count": 1
+    },
+    {
+      "slug": "quantum-computation-info",
+      "label": "Quantum Computing, Information & Error Correction",
+      "description": "Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.",
+      "formal_files": 5402,
+      "repo_count": 86
+    },
+    {
+      "slug": "ai-provers-benchmarks",
+      "label": "AI Provers, Autoformalization & Benchmarks",
+      "description": "Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-prover translation.",
+      "formal_files": 930,
+      "repo_count": 13
+    },
+    {
+      "slug": "rocq-mathcomp",
+      "label": "Rocq / Coq Mathematical Components",
+      "description": "Rocq / Coq Mathematical Components formalizations.",
+      "formal_files": 57,
+      "repo_count": 2
+    },
+    {
+      "slug": "metamath-foundations",
+      "label": "Metamath Formal Database",
+      "description": "Metamath formal axiom and theorem databases.",
+      "formal_files": 8,
+      "repo_count": 1
+    }
+  ]
+}

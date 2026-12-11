@@ -1,0 +1,21 @@
+{
+  "decl_count": 84728786,
+  "repo_count": 1471,
+  "built_at_utc": "2026-12-11T14:04:19Z",
+  "auto_sync": {
+    "enabled": true,
+    "running": true,
+    "pid": 639,
+    "workers": 2,
+    "started_at_utc": "2026-12-11T13:39:44Z",
+    "finished_at_utc": null,
+    "exit_code": null,
+    "log_tail": [
+      "[ 99/197] YinkaiYu/lean-cn-law                         ->   5,809 decls (   147 files, 28.7s)",
+      "[100/197] manman4/OEIS_04                              ->  13,137 decls (   121 files, 69.38s)",
+      "[101/197] aeyakovenko/lean-svm                         ->   9,774 decls (   153 files, 58.79s)",
+      "[102/197] epfl-lara/inox                               ->   6,720 decls (   157 files, 41.02s)",
+      "[106/197] jamiebullock/LibXtract                       ->   7,569 decls (   206 files, 40.54s)"
+    ]
+  }
+}

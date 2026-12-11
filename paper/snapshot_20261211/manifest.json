@@ -1,0 +1,23 @@
+{
+  "snapshot_date": "2026-12-11",
+  "snapshot_commit_sha": "e0fde130916d2711ee56a533e1db7297f954eb12",
+  "checked_at_utc": "2026-12-11T12:23:44Z",
+  "benchmark_baseline_manifest": "paper/snapshot_20261208/manifest.json",
+  "hosted_decl_built_at_utc": "2026-12-11T14:04:19Z",
+  "hosted_decl_count": 84728786,
+  "hosted_decl_repo_count": 1471,
+  "hosted_auto_sync_running": true,
+  "repo_shard_count": 1553,
+  "max_repo_shard_bytes": 537386,
+  "repos_index_gz_bytes": 33738635,
+  "papers_index_gz_bytes": 830048,
+  "index_gz_bytes": 34568683,
+  "portable_decl_shard_count": 81,
+  "portable_decl_shards_bytes": 79813304,
+  "megarepo_disk_bytes": 133039805,
+  "sqlite_fts5_bytes": 1060855808,
+  "portable_decl_sqlite_bytes": 1530142720,
+  "dec8_full_decl_sqlite_bytes": 45452664832,
+  "upstream_lean4_bytes": 144078620672,
+  "upstream_all_bytes": 157834560512
+}
