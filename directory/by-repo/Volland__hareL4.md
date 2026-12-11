@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Volland/hareL4
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `840e602a35b7159cc09ca42a63cee2d6dcc4411f`
-- **Formal Proof Files:** `88` (out of `1,318` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `edc5ae0500ac45513e4551a129fe30fc6b96a1fd`
+- **Formal Proof Files:** `88` (out of `1,326` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Volland__hareL4.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `1.36 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T16:02:56Z`
+- **Upstream Git Size:** `1.42 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T09:28:28Z`
 - **Notes:** Pure Lean 4 formalization and verification of Harel statecharts.
 
 ## Agent Commands
@@ -31,7 +31,7 @@ python3 scripts/gigalean.py fetch Volland/hareL4 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Harel/Check.lean`](https://github.com/Volland/hareL4/blob/840e602a35b7159cc09ca42a63cee2d6dcc4411f/Harel/Check.lean)
-- `computer-science-verification`: [`Harel/Check/Checker.lean`](https://github.com/Volland/hareL4/blob/840e602a35b7159cc09ca42a63cee2d6dcc4411f/Harel/Check/Checker.lean)
-- `computer-science-verification`: [`Harel/Check/Props.lean`](https://github.com/Volland/hareL4/blob/840e602a35b7159cc09ca42a63cee2d6dcc4411f/Harel/Check/Props.lean)
-- `theoretical-physics-quantum-gravity`: [`Harel/Core/Null.lean`](https://github.com/Volland/hareL4/blob/840e602a35b7159cc09ca42a63cee2d6dcc4411f/Harel/Core/Null.lean)
+- `computer-science-verification`: [`Harel/Check.lean`](https://github.com/Volland/hareL4/blob/edc5ae0500ac45513e4551a129fe30fc6b96a1fd/Harel/Check.lean)
+- `computer-science-verification`: [`Harel/Check/Checker.lean`](https://github.com/Volland/hareL4/blob/edc5ae0500ac45513e4551a129fe30fc6b96a1fd/Harel/Check/Checker.lean)
+- `computer-science-verification`: [`Harel/Check/Props.lean`](https://github.com/Volland/hareL4/blob/edc5ae0500ac45513e4551a129fe30fc6b96a1fd/Harel/Check/Props.lean)
+- `theoretical-physics-quantum-gravity`: [`Harel/Core/Null.lean`](https://github.com/Volland/hareL4/blob/edc5ae0500ac45513e4551a129fe30fc6b96a1fd/Harel/Core/Null.lean)

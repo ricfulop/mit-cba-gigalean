@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `92` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathlib-initiative__literature-links.jsonl.gz` (263 B)
 - **Upstream Git Size:** `1.07 MB` | **Stars:** `27` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T05:36:01Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T10:21:34Z`
 - **Notes:** A small JSON format that records correspondences between mathematical documents, such as a book passage and a Lean declaration.
 
 ## Agent Commands

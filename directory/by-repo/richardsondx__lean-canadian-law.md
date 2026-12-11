@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/richardsondx/lean-canadian-law
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c56ea37da1bad5a9eb81462d838d8c6b07746f00`
-- **Formal Proof Files:** `226` (out of `502` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `73f90b1a79fbbf2ed7bcc0d33416d0a013a9c0e3`
+- **Formal Proof Files:** `226` (out of `581` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/richardsondx__lean-canadian-law.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `17.68 MB` | **Stars:** `266` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-11T05:29:33Z`
+- **Upstream Git Size:** `18.05 MB` | **Stars:** `267` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-11T12:19:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,6 +32,6 @@ python3 scripts/gigalean.py fetch richardsondx/lean-canadian-law --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`Bills/C43.lean`](https://github.com/richardsondx/lean-canadian-law/blob/c56ea37da1bad5a9eb81462d838d8c6b07746f00/Bills/C43.lean)
-- `tensors-ml-gpu`: [`CaLaw.lean`](https://github.com/richardsondx/lean-canadian-law/blob/c56ea37da1bad5a9eb81462d838d8c6b07746f00/CaLaw.lean)
-- `tensors-ml-gpu`: [`CaLaw/Basic.lean`](https://github.com/richardsondx/lean-canadian-law/blob/c56ea37da1bad5a9eb81462d838d8c6b07746f00/CaLaw/Basic.lean)
+- `tensors-ml-gpu`: [`Bills/C43.lean`](https://github.com/richardsondx/lean-canadian-law/blob/73f90b1a79fbbf2ed7bcc0d33416d0a013a9c0e3/Bills/C43.lean)
+- `tensors-ml-gpu`: [`CaLaw.lean`](https://github.com/richardsondx/lean-canadian-law/blob/73f90b1a79fbbf2ed7bcc0d33416d0a013a9c0e3/CaLaw.lean)
+- `tensors-ml-gpu`: [`CaLaw/Basic.lean`](https://github.com/richardsondx/lean-canadian-law/blob/73f90b1a79fbbf2ed7bcc0d33416d0a013a9c0e3/CaLaw/Basic.lean)

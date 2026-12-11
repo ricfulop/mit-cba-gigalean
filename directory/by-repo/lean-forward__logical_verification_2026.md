@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `460f6be0846eefc3d9441e4e48d75753fcfe1709`
 - **Formal Proof Files:** `56` (out of `62` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-forward__logical_verification_2026.jsonl.gz` (742 B)
-- **Upstream Git Size:** `4.87 MB` | **Stars:** `77` | **License:** `Unknown`
+- **Upstream Git Size:** `4.87 MB` | **Stars:** `78` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-01-30T20:15:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

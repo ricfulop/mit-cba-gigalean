@@ -5,7 +5,7 @@
 - **Pinned Commit (`work`):** `4c8d3d75011db090f05a4711057198c5690e7b9f`
 - **Formal Proof Files:** `2,262` (out of `3,905` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lukaskawerau__lean4germanlaw.jsonl.gz` (25.0 KB)
-- **Upstream Git Size:** `1.09 GB` | **Stars:** `26` | **License:** `Unknown`
+- **Upstream Git Size:** `1.09 GB` | **Stars:** `27` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-10T20:37:02Z`
 - **Notes:** German statutory law formalized in Lean 4.
 

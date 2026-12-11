@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5fb50bbcdc24954889e571005dee91c199384360`
 - **Formal Proof Files:** `674` (out of `1,764` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/trishullab__PutnamBench.jsonl.gz` (4.4 KB)
-- **Upstream Git Size:** `3.16 MB` | **Stars:** `274` | **License:** `Unknown`
+- **Upstream Git Size:** `3.16 MB` | **Stars:** `275` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T21:40:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

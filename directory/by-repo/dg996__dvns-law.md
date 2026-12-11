@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dg996/dvns-law
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5fec1e8de2da9004b7c9f15354a440f1f7b1cca6`
-- **Formal Proof Files:** `13` (out of `168` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `9b8405d0da6652b0a49989480425d9c7cbe65e55`
+- **Formal Proof Files:** `13` (out of `193` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dg996__dvns-law.jsonl.gz` (313 B)
-- **Upstream Git Size:** `1.11 MB` | **Stars:** `71` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T21:29:25Z`
+- **Upstream Git Size:** `1.56 MB` | **Stars:** `71` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T12:00:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch dg996/dvns-law --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`DvnsLean.lean`](https://github.com/dg996/dvns-law/blob/5fec1e8de2da9004b7c9f15354a440f1f7b1cca6/DvnsLean.lean)
-- `formalized-papers-general`: [`DvnsLean/Esempi.lean`](https://github.com/dg996/dvns-law/blob/5fec1e8de2da9004b7c9f15354a440f1f7b1cca6/DvnsLean/Esempi.lean)
-- `formalized-papers-general`: [`DvnsLean/Gen/Bersagli/B0007.lean`](https://github.com/dg996/dvns-law/blob/5fec1e8de2da9004b7c9f15354a440f1f7b1cca6/DvnsLean/Gen/Bersagli/B0007.lean)
+- `formalized-papers-general`: [`DvnsLean.lean`](https://github.com/dg996/dvns-law/blob/9b8405d0da6652b0a49989480425d9c7cbe65e55/DvnsLean.lean)
+- `formalized-papers-general`: [`DvnsLean/Esempi.lean`](https://github.com/dg996/dvns-law/blob/9b8405d0da6652b0a49989480425d9c7cbe65e55/DvnsLean/Esempi.lean)
+- `formalized-papers-general`: [`DvnsLean/Gen/Bersagli/B0007.lean`](https://github.com/dg996/dvns-law/blob/9b8405d0da6652b0a49989480425d9c7cbe65e55/DvnsLean/Gen/Bersagli/B0007.lean)

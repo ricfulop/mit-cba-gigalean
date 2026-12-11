@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `de03d4b7e49c94086d2132d87af71a3fbb7b528d`
 - **Formal Proof Files:** `35` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bochum-crypto__subexponential-ecdl.jsonl.gz` (589 B)
-- **Upstream Git Size:** `2.54 MB` | **Stars:** `35` | **License:** `Unknown`
+- **Upstream Git Size:** `2.54 MB` | **Stars:** `36` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-02T21:56:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

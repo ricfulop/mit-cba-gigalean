@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `4c0618b0e44f7ef027ebae05d2cc7812048f7c8f`
 - **Formal Proof Files:** `4` (out of `171` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ulfjack__ryu.jsonl.gz` (207 B)
-- **Upstream Git Size:** `8.81 MB` | **Stars:** `1,362` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `8.81 MB` | **Stars:** `1,363` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-02-09T23:30:21Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

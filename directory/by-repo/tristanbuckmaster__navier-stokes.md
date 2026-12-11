@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ad53419de079eb8f95f60313473374624a348546`
 - **Formal Proof Files:** `2,271` (out of `2,285` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tristanbuckmaster__navier-stokes.jsonl.gz` (22.6 KB)
-- **Upstream Git Size:** `9.10 MB` | **Stars:** `495` | **License:** `Unknown`
+- **Upstream Git Size:** `9.10 MB` | **Stars:** `497` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-20T13:33:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

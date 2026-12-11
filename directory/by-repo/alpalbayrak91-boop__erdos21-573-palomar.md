@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `779a63688c93c06315bf706672ed09619cf7773b`
 - **Formal Proof Files:** `5` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alpalbayrak91-boop__erdos21-573-palomar.jsonl.gz` (224 B)
-- **Upstream Git Size:** `39.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-07T22:20:18Z`
+- **Upstream Git Size:** `43.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-11T06:46:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 21 (Erdős–Lovász Lower Bound) and Erdős Problem 573 ({C_4, C_5}-Free Extremal Upper Bound).
 
 ## Agent Commands
