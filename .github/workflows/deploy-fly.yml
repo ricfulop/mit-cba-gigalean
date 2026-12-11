@@ -4,10 +4,19 @@ on:
   push:
     branches: [main]
     paths:
-      - 'gigalean/**'
+      - 'gigalean/asgi_app.py'
+      - 'gigalean/mcp_server.py'
+      - 'gigalean/rlm_env.py'
+      - 'gigalean/loogle_engine.py'
+      - 'gigalean/leaderboard.py'
+      - 'gigalean/profiles.py'
+      - 'gigalean/clm_bridge.py'
+      - 'gigalean/submissions.py'
+      - 'gigalean/lean_to_english.py'
+      - 'gigalean/indexer.py'
+      - 'gigalean/common.py'
       - 'scripts/gigalean_mcp.py'
-      - 'api/**'
-      - 'index/**'
+      - 'scripts/build_decl_index.py'
       - 'Dockerfile'
       - 'fly.toml'
       - 'requirements-api.txt'

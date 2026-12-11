@@ -23,12 +23,18 @@ import os
 import re
 import secrets
 import sqlite3
+import threading
 import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
+
+try:
+    import fcntl
+except ImportError:  # pragma: no cover - Windows fallback
+    fcntl = None  # type: ignore[assignment]
 
 from .common import read_json, utcnow_iso
 
@@ -716,7 +722,27 @@ class GigaLeanProfileStore:
         self._repo_cache: dict[str, dict[str, Any]] | None = None
         self._paper_by_id: dict[str, list[dict[str, Any]]] | None = None
         self._init_schema()
-        self.ensure_seeded()
+        self._schedule_seed()
+
+    def _schedule_seed(self) -> None:
+        """Seed synchronously only when DB is empty; otherwise refresh snapshot in background so ASGI boot stays <1s."""
+        try:
+            with self._connect() as conn:
+                row = conn.execute("SELECT COUNT(*) AS n FROM profiles").fetchone()
+                existing_count = int(row["n"]) if row else 0
+        except Exception:
+            existing_count = 0
+        if existing_count == 0:
+            self.ensure_seeded()
+            return
+        t = threading.Thread(target=self._safe_background_seed, name="gigalean-profile-seed", daemon=True)
+        t.start()
+
+    def _safe_background_seed(self) -> None:
+        try:
+            self.ensure_seeded()
+        except Exception:
+            pass
 
     def _connect(self) -> sqlite3.Connection:
         conn = sqlite3.connect(str(self.db_path), timeout=15.0)
@@ -926,13 +952,27 @@ class GigaLeanProfileStore:
 
         if seeded_profiles:
             if existing_count == 0 or stored_sig != sig:
-                self.import_snapshot(seeded_profiles)
-                with self._connect() as conn:
-                    conn.execute(
-                        "INSERT INTO seed_meta (key, value) VALUES ('profiles_snapshot_sig', ?) "
-                        "ON CONFLICT(key) DO UPDATE SET value = excluded.value",
-                        (sig,),
-                    )
+                lock_path = self.db_path.with_suffix(".seed.lock")
+                with lock_path.open("a+", encoding="utf-8") as lock_fh:
+                    if fcntl is not None:
+                        fcntl.flock(lock_fh.fileno(), fcntl.LOCK_EX)
+                    try:
+                        with self._connect() as conn:
+                            recheck = conn.execute(
+                                "SELECT value FROM seed_meta WHERE key = 'profiles_snapshot_sig'"
+                            ).fetchone()
+                            if recheck and str(recheck["value"]) == sig:
+                                return
+                        self.import_snapshot(seeded_profiles)
+                        with self._connect() as conn:
+                            conn.execute(
+                                "INSERT INTO seed_meta (key, value) VALUES ('profiles_snapshot_sig', ?) "
+                                "ON CONFLICT(key) DO UPDATE SET value = excluded.value",
+                                (sig,),
+                            )
+                    finally:
+                        if fcntl is not None:
+                            fcntl.flock(lock_fh.fileno(), fcntl.LOCK_UN)
             return
 
         if existing_count > 0:

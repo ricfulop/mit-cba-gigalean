@@ -25,8 +25,8 @@ COPY skills ./skills
 COPY paper/gigalean_paper.pdf ./paper/gigalean_paper.pdf
 COPY llms.txt AGENTS.md ./
 
-# Pre-build SQLite FTS5 indexes for modules and declarations at image build time
-RUN python3 scripts/gigalean.py build-db --json >/dev/null
+# Pre-build SQLite FTS5 file/paper index at image build time (declarations live on persistent /data/gigalean_decls.db)
+RUN python3 -c 'from pathlib import Path; from gigalean.indexer import build_sqlite_fts; build_sqlite_fts(Path("."), force=True)'
 
 EXPOSE 8420
 

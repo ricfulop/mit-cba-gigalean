@@ -56,9 +56,9 @@ primary_region = "ewr"
     soft_limit = 350
 
   [[http_service.checks]]
-    interval = "15s"
+    interval = "5s"
     timeout = "3s"
-    grace_period = "60s"
+    grace_period = "25s"
     method = "GET"
     path = "/api/v1/health"
 
