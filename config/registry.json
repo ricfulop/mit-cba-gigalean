@@ -176,6 +176,104 @@
       "notes": "FVLT (Robin Miller, Apache-2.0): arithmetic Fourier analysis, Mobius shell matching, Fock/Virasoro Lean 4 formalizations (~2,003 .lean files), deterministic Lean-to-English reader, and 34-tool FVLT Fourier MCP toolkit."
     },
     {
+      "full_name": "pae-labs/Diffo",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Diffo (UC Davis PAE Lab, arXiv:2612.15219, MIT): differential testing & LibAFL fuzzing of executable Lean 4 models against real C/Rust/Python/Go/JS/Julia programs."
+    },
+    {
+      "full_name": "MilesCranmer/julia-in-lean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Executable Lean 4 formalization of Julia semantics & numerical routines (1,821 .lean files; audited in Diffo benchmark)."
+    },
+    {
+      "full_name": "FalkorDB/FalkorDB",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Production Rust/GraphBLAS graph database with embedded Lean 4 formal verification models (718 .lean files; differentially audited by Diffo)."
+    },
+    {
+      "full_name": "openedges/elk-lean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Eclipse Layout Kernel (ELK) 0.12.0 ported to pure executable Lean 4 (870 .lean files; differentially audited by Diffo)."
+    },
+    {
+      "full_name": "Catenaris-Labs/deepseek-harness-proof",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Executable Lean 4 verification harness and proofs (435 .lean files; audited in Diffo benchmark)."
+    },
+    {
+      "full_name": "Beneficial-AI-Foundation/LeanPi",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Lean 4 formalization of the Pi coding agent runtime & protocol logic (127 .lean files; audited by Diffo)."
+    },
+    {
+      "full_name": "dsyme/raft-lean-squad",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Don Syme's Lean 4 formal verification of Raft consensus (80 .lean files; audited in Diffo benchmark)."
+    },
+    {
+      "full_name": "NitheeshWorks/lean-jinja2",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Verified Lean 4 port of Jinja2 template engine (lean-fastapi stack; 63 .lean files)."
+    },
+    {
+      "full_name": "NitheeshWorks/lean-multipart",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Verified Lean 4 multipart HTTP parser (lean-fastapi stack; 56 .lean files)."
+    },
+    {
+      "full_name": "NotBad4U/term-rewriting-lean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Lean 4 formalization of Haskell's term-rewriting library (47 .lean files)."
+    },
+    {
+      "full_name": "yaojunhe123/FN",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Executable Lean 4 software verification project audited in Diffo (48 .lean files)."
+    },
+    {
+      "full_name": "ryanncode/tensor-sieve",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Lean 4 proofs and spectral experiments for discrete Krein operators and finite-field sieves (46 .lean files)."
+    },
+    {
+      "full_name": "abreheret/lzstring-lean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Verified Lean 4 port of lz-string compression (8 .lean files)."
+    },
+    {
+      "full_name": "amanmprojects/go-mcts",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Go rules and Monte-Carlo tree search formalized in Lean 4 (6 .lean files)."
+    },
+    {
       "full_name": "google-deepmind/formal-conjectures",
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",

@@ -1065,6 +1065,7 @@ def _scan_and_shard_one(
                     "has_lean_toolchain": bool(rec.get("has_lean_toolchain", bool(rec.get("lean_toolchain")))),
                     "has_lakefile": bool(rec.get("has_lakefile", False)),
                     "has_formalization_yaml": bool(rec.get("has_formalization_yaml", False)),
+                    "has_diffo_config": bool(rec.get("has_diffo_config", False)),
                     "sync_status": "cached_sha_hit",
                     "truncated": was_truncated,
                     **palomar_fields,
@@ -1086,6 +1087,7 @@ def _scan_and_shard_one(
             has_lean_toolchain = bool(prev_repo.get("has_lean_toolchain", bool(lean_toolchain)))
             has_lakefile = bool(prev_repo.get("has_lakefile", False))
             has_formalization_yaml = bool(prev_repo.get("has_formalization_yaml", False))
+            has_diffo_config = bool(prev_repo.get("has_diffo_config", False))
             status = "reclassified"
         else:
             # Case 3: GitHub Trees API (explicit strategy) or blobless partial clone with Git Trees fallback.
@@ -1128,6 +1130,7 @@ def _scan_and_shard_one(
             has_lean_toolchain = "lean-toolchain" in all_path_set
             has_lakefile = "lakefile.lean" in all_path_set or "lakefile.toml" in all_path_set
             has_formalization_yaml = any(p == "formalization.yaml" or p.endswith("/formalization.yaml") for p in all_paths)
+            has_diffo_config = any(p == "diffo.toml" or p.endswith("/diffo.toml") for p in all_paths)
             lean_toolchain = fetch_raw_text(full_name, head_sha, "lean-toolchain") if has_lean_toolchain else None
 
         classify_cfg = {**repo_cfg, "description": description, "homepage": homepage}
@@ -1160,6 +1163,7 @@ def _scan_and_shard_one(
             "has_lean_toolchain": has_lean_toolchain,
             "has_lakefile": has_lakefile,
             "has_formalization_yaml": has_formalization_yaml,
+            "has_diffo_config": has_diffo_config,
             "upstream_size_kb": upstream_size_kb,
             "total_repo_files": total_repo_files,
             "truncated": was_truncated,
@@ -1199,6 +1203,7 @@ def _scan_and_shard_one(
             "has_lean_toolchain": False,
             "has_lakefile": False,
             "has_formalization_yaml": False,
+            "has_diffo_config": False,
             "upstream_size_kb": upstream_size_kb,
             "total_repo_files": 0,
             "formal_files": 0,
