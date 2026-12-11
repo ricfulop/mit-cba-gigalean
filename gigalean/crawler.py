@@ -281,6 +281,46 @@ _PALOMAR_META_KEYS = (
     "palomar_latest_id",
     "palomar_url",
 )
+_DIFFO_META_KEYS = (
+    "diffo_audited",
+    "diffo_status",
+    "diffo_report_url",
+    "diffo_summary",
+    "diffo_audited_at",
+    "diffo_discrepancies",
+    "diffo_fixed",
+)
+
+
+def _diffo_fields_for_repo(full_name: str, audits_doc: dict[str, Any] | None) -> dict[str, Any]:
+    """Return compact Diffo audit metadata fields for a repository if present in api/diffo_audits.json."""
+    if not audits_doc or not isinstance(audits_doc.get("audits"), dict):
+        return {}
+    audits = audits_doc["audits"]
+    entry = audits.get(full_name)
+    if entry is None:
+        lower = full_name.lower()
+        for k, v in audits.items():
+            if k.lower() == lower:
+                entry = v
+                break
+    if not isinstance(entry, dict):
+        return {}
+    out: dict[str, Any] = {
+        "diffo_audited": True,
+        "diffo_status": str(entry.get("status") or "audited"),
+    }
+    if entry.get("report_url"):
+        out["diffo_report_url"] = str(entry["report_url"])
+    if entry.get("summary"):
+        out["diffo_summary"] = str(entry["summary"])
+    if entry.get("audited_at_utc"):
+        out["diffo_audited_at"] = str(entry["audited_at_utc"])
+    if entry.get("discrepancies_found") is not None:
+        out["diffo_discrepancies"] = int(entry["discrepancies_found"])
+    if entry.get("issues_fixed") is not None:
+        out["diffo_fixed"] = int(entry["issues_fixed"])
+    return out
 
 
 def _fetch_json_url(url: str, *, retries: int = 3, timeout: float = 20.0) -> Any:
@@ -1361,6 +1401,12 @@ def sync_all(
             status_counts[st] = status_counts.get(st, 0) + 1
 
     all_records = scanned_records + preserved_repos
+    diffo_audits_doc = read_json(repo_root / "api" / "diffo_audits.json", {}) or {}
+    if isinstance(diffo_audits_doc, dict) and diffo_audits_doc.get("audits"):
+        for rec in all_records:
+            dfields = _diffo_fields_for_repo(str(rec.get("full_name") or ""), diffo_audits_doc)
+            if dfields:
+                rec.update(dfields)
     if not only:
         all_records, dropped_dups = deduplicate_repo_records(repo_root, all_records)
         if dropped_dups:

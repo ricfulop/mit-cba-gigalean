@@ -686,6 +686,12 @@
       palBtn.textContent = palomarCount ? `✓ Palomar Verified (${fmt(palomarCount)})` : "✓ Palomar Verified";
       palBtn.style.display = palomarCount ? "" : "none";
     }
+    const diffoCount = state.repos.filter((r) => isDiffoAudited(r)).length;
+    const diffoBtn = document.getElementById("repo-diffo-btn");
+    if (diffoBtn) {
+      diffoBtn.textContent = diffoCount ? `✓ Diffo Audited (${fmt(diffoCount)})` : "✓ Diffo Audited";
+      diffoBtn.style.display = diffoCount ? "" : "none";
+    }
 
     renderRepos();
     renderAppliedVerticals();
@@ -973,6 +979,26 @@
     return `<a class="tag palomar" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(tip)}">✓ Palomar Verified ↗</a>`;
   }
 
+  function isDiffoAudited(r) {
+    return Boolean(r && (r.diffo_audited || r.has_diffo_config));
+  }
+
+  function renderDiffoBadge(r) {
+    if (!isDiffoAudited(r)) return "";
+    const href = r.diffo_report_url || "https://github.com/pae-labs/Diffo/blob/main/docs/trophies/README.md";
+    if (!r.diffo_audited && r.has_diffo_config) {
+      return `<a class="tag diffo" href="${esc(r.html_url || href)}" target="_blank" rel="noopener" title="Contains diffo.toml differential testing harness">Diffo Harness</a>`;
+    }
+    const st = String(r.diffo_status || "audited");
+    const tip = r.diffo_summary || "Differentially audited with Diffo (Lean model vs. target code)";
+    if (st === "findings") {
+      const n = Number(r.diffo_discrepancies || 0);
+      const label = n > 0 ? `⚠ Diffo Audited (${n} ${n === 1 ? "finding" : "findings"}) ↗` : "⚠ Diffo Findings ↗";
+      return `<a class="tag diffo-findings" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(tip)}">${label}</a>`;
+    }
+    return `<a class="tag diffo" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(tip)}">✓ Diffo Audited ↗</a>`;
+  }
+
   function renderFtsHitCard(h) {
     const sha = (h.head_sha || "").slice(0, 8);
     const id = `${h.repo}:${h.path}`;
@@ -984,6 +1010,7 @@
       <div class="card-meta">
         <span class="tag crimson">${esc((h.assistant || "lean4").toUpperCase())}</span>
         ${renderPalomarBadge(repoRec)}
+        ${renderDiffoBadge(repoRec)}
         <span class="tag">${esc(h.domain)}</span>
         <span class="tag mono">${esc(h.repo)}@${esc(sha)}</span>
         ${h.paper_id ? `<span class="tag good mono">${esc(h.paper_id)}</span>` : ""}
@@ -1012,6 +1039,7 @@
       <div class="card-meta">
         <span class="tag crimson">${esc(r.proof_assistant.toUpperCase())}</span>
         ${renderPalomarBadge(r)}
+        ${renderDiffoBadge(r)}
         <span class="tag">${esc(r.tier)}</span>
         <span class="tag">${esc(r.primary_domain || "")}</span>
         <span class="tag mono">SHA ${esc(sha)}</span>
@@ -1328,6 +1356,7 @@
       <div class="card-meta">
         <span class="tag ${isOlean ? "good" : "crimson"}">${isOlean ? "Mathlib4 .olean" : "GigaLean Decl"}</span>
         ${renderPalomarBadge(repoRec)}
+        ${renderDiffoBadge(repoRec)}
         ${h.kind && h.kind !== "declaration" ? `<span class="tag mono">${esc(h.kind)}</span>` : ""}
         <span class="tag mono">${esc(h.repo)}${esc(shaShort)}${esc(lineTag)}</span>
         ${h.sorry_free === false ? `<span class="tag warn">contains sorry</span>` : ""}
@@ -1988,29 +2017,35 @@
     const t = document.getElementById("repo-tier").value;
     const a = document.getElementById("repo-asst").value;
     const palOnly = Boolean(state.repoPalomarOnly);
+    const diffoOnly = Boolean(state.repoDiffoOnly);
     const list = state.repos
       .filter(
         (r) =>
           (!t || r.tier === t) &&
           (!a || r.proof_assistant === a) &&
           (!palOnly || isPalomarVerified(r)) &&
+          (!diffoOnly || isDiffoAudited(r)) &&
           (!q ||
             r.full_name.toLowerCase().includes(q) ||
             (r.primary_domain || "").toLowerCase().includes(q) ||
             (r.notes || "").toLowerCase().includes(q) ||
-            (isPalomarVerified(r) && "palomar verified".includes(q)))
+            (isPalomarVerified(r) && "palomar verified".includes(q)) ||
+            (isDiffoAudited(r) && "diffo audited".includes(q)))
       )
       .sort((a, b) => (b.formal_files || 0) - (a.formal_files || 0) || a.full_name.localeCompare(b.full_name));
-    document.getElementById("repo-status").textContent = `Showing ${list.length} of ${state.repos.length} tracked repositories${palOnly ? " (Palomar Verified only)" : ""}.`;
+    const activeBadges = [palOnly ? "Palomar Verified" : "", diffoOnly ? "Diffo Audited" : ""].filter(Boolean);
+    document.getElementById("repo-status").textContent = `Showing ${list.length} of ${state.repos.length} tracked repositories${activeBadges.length ? ` (${activeBadges.join(" + ")} only)` : ""}.`;
     document.getElementById("repos-body").innerHTML = list
       .map((r) => {
         const sha = (r.head_sha || "").slice(0, 8) || "n/a";
         const palBadge = renderPalomarBadge(r);
+        const diffoBadge = renderDiffoBadge(r);
         return `<tr>
           <td>
             <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
               <a href="${esc(r.html_url)}" target="_blank" rel="noopener"><strong><code>${esc(r.full_name)}</code></strong></a>
               ${palBadge}
+              ${diffoBadge}
             </div>
             ${r.lean_toolchain ? `<div style="font-size:11px;color:var(--taste-ink-soft);">${esc(r.lean_toolchain)}</div>` : ""}
             ${renderAuthorChips(r.full_name)}
@@ -3060,6 +3095,12 @@
       palBtn.textContent = palomarCount ? `✓ Palomar Verified (${fmt(palomarCount)})` : "✓ Palomar Verified";
       palBtn.style.display = palomarCount ? "" : "none";
     }
+    const diffoCount = state.repos.filter((r) => isDiffoAudited(r)).length;
+    const diffoBtn = document.getElementById("repo-diffo-btn");
+    if (diffoBtn) {
+      diffoBtn.textContent = diffoCount ? `✓ Diffo Audited (${fmt(diffoCount)})` : "✓ Diffo Audited";
+      diffoBtn.style.display = diffoCount ? "" : "none";
+    }
 
     renderRepos();
       } else {
@@ -3256,6 +3297,12 @@
       state.repoPalomarOnly = !state.repoPalomarOnly;
       e.currentTarget.classList.toggle("active", state.repoPalomarOnly);
       e.currentTarget.setAttribute("aria-pressed", state.repoPalomarOnly ? "true" : "false");
+      renderRepos();
+    });
+    document.getElementById("repo-diffo-btn")?.addEventListener("click", (e) => {
+      state.repoDiffoOnly = !state.repoDiffoOnly;
+      e.currentTarget.classList.toggle("active", state.repoDiffoOnly);
+      e.currentTarget.setAttribute("aria-pressed", state.repoDiffoOnly ? "true" : "false");
       renderRepos();
     });
 
@@ -3637,6 +3684,12 @@
     if (palBtn) {
       palBtn.textContent = palomarCount ? `✓ Palomar Verified (${fmt(palomarCount)})` : "✓ Palomar Verified";
       palBtn.style.display = palomarCount ? "" : "none";
+    }
+    const diffoCount = state.repos.filter((r) => isDiffoAudited(r)).length;
+    const diffoBtn = document.getElementById("repo-diffo-btn");
+    if (diffoBtn) {
+      diffoBtn.textContent = diffoCount ? `✓ Diffo Audited (${fmt(diffoCount)})` : "✓ Diffo Audited";
+      diffoBtn.style.display = diffoCount ? "" : "none";
     }
 
     renderRepos();
@@ -4485,13 +4538,30 @@
     }
 
     try {
-      const [summary, reposDoc, taxonomy] = await Promise.all([
+      const [summary, reposDoc, taxonomy, diffoDoc] = await Promise.all([
         fetchJson("api/summary.json"),
         fetchJson("api/repos.json"),
         fetchJson("api/taxonomy.json"),
+        fetchJson("api/diffo_audits.json").catch(() => null),
       ]);
       state.summary = summary;
       state.repos = reposDoc.repositories || [];
+      if (diffoDoc && diffoDoc.audits) {
+        const auditsByLower = new Map(
+          Object.entries(diffoDoc.audits).map(([k, v]) => [k.toLowerCase(), v])
+        );
+        state.repos.forEach((r) => {
+          const entry = auditsByLower.get((r.full_name || "").toLowerCase());
+          if (entry && !r.diffo_audited) {
+            r.diffo_audited = true;
+            r.diffo_status = entry.status || "audited";
+            if (entry.report_url) r.diffo_report_url = entry.report_url;
+            if (entry.summary) r.diffo_summary = entry.summary;
+            if (entry.discrepancies_found != null) r.diffo_discrepancies = entry.discrepancies_found;
+            if (entry.issues_fixed != null) r.diffo_fixed = entry.issues_fixed;
+          }
+        });
+      }
       state.reposByName = new Map(state.repos.map((r) => [r.full_name, r]));
       state.taxonomy = taxonomy;
       hydrateOverview();

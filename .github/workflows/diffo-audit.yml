@@ -1,0 +1,223 @@
+name: Diffo Differential Audit (On-Demand)
+
+on:
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: 'Target GitHub repository (owner/repo, e.g. pae-labs/Diffo or lanyonai/AdvectionDiffusion)'
+        required: true
+        type: string
+      target_dir:
+        description: 'Relative path to directory containing diffo.toml (default: auto-detect)'
+        required: false
+        default: '.'
+        type: string
+      unit:
+        description: 'Optional Diffo unit name inside diffo.toml'
+        required: false
+        default: ''
+        type: string
+      mode:
+        description: 'Diffo testing mode (random or fuzz)'
+        required: false
+        default: 'random'
+        type: choice
+        options:
+          - random
+          - fuzz
+      count:
+        description: 'Number of differential inputs to run'
+        required: false
+        default: '10000'
+        type: string
+      commit_receipt:
+        description: 'Commit updated Diffo audit receipt to api/diffo_audits.json'
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  diffo-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout GigaLean
+        uses: actions/checkout@v4
+
+      - name: Validate inputs
+        shell: bash
+        run: |
+          if ! [[ "${{ inputs.repo }}" =~ ^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$ ]]; then
+            echo "::error::Invalid repository slug: ${{ inputs.repo }}"
+            exit 1
+          fi
+          if ! [[ "${{ inputs.count }}" =~ ^[0-9]+$ ]]; then
+            echo "::error::Invalid count: ${{ inputs.count }}"
+            exit 1
+          fi
+
+      - name: Set up Python & uv
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install uv
+        run: curl -LsSf https://astral.sh/uv/install.sh | sh && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Set up Rust toolchain & cache diffo-cli
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo & diffo-cli binary
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/bin/diffo
+            ~/.cargo/registry
+            ~/.cargo/git
+          key: ${{ runner.os }}-diffo-cli-v1
+
+      - name: Install diffo-cli (crates.io)
+        run: |
+          if ! command -v diffo >/dev/null 2>&1; then
+            cargo install --locked diffo-cli
+          fi
+          diffo --version || true
+
+      - name: Install elan (Lean 4 toolchain manager)
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Clone target repository at HEAD
+        id: clone_target
+        shell: bash
+        run: |
+          git clone --depth 1 "https://github.com/${{ inputs.repo }}.git" /tmp/diffo_target
+          SHA=$(git -C /tmp/diffo_target rev-parse HEAD)
+          echo "head_sha=${SHA}" >> "$GITHUB_OUTPUT"
+          echo "Target ${{ inputs.repo }} @ ${SHA}"
+
+      - name: Locate diffo.toml & run differential audit
+        id: run_diffo
+        shell: bash
+        run: |
+          set +e
+          TARGET_ROOT="/tmp/diffo_target"
+          REQ_DIR="${{ inputs.target_dir }}"
+          if [ "$REQ_DIR" = "." ] || [ -z "$REQ_DIR" ]; then
+            FOUND_TOML=$(find "$TARGET_ROOT" -maxdepth 4 -name "diffo.toml" | head -n 1)
+          else
+            FOUND_TOML="$TARGET_ROOT/$REQ_DIR/diffo.toml"
+          fi
+
+          if [ -z "$FOUND_TOML" ] || [ ! -f "$FOUND_TOML" ]; then
+            echo "No diffo.toml found in ${{ inputs.repo }} (${REQ_DIR})."
+            echo "status=missing_harness" >> "$GITHUB_OUTPUT"
+            echo "discrepancies=0" >> "$GITHUB_OUTPUT"
+            echo "summary=No diffo.toml differential harness found in repository" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          HARNESS_DIR=$(dirname "$FOUND_TOML")
+          echo "Found Diffo harness at: $HARNESS_DIR"
+          mkdir -p /tmp/diffo_runs/audit
+
+          UNIT_ARG=""
+          if [ -n "${{ inputs.unit }}" ]; then
+            UNIT_ARG="--unit ${{ inputs.unit }}"
+          else
+            AUTO_UNIT=$(python3 - "$FOUND_TOML" <<'PY'
+          import re, sys
+          txt = open(sys.argv[1], encoding="utf-8", errors="replace").read()
+          m = re.search(r'^\s*\[units\.([A-Za-z0-9_.-]+)\]', txt, re.M)
+          print(m.group(1) if m else "")
+          PY
+          )
+            if [ -n "$AUTO_UNIT" ]; then
+              UNIT_ARG="--unit ${AUTO_UNIT}"
+            fi
+          fi
+
+          if [ -f "$HARNESS_DIR/preflight.json" ]; then
+            diffo preflight --target "$HARNESS_DIR" $UNIT_ARG < "$HARNESS_DIR/preflight.json" || true
+          fi
+
+          diffo run --target "$HARNESS_DIR" $UNIT_ARG --mode "${{ inputs.mode }}" --count "${{ inputs.count }}" --output /tmp/diffo_runs/audit 2>&1 | tee /tmp/diffo_runs/run.log
+          RUN_RC=${PIPESTATUS[0]}
+          diffo report /tmp/diffo_runs/audit 2>&1 | tee /tmp/diffo_runs/report.txt || true
+
+          DISC=$(python3 - <<'PY'
+          import json, pathlib, re
+          disc = 0
+          for p in pathlib.Path("/tmp/diffo_runs/audit").rglob("*.json"):
+              try:
+                  d = json.loads(p.read_text(encoding="utf-8", errors="replace"))
+                  if isinstance(d, dict):
+                      for k in ("discrepancies", "mismatches", "failures", "errors"):
+                          v = d.get(k)
+                          if isinstance(v, int):
+                              disc = max(disc, v)
+                          elif isinstance(v, list):
+                              disc = max(disc, len(v))
+              except Exception:
+                  pass
+          rep = pathlib.Path("/tmp/diffo_runs/report.txt").read_text(encoding="utf-8", errors="replace") if pathlib.Path("/tmp/diffo_runs/report.txt").exists() else ""
+          m = re.search(r'(\d+)\s+(?:discrepanc|mismatch|bug|failure)', rep, re.I)
+          if m:
+              disc = max(disc, int(m.group(1)))
+          print(disc)
+          PY
+          )
+
+          if [ "$RUN_RC" -eq 0 ] && [ "$DISC" -eq 0 ]; then
+            echo "status=passed" >> "$GITHUB_OUTPUT"
+            echo "discrepancies=0" >> "$GITHUB_OUTPUT"
+            echo "summary=Diffo ${{ inputs.mode }} audit passed (0 discrepancies across ${{ inputs.count }} inputs)" >> "$GITHUB_OUTPUT"
+          else
+            echo "status=findings" >> "$GITHUB_OUTPUT"
+            echo "discrepancies=${DISC}" >> "$GITHUB_OUTPUT"
+            echo "summary=Diffo ${{ inputs.mode }} audit reported ${DISC} discrepancy(ies) (exit ${RUN_RC})" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Upload Diffo audit artifacts
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: diffo-audit-${{ github.run_id }}
+          path: /tmp/diffo_runs/
+          if-no-files-found: ignore
+
+      - name: Record receipt in api/diffo_audits.json
+        if: steps.run_diffo.outputs.status != 'missing_harness'
+        run: |
+          TOOL_VER=$(diffo --version 2>/dev/null | head -n 1 || echo "diffo-cli")
+          REPORT_URL="https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          python3 scripts/record_diffo_audit.py \
+            --repo "${{ inputs.repo }}" \
+            --status "${{ steps.run_diffo.outputs.status }}" \
+            --pinned-sha "${{ steps.clone_target.outputs.head_sha }}" \
+            --mode "${{ inputs.mode }}" \
+            --inputs-tested "${{ inputs.count }}" \
+            --discrepancies "${{ steps.run_diffo.outputs.discrepancies }}" \
+            --source "github_action" \
+            --report-url "$REPORT_URL" \
+            --summary "${{ steps.run_diffo.outputs.summary }}" \
+            --unit "${{ inputs.unit }}" \
+            --tool-version "$TOOL_VER"
+
+      - name: Commit updated Diffo receipt to main
+        if: ${{ inputs.commit_receipt && steps.run_diffo.outputs.status != 'missing_harness' }}
+        run: |
+          if [ -z "$(git status --porcelain api/diffo_audits.json api/repos.json)" ]; then
+            echo "No receipt changes to commit."
+            exit 0
+          fi
+          git config user.name "gigalean-bot"
+          git config user.email "gigalean-bot@cba.mit.edu"
+          git add api/diffo_audits.json api/repos.json
+          git commit -m "chore(diffo): record differential audit receipt for ${{ inputs.repo }} (${{ steps.run_diffo.outputs.status }})"
+          git pull --rebase origin main
+          git push origin main
