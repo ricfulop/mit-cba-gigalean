@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-10T23:44:39Z",
+  "checked_at_utc": "2026-12-11T04:14:22Z",
   "lookback_days": 14,
-  "candidate_count": 34,
+  "candidate_count": 28,
   "candidates": [
     {
       "full_name": "agenticsnz/unsorry",
@@ -12,7 +12,18 @@
       "description": "Autonomous agents proving theorems in Lean 4 - SETI@Home but for maths proofs using LLMs. Git is the queue, the kernel is the gate, no sorry survives.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "reservoir_index",
-      "head_sha": "08724dfbcfbbf0ead040c3593bd1a4ef8f64e00c"
+      "head_sha": "a25313f0674b6f63ce5f657e30fd47bddf98c8a9"
+    },
+    {
+      "full_name": "AxiomMath/PrimeGapsLib",
+      "html_url": "https://github.com/AxiomMath/PrimeGapsLib",
+      "stars": 50,
+      "default_branch": "main",
+      "pushed_at": "2026-11-24T14:04:30Z",
+      "description": "Lean formalization of bounded gaps between primes",
+      "suggested_domain": "number-theory",
+      "discovery_source": "reservoir_index",
+      "head_sha": "1faa7b14e82ddebc2772dfb9153922f01b106477"
     },
     {
       "full_name": "ixaxaar/monoid.space",
@@ -26,17 +37,6 @@
       "head_sha": "ea169b34c4cc01b59cdbf1dd922a0a1cfa7f09b6"
     },
     {
-      "full_name": "the-matter-lab/fqchem",
-      "html_url": "https://github.com/the-matter-lab/fqchem",
-      "stars": 6,
-      "default_branch": "main",
-      "pushed_at": "2026-11-30T19:25:22Z",
-      "description": "Lean 4 theorems and proofs for quantum chemistry and quantum simulation.",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "fb138c2ac50ad538f02fb5150f73e5e2bf7adf75"
-    },
-    {
       "full_name": "emberian/qsag",
       "html_url": "https://github.com/emberian/qsag",
       "stars": 6,
@@ -46,97 +46,6 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "c80a61783ebaac2121bb890b9126b6d64081059d"
-    },
-    {
-      "full_name": "LightLikeProject/lightlike",
-      "html_url": "https://github.com/LightLikeProject/lightlike",
-      "stars": 5,
-      "default_branch": "main",
-      "pushed_at": "2026-12-10T21:05:25Z",
-      "description": "The mathematics of fundamental physics in Lean 4: general relativity, cosmology, quantum gravity. Kernel-checked results with their sources, and precisely stated open problems. Built on Mathlib and Physlib. Open to contributors and their AI agents.",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "d1b22247ce335cbf54c73394fb6c0d606ee89295"
-    },
-    {
-      "full_name": "qedia/quantum-formal-verification",
-      "html_url": "https://github.com/qedia/quantum-formal-verification",
-      "stars": 4,
-      "default_branch": "main",
-      "pushed_at": "2026-12-03T15:43:12Z",
-      "description": "Quantum program verification in Lean 4: QHL+, quantum mathematics, and verified examples.",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "9dc43d53bafc7ef64a4174b4816915a8a4024bd3"
-    },
-    {
-      "full_name": "DakeBU/QuantumComputinglib-QuantumComputingBench",
-      "html_url": "https://github.com/DakeBU/QuantumComputinglib-QuantumComputingBench",
-      "stars": 4,
-      "default_branch": "main",
-      "pushed_at": "2026-12-08T12:53:49Z",
-      "description": "Lean 4 project for gate-level block-encoding and oracle-construction certificates.",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "3bd14197bb0734d200de0c45b3635ce3017f97be"
-    },
-    {
-      "full_name": "TristanSaucy/lean-foundation",
-      "html_url": "https://github.com/TristanSaucy/lean-foundation",
-      "stars": 4,
-      "default_branch": "main",
-      "pushed_at": "2026-12-09T18:39:35Z",
-      "description": "Lean 4.36 formalization of the sigma-foundation physics tree",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "3b0272b1801913b564815ec0caf0e6ee0eb7df58"
-    },
-    {
-      "full_name": "nil-commits/maynardlean4",
-      "html_url": "https://github.com/nil-commits/maynardlean4",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-11-23T05:36:20Z",
-      "description": "Unconditional Polymath8b / Maynard-Tao bounded prime gaps (H = 246) in Lean 4 (zero sorry, standard axioms, leanchecker verified)",
-      "suggested_domain": "number-theory",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "AI authored projects",
-      "zulip_topic": "maynardlean4: Unconditional bounded prime gaps (H = 246)",
-      "zulip_mentions": 1,
-      "head_sha": "565f83c8c37013a4d52bad28b596e5f30123e0a3"
-    },
-    {
-      "full_name": "ObuchiYuki/bilinear-mc-gap",
-      "html_url": "https://github.com/ObuchiYuki/bilinear-mc-gap",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-11-26T12:39:08Z",
-      "description": "Every bilinear map over F2 in O(n^1.7925) AND gates with two AND layers; a polynomial gap between multiplicative and quadratic-circuit complexity (non-explicit).",
-      "suggested_domain": "algebra",
-      "discovery_source": "github_search",
-      "head_sha": "e0ae1a34377191159352300e4eb3e7846427e036"
-    },
-    {
-      "full_name": "rleshner/graph-state-false-approvals",
-      "html_url": "https://github.com/rleshner/graph-state-false-approvals",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-11-27T01:31:34Z",
-      "description": "Paper and Lean proof of the sharp false-approval probability in graph-state quantum secret sharing.",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "58139539e03348d47f140cc85efce5fb1bb73a30"
-    },
-    {
-      "full_name": "ObuchiYuki/f2-matmul-and-complexity",
-      "html_url": "https://github.com/ObuchiYuki/f2-matmul-and-complexity",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-04T02:31:41Z",
-      "description": "XOR-AND circuits for n x n matrix multiplication over F2 need more than 2n^2 AND gates: 2n^2 + n/100 + 1 for n >= 400 (Lean), (2 + 1/128)n^2 for n >= 10^6. Proof, verifier, Lean.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "120d920b31fb88699a1e449c46ef729f1a22eec2"
     },
     {
       "full_name": "0thernes/quantum-phasespace-rigidity",
@@ -216,37 +125,37 @@
       "head_sha": "ac82a70bc0df5d2fcebc24425586b32a580397c0"
     },
     {
-      "full_name": "brandonrdug/holonics",
-      "html_url": "https://github.com/brandonrdug/holonics",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-10T20:57:28Z",
-      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "47db8f19427d4a2ba029ec4cba530852f26f46a2"
-    },
-    {
       "full_name": "jeffgurd888/thet-logos",
       "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-10T22:32:06Z",
+      "pushed_at": "2026-12-11T00:43:35Z",
       "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "38020d8a26f189d3d4886bfd626503e19a64bb5d"
+      "head_sha": "90cca4d95a386618958af717165feaea2dd9b525"
+    },
+    {
+      "full_name": "brandonrdug/holonics",
+      "html_url": "https://github.com/brandonrdug/holonics",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-11T04:04:15Z",
+      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "5458806d274a2187848b5f1223ac2562e185ac2a"
     },
     {
       "full_name": "Th0rgal/lean-native",
       "html_url": "https://github.com/Th0rgal/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-10T23:43:46Z",
+      "pushed_at": "2026-12-11T04:12:08Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "578cdd8fe344de35d1b9914ce7b7db7eedcb3a3d"
+      "head_sha": "8d999c3f094757f998c83ac894afac03778ed99a"
     },
     {
       "full_name": "addison-jpg/pnp-general",
@@ -326,37 +235,37 @@
       "head_sha": "5d8c7ba274bd4877c326615eb013c3ac647444c2"
     },
     {
+      "full_name": "Th0rgal/lean-infer",
+      "html_url": "https://github.com/Th0rgal/lean-infer",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-11T02:02:30Z",
+      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "071816016ca7753379d47e01b29df3ea14f8b586"
+    },
+    {
       "full_name": "DJBarker87/aspisZK",
       "html_url": "https://github.com/DJBarker87/aspisZK",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-10T19:20:06Z",
+      "pushed_at": "2026-12-11T02:51:03Z",
       "description": "Aspis ZK: private payments on Solana, verified on chain by a Circle STARK over M31 in a single transaction, with soundness and privacy bounds proved in Lean 4.",
       "suggested_domain": "computer-science-verification",
       "discovery_source": "github_search",
-      "head_sha": "a78882d9b3499a7e9d0405899ecfad7384296ddc"
+      "head_sha": "1b85fbcc3012a1ca8d856d671a4f215c82cd5d79"
     },
     {
       "full_name": "lilalittle/asymmetric-tensor",
       "html_url": "https://github.com/lilalittle/asymmetric-tensor",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-10T20:20:20Z",
+      "pushed_at": "2026-12-11T03:48:54Z",
       "description": "Lean 4 formalization of the asymmetric metric-tensor and the thermodynamic equation of state, by Binyamin Tsadik Bair-Mosheh",
       "suggested_domain": "geometry-topology",
       "discovery_source": "github_search",
-      "head_sha": "02617fb634d5f106eee3da2daedf8ab296c72378"
-    },
-    {
-      "full_name": "Th0rgal/lean-infer",
-      "html_url": "https://github.com/Th0rgal/lean-infer",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-10T23:14:15Z",
-      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "c49888d35070e4d8a3c5d050ce9ac7bbf55358f6"
+      "head_sha": "f2ffc61fb21adc7775242d294af4c56df60286e2"
     },
     {
       "full_name": "KellyJDavis/RiemannHypothesis",
@@ -373,6 +282,20 @@
       "head_sha": "4423fa2dad7e4546c9b97479b76eb8ea57020cbc"
     },
     {
+      "full_name": "Lixiaoyiao/learning-theory-lean",
+      "html_url": "https://github.com/Lixiaoyiao/learning-theory-lean",
+      "stars": 1,
+      "default_branch": "main",
+      "pushed_at": "2026-12-10T06:16:45Z",
+      "description": "Lean 4 formalizations of COLT 2008 & 2024 open problems (17,621 theorems, 0 sorry) and five AI-assisted ML theory preprints.",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Machine Learning for Theorem Proving",
+      "zulip_topic": "AI-assisted Lean 4 formalizations of COLT 2008 & 2024 open p",
+      "zulip_mentions": 1,
+      "head_sha": "1b627a4fe8d60f539210695f9a0724f1daa75798"
+    },
+    {
       "full_name": "rbastiaanssen-tech/mathlib4-deduction-topology",
       "html_url": "https://github.com/rbastiaanssen-tech/mathlib4-deduction-topology",
       "stars": 0,
@@ -385,6 +308,20 @@
       "zulip_topic": "Filtered Mathlib4 dependency graph for premise selection",
       "zulip_mentions": 1,
       "head_sha": "a98274d1c114e99d7c76cdd6633c94e958735c0d"
+    },
+    {
+      "full_name": "schlafly1/mathsearch",
+      "html_url": "https://github.com/schlafly1/mathsearch",
+      "stars": 0,
+      "default_branch": "master",
+      "pushed_at": "2026-12-09T17:51:17Z",
+      "description": "verdict: is this theorem proved in Lean? Searches PaperLib, Mathlib and formal-papers; reports PROVED / CONDITIONAL / FALSE / UNKNOWN with axiom checks",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Machine Learning for Theorem Proving",
+      "zulip_topic": "tool for searching lean theorems",
+      "zulip_mentions": 1,
+      "head_sha": "010d79a8ad12a8b1f5e2016d9477f89122e179e3"
     }
   ]
 }
