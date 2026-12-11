@@ -2397,6 +2397,146 @@
       "proof_assistant": "lean4",
       "default_domain": "theoretical-physics-quantum-gravity",
       "notes": "Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1D/2D/3D ideal magnetohydrodynamics (with hyperbolic divergence cleaning)."
+    },
+    {
+      "full_name": "algleaner/algleaner",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "optimization-numerical",
+      "notes": "Algorithm discovery with Lean-checked runtime bounds (Leanec4: combinatorial drift, optimization, and runtime analysis)."
+    },
+    {
+      "full_name": "pCwOrM/fractal-neural-synthesis",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "tensors-ml-gpu",
+      "notes": "arXiv:2612.10752 (alphaXiv): Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4."
+    },
+    {
+      "full_name": "OperatorPhoenix/lean4-standalone-proofs",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "tensors-ml-gpu",
+      "notes": "88 self-contained Lean 4 proofs for mechanistic interpretability, model editing & safety, floating-point verification, training/RL dynamics, discrete Hodge theory, sheaf descent, and number theory."
+    },
+    {
+      "full_name": "13point5/slean-law",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "law-policy-compliance",
+      "notes": "Formalization of statutory law across 194 jurisdictions in Lean 4."
+    },
+    {
+      "full_name": "lean-dojo/SymLean",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "analysis",
+      "notes": "LeanDojo LeanPDE companion repository for symbolic PDE reasoning and formalization in Lean 4 (leandojo.org/leanpde.html)."
+    },
+    {
+      "full_name": "LightLikeProject/lightlike",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "Large-scale Lean 4 formalization of fundamental physics: general relativity, cosmology, and Lorentzian geometry."
+    },
+    {
+      "full_name": "djachoc/hansen-books-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "notes": "1,000+ Lean 4 proofs and knowledge graph formalizing classic mathematics and econometrics/science textbooks."
+    },
+    {
+      "full_name": "DakeBU/QuantumComputinglib-QuantumComputingBench",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "Lean 4 library and benchmark for gate-level block-encoding and oracle-construction certificates."
+    },
+    {
+      "full_name": "nil-commits/maynardlean4",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Unconditional Polymath8b / Maynard-Tao bounded prime gaps (H = 246) formalization in Lean 4."
+    },
+    {
+      "full_name": "the-matter-lab/fqchem",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "Matter Lab Lean 4 theorems and proofs for quantum chemistry and quantum simulation."
+    },
+    {
+      "full_name": "qedia/quantum-formal-verification",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "Quantum program verification in Lean 4: QHL+, quantum mathematics, and verified quantum protocols."
+    },
+    {
+      "full_name": "vjeux/slean",
+      "tier": "ai-provers",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "notes": "Fast, experimental Lean 4-compatible implementation and test suite in Rust."
+    },
+    {
+      "full_name": "nocompiler-dev/h5i",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Rust framework for building and formally verifying applications with Lean 4."
+    },
+    {
+      "full_name": "lean-cn-law/lean-cn-law",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "law-policy-compliance",
+      "notes": "Open-source Lean 4 formalization and machine-checked legislative verification for Chinese statutory law."
+    },
+    {
+      "full_name": "renoirvieir4/lean-brazilian-criminal-code",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "law-policy-compliance",
+      "notes": "Lean 4 formalization of the Brazilian Criminal Code and financial/anti-money-laundering statutes."
+    },
+    {
+      "full_name": "maria-rcks/chiLEAN",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "law-policy-compliance",
+      "notes": "Constitution of Chile (1980–2026) formalized as a Lean 4 program tracking constitutional reforms."
+    },
+    {
+      "full_name": "TristanSaucy/lean-foundation",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "notes": "Lean 4 formalization of the sigma-foundation theoretical physics tree."
+    },
+    {
+      "full_name": "rleshner/graph-state-false-approvals",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "quantum-computation-info",
+      "notes": "Paper and Lean 4 proof of the sharp false-approval probability in graph-state quantum verification."
+    },
+    {
+      "full_name": "ObuchiYuki/f2-matmul-and-complexity",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Lean 4 proof that XOR-AND circuits for n x n matrix multiplication over F2 require more than 2n^2 AND gates."
+    },
+    {
+      "full_name": "ObuchiYuki/bilinear-mc-gap",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Lean 4 formalization of bilinear map multiplicative complexity bounds over F2."
     }
   ],
   "auto_discover": [
@@ -2695,7 +2835,7 @@
           "per_page": 100
         },
         {
-          "q": "(\"Lean 4\" OR \"lean4\" OR \"mathlib4\") (\"formally verified\" OR \"formal verification\" OR \"formalization\" OR \"machine-checked\" OR \"verified solver\") fork:false archived:false stars:>=15",
+          "q": "(\"Lean 4\" OR \"lean4\" OR \"mathlib4\") (\"formally verified\" OR \"formally verifying\" OR \"formal verification\" OR \"formalization\" OR \"machine-checked\" OR \"verified solver\") fork:false archived:false stars:>=15",
           "sort": "stars",
           "min_stars": 15,
           "per_page": 100
