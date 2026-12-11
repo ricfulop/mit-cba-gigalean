@@ -11,12 +11,12 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 |---|---:|---:|---|
 | [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 84,152 | 84,152 | `07d1dc15` |
 | [`andrewkoumoudjian/lean-qc-law`](../by-repo/andrewkoumoudjian__lean-qc-law.md) | 12,275 | 12,275 | `5ae47a69` |
-| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,283 | 2,283 | `aa83abd1` |
+| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,283 | 2,283 | `c97fe268` |
 | [`lukaskawerau/lean4germanlaw`](../by-repo/lukaskawerau__lean4germanlaw.md) | 2,262 | 2,262 | `4c8d3d75` |
 | [`CoyStan/lean-mexican-law`](../by-repo/CoyStan__lean-mexican-law.md) | 845 | 845 | `686d61c6` |
 | [`cedar-policy/cedar-spec`](../by-repo/cedar-policy__cedar-spec.md) | 408 | 408 | `b182068f` |
-| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 117 | 117 | `2a83b80f` |
-| [`lean-cn-law/lean-cn-law`](../by-repo/lean-cn-law__lean-cn-law.md) | 117 | 117 | `2a83b80f` |
+| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 117 | 117 | `3a5bce05` |
+| [`lean-cn-law/lean-cn-law`](../by-repo/lean-cn-law__lean-cn-law.md) | 117 | 117 | `3a5bce05` |
 | [`richardsondx/lean-ontario-law`](../by-repo/richardsondx__lean-ontario-law.md) | 84 | 84 | `560dff10` |
 | [`renoirvieir4/lean-brazilian-criminal-code`](../by-repo/renoirvieir4__lean-brazilian-criminal-code.md) | 52 | 52 | `a49ad4b8` |
 | [`maria-rcks/chiLEAN`](../by-repo/maria-rcks__chiLEAN.md) | 49 | 49 | `5199d14b` |

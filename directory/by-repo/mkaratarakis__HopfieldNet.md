@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `0bbb8999d1703776516f37f412334e01e07a30a0`
 - **Formal Proof Files:** `396` (out of `38,563` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mkaratarakis__HopfieldNet.jsonl.gz` (5.9 KB)
-- **Upstream Git Size:** `85.17 MB` | **Stars:** `8` | **License:** `MIT`
+- **Upstream Git Size:** `85.17 MB` | **Stars:** `9` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-08-06T10:19:42Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

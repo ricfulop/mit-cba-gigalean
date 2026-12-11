@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5199d14b962422229d26ba665be090b2738b2b94`
 - **Formal Proof Files:** `49` (out of `344` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/maria-rcks__chiLEAN.jsonl.gz` (711 B)
-- **Upstream Git Size:** `727.0 KB` | **Stars:** `14` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `727.0 KB` | **Stars:** `16` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T22:13:36Z`
 - **Notes:** Constitution of Chile (1980–2026) formalized as a Lean 4 program tracking constitutional reforms.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7932203d79db213852db215835bd79c943bb99b0`
 - **Formal Proof Files:** `20` (out of `134` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/oOo0oOo__lean-lsp-mcp.jsonl.gz` (468 B)
-- **Upstream Git Size:** `2.13 MB` | **Stars:** `580` | **License:** `MIT`
+- **Upstream Git Size:** `2.13 MB` | **Stars:** `581` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-03T16:06:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

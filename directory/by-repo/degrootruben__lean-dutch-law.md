@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dd815581d799ddf934276f546d05bf74c836448b`
 - **Formal Proof Files:** `678` (out of `716` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/degrootruben__lean-dutch-law.jsonl.gz` (4.1 KB)
-- **Upstream Git Size:** `22.05 MB` | **Stars:** `112` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `22.05 MB` | **Stars:** `115` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T07:22:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

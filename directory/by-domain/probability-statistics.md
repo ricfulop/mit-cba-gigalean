@@ -2,8 +2,8 @@
 
 Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.
 
-- **Total Formal Files:** `40,114`
-- **Contributing Repositories:** `284`
+- **Total Formal Files:** `40,205`
+- **Contributing Repositories:** `290`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain probability-statistics`
 
 ## Contributing Repositories
@@ -14,12 +14,12 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 4,404 | 85,921 | `55c9ff83` |
 | [`cenozoic-works/rhone-theory`](../by-repo/cenozoic-works__rhone-theory.md) | 3,720 | 4,675 | `206dc83d` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 3,510 | 52,785 | `9a5ea312` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,414 | 66,971 | `0ad56898` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,142 | 33,480 | `5b7933ef` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,434 | 67,019 | `af5c453a` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,146 | 33,512 | `695634e9` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 1,062 | 41,808 | `c246d1e2` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 930 | 36,963 | `6ef9c759` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 840 | 35,128 | `1e81b725` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 701 | 18,415 | `6252b0d6` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 703 | 18,443 | `985f1e37` |
 | [`CBirkbeck/AINTLIB`](../by-repo/CBirkbeck__AINTLIB.md) | 648 | 2,826 | `c3bc9bfa` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 647 | 30,783 | `d677a8a3` |
 | [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 641 | 6,493 | `a7085d88` |
@@ -33,7 +33,7 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Probability` | 6,770 |
+| `Probability` | 6,790 |
 | `LeanPool` | 4,404 |
 | `Rhone` | 3,617 |
 | `pinn` | 2,670 |
@@ -41,12 +41,12 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | `MathlibExt` | 1,434 |
 | `MathlibExtTest` | 1,325 |
 | `Statistics` | 710 |
-| `D5` | 678 |
+| `D5` | 680 |
 | `projects` | 648 |
 | `Causalean` | 636 |
 | `Qatlib` | 565 |
 | `LongTails` | 511 |
-| `Reg` | 464 |
+| `Reg` | 466 |
 | `YM` | 424 |
 | `MathFin` | 373 |
 | `FormalSLT` | 338 |
@@ -56,15 +56,15 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/MarkovDiffusionOperators/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/0ad56898acd612932cd1b43df90a95bf37ea0ad9/TauCeti/MarkovDiffusionOperators/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/0ad56898acd612932cd1b43df90a95bf37ea0ad9/TauCeti/Probability/Approximation/Poisson/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/LocalDependence.lean`](https://github.com/TauCetiProject/TauCeti/blob/0ad56898acd612932cd1b43df90a95bf37ea0ad9/TauCeti/Probability/Approximation/Poisson/LocalDependence.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/Bandit/HalvingSchedule.lean`](https://github.com/TauCetiProject/TauCeti/blob/0ad56898acd612932cd1b43df90a95bf37ea0ad9/TauCeti/Probability/Bandit/HalvingSchedule.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/Bandit/MedianElimination.lean`](https://github.com/TauCetiProject/TauCeti/blob/0ad56898acd612932cd1b43df90a95bf37ea0ad9/TauCeti/Probability/Bandit/MedianElimination.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/Bandit/Policy.lean`](https://github.com/TauCetiProject/TauCeti/blob/0ad56898acd612932cd1b43df90a95bf37ea0ad9/TauCeti/Probability/Bandit/Policy.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/Bandit/SequentialHalving.lean`](https://github.com/TauCetiProject/TauCeti/blob/0ad56898acd612932cd1b43df90a95bf37ea0ad9/TauCeti/Probability/Bandit/SequentialHalving.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/BreuerMajor/FractionalGaussianNoise.lean`](https://github.com/TauCetiProject/TauCeti/blob/0ad56898acd612932cd1b43df90a95bf37ea0ad9/TauCeti/Probability/BreuerMajor/FractionalGaussianNoise.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/BrownianMotion/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/0ad56898acd612932cd1b43df90a95bf37ea0ad9/TauCeti/Probability/BrownianMotion/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/BrownianMotion/Bridge/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/0ad56898acd612932cd1b43df90a95bf37ea0ad9/TauCeti/Probability/BrownianMotion/Bridge/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/BrownianMotion/Bridge/Standard.lean`](https://github.com/TauCetiProject/TauCeti/blob/0ad56898acd612932cd1b43df90a95bf37ea0ad9/TauCeti/Probability/BrownianMotion/Bridge/Standard.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Probability/BrownianMotion/Countable.lean`](https://github.com/TauCetiProject/TauCeti/blob/0ad56898acd612932cd1b43df90a95bf37ea0ad9/TauCeti/Probability/BrownianMotion/Countable.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/MarkovDiffusionOperators/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/af5c453a910c9a717bada81ff43655a135771029/TauCeti/MarkovDiffusionOperators/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/af5c453a910c9a717bada81ff43655a135771029/TauCeti/Probability/Approximation/Poisson/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/Approximation/Poisson/LocalDependence.lean`](https://github.com/TauCetiProject/TauCeti/blob/af5c453a910c9a717bada81ff43655a135771029/TauCeti/Probability/Approximation/Poisson/LocalDependence.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/Bandit/HalvingSchedule.lean`](https://github.com/TauCetiProject/TauCeti/blob/af5c453a910c9a717bada81ff43655a135771029/TauCeti/Probability/Bandit/HalvingSchedule.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/Bandit/MedianElimination.lean`](https://github.com/TauCetiProject/TauCeti/blob/af5c453a910c9a717bada81ff43655a135771029/TauCeti/Probability/Bandit/MedianElimination.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/Bandit/Policy.lean`](https://github.com/TauCetiProject/TauCeti/blob/af5c453a910c9a717bada81ff43655a135771029/TauCeti/Probability/Bandit/Policy.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/Bandit/SequentialHalving.lean`](https://github.com/TauCetiProject/TauCeti/blob/af5c453a910c9a717bada81ff43655a135771029/TauCeti/Probability/Bandit/SequentialHalving.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/BreuerMajor/FractionalGaussianNoise.lean`](https://github.com/TauCetiProject/TauCeti/blob/af5c453a910c9a717bada81ff43655a135771029/TauCeti/Probability/BreuerMajor/FractionalGaussianNoise.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/BrownianMotion/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/af5c453a910c9a717bada81ff43655a135771029/TauCeti/Probability/BrownianMotion/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/BrownianMotion/Bridge/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/af5c453a910c9a717bada81ff43655a135771029/TauCeti/Probability/BrownianMotion/Bridge/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/BrownianMotion/Bridge/Standard.lean`](https://github.com/TauCetiProject/TauCeti/blob/af5c453a910c9a717bada81ff43655a135771029/TauCeti/Probability/BrownianMotion/Bridge/Standard.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Probability/BrownianMotion/Countable.lean`](https://github.com/TauCetiProject/TauCeti/blob/af5c453a910c9a717bada81ff43655a135771029/TauCeti/Probability/BrownianMotion/Countable.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/aeyakovenko/percolator-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9db4c10228a050da3d870e162b4ed5e9c5a56c39`
+- **Pinned Commit (`main`):** `e0162294248222c2c13c98b10cefebec8850b65b`
 - **Formal Proof Files:** `73` (out of `88` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aeyakovenko__percolator-lean.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `10.74 MB` | **Stars:** `18` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T01:55:51Z`
+- **Upstream Git Size:** `10.82 MB` | **Stars:** `18` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T05:16:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,13 +34,13 @@ python3 scripts/gigalean.py fetch aeyakovenko/percolator-lean --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Percolator/GovernanceModule.lean`](https://github.com/aeyakovenko/percolator-lean/blob/9db4c10228a050da3d870e162b4ed5e9c5a56c39/Percolator/GovernanceModule.lean)
-- `algebra`: [`Percolator/IncentivesModule.lean`](https://github.com/aeyakovenko/percolator-lean/blob/9db4c10228a050da3d870e162b4ed5e9c5a56c39/Percolator/IncentivesModule.lean)
-- `algebra`: [`Percolator/InsuranceModule.lean`](https://github.com/aeyakovenko/percolator-lean/blob/9db4c10228a050da3d870e162b4ed5e9c5a56c39/Percolator/InsuranceModule.lean)
-- `computer-science-verification`: [`Percolator/Verify/TypedInsSlippageAndNoSat.lean`](https://github.com/aeyakovenko/percolator-lean/blob/9db4c10228a050da3d870e162b4ed5e9c5a56c39/Percolator/Verify/TypedInsSlippageAndNoSat.lean)
-- `formalized-papers-general`: [`Percolator.lean`](https://github.com/aeyakovenko/percolator-lean/blob/9db4c10228a050da3d870e162b4ed5e9c5a56c39/Percolator.lean)
-- `formalized-papers-general`: [`Percolator/Core/Dispatch.lean`](https://github.com/aeyakovenko/percolator-lean/blob/9db4c10228a050da3d870e162b4ed5e9c5a56c39/Percolator/Core/Dispatch.lean)
-- `formalized-papers-general`: [`Percolator/Core/Kernels.lean`](https://github.com/aeyakovenko/percolator-lean/blob/9db4c10228a050da3d870e162b4ed5e9c5a56c39/Percolator/Core/Kernels.lean)
-- `tensors-ml-gpu`: [`Percolator/Verify/TypedKernelInvMkt.lean`](https://github.com/aeyakovenko/percolator-lean/blob/9db4c10228a050da3d870e162b4ed5e9c5a56c39/Percolator/Verify/TypedKernelInvMkt.lean)
-- `tensors-ml-gpu`: [`Percolator/Verify/TypedKernelInvPfl.lean`](https://github.com/aeyakovenko/percolator-lean/blob/9db4c10228a050da3d870e162b4ed5e9c5a56c39/Percolator/Verify/TypedKernelInvPfl.lean)
-- `tensors-ml-gpu`: [`Percolator/Verify/TypedKernelSpecs.lean`](https://github.com/aeyakovenko/percolator-lean/blob/9db4c10228a050da3d870e162b4ed5e9c5a56c39/Percolator/Verify/TypedKernelSpecs.lean)
+- `algebra`: [`Percolator/GovernanceModule.lean`](https://github.com/aeyakovenko/percolator-lean/blob/e0162294248222c2c13c98b10cefebec8850b65b/Percolator/GovernanceModule.lean)
+- `algebra`: [`Percolator/IncentivesModule.lean`](https://github.com/aeyakovenko/percolator-lean/blob/e0162294248222c2c13c98b10cefebec8850b65b/Percolator/IncentivesModule.lean)
+- `algebra`: [`Percolator/InsuranceModule.lean`](https://github.com/aeyakovenko/percolator-lean/blob/e0162294248222c2c13c98b10cefebec8850b65b/Percolator/InsuranceModule.lean)
+- `computer-science-verification`: [`Percolator/Verify/TypedInsSlippageAndNoSat.lean`](https://github.com/aeyakovenko/percolator-lean/blob/e0162294248222c2c13c98b10cefebec8850b65b/Percolator/Verify/TypedInsSlippageAndNoSat.lean)
+- `formalized-papers-general`: [`Percolator.lean`](https://github.com/aeyakovenko/percolator-lean/blob/e0162294248222c2c13c98b10cefebec8850b65b/Percolator.lean)
+- `formalized-papers-general`: [`Percolator/Core/Dispatch.lean`](https://github.com/aeyakovenko/percolator-lean/blob/e0162294248222c2c13c98b10cefebec8850b65b/Percolator/Core/Dispatch.lean)
+- `formalized-papers-general`: [`Percolator/Core/Kernels.lean`](https://github.com/aeyakovenko/percolator-lean/blob/e0162294248222c2c13c98b10cefebec8850b65b/Percolator/Core/Kernels.lean)
+- `tensors-ml-gpu`: [`Percolator/Verify/TypedKernelInvMkt.lean`](https://github.com/aeyakovenko/percolator-lean/blob/e0162294248222c2c13c98b10cefebec8850b65b/Percolator/Verify/TypedKernelInvMkt.lean)
+- `tensors-ml-gpu`: [`Percolator/Verify/TypedKernelInvPfl.lean`](https://github.com/aeyakovenko/percolator-lean/blob/e0162294248222c2c13c98b10cefebec8850b65b/Percolator/Verify/TypedKernelInvPfl.lean)
+- `tensors-ml-gpu`: [`Percolator/Verify/TypedKernelSpecs.lean`](https://github.com/aeyakovenko/percolator-lean/blob/e0162294248222c2c13c98b10cefebec8850b65b/Percolator/Verify/TypedKernelSpecs.lean)

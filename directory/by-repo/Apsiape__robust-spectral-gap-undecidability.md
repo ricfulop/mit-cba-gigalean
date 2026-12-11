@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `055427f5d41ab27da965fe5349ae9626817b34ff`
 - **Formal Proof Files:** `56` (out of `136` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Apsiape__robust-spectral-gap-undecidability.jsonl.gz` (838 B)
-- **Upstream Git Size:** `6.69 MB` | **Stars:** `0` | **License:** `MIT`
+- **Upstream Git Size:** `7.20 MB` | **Stars:** `0` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T03:35:47Z`
 - **Notes:** finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Spectral-gap undecidability survives every small translation-invariant perturbation of the same range in three dimensions
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5d462e9160c92b76c0bcf28f85fe7715b7024acc`
 - **Formal Proof Files:** `846` (out of `891` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kimihiro64__Robin1984.jsonl.gz` (12.1 KB)
-- **Upstream Git Size:** `4.75 MB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.75 MB` | **Stars:** `9` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-11-30T14:07:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

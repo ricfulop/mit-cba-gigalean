@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c56ea37da1bad5a9eb81462d838d8c6b07746f00`
 - **Formal Proof Files:** `226` (out of `502` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/richardsondx__lean-canadian-law.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `17.51 MB` | **Stars:** `263` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-11T03:51:11Z`
+- **Upstream Git Size:** `17.68 MB` | **Stars:** `266` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-11T05:29:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

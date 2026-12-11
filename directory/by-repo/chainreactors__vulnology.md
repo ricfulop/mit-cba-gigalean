@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5aaa33bf76b3eaeca3f837f0a5a1cbb79ea7f5ee`
 - **Formal Proof Files:** `4,461` (out of `4,476` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chainreactors__vulnology.jsonl.gz` (54.4 KB)
-- **Upstream Git Size:** `26.67 MB` | **Stars:** `50` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `26.67 MB` | **Stars:** `51` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-06T17:09:41Z`
 - **Notes:** Formal vulnerability semantics and security proofs in Lean 4.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `206dc83d2cd41666e9877fdcd48d0048eefa919a`
 - **Formal Proof Files:** `4,675` (out of `4,809` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cenozoic-works__rhone-theory.jsonl.gz` (60.1 KB)
-- **Upstream Git Size:** `12.98 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-11T03:58:21Z`
+- **Upstream Git Size:** `12.99 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-11T05:27:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Deterministic limit of trait-substitution chains: the canonical equation of adaptive dynamics.
 
 ## Agent Commands

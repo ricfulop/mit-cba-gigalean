@@ -2,8 +2,8 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `56,276`
-- **Contributing Repositories:** `243`
+- **Total Formal Files:** `56,347`
+- **Contributing Repositories:** `245`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
@@ -11,7 +11,7 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 |---|---:|---:|---|
 | [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 9,930 | 14,865 | `5d52b36c` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | 7,618 | 9,477 | `3456e5e7` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 6,704 | 33,480 | `5b7933ef` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 6,725 | 33,512 | `695634e9` |
 | [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 4,888 | 6,493 | `a7085d88` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 3,725 | 6,307 | `971dc8be` |
 | [`LightLikeProject/lightlike`](../by-repo/LightLikeProject__lightlike.md) | 2,425 | 3,671 | `d1b22247` |
@@ -26,7 +26,7 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | 718 | 24,452 | `77376db6` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 713 | 60,478 | `6e837e75` |
 | [`manolesc/ExoticFourSphere`](../by-repo/manolesc__ExoticFourSphere.md) | 640 | 6,421 | `5845c7a2` |
-| [`ricfulop/fuzzy-null-cone-gravity`](../by-repo/ricfulop__fuzzy-null-cone-gravity.md) | 505 | 505 | `e34e9d99` |
+| [`ricfulop/fuzzy-null-cone-gravity`](../by-repo/ricfulop__fuzzy-null-cone-gravity.md) | 529 | 529 | `2933e599` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 403 | 6,480 | `6bb031d7` |
 | [`Timeroot/Lean-QuantumInfo`](../by-repo/Timeroot__Lean-QuantumInfo.md) | 386 | 410 | `94d3fdd8` |
 
@@ -35,12 +35,12 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 |---|---:|
 | `Qatlib` | 9,925 |
 | `YM` | 7,602 |
-| `D5` | 5,126 |
+| `D5` | 5,137 |
 | `CausalSmith` | 3,793 |
 | `QuantumAlg` | 3,724 |
 | `Lightlike` | 2,354 |
 | `formal` | 1,910 |
-| `Reg` | 1,578 |
+| `Reg` | 1,588 |
 | `.agent` | 1,096 |
 | `PhyslibExt` | 1,071 |
 | `Causalean` | 1,070 |
@@ -56,15 +56,15 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 
 ## Sample Indexed Modules
 
-- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave28-A-mtheory-g2-moduli-axiverse-sm-2026-12-06/lean/Wave28TrackA.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e34e9d9952945b08879c50993fb4a7c5b1254a13/artifacts/wave28-A-mtheory-g2-moduli-axiverse-sm-2026-12-06/lean/Wave28TrackA.lean)
-- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave28-B2-large-h11-pfv-kklt-axiverse-sm-2026-12-06/lean/Wave28TrackB2.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e34e9d9952945b08879c50993fb4a7c5b1254a13/artifacts/wave28-B2-large-h11-pfv-kklt-axiverse-sm-2026-12-06/lean/Wave28TrackB2.lean)
-- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave28-C-asymptotic-safety-nonlocal-smatrix-positivity-2026-12-06/Certificate.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e34e9d9952945b08879c50993fb4a7c5b1254a13/artifacts/wave28-C-asymptotic-safety-nonlocal-smatrix-positivity-2026-12-06/Certificate.lean)
-- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave29-G-global-ftheory-large-h11-pfv-closure-2026-12-06/lean/Wave29TrackG.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e34e9d9952945b08879c50993fb4a7c5b1254a13/artifacts/wave29-G-global-ftheory-large-h11-pfv-closure-2026-12-06/lean/Wave29TrackG.lean)
-- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave29-NS-nonsusy-10d-strings-tadpole-sm-2026-12-06/lean/Wave29TrackNS.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e34e9d9952945b08879c50993fb4a7c5b1254a13/artifacts/wave29-NS-nonsusy-10d-strings-tadpole-sm-2026-12-06/lean/Wave29TrackNS.lean)
-- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave29-route1-dark-dimension-dynamical-de-2026-12-06/RouteI.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e34e9d9952945b08879c50993fb4a7c5b1254a13/artifacts/wave29-route1-dark-dimension-dynamical-de-2026-12-06/RouteI.lean)
-- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave29-route2-inverse-design-smt-milp-2026-12-06/lean/Wave29Route2InverseDesign.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e34e9d9952945b08879c50993fb4a7c5b1254a13/artifacts/wave29-route2-inverse-design-smt-milp-2026-12-06/lean/Wave29Route2InverseDesign.lean)
-- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave29-route3a-nonpert-gravity-sm-bootstrap-2026-12-06/Certificate.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e34e9d9952945b08879c50993fb4a7c5b1254a13/artifacts/wave29-route3a-nonpert-gravity-sm-bootstrap-2026-12-06/Certificate.lean)
-- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave29-route3b-deformed-corner-typeii1-sewing-2026-12-06/lean/Wave29Route3B.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e34e9d9952945b08879c50993fb4a7c5b1254a13/artifacts/wave29-route3b-deformed-corner-typeii1-sewing-2026-12-06/lean/Wave29Route3B.lean)
-- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave30-N3-compact-b3-eq-2-g2-existence-2026-12-06/lean/Audit.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e34e9d9952945b08879c50993fb4a7c5b1254a13/artifacts/wave30-N3-compact-b3-eq-2-g2-existence-2026-12-06/lean/Audit.lean)
-- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave30-Q-string-quintessence-fifth-force-alpha-2026-12-06/lean/Wave30TrackQStringQuintessence.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e34e9d9952945b08879c50993fb4a7c5b1254a13/artifacts/wave30-Q-string-quintessence-fifth-force-alpha-2026-12-06/lean/Wave30TrackQStringQuintessence.lean)
-- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave31-A-vacuum-energy-sequestering-unimodular-uv-2026-12-06/lean/Wave31TrackA.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/e34e9d9952945b08879c50993fb4a7c5b1254a13/artifacts/wave31-A-vacuum-energy-sequestering-unimodular-uv-2026-12-06/lean/Wave31TrackA.lean)
+- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave28-A-mtheory-g2-moduli-axiverse-sm-2026-12-06/lean/Wave28TrackA.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/2933e5999be8c9d8825f7ce98c67dfc6eafc6ce4/artifacts/wave28-A-mtheory-g2-moduli-axiverse-sm-2026-12-06/lean/Wave28TrackA.lean)
+- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave28-B2-large-h11-pfv-kklt-axiverse-sm-2026-12-06/lean/Wave28TrackB2.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/2933e5999be8c9d8825f7ce98c67dfc6eafc6ce4/artifacts/wave28-B2-large-h11-pfv-kklt-axiverse-sm-2026-12-06/lean/Wave28TrackB2.lean)
+- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave28-C-asymptotic-safety-nonlocal-smatrix-positivity-2026-12-06/Certificate.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/2933e5999be8c9d8825f7ce98c67dfc6eafc6ce4/artifacts/wave28-C-asymptotic-safety-nonlocal-smatrix-positivity-2026-12-06/Certificate.lean)
+- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave29-G-global-ftheory-large-h11-pfv-closure-2026-12-06/lean/Wave29TrackG.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/2933e5999be8c9d8825f7ce98c67dfc6eafc6ce4/artifacts/wave29-G-global-ftheory-large-h11-pfv-closure-2026-12-06/lean/Wave29TrackG.lean)
+- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave29-NS-nonsusy-10d-strings-tadpole-sm-2026-12-06/lean/Wave29TrackNS.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/2933e5999be8c9d8825f7ce98c67dfc6eafc6ce4/artifacts/wave29-NS-nonsusy-10d-strings-tadpole-sm-2026-12-06/lean/Wave29TrackNS.lean)
+- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave29-route1-dark-dimension-dynamical-de-2026-12-06/RouteI.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/2933e5999be8c9d8825f7ce98c67dfc6eafc6ce4/artifacts/wave29-route1-dark-dimension-dynamical-de-2026-12-06/RouteI.lean)
+- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave29-route2-inverse-design-smt-milp-2026-12-06/lean/Wave29Route2InverseDesign.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/2933e5999be8c9d8825f7ce98c67dfc6eafc6ce4/artifacts/wave29-route2-inverse-design-smt-milp-2026-12-06/lean/Wave29Route2InverseDesign.lean)
+- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave29-route3a-nonpert-gravity-sm-bootstrap-2026-12-06/Certificate.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/2933e5999be8c9d8825f7ce98c67dfc6eafc6ce4/artifacts/wave29-route3a-nonpert-gravity-sm-bootstrap-2026-12-06/Certificate.lean)
+- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave29-route3b-deformed-corner-typeii1-sewing-2026-12-06/lean/Wave29Route3B.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/2933e5999be8c9d8825f7ce98c67dfc6eafc6ce4/artifacts/wave29-route3b-deformed-corner-typeii1-sewing-2026-12-06/lean/Wave29Route3B.lean)
+- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave30-N3-compact-b3-eq-2-g2-existence-2026-12-06/lean/Audit.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/2933e5999be8c9d8825f7ce98c67dfc6eafc6ce4/artifacts/wave30-N3-compact-b3-eq-2-g2-existence-2026-12-06/lean/Audit.lean)
+- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave30-Q-string-quintessence-fifth-force-alpha-2026-12-06/lean/Wave30TrackQStringQuintessence.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/2933e5999be8c9d8825f7ce98c67dfc6eafc6ce4/artifacts/wave30-Q-string-quintessence-fifth-force-alpha-2026-12-06/lean/Wave30TrackQStringQuintessence.lean)
+- [`ricfulop/fuzzy-null-cone-gravity` `artifacts/wave31-A-vacuum-energy-sequestering-unimodular-uv-2026-12-06/lean/Wave31TrackA.lean`](https://github.com/ricfulop/fuzzy-null-cone-gravity/blob/2933e5999be8c9d8825f7ce98c67dfc6eafc6ce4/artifacts/wave31-A-vacuum-energy-sequestering-unimodular-uv-2026-12-06/lean/Wave31TrackA.lean)

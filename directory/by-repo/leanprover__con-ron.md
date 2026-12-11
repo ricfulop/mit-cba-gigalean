@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `f8771bc976cf9c9e0ff91bf7ab21872e4fcfe0a1`
 - **Formal Proof Files:** `521` (out of `749` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__con-ron.jsonl.gz` (5.8 KB)
-- **Upstream Git Size:** `57.47 MB` | **Stars:** `53` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `57.47 MB` | **Stars:** `54` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T01:01:17Z`
 - **Notes:** Official Lean FRO Rust port of the con-leche verified external Lean 4 kernel checker.
 

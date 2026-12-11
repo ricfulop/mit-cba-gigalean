@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c77c57223c978769a781e448e9f64aaa3921d669`
 - **Formal Proof Files:** `3,009` (out of `3,976` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanEthereum__leanVM.jsonl.gz` (31.8 KB)
-- **Upstream Git Size:** `520.43 MB` | **Stars:** `221` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T04:10:01Z`
+- **Upstream Git Size:** `520.46 MB` | **Stars:** `221` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T05:29:42Z`
 - **Notes:** Minimal formally verified zkVM for Ethereum written in Lean 4.
 
 ## Agent Commands

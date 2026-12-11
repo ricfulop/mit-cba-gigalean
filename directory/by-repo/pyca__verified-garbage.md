@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `18,345` (out of `29,467` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pyca__verified-garbage.jsonl.gz` (172.7 KB)
 - **Upstream Git Size:** `565.73 MB` | **Stars:** `62` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T02:41:44Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T06:21:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

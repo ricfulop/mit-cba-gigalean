@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7fb2aafdd56fac2768033fd54ab623c8dc1b344a`
 - **Formal Proof Files:** `199` (out of `296` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/emad-ii__tfp.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `64.25 MB` | **Stars:** `27` | **License:** `Unknown`
+- **Upstream Git Size:** `64.25 MB` | **Stars:** `31` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T23:29:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`lean`):** `53405cb10b014bca2c2c01f2ef5b2587dbced65a`
 - **Formal Proof Files:** `3,006` (out of `3,584` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mit-pdos__perennial.jsonl.gz` (34.5 KB)
-- **Upstream Git Size:** `60.33 MB` | **Stars:** `277` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T03:30:06Z`
+- **Upstream Git Size:** `60.37 MB` | **Stars:** `278` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T05:18:02Z`
 - **Notes:** MIT PDOS verification framework for concurrent crash-safe storage and distributed systems.
 
 ## Agent Commands

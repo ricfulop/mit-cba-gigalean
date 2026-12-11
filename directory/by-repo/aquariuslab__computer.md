@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/aquariuslab/computer
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `84b47ca18555596d195a38eaca7d74a5afd0e3d9`
-- **Formal Proof Files:** `23` (out of `834` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5995e47105ecd8140a1287d19af64476e2eee164`
+- **Formal Proof Files:** `23` (out of `838` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aquariuslab__computer.jsonl.gz` (476 B)
-- **Upstream Git Size:** `71.75 MB` | **Stars:** `20` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T21:22:42Z`
+- **Upstream Git Size:** `71.86 MB` | **Stars:** `20` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T05:16:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch aquariuslab/computer --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`paper/lean/Aquarius.lean`](https://github.com/aquariuslab/computer/blob/84b47ca18555596d195a38eaca7d74a5afd0e3d9/paper/lean/Aquarius.lean)
-- `tactics-meta-infrastructure`: [`paper/lean/Aquarius/Basic.lean`](https://github.com/aquariuslab/computer/blob/84b47ca18555596d195a38eaca7d74a5afd0e3d9/paper/lean/Aquarius/Basic.lean)
-- `tactics-meta-infrastructure`: [`paper/lean/Aquarius/Channels.lean`](https://github.com/aquariuslab/computer/blob/84b47ca18555596d195a38eaca7d74a5afd0e3d9/paper/lean/Aquarius/Channels.lean)
+- `tactics-meta-infrastructure`: [`paper/lean/Aquarius.lean`](https://github.com/aquariuslab/computer/blob/5995e47105ecd8140a1287d19af64476e2eee164/paper/lean/Aquarius.lean)
+- `tactics-meta-infrastructure`: [`paper/lean/Aquarius/Basic.lean`](https://github.com/aquariuslab/computer/blob/5995e47105ecd8140a1287d19af64476e2eee164/paper/lean/Aquarius/Basic.lean)
+- `tactics-meta-infrastructure`: [`paper/lean/Aquarius/Channels.lean`](https://github.com/aquariuslab/computer/blob/5995e47105ecd8140a1287d19af64476e2eee164/paper/lean/Aquarius/Channels.lean)

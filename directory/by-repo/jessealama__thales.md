@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3c7191328c824390be95591c0844ea52eaadb3c2`
 - **Formal Proof Files:** `75` (out of `411` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jessealama__thales.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `765.0 KB` | **Stars:** `80` | **License:** `MIT`
+- **Upstream Git Size:** `765.0 KB` | **Stars:** `81` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-10-12T08:19:24Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3` (out of `19,043` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Deicyde__WikiLean.jsonl.gz` (258 B)
 - **Upstream Git Size:** `163.41 MB` | **Stars:** `14` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T03:33:50Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T06:02:08Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
