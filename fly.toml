@@ -3,7 +3,7 @@
 # Custom domain: fly certs add api.gigalean.org
 
 app = "gigalean-api"
-primary_region = "ewr"
+primary_region = "iad"
 
 [build]
   dockerfile = "Dockerfile"
