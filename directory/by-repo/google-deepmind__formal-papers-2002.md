@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2002
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `330f9da335c602aa8d405329218a32297d659bfd`
-- **Formal Proof Files:** `9` (out of `28` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ba054297fb6bebe8c5322423be698c2b12edc2dc`
+- **Formal Proof Files:** `9` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2002.jsonl.gz` (416 B)
-- **Upstream Git Size:** `114.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T18:07:20Z`
+- **Upstream Git Size:** `116.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:31:31Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2002 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`journals/dombi-additive-properties-certain-sets-2002/Papers/dombi_additive_properties_certain_sets_2002/Defs.lean`](https://github.com/google-deepmind/formal-papers-2002/blob/330f9da335c602aa8d405329218a32297d659bfd/journals/dombi-additive-properties-certain-sets-2002/Papers/dombi_additive_properties_certain_sets_2002/Defs.lean)
-- `formalized-papers-general`: [`journals/dombi-additive-properties-certain-sets-2002/Papers/dombi_additive_properties_certain_sets_2002/RudinShapiro.lean`](https://github.com/google-deepmind/formal-papers-2002/blob/330f9da335c602aa8d405329218a32297d659bfd/journals/dombi-additive-properties-certain-sets-2002/Papers/dombi_additive_properties_certain_sets_2002/RudinShapiro.lean)
-- `formalized-papers-general`: [`journals/mignosi-zamboni-arnoux-rauzy-words-2002/Papers/mignosi_zamboni_arnoux_rauzy_words_2002/CanonicalAR.lean`](https://github.com/google-deepmind/formal-papers-2002/blob/330f9da335c602aa8d405329218a32297d659bfd/journals/mignosi-zamboni-arnoux-rauzy-words-2002/Papers/mignosi_zamboni_arnoux_rauzy_words_2002/CanonicalAR.lean)
+- `formalized-papers-general`: [`journals/dombi-additive-properties-certain-sets-2002/Papers/dombi_additive_properties_certain_sets_2002/Defs.lean`](https://github.com/google-deepmind/formal-papers-2002/blob/ba054297fb6bebe8c5322423be698c2b12edc2dc/journals/dombi-additive-properties-certain-sets-2002/Papers/dombi_additive_properties_certain_sets_2002/Defs.lean)
+- `formalized-papers-general`: [`journals/dombi-additive-properties-certain-sets-2002/Papers/dombi_additive_properties_certain_sets_2002/RudinShapiro.lean`](https://github.com/google-deepmind/formal-papers-2002/blob/ba054297fb6bebe8c5322423be698c2b12edc2dc/journals/dombi-additive-properties-certain-sets-2002/Papers/dombi_additive_properties_certain_sets_2002/RudinShapiro.lean)
+- `formalized-papers-general`: [`journals/mignosi-zamboni-arnoux-rauzy-words-2002/Papers/mignosi_zamboni_arnoux_rauzy_words_2002/CanonicalAR.lean`](https://github.com/google-deepmind/formal-papers-2002/blob/ba054297fb6bebe8c5322423be698c2b12edc2dc/journals/mignosi-zamboni-arnoux-rauzy-words-2002/Papers/mignosi_zamboni_arnoux_rauzy_words_2002/CanonicalAR.lean)

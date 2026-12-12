@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `19` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jtraverso__delcourt-postle-small-graphs.jsonl.gz` (374 B)
 - **Upstream Git Size:** `98.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-10T06:12:13Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-11T20:16:44Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Delcourt–Postle: colouring small K_t-minor-free graphs, Lemma 4.2 and small dense subgraphs.
 
 ## Agent Commands

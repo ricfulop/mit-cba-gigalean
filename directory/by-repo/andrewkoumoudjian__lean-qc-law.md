@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5ae47a6944003d5ad332ecb146ae5d0b06bbf122`
 - **Formal Proof Files:** `12,275` (out of `12,433` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/andrewkoumoudjian__lean-qc-law.jsonl.gz` (78.5 KB)
-- **Upstream Git Size:** `21.18 MB` | **Stars:** `10` | **License:** `Unknown`
+- **Upstream Git Size:** `21.18 MB` | **Stars:** `11` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-09T00:25:24Z`
 - **Notes:** Quebec statutory law formalized in Lean 4.
 

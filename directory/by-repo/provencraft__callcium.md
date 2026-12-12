@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/provencraft/callcium
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5dfc2d92b0dc925a88ecb54e504775cd0a1cf8d0`
-- **Formal Proof Files:** `39` (out of `388` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `df41950cd8b7eba2af29c7ae6fba055d2c1df513`
+- **Formal Proof Files:** `39` (out of `393` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/provencraft__callcium.jsonl.gz` (605 B)
-- **Upstream Git Size:** `7.65 MB` | **Stars:** `8` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-11T13:56:53Z`
+- **Upstream Git Size:** `7.67 MB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T14:45:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch provencraft/callcium --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`spec/lean/Callcium.lean`](https://github.com/provencraft/callcium/blob/5dfc2d92b0dc925a88ecb54e504775cd0a1cf8d0/spec/lean/Callcium.lean)
-- `tactics-meta-infrastructure`: [`spec/lean/Callcium/Abi/DecodeSolc.lean`](https://github.com/provencraft/callcium/blob/5dfc2d92b0dc925a88ecb54e504775cd0a1cf8d0/spec/lean/Callcium/Abi/DecodeSolc.lean)
-- `tactics-meta-infrastructure`: [`spec/lean/Callcium/Abi/DecodeStrict.lean`](https://github.com/provencraft/callcium/blob/5dfc2d92b0dc925a88ecb54e504775cd0a1cf8d0/spec/lean/Callcium/Abi/DecodeStrict.lean)
+- `tactics-meta-infrastructure`: [`spec/lean/Callcium.lean`](https://github.com/provencraft/callcium/blob/df41950cd8b7eba2af29c7ae6fba055d2c1df513/spec/lean/Callcium.lean)
+- `tactics-meta-infrastructure`: [`spec/lean/Callcium/Abi/DecodeSolc.lean`](https://github.com/provencraft/callcium/blob/df41950cd8b7eba2af29c7ae6fba055d2c1df513/spec/lean/Callcium/Abi/DecodeSolc.lean)
+- `tactics-meta-infrastructure`: [`spec/lean/Callcium/Abi/DecodeStrict.lean`](https://github.com/provencraft/callcium/blob/df41950cd8b7eba2af29c7ae6fba055d2c1df513/spec/lean/Callcium/Abi/DecodeStrict.lean)

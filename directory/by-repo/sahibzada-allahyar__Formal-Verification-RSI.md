@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7e6239114e8f26f489109dbaf05b4ff3e2665fe2`
 - **Formal Proof Files:** `180` (out of `1,748` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sahibzada-allahyar__Formal-Verification-RSI.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `10.09 MB` | **Stars:** `2,948` | **License:** `MIT`
+- **Upstream Git Size:** `10.09 MB` | **Stars:** `2,947` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T07:48:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

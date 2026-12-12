@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8fdd539fddc2218446e9efabc696b5c459a521d7`
 - **Formal Proof Files:** `1` (out of `3` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/13point5__slean-law.jsonl.gz` (152 B)
-- **Upstream Git Size:** `4.0 KB` | **Stars:** `16` | **License:** `Unknown`
+- **Upstream Git Size:** `4.0 KB` | **Stars:** `18` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T17:50:27Z`
 - **Notes:** Formalization of statutory law across 194 jurisdictions in Lean 4.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`pavana`):** `2883df25496bc7cd5fd65d9bb5a7ebe1b01ddbba`
 - **Formal Proof Files:** `0` (out of `98` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gmntl__soma.jsonl.gz` (20 B)
-- **Upstream Git Size:** `5.13 MB` | **Stars:** `89` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `5.13 MB` | **Stars:** `87` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-19T23:19:02Z`
 - **Notes:** ⚗️ | Soma is a general-purpose dependently-typed functional programming language powered by Interaction Nets.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `378606d13ddcb156222804df416ceaf0536a0995`
 - **Formal Proof Files:** `130` (out of `540` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/algleaner__algleaner.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `24.23 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `24.23 MB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T21:08:02Z`
 - **Notes:** Algorithm discovery with Lean-checked runtime bounds (Leanec4: combinatorial drift, optimization, and runtime analysis).
 

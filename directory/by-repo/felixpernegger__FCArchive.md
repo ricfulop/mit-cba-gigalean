@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `31b1ed0dd2786126601f882ec44d418d0fc52c55`
 - **Formal Proof Files:** `36` (out of `97` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/felixpernegger__FCArchive.jsonl.gz` (782 B)
-- **Upstream Git Size:** `315.0 KB` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-10T21:10:29Z`
+- **Upstream Git Size:** `316.0 KB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-11T22:12:14Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Formal conjectures).
 
 ## Agent Commands

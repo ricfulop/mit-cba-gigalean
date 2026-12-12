@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-1800s
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d139ab7dec1402f787ee756f42f5fd160bf2821f`
-- **Formal Proof Files:** `1` (out of `12` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ac90513ca7b645f8adf28ddb04efa8bd86c5b94d`
+- **Formal Proof Files:** `1` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-1800s.jsonl.gz` (206 B)
-- **Upstream Git Size:** `28.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T18:07:18Z`
+- **Upstream Git Size:** `30.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:32:40Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-1800s --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`1828/journals/galois-fractions-continues-1828/Papers/galois_fractions_continues_1828/Main.lean`](https://github.com/google-deepmind/formal-papers-1800s/blob/d139ab7dec1402f787ee756f42f5fd160bf2821f/1828/journals/galois-fractions-continues-1828/Papers/galois_fractions_continues_1828/Main.lean)
+- `number-theory`: [`1828/journals/galois-fractions-continues-1828/Papers/galois_fractions_continues_1828/Main.lean`](https://github.com/google-deepmind/formal-papers-1800s/blob/ac90513ca7b645f8adf28ddb04efa8bd86c5b94d/1828/journals/galois-fractions-continues-1828/Papers/galois_fractions_continues_1828/Main.lean)

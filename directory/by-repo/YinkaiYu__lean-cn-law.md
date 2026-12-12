@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lean-cn-law/lean-cn-law
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `df9b88f23d3bbce3e30036de463bfbfc8500487e`
-- **Formal Proof Files:** `147` (out of `394` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/YinkaiYu__lean-cn-law.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `10.01 MB` | **Stars:** `108` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T12:20:45Z`
+- **Pinned Commit (`main`):** `e19a6c121881c8c2dd4290ac571ae3eb711df10d`
+- **Formal Proof Files:** `1,508` (out of `2,109` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/YinkaiYu__lean-cn-law.jsonl.gz` (16.3 KB)
+- **Upstream Git Size:** `42.56 MB` | **Stars:** `122` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T05:55:57Z`
 - **Notes:** Open-source Lean 4 formalization and machine-checked statutory models of Chinese law.
 
 ## Agent Commands
@@ -18,17 +18,19 @@ python3 scripts/gigalean.py fetch YinkaiYu/lean-cn-law --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`law-policy-compliance`](../by-domain/law-policy-compliance.md) | 147 |
+| [`law-policy-compliance`](../by-domain/law-policy-compliance.md) | 1,508 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `law-policy-compliance` | `CnLaw` | 141 |
-| `law-policy-compliance` | `scripts` | 4 |
-| `law-policy-compliance` | `Root` | 2 |
+| `law-policy-compliance` | `CnLawNational` | 917 |
+| `law-policy-compliance` | `CnLaw` | 576 |
+| `law-policy-compliance` | `scripts` | 11 |
+| `law-policy-compliance` | `Root` | 3 |
+| `law-policy-compliance` | `results` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `law-policy-compliance`: [`CnLaw.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/df9b88f23d3bbce3e30036de463bfbfc8500487e/CnLaw.lean)
-- `law-policy-compliance`: [`CnLaw/AxiomAudit.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/df9b88f23d3bbce3e30036de463bfbfc8500487e/CnLaw/AxiomAudit.lean)
-- `law-policy-compliance`: [`CnLaw/CivilCode.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/df9b88f23d3bbce3e30036de463bfbfc8500487e/CnLaw/CivilCode.lean)
+- `law-policy-compliance`: [`CnLaw.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/e19a6c121881c8c2dd4290ac571ae3eb711df10d/CnLaw.lean)
+- `law-policy-compliance`: [`CnLaw/AxiomAudit.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/e19a6c121881c8c2dd4290ac571ae3eb711df10d/CnLaw/AxiomAudit.lean)
+- `law-policy-compliance`: [`CnLaw/CivilCode.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/e19a6c121881c8c2dd4290ac571ae3eb711df10d/CnLaw/CivilCode.lean)

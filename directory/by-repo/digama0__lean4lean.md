@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `23fd0341e823a332ce5df21a1897c8afcbf34471`
 - **Formal Proof Files:** `113` (out of `125` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/digama0__lean4lean.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `1.44 MB` | **Stars:** `298` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.44 MB` | **Stars:** `299` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-22T08:05:18Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

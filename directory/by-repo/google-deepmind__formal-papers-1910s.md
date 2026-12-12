@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-1910s
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4ece1f8d0774f89e890255c9fb35899fb0f97e08`
-- **Formal Proof Files:** `2` (out of `19` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ffd31916f0f9114289cdf3c207a9c66331a7dbfb`
+- **Formal Proof Files:** `2` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-1910s.jsonl.gz` (255 B)
-- **Upstream Git Size:** `34.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T18:07:18Z`
+- **Upstream Git Size:** `36.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:32:28Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -28,5 +28,5 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-1910s --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`1913/journals/ramanujan-irregular-numbers-1913/Papers/ramanujan_irregular_numbers_1913/Main.lean`](https://github.com/google-deepmind/formal-papers-1910s/blob/4ece1f8d0774f89e890255c9fb35899fb0f97e08/1913/journals/ramanujan-irregular-numbers-1913/Papers/ramanujan_irregular_numbers_1913/Main.lean)
-- `number-theory`: [`1915/journals/ramanujan-number-of-divisors-1915/Papers/ramanujan_number_of_divisors_1915/Main.lean`](https://github.com/google-deepmind/formal-papers-1910s/blob/4ece1f8d0774f89e890255c9fb35899fb0f97e08/1915/journals/ramanujan-number-of-divisors-1915/Papers/ramanujan_number_of_divisors_1915/Main.lean)
+- `number-theory`: [`1913/journals/ramanujan-irregular-numbers-1913/Papers/ramanujan_irregular_numbers_1913/Main.lean`](https://github.com/google-deepmind/formal-papers-1910s/blob/ffd31916f0f9114289cdf3c207a9c66331a7dbfb/1913/journals/ramanujan-irregular-numbers-1913/Papers/ramanujan_irregular_numbers_1913/Main.lean)
+- `number-theory`: [`1915/journals/ramanujan-number-of-divisors-1915/Papers/ramanujan_number_of_divisors_1915/Main.lean`](https://github.com/google-deepmind/formal-papers-1910s/blob/ffd31916f0f9114289cdf3c207a9c66331a7dbfb/1915/journals/ramanujan-number-of-divisors-1915/Papers/ramanujan_number_of_divisors_1915/Main.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9b8405d0da6652b0a49989480425d9c7cbe65e55`
 - **Formal Proof Files:** `13` (out of `193` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dg996__dvns-law.jsonl.gz` (313 B)
-- **Upstream Git Size:** `1.56 MB` | **Stars:** `71` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T12:00:35Z`
+- **Upstream Git Size:** `1.85 MB` | **Stars:** `73` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T23:55:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

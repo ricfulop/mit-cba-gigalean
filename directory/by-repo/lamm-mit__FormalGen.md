@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `faeb7cf00418dd8f9735325f16b9d16e8d6c1b61`
 - **Formal Proof Files:** `9` (out of `94` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lamm-mit__FormalGen.jsonl.gz` (364 B)
-- **Upstream Git Size:** `8.14 MB` | **Stars:** `100` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `8.14 MB` | **Stars:** `102` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T17:35:23Z`
 - **Notes:** MIT LAMM (Lee Marom & Markus J. Buehler, arXiv:2611.41809): FormalGen — agentic Lean 4 formalization and verification of physical mechanisms for compositional design.
 

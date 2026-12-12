@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4db4bf951404b36631eab8311508cfb712268273`
 - **Formal Proof Files:** `148,626` (out of `148,734` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/open-goat__pequalnp-proofs__part01.jsonl.gz`, `index/repos/open-goat__pequalnp-proofs__part02.jsonl.gz`, `index/repos/open-goat__pequalnp-proofs__part03.jsonl.gz`, `index/repos/open-goat__pequalnp-proofs__part04.jsonl.gz`, `index/repos/open-goat__pequalnp-proofs__part05.jsonl.gz`, `index/repos/open-goat__pequalnp-proofs__part06.jsonl.gz` (907.1 KB)
-- **Upstream Git Size:** `2.48 GB` | **Stars:** `418` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.48 GB` | **Stars:** `419` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-06T23:00:37Z`
 - **Notes:** Lean 4 proof archive from the public AI attempt at P vs NP (pequalnp.com).
 

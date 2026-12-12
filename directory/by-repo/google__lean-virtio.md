@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google/lean-virtio
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2436f70e7bc29f81b7d1dbba15a5162a71c9fdfe`
+- **Pinned Commit (`main`):** `8fdd4f032a61c39f4c3c96bf8f6560c6160af4b8`
 - **Formal Proof Files:** `104` (out of `195` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google__lean-virtio.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `3.94 MB` | **Stars:** `20` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-11T01:57:43Z`
+- **Upstream Git Size:** `2.52 MB` | **Stars:** `22` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-11T19:02:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch google/lean-virtio --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`LeanVirtio.lean`](https://github.com/google/lean-virtio/blob/2436f70e7bc29f81b7d1dbba15a5162a71c9fdfe/LeanVirtio.lean)
-- `computer-science-verification`: [`LeanVirtio/Ambiguities.lean`](https://github.com/google/lean-virtio/blob/2436f70e7bc29f81b7d1dbba15a5162a71c9fdfe/LeanVirtio/Ambiguities.lean)
-- `computer-science-verification`: [`LeanVirtio/Ambiguities/Console.lean`](https://github.com/google/lean-virtio/blob/2436f70e7bc29f81b7d1dbba15a5162a71c9fdfe/LeanVirtio/Ambiguities/Console.lean)
-- `information-game-theory`: [`LeanVirtio/Ambiguities/Entropy.lean`](https://github.com/google/lean-virtio/blob/2436f70e7bc29f81b7d1dbba15a5162a71c9fdfe/LeanVirtio/Ambiguities/Entropy.lean)
-- `information-game-theory`: [`LeanVirtio/Proofs/Device/Entropy/Runtime.lean`](https://github.com/google/lean-virtio/blob/2436f70e7bc29f81b7d1dbba15a5162a71c9fdfe/LeanVirtio/Proofs/Device/Entropy/Runtime.lean)
-- `information-game-theory`: [`LeanVirtio/Proofs/Witnesses/Device/Entropy.lean`](https://github.com/google/lean-virtio/blob/2436f70e7bc29f81b7d1dbba15a5162a71c9fdfe/LeanVirtio/Proofs/Witnesses/Device/Entropy.lean)
+- `computer-science-verification`: [`LeanVirtio.lean`](https://github.com/google/lean-virtio/blob/8fdd4f032a61c39f4c3c96bf8f6560c6160af4b8/LeanVirtio.lean)
+- `computer-science-verification`: [`LeanVirtio/Ambiguities.lean`](https://github.com/google/lean-virtio/blob/8fdd4f032a61c39f4c3c96bf8f6560c6160af4b8/LeanVirtio/Ambiguities.lean)
+- `computer-science-verification`: [`LeanVirtio/Ambiguities/Console.lean`](https://github.com/google/lean-virtio/blob/8fdd4f032a61c39f4c3c96bf8f6560c6160af4b8/LeanVirtio/Ambiguities/Console.lean)
+- `information-game-theory`: [`LeanVirtio/Ambiguities/Entropy.lean`](https://github.com/google/lean-virtio/blob/8fdd4f032a61c39f4c3c96bf8f6560c6160af4b8/LeanVirtio/Ambiguities/Entropy.lean)
+- `information-game-theory`: [`LeanVirtio/Proofs/Device/Entropy/Runtime.lean`](https://github.com/google/lean-virtio/blob/8fdd4f032a61c39f4c3c96bf8f6560c6160af4b8/LeanVirtio/Proofs/Device/Entropy/Runtime.lean)
+- `information-game-theory`: [`LeanVirtio/Proofs/Witnesses/Device/Entropy.lean`](https://github.com/google/lean-virtio/blob/8fdd4f032a61c39f4c3c96bf8f6560c6160af4b8/LeanVirtio/Proofs/Witnesses/Device/Entropy.lean)

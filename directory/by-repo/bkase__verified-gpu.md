@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `226aa7df1d323a31c773e613dd50522bfefa13c2`
 - **Formal Proof Files:** `14` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bkase__verified-gpu.jsonl.gz` (388 B)
-- **Upstream Git Size:** `232.0 KB` | **Stars:** `8` | **License:** `MIT`
+- **Upstream Git Size:** `232.0 KB` | **Stars:** `9` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `2025-11-08T22:53:26Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

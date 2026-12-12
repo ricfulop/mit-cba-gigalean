@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `731341725391922d94ffa3717415c8dd755697c7`
 - **Formal Proof Files:** `17` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/predictable-machines__lean4-json-schema.jsonl.gz` (371 B)
-- **Upstream Git Size:** `72.0 KB` | **Stars:** `32` | **License:** `MIT`
+- **Upstream Git Size:** `72.0 KB` | **Stars:** `31` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T12:33:48Z`
 - **Notes:** Lean 4 JSON Schema library — types, validation, correctness proofs, and deriving handlers
 

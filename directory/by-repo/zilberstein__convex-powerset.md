@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `df9110cb76cc19a0034c8aba500e1723cfd3faca`
 - **Formal Proof Files:** `14` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zilberstein__convex-powerset.jsonl.gz` (305 B)
-- **Upstream Git Size:** `183.0 KB` | **Stars:** `10` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T20:18:26Z`
+- **Upstream Git Size:** `194.0 KB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T04:09:02Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3a950848e9b89b7be25803f936c6e68edf778851`
 - **Formal Proof Files:** `14` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/frenzymath__jixia.jsonl.gz` (358 B)
-- **Upstream Git Size:** `123.0 KB` | **Stars:** `132` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `123.0 KB` | **Stars:** `133` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-11-03T11:05:25Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

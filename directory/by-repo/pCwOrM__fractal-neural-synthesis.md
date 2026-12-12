@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `4f896870c9bf1ef8c8e02dd01b8ef847d66e9f89`
 - **Formal Proof Files:** `7` (out of `478` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pCwOrM__fractal-neural-synthesis.jsonl.gz` (378 B)
-- **Upstream Git Size:** `98.46 MB` | **Stars:** `26` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `98.49 MB` | **Stars:** `26` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T12:02:06Z`
 - **Notes:** arXiv:2612.10752 (alphaXiv): Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1f50120fb49fa95bb9177073ff19a96bc7d5a5c5`
 - **Formal Proof Files:** `32` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sneeker__continuance.jsonl.gz` (548 B)
-- **Upstream Git Size:** `929.0 KB` | **Stars:** `17` | **License:** `Unknown`
+- **Upstream Git Size:** `929.0 KB` | **Stars:** `34` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-07T03:28:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
