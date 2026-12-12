@@ -1,19 +1,8 @@
 {
-  "checked_at_utc": "2026-12-12T04:13:25Z",
+  "checked_at_utc": "2026-12-12T05:59:37Z",
   "lookback_days": 14,
-  "candidate_count": 29,
+  "candidate_count": 27,
   "candidates": [
-    {
-      "full_name": "ericmj/decimal",
-      "html_url": "https://github.com/ericmj/decimal",
-      "stars": 478,
-      "default_branch": "main",
-      "pushed_at": "2026-12-11T15:46:37Z",
-      "description": "Arbitrary precision decimal arithmetic",
-      "suggested_domain": "number-theory",
-      "discovery_source": "github_search",
-      "head_sha": "86e05e26827e3c7b6f5d4a1c795df08c7f527cbd"
-    },
     {
       "full_name": "agenticsnz/unsorry",
       "html_url": "https://github.com/agenticsnz/unsorry",
@@ -162,11 +151,11 @@
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T03:44:46Z",
+      "pushed_at": "2026-12-12T05:39:59Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "9d3875483c1d49181673b14bbcb103111e4b7fe4"
+      "head_sha": "aa58977f57455716a308b86609c64df7a441735e"
     },
     {
       "full_name": "LionSR/CertifiedGaps",
@@ -319,20 +308,6 @@
       "zulip_topic": "tool for searching lean theorems",
       "zulip_mentions": 1,
       "head_sha": "010d79a8ad12a8b1f5e2016d9477f89122e179e3"
-    },
-    {
-      "full_name": "Guilhermefds/second-moment",
-      "html_url": "https://github.com/Guilhermefds/second-moment",
-      "stars": 0,
-      "default_branch": "main",
-      "pushed_at": "2026-12-11T14:29:13Z",
-      "description": "Data and code (interval certificate in Python, Lean 4) for the preprint 'The second moment', doi:10.5281/zenodo.25091472",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Machine Learning for Theorem Proving",
-      "zulip_topic": "AI preprint: irrationality of a weight-3 binomial sum",
-      "zulip_mentions": 1,
-      "head_sha": "dfe5ab6144c0227355957f5c717056dd6e28ca64"
     }
   ]
 }
