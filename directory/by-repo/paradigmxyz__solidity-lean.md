@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6f899b80263ba63aa69b46aed4907c9e37e0b06e`
 - **Formal Proof Files:** `234` (out of `1,981` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/paradigmxyz__solidity-lean.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `25.60 MB` | **Stars:** `38` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `25.60 MB` | **Stars:** `39` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-10T13:32:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

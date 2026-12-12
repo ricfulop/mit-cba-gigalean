@@ -2,8 +2,8 @@
 
 Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-prover translation.
 
-- **Total Formal Files:** `930`
-- **Contributing Repositories:** `13`
+- **Total Formal Files:** `1,012`
+- **Contributing Repositories:** `14`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain ai-provers-benchmarks`
 
 ## Contributing Repositories
@@ -12,6 +12,7 @@ Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-pro
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | 378 | 503 | `38c59ceb` |
 | [`mortarsanjaya/IMOSLLean4`](../by-repo/mortarsanjaya__IMOSLLean4.md) | 230 | 230 | `883b0326` |
 | [`sunblaze-ucb/verina`](../by-repo/sunblaze-ucb__verina.md) | 192 | 192 | `66b3ce50` |
+| [`google-deepmind/superhuman`](../by-repo/google-deepmind__superhuman.md) | 82 | 82 | `40c1a885` |
 | [`jsm28/IMOLean`](../by-repo/jsm28__IMOLean.md) | 39 | 39 | `e65931e4` |
 | [`leanprover/Pantograph`](../by-repo/leanprover__Pantograph.md) | 35 | 41 | `6479c9bb` |
 | [`LLM4Rocq/babel-formal`](../by-repo/LLM4Rocq__babel-formal.md) | 19 | 37 | `71c2aa9b` |
@@ -29,7 +30,9 @@ Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-pro
 | `SeedProver` | 377 |
 | `IMOSLLean4` | 228 |
 | `datasets` | 190 |
+| `leap` | 58 |
 | `IMO` | 38 |
+| `FutureMath` | 24 |
 | `dataset` | 17 |
 | `Root` | 15 |
 | `Pantograph` | 15 |

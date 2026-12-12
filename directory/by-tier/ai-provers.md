@@ -2,20 +2,20 @@
 
 Neural theorem provers, Lean REPL environments, corpora extractors, and cross-prover translators.
 
-- **Repositories:** `26` | **Total Formal Files:** `18,117`
+- **Repositories:** `26` | **Total Formal Files:** `18,191`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`Beneficial-AI-Foundation/vericoding`](../by-repo/Beneficial-AI-Foundation__vericoding.md) | `lean4` | `curated` | 8,683 | `tactics-meta-infrastructure` | `b265a3b2bc` |
 | [`Uncharted-Intelligence/leaner`](../by-repo/Uncharted-Intelligence__leaner.md) | `lean4` | `curated` | 7,443 | `tactics-meta-infrastructure` | `73098b0e16` |
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | `lean4` | `curated` | 503 | `ai-provers-benchmarks` | `38c59cebaf` |
-| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 337 | `tactics-meta-infrastructure` | `e0e9564311` |
+| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 411 | `tactics-meta-infrastructure` | `1c9d67f58c` |
 | [`mortarsanjaya/IMOSLLean4`](../by-repo/mortarsanjaya__IMOSLLean4.md) | `lean4` | `curated` | 230 | `ai-provers-benchmarks` | `883b0326e5` |
 | [`sunblaze-ucb/verina`](../by-repo/sunblaze-ucb__verina.md) | `lean4` | `curated` | 192 | `ai-provers-benchmarks` | `66b3ce5014` |
 | [`stubbi/qed`](../by-repo/stubbi__qed.md) | `lean4` | `curated` | 135 | `tactics-meta-infrastructure` | `cdfdd99225` |
 | [`algleaner/algleaner`](../by-repo/algleaner__algleaner.md) | `lean4` | `curated` | 130 | `optimization-numerical` | `378606d13d` |
 | [`sciencraft/LeanCat`](../by-repo/sciencraft__LeanCat.md) | `lean4` | `curated` | 102 | `category-theory` | `4e136a13e5` |
-| [`google-deepmind/superhuman`](../by-repo/google-deepmind__superhuman.md) | `lean4` | `curated` | 82 | `formalized-papers-general` | `cec5818b73` |
+| [`google-deepmind/superhuman`](../by-repo/google-deepmind__superhuman.md) | `lean4` | `curated` | 82 | `ai-provers-benchmarks` | `40c1a885f5` |
 | [`google-deepmind/alphaproof-nexus-results`](../by-repo/google-deepmind__alphaproof-nexus-results.md) | `lean4` | `curated` | 71 | `formalized-papers-general` | `0647711a71` |
 | [`leanprover/Pantograph`](../by-repo/leanprover__Pantograph.md) | `lean4` | `curated` | 41 | `ai-provers-benchmarks` | `6479c9bb8c` |
 | [`jsm28/IMOLean`](../by-repo/jsm28__IMOLean.md) | `lean4` | `curated` | 39 | `ai-provers-benchmarks` | `e65931e473` |

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vltanh/lean4-isohedral-polycube
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `46f432e39f82180b0136ae30aff4986b01b74540`
-- **Formal Proof Files:** `134` (out of `195` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `cf3831dbe9cc9fdec7e638d5319bdaea639e47cb`
+- **Formal Proof Files:** `134` (out of `214` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vltanh__lean4-isohedral-polycube.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `4.05 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-08T22:52:26Z`
+- **Upstream Git Size:** `4.11 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-11T22:31:09Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Polynomial-time recognition of isohedral polycubes.
 
 ## Agent Commands
@@ -41,19 +41,19 @@ python3 scripts/gigalean.py fetch vltanh/lean4-isohedral-polycube --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`IsohedralPolycube/FieldTapeWriter.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/FieldTapeWriter.lean)
-- `algebra`: [`IsohedralPolycube/FieldValues.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/FieldValues.lean)
-- `algebra`: [`IsohedralPolycube/GroupRecognition.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/GroupRecognition.lean)
-- `combinatorics`: [`IsohedralPolycube.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube.lean)
-- `combinatorics`: [`IsohedralPolycube/AlmostTranslations.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/AlmostTranslations.lean)
-- `combinatorics`: [`IsohedralPolycube/Bieberbach.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/Bieberbach.lean)
-- `computer-science-verification`: [`IsohedralPolycube/BinaryCompiler.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/BinaryCompiler.lean)
-- `computer-science-verification`: [`IsohedralPolycube/NativeParser.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/NativeParser.lean)
-- `computer-science-verification`: [`IsohedralPolycube/RecordCompiler.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/RecordCompiler.lean)
-- `geometry-topology`: [`IsohedralPolycube/AffineProjection.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/AffineProjection.lean)
-- `geometry-topology`: [`IsohedralPolycube/RealAlgebra/EuclideanSequence.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/RealAlgebra/EuclideanSequence.lean)
-- `linear-representation`: [`IsohedralPolycube/MatrixDecoding.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/MatrixDecoding.lean)
-- `linear-representation`: [`IsohedralPolycube/MatrixEncoding.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/MatrixEncoding.lean)
-- `linear-representation`: [`IsohedralPolycube/MatrixReduction.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/MatrixReduction.lean)
-- `quantum-computation-info`: [`IsohedralPolycube/PolycubeStabilizer.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/PolycubeStabilizer.lean)
-- `tensors-ml-gpu`: [`IsohedralPolycube/GroundKernel.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/46f432e39f82180b0136ae30aff4986b01b74540/IsohedralPolycube/GroundKernel.lean)
+- `algebra`: [`IsohedralPolycube/FieldTapeWriter.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/FieldTapeWriter.lean)
+- `algebra`: [`IsohedralPolycube/FieldValues.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/FieldValues.lean)
+- `algebra`: [`IsohedralPolycube/GroupRecognition.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/GroupRecognition.lean)
+- `combinatorics`: [`IsohedralPolycube.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube.lean)
+- `combinatorics`: [`IsohedralPolycube/AlmostTranslations.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/AlmostTranslations.lean)
+- `combinatorics`: [`IsohedralPolycube/Bieberbach.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/Bieberbach.lean)
+- `computer-science-verification`: [`IsohedralPolycube/BinaryCompiler.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/BinaryCompiler.lean)
+- `computer-science-verification`: [`IsohedralPolycube/NativeParser.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/NativeParser.lean)
+- `computer-science-verification`: [`IsohedralPolycube/RecordCompiler.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/RecordCompiler.lean)
+- `geometry-topology`: [`IsohedralPolycube/AffineProjection.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/AffineProjection.lean)
+- `geometry-topology`: [`IsohedralPolycube/RealAlgebra/EuclideanSequence.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/RealAlgebra/EuclideanSequence.lean)
+- `linear-representation`: [`IsohedralPolycube/MatrixDecoding.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/MatrixDecoding.lean)
+- `linear-representation`: [`IsohedralPolycube/MatrixEncoding.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/MatrixEncoding.lean)
+- `linear-representation`: [`IsohedralPolycube/MatrixReduction.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/MatrixReduction.lean)
+- `quantum-computation-info`: [`IsohedralPolycube/PolycubeStabilizer.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/PolycubeStabilizer.lean)
+- `tensors-ml-gpu`: [`IsohedralPolycube/GroundKernel.lean`](https://github.com/vltanh/lean4-isohedral-polycube/blob/cf3831dbe9cc9fdec7e638d5319bdaea639e47cb/IsohedralPolycube/GroundKernel.lean)

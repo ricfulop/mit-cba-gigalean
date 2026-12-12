@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c4cfdc64d59c12e07e0c88d702bfe654d518c0bd`
 - **Formal Proof Files:** `176` (out of `189` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ImperialCollegeLondon__formalising-mathematics-2024.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `348.0 KB` | **Stars:** `266` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `348.0 KB` | **Stars:** `267` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.5.0-rc1` | **Last Pushed:** `2025-03-18T23:24:42Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

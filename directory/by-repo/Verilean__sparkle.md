@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Verilean/sparkle
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c1b4246c85a35ed3c3f7b04ec89da00f49261873`
-- **Formal Proof Files:** `1,390` (out of `2,021` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Verilean__sparkle.jsonl.gz` (15.5 KB)
-- **Upstream Git Size:** `36.85 MB` | **Stars:** `206` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T09:44:26Z`
+- **Pinned Commit (`main`):** `33e7244257ac8fe64c13d084b0f1388929b5a4b2`
+- **Formal Proof Files:** `1,396` (out of `2,056` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Verilean__sparkle.jsonl.gz` (15.6 KB)
+- **Upstream Git Size:** `36.74 MB` | **Stars:** `206` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T05:49:46Z`
 - **Notes:** Type-safe, formally verifiable hardware description language (HDL) compiler in Lean 4.
 
 ## Agent Commands
@@ -18,8 +18,8 @@ python3 scripts/gigalean.py fetch Verilean/sparkle --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 1,012 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 278 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 1,016 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 280 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 38 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 25 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 20 |
@@ -32,9 +32,9 @@ python3 scripts/gigalean.py fetch Verilean/sparkle --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `hardware-circuits-zk` | `Tests` | 506 |
+| `hardware-circuits-zk` | `Tests` | 508 |
 | `hardware-circuits-zk` | `IP` | 294 |
-| `computer-science-verification` | `Tests` | 154 |
+| `computer-science-verification` | `Tests` | 156 |
 | `hardware-circuits-zk` | `Tools` | 122 |
 | `computer-science-verification` | `IP` | 91 |
 | `hardware-circuits-zk` | `Sparkle` | 57 |
@@ -55,21 +55,21 @@ python3 scripts/gigalean.py fetch Verilean/sparkle --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`IP/RV32/Decoder/Fields.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/IP/RV32/Decoder/Fields.lean)
-- `algebra`: [`Tests/Drivers/Ed25519FieldHWTestMain.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/Tests/Drivers/Ed25519FieldHWTestMain.lean)
-- `algebra`: [`Tests/Drivers/Ed25519FieldTestMain.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/Tests/Drivers/Ed25519FieldTestMain.lean)
-- `computer-science-verification`: [`IP/Crypto/AESGCMHW.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/IP/Crypto/AESGCMHW.lean)
-- `computer-science-verification`: [`IP/Crypto/AESHW.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/IP/Crypto/AESHW.lean)
-- `computer-science-verification`: [`IP/Crypto/BIP32CKDHW.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/IP/Crypto/BIP32CKDHW.lean)
-- `formalized-papers-general`: [`Examples/CDC.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/Examples/CDC.lean)
-- `formalized-papers-general`: [`Examples/CDC/MultiClockSim.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/Examples/CDC/MultiClockSim.lean)
-- `formalized-papers-general`: [`Examples/Counter.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/Examples/Counter.lean)
-- `hardware-circuits-zk`: [`IP/Arbiter.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/IP/Arbiter.lean)
-- `hardware-circuits-zk`: [`IP/Arbiter/RoundRobin.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/IP/Arbiter/RoundRobin.lean)
-- `hardware-circuits-zk`: [`IP/BitNet.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/IP/BitNet.lean)
-- `measure-dynamics`: [`Tests/RV32/TestFlow.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/Tests/RV32/TestFlow.lean)
-- `measure-dynamics`: [`Tests/RV32/TestFlowMain.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/Tests/RV32/TestFlowMain.lean)
-- `optimization-numerical`: [`IP/YOLOv8/Blocks/ConvBnSiLU.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/IP/YOLOv8/Blocks/ConvBnSiLU.lean)
-- `optimization-numerical`: [`Tests/SVParser/OptimizeTest.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/Tests/SVParser/OptimizeTest.lean)
-- `probability-statistics`: [`IP/Drone/StateEstimator.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/IP/Drone/StateEstimator.lean)
-- `probability-statistics`: [`Tests/Compiler/SilentWireRegressionTest.lean`](https://github.com/Verilean/sparkle/blob/c1b4246c85a35ed3c3f7b04ec89da00f49261873/Tests/Compiler/SilentWireRegressionTest.lean)
+- `algebra`: [`IP/RV32/Decoder/Fields.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/IP/RV32/Decoder/Fields.lean)
+- `algebra`: [`Tests/Drivers/Ed25519FieldHWTestMain.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/Tests/Drivers/Ed25519FieldHWTestMain.lean)
+- `algebra`: [`Tests/Drivers/Ed25519FieldTestMain.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/Tests/Drivers/Ed25519FieldTestMain.lean)
+- `computer-science-verification`: [`IP/Crypto/AESGCMHW.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/IP/Crypto/AESGCMHW.lean)
+- `computer-science-verification`: [`IP/Crypto/AESHW.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/IP/Crypto/AESHW.lean)
+- `computer-science-verification`: [`IP/Crypto/BIP32CKDHW.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/IP/Crypto/BIP32CKDHW.lean)
+- `formalized-papers-general`: [`Examples/CDC.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/Examples/CDC.lean)
+- `formalized-papers-general`: [`Examples/CDC/MultiClockSim.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/Examples/CDC/MultiClockSim.lean)
+- `formalized-papers-general`: [`Examples/Counter.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/Examples/Counter.lean)
+- `hardware-circuits-zk`: [`IP/Arbiter.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/IP/Arbiter.lean)
+- `hardware-circuits-zk`: [`IP/Arbiter/RoundRobin.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/IP/Arbiter/RoundRobin.lean)
+- `hardware-circuits-zk`: [`IP/BitNet.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/IP/BitNet.lean)
+- `measure-dynamics`: [`Tests/RV32/TestFlow.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/Tests/RV32/TestFlow.lean)
+- `measure-dynamics`: [`Tests/RV32/TestFlowMain.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/Tests/RV32/TestFlowMain.lean)
+- `optimization-numerical`: [`IP/YOLOv8/Blocks/ConvBnSiLU.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/IP/YOLOv8/Blocks/ConvBnSiLU.lean)
+- `optimization-numerical`: [`Tests/SVParser/OptimizeTest.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/Tests/SVParser/OptimizeTest.lean)
+- `probability-statistics`: [`IP/Drone/StateEstimator.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/IP/Drone/StateEstimator.lean)
+- `probability-statistics`: [`Tests/Compiler/SilentWireRegressionTest.lean`](https://github.com/Verilean/sparkle/blob/33e7244257ac8fe64c13d084b0f1388929b5a4b2/Tests/Compiler/SilentWireRegressionTest.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `b442ce1699ca9d996f4a6a19aecd3a56707cb51c`
 - **Formal Proof Files:** `38` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yuma-mizuno__lean-math-workshop.jsonl.gz` (585 B)
-- **Upstream Git Size:** `266.0 KB` | **Stars:** `108` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `266.0 KB` | **Stars:** `109` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `2026-03-07T10:33:36Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

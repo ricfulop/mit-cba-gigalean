@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c19788d1bb4e59257f1fddf37b45055d2586e56f`
 - **Formal Proof Files:** `749` (out of `2,466` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/h5i-dev__NoCompiler.jsonl.gz` (8.2 KB)
-- **Upstream Git Size:** `88.40 MB` | **Stars:** `174` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T10:33:31Z`
+- **Upstream Git Size:** `91.34 MB` | **Stars:** `174` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T04:03:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

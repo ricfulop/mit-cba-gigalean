@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sam-xif/ruby-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `76a5a4fc618ac58ad4422f5595d087bf24fdc063`
-- **Formal Proof Files:** `787` (out of `2,275` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d3bf228ac5660147b861ac0ff14dd1aa30a7ff05`
+- **Formal Proof Files:** `787` (out of `2,292` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sam-xif__ruby-lean.jsonl.gz` (9.1 KB)
 - **Upstream Git Size:** `14.47 MB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T04:19:11Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T01:56:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -41,21 +41,21 @@ python3 scripts/gigalean.py fetch sam-xif/ruby-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`books/Books/Metatheory/Typing/Judge/FreshModule.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/Metatheory/Typing/Judge/FreshModule.lean)
-- `algebra`: [`books/Books/TypeSoundness/Checker/Check/FieldHints.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/TypeSoundness/Checker/Check/FieldHints.lean)
-- `algebra`: [`books/Books/TypeSoundness/Checker/Controls/ModuleCheckControls.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/TypeSoundness/Checker/Controls/ModuleCheckControls.lean)
-- `computer-science-verification`: [`books/Books/TypeSoundness/Rules/Expr/Hash.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/TypeSoundness/Rules/Expr/Hash.lean)
-- `computer-science-verification`: [`books/Books/TypeSoundness/Rules/Expr/HashFetch.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/TypeSoundness/Rules/Expr/HashFetch.lean)
-- `computer-science-verification`: [`books/Books/TypeSoundness/Rules/Expr/HashIndex.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/TypeSoundness/Rules/Expr/HashIndex.lean)
-- `formalized-papers-general`: [`books/Books/FastPower/Check.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/FastPower/Check.lean)
-- `formalized-papers-general`: [`books/Books/FastPower/Fast/Program.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/FastPower/Fast/Program.lean)
-- `formalized-papers-general`: [`books/Books/FastPower/Fast/Proof.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/FastPower/Fast/Proof.lean)
-- `hardware-circuits-zk`: [`books/Books/TypeSoundness/Checker/Guards/DeclLookupFrame.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/TypeSoundness/Checker/Guards/DeclLookupFrame.lean)
-- `hardware-circuits-zk`: [`books/Books/TypeSoundness/Checker/Static/Lookup.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/TypeSoundness/Checker/Static/Lookup.lean)
-- `hardware-circuits-zk`: [`books/Books/TypeSoundness/Conformance/Names/InheritedLookup.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/TypeSoundness/Conformance/Names/InheritedLookup.lean)
-- `information-game-theory`: [`books/Books/TypeSoundness/Denotation/Arrow.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/TypeSoundness/Denotation/Arrow.lean)
-- `information-game-theory`: [`books/Books/TypeSoundness/Denotation/ArrowCheck.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/TypeSoundness/Denotation/ArrowCheck.lean)
-- `measure-dynamics`: [`books/Books/TypeSoundness/Checker/Check/CheckMethodFlow.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/TypeSoundness/Checker/Check/CheckMethodFlow.lean)
-- `measure-dynamics`: [`books/Books/TypeSoundness/Checker/Check/FlowCheck.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/TypeSoundness/Checker/Check/FlowCheck.lean)
-- `measure-dynamics`: [`books/Books/TypeSoundness/Checker/Check/MethodFlowCertificate.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/TypeSoundness/Checker/Check/MethodFlowCertificate.lean)
-- `probability-statistics`: [`books/Books/TypeSoundness/Controls/LexicalConstantRegression.lean`](https://github.com/sam-xif/ruby-lean/blob/76a5a4fc618ac58ad4422f5595d087bf24fdc063/books/Books/TypeSoundness/Controls/LexicalConstantRegression.lean)
+- `algebra`: [`books/Books/Metatheory/Typing/Judge/FreshModule.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/Metatheory/Typing/Judge/FreshModule.lean)
+- `algebra`: [`books/Books/TypeSoundness/Checker/Check/FieldHints.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/TypeSoundness/Checker/Check/FieldHints.lean)
+- `algebra`: [`books/Books/TypeSoundness/Checker/Controls/ModuleCheckControls.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/TypeSoundness/Checker/Controls/ModuleCheckControls.lean)
+- `computer-science-verification`: [`books/Books/TypeSoundness/Rules/Expr/Hash.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/TypeSoundness/Rules/Expr/Hash.lean)
+- `computer-science-verification`: [`books/Books/TypeSoundness/Rules/Expr/HashFetch.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/TypeSoundness/Rules/Expr/HashFetch.lean)
+- `computer-science-verification`: [`books/Books/TypeSoundness/Rules/Expr/HashIndex.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/TypeSoundness/Rules/Expr/HashIndex.lean)
+- `formalized-papers-general`: [`books/Books/FastPower/Check.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/FastPower/Check.lean)
+- `formalized-papers-general`: [`books/Books/FastPower/Fast/Program.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/FastPower/Fast/Program.lean)
+- `formalized-papers-general`: [`books/Books/FastPower/Fast/Proof.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/FastPower/Fast/Proof.lean)
+- `hardware-circuits-zk`: [`books/Books/TypeSoundness/Checker/Guards/DeclLookupFrame.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/TypeSoundness/Checker/Guards/DeclLookupFrame.lean)
+- `hardware-circuits-zk`: [`books/Books/TypeSoundness/Checker/Static/Lookup.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/TypeSoundness/Checker/Static/Lookup.lean)
+- `hardware-circuits-zk`: [`books/Books/TypeSoundness/Conformance/Names/InheritedLookup.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/TypeSoundness/Conformance/Names/InheritedLookup.lean)
+- `information-game-theory`: [`books/Books/TypeSoundness/Denotation/Arrow.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/TypeSoundness/Denotation/Arrow.lean)
+- `information-game-theory`: [`books/Books/TypeSoundness/Denotation/ArrowCheck.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/TypeSoundness/Denotation/ArrowCheck.lean)
+- `measure-dynamics`: [`books/Books/TypeSoundness/Checker/Check/CheckMethodFlow.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/TypeSoundness/Checker/Check/CheckMethodFlow.lean)
+- `measure-dynamics`: [`books/Books/TypeSoundness/Checker/Check/FlowCheck.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/TypeSoundness/Checker/Check/FlowCheck.lean)
+- `measure-dynamics`: [`books/Books/TypeSoundness/Checker/Check/MethodFlowCertificate.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/TypeSoundness/Checker/Check/MethodFlowCertificate.lean)
+- `probability-statistics`: [`books/Books/TypeSoundness/Controls/LexicalConstantRegression.lean`](https://github.com/sam-xif/ruby-lean/blob/d3bf228ac5660147b861ac0ff14dd1aa30a7ff05/books/Books/TypeSoundness/Controls/LexicalConstantRegression.lean)

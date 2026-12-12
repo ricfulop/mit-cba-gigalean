@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `9212b89ef0cb08adb049b32f6332a1f2b9e551ab`
 - **Formal Proof Files:** `232` (out of `537` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/project-numina__LeanGeo.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `4.59 MB` | **Stars:** `44` | **License:** `MIT`
+- **Upstream Git Size:** `4.59 MB` | **Stars:** `45` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2025-08-26T01:53:30Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

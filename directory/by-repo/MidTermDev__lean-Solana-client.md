@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f09ab42c406845db49ed471bafafe1f248e1195c`
 - **Formal Proof Files:** `340` (out of `486` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MidTermDev__lean-Solana-client.jsonl.gz` (4.3 KB)
-- **Upstream Git Size:** `6.24 MB` | **Stars:** `27` | **License:** `MIT`
+- **Upstream Git Size:** `6.24 MB` | **Stars:** `28` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T23:39:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
