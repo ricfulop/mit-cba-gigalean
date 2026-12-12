@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6aa907970b5a133527ce37142153bd8286736c94`
 - **Formal Proof Files:** `112` (out of `118` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mit-zardini-lab__leanncd.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `3.48 MB` | **Stars:** `50` | **License:** `Unknown`
+- **Upstream Git Size:** `3.48 MB` | **Stars:** `51` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-02T22:31:27Z`
 - **Notes:** MIT Zardini Lab Lean 4 formalization of heterogeneous taped categories.
 
