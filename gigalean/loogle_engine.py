@@ -600,11 +600,22 @@ def build_decls_sqlite_fts(
                 with sqlite3.connect(f"{target.as_uri()}?mode=ro", uri=True, timeout=15.0) as conn:
                     conn.execute("PRAGMA busy_timeout=15000")
                     meta = dict(conn.execute("SELECT key, value FROM meta"))
-                if meta.get("mode") == "volume" and int(meta.get("decl_count", 0)) > 0:
-                    return target
-                if is_volume_target and int(meta.get("decl_count", 0)) > 0:
+                target_decls = int(meta.get("decl_count", 0))
+                if meta.get("mode") == "volume" and target_decls > 0:
                     return target
                 if meta.get("fingerprint") == fp:
+                    return target
+                # Non-volume external shard DB is stale: reuse a matching fresh baked DB if it has >= decls,
+                # otherwise preserve the existing external DB without destructive rebuild.
+                if baked != target and baked.is_file():
+                    try:
+                        with sqlite3.connect(f"{baked.as_uri()}?mode=ro", uri=True, timeout=15.0) as bconn:
+                            bmeta = dict(bconn.execute("SELECT key, value FROM meta"))
+                        if bmeta.get("fingerprint") == fp and int(bmeta.get("decl_count", 0)) >= target_decls:
+                            return baked
+                    except (sqlite3.Error, ValueError):
+                        pass
+                if is_volume_target and target_decls > 0:
                     return target
             except sqlite3.OperationalError:
                 # Transient lock (e.g. `database is locked` during WAL checkpoint) on an existing
