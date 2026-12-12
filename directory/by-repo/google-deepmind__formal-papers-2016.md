@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2016
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `86e212049a9d8af256d1cea962903ae415b52f66`
-- **Formal Proof Files:** `963` (out of `1,694` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `9ef2b120c0622563968738cd762f95e476cb960e`
+- **Formal Proof Files:** `964` (out of `1,696` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2016.jsonl.gz` (17.3 KB)
-- **Upstream Git Size:** `6.88 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T18:07:22Z`
+- **Upstream Git Size:** `6.90 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:30:00Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -20,7 +20,7 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2016 --dest .cac
 |---|---:|
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 811 |
 | [`algebra`](../by-domain/algebra.md) | 23 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 19 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 20 |
 | [`analysis`](../by-domain/analysis.md) | 17 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 14 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 14 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2016 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`arxiv/1602.03728/Papers/arxiv_1602_03728/BellVectorFieldPowers.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1602.03728/Papers/arxiv_1602_03728/BellVectorFieldPowers.lean)
-- `algebra`: [`arxiv/1603.06099/Papers/arxiv_1603_06099/HosoyaPolynomial.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1603.06099/Papers/arxiv_1603_06099/HosoyaPolynomial.lean)
-- `algebra`: [`arxiv/1604.03063/Papers/arxiv_1604_03063/ChromaticPolynomial.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1604.03063/Papers/arxiv_1604_03063/ChromaticPolynomial.lean)
-- `algebraic-geometry`: [`arxiv/1605.06624/Papers/arxiv_1605_06624/DualScheme.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1605.06624/Papers/arxiv_1605_06624/DualScheme.lean)
-- `algebraic-geometry`: [`arxiv/1611.07108/Papers/arxiv_1611_07108/TangencyVariety.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1611.07108/Papers/arxiv_1611_07108/TangencyVariety.lean)
-- `algebraic-geometry`: [`arxiv/1611.07618/Papers/arxiv_1611_07618/ComparisonModuli.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1611.07618/Papers/arxiv_1611_07618/ComparisonModuli.lean)
-- `analysis`: [`arxiv/1603.00857/Papers/arxiv_1603_00857/ShiftMetricAndHolder.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1603.00857/Papers/arxiv_1603_00857/ShiftMetricAndHolder.lean)
-- `analysis`: [`arxiv/1603.03068/Papers/arxiv_1603_03068/FourierUniformity.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1603.03068/Papers/arxiv_1603_03068/FourierUniformity.lean)
-- `analysis`: [`arxiv/1603.06085/Papers/arxiv_1603_06085/AnalyticShiftExample.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1603.06085/Papers/arxiv_1603_06085/AnalyticShiftExample.lean)
-- `category-theory`: [`arxiv/1609.08975/Papers/arxiv_1609_08975/Adjunction.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1609.08975/Papers/arxiv_1609_08975/Adjunction.lean)
-- `category-theory`: [`arxiv/1612.02106/Papers/arxiv_1612_02106/OmegaIdealMonad.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1612.02106/Papers/arxiv_1612_02106/OmegaIdealMonad.lean)
-- `category-theory`: [`arxiv/1612.02106/Papers/arxiv_1612_02106/PartialTermMonad.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1612.02106/Papers/arxiv_1612_02106/PartialTermMonad.lean)
-- `combinatorics`: [`arxiv/1602.04610/Papers/arxiv_1602_04610/CompactifiedLattice.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1602.04610/Papers/arxiv_1602_04610/CompactifiedLattice.lean)
-- `combinatorics`: [`arxiv/1602.08426/Papers/arxiv_1602_08426/BipartiteLaplacian.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1602.08426/Papers/arxiv_1602_08426/BipartiteLaplacian.lean)
-- `combinatorics`: [`arxiv/1603.06085/Papers/arxiv_1603_06085/CarlesonLattice.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1603.06085/Papers/arxiv_1603_06085/CarlesonLattice.lean)
-- `computer-science-verification`: [`arxiv/1602.02148/Papers/arxiv_1602_02148/ReplayProtocol.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1602.02148/Papers/arxiv_1602_02148/ReplayProtocol.lean)
-- `computer-science-verification`: [`arxiv/1602.02148/Papers/arxiv_1602_02148/Security.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1602.02148/Papers/arxiv_1602_02148/Security.lean)
-- `computer-science-verification`: [`arxiv/1606.07886/Papers/arxiv_1606_07886/Bisimulation.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/86e212049a9d8af256d1cea962903ae415b52f66/arxiv/1606.07886/Papers/arxiv_1606_07886/Bisimulation.lean)
+- `algebra`: [`arxiv/1602.03728/Papers/arxiv_1602_03728/BellVectorFieldPowers.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1602.03728/Papers/arxiv_1602_03728/BellVectorFieldPowers.lean)
+- `algebra`: [`arxiv/1603.06099/Papers/arxiv_1603_06099/HosoyaPolynomial.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1603.06099/Papers/arxiv_1603_06099/HosoyaPolynomial.lean)
+- `algebra`: [`arxiv/1604.03063/Papers/arxiv_1604_03063/ChromaticPolynomial.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1604.03063/Papers/arxiv_1604_03063/ChromaticPolynomial.lean)
+- `algebraic-geometry`: [`arxiv/1605.06624/Papers/arxiv_1605_06624/DualScheme.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1605.06624/Papers/arxiv_1605_06624/DualScheme.lean)
+- `algebraic-geometry`: [`arxiv/1611.07108/Papers/arxiv_1611_07108/TangencyVariety.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1611.07108/Papers/arxiv_1611_07108/TangencyVariety.lean)
+- `algebraic-geometry`: [`arxiv/1611.07618/Papers/arxiv_1611_07618/ComparisonModuli.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1611.07618/Papers/arxiv_1611_07618/ComparisonModuli.lean)
+- `analysis`: [`arxiv/1603.00857/Papers/arxiv_1603_00857/ShiftMetricAndHolder.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1603.00857/Papers/arxiv_1603_00857/ShiftMetricAndHolder.lean)
+- `analysis`: [`arxiv/1603.03068/Papers/arxiv_1603_03068/FourierUniformity.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1603.03068/Papers/arxiv_1603_03068/FourierUniformity.lean)
+- `analysis`: [`arxiv/1603.06085/Papers/arxiv_1603_06085/AnalyticShiftExample.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1603.06085/Papers/arxiv_1603_06085/AnalyticShiftExample.lean)
+- `category-theory`: [`arxiv/1609.08975/Papers/arxiv_1609_08975/Adjunction.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1609.08975/Papers/arxiv_1609_08975/Adjunction.lean)
+- `category-theory`: [`arxiv/1612.02106/Papers/arxiv_1612_02106/OmegaIdealMonad.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1612.02106/Papers/arxiv_1612_02106/OmegaIdealMonad.lean)
+- `category-theory`: [`arxiv/1612.02106/Papers/arxiv_1612_02106/PartialTermMonad.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1612.02106/Papers/arxiv_1612_02106/PartialTermMonad.lean)
+- `combinatorics`: [`arxiv/1602.04610/Papers/arxiv_1602_04610/CompactifiedLattice.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1602.04610/Papers/arxiv_1602_04610/CompactifiedLattice.lean)
+- `combinatorics`: [`arxiv/1602.08426/Papers/arxiv_1602_08426/BipartiteLaplacian.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1602.08426/Papers/arxiv_1602_08426/BipartiteLaplacian.lean)
+- `combinatorics`: [`arxiv/1603.06085/Papers/arxiv_1603_06085/CarlesonLattice.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1603.06085/Papers/arxiv_1603_06085/CarlesonLattice.lean)
+- `computer-science-verification`: [`arxiv/1602.02148/Papers/arxiv_1602_02148/ReplayProtocol.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1602.02148/Papers/arxiv_1602_02148/ReplayProtocol.lean)
+- `computer-science-verification`: [`arxiv/1602.02148/Papers/arxiv_1602_02148/Security.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1602.02148/Papers/arxiv_1602_02148/Security.lean)
+- `computer-science-verification`: [`arxiv/1606.07886/Papers/arxiv_1606_07886/Bisimulation.lean`](https://github.com/google-deepmind/formal-papers-2016/blob/9ef2b120c0622563968738cd762f95e476cb960e/arxiv/1606.07886/Papers/arxiv_1606_07886/Bisimulation.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2018
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e4ec360a2cca9849acaff18b6211ed818dce6e45`
-- **Formal Proof Files:** `1,794` (out of `3,083` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2018.jsonl.gz` (31.5 KB)
-- **Upstream Git Size:** `12.18 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T18:07:23Z`
+- **Pinned Commit (`main`):** `50bbdd6a664477fda99ab454706c2f2d338da42b`
+- **Formal Proof Files:** `1,797` (out of `3,087` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2018.jsonl.gz` (31.6 KB)
+- **Upstream Git Size:** `10.38 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:07:41Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -32,11 +32,11 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2018 --dest .cac
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 14 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 14 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 7 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 5 |
 | [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 5 |
 | [`category-theory`](../by-domain/category-theory.md) | 4 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 4 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 3 |
-| [`logic-foundations`](../by-domain/logic-foundations.md) | 2 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2018 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`arxiv/1801.02231/Papers/arxiv_1801_02231/CubicFields.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1801.02231/Papers/arxiv_1801_02231/CubicFields.lean)
-- `algebra`: [`arxiv/1801.02231/Papers/arxiv_1801_02231/SexticFields.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1801.02231/Papers/arxiv_1801_02231/SexticFields.lean)
-- `algebra`: [`arxiv/1801.02232/Papers/arxiv_1801_02232/FieldCounting.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1801.02232/Papers/arxiv_1801_02232/FieldCounting.lean)
-- `algebraic-geometry`: [`arxiv/1807.03563/Papers/arxiv_1807_03563/AdaptiveScheme.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1807.03563/Papers/arxiv_1807_03563/AdaptiveScheme.lean)
-- `algebraic-geometry`: [`arxiv/1808.06242/Papers/arxiv_1808_06242/SchreierVarieties.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1808.06242/Papers/arxiv_1808_06242/SchreierVarieties.lean)
-- `algebraic-geometry`: [`arxiv/1810.00483/Papers/arxiv_1810_00483/DivisorBounds.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1810.00483/Papers/arxiv_1810_00483/DivisorBounds.lean)
-- `analysis`: [`arxiv/1801.03450/Papers/arxiv_1801_03450/DoiOnsagerOperator.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1801.03450/Papers/arxiv_1801_03450/DoiOnsagerOperator.lean)
-- `analysis`: [`arxiv/1802.00870/Papers/arxiv_1802_00870/Asymptotic.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1802.00870/Papers/arxiv_1802_00870/Asymptotic.lean)
-- `analysis`: [`arxiv/1802.09717/Papers/arxiv_1802_09717/AsymptoticRegularity.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1802.09717/Papers/arxiv_1802_09717/AsymptoticRegularity.lean)
-- `category-theory`: [`arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean)
-- `category-theory`: [`arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringFunctor.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringFunctor.lean)
-- `category-theory`: [`arxiv/1807.02533/Papers/arxiv_1807_02533/TwoCategory.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1807.02533/Papers/arxiv_1807_02533/TwoCategory.lean)
-- `combinatorics`: [`arxiv/1802.02452/Papers/arxiv_1802_02452/PoppedGraph.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1802.02452/Papers/arxiv_1802_02452/PoppedGraph.lean)
-- `combinatorics`: [`arxiv/1803.03749/Papers/arxiv_1803_03749/CayleyAndBipartite.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1803.03749/Papers/arxiv_1803_03749/CayleyAndBipartite.lean)
-- `combinatorics`: [`arxiv/1803.03749/Papers/arxiv_1803_03749/SpanningTrees.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1803.03749/Papers/arxiv_1803_03749/SpanningTrees.lean)
-- `computer-science-verification`: [`arxiv/1803.05252/Papers/arxiv_1803_05252/QueensAndCompression.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1803.05252/Papers/arxiv_1803_05252/QueensAndCompression.lean)
-- `computer-science-verification`: [`arxiv/1804.00200/Papers/arxiv_1804_00200/PresentCrypto.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1804.00200/Papers/arxiv_1804_00200/PresentCrypto.lean)
-- `computer-science-verification`: [`arxiv/1804.02546/Papers/arxiv_1804_02546/AlternatingAutomata.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/e4ec360a2cca9849acaff18b6211ed818dce6e45/arxiv/1804.02546/Papers/arxiv_1804_02546/AlternatingAutomata.lean)
+- `algebra`: [`arxiv/1801.02231/Papers/arxiv_1801_02231/CubicFields.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1801.02231/Papers/arxiv_1801_02231/CubicFields.lean)
+- `algebra`: [`arxiv/1801.02231/Papers/arxiv_1801_02231/SexticFields.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1801.02231/Papers/arxiv_1801_02231/SexticFields.lean)
+- `algebra`: [`arxiv/1801.02232/Papers/arxiv_1801_02232/FieldCounting.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1801.02232/Papers/arxiv_1801_02232/FieldCounting.lean)
+- `algebraic-geometry`: [`arxiv/1807.03563/Papers/arxiv_1807_03563/AdaptiveScheme.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1807.03563/Papers/arxiv_1807_03563/AdaptiveScheme.lean)
+- `algebraic-geometry`: [`arxiv/1808.06242/Papers/arxiv_1808_06242/SchreierVarieties.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1808.06242/Papers/arxiv_1808_06242/SchreierVarieties.lean)
+- `algebraic-geometry`: [`arxiv/1810.00483/Papers/arxiv_1810_00483/DivisorBounds.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1810.00483/Papers/arxiv_1810_00483/DivisorBounds.lean)
+- `analysis`: [`arxiv/1801.03450/Papers/arxiv_1801_03450/DoiOnsagerOperator.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1801.03450/Papers/arxiv_1801_03450/DoiOnsagerOperator.lean)
+- `analysis`: [`arxiv/1802.00870/Papers/arxiv_1802_00870/Asymptotic.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1802.00870/Papers/arxiv_1802_00870/Asymptotic.lean)
+- `analysis`: [`arxiv/1802.09717/Papers/arxiv_1802_09717/AsymptoticRegularity.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1802.09717/Papers/arxiv_1802_09717/AsymptoticRegularity.lean)
+- `category-theory`: [`arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringAdjunction.lean)
+- `category-theory`: [`arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringFunctor.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1807.02533/Papers/arxiv_1807_02533/StinespringFunctor.lean)
+- `category-theory`: [`arxiv/1807.02533/Papers/arxiv_1807_02533/TwoCategory.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1807.02533/Papers/arxiv_1807_02533/TwoCategory.lean)
+- `combinatorics`: [`arxiv/1802.02452/Papers/arxiv_1802_02452/PoppedGraph.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1802.02452/Papers/arxiv_1802_02452/PoppedGraph.lean)
+- `combinatorics`: [`arxiv/1803.03749/Papers/arxiv_1803_03749/CayleyAndBipartite.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1803.03749/Papers/arxiv_1803_03749/CayleyAndBipartite.lean)
+- `combinatorics`: [`arxiv/1803.03749/Papers/arxiv_1803_03749/SpanningTrees.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1803.03749/Papers/arxiv_1803_03749/SpanningTrees.lean)
+- `computer-science-verification`: [`arxiv/1803.05252/Papers/arxiv_1803_05252/QueensAndCompression.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1803.05252/Papers/arxiv_1803_05252/QueensAndCompression.lean)
+- `computer-science-verification`: [`arxiv/1804.00200/Papers/arxiv_1804_00200/PresentCrypto.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1804.00200/Papers/arxiv_1804_00200/PresentCrypto.lean)
+- `computer-science-verification`: [`arxiv/1804.02546/Papers/arxiv_1804_02546/AlternatingAutomata.lean`](https://github.com/google-deepmind/formal-papers-2018/blob/50bbdd6a664477fda99ab454706c2f2d338da42b/arxiv/1804.02546/Papers/arxiv_1804_02546/AlternatingAutomata.lean)

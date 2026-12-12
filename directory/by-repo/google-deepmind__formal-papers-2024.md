@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2024
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1e81b725a9d6ad591f377edb9ec75d4f0bef2f54`
-- **Formal Proof Files:** `35,128` (out of `59,632` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3`
+- **Formal Proof Files:** `35,128` (out of `59,633` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2024__part01.jsonl.gz`, `index/repos/google-deepmind__formal-papers-2024__part02.jsonl.gz` (609.9 KB)
-- **Upstream Git Size:** `158.22 MB` | **Stars:** `16` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T19:56:03Z`
+- **Upstream Git Size:** `158.32 MB` | **Stars:** `16` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:20:07Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2024 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`arxiv/2401.01290/Papers/arxiv_2401_01290/PolynomialDynamics.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.01290/Papers/arxiv_2401_01290/PolynomialDynamics.lean)
-- `algebra`: [`arxiv/2401.01372/Papers/arxiv_2401_01372/ChenLocalityAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.01372/Papers/arxiv_2401_01372/ChenLocalityAlgebra.lean)
-- `algebra`: [`arxiv/2401.01372/Papers/arxiv_2401_01372/ShuffleAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.01372/Papers/arxiv_2401_01372/ShuffleAlgebra.lean)
-- `algebraic-geometry`: [`arxiv/2401.02559/Papers/arxiv_2401_02559/ZeroDivisorStrata.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.02559/Papers/arxiv_2401_02559/ZeroDivisorStrata.lean)
-- `algebraic-geometry`: [`arxiv/2401.03355/Papers/arxiv_2401_03355/CohomologicalPeriod.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.03355/Papers/arxiv_2401_03355/CohomologicalPeriod.lean)
-- `algebraic-geometry`: [`arxiv/2401.03964/Papers/arxiv_2401_03964/WellBalancedScheme.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.03964/Papers/arxiv_2401_03964/WellBalancedScheme.lean)
-- `analysis`: [`arxiv/2401.00567/Papers/arxiv_2401_00567/HardyCircleAux.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.00567/Papers/arxiv_2401_00567/HardyCircleAux.lean)
-- `analysis`: [`arxiv/2401.00567/Papers/arxiv_2401_00567/HardyCobounded.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.00567/Papers/arxiv_2401_00567/HardyCobounded.lean)
-- `analysis`: [`arxiv/2401.00567/Papers/arxiv_2401_00567/HardyConvergence.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.00567/Papers/arxiv_2401_00567/HardyConvergence.lean)
-- `category-theory`: [`arxiv/2401.01071/Papers/arxiv_2401_01071/RealEnrichedCat.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.01071/Papers/arxiv_2401_01071/RealEnrichedCat.lean)
-- `category-theory`: [`arxiv/2401.01071/Papers/arxiv_2401_01071/YonedaCartesianClosed.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.01071/Papers/arxiv_2401_01071/YonedaCartesianClosed.lean)
-- `category-theory`: [`arxiv/2401.01071/Papers/arxiv_2401_01071/YonedaComplete.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.01071/Papers/arxiv_2401_01071/YonedaComplete.lean)
-- `combinatorics`: [`arxiv/2401.00724/Papers/arxiv_2401_00724/Matching.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.00724/Papers/arxiv_2401_00724/Matching.lean)
-- `combinatorics`: [`arxiv/2401.00748/Papers/arxiv_2401_00748/BipartiteLattice.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.00748/Papers/arxiv_2401_00748/BipartiteLattice.lean)
-- `combinatorics`: [`arxiv/2401.01687/Papers/arxiv_2401_01687/CombinatorialProofs.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.01687/Papers/arxiv_2401_01687/CombinatorialProofs.lean)
-- `computer-science-verification`: [`arxiv/2401.05841/Papers/arxiv_2401_05841/VattaniAutomaton.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.05841/Papers/arxiv_2401_05841/VattaniAutomaton.lean)
-- `computer-science-verification`: [`arxiv/2401.06596/Papers/arxiv_2401_06596/ParityTreeAutomata.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.06596/Papers/arxiv_2401_06596/ParityTreeAutomata.lean)
-- `computer-science-verification`: [`arxiv/2401.09222/Papers/arxiv_2401_09222/LambdaMax.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/1e81b725a9d6ad591f377edb9ec75d4f0bef2f54/arxiv/2401.09222/Papers/arxiv_2401_09222/LambdaMax.lean)
+- `algebra`: [`arxiv/2401.01290/Papers/arxiv_2401_01290/PolynomialDynamics.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.01290/Papers/arxiv_2401_01290/PolynomialDynamics.lean)
+- `algebra`: [`arxiv/2401.01372/Papers/arxiv_2401_01372/ChenLocalityAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.01372/Papers/arxiv_2401_01372/ChenLocalityAlgebra.lean)
+- `algebra`: [`arxiv/2401.01372/Papers/arxiv_2401_01372/ShuffleAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.01372/Papers/arxiv_2401_01372/ShuffleAlgebra.lean)
+- `algebraic-geometry`: [`arxiv/2401.02559/Papers/arxiv_2401_02559/ZeroDivisorStrata.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.02559/Papers/arxiv_2401_02559/ZeroDivisorStrata.lean)
+- `algebraic-geometry`: [`arxiv/2401.03355/Papers/arxiv_2401_03355/CohomologicalPeriod.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.03355/Papers/arxiv_2401_03355/CohomologicalPeriod.lean)
+- `algebraic-geometry`: [`arxiv/2401.03964/Papers/arxiv_2401_03964/WellBalancedScheme.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.03964/Papers/arxiv_2401_03964/WellBalancedScheme.lean)
+- `analysis`: [`arxiv/2401.00567/Papers/arxiv_2401_00567/HardyCircleAux.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.00567/Papers/arxiv_2401_00567/HardyCircleAux.lean)
+- `analysis`: [`arxiv/2401.00567/Papers/arxiv_2401_00567/HardyCobounded.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.00567/Papers/arxiv_2401_00567/HardyCobounded.lean)
+- `analysis`: [`arxiv/2401.00567/Papers/arxiv_2401_00567/HardyConvergence.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.00567/Papers/arxiv_2401_00567/HardyConvergence.lean)
+- `category-theory`: [`arxiv/2401.01071/Papers/arxiv_2401_01071/RealEnrichedCat.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.01071/Papers/arxiv_2401_01071/RealEnrichedCat.lean)
+- `category-theory`: [`arxiv/2401.01071/Papers/arxiv_2401_01071/YonedaCartesianClosed.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.01071/Papers/arxiv_2401_01071/YonedaCartesianClosed.lean)
+- `category-theory`: [`arxiv/2401.01071/Papers/arxiv_2401_01071/YonedaComplete.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.01071/Papers/arxiv_2401_01071/YonedaComplete.lean)
+- `combinatorics`: [`arxiv/2401.00724/Papers/arxiv_2401_00724/Matching.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.00724/Papers/arxiv_2401_00724/Matching.lean)
+- `combinatorics`: [`arxiv/2401.00748/Papers/arxiv_2401_00748/BipartiteLattice.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.00748/Papers/arxiv_2401_00748/BipartiteLattice.lean)
+- `combinatorics`: [`arxiv/2401.01687/Papers/arxiv_2401_01687/CombinatorialProofs.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.01687/Papers/arxiv_2401_01687/CombinatorialProofs.lean)
+- `computer-science-verification`: [`arxiv/2401.05841/Papers/arxiv_2401_05841/VattaniAutomaton.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.05841/Papers/arxiv_2401_05841/VattaniAutomaton.lean)
+- `computer-science-verification`: [`arxiv/2401.06596/Papers/arxiv_2401_06596/ParityTreeAutomata.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.06596/Papers/arxiv_2401_06596/ParityTreeAutomata.lean)
+- `computer-science-verification`: [`arxiv/2401.09222/Papers/arxiv_2401_09222/LambdaMax.lean`](https://github.com/google-deepmind/formal-papers-2024/blob/ddfd8d4fc6153b3db68d4d48a269a10cba85e6a3/arxiv/2401.09222/Papers/arxiv_2401_09222/LambdaMax.lean)

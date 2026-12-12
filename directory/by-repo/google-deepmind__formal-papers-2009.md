@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2009
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26`
-- **Formal Proof Files:** `489` (out of `860` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `718bb5295683880848fc51030af551ba21656ee4`
+- **Formal Proof Files:** `489` (out of `861` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2009.jsonl.gz` (8.9 KB)
-- **Upstream Git Size:** `1.47 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T18:07:21Z`
+- **Upstream Git Size:** `1.48 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:31:01Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2009 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`arxiv/0904.0226/Papers/arxiv_0904_0226/IdealARQ.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0904.0226/Papers/arxiv_0904_0226/IdealARQ.lean)
-- `algebra`: [`arxiv/0906.1406/Papers/arxiv_0906_1406/GroupInverse.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0906.1406/Papers/arxiv_0906_1406/GroupInverse.lean)
-- `algebra`: [`arxiv/0906.5055/Papers/arxiv_0906_5055/PolynomialHullAndHoles.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0906.5055/Papers/arxiv_0906_5055/PolynomialHullAndHoles.lean)
-- `algebraic-geometry`: [`arxiv/0904.0538/Papers/arxiv_0904_0538/DivisorBox.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0904.0538/Papers/arxiv_0904_0538/DivisorBox.lean)
-- `algebraic-geometry`: [`arxiv/0909.0361/Papers/arxiv_0909_0361/GrassmannianToricBridge.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0909.0361/Papers/arxiv_0909_0361/GrassmannianToricBridge.lean)
-- `algebraic-geometry`: [`arxiv/0909.0361/Papers/arxiv_0909_0361/ToricCompatibility.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0909.0361/Papers/arxiv_0909_0361/ToricCompatibility.lean)
-- `analysis`: [`arxiv/0901.0015/Papers/arxiv_0901_0015/FourierConvolution.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0901.0015/Papers/arxiv_0901_0015/FourierConvolution.lean)
-- `analysis`: [`arxiv/0903.2821/Papers/arxiv_0903_2821/HardyLittlewood.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0903.2821/Papers/arxiv_0903_2821/HardyLittlewood.lean)
-- `analysis`: [`arxiv/0904.3954/Papers/arxiv_0904_3954/SpectralDecomposition.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0904.3954/Papers/arxiv_0904_3954/SpectralDecomposition.lean)
-- `category-theory`: [`arxiv/0909.5313/Papers/arxiv_0909_5313/AbelianCayley.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0909.5313/Papers/arxiv_0909_5313/AbelianCayley.lean)
-- `category-theory`: [`arxiv/0909.5313/Papers/arxiv_0909_5313/AbelianPermAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0909.5313/Papers/arxiv_0909_5313/AbelianPermAlgebra.lean)
-- `category-theory`: [`arxiv/0909.5313/Papers/arxiv_0909_5313/AbelianRPP.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0909.5313/Papers/arxiv_0909_5313/AbelianRPP.lean)
-- `combinatorics`: [`arxiv/0903.0843/Papers/arxiv_0903_0843/MatchingSharing.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0903.0843/Papers/arxiv_0903_0843/MatchingSharing.lean)
-- `combinatorics`: [`arxiv/0904.0538/Papers/arxiv_0904_0538/AppendixLattice.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0904.0538/Papers/arxiv_0904_0538/AppendixLattice.lean)
-- `combinatorics`: [`arxiv/0910.0281/Papers/arxiv_0910_0281/HypergraphOrientation.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0910.0281/Papers/arxiv_0910_0281/HypergraphOrientation.lean)
-- `formalized-papers-general`: [`arxiv/0901.0015/Papers/arxiv_0901_0015/ConvolutionConvergence.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0901.0015/Papers/arxiv_0901_0015/ConvolutionConvergence.lean)
-- `formalized-papers-general`: [`arxiv/0901.0015/Papers/arxiv_0901_0015/ConvolutionOperators.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0901.0015/Papers/arxiv_0901_0015/ConvolutionOperators.lean)
-- `formalized-papers-general`: [`arxiv/0901.0015/Papers/arxiv_0901_0015/Distortion.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/3a9c8002c3967a5cdcd89b3e84edee8fe67dcd26/arxiv/0901.0015/Papers/arxiv_0901_0015/Distortion.lean)
+- `algebra`: [`arxiv/0904.0226/Papers/arxiv_0904_0226/IdealARQ.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0904.0226/Papers/arxiv_0904_0226/IdealARQ.lean)
+- `algebra`: [`arxiv/0906.1406/Papers/arxiv_0906_1406/GroupInverse.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0906.1406/Papers/arxiv_0906_1406/GroupInverse.lean)
+- `algebra`: [`arxiv/0906.5055/Papers/arxiv_0906_5055/PolynomialHullAndHoles.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0906.5055/Papers/arxiv_0906_5055/PolynomialHullAndHoles.lean)
+- `algebraic-geometry`: [`arxiv/0904.0538/Papers/arxiv_0904_0538/DivisorBox.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0904.0538/Papers/arxiv_0904_0538/DivisorBox.lean)
+- `algebraic-geometry`: [`arxiv/0909.0361/Papers/arxiv_0909_0361/GrassmannianToricBridge.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0909.0361/Papers/arxiv_0909_0361/GrassmannianToricBridge.lean)
+- `algebraic-geometry`: [`arxiv/0909.0361/Papers/arxiv_0909_0361/ToricCompatibility.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0909.0361/Papers/arxiv_0909_0361/ToricCompatibility.lean)
+- `analysis`: [`arxiv/0901.0015/Papers/arxiv_0901_0015/FourierConvolution.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0901.0015/Papers/arxiv_0901_0015/FourierConvolution.lean)
+- `analysis`: [`arxiv/0903.2821/Papers/arxiv_0903_2821/HardyLittlewood.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0903.2821/Papers/arxiv_0903_2821/HardyLittlewood.lean)
+- `analysis`: [`arxiv/0904.3954/Papers/arxiv_0904_3954/SpectralDecomposition.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0904.3954/Papers/arxiv_0904_3954/SpectralDecomposition.lean)
+- `category-theory`: [`arxiv/0909.5313/Papers/arxiv_0909_5313/AbelianCayley.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0909.5313/Papers/arxiv_0909_5313/AbelianCayley.lean)
+- `category-theory`: [`arxiv/0909.5313/Papers/arxiv_0909_5313/AbelianPermAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0909.5313/Papers/arxiv_0909_5313/AbelianPermAlgebra.lean)
+- `category-theory`: [`arxiv/0909.5313/Papers/arxiv_0909_5313/AbelianRPP.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0909.5313/Papers/arxiv_0909_5313/AbelianRPP.lean)
+- `combinatorics`: [`arxiv/0903.0843/Papers/arxiv_0903_0843/MatchingSharing.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0903.0843/Papers/arxiv_0903_0843/MatchingSharing.lean)
+- `combinatorics`: [`arxiv/0904.0538/Papers/arxiv_0904_0538/AppendixLattice.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0904.0538/Papers/arxiv_0904_0538/AppendixLattice.lean)
+- `combinatorics`: [`arxiv/0910.0281/Papers/arxiv_0910_0281/HypergraphOrientation.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0910.0281/Papers/arxiv_0910_0281/HypergraphOrientation.lean)
+- `formalized-papers-general`: [`arxiv/0901.0015/Papers/arxiv_0901_0015/ConvolutionConvergence.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0901.0015/Papers/arxiv_0901_0015/ConvolutionConvergence.lean)
+- `formalized-papers-general`: [`arxiv/0901.0015/Papers/arxiv_0901_0015/ConvolutionOperators.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0901.0015/Papers/arxiv_0901_0015/ConvolutionOperators.lean)
+- `formalized-papers-general`: [`arxiv/0901.0015/Papers/arxiv_0901_0015/Distortion.lean`](https://github.com/google-deepmind/formal-papers-2009/blob/718bb5295683880848fc51030af551ba21656ee4/arxiv/0901.0015/Papers/arxiv_0901_0015/Distortion.lean)

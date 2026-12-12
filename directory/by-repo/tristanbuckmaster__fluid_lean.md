@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d0124689230b58b4f86e7b90ac59de06404b3b6b`
 - **Formal Proof Files:** `3,748` (out of `3,777` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tristanbuckmaster__fluid_lean.jsonl.gz` (34.6 KB)
-- **Upstream Git Size:** `18.40 MB` | **Stars:** `274` | **License:** `Unknown`
+- **Upstream Git Size:** `18.40 MB` | **Stars:** `275` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-08T04:07:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

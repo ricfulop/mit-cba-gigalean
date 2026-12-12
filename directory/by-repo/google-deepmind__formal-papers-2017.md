@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2017
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0683f27b32b0f5cb57c2f57d8566653cda687a91`
-- **Formal Proof Files:** `1,196` (out of `2,095` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `292364b00a8467e67e4d4805fbf153d61c333a78`
+- **Formal Proof Files:** `1,196` (out of `2,096` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2017.jsonl.gz` (21.5 KB)
-- **Upstream Git Size:** `8.13 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T18:07:22Z`
+- **Upstream Git Size:** `8.19 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:30:04Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2017 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`arxiv/1701.01282/Papers/arxiv_1701_01282/GroupLike.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1701.01282/Papers/arxiv_1701_01282/GroupLike.lean)
-- `algebra`: [`arxiv/1701.02147/Papers/arxiv_1701_02147/QuaternionAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1701.02147/Papers/arxiv_1701_02147/QuaternionAlgebra.lean)
-- `algebra`: [`arxiv/1702.04090/Papers/arxiv_1702_04090/PolynomialAsymptotics.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1702.04090/Papers/arxiv_1702_04090/PolynomialAsymptotics.lean)
-- `algebraic-geometry`: [`arxiv/1703.04942/Papers/arxiv_1703_04942/Approximation/ModelProblemScheme.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1703.04942/Papers/arxiv_1703_04942/Approximation/ModelProblemScheme.lean)
-- `algebraic-geometry`: [`arxiv/1712.02466/Papers/arxiv_1712_02466/GeneralScheme.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1712.02466/Papers/arxiv_1712_02466/GeneralScheme.lean)
-- `algebraic-geometry`: [`arxiv/1712.02466/Papers/arxiv_1712_02466/GeneralSchemeParams.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1712.02466/Papers/arxiv_1712_02466/GeneralSchemeParams.lean)
-- `analysis`: [`arxiv/1701.02158/Papers/arxiv_1701_02158/AnalyticSeries.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1701.02158/Papers/arxiv_1701_02158/AnalyticSeries.lean)
-- `analysis`: [`arxiv/1702.04936/Papers/arxiv_1702_04936/AreaSpectralEfficiency.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1702.04936/Papers/arxiv_1702_04936/AreaSpectralEfficiency.lean)
-- `analysis`: [`arxiv/1703.03346/Papers/arxiv_1703_03346/Hilbert.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1703.03346/Papers/arxiv_1703_03346/Hilbert.lean)
-- `category-theory`: [`arxiv/1701.00567/Papers/arxiv_1701_00567/EnrichedFunctoriality.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1701.00567/Papers/arxiv_1701_00567/EnrichedFunctoriality.lean)
-- `category-theory`: [`arxiv/1701.00567/Papers/arxiv_1701_00567/EnrichingFromOplaxMonoidal.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1701.00567/Papers/arxiv_1701_00567/EnrichingFromOplaxMonoidal.lean)
-- `category-theory`: [`arxiv/1701.00567/Papers/arxiv_1701_00567/MainEquivalenceFromEnriched.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1701.00567/Papers/arxiv_1701_00567/MainEquivalenceFromEnriched.lean)
-- `combinatorics`: [`arxiv/1701.02158/Papers/arxiv_1701_02158/CombinatorialSum.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1701.02158/Papers/arxiv_1701_02158/CombinatorialSum.lean)
-- `combinatorics`: [`arxiv/1704.08136/Papers/arxiv_1704_08136/BipartiteMatchingBFS.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1704.08136/Papers/arxiv_1704_08136/BipartiteMatchingBFS.lean)
-- `combinatorics`: [`arxiv/1704.08136/Papers/arxiv_1704_08136/BipartiteMatchingComplexity.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1704.08136/Papers/arxiv_1704_08136/BipartiteMatchingComplexity.lean)
-- `computer-science-verification`: [`arxiv/1701.00021/Papers/arxiv_1701_00021/ConsensusBounds.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1701.00021/Papers/arxiv_1701_00021/ConsensusBounds.lean)
-- `computer-science-verification`: [`arxiv/1701.00021/Papers/arxiv_1701_00021/MaxMinProtocol.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1701.00021/Papers/arxiv_1701_00021/MaxMinProtocol.lean)
-- `computer-science-verification`: [`arxiv/1701.00090/Papers/arxiv_1701_00090/ConcurrentRecourse.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/0683f27b32b0f5cb57c2f57d8566653cda687a91/arxiv/1701.00090/Papers/arxiv_1701_00090/ConcurrentRecourse.lean)
+- `algebra`: [`arxiv/1701.01282/Papers/arxiv_1701_01282/GroupLike.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1701.01282/Papers/arxiv_1701_01282/GroupLike.lean)
+- `algebra`: [`arxiv/1701.02147/Papers/arxiv_1701_02147/QuaternionAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1701.02147/Papers/arxiv_1701_02147/QuaternionAlgebra.lean)
+- `algebra`: [`arxiv/1702.04090/Papers/arxiv_1702_04090/PolynomialAsymptotics.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1702.04090/Papers/arxiv_1702_04090/PolynomialAsymptotics.lean)
+- `algebraic-geometry`: [`arxiv/1703.04942/Papers/arxiv_1703_04942/Approximation/ModelProblemScheme.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1703.04942/Papers/arxiv_1703_04942/Approximation/ModelProblemScheme.lean)
+- `algebraic-geometry`: [`arxiv/1712.02466/Papers/arxiv_1712_02466/GeneralScheme.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1712.02466/Papers/arxiv_1712_02466/GeneralScheme.lean)
+- `algebraic-geometry`: [`arxiv/1712.02466/Papers/arxiv_1712_02466/GeneralSchemeParams.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1712.02466/Papers/arxiv_1712_02466/GeneralSchemeParams.lean)
+- `analysis`: [`arxiv/1701.02158/Papers/arxiv_1701_02158/AnalyticSeries.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1701.02158/Papers/arxiv_1701_02158/AnalyticSeries.lean)
+- `analysis`: [`arxiv/1702.04936/Papers/arxiv_1702_04936/AreaSpectralEfficiency.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1702.04936/Papers/arxiv_1702_04936/AreaSpectralEfficiency.lean)
+- `analysis`: [`arxiv/1703.03346/Papers/arxiv_1703_03346/Hilbert.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1703.03346/Papers/arxiv_1703_03346/Hilbert.lean)
+- `category-theory`: [`arxiv/1701.00567/Papers/arxiv_1701_00567/EnrichedFunctoriality.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1701.00567/Papers/arxiv_1701_00567/EnrichedFunctoriality.lean)
+- `category-theory`: [`arxiv/1701.00567/Papers/arxiv_1701_00567/EnrichingFromOplaxMonoidal.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1701.00567/Papers/arxiv_1701_00567/EnrichingFromOplaxMonoidal.lean)
+- `category-theory`: [`arxiv/1701.00567/Papers/arxiv_1701_00567/MainEquivalenceFromEnriched.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1701.00567/Papers/arxiv_1701_00567/MainEquivalenceFromEnriched.lean)
+- `combinatorics`: [`arxiv/1701.02158/Papers/arxiv_1701_02158/CombinatorialSum.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1701.02158/Papers/arxiv_1701_02158/CombinatorialSum.lean)
+- `combinatorics`: [`arxiv/1704.08136/Papers/arxiv_1704_08136/BipartiteMatchingBFS.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1704.08136/Papers/arxiv_1704_08136/BipartiteMatchingBFS.lean)
+- `combinatorics`: [`arxiv/1704.08136/Papers/arxiv_1704_08136/BipartiteMatchingComplexity.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1704.08136/Papers/arxiv_1704_08136/BipartiteMatchingComplexity.lean)
+- `computer-science-verification`: [`arxiv/1701.00021/Papers/arxiv_1701_00021/ConsensusBounds.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1701.00021/Papers/arxiv_1701_00021/ConsensusBounds.lean)
+- `computer-science-verification`: [`arxiv/1701.00021/Papers/arxiv_1701_00021/MaxMinProtocol.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1701.00021/Papers/arxiv_1701_00021/MaxMinProtocol.lean)
+- `computer-science-verification`: [`arxiv/1701.00090/Papers/arxiv_1701_00090/ConcurrentRecourse.lean`](https://github.com/google-deepmind/formal-papers-2017/blob/292364b00a8467e67e4d4805fbf153d61c333a78/arxiv/1701.00090/Papers/arxiv_1701_00090/ConcurrentRecourse.lean)

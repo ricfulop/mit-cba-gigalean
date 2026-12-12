@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `af1aa38fd44e019e566bce0b5a168609a886d8e6`
 - **Formal Proof Files:** `2,009` (out of `3,430` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/facebookresearch__autoformbench.jsonl.gz` (21.6 KB)
-- **Upstream Git Size:** `2.90 MB` | **Stars:** `20` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `2.90 MB` | **Stars:** `21` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-15T05:30:27Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

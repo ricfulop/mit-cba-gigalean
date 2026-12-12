@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,410` (out of `1,452` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Lixiaoyiao__learning-theory-lean.jsonl.gz` (17.1 KB)
 - **Upstream Git Size:** `127.04 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-10T06:16:45Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-11T18:51:44Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 
 ## Agent Commands

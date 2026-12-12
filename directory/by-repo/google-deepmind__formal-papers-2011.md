@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2011
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `57dc3db1d97b43ad1e107aedaa686b0e334541e4`
-- **Formal Proof Files:** `454` (out of `813` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d434bb9af47a6e1ffbe50d8c0d24452acf415b2f`
+- **Formal Proof Files:** `454` (out of `814` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2011.jsonl.gz` (8.4 KB)
 - **Upstream Git Size:** `2.20 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T18:07:21Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:30:50Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2011 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`arxiv/1101.3398/Papers/arxiv_1101_3398/GaloisRing.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1101.3398/Papers/arxiv_1101_3398/GaloisRing.lean)
-- `algebra`: [`arxiv/1101.3398/Papers/arxiv_1101_3398/GaloisRingBase.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1101.3398/Papers/arxiv_1101_3398/GaloisRingBase.lean)
-- `algebra`: [`arxiv/1101.3398/Papers/arxiv_1101_3398/GaloisRingQuotient.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1101.3398/Papers/arxiv_1101_3398/GaloisRingQuotient.lean)
-- `algebraic-geometry`: [`arxiv/1110.5000/Papers/arxiv_1110_5000/ConcatenatedScheme.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1110.5000/Papers/arxiv_1110_5000/ConcatenatedScheme.lean)
-- `analysis`: [`arxiv/1104.2010/Papers/arxiv_1104_2010/SpectralSymmetries.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1104.2010/Papers/arxiv_1104_2010/SpectralSymmetries.lean)
-- `analysis`: [`arxiv/1104.5349/Papers/arxiv_1104_5349/ConstantHolomorphicCurvature.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1104.5349/Papers/arxiv_1104_5349/ConstantHolomorphicCurvature.lean)
-- `analysis`: [`arxiv/1105.1528/Papers/arxiv_1105_1528/SobolevEmbeddings.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1105.1528/Papers/arxiv_1105_1528/SobolevEmbeddings.lean)
-- `combinatorics`: [`arxiv/1105.4374/Papers/arxiv_1105_4374/DomainPlanarHardy.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1105.4374/Papers/arxiv_1105_4374/DomainPlanarHardy.lean)
-- `combinatorics`: [`arxiv/1106.3456/Papers/arxiv_1106_3456/UniqueColoring.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1106.3456/Papers/arxiv_1106_3456/UniqueColoring.lean)
-- `combinatorics`: [`arxiv/1106.4745/Papers/arxiv_1106_4745/CompactGraphs.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1106.4745/Papers/arxiv_1106_4745/CompactGraphs.lean)
-- `formalized-papers-general`: [`arxiv/1101.1927/Papers/arxiv_1101_1927/Defs.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1101.1927/Papers/arxiv_1101_1927/Defs.lean)
-- `formalized-papers-general`: [`arxiv/1101.1927/Papers/arxiv_1101_1927/ModelNormalization.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1101.1927/Papers/arxiv_1101_1927/ModelNormalization.lean)
-- `formalized-papers-general`: [`arxiv/1101.1927/Papers/arxiv_1101_1927/ThreeStateGrandfather.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1101.1927/Papers/arxiv_1101_1927/ThreeStateGrandfather.lean)
-- `geometry-topology`: [`arxiv/1104.2010/Papers/arxiv_1104_2010/FundamentalDomain.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1104.2010/Papers/arxiv_1104_2010/FundamentalDomain.lean)
-- `geometry-topology`: [`arxiv/1104.5337/Papers/arxiv_1104_5337/Curvature.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1104.5337/Papers/arxiv_1104_5337/Curvature.lean)
-- `geometry-topology`: [`arxiv/1104.5342/Papers/arxiv_1104_5342/F4F5Curvature.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1104.5342/Papers/arxiv_1104_5342/F4F5Curvature.lean)
-- `information-game-theory`: [`arxiv/1103.2496/Papers/arxiv_1103_2496/CapacityRegion.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1103.2496/Papers/arxiv_1103_2496/CapacityRegion.lean)
-- `information-game-theory`: [`arxiv/1103.2496/Papers/arxiv_1103_2496/CorrelatedEquilibrium.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/57dc3db1d97b43ad1e107aedaa686b0e334541e4/arxiv/1103.2496/Papers/arxiv_1103_2496/CorrelatedEquilibrium.lean)
+- `algebra`: [`arxiv/1101.3398/Papers/arxiv_1101_3398/GaloisRing.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1101.3398/Papers/arxiv_1101_3398/GaloisRing.lean)
+- `algebra`: [`arxiv/1101.3398/Papers/arxiv_1101_3398/GaloisRingBase.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1101.3398/Papers/arxiv_1101_3398/GaloisRingBase.lean)
+- `algebra`: [`arxiv/1101.3398/Papers/arxiv_1101_3398/GaloisRingQuotient.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1101.3398/Papers/arxiv_1101_3398/GaloisRingQuotient.lean)
+- `algebraic-geometry`: [`arxiv/1110.5000/Papers/arxiv_1110_5000/ConcatenatedScheme.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1110.5000/Papers/arxiv_1110_5000/ConcatenatedScheme.lean)
+- `analysis`: [`arxiv/1104.2010/Papers/arxiv_1104_2010/SpectralSymmetries.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1104.2010/Papers/arxiv_1104_2010/SpectralSymmetries.lean)
+- `analysis`: [`arxiv/1104.5349/Papers/arxiv_1104_5349/ConstantHolomorphicCurvature.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1104.5349/Papers/arxiv_1104_5349/ConstantHolomorphicCurvature.lean)
+- `analysis`: [`arxiv/1105.1528/Papers/arxiv_1105_1528/SobolevEmbeddings.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1105.1528/Papers/arxiv_1105_1528/SobolevEmbeddings.lean)
+- `combinatorics`: [`arxiv/1105.4374/Papers/arxiv_1105_4374/DomainPlanarHardy.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1105.4374/Papers/arxiv_1105_4374/DomainPlanarHardy.lean)
+- `combinatorics`: [`arxiv/1106.3456/Papers/arxiv_1106_3456/UniqueColoring.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1106.3456/Papers/arxiv_1106_3456/UniqueColoring.lean)
+- `combinatorics`: [`arxiv/1106.4745/Papers/arxiv_1106_4745/CompactGraphs.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1106.4745/Papers/arxiv_1106_4745/CompactGraphs.lean)
+- `formalized-papers-general`: [`arxiv/1101.1927/Papers/arxiv_1101_1927/Defs.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1101.1927/Papers/arxiv_1101_1927/Defs.lean)
+- `formalized-papers-general`: [`arxiv/1101.1927/Papers/arxiv_1101_1927/ModelNormalization.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1101.1927/Papers/arxiv_1101_1927/ModelNormalization.lean)
+- `formalized-papers-general`: [`arxiv/1101.1927/Papers/arxiv_1101_1927/ThreeStateGrandfather.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1101.1927/Papers/arxiv_1101_1927/ThreeStateGrandfather.lean)
+- `geometry-topology`: [`arxiv/1104.2010/Papers/arxiv_1104_2010/FundamentalDomain.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1104.2010/Papers/arxiv_1104_2010/FundamentalDomain.lean)
+- `geometry-topology`: [`arxiv/1104.5337/Papers/arxiv_1104_5337/Curvature.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1104.5337/Papers/arxiv_1104_5337/Curvature.lean)
+- `geometry-topology`: [`arxiv/1104.5342/Papers/arxiv_1104_5342/F4F5Curvature.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1104.5342/Papers/arxiv_1104_5342/F4F5Curvature.lean)
+- `information-game-theory`: [`arxiv/1103.2496/Papers/arxiv_1103_2496/CapacityRegion.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1103.2496/Papers/arxiv_1103_2496/CapacityRegion.lean)
+- `information-game-theory`: [`arxiv/1103.2496/Papers/arxiv_1103_2496/CorrelatedEquilibrium.lean`](https://github.com/google-deepmind/formal-papers-2011/blob/d434bb9af47a6e1ffbe50d8c0d24452acf415b2f/arxiv/1103.2496/Papers/arxiv_1103_2496/CorrelatedEquilibrium.lean)

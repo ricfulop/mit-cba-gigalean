@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2013
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `75d5e89d3d3b37feb1da59346fcfed71114c701d`
-- **Formal Proof Files:** `726` (out of `1,386` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `995836181b2b1a21dcf59899da1093e02b303ffd`
+- **Formal Proof Files:** `726` (out of `1,387` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2013.jsonl.gz` (13.6 KB)
-- **Upstream Git Size:** `3.14 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T18:07:21Z`
+- **Upstream Git Size:** `3.12 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:29:59Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2013 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`arxiv/1301.6349/Papers/arxiv_1301_6349/DimThreeFieldsAndErrata.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1301.6349/Papers/arxiv_1301_6349/DimThreeFieldsAndErrata.lean)
-- `algebra`: [`arxiv/1303.1364/Papers/arxiv_1303_1364/DihedralQuaternion.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1303.1364/Papers/arxiv_1303_1364/DihedralQuaternion.lean)
-- `algebra`: [`arxiv/1304.4632/Papers/arxiv_1304_4632/MetacyclicGroup.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1304.4632/Papers/arxiv_1304_4632/MetacyclicGroup.lean)
-- `algebraic-geometry`: [`arxiv/1302.0394/Papers/arxiv_1302_0394/AssociationSchemes.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1302.0394/Papers/arxiv_1302_0394/AssociationSchemes.lean)
-- `algebraic-geometry`: [`arxiv/1308.1986/Papers/arxiv_1308_1986/PerturbationScheme.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1308.1986/Papers/arxiv_1308_1986/PerturbationScheme.lean)
-- `analysis`: [`arxiv/1302.5033/Papers/arxiv_1302_5033/HarmonicCyclicEta.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1302.5033/Papers/arxiv_1302_5033/HarmonicCyclicEta.lean)
-- `analysis`: [`arxiv/1303.4458/Papers/arxiv_1303_4458/SpectralConnectivity.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1303.4458/Papers/arxiv_1303_4458/SpectralConnectivity.lean)
-- `analysis`: [`arxiv/1304.0444/Papers/arxiv_1304_0444/OperatorDefinitions.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1304.0444/Papers/arxiv_1304_0444/OperatorDefinitions.lean)
-- `category-theory`: [`arxiv/1303.1364/Papers/arxiv_1303_1364/ElementaryAbelian.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1303.1364/Papers/arxiv_1303_1364/ElementaryAbelian.lean)
-- `category-theory`: [`arxiv/1304.2472/Papers/arxiv_1304_2472/CountingFunctors.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1304.2472/Papers/arxiv_1304_2472/CountingFunctors.lean)
-- `category-theory`: [`arxiv/1307.6894/Papers/arxiv_1307_6894/OperadBackground.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1307.6894/Papers/arxiv_1307_6894/OperadBackground.lean)
-- `combinatorics`: [`arxiv/1301.5171/Papers/arxiv_1301_5171/BipartiteMatching.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1301.5171/Papers/arxiv_1301_5171/BipartiteMatching.lean)
-- `combinatorics`: [`arxiv/1301.5171/Papers/arxiv_1301_5171/PosetDescent.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1301.5171/Papers/arxiv_1301_5171/PosetDescent.lean)
-- `combinatorics`: [`arxiv/1303.1039/Papers/arxiv_1303_1039/SubcubicCase1Coloring.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1303.1039/Papers/arxiv_1303_1039/SubcubicCase1Coloring.lean)
-- `computer-science-verification`: [`arxiv/1302.3901/Papers/arxiv_1302_3901/TransientProtocol.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1302.3901/Papers/arxiv_1302_3901/TransientProtocol.lean)
-- `computer-science-verification`: [`arxiv/1303.3262/Papers/arxiv_1303_3262/Protocol.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1303.3262/Papers/arxiv_1303_3262/Protocol.lean)
-- `computer-science-verification`: [`arxiv/1306.3604/Papers/arxiv_1306_3604/RangeCompression.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1306.3604/Papers/arxiv_1306_3604/RangeCompression.lean)
-- `formalized-papers-general`: [`arxiv/1301.4314/Papers/arxiv_1301_4314/IdempotentPerturbation.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/75d5e89d3d3b37feb1da59346fcfed71114c701d/arxiv/1301.4314/Papers/arxiv_1301_4314/IdempotentPerturbation.lean)
+- `algebra`: [`arxiv/1301.6349/Papers/arxiv_1301_6349/DimThreeFieldsAndErrata.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1301.6349/Papers/arxiv_1301_6349/DimThreeFieldsAndErrata.lean)
+- `algebra`: [`arxiv/1303.1364/Papers/arxiv_1303_1364/DihedralQuaternion.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1303.1364/Papers/arxiv_1303_1364/DihedralQuaternion.lean)
+- `algebra`: [`arxiv/1304.4632/Papers/arxiv_1304_4632/MetacyclicGroup.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1304.4632/Papers/arxiv_1304_4632/MetacyclicGroup.lean)
+- `algebraic-geometry`: [`arxiv/1302.0394/Papers/arxiv_1302_0394/AssociationSchemes.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1302.0394/Papers/arxiv_1302_0394/AssociationSchemes.lean)
+- `algebraic-geometry`: [`arxiv/1308.1986/Papers/arxiv_1308_1986/PerturbationScheme.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1308.1986/Papers/arxiv_1308_1986/PerturbationScheme.lean)
+- `analysis`: [`arxiv/1302.5033/Papers/arxiv_1302_5033/HarmonicCyclicEta.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1302.5033/Papers/arxiv_1302_5033/HarmonicCyclicEta.lean)
+- `analysis`: [`arxiv/1303.4458/Papers/arxiv_1303_4458/SpectralConnectivity.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1303.4458/Papers/arxiv_1303_4458/SpectralConnectivity.lean)
+- `analysis`: [`arxiv/1304.0444/Papers/arxiv_1304_0444/OperatorDefinitions.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1304.0444/Papers/arxiv_1304_0444/OperatorDefinitions.lean)
+- `category-theory`: [`arxiv/1303.1364/Papers/arxiv_1303_1364/ElementaryAbelian.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1303.1364/Papers/arxiv_1303_1364/ElementaryAbelian.lean)
+- `category-theory`: [`arxiv/1304.2472/Papers/arxiv_1304_2472/CountingFunctors.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1304.2472/Papers/arxiv_1304_2472/CountingFunctors.lean)
+- `category-theory`: [`arxiv/1307.6894/Papers/arxiv_1307_6894/OperadBackground.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1307.6894/Papers/arxiv_1307_6894/OperadBackground.lean)
+- `combinatorics`: [`arxiv/1301.5171/Papers/arxiv_1301_5171/BipartiteMatching.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1301.5171/Papers/arxiv_1301_5171/BipartiteMatching.lean)
+- `combinatorics`: [`arxiv/1301.5171/Papers/arxiv_1301_5171/PosetDescent.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1301.5171/Papers/arxiv_1301_5171/PosetDescent.lean)
+- `combinatorics`: [`arxiv/1303.1039/Papers/arxiv_1303_1039/SubcubicCase1Coloring.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1303.1039/Papers/arxiv_1303_1039/SubcubicCase1Coloring.lean)
+- `computer-science-verification`: [`arxiv/1302.3901/Papers/arxiv_1302_3901/TransientProtocol.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1302.3901/Papers/arxiv_1302_3901/TransientProtocol.lean)
+- `computer-science-verification`: [`arxiv/1303.3262/Papers/arxiv_1303_3262/Protocol.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1303.3262/Papers/arxiv_1303_3262/Protocol.lean)
+- `computer-science-verification`: [`arxiv/1306.3604/Papers/arxiv_1306_3604/RangeCompression.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1306.3604/Papers/arxiv_1306_3604/RangeCompression.lean)
+- `formalized-papers-general`: [`arxiv/1301.4314/Papers/arxiv_1301_4314/IdempotentPerturbation.lean`](https://github.com/google-deepmind/formal-papers-2013/blob/995836181b2b1a21dcf59899da1093e02b303ffd/arxiv/1301.4314/Papers/arxiv_1301_4314/IdempotentPerturbation.lean)

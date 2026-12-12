@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/troytsv/project-lemma
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2573ba9ab82d853be0f65f2ab07500627ac54a2e`
-- **Formal Proof Files:** `901` (out of `1,672` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/troytsv__project-lemma.jsonl.gz` (9.8 KB)
-- **Upstream Git Size:** `26.38 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T13:32:44Z`
+- **Pinned Commit (`main`):** `54131d869697a4716ca49bef9666dda5fcf381c5`
+- **Formal Proof Files:** `1,043` (out of `1,901` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/troytsv__project-lemma.jsonl.gz` (11.2 KB)
+- **Upstream Git Size:** `27.98 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T23:56:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The gap-vertex number of generalized Petersen graphs.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch troytsv/project-lemma --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`combinatorics`](../by-domain/combinatorics.md) | 818 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 960 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 47 |
 | [`analysis`](../by-domain/analysis.md) | 11 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 8 |
@@ -32,7 +32,7 @@ python3 scripts/gigalean.py fetch troytsv/project-lemma --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `combinatorics` | `problems` | 817 |
+| `combinatorics` | `problems` | 959 |
 | `theoretical-physics-quantum-gravity` | `problems` | 47 |
 | `analysis` | `problems` | 11 |
 | `linear-representation` | `problems` | 8 |
@@ -46,21 +46,21 @@ python3 scripts/gigalean.py fetch troytsv/project-lemma --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`problems/002-cover-40-12-2/formal/AnchorGroup.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/002-cover-40-12-2/formal/AnchorGroup.lean)
-- `algebra`: [`problems/002-cover-40-12-2/formal/PackedGroup.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/002-cover-40-12-2/formal/PackedGroup.lean)
-- `algebra`: [`problems/005-interval-semigroup-chomp/formal/IdealColumns.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/005-interval-semigroup-chomp/formal/IdealColumns.lean)
-- `analysis`: [`problems/005-interval-semigroup-chomp/Statement.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/005-interval-semigroup-chomp/Statement.lean)
-- `analysis`: [`problems/005-interval-semigroup-chomp/formal/Chomp.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/005-interval-semigroup-chomp/formal/Chomp.lean)
-- `analysis`: [`problems/005-interval-semigroup-chomp/formal/FastChomp.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/005-interval-semigroup-chomp/formal/FastChomp.lean)
-- `combinatorics`: [`docs/papers/002/Statement.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/docs/papers/002/Statement.lean)
-- `combinatorics`: [`problems/002-cover-40-12-2/checkpoint2/bipartite/Scaled.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/002-cover-40-12-2/checkpoint2/bipartite/Scaled.lean)
-- `combinatorics`: [`problems/002-cover-40-12-2/checkpoint2/low-count/Population.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/002-cover-40-12-2/checkpoint2/low-count/Population.lean)
-- `geometry-topology`: [`problems/002-cover-40-12-2/formal/EightAffine.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/002-cover-40-12-2/formal/EightAffine.lean)
-- `geometry-topology`: [`problems/002-cover-40-12-2/formal/EightAffineGeometry.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/002-cover-40-12-2/formal/EightAffineGeometry.lean)
-- `geometry-topology`: [`problems/002-cover-40-12-2/formal/NineAffine.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/002-cover-40-12-2/formal/NineAffine.lean)
-- `information-game-theory`: [`problems/002-cover-40-12-2/formal/NearSpareCapacity.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/002-cover-40-12-2/formal/NearSpareCapacity.lean)
-- `information-game-theory`: [`problems/002-cover-40-12-2/formal/PencilCapacity.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/002-cover-40-12-2/formal/PencilCapacity.lean)
-- `linear-representation`: [`problems/016-petersen-gap-conjecture/formal/CharacterColour.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/016-petersen-gap-conjecture/formal/CharacterColour.lean)
-- `linear-representation`: [`problems/016-petersen-gap-conjecture/formal/CharacterDefs.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/016-petersen-gap-conjecture/formal/CharacterDefs.lean)
-- `linear-representation`: [`problems/016-petersen-gap-conjecture/formal/CharacterLabel.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/016-petersen-gap-conjecture/formal/CharacterLabel.lean)
-- `number-theory`: [`problems/016-petersen-gap-conjecture/formal/CharacterArithmetic.lean`](https://github.com/troytsv/project-lemma/blob/2573ba9ab82d853be0f65f2ab07500627ac54a2e/problems/016-petersen-gap-conjecture/formal/CharacterArithmetic.lean)
+- `algebra`: [`problems/002-cover-40-12-2/formal/AnchorGroup.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/002-cover-40-12-2/formal/AnchorGroup.lean)
+- `algebra`: [`problems/002-cover-40-12-2/formal/PackedGroup.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/002-cover-40-12-2/formal/PackedGroup.lean)
+- `algebra`: [`problems/005-interval-semigroup-chomp/formal/IdealColumns.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/005-interval-semigroup-chomp/formal/IdealColumns.lean)
+- `analysis`: [`problems/005-interval-semigroup-chomp/Statement.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/005-interval-semigroup-chomp/Statement.lean)
+- `analysis`: [`problems/005-interval-semigroup-chomp/formal/Chomp.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/005-interval-semigroup-chomp/formal/Chomp.lean)
+- `analysis`: [`problems/005-interval-semigroup-chomp/formal/FastChomp.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/005-interval-semigroup-chomp/formal/FastChomp.lean)
+- `combinatorics`: [`docs/papers/002/Statement.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/docs/papers/002/Statement.lean)
+- `combinatorics`: [`problems/002-cover-40-12-2/checkpoint2/bipartite/Scaled.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/002-cover-40-12-2/checkpoint2/bipartite/Scaled.lean)
+- `combinatorics`: [`problems/002-cover-40-12-2/checkpoint2/low-count/Population.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/002-cover-40-12-2/checkpoint2/low-count/Population.lean)
+- `geometry-topology`: [`problems/002-cover-40-12-2/formal/EightAffine.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/002-cover-40-12-2/formal/EightAffine.lean)
+- `geometry-topology`: [`problems/002-cover-40-12-2/formal/EightAffineGeometry.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/002-cover-40-12-2/formal/EightAffineGeometry.lean)
+- `geometry-topology`: [`problems/002-cover-40-12-2/formal/NineAffine.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/002-cover-40-12-2/formal/NineAffine.lean)
+- `information-game-theory`: [`problems/002-cover-40-12-2/formal/NearSpareCapacity.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/002-cover-40-12-2/formal/NearSpareCapacity.lean)
+- `information-game-theory`: [`problems/002-cover-40-12-2/formal/PencilCapacity.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/002-cover-40-12-2/formal/PencilCapacity.lean)
+- `linear-representation`: [`problems/016-petersen-gap-conjecture/formal/CharacterColour.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/016-petersen-gap-conjecture/formal/CharacterColour.lean)
+- `linear-representation`: [`problems/016-petersen-gap-conjecture/formal/CharacterDefs.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/016-petersen-gap-conjecture/formal/CharacterDefs.lean)
+- `linear-representation`: [`problems/016-petersen-gap-conjecture/formal/CharacterLabel.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/016-petersen-gap-conjecture/formal/CharacterLabel.lean)
+- `number-theory`: [`problems/016-petersen-gap-conjecture/formal/CharacterArithmetic.lean`](https://github.com/troytsv/project-lemma/blob/54131d869697a4716ca49bef9666dda5fcf381c5/problems/016-petersen-gap-conjecture/formal/CharacterArithmetic.lean)

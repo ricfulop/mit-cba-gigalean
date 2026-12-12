@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/cenozoic-works/rhone-theory
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `70929f6570b87bfa989a64a2038a80e4b825a83c`
+- **Pinned Commit (`main`):** `d99f66a730569e5b693eb6bc59b58a5e66da2978`
 - **Formal Proof Files:** `4,675` (out of `4,809` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cenozoic-works__rhone-theory.jsonl.gz` (60.1 KB)
-- **Upstream Git Size:** `13.00 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-11T12:19:59Z`
+- **Upstream Git Size:** `11.76 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-12T04:18:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Deterministic limit of trait-substitution chains: the canonical equation of adaptive dynamics.
 
 ## Agent Commands
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch cenozoic-works/rhone-theory --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Rhone/Algebra.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Rhone/Algebra.lean)
-- `algebra`: [`Rhone/Algebra/Assembly/Transpose.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Rhone/Algebra/Assembly/Transpose.lean)
-- `algebra`: [`Rhone/Algebra/BilinearForm/Multiplicity.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Rhone/Algebra/BilinearForm/Multiplicity.lean)
-- `analysis`: [`Palomar/MoranHahnSpectralBasis/Challenge.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Palomar/MoranHahnSpectralBasis/Challenge.lean)
-- `analysis`: [`Palomar/MoranHahnSpectralBasis/Solution.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Palomar/MoranHahnSpectralBasis/Solution.lean)
-- `analysis`: [`Rhone/Analysis/BinomialPoissonCorrection.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Rhone/Analysis/BinomialPoissonCorrection.lean)
-- `combinatorics`: [`Rhone/Coalescent/Duality/AncestralSelectionGraph.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Rhone/Coalescent/Duality/AncestralSelectionGraph.lean)
-- `combinatorics`: [`Rhone/Coalescent/MohleSagitov/HeavyFibreIncidence.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Rhone/Coalescent/MohleSagitov/HeavyFibreIncidence.lean)
-- `combinatorics`: [`Rhone/Coalescent/MohleSagitov/XiGenerator/HeavyFibreIncidence.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Rhone/Coalescent/MohleSagitov/XiGenerator/HeavyFibreIncidence.lean)
-- `computer-science-verification`: [`Palomar/LambdaCoalescentCDI/Challenge.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Palomar/LambdaCoalescentCDI/Challenge.lean)
-- `computer-science-verification`: [`Palomar/LambdaCoalescentCDI/Solution.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Palomar/LambdaCoalescentCDI/Solution.lean)
-- `computer-science-verification`: [`Rhone/Coalescent/Duality/LambdaXiGenuineRecombinationDuality.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Rhone/Coalescent/Duality/LambdaXiGenuineRecombinationDuality.lean)
-- `geometry-topology`: [`Rhone/Coalescent/Xi/InfiniteAffineClockLimit.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Rhone/Coalescent/Xi/InfiniteAffineClockLimit.lean)
-- `geometry-topology`: [`Rhone/Computation/FisherFundamental.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Rhone/Computation/FisherFundamental.lean)
-- `geometry-topology`: [`Rhone/Computation/FisherFundamentalProof.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Rhone/Computation/FisherFundamentalProof.lean)
-- `information-game-theory`: [`Rhone/Coalescent/LinkedSelection/SelectedTwoLocusBoundaryEntropy.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Rhone/Coalescent/LinkedSelection/SelectedTwoLocusBoundaryEntropy.lean)
-- `information-game-theory`: [`Rhone/Coalescent/TwoLocus/ActiveFaceEntropy.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Rhone/Coalescent/TwoLocus/ActiveFaceEntropy.lean)
-- `information-game-theory`: [`Rhone/Coalescent/TwoLocus/ActiveFaceEntropyRate.lean`](https://github.com/cenozoic-works/rhone-theory/blob/70929f6570b87bfa989a64a2038a80e4b825a83c/Rhone/Coalescent/TwoLocus/ActiveFaceEntropyRate.lean)
+- `algebra`: [`Rhone/Algebra.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Rhone/Algebra.lean)
+- `algebra`: [`Rhone/Algebra/Assembly/Transpose.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Rhone/Algebra/Assembly/Transpose.lean)
+- `algebra`: [`Rhone/Algebra/BilinearForm/Multiplicity.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Rhone/Algebra/BilinearForm/Multiplicity.lean)
+- `analysis`: [`Palomar/MoranHahnSpectralBasis/Challenge.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Palomar/MoranHahnSpectralBasis/Challenge.lean)
+- `analysis`: [`Palomar/MoranHahnSpectralBasis/Solution.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Palomar/MoranHahnSpectralBasis/Solution.lean)
+- `analysis`: [`Rhone/Analysis/BinomialPoissonCorrection.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Rhone/Analysis/BinomialPoissonCorrection.lean)
+- `combinatorics`: [`Rhone/Coalescent/Duality/AncestralSelectionGraph.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Rhone/Coalescent/Duality/AncestralSelectionGraph.lean)
+- `combinatorics`: [`Rhone/Coalescent/MohleSagitov/HeavyFibreIncidence.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Rhone/Coalescent/MohleSagitov/HeavyFibreIncidence.lean)
+- `combinatorics`: [`Rhone/Coalescent/MohleSagitov/XiGenerator/HeavyFibreIncidence.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Rhone/Coalescent/MohleSagitov/XiGenerator/HeavyFibreIncidence.lean)
+- `computer-science-verification`: [`Palomar/LambdaCoalescentCDI/Challenge.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Palomar/LambdaCoalescentCDI/Challenge.lean)
+- `computer-science-verification`: [`Palomar/LambdaCoalescentCDI/Solution.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Palomar/LambdaCoalescentCDI/Solution.lean)
+- `computer-science-verification`: [`Rhone/Coalescent/Duality/LambdaXiGenuineRecombinationDuality.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Rhone/Coalescent/Duality/LambdaXiGenuineRecombinationDuality.lean)
+- `geometry-topology`: [`Rhone/Coalescent/Xi/InfiniteAffineClockLimit.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Rhone/Coalescent/Xi/InfiniteAffineClockLimit.lean)
+- `geometry-topology`: [`Rhone/Computation/FisherFundamental.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Rhone/Computation/FisherFundamental.lean)
+- `geometry-topology`: [`Rhone/Computation/FisherFundamentalProof.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Rhone/Computation/FisherFundamentalProof.lean)
+- `information-game-theory`: [`Rhone/Coalescent/LinkedSelection/SelectedTwoLocusBoundaryEntropy.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Rhone/Coalescent/LinkedSelection/SelectedTwoLocusBoundaryEntropy.lean)
+- `information-game-theory`: [`Rhone/Coalescent/TwoLocus/ActiveFaceEntropy.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Rhone/Coalescent/TwoLocus/ActiveFaceEntropy.lean)
+- `information-game-theory`: [`Rhone/Coalescent/TwoLocus/ActiveFaceEntropyRate.lean`](https://github.com/cenozoic-works/rhone-theory/blob/d99f66a730569e5b693eb6bc59b58a5e66da2978/Rhone/Coalescent/TwoLocus/ActiveFaceEntropyRate.lean)

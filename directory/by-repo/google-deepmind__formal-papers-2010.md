@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2010
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `51564705e8e013a69b20f48e616601b783d56412`
-- **Formal Proof Files:** `658` (out of `1,101` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d8b2ba32c2cf65ed057414222d0583532ec26d05`
+- **Formal Proof Files:** `659` (out of `1,103` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2010.jsonl.gz` (11.3 KB)
-- **Upstream Git Size:** `1.92 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T18:07:21Z`
+- **Upstream Git Size:** `1.95 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:05:11Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -21,7 +21,7 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2010 --dest .cac
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 545 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 23 |
 | [`algebra`](../by-domain/algebra.md) | 16 |
-| [`analysis`](../by-domain/analysis.md) | 12 |
+| [`analysis`](../by-domain/analysis.md) | 13 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 11 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 9 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 7 |
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2010 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`arxiv/1001.0464/Papers/arxiv_1001_0464/GadgetAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1001.0464/Papers/arxiv_1001_0464/GadgetAlgebra.lean)
-- `algebra`: [`arxiv/1001.0464/Papers/arxiv_1001_0464/RealCaseAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1001.0464/Papers/arxiv_1001_0464/RealCaseAlgebra.lean)
-- `algebra`: [`arxiv/1002.3897/Papers/arxiv_1002_3897/PolynomialRigidity.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1002.3897/Papers/arxiv_1002_3897/PolynomialRigidity.lean)
-- `analysis`: [`arxiv/1001.4987/Papers/arxiv_1001_4987/DFJ25Analytic.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1001.4987/Papers/arxiv_1001_4987/DFJ25Analytic.lean)
-- `analysis`: [`arxiv/1002.3897/Papers/arxiv_1002_3897/RiemannianWitness.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1002.3897/Papers/arxiv_1002_3897/RiemannianWitness.lean)
-- `analysis`: [`arxiv/1003.3166/Papers/arxiv_1003_3166/HardyLittlewood.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1003.3166/Papers/arxiv_1003_3166/HardyLittlewood.lean)
-- `combinatorics`: [`arxiv/1001.0464/Papers/arxiv_1001_0464/CirculantInterp.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1001.0464/Papers/arxiv_1001_0464/CirculantInterp.lean)
-- `combinatorics`: [`arxiv/1001.0464/Papers/arxiv_1001_0464/CirculantRing.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1001.0464/Papers/arxiv_1001_0464/CirculantRing.lean)
-- `combinatorics`: [`arxiv/1001.0464/Papers/arxiv_1001_0464/PlanarFaces.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1001.0464/Papers/arxiv_1001_0464/PlanarFaces.lean)
-- `computer-science-verification`: [`arxiv/1001.0117/Papers/arxiv_1001_0117/InstanceCompression.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1001.0117/Papers/arxiv_1001_0117/InstanceCompression.lean)
-- `computer-science-verification`: [`arxiv/1001.0117/Papers/arxiv_1001_0117/TuringVsManyOne.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1001.0117/Papers/arxiv_1001_0117/TuringVsManyOne.lean)
-- `computer-science-verification`: [`arxiv/1001.2160/Papers/arxiv_1001_2160/Turing.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1001.2160/Papers/arxiv_1001_2160/Turing.lean)
-- `formalized-papers-general`: [`arxiv/1001.0117/Papers/arxiv_1001_0117/BlumMicaliGL.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1001.0117/Papers/arxiv_1001_0117/BlumMicaliGL.lean)
-- `formalized-papers-general`: [`arxiv/1001.0117/Papers/arxiv_1001_0117/BlumMicaliPRG.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1001.0117/Papers/arxiv_1001_0117/BlumMicaliPRG.lean)
-- `formalized-papers-general`: [`arxiv/1001.0117/Papers/arxiv_1001_0117/Defs.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1001.0117/Papers/arxiv_1001_0117/Defs.lean)
-- `geometry-topology`: [`arxiv/1001.4987/Papers/arxiv_1001_4987/DegreeOneAndAffine.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1001.4987/Papers/arxiv_1001_4987/DegreeOneAndAffine.lean)
-- `geometry-topology`: [`arxiv/1007.2701/Papers/arxiv_1007_2701/ConstrainedCurvature.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1007.2701/Papers/arxiv_1007_2701/ConstrainedCurvature.lean)
-- `geometry-topology`: [`arxiv/1008.3596/Papers/arxiv_1008_3596/CoeffParamHomotopy.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/51564705e8e013a69b20f48e616601b783d56412/arxiv/1008.3596/Papers/arxiv_1008_3596/CoeffParamHomotopy.lean)
+- `algebra`: [`arxiv/1001.0464/Papers/arxiv_1001_0464/GadgetAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1001.0464/Papers/arxiv_1001_0464/GadgetAlgebra.lean)
+- `algebra`: [`arxiv/1001.0464/Papers/arxiv_1001_0464/RealCaseAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1001.0464/Papers/arxiv_1001_0464/RealCaseAlgebra.lean)
+- `algebra`: [`arxiv/1002.3897/Papers/arxiv_1002_3897/PolynomialRigidity.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1002.3897/Papers/arxiv_1002_3897/PolynomialRigidity.lean)
+- `analysis`: [`arxiv/1001.4987/Papers/arxiv_1001_4987/DFJ25Analytic.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1001.4987/Papers/arxiv_1001_4987/DFJ25Analytic.lean)
+- `analysis`: [`arxiv/1002.3897/Papers/arxiv_1002_3897/RiemannianWitness.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1002.3897/Papers/arxiv_1002_3897/RiemannianWitness.lean)
+- `analysis`: [`arxiv/1003.3166/Papers/arxiv_1003_3166/HardyLittlewood.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1003.3166/Papers/arxiv_1003_3166/HardyLittlewood.lean)
+- `combinatorics`: [`arxiv/1001.0464/Papers/arxiv_1001_0464/CirculantInterp.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1001.0464/Papers/arxiv_1001_0464/CirculantInterp.lean)
+- `combinatorics`: [`arxiv/1001.0464/Papers/arxiv_1001_0464/CirculantRing.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1001.0464/Papers/arxiv_1001_0464/CirculantRing.lean)
+- `combinatorics`: [`arxiv/1001.0464/Papers/arxiv_1001_0464/PlanarFaces.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1001.0464/Papers/arxiv_1001_0464/PlanarFaces.lean)
+- `computer-science-verification`: [`arxiv/1001.0117/Papers/arxiv_1001_0117/InstanceCompression.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1001.0117/Papers/arxiv_1001_0117/InstanceCompression.lean)
+- `computer-science-verification`: [`arxiv/1001.0117/Papers/arxiv_1001_0117/TuringVsManyOne.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1001.0117/Papers/arxiv_1001_0117/TuringVsManyOne.lean)
+- `computer-science-verification`: [`arxiv/1001.2160/Papers/arxiv_1001_2160/Turing.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1001.2160/Papers/arxiv_1001_2160/Turing.lean)
+- `formalized-papers-general`: [`arxiv/1001.0117/Papers/arxiv_1001_0117/BlumMicaliGL.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1001.0117/Papers/arxiv_1001_0117/BlumMicaliGL.lean)
+- `formalized-papers-general`: [`arxiv/1001.0117/Papers/arxiv_1001_0117/BlumMicaliPRG.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1001.0117/Papers/arxiv_1001_0117/BlumMicaliPRG.lean)
+- `formalized-papers-general`: [`arxiv/1001.0117/Papers/arxiv_1001_0117/Defs.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1001.0117/Papers/arxiv_1001_0117/Defs.lean)
+- `geometry-topology`: [`arxiv/1001.4987/Papers/arxiv_1001_4987/DegreeOneAndAffine.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1001.4987/Papers/arxiv_1001_4987/DegreeOneAndAffine.lean)
+- `geometry-topology`: [`arxiv/1007.2701/Papers/arxiv_1007_2701/ConstrainedCurvature.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1007.2701/Papers/arxiv_1007_2701/ConstrainedCurvature.lean)
+- `geometry-topology`: [`arxiv/1008.3596/Papers/arxiv_1008_3596/CoeffParamHomotopy.lean`](https://github.com/google-deepmind/formal-papers-2010/blob/d8b2ba32c2cf65ed057414222d0583532ec26d05/arxiv/1008.3596/Papers/arxiv_1008_3596/CoeffParamHomotopy.lean)

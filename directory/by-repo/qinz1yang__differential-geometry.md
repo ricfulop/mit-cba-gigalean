@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/qinz1yang/differential-geometry
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `13c41a632efb8fbf93101c8a20f2a9214ab33240`
-- **Formal Proof Files:** `28,773` (out of `29,115` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/qinz1yang__differential-geometry__part01.jsonl.gz`, `index/repos/qinz1yang__differential-geometry__part02.jsonl.gz` (348.9 KB)
-- **Upstream Git Size:** `230.13 MB` | **Stars:** `89` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-11-13T20:17:58Z`
+- **Pinned Commit (`main`):** `260d78bde1734eea2c25ed8b015c254d680f481f`
+- **Formal Proof Files:** `27,130` (out of `27,474` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/qinz1yang__differential-geometry__part01.jsonl.gz`, `index/repos/qinz1yang__differential-geometry__part02.jsonl.gz` (335.8 KB)
+- **Upstream Git Size:** `295.99 MB` | **Stars:** `89` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T20:56:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,51 +18,49 @@ python3 scripts/gigalean.py fetch qinz1yang/differential-geometry --dest .cache/
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 24,180 |
-| [`analysis`](../by-domain/analysis.md) | 4,074 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 216 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 132 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 21,854 |
+| [`analysis`](../by-domain/analysis.md) | 4,973 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 145 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 94 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 45 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 12 |
-| [`number-theory`](../by-domain/number-theory.md) | 7 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 7 |
-| [`algebra`](../by-domain/algebra.md) | 4 |
-| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 2 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 42 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 9 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 6 |
+| [`number-theory`](../by-domain/number-theory.md) | 4 |
+| [`algebra`](../by-domain/algebra.md) | 2 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `geometry-topology` | `DifferentialGeometry` | 24,180 |
-| `analysis` | `DifferentialGeometry` | 4,074 |
-| `formalized-papers-general` | `DifferentialGeometry` | 215 |
-| `linear-representation` | `DifferentialGeometry` | 132 |
+| `geometry-topology` | `DifferentialGeometry` | 21,854 |
+| `analysis` | `DifferentialGeometry` | 4,973 |
+| `formalized-papers-general` | `DifferentialGeometry` | 144 |
 | `theoretical-physics-quantum-gravity` | `DifferentialGeometry` | 94 |
-| `combinatorics` | `DifferentialGeometry` | 45 |
-| `optimization-numerical` | `DifferentialGeometry` | 12 |
-| `tensors-ml-gpu` | `DifferentialGeometry` | 7 |
-| `number-theory` | `DifferentialGeometry` | 7 |
-| `algebra` | `DifferentialGeometry` | 4 |
-| `measure-dynamics` | `DifferentialGeometry` | 2 |
+| `combinatorics` | `DifferentialGeometry` | 42 |
+| `optimization-numerical` | `DifferentialGeometry` | 9 |
+| `linear-representation` | `DifferentialGeometry` | 6 |
+| `number-theory` | `DifferentialGeometry` | 4 |
+| `algebra` | `DifferentialGeometry` | 2 |
 | `formalized-papers-general` | `Root` | 1 |
+| `tensors-ml-gpu` | `DifferentialGeometry` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`DifferentialGeometry/Bundle/VectorField/Basic.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/Bundle/VectorField/Basic.lean)
-- `algebra`: [`DifferentialGeometry/Bundle/VectorField/Pushforward.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/Bundle/VectorField/Pushforward.lean)
-- `algebra`: [`DifferentialGeometry/External/CanonicalTopology/LinearAlgebra/Orientation.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/External/CanonicalTopology/LinearAlgebra/Orientation.lean)
-- `analysis`: [`DifferentialGeometry/Analysis/Analytic/CompactLaplaceF3B1.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/Analysis/Analytic/CompactLaplaceF3B1.lean)
-- `analysis`: [`DifferentialGeometry/Analysis/Analytic/GaussianCinftyF3B1.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/Analysis/Analytic/GaussianCinftyF3B1.lean)
-- `analysis`: [`DifferentialGeometry/Analysis/Analytic/GaussianMollifierF3B1.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/Analysis/Analytic/GaussianMollifierF3B1.lean)
-- `combinatorics`: [`DifferentialGeometry/External/CanonicalTopology/Topology/LoopSpace/SpanningDisk.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/External/CanonicalTopology/Topology/LoopSpace/SpanningDisk.lean)
-- `combinatorics`: [`DifferentialGeometry/External/GraphCoveringTheory/Kurosh.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/External/GraphCoveringTheory/Kurosh.lean)
-- `combinatorics`: [`DifferentialGeometry/External/GraphCoveringTheory/KuroshActive.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/External/GraphCoveringTheory/KuroshActive.lean)
-- `formalized-papers-general`: [`DifferentialGeometry.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry.lean)
-- `formalized-papers-general`: [`DifferentialGeometry/Bundle/Associated/Equivariant.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/Bundle/Associated/Equivariant.lean)
-- `formalized-papers-general`: [`DifferentialGeometry/Bundle/Associated/FiberBundle.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/Bundle/Associated/FiberBundle.lean)
-- `geometry-topology`: [`DifferentialGeometry/Bundle/Homotopy.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/Bundle/Homotopy.lean)
-- `geometry-topology`: [`DifferentialGeometry/Bundle/ProjectiveSpace/Tautological.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/Bundle/ProjectiveSpace/Tautological.lean)
-- `geometry-topology`: [`DifferentialGeometry/Compat/Ch567/Topology/ThreeManifold/ConnectedSum/OppositeSumOrientation.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/Compat/Ch567/Topology/ThreeManifold/ConnectedSum/OppositeSumOrientation.lean)
-- `linear-representation`: [`DifferentialGeometry/Bundle/TensorProduct.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/Bundle/TensorProduct.lean)
-- `linear-representation`: [`DifferentialGeometry/Bundle/VectorField/LieBracket.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/Bundle/VectorField/LieBracket.lean)
-- `linear-representation`: [`DifferentialGeometry/Compat/Ch567/Tensor/LinearAlgebra/ComplexDeterminant.lean`](https://github.com/qinz1yang/differential-geometry/blob/13c41a632efb8fbf93101c8a20f2a9214ab33240/DifferentialGeometry/Compat/Ch567/Tensor/LinearAlgebra/ComplexDeterminant.lean)
+- `algebra`: [`DifferentialGeometry/External/CanonicalTopology/LinearAlgebra/Orientation.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/External/CanonicalTopology/LinearAlgebra/Orientation.lean)
+- `algebra`: [`DifferentialGeometry/External/CanonicalTopology/Topology/Algebra/Module/Pairing.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/External/CanonicalTopology/Topology/Algebra/Module/Pairing.lean)
+- `analysis`: [`DifferentialGeometry/Analysis/Analytic/AnalyticTensorApproximation.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/Analysis/Analytic/AnalyticTensorApproximation.lean)
+- `analysis`: [`DifferentialGeometry/Analysis/Analytic/CompactlySupportedLaplaceTransform.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/Analysis/Analytic/CompactlySupportedLaplaceTransform.lean)
+- `analysis`: [`DifferentialGeometry/Analysis/Asymptotics.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/Analysis/Asymptotics.lean)
+- `combinatorics`: [`DifferentialGeometry/External/CanonicalTopology/Topology/LoopSpace/SpanningDisk.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/External/CanonicalTopology/Topology/LoopSpace/SpanningDisk.lean)
+- `combinatorics`: [`DifferentialGeometry/External/GraphCoveringTheory/Kurosh.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/External/GraphCoveringTheory/Kurosh.lean)
+- `combinatorics`: [`DifferentialGeometry/External/GraphCoveringTheory/KuroshActive.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/External/GraphCoveringTheory/KuroshActive.lean)
+- `formalized-papers-general`: [`DifferentialGeometry.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry.lean)
+- `formalized-papers-general`: [`DifferentialGeometry/External/CanonicalTopology/Topology/LoopSpace/BasedCircle.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/External/CanonicalTopology/Topology/LoopSpace/BasedCircle.lean)
+- `formalized-papers-general`: [`DifferentialGeometry/External/CanonicalTopology/Topology/LoopSpace/Basic.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/External/CanonicalTopology/Topology/LoopSpace/Basic.lean)
+- `geometry-topology`: [`DifferentialGeometry/External/CanonicalTopology/Analysis/LocalDerivativeHomotopy.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/External/CanonicalTopology/Analysis/LocalDerivativeHomotopy.lean)
+- `geometry-topology`: [`DifferentialGeometry/External/CanonicalTopology/Topology/Homology/AffineCarriers.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/External/CanonicalTopology/Topology/Homology/AffineCarriers.lean)
+- `geometry-topology`: [`DifferentialGeometry/External/CanonicalTopology/Topology/Homology/AffineChains.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/External/CanonicalTopology/Topology/Homology/AffineChains.lean)
+- `linear-representation`: [`DifferentialGeometry/External/ClassificationOfSurfaces/Moise/PolygonalJordan.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/External/ClassificationOfSurfaces/Moise/PolygonalJordan.lean)
+- `linear-representation`: [`DifferentialGeometry/External/Schoenflies/Jordan.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/External/Schoenflies/Jordan.lean)
+- `linear-representation`: [`DifferentialGeometry/External/Schoenflies/JordanClosed.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/External/Schoenflies/JordanClosed.lean)
+- `number-theory`: [`DifferentialGeometry/External/RiemannMapping/HurwitzInjectivity.lean`](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/External/RiemannMapping/HurwitzInjectivity.lean)

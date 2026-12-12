@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2015
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1c7910177d4838e79b4771e53d8298001f435f14`
-- **Formal Proof Files:** `1,106` (out of `1,951` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `eabf051523dd1c024ff6bdbadbb167b9f8cf26fb`
+- **Formal Proof Files:** `1,106` (out of `1,952` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2015.jsonl.gz` (19.9 KB)
 - **Upstream Git Size:** `6.34 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T19:53:59Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:30:01Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2015 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`arxiv/1503.04209/Papers/arxiv_1503_04209/Polynomial.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1503.04209/Papers/arxiv_1503_04209/Polynomial.lean)
-- `algebra`: [`arxiv/1503.04988/Papers/arxiv_1503_04988/ClassicRing.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1503.04988/Papers/arxiv_1503_04988/ClassicRing.lean)
-- `algebra`: [`arxiv/1503.07541/Papers/arxiv_1503_07541/PolynomialRecast.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1503.07541/Papers/arxiv_1503_07541/PolynomialRecast.lean)
-- `algebraic-geometry`: [`arxiv/1501.03617/Papers/arxiv_1501_03617/Scheme.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1501.03617/Papers/arxiv_1501_03617/Scheme.lean)
-- `algebraic-geometry`: [`arxiv/1505.01240/Papers/arxiv_1505_01240/ModuliParameters.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1505.01240/Papers/arxiv_1505_01240/ModuliParameters.lean)
-- `algebraic-geometry`: [`arxiv/1505.01240/Papers/arxiv_1505_01240/QuadrupleModuli.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1505.01240/Papers/arxiv_1505_01240/QuadrupleModuli.lean)
-- `analysis`: [`arxiv/1502.01287/Papers/arxiv_1502_01287/WeightedSobolev.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1502.01287/Papers/arxiv_1502_01287/WeightedSobolev.lean)
-- `analysis`: [`arxiv/1503.01869/Papers/arxiv_1503_01869/OperatorIdentity.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1503.01869/Papers/arxiv_1503_01869/OperatorIdentity.lean)
-- `analysis`: [`arxiv/1503.01869/Papers/arxiv_1503_01869/QuasiPeriodicOperator.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1503.01869/Papers/arxiv_1503_01869/QuasiPeriodicOperator.lean)
-- `category-theory`: [`arxiv/1503.03461/Papers/arxiv_1503_03461/Abelian.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1503.03461/Papers/arxiv_1503_03461/Abelian.lean)
-- `combinatorics`: [`arxiv/1501.05181/Papers/arxiv_1501_05181/BinaryReconstructionTwoGraph.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1501.05181/Papers/arxiv_1501_05181/BinaryReconstructionTwoGraph.lean)
-- `combinatorics`: [`arxiv/1501.05181/Papers/arxiv_1501_05181/IncidenceMatrices.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1501.05181/Papers/arxiv_1501_05181/IncidenceMatrices.lean)
-- `combinatorics`: [`arxiv/1501.05181/Papers/arxiv_1501_05181/IncidenceMatrixRank.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1501.05181/Papers/arxiv_1501_05181/IncidenceMatrixRank.lean)
-- `computer-science-verification`: [`arxiv/1501.03617/Papers/arxiv_1501_03617/AdaptiveHuffman.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1501.03617/Papers/arxiv_1501_03617/AdaptiveHuffman.lean)
-- `computer-science-verification`: [`arxiv/1503.02920/Papers/arxiv_1503_02920/PolyTimeMaxSAT.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1503.02920/Papers/arxiv_1503_02920/PolyTimeMaxSAT.lean)
-- `computer-science-verification`: [`arxiv/1504.06565/Papers/arxiv_1504_06565/Bisimulation.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1504.06565/Papers/arxiv_1504_06565/Bisimulation.lean)
-- `formalized-papers-general`: [`arxiv/1501.00793/Papers/arxiv_1501_00793/ClassA3.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1501.00793/Papers/arxiv_1501_00793/ClassA3.lean)
-- `formalized-papers-general`: [`arxiv/1501.00793/Papers/arxiv_1501_00793/ClassA4.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/1c7910177d4838e79b4771e53d8298001f435f14/arxiv/1501.00793/Papers/arxiv_1501_00793/ClassA4.lean)
+- `algebra`: [`arxiv/1503.04209/Papers/arxiv_1503_04209/Polynomial.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1503.04209/Papers/arxiv_1503_04209/Polynomial.lean)
+- `algebra`: [`arxiv/1503.04988/Papers/arxiv_1503_04988/ClassicRing.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1503.04988/Papers/arxiv_1503_04988/ClassicRing.lean)
+- `algebra`: [`arxiv/1503.07541/Papers/arxiv_1503_07541/PolynomialRecast.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1503.07541/Papers/arxiv_1503_07541/PolynomialRecast.lean)
+- `algebraic-geometry`: [`arxiv/1501.03617/Papers/arxiv_1501_03617/Scheme.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1501.03617/Papers/arxiv_1501_03617/Scheme.lean)
+- `algebraic-geometry`: [`arxiv/1505.01240/Papers/arxiv_1505_01240/ModuliParameters.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1505.01240/Papers/arxiv_1505_01240/ModuliParameters.lean)
+- `algebraic-geometry`: [`arxiv/1505.01240/Papers/arxiv_1505_01240/QuadrupleModuli.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1505.01240/Papers/arxiv_1505_01240/QuadrupleModuli.lean)
+- `analysis`: [`arxiv/1502.01287/Papers/arxiv_1502_01287/WeightedSobolev.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1502.01287/Papers/arxiv_1502_01287/WeightedSobolev.lean)
+- `analysis`: [`arxiv/1503.01869/Papers/arxiv_1503_01869/OperatorIdentity.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1503.01869/Papers/arxiv_1503_01869/OperatorIdentity.lean)
+- `analysis`: [`arxiv/1503.01869/Papers/arxiv_1503_01869/QuasiPeriodicOperator.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1503.01869/Papers/arxiv_1503_01869/QuasiPeriodicOperator.lean)
+- `category-theory`: [`arxiv/1503.03461/Papers/arxiv_1503_03461/Abelian.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1503.03461/Papers/arxiv_1503_03461/Abelian.lean)
+- `combinatorics`: [`arxiv/1501.05181/Papers/arxiv_1501_05181/BinaryReconstructionTwoGraph.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1501.05181/Papers/arxiv_1501_05181/BinaryReconstructionTwoGraph.lean)
+- `combinatorics`: [`arxiv/1501.05181/Papers/arxiv_1501_05181/IncidenceMatrices.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1501.05181/Papers/arxiv_1501_05181/IncidenceMatrices.lean)
+- `combinatorics`: [`arxiv/1501.05181/Papers/arxiv_1501_05181/IncidenceMatrixRank.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1501.05181/Papers/arxiv_1501_05181/IncidenceMatrixRank.lean)
+- `computer-science-verification`: [`arxiv/1501.03617/Papers/arxiv_1501_03617/AdaptiveHuffman.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1501.03617/Papers/arxiv_1501_03617/AdaptiveHuffman.lean)
+- `computer-science-verification`: [`arxiv/1503.02920/Papers/arxiv_1503_02920/PolyTimeMaxSAT.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1503.02920/Papers/arxiv_1503_02920/PolyTimeMaxSAT.lean)
+- `computer-science-verification`: [`arxiv/1504.06565/Papers/arxiv_1504_06565/Bisimulation.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1504.06565/Papers/arxiv_1504_06565/Bisimulation.lean)
+- `formalized-papers-general`: [`arxiv/1501.00793/Papers/arxiv_1501_00793/ClassA3.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1501.00793/Papers/arxiv_1501_00793/ClassA3.lean)
+- `formalized-papers-general`: [`arxiv/1501.00793/Papers/arxiv_1501_00793/ClassA4.lean`](https://github.com/google-deepmind/formal-papers-2015/blob/eabf051523dd1c024ff6bdbadbb167b9f8cf26fb/arxiv/1501.00793/Papers/arxiv_1501_00793/ClassA4.lean)
