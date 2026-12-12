@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-12T05:58:29Z",
-  "repository_count": 1534,
+  "checked_at_utc": "2026-12-12T06:25:30Z",
+  "repository_count": 1537,
   "repositories": [
     {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -195,9 +195,9 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "e0c9948c9a026d0ec4127fb1b9869c43aac2c83c",
-      "pushed_at": "2026-12-12T05:54:43Z",
+      "pushed_at": "2026-12-12T06:21:12Z",
       "stars": 393,
-      "open_issues": 1767,
+      "open_issues": 1780,
       "license": "Apache-2.0",
       "description": "An AIs-welcome Lean library downstream of Mathlib: AI handle the implementation and review, humans write the roadmaps and review rubrics",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
@@ -205,10 +205,10 @@
       "has_lakefile": true,
       "has_formalization_yaml": true,
       "has_diffo_config": false,
-      "upstream_size_kb": 1321259,
+      "upstream_size_kb": 1322409,
       "total_repo_files": 67876,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 67759,
       "shard_files": [
         "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
@@ -513,9 +513,9 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "cbf6e033f2508778238586d04e90e1ed4aa72752",
-      "pushed_at": "2026-12-12T05:55:36Z",
+      "pushed_at": "2026-12-12T06:22:35Z",
       "stars": 372,
-      "open_issues": 15644,
+      "open_issues": 15759,
       "license": "NOASSERTION",
       "description": "Large scale formalized mathematics",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
@@ -523,10 +523,10 @@
       "has_lakefile": true,
       "has_formalization_yaml": true,
       "has_diffo_config": false,
-      "upstream_size_kb": 15027830,
+      "upstream_size_kb": 15044889,
       "total_repo_files": 302115,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 54751,
       "shard_files": [
         "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
@@ -880,7 +880,7 @@
       "upstream_size_kb": 1111014,
       "total_repo_files": 84668,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 43527,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
@@ -1191,10 +1191,10 @@
       "notes": "Frontier theoretical computer science modules extending cslib in Lean 4.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "429a3da3f821f9cc29fd9b2acf2f9bad47cf0e05",
-      "pushed_at": "2026-12-12T05:55:18Z",
+      "head_sha": "35775eb6947e1f01987756f741a298377d527152",
+      "pushed_at": "2026-12-12T06:18:10Z",
       "stars": 95,
-      "open_issues": 1976,
+      "open_issues": 1957,
       "license": "Apache-2.0",
       "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
@@ -1202,21 +1202,21 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "has_diffo_config": false,
-      "upstream_size_kb": 455958,
-      "total_repo_files": 19383,
+      "upstream_size_kb": 457445,
+      "total_repo_files": 19400,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 18849,
+      "formal_files": 18866,
       "shard_files": [
         "index/repos/cslib-community__cslib-frontier.jsonl.gz"
       ],
-      "index_gz_bytes": 252479,
+      "index_gz_bytes": 252721,
       "domain_counts": {
         "algebra": 533,
         "algebraic-geometry": 27,
         "analysis": 270,
         "combinatorics": 686,
-        "computer-science-verification": 14018,
+        "computer-science-verification": 14035,
         "geometry-topology": 99,
         "hardware-circuits-zk": 115,
         "information-game-theory": 459,
@@ -1233,19 +1233,19 @@
       },
       "method_counts": {
         "keyword": 4182,
-        "namespace": 11595,
-        "repo_prior": 3072
+        "namespace": 11611,
+        "repo_prior": 3073
       },
       "top_subareas": [
         {
           "domain": "computer-science-verification",
           "subarea": "Computability",
-          "count": 6542
+          "count": 6553
         },
         {
           "domain": "computer-science-verification",
           "subarea": "CslibFrontierTests",
-          "count": 2627
+          "count": 2628
         },
         {
           "domain": "computer-science-verification",
@@ -1255,7 +1255,7 @@
         {
           "domain": "computer-science-verification",
           "subarea": "Algorithms",
-          "count": 1116
+          "count": 1119
         },
         {
           "domain": "computer-science-verification",
@@ -1285,7 +1285,7 @@
         {
           "domain": "computer-science-verification",
           "subarea": "CslibFrontierResults",
-          "count": 403
+          "count": 404
         },
         {
           "domain": "logic-foundations",
@@ -1525,7 +1525,7 @@
       "head_sha": "6b0789bdeca4439e9192d3df66ab39fc02d7494d",
       "pushed_at": "2026-12-12T02:11:51Z",
       "stars": 4829,
-      "open_issues": 3312,
+      "open_issues": 3314,
       "license": "Apache-2.0",
       "description": "The math library of Lean 4",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
@@ -1536,7 +1536,7 @@
       "upstream_size_kb": 529519,
       "total_repo_files": 9565,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 9394,
       "shard_files": [
         "index/repos/leanprover-community__mathlib4.jsonl.gz"
@@ -1831,7 +1831,7 @@
       "default_branch": "master",
       "head_sha": "0acf497e4fecf84b7e81e51426d26973450ffa52",
       "pushed_at": "2026-12-12T02:25:33Z",
-      "stars": 10886,
+      "stars": 10888,
       "open_issues": 2041,
       "license": "Apache-2.0",
       "description": "Lean 4 programming language and theorem prover",
@@ -1843,7 +1843,7 @@
       "upstream_size_kb": 8236300,
       "total_repo_files": 15962,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 8638,
       "shard_files": [
         "index/repos/leanprover__lean4.jsonl.gz"
@@ -2129,10 +2129,10 @@
       "notes": "Development monorepo for Hex: verified computational algebra in Lean 4 (Scott Morrison / Lean FRO).",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "54b75978a33c41290dd6e32cd958255444e12bee",
-      "pushed_at": "2026-12-12T05:55:31Z",
+      "head_sha": "84a0851a5abc1a272af14bf87eca0f2e5da5a47f",
+      "pushed_at": "2026-12-12T06:22:15Z",
       "stars": 27,
-      "open_issues": 48,
+      "open_issues": 50,
       "license": "Apache-2.0",
       "description": "Development monorepo for Hex: verified computational algebra in Lean 4 (polynomial factoring, LLL, and friends). Released aggregate: https://github.com/leanprover/hex",
       "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -2140,17 +2140,17 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "has_diffo_config": false,
-      "upstream_size_kb": 3842670,
-      "total_repo_files": 40138,
+      "upstream_size_kb": 3843246,
+      "total_repo_files": 40141,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 6353,
+      "formal_files": 6356,
       "shard_files": [
         "index/repos/kim-em__hex-dev.jsonl.gz"
       ],
-      "index_gz_bytes": 66144,
+      "index_gz_bytes": 66180,
       "domain_counts": {
-        "algebra": 4076,
+        "algebra": 4079,
         "algebraic-geometry": 3,
         "analysis": 5,
         "combinatorics": 959,
@@ -2171,7 +2171,7 @@
       "method_counts": {
         "keyword": 2674,
         "namespace": 47,
-        "repo_prior": 3632
+        "repo_prior": 3635
       },
       "top_subareas": [
         {
@@ -2232,7 +2232,7 @@
         {
           "domain": "algebra",
           "subarea": "HexGroebnerTheory",
-          "count": 91
+          "count": 94
         },
         {
           "domain": "algebra",
@@ -2438,7 +2438,7 @@
       "upstream_size_kb": 105981,
       "total_repo_files": 2812,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1398,
       "shard_files": [
         "index/repos/leanprover__con-leche.jsonl.gz"
@@ -2654,7 +2654,7 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "d39b78783de613a268e86664f3dced99a9d608a6",
-      "pushed_at": "2026-12-12T05:12:10Z",
+      "pushed_at": "2026-12-12T06:19:50Z",
       "stars": 67,
       "open_issues": 511,
       "license": "Apache-2.0",
@@ -2667,7 +2667,7 @@
       "upstream_size_kb": 242213,
       "total_repo_files": 5590,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1205,
       "shard_files": [
         "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
@@ -3449,7 +3449,7 @@
       "upstream_size_kb": 43903,
       "total_repo_files": 961,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 687,
       "shard_files": [
         "index/repos/Robby955__FormalSLT.jsonl.gz"
@@ -3860,7 +3860,7 @@
       "upstream_size_kb": 59019,
       "total_repo_files": 749,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 521,
       "shard_files": [
         "index/repos/leanprover__con-ron.jsonl.gz"
@@ -4004,7 +4004,7 @@
       "upstream_size_kb": 19917,
       "total_repo_files": 872,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 494,
       "shard_files": [
         "index/repos/leanprover__verso.jsonl.gz"
@@ -4218,7 +4218,7 @@
       "upstream_size_kb": 4886,
       "total_repo_files": 527,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 420,
       "shard_files": [
         "index/repos/matheconlib__matheconlib.jsonl.gz"
@@ -4436,7 +4436,7 @@
       "upstream_size_kb": 16461,
       "total_repo_files": 448,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 388,
       "shard_files": [
         "index/repos/leanprover__cslib.jsonl.gz"
@@ -4823,10 +4823,10 @@
       "notes": "Job decomposition and tracking formalizations for TauCetiRoadmap.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "7c5cb6fb58f2f866028f54e6e47740a6df24ff51",
-      "pushed_at": "2026-12-12T05:53:42Z",
+      "head_sha": "348eead6a2e61c1595bf6d82740d719970135996",
+      "pushed_at": "2026-12-12T06:22:03Z",
       "stars": 3,
-      "open_issues": 757,
+      "open_issues": 747,
       "license": "Unknown",
       "description": "Job board for TauCetiRoadmapWorker: one issue per roadmap-planning job; packages and reviews live here until a draft PR opens on TauCetiRoadmap",
       "lean_toolchain": null,
@@ -4835,7 +4835,7 @@
       "has_formalization_yaml": false,
       "has_diffo_config": false,
       "upstream_size_kb": 300597,
-      "total_repo_files": 29487,
+      "total_repo_files": 29507,
       "truncated": false,
       "sync_status": "cloned_fresh",
       "formal_files": 250,
@@ -5948,7 +5948,7 @@
       "upstream_size_kb": 1108,
       "total_repo_files": 92,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 6,
       "shard_files": [
         "index/repos/mathlib-initiative__literature-links.jsonl.gz"
@@ -6120,7 +6120,7 @@
       "upstream_size_kb": 213327,
       "total_repo_files": 70905,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 41833,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2026__part01.jsonl.gz",
@@ -6463,7 +6463,7 @@
       "upstream_size_kb": 218475,
       "total_repo_files": 62355,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 36963,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2025__part01.jsonl.gz",
@@ -6806,7 +6806,7 @@
       "upstream_size_kb": 162123,
       "total_repo_files": 59633,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 35128,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2024__part01.jsonl.gz",
@@ -7149,7 +7149,7 @@
       "upstream_size_kb": 162517,
       "total_repo_files": 52221,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 30783,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2023__part01.jsonl.gz",
@@ -7492,7 +7492,7 @@
       "upstream_size_kb": 152461,
       "total_repo_files": 44929,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 26485,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2022__part01.jsonl.gz",
@@ -7835,7 +7835,7 @@
       "upstream_size_kb": 57763,
       "total_repo_files": 40439,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 23885,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2021.jsonl.gz"
@@ -8791,7 +8791,7 @@
       "upstream_size_kb": 27844,
       "total_repo_files": 9907,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 5671,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2020.jsonl.gz"
@@ -9133,7 +9133,7 @@
       "upstream_size_kb": 27193,
       "total_repo_files": 3486,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 3096,
       "shard_files": [
         "index/repos/NousResearch__math-and-science.jsonl.gz"
@@ -9242,7 +9242,7 @@
       "upstream_size_kb": 14625,
       "total_repo_files": 4417,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2569,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2019.jsonl.gz"
@@ -9766,7 +9766,7 @@
       "upstream_size_kb": 10629,
       "total_repo_files": 3087,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1797,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
@@ -10099,7 +10099,7 @@
       "upstream_size_kb": 8385,
       "total_repo_files": 2096,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1196,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
@@ -10483,7 +10483,7 @@
       "upstream_size_kb": 6495,
       "total_repo_files": 1952,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1106,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
@@ -10804,7 +10804,7 @@
       "upstream_size_kb": 3750,
       "total_repo_files": 1749,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1005,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2014.jsonl.gz"
@@ -11090,7 +11090,7 @@
       "upstream_size_kb": 7063,
       "total_repo_files": 1696,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 964,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2016.jsonl.gz"
@@ -11410,7 +11410,7 @@
       "upstream_size_kb": 3520,
       "total_repo_files": 1346,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 728,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2012.jsonl.gz"
@@ -11764,7 +11764,7 @@
       "upstream_size_kb": 3197,
       "total_repo_files": 1387,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 726,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2013.jsonl.gz"
@@ -12075,7 +12075,7 @@
       "upstream_size_kb": 2001,
       "total_repo_files": 1103,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 659,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
@@ -12369,7 +12369,7 @@
       "upstream_size_kb": 45722,
       "total_repo_files": 1160,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 643,
       "shard_files": [
         "index/repos/todd866__nine-fourths.jsonl.gz"
@@ -12438,7 +12438,7 @@
       "upstream_size_kb": 1512,
       "total_repo_files": 861,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 489,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2009.jsonl.gz"
@@ -12791,7 +12791,7 @@
       "upstream_size_kb": 2255,
       "total_repo_files": 814,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 454,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2011.jsonl.gz"
@@ -13615,7 +13615,7 @@
       "upstream_size_kb": 1097,
       "total_repo_files": 578,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 314,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2008.jsonl.gz"
@@ -14010,7 +14010,7 @@
       "upstream_size_kb": 10330,
       "total_repo_files": 417,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 210,
       "shard_files": [
         "index/repos/Apsiape__robust-spectral-gap-undecidability.jsonl.gz"
@@ -14286,7 +14286,7 @@
       "upstream_size_kb": 5836,
       "total_repo_files": 2093,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 103,
       "shard_files": [
         "index/repos/leansolving__count-catcher.jsonl.gz"
@@ -14335,7 +14335,8 @@
           "lean/CountCatcherChecker/CliqueCnf.lean",
           "lean/CountCatcherChecker/EdgeCnf.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "OperatorPhoenix/lean4-standalone-proofs",
@@ -15157,7 +15158,7 @@
       "upstream_size_kb": 32,
       "total_repo_files": 44,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 20,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2007.jsonl.gz"
@@ -15255,7 +15256,7 @@
       "upstream_size_kb": 236,
       "total_repo_files": 30,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 17,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2001.jsonl.gz"
@@ -15353,7 +15354,7 @@
       "upstream_size_kb": 16,
       "total_repo_files": 33,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 15,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2006.jsonl.gz"
@@ -15447,7 +15448,7 @@
       "upstream_size_kb": 74,
       "total_repo_files": 31,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 13,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2005.jsonl.gz"
@@ -15584,7 +15585,7 @@
       "upstream_size_kb": 24,
       "total_repo_files": 30,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 12,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2004.jsonl.gz"
@@ -15862,7 +15863,7 @@
       "upstream_size_kb": 139,
       "total_repo_files": 30,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 11,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2000.jsonl.gz"
@@ -15997,7 +15998,7 @@
       "upstream_size_kb": 141,
       "total_repo_files": 29,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 9,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-1990s.jsonl.gz"
@@ -16071,7 +16072,7 @@
       "upstream_size_kb": 116,
       "total_repo_files": 29,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 9,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2002.jsonl.gz"
@@ -16135,7 +16136,7 @@
       "upstream_size_kb": 74,
       "total_repo_files": 28,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 8,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-1980s.jsonl.gz"
@@ -16466,7 +16467,7 @@
       "upstream_size_kb": 104,
       "total_repo_files": 25,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 5,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-1940s.jsonl.gz"
@@ -16532,7 +16533,7 @@
       "upstream_size_kb": 59,
       "total_repo_files": 18,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 5,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-2003.jsonl.gz"
@@ -16721,7 +16722,7 @@
       "upstream_size_kb": 61,
       "total_repo_files": 28,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 4,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-1930s.jsonl.gz"
@@ -16890,7 +16891,7 @@
       "upstream_size_kb": 57,
       "total_repo_files": 27,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 3,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-1950s.jsonl.gz"
@@ -17070,7 +17071,7 @@
       "upstream_size_kb": 44,
       "total_repo_files": 20,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-1600s.jsonl.gz"
@@ -17134,7 +17135,7 @@
       "upstream_size_kb": 34,
       "total_repo_files": 20,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-1900s.jsonl.gz"
@@ -17198,7 +17199,7 @@
       "upstream_size_kb": 36,
       "total_repo_files": 20,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-1910s.jsonl.gz"
@@ -17366,7 +17367,7 @@
       "upstream_size_kb": 28,
       "total_repo_files": 13,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-1500s.jsonl.gz"
@@ -17420,7 +17421,7 @@
       "upstream_size_kb": 24,
       "total_repo_files": 13,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-1700s.jsonl.gz"
@@ -17474,7 +17475,7 @@
       "upstream_size_kb": 30,
       "total_repo_files": 13,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-1800s.jsonl.gz"
@@ -17528,7 +17529,7 @@
       "upstream_size_kb": 30,
       "total_repo_files": 13,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-1920s.jsonl.gz"
@@ -17582,7 +17583,7 @@
       "upstream_size_kb": 20,
       "total_repo_files": 14,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-1960s.jsonl.gz"
@@ -17636,7 +17637,7 @@
       "upstream_size_kb": 28,
       "total_repo_files": 13,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-1970s.jsonl.gz"
@@ -17690,7 +17691,7 @@
       "upstream_size_kb": 17,
       "total_repo_files": 13,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1,
       "shard_files": [
         "index/repos/google-deepmind__formal-papers-pre1500.jsonl.gz"
@@ -18145,10 +18146,10 @@
       "notes": "Crowdsourced Lean 4 open-problem registry and verified agent submissions powering lefttosolve.com.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983",
-      "pushed_at": "2026-12-12T05:55:26Z",
+      "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4",
+      "pushed_at": "2026-12-12T06:21:11Z",
       "stars": 368,
-      "open_issues": 65490,
+      "open_issues": 65738,
       "license": "Apache-2.0",
       "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
       "lean_toolchain": null,
@@ -18157,10 +18158,10 @@
       "has_formalization_yaml": false,
       "has_diffo_config": false,
       "upstream_size_kb": 2990595,
-      "total_repo_files": 144131,
+      "total_repo_files": 144245,
       "truncated": false,
       "sync_status": "api_trees_fresh",
-      "formal_files": 143214,
+      "formal_files": 143328,
       "shard_files": [
         "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
         "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -18169,56 +18170,56 @@
         "index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz",
         "index/repos/lefttosolve2__open-math-agents__part06.jsonl.gz"
       ],
-      "index_gz_bytes": 1048026,
+      "index_gz_bytes": 1048612,
       "domain_counts": {
         "algebra": 90,
         "algebraic-geometry": 35,
         "analysis": 479,
         "category-theory": 10,
-        "combinatorics": 34861,
+        "combinatorics": 34875,
         "computer-science-verification": 12,
         "geometry-topology": 811,
         "hardware-circuits-zk": 6,
-        "information-game-theory": 76,
+        "information-game-theory": 77,
         "linear-representation": 46,
         "logic-foundations": 20,
         "measure-dynamics": 102,
         "number-theory": 1389,
-        "open-conjectures": 104730,
+        "open-conjectures": 104829,
         "optimization-numerical": 36,
         "probability-statistics": 120,
         "quantum-computation-info": 23,
         "theoretical-physics-quantum-gravity": 368
       },
       "method_counts": {
-        "keyword": 38484,
-        "repo_prior": 104730
+        "keyword": 38499,
+        "repo_prior": 104829
       },
       "top_subareas": [
         {
           "domain": "open-conjectures",
           "subarea": "proofs",
-          "count": 43166
+          "count": 43209
         },
         {
           "domain": "open-conjectures",
           "subarea": "statements",
-          "count": 42338
+          "count": 42373
         },
         {
           "domain": "combinatorics",
           "subarea": "proofs",
-          "count": 17835
+          "count": 17844
         },
         {
           "domain": "combinatorics",
           "subarea": "reductions",
-          "count": 16798
+          "count": 16803
         },
         {
           "domain": "open-conjectures",
           "subarea": "reductions",
-          "count": 12342
+          "count": 12362
         },
         {
           "domain": "number-theory",
@@ -19780,7 +19781,7 @@
       "upstream_size_kb": 745244,
       "total_repo_files": 43332,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 24452,
       "shard_files": [
         "index/repos/lean-dojo__BlowupZoo.jsonl.gz"
@@ -20086,7 +20087,7 @@
       "upstream_size_kb": 23738,
       "total_repo_files": 14491,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 11068,
       "shard_files": [
         "index/repos/isitsolved__lean-receipts.jsonl.gz"
@@ -20647,9 +20648,9 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "080f6dbb8651f7b48dcdc600b2a7ac0d657a94d5",
-      "pushed_at": "2026-12-12T05:54:58Z",
+      "pushed_at": "2026-12-12T06:22:47Z",
       "stars": 246,
-      "open_issues": 750,
+      "open_issues": 749,
       "license": "MIT",
       "description": "math drop, curated by myself and 6.2-astra",
       "lean_toolchain": null,
@@ -20660,7 +20661,7 @@
       "upstream_size_kb": 134763,
       "total_repo_files": 21234,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 8382,
       "shard_files": [
         "index/repos/1337isnot1337__solved-conjectures.jsonl.gz"
@@ -21203,7 +21204,7 @@
       "upstream_size_kb": 46348,
       "total_repo_files": 7002,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 6939,
       "shard_files": [
         "index/repos/lean-dojo__PDEAtlas.jsonl.gz"
@@ -22916,7 +22917,7 @@
       "upstream_size_kb": 17184,
       "total_repo_files": 2419,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2323,
       "shard_files": [
         "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
@@ -23237,7 +23238,7 @@
       "upstream_size_kb": 111381,
       "total_repo_files": 7899,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2033,
       "shard_files": [
         "index/repos/hypatiaa__FVLT.jsonl.gz"
@@ -23342,7 +23343,7 @@
       "default_branch": "master",
       "head_sha": "9dca6d9983e26ee5c4f7d78fb76cc866ce4b37f0",
       "pushed_at": "2026-12-11T17:35:05Z",
-      "stars": 957,
+      "stars": 958,
       "open_issues": 150,
       "license": "Apache-2.0",
       "description": "A project to digitalise results from physics into Lean.",
@@ -23354,7 +23355,7 @@
       "upstream_size_kb": 23830,
       "total_repo_files": 1925,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1782,
       "shard_files": [
         "index/repos/leanprover-community__physlib.jsonl.gz"
@@ -23856,7 +23857,7 @@
       "upstream_size_kb": 165645,
       "total_repo_files": 2514,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1348,
       "shard_files": [
         "index/repos/teorth__equational_theories.jsonl.gz"
@@ -24279,10 +24280,10 @@
       "notes": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "44d527093770521f03c09315ac956a68a446a5df",
-      "pushed_at": "2026-12-12T05:48:31Z",
+      "head_sha": "b31d482b5198c34acd75e54152fa31ca8cf52f74",
+      "pushed_at": "2026-12-12T06:20:45Z",
       "stars": 1771,
-      "open_issues": 517,
+      "open_issues": 514,
       "license": "Apache-2.0",
       "description": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
@@ -25081,7 +25082,7 @@
       "default_branch": "main",
       "head_sha": "d891d0d792fccc54fb9d4cd7a61ac6756678141d",
       "pushed_at": "2026-12-09T20:44:15Z",
-      "stars": 42,
+      "stars": 43,
       "open_issues": 0,
       "license": "Apache-2.0",
       "description": "Lean 4 formalization of Yu's symmetric q-stability conjecture for q ∈ [1/2, 9] (arXiv:2612.11578)",
@@ -27829,8 +27830,8 @@
       "notes": "Lean 4 formalization of the complexity of counting unlabeled graphs.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "b600fc9a6deac268b70a9b30f8dd3a1918b82483",
-      "pushed_at": "2026-12-12T05:27:24Z",
+      "head_sha": "d7404af786e64d427965d4233157926be7572909",
+      "pushed_at": "2026-12-12T06:09:53Z",
       "stars": 3,
       "open_issues": 0,
       "license": "Unknown",
@@ -27841,25 +27842,25 @@
       "has_formalization_yaml": false,
       "has_diffo_config": false,
       "upstream_size_kb": 817,
-      "total_repo_files": 102,
+      "total_repo_files": 104,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 94,
+      "formal_files": 96,
       "shard_files": [
         "index/repos/FromOceans__counting-unlabeled-graphs.jsonl.gz"
       ],
-      "index_gz_bytes": 1091,
+      "index_gz_bytes": 1109,
       "domain_counts": {
-        "tactics-meta-infrastructure": 94
+        "tactics-meta-infrastructure": 96
       },
       "method_counts": {
-        "namespace": 94
+        "namespace": 96
       },
       "top_subareas": [
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "lean",
-          "count": 94
+          "count": 96
         }
       ],
       "paper_count": 0,
@@ -28687,7 +28688,7 @@
       "upstream_size_kb": 1484,
       "total_repo_files": 82,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 37,
       "shard_files": [
         "index/repos/bence-muk__emc-three-disjoint.jsonl.gz"
@@ -29885,7 +29886,7 @@
       "upstream_size_kb": 22376,
       "total_repo_files": 85,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 0,
       "shard_files": [
         "index/repos/teorth__erdosproblems.jsonl.gz"
@@ -30799,7 +30800,7 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "7cf76b2276b59f3a7294831b278c9e08c7c50b94",
-      "pushed_at": "2026-12-12T05:36:29Z",
+      "pushed_at": "2026-12-12T06:14:18Z",
       "stars": 6,
       "open_issues": 20,
       "license": "BSD-3-Clause",
@@ -31291,7 +31292,7 @@
       "upstream_size_kb": 161700,
       "total_repo_files": 6985,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 4296,
       "shard_files": [
         "index/repos/LionSR__TNLean.jsonl.gz"
@@ -31647,7 +31648,7 @@
       "head_sha": "d1661e25848bf67cb6e5872f5090d7d13ed8f7ab",
       "pushed_at": "2026-12-12T05:52:30Z",
       "stars": 223,
-      "open_issues": 200,
+      "open_issues": 199,
       "license": "Apache-2.0",
       "description": "Minimal zkVM for Ethereum.",
       "lean_toolchain": null,
@@ -31655,10 +31656,10 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "has_diffo_config": false,
-      "upstream_size_kb": 538272,
+      "upstream_size_kb": 538324,
       "total_repo_files": 4499,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 3551,
       "shard_files": [
         "index/repos/leanEthereum__leanVM.jsonl.gz"
@@ -31869,7 +31870,7 @@
       "upstream_size_kb": 22485,
       "total_repo_files": 3432,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 3109,
       "shard_files": [
         "index/repos/PierreSenellart__descriptive-complexity.jsonl.gz"
@@ -32128,9 +32129,9 @@
       "auto_discovered": false,
       "default_branch": "lean",
       "head_sha": "f90eafd53ba12618c189fb98e4fffed6d66cc2d9",
-      "pushed_at": "2026-12-12T03:30:14Z",
+      "pushed_at": "2026-12-12T06:17:57Z",
       "stars": 279,
-      "open_issues": 34,
+      "open_issues": 35,
       "license": "NOASSERTION",
       "description": "Verifying concurrent storage and distributed systems",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
@@ -32141,7 +32142,7 @@
       "upstream_size_kb": 63017,
       "total_repo_files": 3626,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 3039,
       "shard_files": [
         "index/repos/mit-pdos__perennial.jsonl.gz"
@@ -32328,10 +32329,10 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "has_diffo_config": false,
-      "upstream_size_kb": 116295,
+      "upstream_size_kb": 117007,
       "total_repo_files": 2783,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2524,
       "shard_files": [
         "index/repos/strata-org__Strata.jsonl.gz"
@@ -32597,7 +32598,7 @@
       "upstream_size_kb": 83786,
       "total_repo_files": 2815,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2494,
       "shard_files": [
         "index/repos/Verified-zkEVM__VCVio.jsonl.gz"
@@ -32925,7 +32926,7 @@
       "upstream_size_kb": 168911,
       "total_repo_files": 42398,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2459,
       "shard_files": [
         "index/repos/ethereum__EthLib.jsonl.gz"
@@ -33311,8 +33312,8 @@
       "notes": "Polish Constitution and 1,176 Polish statutes formalized in Lean 4.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "398e0b084d58c4b96ed11cca118a171fecc5479e",
-      "pushed_at": "2026-12-12T05:51:47Z",
+      "head_sha": "ab49e1134e9d1550a606cf897f62cc3ca5402f59",
+      "pushed_at": "2026-12-12T06:16:38Z",
       "stars": 8,
       "open_issues": 3,
       "license": "MIT",
@@ -33322,8 +33323,8 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "has_diffo_config": false,
-      "upstream_size_kb": 43385,
-      "total_repo_files": 4013,
+      "upstream_size_kb": 43594,
+      "total_repo_files": 4018,
       "truncated": false,
       "sync_status": "cloned_fresh",
       "formal_files": 2283,
@@ -33434,10 +33435,10 @@
       "notes": "Formally verified arguments of knowledge (IOP/SNARK/STARK) in Lean 4.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "2f6e6ffd32bca99ac7f81025bf0b9d3ac53b550b",
-      "pushed_at": "2026-12-12T05:43:10Z",
+      "head_sha": "834ca70ef48cbb254463316ea8417738d566cac0",
+      "pushed_at": "2026-12-12T06:20:09Z",
       "stars": 363,
-      "open_issues": 51,
+      "open_issues": 49,
       "license": "Apache-2.0",
       "description": "Formally Verified Arguments of Knowledge in Lean",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
@@ -33446,20 +33447,20 @@
       "has_formalization_yaml": false,
       "has_diffo_config": false,
       "upstream_size_kb": 97462,
-      "total_repo_files": 2285,
+      "total_repo_files": 2296,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 1877,
+      "formal_files": 1887,
       "shard_files": [
         "index/repos/Verified-zkEVM__ArkLib.jsonl.gz"
       ],
-      "index_gz_bytes": 25594,
+      "index_gz_bytes": 25697,
       "domain_counts": {
         "algebra": 55,
         "analysis": 3,
         "combinatorics": 5,
         "computer-science-verification": 32,
-        "hardware-circuits-zk": 982,
+        "hardware-circuits-zk": 992,
         "information-game-theory": 1,
         "linear-representation": 5,
         "measure-dynamics": 1,
@@ -33469,14 +33470,14 @@
       },
       "method_counts": {
         "keyword": 96,
-        "namespace": 1593,
-        "repo_prior": 188
+        "namespace": 1601,
+        "repo_prior": 190
       },
       "top_subareas": [
         {
           "domain": "hardware-circuits-zk",
           "subarea": "ArkLib",
-          "count": 779
+          "count": 787
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -33486,7 +33487,7 @@
         {
           "domain": "hardware-circuits-zk",
           "subarea": "ArkLibTest",
-          "count": 166
+          "count": 168
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -33881,10 +33882,10 @@
       "notes": "Open-source Lean 4 formalization and machine-checked statutory models of Chinese law.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "e19a6c121881c8c2dd4290ac571ae3eb711df10d",
-      "pushed_at": "2026-12-12T05:55:57Z",
+      "head_sha": "e87a4c555c06e71a4b14debb100e72466f319f03",
+      "pushed_at": "2026-12-12T06:22:06Z",
       "stars": 122,
-      "open_issues": 336,
+      "open_issues": 350,
       "license": "NOASSERTION",
       "description": "China's first open-source Lean 4 formalization & machine-checked legislative verification of PRC statutory law | 中国首个面向成文法体系的开源 Lean 4 形式化与机器验证项目",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
@@ -33900,7 +33901,7 @@
       "shard_files": [
         "index/repos/YinkaiYu__lean-cn-law.jsonl.gz"
       ],
-      "index_gz_bytes": 16646,
+      "index_gz_bytes": 16619,
       "domain_counts": {
         "law-policy-compliance": 1508
       },
@@ -33939,7 +33940,7 @@
         "law-policy-compliance": [
           "CnLaw.lean",
           "CnLaw/AxiomAudit.lean",
-          "CnLaw/CivilCode.lean",
+          "CnLaw/Findings/NationalSweepDiscoveries.lean",
           "CnLaw/Generated/Administrative/AdministrativePenaltyLaw.lean",
           "CnLaw/Generated/Administrative/PublicInstitutionAbsence.lean",
           "CnLaw/Generated/Administrative/PublicInstitutionArticle16.lean"
@@ -33960,10 +33961,10 @@
       "notes": "Open-source Lean 4 formalization and machine-checked legislative verification for Chinese statutory law.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "e19a6c121881c8c2dd4290ac571ae3eb711df10d",
-      "pushed_at": "2026-12-12T05:25:08Z",
+      "head_sha": "e87a4c555c06e71a4b14debb100e72466f319f03",
+      "pushed_at": "2026-12-12T06:22:06Z",
       "stars": 122,
-      "open_issues": 337,
+      "open_issues": 350,
       "license": "NOASSERTION",
       "description": "China's first open-source Lean 4 formalization & machine-checked legislative verification of PRC statutory law | 中国首个面向成文法体系的开源 Lean 4 形式化与机器验证项目",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
@@ -33979,7 +33980,7 @@
       "shard_files": [
         "index/repos/lean-cn-law__lean-cn-law.jsonl.gz"
       ],
-      "index_gz_bytes": 16612,
+      "index_gz_bytes": 16576,
       "domain_counts": {
         "law-policy-compliance": 1508
       },
@@ -34018,7 +34019,7 @@
         "law-policy-compliance": [
           "CnLaw.lean",
           "CnLaw/AxiomAudit.lean",
-          "CnLaw/CivilCode.lean",
+          "CnLaw/Findings/NationalSweepDiscoveries.lean",
           "CnLaw/Generated/Administrative/AdministrativePenaltyLaw.lean",
           "CnLaw/Generated/Administrative/PublicInstitutionAbsence.lean",
           "CnLaw/Generated/Administrative/PublicInstitutionArticle16.lean"
@@ -34309,7 +34310,7 @@
       "upstream_size_kb": 37624,
       "total_repo_files": 2056,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1396,
       "shard_files": [
         "index/repos/Verilean__sparkle.jsonl.gz"
@@ -34541,10 +34542,10 @@
       "notes": "Google Anneal (https://anneal.rs): formal verification for Rust programs (including unsafe Rust) in Lean 4 via mechanized rustc MIR semantics, lean-miri/MiniRust refinement proofs, and auditable receipts.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "0f248456d318d051cdfba1030df382f32dbfc9a8",
-      "pushed_at": "2026-12-12T05:35:57Z",
-      "stars": 4400,
-      "open_issues": 549,
+      "head_sha": "a05bd453bd1a33bb24f6a178493be17537c5e69a",
+      "pushed_at": "2026-12-12T06:18:29Z",
+      "stars": 4403,
+      "open_issues": 548,
       "license": "Apache-2.0",
       "description": "Formal verification for Rust programs in Lean 4",
       "lean_toolchain": null,
@@ -34552,19 +34553,19 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "has_diffo_config": false,
-      "upstream_size_kb": 318305,
-      "total_repo_files": 3349,
+      "upstream_size_kb": 319862,
+      "total_repo_files": 3350,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 1348,
+      "formal_files": 1349,
       "shard_files": [
         "index/repos/google__anneal.jsonl.gz"
       ],
-      "index_gz_bytes": 16065,
+      "index_gz_bytes": 16075,
       "domain_counts": {
         "algebra": 8,
         "combinatorics": 1,
-        "computer-science-verification": 1264,
+        "computer-science-verification": 1265,
         "hardware-circuits-zk": 5,
         "information-game-theory": 1,
         "linear-representation": 2,
@@ -34578,7 +34579,7 @@
       "method_counts": {
         "keyword": 125,
         "namespace": 51,
-        "repo_prior": 1172
+        "repo_prior": 1173
       },
       "top_subareas": [
         {
@@ -34599,7 +34600,7 @@
         {
           "domain": "computer-science-verification",
           "subarea": "correspondence",
-          "count": 53
+          "count": 54
         },
         {
           "domain": "computer-science-verification",
@@ -35189,7 +35190,7 @@
       "upstream_size_kb": 22142,
       "total_repo_files": 922,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 853,
       "shard_files": [
         "index/repos/CoyStan__lean-mexican-law.jsonl.gz"
@@ -35847,9 +35848,9 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "7b103dbbdc47855749eb8c4553aa0e664714d5d1",
-      "pushed_at": "2026-12-12T04:24:20Z",
+      "pushed_at": "2026-12-12T06:16:21Z",
       "stars": 39,
-      "open_issues": 21,
+      "open_issues": 25,
       "license": "Apache-2.0",
       "description": "Lean on Lanes: a web framework, typed database layer, and verified runtime for Lean 4",
       "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
@@ -35860,7 +35861,7 @@
       "upstream_size_kb": 26835,
       "total_repo_files": 1123,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 568,
       "shard_files": [
         "index/repos/tacitresearch__lanes.jsonl.gz"
@@ -36988,7 +36989,7 @@
       "upstream_size_kb": 57176,
       "total_repo_files": 443,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 373,
       "shard_files": [
         "index/repos/Verified-zkEVM__clean.jsonl.gz"
@@ -37157,7 +37158,7 @@
       "upstream_size_kb": 6419,
       "total_repo_files": 393,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 350,
       "shard_files": [
         "index/repos/leanprover-community__iris-lean.jsonl.gz"
@@ -38108,9 +38109,9 @@
       "auto_discovered": false,
       "default_branch": "main",
       "head_sha": "e211862893c6c40ea55d1da6d962f19a375543de",
-      "pushed_at": "2026-12-11T02:40:05Z",
+      "pushed_at": "2026-12-12T05:58:40Z",
       "stars": 11,
-      "open_issues": 12,
+      "open_issues": 13,
       "license": "MIT",
       "description": "Translate Go to Lean 4 to make formally verifiable Go programs",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
@@ -38522,7 +38523,7 @@
       "upstream_size_kb": 92038,
       "total_repo_files": 823,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 189,
       "shard_files": [
         "index/repos/nocompiler-dev__h5i.jsonl.gz"
@@ -38758,7 +38759,7 @@
       "head_sha": "6d255d5dcb2ecf30fdbe3d6a91edb3d5ff33c6a2",
       "pushed_at": "2026-12-08T10:56:23Z",
       "stars": 312,
-      "open_issues": 8,
+      "open_issues": 9,
       "license": "Apache-2.0",
       "description": "Formal verification framework for NVIDIA GPU kernels at the  PTX level.",
       "lean_toolchain": "leanprover/lean4:v4.34.1",
@@ -38844,7 +38845,7 @@
       "upstream_size_kb": 4754,
       "total_repo_files": 283,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 175,
       "shard_files": [
         "index/repos/josevalim__lynx.jsonl.gz"
@@ -39094,7 +39095,7 @@
       "upstream_size_kb": 4947,
       "total_repo_files": 207,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 165,
       "shard_files": [
         "index/repos/aeyakovenko__lean-svm.jsonl.gz"
@@ -40906,7 +40907,7 @@
       "upstream_size_kb": 193818,
       "total_repo_files": 183,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 58,
       "shard_files": [
         "index/repos/TristanSaucy__lean-foundation.jsonl.gz"
@@ -44368,8 +44369,8 @@
       "notes": "Fast, experimental Lean 4-compatible implementation and test suite in Rust.",
       "auto_discovered": false,
       "default_branch": "main",
-      "head_sha": "1c9d67f58c06ed7181099aacc78f4ede35013c1c",
-      "pushed_at": "2026-12-12T05:56:09Z",
+      "head_sha": "ad21c76dd9158ad0223ee06774047494915115d0",
+      "pushed_at": "2026-12-12T06:23:19Z",
       "stars": 43,
       "open_issues": 0,
       "license": "Apache-2.0",
@@ -44380,26 +44381,26 @@
       "has_formalization_yaml": false,
       "has_diffo_config": false,
       "upstream_size_kb": 81826,
-      "total_repo_files": 8346,
+      "total_repo_files": 8352,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 411,
+      "formal_files": 415,
       "shard_files": [
         "index/repos/vjeux__slean.jsonl.gz"
       ],
-      "index_gz_bytes": 5661,
+      "index_gz_bytes": 5705,
       "domain_counts": {
-        "tactics-meta-infrastructure": 411
+        "tactics-meta-infrastructure": 415
       },
       "method_counts": {
-        "namespace": 334,
+        "namespace": 338,
         "repo_prior": 77
       },
       "top_subareas": [
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "tests",
-          "count": 332
+          "count": 336
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -44808,7 +44809,7 @@
       "upstream_size_kb": 61180,
       "total_repo_files": 161,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 82,
       "shard_files": [
         "index/repos/google-deepmind__superhuman.jsonl.gz"
@@ -45965,7 +45966,7 @@
       "upstream_size_kb": 767601,
       "total_repo_files": 31536,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 10651,
       "shard_files": [
         "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
@@ -46860,7 +46861,7 @@
       "upstream_size_kb": 9218467,
       "total_repo_files": 411724,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 109487,
       "shard_files": [
         "index/repos/VladimirReshetnikov__ProveIt__part01.jsonl.gz",
@@ -47366,9 +47367,9 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "8f8cc46fdf762fa4321869ca57151730d2d49e58",
-      "pushed_at": "2026-12-12T05:27:48Z",
+      "pushed_at": "2026-12-12T05:56:49Z",
       "stars": 162,
-      "open_issues": 6,
+      "open_issues": 5,
       "license": "Apache-2.0",
       "description": "",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
@@ -47379,7 +47380,7 @@
       "upstream_size_kb": 835270,
       "total_repo_files": 90536,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 88662,
       "shard_files": [
         "index/repos/LeanPool__lean-pool__part01.jsonl.gz",
@@ -47719,7 +47720,7 @@
       "upstream_size_kb": 402798,
       "total_repo_files": 99770,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 60488,
       "shard_files": [
         "index/repos/hiloopai__silmaril-lean__part01.jsonl.gz",
@@ -48041,10 +48042,10 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "dev",
-      "head_sha": "072d97396ee8a0fba67195182e0663b3f3c65f52",
-      "pushed_at": "2026-12-12T05:54:09Z",
+      "head_sha": "e305fa3651341a0b15341ac56e28779d0eb40c59",
+      "pushed_at": "2026-12-12T06:17:22Z",
       "stars": 22,
-      "open_issues": 7621,
+      "open_issues": 7618,
       "license": "Apache-2.0",
       "description": "A library for discovering truth: questions, computation, reusable proofs, and an open frontier.",
       "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -48052,27 +48053,27 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "has_diffo_config": false,
-      "upstream_size_kb": 2803533,
-      "total_repo_files": 109171,
+      "upstream_size_kb": 2804147,
+      "total_repo_files": 109198,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 33926,
+      "formal_files": 33934,
       "shard_files": [
         "index/repos/the-omega-institute__trureturing__part01.jsonl.gz",
         "index/repos/the-omega-institute__trureturing__part02.jsonl.gz"
       ],
-      "index_gz_bytes": 550805,
+      "index_gz_bytes": 550951,
       "domain_counts": {
         "algebra": 2106,
         "algebraic-geometry": 71,
-        "analysis": 1789,
+        "analysis": 1791,
         "category-theory": 33,
         "combinatorics": 7583,
         "computer-science-verification": 292,
-        "geometry-topology": 1815,
+        "geometry-topology": 1820,
         "hardware-circuits-zk": 8,
         "information-game-theory": 227,
-        "linear-representation": 428,
+        "linear-representation": 429,
         "logic-foundations": 74,
         "measure-dynamics": 273,
         "number-theory": 2560,
@@ -48084,8 +48085,8 @@
         "theoretical-physics-quantum-gravity": 6919
       },
       "method_counts": {
-        "keyword": 17246,
-        "namespace": 8811,
+        "keyword": 17249,
+        "namespace": 8816,
         "repo_prior": 7869
       },
       "top_subareas": [
@@ -48117,7 +48118,7 @@
         {
           "domain": "geometry-topology",
           "subarea": "D5",
-          "count": 1752
+          "count": 1757
         },
         {
           "domain": "algebra",
@@ -48132,7 +48133,7 @@
         {
           "domain": "analysis",
           "subarea": "D5",
-          "count": 1288
+          "count": 1289
         },
         {
           "domain": "combinatorics",
@@ -48152,7 +48153,7 @@
         {
           "domain": "analysis",
           "subarea": "Reg",
-          "count": 501
+          "count": 502
         },
         {
           "domain": "probability-statistics",
@@ -48197,7 +48198,7 @@
         {
           "domain": "linear-representation",
           "subarea": "Reg",
-          "count": 89
+          "count": 90
         },
         {
           "domain": "optimization-numerical",
@@ -48399,7 +48400,7 @@
       "upstream_size_kb": 303089,
       "total_repo_files": 27474,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 27130,
       "shard_files": [
         "index/repos/qinz1yang__differential-geometry__part01.jsonl.gz",
@@ -48581,7 +48582,7 @@
       "upstream_size_kb": 77851,
       "total_repo_files": 25067,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 20402,
       "shard_files": [
         "index/repos/chenson2018__finite-integral-ra.jsonl.gz"
@@ -48685,9 +48686,9 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "8fde51a0c2c8c88758436c3a1dcee13fda2c964f",
-      "pushed_at": "2026-12-12T05:54:22Z",
+      "pushed_at": "2026-12-12T06:21:35Z",
       "stars": 66,
-      "open_issues": 15,
+      "open_issues": 17,
       "license": "NOASSERTION",
       "description": "",
       "lean_toolchain": null,
@@ -48695,10 +48696,10 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "has_diffo_config": false,
-      "upstream_size_kb": 591861,
+      "upstream_size_kb": 593306,
       "total_repo_files": 29800,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 18480,
       "shard_files": [
         "index/repos/pyca__verified-garbage.jsonl.gz"
@@ -49364,7 +49365,7 @@
       "upstream_size_kb": 61465,
       "total_repo_files": 13763,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 13585,
       "shard_files": [
         "index/repos/platypii__integer-mult-bounds-lean.jsonl.gz"
@@ -49611,7 +49612,8 @@
         "theoretical-physics-quantum-gravity": [
           "IntegerMultBounds/Networks/Certificates/T16/Geometry/Lagrangian.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "argotorg/EquiVM",
@@ -49640,7 +49642,7 @@
       "upstream_size_kb": 97450,
       "total_repo_files": 13071,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 11321,
       "shard_files": [
         "index/repos/argotorg__EquiVM.jsonl.gz"
@@ -50060,7 +50062,7 @@
       "upstream_size_kb": 23032,
       "total_repo_files": 11314,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -50337,10 +50339,10 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "c3ec73e70d888432a75f346eb1914d122eb65d16",
-      "pushed_at": "2026-12-12T05:52:09Z",
+      "head_sha": "ecc968a85353e11b8cec5fd6c990de8bd4b8da2a",
+      "pushed_at": "2026-12-12T06:21:49Z",
       "stars": 29,
-      "open_issues": 0,
+      "open_issues": 2,
       "license": "NOASSERTION",
       "description": "Machine-checked Reed–Solomon proximity research for the Ethereum Foundation Proximity Prize.",
       "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -50349,31 +50351,31 @@
       "has_formalization_yaml": false,
       "has_diffo_config": false,
       "upstream_size_kb": 200178,
-      "total_repo_files": 13633,
+      "total_repo_files": 13658,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 9078,
+      "formal_files": 9084,
       "shard_files": [
         "index/repos/SlopDotCash__proximityprize.jsonl.gz"
       ],
-      "index_gz_bytes": 131565,
+      "index_gz_bytes": 131638,
       "domain_counts": {
         "geometry-topology": 1,
-        "hardware-circuits-zk": 6432,
+        "hardware-circuits-zk": 6438,
         "information-game-theory": 31,
         "probability-statistics": 4,
         "tactics-meta-infrastructure": 2610
       },
       "method_counts": {
         "keyword": 7,
-        "namespace": 9041,
+        "namespace": 9047,
         "repo_prior": 30
       },
       "top_subareas": [
         {
           "domain": "hardware-circuits-zk",
           "subarea": "ArkLib",
-          "count": 6431
+          "count": 6437
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -50456,7 +50458,14 @@
           "ArkLib/Data/Classes/Initialize.lean",
           "ArkLib/Data/Classes/Serde.lean"
         ]
-      }
+      },
+      "integrity_status": "caution",
+      "integrity_flags": [
+        "implemented_by_or_extern",
+        "contains_sorry"
+      ],
+      "integrity_summary": "2 implemented_by/extern/unsafe; 10 sorry/admit",
+      "integrity_sample": "scripts/AxiomSweep.lean:L430"
     },
     {
       "full_name": "ajt60gaibb/OpenProblemsInNLA",
@@ -50769,7 +50778,7 @@
       "upstream_size_kb": 52535,
       "total_repo_files": 10469,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 8078,
       "shard_files": [
         "index/repos/kumagi__tinylamb.jsonl.gz"
@@ -52851,7 +52860,7 @@
       "upstream_size_kb": 47238,
       "total_repo_files": 6842,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 5999,
       "shard_files": [
         "index/repos/lexifina__lean-tax-models.jsonl.gz"
@@ -53012,8 +53021,8 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "db46d38be4d7da17c26a097fcb4206d394b87ce7",
-      "pushed_at": "2026-12-12T05:50:23Z",
+      "head_sha": "7f0e7d95377d66d9ef6e3b4d73abd6f4d8d72053",
+      "pushed_at": "2026-12-12T06:14:26Z",
       "stars": 12,
       "open_issues": 24,
       "license": "MIT",
@@ -53024,17 +53033,17 @@
       "has_formalization_yaml": false,
       "has_diffo_config": false,
       "upstream_size_kb": 255782,
-      "total_repo_files": 7463,
+      "total_repo_files": 7474,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 5635,
+      "formal_files": 5646,
       "shard_files": [
         "index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz"
       ],
-      "index_gz_bytes": 69854,
+      "index_gz_bytes": 69965,
       "domain_counts": {
         "algebra": 790,
-        "algebraic-geometry": 366,
+        "algebraic-geometry": 377,
         "analysis": 3,
         "category-theory": 23,
         "combinatorics": 8,
@@ -53052,7 +53061,7 @@
         "tensors-ml-gpu": 7
       },
       "method_counts": {
-        "keyword": 1691,
+        "keyword": 1702,
         "namespace": 2758,
         "repo_prior": 1186
       },
@@ -53075,7 +53084,7 @@
         {
           "domain": "algebraic-geometry",
           "subarea": "Formal",
-          "count": 366
+          "count": 377
         },
         {
           "domain": "linear-representation",
@@ -53646,7 +53655,7 @@
       "upstream_size_kb": 163486,
       "total_repo_files": 8357,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 5304,
       "shard_files": [
         "index/repos/k3nfalt__longtails.jsonl.gz"
@@ -54163,7 +54172,7 @@
       "upstream_size_kb": 12043,
       "total_repo_files": 4809,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 10,
@@ -55044,7 +55053,7 @@
       "upstream_size_kb": 78096,
       "total_repo_files": 4910,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 4294,
       "shard_files": [
         "index/repos/wcook04__proof-reader.jsonl.gz"
@@ -55403,7 +55412,7 @@
       "upstream_size_kb": 21925212,
       "total_repo_files": 242224,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 4160,
       "shard_files": [
         "index/repos/eunomia-bpf__bpf-benchmark.jsonl.gz"
@@ -58714,7 +58723,7 @@
       "upstream_size_kb": 44804,
       "total_repo_files": 3354,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2481,
       "shard_files": [
         "index/repos/LionSR__QICLean.jsonl.gz"
@@ -60612,7 +60621,7 @@
       "upstream_size_kb": 18075,
       "total_repo_files": 2312,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2153,
       "shard_files": [
         "index/repos/spitters__CatCrypt-core.jsonl.gz"
@@ -60921,7 +60930,7 @@
       "upstream_size_kb": 45937,
       "total_repo_files": 11447,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2117,
       "shard_files": [
         "index/repos/thomasnormal__proglib.jsonl.gz"
@@ -61073,7 +61082,7 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "1870f2a4352fe8896bcbe7a7ca6f85e977819588",
-      "pushed_at": "2026-12-12T01:52:01Z",
+      "pushed_at": "2026-12-12T06:14:05Z",
       "stars": 38,
       "open_issues": 6,
       "license": "Apache-2.0",
@@ -61086,7 +61095,7 @@
       "upstream_size_kb": 187707,
       "total_repo_files": 2993,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 2111,
       "shard_files": [
         "index/repos/linglib-community__linglib.jsonl.gz"
@@ -61992,8 +62001,8 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "8dc3dad3c2733002f47e028d44d4566cbc9652c2",
-      "pushed_at": "2026-12-12T05:17:52Z",
+      "head_sha": "a6bfeb156988ee401a6e4aa89c8dbe8935222983",
+      "pushed_at": "2026-12-12T06:17:24Z",
       "stars": 69,
       "open_issues": 2,
       "license": "Apache-2.0",
@@ -62003,26 +62012,26 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "has_diffo_config": false,
-      "upstream_size_kb": 56989,
-      "total_repo_files": 3910,
+      "upstream_size_kb": 57541,
+      "total_repo_files": 3918,
       "truncated": false,
       "sync_status": "cloned_fresh",
-      "formal_files": 1961,
+      "formal_files": 1969,
       "shard_files": [
         "index/repos/Broyojo__python-formalization.jsonl.gz"
       ],
-      "index_gz_bytes": 17888,
+      "index_gz_bytes": 17942,
       "domain_counts": {
-        "tactics-meta-infrastructure": 1961
+        "tactics-meta-infrastructure": 1969
       },
       "method_counts": {
-        "namespace": 1961
+        "namespace": 1969
       },
       "top_subareas": [
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "lean",
-          "count": 1961
+          "count": 1969
         }
       ],
       "paper_count": 0,
@@ -62339,7 +62348,7 @@
       "upstream_size_kb": 26760,
       "total_repo_files": 4415,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1836,
       "shard_files": [
         "index/repos/Corrram__leanify.jsonl.gz"
@@ -62614,7 +62623,7 @@
         "implemented_by_or_extern"
       ],
       "integrity_summary": "2 implemented_by/extern/unsafe",
-      "integrity_sample": "MathlibGapMain.lean:L155"
+      "integrity_sample": "MathlibGapMain.lean:L167"
     },
     {
       "full_name": "AlexeyMilovanov/kolmogorov-complexity-lean",
@@ -63106,8 +63115,8 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "a7f16347cb03de71380da5ef86d9fa3b1c704b9c",
-      "pushed_at": "2026-12-12T05:51:40Z",
+      "head_sha": "4f4524aba92fa10bf51147f67c8a8acc1f491cb6",
+      "pushed_at": "2026-12-12T06:21:12Z",
       "stars": 773,
       "open_issues": 3,
       "license": "NOASSERTION",
@@ -63118,7 +63127,7 @@
       "has_formalization_yaml": false,
       "has_diffo_config": false,
       "upstream_size_kb": 4682053,
-      "total_repo_files": 24113,
+      "total_repo_files": 24145,
       "truncated": false,
       "sync_status": "cloned_fresh",
       "formal_files": 1730,
@@ -64477,7 +64486,7 @@
       "upstream_size_kb": 27903,
       "total_repo_files": 2895,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1591,
       "shard_files": [
         "index/repos/ValentinStrach__eu-law-lean.jsonl.gz"
@@ -64626,7 +64635,8 @@
           "EuLawLean/Competition/DeMinimisNotice.lean",
           "EuLawLean/Competition/StateAidDeMinimis.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "google-deepmind/cryptids",
@@ -64655,7 +64665,7 @@
       "upstream_size_kb": 19941,
       "total_repo_files": 1642,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1451,
       "shard_files": [
         "index/repos/google-deepmind__cryptids.jsonl.gz"
@@ -64787,7 +64797,7 @@
       "upstream_size_kb": 198358,
       "total_repo_files": 1497,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1447,
       "shard_files": [
         "index/repos/proximity-prize__proximity-prize.jsonl.gz"
@@ -64965,7 +64975,7 @@
       "upstream_size_kb": 280964,
       "total_repo_files": 4595,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1425,
       "shard_files": [
         "index/repos/Millillion__lasm.jsonl.gz"
@@ -65459,7 +65469,7 @@
       "upstream_size_kb": 53121,
       "total_repo_files": 2886,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1398,
       "shard_files": [
         "index/repos/lfglabs-dev__verity.jsonl.gz"
@@ -68100,7 +68110,7 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "d5cf364dd623863b4c4ccae06bb6753e2c12df72",
-      "pushed_at": "2026-12-12T05:37:43Z",
+      "pushed_at": "2026-12-12T06:22:40Z",
       "stars": 14,
       "open_issues": 14,
       "license": "NOASSERTION",
@@ -68732,7 +68742,7 @@
       "upstream_size_kb": 46323,
       "total_repo_files": 1582,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1074,
       "shard_files": [
         "index/repos/lamm-mit__multiscale-fracture-lean.jsonl.gz"
@@ -68823,7 +68833,8 @@
           "LatticeFracture/WienerHopf/ViscKernel.lean",
           "LatticeFracture/WienerHopf/WeakKernel.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "aeyakovenko/3sat",
@@ -68980,7 +68991,7 @@
       "upstream_size_kb": 9380,
       "total_repo_files": 1181,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1057,
       "shard_files": [
         "index/repos/Verified-zkEVM__PolyFun.jsonl.gz"
@@ -69260,7 +69271,7 @@
       "upstream_size_kb": 300301,
       "total_repo_files": 12125,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -69730,7 +69741,7 @@
       "upstream_size_kb": 29095,
       "total_repo_files": 3571,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1051,
       "shard_files": [
         "index/repos/awjreynolds__noctium.jsonl.gz"
@@ -70012,7 +70023,7 @@
       "upstream_size_kb": 28650,
       "total_repo_files": 1901,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 2,
@@ -70189,7 +70200,7 @@
       "upstream_size_kb": 31206,
       "total_repo_files": 1446,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1006,
       "shard_files": [
         "index/repos/VeriInfra-Lab__VeriTile.jsonl.gz"
@@ -70317,7 +70328,7 @@
       "upstream_size_kb": 13512,
       "total_repo_files": 1039,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 989,
       "shard_files": [
         "index/repos/LeanMachineLearning__LMLExplore.jsonl.gz"
@@ -71256,7 +71267,7 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "34ddb5753559c9d6e732783455a0657bd85a69bb",
-      "pushed_at": "2026-12-12T05:55:26Z",
+      "pushed_at": "2026-12-12T06:06:14Z",
       "stars": 22,
       "open_issues": 14,
       "license": "GPL-3.0",
@@ -71266,10 +71277,10 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "has_diffo_config": false,
-      "upstream_size_kb": 232656,
+      "upstream_size_kb": 233036,
       "total_repo_files": 1488,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 850,
       "shard_files": [
         "index/repos/hatter6822__seLe4n.jsonl.gz"
@@ -71638,7 +71649,7 @@
       "upstream_size_kb": 8874,
       "total_repo_files": 1282,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -72234,7 +72245,7 @@
       "upstream_size_kb": 14815,
       "total_repo_files": 2292,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 787,
       "shard_files": [
         "index/repos/sam-xif__ruby-lean.jsonl.gz"
@@ -72379,7 +72390,7 @@
       "upstream_size_kb": 10192,
       "total_repo_files": 801,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 773,
       "shard_files": [
         "index/repos/UOR-Foundation__f1.jsonl.gz"
@@ -72572,7 +72583,7 @@
       "upstream_size_kb": 7958,
       "total_repo_files": 814,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 773,
       "shard_files": [
         "index/repos/lana-agents__iut.jsonl.gz"
@@ -72750,7 +72761,8 @@
           "Iut/Tower/MultiplicativeKernel.lean",
           "Iut/Tower/ReductionKernel.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "h5i-dev/NoCompiler",
@@ -73738,7 +73750,7 @@
       "upstream_size_kb": 92155,
       "total_repo_files": 5874,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 699,
       "shard_files": [
         "index/repos/lambdaclass__concrete.jsonl.gz"
@@ -74432,7 +74444,7 @@
       "upstream_size_kb": 4995,
       "total_repo_files": 763,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 679,
       "shard_files": [
         "index/repos/Verified-zkEVM__CompPoly.jsonl.gz"
@@ -75373,7 +75385,7 @@
       "upstream_size_kb": 4110,
       "total_repo_files": 637,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 615,
       "shard_files": [
         "index/repos/dxogrp__morew.jsonl.gz"
@@ -75858,7 +75870,7 @@
       "head_sha": "c556db81d8a608746830a4e2226f425b5b6232a3",
       "pushed_at": "2026-12-12T05:47:20Z",
       "stars": 26,
-      "open_issues": 57,
+      "open_issues": 61,
       "license": "NOASSERTION",
       "description": "Pure-Mathlib Lean 4.36.0 Farey/Sobolev & GreedyHittingSet library + fast GRH incremental dev/verification toolkit (Apache-2.0)",
       "lean_toolchain": null,
@@ -75869,7 +75881,7 @@
       "upstream_size_kb": 6043,
       "total_repo_files": 1803,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 590,
       "shard_files": [
         "index/repos/goldbach-proofs-resources__goldbach-grh-circle-toolkit.jsonl.gz"
@@ -76092,7 +76104,7 @@
       "upstream_size_kb": 2085,
       "total_repo_files": 607,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 583,
       "shard_files": [
         "index/repos/zksecurity__zk-golf-challenges.jsonl.gz"
@@ -76474,7 +76486,7 @@
       "upstream_size_kb": 1304597,
       "total_repo_files": 583,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -77082,7 +77094,7 @@
       "upstream_size_kb": 9658,
       "total_repo_files": 574,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 548,
       "shard_files": [
         "index/repos/ethereum__lean-sphincs.jsonl.gz"
@@ -77634,9 +77646,9 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "75e1a4cf90f5d01c138ff7b13c9c5ec4ad12e9e0",
-      "pushed_at": "2026-12-12T05:55:25Z",
+      "pushed_at": "2026-12-12T06:10:16Z",
       "stars": 13,
-      "open_issues": 44,
+      "open_issues": 45,
       "license": "Apache-2.0",
       "description": "An epistemic systems language for scientific computing — uncertainty, units and effects, with a self-hosted compiler and libraries spanning physics, pharmacology and quantum computing.",
       "lean_toolchain": null,
@@ -77647,7 +77659,7 @@
       "upstream_size_kb": 1839532,
       "total_repo_files": 24601,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 511,
       "shard_files": [
         "index/repos/Sounio-lang__sounio.jsonl.gz"
@@ -78769,7 +78781,7 @@
       "upstream_size_kb": 18213,
       "total_repo_files": 1251,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 472,
       "shard_files": [
         "index/repos/maebli__m-bus-parser.jsonl.gz"
@@ -78798,7 +78810,8 @@
           "verification/application/BcdDecodeProof.lean",
           "verification/application/BcdFieldProof.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "wispiANt/lean-proofs",
@@ -78993,7 +79006,7 @@
       "upstream_size_kb": 235098,
       "total_repo_files": 4947,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 465,
       "shard_files": [
         "index/repos/isitsolved__journal.jsonl.gz"
@@ -79240,7 +79253,7 @@
       "upstream_size_kb": 10783,
       "total_repo_files": 719,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 465,
       "shard_files": [
         "index/repos/leanprover__verso-blueprint.jsonl.gz"
@@ -79666,7 +79679,7 @@
       "upstream_size_kb": 1224,
       "total_repo_files": 482,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -79802,7 +79815,8 @@
           "storage-readout/src/C200KernelPatch.lean",
           "storage-readout/src/C200P6KernelNativeReadback.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "cristianoc/TScert",
@@ -80021,7 +80035,7 @@
       "upstream_size_kb": 948,
       "total_repo_files": 469,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 441,
       "shard_files": [
         "index/repos/cgarciae__lean-colombian-law.jsonl.gz"
@@ -80055,7 +80069,8 @@
           "CoLaw/ConstitucionAuditoria.lean",
           "CoLaw/EstatutoTributario.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "VanGogh7777/c179-lean",
@@ -81239,7 +81254,7 @@
       "upstream_size_kb": 4771,
       "total_repo_files": 480,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 411,
       "shard_files": [
         "index/repos/lean-ja__lean-by-example.jsonl.gz"
@@ -81500,7 +81515,7 @@
       "default_branch": "main",
       "head_sha": "2e42b6db7d5295846b1ab1d95ebe52053a019730",
       "pushed_at": "2026-12-11T05:22:51Z",
-      "stars": 52,
+      "stars": 51,
       "open_issues": 3,
       "license": "NOASSERTION",
       "description": "An AI collaborative Lean 4 theorem-proving workbench from WestlakeNLP (Westlake University) — handling retrieval, lemma decomposition, and independent Lean verification.",
@@ -84047,7 +84062,7 @@
       "upstream_size_kb": 11145,
       "total_repo_files": 486,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 361,
       "shard_files": [
         "index/repos/graydon__millipede.jsonl.gz"
@@ -84952,7 +84967,7 @@
       "upstream_size_kb": 132174,
       "total_repo_files": 1603,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 342,
       "shard_files": [
         "index/repos/LuminaBench__solved-conjectures.jsonl.gz"
@@ -85563,7 +85578,7 @@
       "upstream_size_kb": 14112,
       "total_repo_files": 508,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 336,
       "shard_files": [
         "index/repos/ccc-lean__leanai.jsonl.gz"
@@ -87178,7 +87193,7 @@
       "upstream_size_kb": 288218,
       "total_repo_files": 2539,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 320,
       "shard_files": [
         "index/repos/Th0rgal__orb.jsonl.gz"
@@ -88683,7 +88698,7 @@
       "upstream_size_kb": 679,
       "total_repo_files": 338,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -88810,7 +88825,11 @@
           "ACInstability/Floquet/ContinuumBlochData.lean",
           "ACInstability/Floquet/ContinuumBlochMass.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "LeanEconomics/LeanEconomics",
@@ -91421,7 +91440,7 @@
       "upstream_size_kb": 18852,
       "total_repo_files": 2687,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -92993,7 +93012,7 @@
       "upstream_size_kb": 871,
       "total_repo_files": 248,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -93165,7 +93184,8 @@
         "theoretical-physics-quantum-gravity": [
           "src/U1/CubicTorusHamiltonian.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "aurora-silicon/vane",
@@ -93461,9 +93481,9 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "d9213c9faeb6cc56bc22db96785ac3a9cf0a11ed",
-      "pushed_at": "2026-12-12T05:54:13Z",
-      "stars": 275,
+      "head_sha": "084449f130e29ddb9aa445f2f47518430d57fde0",
+      "pushed_at": "2026-12-12T06:20:12Z",
+      "stars": 276,
       "open_issues": 542,
       "license": "NOASSERTION",
       "description": "Canadian federal law in Lean 4: every Act and regulation as structural data, cross-references checked by the Lean kernel, in English and French.",
@@ -93472,7 +93492,7 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "has_diffo_config": false,
-      "upstream_size_kb": 21748,
+      "upstream_size_kb": 24369,
       "total_repo_files": 618,
       "truncated": false,
       "sync_status": "cloned_fresh",
@@ -93852,7 +93872,7 @@
       "upstream_size_kb": 1218,
       "total_repo_files": 243,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -93986,7 +94006,8 @@
         "tensors-ml-gpu": [
           "LeanClassics/PiLiKernel.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "paradigmxyz/solidity-lean",
@@ -95294,7 +95315,7 @@
       "upstream_size_kb": 1656,
       "total_repo_files": 850,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 220,
       "shard_files": [
         "index/repos/gametheoryinlean__EconCSLib.jsonl.gz"
@@ -96178,7 +96199,7 @@
       "upstream_size_kb": 11585,
       "total_repo_files": 779,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 206,
       "shard_files": [
         "index/repos/jamiebullock__LibXtract.jsonl.gz"
@@ -96580,7 +96601,7 @@
       "upstream_size_kb": 12710,
       "total_repo_files": 251,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 197,
       "shard_files": [
         "index/repos/AnandGokhale__ControlLib.jsonl.gz"
@@ -97949,7 +97970,7 @@
       "default_branch": "main",
       "head_sha": "975935594953f67d63bd28db667ba424a9fe552f",
       "pushed_at": "2026-12-10T13:22:56Z",
-      "stars": 202,
+      "stars": 203,
       "open_issues": 5,
       "license": "Apache-2.0",
       "description": "The Indian Constitution Lean Formalisation Project",
@@ -98356,7 +98377,7 @@
       "upstream_size_kb": 3605,
       "total_repo_files": 219,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 177,
       "shard_files": [
         "index/repos/leanprover-community__NNG4.jsonl.gz"
@@ -98881,7 +98902,7 @@
       "upstream_size_kb": 3066,
       "total_repo_files": 196,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -98950,7 +98971,11 @@
           "FlatDurer/AllAxes/ConstructionDefs.lean",
           "FlatDurer/AllAxes/Counting.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "collinzrj/sts_lean",
@@ -99046,7 +99071,7 @@
       "upstream_size_kb": 33234,
       "total_repo_files": 1016,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -99095,7 +99120,11 @@
           "beta-common/lean/BetaCommon/DilationSeries.lean",
           "beta-common/lean/BetaCommon/GroupedIntegrality.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "QECLean/hyperbolic-color-distance-lean",
@@ -100354,7 +100383,7 @@
       "upstream_size_kb": 609284,
       "total_repo_files": 909,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 160,
       "shard_files": [
         "index/repos/epfl-lara__inox.jsonl.gz"
@@ -100422,7 +100451,7 @@
       "upstream_size_kb": 862,
       "total_repo_files": 175,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -100546,7 +100575,8 @@
           "Zeta23/Poisson.lean",
           "Zeta23/Poisson/PaperFT.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "abc1203/lean-math-results",
@@ -100685,7 +100715,7 @@
       "upstream_size_kb": 103695,
       "total_repo_files": 164,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -100734,7 +100764,11 @@
           "Erdos36UpperBound/DirectCert/ConvShard00.lean",
           "Erdos36UpperBound/DirectCert/ConvShard01.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "ericmj/decimal",
@@ -100763,7 +100797,7 @@
       "upstream_size_kb": 1398,
       "total_repo_files": 203,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 155,
       "shard_files": [
         "index/repos/ericmj__decimal.jsonl.gz"
@@ -100802,7 +100836,8 @@
           "laws/test/laws/compare/postlude/DecimalLaws/MaxMin.lean",
           "laws/test/laws/compare/postlude/DecimalLaws/MaxMinComm.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "ChironTheCentaur/rh-lab-evelyn-linfoot",
@@ -100831,7 +100866,7 @@
       "upstream_size_kb": 721,
       "total_repo_files": 170,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -100948,7 +100983,8 @@
           "Zeta23/Poisson.lean",
           "Zeta23/Poisson/PaperFT.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "VanGogh7777/c153-lean",
@@ -102673,7 +102709,7 @@
       "upstream_size_kb": 4210,
       "total_repo_files": 214,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -103071,7 +103107,7 @@
       "upstream_size_kb": 3453,
       "total_repo_files": 716,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 131,
       "shard_files": [
         "index/repos/midspiral__LemmaScript.jsonl.gz"
@@ -104022,9 +104058,9 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "1b1536abc48d38a9f9bad3c39390e05c9925f5ca",
-      "pushed_at": "2026-12-12T03:27:13Z",
+      "pushed_at": "2026-12-12T06:07:47Z",
       "stars": 31,
-      "open_issues": 11,
+      "open_issues": 12,
       "license": "MIT",
       "description": "Write Bitcoin smart contracts in TypeScript, Go, Rust, Solidity, or Move. Compile to Bitcoin Script",
       "lean_toolchain": null,
@@ -104035,7 +104071,7 @@
       "upstream_size_kb": 101204,
       "total_repo_files": 8403,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 127,
       "shard_files": [
         "index/repos/icellan__runar.jsonl.gz"
@@ -104205,7 +104241,7 @@
       "upstream_size_kb": 760,
       "total_repo_files": 139,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -104339,7 +104375,8 @@
         "probability-statistics": [
           "Zeta23/Poisson/PaperFT.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "leanprover-community/lean-auto",
@@ -105027,8 +105064,8 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "0c7d59ea9176c72f347e153f27881d6df5860cc4",
-      "pushed_at": "2026-12-11T02:18:24Z",
+      "head_sha": "cf6c33ab64b1cbaddbed4aafc79ac1ff2d441e13",
+      "pushed_at": "2026-12-12T05:58:01Z",
       "stars": 65,
       "open_issues": 0,
       "license": "Unknown",
@@ -105039,9 +105076,9 @@
       "has_formalization_yaml": false,
       "has_diffo_config": false,
       "upstream_size_kb": 5126,
-      "total_repo_files": 692,
+      "total_repo_files": 694,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
+      "sync_status": "cloned_fresh",
       "formal_files": 121,
       "shard_files": [
         "index/repos/manman4__OEIS_04.jsonl.gz"
@@ -105571,6 +105608,105 @@
       "integrity_sample": "ExtractNotes.lean:L351"
     },
     {
+      "full_name": "aeyakovenko/percolator-lean",
+      "html_url": "https://github.com/aeyakovenko/percolator-lean",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "primary_domain": "formalized-papers-general",
+      "paper_style": null,
+      "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
+      "auto_discovered": true,
+      "default_branch": "main",
+      "head_sha": "600ab224d34749a192a1abe3573e7a7bee6be254",
+      "pushed_at": "2026-12-12T06:19:41Z",
+      "stars": 18,
+      "open_issues": 6,
+      "license": "Apache-2.0",
+      "description": "",
+      "lean_toolchain": "leanprover/lean4:v4.36.0",
+      "has_lean_toolchain": true,
+      "has_lakefile": true,
+      "has_formalization_yaml": false,
+      "has_diffo_config": false,
+      "upstream_size_kb": 12381,
+      "total_repo_files": 132,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 116,
+      "shard_files": [
+        "index/repos/aeyakovenko__percolator-lean.jsonl.gz"
+      ],
+      "index_gz_bytes": 1635,
+      "domain_counts": {
+        "algebra": 6,
+        "computer-science-verification": 1,
+        "formalized-papers-general": 106,
+        "tensors-ml-gpu": 3
+      },
+      "method_counts": {
+        "keyword": 10,
+        "repo_prior": 106
+      },
+      "top_subareas": [
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "Percolator",
+          "count": 105
+        },
+        {
+          "domain": "algebra",
+          "subarea": "Percolator",
+          "count": 6
+        },
+        {
+          "domain": "tensors-ml-gpu",
+          "subarea": "Percolator",
+          "count": 3
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "Root",
+          "count": 1
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "Percolator",
+          "count": 1
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "algebra": [
+          "Percolator/GovernanceModule.lean",
+          "Percolator/IncentivesModule.lean",
+          "Percolator/InsuranceModule.lean",
+          "Percolator/RewardModule.lean",
+          "Percolator/Verify/TypedModuleMathAndIns.lean",
+          "Percolator/Verify/TypedRewardModuleSpecs.lean"
+        ],
+        "computer-science-verification": [
+          "Percolator/Verify/TypedInsSlippageAndNoSat.lean"
+        ],
+        "formalized-papers-general": [
+          "Percolator.lean",
+          "Percolator/Core/Dispatch.lean",
+          "Percolator/Core/Kernels.lean",
+          "Percolator/Core/SimpleOps.lean",
+          "Percolator/Core/TradeAndLiqOps.lean",
+          "Percolator/Core/VaultOps.lean"
+        ],
+        "tensors-ml-gpu": [
+          "Percolator/Verify/TypedKernelInvMkt.lean",
+          "Percolator/Verify/TypedKernelInvPfl.lean",
+          "Percolator/Verify/TypedKernelSpecs.lean"
+        ]
+      },
+      "integrity_status": "clean"
+    },
+    {
       "full_name": "fpvandoorn/LeanCourse24",
       "html_url": "https://github.com/fpvandoorn/LeanCourse24",
       "tier": "community-discovered",
@@ -105904,105 +106040,6 @@
         ]
       },
       "has_diffo_config": false,
-      "integrity_status": "clean"
-    },
-    {
-      "full_name": "aeyakovenko/percolator-lean",
-      "html_url": "https://github.com/aeyakovenko/percolator-lean",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "default_domain": "formalized-papers-general",
-      "primary_domain": "formalized-papers-general",
-      "paper_style": null,
-      "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
-      "auto_discovered": true,
-      "default_branch": "main",
-      "head_sha": "6fb3f37e83d8865fc84b4504dc51851fc4eab457",
-      "pushed_at": "2026-12-12T05:33:50Z",
-      "stars": 18,
-      "open_issues": 7,
-      "license": "Apache-2.0",
-      "description": "",
-      "lean_toolchain": "leanprover/lean4:v4.36.0",
-      "has_lean_toolchain": true,
-      "has_lakefile": true,
-      "has_formalization_yaml": false,
-      "has_diffo_config": false,
-      "upstream_size_kb": 12381,
-      "total_repo_files": 130,
-      "truncated": false,
-      "sync_status": "cloned_fresh",
-      "formal_files": 114,
-      "shard_files": [
-        "index/repos/aeyakovenko__percolator-lean.jsonl.gz"
-      ],
-      "index_gz_bytes": 1616,
-      "domain_counts": {
-        "algebra": 6,
-        "computer-science-verification": 1,
-        "formalized-papers-general": 104,
-        "tensors-ml-gpu": 3
-      },
-      "method_counts": {
-        "keyword": 10,
-        "repo_prior": 104
-      },
-      "top_subareas": [
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Percolator",
-          "count": 103
-        },
-        {
-          "domain": "algebra",
-          "subarea": "Percolator",
-          "count": 6
-        },
-        {
-          "domain": "tensors-ml-gpu",
-          "subarea": "Percolator",
-          "count": 3
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Root",
-          "count": 1
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "Percolator",
-          "count": 1
-        }
-      ],
-      "paper_count": 0,
-      "sample_paths_by_domain": {
-        "algebra": [
-          "Percolator/GovernanceModule.lean",
-          "Percolator/IncentivesModule.lean",
-          "Percolator/InsuranceModule.lean",
-          "Percolator/RewardModule.lean",
-          "Percolator/Verify/TypedModuleMathAndIns.lean",
-          "Percolator/Verify/TypedRewardModuleSpecs.lean"
-        ],
-        "computer-science-verification": [
-          "Percolator/Verify/TypedInsSlippageAndNoSat.lean"
-        ],
-        "formalized-papers-general": [
-          "Percolator.lean",
-          "Percolator/Core/Dispatch.lean",
-          "Percolator/Core/Kernels.lean",
-          "Percolator/Core/SimpleOps.lean",
-          "Percolator/Core/TradeAndLiqOps.lean",
-          "Percolator/Core/VaultOps.lean"
-        ],
-        "tensors-ml-gpu": [
-          "Percolator/Verify/TypedKernelInvMkt.lean",
-          "Percolator/Verify/TypedKernelInvPfl.lean",
-          "Percolator/Verify/TypedKernelSpecs.lean"
-        ]
-      },
       "integrity_status": "clean"
     },
     {
@@ -106808,7 +106845,7 @@
       "upstream_size_kb": 138928,
       "total_repo_files": 7829,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 108,
       "shard_files": [
         "index/repos/OathTech__golean.jsonl.gz"
@@ -106883,7 +106920,11 @@
           "GoLean/Contract/Solution.lean",
           "GoLean/Contract/StmtOf.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "LeanMachineLearning/LML",
@@ -107378,7 +107419,7 @@
       "upstream_size_kb": 204656,
       "total_repo_files": 1797,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 106,
       "shard_files": [
         "index/repos/rwilliamspbg-ops__Sovereign-Mohawk-Proto.jsonl.gz"
@@ -107933,7 +107974,7 @@
       "upstream_size_kb": 2580,
       "total_repo_files": 195,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 104,
       "shard_files": [
         "index/repos/google__lean-virtio.jsonl.gz"
@@ -108313,7 +108354,7 @@
       "upstream_size_kb": 837,
       "total_repo_files": 126,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -108389,7 +108430,8 @@
           "OpaqueSets/CoareaNull.lean",
           "OpaqueSets/HaarGauge.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "Lean-zh/protobuf",
@@ -108701,7 +108743,7 @@
       "upstream_size_kb": 15082,
       "total_repo_files": 281,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 99,
       "shard_files": [
         "index/repos/VerifiedQC__Lean-QEC.jsonl.gz"
@@ -108945,7 +108987,7 @@
       "upstream_size_kb": 2294790,
       "total_repo_files": 105,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 97,
       "shard_files": [
         "index/repos/anaxia-research__4Y-M.jsonl.gz"
@@ -109528,7 +109570,7 @@
       "upstream_size_kb": 442,
       "total_repo_files": 111,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -109644,7 +109686,11 @@
         "probability-statistics": [
           "Martin/Measure/FiniteVariance.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "hgoldstein95/palamedes-lean",
@@ -111488,7 +111534,7 @@
       "upstream_size_kb": 112,
       "total_repo_files": 98,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -111538,7 +111584,11 @@
           "Lemmas/BenchmarkPartition.lean",
           "Lemmas/MomentCutQuadratic.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "leanprover-community/mathematics_in_lean",
@@ -112798,7 +112848,7 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "7f5cad11d41b42308c103ff80b2f1d8855846be0",
-      "pushed_at": "2026-12-12T05:54:40Z",
+      "pushed_at": "2026-12-12T06:16:51Z",
       "stars": 103,
       "open_issues": 88,
       "license": "MIT",
@@ -112811,7 +112861,7 @@
       "upstream_size_kb": 145106,
       "total_repo_files": 261,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 85,
       "shard_files": [
         "index/repos/AeneasVerif__kraken.jsonl.gz"
@@ -113441,7 +113491,7 @@
       "upstream_size_kb": 100,
       "total_repo_files": 92,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -113510,7 +113560,11 @@
         "tensors-ml-gpu": [
           "Lemmas/BicolorExteriorKernel.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "mathdiscoveries/carmichael-totient",
@@ -113989,7 +114043,7 @@
       "upstream_size_kb": 2449,
       "total_repo_files": 146,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -114082,7 +114136,8 @@
         "number-theory": [
           "Lollipop/GeneratorArithmetic.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "sascha2718/nonAnalyticDrop-lean",
@@ -114746,7 +114801,7 @@
       "upstream_size_kb": 937,
       "total_repo_files": 317,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 78,
       "shard_files": [
         "index/repos/T-Brick__c0deine.jsonl.gz"
@@ -114811,7 +114866,14 @@
         "tensors-ml-gpu": [
           "C0deine/IrTree/SSA.lean"
         ]
-      }
+      },
+      "integrity_status": "caution",
+      "integrity_flags": [
+        "implemented_by_or_extern",
+        "contains_sorry"
+      ],
+      "integrity_summary": "1 implemented_by/extern/unsafe; 4 sorry/admit",
+      "integrity_sample": "BuildWasm.lean:L14"
     },
     {
       "full_name": "algebraic-dev/http",
@@ -116061,6 +116123,64 @@
       },
       "has_diffo_config": false,
       "integrity_status": "clean"
+    },
+    {
+      "full_name": "agupta/effective-approximate-groups",
+      "html_url": "https://github.com/agupta/effective-approximate-groups",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "lean_zulip",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "Auto-discovered via Lean Zulip (#AI authored projects).",
+      "auto_discovered": true,
+      "default_branch": "main",
+      "head_sha": "68502f3f83b954b4c39c3103bc211b34d49359a6",
+      "pushed_at": "2026-12-12T05:14:32Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "NOASSERTION",
+      "description": "An effective local structure theorem for approximate groups: paper with explicit bounds, and a Lean 4 formalization of the qualitative Breuillard–Green–Tao Theorem 2.10",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "has_diffo_config": false,
+      "upstream_size_kb": 1439,
+      "total_repo_files": 89,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 73,
+      "shard_files": [
+        "index/repos/agupta__effective-approximate-groups.jsonl.gz"
+      ],
+      "index_gz_bytes": 808,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 73
+      },
+      "method_counts": {
+        "namespace": 73
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "lean",
+          "count": 73
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "lean/Action.lean",
+          "lean/Bounds.lean",
+          "lean/Boxes.lean",
+          "lean/Cells.lean",
+          "lean/Central.lean",
+          "lean/Chain.lean"
+        ]
+      }
     },
     {
       "full_name": "gebner/hott3",
@@ -117362,7 +117482,7 @@
       "auto_discovered": true,
       "default_branch": "master",
       "head_sha": "5b2e4a106bd005a93326ec9bb11c411cb9137656",
-      "pushed_at": "2026-12-12T05:34:55Z",
+      "pushed_at": "2026-12-12T06:14:53Z",
       "stars": 117,
       "open_issues": 53,
       "license": "Apache-2.0",
@@ -117375,7 +117495,7 @@
       "upstream_size_kb": 5713,
       "total_repo_files": 83,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 70,
       "shard_files": [
         "index/repos/vihdzp__combinatorial-games.jsonl.gz"
@@ -119199,7 +119319,7 @@
       "upstream_size_kb": 48238,
       "total_repo_files": 316,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 64,
       "shard_files": [
         "index/repos/leanprover-community__lean4game.jsonl.gz"
@@ -119273,7 +119393,7 @@
       "upstream_size_kb": 8150,
       "total_repo_files": 916,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 13,
@@ -119973,7 +120093,7 @@
       "upstream_size_kb": 211302,
       "total_repo_files": 216,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 59,
       "shard_files": [
         "index/repos/lambdaclass__libssz.jsonl.gz"
@@ -120014,7 +120134,8 @@
           "verification/lean/Libssz.lean",
           "verification/lean/Libssz/Code/Funs.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "ryzfsu/hayes-characters-square-root-bound",
@@ -121729,7 +121850,7 @@
       "upstream_size_kb": 1698,
       "total_repo_files": 78,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -121937,8 +122058,8 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "2efa5438288d5cff6f1cde869ae21d6418891338",
-      "pushed_at": "2026-12-12T04:47:33Z",
+      "head_sha": "40a4ee5180d1ce4ae32df1d188801111d4359e21",
+      "pushed_at": "2026-12-12T06:09:09Z",
       "stars": 1616,
       "open_issues": 1,
       "license": "MIT",
@@ -121949,7 +122070,7 @@
       "has_formalization_yaml": false,
       "has_diffo_config": false,
       "upstream_size_kb": 403854,
-      "total_repo_files": 703,
+      "total_repo_files": 704,
       "truncated": false,
       "sync_status": "cloned_fresh",
       "formal_files": 52,
@@ -122892,7 +123013,7 @@
       "upstream_size_kb": 96,
       "total_repo_files": 59,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -122931,7 +123052,11 @@
           "HexD3Lib/GridGeometry.lean",
           "HexD3Lib/GridRays.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "wwylele/PonceletAG",
@@ -123067,7 +123192,7 @@
       "upstream_size_kb": 247,
       "total_repo_files": 70,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -123117,7 +123242,11 @@
           "GoldbergRevisited/CubePyramid.lean",
           "GoldbergRevisited/FamilyControls.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "flypitch/flypitch",
@@ -124472,7 +124601,7 @@
       "upstream_size_kb": 127,
       "total_repo_files": 58,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -125562,7 +125691,7 @@
       "upstream_size_kb": 132,
       "total_repo_files": 63,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -125601,7 +125730,11 @@
           "KeyedStackings/Contact.lean",
           "KeyedStackings/IceCheckCCCC.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "T-Brick/lean-wasm",
@@ -126054,7 +126187,7 @@
       "upstream_size_kb": 1036,
       "total_repo_files": 67,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -127540,7 +127673,7 @@
       "upstream_size_kb": 74,
       "total_repo_files": 51,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -127579,7 +127712,11 @@
           "CyclicHanoi/CertRay1.lean",
           "CyclicHanoi/CertRay2.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "sven-manthe/A-formalization-of-Borel-determinacy-in-Lean",
@@ -128297,7 +128434,7 @@
       "upstream_size_kb": 1448,
       "total_repo_files": 58,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -128346,7 +128483,11 @@
         "optimization-numerical": [
           "BrocardFactorial/RungeAndShifts.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "mathdiscoveries/tuza-triangle-cover",
@@ -128375,7 +128516,7 @@
       "upstream_size_kb": 645,
       "total_repo_files": 56,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -128569,7 +128710,7 @@
       "upstream_size_kb": 7851,
       "total_repo_files": 393,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 39,
       "shard_files": [
         "index/repos/provencraft__callcium.jsonl.gz"
@@ -129663,7 +129804,7 @@
       "upstream_size_kb": 1774,
       "total_repo_files": 91,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -129750,7 +129891,11 @@
           "RandomTriangle/Cube/ExplicitMoments.lean",
           "RandomTriangle/Cube/Mean.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "OVVO-Financial/NNS",
@@ -129776,10 +129921,10 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "has_diffo_config": false,
-      "upstream_size_kb": 1319961,
+      "upstream_size_kb": 1321026,
       "total_repo_files": 482,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 36,
       "shard_files": [
         "index/repos/OVVO-Financial__NNS.jsonl.gz"
@@ -130859,7 +131004,7 @@
       "upstream_size_kb": 140733,
       "total_repo_files": 1703,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 35,
       "shard_files": [
         "index/repos/libdither__disp.jsonl.gz"
@@ -133207,8 +133352,8 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "2ecdf82f5255b293c4a362b9aa9d5a63b3ebe514",
-      "pushed_at": "2026-12-12T05:54:54Z",
+      "head_sha": "d6cf2d947faa5e824f0b3e023c284a3a4b74eaa1",
+      "pushed_at": "2026-12-12T06:06:21Z",
       "stars": 31,
       "open_issues": 3,
       "license": "Unknown",
@@ -133255,7 +133400,8 @@
           "TaiwanLaw/InterpretationData.lean",
           "TaiwanLaw/Interpretations.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "mrdouglasny/seiberg-witten",
@@ -134290,7 +134436,7 @@
       "upstream_size_kb": 1239,
       "total_repo_files": 48,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -134712,7 +134858,7 @@
       "upstream_size_kb": 267,
       "total_repo_files": 54,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -134776,7 +134922,11 @@
           "GeneralTilt/Bayes.lean",
           "GeneralTilt/SmoothBayes.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "Justus42/combinatorics-lean",
@@ -135927,6 +136077,109 @@
       "integrity_status": "clean"
     },
     {
+      "full_name": "ChironTheCentaur/rh-lab-refactorable-numbers",
+      "html_url": "https://github.com/ChironTheCentaur/rh-lab-refactorable-numbers",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "default_domain": "open-conjectures",
+      "primary_domain": "open-conjectures",
+      "paper_style": null,
+      "notes": "Palomar Registry verified Lean 4 formalization (1 entry) — Zero Natural Density and Nonexistence of Consecutive Triples of Refactorable Numbers.",
+      "auto_discovered": true,
+      "default_branch": "main",
+      "head_sha": "3c86f8e776b127728e70198b13dd540b4c82dd71",
+      "pushed_at": "2026-12-11T02:03:47Z",
+      "stars": 2,
+      "open_issues": 0,
+      "license": "Apache-2.0",
+      "description": "Refactorable numbers in Lean 4: density 0, no three consecutive (with Ljunggren's x^2+1=2y^4), Zelinsky's Conjecture 32; standalone, Mathlib only",
+      "lean_toolchain": "leanprover/lean4:v4.35.0",
+      "has_lean_toolchain": true,
+      "has_lakefile": true,
+      "has_formalization_yaml": true,
+      "has_diffo_config": false,
+      "upstream_size_kb": 100,
+      "total_repo_files": 44,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "palomar_verified": true,
+      "palomar_trust": "high",
+      "palomar_entries_count": 1,
+      "palomar_latest_id": "PALOMAR-2026-12-12-000022",
+      "palomar_url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-12-000022&version=1",
+      "formal_files": 28,
+      "shard_files": [
+        "index/repos/ChironTheCentaur__rh-lab-refactorable-numbers.jsonl.gz"
+      ],
+      "index_gz_bytes": 612,
+      "domain_counts": {
+        "number-theory": 2,
+        "open-conjectures": 25,
+        "probability-statistics": 1
+      },
+      "method_counts": {
+        "keyword": 3,
+        "repo_prior": 25
+      },
+      "top_subareas": [
+        {
+          "domain": "open-conjectures",
+          "subarea": "RefactorableFC",
+          "count": 8
+        },
+        {
+          "domain": "open-conjectures",
+          "subarea": "LeanClassics",
+          "count": 7
+        },
+        {
+          "domain": "open-conjectures",
+          "subarea": "Zeta23",
+          "count": 5
+        },
+        {
+          "domain": "open-conjectures",
+          "subarea": "Root",
+          "count": 3
+        },
+        {
+          "domain": "open-conjectures",
+          "subarea": "Palomar",
+          "count": 2
+        },
+        {
+          "domain": "number-theory",
+          "subarea": "RefactorableFC",
+          "count": 2
+        },
+        {
+          "domain": "probability-statistics",
+          "subarea": "LeanClassics",
+          "count": 1
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "number-theory": [
+          "RefactorableFC/Ljunggren/Pell.lean",
+          "RefactorableFC/Ljunggren/Sieve.lean"
+        ],
+        "open-conjectures": [
+          "AxiomAudit.lean",
+          "LeanClassics/MertensSecond.lean",
+          "LeanClassics/OmegaNormalOrder.lean",
+          "LeanClassics/OmegaSum.lean",
+          "LeanClassics/RatioSums.lean",
+          "LeanClassics/SigmaSum.lean"
+        ],
+        "probability-statistics": [
+          "LeanClassics/OmegaVariance.lean"
+        ]
+      }
+    },
+    {
       "full_name": "GasStationManager/SafeVerify",
       "html_url": "https://github.com/GasStationManager/SafeVerify",
       "tier": "community-discovered",
@@ -136792,7 +137045,7 @@
       "upstream_size_kb": 286,
       "total_repo_files": 47,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -136832,7 +137085,11 @@
           "QuarticGauss/GaussSquare.lean",
           "QuarticGauss/JacobiPinned.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "jtraverso/lovasz-theta",
@@ -137186,7 +137443,7 @@
       "upstream_size_kb": 666,
       "total_repo_files": 59,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -137758,10 +138015,10 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "has_diffo_config": false,
-      "upstream_size_kb": 749244,
+      "upstream_size_kb": 749249,
       "total_repo_files": 3546,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 27,
       "shard_files": [
         "index/repos/leanprover__reservoir-index.jsonl.gz"
@@ -138026,8 +138283,8 @@
       "notes": "Palomar Registry verified Lean 4 formalization (1 entry) — Four 2026 Additive Combinatorics Theorems in Zero-Mathlib Lean 4: Sabatini Class-2 Baer Transfer, Csajbók–Nagy Cyclic 3-.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "244e2cbbbeb49c73e7fe135aa6ae2940e4ee39e0",
-      "pushed_at": "2026-12-12T05:54:38Z",
+      "head_sha": "30528345af76f4597fff1fab317832fef6ad5cdd",
+      "pushed_at": "2026-12-12T06:06:58Z",
       "stars": 1,
       "open_issues": 0,
       "license": "Apache-2.0",
@@ -138226,7 +138483,7 @@
       "upstream_size_kb": 159,
       "total_repo_files": 35,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 26,
       "shard_files": [
         "index/repos/hhu-adam__lean-i18n.jsonl.gz"
@@ -139042,7 +139299,7 @@
       "upstream_size_kb": 132,
       "total_repo_files": 41,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -139096,7 +139353,8 @@
           "Erdos50FC/Continuous.lean",
           "Erdos50FC/Main.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "CoolRmal/common-dilations",
@@ -139785,8 +140043,8 @@
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
       "default_branch": "main",
-      "head_sha": "a787a6b30907d9b8fe765b6e24382dbe7c6c305f",
-      "pushed_at": "2026-12-12T05:16:15Z",
+      "head_sha": "0d00545a70a6a32979f623f55e9ee24f585c9d48",
+      "pushed_at": "2026-12-12T06:07:47Z",
       "stars": 430,
       "open_issues": 6,
       "license": "CC-BY-4.0",
@@ -139796,7 +140054,7 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "has_diffo_config": false,
-      "upstream_size_kb": 88556,
+      "upstream_size_kb": 89549,
       "total_repo_files": 465,
       "truncated": false,
       "sync_status": "cloned_fresh",
@@ -140304,7 +140562,7 @@
       "upstream_size_kb": 1973,
       "total_repo_files": 232,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 25,
       "shard_files": [
         "index/repos/nakanoasaservice__uuid58.jsonl.gz"
@@ -141425,7 +141683,7 @@
       "upstream_size_kb": 75432,
       "total_repo_files": 851,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 23,
       "shard_files": [
         "index/repos/aquariuslab__aquarius.jsonl.gz"
@@ -141489,7 +141747,7 @@
       "upstream_size_kb": 75432,
       "total_repo_files": 851,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 23,
       "shard_files": [
         "index/repos/aquariuslab__computer.jsonl.gz"
@@ -141622,7 +141880,7 @@
       "upstream_size_kb": 455,
       "total_repo_files": 36,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 23,
       "shard_files": [
         "index/repos/eshelyaron__lean4-bdd.jsonl.gz"
@@ -141702,7 +141960,7 @@
       "upstream_size_kb": 117,
       "total_repo_files": 53,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -141747,7 +142005,11 @@
           "Lean/F6Package/Forbidden.lean",
           "Lean/F6Package/General.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "leanprover-community/lean4-metaprogramming-book",
@@ -141776,7 +142038,7 @@
       "upstream_size_kb": 639,
       "total_repo_files": 43,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 23,
       "shard_files": [
         "index/repos/leanprover-community__lean4-metaprogramming-book.jsonl.gz"
@@ -142169,7 +142431,7 @@
       "upstream_size_kb": 25458,
       "total_repo_files": 928,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 23,
       "shard_files": [
         "index/repos/wieslawsoltes__LeanUI.jsonl.gz"
@@ -142825,7 +143087,7 @@
       "upstream_size_kb": 156,
       "total_repo_files": 36,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "qualified",
       "palomar_entries_count": 1,
@@ -142878,7 +143140,8 @@
         "tensors-ml-gpu": [
           "MulticolourRamsey/GeometricLemma/GramKernel.lean"
         ]
-      }
+      },
+      "integrity_status": "clean"
     },
     {
       "full_name": "hargoniX/cpdt-lean",
@@ -146399,7 +146662,7 @@
       "upstream_size_kb": 2320,
       "total_repo_files": 109,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 19,
       "shard_files": [
         "index/repos/atuzlak__kicad-splitplane.jsonl.gz"
@@ -148034,7 +148297,7 @@
       "upstream_size_kb": 416,
       "total_repo_files": 28,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -148073,7 +148336,11 @@
           "MoserWormDirectCover/DirectCoverBound.lean",
           "MoserWormDirectCover/FiniteWitnessAndNormalForm.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "AdrienChampion/collChoSoWel",
@@ -148896,7 +149163,7 @@
       "upstream_size_kb": 2193,
       "total_repo_files": 30,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 17,
       "shard_files": [
         "index/repos/mseri__BET.jsonl.gz"
@@ -153595,7 +153862,7 @@
       "upstream_size_kb": 450,
       "total_repo_files": 31,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -153999,7 +154266,7 @@
       "upstream_size_kb": 47,
       "total_repo_files": 26,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -154043,7 +154310,11 @@
           "SumnerFC.lean",
           "SumnerFC/Branching.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "DhyeyMavani2003/chip-firing-with-lean",
@@ -154975,7 +155246,7 @@
       "upstream_size_kb": 200183,
       "total_repo_files": 102,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 12,
       "shard_files": [
         "index/repos/leanprover-community__mathlib-changelog.jsonl.gz"
@@ -155201,7 +155472,7 @@
       "upstream_size_kb": 272,
       "total_repo_files": 27,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -155284,7 +155555,7 @@
       "upstream_size_kb": 23808,
       "total_repo_files": 501,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 12,
       "shard_files": [
         "index/repos/microchipgnu__portugalean.jsonl.gz"
@@ -156682,7 +156953,7 @@
       "upstream_size_kb": 430,
       "total_repo_files": 28,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -156740,7 +157011,11 @@
         "linear-representation": [
           "FrustrationFreeGaps/HeisenbergTightness.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "max-otc/crx-erdos-367",
@@ -157907,7 +158182,7 @@
       "default_branch": "main",
       "head_sha": "d1d3cffbaba027466f86389ab9224ad44b7d479b",
       "pushed_at": "2026-12-10T16:36:52Z",
-      "stars": 16,
+      "stars": 17,
       "open_issues": 0,
       "license": "Apache-2.0",
       "description": "Japanese statutes (e-Gov law API) -> reference extraction -> Lean 4 proofs that cited articles/paragraphs/items exist",
@@ -163043,7 +163318,7 @@
       "upstream_size_kb": 19414,
       "total_repo_files": 146,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 7,
       "shard_files": [
         "index/repos/Guilhermefds__second-moment.jsonl.gz"
@@ -163072,7 +163347,11 @@
           "lean/Plano/RespostaAoImpulso.lean",
           "lean/Plano/TipoDoMisto.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "MichaelStollBayreuth/EulerProducts",
@@ -164164,7 +164443,7 @@
       "upstream_size_kb": 42,
       "total_repo_files": 23,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -164213,7 +164492,11 @@
           "Challenge.lean",
           "Solution.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "riccardobrasca/Numbers",
@@ -164586,7 +164869,7 @@
       "upstream_size_kb": 42,
       "total_repo_files": 18,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 2,
@@ -165784,7 +166067,7 @@
       "upstream_size_kb": 104,
       "total_repo_files": 22,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -165823,7 +166106,11 @@
           "Erdos65GKS/Lemmas.lean",
           "Solution.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "oOo0oOo/LeanDoomed",
@@ -166897,7 +167184,7 @@
       "upstream_size_kb": 56,
       "total_repo_files": 14,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -166935,7 +167222,11 @@
           "Erdos943SevenEighteenths/Proof.lean",
           "Solution.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "alpalbayrak91-boop/erdos21-573-palomar",
@@ -167366,7 +167657,7 @@
       "upstream_size_kb": 33,
       "total_repo_files": 14,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -167404,7 +167695,11 @@
           "Lemmas/ParametricCore.lean",
           "Solution.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "leanprover/lean4-cli",
@@ -167635,7 +167930,7 @@
       "upstream_size_kb": 17,
       "total_repo_files": 14,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -167673,7 +167968,11 @@
           "Erdos367Abc/EvenR.lean",
           "Solution.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "roos-j/lean-booleanfun",
@@ -168856,7 +169155,7 @@
       "upstream_size_kb": 690,
       "total_repo_files": 18,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -168893,7 +169192,11 @@
           "paper/anc/Erdos243Core.lean",
           "paper/anc/StatementCheck.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "google-deepmind/miniF2F",
@@ -169881,7 +170184,7 @@
       "upstream_size_kb": 168230,
       "total_repo_files": 19078,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 3,
       "shard_files": [
         "index/repos/Deicyde__WikiLean.jsonl.gz"
@@ -170195,7 +170498,7 @@
       "upstream_size_kb": 112,
       "total_repo_files": 16,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -170231,7 +170534,11 @@
           "CorrelatedJudges/Challenge.lean",
           "CorrelatedJudges/Solution.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "axiom-archivist/mha-head-complexity-lean4",
@@ -170635,7 +170942,7 @@
       "upstream_size_kb": 53,
       "total_repo_files": 12,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 1,
@@ -170667,7 +170974,11 @@
           "GraphConjecture392f.lean",
           "Solution.lean"
         ]
-      }
+      },
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "robertylewis/lean4-autograder-main",
@@ -171264,6 +171575,65 @@
       },
       "has_diffo_config": false,
       "integrity_status": "clean"
+    },
+    {
+      "full_name": "XLHsy/palomar-erdos-1048",
+      "html_url": "https://github.com/XLHsy/palomar-erdos-1048",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "primary_domain": "combinatorics",
+      "paper_style": null,
+      "notes": "Palomar Registry verified Lean 4 formalization (1 entry) — Erdos Problem 1048: Diameters of Connected Components of Polynomial Lemniscates.",
+      "auto_discovered": true,
+      "default_branch": "main",
+      "head_sha": "68883ddb9b4e46a589c35d5788e4b0099ae58ce3",
+      "pushed_at": "2026-12-11T02:33:37Z",
+      "stars": 0,
+      "open_issues": 0,
+      "license": "Apache-2.0",
+      "description": "Lean 4 proofs for three variants of Erdős Problem 1048, formalized by znhjsnb.",
+      "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+      "has_lean_toolchain": true,
+      "has_lakefile": true,
+      "has_formalization_yaml": true,
+      "has_diffo_config": false,
+      "upstream_size_kb": 29,
+      "total_repo_files": 10,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "palomar_verified": true,
+      "palomar_trust": "high",
+      "palomar_entries_count": 1,
+      "palomar_latest_id": "PALOMAR-2026-12-12-000023",
+      "palomar_url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-12-000023&version=1",
+      "formal_files": 2,
+      "shard_files": [
+        "index/repos/XLHsy__palomar-erdos-1048.jsonl.gz"
+      ],
+      "index_gz_bytes": 167,
+      "domain_counts": {
+        "combinatorics": 2
+      },
+      "method_counts": {
+        "repo_prior": 2
+      },
+      "top_subareas": [
+        {
+          "domain": "combinatorics",
+          "subarea": "Root",
+          "count": 2
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "combinatorics": [
+          "Challenge.lean",
+          "Solution.lean"
+        ]
+      }
     },
     {
       "full_name": "argumentcomputer/RustFFI.lean",
@@ -173069,9 +173439,9 @@
       "auto_discovered": true,
       "default_branch": "main",
       "head_sha": "7ee45820827bb062437604edc620b8e0077a9458",
-      "pushed_at": "2026-12-12T04:50:25Z",
+      "pushed_at": "2026-12-12T06:21:02Z",
       "stars": 40,
-      "open_issues": 3,
+      "open_issues": 4,
       "license": "Apache-2.0",
       "description": "Browser-native Lean 4.36.0 IDE: real LSP in a Web Worker, on-demand full Mathlib 4 (10,035 modules) via Wasm64 + Wasm32 fallback, interactive lessons & proof games, zero install.",
       "lean_toolchain": null,
@@ -173082,7 +173452,7 @@
       "upstream_size_kb": 4189,
       "total_repo_files": 374,
       "truncated": false,
-      "sync_status": "cloned_fresh",
+      "sync_status": "cached_sha_hit",
       "formal_files": 1,
       "shard_files": [
         "index/repos/Qedium__lean-init-ide.jsonl.gz"
