@@ -2,13 +2,13 @@
 
 Open problem corpora, formal physics libraries, and large collaborative proof blueprints.
 
-- **Repositories:** `76` | **Total Formal Files:** `892,902`
+- **Repositories:** `76` | **Total Formal Files:** `893,018`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | `lean4` | `curated` | 229,751 | `algebra` | `b74053fde8` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | `lean4` | `curated` | 148,626 | `tactics-meta-infrastructure` | `4db4bf9514` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `lean4` | `curated` | 143,214 | `open-conjectures` | `8aa9847cd2` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `lean4` | `curated` | 143,328 | `open-conjectures` | `b4fe392f29` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | `lean4` | `curated` | 93,940 | `algebra` | `0c6635528a` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | `lean4` | `curated` | 64,216 | `algebraic-geometry` | `0fda22615c` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | `lean4` | `curated` | 60,478 | `number-theory` | `6e837e7535` |
@@ -33,7 +33,7 @@ Open problem corpora, formal physics libraries, and large collaborative proof bl
 | [`alpha-squared-labs/Lean-Goldbach`](../by-repo/alpha-squared-labs__Lean-Goldbach.md) | `lean4` | `curated` | 1,026 | `number-theory` | `a6bda044bb` |
 | [`felixpernegger/pibase-lean`](../by-repo/felixpernegger__pibase-lean.md) | `lean4` | `curated` | 1,012 | `geometry-topology` | `1e10da4c04` |
 | [`project-numina/kakeya-3d`](../by-repo/project-numina__kakeya-3d.md) | `lean4` | `curated` | 905 | `analysis` | `a26427e3c2` |
-| [`leanprover-community/riemann-hypothesis`](../by-repo/leanprover-community__riemann-hypothesis.md) | `lean4` | `curated` | 829 | `number-theory` | `44d5270937` |
+| [`leanprover-community/riemann-hypothesis`](../by-repo/leanprover-community__riemann-hypothesis.md) | `lean4` | `curated` | 829 | `number-theory` | `b31d482b51` |
 | [`Goldbach-Proofs/binary-goldbach-chowla`](../by-repo/Goldbach-Proofs__binary-goldbach-chowla.md) | `lean4` | `curated` | 820 | `number-theory` | `631ef17a1a` |
 | [`teal-sea/zeta-lab`](../by-repo/teal-sea__zeta-lab.md) | `lean4` | `curated` | 761 | `tactics-meta-infrastructure` | `31fad93715` |
 | [`mccorvie/riemann-masullo`](../by-repo/mccorvie__riemann-masullo.md) | `lean4` | `curated` | 684 | `number-theory` | `073c1e2c21` |
@@ -57,7 +57,7 @@ Open problem corpora, formal physics libraries, and large collaborative proof bl
 | [`mit-zardini-lab/leanncd`](../by-repo/mit-zardini-lab__leanncd.md) | `lean4` | `curated` | 112 | `category-theory` | `6aa907970b` |
 | [`kbuzzard/ClassFieldTheory`](../by-repo/kbuzzard__ClassFieldTheory.md) | `lean4` | `curated` | 111 | `algebra` | `f11a56b6c9` |
 | [`teorth/analysis`](../by-repo/teorth__analysis.md) | `lean4` | `curated` | 109 | `analysis` | `554b68e71a` |
-| [`FromOceans/counting-unlabeled-graphs`](../by-repo/FromOceans__counting-unlabeled-graphs.md) | `lean4` | `curated` | 94 | `tactics-meta-infrastructure` | `b600fc9a6d` |
+| [`FromOceans/counting-unlabeled-graphs`](../by-repo/FromOceans__counting-unlabeled-graphs.md) | `lean4` | `curated` | 96 | `tactics-meta-infrastructure` | `d7404af786` |
 | [`m4lvin/lean4-pdl`](../by-repo/m4lvin__lean4-pdl.md) | `lean4` | `curated` | 88 | `logic-foundations` | `77fa7c0f9f` |
 | [`madoka-wizard/fifth-dimension-subgroup`](../by-repo/madoka-wizard__fifth-dimension-subgroup.md) | `lean4` | `curated` | 72 | `algebra` | `a41099a06e` |
 | [`ANR-FALSE/PadicModForms`](../by-repo/ANR-FALSE__PadicModForms.md) | `lean4` | `curated` | 64 | `number-theory` | `0e7837fda4` |
