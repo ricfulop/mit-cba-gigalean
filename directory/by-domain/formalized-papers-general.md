@@ -2,7 +2,7 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `461,836`
+- **Total Formal Files:** `461,838`
 - **Contributing Repositories:** `660`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-12T05:59:37Z",
+  "checked_at_utc": "2026-12-12T06:26:31Z",
   "lookback_days": 14,
   "candidate_count": 27,
   "candidates": [
@@ -151,11 +151,11 @@
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T05:39:59Z",
+      "pushed_at": "2026-12-12T06:11:16Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "aa58977f57455716a308b86609c64df7a441735e"
+      "head_sha": "87fdb612b112b458d4f4debb0b59245accfff0e1"
     },
     {
       "full_name": "LionSR/CertifiedGaps",
