@@ -117,8 +117,9 @@ class GigaLeanRLMEnv:
         assistant: str | None = None,
         trust_level: str | None = None,
         verified_only: bool = False,
+        exclude_flagged: bool = False,
     ) -> list[dict[str, Any]]:
-        """List repositories matching optional tier, domain, assistant, or trust filters."""
+        """List repositories matching optional tier, domain, assistant, trust, or integrity filters."""
         out = []
         for r in self._repo_map().values():
             if tier and r.get("tier") != tier:
@@ -131,6 +132,8 @@ class GigaLeanRLMEnv:
             if trust_level and r_tl != trust_level:
                 continue
             if verified_only and r_tl not in ("verified_core", "curated"):
+                continue
+            if exclude_flagged and r.get("integrity_status") == "alert":
                 continue
             out.append(r)
         return sorted(out, key=lambda r: (-r.get("formal_files", 0), r["full_name"]))
@@ -145,6 +148,7 @@ class GigaLeanRLMEnv:
         tier: str | None = None,
         trust_level: str | None = None,
         verified_only: bool = False,
+        exclude_flagged: bool = False,
         limit: int = 25,
     ) -> list[dict[str, Any]]:
         """Sub-10ms FTS5 search across all indexed modules with optional scoped filters."""
@@ -169,7 +173,8 @@ class GigaLeanRLMEnv:
             params.append(trust_level)
         if verified_only:
             clauses.append("trust_level IN ('verified_core', 'curated')")
-        params.append(int(limit))
+        fetch_limit = int(limit) * 2 if exclude_flagged else int(limit)
+        params.append(fetch_limit)
 
         sql = (
             "SELECT repo, path, module, ext, domain, subarea, paper_id, tier, assistant, trust_level, bm25(files_fts) AS rank "
@@ -185,24 +190,31 @@ class GigaLeanRLMEnv:
         results: list[dict[str, Any]] = []
         for r_name, path, module, ext, dom, sub, pid, t, a, tl, rank in rows:
             rmeta = rmap.get(r_name, {})
+            if exclude_flagged and rmeta.get("integrity_status") == "alert":
+                continue
             sha = rmeta.get("head_sha") or rmeta.get("default_branch", "main")
-            results.append(
-                {
-                    "repo": r_name,
-                    "path": path,
-                    "module": module,
-                    "ext": ext,
-                    "domain": dom,
-                    "subarea": sub,
-                    "paper_id": pid or None,
-                    "tier": t,
-                    "assistant": a,
-                    "trust_level": tl,
-                    "head_sha": sha,
-                    "url": github_blob_url(r_name, sha, path),
-                    "score": round(-float(rank), 4),
-                }
-            )
+            hit: dict[str, Any] = {
+                "repo": r_name,
+                "path": path,
+                "module": module,
+                "ext": ext,
+                "domain": dom,
+                "subarea": sub,
+                "paper_id": pid or None,
+                "tier": t,
+                "assistant": a,
+                "trust_level": tl,
+                "head_sha": sha,
+                "url": github_blob_url(r_name, sha, path),
+                "score": round(-float(rank), 4),
+            }
+            if rmeta.get("integrity_status") and rmeta.get("integrity_status") != "clean":
+                hit["integrity_status"] = rmeta["integrity_status"]
+                if rmeta.get("integrity_flags"):
+                    hit["integrity_flags"] = rmeta["integrity_flags"]
+            results.append(hit)
+            if len(results) >= int(limit):
+                break
         return results
 
     def papers(

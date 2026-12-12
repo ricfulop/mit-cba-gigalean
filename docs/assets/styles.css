@@ -2289,6 +2289,55 @@ code, pre { font-family: var(--taste-mono); }
   background: rgba(251, 191, 36, 0.22);
   border-color: #fcd34d;
 }
+.tag.integrity-alert {
+  background: rgba(220, 38, 38, 0.11);
+  color: #b91c1c;
+  border-color: rgba(220, 38, 38, 0.34);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.tag.integrity-alert:hover {
+  background: rgba(220, 38, 38, 0.19);
+  border-color: #b91c1c;
+  text-decoration: none;
+}
+[data-theme="dark"] .tag.integrity-alert {
+  background: rgba(248, 113, 113, 0.16);
+  color: #fca5a5;
+  border-color: rgba(248, 113, 113, 0.38);
+}
+.tag.integrity-caution {
+  background: rgba(217, 119, 6, 0.10);
+  color: #b45309;
+  border-color: rgba(217, 119, 6, 0.28);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.tag.integrity-caution:hover {
+  background: rgba(217, 119, 6, 0.18);
+  border-color: #b45309;
+  text-decoration: none;
+}
+[data-theme="dark"] .tag.integrity-caution {
+  background: rgba(251, 191, 36, 0.14);
+  color: #fcd34d;
+  border-color: rgba(251, 191, 36, 0.34);
+}
+.tag.integrity-fixture {
+  background: var(--taste-surface-alt);
+  color: var(--taste-ink-soft);
+  border-color: var(--taste-line);
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.tag.integrity-fixture:hover {
+  border-color: var(--taste-ink-soft);
+  color: var(--taste-ink);
+  text-decoration: none;
+}
 
 /* Lean -> English Human Reader & FVLT AI Toolkit */
 .translator-ctl {

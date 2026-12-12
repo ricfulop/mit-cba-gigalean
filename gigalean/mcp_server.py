@@ -68,6 +68,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "tier": {"type": "string", "description": "Optional tier slug (mit-cba, core-foundation, formalized-papers, conjectures-blueprints, systems-hardware-physics, ai-provers, cross-assistant, community-discovered)."},
                 "trust_level": {"type": "string", "enum": ["verified_core", "curated", "community"], "description": "Filter by trust tier."},
                 "verified_only": {"type": "boolean", "default": False, "description": "If true, exclude auto-discovered community repos and search only verified_core/curated repos."},
+                "exclude_flagged": {"type": "boolean", "default": False, "description": "If true, exclude repositories with high-severity Layer-1 integrity alerts (e.g. axiom : False, prompt injection, hidden bidi Unicode, lakefile shell exec)."},
                 "limit": {"type": "integer", "minimum": 1, "maximum": 100, "default": 20},
             },
             "required": ["query"],
@@ -137,6 +138,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "assistant": {"type": "string"},
                 "trust_level": {"type": "string", "enum": ["verified_core", "curated", "community"]},
                 "verified_only": {"type": "boolean", "default": False},
+                "exclude_flagged": {"type": "boolean", "default": False, "description": "If true, exclude repositories with high-severity Layer-1 integrity alerts."},
             },
         },
     },
@@ -330,6 +332,7 @@ class GigaLeanMCPCore:
                 tier=args.get("tier"),
                 trust_level=args.get("trust_level"),
                 verified_only=bool(args.get("verified_only", False)),
+                exclude_flagged=bool(args.get("exclude_flagged", False)),
                 limit=int(args.get("limit", 20)),
             )
         if name == "gigalean_search_papers":
@@ -353,6 +356,7 @@ class GigaLeanMCPCore:
                 assistant=args.get("assistant"),
                 trust_level=args.get("trust_level"),
                 verified_only=bool(args.get("verified_only", False)),
+                exclude_flagged=bool(args.get("exclude_flagged", False)),
             )
         if name in ("gigalean_type_search", "gigalean_loogle"):
             inc = args.get("include_upstream")

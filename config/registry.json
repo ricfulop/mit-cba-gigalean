@@ -183,6 +183,13 @@
       "notes": "Diffo (UC Davis PAE Lab, arXiv:2612.15219, MIT): differential testing & LibAFL fuzzing of executable Lean 4 models against real C/Rust/Python/Go/JS/Julia programs."
     },
     {
+      "full_name": "leansolving/count-catcher",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "count-catcher (Fichte & Szeider, arXiv:2610.36196): Lean 4 theorems derived from model counting certificates (103 .lean files)."
+    },
+    {
       "full_name": "MilesCranmer/julia-in-lean",
       "tier": "systems-hardware-physics",
       "proof_assistant": "lean4",
@@ -2765,6 +2772,11 @@
           "org": "NousResearch",
           "min_stars": 0,
           "require_keyword_match": true
+        },
+        {
+          "org": "leansolving",
+          "min_stars": 0,
+          "include_all_non_fork": true
         }
       ],
       "exclude": [

@@ -496,6 +496,14 @@
               <input type="search" class="field-input grow" id="repo-q" placeholder="Filter repositories (e.g. fuzzy, TauCeti, physlib, NousResearch, palomar, diffo)..." />
               <select class="field-select" id="repo-tier"><option value="">All tiers</option></select>
               <select class="field-select" id="repo-asst"><option value="">All assistants</option></select>
+              <select class="field-select" id="repo-integrity" aria-label="Filter by integrity status">
+                <option value="">All integrity</option>
+                <option value="hide_alerts">Hide alerts</option>
+                <option value="alert">Alerts only</option>
+                <option value="caution">Caution flags</option>
+                <option value="fixtures">Test / red-team fixtures</option>
+                <option value="clean">Clean only</option>
+              </select>
               <button class="chip" type="button" id="repo-palomar-btn" aria-pressed="false" title="Show only repositories verified on Palomar Registry (multi-kernel checked)">✓ Palomar Verified</button>
               <button class="chip" type="button" id="repo-diffo-btn" aria-pressed="false" title="Show only repositories differentially audited with Diffo (arXiv:2612.15219)">✓ Diffo Audited</button>
             </div>

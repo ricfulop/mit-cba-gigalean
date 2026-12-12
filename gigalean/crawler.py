@@ -22,6 +22,7 @@ from typing import Any
 from .classifier import infer_repo_default_domain
 from .common import raw_github_url, read_json, repo_slug, utcnow_iso
 from .indexer import derive_trust_level, read_shard_paths, write_catalog_and_apis, write_repo_shards
+from .integrity import integrity_fields_for_repo
 
 _CACHED_TOKEN: str | None = None
 
@@ -1407,6 +1408,12 @@ def sync_all(
             dfields = _diffo_fields_for_repo(str(rec.get("full_name") or ""), diffo_audits_doc)
             if dfields:
                 rec.update(dfields)
+    integrity_doc = read_json(repo_root / "api" / "integrity_audit.json", {}) or {}
+    if isinstance(integrity_doc, dict) and integrity_doc.get("repos"):
+        for rec in all_records:
+            ifields = integrity_fields_for_repo(str(rec.get("full_name") or ""), integrity_doc)
+            if ifields:
+                rec.update(ifields)
     if not only:
         all_records, dropped_dups = deduplicate_repo_records(repo_root, all_records)
         if dropped_dups:

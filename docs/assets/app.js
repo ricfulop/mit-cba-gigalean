@@ -999,6 +999,32 @@
     return `<a class="tag diffo" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(tip)}">✓ Diffo Audited ↗</a>`;
   }
 
+  function renderIntegrityBadge(r) {
+    if (!r) return "";
+    const st = String(r.integrity_status || "");
+    if (!st || st === "clean") return "";
+    const sha = r.head_sha || r.default_branch || "main";
+    let href = "api/integrity_audit.json";
+    if (r.integrity_sample && r.full_name) {
+      const m = /^(.+):L(\d+)$/.exec(r.integrity_sample);
+      if (m) {
+        href = `https://github.com/${r.full_name}/blob/${sha}/${m[1]}#L${m[2]}`;
+      }
+    }
+    const tip = r.integrity_summary || (r.integrity_flags || []).join(", ");
+    if (st === "alert") {
+      return `<a class="tag integrity-alert" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(`Layer-1 Integrity Alert: ${tip}`)}">⚠ Integrity Alert ↗</a>`;
+    }
+    if (st === "caution") {
+      const n = (r.integrity_flags || []).filter((f) => ["custom_axioms", "vacuous_true", "implemented_by_or_extern"].includes(f)).length || 1;
+      return `<a class="tag integrity-caution" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(`Layer-1 Caution: ${tip}`)}">⚑ Caution (${n}) ↗</a>`;
+    }
+    if (st === "fixtures") {
+      return `<a class="tag integrity-fixture" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(`Neutral: ${tip} (confined to test/bench/redteam directories)`) }">Test / Red-Team Fixtures</a>`;
+    }
+    return "";
+  }
+
   function renderFtsHitCard(h) {
     const sha = (h.head_sha || "").slice(0, 8);
     const id = `${h.repo}:${h.path}`;
@@ -1011,6 +1037,7 @@
         <span class="tag crimson">${esc((h.assistant || "lean4").toUpperCase())}</span>
         ${renderPalomarBadge(repoRec)}
         ${renderDiffoBadge(repoRec)}
+        ${renderIntegrityBadge(repoRec)}
         <span class="tag">${esc(h.domain)}</span>
         <span class="tag mono">${esc(h.repo)}@${esc(sha)}</span>
         ${h.paper_id ? `<span class="tag good mono">${esc(h.paper_id)}</span>` : ""}
@@ -1040,6 +1067,7 @@
         <span class="tag crimson">${esc(r.proof_assistant.toUpperCase())}</span>
         ${renderPalomarBadge(r)}
         ${renderDiffoBadge(r)}
+        ${renderIntegrityBadge(r)}
         <span class="tag">${esc(r.tier)}</span>
         <span class="tag">${esc(r.primary_domain || "")}</span>
         <span class="tag mono">SHA ${esc(sha)}</span>
@@ -1357,6 +1385,7 @@
         <span class="tag ${isOlean ? "good" : "crimson"}">${isOlean ? "Mathlib4 .olean" : "GigaLean Decl"}</span>
         ${renderPalomarBadge(repoRec)}
         ${renderDiffoBadge(repoRec)}
+        ${renderIntegrityBadge(repoRec)}
         ${h.kind && h.kind !== "declaration" ? `<span class="tag mono">${esc(h.kind)}</span>` : ""}
         <span class="tag mono">${esc(h.repo)}${esc(shaShort)}${esc(lineTag)}</span>
         ${h.sorry_free === false ? `<span class="tag warn">contains sorry</span>` : ""}
@@ -2032,6 +2061,7 @@
     const q = (document.getElementById("repo-q").value || "").trim().toLowerCase();
     const t = document.getElementById("repo-tier").value;
     const a = document.getElementById("repo-asst").value;
+    const integ = document.getElementById("repo-integrity")?.value || "";
     const palOnly = Boolean(state.repoPalomarOnly);
     const diffoOnly = Boolean(state.repoDiffoOnly);
     const list = state.repos
@@ -2039,29 +2069,38 @@
         (r) =>
           (!t || r.tier === t) &&
           (!a || r.proof_assistant === a) &&
+          (!integ ||
+            (integ === "hide_alerts" ? r.integrity_status !== "alert" : (r.integrity_status || "clean") === integ)) &&
           (!palOnly || isPalomarVerified(r)) &&
           (!diffoOnly || isDiffoAudited(r)) &&
           (!q ||
             r.full_name.toLowerCase().includes(q) ||
             (r.primary_domain || "").toLowerCase().includes(q) ||
             (r.notes || "").toLowerCase().includes(q) ||
+            (r.integrity_summary || "").toLowerCase().includes(q) ||
             (isPalomarVerified(r) && "palomar verified".includes(q)) ||
             (isDiffoAudited(r) && "diffo audited".includes(q)))
       )
       .sort((a, b) => (b.formal_files || 0) - (a.formal_files || 0) || a.full_name.localeCompare(b.full_name));
-    const activeBadges = [palOnly ? "Palomar Verified" : "", diffoOnly ? "Diffo Audited" : ""].filter(Boolean);
+    const activeBadges = [
+      palOnly ? "Palomar Verified" : "",
+      diffoOnly ? "Diffo Audited" : "",
+      integ ? `integrity:${integ}` : "",
+    ].filter(Boolean);
     document.getElementById("repo-status").textContent = `Showing ${list.length} of ${state.repos.length} tracked repositories${activeBadges.length ? ` (${activeBadges.join(" + ")} only)` : ""}.`;
     document.getElementById("repos-body").innerHTML = list
       .map((r) => {
         const sha = (r.head_sha || "").slice(0, 8) || "n/a";
         const palBadge = renderPalomarBadge(r);
         const diffoBadge = renderDiffoBadge(r);
+        const integBadge = renderIntegrityBadge(r);
         return `<tr>
           <td>
             <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
               <a href="${esc(r.html_url)}" target="_blank" rel="noopener"><strong><code>${esc(r.full_name)}</code></strong></a>
               ${palBadge}
               ${diffoBadge}
+              ${integBadge}
             </div>
             ${r.lean_toolchain ? `<div style="font-size:11px;color:var(--taste-ink-soft);">${esc(r.lean_toolchain)}</div>` : ""}
             ${renderAuthorChips(r.full_name)}
@@ -3306,7 +3345,7 @@
         loadSelectedRepoShard();
       })
     );
-    ["repo-q", "repo-tier", "repo-asst"].forEach((id) =>
+    ["repo-q", "repo-tier", "repo-asst", "repo-integrity"].forEach((id) =>
       document.getElementById(id)?.addEventListener("input", renderRepos)
     );
     document.getElementById("repo-palomar-btn")?.addEventListener("click", (e) => {
@@ -4554,11 +4593,12 @@
     }
 
     try {
-      const [summary, reposDoc, taxonomy, diffoDoc] = await Promise.all([
+      const [summary, reposDoc, taxonomy, diffoDoc, integrityDoc] = await Promise.all([
         fetchJson("api/summary.json"),
         fetchJson("api/repos.json"),
         fetchJson("api/taxonomy.json"),
         fetchJson("api/diffo_audits.json").catch(() => null),
+        fetchJson("api/integrity_audit.json").catch(() => null),
       ]);
       state.summary = summary;
       state.repos = reposDoc.repositories || [];
@@ -4575,6 +4615,23 @@
             if (entry.summary) r.diffo_summary = entry.summary;
             if (entry.discrepancies_found != null) r.diffo_discrepancies = entry.discrepancies_found;
             if (entry.issues_fixed != null) r.diffo_fixed = entry.issues_fixed;
+          }
+        });
+      }
+      if (integrityDoc && integrityDoc.repos) {
+        const integByLower = new Map(
+          Object.entries(integrityDoc.repos).map(([k, v]) => [k.toLowerCase(), v])
+        );
+        state.repos.forEach((r) => {
+          const entry = integByLower.get((r.full_name || "").toLowerCase());
+          if (entry && !r.integrity_status) {
+            r.integrity_status = entry.status || "clean";
+            if (entry.flags && entry.flags.length) r.integrity_flags = entry.flags;
+            if (entry.summary && r.integrity_status !== "clean") r.integrity_summary = entry.summary;
+            if (Array.isArray(entry.evidence) && entry.evidence.length) {
+              const first = entry.evidence[0];
+              r.integrity_sample = `${first.path || ""}:L${first.line || 1}`;
+            }
           }
         });
       }
