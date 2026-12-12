@@ -182,7 +182,7 @@ class GigaLeanRLMEnv:
             "SELECT repo, path, module, ext, domain, subarea, paper_id, tier, assistant, trust_level, bm25(files_fts) AS rank "
             f"FROM files_fts WHERE {' AND '.join(clauses)} ORDER BY rank LIMIT ?"
         )
-        conn = sqlite3.connect(str(db))
+        conn = sqlite3.connect(f"{db.resolve().as_uri()}?mode=ro", uri=True)
         try:
             rows = conn.execute(sql, params).fetchall()
         finally:
@@ -228,7 +228,7 @@ class GigaLeanRLMEnv:
     ) -> list[dict[str, Any]]:
         """Search distinct formalized papers (arXiv, journals, MIT CBA, AFP)."""
         db = self._ensure_db()
-        conn = sqlite3.connect(str(db))
+        conn = sqlite3.connect(f"{db.resolve().as_uri()}?mode=ro", uri=True)
         try:
             clauses: list[str] = []
             params: list[Any] = []

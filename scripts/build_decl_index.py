@@ -129,6 +129,9 @@ def _clone_repo_lean_files(
         commands = (
             ["git", "init", "--quiet"],
             ["git", "fetch", "--depth=1", "--no-tags", f"https://github.com/{full_name}.git", revision],
+            # A full pack avoids per-blob fetches, but checking out thousands of
+            # unrelated JSON/binary assets starves concurrent SQLite reads on /data.
+            ["git", "sparse-checkout", "set", "--no-cone", "*.lean"],
             ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
         )
     for cmd in commands:

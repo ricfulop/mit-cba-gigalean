@@ -551,7 +551,9 @@ def build_sqlite_fts(repo_root: Path, db_path: Path | None = None, force: bool =
     manifest_sig = sha256_file(manifest_path)
     if db_path.exists() and not force:
         try:
-            conn = sqlite3.connect(str(db_path))
+            # This database is baked into the API image. A writable open can force
+            # the container to copy the entire file into its overlay on startup.
+            conn = sqlite3.connect(f"{db_path.resolve().as_uri()}?mode=ro", uri=True)
             row = conn.execute("SELECT value FROM meta WHERE key='manifest_sha256'").fetchone()
             cols = [c[1] for c in conn.execute("PRAGMA table_info(files_fts)").fetchall()]
             conn.close()
