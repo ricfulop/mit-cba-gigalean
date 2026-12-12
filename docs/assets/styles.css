@@ -980,10 +980,6 @@ code, pre { font-family: var(--taste-mono); }
   border-top: 1px solid var(--taste-line-soft);
 }
 
-@media (max-width: 680px) {
-  .domain-grid, .res-grid { grid-template-columns: 1fr; }
-}
-
 /* Resources Hub */
 .res-group { margin-top: 18px; }
 .res-group:first-child { margin-top: 8px; }
@@ -992,6 +988,9 @@ code, pre { font-family: var(--taste-mono); }
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
+}
+@media (max-width: 680px) {
+  .domain-grid, .res-grid { grid-template-columns: 1fr; }
 }
 .res-card {
   display: flex;
@@ -1169,6 +1168,21 @@ code, pre { font-family: var(--taste-mono); }
   font-family: var(--taste-display);
   font-size: 16px;
   font-weight: 600;
+}
+
+.extension-guide {
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.extension-guide p { margin: 0 0 12px; color: var(--taste-ink-soft); }
+.extension-guide p:last-child { margin-bottom: 0; }
+.extension-guide ol { padding-left: 1.4em; margin: 0 0 12px; }
+.extension-guide li + li { margin-top: 6px; }
+.extension-guide code { font-family: var(--taste-mono); font-size: 0.93em; }
+.extension-guide .code-block { padding-right: 74px; }
+@media (max-width: 580px) {
+  .extension-guide .code-block { padding: 42px 12px 12px; white-space: pre-wrap; }
 }
 
 .controls-bar {

@@ -155,6 +155,10 @@
 
       <div>
         <div class="rail-bottom">
+          <a class="nav-item subtle" href="#code" data-nav="code">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>
+            <span class="nav-label">Editor Extension</span>
+          </a>
           <button class="nav-item subtle" type="button" data-nav="mcp">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v6M12 16v6M4.93 10.93l4.24 4.24M14.83 8.83l4.24 4.24M2 12h6M16 12h6"/></svg>
             <span class="nav-label">MCP Server &amp; API</span>
@@ -234,6 +238,7 @@
             </div>
             <div class="spotlight-actions">
               <button class="btn primary sm" type="button" data-nav="mcp">Connect OpenResearch / MCP</button>
+              <a class="btn sm" href="#code" data-nav="code">Editor Extension</a>
               <button class="btn sm" type="button" data-nav="researchers">Researchers</button>
               <button class="btn sm" type="button" data-nav="verticals">Applied Verticals</button>
               <button class="btn sm" type="button" data-nav="leaderboard">Missing Lemma Leaderboard</button>
@@ -836,6 +841,10 @@ curl -s "https://api.gigalean.org/api/v1/translate?repo=ricfulop/fuzzy-null-cone
                     <div class="res-card-head"><strong>Install Lean 4 (elan &amp; Lake)</strong><span class="tag crimson">Start</span></div>
                     <p>Official Lean 4 toolchain manager, VS Code extension setup, and Lake build tool.</p>
                   </a>
+                  <a class="res-card" href="#code" data-nav="code">
+                    <div class="res-card-head"><strong>GigaLean Code</strong><span class="tag crimson">VSIX</span></div>
+                    <p>Download the Lean 4 extension for VS Code, Cursor and VSCodium. Search theorems and check proof suggestions locally.</p>
+                  </a>
                   <a class="res-card" href="https://live.lean-lang.org/" target="_blank" rel="noopener">
                     <div class="res-card-head"><strong>Lean 4 Web Playground</strong><span class="tag">Browser</span></div>
                     <p>Write and verify Lean 4 + Mathlib proofs directly in your browser with zero local setup.</p>
@@ -972,6 +981,42 @@ curl -s "https://api.gigalean.org/api/v1/translate?repo=ricfulop/fuzzy-null-cone
           </div>
         </section>
 
+        <section class="view-section" id="view-code" aria-labelledby="code-title">
+          <article class="panel-card extension-guide">
+            <h2 id="code-title">GigaLean Code</h2>
+            <p>Search Lean 4 theorems across repositories, find formalizations of papers and check proof suggestions in VS Code, Cursor or VSCodium.</p>
+            <div class="controls-bar">
+              <a class="btn primary" href="https://github.com/ricfulop/gigalean-vscode/releases/download/v1.0.1/gigalean-1.0.1.vsix">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+                Download VSIX · 1.0.1
+              </a>
+              <a class="btn" href="https://github.com/ricfulop/gigalean-vscode/blob/v1.0.1/README.md">Full documentation</a>
+              <a class="btn" href="https://github.com/ricfulop/gigalean-vscode/releases/tag/v1.0.1">Release notes &amp; checksums</a>
+            </div>
+            <h3>Install the extension</h3>
+            <ol>
+              <li>Download <code>gigalean-1.0.1.vsix</code> above. This GitHub build is unsigned.</li>
+              <li>Open the <strong>Extensions</strong> view. From its <strong>…</strong> menu, choose <strong>Install from VSIX…</strong> and select the file.</li>
+              <li>Open <strong>GigaLean</strong> in the activity bar. Choose <strong>Search Theorems</strong> and try <code>Nat.add_comm</code>, or use <strong>Find Formalized Paper</strong> with an arXiv ID.</li>
+            </ol>
+            <p>If you installed a preview, remove <code>ricfulop.gigalean</code> or <code>gigalean.gigalean</code> and reload the window. Keep <code>MITGigaLean.gigalean</code>.</p>
+
+            <h3>Try a proof with local Lean</h3>
+            <p>With <a href="https://lean-lang.org/install/">Lean 4 installed</a>, save this example in a <code>.lean</code> file in a trusted workspace.</p>
+            <div class="code-block-wrap">
+              <button class="copy-btn" type="button" data-copy-target="code-lean-example" aria-label="Copy Lean example">Copy</button>
+              <pre class="code-block" id="code-lean-example">theorem example_theorem (a b : Nat) :
+    a + b = b + a := by
+  sorry</pre>
+            </div>
+            <p>Right-click <code>sorry</code>, choose <strong>Find Matching Lemmas</strong> and select <strong>Keep local</strong>. Lean can suggest <code>exact Nat.add_comm a b</code>. Review the axiom report, then choose <strong>Apply replacement</strong>. Lean checks the edit again before applying it. You can undo it.</p>
+
+            <h3>What leaves your editor?</h3>
+            <p><strong>Keep local</strong> runs Lean on your machine. For remote search, review and edit the query before pressing Enter. Searches go to <code>api.gigalean.org</code> by default. Set <code>gigalean.server</code> to use your own instance.</p>
+            <p><a href="https://github.com/ricfulop/gigalean-vscode">Source on GitHub</a> · <a href="https://github.com/ricfulop/gigalean.nvim">Neovim plugin</a> · <a href="#mcp" data-nav="mcp">MCP &amp; API setup</a></p>
+          </article>
+        </section>
+
         <!-- VIEW 8: MCP SERVER, OPENRESEARCH & LEAN ECOSYSTEM HUB -->
         <section class="view-section" id="view-mcp">
           <div class="panel-card">
@@ -980,6 +1025,11 @@ curl -s "https://api.gigalean.org/api/v1/translate?repo=ricfulop/fuzzy-null-cone
               <span class="tag crimson">MCP 2025-11-25 · Streamable HTTP &amp; stdio</span>
             </div>
             <p style="color:var(--taste-ink-soft);font-size:13.5px;margin:6px 0 14px;">Connect GigaLean directly to <strong>alphaXiv OpenResearch (<code>orx</code>)</strong>, Claude Code, Cursor, Codex, Gemini CLI, <strong>Lean 4 (<code>lean-lsp-mcp</code>, <code>lean4-skills</code>, Lake)</strong>, and autonomous theorem provers with zero-latency SQLite FTS5 search and RLM declaration slicing.</p>
+
+            <a class="res-card" href="#code" data-nav="code">
+              <div class="res-card-head"><strong>GigaLean Code for VS Code, Cursor and VSCodium</strong><span class="tag crimson">VSIX</span></div>
+              <p>Download the editor extension and try a locally checked proof. No CLI or MCP setup required.</p>
+            </a>
 
             <h3>0. One-Command Install (CLI + MCP Server + Agent Skill)</h3>
             <p style="font-size:13px;color:var(--taste-ink-soft);margin:0 0 8px;">Installs the zero-dependency <code>gigalean</code> CLI into <code>~/.local/bin</code>, downloads <code>SKILL.md</code>, and auto-configures the hosted Streamable HTTP MCP server (<code>https://api.gigalean.org/mcp/v1</code>) for detected agents (Claude Code, Cursor, Codex, Gemini CLI, OpenResearch):</p>

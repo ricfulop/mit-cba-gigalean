@@ -4588,7 +4588,7 @@
       switchView("profile", { handle: state.activeProfileHandle, skipHash: true });
     } else if (hash === "submit") {
       document.getElementById("submit-backdrop").classList.add("open");
-    } else if (["explore", "verticals", "researchers", "typesearch", "translator", "leaderboard", "papers", "modules", "repos", "stats", "paper", "saved", "resources", "mcp"].includes(hash)) {
+    } else if (["explore", "verticals", "researchers", "typesearch", "translator", "leaderboard", "papers", "modules", "repos", "stats", "paper", "saved", "resources", "code", "mcp"].includes(hash)) {
       switchView(hash, { skipHash: true });
     }
 
