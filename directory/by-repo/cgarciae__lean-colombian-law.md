@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3b3d5d4b54d0abe6876dd4b0c275282b27d1b581`
 - **Formal Proof Files:** `441` (out of `469` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cgarciae__lean-colombian-law.jsonl.gz` (3.4 KB)
-- **Upstream Git Size:** `948.0 KB` | **Stars:** `5` | **License:** `MIT`
+- **Upstream Git Size:** `948.0 KB` | **Stars:** `6` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T06:02:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

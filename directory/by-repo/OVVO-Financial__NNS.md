@@ -5,7 +5,7 @@
 - **Pinned Commit (`NNS-Beta-Version`):** `ef1c16cdd8a9ca0e60d708eabf0d07c088c1f0d9`
 - **Formal Proof Files:** `36` (out of `482` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OVVO-Financial__NNS.jsonl.gz` (549 B)
-- **Upstream Git Size:** `1.26 GB` | **Stars:** `116` | **License:** `Unknown`
+- **Upstream Git Size:** `1.26 GB` | **Stars:** `117` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T05:27:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

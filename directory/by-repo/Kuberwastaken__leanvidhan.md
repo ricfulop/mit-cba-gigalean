@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `975935594953f67d63bd28db667ba424a9fe552f`
 - **Formal Proof Files:** `181` (out of `1,123` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Kuberwastaken__leanvidhan.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `7.93 MB` | **Stars:** `203` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `7.93 MB` | **Stars:** `206` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T13:22:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

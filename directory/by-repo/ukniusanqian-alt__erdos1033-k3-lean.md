@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `44` (out of `67` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ukniusanqian-alt__erdos1033-k3-lean.jsonl.gz` (525 B)
 - **Upstream Git Size:** `1.01 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-12T03:53:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-12T09:32:38Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 1033: a triangle of degree sum more than 99n/68 in every graph with more than n²/4 edges, for every n.
 
 ## Agent Commands

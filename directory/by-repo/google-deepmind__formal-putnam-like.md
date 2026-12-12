@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `636c2d46b3a7d7e77a9f58209b0c17816f8d172b`
 - **Formal Proof Files:** `97` (out of `106` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-putnam-like.jsonl.gz` (756 B)
-- **Upstream Git Size:** `106.0 KB` | **Stars:** `23` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `106.0 KB` | **Stars:** `24` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-08-28T12:47:23Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `68883ddb9b4e46a589c35d5788e4b0099ae58ce3`
 - **Formal Proof Files:** `2` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/XLHsy__palomar-erdos-1048.jsonl.gz` (167 B)
-- **Upstream Git Size:** `29.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-11T02:33:37Z`
+- **Upstream Git Size:** `76.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-12T09:09:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdos Problem 1048: Diameters of Connected Components of Polynomial Lemniscates.
 
 ## Agent Commands

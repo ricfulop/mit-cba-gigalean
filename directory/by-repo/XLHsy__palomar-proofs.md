@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a8aeac52353ee98d068044aec99a2fdc4573b6fb`
 - **Formal Proof Files:** `122` (out of `406` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/XLHsy__palomar-proofs.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `605.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T13:58:16Z`
+- **Upstream Git Size:** `685.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T09:09:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdos Problem 750: Independent Sets in Graphs of Infinite Chromatic Number.
 
 ## Agent Commands

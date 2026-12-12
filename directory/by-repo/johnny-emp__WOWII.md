@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3d9068511642428fe6ef7fc53407541026859e3f`
 - **Formal Proof Files:** `15` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/johnny-emp__WOWII.jsonl.gz` (293 B)
-- **Upstream Git Size:** `94.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-10T03:53:01Z`
+- **Upstream Git Size:** `112.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-12T07:35:29Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Written on the Wall II, Conjectures 444, 446, 448a and 449: upper bounds on the 2-independence number.
 
 ## Agent Commands

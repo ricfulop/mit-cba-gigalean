@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `047f63070309f436b66c61e276ab3b6d1169265a`
 - **Formal Proof Files:** `66` (out of `110` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NethermindEth__EVMYulLean.jsonl.gz` (972 B)
-- **Upstream Git Size:** `2.60 MB` | **Stars:** `103` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.60 MB` | **Stars:** `104` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2025-11-19T15:31:40Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

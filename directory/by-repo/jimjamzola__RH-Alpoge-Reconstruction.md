@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jimjamzola/RH-Alpoge-Reconstruction
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0d00545a70a6a32979f623f55e9ee24f585c9d48`
-- **Formal Proof Files:** `25` (out of `465` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb`
+- **Formal Proof Files:** `25` (out of `468` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jimjamzola__RH-Alpoge-Reconstruction.jsonl.gz` (588 B)
 - **Upstream Git Size:** `87.45 MB` | **Stars:** `430` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T06:07:47Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T11:30:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch jimjamzola/RH-Alpoge-Reconstruction --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`audit/frame_rank_refinement/FrameRank.lean`](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/0d00545a70a6a32979f623f55e9ee24f585c9d48/audit/frame_rank_refinement/FrameRank.lean)
-- `tactics-meta-infrastructure`: [`audit/k1_shortcut_check/lean/K1.lean`](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/0d00545a70a6a32979f623f55e9ee24f585c9d48/audit/k1_shortcut_check/lean/K1.lean)
-- `tactics-meta-infrastructure`: [`audit/k1_shortcut_check/lean/K1/Arithmetic.lean`](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/0d00545a70a6a32979f623f55e9ee24f585c9d48/audit/k1_shortcut_check/lean/K1/Arithmetic.lean)
+- `tactics-meta-infrastructure`: [`audit/frame_rank_refinement/FrameRank.lean`](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/audit/frame_rank_refinement/FrameRank.lean)
+- `tactics-meta-infrastructure`: [`audit/k1_shortcut_check/lean/K1.lean`](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/audit/k1_shortcut_check/lean/K1.lean)
+- `tactics-meta-infrastructure`: [`audit/k1_shortcut_check/lean/K1/Arithmetic.lean`](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/4996191fc9c2e2e988efa2bd8fb6de4dca58b3eb/audit/k1_shortcut_check/lean/K1/Arithmetic.lean)
