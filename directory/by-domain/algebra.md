@@ -2,7 +2,7 @@
 
 Abstract algebra, groups, rings, fields, order theory, and equational theories.
 
-- **Total Formal Files:** `356,892`
+- **Total Formal Files:** `356,895`
 - **Contributing Repositories:** `503`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebra`
 
@@ -20,13 +20,13 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | [`vlad902/dart-lean`](../by-repo/vlad902__dart-lean.md) | 6,214 | 6,562 | `bddf58ae` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 4,681 | 43,527 | `6fbdced1` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 4,585 | 54,751 | `cbf6e033` |
-| [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | 4,076 | 6,353 | `54b75978` |
+| [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | 4,079 | 6,356 | `84a0851a` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 3,358 | 5,271 | `2062b0e6` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 3,041 | 88,662 | `8f8cc46f` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 2,797 | 9,394 | `6b0789bd` |
 | [`xingsixue123/Group-Evolution`](../by-repo/xingsixue123__Group-Evolution.md) | 2,256 | 2,308 | `f4fbb3db` |
 | [`n-yamaguchi-0729/ClassFieldTheory`](../by-repo/n-yamaguchi-0729__ClassFieldTheory.md) | 2,227 | 4,331 | `dd6dad14` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,106 | 33,926 | `072d9739` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,106 | 33,934 | `e305fa36` |
 | [`yawara/odd-order`](../by-repo/yawara__odd-order.md) | 1,537 | 1,723 | `ba8ec359` |
 | [`AxiomMath/CFSG-applications`](../by-repo/AxiomMath__CFSG-applications.md) | 1,435 | 1,751 | `15cab20a` |
 

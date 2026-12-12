@@ -2,8 +2,8 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `173,183`
-- **Contributing Repositories:** `453`
+- **Total Formal Files:** `173,185`
+- **Contributing Repositories:** `454`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
 ## Contributing Repositories
@@ -21,12 +21,12 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 4,550 | 12,734 | `5b7e1288` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 3,182 | 5,528 | `15f9d0d3` |
 | [`CBirkbeck/LeanBridge`](../by-repo/CBirkbeck__LeanBridge.md) | 3,148 | 3,917 | `b923caea` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,560 | 33,926 | `072d9739` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,560 | 33,934 | `e305fa36` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 2,549 | 43,527 | `6fbdced1` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 2,250 | 11,068 | `560872cf` |
 | [`CBirkbeck/AINTLIB`](../by-repo/CBirkbeck__AINTLIB.md) | 1,786 | 2,826 | `c3bc9bfa` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 1,607 | 229,751 | `b74053fd` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 1,389 | 143,214 | `8aa9847c` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 1,389 | 143,328 | `b4fe392f` |
 | [`AxiomMath/CollatzPositiveDensity`](../by-repo/AxiomMath__CollatzPositiveDensity.md) | 1,046 | 1,050 | `c2e1f71e` |
 | [`lsernau/grh-lean`](../by-repo/lsernau__grh-lean.md) | 1,046 | 1,601 | `72fead10` |
 

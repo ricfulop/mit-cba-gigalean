@@ -2,7 +2,7 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `105,180`
+- **Total Formal Files:** `105,182`
 - **Contributing Repositories:** `328`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
@@ -20,7 +20,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 3,078 | 12,734 | `5b7e1288` |
 | [`openai/NavierStokesAndEuler`](../by-repo/openai__NavierStokesAndEuler.md) | 2,318 | 2,659 | `f9e8bc5b` |
 | [`kavanaghpatrick/us-tax-code-lean`](../by-repo/kavanaghpatrick__us-tax-code-lean.md) | 2,225 | 2,225 | `c666da3c` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,789 | 33,926 | `072d9739` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,791 | 33,934 | `e305fa36` |
 | [`VladimirReshetnikov/ProveIt`](../by-repo/VladimirReshetnikov__ProveIt.md) | 1,228 | 109,487 | `734ca6d5` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 1,190 | 41,833 | `704d409a` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 1,015 | 36,963 | `c35046c6` |
@@ -45,7 +45,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 | `GroundTheory` | 1,956 |
 | `BoussinesqBlowup` | 1,476 |
 | `MathlibExtTest` | 1,452 |
-| `D5` | 1,288 |
+| `D5` | 1,289 |
 | `CompanionTheory` | 1,078 |
 | `YM` | 901 |
 | `TaxCode` | 835 |

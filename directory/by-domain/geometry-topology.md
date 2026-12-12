@@ -2,7 +2,7 @@
 
 Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.
 
-- **Total Formal Files:** `86,738`
+- **Total Formal Files:** `86,743`
 - **Contributing Repositories:** `288`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain geometry-topology`
 
@@ -21,14 +21,14 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | [`kim-em/exotic-s4`](../by-repo/kim-em__exotic-s4.md) | 2,327 | 2,769 | `05d8c469` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,117 | 54,751 | `cbf6e033` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 1,897 | 60,478 | `6e837e75` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,815 | 33,926 | `072d9739` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,820 | 33,934 | `e305fa36` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 1,388 | 229,751 | `b74053fd` |
 | [`tristanbuckmaster/fluid_lean`](../by-repo/tristanbuckmaster__fluid_lean.md) | 1,100 | 3,748 | `d0124689` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 1,057 | 9,394 | `6b0789bd` |
 | [`felixpernegger/pibase-lean`](../by-repo/felixpernegger__pibase-lean.md) | 1,011 | 1,012 | `1e10da4c` |
 | [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | 1,007 | 24,452 | `855c0cab` |
 | [`Mattie/math`](../by-repo/Mattie__math.md) | 847 | 6,884 | `340a6788` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 811 | 143,214 | `8aa9847c` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 811 | 143,328 | `b4fe392f` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -46,7 +46,7 @@ Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebr
 | `Formalism` | 2,186 |
 | `Theory` | 1,924 |
 | `Development` | 1,830 |
-| `D5` | 1,752 |
+| `D5` | 1,757 |
 | `MathlibExt` | 1,212 |
 | `affinecore` | 1,100 |
 | `PiBaseLean` | 1,010 |

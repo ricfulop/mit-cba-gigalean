@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `7d141836f119c8e26947f9c18395a36c38734e25`
 - **Formal Proof Files:** `27` (out of `3,546` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__reservoir-index.jsonl.gz` (613 B)
-- **Upstream Git Size:** `731.68 MB` | **Stars:** `10` | **License:** `Unknown`
+- **Upstream Git Size:** `731.69 MB` | **Stars:** `10` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T05:04:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

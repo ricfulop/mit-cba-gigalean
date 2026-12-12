@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lean-cn-law/lean-cn-law
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e19a6c121881c8c2dd4290ac571ae3eb711df10d`
+- **Pinned Commit (`main`):** `e87a4c555c06e71a4b14debb100e72466f319f03`
 - **Formal Proof Files:** `1,508` (out of `2,109` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/YinkaiYu__lean-cn-law.jsonl.gz` (16.3 KB)
+- **Compressed Shard(s):** `index/repos/YinkaiYu__lean-cn-law.jsonl.gz` (16.2 KB)
 - **Upstream Git Size:** `42.56 MB` | **Stars:** `122` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T05:55:57Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T06:22:06Z`
 - **Notes:** Open-source Lean 4 formalization and machine-checked statutory models of Chinese law.
 
 ## Agent Commands
@@ -31,6 +31,6 @@ python3 scripts/gigalean.py fetch YinkaiYu/lean-cn-law --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `law-policy-compliance`: [`CnLaw.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/e19a6c121881c8c2dd4290ac571ae3eb711df10d/CnLaw.lean)
-- `law-policy-compliance`: [`CnLaw/AxiomAudit.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/e19a6c121881c8c2dd4290ac571ae3eb711df10d/CnLaw/AxiomAudit.lean)
-- `law-policy-compliance`: [`CnLaw/CivilCode.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/e19a6c121881c8c2dd4290ac571ae3eb711df10d/CnLaw/CivilCode.lean)
+- `law-policy-compliance`: [`CnLaw.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/e87a4c555c06e71a4b14debb100e72466f319f03/CnLaw.lean)
+- `law-policy-compliance`: [`CnLaw/AxiomAudit.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/e87a4c555c06e71a4b14debb100e72466f319f03/CnLaw/AxiomAudit.lean)
+- `law-policy-compliance`: [`CnLaw/Findings/NationalSweepDiscoveries.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/e87a4c555c06e71a4b14debb100e72466f319f03/CnLaw/Findings/NationalSweepDiscoveries.lean)

@@ -2,19 +2,19 @@
 
 Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.
 
-- **Total Formal Files:** `25,684`
+- **Total Formal Files:** `25,700`
 - **Contributing Repositories:** `209`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain hardware-circuits-zk`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`SlopDotCash/proximityprize`](../by-repo/SlopDotCash__proximityprize.md) | 6,432 | 9,078 | `c3ec73e7` |
+| [`SlopDotCash/proximityprize`](../by-repo/SlopDotCash__proximityprize.md) | 6,438 | 9,084 | `ecc968a8` |
 | [`leanEthereum/leanVM`](../by-repo/leanEthereum__leanVM.md) | 3,032 | 3,551 | `d1661e25` |
 | [`emberian/dregg`](../by-repo/emberian__dregg.md) | 2,998 | 3,656 | `83908efd` |
 | [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,042 | 2,459 | `b4c391dd` |
 | [`Verilean/sparkle`](../by-repo/Verilean__sparkle.md) | 1,016 | 1,396 | `33e72442` |
-| [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | 982 | 1,877 | `2f6e6ffd` |
+| [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | 992 | 1,887 | `834ca70e` |
 | [`longfellow-zk/longfellow-zk`](../by-repo/longfellow-zk__longfellow-zk.md) | 963 | 1,214 | `fde2947a` |
 | [`SamuelSchlesinger/complexitylib-v1`](../by-repo/SamuelSchlesinger__complexitylib-v1.md) | 849 | 4,235 | `1d31cd76` |
 | [`zksecurity/zk-golf-challenges`](../by-repo/zksecurity__zk-golf-challenges.md) | 559 | 583 | `482bf6d8` |
@@ -33,7 +33,7 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `ArkLib` | 7,210 |
+| `ArkLib` | 7,224 |
 | `formal` | 4,314 |
 | `metatheory` | 2,201 |
 | `EthLib` | 1,002 |
@@ -52,7 +52,7 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | `Qatlib` | 223 |
 | `VCVio` | 184 |
 | `LeanPool` | 184 |
-| `RiscvZkvm` | 167 |
+| `ArkLibTest` | 168 |
 
 ## Sample Indexed Modules
 

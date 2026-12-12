@@ -2,7 +2,7 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `60,028`
+- **Total Formal Files:** `60,029`
 - **Contributing Repositories:** `313`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
@@ -27,7 +27,7 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 469 | 36,963 | `c35046c6` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 445 | 9,394 | `6b0789bd` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 431 | 30,783 | `07aeb630` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 428 | 33,926 | `072d9739` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 429 | 33,934 | `e305fa36` |
 | [`macgregor-sudo/finite-quantum-memory`](../by-repo/macgregor-sudo__finite-quantum-memory.md) | 424 | 507 | `cfa30b0b` |
 
 ## Top Auto-Classified Subareas

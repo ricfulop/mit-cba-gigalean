@@ -2,7 +2,7 @@
 
 Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.
 
-- **Total Formal Files:** `261,702`
+- **Total Formal Files:** `261,720`
 - **Contributing Repositories:** `440`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain computer-science-verification`
 
@@ -11,7 +11,7 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 |---|---:|---:|---|
 | [`VladimirReshetnikov/ProveIt`](../by-repo/VladimirReshetnikov__ProveIt.md) | 93,229 | 109,487 | `734ca6d5` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 39,801 | 60,488 | `745929f6` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 14,018 | 18,849 | `429a3da3` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 14,035 | 18,866 | `35775eb6` |
 | [`platypii/integer-mult-bounds-lean`](../by-repo/platypii__integer-mult-bounds-lean.md) | 12,957 | 13,585 | `47580a68` |
 | [`argotorg/EquiVM`](../by-repo/argotorg__EquiVM.md) | 9,967 | 11,321 | `6ca0dfaf` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 9,166 | 54,751 | `cbf6e033` |
@@ -33,7 +33,7 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Computability` | 100,689 |
+| `Computability` | 100,700 |
 | `Silmaril` | 38,357 |
 | `IntegerMultBounds` | 12,951 |
 | `Benchmarks` | 10,025 |
@@ -44,7 +44,7 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 | `Computational` | 3,175 |
 | `research` | 3,137 |
 | `Perennial` | 2,780 |
-| `CslibFrontierTests` | 2,627 |
+| `CslibFrontierTests` | 2,628 |
 | `Vulnology` | 2,450 |
 | `packages` | 2,257 |
 | `tests` | 2,109 |

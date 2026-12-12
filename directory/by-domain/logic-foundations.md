@@ -17,7 +17,7 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 982 | 43,527 | `6fbdced1` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 638 | 88,662 | `8f8cc46f` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 510 | 54,751 | `cbf6e033` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 444 | 18,849 | `429a3da3` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 444 | 18,866 | `35775eb6` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 392 | 67,759 | `e0c9948c` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 330 | 10,651 | `b839bf45` |
 | [`FormalizedFormalLogic/Foundation`](../by-repo/FormalizedFormalLogic__Foundation.md) | 208 | 327 | `1a233b4f` |

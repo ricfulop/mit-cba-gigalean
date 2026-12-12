@@ -21,7 +21,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`philipp-svinger/Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds`](../by-repo/philipp-svinger__Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds.md) | 1,292 | 1,979 | `0ca79aee` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,226 | 88,662 | `8f8cc46f` |
 | [`deancureton/MovingSofa`](../by-repo/deancureton__MovingSofa.md) | 1,026 | 1,425 | `4d556913` |
-| [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | 949 | 6,353 | `54b75978` |
+| [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | 949 | 6,356 | `84a0851a` |
 | [`hatter6822/seLe4n`](../by-repo/hatter6822__seLe4n.md) | 810 | 850 | `34ddb575` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 757 | 3,510 | `5cb57613` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 724 | 60,478 | `6e837e75` |

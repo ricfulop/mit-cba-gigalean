@@ -2,7 +2,7 @@
 
 Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.
 
-- **Total Formal Files:** `194,931`
+- **Total Formal Files:** `194,942`
 - **Contributing Repositories:** `140`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebraic-geometry`
 
@@ -21,7 +21,7 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 615 | 43,527 | `6fbdced1` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 550 | 89,563 | `88fe48fb` |
 | [`n-yamaguchi-0729/ClassFieldTheory`](../by-repo/n-yamaguchi-0729__ClassFieldTheory.md) | 423 | 4,331 | `dd6dad14` |
-| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 366 | 5,635 | `db46d38b` |
+| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 377 | 5,646 | `7f0e7d95` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 325 | 88,662 | `8f8cc46f` |
 | [`AxiomMath/RamanujanPetersson`](../by-repo/AxiomMath__RamanujanPetersson.md) | 303 | 1,261 | `370925d3` |
 | [`leanprover-community/lean-liquid`](../by-repo/leanprover-community__lean-liquid.md) | 275 | 412 | `ee479587` |
@@ -51,8 +51,8 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | `stacks` | 544 |
 | `WantedExt` | 459 |
 | `Nyll` | 423 |
+| `Formal` | 377 |
 | `ResolutionCharZero` | 368 |
-| `Formal` | 366 |
 
 ## Sample Indexed Modules
 

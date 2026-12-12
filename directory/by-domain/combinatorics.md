@@ -2,17 +2,17 @@
 
 Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.
 
-- **Total Formal Files:** `124,802`
-- **Contributing Repositories:** `425`
+- **Total Formal Files:** `124,818`
+- **Contributing Repositories:** `426`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain combinatorics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 34,861 | 143,214 | `8aa9847c` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 34,875 | 143,328 | `b4fe392f` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 9,984 | 174,793 | `7cbf7a0c` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 7,750 | 43,527 | `6fbdced1` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,583 | 33,926 | `072d9739` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,583 | 33,934 | `e305fa36` |
 | [`GregoryMorse/dyngraph`](../by-repo/GregoryMorse__dyngraph.md) | 6,897 | 7,608 | `c5d0779a` |
 | [`lisresearchgroup/math-rsi`](../by-repo/lisresearchgroup__math-rsi.md) | 6,716 | 6,869 | `8db0fda3` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 5,673 | 54,751 | `cbf6e033` |
@@ -28,13 +28,13 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 | [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,244 | 2,323 | `9c07ad10` |
 | [`lamm-mit/multiscale-fracture-lean`](../by-repo/lamm-mit__multiscale-fracture-lean.md) | 1,058 | 1,074 | `6f32aaf1` |
 | [`troytsv/project-lemma`](../by-repo/troytsv__project-lemma.md) | 960 | 1,043 | `54131d86` |
-| [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | 959 | 6,353 | `54b75978` |
+| [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | 959 | 6,356 | `84a0851a` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `proofs` | 17,885 |
-| `reductions` | 16,798 |
+| `proofs` | 17,894 |
+| `reductions` | 16,803 |
 | `Combinatorics` | 11,583 |
 | `Development` | 7,889 |
 | `plugins` | 6,774 |
