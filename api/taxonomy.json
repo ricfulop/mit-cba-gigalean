@@ -1,13 +1,13 @@
 {
   "domain_count": 26,
-  "total_formal_files": 2919425,
+  "total_formal_files": 2919714,
   "domains": [
     {
       "slug": "tactics-meta-infrastructure",
       "label": "Tactics, Meta-Programming & Core Infrastructure",
       "description": "Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.",
-      "formal_files": 541485,
-      "repo_count": 509,
+      "formal_files": 541572,
+      "repo_count": 510,
       "top_repos": [
         {
           "repo": "openai/math",
@@ -93,7 +93,7 @@
       "top_subareas": [
         {
           "subarea": "lean",
-          "count": 427387
+          "count": 427470
         },
         {
           "subarea": "compiler",
@@ -105,7 +105,7 @@
         },
         {
           "subarea": "tests",
-          "count": 7011
+          "count": 7015
         },
         {
           "subarea": "preprints",
@@ -269,7 +269,7 @@
       "slug": "formalized-papers-general",
       "label": "Formalized Research Papers (General / Multi-Domain)",
       "description": "Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.",
-      "formal_files": 461836,
+      "formal_files": 461838,
       "repo_count": 660,
       "top_repos": [
         {
@@ -532,7 +532,7 @@
       "slug": "algebra",
       "label": "Algebra, Rings, Groups & Fields",
       "description": "Abstract algebra, groups, rings, fields, order theory, and equational theories.",
-      "formal_files": 356892,
+      "formal_files": 356895,
       "repo_count": 503,
       "top_repos": [
         {
@@ -581,7 +581,7 @@
         },
         {
           "repo": "kim-em/hex-dev",
-          "count": 4076
+          "count": 4079
         },
         {
           "repo": "plby/Erdos90",
@@ -795,7 +795,7 @@
       "slug": "computer-science-verification",
       "label": "Computer Science, Complexity & Verification",
       "description": "Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.",
-      "formal_files": 261702,
+      "formal_files": 261720,
       "repo_count": 440,
       "top_repos": [
         {
@@ -808,7 +808,7 @@
         },
         {
           "repo": "cslib-community/cslib-frontier",
-          "count": 14018
+          "count": 14035
         },
         {
           "repo": "platypii/integer-mult-bounds-lean",
@@ -882,7 +882,7 @@
       "top_subareas": [
         {
           "subarea": "Computability",
-          "count": 100689
+          "count": 100700
         },
         {
           "subarea": "Silmaril",
@@ -926,7 +926,7 @@
         },
         {
           "subarea": "CslibFrontierTests",
-          "count": 2627
+          "count": 2628
         },
         {
           "subarea": "Vulnology",
@@ -1058,7 +1058,7 @@
       "slug": "algebraic-geometry",
       "label": "Algebraic Geometry & Commutative Algebra",
       "description": "Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.",
-      "formal_files": 194931,
+      "formal_files": 194942,
       "repo_count": 140,
       "top_repos": [
         {
@@ -1111,7 +1111,7 @@
         },
         {
           "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
-          "count": 366
+          "count": 377
         },
         {
           "repo": "LeanPool/lean-pool",
@@ -1216,12 +1216,12 @@
           "count": 423
         },
         {
-          "subarea": "ResolutionCharZero",
-          "count": 368
+          "subarea": "Formal",
+          "count": 377
         },
         {
-          "subarea": "Formal",
-          "count": 366
+          "subarea": "ResolutionCharZero",
+          "count": 368
         }
       ],
       "sample_modules": [
@@ -1321,8 +1321,8 @@
       "slug": "number-theory",
       "label": "Number Theory",
       "description": "Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.",
-      "formal_files": 173183,
-      "repo_count": 453,
+      "formal_files": 173185,
+      "repo_count": 454,
       "top_repos": [
         {
           "repo": "anthropics/fermats-last-theorem",
@@ -1584,12 +1584,12 @@
       "slug": "combinatorics",
       "label": "Combinatorics & Graph Theory",
       "description": "Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.",
-      "formal_files": 124802,
-      "repo_count": 425,
+      "formal_files": 124818,
+      "repo_count": 426,
       "top_repos": [
         {
           "repo": "lefttosolve2/open-math-agents",
-          "count": 34861
+          "count": 34875
         },
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
@@ -1671,11 +1671,11 @@
       "top_subareas": [
         {
           "subarea": "proofs",
-          "count": 17885
+          "count": 17894
         },
         {
           "subarea": "reductions",
-          "count": 16798
+          "count": 16803
         },
         {
           "subarea": "Combinatorics",
@@ -1847,12 +1847,12 @@
       "slug": "open-conjectures",
       "label": "Open Mathematical Conjectures",
       "description": "Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.",
-      "formal_files": 115244,
-      "repo_count": 51,
+      "formal_files": 115368,
+      "repo_count": 52,
       "top_repos": [
         {
           "repo": "lefttosolve2/open-math-agents",
-          "count": 104730
+          "count": 104829
         },
         {
           "repo": "isitsolved/lean-receipts",
@@ -1934,15 +1934,15 @@
       "top_subareas": [
         {
           "subarea": "proofs",
-          "count": 43166
+          "count": 43209
         },
         {
           "subarea": "statements",
-          "count": 42338
+          "count": 42373
         },
         {
           "subarea": "reductions",
-          "count": 12342
+          "count": 12362
         },
         {
           "subarea": "receipts",
@@ -1950,15 +1950,15 @@
         },
         {
           "subarea": "Zeta23",
-          "count": 693
+          "count": 698
+        },
+        {
+          "subarea": "LeanClassics",
+          "count": 412
         },
         {
           "subarea": "integrations",
           "count": 407
-        },
-        {
-          "subarea": "LeanClassics",
-          "count": 405
         },
         {
           "subarea": "OEIS",
@@ -1982,7 +1982,7 @@
         },
         {
           "subarea": "Root",
-          "count": 117
+          "count": 120
         },
         {
           "subarea": "Robin1984",
@@ -2018,91 +2018,91 @@
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H1.lean",
           "module": "proofs.ABC.abc.R1.H1",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.R1.H2.R1.H1",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R1.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.R1.H2.R1.H2.R1.H1",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R2.H1.lean",
           "module": "proofs.ABC.abc.R1.H2.R2.H1",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R1.H2.R2.H2.lean",
           "module": "proofs.ABC.abc.R1.H2.R2.H2",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R2.H1.lean",
           "module": "proofs.ABC.abc.R2.H1",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.R2.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.R2.H2.R1.H1",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H1.lean",
           "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H1",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1.lean",
           "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2.lean",
           "module": "proofs.ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.quality.R1.H1.lean",
           "module": "proofs.ABC.abc.variants.quality.R1.H1",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.quality.R1.H2.R1.H1.R1.H1.lean",
           "module": "proofs.ABC.abc.variants.quality.R1.H2.R1.H1.R1.H1",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/ABC.abc.variants.quality.R1.H2.R2.H1.lean",
           "module": "proofs.ABC.abc.variants.quality.R1.H2.R2.H1",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.R1.H1.lean",
           "module": "proofs.AgohGiuga.agoh_giuga.R1.H1.R1.H1",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         },
         {
           "repo": "lefttosolve2/open-math-agents",
           "path": "proofs/AgohGiuga.agoh_giuga.R1.H1.R1.H2.lean",
           "module": "proofs.AgohGiuga.agoh_giuga.R1.H1.R1.H2",
-          "head_sha": "8aa9847cd2b227e01b3bb51b51386bf8c594d983"
+          "head_sha": "b4fe392f296e1dd4ade5b05ab8274f30d28589e4"
         }
       ]
     },
@@ -2345,7 +2345,7 @@
       "slug": "analysis",
       "label": "Analysis & PDEs",
       "description": "Real, complex, functional, harmonic, and PDE analysis.",
-      "formal_files": 105180,
+      "formal_files": 105182,
       "repo_count": 328,
       "top_repos": [
         {
@@ -2394,7 +2394,7 @@
         },
         {
           "repo": "the-omega-institute/trureturing",
-          "count": 1789
+          "count": 1791
         },
         {
           "repo": "VladimirReshetnikov/ProveIt",
@@ -2480,7 +2480,7 @@
         },
         {
           "subarea": "D5",
-          "count": 1288
+          "count": 1289
         },
         {
           "subarea": "CompanionTheory",
@@ -2608,7 +2608,7 @@
       "slug": "geometry-topology",
       "label": "Geometry & Topology",
       "description": "Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.",
-      "formal_files": 86738,
+      "formal_files": 86743,
       "repo_count": 288,
       "top_repos": [
         {
@@ -2661,7 +2661,7 @@
         },
         {
           "repo": "the-omega-institute/trureturing",
-          "count": 1815
+          "count": 1820
         },
         {
           "repo": "AxiomMath/CFSG",
@@ -2747,7 +2747,7 @@
         },
         {
           "subarea": "D5",
-          "count": 1752
+          "count": 1757
         },
         {
           "subarea": "MathlibExt",
@@ -3134,7 +3134,7 @@
       "slug": "linear-representation",
       "label": "Linear Algebra & Representation Theory",
       "description": "Matrices, spectral theory, Lie/group representations, and quantum groups.",
-      "formal_files": 60028,
+      "formal_files": 60029,
       "repo_count": 313,
       "top_repos": [
         {
@@ -3211,7 +3211,7 @@
         },
         {
           "repo": "the-omega-institute/trureturing",
-          "count": 428
+          "count": 429
         },
         {
           "repo": "macgregor-sudo/finite-quantum-memory",
@@ -3660,8 +3660,8 @@
       "slug": "probability-statistics",
       "label": "Probability & Statistics",
       "description": "Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.",
-      "formal_files": 41186,
-      "repo_count": 309,
+      "formal_files": 41187,
+      "repo_count": 310,
       "top_repos": [
         {
           "repo": "LeanPool/lean-pool",
@@ -4186,12 +4186,12 @@
       "slug": "hardware-circuits-zk",
       "label": "Hardware, Circuit Design & ZK Systems",
       "description": "Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.",
-      "formal_files": 25684,
+      "formal_files": 25700,
       "repo_count": 209,
       "top_repos": [
         {
           "repo": "SlopDotCash/proximityprize",
-          "count": 6432
+          "count": 6438
         },
         {
           "repo": "leanEthereum/leanVM",
@@ -4211,7 +4211,7 @@
         },
         {
           "repo": "Verified-zkEVM/ArkLib",
-          "count": 982
+          "count": 992
         },
         {
           "repo": "longfellow-zk/longfellow-zk",
@@ -4273,7 +4273,7 @@
       "top_subareas": [
         {
           "subarea": "ArkLib",
-          "count": 7210
+          "count": 7224
         },
         {
           "subarea": "formal",
@@ -4348,8 +4348,8 @@
           "count": 184
         },
         {
-          "subarea": "RiscvZkvm",
-          "count": 167
+          "subarea": "ArkLibTest",
+          "count": 168
         }
       ],
       "sample_modules": [
@@ -5238,7 +5238,7 @@
       "slug": "information-game-theory",
       "label": "Information Theory & Game Theory",
       "description": "Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.",
-      "formal_files": 16205,
+      "formal_files": 16206,
       "repo_count": 236,
       "top_repos": [
         {
