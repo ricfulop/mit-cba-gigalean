@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/openedges/elk-lean
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3240c18840f85a5083852ab07268fbd8b52a8647`
-- **Formal Proof Files:** `870` (out of `4,403` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/openedges__elk-lean.jsonl.gz` (11.9 KB)
-- **Upstream Git Size:** `11.91 MB` | **Stars:** `4` | **License:** `EPL-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-10T00:53:45Z`
+- **Pinned Commit (`main`):** `c0ba033f7247bda534c675066955fdf404579163`
+- **Formal Proof Files:** `877` (out of `4,817` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/openedges__elk-lean.jsonl.gz` (12.0 KB)
+- **Upstream Git Size:** `13.17 MB` | **Stars:** `4` | **License:** `EPL-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-12T17:23:46Z`
 - **Notes:** Eclipse Layout Kernel (ELK) 0.12.0 ported to pure executable Lean 4 (870 .lean files; differentially audited by Diffo).
 
 ## Agent Commands
@@ -19,8 +19,8 @@ python3 scripts/gigalean.py fetch openedges/elk-lean --dest .cache/checkouts
 | Domain | Files |
 |---|---:|
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 626 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 103 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 98 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 105 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 103 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 26 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 5 |
 | [`algebra`](../by-domain/algebra.md) | 4 |
@@ -34,8 +34,8 @@ python3 scripts/gigalean.py fetch openedges/elk-lean --dest .cache/checkouts
 | Domain | Subarea | Files |
 |---|---|---:|
 | `computer-science-verification` | `plugins` | 624 |
-| `tactics-meta-infrastructure` | `tests` | 103 |
-| `combinatorics` | `plugins` | 98 |
+| `tactics-meta-infrastructure` | `tests` | 105 |
+| `combinatorics` | `plugins` | 103 |
 | `optimization-numerical` | `plugins` | 26 |
 | `probability-statistics` | `plugins` | 5 |
 | `number-theory` | `plugins` | 4 |
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch openedges/elk-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Components/ComponentGroup.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Components/ComponentGroup.lean)
-- `algebra`: [`plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Components/ModelOrderComponentGroup.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Components/ModelOrderComponentGroup.lean)
-- `algebra`: [`plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Options/GroupOrderStrategy.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Options/GroupOrderStrategy.lean)
-- `analysis`: [`plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/Loops/SelfLoopHolder.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/Loops/SelfLoopHolder.lean)
-- `combinatorics`: [`plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Polyomino/Structures/PlanarGrid.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Polyomino/Structures/PlanarGrid.lean)
-- `combinatorics`: [`plugins/org.eclipse.elk.alg.disco/Elk/Alg/Disco/Graph/DCComponent.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.disco/Elk/Alg/Disco/Graph/DCComponent.lean)
-- `combinatorics`: [`plugins/org.eclipse.elk.alg.disco/Elk/Alg/Disco/Graph/DCDirection.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.disco/Elk/Alg/Disco/Graph/DCDirection.lean)
-- `computer-science-verification`: [`lakefile.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/lakefile.lean)
-- `computer-science-verification`: [`plugins/org.eclipse.elk.alg.common/Elk/Alg/Common.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.common/Elk/Alg/Common.lean)
-- `computer-science-verification`: [`plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Compaction.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Compaction.lean)
-- `linear-representation`: [`plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/GreedySwitch/CrossingMatrixFiller.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/GreedySwitch/CrossingMatrixFiller.lean)
-- `measure-dynamics`: [`plugins/org.eclipse.elk.alg.rectpacking/Elk/Alg/RectPacking/P1WidthApproximation/ScaleMeasureFilter.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.rectpacking/Elk/Alg/RectPacking/P1WidthApproximation/ScaleMeasureFilter.lean)
-- `number-theory`: [`plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Compaction/OneD/QuadraticConstraintCalculation.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Compaction/OneD/QuadraticConstraintCalculation.lean)
-- `number-theory`: [`plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/PartitionMidprocessor.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/PartitionMidprocessor.lean)
-- `number-theory`: [`plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/PartitionPostprocessor.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/PartitionPostprocessor.lean)
-- `optimization-numerical`: [`plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Geometry/RectilinearConvexHull.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Geometry/RectilinearConvexHull.lean)
-- `optimization-numerical`: [`plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/NetworkSimplex.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/NetworkSimplex.lean)
-- `optimization-numerical`: [`plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/NetworkSimplex/IncrementalPivots.lean`](https://github.com/openedges/elk-lean/blob/3240c18840f85a5083852ab07268fbd8b52a8647/plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/NetworkSimplex/IncrementalPivots.lean)
+- `algebra`: [`plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Components/ComponentGroup.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Components/ComponentGroup.lean)
+- `algebra`: [`plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Components/ModelOrderComponentGroup.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Components/ModelOrderComponentGroup.lean)
+- `algebra`: [`plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Options/GroupOrderStrategy.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Options/GroupOrderStrategy.lean)
+- `analysis`: [`plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/Loops/SelfLoopHolder.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/Loops/SelfLoopHolder.lean)
+- `combinatorics`: [`plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Polyomino/Structures/PlanarGrid.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Polyomino/Structures/PlanarGrid.lean)
+- `combinatorics`: [`plugins/org.eclipse.elk.alg.disco/Elk/Alg/Disco/Graph/DCComponent.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.disco/Elk/Alg/Disco/Graph/DCComponent.lean)
+- `combinatorics`: [`plugins/org.eclipse.elk.alg.disco/Elk/Alg/Disco/Graph/DCDirection.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.disco/Elk/Alg/Disco/Graph/DCDirection.lean)
+- `computer-science-verification`: [`lakefile.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/lakefile.lean)
+- `computer-science-verification`: [`plugins/org.eclipse.elk.alg.common/Elk/Alg/Common.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.common/Elk/Alg/Common.lean)
+- `computer-science-verification`: [`plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Compaction.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Compaction.lean)
+- `linear-representation`: [`plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/GreedySwitch/CrossingMatrixFiller.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/GreedySwitch/CrossingMatrixFiller.lean)
+- `measure-dynamics`: [`plugins/org.eclipse.elk.alg.rectpacking/Elk/Alg/RectPacking/P1WidthApproximation/ScaleMeasureFilter.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.rectpacking/Elk/Alg/RectPacking/P1WidthApproximation/ScaleMeasureFilter.lean)
+- `number-theory`: [`plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Compaction/OneD/QuadraticConstraintCalculation.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Compaction/OneD/QuadraticConstraintCalculation.lean)
+- `number-theory`: [`plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/PartitionMidprocessor.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/PartitionMidprocessor.lean)
+- `number-theory`: [`plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/PartitionPostprocessor.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.layered/Elk/Alg/Layered/Intermediate/PartitionPostprocessor.lean)
+- `optimization-numerical`: [`plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Geometry/RectilinearConvexHull.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/Geometry/RectilinearConvexHull.lean)
+- `optimization-numerical`: [`plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/NetworkSimplex.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/NetworkSimplex.lean)
+- `optimization-numerical`: [`plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/NetworkSimplex/IncrementalPivots.lean`](https://github.com/openedges/elk-lean/blob/c0ba033f7247bda534c675066955fdf404579163/plugins/org.eclipse.elk.alg.common/Elk/Alg/Common/NetworkSimplex/IncrementalPivots.lean)

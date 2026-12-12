@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-12T12:21:55Z",
+  "checked_at_utc": "2026-12-12T18:21:20Z",
   "lookback_days": 14,
   "candidate_count": 28,
   "candidates": [
@@ -37,15 +37,26 @@
       "head_sha": "ea169b34c4cc01b59cdbf1dd922a0a1cfa7f09b6"
     },
     {
+      "full_name": "CAIMEOX/QuantumCapacity",
+      "html_url": "https://github.com/CAIMEOX/QuantumCapacity",
+      "stars": 6,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T14:35:30Z",
+      "description": "Lean 4 formalization of the uncomputability of unassisted quantum channel capacity",
+      "suggested_domain": "information-game-theory",
+      "discovery_source": "github_search",
+      "head_sha": "6849aa7c3378e9b9aaa6cb08f4f8c394b9be3e34"
+    },
+    {
       "full_name": "emberian/qsag",
       "html_url": "https://github.com/emberian/qsag",
       "stars": 6,
       "default_branch": "main",
-      "pushed_at": "2026-12-03T08:13:21Z",
+      "pushed_at": "2026-12-12T18:06:24Z",
       "description": "Quorum-Switching AGgregation / Quantum Succinct AGgregation: The Pants Suite",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "c80a61783ebaac2121bb890b9126b6d64081059d"
+      "head_sha": "98878d53cfdddbbe171fc13a63c0d8e0059ce82b"
     },
     {
       "full_name": "0thernes/quantum-phasespace-rigidity",
@@ -191,17 +202,6 @@
       "head_sha": "968c8e048dfe3e8ae7a193e83e1169ad2334d357"
     },
     {
-      "full_name": "zblore/quantum-macwilliams-lean",
-      "html_url": "https://github.com/zblore/quantum-macwilliams-lean",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-05T10:20:03Z",
-      "description": "The quantum MacWilliams identity (Shor-Laflamme, Rains) in Lean 4, for qudits of any local dimension, with the code inequality K B_d >= A_d >= 0 and the qubit forms",
-      "suggested_domain": "quantum-computation-info",
-      "discovery_source": "github_search",
-      "head_sha": "f0c35e7287449fa888200512703c878604de0638"
-    },
-    {
       "full_name": "mischa-thisness/physproof-system",
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
@@ -211,17 +211,6 @@
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
       "head_sha": "5d8c7ba274bd4877c326615eb013c3ac647444c2"
-    },
-    {
-      "full_name": "lilalittle/asymmetric-tensor",
-      "html_url": "https://github.com/lilalittle/asymmetric-tensor",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-11T13:56:06Z",
-      "description": "Lean 4 formalization of the asymmetric metric-tensor and the thermodynamic equation of state, by Binyamin Tsadik Bair-Mosheh",
-      "suggested_domain": "geometry-topology",
-      "discovery_source": "github_search",
-      "head_sha": "7258520ea810f22144e0de0655d983f55ea3c423"
     },
     {
       "full_name": "kartar-sachmeet/ExperimentEML",
@@ -257,26 +246,37 @@
       "head_sha": "6810100a8c732fb8682b33455ca6545add174c77"
     },
     {
-      "full_name": "djsaunde/tilecert",
-      "html_url": "https://github.com/djsaunde/tilecert",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-12T10:02:13Z",
-      "description": "Lean 4 verifier and static analyzer for GPU memory layouts, swizzles, descriptors, PTX, AMDGPU, and Triton TTGIR",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "f63983d6e891da83494bf8a39748599c7697572b"
-    },
-    {
       "full_name": "Th0rgal/lean-infer",
       "html_url": "https://github.com/Th0rgal/lean-infer",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T12:08:12Z",
+      "pushed_at": "2026-12-12T13:42:45Z",
       "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "91b645351431bb5ded7e489adab74d7d622dfc19"
+      "head_sha": "dd550dfd8d4b8283e3c73698938166e3f47cd854"
+    },
+    {
+      "full_name": "lilalittle/asymmetric-tensor",
+      "html_url": "https://github.com/lilalittle/asymmetric-tensor",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T17:28:15Z",
+      "description": "Lean 4 formalization of the asymmetric metric-tensor and the thermodynamic equation of state, by Binyamin Tsadik Bair-Mosheh",
+      "suggested_domain": "geometry-topology",
+      "discovery_source": "github_search",
+      "head_sha": "24905ebae7ee112df7dbb6ae2c1a6a63cd5a20a6"
+    },
+    {
+      "full_name": "djsaunde/tilecert",
+      "html_url": "https://github.com/djsaunde/tilecert",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T18:17:07Z",
+      "description": "Lean 4 verifier and static analyzer for GPU memory layouts, swizzles, descriptors, PTX, AMDGPU, and Triton TTGIR",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "ac06515d4c747657f88f775695234ead07b43cb8"
     },
     {
       "full_name": "KellyJDavis/RiemannHypothesis",
