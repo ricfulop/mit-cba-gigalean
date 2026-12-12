@@ -6,6 +6,8 @@ import sqlite3
 from pathlib import Path
 from unittest import mock
 
+import pytest
+
 from gigalean.loogle_engine import build_decls_sqlite_fts
 
 
@@ -36,3 +38,20 @@ def test_volume_decls_db_never_overwritten_on_sqlite_lock(tmp_path: Path) -> Non
 
     assert returned == vol_db.resolve()
     assert vol_db.read_bytes() == orig_bytes
+
+
+def test_required_volume_never_seeds_or_forces_rebuild(tmp_path, monkeypatch):
+    from scripts.build_decl_index import _seed_db_from_existing_shards
+
+    monkeypatch.setenv("GIGALEAN_REQUIRE_DECLS_VOLUME", "1")
+    db = tmp_path / "gigalean_decls.db"
+    with pytest.raises(RuntimeError, match="Rebuild refused"):
+        build_decls_sqlite_fts(tmp_path, db)
+    assert not db.exists()
+    db.write_bytes(b"existing volume")
+    with pytest.raises(RuntimeError, match="Rebuild refused"):
+        build_decls_sqlite_fts(tmp_path, db, force=True)
+    with mock.patch("scripts.build_decl_index.get_indexed_repo_shas", return_value={}):
+        with pytest.raises(RuntimeError, match="Refusing to seed"):
+            _seed_db_from_existing_shards(tmp_path, db)
+    assert db.read_bytes() == b"existing volume"

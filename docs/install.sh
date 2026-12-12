@@ -290,10 +290,16 @@ def main() -> None:
     p_papers.add_argument("--limit", type=int, default=20)
     add_json(p_papers)
 
-    p_decls = sub.add_parser("decls", help="Layer 2 RLM declaration slice (signatures only, sorry/axiom audit).")
+    p_decls = sub.add_parser("decls", help="Extract declarations (no proof bodies) from a file.")
     p_decls.add_argument("repo")
     p_decls.add_argument("path")
+    p_decls.add_argument("--cursor")
+    p_decls.add_argument("--max-decls", type=int, default=200)
     add_json(p_decls)
+
+    p_decl = sub.add_parser("decl", help="Read one pinned source header by type search ID.")
+    p_decl.add_argument("decl_id")
+    add_json(p_decl)
 
     p_imp = sub.add_parser("imports", help="Resolve Lean 4 imports in a pinned file to upstream repos.")
     p_imp.add_argument("repo")
@@ -353,7 +359,10 @@ def main() -> None:
         res = _api_get(api, "/api/v1/papers", {"q": args.query, "domain": args.domain, "limit": args.limit})
         _emit(res if args.json else res.get("papers", []), args.json)
     elif args.cmd == "decls":
-        _emit(_api_get(api, "/api/v1/decls", {"repo": args.repo, "path": args.path}), args.json)
+        _emit(_api_get(api, "/api/v1/decls", {"repo": args.repo, "path": args.path,
+                                             "cursor": args.cursor, "max_decls": args.max_decls}), args.json)
+    elif args.cmd == "decl":
+        _emit(_api_get(api, "/api/v1/decl", {"decl_id": args.decl_id}), args.json)
     elif args.cmd == "imports":
         _emit(_api_get(api, "/api/v1/imports", {"repo": args.repo, "path": args.path}), args.json)
     elif args.cmd == "megatheorems":

@@ -19,9 +19,9 @@ from typing import Any
 from urllib.parse import parse_qs, urlparse
 
 from .clm_bridge import CLMVerifiedStore
+from .decl_identity import read_error, read_status
 from .leaderboard import GigaLeanLeaderboard
 from .lean_to_english import translate_declarations, translate_lean
-from .loogle_engine import GigaLeanLoogleEngine
 from .profiles import GigaLeanProfileStore
 from .rlm_env import GigaLeanRLMEnv
 from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
@@ -87,13 +87,24 @@ MCP_TOOLS: list[dict[str, Any]] = [
         },
     },
     {
+        "name": "gigalean_get_decl",
+        "description": "Read one proof-free source header by a pinned decl_id from gigalean_type_search. Retry search on stale_snapshot. Syntax scans do not establish transitive dependencies.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {"decl_id": {"type": "string", "maxLength": 4096}},
+            "required": ["decl_id"],
+        },
+    },
+    {
         "name": "gigalean_read_decls",
-        "description": "Layer 2 RLM declaration slicer: fetch an exact SHA-pinned formal file and return theorem/lemma/def/structure/axiom signatures stripped of proof bodies (3.7x-5.5x token reduction).",
+        "description": "Read source headers in file order. Pass next_cursor as cursor while truncated is true. File-level sorry/axiom scans are syntactic only.",
         "inputSchema": {
             "type": "object",
             "properties": {
                 "repo": {"type": "string", "description": "Repository full name (owner/repo)."},
                 "path": {"type": "string", "description": "File path inside the repository."},
+                "cursor": {"type": "string", "description": "Opaque continuation for the same file and revision."},
+                "max_decls": {"type": "integer", "default": 200, "minimum": 1, "maximum": 1000},
             },
             "required": ["repo", "path"],
         },
@@ -144,7 +155,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "gigalean_type_search",
-        "description": "Type Search: Lean 4 declaration, type-signature, and conclusion pattern search across GigaLean's cross-repository declaration index plus optional live Mathlib4 .olean type-unification pass-through. Supports '\"substr\"', '|- <conclusion>', '(?a -> ?b) -> List ?a -> List ?b', 'Constant.Name', and comma-separated conjunctions.",
+        "description": "Type Search: Lean 4 declaration, type-signature, and conclusion pattern search across GigaLean's cross-repository declaration index plus optional live Mathlib4 .olean type-unification pass-through. Supports '\"substr\"', '|- <conclusion>', '(?a -> ?b) -> List ?a -> List ?b', 'Constant.Name', and comma-separated conjunctions. Pass a pinned decl_id to gigalean_get_decl.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -312,7 +323,7 @@ class GigaLeanMCPCore:
     def __init__(self, repo_root: Path | str, *, mirror_root: Path | str | None = None) -> None:
         self.repo_root = Path(repo_root).resolve()
         self.env = GigaLeanRLMEnv(self.repo_root, mirror_root=mirror_root)
-        self.loogle = GigaLeanLoogleEngine(self.repo_root)
+        self.loogle = self.env.loogle
         self.leaderboard = GigaLeanLeaderboard(self.repo_root)
         self.profiles = GigaLeanProfileStore(self.repo_root)
         vbm_env = os.environ.get("GIGALEAN_VBM_DB", "").strip()
@@ -341,8 +352,13 @@ class GigaLeanMCPCore:
                 domain=args.get("domain"),
                 limit=int(args.get("limit", 20)),
             )
+        if name == "gigalean_get_decl":
+            return self.env.get_decl(args.get("decl_id", ""))
         if name == "gigalean_read_decls":
-            return self.env.read_decls(str(args["repo"]), str(args["path"]))
+            size = args.get("max_decls", 200)
+            if type(size) is not int or not 1 <= size <= 1000:
+                return read_error("invalid_page_size")
+            return self.env.read_decls(str(args["repo"]), str(args["path"]), cursor=args.get("cursor"), max_decls=size)
         if name == "gigalean_imports":
             return self.env.imports(str(args["repo"]), str(args["path"]))
         if name == "gigalean_megatheorems":
@@ -362,12 +378,12 @@ class GigaLeanMCPCore:
             inc = args.get("include_upstream")
             if inc is None:
                 inc = args.get("include_loogle", True)
-            return self.loogle.search(
+            return self.env.type_search(
                 str(args["query"]),
                 repo=args.get("repo"),
                 domain=args.get("domain"),
                 kind=args.get("kind"),
-                include_loogle=bool(inc),
+                include_upstream=bool(inc),
                 limit=int(args.get("limit", 20)),
             )
         if name in ("gigalean_vbm_register", "gigalean_clm_register"):
@@ -480,7 +496,7 @@ class GigaLeanMCPCore:
                     "instructions": (
                         "MIT CBA GigaLean Directory (https://gigalean.org). Follow Index-First, RLM-Second: "
                         "narrow candidates with gigalean_search, gigalean_type_search, or gigalean_search_papers (<10ms), "
-                        "then call gigalean_read_decls to inspect theorem signatures without proof bodies."
+                        "then call gigalean_get_decl with a pinned decl_id or page gigalean_read_decls via next_cursor."
                     ),
                 }
             elif method == "ping":
@@ -533,6 +549,31 @@ def serve_stdio(core: GigaLeanMCPCore) -> None:
         if resp is not None:
             sys.stdout.write(json.dumps(resp, ensure_ascii=False) + "\n")
             sys.stdout.flush()
+
+
+READ_ROUTES = {
+    "/api/v1/decl": "gigalean_get_decl",
+    "/api/v1/decls": "gigalean_read_decls",
+    "/api/v1/imports": "gigalean_imports",
+    "/api/v1/megatheorems": "gigalean_megatheorems",
+}
+
+
+def read_request(core: GigaLeanMCPCore, path: str, query: dict[str, list[str]]) -> tuple[int, dict[str, Any]]:
+    """Both HTTP implementations use the same parameters, dispatcher and error payloads."""
+    args: dict[str, Any] = {k: v[0] for k, v in query.items() if v}
+    if path == "/api/v1/decl":
+        if not args.get("decl_id"):
+            return 400, read_error("missing_decl_id")
+    elif not args.get("repo") or not args.get("path"):
+        return 400, read_error("missing_repo_or_path")
+    if path == "/api/v1/decls" and "max_decls" in args:
+        try:
+            args["max_decls"] = int(args["max_decls"])
+        except ValueError:
+            return 400, read_error("invalid_page_size")
+    out = core.call_tool(READ_ROUTES[path], args)
+    return read_status(out), out
 
 
 def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
@@ -607,38 +648,11 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 self._send_json(200, resp)
                 return
 
-            if path in {"/api/v1/typesearch", "/api/v1/loogle"}:
-                q = q1("q", "") or ""
-                if not q.strip():
-                    self._send_json(400, {"error": "Missing query parameter 'q'"})
-                    return
-                inc_raw = (q1("include_upstream") or q1("include_loogle") or "true").lower()
-                include_upstream = inc_raw not in ("0", "false", "no")
-                res = core.loogle.search(
-                    q,
-                    repo=q1("repo"),
-                    domain=q1("domain"),
-                    kind=q1("kind"),
-                    include_loogle=include_upstream,
-                    limit=int(q1("limit", "25") or "25"),
-                )
-                self._send_json(200, res)
-                return
-            if path in {"/api/v1/typesearch/stats", "/api/v1/loogle/stats"}:
-                inc_repos = (q1("include_repos", "0") or "0").lower() in ("1", "true", "yes")
-                self._send_json(200, core.loogle.index_stats(include_repos=inc_repos))
-                return
-            if path == "/api/v1/leaderboard":
-                res = core.leaderboard.query(
-                    kind=q1("kind"),
-                    domain=q1("domain"),
-                    repo=q1("repo"),
-                    q=q1("q"),
-                    sort=q1("sort", "impact") or "impact",
-                    limit=int(q1("limit", "50") or "50"),
-                    offset=int(q1("offset", "0") or "0"),
-                )
-                self._send_json(200, res)
+            if path in {"/api/v1/typesearch", "/api/v1/loogle", "/api/v1/typesearch/stats",
+                        "/api/v1/loogle/stats", "/api/v1/leaderboard"}:
+                # Legacy POST aliases use the same query parameters as GET.
+                self.close_connection = True
+                self.do_GET()
                 return
             if path == "/api/v1/submissions":
                 try:
@@ -674,7 +688,7 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
         def do_GET(self) -> None:
             parsed = urlparse(self.path)
             path = parsed.path
-            qs = parse_qs(parsed.query)
+            qs = parse_qs(parsed.query, keep_blank_values=path in READ_ROUTES)
 
             def q1(key: str, default: str | None = None) -> str | None:
                 vals = qs.get(key)
@@ -728,35 +742,8 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 )
                 self._send_json(200, {"count": len(hits), "papers": hits})
                 return
-            if path == "/api/v1/decls":
-                repo, fpath = q1("repo"), q1("path")
-                if not repo or not fpath:
-                    self._send_json(400, {"error": "Missing required query parameters 'repo' and 'path'"})
-                    return
-                try:
-                    self._send_json(200, core.env.read_decls(repo, fpath))
-                except Exception as exc:
-                    self._send_json(502, {"error": str(exc)})
-                return
-            if path == "/api/v1/imports":
-                repo, fpath = q1("repo"), q1("path")
-                if not repo or not fpath:
-                    self._send_json(400, {"error": "Missing required query parameters 'repo' and 'path'"})
-                    return
-                try:
-                    self._send_json(200, core.env.imports(repo, fpath))
-                except Exception as exc:
-                    self._send_json(502, {"error": str(exc)})
-                return
-            if path == "/api/v1/megatheorems":
-                repo, fpath = q1("repo"), q1("path")
-                if not repo or not fpath:
-                    self._send_json(400, {"error": "Missing required query parameters 'repo' and 'path'"})
-                    return
-                try:
-                    self._send_json(200, core.env.megatheorems(repo, fpath))
-                except Exception as exc:
-                    self._send_json(502, {"error": str(exc)})
+            if path in READ_ROUTES:
+                self._send_json(*read_request(core, path, qs))
                 return
             if path in {"/api/v1/typesearch", "/api/v1/loogle"}:
                 q = q1("q", "") or ""
@@ -765,12 +752,12 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                     return
                 inc_raw = (q1("include_upstream") or q1("include_loogle") or "true").lower()
                 include_upstream = inc_raw not in ("0", "false", "no")
-                res = core.loogle.search(
+                res = core.env.type_search(
                     q,
                     repo=q1("repo"),
                     domain=q1("domain"),
                     kind=q1("kind"),
-                    include_loogle=include_upstream,
+                    include_upstream=include_upstream,
                     limit=int(q1("limit", "25") or "25"),
                 )
                 self._send_json(200, res)

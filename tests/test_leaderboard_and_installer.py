@@ -126,6 +126,9 @@ def test_install_sh_isolated_home(tmp_path: Path) -> None:
     assert h.returncode == 0
     assert "leaderboard" in h.stdout
     assert "typesearch" in h.stdout
+    assert "decl," in h.stdout
+    page_help = subprocess.check_output([str(cli), "decls", "--help"], env=env, text=True)
+    assert "--cursor" in page_help and "--max-decls" in page_help
 
     # Verify non-destructive MCP merges across clients
     cursor_cfg = json.loads((fake_home / ".cursor" / "mcp.json").read_text(encoding="utf-8"))

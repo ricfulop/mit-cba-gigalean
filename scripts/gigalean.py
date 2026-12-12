@@ -13,10 +13,11 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
+# ruff: noqa: E402 -- repository root is added for standalone invocation
 from gigalean.common import repo_slug
 from gigalean.indexer import build_sqlite_fts
 from gigalean.leaderboard import GigaLeanLeaderboard
-from gigalean.loogle_engine import GigaLeanLoogleEngine, build_decls_sqlite_fts
+from gigalean.loogle_engine import build_decls_sqlite_fts
 from gigalean.rlm_env import GigaLeanRLMEnv
 
 
@@ -102,7 +103,13 @@ def main() -> None:
     p_decls = sub.add_parser("decls", help="Extract declarations (no proof bodies) from a file.")
     p_decls.add_argument("repo")
     p_decls.add_argument("path")
+    p_decls.add_argument("--cursor")
+    p_decls.add_argument("--max-decls", type=int, default=200)
     add_json(p_decls)
+
+    p_decl = sub.add_parser("decl", help="Read one pinned source header by type search ID.")
+    p_decl.add_argument("decl_id")
+    add_json(p_decl)
 
     p_imp = sub.add_parser("imports", help="Inspect Lean imports and resolved target repos.")
     p_imp.add_argument("repo")
@@ -206,7 +213,9 @@ def main() -> None:
         rows = env.papers(args.query, domain=args.domain, limit=args.limit)
         _emit(rows, args.json)
     elif args.cmd == "decls":
-        _emit(env.read_decls(args.repo, args.path), args.json)
+        _emit(env.read_decls(args.repo, args.path, cursor=args.cursor, max_decls=args.max_decls), args.json)
+    elif args.cmd == "decl":
+        _emit(env.get_decl(args.decl_id), args.json)
     elif args.cmd == "imports":
         _emit(env.imports(args.repo, args.path), args.json)
     elif args.cmd == "megatheorems":
@@ -214,13 +223,12 @@ def main() -> None:
     elif args.cmd == "fetch":
         _emit(cmd_fetch(env, args), args.json)
     elif args.cmd in ("typesearch", "loogle"):
-        eng = GigaLeanLoogleEngine(args.root)
-        res = eng.search(
+        res = env.type_search(
             args.query,
             repo=args.repo,
             domain=args.domain,
             kind=args.kind,
-            include_loogle=not args.no_upstream,
+            include_upstream=not args.no_upstream,
             limit=args.limit,
         )
         _emit(res, args.json)

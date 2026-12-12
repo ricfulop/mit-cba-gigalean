@@ -24,11 +24,13 @@ import threading
 import time
 import urllib.parse
 import urllib.request
+from collections import OrderedDict
 from collections.abc import Iterable
 from pathlib import Path
 from typing import Any
 
 from .common import github_blob_url, read_json, repo_slug, utcnow_iso
+from .decl_identity import DeclKey, module_info
 
 LOOGLE_UPSTREAM_URL = "https://loogle.lean-lang.org/json"
 
@@ -580,10 +582,17 @@ def build_decls_sqlite_fts(
     db_path: Path | None = None,
     *,
     force: bool = False,
+    read_only: bool = False,
 ) -> Path:
     """Build or refresh FTS5 declaration index; preserves persistent volume DBs (`mode=volume`)."""
     target = resolve_decls_db_path(repo_root, db_path)
-    target.parent.mkdir(parents=True, exist_ok=True)
+    if os.environ.get("GIGALEAN_REQUIRE_DECLS_VOLUME") == "1":
+        # Production must never seed, replace or fall back to a shard DB.
+        if force or not target.is_file() or not target.stat().st_size:
+            raise RuntimeError("Existing declaration volume required. Rebuild refused.")
+        return target
+    if not read_only:
+        target.parent.mkdir(parents=True, exist_ok=True)
     fp = _decls_fingerprint(repo_root)
 
     baked = (repo_root / ".cache" / "gigalean_decls.db").resolve()
@@ -635,6 +644,9 @@ def build_decls_sqlite_fts(
             except (sqlite3.Error, ValueError):
                 pass
 
+    if read_only:
+        # An exact read must never start a build, even with a stale fingerprint.
+        return target
     uniq = f"{os.getpid()}.{threading.get_ident()}"
     tmp = target.with_name(f"{target.name}.{uniq}.tmp")
     if tmp.exists():
@@ -989,6 +1001,11 @@ def query_upstream_loogle(query: str, *, limit: int = 20, timeout: float = 5.0) 
                 "domain": "tactics-meta-infrastructure" if root_pkg in ("Init", "Lean", "Std", "Batteries") else "formalized-papers-general",
                 "line": None,
                 "head_sha": None,
+                "pinned": False,
+                "decl_id": None,
+                "module_inferred": False,
+                "sorry_scan_scope": "unavailable",
+                "transitive_status": "unknown",
                 "sorry_free": True,
                 "attributes": [],
                 "url": blob_url,
@@ -1016,15 +1033,65 @@ class GigaLeanLoogleEngine:
         self.repo_root = Path(repo_root).resolve()
         self.db_path = resolve_decls_db_path(self.repo_root, db_path)
         self._repos_by_name: dict[str, dict[str, Any]] | None = None
+        self._catalog_version: tuple[int, int] | None = None
+        self._catalog_lock = threading.Lock()
+        self._row_hints: OrderedDict[DeclKey, int] = OrderedDict()
+        self._hint_lock = threading.Lock()
 
-    def _repo_map(self) -> dict[str, dict[str, Any]]:
-        if self._repos_by_name is None:
-            doc = read_json(self.repo_root / "api" / "repos.json", {}) or {}
-            self._repos_by_name = {r["full_name"]: r for r in doc.get("repositories", [])}
-        return self._repos_by_name
+    def repo_map(self) -> dict[str, dict[str, Any]]:
+        """Share a live catalog snapshot between search, source reads and cache keys."""
+        catalog = self.repo_root / "api" / "repos.json"
+        with self._catalog_lock:
+            try:
+                stat = catalog.stat()
+                version = (stat.st_ino, stat.st_mtime_ns)
+            except FileNotFoundError:
+                version = None
+            if self._repos_by_name is None or version != self._catalog_version:
+                doc = read_json(catalog, {}) or {}
+                self._repos_by_name = {r["full_name"]: r for r in doc.get("repositories", [])}
+                self._catalog_version = version
+            return self._repos_by_name
 
     def ensure_db(self, *, force: bool = False) -> Path:
         return build_decls_sqlite_fts(self.repo_root, self.db_path, force=force)
+
+    def lookup_decl(self, key: DeclKey) -> tuple[str, bool] | None:
+        """Check the source coordinates against one SQLite snapshot, without a scan or rebuild."""
+        db = build_decls_sqlite_fts(self.repo_root, self.db_path, read_only=True)
+        with sqlite3.connect(f"{db.as_uri()}?mode=ro", uri=True) as conn:
+            conn.execute("BEGIN")
+            state = conn.execute("SELECT head_sha FROM repo_state WHERE repo = ?", (key.repo,)).fetchone()
+            if state != (key.sha,):
+                raise LookupError("stale_snapshot")
+            # A hint only saves the posting-list lookup. Check every coordinate
+            # in the same snapshot even if a writer has reused the rowid.
+            with self._hint_lock:
+                hint = self._row_hints.get(key)
+            coords = (key.repo, key.path, key.line, key.name)
+            if hint is not None:
+                row = conn.execute(
+                    "SELECT kind, sorry_free FROM decls_fts WHERE rowid = ? "
+                    "AND repo = ? AND path = ? AND line = ? AND name = ?", (hint, *coords)
+                ).fetchone()
+                if row:
+                    return row[0], bool(row[1])
+            phrase = key.name.rsplit(".", 1)[-1].replace('"', '""')
+            narrow = f'name : "{phrase}"' if re.search(r"[^\W_]", phrase) else _repo_match(key.repo)
+            row = conn.execute(
+                "SELECT kind, sorry_free, rowid FROM decls_fts WHERE decls_fts MATCH ? "
+                "AND repo = ? AND path = ? AND line = ? AND name = ? LIMIT 1",
+                (f'{narrow} AND {_repo_match(key.repo)}', *coords),
+            ).fetchone()
+            if row:
+                self._remember_row(key, row[2])
+            return (row[0], bool(row[1])) if row else None
+
+    def _remember_row(self, key: DeclKey, rowid: int) -> None:
+        with self._hint_lock:
+            self._row_hints[key] = rowid
+            if len(self._row_hints) > 4096:
+                self._row_hints.popitem(last=False)
 
     def index_stats(self, *, include_repos: bool = False) -> dict[str, Any]:
         db = self.ensure_db()
@@ -1102,7 +1169,7 @@ class GigaLeanLoogleEngine:
         # and `_match_parsed_query` ranks the candidate pool accurately in Python.
         fetch_cap = max(250, min(limit * 15, 1000))
         sql = f"""
-            SELECT name, kind, type_sig, conclusion, doc, repo, path, domain, line, sorry_free, attrs
+            SELECT name, kind, type_sig, conclusion, doc, repo, path, domain, line, sorry_free, attrs, rowid
             FROM decls_fts
             {where}
             LIMIT ?
@@ -1123,32 +1190,39 @@ class GigaLeanLoogleEngine:
         rows: list[tuple[Any, ...]] = []
         seen_row_keys: set[tuple[str, str, str, int]] = set()
         query_timeout = max(0.2, float(os.environ.get("GIGALEAN_SQLITE_QUERY_TIMEOUT_SEC", "3.0") or "3.0"))
-        deadline_mono = time.monotonic() + query_timeout
+        quoted_name = re.fullmatch(r'"([A-Za-z0-9_.]+)"', query.strip())
+        deadline_mono = time.monotonic() + (max(10, query_timeout) if repo and quoted_name else query_timeout)
         with sqlite3.connect(f"file:{db}?mode=ro", uri=True, timeout=15.0) as conn:
             conn.execute("PRAGMA busy_timeout=15000")
             conn.execute("PRAGMA mmap_size=536870912")
             conn.execute("PRAGMA cache_size=-65536")
+            # Keep rows and their repo_state pins together across concurrent incremental updates.
+            conn.execute("BEGIN")
             conn.set_progress_handler(lambda: 1 if time.monotonic() > deadline_mono else 0, 10000)
             if name_tokens:
                 name_match_parts = [f"({' AND '.join(name_tokens[:4])})", *filter_match_parts]
                 name_clauses = ["decls_fts MATCH ?", *clauses[1 if match_parts else 0 :]]
                 name_params = [" AND ".join(name_match_parts), *params[1 if match_parts else 0 : -1], min(150, fetch_cap)]
                 name_sql = f"""
-                    SELECT name, kind, type_sig, conclusion, doc, repo, path, domain, line, sorry_free, attrs
+                    SELECT name, kind, type_sig, conclusion, doc, repo, path, domain, line, sorry_free, attrs, rowid
                     FROM decls_fts
                     WHERE {' AND '.join(name_clauses)}
                     LIMIT ?
                 """
                 try:
-                    for r in conn.execute(name_sql, name_params).fetchall():
+                    for r in conn.execute(name_sql, name_params):
                         rk = (r[5], r[6], r[0], int(r[8] or 1))
                         if rk not in seen_row_keys:
                             seen_row_keys.add(rk)
                             rows.append(r)
                 except sqlite3.OperationalError:
                     pass
+            # Avoid a second, broad signature search for an exact scoped name.
+            exact = repo and quoted_name and any(
+                r[0] == quoted_name[1] or r[0].endswith("." + quoted_name[1]) for r in rows
+            )
             try:
-                for r in conn.execute(sql, params).fetchall():
+                for r in (() if exact else conn.execute(sql, params)):
                     rk = (r[5], r[6], r[0], int(r[8] or 1))
                     if rk not in seen_row_keys:
                         seen_row_keys.add(rk)
@@ -1161,11 +1235,12 @@ class GigaLeanLoogleEngine:
             ).fetchone()
             indexed_shas = dict(conn.execute("SELECT repo, head_sha FROM repo_state")) if has_repo_state else {}
 
-        repo_map = self._repo_map()
+        repo_map = self.repo_map()
         scored: list[tuple[float, dict[str, Any]]] = []
         for row in rows:
             rec = {
                 "name": row[0],
+                "_rowid": row[11],
                 "kind": row[1],
                 "type_sig": row[2],
                 "conclusion": row[3],
@@ -1173,7 +1248,7 @@ class GigaLeanLoogleEngine:
                 "repo": row[5],
                 "path": row[6],
                 "domain": row[7],
-                "line": int(row[8] or 1),
+                "line": int(row[8]) if row[8] else None,
                 "sorry_free": bool(row[9]),
                 "attributes": [a for a in (row[10] or "").split() if a],
             }
@@ -1181,15 +1256,28 @@ class GigaLeanLoogleEngine:
             if sc is None:
                 continue
             rmeta = repo_map.get(rec["repo"], {})
-            sha = indexed_shas.get(rec["repo"]) or rmeta.get("head_sha") or rmeta.get("default_branch") or "main"
+            sha = indexed_shas.get(rec["repo"]) or None
             rec["head_sha"] = sha
-            rec["module"] = rec["path"].removesuffix(".lean").replace("/", ".")
-            rec["url"] = f"{github_blob_url(rec['repo'], sha, rec['path'])}#L{rec['line']}"
+            rec.update(module_info(rec["repo"], rec["path"]))
+            ref = sha or rmeta.get("default_branch") or "main"
+            path = urllib.parse.quote(rec["path"])
+            url = github_blob_url(rec["repo"], ref, path)
+            rec["url"] = f"{url}#L{rec['line']}" if rec["line"] else url
             rec["source"] = "gigalean_decls"
             scored.append((sc, rec))
 
         scored.sort(key=lambda pair: (-pair[0], len(pair[1]["type_sig"]), pair[1]["name"]))
-        return [r for _, r in scored[: max(1, min(limit, 100))]]
+        hits = [r for _, r in scored[: max(1, min(limit, 100))]]
+        for hit in hits:
+            key = DeclKey(hit["repo"], hit["head_sha"] or "", hit["path"], hit["line"] or 0, hit["name"])
+            hit["decl_id"] = key.encode() if key.repo in repo_map else None
+            rowid = hit.pop("_rowid")
+            if hit["decl_id"]:
+                self._remember_row(key, rowid)
+            hit["pinned"] = hit["decl_id"] is not None
+            hit["sorry_scan_scope"] = "indexed_syntax_window"
+            hit["transitive_status"] = "unknown"
+        return hits
 
     def search(
         self,
@@ -1232,14 +1320,19 @@ class GigaLeanLoogleEngine:
         else:
             local_hits = self.search_local_decls(q, repo=repo, domain=domain, kind=kind, limit=limit)
 
-        # Merge & deduplicate by (repo, name), interleaving GigaLean cross-repo hits and
-        # upstream Mathlib4 .olean Loogle hits so users get both in a single unified list.
+        # Keep distinct local locations (e.g. private homonyms). Prefer them over
+        # unpinned upstream duplicates even if the upstream hit appears first.
         merged: list[dict[str, Any]] = []
-        seen_keys: set[tuple[str, str]] = set()
+        local_names = {(h["repo"].lower(), h["name"]) for h in local_hits}
+        seen_keys: set[tuple] = set()
         loogle_hits = [h for h in (loogle_resp.get("hits") or []) if not kind or h.get("kind") == kind]
 
         def _append_unique(hit: dict[str, Any]) -> bool:
-            k = (hit["repo"].lower(), hit["name"].lower())
+            k = (hit["repo"].lower(), hit["name"])
+            if hit["source"] == "gigalean_decls":
+                k += (hit["path"], hit["line"])
+            elif k in local_names:
+                return False
             if k in seen_keys:
                 return False
             seen_keys.add(k)

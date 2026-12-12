@@ -1,0 +1,103 @@
+{
+  "repo": "leanprover/lean4",
+  "path": "src/Init/Data/Nat/Lemmas.lean",
+  "head_sha": "c96e4dea5bd1cf2b6ba4e2c35e66dff953074473",
+  "sha256": "749bd2dff09bbdeb506452821de7dbce5ab74de90f2b645bf57b73261d5f042d",
+  "module": "Init.Data.Nat.Lemmas",
+  "local_reference_toolchain": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "note": "The local Lean 4.36.0 source for this module matches the pinned file byte for byte. Its whole build is a separate reference. Test elaborated types in the appropriate build. Compare structure, not pretty-printer formatting.",
+  "declarations": [
+    {
+      "name": "Nat.div_le_div_right",
+      "line": 947,
+      "source_header": "protected theorem div_le_div_right {a b c : Nat} (h : a ≤ b) : a / c ≤ b / c",
+      "local_lean_reference": "@Nat.div_le_div_right : ∀ {a b c : Nat}, a ≤ b → a / c ≤ b / c"
+    },
+    {
+      "name": "Nat.div_lt_div_right",
+      "line": 1067,
+      "source_header": "protected theorem div_lt_div_right (ha : a ≠ 0) (hc : a ∣ c) : b / a < c / a ↔ b < c",
+      "local_lean_reference": "@Nat.div_lt_div_right : ∀ {a c b : Nat}, a ≠ 0 → a ∣ c → (b / a < c / a ↔ b < c)"
+    }
+  ],
+  "imports": [
+    {
+      "line": 9,
+      "module": "Init.Data.Nat.Bitwise.Basic",
+      "public": false,
+      "all": true
+    },
+    {
+      "line": 10,
+      "module": "Init.Data.Nat.Log2",
+      "public": true,
+      "all": false
+    },
+    {
+      "line": 11,
+      "module": "Init.Data.Nat.Log2",
+      "public": false,
+      "all": true
+    },
+    {
+      "line": 12,
+      "module": "Init.TacticsExtra",
+      "public": false,
+      "all": false
+    },
+    {
+      "line": 13,
+      "module": "Init.Data.Nat.Div.Basic",
+      "public": true,
+      "all": false
+    },
+    {
+      "line": 14,
+      "module": "Init.PropLemmas",
+      "public": true,
+      "all": false
+    },
+    {
+      "line": 15,
+      "module": "Init.ByCases",
+      "public": false,
+      "all": false
+    },
+    {
+      "line": 16,
+      "module": "Init.Data.Nat.Dvd",
+      "public": false,
+      "all": false
+    },
+    {
+      "line": 17,
+      "module": "Init.Data.Nat.Internal.Linear",
+      "public": false,
+      "all": false
+    },
+    {
+      "line": 18,
+      "module": "Init.Data.Nat.MinMax",
+      "public": false,
+      "all": false
+    },
+    {
+      "line": 19,
+      "module": "Init.Data.Nat.Mod",
+      "public": false,
+      "all": false
+    },
+    {
+      "line": 20,
+      "module": "Init.Omega",
+      "public": false,
+      "all": false
+    },
+    {
+      "line": 21,
+      "module": "Init.RCases",
+      "public": false,
+      "all": false
+    }
+  ]
+}

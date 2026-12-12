@@ -26,8 +26,9 @@ from typing import Any, Awaitable, Callable
 from urllib.parse import parse_qs, quote, unquote
 
 from .common import github_blob_url, raw_github_url, read_json, utcnow_iso, write_json
+from .decl_identity import is_commit
 from .lean_to_english import translate_declarations, translate_lean
-from .mcp_server import GigaLeanMCPCore, MCP_PROTOCOL_VERSION, MCP_TOOLS, SERVER_INFO
+from .mcp_server import GigaLeanMCPCore, MCP_PROTOCOL_VERSION, MCP_TOOLS, READ_ROUTES, SERVER_INFO, read_request
 from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
 
 REPO_ROOT = Path(os.environ.get("GIGALEAN_ROOT", Path(__file__).resolve().parent.parent)).resolve()
@@ -437,13 +438,10 @@ class ProductionGigaLeanRuntime:
         self.db_path = self.core.env._ensure_db()
         self._ro_conn: sqlite3.Connection | None = None
         self._decl_cache = _LRUCache(DECL_CACHE_MAX)
-        self._imp_cache = _LRUCache(DECL_CACHE_MAX)
-        self._mega_cache = _LRUCache(DECL_CACHE_MAX)
 
         # Pre-load hot read-only JSON snapshots in RAM
         self._summary_bytes = self._encode_json(self.core.env.stats())
         self._domains_bytes = self._encode_json({"domains": self.core.env.domains()})
-        self._repos_by_name = self.core.env._repo_map()
         self._trending_cache: tuple[float, dict[str, Any]] | None = None
         self._ts_stats_cache: dict[bool, tuple[float, dict[str, Any]]] = {}
         self.rate_limiter = TieredRateLimiter()
@@ -578,7 +576,7 @@ class ProductionGigaLeanRuntime:
             rows = []
         finally:
             conn.set_progress_handler(None, 0)
-        rmap = self._repos_by_name
+        rmap = self.core.env._repo_map()
         results: list[dict[str, Any]] = []
         for r_name, path, module, ext, dom, sub, pid, t, a, rank in rows:
             rmeta = rmap.get(r_name, {})
@@ -632,35 +630,28 @@ class ProductionGigaLeanRuntime:
             for pid, repo, dom, sub, fc, url in rows
         ]
 
-    def read_decls_cached(self, repo: str, path: str) -> dict[str, Any]:
-        sha = (self._repos_by_name.get(repo) or {}).get("head_sha") or "main"
-        key = (repo, path, sha)
+    def read_cached(self, route: str, qs: dict[str, list[str]]) -> tuple[int, dict[str, Any]]:
+        # Exact reads must revalidate repo_state. Unpinned mirrors may change in place.
+        if route == "/api/v1/decl":
+            return read_request(self.core, route, qs)
+        repo = qs.get("repo", [""])[0]
+        sha = (self.core.env.repo_info(repo) or {}).get("head_sha")
+        if not is_commit(sha):
+            return read_request(self.core, route, qs)
+        key = (route, repo, sha, *(qs.get(k, [None])[0] for k in ("path", "cursor", "max_decls")))
         hit = self._decl_cache.get(key)
         if hit is not None:
-            return hit
-        res = self.core.env.read_decls(repo, path)
-        self._decl_cache.set(key, res)
-        return res
+            return 200, hit
+        status, out = read_request(self.core, route, qs)
+        if status == 200 and out.get("head_sha") == sha:
+            self._decl_cache.set(key, out)
+        return status, out
 
-    def imports_cached(self, repo: str, path: str) -> dict[str, Any]:
-        sha = (self._repos_by_name.get(repo) or {}).get("head_sha") or "main"
-        key = (repo, path, sha)
-        hit = self._imp_cache.get(key)
-        if hit is not None:
-            return hit
-        res = self.core.env.imports(repo, path)
-        self._imp_cache.set(key, res)
-        return res
-
-    def megatheorems_cached(self, repo: str, path: str) -> dict[str, Any]:
-        sha = (self._repos_by_name.get(repo) or {}).get("head_sha") or "main"
-        key = (repo, path, sha)
-        hit = self._mega_cache.get(key)
-        if hit is not None:
-            return hit
-        res = self.core.env.megatheorems(repo, path)
-        self._mega_cache.set(key, res)
-        return res
+    def read_decls_cached(self, repo: str, path: str) -> dict[str, Any]:
+        status, out = self.read_cached("/api/v1/decls", {"repo": [repo], "path": [path]})
+        if status != 200:
+            raise ValueError(out["error"])
+        return out
 
 
 _CORS_HEADERS: list[tuple[bytes, bytes]] = [
@@ -741,7 +732,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
 
         method: str = scope["method"].upper()
         path: str = scope.get("path", "/")
-        qs = parse_qs(scope.get("query_string", b"").decode("utf-8", errors="replace"))
+        qs = parse_qs(scope.get("query_string", b"").decode("utf-8", errors="replace"), keep_blank_values=path in READ_ROUTES)
         head_only = method == "HEAD"
 
         def q1(key: str, default: str | None = None) -> str | None:
@@ -869,11 +860,11 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                             ),
                         )
                         return
-                    responses = [
-                        r
-                        for r in (await asyncio.to_thread(runtime.core.handle_jsonrpc, item) for item in payload)
-                        if r is not None
-                    ]
+                    responses = []
+                    for item in payload:
+                        response = await asyncio.to_thread(runtime.core.handle_jsonrpc, item)
+                        if response is not None:
+                            responses.append(response)
                     await _send_bytes(send, 200, runtime._encode_json(responses))
                     return
                 resp = await asyncio.to_thread(runtime.core.handle_jsonrpc, payload)
@@ -1114,34 +1105,9 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             )
             return
 
-        if path in {"/api/v1/decls", "/api/v1/imports", "/api/v1/megatheorems"}:
-            repo, fpath = q1("repo"), q1("path")
-            if not repo or not fpath:
-                await _send_bytes(
-                    send,
-                    400,
-                    runtime._encode_json({"error": "Missing required query parameters 'repo' and 'path'"}),
-                    head_only=head_only,
-                )
-                return
-            fn = (
-                runtime.read_decls_cached
-                if path == "/api/v1/decls"
-                else runtime.imports_cached
-                if path == "/api/v1/imports"
-                else runtime.megatheorems_cached
-            )
-            try:
-                out = await asyncio.to_thread(fn, repo, fpath)
-                await _send_bytes(
-                    send,
-                    200,
-                    runtime._encode_json(out),
-                    cache_control=b"public, max-age=300, s-maxage=3600, stale-while-revalidate=86400",
-                    head_only=head_only,
-                )
-            except Exception as exc:
-                await _send_bytes(send, 502, runtime._encode_json({"error": str(exc)}), head_only=head_only)
+        if path in READ_ROUTES:
+            status, out = await asyncio.to_thread(runtime.read_cached, path, qs)
+            await _send_bytes(send, status, runtime._encode_json(out), head_only=head_only)
             return
 
         if path == "/api/v1/translate":
@@ -1202,19 +1168,19 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             inc_raw = (q1("include_upstream") or q1("include_loogle") or "true").lower()
             include_upstream = inc_raw not in ("0", "false", "no")
             res = await asyncio.to_thread(
-                runtime.core.loogle.search,
+                runtime.core.env.type_search,
                 query,
                 repo=q1("repo"),
                 domain=q1("domain"),
                 kind=q1("kind"),
-                include_loogle=include_upstream,
+                include_upstream=include_upstream,
                 limit=limit,
             )
             await _send_bytes(
                 send,
                 200,
                 runtime._encode_json(res),
-                cache_control=b"public, max-age=60, s-maxage=300, stale-while-revalidate=600",
+                cache_control=b"no-store",
                 head_only=head_only,
             )
             return

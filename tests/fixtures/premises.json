@@ -1,0 +1,77 @@
+{
+  "source": "https://api.gigalean.org/mcp/v1",
+  "scope": "Illustrative proof composed by the current IDE assistant. No newly trained or served RLM was used.",
+  "index": {
+    "decl_count": 82897546,
+    "repo_count": 1471,
+    "built_at_utc": "2026-12-12T03:52:23Z"
+  },
+  "request": {
+    "repo": "leanprover/lean4",
+    "include_upstream": false,
+    "limit": 5
+  },
+  "type_search": [
+    {
+      "query": "\"div_le_div_right\"",
+      "count": 1,
+      "selected": {
+        "name": "Nat.div_le_div_right",
+        "kind": "theorem",
+        "type_sig": "{a b c : Nat} (h : a ≤ b) : a / c ≤ b / c",
+        "conclusion": "a / c ≤ b / c",
+        "doc": "",
+        "repo": "leanprover/lean4",
+        "path": "src/Init/Data/Nat/Lemmas.lean",
+        "domain": "tactics-meta-infrastructure",
+        "line": 947,
+        "sorry_free": true,
+        "attributes": [],
+        "head_sha": "c96e4dea5bd1cf2b6ba4e2c35e66dff953074473",
+        "module": "src.Init.Data.Nat.Lemmas",
+        "url": "https://github.com/leanprover/lean4/blob/c96e4dea5bd1cf2b6ba4e2c35e66dff953074473/src/Init/Data/Nat/Lemmas.lean#L947",
+        "source": "gigalean_decls"
+      }
+    },
+    {
+      "query": "\"div_lt_div_right\"",
+      "count": 1,
+      "selected": {
+        "name": "Nat.div_lt_div_right",
+        "kind": "theorem",
+        "type_sig": "(ha : a ≠ 0) (hc : a ∣ c) : b / a < c / a ↔ b < c",
+        "conclusion": "b / a < c / a ↔ b < c",
+        "doc": "",
+        "repo": "leanprover/lean4",
+        "path": "src/Init/Data/Nat/Lemmas.lean",
+        "domain": "tactics-meta-infrastructure",
+        "line": 1067,
+        "sorry_free": true,
+        "attributes": [],
+        "head_sha": "c96e4dea5bd1cf2b6ba4e2c35e66dff953074473",
+        "module": "src.Init.Data.Nat.Lemmas",
+        "url": "https://github.com/leanprover/lean4/blob/c96e4dea5bd1cf2b6ba4e2c35e66dff953074473/src/Init/Data/Nat/Lemmas.lean#L1067",
+        "source": "gigalean_decls"
+      }
+    }
+  ],
+  "decl_slice": {
+    "head_sha": "c96e4dea5bd1cf2b6ba4e2c35e66dff953074473",
+    "decl_count": 200,
+    "last_line": 913
+  },
+  "imports_response": {
+    "repo": "leanprover/lean4",
+    "path": "src/Init/Data/Nat/Lemmas.lean",
+    "import_count": 1,
+    "imports": [
+      {
+        "line": "9",
+        "module": "all",
+        "resolved_repo": null
+      }
+    ]
+  },
+  "notice": "The target declarations are beyond the 200-entry slice. The import helper omitted modules and returned 'all'. Use the type-search results, the pinned file and a clean Lean check.",
+  "module_sha256": "749bd2dff09bbdeb506452821de7dbce5ab74de90f2b645bf57b73261d5f042d"
+}

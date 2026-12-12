@@ -213,6 +213,10 @@ def _clone_and_parse_repo(
 
 def _seed_db_from_existing_shards(repo_root: Path, db_path: Path) -> None:
     """Seed persistent volume DB from already-built `index/decls/*.jsonl.gz` shards if empty."""
+    if os.environ.get("GIGALEAN_REQUIRE_DECLS_VOLUME") == "1":
+        if not get_indexed_repo_shas(db_path):
+            raise RuntimeError("No readable repository state. Refusing to seed the production volume.")
+        return
     if db_path.is_file():
         existing = get_indexed_repo_shas(db_path)
         if existing:
@@ -350,6 +354,8 @@ def main() -> None:
         _seed_db_from_existing_shards(repo_root, db_path)
         init_incremental_decls_db(db_path)
         indexed_shas = get_indexed_repo_shas(db_path)
+        if os.environ.get("GIGALEAN_REQUIRE_DECLS_VOLUME") == "1" and not indexed_shas:
+            raise RuntimeError("Cannot establish incremental baseline. Refusing a full production sync.")
 
         todo, skipped, n_brand_new, n_updated = order_incremental_targets(targets, repo_map, indexed_shas)
 

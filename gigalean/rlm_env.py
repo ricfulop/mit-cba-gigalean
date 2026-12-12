@@ -2,19 +2,31 @@
 
 from __future__ import annotations
 
+import hashlib
 import re
 import sqlite3
 import tarfile
+import tempfile
 import urllib.request
+from http.client import HTTPException
+from itertools import islice
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote
 
 from .common import github_blob_url, raw_github_url, read_json, repo_slug
+from .decl_identity import DeclKey, is_commit, module_info, page_cursor, read_error, valid_location
 from .indexer import build_sqlite_fts, iter_shard_records
+from .lean_source import declarations, import_statements, uncomment
+from .loogle_engine import GigaLeanLoogleEngine
 from .submissions import audit_lean_code
 
 # Maps Lean 4 top-level module root to canonical GigaLean repository.
 MODULE_ROOT_TO_REPO: dict[str, str] = {
+    "Init": "leanprover/lean4",
+    "Lean": "leanprover/lean4",
+    "Std": "leanprover/lean4",
+    "Lake": "leanprover/lean4",
     "Mathlib": "leanprover-community/mathlib4",
     "Batteries": "leanprover-community/batteries",
     "TauCeti": "TauCetiProject/TauCeti",
@@ -53,14 +65,6 @@ MODULE_ROOT_TO_REPO: dict[str, str] = {
     "QECLean": "QECLean/QECLean",
 }
 
-_LEAN_DECL_RE = re.compile(
-    r"^\s*(?:(?:private|protected|noncomputable|unsafe|partial)\s+)*"
-    r"(theorem|lemma|def|abbrev|structure|class|inductive|axiom|instance|opaque|theorem\*?)\s+"
-    r"([A-Za-z0-9_'.]+)"
-)
-_IMPORT_RE = re.compile(r"^\s*import\s+([A-Za-z0-9_.]+)")
-_ATTR_RE = re.compile(r"^\s*@\[([^\]]+)\]")
-
 
 def _sanitize_fts_query(query: str) -> str:
     """Turn arbitrary user/agent search text into a safe FTS5 MATCH expression."""
@@ -81,20 +85,18 @@ class GigaLeanRLMEnv:
         *,
         mirror_root: Path | str | None = None,
         db_path: Path | str | None = None,
+        decls_db_path: Path | str | None = None,
     ) -> None:
         self.repo_root = Path(repo_root).resolve()
         self.mirror_root = Path(mirror_root).resolve() if mirror_root else None
         self.db_path = Path(db_path).resolve() if db_path else (self.repo_root / ".cache" / "gigalean.db")
-        self._repos_by_name: dict[str, dict[str, Any]] | None = None
+        self.loogle = GigaLeanLoogleEngine(self.repo_root, db_path=decls_db_path)
 
     def _ensure_db(self) -> Path:
         return build_sqlite_fts(self.repo_root, self.db_path, force=False)
 
     def _repo_map(self) -> dict[str, dict[str, Any]]:
-        if self._repos_by_name is None:
-            doc = read_json(self.repo_root / "api" / "repos.json", {})
-            self._repos_by_name = {r["full_name"]: r for r in doc.get("repositories", [])}
-        return self._repos_by_name
+        return self.loogle.repo_map()
 
     def stats(self) -> dict[str, Any]:
         """Return api/summary.json metrics."""
@@ -292,33 +294,43 @@ class GigaLeanRLMEnv:
                             return out
         return out
 
-    @staticmethod
     def _file_payload(
+        self,
         full_name: str,
         rel_path: str,
-        head_sha: str,
+        head_sha: str | None,
         source: str,
         text: str,
     ) -> dict[str, Any]:
+        url = github_blob_url(full_name, head_sha, quote(rel_path)) if head_sha else None
         return {
             "repo": full_name,
             "path": rel_path,
             "head_sha": head_sha,
             "source": source,
-            "url": github_blob_url(full_name, head_sha, rel_path),
+            "url": url,
             "text": text,
             "chars": len(text),
             "lines": text.count("\n") + 1,
         }
 
-    def fetch_file(self, full_name: str, rel_path: str) -> dict[str, Any]:
+    def fetch_file(self, full_name: str, rel_path: str, *, revision: str | None = None) -> dict[str, Any]:
         """Fetch raw source text from local Forgejo mirror, LFS .tar.gz bundle, blob cache, or pinned URL."""
         rmeta = self._repo_map().get(full_name, {})
-        head_sha = rmeta.get("head_sha") or rmeta.get("default_branch", "main")
+        head_sha = revision or rmeta.get("head_sha") or rmeta.get("default_branch", "main")
         clean_path = rel_path.lstrip("/")
+        if not valid_location(full_name, clean_path) or not valid_location(full_name, head_sha):
+            raise ValueError("Invalid repository, path or revision")
+        if revision is not None and (not is_commit(revision) or not rmeta):
+            raise ValueError("Invalid pinned revision or repository")
 
-        # 1. Local directory mirror or unpacked LFS corpus fast-path.
-        if self.mirror_root:
+        cache_path = self.repo_root / ".cache" / "blobs" / repo_slug(full_name) / head_sha / clean_path
+        if is_commit(head_sha) and cache_path.is_file():
+            text = cache_path.read_bytes().decode("utf-8")
+            return self._file_payload(full_name, clean_path, head_sha, "blob_cache", text)
+        # Preserve offline mirror reads for legacy callers. Never label mutable
+        # bytes with the catalog commit or use them for an exact read.
+        if self.mirror_root and revision is None:
             for cand in (
                 self.mirror_root / full_name / clean_path,
                 self.mirror_root / "unpacked" / full_name / clean_path,
@@ -326,7 +338,7 @@ class GigaLeanRLMEnv:
             ):
                 if cand.is_file():
                     text = cand.read_text(encoding="utf-8", errors="replace")
-                    return self._file_payload(full_name, clean_path, head_sha, "local_mirror", text)
+                    return self._file_payload(full_name, clean_path, None, "local_mirror", text)
 
             # 1b. Direct compressed bundle lookup (zero-unpack read from GitHub/Forgejo LFS bundles/*.tar.gz).
             slug = repo_slug(full_name)
@@ -347,24 +359,70 @@ class GigaLeanRLMEnv:
                                 fh = tf.extractfile(member)
                                 if fh is not None:
                                     text = fh.read().decode("utf-8", errors="replace")
-                                    return self._file_payload(full_name, clean_path, head_sha, "local_lfs_bundle", text)
+                                    return self._file_payload(full_name, clean_path, None, "local_lfs_bundle", text)
                 except (tarfile.TarError, OSError):
                     pass
 
-        # 2. Local pinned-SHA blob cache for fast repeated RLM sub-calls.
-        cache_path = self.repo_root / ".cache" / "blobs" / repo_slug(full_name) / head_sha / clean_path
-        if cache_path.is_file():
-            text = cache_path.read_text(encoding="utf-8", errors="replace")
-            return self._file_payload(full_name, clean_path, head_sha, "blob_cache", text)
-
-        # 3. Immutable pinned-SHA remote fetch.
-        url = raw_github_url(full_name, head_sha, clean_path)
+        # Cache only immutable fetches.
+        url = raw_github_url(full_name, quote(head_sha), quote(clean_path))
         req = urllib.request.Request(url, headers={"User-Agent": "mit-cba-gigalean-rlm"})
         with urllib.request.urlopen(req, timeout=30) as resp:
-            text = resp.read().decode("utf-8", errors="replace")
-        cache_path.parent.mkdir(parents=True, exist_ok=True)
-        cache_path.write_text(text, encoding="utf-8")
+            data = resp.read()
+            text = data.decode("utf-8")
+        if is_commit(head_sha):
+            cache_path.parent.mkdir(parents=True, exist_ok=True)
+            with tempfile.NamedTemporaryFile(dir=cache_path.parent, delete=False) as tmp:
+                tmp.write(data)
+            Path(tmp.name).replace(cache_path)
+        if not is_commit(head_sha):
+            return self._file_payload(full_name, clean_path, None, "github_raw", text)
         return self._file_payload(full_name, clean_path, head_sha, "github_raw_pinned", text)
+
+    def type_search(self, query: str, *, include_upstream: bool = True, **filters: Any) -> dict[str, Any]:
+        """Return indexed hits with stable IDs, plus optional unpinned upstream results."""
+        return self.loogle.search(query, include_loogle=include_upstream, **filters)
+
+    def get_decl(self, decl_id: str) -> dict[str, Any]:
+        """Revalidate the indexed location on every read, even for warm source blobs."""
+        key = DeclKey.decode(decl_id)
+        if not key or not self.repo_info(key.repo):
+            return read_error("unknown_decl")
+        try:
+            row = self.loogle.lookup_decl(key)
+            if not row:
+                return read_error("unknown_decl")
+            src = self.fetch_file(key.repo, key.path, revision=key.sha)
+        except (LookupError, OSError, HTTPException, ValueError, sqlite3.Error):
+            return read_error("stale_snapshot")
+        if src["head_sha"] != key.sha:
+            return read_error("stale_snapshot")
+        kind, sorry_free = row
+        lines = list(uncomment(src["text"]))
+        item = next(declarations(lines, key.line), None)
+        if not item or (item["line"], item["qualified_name"], item["kind"]) != (key.line, key.name, kind):
+            return read_error("stale_snapshot")
+        if item["header_status"] != "complete":
+            return {**read_error("uncertain_header"), "header_status": "uncertain"}
+        return {
+            "ok": True, "decl_id": decl_id, "pinned": True,
+            "repo": key.repo, "path": key.path, "head_sha": key.sha, "line": key.line,
+            **module_info(key.repo, key.path),
+            "url": f"{src['url']}#L{key.line}", "name": key.name, "kind": kind,
+            "source_header": item["signature"], "header_status": "complete", "elaborated_type": None,
+            "sorry_free": sorry_free, "sorry_scan_scope": "indexed_syntax_window",
+            "transitive_status": "unknown",
+        }
+
+    def _read_source(self, repo: str, path: str, text: str | None) -> dict[str, Any]:
+        if text is not None:
+            # Inline Python input is useful offline but has no authenticated Git revision.
+            return {"text": text, "head_sha": None, "url": None}
+        try:
+            return self.fetch_file(repo, path)
+        except (OSError, HTTPException, UnicodeError):
+            return read_error("source_unavailable")
+        except ValueError:
+            return read_error("invalid_location")
 
     def read_decls(
         self,
@@ -373,107 +431,78 @@ class GigaLeanRLMEnv:
         *,
         text: str | None = None,
         max_decls: int = 200,
+        cursor: str | None = None,
     ) -> dict[str, Any]:
-        """Extract declaration headers/signatures without proof bodies for low-token RLM inspection."""
-        if text is None:
-            fetched = self.fetch_file(full_name, rel_path)
-            text = fetched["text"]
-            head_sha = fetched["head_sha"]
-            url = fetched["url"]
-        else:
-            rmeta = self._repo_map().get(full_name, {})
-            head_sha = rmeta.get("head_sha") or "main"
-            url = github_blob_url(full_name, head_sha, rel_path)
+        """Read a page of source headers. Legacy audits cover the whole file."""
+        if type(max_decls) is not int or max_decls < 1:
+            return read_error("invalid_page_size")
+        start = 1
+        revision = (self.repo_info(full_name) or {}).get("head_sha") or ""
+        if cursor is not None:
+            if not isinstance(cursor, str) or not re.fullmatch(r"glp1\.[1-9][0-9]{0,9}(\.[a-f0-9]{64}){2}", cursor):
+                return read_error("invalid_cursor")
+            _, number, expected_digest, _ = cursor.split(".")
+            start = int(number)
+            if cursor != page_cursor(full_name, rel_path, revision, expected_digest, start):
+                return read_error("invalid_cursor")
+        src = self._read_source(full_name, rel_path, text)
+        if "error" in src:
+            return src
+        text, head_sha = src["text"], src["head_sha"]
+        digest = hashlib.sha256(text.encode()).hexdigest()
 
-        lines = text.splitlines()
-        decls: list[dict[str, Any]] = []
-        pending_attrs: list[str] = []
-        i = 0
-        while i < len(lines) and len(decls) < max_decls:
-            line = lines[i]
-            attr_m = _ATTR_RE.match(line)
-            if attr_m:
-                pending_attrs.extend(a.strip() for a in attr_m.group(1).split(","))
-                i += 1
-                continue
-            m = _LEAN_DECL_RE.match(line)
-            if m:
-                kind, name = m.group(1), m.group(2)
-                sig_lines = [line]
-                j = i + 1
-                # Capture multi-line theorem signature up to proof body delimiter (`:=` or `where`).
-                while j < len(lines) and j < i + 16:
-                    cur = sig_lines[-1]
-                    if ":=" in cur or re.search(r"\bwhere\s*$", cur):
-                        break
-                    nxt = lines[j]
-                    if not nxt.strip() or _LEAN_DECL_RE.match(nxt) or _ATTR_RE.match(nxt):
-                        break
-                    sig_lines.append(nxt)
-                    j += 1
-                raw_sig = "\n".join(sig_lines)
-                header = raw_sig.split(":= by")[0].split(":=")[0].strip()
-                if len(header) > 600:
-                    header = header[:597] + "..."
-                decls.append(
-                    {
-                        "line": i + 1,
-                        "kind": kind,
-                        "name": name,
-                        "attributes": pending_attrs,
-                        "signature": header,
-                    }
-                )
-                pending_attrs = []
-                i = max(i + 1, j)
-                continue
-            if line.strip() and not line.strip().startswith("--"):
-                pending_attrs = []
-            i += 1
+        def token(line: int) -> str:
+            return page_cursor(full_name, rel_path, head_sha or revision, digest, line)
 
-        raw_chars = len(text)
+        if cursor is not None and token(start) != cursor:
+            return read_error("invalid_cursor")
+        lines = list(uncomment(text))
+        decls = list(islice(declarations(lines, start), max_decls + 1))
+        if cursor is not None and (not decls or decls[0]["line"] != start):
+            return read_error("invalid_cursor")
+        next_cursor = token(decls.pop()["line"]) if len(decls) > max_decls else None
         slice_chars = sum(len(d["signature"]) + len(",".join(d["attributes"])) for d in decls)
-        ratio = round(raw_chars / max(slice_chars, 1), 2)
-        audit = audit_lean_code(text) if rel_path.endswith(".lean") else None
+        audit = audit_lean_code(text, cleaned_lines=lines) if rel_path.endswith(".lean") else None
         return {
             "repo": full_name,
             "path": rel_path,
             "head_sha": head_sha,
-            "url": url,
-            "raw_chars": raw_chars,
+            "url": src["url"],
+            "raw_chars": len(text),
             "raw_lines": len(lines),
             "decl_count": len(decls),
+            "truncated": next_cursor is not None,
+            "next_cursor": next_cursor,
             "slice_chars": slice_chars,
-            "compression_ratio": ratio,
+            "compression_ratio": round(len(text) / max(slice_chars, 1), 2),
             "sorry_count": len(audit["sorry_lines"]) if audit else 0,
             "sorry_free": audit["sorry_free"] if audit else True,
+            "sorry_scan_scope": "file_syntax" if audit else "unavailable",
+            "transitive_status": "unknown",
             "axiom_count": (len(audit["axioms"]) + len(audit["megatheorem_lines"])) if audit else 0,
             "axiom_free": audit["axiom_free"] if audit else True,
             "declarations": decls,
         }
 
     def imports(self, full_name: str, rel_path: str, *, text: str | None = None) -> dict[str, Any]:
-        """Extract explicit imports and resolve target GigaLean repositories where known."""
-        if text is None:
-            text = self.fetch_file(full_name, rel_path)["text"]
-        imps: list[dict[str, str | None]] = []
-        for idx, line in enumerate(text.splitlines(), 1):
-            m = _IMPORT_RE.match(line)
-            if m:
-                mod = m.group(1)
-                root_pkg = mod.split(".", 1)[0]
-                target_repo = MODULE_ROOT_TO_REPO.get(root_pkg)
-                if target_repo is None and root_pkg in ("Paper", "Papers"):
-                    target_repo = full_name
-                imps.append({"line": str(idx), "module": mod, "resolved_repo": target_repo})
-            elif line.strip() and not line.strip().startswith(("--", "/-")):
-                if imps:
-                    break
-        return {"repo": full_name, "path": rel_path, "import_count": len(imps), "imports": imps}
+        """Preserve repeated imports, source order, line numbers and visibility modifiers."""
+        src = self._read_source(full_name, rel_path, text)
+        if "error" in src:
+            return src
+        imps = list(import_statements(list(uncomment(src["text"]))))
+        for item in imps:
+            root = item["module"].split(".", 1)[0]
+            item["resolved_repo"] = full_name if root in ("Paper", "Papers") else MODULE_ROOT_TO_REPO.get(root)
+        return {
+            "repo": full_name, "path": rel_path, "head_sha": src["head_sha"],
+            **module_info(full_name, rel_path), "import_count": len(imps), "imports": imps,
+        }
 
     def megatheorems(self, full_name: str, rel_path: str, *, text: str | None = None) -> dict[str, Any]:
         """List @[megatheorem], @[megatheorem_corollary], and axiom declarations in a module."""
         parsed = self.read_decls(full_name, rel_path, text=text, max_decls=500)
+        if "error" in parsed:
+            return parsed
         flagged = []
         for d in parsed["declarations"]:
             attrs = d.get("attributes", [])
@@ -484,6 +513,7 @@ class GigaLeanRLMEnv:
         return {
             "repo": full_name,
             "path": rel_path,
+            "head_sha": parsed["head_sha"],
             "flagged_count": len(flagged),
             "flagged_declarations": flagged,
         }
@@ -501,9 +531,11 @@ class GigaLeanRLMEnv:
             "  env.search(query, domain=None, repo=None, assistant=None, tier=None, trust_level=None, verified_only=False, limit=25)\n"
             "  env.papers(query='', domain=None, limit=25)\n"
             "  env.domain_slice(domain_slug, limit=100)\n"
-            "  env.read_decls(repo, path)        # header signatures only (saves ~5-20x tokens)\n"
+            "  env.type_search(query, include_upstream=False)  # pinned local hits have decl_id\n"
+            "  env.get_decl(decl_id)            # exact source header, retry search on stale_snapshot\n"
+            "  env.read_decls(repo, path, cursor=None)  # pass next_cursor while truncated\n"
             "  env.imports(repo, path)           # resolve upstream import DAG\n"
             "  env.megatheorems(repo, path)      # inspect @[megatheorem] / axiom leaves\n"
-            "  env.fetch_file(repo, path)        # full raw file at pinned commit SHA\n"
+            "  env.fetch_file(repo, path)        # check head_sha before using full source\n"
             "Strategy: ALWAYS narrow candidates with env.search / env.domain_slice / env.read_decls FIRST; invoke recursive sub-calls only on verified candidate modules.\n"
         )

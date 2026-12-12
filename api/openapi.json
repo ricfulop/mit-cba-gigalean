@@ -593,7 +593,7 @@
           "RLM"
         ],
         "operationId": "readDeclarations",
-        "summary": "Layer 2 RLM declaration slicer (strip proof bodies and audit sorry/axioms)",
+        "summary": "Read a page of declaration headers with file-wide syntax scan results",
         "parameters": [
           {
             "name": "repo",
@@ -612,11 +612,30 @@
               "type": "string"
             },
             "description": "Repository-relative file path to the Lean 4 module."
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "max_decls",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000,
+              "default": 200
+            }
           }
         ],
         "responses": {
           "200": {
-            "description": "Declaration signatures, token compression ratio, sorry/axiom audit counts, and pinned SHA.",
+            "description": "Use next_cursor while truncated is true. An uncertain signature is a name-only preview.",
             "content": {
               "application/json": {
                 "schema": {
@@ -626,7 +645,7 @@
             }
           },
           "400": {
-            "description": "Missing required query parameters 'repo' and 'path'.",
+            "description": "Missing location, invalid page size, or mismatched cursor. Restart without a cursor.",
             "content": {
               "application/json": {
                 "schema": {
@@ -1116,6 +1135,78 @@
           }
         }
       }
+    },
+    "/api/v1/decl": {
+      "get": {
+        "tags": [
+          "RLM"
+        ],
+        "operationId": "getDeclaration",
+        "summary": "Read one header from a pinned type search hit",
+        "parameters": [
+          {
+            "name": "decl_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "maxLength": 4096
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Exact source header and immutable permalink.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExactDeclaration"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Missing decl_id.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown or invalid declaration ID.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "stale_snapshot. Repeat type search.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "uncertain_header. No partial signature or proof is returned.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -1127,6 +1218,9 @@
         ],
         "properties": {
           "error": {
+            "type": "string"
+          },
+          "retry": {
             "type": "string"
           }
         }
@@ -2106,6 +2200,34 @@
               "gigalean_decls",
               "loogle_olean"
             ]
+          },
+          "pinned": {
+            "type": "boolean"
+          },
+          "decl_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Opaque, versioned repo + indexed commit + path + line + name. Null for unpinned hits."
+          },
+          "sorry_scan_scope": {
+            "type": "string",
+            "enum": [
+              "indexed_syntax_window",
+              "file_syntax",
+              "unavailable"
+            ],
+            "description": "Legacy sorry_free is a syntax hint only. Ignore it if unavailable. The index scanner looks ahead up to 40 lines."
+          },
+          "transitive_status": {
+            "type": "string",
+            "const": "unknown",
+            "description": "No compiler dependency evidence in this source scan."
+          },
+          "module_inferred": {
+            "type": "boolean",
+            "description": "True for a path-derived guess with no known build root."
           }
         }
       },
@@ -2242,6 +2364,20 @@
             "items": {
               "type": "string"
             }
+          },
+          "qualified_name": {
+            "type": "string"
+          },
+          "header_status": {
+            "type": "string",
+            "enum": [
+              "complete",
+              "uncertain"
+            ]
+          },
+          "error": {
+            "const": "uncertain_header",
+            "description": "The header could not be delimited safely. The signature is empty."
           }
         }
       },
@@ -2254,7 +2390,9 @@
           "compression_ratio",
           "sorry_free",
           "axiom_free",
-          "declarations"
+          "declarations",
+          "truncated",
+          "next_cursor"
         ],
         "properties": {
           "repo": {
@@ -2308,6 +2446,29 @@
             "items": {
               "$ref": "#/components/schemas/DeclarationItem"
             }
+          },
+          "truncated": {
+            "type": "boolean"
+          },
+          "next_cursor": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sorry_scan_scope": {
+            "type": "string",
+            "enum": [
+              "indexed_syntax_window",
+              "file_syntax",
+              "unavailable"
+            ],
+            "description": "Legacy sorry_free is a syntax hint only. Ignore it if unavailable. The index scanner looks ahead up to 40 lines."
+          },
+          "transitive_status": {
+            "type": "string",
+            "const": "unknown",
+            "description": "No compiler dependency evidence in this source scan."
           }
         }
       },
@@ -2330,6 +2491,12 @@
               "string",
               "null"
             ]
+          },
+          "public": {
+            "type": "boolean"
+          },
+          "all": {
+            "type": "boolean"
           }
         }
       },
@@ -2356,6 +2523,19 @@
             "items": {
               "$ref": "#/components/schemas/ImportItem"
             }
+          },
+          "head_sha": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "module": {
+            "type": "string"
+          },
+          "module_inferred": {
+            "type": "boolean",
+            "description": "True for a path-derived guess with no known build root."
           }
         }
       },
@@ -2382,6 +2562,12 @@
             "items": {
               "$ref": "#/components/schemas/DeclarationItem"
             }
+          },
+          "head_sha": {
+            "type": [
+              "string",
+              "null"
+            ]
           }
         }
       },
@@ -2529,6 +2715,20 @@
             "items": {
               "type": "integer"
             }
+          },
+          "sorry_scan_scope": {
+            "type": "string",
+            "enum": [
+              "indexed_syntax_window",
+              "file_syntax",
+              "unavailable"
+            ],
+            "description": "Legacy sorry_free is a syntax hint only. Ignore it if unavailable. The index scanner looks ahead up to 40 lines."
+          },
+          "transitive_status": {
+            "type": "string",
+            "const": "unknown",
+            "description": "No compiler dependency evidence in this source scan."
           }
         }
       },
@@ -2809,6 +3009,7 @@
               "gigalean_stats",
               "gigalean_search",
               "gigalean_search_papers",
+              "gigalean_get_decl",
               "gigalean_read_decls",
               "gigalean_imports",
               "gigalean_megatheorems",
@@ -2887,6 +3088,102 @@
               },
               "data": {}
             }
+          }
+        }
+      },
+      "ExactDeclaration": {
+        "type": "object",
+        "required": [
+          "ok",
+          "decl_id",
+          "pinned",
+          "name",
+          "kind",
+          "repo",
+          "path",
+          "head_sha",
+          "line",
+          "url",
+          "module",
+          "module_inferred",
+          "source_header",
+          "elaborated_type",
+          "header_status",
+          "sorry_free",
+          "sorry_scan_scope",
+          "transitive_status"
+        ],
+        "properties": {
+          "ok": {
+            "const": true
+          },
+          "decl_id": {
+            "type": "string"
+          },
+          "pinned": {
+            "const": true
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "repo": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "head_sha": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{40}$"
+          },
+          "line": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "module": {
+            "type": "string"
+          },
+          "module_inferred": {
+            "type": "boolean",
+            "description": "True for a path-derived guess with no known build root."
+          },
+          "source_header": {
+            "type": "string",
+            "description": "Complete proof-free source header. May contain implicit variables supplied by sections."
+          },
+          "elaborated_type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Null without compiler evidence."
+          },
+          "header_status": {
+            "const": "complete"
+          },
+          "sorry_free": {
+            "type": "boolean"
+          },
+          "sorry_scan_scope": {
+            "type": "string",
+            "enum": [
+              "indexed_syntax_window",
+              "file_syntax",
+              "unavailable"
+            ],
+            "description": "Legacy sorry_free is a syntax hint only. Ignore it if unavailable. The index scanner looks ahead up to 40 lines."
+          },
+          "transitive_status": {
+            "type": "string",
+            "const": "unknown",
+            "description": "No compiler dependency evidence in this source scan."
           }
         }
       }
