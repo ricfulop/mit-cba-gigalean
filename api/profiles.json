@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-12T05:59:17Z",
-  "profile_count": 848,
-  "attribution_count": 1562,
+  "generated_at_utc": "2026-12-12T06:26:04Z",
+  "profile_count": 849,
+  "attribution_count": 1565,
   "profiles": [
     {
       "handle": "ricfulop",
@@ -904,7 +904,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 1,
-          "decl_count": 72,
+          "decl_count": 86,
           "verified": true,
           "evidence": "GitHub repository owner (@google-deepmind)"
         },
@@ -914,7 +914,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 1,
-          "decl_count": 44,
+          "decl_count": 56,
           "verified": true,
           "evidence": "GitHub repository owner (@google-deepmind)"
         },
@@ -1136,7 +1136,7 @@
           "repo": "lefttosolve2/open-math-agents",
           "path": "",
           "paper_id": "",
-          "file_count": 143214,
+          "file_count": 143328,
           "decl_count": 3926486,
           "verified": true,
           "evidence": "GitHub repository owner (@lefttosolve2)"
@@ -1740,7 +1740,7 @@
           "repo": "the-omega-institute/trureturing",
           "path": "",
           "paper_id": "",
-          "file_count": 33926,
+          "file_count": 33934,
           "decl_count": 605714,
           "verified": true,
           "evidence": "GitHub repository owner (@the-omega-institute)"
@@ -1856,7 +1856,7 @@
           "repo": "cslib-community/cslib-frontier",
           "path": "",
           "paper_id": "",
-          "file_count": 18849,
+          "file_count": 18866,
           "decl_count": 340602,
           "verified": true,
           "evidence": "GitHub repository owner (@cslib-community)"
@@ -1927,7 +1927,7 @@
           "repo": "kim-em/hex-dev",
           "path": "",
           "paper_id": "",
-          "file_count": 6353,
+          "file_count": 6356,
           "decl_count": 74272,
           "verified": true,
           "evidence": "GitHub repository owner (@kim-em)"
@@ -3048,7 +3048,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 13585,
-          "decl_count": 0,
+          "decl_count": 366482,
           "verified": true,
           "evidence": "GitHub repository owner (@platypii)"
         }
@@ -3414,7 +3414,7 @@
           "repo": "Verified-zkEVM/ArkLib",
           "path": "",
           "paper_id": "",
-          "file_count": 1877,
+          "file_count": 1887,
           "decl_count": 24030,
           "verified": true,
           "evidence": "GitHub repository owner (@Verified-zkEVM)"
@@ -3799,8 +3799,8 @@
           "repo": "SlopDotCash/proximityprize",
           "path": "",
           "paper_id": "",
-          "file_count": 9078,
-          "decl_count": 0,
+          "file_count": 9084,
+          "decl_count": 94277,
           "verified": true,
           "evidence": "GitHub repository owner (@SlopDotCash)"
         }
@@ -4826,7 +4826,7 @@
           "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
           "path": "",
           "paper_id": "",
-          "file_count": 5635,
+          "file_count": 5646,
           "decl_count": 91841,
           "verified": true,
           "evidence": "GitHub repository owner (@iroha1203)"
@@ -6146,7 +6146,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 460,
-          "decl_count": 0,
+          "decl_count": 4020,
           "verified": true,
           "evidence": "GitHub repository owner (@VanGogh7777)"
         },
@@ -6196,7 +6196,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 238,
-          "decl_count": 0,
+          "decl_count": 2045,
           "verified": true,
           "evidence": "GitHub repository owner (@VanGogh7777)"
         },
@@ -7134,6 +7134,170 @@
       ]
     },
     {
+      "handle": "chironthecentaur",
+      "display_name": "ChironTheCentaur",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/142605571?v=4",
+      "website_url": "",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "chironthecentaur",
+          "external_handle": "ChironTheCentaur",
+          "external_url": "https://github.com/ChironTheCentaur",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "ChironTheCentaur/formal-conjectures-proofs",
+          "path": "",
+          "paper_id": "",
+          "file_count": 394,
+          "decl_count": 12724,
+          "verified": true,
+          "evidence": "GitHub repository owner (@ChironTheCentaur)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "ChironTheCentaur/rh-lab-rh-criteria",
+          "path": "",
+          "paper_id": "",
+          "file_count": 355,
+          "decl_count": 6044,
+          "verified": true,
+          "evidence": "GitHub repository owner (@ChironTheCentaur)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "ChironTheCentaur/rh-lab-littlewood-mod4",
+          "path": "",
+          "paper_id": "",
+          "file_count": 267,
+          "decl_count": 4992,
+          "verified": true,
+          "evidence": "GitHub repository owner (@ChironTheCentaur)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "ChironTheCentaur/rh-lab-robin-lagarias",
+          "path": "",
+          "paper_id": "",
+          "file_count": 264,
+          "decl_count": 3519,
+          "verified": true,
+          "evidence": "GitHub repository owner (@ChironTheCentaur)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "ChironTheCentaur/rh-lab-skewes",
+          "path": "",
+          "paper_id": "",
+          "file_count": 234,
+          "decl_count": 4575,
+          "verified": true,
+          "evidence": "GitHub repository owner (@ChironTheCentaur)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "ChironTheCentaur/rh-lab-zeta-moments",
+          "path": "",
+          "paper_id": "",
+          "file_count": 189,
+          "decl_count": 3077,
+          "verified": true,
+          "evidence": "GitHub repository owner (@ChironTheCentaur)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "ChironTheCentaur/rh-lab-ball-rivoal",
+          "path": "",
+          "paper_id": "",
+          "file_count": 159,
+          "decl_count": 3040,
+          "verified": true,
+          "evidence": "GitHub repository owner (@ChironTheCentaur)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "ChironTheCentaur/rh-lab-evelyn-linfoot",
+          "path": "",
+          "paper_id": "",
+          "file_count": 154,
+          "decl_count": 2624,
+          "verified": true,
+          "evidence": "GitHub repository owner (@ChironTheCentaur)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "ChironTheCentaur/rh-lab-powerful-numbers",
+          "path": "",
+          "paper_id": "",
+          "file_count": 123,
+          "decl_count": 1919,
+          "verified": true,
+          "evidence": "GitHub repository owner (@ChironTheCentaur)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "ChironTheCentaur/rh-lab-refactorable-numbers",
+          "path": "",
+          "paper_id": "",
+          "file_count": 28,
+          "decl_count": 0,
+          "verified": true,
+          "evidence": "GitHub repository owner (@ChironTheCentaur)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "ChironTheCentaur/rh-lab-ca-maximizers",
+          "path": "",
+          "paper_id": "",
+          "file_count": 25,
+          "decl_count": 125,
+          "verified": true,
+          "evidence": "GitHub repository owner (@ChironTheCentaur)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "ChironTheCentaur/rh-lab-erdos50",
+          "path": "",
+          "paper_id": "",
+          "file_count": 25,
+          "decl_count": 394,
+          "verified": true,
+          "evidence": "GitHub repository owner (@ChironTheCentaur)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "ChironTheCentaur/rh-lab-sumner-el-sahili",
+          "path": "",
+          "paper_id": "",
+          "file_count": 12,
+          "decl_count": 86,
+          "verified": true,
+          "evidence": "GitHub repository owner (@ChironTheCentaur)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "ChironTheCentaur/rh-lab-mills",
+          "path": "",
+          "paper_id": "",
+          "file_count": 8,
+          "decl_count": 27,
+          "verified": true,
+          "evidence": "GitHub repository owner (@ChironTheCentaur)"
+        }
+      ]
+    },
+    {
       "handle": "nikhgarg",
       "display_name": "Nikhil Garg",
       "bio": "",
@@ -7205,160 +7369,6 @@
           "decl_count": 5934,
           "verified": true,
           "evidence": "GitHub repository owner (@kavanaghpatrick)"
-        }
-      ]
-    },
-    {
-      "handle": "chironthecentaur",
-      "display_name": "ChironTheCentaur",
-      "bio": "",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/142605571?v=4",
-      "website_url": "",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "chironthecentaur",
-          "external_handle": "ChironTheCentaur",
-          "external_url": "https://github.com/ChironTheCentaur",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "ChironTheCentaur/formal-conjectures-proofs",
-          "path": "",
-          "paper_id": "",
-          "file_count": 394,
-          "decl_count": 12724,
-          "verified": true,
-          "evidence": "GitHub repository owner (@ChironTheCentaur)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "ChironTheCentaur/rh-lab-rh-criteria",
-          "path": "",
-          "paper_id": "",
-          "file_count": 355,
-          "decl_count": 6044,
-          "verified": true,
-          "evidence": "GitHub repository owner (@ChironTheCentaur)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "ChironTheCentaur/rh-lab-littlewood-mod4",
-          "path": "",
-          "paper_id": "",
-          "file_count": 267,
-          "decl_count": 4992,
-          "verified": true,
-          "evidence": "GitHub repository owner (@ChironTheCentaur)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "ChironTheCentaur/rh-lab-robin-lagarias",
-          "path": "",
-          "paper_id": "",
-          "file_count": 264,
-          "decl_count": 3519,
-          "verified": true,
-          "evidence": "GitHub repository owner (@ChironTheCentaur)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "ChironTheCentaur/rh-lab-skewes",
-          "path": "",
-          "paper_id": "",
-          "file_count": 234,
-          "decl_count": 0,
-          "verified": true,
-          "evidence": "GitHub repository owner (@ChironTheCentaur)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "ChironTheCentaur/rh-lab-zeta-moments",
-          "path": "",
-          "paper_id": "",
-          "file_count": 189,
-          "decl_count": 3077,
-          "verified": true,
-          "evidence": "GitHub repository owner (@ChironTheCentaur)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "ChironTheCentaur/rh-lab-ball-rivoal",
-          "path": "",
-          "paper_id": "",
-          "file_count": 159,
-          "decl_count": 0,
-          "verified": true,
-          "evidence": "GitHub repository owner (@ChironTheCentaur)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "ChironTheCentaur/rh-lab-evelyn-linfoot",
-          "path": "",
-          "paper_id": "",
-          "file_count": 154,
-          "decl_count": 0,
-          "verified": true,
-          "evidence": "GitHub repository owner (@ChironTheCentaur)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "ChironTheCentaur/rh-lab-powerful-numbers",
-          "path": "",
-          "paper_id": "",
-          "file_count": 123,
-          "decl_count": 0,
-          "verified": true,
-          "evidence": "GitHub repository owner (@ChironTheCentaur)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "ChironTheCentaur/rh-lab-ca-maximizers",
-          "path": "",
-          "paper_id": "",
-          "file_count": 25,
-          "decl_count": 125,
-          "verified": true,
-          "evidence": "GitHub repository owner (@ChironTheCentaur)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "ChironTheCentaur/rh-lab-erdos50",
-          "path": "",
-          "paper_id": "",
-          "file_count": 25,
-          "decl_count": 0,
-          "verified": true,
-          "evidence": "GitHub repository owner (@ChironTheCentaur)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "ChironTheCentaur/rh-lab-sumner-el-sahili",
-          "path": "",
-          "paper_id": "",
-          "file_count": 12,
-          "decl_count": 0,
-          "verified": true,
-          "evidence": "GitHub repository owner (@ChironTheCentaur)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "ChironTheCentaur/rh-lab-mills",
-          "path": "",
-          "paper_id": "",
-          "file_count": 8,
-          "decl_count": 27,
-          "verified": true,
-          "evidence": "GitHub repository owner (@ChironTheCentaur)"
         }
       ]
     },
@@ -7696,7 +7706,7 @@
           "repo": "Broyojo/python-formalization",
           "path": "",
           "paper_id": "",
-          "file_count": 1961,
+          "file_count": 1969,
           "decl_count": 54925,
           "verified": true,
           "evidence": "GitHub repository owner (@Broyojo)"
@@ -8228,7 +8238,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 1591,
-          "decl_count": 0,
+          "decl_count": 98935,
           "verified": true,
           "evidence": "GitHub repository owner (@ValentinStrach)"
         }
@@ -8357,7 +8367,7 @@
           "repo": "google/anneal",
           "path": "",
           "paper_id": "",
-          "file_count": 1348,
+          "file_count": 1349,
           "decl_count": 35952,
           "verified": true,
           "evidence": "GitHub repository owner (@google)"
@@ -8785,10 +8795,61 @@
           "repo": "aeyakovenko/percolator-lean",
           "path": "",
           "paper_id": "",
-          "file_count": 114,
+          "file_count": 116,
           "decl_count": 3896,
           "verified": true,
           "evidence": "GitHub repository owner (@aeyakovenko)"
+        }
+      ]
+    },
+    {
+      "handle": "vjeux",
+      "display_name": "Christopher Chedeau",
+      "bio": "Frenchy Front-end Engineer",
+      "affiliation": "Facebook",
+      "location": "East Palo Alto, California",
+      "avatar_url": "https://avatars.githubusercontent.com/u/197597?v=4",
+      "website_url": "http://blog.vjeux.com/",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "vjeux",
+          "external_handle": "vjeux",
+          "external_url": "https://github.com/vjeux",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "http://blog.vjeux.com/",
+          "external_handle": "blog.vjeux.com",
+          "external_url": "http://blog.vjeux.com/",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "vjeux/lean-bench",
+          "path": "",
+          "paper_id": "",
+          "file_count": 907,
+          "decl_count": 20391,
+          "verified": true,
+          "evidence": "GitHub repository owner (@vjeux)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "vjeux/slean",
+          "path": "",
+          "paper_id": "",
+          "file_count": 415,
+          "decl_count": 1219,
+          "verified": true,
+          "evidence": "GitHub repository owner (@vjeux)"
         }
       ]
     },
@@ -8837,57 +8898,6 @@
           "decl_count": 12455,
           "verified": true,
           "evidence": "GitHub repository owner (@haimengzhao)"
-        }
-      ]
-    },
-    {
-      "handle": "vjeux",
-      "display_name": "Christopher Chedeau",
-      "bio": "Frenchy Front-end Engineer",
-      "affiliation": "Facebook",
-      "location": "East Palo Alto, California",
-      "avatar_url": "https://avatars.githubusercontent.com/u/197597?v=4",
-      "website_url": "http://blog.vjeux.com/",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "vjeux",
-          "external_handle": "vjeux",
-          "external_url": "https://github.com/vjeux",
-          "verified": false
-        },
-        {
-          "provider": "website",
-          "external_id": "http://blog.vjeux.com/",
-          "external_handle": "blog.vjeux.com",
-          "external_url": "http://blog.vjeux.com/",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "vjeux/lean-bench",
-          "path": "",
-          "paper_id": "",
-          "file_count": 907,
-          "decl_count": 20391,
-          "verified": true,
-          "evidence": "GitHub repository owner (@vjeux)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "vjeux/slean",
-          "path": "",
-          "paper_id": "",
-          "file_count": 411,
-          "decl_count": 1219,
-          "verified": true,
-          "evidence": "GitHub repository owner (@vjeux)"
         }
       ]
     },
@@ -9673,7 +9683,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 1074,
-          "decl_count": 0,
+          "decl_count": 5282,
           "verified": true,
           "evidence": "GitHub repository owner (@lamm-mit)"
         },
@@ -10181,7 +10191,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 59,
-          "decl_count": 0,
+          "decl_count": 1841,
           "verified": true,
           "evidence": "GitHub repository owner (@lambdaclass)"
         },
@@ -10904,7 +10914,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 773,
-          "decl_count": 0,
+          "decl_count": 16173,
           "verified": true,
           "evidence": "GitHub repository owner (@lana-agents)"
         }
@@ -11607,7 +11617,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 89,
-          "decl_count": 0,
+          "decl_count": 249,
           "verified": true,
           "evidence": "GitHub repository owner (@jquesnelle)"
         },
@@ -11617,7 +11627,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 83,
-          "decl_count": 0,
+          "decl_count": 554,
           "verified": true,
           "evidence": "GitHub repository owner (@jquesnelle)"
         },
@@ -11667,7 +11677,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 5,
-          "decl_count": 0,
+          "decl_count": 154,
           "verified": true,
           "evidence": "GitHub repository owner (@jquesnelle)"
         }
@@ -12878,7 +12888,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 101,
-          "decl_count": 0,
+          "decl_count": 905,
           "verified": true,
           "evidence": "GitHub repository owner (@vltanh)"
         },
@@ -12898,7 +12908,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 81,
-          "decl_count": 0,
+          "decl_count": 1249,
           "verified": true,
           "evidence": "GitHub repository owner (@vltanh)"
         },
@@ -12908,7 +12918,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 37,
-          "decl_count": 0,
+          "decl_count": 480,
           "verified": true,
           "evidence": "GitHub repository owner (@vltanh)"
         },
@@ -13266,7 +13276,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 472,
-          "decl_count": 0,
+          "decl_count": 3945,
           "verified": true,
           "evidence": "GitHub repository owner (@maebli)"
         }
@@ -13616,7 +13626,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 441,
-          "decl_count": 0,
+          "decl_count": 10351,
           "verified": true,
           "evidence": "GitHub repository owner (@cgarciae)"
         }
@@ -14156,7 +14166,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 39,
-          "decl_count": 0,
+          "decl_count": 6469,
           "verified": true,
           "evidence": "GitHub repository owner (@mathdiscoveries)"
         },
@@ -14236,7 +14246,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 11,
-          "decl_count": 0,
+          "decl_count": 333,
           "verified": true,
           "evidence": "GitHub repository owner (@mathdiscoveries)"
         }
@@ -14382,7 +14392,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 156,
-          "decl_count": 0,
+          "decl_count": 949,
           "verified": true,
           "evidence": "GitHub repository owner (@jsamar)"
         }
@@ -14757,7 +14767,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 295,
-          "decl_count": 0,
+          "decl_count": 2731,
           "verified": true,
           "evidence": "GitHub repository owner (@MColbrook)"
         },
@@ -17023,7 +17033,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 174,
-          "decl_count": 0,
+          "decl_count": 1393,
           "verified": true,
           "evidence": "GitHub repository owner (@twinheterodox)"
         },
@@ -17383,7 +17393,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 30,
-          "decl_count": 0,
+          "decl_count": 455,
           "verified": true,
           "evidence": "GitHub repository owner (@Arthur742Ramos)"
         },
@@ -17974,7 +17984,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 18,
-          "decl_count": 0,
+          "decl_count": 6735,
           "verified": true,
           "evidence": "GitHub repository owner (@truth-mines)"
         },
@@ -18807,7 +18817,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 175,
-          "decl_count": 0,
+          "decl_count": 2313,
           "verified": true,
           "evidence": "GitHub repository owner (@RBarish-UTokyo)"
         }
@@ -19518,7 +19528,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 155,
-          "decl_count": 0,
+          "decl_count": 2035,
           "verified": true,
           "evidence": "GitHub repository owner (@ericmj)"
         }
@@ -19790,7 +19800,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 78,
-          "decl_count": 0,
+          "decl_count": 1192,
           "verified": true,
           "evidence": "GitHub repository owner (@T-Brick)"
         },
@@ -20817,7 +20827,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 50,
-          "decl_count": 0,
+          "decl_count": 376,
           "verified": true,
           "evidence": "GitHub repository owner (@skyho0526)"
         },
@@ -20827,7 +20837,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 40,
-          "decl_count": 0,
+          "decl_count": 247,
           "verified": true,
           "evidence": "GitHub repository owner (@skyho0526)"
         },
@@ -21061,6 +21071,50 @@
       ]
     },
     {
+      "handle": "xlhsy",
+      "display_name": "GUILIN",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/96530126?v=4",
+      "website_url": "",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "xlhsy",
+          "external_handle": "XLHsy",
+          "external_url": "https://github.com/XLHsy",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "XLHsy/palomar-proofs",
+          "path": "",
+          "paper_id": "",
+          "file_count": 122,
+          "decl_count": 460,
+          "verified": true,
+          "evidence": "GitHub repository owner (@XLHsy)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "XLHsy/palomar-erdos-1048",
+          "path": "",
+          "paper_id": "",
+          "file_count": 2,
+          "decl_count": 0,
+          "verified": true,
+          "evidence": "GitHub repository owner (@XLHsy)"
+        }
+      ]
+    },
+    {
       "handle": "mrdouglasny",
       "display_name": "Michael R Douglas",
       "bio": "String theorist, mathematical and computational physicist",
@@ -21210,40 +21264,6 @@
           "decl_count": 1957,
           "verified": true,
           "evidence": "GitHub repository owner (@consensusframework)"
-        }
-      ]
-    },
-    {
-      "handle": "xlhsy",
-      "display_name": "GUILIN",
-      "bio": "",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/96530126?v=4",
-      "website_url": "",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "xlhsy",
-          "external_handle": "XLHsy",
-          "external_url": "https://github.com/XLHsy",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "XLHsy/palomar-proofs",
-          "path": "",
-          "paper_id": "",
-          "file_count": 122,
-          "decl_count": 460,
-          "verified": true,
-          "evidence": "GitHub repository owner (@XLHsy)"
         }
       ]
     },
@@ -21608,7 +21628,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 49,
-          "decl_count": 0,
+          "decl_count": 958,
           "verified": true,
           "evidence": "GitHub repository owner (@DICTOR-Master)"
         },
@@ -21618,7 +21638,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 44,
-          "decl_count": 0,
+          "decl_count": 843,
           "verified": true,
           "evidence": "GitHub repository owner (@DICTOR-Master)"
         },
@@ -21952,7 +21972,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 108,
-          "decl_count": 0,
+          "decl_count": 6218,
           "verified": true,
           "evidence": "GitHub repository owner (@OathTech)"
         }
@@ -22191,7 +22211,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 103,
-          "decl_count": 0,
+          "decl_count": 1088,
           "verified": true,
           "evidence": "GitHub repository owner (@leansolving)"
         }
@@ -22484,9 +22504,43 @@
           "path": "",
           "paper_id": "",
           "file_count": 96,
-          "decl_count": 0,
+          "decl_count": 1181,
           "verified": true,
           "evidence": "GitHub repository owner (@bjoernkjoshanssen)"
+        }
+      ]
+    },
+    {
+      "handle": "fromoceans",
+      "display_name": "FromOceans",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/243133186?v=4",
+      "website_url": "",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "fromoceans",
+          "external_handle": "FromOceans",
+          "external_url": "https://github.com/FromOceans",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "FromOceans/counting-unlabeled-graphs",
+          "path": "",
+          "paper_id": "",
+          "file_count": 96,
+          "decl_count": 748,
+          "verified": true,
+          "evidence": "GitHub repository owner (@FromOceans)"
         }
       ]
     },
@@ -22657,40 +22711,6 @@
           "decl_count": 2358,
           "verified": true,
           "evidence": "GitHub repository owner (@scidonia)"
-        }
-      ]
-    },
-    {
-      "handle": "fromoceans",
-      "display_name": "FromOceans",
-      "bio": "",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/243133186?v=4",
-      "website_url": "",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "fromoceans",
-          "external_handle": "FromOceans",
-          "external_url": "https://github.com/FromOceans",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "FromOceans/counting-unlabeled-graphs",
-          "path": "",
-          "paper_id": "",
-          "file_count": 94,
-          "decl_count": 748,
-          "verified": true,
-          "evidence": "GitHub repository owner (@FromOceans)"
         }
       ]
     },
@@ -24525,6 +24545,47 @@
       ]
     },
     {
+      "handle": "agupta",
+      "display_name": "Anish Gupta",
+      "bio": "",
+      "affiliation": "Crypto HFT",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10456639?v=4",
+      "website_url": "https://anishgupta.me",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "agupta",
+          "external_handle": "agupta",
+          "external_url": "https://github.com/agupta",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://anishgupta.me",
+          "external_handle": "anishgupta.me",
+          "external_url": "https://anishgupta.me",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "agupta/effective-approximate-groups",
+          "path": "",
+          "paper_id": "",
+          "file_count": 73,
+          "decl_count": 0,
+          "verified": true,
+          "evidence": "GitHub repository owner (@agupta)"
+        }
+      ]
+    },
+    {
       "handle": "gebner",
       "display_name": "Gabriel Ebner",
       "bio": "",
@@ -25209,7 +25270,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 22,
-          "decl_count": 0,
+          "decl_count": 234,
           "verified": true,
           "evidence": "GitHub repository owner (@gdahia)"
         }
@@ -29770,7 +29831,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 28,
-          "decl_count": 0,
+          "decl_count": 398,
           "verified": true,
           "evidence": "GitHub repository owner (@jkfarland-bot)"
         },
@@ -30588,7 +30649,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 32,
-          "decl_count": 0,
+          "decl_count": 4278,
           "verified": true,
           "evidence": "GitHub repository owner (@madeyexz)"
         }
@@ -32213,7 +32274,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 23,
-          "decl_count": 0,
+          "decl_count": 347,
           "verified": true,
           "evidence": "GitHub repository owner (@insammael)"
         }
@@ -34299,7 +34360,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 3,
-          "decl_count": 0,
+          "decl_count": 112,
           "verified": true,
           "evidence": "GitHub repository owner (@axiom-archivist)"
         },
@@ -34943,7 +35004,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 7,
-          "decl_count": 0,
+          "decl_count": 43,
           "verified": true,
           "evidence": "GitHub repository owner (@nyapicom)"
         },
@@ -34953,7 +35014,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 6,
-          "decl_count": 0,
+          "decl_count": 221,
           "verified": true,
           "evidence": "GitHub repository owner (@nyapicom)"
         }
@@ -35865,7 +35926,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 5,
-          "decl_count": 0,
+          "decl_count": 33,
           "verified": true,
           "evidence": "GitHub repository owner (@mnn31)"
         }
@@ -37545,7 +37606,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 7,
-          "decl_count": 0,
+          "decl_count": 355,
           "verified": true,
           "evidence": "GitHub repository owner (@Guilhermefds)"
         }
@@ -38374,7 +38435,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 5,
-          "decl_count": 0,
+          "decl_count": 115,
           "verified": true,
           "evidence": "GitHub repository owner (@ahaytoumi97)"
         }
@@ -38848,7 +38909,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 4,
-          "decl_count": 0,
+          "decl_count": 487,
           "verified": true,
           "evidence": "GitHub repository owner (@dionyziuz)"
         }
@@ -39318,7 +39379,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 3,
-          "decl_count": 0,
+          "decl_count": 39,
           "verified": true,
           "evidence": "GitHub repository owner (@n1ghtr1der365)"
         }
@@ -43898,24 +43959,6 @@
         "verified": true
       }
     ],
-    "nikhgarg/AppliedModelingLib": [
-      {
-        "handle": "nikhgarg",
-        "display_name": "Nikhil Garg",
-        "avatar_url": "https://avatars.githubusercontent.com/u/4273658?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "kavanaghpatrick/us-tax-code-lean": [
-      {
-        "handle": "kavanaghpatrick",
-        "display_name": "Patrick Kavanagh",
-        "avatar_url": "https://avatars.githubusercontent.com/u/11300761?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
     "ChironTheCentaur/formal-conjectures-proofs": [
       {
         "handle": "chironthecentaur",
@@ -43997,6 +44040,15 @@
         "verified": true
       }
     ],
+    "ChironTheCentaur/rh-lab-refactorable-numbers": [
+      {
+        "handle": "chironthecentaur",
+        "display_name": "ChironTheCentaur",
+        "avatar_url": "https://avatars.githubusercontent.com/u/142605571?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "ChironTheCentaur/rh-lab-ca-maximizers": [
       {
         "handle": "chironthecentaur",
@@ -44029,6 +44081,24 @@
         "handle": "chironthecentaur",
         "display_name": "ChironTheCentaur",
         "avatar_url": "https://avatars.githubusercontent.com/u/142605571?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "nikhgarg/AppliedModelingLib": [
+      {
+        "handle": "nikhgarg",
+        "display_name": "Nikhil Garg",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4273658?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "kavanaghpatrick/us-tax-code-lean": [
+      {
+        "handle": "kavanaghpatrick",
+        "display_name": "Patrick Kavanagh",
+        "avatar_url": "https://avatars.githubusercontent.com/u/11300761?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -44474,15 +44544,6 @@
         "verified": true
       }
     ],
-    "haimengzhao/quantum-oracle-sketching": [
-      {
-        "handle": "haimengzhao",
-        "display_name": "Haimeng Zhao",
-        "avatar_url": "https://avatars.githubusercontent.com/u/25528207?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
     "vjeux/lean-bench": [
       {
         "handle": "vjeux",
@@ -44497,6 +44558,15 @@
         "handle": "vjeux",
         "display_name": "Christopher Chedeau",
         "avatar_url": "https://avatars.githubusercontent.com/u/197597?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "haimengzhao/quantum-oracle-sketching": [
+      {
+        "handle": "haimengzhao",
+        "display_name": "Haimeng Zhao",
+        "avatar_url": "https://avatars.githubusercontent.com/u/25528207?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -48736,6 +48806,24 @@
         "verified": true
       }
     ],
+    "XLHsy/palomar-proofs": [
+      {
+        "handle": "xlhsy",
+        "display_name": "GUILIN",
+        "avatar_url": "https://avatars.githubusercontent.com/u/96530126?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "XLHsy/palomar-erdos-1048": [
+      {
+        "handle": "xlhsy",
+        "display_name": "GUILIN",
+        "avatar_url": "https://avatars.githubusercontent.com/u/96530126?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "mrdouglasny/OSforGFF": [
       {
         "handle": "mrdouglasny",
@@ -48786,15 +48874,6 @@
         "handle": "consensusframework",
         "display_name": "Consensus Framework",
         "avatar_url": "https://avatars.githubusercontent.com/u/288291148?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "XLHsy/palomar-proofs": [
-      {
-        "handle": "xlhsy",
-        "display_name": "GUILIN",
-        "avatar_url": "https://avatars.githubusercontent.com/u/96530126?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -49159,6 +49238,15 @@
         "verified": true
       }
     ],
+    "FromOceans/counting-unlabeled-graphs": [
+      {
+        "handle": "fromoceans",
+        "display_name": "FromOceans",
+        "avatar_url": "https://avatars.githubusercontent.com/u/243133186?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "lftcm2023/lftcm2023": [
       {
         "handle": "lftcm2023",
@@ -49209,15 +49297,6 @@
         "handle": "scidonia",
         "display_name": "Scidonia Limited",
         "avatar_url": "https://avatars.githubusercontent.com/u/201957647?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "FromOceans/counting-unlabeled-graphs": [
-      {
-        "handle": "fromoceans",
-        "display_name": "FromOceans",
-        "avatar_url": "https://avatars.githubusercontent.com/u/243133186?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -49803,6 +49882,15 @@
         "handle": "leanprover-cookbook",
         "display_name": "leanprover-cookbook",
         "avatar_url": "https://avatars.githubusercontent.com/u/264967698?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "agupta/effective-approximate-groups": [
+      {
+        "handle": "agupta",
+        "display_name": "Anish Gupta",
+        "avatar_url": "https://avatars.githubusercontent.com/u/10456639?v=4",
         "role": "repo_owner",
         "verified": true
       }
