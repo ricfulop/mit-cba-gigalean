@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/falkara/workspace
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c569ad0e80aed45180858ca89269022bee846ecc`
-- **Formal Proof Files:** `286` (out of `696` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee`
+- **Formal Proof Files:** `286` (out of `700` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/falkara__workspace.jsonl.gz` (3.5 KB)
 - **Upstream Git Size:** `12.21 MB` | **Stars:** `26` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T19:57:58Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T17:04:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -37,18 +37,18 @@ python3 scripts/gigalean.py fetch falkara/workspace --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`.agents/skills/copyedit/assets/ModuleComment.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/.agents/skills/copyedit/assets/ModuleComment.lean)
-- `algebra`: [`theory/Operation/Box/BooleanAlgebra/And.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/theory/Operation/Box/BooleanAlgebra/And.lean)
-- `algebra`: [`theory/Operation/Box/BooleanAlgebra/Difference.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/theory/Operation/Box/BooleanAlgebra/Difference.lean)
-- `category-theory`: [`theory/Binding/Effect/Simulation/Functor.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/theory/Binding/Effect/Simulation/Functor.lean)
-- `category-theory`: [`theory/Binding/Effect/Simulation/Functor/BinaryCoproductFunctor.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/theory/Binding/Effect/Simulation/Functor/BinaryCoproductFunctor.lean)
-- `category-theory`: [`theory/Binding/Effect/Simulation/Functor/BinaryProductFunctor.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/theory/Binding/Effect/Simulation/Functor/BinaryProductFunctor.lean)
-- `computer-science-verification`: [`theory/Binding/Effect/Simulation/Coalgebra/DeterministicAutomaton.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/theory/Binding/Effect/Simulation/Coalgebra/DeterministicAutomaton.lean)
-- `computer-science-verification`: [`theory/Falkara/Simulation/Coalgebra/DeterministicAutomaton.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/theory/Falkara/Simulation/Coalgebra/DeterministicAutomaton.lean)
-- `computer-science-verification`: [`theory/Semantics/Primitive.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/theory/Semantics/Primitive.lean)
-- `formalized-papers-general`: [`.agents/skills/formalize/assets/Header.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/.agents/skills/formalize/assets/Header.lean)
-- `formalized-papers-general`: [`theory/Audit.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/theory/Audit.lean)
-- `formalized-papers-general`: [`theory/Audit/Axioms.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/theory/Audit/Axioms.lean)
-- `tactics-meta-infrastructure`: [`theory/Translator/Lean/Body.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/theory/Translator/Lean/Body.lean)
-- `tactics-meta-infrastructure`: [`theory/Translator/Lean/Coverage.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/theory/Translator/Lean/Coverage.lean)
-- `tactics-meta-infrastructure`: [`theory/Translator/Lean/Evaluate.lean`](https://github.com/falkara/workspace/blob/c569ad0e80aed45180858ca89269022bee846ecc/theory/Translator/Lean/Evaluate.lean)
+- `algebra`: [`.agents/skills/copyedit/assets/ModuleComment.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/.agents/skills/copyedit/assets/ModuleComment.lean)
+- `algebra`: [`theory/Operation/Box/BooleanAlgebra/And.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/theory/Operation/Box/BooleanAlgebra/And.lean)
+- `algebra`: [`theory/Operation/Box/BooleanAlgebra/Difference.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/theory/Operation/Box/BooleanAlgebra/Difference.lean)
+- `category-theory`: [`theory/Binding/Effect/Simulation/Functor.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/theory/Binding/Effect/Simulation/Functor.lean)
+- `category-theory`: [`theory/Binding/Effect/Simulation/Functor/BinaryCoproductFunctor.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/theory/Binding/Effect/Simulation/Functor/BinaryCoproductFunctor.lean)
+- `category-theory`: [`theory/Binding/Effect/Simulation/Functor/BinaryProductFunctor.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/theory/Binding/Effect/Simulation/Functor/BinaryProductFunctor.lean)
+- `computer-science-verification`: [`theory/Binding/Effect/Simulation/Coalgebra/DeterministicAutomaton.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/theory/Binding/Effect/Simulation/Coalgebra/DeterministicAutomaton.lean)
+- `computer-science-verification`: [`theory/Falkara/Simulation/Coalgebra/DeterministicAutomaton.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/theory/Falkara/Simulation/Coalgebra/DeterministicAutomaton.lean)
+- `computer-science-verification`: [`theory/Semantics/Primitive.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/theory/Semantics/Primitive.lean)
+- `formalized-papers-general`: [`.agents/skills/formalize/assets/Header.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/.agents/skills/formalize/assets/Header.lean)
+- `formalized-papers-general`: [`theory/Audit.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/theory/Audit.lean)
+- `formalized-papers-general`: [`theory/Audit/Axioms.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/theory/Audit/Axioms.lean)
+- `tactics-meta-infrastructure`: [`theory/Translator/Lean/Body.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/theory/Translator/Lean/Body.lean)
+- `tactics-meta-infrastructure`: [`theory/Translator/Lean/Coverage.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/theory/Translator/Lean/Coverage.lean)
+- `tactics-meta-infrastructure`: [`theory/Translator/Lean/Evaluate.lean`](https://github.com/falkara/workspace/blob/9adf337e28f0a7c837ef89d95c9fdf9d12d5d8ee/theory/Translator/Lean/Evaluate.lean)

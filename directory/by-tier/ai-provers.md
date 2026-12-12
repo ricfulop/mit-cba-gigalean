@@ -2,14 +2,14 @@
 
 Neural theorem provers, Lean REPL environments, corpora extractors, and cross-prover translators.
 
-- **Repositories:** `26` | **Total Formal Files:** `18,237`
+- **Repositories:** `26` | **Total Formal Files:** `18,283`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`Beneficial-AI-Foundation/vericoding`](../by-repo/Beneficial-AI-Foundation__vericoding.md) | `lean4` | `curated` | 8,683 | `tactics-meta-infrastructure` | `b265a3b2bc` |
 | [`Uncharted-Intelligence/leaner`](../by-repo/Uncharted-Intelligence__leaner.md) | `lean4` | `curated` | 7,443 | `tactics-meta-infrastructure` | `73098b0e16` |
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | `lean4` | `curated` | 503 | `ai-provers-benchmarks` | `38c59cebaf` |
-| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 457 | `tactics-meta-infrastructure` | `84f0114a7a` |
+| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 503 | `tactics-meta-infrastructure` | `bd33e3c2de` |
 | [`mortarsanjaya/IMOSLLean4`](../by-repo/mortarsanjaya__IMOSLLean4.md) | `lean4` | `curated` | 230 | `ai-provers-benchmarks` | `883b0326e5` |
 | [`sunblaze-ucb/verina`](../by-repo/sunblaze-ucb__verina.md) | `lean4` | `curated` | 192 | `ai-provers-benchmarks` | `66b3ce5014` |
 | [`stubbi/qed`](../by-repo/stubbi__qed.md) | `lean4` | `curated` | 135 | `tactics-meta-infrastructure` | `cdfdd99225` |
@@ -20,7 +20,7 @@ Neural theorem provers, Lean REPL environments, corpora extractors, and cross-pr
 | [`leanprover/Pantograph`](../by-repo/leanprover__Pantograph.md) | `lean4` | `curated` | 41 | `ai-provers-benchmarks` | `6479c9bb8c` |
 | [`jsm28/IMOLean`](../by-repo/jsm28__IMOLean.md) | `lean4` | `curated` | 39 | `ai-provers-benchmarks` | `e65931e473` |
 | [`LLM4Rocq/babel-formal`](../by-repo/LLM4Rocq__babel-formal.md) | `multi` | `curated` | 37 | `ai-provers-benchmarks` | `71c2aa9bc7` |
-| [`pae-labs/Diffo`](../by-repo/pae-labs__Diffo.md) | `lean4` | `curated` | 25 | `tactics-meta-infrastructure` | `3a06876e93` |
+| [`pae-labs/Diffo`](../by-repo/pae-labs__Diffo.md) | `lean4` | `curated` | 25 | `tactics-meta-infrastructure` | `cf05ba1b5c` |
 | [`google/gemini-math`](../by-repo/google__gemini-math.md) | `lean4` | `curated` | 16 | `tactics-meta-infrastructure` | `9217eba523` |
 | [`hanwenzhu/LeanArchitect`](../by-repo/hanwenzhu__LeanArchitect.md) | `lean4` | `curated` | 15 | `tactics-meta-infrastructure` | `9ff18aabc1` |
 | [`harmonic-ai/IMO2025`](../by-repo/harmonic-ai__IMO2025.md) | `lean4` | `curated` | 13 | `ai-provers-benchmarks` | `72b62405a1` |

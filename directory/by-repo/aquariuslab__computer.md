@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3546882feab1a4f4ce8c1893638e48dc189da061`
 - **Formal Proof Files:** `23` (out of `851` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aquariuslab__computer.jsonl.gz` (476 B)
-- **Upstream Git Size:** `73.66 MB` | **Stars:** `20` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `73.66 MB` | **Stars:** `21` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:43:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

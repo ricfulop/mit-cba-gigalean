@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `74db6ed263e16ad7f0602e9965a08cd6875093d6`
 - **Formal Proof Files:** `127` (out of `179` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Beneficial-AI-Foundation__LeanPi.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `2.14 MB` | **Stars:** `0` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T18:42:00Z`
+- **Upstream Git Size:** `2.22 MB` | **Stars:** `0` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T18:04:38Z`
 - **Notes:** Lean 4 formalization of the Pi coding agent runtime & protocol logic (127 .lean files; audited by Diffo).
 
 ## Agent Commands

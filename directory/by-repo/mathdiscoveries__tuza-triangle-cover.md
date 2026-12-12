@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `99d6d074efc267612ba2e5c6ee0a6e06fd4aeb81`
 - **Formal Proof Files:** `39` (out of `56` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__tuza-triangle-cover.jsonl.gz` (718 B)
-- **Upstream Git Size:** `645.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `676.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-12T11:56:22Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Universal 81/29 Bound for Tuza's Triangle-Cover Conjecture.
 

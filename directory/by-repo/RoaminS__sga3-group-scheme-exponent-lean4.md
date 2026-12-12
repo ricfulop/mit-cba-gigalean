@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7b1c3d434ddeff660aeda5e86699abeb4cda510c`
 - **Formal Proof Files:** `10` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RoaminS__sga3-group-scheme-exponent-lean4.jsonl.gz` (286 B)
-- **Upstream Git Size:** `873.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-12T11:59:09Z`
+- **Upstream Git Size:** `1.72 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-12T13:46:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Universal Killing Exponents for Finite Locally Free Group Schemes (SGA 3).
 
 ## Agent Commands

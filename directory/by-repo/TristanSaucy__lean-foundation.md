@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6e9f5616b001dfc7e4f7c261ca326434ea67ae82`
 - **Formal Proof Files:** `58` (out of `183` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TristanSaucy__lean-foundation.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `189.28 MB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T14:19:03Z`
+- **Upstream Git Size:** `189.30 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T14:56:16Z`
 - **Notes:** Lean 4 formalization of the sigma-foundation theoretical physics tree.
 
 ## Agent Commands

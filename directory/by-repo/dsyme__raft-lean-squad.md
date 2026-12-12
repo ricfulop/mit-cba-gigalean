@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ab7a184fbdfe22ac3b894e92791fb9f324e2ccbc`
 - **Formal Proof Files:** `80` (out of `265` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dsyme__raft-lean-squad.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `7.66 MB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `7.66 MB` | **Stars:** `10` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-06-03T14:38:45Z`
 - **Notes:** Don Syme's Lean 4 formal verification of Raft consensus (80 .lean files; audited in Diffo benchmark).
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c63d5524fa11747b159c3024415f9ebb3d6d209e`
 - **Formal Proof Files:** `54` (out of `84` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LimLi0930__posets-and-topologies-21.jsonl.gz` (725 B)
-- **Upstream Git Size:** `10.19 MB` | **Stars:** `14` | **License:** `Unknown`
+- **Upstream Git Size:** `10.22 MB` | **Stars:** `14` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-12T11:31:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

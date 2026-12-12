@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `000351f860684728a5a81a131fc9535e5e4b422e`
 - **Formal Proof Files:** `39` (out of `285` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pangenome__povu.jsonl.gz` (674 B)
-- **Upstream Git Size:** `19.49 MB` | **Stars:** `15` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-06-12T16:46:01Z`
+- **Upstream Git Size:** `19.51 MB` | **Stars:** `15` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-12T18:14:36Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
