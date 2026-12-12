@@ -1,14 +1,25 @@
 {
-  "checked_at_utc": "2026-12-11T12:24:41Z",
+  "checked_at_utc": "2026-12-12T04:13:25Z",
   "lookback_days": 14,
-  "candidate_count": 27,
+  "candidate_count": 29,
   "candidates": [
+    {
+      "full_name": "ericmj/decimal",
+      "html_url": "https://github.com/ericmj/decimal",
+      "stars": 478,
+      "default_branch": "main",
+      "pushed_at": "2026-12-11T15:46:37Z",
+      "description": "Arbitrary precision decimal arithmetic",
+      "suggested_domain": "number-theory",
+      "discovery_source": "github_search",
+      "head_sha": "86e05e26827e3c7b6f5d4a1c795df08c7f527cbd"
+    },
     {
       "full_name": "agenticsnz/unsorry",
       "html_url": "https://github.com/agenticsnz/unsorry",
       "stars": 51,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T18:13:13Z",
+      "pushed_at": "2026-12-11T00:20:01Z",
       "description": "Autonomous agents proving theorems in Lean 4 - SETI@Home but for maths proofs using LLMs. Git is the queue, the kernel is the gate, no sorry survives.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "reservoir_index",
@@ -103,17 +114,6 @@
       "head_sha": "ae9f366aa01a7f45a5f184181deb5e8131b882d5"
     },
     {
-      "full_name": "tytolabs/umst-formal",
-      "html_url": "https://github.com/tytolabs/umst-formal",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-09T20:03:28Z",
-      "description": "Formal verification and categorical semantics for the Unified Material-State Tensor (UMST) — Agda, Coq, Lean 4, Haskell QuickCheck",
-      "suggested_domain": "category-theory",
-      "discovery_source": "github_search",
-      "head_sha": "0efc798d53bcafe78ddbaa3790bee47e56d9d5cb"
-    },
-    {
       "full_name": "zksecurity/CompStark",
       "html_url": "https://github.com/zksecurity/CompStark",
       "stars": 3,
@@ -125,59 +125,48 @@
       "head_sha": "ac82a70bc0df5d2fcebc24425586b32a580397c0"
     },
     {
-      "full_name": "jeffgurd888/thet-logos",
-      "html_url": "https://github.com/jeffgurd888/thet-logos",
-      "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-11T06:56:28Z",
-      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
-      "suggested_domain": "category-theory",
-      "discovery_source": "github_search",
-      "head_sha": "2a6574f0a58203de4eb0c8eda8c97f5e0652bf81"
-    },
-    {
-      "full_name": "brandonrdug/holonics",
-      "html_url": "https://github.com/brandonrdug/holonics",
+      "full_name": "tytolabs/umst-formal",
+      "html_url": "https://github.com/tytolabs/umst-formal",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T10:16:30Z",
-      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
-      "suggested_domain": "tensors-ml-gpu",
+      "pushed_at": "2026-12-11T15:41:52Z",
+      "description": "Formal verification and categorical semantics for the Unified Material-State Tensor (UMST) — Agda, Coq, Lean 4, Haskell QuickCheck",
+      "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "c2348216b9dbd8f787294f8d9118e8d902ba2245"
+      "head_sha": "4c0bcf2dd0d360f6eb899a58ff5e6579c27bc0bf"
     },
     {
       "full_name": "Th0rgal/lean-native",
       "html_url": "https://github.com/Th0rgal/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T12:23:13Z",
+      "pushed_at": "2026-12-11T17:27:10Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "5f67917de55591c9a1e0f4595cb232a0b9504c2b"
+      "head_sha": "a6a012a184884ac2b6c3e8eff990ca1e167a2e71"
     },
     {
-      "full_name": "addison-jpg/pnp-general",
-      "html_url": "https://github.com/addison-jpg/pnp-general",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-11-27T10:16:23Z",
-      "description": "P versus NP attenpt through general circuits, with quantum gravity and pure-math methods. Lean 4, machine-checked. The problem itself seems to rely too much on discrete combinatorials to pose bounds.",
-      "suggested_domain": "quantum-computation-info",
+      "full_name": "jeffgurd888/thet-logos",
+      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "stars": 3,
+      "default_branch": "master",
+      "pushed_at": "2026-12-11T22:07:10Z",
+      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
+      "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "a7af466f4f32c5db579c238f58b4b6180c37ce85"
+      "head_sha": "fd55d3b8214dfb4241008050b460e11e3c2e6574"
     },
     {
-      "full_name": "teorth/heegner-stark",
-      "html_url": "https://github.com/teorth/heegner-stark",
-      "stars": 2,
+      "full_name": "brandonrdug/holonics",
+      "html_url": "https://github.com/brandonrdug/holonics",
+      "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-11-27T18:51:37Z",
-      "description": "A formalization of the Heegner-Stark theorem, and the nonexistence of Landau-Siegel zeroes",
-      "suggested_domain": "hardware-circuits-zk",
+      "pushed_at": "2026-12-12T03:44:46Z",
+      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
+      "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "e140477cee7a84c2ae8400e4e46b985a8edc2ec9"
+      "head_sha": "9d3875483c1d49181673b14bbcb103111e4b7fe4"
     },
     {
       "full_name": "LionSR/CertifiedGaps",
@@ -213,15 +202,15 @@
       "head_sha": "968c8e048dfe3e8ae7a193e83e1169ad2334d357"
     },
     {
-      "full_name": "kartar-sachmeet/ExperimentEML",
-      "html_url": "https://github.com/kartar-sachmeet/ExperimentEML",
+      "full_name": "zblore/quantum-macwilliams-lean",
+      "html_url": "https://github.com/zblore/quantum-macwilliams-lean",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-06T09:33:14Z",
-      "description": "Automated Math-to-Hardware Discovery, 256-Bit Arb Certification, Lean 4 Proofs (3,853 decls, sorry=0), and Verified Real-World Products",
-      "suggested_domain": "hardware-circuits-zk",
+      "pushed_at": "2026-12-05T10:20:03Z",
+      "description": "The quantum MacWilliams identity (Shor-Laflamme, Rains) in Lean 4, for qudits of any local dimension, with the code inequality K B_d >= A_d >= 0 and the qubit forms",
+      "suggested_domain": "quantum-computation-info",
       "discovery_source": "github_search",
-      "head_sha": "7275c2bc14686a95f6893be897fbcd1696e4a852"
+      "head_sha": "f0c35e7287449fa888200512703c878604de0638"
     },
     {
       "full_name": "mischa-thisness/physproof-system",
@@ -235,28 +224,6 @@
       "head_sha": "5d8c7ba274bd4877c326615eb013c3ac647444c2"
     },
     {
-      "full_name": "lilalittle/asymmetric-tensor",
-      "html_url": "https://github.com/lilalittle/asymmetric-tensor",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-11T12:06:59Z",
-      "description": "Lean 4 formalization of the asymmetric metric-tensor and the thermodynamic equation of state, by Binyamin Tsadik Bair-Mosheh",
-      "suggested_domain": "geometry-topology",
-      "discovery_source": "github_search",
-      "head_sha": "901959fc0a67f90672f6e30b2b90c97c782d923a"
-    },
-    {
-      "full_name": "DJBarker87/aspisZK",
-      "html_url": "https://github.com/DJBarker87/aspisZK",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-11T12:15:47Z",
-      "description": "Aspis ZK: private payments on Solana, verified on chain by a Circle STARK over M31 in a single transaction, with soundness and privacy bounds proved in Lean 4.",
-      "suggested_domain": "computer-science-verification",
-      "discovery_source": "github_search",
-      "head_sha": "91e698f73b8e537366033dc7de9a0c87d5cdc251"
-    },
-    {
       "full_name": "Th0rgal/lean-infer",
       "html_url": "https://github.com/Th0rgal/lean-infer",
       "stars": 2,
@@ -266,6 +233,50 @@
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "8ef3b506727b3b5146fea0764be4eea0ac56d5d4"
+    },
+    {
+      "full_name": "lilalittle/asymmetric-tensor",
+      "html_url": "https://github.com/lilalittle/asymmetric-tensor",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-11T13:56:06Z",
+      "description": "Lean 4 formalization of the asymmetric metric-tensor and the thermodynamic equation of state, by Binyamin Tsadik Bair-Mosheh",
+      "suggested_domain": "geometry-topology",
+      "discovery_source": "github_search",
+      "head_sha": "7258520ea810f22144e0de0655d983f55ea3c423"
+    },
+    {
+      "full_name": "kartar-sachmeet/ExperimentEML",
+      "html_url": "https://github.com/kartar-sachmeet/ExperimentEML",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-11T16:05:39Z",
+      "description": "Automated Math-to-Hardware Discovery, 256-Bit Arb Certification, Lean 4 Proofs (3,853 decls, sorry=0), and Verified Real-World Products",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "885af60c151d0a49053765f2542db6119fe57ddf"
+    },
+    {
+      "full_name": "DJBarker87/aspisZK",
+      "html_url": "https://github.com/DJBarker87/aspisZK",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-11T22:51:33Z",
+      "description": "Aspis ZK: private payments on Solana, verified on chain by a Circle STARK over M31 in a single transaction, with soundness and privacy bounds proved in Lean 4.",
+      "suggested_domain": "computer-science-verification",
+      "discovery_source": "github_search",
+      "head_sha": "6702823bb6c201c79c1d244aecb282e79c2dee7b"
+    },
+    {
+      "full_name": "inSeas0n/lattice-quantizer-records",
+      "html_url": "https://github.com/inSeas0n/lattice-quantizer-records",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T01:34:46Z",
+      "description": "High-dimensional lattice (n=17..23) & periodic (n=7,9..20) quantizers: Steiner parametric Lambda_17*..19*, rigid Lambda_20*..23*, zero-MC Lean 4 + Arb Multi-Shell Deeb proofs, and zero-MC G(NR_16)<G(BW_16) & pure-Lean G(D_7^+)<G(E_7^*)",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "6810100a8c732fb8682b33455ca6545add174c77"
     },
     {
       "full_name": "KellyJDavis/RiemannHypothesis",
@@ -308,6 +319,20 @@
       "zulip_topic": "tool for searching lean theorems",
       "zulip_mentions": 1,
       "head_sha": "010d79a8ad12a8b1f5e2016d9477f89122e179e3"
+    },
+    {
+      "full_name": "Guilhermefds/second-moment",
+      "html_url": "https://github.com/Guilhermefds/second-moment",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-11T14:29:13Z",
+      "description": "Data and code (interval certificate in Python, Lean 4) for the preprint 'The second moment', doi:10.5281/zenodo.25091472",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Machine Learning for Theorem Proving",
+      "zulip_topic": "AI preprint: irrationality of a weight-3 binomial sum",
+      "zulip_mentions": 1,
+      "head_sha": "dfe5ab6144c0227355957f5c717056dd6e28ca64"
     }
   ]
 }
