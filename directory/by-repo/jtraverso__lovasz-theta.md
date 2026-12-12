@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `28` (out of `456` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jtraverso__lovasz-theta.jsonl.gz` (705 B)
 - **Upstream Git Size:** `8.14 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-10T20:38:14Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-12T12:08:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Robust positive semidefinite completion: compatible reserves and attained duality.
 
 ## Agent Commands

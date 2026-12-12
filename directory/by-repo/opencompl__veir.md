@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/opencompl/veir
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `808235f7d3c9c3a381683bcc1cf99e29660f78e0`
+- **Pinned Commit (`main`):** `2359681a3653561303cbdeda4b88cefb2b8c5d43`
 - **Formal Proof Files:** `464` (out of `2,223` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/opencompl__veir.jsonl.gz` (5.5 KB)
-- **Upstream Git Size:** `189.96 MB` | **Stars:** `163` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-11T20:54:47Z`
+- **Upstream Git Size:** `189.96 MB` | **Stars:** `164` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-12T08:36:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -55,21 +55,21 @@ python3 scripts/gigalean.py fetch opencompl/veir --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`QPFTypes/QPFTypes/Theory/QPF/IsPolynomial.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/QPFTypes/QPFTypes/Theory/QPF/IsPolynomial.lean)
-- `algebra`: [`Veir/IR/Fields.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/Veir/IR/Fields.lean)
-- `analysis`: [`Veir/Analysis/DataFlow/DeadCodeAnalysis.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/Veir/Analysis/DataFlow/DeadCodeAnalysis.lean)
-- `analysis`: [`Veir/Analysis/DataFlow/Domains/AbstractDomain.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/Veir/Analysis/DataFlow/Domains/AbstractDomain.lean)
-- `analysis`: [`Veir/Analysis/DataFlow/Domains/ConstantDomain.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/Veir/Analysis/DataFlow/Domains/ConstantDomain.lean)
-- `category-theory`: [`QPFTypes/QPFTypes/Theory/MvFunctor.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/QPFTypes/QPFTypes/Theory/MvFunctor.lean)
-- `combinatorics`: [`Veir/Passes/Matching.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/Veir/Passes/Matching.lean)
-- `combinatorics`: [`Veir/Passes/Matching/Basic.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/Veir/Passes/Matching/Basic.lean)
-- `combinatorics`: [`Veir/Passes/Matching/Builtin/Basic.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/Veir/Passes/Matching/Builtin/Basic.lean)
-- `computer-science-verification`: [`UnitTest/AttrParser.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/UnitTest/AttrParser.lean)
-- `computer-science-verification`: [`UnitTest/Lexer.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/UnitTest/Lexer.lean)
-- `computer-science-verification`: [`UnitTest/Parser.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/UnitTest/Parser.lean)
-- `information-game-theory`: [`QPFTypes/QPFTypes/Theory/TypeVec/Arrow.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/QPFTypes/QPFTypes/Theory/TypeVec/Arrow.lean)
-- `linear-representation`: [`ExArray/lakefile.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/ExArray/lakefile.lean)
-- `linear-representation`: [`Exe/RunBenchmarks.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/Exe/RunBenchmarks.lean)
-- `linear-representation`: [`Exe/VeirInterpret.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/Exe/VeirInterpret.lean)
-- `measure-dynamics`: [`UnitTest/ControlFlowInterfaces.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/UnitTest/ControlFlowInterfaces.lean)
-- `measure-dynamics`: [`UnitTest/DataFlowFramework/DeadCodeAnalysis.lean`](https://github.com/opencompl/veir/blob/808235f7d3c9c3a381683bcc1cf99e29660f78e0/UnitTest/DataFlowFramework/DeadCodeAnalysis.lean)
+- `algebra`: [`QPFTypes/QPFTypes/Theory/QPF/IsPolynomial.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/QPFTypes/QPFTypes/Theory/QPF/IsPolynomial.lean)
+- `algebra`: [`Veir/IR/Fields.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/Veir/IR/Fields.lean)
+- `analysis`: [`Veir/Analysis/DataFlow/DeadCodeAnalysis.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/Veir/Analysis/DataFlow/DeadCodeAnalysis.lean)
+- `analysis`: [`Veir/Analysis/DataFlow/Domains/AbstractDomain.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/Veir/Analysis/DataFlow/Domains/AbstractDomain.lean)
+- `analysis`: [`Veir/Analysis/DataFlow/Domains/ConstantDomain.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/Veir/Analysis/DataFlow/Domains/ConstantDomain.lean)
+- `category-theory`: [`QPFTypes/QPFTypes/Theory/MvFunctor.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/QPFTypes/QPFTypes/Theory/MvFunctor.lean)
+- `combinatorics`: [`Veir/Passes/Matching.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/Veir/Passes/Matching.lean)
+- `combinatorics`: [`Veir/Passes/Matching/Basic.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/Veir/Passes/Matching/Basic.lean)
+- `combinatorics`: [`Veir/Passes/Matching/Builtin/Basic.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/Veir/Passes/Matching/Builtin/Basic.lean)
+- `computer-science-verification`: [`UnitTest/AttrParser.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/UnitTest/AttrParser.lean)
+- `computer-science-verification`: [`UnitTest/Lexer.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/UnitTest/Lexer.lean)
+- `computer-science-verification`: [`UnitTest/Parser.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/UnitTest/Parser.lean)
+- `information-game-theory`: [`QPFTypes/QPFTypes/Theory/TypeVec/Arrow.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/QPFTypes/QPFTypes/Theory/TypeVec/Arrow.lean)
+- `linear-representation`: [`ExArray/lakefile.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/ExArray/lakefile.lean)
+- `linear-representation`: [`Exe/RunBenchmarks.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/Exe/RunBenchmarks.lean)
+- `linear-representation`: [`Exe/VeirInterpret.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/Exe/VeirInterpret.lean)
+- `measure-dynamics`: [`UnitTest/ControlFlowInterfaces.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/UnitTest/ControlFlowInterfaces.lean)
+- `measure-dynamics`: [`UnitTest/DataFlowFramework/DeadCodeAnalysis.lean`](https://github.com/opencompl/veir/blob/2359681a3653561303cbdeda4b88cefb2b8c5d43/UnitTest/DataFlowFramework/DeadCodeAnalysis.lean)

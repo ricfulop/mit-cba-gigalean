@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fb07094cff916318c34b07494a7d739f1e53989b`
 - **Formal Proof Files:** `1,113` (out of `1,177` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BasisResearch__ship-your-interpreter.jsonl.gz` (11.1 KB)
-- **Upstream Git Size:** `53.69 MB` | **Stars:** `69` | **License:** `Unknown`
+- **Upstream Git Size:** `53.69 MB` | **Stars:** `70` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-10-05T22:48:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

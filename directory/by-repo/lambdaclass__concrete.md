@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1ccd0d322ca52663cd0547521ef0ec2338726e24`
 - **Formal Proof Files:** `699` (out of `5,874` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lambdaclass__concrete.jsonl.gz` (8.9 KB)
-- **Upstream Git Size:** `90.00 MB` | **Stars:** `354` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-12T05:29:55Z`
+- **Upstream Git Size:** `88.58 MB` | **Stars:** `354` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-12T09:02:03Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1b1536abc48d38a9f9bad3c39390e05c9925f5ca`
 - **Formal Proof Files:** `127` (out of `8,403` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/icellan__runar.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `98.83 MB` | **Stars:** `31` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T06:07:47Z`
+- **Upstream Git Size:** `99.74 MB` | **Stars:** `31` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T11:58:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

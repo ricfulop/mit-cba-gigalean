@@ -2,26 +2,26 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `56,807`
-- **Contributing Repositories:** `253`
+- **Total Formal Files:** `57,413`
+- **Contributing Repositories:** `256`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 9,930 | 14,865 | `5d52b36c` |
+| [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 9,966 | 14,919 | `0ae9afde` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | 7,618 | 9,477 | `3456e5e7` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 6,919 | 33,934 | `e305fa36` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 6,931 | 34,014 | `4aa080f1` |
 | [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 4,888 | 6,493 | `a7085d88` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 3,725 | 6,307 | `971dc8be` |
 | [`LightLikeProject/lightlike`](../by-repo/LightLikeProject__lightlike.md) | 2,425 | 3,671 | `d1b22247` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,311 | 54,751 | `cbf6e033` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,311 | 54,948 | `92c83b91` |
 | [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 2,252 | 4,027 | `b3a9582e` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,601 | 174,793 | `7cbf7a0c` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,038 | 88,662 | `8f8cc46f` |
+| [`FloatingPragma/observer-patch-holography`](../by-repo/FloatingPragma__observer-patch-holography.md) | 976 | 1,883 | `6948d5f5` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 930 | 1,782 | `9dca6d99` |
-| [`FloatingPragma/observer-patch-holography`](../by-repo/FloatingPragma__observer-patch-holography.md) | 848 | 1,730 | `4f4524ab` |
-| [`zblore/csd-lean4`](../by-repo/zblore__csd-lean4.md) | 770 | 1,314 | `1cd5cbe8` |
+| [`zblore/csd-lean4`](../by-repo/zblore__csd-lean4.md) | 772 | 1,318 | `f36bc651` |
 | [`LFDT-Nightstream/SuperNeo-deprecated`](../by-repo/LFDT-Nightstream__SuperNeo-deprecated.md) | 732 | 1,052 | `96fddfbc` |
 | [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | 718 | 24,452 | `855c0cab` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 713 | 60,478 | `6e837e75` |
@@ -33,22 +33,22 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Qatlib` | 9,925 |
+| `Qatlib` | 9,961 |
 | `YM` | 7,602 |
-| `D5` | 5,273 |
+| `D5` | 5,279 |
 | `CausalSmith` | 3,793 |
 | `QuantumAlg` | 3,724 |
 | `Lightlike` | 2,354 |
 | `formal` | 1,910 |
-| `Reg` | 1,646 |
+| `Reg` | 1,652 |
 | `.agent` | 1,096 |
 | `PhyslibExt` | 1,078 |
 | `Causalean` | 1,070 |
 | `LeanPool` | 1,038 |
 | `Development` | 989 |
-| `CsdLean4` | 758 |
+| `model` | 861 |
+| `CsdLean4` | 760 |
 | `PhyslibExtTest` | 744 |
-| `model` | 729 |
 | `MonopoleEquations` | 630 |
 | `DeGregorio` | 589 |
 | `Formalism` | 520 |

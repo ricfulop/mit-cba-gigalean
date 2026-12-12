@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanEthereum/leanVM
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d1661e25848bf67cb6e5872f5090d7d13ed8f7ab`
+- **Pinned Commit (`main`):** `0304da3deb87d513b1ae460cd1114e7f3e30d245`
 - **Formal Proof Files:** `3,551` (out of `4,499` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanEthereum__leanVM.jsonl.gz` (36.9 KB)
-- **Upstream Git Size:** `525.71 MB` | **Stars:** `223` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T05:52:30Z`
+- **Upstream Git Size:** `526.74 MB` | **Stars:** `224` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T12:12:40Z`
 - **Notes:** Minimal formally verified zkVM for Ethereum written in Lean 4.
 
 ## Agent Commands
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch leanEthereum/leanVM --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/Statement/Fast/Field.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/Statement/Fast/Field.lean)
-- `algebra`: [`formal/Statement/Field.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/Statement/Field.lean)
-- `algebra`: [`formal/Statement/FieldK.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/Statement/FieldK.lean)
-- `algebraic-geometry`: [`formal/common/Common/SchemeNaturality.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/common/Common/SchemeNaturality.lean)
-- `algebraic-geometry`: [`formal/lean_da/LeanDa/Scheme.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/lean_da/LeanDa/Scheme.lean)
-- `algebraic-geometry`: [`formal/lean_sphincs/LeanSphincs/Model/SignatureScheme.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/lean_sphincs/LeanSphincs/Model/SignatureScheme.lean)
-- `analysis`: [`formal/lean_vm/LeanVM/Guest/B1/Place/ArmKidsLp.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/lean_vm/LeanVM/Guest/B1/Place/ArmKidsLp.lean)
-- `analysis`: [`formal/lean_vm/LeanVM/Guest/B1/Place/Lp.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/lean_vm/LeanVM/Guest/B1/Place/Lp.lean)
-- `analysis`: [`formal/lean_vm/LeanVM/Guest/B1/Place/LpAtE.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/lean_vm/LeanVM/Guest/B1/Place/LpAtE.lean)
-- `category-theory`: [`formal/common/Common/MonadMorphism.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/common/Common/MonadMorphism.lean)
-- `combinatorics`: [`formal/lean_sphincs/LeanSphincs/Proof/Generic/OverPermutation.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/lean_sphincs/LeanSphincs/Proof/Generic/OverPermutation.lean)
-- `combinatorics`: [`formal/lean_sphincs/LeanSphincs/Proof/GraphView/Cache.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/lean_sphincs/LeanSphincs/Proof/GraphView/Cache.lean)
-- `combinatorics`: [`formal/lean_sphincs/LeanSphincs/Proof/GraphView/Correctness.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/lean_sphincs/LeanSphincs/Proof/GraphView/Correctness.lean)
-- `computer-science-verification`: [`formal/Statement/HashSignatures.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/Statement/HashSignatures.lean)
-- `computer-science-verification`: [`formal/common/Common/HashOracle.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/common/Common/HashOracle.lean)
-- `computer-science-verification`: [`formal/common/Common/TwoHash/AdvBudget.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/common/Common/TwoHash/AdvBudget.lean)
-- `geometry-topology`: [`formal/lean_vm/LeanVM/Guest/B1/KeccakGkr/VkCW.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/lean_vm/LeanVM/Guest/B1/KeccakGkr/VkCW.lean)
-- `hardware-circuits-zk`: [`formal/Statement/Corollaries.lean`](https://github.com/leanEthereum/leanVM/blob/d1661e25848bf67cb6e5872f5090d7d13ed8f7ab/formal/Statement/Corollaries.lean)
+- `algebra`: [`formal/Statement/Fast/Field.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/Statement/Fast/Field.lean)
+- `algebra`: [`formal/Statement/Field.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/Statement/Field.lean)
+- `algebra`: [`formal/Statement/FieldK.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/Statement/FieldK.lean)
+- `algebraic-geometry`: [`formal/common/Common/SchemeNaturality.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/common/Common/SchemeNaturality.lean)
+- `algebraic-geometry`: [`formal/lean_da/LeanDa/Scheme.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/lean_da/LeanDa/Scheme.lean)
+- `algebraic-geometry`: [`formal/lean_sphincs/LeanSphincs/Model/SignatureScheme.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/lean_sphincs/LeanSphincs/Model/SignatureScheme.lean)
+- `analysis`: [`formal/lean_vm/LeanVM/Guest/B1/Place/ArmKidsLp.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/lean_vm/LeanVM/Guest/B1/Place/ArmKidsLp.lean)
+- `analysis`: [`formal/lean_vm/LeanVM/Guest/B1/Place/Lp.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/lean_vm/LeanVM/Guest/B1/Place/Lp.lean)
+- `analysis`: [`formal/lean_vm/LeanVM/Guest/B1/Place/LpAtE.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/lean_vm/LeanVM/Guest/B1/Place/LpAtE.lean)
+- `category-theory`: [`formal/common/Common/MonadMorphism.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/common/Common/MonadMorphism.lean)
+- `combinatorics`: [`formal/lean_sphincs/LeanSphincs/Proof/Generic/OverPermutation.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/lean_sphincs/LeanSphincs/Proof/Generic/OverPermutation.lean)
+- `combinatorics`: [`formal/lean_sphincs/LeanSphincs/Proof/GraphView/Cache.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/lean_sphincs/LeanSphincs/Proof/GraphView/Cache.lean)
+- `combinatorics`: [`formal/lean_sphincs/LeanSphincs/Proof/GraphView/Correctness.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/lean_sphincs/LeanSphincs/Proof/GraphView/Correctness.lean)
+- `computer-science-verification`: [`formal/Statement/HashSignatures.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/Statement/HashSignatures.lean)
+- `computer-science-verification`: [`formal/common/Common/HashOracle.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/common/Common/HashOracle.lean)
+- `computer-science-verification`: [`formal/common/Common/TwoHash/AdvBudget.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/common/Common/TwoHash/AdvBudget.lean)
+- `geometry-topology`: [`formal/lean_vm/LeanVM/Guest/B1/KeccakGkr/VkCW.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/lean_vm/LeanVM/Guest/B1/KeccakGkr/VkCW.lean)
+- `hardware-circuits-zk`: [`formal/Statement/Corollaries.lean`](https://github.com/leanEthereum/leanVM/blob/0304da3deb87d513b1ae460cd1114e7f3e30d245/formal/Statement/Corollaries.lean)

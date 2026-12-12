@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `5b2e4a106bd005a93326ec9bb11c411cb9137656`
 - **Formal Proof Files:** `70` (out of `83` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vihdzp__combinatorial-games.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `5.58 MB` | **Stars:** `117` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-12T06:14:53Z`
+- **Upstream Git Size:** `5.50 MB` | **Stars:** `117` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-12T12:17:28Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

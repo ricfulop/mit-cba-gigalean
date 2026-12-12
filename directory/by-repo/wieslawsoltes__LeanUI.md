@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/wieslawsoltes/LeanUI
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fd4d51a8ee1c7642de94b2dc4f587f8ba33828fa`
-- **Formal Proof Files:** `23` (out of `928` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `bd0314991284f03c04d09ca0219f769e903fe93c`
+- **Formal Proof Files:** `23` (out of `962` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wieslawsoltes__LeanUI.jsonl.gz` (641 B)
-- **Upstream Git Size:** `24.86 MB` | **Stars:** `77` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T22:13:36Z`
+- **Upstream Git Size:** `26.70 MB` | **Stars:** `77` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T09:10:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch wieslawsoltes/LeanUI --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`dotnet/tests/LeanUI.DotNet.Tests/Specs/CounterSample.lean`](https://github.com/wieslawsoltes/LeanUI/blob/fd4d51a8ee1c7642de94b2dc4f587f8ba33828fa/dotnet/tests/LeanUI.DotNet.Tests/Specs/CounterSample.lean)
-- `formalized-papers-general`: [`examples/osprey/verified-bank-ledger/proofs/VerifiedBankLedger.lean`](https://github.com/wieslawsoltes/LeanUI/blob/fd4d51a8ee1c7642de94b2dc4f587f8ba33828fa/examples/osprey/verified-bank-ledger/proofs/VerifiedBankLedger.lean)
-- `formalized-papers-general`: [`examples/osprey/verified-enterprise-solution/proofs/BoundedCounter.lean`](https://github.com/wieslawsoltes/LeanUI/blob/fd4d51a8ee1c7642de94b2dc4f587f8ba33828fa/examples/osprey/verified-enterprise-solution/proofs/BoundedCounter.lean)
-- `formalized-papers-general`: [`examples/osprey/verified-enterprise-solution/proofs/ReactorSafetyController.lean`](https://github.com/wieslawsoltes/LeanUI/blob/fd4d51a8ee1c7642de94b2dc4f587f8ba33828fa/examples/osprey/verified-enterprise-solution/proofs/ReactorSafetyController.lean)
-- `tactics-meta-infrastructure`: [`lean/Examples.lean`](https://github.com/wieslawsoltes/LeanUI/blob/fd4d51a8ee1c7642de94b2dc4f587f8ba33828fa/lean/Examples.lean)
-- `tactics-meta-infrastructure`: [`lean/LeanUI.lean`](https://github.com/wieslawsoltes/LeanUI/blob/fd4d51a8ee1c7642de94b2dc4f587f8ba33828fa/lean/LeanUI.lean)
-- `tactics-meta-infrastructure`: [`lean/LeanUI/CodeGen.lean`](https://github.com/wieslawsoltes/LeanUI/blob/fd4d51a8ee1c7642de94b2dc4f587f8ba33828fa/lean/LeanUI/CodeGen.lean)
+- `computer-science-verification`: [`dotnet/tests/LeanUI.DotNet.Tests/Specs/CounterSample.lean`](https://github.com/wieslawsoltes/LeanUI/blob/bd0314991284f03c04d09ca0219f769e903fe93c/dotnet/tests/LeanUI.DotNet.Tests/Specs/CounterSample.lean)
+- `formalized-papers-general`: [`examples/osprey/verified-bank-ledger/proofs/VerifiedBankLedger.lean`](https://github.com/wieslawsoltes/LeanUI/blob/bd0314991284f03c04d09ca0219f769e903fe93c/examples/osprey/verified-bank-ledger/proofs/VerifiedBankLedger.lean)
+- `formalized-papers-general`: [`examples/osprey/verified-enterprise-solution/proofs/BoundedCounter.lean`](https://github.com/wieslawsoltes/LeanUI/blob/bd0314991284f03c04d09ca0219f769e903fe93c/examples/osprey/verified-enterprise-solution/proofs/BoundedCounter.lean)
+- `formalized-papers-general`: [`examples/osprey/verified-enterprise-solution/proofs/ReactorSafetyController.lean`](https://github.com/wieslawsoltes/LeanUI/blob/bd0314991284f03c04d09ca0219f769e903fe93c/examples/osprey/verified-enterprise-solution/proofs/ReactorSafetyController.lean)
+- `tactics-meta-infrastructure`: [`lean/Examples.lean`](https://github.com/wieslawsoltes/LeanUI/blob/bd0314991284f03c04d09ca0219f769e903fe93c/lean/Examples.lean)
+- `tactics-meta-infrastructure`: [`lean/LeanUI.lean`](https://github.com/wieslawsoltes/LeanUI/blob/bd0314991284f03c04d09ca0219f769e903fe93c/lean/LeanUI.lean)
+- `tactics-meta-infrastructure`: [`lean/LeanUI/CodeGen.lean`](https://github.com/wieslawsoltes/LeanUI/blob/bd0314991284f03c04d09ca0219f769e903fe93c/lean/LeanUI/CodeGen.lean)

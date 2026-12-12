@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ethereum/lean-sphincs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ed97c8c44878621a2963a12f8cd9d51c61546e8e`
+- **Pinned Commit (`main`):** `f074aa8c807d3bab6230e79014761469d35a54ca`
 - **Formal Proof Files:** `548` (out of `574` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ethereum__lean-sphincs.jsonl.gz` (6.1 KB)
 - **Upstream Git Size:** `9.43 MB` | **Stars:** `61` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T00:31:21Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T11:39:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,21 +39,21 @@ python3 scripts/gigalean.py fetch ethereum/lean-sphincs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/Proof/CoverPotential/Groups.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Proof/CoverPotential/Groups.lean)
-- `algebra`: [`formal/Proof/ScanSigner/Group.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Proof/ScanSigner/Group.lean)
-- `algebra`: [`formal/Proof/Unified/GroupsP.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Proof/Unified/GroupsP.lean)
-- `algebraic-geometry`: [`formal/Model/SignatureScheme.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Model/SignatureScheme.lean)
-- `algebraic-geometry`: [`formal/Proof/MultiUser/Soundness/Scheme.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Proof/MultiUser/Soundness/Scheme.lean)
-- `algebraic-geometry`: [`formal/Proof/Scheme/Basic.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Proof/Scheme/Basic.lean)
-- `combinatorics`: [`formal/Proof/Generic/OverPermutation.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Proof/Generic/OverPermutation.lean)
-- `combinatorics`: [`formal/Proof/GraphView/Cache.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Proof/GraphView/Cache.lean)
-- `combinatorics`: [`formal/Proof/GraphView/Correctness.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Proof/GraphView/Correctness.lean)
-- `computer-science-verification`: [`formal/Proof/MultiUser/Reduction/LazyHash.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Proof/MultiUser/Reduction/LazyHash.lean)
-- `computer-science-verification`: [`formal/Proof/Rom/Security.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Proof/Rom/Security.lean)
-- `computer-science-verification`: [`formal/Proof/Rpm/Security.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Proof/Rpm/Security.lean)
-- `formalized-papers-general`: [`formal/AxiomsCheck.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/AxiomsCheck.lean)
-- `formalized-papers-general`: [`formal/Model/Correctness.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Model/Correctness.lean)
-- `formalized-papers-general`: [`formal/Model/Costs.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Model/Costs.lean)
-- `information-game-theory`: [`formal/Proof/CoverPotential/Game.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Proof/CoverPotential/Game.lean)
-- `information-game-theory`: [`formal/Proof/MultiUser/Cover/Game.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Proof/MultiUser/Cover/Game.lean)
-- `information-game-theory`: [`formal/Proof/MultiUser/Reduction/CoverGame.lean`](https://github.com/ethereum/lean-sphincs/blob/ed97c8c44878621a2963a12f8cd9d51c61546e8e/formal/Proof/MultiUser/Reduction/CoverGame.lean)
+- `algebra`: [`formal/Proof/CoverPotential/Groups.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Proof/CoverPotential/Groups.lean)
+- `algebra`: [`formal/Proof/ScanSigner/Group.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Proof/ScanSigner/Group.lean)
+- `algebra`: [`formal/Proof/Unified/GroupsP.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Proof/Unified/GroupsP.lean)
+- `algebraic-geometry`: [`formal/Model/SignatureScheme.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Model/SignatureScheme.lean)
+- `algebraic-geometry`: [`formal/Proof/MultiUser/Soundness/Scheme.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Proof/MultiUser/Soundness/Scheme.lean)
+- `algebraic-geometry`: [`formal/Proof/Scheme/Basic.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Proof/Scheme/Basic.lean)
+- `combinatorics`: [`formal/Proof/Generic/OverPermutation.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Proof/Generic/OverPermutation.lean)
+- `combinatorics`: [`formal/Proof/GraphView/Cache.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Proof/GraphView/Cache.lean)
+- `combinatorics`: [`formal/Proof/GraphView/Correctness.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Proof/GraphView/Correctness.lean)
+- `computer-science-verification`: [`formal/Proof/MultiUser/Reduction/LazyHash.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Proof/MultiUser/Reduction/LazyHash.lean)
+- `computer-science-verification`: [`formal/Proof/Rom/Security.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Proof/Rom/Security.lean)
+- `computer-science-verification`: [`formal/Proof/Rpm/Security.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Proof/Rpm/Security.lean)
+- `formalized-papers-general`: [`formal/AxiomsCheck.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/AxiomsCheck.lean)
+- `formalized-papers-general`: [`formal/Model/Correctness.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Model/Correctness.lean)
+- `formalized-papers-general`: [`formal/Model/Costs.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Model/Costs.lean)
+- `information-game-theory`: [`formal/Proof/CoverPotential/Game.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Proof/CoverPotential/Game.lean)
+- `information-game-theory`: [`formal/Proof/MultiUser/Cover/Game.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Proof/MultiUser/Cover/Game.lean)
+- `information-game-theory`: [`formal/Proof/MultiUser/Reduction/CoverGame.lean`](https://github.com/ethereum/lean-sphincs/blob/f074aa8c807d3bab6230e79014761469d35a54ca/formal/Proof/MultiUser/Reduction/CoverGame.lean)

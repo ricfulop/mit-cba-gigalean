@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `72fead102f663d5c7a407964a13dc0cf9d977207`
 - **Formal Proof Files:** `1,601` (out of `1,627` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lsernau__grh-lean.jsonl.gz` (25.6 KB)
-- **Upstream Git Size:** `11.51 MB` | **Stars:** `1,340` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `11.51 MB` | **Stars:** `1,342` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-25T20:45:04Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

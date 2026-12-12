@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `55c6ed75d2f2503685acfc33d697a55d45b01e5b`
 - **Formal Proof Files:** `312` (out of `342` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/raresbuhai__sos-lean.jsonl.gz` (4.3 KB)
-- **Upstream Git Size:** `4.81 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.81 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-01T22:36:45Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/riemann-hypothesis
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b31d482b5198c34acd75e54152fa31ca8cf52f74`
+- **Pinned Commit (`main`):** `d2b019fd1a88c07003e3c33d0c2e890bf5d7190e`
 - **Formal Proof Files:** `829` (out of `946` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__riemann-hypothesis.jsonl.gz` (13.3 KB)
 - **Upstream Git Size:** `1.23 GB` | **Stars:** `1,771` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-12T06:20:45Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-12T09:12:09Z`
 - **Notes:** Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.
 
 ## Agent Commands
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch leanprover-community/riemann-hypothesis --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/Adelic/TraceFormula/LevelAlgebra.lean)
-- `algebra`: [`src/Lib/CM/FormalGroup/FormalParameter.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/CM/FormalGroup/FormalParameter.lean)
-- `algebra`: [`src/Lib/CM/FormalGroup/InseparableDegree.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/CM/FormalGroup/InseparableDegree.lean)
-- `algebraic-geometry`: [`src/Lib/Cohomology/Etale/Basic.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/Cohomology/Etale/Basic.lean)
-- `algebraic-geometry`: [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/Cohomology/Etale/BijectiveComparisons.lean)
-- `algebraic-geometry`: [`src/Lib/Cohomology/Etale/DenseSubfunctors.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/Cohomology/Etale/DenseSubfunctors.lean)
-- `analysis`: [`src/Lib/Analytic/EntireLFunction.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/Analytic/EntireLFunction.lean)
-- `analysis`: [`src/Lib/Analytic/Landau.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/Analytic/Landau.lean)
-- `analysis`: [`src/Lib/Analytic/PolyaVinogradov.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/Analytic/PolyaVinogradov.lean)
-- `combinatorics`: [`src/Lib/General/Combinatorics.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/General/Combinatorics.lean)
-- `combinatorics`: [`src/Lib/General/NumberTheory/LatticeCovolumes.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/General/NumberTheory/LatticeCovolumes.lean)
-- `combinatorics`: [`src/Lib/Weil/Periods/GradedLattice.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/Weil/Periods/GradedLattice.lean)
-- `geometry-topology`: [`src/Lib/Cohomology/Hodge/CupProduct.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/Cohomology/Hodge/CupProduct.lean)
-- `geometry-topology`: [`src/Lib/Cohomology/Hodge/DepthVanishing.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/Cohomology/Hodge/DepthVanishing.lean)
-- `geometry-topology`: [`src/Lib/Cohomology/Hodge/DiagonalClass.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/Cohomology/Hodge/DiagonalClass.lean)
-- `linear-representation`: [`src/Lib/Adelic/Adeles/AdditiveCharacter.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/Adelic/Adeles/AdditiveCharacter.lean)
-- `linear-representation`: [`src/Lib/Adelic/Unitary/GramMatrix.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/Adelic/Unitary/GramMatrix.lean)
-- `linear-representation`: [`src/Lib/DiscreteSeries/Character/FormalDegree.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/b31d482b5198c34acd75e54152fa31ca8cf52f74/src/Lib/DiscreteSeries/Character/FormalDegree.lean)
+- `algebra`: [`src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/Adelic/TraceFormula/LevelAlgebra.lean)
+- `algebra`: [`src/Lib/CM/FormalGroup/FormalParameter.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/CM/FormalGroup/FormalParameter.lean)
+- `algebra`: [`src/Lib/CM/FormalGroup/InseparableDegree.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/CM/FormalGroup/InseparableDegree.lean)
+- `algebraic-geometry`: [`src/Lib/Cohomology/Etale/Basic.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/Cohomology/Etale/Basic.lean)
+- `algebraic-geometry`: [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/Cohomology/Etale/BijectiveComparisons.lean)
+- `algebraic-geometry`: [`src/Lib/Cohomology/Etale/DenseSubfunctors.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/Cohomology/Etale/DenseSubfunctors.lean)
+- `analysis`: [`src/Lib/Analytic/EntireLFunction.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/Analytic/EntireLFunction.lean)
+- `analysis`: [`src/Lib/Analytic/Landau.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/Analytic/Landau.lean)
+- `analysis`: [`src/Lib/Analytic/PolyaVinogradov.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/Analytic/PolyaVinogradov.lean)
+- `combinatorics`: [`src/Lib/General/Combinatorics.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/General/Combinatorics.lean)
+- `combinatorics`: [`src/Lib/General/NumberTheory/LatticeCovolumes.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/General/NumberTheory/LatticeCovolumes.lean)
+- `combinatorics`: [`src/Lib/Weil/Periods/GradedLattice.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/Weil/Periods/GradedLattice.lean)
+- `geometry-topology`: [`src/Lib/Cohomology/Hodge/CupProduct.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/Cohomology/Hodge/CupProduct.lean)
+- `geometry-topology`: [`src/Lib/Cohomology/Hodge/DepthVanishing.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/Cohomology/Hodge/DepthVanishing.lean)
+- `geometry-topology`: [`src/Lib/Cohomology/Hodge/DiagonalClass.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/Cohomology/Hodge/DiagonalClass.lean)
+- `linear-representation`: [`src/Lib/Adelic/Adeles/AdditiveCharacter.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/Adelic/Adeles/AdditiveCharacter.lean)
+- `linear-representation`: [`src/Lib/Adelic/Unitary/GramMatrix.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/Adelic/Unitary/GramMatrix.lean)
+- `linear-representation`: [`src/Lib/DiscreteSeries/Character/FormalDegree.lean`](https://github.com/leanprover-community/riemann-hypothesis/blob/d2b019fd1a88c07003e3c33d0c2e890bf5d7190e/src/Lib/DiscreteSeries/Character/FormalDegree.lean)

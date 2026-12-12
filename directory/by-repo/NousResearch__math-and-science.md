@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0cd09ee741e400dbb8fa2f08b53485259d3eca32`
 - **Formal Proof Files:** `3,096` (out of `3,486` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NousResearch__math-and-science.jsonl.gz` (35.4 KB)
-- **Upstream Git Size:** `26.56 MB` | **Stars:** `109` | **License:** `MIT`
+- **Upstream Git Size:** `26.56 MB` | **Stars:** `112` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T20:11:04Z`
 - **Notes:** Nous Research machine-checked Lean 4 formalizations across 11 math & science research projects (deterministic factoring, spectral Turan/Wegner bounds, instanton symbols, Clifford+T synthesis), released with Hermes Proof Finder.
 

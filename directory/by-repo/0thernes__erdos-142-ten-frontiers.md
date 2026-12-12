@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `30528345af76f4597fff1fab317832fef6ad5cdd`
 - **Formal Proof Files:** `26` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0thernes__erdos-142-ten-frontiers.jsonl.gz` (756 B)
-- **Upstream Git Size:** `154.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `268.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T06:06:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Four 2026 Additive Combinatorics Theorems in Zero-Mathlib Lean 4: Sabatini Class-2 Baer Transfer, Csajbók–Nagy Cyclic 3-.
 
