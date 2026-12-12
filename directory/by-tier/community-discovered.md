@@ -2,7 +2,7 @@
 
 Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs, GitHub search, and accepted community submissions.
 
-- **Repositories:** `1191` | **Total Formal Files:** `1,120,411`
+- **Repositories:** `1194` | **Total Formal Files:** `1,120,549`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -11,7 +11,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | `lean4` | `community` | 89,563 | `formalized-papers-general` | `88fe48fb09` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | `lean4` | `community` | 88,662 | `formalized-papers-general` | `8f8cc46fdf` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | `lean4` | `community` | 60,488 | `computer-science-verification` | `745929f6f7` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | `lean4` | `community` | 33,926 | `tactics-meta-infrastructure` | `072d97396e` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | `lean4` | `community` | 33,934 | `tactics-meta-infrastructure` | `e305fa3651` |
 | [`qinz1yang/differential-geometry`](../by-repo/qinz1yang__differential-geometry.md) | `lean4` | `community` | 27,130 | `geometry-topology` | `260d78bde1` |
 | [`chenson2018/finite-integral-ra`](../by-repo/chenson2018__finite-integral-ra.md) | `lean4` | `community` | 20,402 | `formalized-papers-general` | `b5bcc7e91f` |
 | [`pyca/verified-garbage`](../by-repo/pyca__verified-garbage.md) | `lean4` | `community` | 18,480 | `tactics-meta-infrastructure` | `8fde51a0c2` |
@@ -21,7 +21,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`argotorg/EquiVM`](../by-repo/argotorg__EquiVM.md) | `lean4` | `community` | 11,321 | `computer-science-verification` | `6ca0dfaf4a` |
 | [`eureka-aii/eureka`](../by-repo/eureka-aii__eureka.md) | `lean4` | `community` | 11,143 | `formalized-papers-general` | `dd28768083` |
 | [`jamesyc/BusyBeaver`](../by-repo/jamesyc__BusyBeaver.md) | `lean4` | `community` | 10,990 | `number-theory` | `5a58ed23d8` |
-| [`SlopDotCash/proximityprize`](../by-repo/SlopDotCash__proximityprize.md) | `lean4` | `community` | 9,078 | `hardware-circuits-zk` | `c3ec73e70d` |
+| [`SlopDotCash/proximityprize`](../by-repo/SlopDotCash__proximityprize.md) | `lean4` | `community` | 9,084 | `hardware-circuits-zk` | `ecc968a853` |
 | [`ajt60gaibb/OpenProblemsInNLA`](../by-repo/ajt60gaibb__OpenProblemsInNLA.md) | `lean4` | `community` | 8,088 | `tactics-meta-infrastructure` | `a80a92e75f` |
 | [`kumagi/tinylamb`](../by-repo/kumagi__tinylamb.md) | `lean4` | `community` | 8,078 | `tactics-meta-infrastructure` | `e42f49f78e` |
 | [`Queuingtheorydotcom/11SquaresFormalized`](../by-repo/Queuingtheorydotcom__11SquaresFormalized.md) | `lean4` | `community` | 7,928 | `formalized-papers-general` | `cdc746ed90` |
@@ -35,7 +35,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | `lean4` | `community` | 6,307 | `theoretical-physics-quantum-gravity` | `971dc8be8a` |
 | [`M32026/3d-sticky-kakeya`](../by-repo/M32026__3d-sticky-kakeya.md) | `lean4` | `community` | 6,122 | `formalized-papers-general` | `f9d15cd69b` |
 | [`lexifina/lean-tax-models`](../by-repo/lexifina__lean-tax-models.md) | `lean4` | `community` | 5,999 | `tensors-ml-gpu` | `f74a18be9d` |
-| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | `lean4` | `community` | 5,635 | `tactics-meta-infrastructure` | `db46d38be4` |
+| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | `lean4` | `community` | 5,646 | `tactics-meta-infrastructure` | `7f0e7d9537` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | `lean4` | `community` | 5,528 | `number-theory` | `15f9d0d31f` |
 | [`ShouqiaoW/erdos`](../by-repo/ShouqiaoW__erdos.md) | `lean4` | `community` | 5,492 | `tactics-meta-infrastructure` | `b43def81f9` |
 | [`k3nfalt/longtails`](../by-repo/k3nfalt__longtails.md) | `lean4` | `community` | 5,304 | `optimization-numerical` | `d700f6fa2c` |
@@ -81,12 +81,12 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`szilagyipal/lean-hungarian-law`](../by-repo/szilagyipal__lean-hungarian-law.md) | `lean4` | `community` | 2,105 | `formalized-papers-general` | `06e0ef7af5` |
 | [`facebookresearch/autoformbench`](../by-repo/facebookresearch__autoformbench.md) | `lean4` | `community` | 2,009 | `formalized-papers-general` | `af1aa38fd4` |
 | [`philipp-svinger/Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds`](../by-repo/philipp-svinger__Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds.md) | `lean4` | `community` | 1,979 | `tensors-ml-gpu` | `0ca79aeea6` |
-| [`Broyojo/python-formalization`](../by-repo/Broyojo__python-formalization.md) | `lean4` | `community` | 1,961 | `tactics-meta-infrastructure` | `8dc3dad3c2` |
+| [`Broyojo/python-formalization`](../by-repo/Broyojo__python-formalization.md) | `lean4` | `community` | 1,969 | `tactics-meta-infrastructure` | `a6bfeb1569` |
 | [`khanukov/p-np2`](../by-repo/khanukov__p-np2.md) | `lean4` | `community` | 1,960 | `formalized-papers-general` | `88f8c84eb0` |
 | [`Corrram/leanify`](../by-repo/Corrram__leanify.md) | `lean4` | `community` | 1,836 | `formalized-papers-general` | `f5f39c274e` |
 | [`AlexeyMilovanov/kolmogorov-complexity-lean`](../by-repo/AlexeyMilovanov__kolmogorov-complexity-lean.md) | `lean4` | `community` | 1,811 | `formalized-papers-general` | `fceb943954` |
 | [`AxiomMath/CFSG-applications`](../by-repo/AxiomMath__CFSG-applications.md) | `lean4` | `community` | 1,751 | `algebra` | `15cab20add` |
-| [`FloatingPragma/observer-patch-holography`](../by-repo/FloatingPragma__observer-patch-holography.md) | `lean4` | `community` | 1,730 | `theoretical-physics-quantum-gravity` | `a7f16347cb` |
+| [`FloatingPragma/observer-patch-holography`](../by-repo/FloatingPragma__observer-patch-holography.md) | `lean4` | `community` | 1,730 | `theoretical-physics-quantum-gravity` | `4f4524aba9` |
 | [`yawara/odd-order`](../by-repo/yawara__odd-order.md) | `lean4` | `community` | 1,723 | `algebra` | `ba8ec35982` |
 | [`duckki/graphql-lean`](../by-repo/duckki__graphql-lean.md) | `lean4` | `community` | 1,682 | `combinatorics` | `b45ed27b98` |
 | [`leanprover/con-agua`](../by-repo/leanprover__con-agua.md) | `lean4` | `community` | 1,678 | `formalized-papers-general` | `9697251dbf` |
@@ -270,7 +270,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`VanGogh7777/c202-lean`](../by-repo/VanGogh7777__c202-lean.md) | `lean4` | `community` | 238 | `combinatorics` | `c2e815f342` |
 | [`aurora-silicon/vane`](../by-repo/aurora-silicon__vane.md) | `lean4` | `community` | 238 | `tensors-ml-gpu` | `8cedf31687` |
 | [`jagg-ix/zil-lean`](../by-repo/jagg-ix__zil-lean.md) | `lean4` | `community` | 238 | `combinatorics` | `7de6db8b6c` |
-| [`richardsondx/lean-canadian-law`](../by-repo/richardsondx__lean-canadian-law.md) | `lean4` | `community` | 238 | `tensors-ml-gpu` | `d9213c9fae` |
+| [`richardsondx/lean-canadian-law`](../by-repo/richardsondx__lean-canadian-law.md) | `lean4` | `community` | 238 | `tensors-ml-gpu` | `084449f130` |
 | [`mizchi/sprawlens`](../by-repo/mizchi__sprawlens.md) | `lean4` | `community` | 237 | `formalized-papers-general` | `ff7489adf8` |
 | [`loganrjmurphy/LeanEuclid`](../by-repo/loganrjmurphy__LeanEuclid.md) | `lean4` | `community` | 235 | `geometry-topology` | `33a72c0fa8` |
 | [`ChironTheCentaur/rh-lab-skewes`](../by-repo/ChironTheCentaur__rh-lab-skewes.md) | `lean4` | `community` | 234 | `open-conjectures` | `d80661d0bf` |
@@ -368,15 +368,15 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`fgdorais/lean4-mpn`](../by-repo/fgdorais__lean4-mpn.md) | `lean4` | `community` | 122 | `number-theory` | `2a6fb4b885` |
 | [`ryzfsu/polynomial-goldbach-exceptional-set`](../by-repo/ryzfsu__polynomial-goldbach-exceptional-set.md) | `lean4` | `community` | 122 | `tactics-meta-infrastructure` | `5d3763fc2e` |
 | [`hgoldstein95/basalt`](../by-repo/hgoldstein95__basalt.md) | `lean4` | `community` | 121 | `formalized-papers-general` | `ffca97ec79` |
-| [`manman4/OEIS_04`](../by-repo/manman4__OEIS_04.md) | `lean4` | `community` | 121 | `formalized-papers-general` | `0c7d59ea91` |
+| [`manman4/OEIS_04`](../by-repo/manman4__OEIS_04.md) | `lean4` | `community` | 121 | `formalized-papers-general` | `cf6c33ab64` |
 | [`ankpradh/maxlat-inexpressibility`](../by-repo/ankpradh__maxlat-inexpressibility.md) | `lean4` | `community` | 120 | `logic-foundations` | `28679ebab8` |
 | [`saasom/Erdos524`](../by-repo/saasom__Erdos524.md) | `lean4` | `community` | 120 | `combinatorics` | `e8cc36f25e` |
 | [`leanprover-community/import-graph`](../by-repo/leanprover-community__import-graph.md) | `lean4` | `community` | 117 | `combinatorics` | `8ed31b1765` |
 | [`uda-lab/leray-hopf`](../by-repo/uda-lab__leray-hopf.md) | `lean4` | `community` | 117 | `analysis` | `e704400f2f` |
+| [`aeyakovenko/percolator-lean`](../by-repo/aeyakovenko__percolator-lean.md) | `lean4` | `community` | 116 | `formalized-papers-general` | `600ab224d3` |
 | [`fpvandoorn/LeanCourse24`](../by-repo/fpvandoorn__LeanCourse24.md) | `lean4` | `community` | 116 | `formalized-papers-general` | `db3b3f07a4` |
 | [`ImperialCollegeLondon/real-number-game`](../by-repo/ImperialCollegeLondon__real-number-game.md) | `lean4` | `community` | 115 | `information-game-theory` | `f9dcb7d925` |
 | [`fractastical/leanbio`](../by-repo/fractastical__leanbio.md) | `lean4` | `community` | 115 | `tactics-meta-infrastructure` | `23c38ad2d4` |
-| [`aeyakovenko/percolator-lean`](../by-repo/aeyakovenko__percolator-lean.md) | `lean4` | `community` | 114 | `formalized-papers-general` | `6fb3f37e83` |
 | [`kim-em/lean-zip`](../by-repo/kim-em__lean-zip.md) | `lean4` | `community` | 114 | `formalized-papers-general` | `2f7a63f381` |
 | [`digama0/lean4lean`](../by-repo/digama0__lean4lean.md) | `lean4` | `community` | 113 | `tensors-ml-gpu` | `23fd0341e8` |
 | [`william851119/affine-statistics-sharp-even-counts`](../by-repo/william851119__affine-statistics-sharp-even-counts.md) | `lean4` | `community` | 113 | `tactics-meta-infrastructure` | `8a16c70629` |
@@ -474,6 +474,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`leanprover-cookbook/lean-metaprogramming-recipes`](../by-repo/leanprover-cookbook__lean-metaprogramming-recipes.md) | `lean4` | `community` | 74 | `formalized-papers-general` | `18c12de7a6` |
 | [`teorth/pfr`](../by-repo/teorth__pfr.md) | `lean4` | `community` | 74 | `information-game-theory` | `33488bffbe` |
 | [`Mathias-Stout/Many-sorted-model-theory`](../by-repo/Mathias-Stout__Many-sorted-model-theory.md) | `lean4` | `community` | 73 | `algebra` | `72fe6a5f08` |
+| [`agupta/effective-approximate-groups`](../by-repo/agupta__effective-approximate-groups.md) | `lean4` | `community` | 73 | `tactics-meta-infrastructure` | `68502f3f83` |
 | [`gebner/hott3`](../by-repo/gebner__hott3.md) | `lean4` | `community` | 73 | `tactics-meta-infrastructure` | `7ead7a8a25` |
 | [`roozbeh-mohit/IMO-Steps`](../by-repo/roozbeh-mohit__IMO-Steps.md) | `lean4` | `community` | 73 | `formalized-papers-general` | `ad033c0d09` |
 | [`ecyrbe/lean-redis`](../by-repo/ecyrbe__lean-redis.md) | `lean4` | `community` | 72 | `formalized-papers-general` | `91685c1e77` |
@@ -534,7 +535,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`alexkeizer/QPFTypes`](../by-repo/alexkeizer__QPFTypes.md) | `lean4` | `community` | 52 | `formalized-papers-general` | `5b5dd4f831` |
 | [`alexodas/TruncatedSieveFlux`](../by-repo/alexodas__TruncatedSieveFlux.md) | `lean4` | `community` | 52 | `probability-statistics` | `096e1475cd` |
 | [`dharmatech/equarium.lean`](../by-repo/dharmatech__equarium.lean.md) | `lean4` | `community` | 52 | `formalized-papers-general` | `97d300c34f` |
-| [`hyhmrright/brooks-lint`](../by-repo/hyhmrright__brooks-lint.md) | `lean4` | `community` | 52 | `formalized-papers-general` | `2efa543828` |
+| [`hyhmrright/brooks-lint`](../by-repo/hyhmrright__brooks-lint.md) | `lean4` | `community` | 52 | `formalized-papers-general` | `40a4ee5180` |
 | [`RemyDegenne/testing-lower-bounds`](../by-repo/RemyDegenne__testing-lower-bounds.md) | `lean4` | `community` | 51 | `formalized-papers-general` | `6c303c9897` |
 | [`blanchette/logical_verification_2020`](../by-repo/blanchette__logical_verification_2020.md) | `lean4` | `community` | 51 | `tactics-meta-infrastructure` | `7a9f4bd734` |
 | [`jtraverso/generalized-mycielski-theta`](../by-repo/jtraverso__generalized-mycielski-theta.md) | `lean4` | `community` | 51 | `combinatorics` | `0ac5418264` |
@@ -656,7 +657,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`goens/lost-pop-lean`](../by-repo/goens__lost-pop-lean.md) | `lean4` | `community` | 32 | `formalized-papers-general` | `0392e4b080` |
 | [`lambdaclass/truth_research`](../by-repo/lambdaclass__truth_research.md) | `lean4` | `community` | 32 | `computer-science-verification` | `f34ebd1508` |
 | [`lean-machines-central/lean-machines-examples`](../by-repo/lean-machines-central__lean-machines-examples.md) | `lean4` | `community` | 32 | `formalized-papers-general` | `c7272c73d5` |
-| [`madeyexz/taiwan-law-lean`](../by-repo/madeyexz__taiwan-law-lean.md) | `lean4` | `community` | 32 | `formalized-papers-general` | `2ecdf82f52` |
+| [`madeyexz/taiwan-law-lean`](../by-repo/madeyexz__taiwan-law-lean.md) | `lean4` | `community` | 32 | `formalized-papers-general` | `d6cf2d947f` |
 | [`mrdouglasny/seiberg-witten`](../by-repo/mrdouglasny__seiberg-witten.md) | `lean4` | `community` | 32 | `theoretical-physics-quantum-gravity` | `57293619a0` |
 | [`predictable-machines/lean4-flow`](../by-repo/predictable-machines__lean4-flow.md) | `lean4` | `community` | 32 | `measure-dynamics` | `2f4357427d` |
 | [`sneeker/continuance`](../by-repo/sneeker__continuance.md) | `lean4` | `community` | 32 | `formalized-papers-general` | `1f50120fb4` |
@@ -686,6 +687,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`katydid/regex-deriv-lean`](../by-repo/katydid__regex-deriv-lean.md) | `lean4` | `community` | 29 | `formalized-papers-general` | `c739afff71` |
 | [`oliver-butterley/SpectralThm`](../by-repo/oliver-butterley__SpectralThm.md) | `lean4` | `community` | 29 | `measure-dynamics` | `648dbb54a4` |
 | [`siddhartha-gadgil/proofs-and-programs-2023`](../by-repo/siddhartha-gadgil__proofs-and-programs-2023.md) | `lean4` | `community` | 29 | `formalized-papers-general` | `92fd2d8464` |
+| [`ChironTheCentaur/rh-lab-refactorable-numbers`](../by-repo/ChironTheCentaur__rh-lab-refactorable-numbers.md) | `lean4` | `community` | 28 | `open-conjectures` | `3c86f8e776` |
 | [`GasStationManager/SafeVerify`](../by-repo/GasStationManager__SafeVerify.md) | `lean4` | `community` | 28 | `formalized-papers-general` | `b291b588a5` |
 | [`ISTA-PLV/coinductive`](../by-repo/ISTA-PLV__coinductive.md) | `lean4` | `community` | 28 | `formalized-papers-general` | `80c6b7058c` |
 | [`JamesGallicchio/LeanColls`](../by-repo/JamesGallicchio__LeanColls.md) | `lean4` | `community` | 28 | `formalized-papers-general` | `e34cd41961` |
@@ -711,7 +713,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`leanprover/reservoir-index`](../by-repo/leanprover__reservoir-index.md) | `lean4` | `community` | 27 | `formalized-papers-general` | `7d141836f1` |
 | [`mistralai/LeanstralSafeVerify`](../by-repo/mistralai__LeanstralSafeVerify.md) | `lean4` | `community` | 27 | `formalized-papers-general` | `fb9c583eb0` |
 | [`posix4e/growing-verified-systems`](../by-repo/posix4e__growing-verified-systems.md) | `lean4` | `community` | 27 | `formalized-papers-general` | `6a1c8008cd` |
-| [`0thernes/erdos-142-ten-frontiers`](../by-repo/0thernes__erdos-142-ten-frontiers.md) | `lean4` | `community` | 26 | `combinatorics` | `244e2cbbbe` |
+| [`0thernes/erdos-142-ten-frontiers`](../by-repo/0thernes__erdos-142-ten-frontiers.md) | `lean4` | `community` | 26 | `combinatorics` | `30528345af` |
 | [`AxiomMath/Putnam2025`](../by-repo/AxiomMath__Putnam2025.md) | `lean4` | `community` | 26 | `formalized-papers-general` | `2653cded72` |
 | [`hhu-adam/lean-i18n`](../by-repo/hhu-adam__lean-i18n.md) | `lean4` | `community` | 26 | `formalized-papers-general` | `e8f2b862e7` |
 | [`knowsys/CertifyingDatalog`](../by-repo/knowsys__CertifyingDatalog.md) | `lean4` | `community` | 26 | `formalized-papers-general` | `04182ba2be` |
@@ -731,7 +733,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`david44hello/paper_moreto-character-zeros`](../by-repo/david44hello__paper_moreto-character-zeros.md) | `lean4` | `community` | 25 | `tactics-meta-infrastructure` | `d27c0f1f37` |
 | [`fgdorais/lean4-parser`](../by-repo/fgdorais__lean4-parser.md) | `lean4` | `community` | 25 | `computer-science-verification` | `61c426b595` |
 | [`gdahia/HypergraphRemovalLemma`](../by-repo/gdahia__HypergraphRemovalLemma.md) | `lean4` | `community` | 25 | `combinatorics` | `5c86d4a278` |
-| [`jimjamzola/RH-Alpoge-Reconstruction`](../by-repo/jimjamzola__RH-Alpoge-Reconstruction.md) | `lean4` | `community` | 25 | `tactics-meta-infrastructure` | `a787a6b309` |
+| [`jimjamzola/RH-Alpoge-Reconstruction`](../by-repo/jimjamzola__RH-Alpoge-Reconstruction.md) | `lean4` | `community` | 25 | `tactics-meta-infrastructure` | `0d00545a70` |
 | [`jquesnelle/post-seth-attention-spread-barrier-lean`](../by-repo/jquesnelle__post-seth-attention-spread-barrier-lean.md) | `lean4` | `community` | 25 | `geometry-topology` | `4ca423884e` |
 | [`lean-dojo/LeanCopilot`](../by-repo/lean-dojo__LeanCopilot.md) | `lean4` | `community` | 25 | `formalized-papers-general` | `ee9eb62cf3` |
 | [`leanprover-community/repl`](../by-repo/leanprover-community__repl.md) | `lean4` | `community` | 25 | `formalized-papers-general` | `7cd717a51e` |
@@ -1157,6 +1159,7 @@ Daily auto-discovered Lean 4 libraries from Lean Reservoir, active research orgs
 | [`AxiomMath/quadratic-dinv`](../by-repo/AxiomMath__quadratic-dinv.md) | `lean4` | `community` | 2 | `number-theory` | `0cf4aefe1a` |
 | [`AxiomMath/ramanujan-tau-misses-primes`](../by-repo/AxiomMath__ramanujan-tau-misses-primes.md) | `lean4` | `community` | 2 | `number-theory` | `58669f7548` |
 | [`GasStationManager/CodeProofTheArena`](../by-repo/GasStationManager__CodeProofTheArena.md) | `lean4` | `community` | 2 | `formalized-papers-general` | `501192a7b7` |
+| [`XLHsy/palomar-erdos-1048`](../by-repo/XLHsy__palomar-erdos-1048.md) | `lean4` | `community` | 2 | `combinatorics` | `68883ddb9b` |
 | [`argumentcomputer/RustFFI.lean`](../by-repo/argumentcomputer__RustFFI.lean.md) | `lean4` | `community` | 2 | `formalized-papers-general` | `af3a8f68d1` |
 | [`arielbenavi/kourovka-20-66`](../by-repo/arielbenavi__kourovka-20-66.md) | `lean4` | `community` | 2 | `tactics-meta-infrastructure` | `ed6b163b27` |
 | [`arthurpaulino/LeanREPL`](../by-repo/arthurpaulino__LeanREPL.md) | `lean4` | `community` | 2 | `formalized-papers-general` | `fd6d728284` |
