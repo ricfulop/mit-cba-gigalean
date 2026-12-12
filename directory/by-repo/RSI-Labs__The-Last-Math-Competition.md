@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `00c5844d6191653feab6cda7964709b7a80686f5`
 - **Formal Proof Files:** `2,873` (out of `33,209` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RSI-Labs__The-Last-Math-Competition.jsonl.gz` (44.6 KB)
-- **Upstream Git Size:** `343.77 MB` | **Stars:** `81` | **License:** `GPL-3.0`
+- **Upstream Git Size:** `343.77 MB` | **Stars:** `82` | **License:** `GPL-3.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-30T08:18:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

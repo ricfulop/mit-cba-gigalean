@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-12T06:26:31Z",
+  "generated_at_utc": "2026-12-12T12:21:55Z",
   "snapshot_date": "2026-12-12",
-  "total_lean4_repos": 1533,
-  "total_lean4_files": 2908767,
+  "total_lean4_repos": 1551,
+  "total_lean4_files": 2915780,
   "exact_git_repos_count": 41,
   "exact_git_files_covered": 1596905,
-  "exact_git_coverage_pct": 54.9,
+  "exact_git_coverage_pct": 54.8,
   "summary_metrics": {
-    "growth_2022_to_now_x": 651.2,
-    "growth_2026_ytd_x": 55.3,
+    "growth_2022_to_now_x": 652.7,
+    "growth_2026_ytd_x": 55.5,
     "cagr_2022_to_2026_jan_pct": 85.2,
-    "added_since_2026_09_01": 2748091,
+    "added_since_2026_09_01": 2755104,
     "days_since_2026_09_01": 102,
-    "added_since_2026_11_01": 2134647,
-    "added_since_2026_12_01": 1416804,
+    "added_since_2026_11_01": 2141660,
+    "added_since_2026_12_01": 1423817,
     "q4_2026_doubling_time_days": 24.4,
-    "repos_added_in_2026": 1318,
+    "repos_added_in_2026": 1336,
     "cohort_shares_pct": {
       "frontier": 55.5,
       "papers": 8.8,
@@ -125,11 +125,11 @@
     },
     {
       "date": "2026-12-12",
-      "total_files": 2908767,
-      "repo_count": 1533,
-      "core": 39353,
-      "community": 997418,
-      "frontier": 1615570,
+      "total_files": 2915780,
+      "repo_count": 1551,
+      "core": 39704,
+      "community": 1001060,
+      "frontier": 1618590,
       "papers": 256426
     }
   ],
@@ -149,7 +149,7 @@
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 19143,
+      "stars": 19144,
       "exact_git_history": true
     },
     {
@@ -172,11 +172,11 @@
     },
     {
       "repo": "lefttosolve2/open-math-agents",
-      "formal_files": 143328,
+      "formal_files": 145401,
       "launch_date": "2026-11-25",
       "cohort": "frontier",
       "primary_domain": "open-conjectures",
-      "stars": 368,
+      "stars": 369,
       "exact_git_history": false
     },
     {
@@ -221,12 +221,12 @@
       "launch_date": "2026-12-05",
       "cohort": "frontier",
       "primary_domain": "law-policy-compliance",
-      "stars": 359,
+      "stars": 363,
       "exact_git_history": true
     },
     {
       "repo": "TauCetiProject/TauCeti",
-      "formal_files": 67759,
+      "formal_files": 67919,
       "launch_date": "2026-06-02",
       "cohort": "frontier",
       "primary_domain": "algebra",
@@ -1074,11 +1074,11 @@
     },
     {
       "date": "2026-12-12",
-      "total_files": 2908767,
-      "repo_count": 1533,
-      "core": 39353,
-      "community": 997418,
-      "frontier": 1615570,
+      "total_files": 2915780,
+      "repo_count": 1551,
+      "core": 39704,
+      "community": 1001060,
+      "frontier": 1618590,
       "papers": 256426
     }
   ]

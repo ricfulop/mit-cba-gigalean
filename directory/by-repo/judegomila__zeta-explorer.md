@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/judegomila/zeta-explorer
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `65ff1aaf2f1ac93b25833643c6bfc9869c48b70d`
-- **Formal Proof Files:** `321` (out of `34,805` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e7cb0165a17ce0b090d6e929901ee5b2220aa118`
+- **Formal Proof Files:** `321` (out of `34,844` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/judegomila__zeta-explorer.jsonl.gz` (4.8 KB)
-- **Upstream Git Size:** `505.74 MB` | **Stars:** `17` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T07:27:00Z`
+- **Upstream Git Size:** `511.43 MB` | **Stars:** `17` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T08:12:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -48,21 +48,21 @@ python3 scripts/gigalean.py fetch judegomila/zeta-explorer --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`formalization/lean-aristotle/burgers_heat_identity/RequestProject/BurgersHeat.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/burgers_heat_identity/RequestProject/BurgersHeat.lean)
-- `analysis`: [`formalization/lean-aristotle/burgers_heat_identity/RequestProject/Main.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/burgers_heat_identity/RequestProject/Main.lean)
-- `analysis`: [`formalization/lean-aristotle/entirelp_splice428/RequestProject/HeatTransfer.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/entirelp_splice428/RequestProject/HeatTransfer.lean)
-- `combinatorics`: [`formalization/lean-aristotle/permutation-calculus/antihermitian_strip/RequestProject/Main.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/permutation-calculus/antihermitian_strip/RequestProject/Main.lean)
-- `combinatorics`: [`formalization/lean-aristotle/permutation-calculus/five_shell_identity/RequestProject/FiveShell.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/permutation-calculus/five_shell_identity/RequestProject/FiveShell.lean)
-- `combinatorics`: [`formalization/lean-aristotle/permutation-calculus/five_shell_identity/RequestProject/Main.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/permutation-calculus/five_shell_identity/RequestProject/Main.lean)
-- `linear-representation`: [`formalization/lean-aristotle/shear_gram/RequestProject/Main.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/shear_gram/RequestProject/Main.lean)
-- `linear-representation`: [`formalization/lean-aristotle/shear_gram/RequestProject/ShearGram.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/shear_gram/RequestProject/ShearGram.lean)
-- `measure-dynamics`: [`formalization/lean-aristotle/flow_blindness/RequestProject/Main.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/flow_blindness/RequestProject/Main.lean)
-- `measure-dynamics`: [`formalization/lean-aristotle/trap_threshold/RequestProject/Flow.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/trap_threshold/RequestProject/Flow.lean)
-- `number-theory`: [`formalization/lean-aristotle/ramanujan_reversal/RequestProject/AbelIdentity.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/ramanujan_reversal/RequestProject/AbelIdentity.lean)
-- `number-theory`: [`formalization/lean-aristotle/ramanujan_reversal/RequestProject/Main.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/ramanujan_reversal/RequestProject/Main.lean)
-- `number-theory`: [`formalization/lean-aristotle/ramanujan_reversal/RequestProject/TreeSeries.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/ramanujan_reversal/RequestProject/TreeSeries.lean)
-- `optimization-numerical`: [`formalization/lean-aristotle/newton_inequality/RequestProject/Main.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/newton_inequality/RequestProject/Main.lean)
-- `optimization-numerical`: [`formalization/lean-aristotle/newton_inequality/RequestProject/NewtonInequality.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/newton_inequality/RequestProject/NewtonInequality.lean)
-- `optimization-numerical`: [`formalization/lean-mathlib-probe/NewtonInequality.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-mathlib-probe/NewtonInequality.lean)
-- `probability-statistics`: [`formalization/lean-aristotle/lp_retirement/RequestProject/GaussianDeriv.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/lp_retirement/RequestProject/GaussianDeriv.lean)
-- `probability-statistics`: [`formalization/lean-aristotle/lp_retirement/RequestProject/GaussianLP.lean`](https://github.com/judegomila/zeta-explorer/blob/65ff1aaf2f1ac93b25833643c6bfc9869c48b70d/formalization/lean-aristotle/lp_retirement/RequestProject/GaussianLP.lean)
+- `analysis`: [`formalization/lean-aristotle/burgers_heat_identity/RequestProject/BurgersHeat.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/burgers_heat_identity/RequestProject/BurgersHeat.lean)
+- `analysis`: [`formalization/lean-aristotle/burgers_heat_identity/RequestProject/Main.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/burgers_heat_identity/RequestProject/Main.lean)
+- `analysis`: [`formalization/lean-aristotle/entirelp_splice428/RequestProject/HeatTransfer.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/entirelp_splice428/RequestProject/HeatTransfer.lean)
+- `combinatorics`: [`formalization/lean-aristotle/permutation-calculus/antihermitian_strip/RequestProject/Main.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/permutation-calculus/antihermitian_strip/RequestProject/Main.lean)
+- `combinatorics`: [`formalization/lean-aristotle/permutation-calculus/five_shell_identity/RequestProject/FiveShell.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/permutation-calculus/five_shell_identity/RequestProject/FiveShell.lean)
+- `combinatorics`: [`formalization/lean-aristotle/permutation-calculus/five_shell_identity/RequestProject/Main.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/permutation-calculus/five_shell_identity/RequestProject/Main.lean)
+- `linear-representation`: [`formalization/lean-aristotle/shear_gram/RequestProject/Main.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/shear_gram/RequestProject/Main.lean)
+- `linear-representation`: [`formalization/lean-aristotle/shear_gram/RequestProject/ShearGram.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/shear_gram/RequestProject/ShearGram.lean)
+- `measure-dynamics`: [`formalization/lean-aristotle/flow_blindness/RequestProject/Main.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/flow_blindness/RequestProject/Main.lean)
+- `measure-dynamics`: [`formalization/lean-aristotle/trap_threshold/RequestProject/Flow.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/trap_threshold/RequestProject/Flow.lean)
+- `number-theory`: [`formalization/lean-aristotle/ramanujan_reversal/RequestProject/AbelIdentity.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/ramanujan_reversal/RequestProject/AbelIdentity.lean)
+- `number-theory`: [`formalization/lean-aristotle/ramanujan_reversal/RequestProject/Main.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/ramanujan_reversal/RequestProject/Main.lean)
+- `number-theory`: [`formalization/lean-aristotle/ramanujan_reversal/RequestProject/TreeSeries.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/ramanujan_reversal/RequestProject/TreeSeries.lean)
+- `optimization-numerical`: [`formalization/lean-aristotle/newton_inequality/RequestProject/Main.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/newton_inequality/RequestProject/Main.lean)
+- `optimization-numerical`: [`formalization/lean-aristotle/newton_inequality/RequestProject/NewtonInequality.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/newton_inequality/RequestProject/NewtonInequality.lean)
+- `optimization-numerical`: [`formalization/lean-mathlib-probe/NewtonInequality.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-mathlib-probe/NewtonInequality.lean)
+- `probability-statistics`: [`formalization/lean-aristotle/lp_retirement/RequestProject/GaussianDeriv.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/lp_retirement/RequestProject/GaussianDeriv.lean)
+- `probability-statistics`: [`formalization/lean-aristotle/lp_retirement/RequestProject/GaussianLP.lean`](https://github.com/judegomila/zeta-explorer/blob/e7cb0165a17ce0b090d6e929901ee5b2220aa118/formalization/lean-aristotle/lp_retirement/RequestProject/GaussianLP.lean)

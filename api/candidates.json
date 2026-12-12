@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-12T06:26:31Z",
+  "checked_at_utc": "2026-12-12T12:21:55Z",
   "lookback_days": 14,
-  "candidate_count": 27,
+  "candidate_count": 28,
   "candidates": [
     {
       "full_name": "agenticsnz/unsorry",
@@ -12,7 +12,7 @@
       "description": "Autonomous agents proving theorems in Lean 4 - SETI@Home but for maths proofs using LLMs. Git is the queue, the kernel is the gate, no sorry survives.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "reservoir_index",
-      "head_sha": "a25313f0674b6f63ce5f657e30fd47bddf98c8a9"
+      "head_sha": "e7f843cc597a9d39eb388de177cb4471bec5ff6d"
     },
     {
       "full_name": "AxiomMath/PrimeGapsLib",
@@ -125,17 +125,6 @@
       "head_sha": "4c0bcf2dd0d360f6eb899a58ff5e6579c27bc0bf"
     },
     {
-      "full_name": "Th0rgal/lean-native",
-      "html_url": "https://github.com/Th0rgal/lean-native",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-11T17:27:10Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "a6a012a184884ac2b6c3e8eff990ca1e167a2e71"
-    },
-    {
       "full_name": "jeffgurd888/thet-logos",
       "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
@@ -151,11 +140,22 @@
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T06:11:16Z",
+      "pushed_at": "2026-12-12T10:58:06Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "87fdb612b112b458d4f4debb0b59245accfff0e1"
+      "head_sha": "0d369db1f467bcabb9979c33f711eadce5aa28be"
+    },
+    {
+      "full_name": "Th0rgal/lean-native",
+      "html_url": "https://github.com/Th0rgal/lean-native",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T11:09:53Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "b393177b82659de01014e83f2f5b37c35ff841f2"
     },
     {
       "full_name": "LionSR/CertifiedGaps",
@@ -213,17 +213,6 @@
       "head_sha": "5d8c7ba274bd4877c326615eb013c3ac647444c2"
     },
     {
-      "full_name": "Th0rgal/lean-infer",
-      "html_url": "https://github.com/Th0rgal/lean-infer",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-11T12:18:14Z",
-      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "8ef3b506727b3b5146fea0764be4eea0ac56d5d4"
-    },
-    {
       "full_name": "lilalittle/asymmetric-tensor",
       "html_url": "https://github.com/lilalittle/asymmetric-tensor",
       "stars": 2,
@@ -268,6 +257,28 @@
       "head_sha": "6810100a8c732fb8682b33455ca6545add174c77"
     },
     {
+      "full_name": "djsaunde/tilecert",
+      "html_url": "https://github.com/djsaunde/tilecert",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T10:02:13Z",
+      "description": "Lean 4 verifier and static analyzer for GPU memory layouts, swizzles, descriptors, PTX, AMDGPU, and Triton TTGIR",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "f63983d6e891da83494bf8a39748599c7697572b"
+    },
+    {
+      "full_name": "Th0rgal/lean-infer",
+      "html_url": "https://github.com/Th0rgal/lean-infer",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T12:08:12Z",
+      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "91b645351431bb5ded7e489adab74d7d622dfc19"
+    },
+    {
       "full_name": "KellyJDavis/RiemannHypothesis",
       "html_url": "https://github.com/KellyJDavis/RiemannHypothesis",
       "stars": 1,
@@ -300,14 +311,14 @@
       "html_url": "https://github.com/schlafly1/mathsearch",
       "stars": 0,
       "default_branch": "master",
-      "pushed_at": "2026-12-09T17:51:17Z",
+      "pushed_at": "2026-12-12T07:23:39Z",
       "description": "verdict: is this theorem proved in Lean? Searches PaperLib, Mathlib and formal-papers; reports PROVED / CONDITIONAL / FALSE / UNKNOWN with axiom checks",
       "suggested_domain": "tactics-meta-infrastructure",
       "discovery_source": "lean_zulip",
       "zulip_channel": "Machine Learning for Theorem Proving",
       "zulip_topic": "tool for searching lean theorems",
       "zulip_mentions": 1,
-      "head_sha": "010d79a8ad12a8b1f5e2016d9477f89122e179e3"
+      "head_sha": "436279cad03bbe999408beae88e777c136195779"
     }
   ]
 }

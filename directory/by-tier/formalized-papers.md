@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `86` | **Total Formal Files:** `435,691`
+- **Repositories:** `86` | **Total Formal Files:** `435,749`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -29,7 +29,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`Apsiape/explicit-game-exponential-entanglement`](../by-repo/Apsiape__explicit-game-exponential-entanglement.md) | `lean4` | `curated` | 727 | `tactics-meta-infrastructure` | `238e4c2a7b` |
 | [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | `lean4` | `community` | 726 | `formalized-papers-general` | `995836181b` |
 | [`google-deepmind/formal-papers-2010`](../by-repo/google-deepmind__formal-papers-2010.md) | `lean4` | `community` | 659 | `formalized-papers-general` | `d8b2ba32c2` |
-| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 643 | `tactics-meta-infrastructure` | `09f3af25f1` |
+| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 651 | `tactics-meta-infrastructure` | `395188019c` |
 | [`google-deepmind/formal-papers-2009`](../by-repo/google-deepmind__formal-papers-2009.md) | `lean4` | `community` | 489 | `formalized-papers-general` | `718bb52956` |
 | [`Apsiape/perfect-play-arithmetical-hierarchy`](../by-repo/Apsiape__perfect-play-arithmetical-hierarchy.md) | `lean4` | `curated` | 480 | `tactics-meta-infrastructure` | `b4bf52f9c9` |
 | [`google-deepmind/formal-papers-2011`](../by-repo/google-deepmind__formal-papers-2011.md) | `lean4` | `community` | 454 | `formalized-papers-general` | `d434bb9af4` |
@@ -38,8 +38,8 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | `lean4` | `curated` | 335 | `theoretical-physics-quantum-gravity` | `7768136b2e` |
 | [`Apsiape/fixed-noise-ergodicity`](../by-repo/Apsiape__fixed-noise-ergodicity.md) | `lean4` | `curated` | 322 | `measure-dynamics` | `7d7eeb1aa7` |
 | [`google-deepmind/formal-papers-2008`](../by-repo/google-deepmind__formal-papers-2008.md) | `lean4` | `community` | 314 | `formalized-papers-general` | `4de6cb4f96` |
+| [`Apsiape/robust-spectral-gap-undecidability`](../by-repo/Apsiape__robust-spectral-gap-undecidability.md) | `lean4` | `curated` | 260 | `theoretical-physics-quantum-gravity` | `e3e6a50717` |
 | [`apgoucher/z2_eq_bm4`](../by-repo/apgoucher__z2_eq_bm4.md) | `lean4` | `curated` | 217 | `logic-foundations` | `9bd7bb00bf` |
-| [`Apsiape/robust-spectral-gap-undecidability`](../by-repo/Apsiape__robust-spectral-gap-undecidability.md) | `lean4` | `curated` | 210 | `algebra` | `6cbf1b96a0` |
 | [`Apsiape/kaplansky-conjectures-hyperbolic-groups`](../by-repo/Apsiape__kaplansky-conjectures-hyperbolic-groups.md) | `lean4` | `curated` | 199 | `tactics-meta-infrastructure` | `a3b05d9107` |
 | [`Apsiape/configuration-lamps`](../by-repo/Apsiape__configuration-lamps.md) | `lean4` | `curated` | 134 | `tactics-meta-infrastructure` | `f49330463f` |
 | [`leansolving/count-catcher`](../by-repo/leansolving__count-catcher.md) | `lean4` | `curated` | 103 | `tactics-meta-infrastructure` | `d2f6db13e1` |

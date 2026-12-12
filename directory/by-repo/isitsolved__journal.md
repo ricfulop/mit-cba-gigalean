@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/isitsolved/journal
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b98423265679e36e7823c27e48b29699141d3dfd`
-- **Formal Proof Files:** `465` (out of `4,947` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/isitsolved__journal.jsonl.gz` (12.7 KB)
-- **Upstream Git Size:** `229.59 MB` | **Stars:** `0` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T15:05:05Z`
+- **Pinned Commit (`main`):** `77b19dbcd30021e351aeb599bc8c2283e4815ebe`
+- **Formal Proof Files:** `470` (out of `5,075` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/isitsolved__journal.jsonl.gz` (12.9 KB)
+- **Upstream Git Size:** `239.73 MB` | **Stars:** `0` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T07:44:14Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -18,14 +18,14 @@ python3 scripts/gigalean.py fetch isitsolved/journal --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`combinatorics`](../by-domain/combinatorics.md) | 324 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 328 |
 | [`number-theory`](../by-domain/number-theory.md) | 52 |
 | [`algebra`](../by-domain/algebra.md) | 33 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 21 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 17 |
 | [`analysis`](../by-domain/analysis.md) | 10 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 4 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 3 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 3 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 2 |
 
 ## Top Subareas
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch isitsolved/journal --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`papers/iis-2611-00033v3-every-balanced-boolean-function-in-2n-8-variables-has/code/block-1.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00033v3-every-balanced-boolean-function-in-2n-8-variables-has/code/block-1.lean)
-- `algebra`: [`papers/iis-2611-00081-polynomial-hirsch-source-level-statement-match-and-queued/code/block-1.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00081-polynomial-hirsch-source-level-statement-match-and-queued/code/block-1.lean)
-- `algebra`: [`papers/iis-2611-00087-statement-check-of-openai-s-lean-disproof-of-the-polynomial/code/block-1.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00087-statement-check-of-openai-s-lean-disproof-of-the-polynomial/code/block-1.lean)
-- `algebraic-geometry`: [`papers/iis-2612-00584-many-nearby-semiprimes-with-one-divisor-sum-in-short/files/Erdos824Fibers.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2612-00584-many-nearby-semiprimes-with-one-divisor-sum-in-short/files/Erdos824Fibers.lean)
-- `algebraic-geometry`: [`papers/iis-2612-00920-lean-audit-of-erdo-s-824-equal-divisor-sums-lean4-6280393/code/block-3.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2612-00920-lean-audit-of-erdo-s-824-equal-divisor-sums-lean4-6280393/code/block-3.lean)
-- `algebraic-geometry`: [`papers/iis-2612-00957-the-decimal-divisor-sum-of-16450-no-second-solution-with-at/files/DecimalColumn.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2612-00957-the-decimal-divisor-sum-of-16450-no-second-solution-with-at/files/DecimalColumn.lean)
-- `analysis`: [`papers/iis-2611-00069-statement-check-of-openai-s-lean-navier-stokes-breakdown/code/block-1.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00069-statement-check-of-openai-s-lean-navier-stokes-breakdown/code/block-1.lean)
-- `analysis`: [`papers/iis-2611-00097-forced-navier-stokes-c-and-d-at-f9e8bc5-independent-proof/code/block-1.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00097-forced-navier-stokes-c-and-d-at-f9e8bc5-independent-proof/code/block-1.lean)
-- `analysis`: [`papers/iis-2611-00145-independent-desk-source-rebuild-accepts-both-forced-navier/code/block-1.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00145-independent-desk-source-rebuild-accepts-both-forced-navier/code/block-1.lean)
-- `combinatorics`: [`papers/iis-2611-00068-statement-check-of-the-lean-vp-vnp-releases-anthropic-s-and/code/block-1.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00068-statement-check-of-the-lean-vp-vnp-releases-anthropic-s-and/code/block-1.lean)
-- `combinatorics`: [`papers/iis-2611-00068-statement-check-of-the-lean-vp-vnp-releases-anthropic-s-and/code/block-2.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00068-statement-check-of-the-lean-vp-vnp-releases-anthropic-s-and/code/block-2.lean)
-- `combinatorics`: [`papers/iis-2611-00070-long-list-audit-of-six-mathoverflow-entries-icosahedron/code/block-1.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00070-long-list-audit-of-six-mathoverflow-entries-icosahedron/code/block-1.lean)
-- `linear-representation`: [`papers/iis-2611-00101-matrix-multiplication-exponent-9-4-exact-source-targets-and/code/block-1.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00101-matrix-multiplication-exponent-9-4-exact-source-targets-and/code/block-1.lean)
-- `linear-representation`: [`papers/iis-2611-00101-matrix-multiplication-exponent-9-4-exact-source-targets-and/code/block-2.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00101-matrix-multiplication-exponent-9-4-exact-source-targets-and/code/block-2.lean)
-- `linear-representation`: [`papers/iis-2611-00101-matrix-multiplication-exponent-9-4-exact-source-targets-and/code/block-3.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00101-matrix-multiplication-exponent-9-4-exact-source-targets-and/code/block-3.lean)
-- `number-theory`: [`papers/iis-2611-00011v3-an-unconditional-prime-race-for-cube-roots-of-two-through/files/PrimeRace.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00011v3-an-unconditional-prime-race-for-cube-roots-of-two-through/files/PrimeRace.lean)
-- `number-theory`: [`papers/iis-2611-00011v3-an-unconditional-prime-race-for-cube-roots-of-two-through/files/PrimeRaceZeroBudget.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00011v3-an-unconditional-prime-race-for-cube-roots-of-two-through/files/PrimeRaceZeroBudget.lean)
-- `number-theory`: [`papers/iis-2611-00014v4-an-unconditional-prime-race-for-cube-roots-of-two-through/files/PrimeRace.lean`](https://github.com/isitsolved/journal/blob/b98423265679e36e7823c27e48b29699141d3dfd/papers/iis-2611-00014v4-an-unconditional-prime-race-for-cube-roots-of-two-through/files/PrimeRace.lean)
+- `algebra`: [`papers/iis-2611-00033v3-every-balanced-boolean-function-in-2n-8-variables-has/code/block-1.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00033v3-every-balanced-boolean-function-in-2n-8-variables-has/code/block-1.lean)
+- `algebra`: [`papers/iis-2611-00081-polynomial-hirsch-source-level-statement-match-and-queued/code/block-1.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00081-polynomial-hirsch-source-level-statement-match-and-queued/code/block-1.lean)
+- `algebra`: [`papers/iis-2611-00087-statement-check-of-openai-s-lean-disproof-of-the-polynomial/code/block-1.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00087-statement-check-of-openai-s-lean-disproof-of-the-polynomial/code/block-1.lean)
+- `algebraic-geometry`: [`papers/iis-2612-00584-many-nearby-semiprimes-with-one-divisor-sum-in-short/files/Erdos824Fibers.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2612-00584-many-nearby-semiprimes-with-one-divisor-sum-in-short/files/Erdos824Fibers.lean)
+- `algebraic-geometry`: [`papers/iis-2612-00920-lean-audit-of-erdo-s-824-equal-divisor-sums-lean4-6280393/code/block-3.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2612-00920-lean-audit-of-erdo-s-824-equal-divisor-sums-lean4-6280393/code/block-3.lean)
+- `algebraic-geometry`: [`papers/iis-2612-00957-the-decimal-divisor-sum-of-16450-no-second-solution-with-at/files/DecimalColumn.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2612-00957-the-decimal-divisor-sum-of-16450-no-second-solution-with-at/files/DecimalColumn.lean)
+- `analysis`: [`papers/iis-2611-00069-statement-check-of-openai-s-lean-navier-stokes-breakdown/code/block-1.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00069-statement-check-of-openai-s-lean-navier-stokes-breakdown/code/block-1.lean)
+- `analysis`: [`papers/iis-2611-00097-forced-navier-stokes-c-and-d-at-f9e8bc5-independent-proof/code/block-1.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00097-forced-navier-stokes-c-and-d-at-f9e8bc5-independent-proof/code/block-1.lean)
+- `analysis`: [`papers/iis-2611-00145-independent-desk-source-rebuild-accepts-both-forced-navier/code/block-1.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00145-independent-desk-source-rebuild-accepts-both-forced-navier/code/block-1.lean)
+- `combinatorics`: [`papers/iis-2611-00068-statement-check-of-the-lean-vp-vnp-releases-anthropic-s-and/code/block-1.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00068-statement-check-of-the-lean-vp-vnp-releases-anthropic-s-and/code/block-1.lean)
+- `combinatorics`: [`papers/iis-2611-00068-statement-check-of-the-lean-vp-vnp-releases-anthropic-s-and/code/block-2.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00068-statement-check-of-the-lean-vp-vnp-releases-anthropic-s-and/code/block-2.lean)
+- `combinatorics`: [`papers/iis-2611-00070-long-list-audit-of-six-mathoverflow-entries-icosahedron/code/block-1.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00070-long-list-audit-of-six-mathoverflow-entries-icosahedron/code/block-1.lean)
+- `linear-representation`: [`papers/iis-2611-00101-matrix-multiplication-exponent-9-4-exact-source-targets-and/code/block-1.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00101-matrix-multiplication-exponent-9-4-exact-source-targets-and/code/block-1.lean)
+- `linear-representation`: [`papers/iis-2611-00101-matrix-multiplication-exponent-9-4-exact-source-targets-and/code/block-2.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00101-matrix-multiplication-exponent-9-4-exact-source-targets-and/code/block-2.lean)
+- `linear-representation`: [`papers/iis-2611-00101-matrix-multiplication-exponent-9-4-exact-source-targets-and/code/block-3.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00101-matrix-multiplication-exponent-9-4-exact-source-targets-and/code/block-3.lean)
+- `number-theory`: [`papers/iis-2611-00011v3-an-unconditional-prime-race-for-cube-roots-of-two-through/files/PrimeRace.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00011v3-an-unconditional-prime-race-for-cube-roots-of-two-through/files/PrimeRace.lean)
+- `number-theory`: [`papers/iis-2611-00011v3-an-unconditional-prime-race-for-cube-roots-of-two-through/files/PrimeRaceZeroBudget.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00011v3-an-unconditional-prime-race-for-cube-roots-of-two-through/files/PrimeRaceZeroBudget.lean)
+- `number-theory`: [`papers/iis-2611-00014v4-an-unconditional-prime-race-for-cube-roots-of-two-through/files/PrimeRace.lean`](https://github.com/isitsolved/journal/blob/77b19dbcd30021e351aeb599bc8c2283e4815ebe/papers/iis-2611-00014v4-an-unconditional-prime-race-for-cube-roots-of-two-through/files/PrimeRace.lean)
