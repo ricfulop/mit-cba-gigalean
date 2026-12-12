@@ -18,7 +18,8 @@ primary_region = "iad"
   GIGALEAN_PROFILES_DB = "/data/gigalean_profiles.db"
   GIGALEAN_SUBMISSIONS_DIR = "/data/submissions/pending"
   GIGALEAN_AUTO_SYNC_DECLS = "1"
-  GIGALEAN_AUTO_SYNC_WORKERS = "2"
+  GIGALEAN_AUTO_SYNC_WORKERS = "1"
+  GIGALEAN_AUTO_SYNC_IO_MIBPS = "20"
   GIGALEAN_AUTO_SYNC_STARTUP_DELAY_SEC = "15"
   GIGALEAN_AUTO_SYNC_CLONE_TIMEOUT = "900"
   GIGALEAN_RATE_LIMIT_ENABLED = "1"
@@ -64,6 +65,6 @@ primary_region = "iad"
     path = "/api/v1/health"
 
 [[vm]]
-  cpu_kind = "shared"
+  cpu_kind = "performance"
   cpus = 2
   memory_mb = 4096

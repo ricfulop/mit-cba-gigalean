@@ -74,3 +74,18 @@ def test_decl_autosync_manager_single_leader_and_clean_stop(tmp_path: Path, monk
     finally:
         mgr1.stop()
         mgr2.stop()
+
+
+def test_sync_io_group_targets_only_child_and_data_device(tmp_path):
+    import os
+    from scripts.build_decl_index import _limit_sync_io
+
+    db = tmp_path / "decls.db"
+    _limit_sync_io(db, 20, controller=tmp_path)
+    group = tmp_path / "gigalean-sync"
+    device = tmp_path.stat().st_dev
+    for direction in ("read", "write"):
+        assert (group / f"blkio.throttle.{direction}_bps_device").read_text() == (
+            f"{os.major(device)}:{os.minor(device)} 20971520"
+        )
+    assert (group / "cgroup.procs").read_text() == str(os.getpid())

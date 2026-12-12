@@ -1199,6 +1199,7 @@ class GigaLeanLoogleEngine:
             # Keep rows and their repo_state pins together across concurrent incremental updates.
             conn.execute("BEGIN")
             conn.set_progress_handler(lambda: 1 if time.monotonic() > deadline_mono else 0, 10000)
+            name_complete = False
             if name_tokens:
                 name_match_parts = [f"({' AND '.join(name_tokens[:4])})", *filter_match_parts]
                 name_clauses = ["decls_fts MATCH ?", *clauses[1 if match_parts else 0 :]]
@@ -1210,17 +1211,22 @@ class GigaLeanLoogleEngine:
                     LIMIT ?
                 """
                 try:
-                    for r in conn.execute(name_sql, name_params):
+                    fetched = 0
+                    for fetched, r in enumerate(conn.execute(name_sql, name_params), 1):
                         rk = (r[5], r[6], r[0], int(r[8] or 1))
                         if rk not in seen_row_keys:
                             seen_row_keys.add(rk)
                             rows.append(r)
+                    name_complete = fetched < name_params[-1]
                 except sqlite3.OperationalError:
                     pass
             # Avoid a second, broad signature search for an exact scoped name.
             exact = repo and quoted_name and any(
                 r[0] == quoted_name[1] or r[0].endswith("." + quoted_name[1]) for r in rows
             )
+            identifier = query.strip()
+            if repo and limit == 1 and name_complete and parsed["constants"] == [identifier]:
+                exact = any(r[0] == identifier for r in rows)
             try:
                 for r in (() if exact else conn.execute(sql, params)):
                     rk = (r[5], r[6], r[0], int(r[8] or 1))
@@ -1233,7 +1239,13 @@ class GigaLeanLoogleEngine:
             has_repo_state = conn.execute(
                 "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'repo_state'"
             ).fetchone()
-            indexed_shas = dict(conn.execute("SELECT repo, head_sha FROM repo_state")) if has_repo_state else {}
+            indexed_shas = {}
+            if has_repo_state:
+                pins = "SELECT repo, head_sha FROM repo_state"
+                if repo:
+                    indexed_shas = dict(conn.execute(pins + " WHERE repo = ?", (repo,)))
+                else:
+                    indexed_shas = dict(conn.execute(pins))
 
         repo_map = self.repo_map()
         scored: list[tuple[float, dict[str, Any]]] = []

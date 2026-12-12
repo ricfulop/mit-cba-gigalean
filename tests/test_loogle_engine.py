@@ -222,3 +222,46 @@ def test_pattern_to_regex_no_redos_on_consecutive_wildcards() -> None:
     assert hit is None
     assert elapsed_ms < 50.0, f"Wildcard regex took too long: {elapsed_ms:.1f} ms"
     assert _pattern_to_regex("_ _ Foo _").search("bar Foo baz") is not None
+
+
+def test_scoped_exact_constant_skips_only_redundant_fts(tmp_path, monkeypatch):
+    import sqlite3
+
+    repo = "org/test"
+    db = tmp_path / "index.db"
+    rows = extract_lean_declarations(
+        "theorem Nat.add_comm : True := trivial\n"
+        "def uses : Nat.add_comm := by sorry\n"
+        "def another : Nat.other := by sorry\n",
+        repo=repo, rel_path="Test.lean", domain="algebra",
+    )
+    upsert_repo_decls(db, repo, "pin", 1, rows)
+    engine = GigaLeanLoogleEngine(tmp_path, db_path=db)
+    connect = sqlite3.connect
+    sql = []
+
+    def traced(*args, **kwargs):
+        conn = connect(*args, **kwargs)
+        conn.set_trace_callback(sql.append)
+        return conn
+
+    monkeypatch.setattr(sqlite3, "connect", traced)
+
+    def search(q, **opts):
+        sql.clear()
+        hits = engine.search_local_decls(q, **{"repo": repo, "limit": 1, **opts})
+        queries = [s for s in sql if "WHERE decls_fts MATCH" in s]
+        return [h["name"] for h in hits], len(queries)
+
+    assert search("Nat.add_comm") == (["Nat.add_comm"], 1)
+    assert search('"Nat.add_comm"') == (["Nat.add_comm"], 1)
+    assert search("Nat.add_comm", limit=2) == (["Nat.add_comm", "uses"], 2)
+    assert search("Nat.add_comm", repo=None)[1] == 2
+    assert search("Nat.add_comm", kind="def") == (["uses"], 2)
+    assert search("Nat.add_comm", domain="other") == ([], 2)
+    assert search("Nat.other") == (["another"], 2)
+    assert search("Nat.add_comm, |- Nat.add_comm") == (["uses"], 2)
+
+    crowded = [dict(rows[0], n=f"Other{i}.add_comm") for i in range(150)]
+    upsert_repo_decls(db, repo, "next", 1, rows + crowded)
+    assert search("Nat.add_comm") == (["Nat.add_comm"], 2)

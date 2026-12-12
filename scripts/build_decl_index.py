@@ -287,6 +287,18 @@ def _cleanup_stale_tmp_clones() -> int:
     return removed
 
 
+def _limit_sync_io(db_path: Path, mibps: int, controller: Path = Path("/sys/fs/cgroup/blkio")) -> None:
+    """Cap the Fly sync process and its descendants on the declaration volume only."""
+    device = db_path.parent.stat().st_dev
+    rule = f"{os.major(device)}:{os.minor(device)} {mibps * 1024 * 1024}"
+    group = controller / "gigalean-sync"
+    group.mkdir(exist_ok=True)
+    for direction in ("read", "write"):
+        (group / f"blkio.throttle.{direction}_bps_device").write_text(rule)
+    (group / "cgroup.procs").write_text(str(os.getpid()))
+    print(f"[autosync] Limited volume reads and writes to {mibps} MiB/s each", flush=True)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build GigaLean Lean 4 declaration & type-signature index.")
     parser.add_argument("--root", type=Path, default=REPO_ROOT)
@@ -306,6 +318,10 @@ def main() -> None:
             os.nice(args.nice)
         except OSError:
             pass
+    if args.nice > 0 and args.db_path:
+        mibps = int(os.environ.get("GIGALEAN_AUTO_SYNC_IO_MIBPS", "0"))
+        if mibps > 0:
+            _limit_sync_io(args.db_path.resolve(), mibps)
     if args.clean_tmp:
         cleaned = _cleanup_stale_tmp_clones()
         if cleaned:
