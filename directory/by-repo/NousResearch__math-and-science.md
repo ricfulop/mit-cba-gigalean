@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/NousResearch/math-and-science
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `af6482de4ae768cb22ff3fe4e5f168b7066652eb`
-- **Formal Proof Files:** `3,088` (out of `3,457` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/NousResearch__math-and-science.jsonl.gz` (35.3 KB)
-- **Upstream Git Size:** `23.58 MB` | **Stars:** `85` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T02:36:09Z`
+- **Pinned Commit (`main`):** `0cd09ee741e400dbb8fa2f08b53485259d3eca32`
+- **Formal Proof Files:** `3,096` (out of `3,486` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/NousResearch__math-and-science.jsonl.gz` (35.4 KB)
+- **Upstream Git Size:** `26.56 MB` | **Stars:** `109` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T20:11:04Z`
 - **Notes:** Nous Research machine-checked Lean 4 formalizations across 11 math & science research projects (deterministic factoring, spectral Turan/Wegner bounds, instanton symbols, Clifford+T synthesis), released with Hermes Proof Finder.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch NousResearch/math-and-science --dest .cache/ch
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 3,088 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 3,096 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
@@ -33,9 +33,10 @@ python3 scripts/gigalean.py fetch NousResearch/math-and-science --dest .cache/ch
 | `tactics-meta-infrastructure` | `primal_dual_clifford_t` | 52 |
 | `tactics-meta-infrastructure` | `post_seth_attention_spread_barrier` | 27 |
 | `tactics-meta-infrastructure` | `rendezvous_k_sets` | 24 |
+| `tactics-meta-infrastructure` | `nikolaevskiy_steady_roll_instability` | 8 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`classical_instanton_symbols/lean/Challenge.lean`](https://github.com/NousResearch/math-and-science/blob/af6482de4ae768cb22ff3fe4e5f168b7066652eb/classical_instanton_symbols/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`classical_instanton_symbols/lean/src/Lemmas/AIII2Witnesses.lean`](https://github.com/NousResearch/math-and-science/blob/af6482de4ae768cb22ff3fe4e5f168b7066652eb/classical_instanton_symbols/lean/src/Lemmas/AIII2Witnesses.lean)
-- `tactics-meta-infrastructure`: [`classical_instanton_symbols/lean/src/Lemmas/AIII3Witnesses.lean`](https://github.com/NousResearch/math-and-science/blob/af6482de4ae768cb22ff3fe4e5f168b7066652eb/classical_instanton_symbols/lean/src/Lemmas/AIII3Witnesses.lean)
+- `tactics-meta-infrastructure`: [`classical_instanton_symbols/lean/Challenge.lean`](https://github.com/NousResearch/math-and-science/blob/0cd09ee741e400dbb8fa2f08b53485259d3eca32/classical_instanton_symbols/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`classical_instanton_symbols/lean/src/Lemmas/AIII2Witnesses.lean`](https://github.com/NousResearch/math-and-science/blob/0cd09ee741e400dbb8fa2f08b53485259d3eca32/classical_instanton_symbols/lean/src/Lemmas/AIII2Witnesses.lean)
+- `tactics-meta-infrastructure`: [`classical_instanton_symbols/lean/src/Lemmas/AIII3Witnesses.lean`](https://github.com/NousResearch/math-and-science/blob/0cd09ee741e400dbb8fa2f08b53485259d3eca32/classical_instanton_symbols/lean/src/Lemmas/AIII3Witnesses.lean)
