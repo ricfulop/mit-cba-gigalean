@@ -1,7 +1,7 @@
 {
   "analysis": {
     "label": "Analysis & PDEs",
-    "formal_files": 105180,
+    "formal_files": 105182,
     "repos": [
       {
         "repo": "lean-dojo/BlowupZoo",
@@ -97,7 +97,7 @@
       },
       {
         "repo": "the-omega-institute/trureturing",
-        "count": 1789,
+        "count": 1791,
         "shards": [
           "index/repos/the-omega-institute__trureturing__part01.jsonl.gz",
           "index/repos/the-omega-institute__trureturing__part02.jsonl.gz"
@@ -2353,7 +2353,7 @@
   },
   "algebra": {
     "label": "Algebra, Rings, Groups & Fields",
-    "formal_files": 356892,
+    "formal_files": 356895,
     "repos": [
       {
         "repo": "AxiomMath/CFSG",
@@ -2466,7 +2466,7 @@
       },
       {
         "repo": "kim-em/hex-dev",
-        "count": 4076,
+        "count": 4079,
         "shards": [
           "index/repos/kim-em__hex-dev.jsonl.gz"
         ]
@@ -5932,7 +5932,7 @@
   },
   "number-theory": {
     "label": "Number Theory",
-    "formal_files": 173183,
+    "formal_files": 173185,
     "repos": [
       {
         "repo": "anthropics/fermats-last-theorem",
@@ -8115,6 +8115,13 @@
         ]
       },
       {
+        "repo": "ChironTheCentaur/rh-lab-refactorable-numbers",
+        "count": 2,
+        "shards": [
+          "index/repos/ChironTheCentaur__rh-lab-refactorable-numbers.jsonl.gz"
+        ]
+      },
+      {
         "repo": "Clap-lang/clap-lean",
         "count": 2,
         "shards": [
@@ -9161,7 +9168,7 @@
   },
   "probability-statistics": {
     "label": "Probability & Statistics",
-    "formal_files": 41186,
+    "formal_files": 41187,
     "repos": [
       {
         "repo": "LeanPool/lean-pool",
@@ -10930,6 +10937,13 @@
         ]
       },
       {
+        "repo": "ChironTheCentaur/rh-lab-refactorable-numbers",
+        "count": 1,
+        "shards": [
+          "index/repos/ChironTheCentaur__rh-lab-refactorable-numbers.jsonl.gz"
+        ]
+      },
+      {
         "repo": "ChironTheCentaur/rh-lab-robin-lagarias",
         "count": 1,
         "shards": [
@@ -11374,11 +11388,11 @@
   },
   "combinatorics": {
     "label": "Combinatorics & Graph Theory",
-    "formal_files": 124802,
+    "formal_files": 124818,
     "repos": [
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 34861,
+        "count": 34875,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -13548,6 +13562,13 @@
         ]
       },
       {
+        "repo": "XLHsy/palomar-erdos-1048",
+        "count": 2,
+        "shards": [
+          "index/repos/XLHsy__palomar-erdos-1048.jsonl.gz"
+        ]
+      },
+      {
         "repo": "adomani/MA4N1_Theorem_proving_with_Lean",
         "count": 2,
         "shards": [
@@ -14407,7 +14428,7 @@
   },
   "geometry-topology": {
     "label": "Geometry & Topology",
-    "formal_files": 86738,
+    "formal_files": 86743,
     "repos": [
       {
         "repo": "qinz1yang/differential-geometry",
@@ -14517,7 +14538,7 @@
       },
       {
         "repo": "the-omega-institute/trureturing",
-        "count": 1815,
+        "count": 1820,
         "shards": [
           "index/repos/the-omega-institute__trureturing__part01.jsonl.gz",
           "index/repos/the-omega-institute__trureturing__part02.jsonl.gz"
@@ -16481,7 +16502,7 @@
   },
   "algebraic-geometry": {
     "label": "Algebraic Geometry & Commutative Algebra",
-    "formal_files": 194931,
+    "formal_files": 194942,
     "repos": [
       {
         "repo": "CocoSgt/riemann-hypothesis-lean",
@@ -16588,7 +16609,7 @@
       },
       {
         "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
-        "count": 366,
+        "count": 377,
         "shards": [
           "index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz"
         ]
@@ -17514,7 +17535,7 @@
   },
   "linear-representation": {
     "label": "Linear Algebra & Representation Theory",
-    "formal_files": 60028,
+    "formal_files": 60029,
     "repos": [
       {
         "repo": "Qiuzhen-CFSG/CFSG",
@@ -17680,7 +17701,7 @@
       },
       {
         "repo": "the-omega-institute/trureturing",
-        "count": 428,
+        "count": 429,
         "shards": [
           "index/repos/the-omega-institute__trureturing__part01.jsonl.gz",
           "index/repos/the-omega-institute__trureturing__part02.jsonl.gz"
@@ -26003,7 +26024,7 @@
   },
   "information-game-theory": {
     "label": "Information Theory & Game Theory",
-    "formal_files": 16205,
+    "formal_files": 16206,
     "repos": [
       {
         "repo": "AxiomMath/CFSG",
@@ -26256,7 +26277,7 @@
       },
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 76,
+        "count": 77,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -27705,7 +27726,7 @@
   },
   "computer-science-verification": {
     "label": "Computer Science, Complexity & Verification",
-    "formal_files": 261702,
+    "formal_files": 261720,
     "repos": [
       {
         "repo": "VladimirReshetnikov/ProveIt",
@@ -27729,7 +27750,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 14018,
+        "count": 14035,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -27860,7 +27881,7 @@
       },
       {
         "repo": "google/anneal",
-        "count": 1264,
+        "count": 1265,
         "shards": [
           "index/repos/google__anneal.jsonl.gz"
         ]
@@ -32662,11 +32683,11 @@
   },
   "open-conjectures": {
     "label": "Open Mathematical Conjectures",
-    "formal_files": 115244,
+    "formal_files": 115368,
     "repos": [
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 104730,
+        "count": 104829,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -32807,6 +32828,13 @@
         "count": 25,
         "shards": [
           "index/repos/ChironTheCentaur__rh-lab-erdos50.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "ChironTheCentaur/rh-lab-refactorable-numbers",
+        "count": 25,
+        "shards": [
+          "index/repos/ChironTheCentaur__rh-lab-refactorable-numbers.jsonl.gz"
         ]
       },
       {
@@ -33030,7 +33058,7 @@
   },
   "formalized-papers-general": {
     "label": "Formalized Research Papers (General / Multi-Domain)",
-    "formal_files": 461836,
+    "formal_files": 461838,
     "repos": [
       {
         "repo": "AxiomMath/LeanEval-solutions",
@@ -34236,6 +34264,13 @@
         ]
       },
       {
+        "repo": "aeyakovenko/percolator-lean",
+        "count": 106,
+        "shards": [
+          "index/repos/aeyakovenko__percolator-lean.jsonl.gz"
+        ]
+      },
+      {
         "repo": "kim-em/lean-zip",
         "count": 106,
         "shards": [
@@ -34254,13 +34289,6 @@
         "count": 105,
         "shards": [
           "index/repos/leanprover-community__lean-auto.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "aeyakovenko/percolator-lean",
-        "count": 104,
-        "shards": [
-          "index/repos/aeyakovenko__percolator-lean.jsonl.gz"
         ]
       },
       {
@@ -37785,7 +37813,7 @@
   },
   "tactics-meta-infrastructure": {
     "label": "Tactics, Meta-Programming & Core Infrastructure",
-    "formal_files": 541485,
+    "formal_files": 541572,
     "repos": [
       {
         "repo": "openai/math",
@@ -37984,7 +38012,7 @@
       },
       {
         "repo": "Broyojo/python-formalization",
-        "count": 1961,
+        "count": 1969,
         "shards": [
           "index/repos/Broyojo__python-formalization.jsonl.gz"
         ]
@@ -38230,17 +38258,17 @@
         ]
       },
       {
+        "repo": "vjeux/slean",
+        "count": 415,
+        "shards": [
+          "index/repos/vjeux__slean.jsonl.gz"
+        ]
+      },
+      {
         "repo": "Apsiape/uncomputable-dimension-exponent",
         "count": 411,
         "shards": [
           "index/repos/Apsiape__uncomputable-dimension-exponent.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "vjeux/slean",
-        "count": 411,
-        "shards": [
-          "index/repos/vjeux__slean.jsonl.gz"
         ]
       },
       {
@@ -38661,17 +38689,17 @@
         ]
       },
       {
+        "repo": "FromOceans/counting-unlabeled-graphs",
+        "count": 96,
+        "shards": [
+          "index/repos/FromOceans__counting-unlabeled-graphs.jsonl.gz"
+        ]
+      },
+      {
         "repo": "thriller1982/edge-maximal-hypertree",
         "count": 95,
         "shards": [
           "index/repos/thriller1982__edge-maximal-hypertree.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "FromOceans/counting-unlabeled-graphs",
-        "count": 94,
-        "shards": [
-          "index/repos/FromOceans__counting-unlabeled-graphs.jsonl.gz"
         ]
       },
       {
@@ -38785,6 +38813,13 @@
         "count": 75,
         "shards": [
           "index/repos/tuxxy__sqdh-list-research.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "agupta/effective-approximate-groups",
+        "count": 73,
+        "shards": [
+          "index/repos/agupta__effective-approximate-groups.jsonl.gz"
         ]
       },
       {
@@ -43614,11 +43649,11 @@
   },
   "hardware-circuits-zk": {
     "label": "Hardware, Circuit Design & ZK Systems",
-    "formal_files": 25684,
+    "formal_files": 25700,
     "repos": [
       {
         "repo": "SlopDotCash/proximityprize",
-        "count": 6432,
+        "count": 6438,
         "shards": [
           "index/repos/SlopDotCash__proximityprize.jsonl.gz"
         ]
@@ -43653,7 +43688,7 @@
       },
       {
         "repo": "Verified-zkEVM/ArkLib",
-        "count": 982,
+        "count": 992,
         "shards": [
           "index/repos/Verified-zkEVM__ArkLib.jsonl.gz"
         ]
