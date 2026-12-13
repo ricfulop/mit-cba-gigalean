@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vjeux/lean-bench
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `42220cee241e15f88c8c58d6dbbe191274fe109f`
+- **Pinned Commit (`main`):** `6012077d16d26bee285cc47a2d1e13146daee0bf`
 - **Formal Proof Files:** `741` (out of `1,120` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vjeux__lean-bench.jsonl.gz` (12.4 KB)
-- **Upstream Git Size:** `4.98 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T15:13:24Z`
+- **Upstream Git Size:** `4.99 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T23:21:44Z`
 - **Notes:** Performance benchmark suite for Lean 4 toolchains across 20 Lean programs.
 
 ## Agent Commands
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch vjeux/lean-bench --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`build/ModulePkg/ModulePkg.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/build/ModulePkg/ModulePkg.lean)
-- `algebra`: [`build/ModulePkg/ModulePkg/A0.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/build/ModulePkg/ModulePkg/A0.lean)
-- `algebra`: [`build/ModulePkg/ModulePkg/A1.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/build/ModulePkg/ModulePkg/A1.lean)
-- `algebraic-geometry`: [`mathlib-v4.35.0-module/grh/Lib/Cohomology/Etale/AcyclicTests.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/mathlib-v4.35.0-module/grh/Lib/Cohomology/Etale/AcyclicTests.lean)
-- `algebraic-geometry`: [`mathlib-v4.35.0-module/grh/Lib/Cohomology/Etale/BijectiveComparisons.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/mathlib-v4.35.0-module/grh/Lib/Cohomology/Etale/BijectiveComparisons.lean)
-- `algebraic-geometry`: [`mathlib-v4.35.0-module/grh/Lib/Cohomology/Etale/ClosedClasses.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/mathlib-v4.35.0-module/grh/Lib/Cohomology/Etale/ClosedClasses.lean)
-- `combinatorics`: [`mathlib-v4.35.0-ported/grh/Lib/General/NumberTheory/StableLattice.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/mathlib-v4.35.0-ported/grh/Lib/General/NumberTheory/StableLattice.lean)
-- `combinatorics`: [`mathlib-v4.36.0/grh/Lib/General/NumberTheory/StableLattice.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/mathlib-v4.36.0/grh/Lib/General/NumberTheory/StableLattice.lean)
-- `computer-science-verification`: [`core/BvSat.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/core/BvSat.lean)
-- `computer-science-verification`: [`core/ParserMacro.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/core/ParserMacro.lean)
-- `geometry-topology`: [`mathlib-v4.35.0-module/grh/Lib/Adelic/Cartan/ProjectiveModules.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/mathlib-v4.35.0-module/grh/Lib/Adelic/Cartan/ProjectiveModules.lean)
-- `geometry-topology`: [`mathlib-v4.35.0-module/grh/Lib/Cohomology/Hodge/CupProduct.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/mathlib-v4.35.0-module/grh/Lib/Cohomology/Hodge/CupProduct.lean)
-- `geometry-topology`: [`mathlib-v4.35.0-module/grh/Lib/Cohomology/Hodge/HodgeSite.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/mathlib-v4.35.0-module/grh/Lib/Cohomology/Hodge/HodgeSite.lean)
-- `linear-representation`: [`mathlib-v4.35.0-module/grh/Lib/Adelic/Unitary/SpaceGram.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/mathlib-v4.35.0-module/grh/Lib/Adelic/Unitary/SpaceGram.lean)
-- `linear-representation`: [`mathlib-v4.35.0-module/grh/Lib/General/Geometry/TensorPowers.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/mathlib-v4.35.0-module/grh/Lib/General/Geometry/TensorPowers.lean)
-- `linear-representation`: [`mathlib-v4.35.0-ported/grh/Lib/Adelic/Unitary/SpaceGram.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/mathlib-v4.35.0-ported/grh/Lib/Adelic/Unitary/SpaceGram.lean)
-- `measure-dynamics`: [`mathlib-v4.35.0-module/grh/Lib/Adelic/QuotientMeasure/Packing.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/mathlib-v4.35.0-module/grh/Lib/Adelic/QuotientMeasure/Packing.lean)
-- `measure-dynamics`: [`mathlib-v4.35.0-module/grh/Lib/Adelic/QuotientMeasure/PeriodicMean.lean`](https://github.com/vjeux/lean-bench/blob/42220cee241e15f88c8c58d6dbbe191274fe109f/mathlib-v4.35.0-module/grh/Lib/Adelic/QuotientMeasure/PeriodicMean.lean)
+- `algebra`: [`build/ModulePkg/ModulePkg.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/build/ModulePkg/ModulePkg.lean)
+- `algebra`: [`build/ModulePkg/ModulePkg/A0.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/build/ModulePkg/ModulePkg/A0.lean)
+- `algebra`: [`build/ModulePkg/ModulePkg/A1.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/build/ModulePkg/ModulePkg/A1.lean)
+- `algebraic-geometry`: [`mathlib-v4.35.0-module/grh/Lib/Cohomology/Etale/AcyclicTests.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/mathlib-v4.35.0-module/grh/Lib/Cohomology/Etale/AcyclicTests.lean)
+- `algebraic-geometry`: [`mathlib-v4.35.0-module/grh/Lib/Cohomology/Etale/BijectiveComparisons.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/mathlib-v4.35.0-module/grh/Lib/Cohomology/Etale/BijectiveComparisons.lean)
+- `algebraic-geometry`: [`mathlib-v4.35.0-module/grh/Lib/Cohomology/Etale/ClosedClasses.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/mathlib-v4.35.0-module/grh/Lib/Cohomology/Etale/ClosedClasses.lean)
+- `combinatorics`: [`mathlib-v4.35.0-ported/grh/Lib/General/NumberTheory/StableLattice.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/mathlib-v4.35.0-ported/grh/Lib/General/NumberTheory/StableLattice.lean)
+- `combinatorics`: [`mathlib-v4.36.0/grh/Lib/General/NumberTheory/StableLattice.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/mathlib-v4.36.0/grh/Lib/General/NumberTheory/StableLattice.lean)
+- `computer-science-verification`: [`core/BvSat.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/core/BvSat.lean)
+- `computer-science-verification`: [`core/ParserMacro.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/core/ParserMacro.lean)
+- `geometry-topology`: [`mathlib-v4.35.0-module/grh/Lib/Adelic/Cartan/ProjectiveModules.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/mathlib-v4.35.0-module/grh/Lib/Adelic/Cartan/ProjectiveModules.lean)
+- `geometry-topology`: [`mathlib-v4.35.0-module/grh/Lib/Cohomology/Hodge/CupProduct.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/mathlib-v4.35.0-module/grh/Lib/Cohomology/Hodge/CupProduct.lean)
+- `geometry-topology`: [`mathlib-v4.35.0-module/grh/Lib/Cohomology/Hodge/HodgeSite.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/mathlib-v4.35.0-module/grh/Lib/Cohomology/Hodge/HodgeSite.lean)
+- `linear-representation`: [`mathlib-v4.35.0-module/grh/Lib/Adelic/Unitary/SpaceGram.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/mathlib-v4.35.0-module/grh/Lib/Adelic/Unitary/SpaceGram.lean)
+- `linear-representation`: [`mathlib-v4.35.0-module/grh/Lib/General/Geometry/TensorPowers.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/mathlib-v4.35.0-module/grh/Lib/General/Geometry/TensorPowers.lean)
+- `linear-representation`: [`mathlib-v4.35.0-ported/grh/Lib/Adelic/Unitary/SpaceGram.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/mathlib-v4.35.0-ported/grh/Lib/Adelic/Unitary/SpaceGram.lean)
+- `measure-dynamics`: [`mathlib-v4.35.0-module/grh/Lib/Adelic/QuotientMeasure/Packing.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/mathlib-v4.35.0-module/grh/Lib/Adelic/QuotientMeasure/Packing.lean)
+- `measure-dynamics`: [`mathlib-v4.35.0-module/grh/Lib/Adelic/QuotientMeasure/PeriodicMean.lean`](https://github.com/vjeux/lean-bench/blob/6012077d16d26bee285cc47a2d1e13146daee0bf/mathlib-v4.35.0-module/grh/Lib/Adelic/QuotientMeasure/PeriodicMean.lean)

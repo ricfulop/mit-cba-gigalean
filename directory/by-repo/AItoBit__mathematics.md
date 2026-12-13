@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `18864285e68a6fa27bd9a294659cf79518f14324`
 - **Formal Proof Files:** `429` (out of `837` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AItoBit__mathematics.jsonl.gz` (9.3 KB)
-- **Upstream Git Size:** `26.95 MB` | **Stars:** `19` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `26.95 MB` | **Stars:** `20` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T08:26:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

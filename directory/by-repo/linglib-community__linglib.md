@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/linglib-community/linglib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fdf19b76a6360cc39961890cd755ae9e438ae292`
-- **Formal Proof Files:** `2,111` (out of `2,993` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d661ed0aac9e641baeafa53af6b71d9bb0169f24`
+- **Formal Proof Files:** `2,107` (out of `2,989` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/linglib-community__linglib.jsonl.gz` (27.1 KB)
-- **Upstream Git Size:** `183.33 MB` | **Stars:** `39` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T17:48:25Z`
+- **Upstream Git Size:** `183.45 MB` | **Stars:** `39` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T00:07:33Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -21,7 +21,7 @@ python3 scripts/gigalean.py fetch linglib-community/linglib --dest .cache/checko
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1,071 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 670 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 144 |
-| [`algebra`](../by-domain/algebra.md) | 83 |
+| [`algebra`](../by-domain/algebra.md) | 79 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 42 |
 | [`category-theory`](../by-domain/category-theory.md) | 39 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 18 |
@@ -40,7 +40,7 @@ python3 scripts/gigalean.py fetch linglib-community/linglib --dest .cache/checko
 | `tactics-meta-infrastructure` | `Linglib` | 648 |
 | `tactics-meta-infrastructure` | `Studies` | 418 |
 | `logic-foundations` | `Linglib` | 144 |
-| `algebra` | `Linglib` | 83 |
+| `algebra` | `Linglib` | 79 |
 | `probability-statistics` | `Linglib` | 42 |
 | `category-theory` | `Linglib` | 39 |
 | `measure-dynamics` | `Linglib` | 18 |
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch linglib-community/linglib --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Linglib/Core/Algebra/AntidomainMonoid/Basic.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/Algebra/AntidomainMonoid/Basic.lean)
-- `algebra`: [`Linglib/Core/Algebra/AntidomainMonoid/Test.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/Algebra/AntidomainMonoid/Test.lean)
-- `algebra`: [`Linglib/Core/Algebra/FreeCommMagma.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/Algebra/FreeCommMagma.lean)
-- `analysis`: [`Linglib/Core/Analysis/Convex/Bregman.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/Analysis/Convex/Bregman.lean)
-- `analysis`: [`Linglib/Core/Analysis/Convex/Deriv.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/Analysis/Convex/Deriv.lean)
-- `analysis`: [`Linglib/Core/Analysis/Convex/Jensen.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/Analysis/Convex/Jensen.lean)
-- `category-theory`: [`Linglib/Phonology/GovernmentPhonology/EmptyCategoryPrinciple.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Phonology/GovernmentPhonology/EmptyCategoryPrinciple.lean)
-- `category-theory`: [`Linglib/Syntax/Category/Adjective/Basic.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Syntax/Category/Adjective/Basic.lean)
-- `category-theory`: [`Linglib/Syntax/Category/Adposition/Basic.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Syntax/Category/Adposition/Basic.lean)
-- `combinatorics`: [`Linglib/Core/Combinatorics/Antimatroid.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/Combinatorics/Antimatroid.lean)
-- `combinatorics`: [`Linglib/Core/Combinatorics/Digraph/Arborescence.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/Combinatorics/Digraph/Arborescence.lean)
-- `combinatorics`: [`Linglib/Core/Combinatorics/Digraph/Finite.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/Combinatorics/Digraph/Finite.lean)
-- `computer-science-verification`: [`Linglib/Core/Computability/Bimachine/Basic.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/Computability/Bimachine/Basic.lean)
-- `computer-science-verification`: [`Linglib/Core/Computability/Bimachine/ElgotMezei.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/Computability/Bimachine/ElgotMezei.lean)
-- `computer-science-verification`: [`Linglib/Core/Computability/Bimachine/Generalized.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/Computability/Bimachine/Generalized.lean)
-- `geometry-topology`: [`Linglib/Core/Topology/UnitInterval.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/Topology/UnitInterval.lean)
-- `information-game-theory`: [`Linglib/Core/InformationTheory/BinaryEntropy.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/InformationTheory/BinaryEntropy.lean)
-- `information-game-theory`: [`Linglib/Core/InformationTheory/ChannelCapacity.lean`](https://github.com/linglib-community/linglib/blob/fdf19b76a6360cc39961890cd755ae9e438ae292/Linglib/Core/InformationTheory/ChannelCapacity.lean)
+- `algebra`: [`Linglib/Core/Algebra/AntidomainMonoid/Basic.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/Algebra/AntidomainMonoid/Basic.lean)
+- `algebra`: [`Linglib/Core/Algebra/AntidomainMonoid/Test.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/Algebra/AntidomainMonoid/Test.lean)
+- `algebra`: [`Linglib/Core/Algebra/FreeCommMagma.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/Algebra/FreeCommMagma.lean)
+- `analysis`: [`Linglib/Core/Analysis/Convex/Bregman.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/Analysis/Convex/Bregman.lean)
+- `analysis`: [`Linglib/Core/Analysis/Convex/Deriv.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/Analysis/Convex/Deriv.lean)
+- `analysis`: [`Linglib/Core/Analysis/Convex/Jensen.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/Analysis/Convex/Jensen.lean)
+- `category-theory`: [`Linglib/Phonology/GovernmentPhonology/EmptyCategoryPrinciple.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Phonology/GovernmentPhonology/EmptyCategoryPrinciple.lean)
+- `category-theory`: [`Linglib/Syntax/Category/Adjective/Basic.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Syntax/Category/Adjective/Basic.lean)
+- `category-theory`: [`Linglib/Syntax/Category/Adposition/Basic.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Syntax/Category/Adposition/Basic.lean)
+- `combinatorics`: [`Linglib/Core/Combinatorics/Antimatroid.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/Combinatorics/Antimatroid.lean)
+- `combinatorics`: [`Linglib/Core/Combinatorics/Digraph/Arborescence.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/Combinatorics/Digraph/Arborescence.lean)
+- `combinatorics`: [`Linglib/Core/Combinatorics/Digraph/Finite.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/Combinatorics/Digraph/Finite.lean)
+- `computer-science-verification`: [`Linglib/Core/Computability/Bimachine/Basic.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/Computability/Bimachine/Basic.lean)
+- `computer-science-verification`: [`Linglib/Core/Computability/Bimachine/ElgotMezei.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/Computability/Bimachine/ElgotMezei.lean)
+- `computer-science-verification`: [`Linglib/Core/Computability/Bimachine/Generalized.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/Computability/Bimachine/Generalized.lean)
+- `geometry-topology`: [`Linglib/Core/Topology/UnitInterval.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/Topology/UnitInterval.lean)
+- `information-game-theory`: [`Linglib/Core/InformationTheory/BinaryEntropy.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/InformationTheory/BinaryEntropy.lean)
+- `information-game-theory`: [`Linglib/Core/InformationTheory/ChannelCapacity.lean`](https://github.com/linglib-community/linglib/blob/d661ed0aac9e641baeafa53af6b71d9bb0169f24/Linglib/Core/InformationTheory/ChannelCapacity.lean)

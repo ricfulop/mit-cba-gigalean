@@ -1,14 +1,14 @@
 {
-  "checked_at_utc": "2026-12-12T18:21:20Z",
+  "checked_at_utc": "2026-12-13T00:41:59Z",
   "lookback_days": 14,
-  "candidate_count": 28,
+  "candidate_count": 27,
   "candidates": [
     {
       "full_name": "agenticsnz/unsorry",
       "html_url": "https://github.com/agenticsnz/unsorry",
       "stars": 51,
       "default_branch": "main",
-      "pushed_at": "2026-12-11T00:20:01Z",
+      "pushed_at": "2026-12-12T08:49:06Z",
       "description": "Autonomous agents proving theorems in Lean 4 - SETI@Home but for maths proofs using LLMs. Git is the queue, the kernel is the gate, no sorry survives.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "reservoir_index",
@@ -151,18 +151,18 @@
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T10:58:06Z",
+      "pushed_at": "2026-12-12T23:30:15Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "0d369db1f467bcabb9979c33f711eadce5aa28be"
+      "head_sha": "4fcb1b0ffd92cb8d46535d67c141df8489540165"
     },
     {
       "full_name": "Th0rgal/lean-native",
       "html_url": "https://github.com/Th0rgal/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T11:09:53Z",
+      "pushed_at": "2026-12-13T00:36:52Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
@@ -261,36 +261,22 @@
       "html_url": "https://github.com/lilalittle/asymmetric-tensor",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T17:28:15Z",
+      "pushed_at": "2026-12-12T23:03:44Z",
       "description": "Lean 4 formalization of the asymmetric metric-tensor and the thermodynamic equation of state, by Binyamin Tsadik Bair-Mosheh",
       "suggested_domain": "geometry-topology",
       "discovery_source": "github_search",
-      "head_sha": "24905ebae7ee112df7dbb6ae2c1a6a63cd5a20a6"
+      "head_sha": "0c9efb40f40a6aeff11d33d9e15ce89cc41244d9"
     },
     {
       "full_name": "djsaunde/tilecert",
       "html_url": "https://github.com/djsaunde/tilecert",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T18:17:07Z",
+      "pushed_at": "2026-12-13T00:07:15Z",
       "description": "Lean 4 verifier and static analyzer for GPU memory layouts, swizzles, descriptors, PTX, AMDGPU, and Triton TTGIR",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "ac06515d4c747657f88f775695234ead07b43cb8"
-    },
-    {
-      "full_name": "KellyJDavis/RiemannHypothesis",
-      "html_url": "https://github.com/KellyJDavis/RiemannHypothesis",
-      "stars": 1,
-      "default_branch": "main",
-      "pushed_at": "2026-11-20T15:51:36Z",
-      "description": "Levent Alpöge's Riemann Hypothesis Proof",
-      "suggested_domain": "number-theory",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "AI authored projects",
-      "zulip_topic": "Anthropic employee claims proof of the Riemann Hypothesis?",
-      "zulip_mentions": 1,
-      "head_sha": "4423fa2dad7e4546c9b97479b76eb8ea57020cbc"
+      "head_sha": "b45dafc2e9839c07e2bfe76c8a3784d5dbced42e"
     },
     {
       "full_name": "rbastiaanssen-tech/mathlib4-deduction-topology",
