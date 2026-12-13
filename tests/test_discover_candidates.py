@@ -18,6 +18,38 @@ def _load_discover_module():
     return mod
 
 
+def test_discovery_screens_copies_and_rechecks_pins(tmp_path, monkeypatch):
+    dc = _load_discover_module()
+    pinned = "a" * 40
+    items = [
+        dict(full_name=name, status=status, source_files=12000, head_sha=pinned, default_branch="main", stars=0)
+        for name, status in [("lab/zero", "queued"), ("lab/copy", "duplicate"), ("lab/near", "review_overlap")]
+    ]
+    items[1].update(duplicate_of="lab/source", reference_sha=pinned)
+    items[2].update(overlaps="lab/source", reference_sha=pinned)
+    def reference(sha):
+        dc.write_json(tmp_path / "api/repos.json", {"repositories": [dict(full_name="lab/source", head_sha=sha)]})
+    reference(pinned)
+    dc.write_json(tmp_path / "api/discovery_screen.json", {"repositories": items})
+    monkeypatch.setattr(dc, "discover_from_reservoir_index", lambda rule: ([], {}))
+    monkeypatch.setattr(dc, "gh_api_json", lambda *args: {
+        "items": [{"full_name": "lab/copy", "stargazers_count": 300, "language": "Lean"}]
+    })
+    monkeypatch.setattr(dc, "resolve_remote_head_sha", lambda name, branch: pinned if name == "lab/zero" else "b" * 40)
+    report = dc._collect_candidates(tmp_path, include_zulip=False)
+    by_name = {r["full_name"]: r for r in report["candidates"]}
+    assert set(by_name) == {"lab/zero", "lab/near", "lab/copy"}
+    assert by_name["lab/zero"]["content_screen"]["head_sha"] == pinned
+    assert "content_screen" not in by_name["lab/near"]
+    assert "content_screen" not in by_name["lab/copy"]
+    monkeypatch.setattr(dc, "resolve_remote_head_sha", lambda *args: pinned)
+    def candidates():
+        return {r["full_name"] for r in dc._collect_candidates(tmp_path, include_zulip=False)["candidates"]}
+    assert "lab/copy" not in candidates()
+    reference("c" * 40)
+    assert "lab/copy" in candidates()
+
+
 def test_extract_zulip_github_mentions_filters_and_ranks():
     dc = _load_discover_module()
     messages = [

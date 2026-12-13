@@ -327,6 +327,33 @@ def _collect_candidates(
         except Exception as exc:
             print(f"[candidates] zulip sweep warning: {exc}", file=sys.stderr)
 
+    screen = read_json(repo_root / "api" / "discovery_screen.json", {}) or {}
+    pins = {r["full_name"].lower(): r.get("head_sha") for r in existing_doc.get("repositories", [])}
+    copies = {}
+    for item in screen.get("repositories", []):
+        fn = item["full_name"]
+        key = fn.lower()
+        if key in existing_lower or key in excl_lower:
+            continue
+        if item["status"] in {"duplicate", "review_overlap"}:
+            reference = item.get("duplicate_of") or item.get("overlaps") or ""
+            if not item.get("reference_sha") or pins.get(reference.lower()) != item["reference_sha"]:
+                continue
+        if item["status"] == "duplicate":
+            copies[key] = item["head_sha"]
+        elif item["status"] in {"queued", "review_overlap"}:
+            candidate = seen.setdefault(key, {
+                "full_name": fn,
+                "html_url": f"https://github.com/{fn}",
+                "default_branch": item["default_branch"],
+                "stars": item["stars"],
+                "pushed_at": item.get("pushed_at"),
+                "description": "",
+                "suggested_domain": infer_repo_default_domain(fn, ""),
+                "discovery_source": "active_lean",
+            })
+            candidate["content_screen"] = item
+
     def _sort_key(c: dict[str, Any]) -> tuple[int, int, str, str]:
         return (-c["stars"], -(c.get("zulip_mentions") or 0), c.get("pushed_at") or "", c["full_name"])
 
@@ -338,11 +365,16 @@ def _collect_candidates(
             key=lambda c: (-(c.get("zulip_mentions") or 0), -c["stars"], c["full_name"]),
         )[:zulip_slots]
         picked_keys = {c["full_name"].lower() for c in zulip_items}
+        screened = sorted(
+            [c for k, c in seen.items() if k not in picked_keys and c.get("content_screen")],
+            key=lambda c: (-c["content_screen"]["source_files"], c["full_name"]),
+        )[:min(15, max_candidates - len(zulip_items))]
+        picked_keys.update(c["full_name"].lower() for c in screened)
         rest_items = sorted(
             [c for c in seen.values() if c["full_name"].lower() not in picked_keys],
             key=_sort_key,
-        )[: max(0, max_candidates - len(zulip_items))]
-        ordered = sorted(zulip_items + rest_items, key=_sort_key)
+        )[: max(0, max_candidates - len(picked_keys))]
+        ordered = sorted(zulip_items + screened + rest_items, key=_sort_key)
     else:
         ordered = sorted(seen.values(), key=_sort_key)
 
@@ -351,7 +383,11 @@ def _collect_candidates(
         for cand in ordered:
             sha = resolve_remote_head_sha(cand["full_name"], cand["default_branch"])
             if sha:
+                if copies.get(cand["full_name"].lower()) == sha:
+                    continue
                 cand["head_sha"] = sha
+                if "content_screen" in cand and sha != cand["content_screen"]["head_sha"]:
+                    cand.pop("content_screen")
                 verified.append(cand)
         ordered = verified
 

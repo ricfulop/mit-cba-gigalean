@@ -2548,6 +2548,13 @@
   ],
   "auto_discover": [
     {
+      "type": "lake_project",
+      "repo": "methuku-git-hub/erdos-nesetril-lean",
+      "branch": "main",
+      "default_domain": "combinatorics",
+      "notes": "Erdős–Nešetřil for large maximum degree. The root and its direct companion packages follow the project's Lake manifest."
+    },
+    {
       "type": "org_prefix",
       "org": "google-deepmind",
       "prefix": "formal-papers-",
@@ -2930,6 +2937,16 @@
         "tamnd/riemann-lean"
       ],
       "notes": "Auto-discovered Lean 4 repository from Lean Zulip channels or Hacker News."
+    },
+    {
+      "type": "active_lean",
+      "lookback_hours": 12,
+      "min_size_kb": 5000,
+      "max_pages": 6,
+      "max_inspect": 24,
+      "min_sources": 10000,
+      "max_repos": 4,
+      "notes": "Active Lean repository discovered by source volume and screened for duplicate content."
     }
   ]
 }

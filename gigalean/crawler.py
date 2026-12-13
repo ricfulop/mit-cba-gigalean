@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import concurrent.futures
-import gzip
 import json
 import os
 import re
@@ -20,9 +19,11 @@ from pathlib import Path
 from typing import Any
 
 from .classifier import infer_repo_default_domain
-from .common import raw_github_url, read_json, repo_slug, utcnow_iso
+from .common import raw_github_url, read_json, utcnow_iso, write_json
+from .decl_identity import is_commit, valid_location
 from .indexer import derive_trust_level, read_shard_paths, write_catalog_and_apis, write_repo_shards
 from .integrity import integrity_fields_for_repo
+from .repository_screen import ContentIndex, Fingerprint, screen_repositories
 
 _CACHED_TOKEN: str | None = None
 
@@ -131,16 +132,28 @@ def list_repo_paths_via_github_trees(
     full_name: str,
     head_sha: str,
     max_depth: int = 4,
+    *,
+    lean_blobs: dict[str, str] | None = None,
 ) -> tuple[list[str], bool]:
     """List repository blob paths via GitHub Git Trees API, descending subtrees on truncation."""
+    def record(entry: dict, prefix: str = "") -> str:
+        path = prefix + entry["path"]
+        if lean_blobs is not None and path.endswith(".lean") and entry.get("sha"):
+            lean_blobs[path] = entry["sha"]
+        return path
+
+    def is_file(entry: dict) -> bool:
+        return (isinstance(entry, dict) and entry.get("type") == "blob"
+                and entry.get("mode") != "120000" and bool(entry.get("path")))
+
     root_resp = gh_api_json(f"repos/{full_name}/git/trees/{head_sha}", {"recursive": "1"})
     if not isinstance(root_resp, dict):
         raise RuntimeError(f"Unexpected git/trees response for {full_name}")
     if not root_resp.get("truncated"):
         paths = [
-            str(e["path"])
+            record(e)
             for e in root_resp.get("tree", [])
-            if isinstance(e, dict) and e.get("type") == "blob" and e.get("path")
+            if is_file(e)
         ]
         return sorted(set(paths)), False
 
@@ -154,14 +167,14 @@ def list_repo_paths_via_github_trees(
             sub_entries = sub_rec.get("tree", []) if isinstance(sub_rec, dict) else []
             if not (isinstance(sub_rec, dict) and sub_rec.get("truncated")):
                 for entry in sub_entries:
-                    if isinstance(entry, dict) and entry.get("type") == "blob" and entry.get("path"):
-                        collected.append(f"{prefix}{entry['path']}")
+                    if is_file(entry):
+                        collected.append(record(entry, prefix))
                 return
             if depth >= max_depth:
                 any_truncated = True
                 for entry in sub_entries:
-                    if isinstance(entry, dict) and entry.get("type") == "blob" and entry.get("path"):
-                        collected.append(f"{prefix}{entry['path']}")
+                    if is_file(entry):
+                        collected.append(record(entry, prefix))
                 return
 
         non_rec = gh_api_json(f"repos/{full_name}/git/trees/{tree_sha}")
@@ -173,8 +186,8 @@ def list_repo_paths_via_github_trees(
                 continue
             etype = entry.get("type")
             epath = str(entry["path"])
-            if etype == "blob":
-                collected.append(f"{prefix}{epath}")
+            if is_file(entry):
+                collected.append(record(entry, prefix))
             elif etype == "tree" and entry.get("sha"):
                 _walk(str(entry["sha"]), f"{prefix}{epath}/", depth + 1)
 
@@ -620,6 +633,8 @@ def load_sticky_discovered_repos(
             "auto_discovered": True,
             "discovery_source": str(row.get("discovery_source") or "retained_discovered"),
         }
+        if sticky_cfg["discovery_source"] == "lake_project" and is_commit(row.get("head_sha")):
+            sticky_cfg["pinned_sha"] = row["head_sha"]
         if row.get("palomar_verified"):
             for k in _PALOMAR_META_KEYS:
                 if row.get(k) is not None:
@@ -628,12 +643,99 @@ def load_sticky_discovered_repos(
     return out
 
 
+def lake_project_pins(rule: dict) -> dict[str, str]:
+    """Follow only direct Git dependencies under the configured GitHub owner."""
+    repo = rule["repo"]
+    sha = resolve_remote_head_sha(repo, rule.get("branch", "main"))
+    if not is_commit(sha):
+        raise ValueError(f"Cannot pin {repo}")
+    manifest = fetch_raw_text(repo, sha, "lake-manifest.json")
+    if not manifest:
+        raise ValueError(f"Missing lake-manifest.json for {repo} at {sha}")
+    pins = {repo: sha}
+    owner = repo.split("/")[0]
+    for pkg in json.loads(manifest)["packages"]:
+        if pkg.get("inherited") is not False or pkg.get("type") != "git":
+            continue
+        url = str(pkg.get("url") or "").removesuffix(".git")
+        if not url.startswith(f"https://github.com/{owner}/"):
+            continue
+        name = url.removeprefix("https://github.com/")
+        rev = pkg.get("rev")
+        if not valid_location(name, "lake-manifest.json") or not is_commit(rev) or name == repo:
+            raise ValueError(f"Invalid Lake dependency for {repo}")
+        if pins.setdefault(name, rev) != rev or len(pins) > 17:
+            raise ValueError(f"Conflicting or excessive Lake dependencies for {repo}")
+    return pins
+
+
+def active_lean_projects(rule: dict, skip: set[str], previous: list[dict]) -> list[dict]:
+    """Give large projects a bounded path into sync even when they have zero stars."""
+    since = datetime.now(timezone.utc) - timedelta(hours=rule["lookback_hours"])
+    query = ("language:Lean is:public fork:false archived:false "
+             f"size:>={rule['min_size_kb']} pushed:>={since:%Y-%m-%dT%H:%M:%SZ}")
+    history = {r["full_name"].lower(): r for r in previous}
+    rows = {}
+    for page in range(1, rule["max_pages"] + 1):
+        try:
+            result = gh_api_json("search/repositories", {
+                "q": query, "sort": "updated", "order": "desc", "per_page": "100", "page": str(page),
+            })
+        except Exception as exc:
+            print(f"[gigalean] active Lean page {page} unavailable: {exc}", file=sys.stderr)
+            break
+        for row in result["items"]:
+            rows[row["full_name"].lower()] = row
+        if result.get("incomplete_results") or (page == rule["max_pages"] and result.get("total_count", 0) > page * 100):
+            print(f"[gigalean] active Lean search has incomplete coverage on page {page}", file=sys.stderr)
+        if len(result["items"]) < 100:
+            break
+
+    # A repository may leave the rolling search window while waiting for a slot.
+    queued = [r for k, r in history.items() if k not in skip and k not in rows and r["status"] == "queued"]
+    queued.sort(key=lambda r: (r.get("failed_rechecks", 0), -(r.get("source_files") or 0), r["full_name"]))
+    for entry in queued[:rule["max_repos"]]:
+        name = entry["full_name"]
+        try:
+            if valid_location(name, "lean-toolchain"):
+                rows[name.lower()] = gh_api_json(f"repos/{name}")
+            else:
+                entry["status"] = "ineligible"
+        except Exception as exc:
+            # Carry the retry count into the next report so a failed batch
+            # cannot permanently consume the recheck budget.
+            entry["failed_rechecks"] = entry.get("failed_rechecks", 0) + 1
+            print(f"[gigalean] cannot recheck queued repository {name}: {exc}", file=sys.stderr)
+
+    eligible = []
+    for key, row in rows.items():
+        name = row.get("full_name", "")
+        last = history.get(key, {})
+        if (key in skip or key != name.lower() or not valid_location(name, "lean-toolchain")
+                or row.get("fork") or row.get("private") or row.get("archived")
+                or row.get("language") != "Lean" or row.get("size", 0) < rule["min_size_kb"]):
+            if key not in skip and last.get("status") == "queued":
+                last["status"] = "ineligible"
+            continue
+        if (last.get("status") == "below_threshold"
+                and last.get("pushed_at") and last["pushed_at"] == row.get("pushed_at")):
+            continue
+        eligible.append(row)
+    def priority(row: dict) -> tuple:
+        last = history.get(row["full_name"].lower(), {})
+        return (last.get("status") != "queued", -(last.get("source_files") or 0), -row["size"], row["full_name"])
+
+    eligible.sort(key=priority)
+    return eligible[:rule["max_inspect"]]
+
+
 def discover_repos(
     registry: dict[str, Any],
     only: set[str] | None = None,
     *,
     repo_root: Path | None = None,
     skip_discovery: bool = False,
+    screen_history: list[dict] | None = None,
 ) -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
     """Expand curated list, accepted submissions, sticky discoveries, and auto-discovery rules."""
     targets: dict[str, dict[str, Any]] = {}
@@ -806,6 +908,32 @@ def discover_repos(
                             if len(rows) < 100 or page >= 3:
                                 break
                             page += 1
+
+                elif rtype == "lake_project":
+                    if only and not any(n.startswith(rule["repo"].split("/")[0] + "/") for n in only):
+                        continue
+                    pins = lake_project_pins(rule)
+                    for fn, rev in pins.items():
+                        if fn in global_excl or (fn in targets and targets[fn].get("discovery_source") != "lake_project"):
+                            continue
+                        targets[fn] = {
+                            "full_name": fn, "pinned_sha": rev, "default_domain": rule["default_domain"],
+                            "tier": "community-discovered", "proof_assistant": "lean4",
+                            "notes": rule["notes"], "auto_discovered": True, "discovery_source": "lake_project",
+                        }
+
+                elif rtype == "active_lean" and not only and repo_root:
+                    if screen_history is None:
+                        screen_history = read_json(repo_root / "api" / "discovery_screen.json", {}).get("repositories", [])
+                    skip = {name.lower() for name in (*targets, *global_excl)}
+                    for row in active_lean_projects(rule, skip, screen_history):
+                        fn = row["full_name"]
+                        gh_meta_cache[fn] = row
+                        targets[fn] = {
+                            "full_name": fn, "tier": "community-discovered", "proof_assistant": "lean4",
+                            "default_domain": infer_repo_default_domain(fn, row.get("description") or "", row.get("topics") or []),
+                            "auto_discovered": True, "discovery_source": "active_lean", "notes": rule["notes"],
+                        }
 
                 elif rtype == "github_search":
                     excl = set(rule.get("exclude", []))
@@ -1064,9 +1192,10 @@ def _scan_and_shard_one(
 
     scan_strategy = str(repo_cfg.get("scan_strategy") or "git")
     was_truncated = False
+    lean_blobs: dict[str, str] = {}
 
     try:
-        head_sha = resolve_remote_head_sha(
+        head_sha = repo_cfg.get("pinned_sha") or resolve_remote_head_sha(
             full_name,
             default_branch,
             prefer_api=(scan_strategy == "github_trees"),
@@ -1108,7 +1237,7 @@ def _scan_and_shard_one(
                     "has_formalization_yaml": bool(rec.get("has_formalization_yaml", False)),
                     "has_diffo_config": bool(rec.get("has_diffo_config", False)),
                     "sync_status": "cached_sha_hit",
-                    "truncated": was_truncated,
+                    "truncated": bool(prev_repo.get("truncated")),
                     **palomar_fields,
                 }
             )
@@ -1122,6 +1251,7 @@ def _scan_and_shard_one(
             and (reclassify or classification_changed)
             and not force
         ):
+            was_truncated = bool(prev_repo.get("truncated"))
             formal_paths = read_shard_paths(repo_root, prev_shards)
             total_repo_files = int(prev_repo.get("total_repo_files", len(formal_paths)))
             lean_toolchain = prev_repo.get("lean_toolchain")
@@ -1133,36 +1263,28 @@ def _scan_and_shard_one(
         else:
             # Case 3: GitHub Trees API (explicit strategy) or blobless partial clone with Git Trees fallback.
             if scan_strategy == "github_trees":
-                all_paths, was_truncated = list_repo_paths_via_github_trees(full_name, head_sha)
+                all_paths, was_truncated = list_repo_paths_via_github_trees(full_name, head_sha, lean_blobs=lean_blobs)
                 status = "api_trees_fresh"
             else:
                 try:
                     with tempfile.TemporaryDirectory(prefix="gigalean_") as tmpdir:
-                        clone_cmd = [
-                            "git", "clone",
-                            "--filter=blob:none",
-                            "--no-checkout",
-                            "--depth=1",
-                            "--single-branch",
-                            "--branch", default_branch,
-                            f"https://github.com/{full_name}.git",
-                            tmpdir,
-                        ]
-                        res = subprocess.run(clone_cmd, capture_output=True, text=True, timeout=240)
-                        if res.returncode != 0:
-                            raise RuntimeError(f"blobless clone failed: {res.stderr.strip()[:160]}")
-                        ls = subprocess.run(
-                            ["git", "-C", tmpdir, "ls-tree", "-r", "--name-only", "HEAD"],
-                            capture_output=True,
-                            text=True,
-                            timeout=90,
+                        commands = (
+                            ["init", "--bare", "--quiet"],
+                            ["fetch", "--quiet", "--no-tags", "--depth=1", "--filter=blob:none",
+                             f"https://github.com/{full_name}.git", head_sha],
+                            ["ls-tree", "-rz", head_sha],
                         )
-                        if ls.returncode != 0:
-                            raise RuntimeError(f"git ls-tree failed: {ls.stderr.strip()[:160]}")
-                        all_paths = ls.stdout.splitlines()
+                        for command in commands:
+                            result = subprocess.run(
+                                ["git", "-C", tmpdir, *command], capture_output=True, timeout=240,
+                                env={**os.environ, "GIT_TERMINAL_PROMPT": "0", "GIT_NO_LAZY_FETCH": "1"},
+                            )
+                            if result.returncode:
+                                raise RuntimeError(result.stderr.decode(errors="replace")[:160])
+                        all_paths, lean_blobs = parse_git_tree(result.stdout)
                     status = "cloned_fresh"
                 except (subprocess.TimeoutExpired, RuntimeError):
-                    all_paths, was_truncated = list_repo_paths_via_github_trees(full_name, head_sha)
+                    all_paths, was_truncated = list_repo_paths_via_github_trees(full_name, head_sha, lean_blobs=lean_blobs)
                     status = "api_trees_fallback"
 
             total_repo_files = len(all_paths)
@@ -1175,7 +1297,13 @@ def _scan_and_shard_one(
             lean_toolchain = fetch_raw_text(full_name, head_sha, "lean-toolchain") if has_lean_toolchain else None
 
         classify_cfg = {**repo_cfg, "description": description, "homepage": homepage}
-        shard_info = write_repo_shards(repo_root, classify_cfg, formal_paths)
+        pending = repo_cfg.get("auto_discovered") and not prev_repo
+        if pending:
+            shard_info = {"formal_files": len(formal_paths), "domain_counts": {}, "_pending": (classify_cfg, formal_paths)}
+        else:
+            shard_info = write_repo_shards(repo_root, classify_cfg, formal_paths)
+        if not was_truncated and lean_blobs and len(lean_blobs) == len(formal_paths) and repo_cfg["proof_assistant"] == "lean4":
+            shard_info["_fingerprint"] = Fingerprint.from_tree(head_sha, lean_blobs)
         primary_domain = (
             max(shard_info["domain_counts"].items(), key=lambda kv: (kv[1], kv[0]))[0]
             if shard_info["domain_counts"]
@@ -1260,87 +1388,50 @@ def _scan_and_shard_one(
         }, "error"
 
 
-def _suffix_path_set(repo_root: Path, shard_files: list[str]) -> set[str]:
-    """Build suffix-normalized (last 2 path segments) set for clone deduplication."""
-    out: set[str] = set()
-    for rel in shard_files:
-        p = repo_root / rel
-        if not p.is_file():
+def parse_git_tree(raw: bytes) -> tuple[list[str], dict[str, str]]:
+    """Read ls-tree -rz. NUL separators preserve Unicode paths and literal whitespace."""
+    paths = []
+    lean_blobs = {}
+    for entry in raw.split(b"\0"):
+        if not entry:
             continue
-        try:
-            with gzip.open(p, "rt", encoding="utf-8") as fh:
-                for line in fh:
-                    if not line.strip():
-                        continue
-                    rp = json.loads(line).get("p", "")
-                    if not rp:
-                        continue
-                    parts = rp.split("/")
-                    out.add("/".join(parts[-2:]) if len(parts) >= 2 else parts[-1])
-        except Exception:
+        header, path_bytes = entry.split(b"\t", 1)
+        mode, kind, oid = header.split()
+        if kind != b"blob" or mode == b"120000":
             continue
-    return out
+        path = path_bytes.decode("utf-8")
+        paths.append(path)
+        if path.endswith(".lean"):
+            lean_blobs[path] = oid.decode("ascii")
+    return paths, lean_blobs
 
 
-def deduplicate_repo_records(
-    repo_root: Path,
-    records: list[dict[str, Any]],
-    *,
-    min_files: int = 50,
-    jaccard_threshold: float = 0.85,
-) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    """Drop auto-discovered non-fork clone repositories duplicating a canonical repo."""
-    # Higher priority first: curated repos before auto-discovered, then stars desc, formal_files desc.
-    ordered = sorted(
-        records,
-        key=lambda r: (
-            0 if not r.get("auto_discovered") else 1,
-            -int(r.get("stars") or 0),
-            -int(r.get("formal_files") or 0),
-            r.get("full_name", ""),
-        ),
+def _screen_incoming(root: Path, registry: dict, records: list[dict], previous: set[str],
+                     counts: dict, screen_history: list[dict]) -> list[dict]:
+    rule = next((r for r in registry.get("auto_discover", []) if r["type"] == "active_lean"), {})
+    fingerprints = ContentIndex.load(root)
+    for row in records:
+        if fp := row.pop("_fingerprint", None):
+            fingerprints[row["full_name"]] = fp
+    kept, index, decisions = screen_repositories(
+        records, previous, fingerprints,
+        min_sources=rule.get("min_sources", 10000), max_new=rule.get("max_repos", 0),
     )
-    kept: list[dict[str, Any]] = []
-    kept_sigs: list[tuple[str, set[str]]] = []
-    dropped: list[dict[str, Any]] = []
-
-    for rec in ordered:
-        n = int(rec.get("formal_files") or 0)
-        if n < min_files:
-            kept.append(rec)
-            continue
-        sig = _suffix_path_set(repo_root, list(rec.get("shard_files") or []))
-        if not sig:
-            kept.append(rec)
-            continue
-
-        dup_of: str | None = None
-        if rec.get("auto_discovered"):
-            for canon_name, canon_sig in kept_sigs:
-                lo = min(len(sig), len(canon_sig))
-                hi = max(len(sig), len(canon_sig))
-                if hi == 0 or (lo / hi) < jaccard_threshold:
-                    continue
-                inter = len(sig & canon_sig)
-                if inter == 0:
-                    continue
-                jacc = inter / len(sig | canon_sig)
-                if jacc >= jaccard_threshold:
-                    dup_of = canon_name
-                    break
-
-        if dup_of is not None:
-            for rel in rec.get("shard_files", []):
-                sp = repo_root / rel
-                if sp.exists():
-                    sp.unlink()
-            dropped.append({"repo": rec["full_name"], "duplicate_of": dup_of, "formal_files": n})
-            continue
-
-        kept.append(rec)
-        kept_sigs.append((rec["full_name"], sig))
-
-    return kept, dropped
+    for decision in decisions:
+        if decision["status"] not in ("admitted", "retained"):
+            label = "filtered_" + decision["status"]
+            counts[label] = counts.get(label, 0) + 1
+    report = root / "api" / "discovery_screen.json"
+    known = {r["full_name"].lower() for r in records}
+    since = (datetime.now(timezone.utc) - timedelta(days=14)).strftime("%Y-%m-%d")
+    for row in screen_history:
+        if (row["full_name"].lower() not in known and row["status"] not in {"admitted", "retained"}
+                and (row["status"] == "queued" or (row.get("pushed_at") or "") >= since)):
+            decisions.append(row)
+    write_json(report, {"checked_at_utc": utcnow_iso(), "reference_count": len(index.entries),
+                        "repositories": sorted(decisions, key=lambda r: r["full_name"])})
+    index.save(root)
+    return kept
 
 
 def sync_all(
@@ -1360,11 +1451,13 @@ def sync_all(
     prev_repos_doc = read_json(repo_root / "api" / "repos.json") or {}
     prev_repo_map = {r["full_name"]: r for r in prev_repos_doc.get("repositories", [])}
 
+    screen_history = read_json(repo_root / "api" / "discovery_screen.json", {}).get("repositories", [])
     repo_cfgs, gh_meta_cache = discover_repos(
         registry,
         only=only,
         repo_root=repo_root,
         skip_discovery=skip_discovery,
+        screen_history=screen_history,
     )
     preserved_repos = [
         r for fn, r in prev_repo_map.items() if only and fn not in only
@@ -1391,7 +1484,8 @@ def sync_all(
         for fut in concurrent.futures.as_completed(futs):
             rec, st = fut.result()
             # Filter out auto-discovered repos with zero formal files (e.g. docs/empty/tooling-only repos).
-            if rec.get("auto_discovered") and int(rec.get("formal_files", 0)) == 0:
+            bulk = rec.get("discovery_source") == "active_lean" and rec["full_name"] not in prev_repo_map
+            if rec.get("auto_discovered") and not bulk and int(rec.get("formal_files", 0)) == 0:
                 for rel in rec.get("shard_files", []):
                     sp = repo_root / rel
                     if sp.exists():
@@ -1414,15 +1508,17 @@ def sync_all(
             ifields = integrity_fields_for_repo(str(rec.get("full_name") or ""), integrity_doc)
             if ifields:
                 rec.update(ifields)
-    if not only:
-        all_records, dropped_dups = deduplicate_repo_records(repo_root, all_records)
-        if dropped_dups:
-            status_counts["filtered_duplicate"] = len(dropped_dups)
-            for item in dropped_dups:
-                print(
-                    f"[gigalean] deduplicated {item['repo']} ({item['formal_files']:,} files, duplicate of {item['duplicate_of']})",
-                    file=sys.stderr,
-                )
+    if not only and not skip_discovery:
+        all_records = _screen_incoming(repo_root, registry, all_records, set(prev_repo_map),
+                                       status_counts, screen_history)
+    for rec in all_records:
+        rec.pop("_fingerprint", None)
+        pending = rec.pop("_pending", None)
+        if pending:
+            rec.update(write_repo_shards(repo_root, *pending))
+            domains = rec["domain_counts"]
+            if domains:
+                rec["primary_domain"] = max(domains, key=lambda d: (domains[d], d))
     tier_order = {t["slug"]: idx for idx, t in enumerate(registry["tiers"])}
     all_records.sort(key=lambda r: (tier_order.get(r["tier"], 99), -r["formal_files"], r["full_name"]))
 

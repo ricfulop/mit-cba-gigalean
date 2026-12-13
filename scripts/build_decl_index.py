@@ -111,7 +111,9 @@ def _clone_repo_lean_files(
     upstream_kb = int(repo_meta.get("upstream_size_kb") or 0)
     # Use blobless sparse fetch when non-Lean assets dominate (e.g. 21 GB bpf-benchmark);
     # use direct depth=1 fetch for pure-Lean mega-repos to avoid promisor batch-fetch overhead.
-    use_sparse = (upstream_kb >= 2_000_000 and formal_files < 15_000) or (
+    use_sparse = (upstream_kb >= 2_000_000 and (
+        formal_files < 15_000 or repo_meta.get("discovery_source") == "active_lean"
+    )) or (
         total_files >= 500 and formal_files > 0 and (formal_files / total_files) < 0.25
     )
 
