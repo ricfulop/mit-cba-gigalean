@@ -219,6 +219,35 @@ end OAI.Test"""
         assert env.get_decl(token)["error"] == "stale_snapshot"
 
 
+def test_repair_names_is_pinned_repeatable_and_preserves_prior_ids(tmp_path):
+    from scripts.repair_decl_names import repair_names
+
+    src = "namespace Demo\ntheorem Part.answer : True := trivial\nend Demo"
+    env = seed(tmp_path, {FILE: src})
+    rows = extract_lean_declarations(src, repo=REPO, rel_path=FILE)
+    rows[0]["n"] = "Part.answer"
+    db = env.loogle.db_path
+    upsert_repo_decls(db, REPO, SHA, 1, rows)
+    key = DeclKey(REPO, SHA, FILE, 2, "Part.answer")
+
+    def first():
+        return env.type_search("Demo.Part.answer", repo=REPO, include_upstream=False)["hits"][0]
+
+    plan = repair_names(env, REPO, SHA, [FILE])
+    assert len(plan) == 1 and first()["decl_id"] == key.encode()
+    with pytest.raises(LookupError, match="stale_snapshot"):
+        repair_names(env, REPO, "a" * 40, [FILE], apply=True)
+    assert repair_names(env, REPO, SHA, [FILE, FILE], apply=True) == plan
+    assert repair_names(env, REPO, SHA, [FILE], apply=True) == []
+    assert first()["name"] == "Demo.Part.answer"
+    assert env.get_decl(first()["decl_id"])["ok"]
+    assert env.get_decl(key.encode())["ok"]
+    assert env.get_decl(key._replace(name="answer").encode())["error"] == "unknown_decl"
+    assert env.get_decl(key._replace(line=3).encode())["error"] == "unknown_decl"
+    upsert_repo_decls(db, REPO, "b" * 40, 1, rows)
+    assert env.get_decl(key.encode())["error"] == "stale_snapshot"
+
+
 @pytest.mark.skipif(not os.environ.get("GIGALEAN_LEAN_LEMMAS"), reason="optional pinned Lean source")
 def test_real_pinned_lean_source(tmp_path):
     data = Path(os.environ["GIGALEAN_LEAN_LEMMAS"]).read_bytes()

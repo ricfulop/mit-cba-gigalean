@@ -1048,13 +1048,23 @@ class GigaLeanLoogleEngine:
                 ).fetchone()
                 if row:
                     return row[0], bool(row[1])
-            phrase = key.name.rsplit(".", 1)[-1].replace('"', '""')
+            phrase = key.name.rstrip(".").rsplit(".", 1)[-1].replace('"', '""')
             narrow = f'name : "{phrase}"' if re.search(r"[^\W_]", phrase) else _repo_match(key.repo)
             row = conn.execute(
                 "SELECT kind, sorry_free, rowid FROM decls_fts WHERE decls_fts MATCH ? "
                 "AND repo = ? AND path = ? AND line = ? AND name = ? LIMIT 1",
                 (f'{narrow} AND {_repo_match(key.repo)}', *coords),
             ).fetchone()
+            if not row and conn.execute(
+                "SELECT 1 FROM sqlite_master WHERE type='table' AND name='decl_name_alias'"
+            ).fetchone():
+                alias = conn.execute("SELECT name FROM decl_name_alias WHERE old_id=?", (key.encode(),)).fetchone()
+                if alias:
+                    row = conn.execute(
+                        "SELECT kind, sorry_free, rowid FROM decls_fts WHERE decls_fts MATCH ? "
+                        "AND repo=? AND path=? AND line=? AND name=? LIMIT 1",
+                        (f'{narrow} AND {_repo_match(key.repo)}', key.repo, key.path, key.line, alias[0]),
+                    ).fetchone()
             if row:
                 self._remember_row(key, row[2])
             return (row[0], bool(row[1])) if row else None
