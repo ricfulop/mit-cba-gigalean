@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b9ae7a30e1727650d60c6a7285176f48439cfae4`
 - **Formal Proof Files:** `2` (out of `91` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ulamai__ulamai.jsonl.gz` (229 B)
-- **Upstream Git Size:** `716.0 KB` | **Stars:** `163` | **License:** `Unknown`
+- **Upstream Git Size:** `716.0 KB` | **Stars:** `164` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-08-09T13:41:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

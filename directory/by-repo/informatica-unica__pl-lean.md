@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/informatica-unica/pl-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `35065e7707a93e38d638580f8cba6e5a3a7f63bc`
-- **Formal Proof Files:** `14` (out of `21` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/informatica-unica__pl-lean.jsonl.gz` (310 B)
-- **Upstream Git Size:** `109.0 KB` | **Stars:** `17` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-09T13:24:51Z`
+- **Pinned Commit (`main`):** `5cd3d70a0aae82bc7628c2c0ba77467067c278bd`
+- **Formal Proof Files:** `15` (out of `22` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/informatica-unica__pl-lean.jsonl.gz` (317 B)
+- **Upstream Git Size:** `113.0 KB` | **Stars:** `17` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-13T16:05:56Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch informatica-unica/pl-lean --dest .cache/checko
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 14 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 15 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `PL_Lean` | 14 |
+| `formalized-papers-general` | `PL_Lean` | 15 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`PL_Lean/PL01_Basics.lean`](https://github.com/informatica-unica/pl-lean/blob/35065e7707a93e38d638580f8cba6e5a3a7f63bc/PL_Lean/PL01_Basics.lean)
-- `formalized-papers-general`: [`PL_Lean/PL01_BasicsEx.lean`](https://github.com/informatica-unica/pl-lean/blob/35065e7707a93e38d638580f8cba6e5a3a7f63bc/PL_Lean/PL01_BasicsEx.lean)
-- `formalized-papers-general`: [`PL_Lean/PL02_Nat.lean`](https://github.com/informatica-unica/pl-lean/blob/35065e7707a93e38d638580f8cba6e5a3a7f63bc/PL_Lean/PL02_Nat.lean)
+- `formalized-papers-general`: [`PL_Lean/PL01_Basics.lean`](https://github.com/informatica-unica/pl-lean/blob/5cd3d70a0aae82bc7628c2c0ba77467067c278bd/PL_Lean/PL01_Basics.lean)
+- `formalized-papers-general`: [`PL_Lean/PL01_BasicsEx.lean`](https://github.com/informatica-unica/pl-lean/blob/5cd3d70a0aae82bc7628c2c0ba77467067c278bd/PL_Lean/PL01_BasicsEx.lean)
+- `formalized-papers-general`: [`PL_Lean/PL02_Nat.lean`](https://github.com/informatica-unica/pl-lean/blob/5cd3d70a0aae82bc7628c2c0ba77467067c278bd/PL_Lean/PL02_Nat.lean)

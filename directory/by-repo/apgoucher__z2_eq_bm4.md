@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `9bd7bb00bf9f6f191be45704c38b9f019278765c`
 - **Formal Proof Files:** `217` (out of `226` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/apgoucher__z2_eq_bm4.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `1.08 MB` | **Stars:** `15` | **License:** `Unknown`
+- **Upstream Git Size:** `1.08 MB` | **Stars:** `16` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-12-04T11:09:51Z`
 - **Notes:** Lean 4 proof of ordinal equality between the Bashicu matrix system and proof-theoretic ordinal of second-order arithmetic.
 

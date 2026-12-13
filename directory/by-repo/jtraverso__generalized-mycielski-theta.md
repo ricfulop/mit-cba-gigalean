@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8a27d07ac8f21d8a78e0af6b68f32f05b2397912`
 - **Formal Proof Files:** `51` (out of `227` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jtraverso__generalized-mycielski-theta.jsonl.gz` (810 B)
-- **Upstream Git Size:** `4.06 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.08 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T11:47:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Lovász theta number of generalized Mycielski graphs.
 

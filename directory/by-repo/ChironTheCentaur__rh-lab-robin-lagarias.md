@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `264` (out of `280` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ChironTheCentaur__rh-lab-robin-lagarias.jsonl.gz` (3.9 KB)
 - **Upstream Git Size:** `1.06 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-09T17:14:01Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T17:12:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Robin's (1984) and Lagarias's (2002) Arithmetic Equivalences to the Riemann Hypothesis.
 
 ## Agent Commands

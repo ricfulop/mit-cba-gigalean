@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f157a015736c858563144d58cfa4b05abd347d98`
 - **Formal Proof Files:** `87` (out of `512` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chenle02__walsh-integral-lean.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `49.73 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `49.75 MB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T11:46:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — walsh-integral.
 

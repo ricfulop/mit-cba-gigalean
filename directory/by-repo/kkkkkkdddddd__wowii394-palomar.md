@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kkkkkkdddddd/wowii394-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `48010dba42ef738df637e06cc8ad9af155335de2`
+- **Pinned Commit (`main`):** `355186cb0ba8b156bad0fd5effbefd76d6c5c9a5`
 - **Formal Proof Files:** `5` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kkkkkkdddddd__wowii394-palomar.jsonl.gz` (213 B)
-- **Upstream Git Size:** `20.0 KB` | **Stars:** `1` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-11T07:48:23Z`
+- **Upstream Git Size:** `29.0 KB` | **Stars:** `2` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T16:03:51Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A Lean refutation of Written on the Wall II Conjecture 394.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch kkkkkkdddddd/wowii394-palomar --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Certificate.lean`](https://github.com/kkkkkkdddddd/wowii394-palomar/blob/48010dba42ef738df637e06cc8ad9af155335de2/Certificate.lean)
-- `combinatorics`: [`Challenge.lean`](https://github.com/kkkkkkdddddd/wowii394-palomar/blob/48010dba42ef738df637e06cc8ad9af155335de2/Challenge.lean)
-- `combinatorics`: [`MatchingBridge.lean`](https://github.com/kkkkkkdddddd/wowii394-palomar/blob/48010dba42ef738df637e06cc8ad9af155335de2/MatchingBridge.lean)
+- `combinatorics`: [`Certificate.lean`](https://github.com/kkkkkkdddddd/wowii394-palomar/blob/355186cb0ba8b156bad0fd5effbefd76d6c5c9a5/Certificate.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/kkkkkkdddddd/wowii394-palomar/blob/355186cb0ba8b156bad0fd5effbefd76d6c5c9a5/Challenge.lean)
+- `combinatorics`: [`MatchingBridge.lean`](https://github.com/kkkkkkdddddd/wowii394-palomar/blob/355186cb0ba8b156bad0fd5effbefd76d6c5c9a5/MatchingBridge.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0291e94262978cb605fbd1d11c10f70823cc2e78`
 - **Formal Proof Files:** `21` (out of `155` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BasisResearch__lean.py.jsonl.gz` (564 B)
-- **Upstream Git Size:** `801.0 KB` | **Stars:** `38` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `801.0 KB` | **Stars:** `39` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-10-31T05:29:57Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

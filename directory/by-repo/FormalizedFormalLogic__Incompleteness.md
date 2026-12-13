@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `52232b787a6e3a048ccb447383a842a84b711bb8`
 - **Formal Proof Files:** `12` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FormalizedFormalLogic__Incompleteness.jsonl.gz` (325 B)
-- **Upstream Git Size:** `110.0 KB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `110.0 KB` | **Stars:** `9` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.16.0-rc2` | **Last Pushed:** `2025-03-08T05:21:52Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

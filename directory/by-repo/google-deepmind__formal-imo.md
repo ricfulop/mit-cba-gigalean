@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a85d84b97c8e88a352c136b1e29c355139609bea`
 - **Formal Proof Files:** `262` (out of `271` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-imo.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `204.0 KB` | **Stars:** `38` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `204.0 KB` | **Stars:** `39` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-04-23T14:15:57Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
