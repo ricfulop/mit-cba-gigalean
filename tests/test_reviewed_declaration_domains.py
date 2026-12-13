@@ -72,3 +72,25 @@ def test_mixed_repo_filters_exact_prefix_before_candidate_cap(tmp_path):
     assert search('"Composition"', domain="combinatorics", limit=1)[0]["repo"] == "org/math"
     upsert_repo_decls(db, "org/new", "e" * 40, 1, [dict(current, d=MATERIALS)])
     assert search('"Composition"', repo="org/new", domain=MATERIALS)[0]["repo"] == "org/new"
+
+
+def test_materials_search_survives_expensive_fts_domain_intersection(tmp_path, monkeypatch):
+    import sqlite3
+
+    db = tmp_path / "cold.db"
+    row = {"n": "LatticeFracture.biharmonic_chain_supersonic", "p": "LatticeFracture/Main.lean",
+           "l": 117, "d": "combinatorics"}
+    upsert_repo_decls(db, FRACTURE, "e" * 40, 1, [row])
+    upsert_repo_decls(db, "org/unrelated", "f" * 40, 1, [dict(row, p="Other.lean")])
+    connect = sqlite3.connect
+
+    class ColdIndex(sqlite3.Connection):
+        def execute(self, sql, args=()):
+            if "decls_fts MATCH" in sql and " OR " in args[0]:
+                raise sqlite3.OperationalError("interrupted")
+            return super().execute(sql, args)
+
+    monkeypatch.setattr(sqlite3, "connect", lambda *a, **kw: connect(*a, factory=ColdIndex, **kw))
+    search = GigaLeanLoogleEngine(tmp_path, db_path=db).search_local_decls
+    for q in ("supersonic", '"supersonic"', "biharmonic_chain_supersonic"):
+        assert [h["repo"] for h in search(q, domain=MATERIALS)] == [FRACTURE]

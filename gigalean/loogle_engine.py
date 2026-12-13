@@ -480,17 +480,19 @@ def _repo_match(repo: str) -> str:
     return f'repo : "{phrase}"'
 
 
-def _domain_match(domain: str, repo: str | None) -> str | None:
-    """Include reviewed sources whose indexed domain predates the catalog correction."""
+def _domain_match(domain: str, repo: str | None, *, narrowed: bool) -> str | None:
+    """Keep path unions out of term searches. SQL resolves each candidate before LIMIT."""
     phrase = domain.replace('"', '""')
     candidates = [f'domain : "{phrase}"']
     for owner, rules in REVIEWED_DOMAINS.items():
         if repo and owner != repo:
             continue
         prefixes = [p.replace('"', '""') for p, target in rules.items() if target == domain]
+        if prefixes and (narrowed or repo):
+            # Intersecting a rare name with every reviewed directory can exhaust
+            # the entire query deadline on cold volumes before yielding one row.
+            return None
         if "" in prefixes:
-            if repo:
-                return None  # The repo filter already admits every matching file.
             candidates.append(_repo_match(owner))
         elif prefixes:
             paths = " OR ".join(f'^"{p}"*' for p in prefixes)
@@ -1147,7 +1149,7 @@ class GigaLeanLoogleEngine:
                 clauses.append(f"{column} = ?")
                 params.append(value)
         if domain:
-            match = _domain_match(domain, repo)
+            match = _domain_match(domain, repo, narrowed=bool(fts_expr))
             if match:
                 filters.append(match)
             # Exact-name lookups skip the FTS filters. Enforce the same reviewed
