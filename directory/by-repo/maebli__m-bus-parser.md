@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/maebli/m-bus-parser
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6c1a8a7ee0b0d8243b5fe8629e8acb2b41bb7dfe`
+- **Pinned Commit (`main`):** `6685dd1271bfbcbeb01d74d4ff794d14dd0bb346`
 - **Formal Proof Files:** `472` (out of `1,251` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/maebli__m-bus-parser.jsonl.gz` (5.2 KB)
-- **Upstream Git Size:** `17.79 MB` | **Stars:** `26` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T17:25:47Z`
+- **Upstream Git Size:** `17.84 MB` | **Stars:** `26` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T21:00:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch maebli/m-bus-parser --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/application/AflApplicationProof.lean`](https://github.com/maebli/m-bus-parser/blob/6c1a8a7ee0b0d8243b5fe8629e8acb2b41bb7dfe/verification/application/AflApplicationProof.lean)
-- `computer-science-verification`: [`verification/application/AflPublicEntryProof.lean`](https://github.com/maebli/m-bus-parser/blob/6c1a8a7ee0b0d8243b5fe8629e8acb2b41bb7dfe/verification/application/AflPublicEntryProof.lean)
-- `computer-science-verification`: [`verification/application/ApplicationCompatibilityProof.lean`](https://github.com/maebli/m-bus-parser/blob/6c1a8a7ee0b0d8243b5fe8629e8acb2b41bb7dfe/verification/application/ApplicationCompatibilityProof.lean)
+- `computer-science-verification`: [`verification/application/AflApplicationProof.lean`](https://github.com/maebli/m-bus-parser/blob/6685dd1271bfbcbeb01d74d4ff794d14dd0bb346/verification/application/AflApplicationProof.lean)
+- `computer-science-verification`: [`verification/application/AflPublicEntryProof.lean`](https://github.com/maebli/m-bus-parser/blob/6685dd1271bfbcbeb01d74d4ff794d14dd0bb346/verification/application/AflPublicEntryProof.lean)
+- `computer-science-verification`: [`verification/application/ApplicationCompatibilityProof.lean`](https://github.com/maebli/m-bus-parser/blob/6685dd1271bfbcbeb01d74d4ff794d14dd0bb346/verification/application/ApplicationCompatibilityProof.lean)

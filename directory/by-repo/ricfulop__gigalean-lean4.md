@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4531746c23f98a1c3178ecf8f415016dfe7e1163`
 - **Formal Proof Files:** `3` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ricfulop__gigalean-lean4.jsonl.gz` (175 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `7.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T18:11:58Z`
 - **Notes:** Auto-discovered MIT CBA Lean 4 repository under ricfulop.
 

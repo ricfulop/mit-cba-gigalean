@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/max-otc/crx-erdos-367
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1aeb0139c72b8abd1a6afd688c16d81bae8033fa`
+- **Pinned Commit (`main`):** `15c1f1f75b49fb8140a0f5a16c7c7dfbf96ff800`
 - **Formal Proof Files:** `11` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/max-otc__crx-erdos-367.jsonl.gz` (284 B)
-- **Upstream Git Size:** `176.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-08T19:20:02Z`
+- **Upstream Git Size:** `1.58 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-12T22:43:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 367, part (i), from the abc conjecture.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch max-otc/crx-erdos-367 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `open-conjectures`: [`AbcCond.lean`](https://github.com/max-otc/crx-erdos-367/blob/1aeb0139c72b8abd1a6afd688c16d81bae8033fa/AbcCond.lean)
-- `open-conjectures`: [`AbcCond/Conjectures.lean`](https://github.com/max-otc/crx-erdos-367/blob/1aeb0139c72b8abd1a6afd688c16d81bae8033fa/AbcCond/Conjectures.lean)
-- `open-conjectures`: [`AbcCond/Erdos367.lean`](https://github.com/max-otc/crx-erdos-367/blob/1aeb0139c72b8abd1a6afd688c16d81bae8033fa/AbcCond/Erdos367.lean)
+- `open-conjectures`: [`AbcCond.lean`](https://github.com/max-otc/crx-erdos-367/blob/15c1f1f75b49fb8140a0f5a16c7c7dfbf96ff800/AbcCond.lean)
+- `open-conjectures`: [`AbcCond/Conjectures.lean`](https://github.com/max-otc/crx-erdos-367/blob/15c1f1f75b49fb8140a0f5a16c7c7dfbf96ff800/AbcCond/Conjectures.lean)
+- `open-conjectures`: [`AbcCond/Erdos367.lean`](https://github.com/max-otc/crx-erdos-367/blob/15c1f1f75b49fb8140a0f5a16c7c7dfbf96ff800/AbcCond/Erdos367.lean)

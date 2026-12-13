@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,425` (out of `4,595` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Millillion__lasm.jsonl.gz` (16.9 KB)
 - **Upstream Git Size:** `274.38 MB` | **Stars:** `117` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-12T03:46:22Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T00:22:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f50cd1f10648c34b66e64b07d0af59c668de0d8a`
 - **Formal Proof Files:** `4` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dionyziuz__erdos243-palomar.jsonl.gz` (225 B)
-- **Upstream Git Size:** `690.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `699.0 KB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-12T18:12:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Positive Variation, Exponential Repulsion, and Sharp Aho–Sloane Phase Transitions for Erdős Problem #243.
 

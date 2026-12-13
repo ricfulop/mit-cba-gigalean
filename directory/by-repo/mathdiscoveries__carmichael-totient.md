@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9159d56a1a6c0ef82ecb47a29864184173100ff4`
 - **Formal Proof Files:** `83` (out of `99` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__carmichael-totient.jsonl.gz` (902 B)
-- **Upstream Git Size:** `571.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `618.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-12T17:19:21Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Carmichael's Totient Conjecture: Kernel-Verified 10^10,119 Lower Bound, 10^-5,059 Density Bound, 10^60 k = 10 Descent, a.
 

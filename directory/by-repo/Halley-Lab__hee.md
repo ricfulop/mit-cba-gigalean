@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `22` (out of `217` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Halley-Lab__hee.jsonl.gz` (631 B)
 - **Upstream Git Size:** `1.73 MB` | **Stars:** `63` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T08:47:40Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T18:54:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

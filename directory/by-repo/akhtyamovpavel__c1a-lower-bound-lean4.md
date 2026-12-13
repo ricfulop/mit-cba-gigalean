@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/akhtyamovpavel/c1a-lower-bound-lean4
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3ab1bb024b14c8a0f12f9b31f07d4311b06ba0c1`
+- **Pinned Commit (`main`):** `60bee91e05b788c44e31c576f9b6c50983cee5bb`
 - **Formal Proof Files:** `346` (out of `355` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/akhtyamovpavel__c1a-lower-bound-lean4.jsonl.gz` (2.4 KB)
 - **Upstream Git Size:** `1.26 GB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-12T13:47:45Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-12T19:11:15Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unconditional lower bound C1a >= 138/100 for Tao's Sidon autocorrelation constant.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch akhtyamovpavel/c1a-lower-bound-lean4 --dest .c
 
 ## Sample Module Links (Pinned SHA)
 
-- `optimization-numerical`: [`C1aLowerBound.lean`](https://github.com/akhtyamovpavel/c1a-lower-bound-lean4/blob/3ab1bb024b14c8a0f12f9b31f07d4311b06ba0c1/C1aLowerBound.lean)
-- `optimization-numerical`: [`C1aLowerBound/A1/Cert1430/Leaf001.lean`](https://github.com/akhtyamovpavel/c1a-lower-bound-lean4/blob/3ab1bb024b14c8a0f12f9b31f07d4311b06ba0c1/C1aLowerBound/A1/Cert1430/Leaf001.lean)
-- `optimization-numerical`: [`C1aLowerBound/A1/Cert1430/Leaf001_P0.lean`](https://github.com/akhtyamovpavel/c1a-lower-bound-lean4/blob/3ab1bb024b14c8a0f12f9b31f07d4311b06ba0c1/C1aLowerBound/A1/Cert1430/Leaf001_P0.lean)
+- `optimization-numerical`: [`C1aLowerBound.lean`](https://github.com/akhtyamovpavel/c1a-lower-bound-lean4/blob/60bee91e05b788c44e31c576f9b6c50983cee5bb/C1aLowerBound.lean)
+- `optimization-numerical`: [`C1aLowerBound/A1/Cert1430/Leaf001.lean`](https://github.com/akhtyamovpavel/c1a-lower-bound-lean4/blob/60bee91e05b788c44e31c576f9b6c50983cee5bb/C1aLowerBound/A1/Cert1430/Leaf001.lean)
+- `optimization-numerical`: [`C1aLowerBound/A1/Cert1430/Leaf001_P0.lean`](https://github.com/akhtyamovpavel/c1a-lower-bound-lean4/blob/60bee91e05b788c44e31c576f9b6c50983cee5bb/C1aLowerBound/A1/Cert1430/Leaf001_P0.lean)

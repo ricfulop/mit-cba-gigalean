@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/awjreynolds/noctium
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `00aaaa196402f7e2ac4be2c964837005f6f2d758`
-- **Formal Proof Files:** `1,051` (out of `3,571` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/awjreynolds__noctium.jsonl.gz` (12.5 KB)
-- **Upstream Git Size:** `28.41 MB` | **Stars:** `10` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-12T02:16:04Z`
+- **Pinned Commit (`main`):** `db70f737ab6b4eec252a3eff79bf62cacd3e66d4`
+- **Formal Proof Files:** `1,077` (out of `3,636` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/awjreynolds__noctium.jsonl.gz` (12.8 KB)
+- **Upstream Git Size:** `29.86 MB` | **Stars:** `10` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T00:05:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch awjreynolds/noctium --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 981 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,007 |
 | [`algebra`](../by-domain/algebra.md) | 37 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 15 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 6 |
@@ -31,11 +31,11 @@ python3 scripts/gigalean.py fetch awjreynolds/noctium --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `tests` | 555 |
-| `computer-science-verification` | `Noctium` | 402 |
+| `computer-science-verification` | `tests` | 577 |
+| `computer-science-verification` | `Noctium` | 404 |
 | `algebra` | `tests` | 36 |
 | `formalized-papers-general` | `examples` | 15 |
-| `computer-science-verification` | `proofs` | 13 |
+| `computer-science-verification` | `proofs` | 15 |
 | `computer-science-verification` | `scripts` | 5 |
 | `hardware-circuits-zk` | `tests` | 5 |
 | `computer-science-verification` | `Root` | 4 |
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch awjreynolds/noctium --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Noctium/Field.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/Noctium/Field.lean)
-- `algebra`: [`tests/BooleanGates.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/tests/BooleanGates.lean)
-- `algebra`: [`tests/CurveGroupParity.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/tests/CurveGroupParity.lean)
-- `computer-science-verification`: [`Main.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/Main.lean)
-- `computer-science-verification`: [`Noctium.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/Noctium.lean)
-- `computer-science-verification`: [`Noctium/ArtifactRole.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/Noctium/ArtifactRole.lean)
-- `formalized-papers-general`: [`examples/AggregateSerialization.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/examples/AggregateSerialization.lean)
-- `formalized-papers-general`: [`examples/BoundedScalars.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/examples/BoundedScalars.lean)
-- `formalized-papers-general`: [`examples/DirectedDisclosure.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/examples/DirectedDisclosure.lean)
-- `hardware-circuits-zk`: [`Noctium/Authoring/QuoteCircuit.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/Noctium/Authoring/QuoteCircuit.lean)
-- `hardware-circuits-zk`: [`tests/ScalarCircuitWitness.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/tests/ScalarCircuitWitness.lean)
-- `hardware-circuits-zk`: [`tests/WitnessGateShortCircuit.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/tests/WitnessGateShortCircuit.lean)
-- `information-game-theory`: [`tests/MutualHelperRecursion.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/tests/MutualHelperRecursion.lean)
-- `information-game-theory`: [`tests/ScalarWitnessCapacity.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/tests/ScalarWitnessCapacity.lean)
-- `logic-foundations`: [`tests/EnumOrdinalBoundary.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/tests/EnumOrdinalBoundary.lean)
-- `logic-foundations`: [`tests/EnumOrdinalBoundaryInvalid.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/tests/EnumOrdinalBoundaryInvalid.lean)
-- `number-theory`: [`tests/Curve25519ScalarArithmetic.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/tests/Curve25519ScalarArithmetic.lean)
-- `number-theory`: [`tests/Curve25519ScalarArithmeticMixed.lean`](https://github.com/awjreynolds/noctium/blob/00aaaa196402f7e2ac4be2c964837005f6f2d758/tests/Curve25519ScalarArithmeticMixed.lean)
+- `algebra`: [`Noctium/Field.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/Noctium/Field.lean)
+- `algebra`: [`tests/BooleanGates.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/tests/BooleanGates.lean)
+- `algebra`: [`tests/CurveGroupParity.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/tests/CurveGroupParity.lean)
+- `computer-science-verification`: [`Main.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/Main.lean)
+- `computer-science-verification`: [`Noctium.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/Noctium.lean)
+- `computer-science-verification`: [`Noctium/ArtifactRole.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/Noctium/ArtifactRole.lean)
+- `formalized-papers-general`: [`examples/AggregateSerialization.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/examples/AggregateSerialization.lean)
+- `formalized-papers-general`: [`examples/BoundedScalars.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/examples/BoundedScalars.lean)
+- `formalized-papers-general`: [`examples/DirectedDisclosure.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/examples/DirectedDisclosure.lean)
+- `hardware-circuits-zk`: [`Noctium/Authoring/QuoteCircuit.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/Noctium/Authoring/QuoteCircuit.lean)
+- `hardware-circuits-zk`: [`tests/ScalarCircuitWitness.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/tests/ScalarCircuitWitness.lean)
+- `hardware-circuits-zk`: [`tests/WitnessGateShortCircuit.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/tests/WitnessGateShortCircuit.lean)
+- `information-game-theory`: [`tests/MutualHelperRecursion.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/tests/MutualHelperRecursion.lean)
+- `information-game-theory`: [`tests/ScalarWitnessCapacity.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/tests/ScalarWitnessCapacity.lean)
+- `logic-foundations`: [`tests/EnumOrdinalBoundary.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/tests/EnumOrdinalBoundary.lean)
+- `logic-foundations`: [`tests/EnumOrdinalBoundaryInvalid.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/tests/EnumOrdinalBoundaryInvalid.lean)
+- `number-theory`: [`tests/Curve25519ScalarArithmetic.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/tests/Curve25519ScalarArithmetic.lean)
+- `number-theory`: [`tests/Curve25519ScalarArithmeticMixed.lean`](https://github.com/awjreynolds/noctium/blob/db70f737ab6b4eec252a3eff79bf62cacd3e66d4/tests/Curve25519ScalarArithmeticMixed.lean)

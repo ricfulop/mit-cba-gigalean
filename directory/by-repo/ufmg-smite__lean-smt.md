@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `253c9233ae636fb2665b44f05f72909019eb8f7d`
 - **Formal Proof Files:** `287` (out of `421` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ufmg-smite__lean-smt.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `35.36 MB` | **Stars:** `327` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `35.36 MB` | **Stars:** `328` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T21:33:34Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
