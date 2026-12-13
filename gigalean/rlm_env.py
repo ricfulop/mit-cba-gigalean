@@ -398,7 +398,7 @@ class GigaLeanRLMEnv:
             return read_error("stale_snapshot")
         kind, sorry_free = row
         lines = list(uncomment(src["text"]))
-        item = next(declarations(lines, key.line), None)
+        item = next(declarations(lines, key.line, indexed_name=key.name), None)
         if not item or (item["line"], item["qualified_name"], item["kind"]) != (key.line, key.name, kind):
             return read_error("stale_snapshot")
         if item["header_status"] != "complete":

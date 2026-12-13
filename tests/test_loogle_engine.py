@@ -263,5 +263,32 @@ def test_scoped_exact_constant_skips_only_redundant_fts(tmp_path, monkeypatch):
     assert search("Nat.add_comm, |- Nat.add_comm") == (["uses"], 2)
 
     crowded = [dict(rows[0], n=f"Other{i}.add_comm") for i in range(150)]
-    upsert_repo_decls(db, repo, "next", 1, rows + crowded)
-    assert search("Nat.add_comm") == (["Nat.add_comm"], 2)
+    upsert_repo_decls(db, repo, "next", 1, crowded + rows)
+    assert search("Nat.add_comm") == (["Nat.add_comm"], 1)
+
+
+def test_qualified_match_precedes_case_variants_and_challenges(tmp_path):
+    repo = "org/math"
+    name = "Test.fourExponentials"
+    db = tmp_path / "index.db"
+    challenge = "ComparatorChallenges/Problem.lean"
+    solution = "Test/Proof.lean"
+    rows = []
+    for path, source in [
+        ("Test/Spec.lean", "def Test.FourExponentials := True"),
+        (challenge, f"theorem {name} : True := trivial"),
+        (solution, f"theorem {name} (n : Nat) : n = n := by sorry"),
+        ("Test/Uses.lean", f"def uses : {name} := by sorry"),
+    ]:
+        rows += extract_lean_declarations(source, repo=repo, rel_path=path, domain="math")
+    upsert_repo_decls(db, repo, "pin", 4, rows)
+    engine = GigaLeanLoogleEngine(tmp_path, db_path=db)
+    for query in (name, f'"{name}"'):
+        hits = engine.search_local_decls(query, repo=repo, domain="math")
+        assert [h["path"] for h in hits[:3]] == [solution, challenge, "Test/Spec.lean"]
+        assert not hits[0]["sorry_free"]
+        assert [h["name"] for h in hits[3:]] == (["uses"] if query == name else [])
+        assert not engine.search_local_decls(query, repo="org/other")
+        assert not engine.search_local_decls(query, domain="other")
+        defs = engine.search_local_decls(query, kind="def")
+        assert [h["name"] for h in defs] == ["Test.FourExponentials"] + (["uses"] if query == name else [])

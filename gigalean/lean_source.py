@@ -14,18 +14,43 @@ _IMPORT = re.compile(
     r"(?P<module>(?:[\w']+|«[^»]+»)(?:\.(?:[\w']+|«[^»]+»))*)\s*$"
 )
 _ATTR = re.compile(r"^\s*@\[([^\]]+)\]\s*")
-_DECL = re.compile(
+DECL_START = re.compile(
     r"^\s*(?:(?:public|private|protected|noncomputable|unsafe|partial|local|scoped)\s+)*"
     r"(?P<kind>theorem|lemma|def|abbrev|structure|class|inductive|axiom|instance|opaque|megatheorem)\s+"
-    r"(?P<name>[\w'.]+)"
+    r"(?P<name>[\w']+(?:\.[\w']+)*)"
 )
-_OPEN = re.compile(r"^\s*(?:public\s+|noncomputable\s+)?(namespace|section)(?:\s+([\w'.]+))?\s*$")
-_END = re.compile(r"^\s*end(?:\s+([\w'.]+))?\s*$")
+SCOPE_COMMAND = re.compile(
+    r"^\s*(?:@\[[^\]]+\]\s*)*(?:public\s+)?(?:noncomputable\s+)?"
+    r"(namespace|section|end)(?:\s+([\w'.]+))?\s*(?:--.*)?$"
+)
 _TOKENS = re.compile(
     r":=|(?<!\S)\|(?=\s)|[()\[\]{}⦃⦄⟨⟩]"
     r"|(?<![\w.'])(?:where|by|let|have|match|do|termination_by|decreasing_by)(?![\w.'])"
 )
 _CLOSE = dict(zip("([{⦃⟨", ")]}⦄⟩"))
+
+
+class LeanScopes:
+    """Each section needs its own end, even when it contributes no name."""
+
+    def __init__(self) -> None:
+        self._stack: list[str] = []
+
+    def update(self, line: str) -> bool:
+        command = SCOPE_COMMAND.match(line)
+        if not command:
+            return False
+        if command[1] == "end":
+            if self._stack:
+                self._stack.pop()
+        else:
+            self._stack.append((command[2] or "") if command[1] == "namespace" else "")
+        return True
+
+    def qualify(self, name: str) -> str:
+        if name.startswith("_root_."):
+            return name.removeprefix("_root_.")
+        return ".".join(filter(None, [*self._stack, name]))
 
 
 def uncomment(source: str) -> Iterator[str]:
@@ -92,7 +117,7 @@ def _header(lines: list[str], start: int, first: str, kind: str) -> str | None:
     for i in range(start, len(lines)):
         line = first if i == start else lines[i]
         if i > start and not stack and line.strip():
-            if _DECL.match(line) or _ATTR.match(line) or _END.match(line) or _OPEN.match(line):
+            if DECL_START.match(line) or _ATTR.match(line) or SCOPE_COMMAND.match(line):
                 break
             if kind in ("axiom", "opaque") and not line[0].isspace() and not line.startswith(":"):
                 break
@@ -120,29 +145,32 @@ def _header(lines: list[str], start: int, first: str, kind: str) -> str | None:
     return None
 
 
-def declarations(lines: list[str], start_line: int = 1) -> Iterator[dict[str, Any]]:
+def declarations(
+    lines: list[str], start_line: int = 1, *, indexed_name: str | None = None
+) -> Iterator[dict[str, Any]]:
     """Stream source order, keeping namespace and pending attribute state across pages."""
-    scopes: list[tuple[str, str]] = []
+    scopes = LeanScopes()
     attrs: list[str] = []
     for number, line in enumerate(lines, 1):
         if not line.strip():
             continue
-        opening = _OPEN.match(line)
-        if opening:
-            scopes.append((opening[1], opening[2] or ""))
-        closing = _END.match(line)
-        if closing and scopes:
-            scopes.pop()
+        if scopes.update(line):
+            attrs = []
+            continue
         while match := _ATTR.match(line):
             attrs.extend(a.strip() for a in match[1].split(",") if a.strip())
             line = line[match.end() :]
         if not line:
             continue
-        match = _DECL.match(line)
+        match = DECL_START.match(line)
         if match and number >= start_line:
             kind, name = match["kind"], match["name"]
-            prefix = ".".join(n for k, n in scopes if k == "namespace")
-            qualified = f"{prefix}.{name}" if prefix and "." not in name else name
+            qualified = scopes.qualify(name)
+            if indexed_name is not None:
+                # Old rows treated dotted names as absolute and kept the dot of .{u}.
+                legacy = name + ("." if line.startswith(".{", match.end()) else "")
+                if "." in legacy and indexed_name == legacy:
+                    qualified = legacy
             header = _header(lines, number - 1, line, kind)
             yield {
                 "line": number,

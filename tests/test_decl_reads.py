@@ -145,6 +145,80 @@ def test_offline_contract(tmp_path):
     check_contract(tmp_path, synthetic_source())
 
 
+def test_qualified_search_reaches_beyond_common_suffix_caps(tmp_path):
+    name = "OAI.Yamabe.family"
+    challenge = "lean/ComparatorChallenges/Yamabe.lean"
+    solution = "lean/OAI/Yamabe.lean"
+    env = seed(tmp_path, {
+        challenge: f"theorem {name} : True := by sorry",
+        "Other.lean": "\n".join(f"theorem Other{i}.family : True := trivial" for i in range(1100)),
+        "Spec.lean": "theorem OAI.Yamabe.Family : True := trivial",
+        solution: f"theorem {name} (n : Nat) : n = n := rfl",
+    })
+    for query in (name, f'"{name}"'):
+        for repo in (REPO, None):
+            hits = env.type_search(query, repo=repo, include_upstream=False, limit=3)["hits"]
+            assert [h["path"] for h in hits[:2]] == [solution, challenge]
+            assert [h["name"] for h in hits[:2]] == [name, name]
+            for hit in hits[:2]:
+                assert hit["head_sha"] == SHA
+                assert env.get_decl(hit["decl_id"])["path"] == hit["path"]
+            [top] = env.type_search(query, repo=repo, include_upstream=False, limit=1)["hits"]
+            assert top["decl_id"] == hits[0]["decl_id"]
+
+
+def test_relative_names_sections_root_and_universes(tmp_path):
+    src = """namespace OAI.Test
+section
+theorem Nested.answer : True := trivial
+end
+noncomputable section
+theorem _root_.Global.answer : True := trivial
+end
+theorem family.{u} (α : Type u) : True := trivial
+theorem Nested.embedded : (by exact True) := trivial
+axiom last : True
+end OAI.Test
+theorem outside : True := trivial"""
+    env = seed(tmp_path, {FILE: src})
+    names = [
+        "OAI.Test.Nested.answer", "Global.answer", "OAI.Test.family",
+        "OAI.Test.Nested.embedded", "OAI.Test.last", "outside",
+    ]
+    items = env.read_decls(REPO, FILE)["declarations"]
+    assert [d["qualified_name"] for d in items] == names
+    assert items[2]["name"] == "family"
+    for name, item in zip(names, items, strict=True):
+        [hit] = env.type_search(name, repo=REPO, include_upstream=False, limit=1)["hits"]
+        assert (hit["name"], hit["line"]) == (name, item["line"])
+        read = env.get_decl(hit["decl_id"])
+        if name.endswith(".embedded"):
+            assert read["error"] == "uncertain_header"
+        else:
+            assert read["source_header"] == src.splitlines()[item["line"] - 1].split(" :=")[0]
+
+
+def test_legacy_indexed_names_still_require_exact_source_spelling(tmp_path):
+    src = """namespace OAI.Test
+theorem Nested.answer : True := trivial
+theorem _root_.Global.answer : True := trivial
+theorem family.{u} (α : Type u) : True := trivial
+theorem Nested.embedded : (by exact True) := trivial
+end OAI.Test"""
+    env = seed(tmp_path, {FILE: src})
+    rows = extract_lean_declarations(src, repo=REPO, rel_path=FILE)
+    old = ["Nested.answer", "_root_.Global.answer", "family.", "Nested.embedded"]
+    upsert_repo_decls(env.loogle.db_path, REPO, SHA, 1, [dict(r, n=n) for r, n in zip(rows, old, strict=True)])
+    tokens = [DeclKey(REPO, SHA, FILE, i, name).encode() for i, name in enumerate(old, 2)]
+    for token, name in zip(tokens[:3], old[:3], strict=True):
+        assert env.get_decl(token)["name"] == name
+    assert env.get_decl(tokens[3])["error"] == "uncertain_header"
+    blob = tmp_path / ".cache/blobs" / repo_slug(REPO) / SHA / FILE
+    blob.write_text(src.replace("Nested.answer", "Other.Nested.answer").replace("family.{u}", "family"))
+    for token in (tokens[0], tokens[2]):
+        assert env.get_decl(token)["error"] == "stale_snapshot"
+
+
 @pytest.mark.skipif(not os.environ.get("GIGALEAN_LEAN_LEMMAS"), reason="optional pinned Lean source")
 def test_real_pinned_lean_source(tmp_path):
     data = Path(os.environ["GIGALEAN_LEAN_LEMMAS"]).read_bytes()

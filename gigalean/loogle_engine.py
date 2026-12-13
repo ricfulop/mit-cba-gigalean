@@ -31,16 +31,10 @@ from typing import Any
 
 from .common import github_blob_url, read_json, repo_slug, utcnow_iso
 from .decl_identity import DeclKey, module_info
+from .lean_source import DECL_START, SCOPE_COMMAND, LeanScopes
 
 LOOGLE_UPSTREAM_URL = "https://loogle.lean-lang.org/json"
 
-_DECL_START_RE = re.compile(
-    r"^(?P<indent>[ \t]*)(?:(?:public|private|protected|noncomputable|unsafe|partial|local|scoped)\s+)*"
-    r"(?P<kind>theorem|lemma|def|abbrev|structure|class|inductive|axiom|opaque|instance|megatheorem)\s+"
-    r"(?P<name>[A-Za-z_][A-Za-z0-9_'.]*)"
-)
-_NS_OPEN_RE = re.compile(r"^\s*(?:namespace|section)\s+([A-Za-z_][A-Za-z0-9_'.]*)")
-_NS_END_RE = re.compile(r"^\s*end(?:\s+([A-Za-z_][A-Za-z0-9_'.]*))?\s*$")
 _ATTR_LINE_RE = re.compile(r"^\s*@\[([^\]]+)\]")
 _IDENT_RE = re.compile(r"[A-Za-z_][A-Za-z0-9_'.]*")
 
@@ -219,7 +213,7 @@ def extract_lean_declarations(
     lines = source.splitlines()
     n_lines = len(lines)
     decls: list[dict[str, Any]] = []
-    ns_stack: list[tuple[str, str]] = []  # ("namespace"|"section", name)
+    scopes = LeanScopes()
     pending_attrs: list[str] = []
     pending_doc: str = ""
     in_block_comment = False
@@ -271,26 +265,7 @@ def extract_lean_declarations(
             i += 1
             continue
 
-        # Track namespace/section nesting for qualified declaration names
-        m_ns = _NS_OPEN_RE.match(raw_line)
-        if m_ns:
-            kw = "namespace" if stripped.startswith("namespace") else "section"
-            ns_stack.append((kw, m_ns.group(1)))
-            pending_attrs = []
-            pending_doc = ""
-            i += 1
-            continue
-
-        m_end = _NS_END_RE.match(raw_line)
-        if m_end and ns_stack:
-            target = m_end.group(1)
-            if not target:
-                ns_stack.pop()
-            else:
-                while ns_stack:
-                    _, top_name = ns_stack.pop()
-                    if top_name == target:
-                        break
+        if scopes.update(raw_line):
             pending_attrs = []
             pending_doc = ""
             i += 1
@@ -302,7 +277,7 @@ def extract_lean_declarations(
             i += 1
             continue
 
-        m_decl = _DECL_START_RE.match(raw_line)
+        m_decl = DECL_START.match(raw_line)
         if not m_decl:
             pending_doc = ""
             i += 1
@@ -320,7 +295,7 @@ def extract_lean_declarations(
         while j < n_lines and j < i + 12 and not has_stopper:
             nxt = lines[j]
             nxt_s = nxt.strip()
-            if not nxt_s or nxt_s.startswith("--") or nxt_s.startswith("/-") or _DECL_START_RE.match(nxt) or _ATTR_LINE_RE.match(nxt):
+            if not nxt_s or nxt_s.startswith(("--", "/-", "@[")) or DECL_START.match(nxt) or SCOPE_COMMAND.match(nxt):
                 break
             code_part = nxt.split("--", 1)[0]
             sig_parts.append(code_part)
@@ -333,7 +308,7 @@ def extract_lean_declarations(
         sorry_free = True
         k = i
         while k < min(n_lines, i + 40):
-            if k > i and _DECL_START_RE.match(lines[k]):
+            if k > i and DECL_START.match(lines[k]):
                 break
             code_only = lines[k].split("--", 1)[0]
             if re.search(r"\bsorry\b", code_only):
@@ -344,11 +319,8 @@ def extract_lean_declarations(
         type_sig = _strip_leading_binders_and_get_type(" ".join(sig_parts))[:360]
         conclusion = extract_conclusion(type_sig)[:240]
 
-        ns_prefix = ".".join(name for kw, name in ns_stack if kw == "namespace")
-        qual_name = f"{ns_prefix}.{short_name}" if ns_prefix and "." not in short_name else short_name
-
         rec: dict[str, Any] = {
-            "n": qual_name,
+            "n": scopes.qualify(short_name),
             "k": kind,
             "t": type_sig,
             "c": conclusion,
@@ -1135,49 +1107,25 @@ class GigaLeanLoogleEngine:
         compiled_type = [_pattern_to_regex(p) for p in parsed["type_patterns"]]
         fts_expr = _build_fts_narrowing_expr(parsed)
 
-        match_parts: list[str] = []
-        filter_match_parts: list[str] = []
+        filters: list[str] = []
         clauses: list[str] = []
-        params: list[Any] = []
-        if fts_expr:
-            match_parts.append(f"({fts_expr})")
-        if repo:
-            rm = _repo_match(repo)
-            match_parts.append(rm)
-            filter_match_parts.append(rm)
-            clauses.append("repo = ?")
-            params.append(repo)
-        if domain:
-            dm = f'domain : "{domain.replace(chr(34), "")}"'
-            match_parts.append(dm)
-            filter_match_parts.append(dm)
-            clauses.append("domain = ?")
-            params.append(domain)
-        if kind:
-            km = f'kind : "{kind.replace(chr(34), "")}"'
-            match_parts.append(km)
-            filter_match_parts.append(km)
-            clauses.append("kind = ?")
-            params.append(kind)
-        if match_parts:
-            clauses.insert(0, "decls_fts MATCH ?")
-            params.insert(0, " AND ".join(match_parts))
+        params: list[str] = []
+        for column, value in (("repo", repo), ("domain", domain), ("kind", kind)):
+            if value:
+                phrase = value.replace('"', '""')
+                filters.append(f'{column} : "{phrase}"')
+                clauses.append(f"{column} = ?")
+                params.append(value)
 
-        where = f"WHERE {' AND '.join(clauses)}" if clauses else ""
-        # Never run `ORDER BY bm25(...)` across multi-million-row FTS5 posting lists:
-        # streaming bounded candidates without BM25 sort runs in milliseconds even on 74M+ rows,
-        # and `_match_parsed_query` ranks the candidate pool accurately in Python.
+        # Bound each posting list independently, then rank in Python. Sorting in
+        # SQLite would require scanning millions of signatures for common names.
         fetch_cap = max(250, min(limit * 15, 1000))
-        sql = f"""
-            SELECT name, kind, type_sig, conclusion, doc, repo, path, domain, line, sorry_free, attrs, rowid
-            FROM decls_fts
-            {where}
-            LIMIT ?
-        """
-        params.append(fetch_cap)
+        names = parsed["constants"] + parsed["name_substrings"]
+        qualified = None
+        if len(names) == 1 and not compiled_concl and not compiled_type:
+            if re.fullmatch(r"[\w']+(?:\.[\w']+)+", names[0]):
+                qualified = names[0]
 
-        # Phase-1 name-focused lookup ensures exact/short declaration-name matches always
-        # enter the candidate pool immediately even when the token appears millions of times in signatures.
         name_tokens: list[str] = []
         for sub in parsed["name_substrings"]:
             for tok in re.findall(r"[A-Za-z0-9_]{3,}", sub):
@@ -1186,6 +1134,7 @@ class GigaLeanLoogleEngine:
             parts = [p for p in re.findall(r"[A-Za-z0-9_]{3,}", const)]
             if parts:
                 name_tokens.append(f'name : "{parts[-1]}"')
+        name_expr = " AND ".join(name_tokens[:4])
 
         rows: list[tuple[Any, ...]] = []
         seen_row_keys: set[tuple[str, str, str, int]] = set()
@@ -1199,42 +1148,56 @@ class GigaLeanLoogleEngine:
             # Keep rows and their repo_state pins together across concurrent incremental updates.
             conn.execute("BEGIN")
             conn.set_progress_handler(lambda: 1 if time.monotonic() > deadline_mono else 0, 10000)
-            name_complete = False
-            if name_tokens:
-                name_match_parts = [f"({' AND '.join(name_tokens[:4])})", *filter_match_parts]
-                name_clauses = ["decls_fts MATCH ?", *clauses[1 if match_parts else 0 :]]
-                name_params = [" AND ".join(name_match_parts), *params[1 if match_parts else 0 : -1], min(150, fetch_cap)]
-                name_sql = f"""
+
+            def collect(expr: str | None, cap: int, *, exact_name: str | None = None) -> bool:
+                """Merge one candidate list and report whether it finished below its cap."""
+                predicates = clauses.copy()
+                args = params.copy()
+                parts = [f"({expr})", *filters] if expr else filters
+                if parts:
+                    predicates.insert(0, "decls_fts MATCH ?")
+                    args.insert(0, " AND ".join(parts))
+                if exact_name:
+                    predicates.append("name = ?")
+                    args.append(exact_name)
+                where = f"WHERE {' AND '.join(predicates)}" if predicates else ""
+                sql = f"""
                     SELECT name, kind, type_sig, conclusion, doc, repo, path, domain, line, sorry_free, attrs, rowid
                     FROM decls_fts
-                    WHERE {' AND '.join(name_clauses)}
+                    {where}
                     LIMIT ?
                 """
+                fetched = 0
                 try:
-                    fetched = 0
-                    for fetched, r in enumerate(conn.execute(name_sql, name_params), 1):
+                    for fetched, r in enumerate(conn.execute(sql, [*args, cap]), 1):
                         rk = (r[5], r[6], r[0], int(r[8] or 1))
                         if rk not in seen_row_keys:
                             seen_row_keys.add(rk)
                             rows.append(r)
-                    name_complete = fetched < name_params[-1]
+                    return fetched < cap
                 except sqlite3.OperationalError:
-                    pass
-            # Avoid a second, broad signature search for an exact scoped name.
-            exact = repo and quoted_name and any(
-                r[0] == quoted_name[1] or r[0].endswith("." + quoted_name[1]) for r in rows
-            )
-            identifier = query.strip()
-            if repo and limit == 1 and name_complete and parsed["constants"] == [identifier]:
-                exact = any(r[0] == identifier for r in rows)
-            try:
-                for r in (() if exact else conn.execute(sql, params)):
-                    rk = (r[5], r[6], r[0], int(r[8] or 1))
-                    if rk not in seen_row_keys:
-                        seen_row_keys.add(rk)
-                        rows.append(r)
-            except sqlite3.OperationalError:
-                pass
+                    return False
+
+            # A common suffix can fill both ordinary passes before the exact
+            # declaration. FTS folds case and punctuation, so also check equality.
+            if qualified:
+                collect(f'name : ^"{qualified}"', 150, exact_name=qualified)
+                if not (repo and limit == 1 and rows):
+                    # A complete broad pass already contains the suffix matches.
+                    # Keep the name pass when capped or skipping scoped quoted signatures.
+                    skip_broad = repo and quoted_name and rows
+                    if (skip_broad or not collect(fts_expr, fetch_cap)) and name_expr:
+                        collect(name_expr, 150)
+            else:
+                name_complete = bool(name_expr) and collect(name_expr, 150)
+                exact = repo and quoted_name and any(
+                    r[0] == quoted_name[1] or r[0].endswith("." + quoted_name[1]) for r in rows
+                )
+                identifier = query.strip()
+                if repo and limit == 1 and name_complete and parsed["constants"] == [identifier]:
+                    exact = any(r[0] == identifier for r in rows)
+                if not exact:
+                    collect(fts_expr, fetch_cap)
             conn.set_progress_handler(None, 0)
             has_repo_state = conn.execute(
                 "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'repo_state'"
@@ -1278,7 +1241,13 @@ class GigaLeanLoogleEngine:
             rec["source"] = "gigalean_decls"
             scored.append((sc, rec))
 
-        scored.sort(key=lambda pair: (-pair[0], len(pair[1]["type_sig"]), pair[1]["name"]))
+        def rank(pair: tuple[float, dict[str, Any]]) -> tuple:
+            score, hit = pair
+            exact = hit["name"] == qualified
+            challenge = exact and "ComparatorChallenges" in hit["path"].split("/")[:-1]
+            return (not exact, challenge, -score, len(hit["type_sig"]), hit["name"])
+
+        scored.sort(key=rank)
         hits = [r for _, r in scored[: max(1, min(limit, 100))]]
         for hit in hits:
             key = DeclKey(hit["repo"], hit["head_sha"] or "", hit["path"], hit["line"] or 0, hit["name"])
