@@ -2,14 +2,14 @@
 
 Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.
 
-- **Total Formal Files:** `26,122`
-- **Contributing Repositories:** `213`
+- **Total Formal Files:** `26,364`
+- **Contributing Repositories:** `216`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain hardware-circuits-zk`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`SlopDotCash/proximityprize`](../by-repo/SlopDotCash__proximityprize.md) | 6,790 | 9,436 | `0dbf64f6` |
+| [`SlopDotCash/proximityprize`](../by-repo/SlopDotCash__proximityprize.md) | 6,820 | 9,466 | `1c0fbc2f` |
 | [`leanEthereum/leanVM`](../by-repo/leanEthereum__leanVM.md) | 3,032 | 3,551 | `05d8a464` |
 | [`emberian/dregg`](../by-repo/emberian__dregg.md) | 2,998 | 3,656 | `83908efd` |
 | [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,046 | 2,479 | `dc1c182e` |
@@ -33,8 +33,8 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `ArkLib` | 7,591 |
-| `formal` | 4,314 |
+| `ArkLib` | 7,621 |
+| `formal` | 4,401 |
 | `metatheory` | 2,201 |
 | `EthLib` | 1,006 |
 | `Complexitylib` | 849 |
@@ -56,15 +56,15 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 
 ## Sample Indexed Modules
 
-- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/PACLearning/NandCircuits.lean`](https://github.com/facebookresearch/atlas-lean/blob/8e7cc22d71f59e1fee0171fb89e999c6a826e5f9/CSLibExt/MachineLearning/PACLearning/NandCircuits.lean)
-- [`facebookresearch/atlas-lean` `CSLibExtTest/MachineLearning/PACLearning/NandCircuits.lean`](https://github.com/facebookresearch/atlas-lean/blob/8e7cc22d71f59e1fee0171fb89e999c6a826e5f9/CSLibExtTest/MachineLearning/PACLearning/NandCircuits.lean)
-- [`facebookresearch/atlas-lean` `Domains/Biology/Epidemiology/AirTravelTransportOperator.lean`](https://github.com/facebookresearch/atlas-lean/blob/8e7cc22d71f59e1fee0171fb89e999c6a826e5f9/Domains/Biology/Epidemiology/AirTravelTransportOperator.lean)
-- [`facebookresearch/atlas-lean` `DomainsTest/Biology/Epidemiology/AirTravelTransportOperator.lean`](https://github.com/facebookresearch/atlas-lean/blob/8e7cc22d71f59e1fee0171fb89e999c6a826e5f9/DomainsTest/Biology/Epidemiology/AirTravelTransportOperator.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/ACInjectionLossBalance.lean`](https://github.com/facebookresearch/atlas-lean/blob/8e7cc22d71f59e1fee0171fb89e999c6a826e5f9/PhyslibExt/Circuits/ACInjectionLossBalance.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/ACVoltageCertificate.lean`](https://github.com/facebookresearch/atlas-lean/blob/8e7cc22d71f59e1fee0171fb89e999c6a826e5f9/PhyslibExt/Circuits/ACVoltageCertificate.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/ArcPortSigns.lean`](https://github.com/facebookresearch/atlas-lean/blob/8e7cc22d71f59e1fee0171fb89e999c6a826e5f9/PhyslibExt/Circuits/ArcPortSigns.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/BalancedFaultCurrent.lean`](https://github.com/facebookresearch/atlas-lean/blob/8e7cc22d71f59e1fee0171fb89e999c6a826e5f9/PhyslibExt/Circuits/BalancedFaultCurrent.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/BalancedThreePhase.lean`](https://github.com/facebookresearch/atlas-lean/blob/8e7cc22d71f59e1fee0171fb89e999c6a826e5f9/PhyslibExt/Circuits/BalancedThreePhase.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/BoxTerminalFlux.lean`](https://github.com/facebookresearch/atlas-lean/blob/8e7cc22d71f59e1fee0171fb89e999c6a826e5f9/PhyslibExt/Circuits/BoxTerminalFlux.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/CurrentLimitedACLift.lean`](https://github.com/facebookresearch/atlas-lean/blob/8e7cc22d71f59e1fee0171fb89e999c6a826e5f9/PhyslibExt/Circuits/CurrentLimitedACLift.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/DCDispatchCertificate.lean`](https://github.com/facebookresearch/atlas-lean/blob/8e7cc22d71f59e1fee0171fb89e999c6a826e5f9/PhyslibExt/Circuits/DCDispatchCertificate.lean)
+- [`facebookresearch/atlas-lean` `CSLibExt/MachineLearning/PACLearning/NandCircuits.lean`](https://github.com/facebookresearch/atlas-lean/blob/b00c08307e0efcef79c2b5160f97ea0a8ddd2b4b/CSLibExt/MachineLearning/PACLearning/NandCircuits.lean)
+- [`facebookresearch/atlas-lean` `CSLibExtTest/MachineLearning/PACLearning/NandCircuits.lean`](https://github.com/facebookresearch/atlas-lean/blob/b00c08307e0efcef79c2b5160f97ea0a8ddd2b4b/CSLibExtTest/MachineLearning/PACLearning/NandCircuits.lean)
+- [`facebookresearch/atlas-lean` `Domains/Biology/Epidemiology/AirTravelTransportOperator.lean`](https://github.com/facebookresearch/atlas-lean/blob/b00c08307e0efcef79c2b5160f97ea0a8ddd2b4b/Domains/Biology/Epidemiology/AirTravelTransportOperator.lean)
+- [`facebookresearch/atlas-lean` `DomainsTest/Biology/Epidemiology/AirTravelTransportOperator.lean`](https://github.com/facebookresearch/atlas-lean/blob/b00c08307e0efcef79c2b5160f97ea0a8ddd2b4b/DomainsTest/Biology/Epidemiology/AirTravelTransportOperator.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/ACInjectionLossBalance.lean`](https://github.com/facebookresearch/atlas-lean/blob/b00c08307e0efcef79c2b5160f97ea0a8ddd2b4b/PhyslibExt/Circuits/ACInjectionLossBalance.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/ACVoltageCertificate.lean`](https://github.com/facebookresearch/atlas-lean/blob/b00c08307e0efcef79c2b5160f97ea0a8ddd2b4b/PhyslibExt/Circuits/ACVoltageCertificate.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/ArcPortSigns.lean`](https://github.com/facebookresearch/atlas-lean/blob/b00c08307e0efcef79c2b5160f97ea0a8ddd2b4b/PhyslibExt/Circuits/ArcPortSigns.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/BalancedFaultCurrent.lean`](https://github.com/facebookresearch/atlas-lean/blob/b00c08307e0efcef79c2b5160f97ea0a8ddd2b4b/PhyslibExt/Circuits/BalancedFaultCurrent.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/BalancedThreePhase.lean`](https://github.com/facebookresearch/atlas-lean/blob/b00c08307e0efcef79c2b5160f97ea0a8ddd2b4b/PhyslibExt/Circuits/BalancedThreePhase.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/BoxTerminalFlux.lean`](https://github.com/facebookresearch/atlas-lean/blob/b00c08307e0efcef79c2b5160f97ea0a8ddd2b4b/PhyslibExt/Circuits/BoxTerminalFlux.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/CurrentLimitedACLift.lean`](https://github.com/facebookresearch/atlas-lean/blob/b00c08307e0efcef79c2b5160f97ea0a8ddd2b4b/PhyslibExt/Circuits/CurrentLimitedACLift.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/Circuits/DCDispatchCertificate.lean`](https://github.com/facebookresearch/atlas-lean/blob/b00c08307e0efcef79c2b5160f97ea0a8ddd2b4b/PhyslibExt/Circuits/DCDispatchCertificate.lean)

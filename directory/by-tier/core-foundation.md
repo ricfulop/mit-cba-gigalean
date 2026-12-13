@@ -2,19 +2,19 @@
 
 Canonical foundation libraries (Mathlib4, Batteries), upstreaming bridges (TauCeti), CS foundations (cslib), and shared PaperLib.
 
-- **Repositories:** `30` | **Total Formal Files:** `220,689`
+- **Repositories:** `30` | **Total Formal Files:** `220,852`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | `lean4` | `verified_core` | 68,714 | `algebra` | `73bedd1e65` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | `lean4` | `verified_core` | 55,105 | `computer-science-verification` | `8e7cc22d71` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | `lean4` | `verified_core` | 55,183 | `computer-science-verification` | `b00c08307e` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | `lean4` | `verified_core` | 43,527 | `analysis` | `6fbdced1be` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | `lean4` | `verified_core` | 20,247 | `computer-science-verification` | `1bd8150a64` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | `lean4` | `verified_core` | 9,398 | `algebra` | `5948a652a1` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | `lean4` | `verified_core` | 20,319 | `computer-science-verification` | `274755de28` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | `lean4` | `verified_core` | 9,400 | `algebra` | `1748a5294b` |
 | [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | `lean4` | `verified_core` | 8,640 | `tactics-meta-infrastructure` | `98f26184b4` |
-| [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | `lean4` | `verified_core` | 6,497 | `algebra` | `deeff88d27` |
+| [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | `lean4` | `verified_core` | 6,499 | `algebra` | `227e7a8bc7` |
 | [`leanprover/con-leche`](../by-repo/leanprover__con-leche.md) | `lean4` | `verified_core` | 1,395 | `tactics-meta-infrastructure` | `1982aee701` |
-| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | `lean4` | `verified_core` | 1,231 | `formalized-papers-general` | `4fc001ab21` |
+| [`TauCetiProject/TauCetiRoadmap`](../by-repo/TauCetiProject__TauCetiRoadmap.md) | `lean4` | `verified_core` | 1,240 | `formalized-papers-general` | `dc6090afef` |
 | [`flamingoponderado/con-panqueque`](../by-repo/flamingoponderado__con-panqueque.md) | `lean4` | `verified_core` | 922 | `tactics-meta-infrastructure` | `dbdd0cd8c9` |
 | [`vjeux/lean-bench`](../by-repo/vjeux__lean-bench.md) | `lean4` | `verified_core` | 741 | `algebra` | `6012077d16` |
 | [`Robby955/FormalSLT`](../by-repo/Robby955__FormalSLT.md) | `lean4` | `verified_core` | 687 | `probability-statistics` | `6299afae8c` |
@@ -24,7 +24,7 @@ Canonical foundation libraries (Mathlib4, Batteries), upstreaming bridges (TauCe
 | [`matheconlib/matheconlib`](../by-repo/matheconlib__matheconlib.md) | `lean4` | `verified_core` | 420 | `information-game-theory` | `d196d1cecc` |
 | [`leanprover/cslib`](../by-repo/leanprover__cslib.md) | `lean4` | `verified_core` | 389 | `computer-science-verification` | `131fe0f921` |
 | [`leanprover-community/batteries`](../by-repo/leanprover-community__batteries.md) | `lean4` | `verified_core` | 285 | `tactics-meta-infrastructure` | `7ff8340f51` |
-| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | `lean4` | `verified_core` | 250 | `formalized-papers-general` | `42582b693f` |
+| [`TauCetiProject/TauCetiRoadmapJobs`](../by-repo/TauCetiProject__TauCetiRoadmapJobs.md) | `lean4` | `verified_core` | 250 | `formalized-papers-general` | `2cd2e587f4` |
 | [`leanprover-community/aesop`](../by-repo/leanprover-community__aesop.md) | `lean4` | `verified_core` | 250 | `formalized-papers-general` | `b6c08e4ab3` |
 | [`Lean-MoDS/StatsMLlib`](../by-repo/Lean-MoDS__StatsMLlib.md) | `lean4` | `verified_core` | 153 | `probability-statistics` | `edcd3104f1` |
 | [`FormalSAT/trestle`](../by-repo/FormalSAT__trestle.md) | `lean4` | `verified_core` | 120 | `tactics-meta-infrastructure` | `21e589d76f` |

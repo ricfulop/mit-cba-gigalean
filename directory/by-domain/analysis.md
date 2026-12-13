@@ -2,8 +2,8 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `106,030`
-- **Contributing Repositories:** `335`
+- **Total Formal Files:** `116,075`
+- **Contributing Repositories:** `339`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
 ## Contributing Repositories
@@ -16,19 +16,19 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`lean-dojo/PDEAtlas`](../by-repo/lean-dojo__PDEAtlas.md) | 6,676 | 6,939 | `5937d4df` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 6,000 | 174,793 | `7cbf7a0c` |
 | [`qinz1yang/differential-geometry`](../by-repo/qinz1yang__differential-geometry.md) | 4,973 | 27,130 | `260d78bd` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 3,759 | 55,105 | `8e7cc22d` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 3,763 | 55,183 | `b00c0830` |
+| [`grwtsk/math`](../by-repo/grwtsk__math.md) | 3,706 | 77,174 | `5b1fa1b0` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 3,328 | 100,356 | `580a8852` |
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 3,078 | 12,734 | `5b7e1288` |
+| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 2,551 | 72,393 | `43ee6fb9` |
 | [`openai/NavierStokesAndEuler`](../by-repo/openai__NavierStokesAndEuler.md) | 2,318 | 2,659 | `f9e8bc5b` |
 | [`kavanaghpatrick/us-tax-code-lean`](../by-repo/kavanaghpatrick__us-tax-code-lean.md) | 2,225 | 2,225 | `c666da3c` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,820 | 34,145 | `48922c74` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 1,822 | 34,159 | `8c088245` |
 | [`VladimirReshetnikov/ProveIt`](../by-repo/VladimirReshetnikov__ProveIt.md) | 1,228 | 109,487 | `734ca6d5` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 1,190 | 41,833 | `704d409a` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 1,015 | 36,963 | `c35046c6` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 1,014 | 35,128 | `ddfd8d4f` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | 901 | 9,477 | `3456e5e7` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 831 | 9,398 | `5948a652` |
-| [`project-numina/kakeya-3d`](../by-repo/project-numina__kakeya-3d.md) | 812 | 905 | `a26427e3` |
-| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 809 | 30,783 | `07aeb630` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -38,21 +38,21 @@ Real, complex, functional, harmonic, and PDE analysis.
 | `LeanPool` | 8,634 |
 | `PDE` | 6,558 |
 | `DifferentialGeometry` | 4,973 |
+| `GRWTSK` | 3,706 |
 | `Euler` | 3,537 |
 | `1,zeta(2),L(2,chi_-3)` | 2,719 |
+| `Langlands` | 2,704 |
 | `Development` | 2,623 |
-| `MathlibExt` | 2,031 |
+| `MathlibExt` | 2,034 |
 | `GroundTheory` | 1,956 |
 | `BoussinesqBlowup` | 1,476 |
-| `MathlibExtTest` | 1,471 |
-| `D5` | 1,305 |
+| `MathlibExtTest` | 1,474 |
+| `D5` | 1,306 |
+| `Theorem` | 1,089 |
 | `CompanionTheory` | 1,078 |
 | `YM` | 901 |
 | `TaxCode` | 835 |
 | `Kakeya` | 767 |
-| `Tests` | 750 |
-| `Qatlib` | 725 |
-| `PoincareConjecture` | 723 |
 
 ## Sample Indexed Modules
 

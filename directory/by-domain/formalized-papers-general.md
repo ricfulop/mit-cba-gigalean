@@ -2,8 +2,8 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `465,645`
-- **Contributing Repositories:** `670`
+- **Total Formal Files:** `481,012`
+- **Contributing Repositories:** `672`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
@@ -18,17 +18,17 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 21,706 | 26,485 | `a21e8204` |
 | [`chenson2018/finite-integral-ra`](../by-repo/chenson2018__finite-integral-ra.md) | 20,380 | 20,402 | `b5bcc7e9` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 19,546 | 23,885 | `44d59df0` |
+| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 15,145 | 72,393 | `43ee6fb9` |
 | [`eureka-aii/eureka`](../by-repo/eureka-aii__eureka.md) | 10,819 | 11,143 | `dd287680` |
 | [`Mira-Cult/math`](../by-repo/Mira-Cult__math.md) | 8,935 | 15,202 | `e2fba9cc` |
 | [`Queuingtheorydotcom/11SquaresFormalized`](../by-repo/Queuingtheorydotcom__11SquaresFormalized.md) | 7,861 | 7,928 | `cdc746ed` |
 | [`Beneficial-AI-Foundation/vericoding-benchmark`](../by-repo/Beneficial-AI-Foundation__vericoding-benchmark.md) | 7,767 | 7,807 | `387cd699` |
 | [`Visio-Vanitas/buchstab-switching`](../by-repo/Visio-Vanitas__buchstab-switching.md) | 6,836 | 7,134 | `9ec62da6` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 6,615 | 55,105 | `8e7cc22d` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 6,628 | 55,183 | `b00c0830` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 5,552 | 8,118 | `399dad55` |
 | [`M32026/3d-sticky-kakeya`](../by-repo/M32026__3d-sticky-kakeya.md) | 5,038 | 6,122 | `f9d15cd6` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | 4,636 | 5,671 | `fd59c33d` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 4,331 | 6,480 | `6bb031d7` |
-| [`CodeBBakGoSu/krlaw`](../by-repo/CodeBBakGoSu__krlaw.md) | 3,663 | 3,666 | `e1b51c56` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -36,11 +36,12 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `cfsg` | 75,157 |
 | `LeanPool` | 40,135 |
 | `Solution` | 11,325 |
+| `Lemma` | 10,667 |
 | `notes` | 8,939 |
 | `packages` | 8,316 |
 | `specs` | 7,141 |
 | `k2` | 6,815 |
-| `Examples` | 5,310 |
+| `Examples` | 5,311 |
 | `Kernels` | 4,982 |
 | `Catalog` | 4,541 |
 | `Challenges` | 4,512 |
@@ -52,7 +53,6 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `solutions` | 2,786 |
 | `EvmAsm` | 2,756 |
 | `lattices` | 2,681 |
-| `Xv6` | 2,126 |
 
 ## Sample Indexed Modules
 

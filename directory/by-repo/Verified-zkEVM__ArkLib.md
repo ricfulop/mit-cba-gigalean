@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d7664fd40a3766200fcba0c508aa10362a3a5e2f`
 - **Formal Proof Files:** `1,925` (out of `2,335` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verified-zkEVM__ArkLib.jsonl.gz` (25.6 KB)
-- **Upstream Git Size:** `96.63 MB` | **Stars:** `363` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T00:35:32Z`
+- **Upstream Git Size:** `96.64 MB` | **Stars:** `363` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T00:51:26Z`
 - **Notes:** Formally verified arguments of knowledge (IOP/SNARK/STARK) in Lean 4.
 
 ## Agent Commands

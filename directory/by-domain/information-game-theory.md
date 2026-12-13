@@ -2,22 +2,22 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `16,351`
-- **Contributing Repositories:** `240`
+- **Total Formal Files:** `16,583`
+- **Contributing Repositories:** `245`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 2,300 | 229,751 | `b74053fd` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,231 | 55,105 | `8e7cc22d` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,240 | 55,183 | `b00c0830` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 991 | 60,488 | `745929f6` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 985 | 43,527 | `6fbdced1` |
 | [`elazarg/GameTheory`](../by-repo/elazarg__GameTheory.md) | 807 | 1,247 | `8aab006e` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 555 | 2,481 | `f806e295` |
 | [`google-research/symmetric-q-stability-lean`](../by-repo/google-research__symmetric-q-stability-lean.md) | 507 | 546 | `d891d0d7` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 488 | 88,764 | `1e218c54` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 477 | 20,247 | `1bd8150a` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 477 | 20,319 | `274755de` |
 | [`VanGogh7777/c200-lean`](../by-repo/VanGogh7777__c200-lean.md) | 416 | 460 | `d472ac32` |
 | [`hhu-adam/Robo`](../by-repo/hhu-adam__Robo.md) | 399 | 425 | `41a43398` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 309 | 41,833 | `704d409a` |
@@ -28,7 +28,7 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | [`spitters/CatCrypt-core`](../by-repo/spitters__CatCrypt-core.md) | 267 | 2,153 | `afa3fdca` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 240 | 26,485 | `a21e8204` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 229 | 23,885 | `44d59df0` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 227 | 34,145 | `48922c74` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 227 | 34,159 | `8c088245` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -37,8 +37,8 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | `InformationTheory` | 1,156 |
 | `Game` | 1,152 |
 | `GameTheory` | 1,147 |
-| `MathlibExt` | 1,003 |
-| `MathlibExtTest` | 945 |
+| `MathlibExt` | 1,008 |
+| `MathlibExtTest` | 947 |
 | `Silmaril` | 904 |
 | `QICLean` | 555 |
 | `LeanPool` | 488 |

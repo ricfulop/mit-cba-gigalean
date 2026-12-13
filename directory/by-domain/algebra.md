@@ -2,8 +2,8 @@
 
 Abstract algebra, groups, rings, fields, order theory, and equational theories.
 
-- **Total Formal Files:** `357,952`
-- **Contributing Repositories:** `518`
+- **Total Formal Files:** `377,098`
+- **Contributing Repositories:** `526`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebra`
 
 ## Contributing Repositories
@@ -15,20 +15,20 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 10,371 | 38,417 | `35194a3e` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 9,625 | 60,478 | `6e837e75` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 8,087 | 64,216 | `0fda2261` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 7,704 | 100,356 | `580a8852` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 7,224 | 174,793 | `7cbf7a0c` |
 | [`VladimirReshetnikov/ProveIt`](../by-repo/VladimirReshetnikov__ProveIt.md) | 6,780 | 109,487 | `734ca6d5` |
 | [`vlad902/dart-lean`](../by-repo/vlad902__dart-lean.md) | 6,318 | 6,704 | `2a367e8c` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 4,681 | 43,527 | `6fbdced1` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 4,598 | 55,105 | `8e7cc22d` |
-| [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | 4,205 | 6,497 | `deeff88d` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 4,604 | 55,183 | `b00c0830` |
+| [`grwtsk/math`](../by-repo/grwtsk__math.md) | 4,576 | 77,174 | `5b1fa1b0` |
+| [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | 4,207 | 6,499 | `227e7a8b` |
+| [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 3,688 | 72,661 | `29a3784a` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | 3,358 | 5,271 | `2062b0e6` |
+| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 3,115 | 72,393 | `43ee6fb9` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 3,041 | 88,764 | `1e218c54` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 2,800 | 9,398 | `5948a652` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 2,802 | 9,400 | `1748a529` |
 | [`xingsixue123/Group-Evolution`](../by-repo/xingsixue123__Group-Evolution.md) | 2,256 | 2,308 | `f4fbb3db` |
-| [`n-yamaguchi-0729/ClassFieldTheory`](../by-repo/n-yamaguchi-0729__ClassFieldTheory.md) | 2,227 | 4,331 | `dd6dad14` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 2,107 | 34,145 | `48922c74` |
-| [`yawara/odd-order`](../by-repo/yawara__odd-order.md) | 1,537 | 1,723 | `ba8ec359` |
-| [`AxiomMath/CFSG-applications`](../by-repo/AxiomMath__CFSG-applications.md) | 1,435 | 1,751 | `15cab20a` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -37,22 +37,22 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | `Theory` | 27,677 |
 | `Algebra` | 17,664 |
 | `Desingularization` | 9,552 |
-| `StacksFrontier` | 7,876 |
+| `StacksFrontier` | 9,515 |
 | `RingTheory` | 6,699 |
 | `DartLean` | 6,221 |
 | `Certificates` | 4,948 |
 | `P2M` | 4,712 |
 | `Theorems` | 4,712 |
+| `GRWTSK` | 4,576 |
+| `formal` | 3,914 |
 | `Formalism` | 3,440 |
 | `LeanPool` | 3,041 |
+| `Nyll` | 2,814 |
 | `GroupTheory` | 2,793 |
 | `Development` | 2,754 |
+| `external` | 2,726 |
+| `Langlands` | 2,563 |
 | `Stellmacher` | 2,530 |
-| `MathlibExt` | 2,300 |
-| `Nyll` | 2,224 |
-| `open_problem` | 2,176 |
-| `original` | 1,679 |
-| `submission` | 1,679 |
 
 ## Sample Indexed Modules
 

@@ -2,8 +2,8 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `566,114`
-- **Contributing Repositories:** `521`
+- **Total Formal Files:** `589,408`
+- **Contributing Repositories:** `525`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
 ## Contributing Repositories
@@ -12,11 +12,12 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | [`openai/math`](../by-repo/openai__math.md) | 211,641 | 211,641 | `0a7d702b` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | 148,626 | 148,626 | `4db4bf95` |
 | [`anthropics/FlashProve`](../by-repo/anthropics__FlashProve.md) | 29,566 | 29,566 | `9e2bdd8f` |
-| [`pyca/verified-garbage`](../by-repo/pyca__verified-garbage.md) | 18,251 | 18,254 | `79c95e8c` |
+| [`grwtsk/math`](../by-repo/grwtsk__math.md) | 22,874 | 77,174 | `5b1fa1b0` |
+| [`pyca/verified-garbage`](../by-repo/pyca__verified-garbage.md) | 18,257 | 18,260 | `d37626fd` |
 | [`Beneficial-AI-Foundation/vericoding`](../by-repo/Beneficial-AI-Foundation__vericoding.md) | 8,682 | 8,683 | `b265a3b2` |
 | [`kumagi/tinylamb`](../by-repo/kumagi__tinylamb.md) | 8,078 | 8,078 | `30b221b6` |
 | [`leanprover/lean4`](../by-repo/leanprover__lean4.md) | 8,036 | 8,640 | `98f26184` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,875 | 34,145 | `48922c74` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,877 | 34,159 | `8c088245` |
 | [`ajt60gaibb/OpenProblemsInNLA`](../by-repo/ajt60gaibb__OpenProblemsInNLA.md) | 7,706 | 8,088 | `a80a92e7` |
 | [`Uncharted-Intelligence/leaner`](../by-repo/Uncharted-Intelligence__leaner.md) | 7,379 | 7,443 | `73098b0e` |
 | [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 6,974 | 8,379 | `89f19cae` |
@@ -28,17 +29,17 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | [`VladimirReshetnikov/ProveIt`](../by-repo/VladimirReshetnikov__ProveIt.md) | 4,155 | 109,487 | `734ca6d5` |
 | [`MathePhysics/4D_Wilson_Loop_RG`](../by-repo/MathePhysics__4D_Wilson_Loop_RG.md) | 4,019 | 4,019 | `6731819f` |
 | [`qedavid/solverz`](../by-repo/qedavid__solverz.md) | 3,612 | 3,705 | `ef1a05f5` |
-| [`NousResearch/math-and-science`](../by-repo/NousResearch__math-and-science.md) | 3,096 | 3,096 | `0cd09ee7` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `lean` | 449,691 |
+| `lean` | 449,697 |
+| `GRWTSK` | 22,863 |
 | `compiler` | 7,330 |
 | `benchmarks` | 7,255 |
-| `tests` | 7,136 |
+| `tests` | 7,139 |
 | `preprints` | 5,816 |
-| `D5` | 5,497 |
+| `D5` | 5,498 |
 | `Certificates` | 4,374 |
 | `papers` | 4,223 |
 | `lib` | 4,155 |
@@ -49,10 +50,9 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | `ArkLib` | 3,270 |
 | `1038` | 3,194 |
 | `research` | 2,758 |
-| `Reg` | 2,376 |
+| `Reg` | 2,377 |
 | `exceptional_instanton_symbols` | 2,229 |
 | `390` | 1,846 |
-| `vericoded` | 1,503 |
 
 ## Sample Indexed Modules
 

@@ -2,38 +2,39 @@
 
 Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.
 
-- **Total Formal Files:** `21,241`
-- **Contributing Repositories:** `248`
+- **Total Formal Files:** `26,634`
+- **Contributing Repositories:** `252`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain measure-dynamics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`mahdi-jfri/MinCostFlowAlmostLinear`](../by-repo/mahdi-jfri__MinCostFlowAlmostLinear.md) | 4,645 | 4,794 | `f9954ce0` |
+| [`grwtsk/math`](../by-repo/grwtsk__math.md) | 4,593 | 77,174 | `5b1fa1b0` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,194 | 68,714 | `73bedd1e` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,096 | 88,764 | `1e218c54` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,988 | 43,527 | `6fbdced1` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,003 | 55,105 | `8e7cc22d` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,010 | 55,183 | `b00c0830` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 995 | 8,118 | `399dad55` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 829 | 93,940 | `0c663552` |
+| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 705 | 72,393 | `43ee6fb9` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 524 | 60,478 | `6e837e75` |
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 497 | 12,734 | `5b7e1288` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 492 | 174,793 | `7cbf7a0c` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 382 | 9,398 | `5948a652` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 382 | 9,400 | `1748a529` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 364 | 229,751 | `b74053fd` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 309 | 41,833 | `704d409a` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 294 | 36,963 | `c35046c6` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 287 | 30,783 | `07aeb630` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 273 | 34,145 | `48922c74` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 273 | 34,159 | `8c088245` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 242 | 35,128 | `ddfd8d4f` |
 | [`Apsiape/fixed-noise-ergodicity`](../by-repo/Apsiape__fixed-noise-ergodicity.md) | 222 | 322 | `7d7eeb1a` |
-| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 214 | 26,485 | `a21e8204` |
-| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 173 | 23,885 | `44d59df0` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `MinCostFlow` | 4,638 |
+| `GRWTSK` | 4,593 |
 | `MeasureTheory` | 2,735 |
 | `LeanPool` | 2,096 |
 | `Dynamics` | 1,832 |
@@ -41,18 +42,17 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | `Kernels` | 510 |
 | `MordellLang` | 497 |
 | `Lemmas` | 465 |
+| `Lemma` | 401 |
 | `Theory` | 380 |
-| `MathlibExt` | 288 |
+| `MathlibExt` | 290 |
 | `Development` | 265 |
 | `D5` | 260 |
 | `P2M` | 255 |
 | `Theorems` | 255 |
-| `MathlibExtTest` | 248 |
+| `MathlibExtTest` | 250 |
 | `Formalism` | 193 |
-| `Domains` | 188 |
-| `DomainsTest` | 184 |
-| `Desingularization` | 156 |
-| `lean-lower` | 125 |
+| `Domains` | 190 |
+| `DomainsTest` | 185 |
 
 ## Sample Indexed Modules
 

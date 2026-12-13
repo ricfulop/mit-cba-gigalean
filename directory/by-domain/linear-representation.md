@@ -2,8 +2,8 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `60,333`
-- **Contributing Repositories:** `319`
+- **Total Formal Files:** `73,525`
+- **Contributing Repositories:** `330`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
 ## Contributing Repositories
@@ -14,10 +14,14 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 7,029 | 68,714 | `73bedd1e` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 4,992 | 89,563 | `88fe48fb` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 4,540 | 174,793 | `7cbf7a0c` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 4,158 | 100,356 | `580a8852` |
+| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 3,516 | 72,393 | `43ee6fb9` |
+| [`grwtsk/math`](../by-repo/grwtsk__math.md) | 3,442 | 77,174 | `5b1fa1b0` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 2,272 | 60,478 | `6e837e75` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,600 | 88,764 | `1e218c54` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,541 | 43,527 | `6fbdced1` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,308 | 55,105 | `8e7cc22d` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,316 | 55,183 | `b00c0830` |
+| [`methuku-git-hub/erdos-nesetril-lean-blocks-000-325`](../by-repo/methuku-git-hub__erdos-nesetril-lean-blocks-000-325.md) | 1,041 | 16,979 | `7bc2daf0` |
 | [`macgregor-sudo/albert-sequential-measurements`](../by-repo/macgregor-sudo__albert-sequential-measurements.md) | 893 | 1,236 | `4bdf2176` |
 | [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 864 | 14,919 | `0ae9afde` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 732 | 38,417 | `35194a3e` |
@@ -25,10 +29,6 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 491 | 5,528 | `15f9d0d3` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 485 | 35,128 | `ddfd8d4f` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 469 | 36,963 | `c35046c6` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 445 | 9,398 | `5948a652` |
-| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 431 | 30,783 | `07aeb630` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 430 | 34,145 | `48922c74` |
-| [`macgregor-sudo/finite-quantum-memory`](../by-repo/macgregor-sudo__finite-quantum-memory.md) | 424 | 507 | `cfa30b0b` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -38,21 +38,21 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | `LinearAlgebra` | 5,203 |
 | `cfsg` | 4,840 |
 | `RepresentationTheory` | 3,716 |
+| `GRWTSK` | 3,442 |
 | `Development` | 2,843 |
+| `Langlands` | 2,511 |
+| `Lemma` | 1,969 |
+| `EN` | 1,886 |
+| `external` | 1,610 |
 | `LeanPool` | 1,600 |
 | `Formalism` | 1,414 |
 | `P2M` | 1,119 |
 | `Theorems` | 1,119 |
 | `Qatlib` | 864 |
-| `MathlibExt` | 702 |
+| `MathlibExt` | 706 |
 | `Desingularization` | 619 |
-| `MathlibExtTest` | 532 |
-| `DedekindZetaZeroFree` | 449 |
-| `FiniteMemory` | 396 |
-| `D5` | 340 |
-| `receipts` | 308 |
-| `Foundations` | 271 |
-| `Formal` | 248 |
+| `Def` | 590 |
+| `MathlibExtTest` | 536 |
 
 ## Sample Indexed Modules
 

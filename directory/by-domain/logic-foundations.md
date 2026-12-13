@@ -2,14 +2,15 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `23,654`
-- **Contributing Repositories:** `193`
+- **Total Formal Files:** `27,631`
+- **Contributing Repositories:** `196`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 8,647 | 60,488 | `745929f6` |
+| [`grwtsk/math`](../by-repo/grwtsk__math.md) | 3,956 | 77,174 | `5b1fa1b0` |
 | [`lanxinge/YesMetaZFC`](../by-repo/lanxinge__YesMetaZFC.md) | 3,387 | 3,553 | `7b7a99ed` |
 | [`VladimirReshetnikov/ProveIt`](../by-repo/VladimirReshetnikov__ProveIt.md) | 1,716 | 109,487 | `734ca6d5` |
 | [`jamesyc/BusyBeaver`](../by-repo/jamesyc__BusyBeaver.md) | 1,363 | 11,027 | `57740c6f` |
@@ -17,8 +18,8 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 982 | 43,527 | `6fbdced1` |
 | [`Mira-Cult/math`](../by-repo/Mira-Cult__math.md) | 663 | 15,202 | `e2fba9cc` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 638 | 88,764 | `1e218c54` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 510 | 55,105 | `8e7cc22d` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 479 | 20,247 | `1bd8150a` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 512 | 55,183 | `b00c0830` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 479 | 20,319 | `274755de` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 412 | 68,714 | `73bedd1e` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 330 | 10,651 | `b839bf45` |
 | [`FormalizedFormalLogic/Foundation`](../by-repo/FormalizedFormalLogic__Foundation.md) | 208 | 327 | `14119ba5` |
@@ -27,13 +28,13 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | [`leanprover-community/con-nf`](../by-repo/leanprover-community__con-nf.md) | 167 | 171 | `73f4033c` |
 | [`linglib-community/linglib`](../by-repo/linglib-community__linglib.md) | 144 | 2,107 | `d661ed0a` |
 | [`mahdi-jfri/WordRam`](../by-repo/mahdi-jfri__WordRam.md) | 139 | 142 | `9807ba83` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 138 | 9,398 | `5948a652` |
-| [`eunomia-bpf/bpf-benchmark`](../by-repo/eunomia-bpf__bpf-benchmark.md) | 118 | 4,160 | `3bf9f335` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 138 | 9,400 | `1748a529` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Silmaril` | 8,636 |
+| `GRWTSK` | 3,956 |
 | `YesMetaZFC` | 3,382 |
 | `SetTheory` | 1,417 |
 | `Logic` | 1,245 |
@@ -52,7 +53,6 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | `WordRAM` | 122 |
 | `kprog` | 118 |
 | `MathlibExt` | 108 |
-| `Qhl` | 107 |
 
 ## Sample Indexed Modules
 

@@ -2,7 +2,7 @@
 
 Formal models of statutes, authorization policy languages, and compliance rules.
 
-- **Total Formal Files:** `106,280`
+- **Total Formal Files:** `106,310`
 - **Contributing Repositories:** `13`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain law-policy-compliance`
 
@@ -11,10 +11,10 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 |---|---:|---:|---|
 | [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 84,152 | 84,152 | `07d1dc15` |
 | [`andrewkoumoudjian/lean-qc-law`](../by-repo/andrewkoumoudjian__lean-qc-law.md) | 12,275 | 12,275 | `5ae47a69` |
-| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,283 | 2,283 | `dc50a9ad` |
+| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,283 | 2,283 | `fe9a941e` |
 | [`lukaskawerau/lean4germanlaw`](../by-repo/lukaskawerau__lean4germanlaw.md) | 2,262 | 2,262 | `4c8d3d75` |
-| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 1,896 | 1,896 | `ef9aeb87` |
-| [`lean-cn-law/lean-cn-law`](../by-repo/lean-cn-law__lean-cn-law.md) | 1,896 | 1,896 | `ef9aeb87` |
+| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 1,911 | 1,911 | `b29ccb94` |
+| [`lean-cn-law/lean-cn-law`](../by-repo/lean-cn-law__lean-cn-law.md) | 1,911 | 1,911 | `b29ccb94` |
 | [`CoyStan/lean-mexican-law`](../by-repo/CoyStan__lean-mexican-law.md) | 858 | 858 | `e4c380a9` |
 | [`cedar-policy/cedar-spec`](../by-repo/cedar-policy__cedar-spec.md) | 408 | 408 | `b182068f` |
 | [`richardsondx/lean-ontario-law`](../by-repo/richardsondx__lean-ontario-law.md) | 84 | 84 | `560dff10` |
@@ -31,7 +31,7 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 | `UsLaw` | 6,599 |
 | `lean` | 2,283 |
 | `GermanLegalLean` | 2,256 |
-| `CnLaw` | 1,904 |
+| `CnLaw` | 1,924 |
 | `CnLawNational` | 1,836 |
 | `MxLaw` | 847 |
 | `cedar-lean` | 408 |
@@ -39,13 +39,13 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 | `Gen` | 81 |
 | `BrPenal` | 62 |
 | `LeanCarta` | 47 |
-| `scripts` | 32 |
+| `scripts` | 38 |
 | `Root` | 29 |
 | `Godel` | 29 |
 | `MontrealLaw` | 24 |
 | `HukumID` | 15 |
+| `CnLawNormVerify` | 10 |
 | `app` | 7 |
-| `BillLint` | 6 |
 
 ## Sample Indexed Modules
 
