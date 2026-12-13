@@ -1,8 +1,33 @@
 {
-  "checked_at_utc": "2026-12-13T00:41:59Z",
+  "checked_at_utc": "2026-12-13T01:43:33Z",
   "lookback_days": 14,
-  "candidate_count": 27,
+  "candidate_count": 65,
   "candidates": [
+    {
+      "full_name": "yang-mills-group/YM",
+      "html_url": "https://github.com/yang-mills-group/YM",
+      "default_branch": "main",
+      "stars": 94,
+      "pushed_at": "2026-11-25T14:44:12Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "yang-mills-group/YM",
+        "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 94,
+        "pushed_at": "2026-11-25T14:44:12Z",
+        "formal_files": 9564,
+        "distinct_files": 9556,
+        "source_files": 9539,
+        "overlaps": "yang-mills-group/OpenAI-YM-20261028",
+        "reference_sha": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+        "estimated_jaccard": 0.984375
+      },
+      "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6"
+    },
     {
       "full_name": "agenticsnz/unsorry",
       "html_url": "https://github.com/agenticsnz/unsorry",
@@ -12,7 +37,21 @@
       "description": "Autonomous agents proving theorems in Lean 4 - SETI@Home but for maths proofs using LLMs. Git is the queue, the kernel is the gate, no sorry survives.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "reservoir_index",
-      "head_sha": "e7f843cc597a9d39eb388de177cb4471bec5ff6d"
+      "content_screen": {
+        "full_name": "agenticsnz/unsorry",
+        "head_sha": "f2813d0bea56f4aff5688c626c43737787ed06f9",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 51,
+        "pushed_at": "2026-12-13T01:17:24Z",
+        "formal_files": 11318,
+        "distinct_files": 10537,
+        "source_files": 10537,
+        "overlaps": "eureka-aii/eureka",
+        "reference_sha": "dd28768083f264b0ff5114ecdf420323be1bc14d",
+        "estimated_jaccard": 0.96875
+      },
+      "head_sha": "f2813d0bea56f4aff5688c626c43737787ed06f9"
     },
     {
       "full_name": "AxiomMath/PrimeGapsLib",
@@ -23,6 +62,20 @@
       "description": "Lean formalization of bounded gaps between primes",
       "suggested_domain": "number-theory",
       "discovery_source": "reservoir_index",
+      "content_screen": {
+        "full_name": "AxiomMath/PrimeGapsLib",
+        "head_sha": "1faa7b14e82ddebc2772dfb9153922f01b106477",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 50,
+        "pushed_at": "2026-08-18T18:28:44Z",
+        "formal_files": 420,
+        "distinct_files": 420,
+        "source_files": 420,
+        "overlaps": "nil-commits/maynardlean4",
+        "reference_sha": "565f83c8c37013a4d52bad28b596e5f30123e0a3",
+        "estimated_jaccard": 0.890625
+      },
       "head_sha": "1faa7b14e82ddebc2772dfb9153922f01b106477"
     },
     {
@@ -57,6 +110,138 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "98878d53cfdddbbe171fc13a63c0d8e0059ce82b"
+    },
+    {
+      "full_name": "formal-arithmetic-geometry/weil-conjectures",
+      "html_url": "https://github.com/formal-arithmetic-geometry/weil-conjectures",
+      "default_branch": "master",
+      "stars": 6,
+      "pushed_at": "2026-12-13T01:17:53Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "formal-arithmetic-geometry/weil-conjectures",
+        "head_sha": "1a6c67780dd0d16ec6fdfc23572ff42a8dcc0d4c",
+        "status": "queued",
+        "default_branch": "master",
+        "stars": 6,
+        "pushed_at": "2026-12-13T01:17:53Z",
+        "formal_files": 27739,
+        "distinct_files": 27734,
+        "source_files": 26952
+      },
+      "head_sha": "1a6c67780dd0d16ec6fdfc23572ff42a8dcc0d4c"
+    },
+    {
+      "full_name": "mit-pdos/etcd-grove",
+      "html_url": "https://github.com/mit-pdos/etcd-grove",
+      "default_branch": "lean",
+      "stars": 6,
+      "pushed_at": "2026-12-13T01:38:44Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "mit-pdos/etcd-grove",
+        "head_sha": "359a889f496f3f401563dd17f47e8abb3aa6eefa",
+        "status": "queued",
+        "default_branch": "lean",
+        "stars": 6,
+        "pushed_at": "2026-12-13T01:38:44Z",
+        "formal_files": 36167,
+        "distinct_files": 36099,
+        "source_files": 34429
+      },
+      "head_sha": "359a889f496f3f401563dd17f47e8abb3aa6eefa"
+    },
+    {
+      "full_name": "zariuq/MeTTapedia",
+      "html_url": "https://github.com/zariuq/MeTTapedia",
+      "default_branch": "main",
+      "stars": 5,
+      "pushed_at": "2026-12-12T10:18:32Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "zariuq/MeTTapedia",
+        "head_sha": "057625be5ae9f32505795296a0e02ecdcabd8e19",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 5,
+        "pushed_at": "2026-12-12T10:18:32Z",
+        "formal_files": 37625,
+        "distinct_files": 37606,
+        "source_files": 37584
+      },
+      "head_sha": "057625be5ae9f32505795296a0e02ecdcabd8e19"
+    },
+    {
+      "full_name": "yimeng2026/TOE-SYLVA",
+      "html_url": "https://github.com/yimeng2026/TOE-SYLVA",
+      "default_branch": "main",
+      "stars": 4,
+      "pushed_at": "2026-12-12T07:57:11Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "yimeng2026/TOE-SYLVA",
+        "head_sha": "cc6fced24813f555022a07c5392e6a2adb022a99",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 4,
+        "pushed_at": "2026-12-12T07:57:11Z",
+        "formal_files": 22453,
+        "distinct_files": 22447,
+        "source_files": 22243
+      },
+      "head_sha": "cc6fced24813f555022a07c5392e6a2adb022a99"
+    },
+    {
+      "full_name": "MettaMazza/SFT-v4-LEAN-VERIFIED",
+      "html_url": "https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED",
+      "default_branch": "main",
+      "stars": 4,
+      "pushed_at": "2026-12-12T08:37:53Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "MettaMazza/SFT-v4-LEAN-VERIFIED",
+        "head_sha": "dace92facb7f0755d577431e857871ab00afca0c",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 4,
+        "pushed_at": "2026-12-12T08:37:53Z",
+        "formal_files": 24531,
+        "distinct_files": 23649,
+        "source_files": 23649
+      },
+      "head_sha": "dace92facb7f0755d577431e857871ab00afca0c"
+    },
+    {
+      "full_name": "vive-code-lang/vive",
+      "html_url": "https://github.com/vive-code-lang/vive",
+      "default_branch": "main",
+      "stars": 4,
+      "pushed_at": "2026-12-12T13:02:53Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "vive-code-lang/vive",
+        "head_sha": "909abda2d8ebb2e030e574c51fc78ad12e47ee42",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 4,
+        "pushed_at": "2026-12-12T13:02:53Z",
+        "formal_files": 13447,
+        "distinct_files": 13440,
+        "source_files": 13257
+      },
+      "head_sha": "909abda2d8ebb2e030e574c51fc78ad12e47ee42"
     },
     {
       "full_name": "0thernes/quantum-phasespace-rigidity",
@@ -147,22 +332,66 @@
       "head_sha": "fd55d3b8214dfb4241008050b460e11e3c2e6574"
     },
     {
+      "full_name": "nickgou-nuke/info-geometry-lean",
+      "html_url": "https://github.com/nickgou-nuke/info-geometry-lean",
+      "default_branch": "main",
+      "stars": 3,
+      "pushed_at": "2026-12-12T20:56:58Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "nickgou-nuke/info-geometry-lean",
+        "head_sha": "73513a3e99bd421f234506da4eb17d75121ac39b",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 3,
+        "pushed_at": "2026-12-12T20:56:58Z",
+        "formal_files": 58522,
+        "distinct_files": 33251,
+        "source_files": 32673
+      },
+      "head_sha": "73513a3e99bd421f234506da4eb17d75121ac39b"
+    },
+    {
+      "full_name": "hironaka-iori/Snake-in-the-box-in-9",
+      "html_url": "https://github.com/hironaka-iori/Snake-in-the-box-in-9",
+      "default_branch": "main",
+      "stars": 3,
+      "pushed_at": "2026-12-13T00:55:31Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "hironaka-iori/Snake-in-the-box-in-9",
+        "head_sha": "5aa16e2168daa0d6bfe9ae7fe003a5b17ff1708b",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 3,
+        "pushed_at": "2026-12-13T00:55:31Z",
+        "formal_files": 27952,
+        "distinct_files": 27025,
+        "source_files": 27025
+      },
+      "head_sha": "5aa16e2168daa0d6bfe9ae7fe003a5b17ff1708b"
+    },
+    {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T23:30:15Z",
+      "pushed_at": "2026-12-13T01:11:00Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "4fcb1b0ffd92cb8d46535d67c141df8489540165"
+      "head_sha": "9df72565905f4eba540fa5bc210a763075d49a7f"
     },
     {
       "full_name": "Th0rgal/lean-native",
       "html_url": "https://github.com/Th0rgal/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-13T00:36:52Z",
+      "pushed_at": "2026-12-13T01:42:40Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
@@ -213,6 +442,31 @@
       "head_sha": "5d8c7ba274bd4877c326615eb013c3ac647444c2"
     },
     {
+      "full_name": "anotb/collatz-density-87",
+      "html_url": "https://github.com/anotb/collatz-density-87",
+      "default_branch": "main",
+      "stars": 2,
+      "pushed_at": "2026-12-11T14:32:46Z",
+      "description": "",
+      "suggested_domain": "number-theory",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "anotb/collatz-density-87",
+        "head_sha": "b4f13fb5773eef57d9d4f98de1f6d2850a8ec2ce",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 2,
+        "pushed_at": "2026-12-11T14:32:46Z",
+        "formal_files": 1089,
+        "distinct_files": 1089,
+        "source_files": 1089,
+        "overlaps": "AxiomMath/CollatzPositiveDensity",
+        "reference_sha": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
+        "estimated_jaccard": 0.984375
+      },
+      "head_sha": "b4f13fb5773eef57d9d4f98de1f6d2850a8ec2ce"
+    },
+    {
       "full_name": "kartar-sachmeet/ExperimentEML",
       "html_url": "https://github.com/kartar-sachmeet/ExperimentEML",
       "stars": 2,
@@ -224,6 +478,28 @@
       "head_sha": "885af60c151d0a49053765f2542db6119fe57ddf"
     },
     {
+      "full_name": "TUMcps/CORALean",
+      "html_url": "https://github.com/TUMcps/CORALean",
+      "default_branch": "main",
+      "stars": 2,
+      "pushed_at": "2026-12-11T21:21:33Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "TUMcps/CORALean",
+        "head_sha": "6f4c254ac5c74ef5f1e4f58be733f77ee2b07561",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 2,
+        "pushed_at": "2026-12-11T21:21:33Z",
+        "formal_files": 11323,
+        "distinct_files": 11323,
+        "source_files": 11323
+      },
+      "head_sha": "6f4c254ac5c74ef5f1e4f58be733f77ee2b07561"
+    },
+    {
       "full_name": "DJBarker87/aspisZK",
       "html_url": "https://github.com/DJBarker87/aspisZK",
       "stars": 2,
@@ -232,6 +508,17 @@
       "description": "Aspis ZK: private payments on Solana, verified on chain by a Circle STARK over M31 in a single transaction, with soundness and privacy bounds proved in Lean 4.",
       "suggested_domain": "computer-science-verification",
       "discovery_source": "github_search",
+      "content_screen": {
+        "full_name": "DJBarker87/aspisZK",
+        "head_sha": "6702823bb6c201c79c1d244aecb282e79c2dee7b",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 2,
+        "pushed_at": "2026-12-11T22:51:33Z",
+        "formal_files": 12187,
+        "distinct_files": 11672,
+        "source_files": 11618
+      },
       "head_sha": "6702823bb6c201c79c1d244aecb282e79c2dee7b"
     },
     {
@@ -268,15 +555,387 @@
       "head_sha": "0c9efb40f40a6aeff11d33d9e15ce89cc41244d9"
     },
     {
+      "full_name": "mvp593/math",
+      "html_url": "https://github.com/mvp593/math",
+      "default_branch": "main",
+      "stars": 2,
+      "pushed_at": "2026-12-12T23:45:07Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "head_sha": "831ee90705fda2b926b62e07db59e4166248be02"
+    },
+    {
       "full_name": "djsaunde/tilecert",
       "html_url": "https://github.com/djsaunde/tilecert",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-13T00:07:15Z",
+      "pushed_at": "2026-12-13T00:49:21Z",
       "description": "Lean 4 verifier and static analyzer for GPU memory layouts, swizzles, descriptors, PTX, AMDGPU, and Triton TTGIR",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "b45dafc2e9839c07e2bfe76c8a3784d5dbced42e"
+      "head_sha": "668ee295d05ef510a18965a1996a771f6fd1b8a3"
+    },
+    {
+      "full_name": "Layr-Labs/evm.fast",
+      "html_url": "https://github.com/Layr-Labs/evm.fast",
+      "default_branch": "main",
+      "stars": 2,
+      "pushed_at": "2026-12-13T01:04:41Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "Layr-Labs/evm.fast",
+        "head_sha": "247014baca249ad09bf87c670e190e35305f5722",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 2,
+        "pushed_at": "2026-12-13T01:04:41Z",
+        "formal_files": 59643,
+        "distinct_files": 59643,
+        "source_files": 59643
+      },
+      "head_sha": "247014baca249ad09bf87c670e190e35305f5722"
+    },
+    {
+      "full_name": "dzhang314/RKResearch",
+      "html_url": "https://github.com/dzhang314/RKResearch",
+      "default_branch": "main",
+      "stars": 2,
+      "pushed_at": "2026-12-13T01:39:51Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "head_sha": "82fed2be813dd2b01d91f6e18d87686fc1d25fc6"
+    },
+    {
+      "full_name": "anotb/collatz-density-116",
+      "html_url": "https://github.com/anotb/collatz-density-116",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-11T20:37:52Z",
+      "description": "",
+      "suggested_domain": "number-theory",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "anotb/collatz-density-116",
+        "head_sha": "16cfed53a0373b9e0887af424b97a0056adbeb4d",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-11T20:37:52Z",
+        "formal_files": 1073,
+        "distinct_files": 1073,
+        "source_files": 1073,
+        "overlaps": "AxiomMath/CollatzPositiveDensity",
+        "reference_sha": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
+        "estimated_jaccard": 0.984375
+      },
+      "head_sha": "16cfed53a0373b9e0887af424b97a0056adbeb4d"
+    },
+    {
+      "full_name": "anotb/collatz-density-156",
+      "html_url": "https://github.com/anotb/collatz-density-156",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-11T20:37:55Z",
+      "description": "",
+      "suggested_domain": "number-theory",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "anotb/collatz-density-156",
+        "head_sha": "a775a3b37b6696b9abe46bbef6ef651d32d345f8",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-11T20:37:55Z",
+        "formal_files": 1056,
+        "distinct_files": 1056,
+        "source_files": 1056,
+        "overlaps": "AxiomMath/CollatzPositiveDensity",
+        "reference_sha": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
+        "estimated_jaccard": 0.984375
+      },
+      "head_sha": "a775a3b37b6696b9abe46bbef6ef651d32d345f8"
+    },
+    {
+      "full_name": "liyiliuxingyu/riemann-lean-archive",
+      "html_url": "https://github.com/liyiliuxingyu/riemann-lean-archive",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-12T04:02:50Z",
+      "description": "",
+      "suggested_domain": "number-theory",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "liyiliuxingyu/riemann-lean-archive",
+        "head_sha": "66aa9a74ea76a3d4a3e97cf89cdac6e22aab8d2c",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-12T04:02:50Z",
+        "formal_files": 176270,
+        "distinct_files": 176001,
+        "source_files": 175996,
+        "overlaps": "CocoSgt/riemann-hypothesis-lean",
+        "reference_sha": "7cbf7a0c32fca1badf05931879a37c3f8a2b03b4",
+        "estimated_jaccard": 1.0
+      },
+      "head_sha": "66aa9a74ea76a3d4a3e97cf89cdac6e22aab8d2c"
+    },
+    {
+      "full_name": "crowdsharp/slices",
+      "html_url": "https://github.com/crowdsharp/slices",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-12T04:26:02Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "crowdsharp/slices",
+        "head_sha": "ac9972250866ea0dce36c2804cf84797b0b611a3",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-12T04:26:02Z",
+        "formal_files": 56028,
+        "distinct_files": 19226,
+        "source_files": 19226
+      },
+      "head_sha": "ac9972250866ea0dce36c2804cf84797b0b611a3"
+    },
+    {
+      "full_name": "visvirial/collatz-conjecture-lean",
+      "html_url": "https://github.com/visvirial/collatz-conjecture-lean",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-12T12:43:15Z",
+      "description": "",
+      "suggested_domain": "number-theory",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "visvirial/collatz-conjecture-lean",
+        "head_sha": "c7d1eb39d381b8fa8ecdb0cb633b83b79fdf7fcd",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-12T12:43:15Z",
+        "formal_files": 11957,
+        "distinct_files": 11957,
+        "source_files": 11957
+      },
+      "head_sha": "c7d1eb39d381b8fa8ecdb0cb633b83b79fdf7fcd"
+    },
+    {
+      "full_name": "rdlnmrn/purelib",
+      "html_url": "https://github.com/rdlnmrn/purelib",
+      "default_branch": "master",
+      "stars": 1,
+      "pushed_at": "2026-12-12T18:46:16Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "rdlnmrn/purelib",
+        "head_sha": "ca5299b51f9248d753fc91b02d8f3e46bff276b0",
+        "status": "queued",
+        "default_branch": "master",
+        "stars": 1,
+        "pushed_at": "2026-12-12T18:46:16Z",
+        "formal_files": 15640,
+        "distinct_files": 15640,
+        "source_files": 15610
+      },
+      "head_sha": "ca5299b51f9248d753fc91b02d8f3e46bff276b0"
+    },
+    {
+      "full_name": "aimir/symmetric-subgroup-asymptotics",
+      "html_url": "https://github.com/aimir/symmetric-subgroup-asymptotics",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-12T20:41:13Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "aimir/symmetric-subgroup-asymptotics",
+        "head_sha": "c0228e156edbfc03703ffc66e3a747ca36fa8d8f",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-12T20:41:13Z",
+        "formal_files": 18024,
+        "distinct_files": 18024,
+        "source_files": 17928
+      },
+      "head_sha": "c0228e156edbfc03703ffc66e3a747ca36fa8d8f"
+    },
+    {
+      "full_name": "litlfred/qou",
+      "html_url": "https://github.com/litlfred/qou",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-12T23:59:34Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "head_sha": "b9863fa4ab692d746a878429a89131ac8b4b2662"
+    },
+    {
+      "full_name": "SolidiKeY/solidity-lean",
+      "html_url": "https://github.com/SolidiKeY/solidity-lean",
+      "default_branch": "master",
+      "stars": 1,
+      "pushed_at": "2026-12-13T00:03:58Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "head_sha": "d7e669b0def3f59dad613c8c2ad1ce6c57510faa"
+    },
+    {
+      "full_name": "sthubbar/lean-lab-ci",
+      "html_url": "https://github.com/sthubbar/lean-lab-ci",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-13T00:11:14Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "head_sha": "51f2ae4ebafb5db98a127a050a0b0f456c378c8a"
+    },
+    {
+      "full_name": "vjdad4m/maths",
+      "html_url": "https://github.com/vjdad4m/maths",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-13T00:15:51Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "vjdad4m/maths",
+        "head_sha": "08b444ce5c5ca49c55ba84b213edb16f2679d18d",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-13T00:15:51Z",
+        "formal_files": 15108,
+        "distinct_files": 14958,
+        "source_files": 14958
+      },
+      "head_sha": "08b444ce5c5ca49c55ba84b213edb16f2679d18d"
+    },
+    {
+      "full_name": "gexahedron/unit-vector-flows-lean",
+      "html_url": "https://github.com/gexahedron/unit-vector-flows-lean",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-13T00:18:42Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "head_sha": "71f19f5fb1ee625ab80a556336a1db4a2b9e0a77"
+    },
+    {
+      "full_name": "lluiseriksson/frontier-knowledge-hub",
+      "html_url": "https://github.com/lluiseriksson/frontier-knowledge-hub",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-13T00:37:00Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "lluiseriksson/frontier-knowledge-hub",
+        "head_sha": "4315ad10080f2a05c4f4d3de5685893d995423a9",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-13T00:37:00Z",
+        "formal_files": 32348,
+        "distinct_files": 32348,
+        "source_files": 32348
+      },
+      "head_sha": "4315ad10080f2a05c4f4d3de5685893d995423a9"
+    },
+    {
+      "full_name": "leobon12/lean-formalizations",
+      "html_url": "https://github.com/leobon12/lean-formalizations",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-13T00:38:48Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "leobon12/lean-formalizations",
+        "head_sha": "b6da12cc863118e14effdc88b9ac405a3da1a3a2",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-13T00:38:48Z",
+        "formal_files": 25601,
+        "distinct_files": 25601,
+        "source_files": 25601
+      },
+      "head_sha": "b6da12cc863118e14effdc88b9ac405a3da1a3a2"
+    },
+    {
+      "full_name": "arthurpetron/ym_mass_gap_sheaf",
+      "html_url": "https://github.com/arthurpetron/ym_mass_gap_sheaf",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-13T01:34:53Z",
+      "description": "",
+      "suggested_domain": "algebraic-geometry",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "arthurpetron/ym_mass_gap_sheaf",
+        "head_sha": "2c17f4cea56b6a3afbd215af17b37ccc0eef7644",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-13T01:34:53Z",
+        "formal_files": 12911,
+        "distinct_files": 12906,
+        "source_files": 12905
+      },
+      "head_sha": "2c17f4cea56b6a3afbd215af17b37ccc0eef7644"
+    },
+    {
+      "full_name": "VladimirReshetnikov/RH",
+      "html_url": "https://github.com/VladimirReshetnikov/RH",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-13T01:40:11Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "head_sha": "2ca330758491453cd257ac382e8e3a8006c577b9"
+    },
+    {
+      "full_name": "rainwangphy/aftd-platform",
+      "html_url": "https://github.com/rainwangphy/aftd-platform",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-13T01:40:34Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "rainwangphy/aftd-platform",
+        "head_sha": "fc430afc5be6fce09432ad4e073d0cca601e364a",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-13T01:40:34Z",
+        "formal_files": 23015,
+        "distinct_files": 23015,
+        "source_files": 23015
+      },
+      "head_sha": "fc430afc5be6fce09432ad4e073d0cca601e364a"
     },
     {
       "full_name": "rbastiaanssen-tech/mathlib4-deduction-topology",
@@ -305,6 +964,163 @@
       "zulip_topic": "tool for searching lean theorems",
       "zulip_mentions": 1,
       "head_sha": "436279cad03bbe999408beae88e777c136195779"
+    },
+    {
+      "full_name": "joangorting/lean-danish-law",
+      "html_url": "https://github.com/joangorting/lean-danish-law",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": "2026-12-11T13:05:22Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "joangorting/lean-danish-law",
+        "head_sha": "da4d744dc9c47da682e5e5439c6381c2999f097a",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": "2026-12-11T13:05:22Z",
+        "formal_files": 16611,
+        "distinct_files": 16611,
+        "source_files": 16611
+      },
+      "head_sha": "da4d744dc9c47da682e5e5439c6381c2999f097a"
+    },
+    {
+      "full_name": "ElVec1o/lonely-runner-eight-and-nine-runners",
+      "html_url": "https://github.com/ElVec1o/lonely-runner-eight-and-nine-runners",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": "2026-12-11T14:07:26Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "ElVec1o/lonely-runner-eight-and-nine-runners",
+        "head_sha": "6d3b16cdfe03c554fb2780d3b07d41483d2986d3",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": "2026-12-11T14:07:26Z",
+        "formal_files": 18154,
+        "distinct_files": 18154,
+        "source_files": 18154
+      },
+      "head_sha": "6d3b16cdfe03c554fb2780d3b07d41483d2986d3"
+    },
+    {
+      "full_name": "TonyMaYiXuan/disk-covering-lean",
+      "html_url": "https://github.com/TonyMaYiXuan/disk-covering-lean",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": "2026-12-12T13:19:40Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "TonyMaYiXuan/disk-covering-lean",
+        "head_sha": "88645cdcbf05f58dde6e8ec48b9a3a8817c8769d",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": "2026-12-12T13:19:40Z",
+        "formal_files": 16462,
+        "distinct_files": 16462,
+        "source_files": 16454
+      },
+      "head_sha": "88645cdcbf05f58dde6e8ec48b9a3a8817c8769d"
+    },
+    {
+      "full_name": "aaddbda/collatz-explicit-density-e146",
+      "html_url": "https://github.com/aaddbda/collatz-explicit-density-e146",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": "2026-12-12T15:54:18Z",
+      "description": "",
+      "suggested_domain": "number-theory",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "aaddbda/collatz-explicit-density-e146",
+        "head_sha": "6b0f7d2bc81f77ead18a3769f71be8c0463471e0",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": "2026-12-12T15:54:18Z",
+        "formal_files": 1072,
+        "distinct_files": 1072,
+        "source_files": 1072,
+        "overlaps": "AxiomMath/CollatzPositiveDensity",
+        "reference_sha": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
+        "estimated_jaccard": 0.921875
+      },
+      "head_sha": "6b0f7d2bc81f77ead18a3769f71be8c0463471e0"
+    },
+    {
+      "full_name": "51mns/Local-TP2",
+      "html_url": "https://github.com/51mns/Local-TP2",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": "2026-12-12T15:59:43Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "51mns/Local-TP2",
+        "head_sha": "f6b3098ee3f5c7626da139f7702079db4600e0e7",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": "2026-12-12T15:59:43Z",
+        "formal_files": 10949,
+        "distinct_files": 10949,
+        "source_files": 10949
+      },
+      "head_sha": "f6b3098ee3f5c7626da139f7702079db4600e0e7"
+    },
+    {
+      "full_name": "Edward388/totality-chain",
+      "html_url": "https://github.com/Edward388/totality-chain",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": "2026-12-12T16:07:20Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "Edward388/totality-chain",
+        "head_sha": "7a2b28b898c7840601552ca1aab0c3e2dec7ec07",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": "2026-12-12T16:07:20Z",
+        "formal_files": 20801,
+        "distinct_files": 19545,
+        "source_files": 19545
+      },
+      "head_sha": "7a2b28b898c7840601552ca1aab0c3e2dec7ec07"
+    },
+    {
+      "full_name": "reaganm99/China-Local-Law-in-Lean",
+      "html_url": "https://github.com/reaganm99/China-Local-Law-in-Lean",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": "2026-12-12T17:13:02Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "reaganm99/China-Local-Law-in-Lean",
+        "head_sha": "37b565dd77cff971fc75e5cedc79817eb074219c",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": "2026-12-12T17:13:02Z",
+        "formal_files": 22352,
+        "distinct_files": 22352,
+        "source_files": 22351
+      },
+      "head_sha": "37b565dd77cff971fc75e5cedc79817eb074219c"
     }
   ]
 }
