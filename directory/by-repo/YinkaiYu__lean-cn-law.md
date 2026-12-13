@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lean-cn-law/lean-cn-law
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3077102e22e5613be7a7e26abbc9c4bef571ad62`
-- **Formal Proof Files:** `1,939` (out of `3,433` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/YinkaiYu__lean-cn-law.jsonl.gz` (22.6 KB)
-- **Upstream Git Size:** `136.28 MB` | **Stars:** `145` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T02:48:46Z`
+- **Pinned Commit (`main`):** `26d006f3fc05a8c9e2623b06ee5ef79f0645a612`
+- **Formal Proof Files:** `1,991` (out of `3,568` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/YinkaiYu__lean-cn-law.jsonl.gz` (23.3 KB)
+- **Upstream Git Size:** `137.52 MB` | **Stars:** `147` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T12:14:24Z`
 - **Notes:** Open-source Lean 4 formalization and machine-checked statutory models of Chinese law.
 
 ## Agent Commands
@@ -18,20 +18,20 @@ python3 scripts/gigalean.py fetch YinkaiYu/lean-cn-law --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`law-policy-compliance`](../by-domain/law-policy-compliance.md) | 1,939 |
+| [`law-policy-compliance`](../by-domain/law-policy-compliance.md) | 1,991 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `law-policy-compliance` | `CnLaw` | 989 |
+| `law-policy-compliance` | `CnLaw` | 1,041 |
 | `law-policy-compliance` | `CnLawNational` | 918 |
-| `law-policy-compliance` | `scripts` | 19 |
-| `law-policy-compliance` | `CnLawNormVerify` | 6 |
+| `law-policy-compliance` | `scripts` | 22 |
 | `law-policy-compliance` | `Root` | 4 |
+| `law-policy-compliance` | `CnLawNormVerify` | 3 |
 | `law-policy-compliance` | `results` | 3 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `law-policy-compliance`: [`CnLaw.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/3077102e22e5613be7a7e26abbc9c4bef571ad62/CnLaw.lean)
-- `law-policy-compliance`: [`CnLaw/AxiomAudit.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/3077102e22e5613be7a7e26abbc9c4bef571ad62/CnLaw/AxiomAudit.lean)
-- `law-policy-compliance`: [`CnLaw/Examples/ExceptionCases.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/3077102e22e5613be7a7e26abbc9c4bef571ad62/CnLaw/Examples/ExceptionCases.lean)
+- `law-policy-compliance`: [`CnLaw.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/26d006f3fc05a8c9e2623b06ee5ef79f0645a612/CnLaw.lean)
+- `law-policy-compliance`: [`CnLaw/AxiomAudit.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/26d006f3fc05a8c9e2623b06ee5ef79f0645a612/CnLaw/AxiomAudit.lean)
+- `law-policy-compliance`: [`CnLaw/Examples/ExceptionCases.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/26d006f3fc05a8c9e2623b06ee5ef79f0645a612/CnLaw/Examples/ExceptionCases.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4e136a13e5d0b94829c813e6f612fd991e670096`
 - **Formal Proof Files:** `102` (out of `223` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sciencraft__LeanCat.jsonl.gz` (747 B)
-- **Upstream Git Size:** `2.74 MB` | **Stars:** `30` | **License:** `MIT`
+- **Upstream Git Size:** `2.74 MB` | **Stars:** `31` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-06-19T15:50:06Z`
 - **Notes:** LeanCat: Lean 4 formalization benchmark for category theory.
 

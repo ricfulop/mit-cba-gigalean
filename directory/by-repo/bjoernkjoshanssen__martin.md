@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6b18da3aae63b5fdd7225ee3c87524f234d6082f`
 - **Formal Proof Files:** `98` (out of `113` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bjoernkjoshanssen__martin.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `442.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T05:30:33Z`
+- **Upstream Git Size:** `466.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T07:52:56Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Borel countable-to-one case of Martin's Conjecture Part I.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `206` (out of `783` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jamiebullock__LibXtract.jsonl.gz` (2.5 KB)
 - **Upstream Git Size:** `11.25 MB` | **Stars:** `234` | **License:** `Zlib`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T22:52:31Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T12:16:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

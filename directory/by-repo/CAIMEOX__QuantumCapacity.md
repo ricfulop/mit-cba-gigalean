@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6849aa7c3378e9b9aaa6cb08f4f8c394b9be3e34`
 - **Formal Proof Files:** `269` (out of `280` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CAIMEOX__QuantumCapacity.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `643.0 KB` | **Stars:** `10` | **License:** `Unknown`
+- **Upstream Git Size:** `643.0 KB` | **Stars:** `11` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-12T14:35:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

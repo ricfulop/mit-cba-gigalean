@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d3dbe92ab36636a8a624802064d32786572bc00b`
 - **Formal Proof Files:** `9` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-1990s.jsonl.gz` (409 B)
-- **Upstream Git Size:** `141.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `141.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:31:57Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 

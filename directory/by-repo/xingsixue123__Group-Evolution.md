@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d66e189324807d6d1c9b871be78c37c71f08a15c`
 - **Formal Proof Files:** `2,308` (out of `11,275` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xingsixue123__Group-Evolution.jsonl.gz` (23.2 KB)
-- **Upstream Git Size:** `32.66 MB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `32.67 MB` | **Stars:** `9` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T05:57:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

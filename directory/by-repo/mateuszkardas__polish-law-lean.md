@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mateuszkardas/polish-law-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1ab453a056f7ffabddabbf9f0d30ed593b8e289c`
-- **Formal Proof Files:** `42` (out of `324` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `410ffb091775d72e5a47ed6fa256db6a6f458a46`
+- **Formal Proof Files:** `42` (out of `332` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mateuszkardas__polish-law-lean.jsonl.gz` (442 B)
-- **Upstream Git Size:** `4.98 MB` | **Stars:** `32` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T20:07:56Z`
+- **Upstream Git Size:** `4.98 MB` | **Stars:** `34` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T12:19:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch mateuszkardas/polish-law-lean --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/PlLaw.lean`](https://github.com/mateuszkardas/polish-law-lean/blob/1ab453a056f7ffabddabbf9f0d30ed593b8e289c/lean/PlLaw.lean)
-- `tactics-meta-infrastructure`: [`lean/PlLaw/Basic.lean`](https://github.com/mateuszkardas/polish-law-lean/blob/1ab453a056f7ffabddabbf9f0d30ed593b8e289c/lean/PlLaw/Basic.lean)
-- `tactics-meta-infrastructure`: [`lean/PlLaw/D1/C0000.lean`](https://github.com/mateuszkardas/polish-law-lean/blob/1ab453a056f7ffabddabbf9f0d30ed593b8e289c/lean/PlLaw/D1/C0000.lean)
+- `tactics-meta-infrastructure`: [`lean/PlLaw.lean`](https://github.com/mateuszkardas/polish-law-lean/blob/410ffb091775d72e5a47ed6fa256db6a6f458a46/lean/PlLaw.lean)
+- `tactics-meta-infrastructure`: [`lean/PlLaw/Basic.lean`](https://github.com/mateuszkardas/polish-law-lean/blob/410ffb091775d72e5a47ed6fa256db6a6f458a46/lean/PlLaw/Basic.lean)
+- `tactics-meta-infrastructure`: [`lean/PlLaw/D1/C0000.lean`](https://github.com/mateuszkardas/polish-law-lean/blob/410ffb091775d72e5a47ed6fa256db6a6f458a46/lean/PlLaw/D1/C0000.lean)

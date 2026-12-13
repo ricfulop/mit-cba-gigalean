@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/chenle02/walsh-integral-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d8ee80d92ae89eb7533151e4485bcf719633fde5`
+- **Pinned Commit (`main`):** `f157a015736c858563144d58cfa4b05abd347d98`
 - **Formal Proof Files:** `87` (out of `512` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chenle02__walsh-integral-lean.jsonl.gz` (1.4 KB)
 - **Upstream Git Size:** `49.73 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-10T02:50:51Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T11:46:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — walsh-integral.
 
 ## Agent Commands
@@ -42,14 +42,14 @@ python3 scripts/gigalean.py fetch chenle02/walsh-integral-lean --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`WalshIntegral/LpConvergence.lean`](https://github.com/chenle02/walsh-integral-lean/blob/d8ee80d92ae89eb7533151e4485bcf719633fde5/WalshIntegral/LpConvergence.lean)
-- `analysis`: [`WalshIntegralChallenge/Reference/WalshIntegral/LpConvergence.lean`](https://github.com/chenle02/walsh-integral-lean/blob/d8ee80d92ae89eb7533151e4485bcf719633fde5/WalshIntegralChallenge/Reference/WalshIntegral/LpConvergence.lean)
-- `analysis`: [`docs/source/WalshIntegral/LpConvergence.lean`](https://github.com/chenle02/walsh-integral-lean/blob/d8ee80d92ae89eb7533151e4485bcf719633fde5/docs/source/WalshIntegral/LpConvergence.lean)
-- `measure-dynamics`: [`WalshIntegralTest/NegPredictableMeasurableWitness.lean`](https://github.com/chenle02/walsh-integral-lean/blob/d8ee80d92ae89eb7533151e4485bcf719633fde5/WalshIntegralTest/NegPredictableMeasurableWitness.lean)
-- `measure-dynamics`: [`docs/source/WalshIntegralTest/NegPredictableMeasurableWitness.lean`](https://github.com/chenle02/walsh-integral-lean/blob/d8ee80d92ae89eb7533151e4485bcf719633fde5/docs/source/WalshIntegralTest/NegPredictableMeasurableWitness.lean)
-- `open-conjectures`: [`.lean-receipts/native/b1ae611c8e9c/controls/sources/EscapeNative.lean`](https://github.com/chenle02/walsh-integral-lean/blob/d8ee80d92ae89eb7533151e4485bcf719633fde5/.lean-receipts/native/b1ae611c8e9c/controls/sources/EscapeNative.lean)
-- `open-conjectures`: [`.lean-receipts/native/b1ae611c8e9c/controls/sources/EscapeNegative.lean`](https://github.com/chenle02/walsh-integral-lean/blob/d8ee80d92ae89eb7533151e4485bcf719633fde5/.lean-receipts/native/b1ae611c8e9c/controls/sources/EscapeNegative.lean)
-- `open-conjectures`: [`.lean-receipts/native/b1ae611c8e9c/controls/sources/EscapePositive.lean`](https://github.com/chenle02/walsh-integral-lean/blob/d8ee80d92ae89eb7533151e4485bcf719633fde5/.lean-receipts/native/b1ae611c8e9c/controls/sources/EscapePositive.lean)
-- `probability-statistics`: [`WalshIntegral.lean`](https://github.com/chenle02/walsh-integral-lean/blob/d8ee80d92ae89eb7533151e4485bcf719633fde5/WalshIntegral.lean)
-- `probability-statistics`: [`WalshIntegral/GaussianSeries.lean`](https://github.com/chenle02/walsh-integral-lean/blob/d8ee80d92ae89eb7533151e4485bcf719633fde5/WalshIntegral/GaussianSeries.lean)
-- `probability-statistics`: [`WalshIntegral/GaussianStein.lean`](https://github.com/chenle02/walsh-integral-lean/blob/d8ee80d92ae89eb7533151e4485bcf719633fde5/WalshIntegral/GaussianStein.lean)
+- `analysis`: [`WalshIntegral/LpConvergence.lean`](https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/WalshIntegral/LpConvergence.lean)
+- `analysis`: [`WalshIntegralChallenge/Reference/WalshIntegral/LpConvergence.lean`](https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/WalshIntegralChallenge/Reference/WalshIntegral/LpConvergence.lean)
+- `analysis`: [`docs/source/WalshIntegral/LpConvergence.lean`](https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/docs/source/WalshIntegral/LpConvergence.lean)
+- `measure-dynamics`: [`WalshIntegralTest/NegPredictableMeasurableWitness.lean`](https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/WalshIntegralTest/NegPredictableMeasurableWitness.lean)
+- `measure-dynamics`: [`docs/source/WalshIntegralTest/NegPredictableMeasurableWitness.lean`](https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/docs/source/WalshIntegralTest/NegPredictableMeasurableWitness.lean)
+- `open-conjectures`: [`.lean-receipts/native/b1ae611c8e9c/controls/sources/EscapeNative.lean`](https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/.lean-receipts/native/b1ae611c8e9c/controls/sources/EscapeNative.lean)
+- `open-conjectures`: [`.lean-receipts/native/b1ae611c8e9c/controls/sources/EscapeNegative.lean`](https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/.lean-receipts/native/b1ae611c8e9c/controls/sources/EscapeNegative.lean)
+- `open-conjectures`: [`.lean-receipts/native/b1ae611c8e9c/controls/sources/EscapePositive.lean`](https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/.lean-receipts/native/b1ae611c8e9c/controls/sources/EscapePositive.lean)
+- `probability-statistics`: [`WalshIntegral.lean`](https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/WalshIntegral.lean)
+- `probability-statistics`: [`WalshIntegral/GaussianSeries.lean`](https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/WalshIntegral/GaussianSeries.lean)
+- `probability-statistics`: [`WalshIntegral/GaussianStein.lean`](https://github.com/chenle02/walsh-integral-lean/blob/f157a015736c858563144d58cfa4b05abd347d98/WalshIntegral/GaussianStein.lean)

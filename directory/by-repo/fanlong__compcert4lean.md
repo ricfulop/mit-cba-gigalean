@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fanlong/compcert4lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7bf26a4c66bd06d91c8dae9256e02415c7925c68`
+- **Pinned Commit (`main`):** `b71052e23fe2fd9c461b70b0b297e72cc5e507de`
 - **Formal Proof Files:** `217` (out of `874` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fanlong__compcert4lean.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `102.08 MB` | **Stars:** `19` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-11T11:23:32Z`
+- **Upstream Git Size:** `102.53 MB` | **Stars:** `19` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-13T08:39:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,14 +39,14 @@ python3 scripts/gigalean.py fetch fanlong/compcert4lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`CompCert4Lean/Allocator/Coloring.lean`](https://github.com/fanlong/compcert4lean/blob/7bf26a4c66bd06d91c8dae9256e02415c7925c68/CompCert4Lean/Allocator/Coloring.lean)
-- `combinatorics`: [`CompCert4Lean/Lib/Lattice.lean`](https://github.com/fanlong/compcert4lean/blob/7bf26a4c66bd06d91c8dae9256e02415c7925c68/CompCert4Lean/Lib/Lattice.lean)
-- `computer-science-verification`: [`CompCert4Lean/Driver/Compiler.lean`](https://github.com/fanlong/compcert4lean/blob/7bf26a4c66bd06d91c8dae9256e02415c7925c68/CompCert4Lean/Driver/Compiler.lean)
-- `formalized-papers-general`: [`CompCert4Lean.lean`](https://github.com/fanlong/compcert4lean/blob/7bf26a4c66bd06d91c8dae9256e02415c7925c68/CompCert4Lean.lean)
-- `formalized-papers-general`: [`CompCert4Lean/Allocator/Allocator.lean`](https://github.com/fanlong/compcert4lean/blob/7bf26a4c66bd06d91c8dae9256e02415c7925c68/CompCert4Lean/Allocator/Allocator.lean)
-- `formalized-papers-general`: [`CompCert4Lean/Allocator/Analyses.lean`](https://github.com/fanlong/compcert4lean/blob/7bf26a4c66bd06d91c8dae9256e02415c7925c68/CompCert4Lean/Allocator/Analyses.lean)
-- `hardware-circuits-zk`: [`CompCert4Lean/Backend/RTL.lean`](https://github.com/fanlong/compcert4lean/blob/7bf26a4c66bd06d91c8dae9256e02415c7925c68/CompCert4Lean/Backend/RTL.lean)
-- `logic-foundations`: [`CompCert4Lean/Foundation/Logic.lean`](https://github.com/fanlong/compcert4lean/blob/7bf26a4c66bd06d91c8dae9256e02415c7925c68/CompCert4Lean/Foundation/Logic.lean)
-- `optimization-numerical`: [`tests/optimization/AllocatorCompositionTrust.lean`](https://github.com/fanlong/compcert4lean/blob/7bf26a4c66bd06d91c8dae9256e02415c7925c68/tests/optimization/AllocatorCompositionTrust.lean)
-- `optimization-numerical`: [`tests/optimization/BoundedTreeCountProof.lean`](https://github.com/fanlong/compcert4lean/blob/7bf26a4c66bd06d91c8dae9256e02415c7925c68/tests/optimization/BoundedTreeCountProof.lean)
-- `optimization-numerical`: [`tests/optimization/ClassHoistProof.lean`](https://github.com/fanlong/compcert4lean/blob/7bf26a4c66bd06d91c8dae9256e02415c7925c68/tests/optimization/ClassHoistProof.lean)
+- `combinatorics`: [`CompCert4Lean/Allocator/Coloring.lean`](https://github.com/fanlong/compcert4lean/blob/b71052e23fe2fd9c461b70b0b297e72cc5e507de/CompCert4Lean/Allocator/Coloring.lean)
+- `combinatorics`: [`CompCert4Lean/Lib/Lattice.lean`](https://github.com/fanlong/compcert4lean/blob/b71052e23fe2fd9c461b70b0b297e72cc5e507de/CompCert4Lean/Lib/Lattice.lean)
+- `computer-science-verification`: [`CompCert4Lean/Driver/Compiler.lean`](https://github.com/fanlong/compcert4lean/blob/b71052e23fe2fd9c461b70b0b297e72cc5e507de/CompCert4Lean/Driver/Compiler.lean)
+- `formalized-papers-general`: [`CompCert4Lean.lean`](https://github.com/fanlong/compcert4lean/blob/b71052e23fe2fd9c461b70b0b297e72cc5e507de/CompCert4Lean.lean)
+- `formalized-papers-general`: [`CompCert4Lean/Allocator/Allocator.lean`](https://github.com/fanlong/compcert4lean/blob/b71052e23fe2fd9c461b70b0b297e72cc5e507de/CompCert4Lean/Allocator/Allocator.lean)
+- `formalized-papers-general`: [`CompCert4Lean/Allocator/Analyses.lean`](https://github.com/fanlong/compcert4lean/blob/b71052e23fe2fd9c461b70b0b297e72cc5e507de/CompCert4Lean/Allocator/Analyses.lean)
+- `hardware-circuits-zk`: [`CompCert4Lean/Backend/RTL.lean`](https://github.com/fanlong/compcert4lean/blob/b71052e23fe2fd9c461b70b0b297e72cc5e507de/CompCert4Lean/Backend/RTL.lean)
+- `logic-foundations`: [`CompCert4Lean/Foundation/Logic.lean`](https://github.com/fanlong/compcert4lean/blob/b71052e23fe2fd9c461b70b0b297e72cc5e507de/CompCert4Lean/Foundation/Logic.lean)
+- `optimization-numerical`: [`tests/optimization/AllocatorCompositionTrust.lean`](https://github.com/fanlong/compcert4lean/blob/b71052e23fe2fd9c461b70b0b297e72cc5e507de/tests/optimization/AllocatorCompositionTrust.lean)
+- `optimization-numerical`: [`tests/optimization/BoundedTreeCountProof.lean`](https://github.com/fanlong/compcert4lean/blob/b71052e23fe2fd9c461b70b0b297e72cc5e507de/tests/optimization/BoundedTreeCountProof.lean)
+- `optimization-numerical`: [`tests/optimization/ClassHoistProof.lean`](https://github.com/fanlong/compcert4lean/blob/b71052e23fe2fd9c461b70b0b297e72cc5e507de/tests/optimization/ClassHoistProof.lean)

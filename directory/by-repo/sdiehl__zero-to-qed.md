@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sdiehl/zero-to-qed
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ddc2866a7dd5f03ad840881b3fb8149554021402`
+- **Pinned Commit (`main`):** `9b57b39d13ecfa1fb30716bf77434de97febf0bb`
 - **Formal Proof Files:** `50` (out of `174` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sdiehl__zero-to-qed.jsonl.gz` (949 B)
-- **Upstream Git Size:** `3.08 MB` | **Stars:** `138` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-12T17:21:50Z`
+- **Upstream Git Size:** `3.13 MB` | **Stars:** `139` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-13T06:48:12Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -43,12 +43,12 @@ python3 scripts/gigalean.py fetch sdiehl/zero-to-qed --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`src/ZeroToQED/Compiler.lean`](https://github.com/sdiehl/zero-to-qed/blob/ddc2866a7dd5f03ad840881b3fb8149554021402/src/ZeroToQED/Compiler.lean)
-- `formalized-papers-general`: [`examples/smt/SMTExamples.lean`](https://github.com/sdiehl/zero-to-qed/blob/ddc2866a7dd5f03ad840881b3fb8149554021402/examples/smt/SMTExamples.lean)
-- `formalized-papers-general`: [`lakefile.lean`](https://github.com/sdiehl/zero-to-qed/blob/ddc2866a7dd5f03ad840881b3fb8149554021402/lakefile.lean)
-- `formalized-papers-general`: [`src/Examples/ATM.lean`](https://github.com/sdiehl/zero-to-qed/blob/ddc2866a7dd5f03ad840881b3fb8149554021402/src/Examples/ATM.lean)
-- `hardware-circuits-zk`: [`src/ZeroToQED/CircuitBreaker.lean`](https://github.com/sdiehl/zero-to-qed/blob/ddc2866a7dd5f03ad840881b3fb8149554021402/src/ZeroToQED/CircuitBreaker.lean)
-- `information-game-theory`: [`src/ZeroToQED/GameOfLife.lean`](https://github.com/sdiehl/zero-to-qed/blob/ddc2866a7dd5f03ad840881b3fb8149554021402/src/ZeroToQED/GameOfLife.lean)
-- `measure-dynamics`: [`src/ZeroToQED/ControlFlow.lean`](https://github.com/sdiehl/zero-to-qed/blob/ddc2866a7dd5f03ad840881b3fb8149554021402/src/ZeroToQED/ControlFlow.lean)
-- `number-theory`: [`src/ZeroToQED/Proofs/InfinitudePrimes.lean`](https://github.com/sdiehl/zero-to-qed/blob/ddc2866a7dd5f03ad840881b3fb8149554021402/src/ZeroToQED/Proofs/InfinitudePrimes.lean)
-- `number-theory`: [`src/ZeroToQED/Proofs/InfinitudePrimesGrind.lean`](https://github.com/sdiehl/zero-to-qed/blob/ddc2866a7dd5f03ad840881b3fb8149554021402/src/ZeroToQED/Proofs/InfinitudePrimesGrind.lean)
+- `computer-science-verification`: [`src/ZeroToQED/Compiler.lean`](https://github.com/sdiehl/zero-to-qed/blob/9b57b39d13ecfa1fb30716bf77434de97febf0bb/src/ZeroToQED/Compiler.lean)
+- `formalized-papers-general`: [`examples/smt/SMTExamples.lean`](https://github.com/sdiehl/zero-to-qed/blob/9b57b39d13ecfa1fb30716bf77434de97febf0bb/examples/smt/SMTExamples.lean)
+- `formalized-papers-general`: [`lakefile.lean`](https://github.com/sdiehl/zero-to-qed/blob/9b57b39d13ecfa1fb30716bf77434de97febf0bb/lakefile.lean)
+- `formalized-papers-general`: [`src/Examples/ATM.lean`](https://github.com/sdiehl/zero-to-qed/blob/9b57b39d13ecfa1fb30716bf77434de97febf0bb/src/Examples/ATM.lean)
+- `hardware-circuits-zk`: [`src/ZeroToQED/CircuitBreaker.lean`](https://github.com/sdiehl/zero-to-qed/blob/9b57b39d13ecfa1fb30716bf77434de97febf0bb/src/ZeroToQED/CircuitBreaker.lean)
+- `information-game-theory`: [`src/ZeroToQED/GameOfLife.lean`](https://github.com/sdiehl/zero-to-qed/blob/9b57b39d13ecfa1fb30716bf77434de97febf0bb/src/ZeroToQED/GameOfLife.lean)
+- `measure-dynamics`: [`src/ZeroToQED/ControlFlow.lean`](https://github.com/sdiehl/zero-to-qed/blob/9b57b39d13ecfa1fb30716bf77434de97febf0bb/src/ZeroToQED/ControlFlow.lean)
+- `number-theory`: [`src/ZeroToQED/Proofs/InfinitudePrimes.lean`](https://github.com/sdiehl/zero-to-qed/blob/9b57b39d13ecfa1fb30716bf77434de97febf0bb/src/ZeroToQED/Proofs/InfinitudePrimes.lean)
+- `number-theory`: [`src/ZeroToQED/Proofs/InfinitudePrimesGrind.lean`](https://github.com/sdiehl/zero-to-qed/blob/9b57b39d13ecfa1fb30716bf77434de97febf0bb/src/ZeroToQED/Proofs/InfinitudePrimesGrind.lean)
