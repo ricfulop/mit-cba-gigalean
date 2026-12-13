@@ -228,7 +228,7 @@
               </a>
             </div>
             <h2>GigaLean: Toward a Global Library of Formal Knowledge</h2>
-            <p>ms access for agents to all the world's Lean proofs with index-first RLM declaration slicing (3.87× fewer tokens), and SHA-pinned VBM persistence across all proof repositories.</p>
+            <p>GigaLean lets agents search Lean proofs across repositories and retrieve declarations at a specific commit. In our benchmark of 100 Lean modules, full files contained 4.99 times as many lexical tokens as their declaration summaries.</p>
             <div class="spotlight-metrics" id="spotlight-kpis">
               <div class="mini-kpi"><div class="v" id="kpi-decls">74,452,934</div><div class="k">Lean 4 declarations</div></div>
               <div class="mini-kpi"><div class="v" id="kpi-lean4">2,113,370</div><div class="k">Lean 4 .lean files</div></div>
@@ -1313,7 +1313,7 @@ python3 scripts/gigalean_mcp.py --transport http --host 127.0.0.1 --port 8420</p
                   <tr><td><code>gigalean_get_decl</code></td><td><code>GET /api/v1/decl</code></td><td>Read the pinned declaration header using a type search result’s <code>decl_id</code>.</td></tr>
                   <tr><td><code>gigalean_search</code></td><td><code>GET /api/v1/search</code></td><td>Sub-10ms SQLite FTS5 search across 2.08M+ formal modules with domain/repo/tier filters</td></tr>
                   <tr><td><code>gigalean_search_papers</code></td><td><code>GET /api/v1/papers</code></td><td>Search 28,170+ formalized research papers and 1,043 Isabelle AFP entries</td></tr>
-                  <tr><td><code>gigalean_read_decls</code></td><td><code>GET /api/v1/decls</code></td><td>Layer 2 RLM declaration slicer (strips proof bodies; 3.87× fewer tokens + sorry/axiom counts)</td></tr>
+                  <tr><td><code>gigalean_read_decls</code></td><td><code>GET /api/v1/decls</code></td><td>Returns signatures, imports and local <code>sorry</code> and axiom counts without proof bodies.</td></tr>
                   <tr><td><code>gigalean_imports</code></td><td><code>GET /api/v1/imports</code></td><td>Resolve Lean 4 imports back to upstream Mathlib/TauCeti/PaperLib/Physlib repos</td></tr>
                   <tr><td><code>gigalean_megatheorems</code></td><td><code>GET /api/v1/megatheorems</code></td><td>Audit <code>@[megatheorem]</code> declarations and unproved axioms in a module</td></tr>
                   <tr><td><code>gigalean_stats</code> / <code>domains</code> / <code>repos</code></td><td><code>GET /api/v1/stats</code> · <code>domains</code> · <code>repos</code></td><td>Live totals, searchable domains, and SHA-pinned repository catalog</td></tr>
