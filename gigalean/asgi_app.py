@@ -931,6 +931,23 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": "Expected a JSON object."}))
                 return
 
+            if norm_path == "/api/v1/auth/backup-emails":
+                result = await asyncio.to_thread(runtime.core.profiles.add_backup_email, bearer_token(), payload.get("email"))
+                await _send_bytes(send, 200, runtime._encode_json({"ok": True, **result}))
+                return
+
+            if norm_path == "/api/v1/auth/backup-emails/verify":
+                result = await asyncio.to_thread(
+                    runtime.core.profiles.verify_backup_email, bearer_token(), payload.get("id"), payload.get("code")
+                )
+                await _send_bytes(send, 200, runtime._encode_json({"ok": True, **result}))
+                return
+
+            if norm_path == "/api/v1/auth/backup-emails/remove":
+                result = await asyncio.to_thread(runtime.core.profiles.remove_backup_email, bearer_token(), payload.get("id"))
+                await _send_bytes(send, 200, runtime._encode_json({"ok": True, **result}))
+                return
+
             if norm_path == "/api/v1/auth/key":
                 result = await asyncio.to_thread(runtime.core.profiles.rotate_login_key, bearer_token())
                 await _send_bytes(send, 200, runtime._encode_json({"ok": True, **result}))
@@ -1320,6 +1337,11 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 cache_control=b"public, max-age=60",
                 head_only=head_only,
             )
+            return
+
+        if path == "/api/v1/auth/backup-emails":
+            result = await asyncio.to_thread(runtime.core.profiles.list_backup_emails, bearer_token())
+            await _send_bytes(send, 200, runtime._encode_json({"ok": True, **result}), head_only=head_only)
             return
 
         if path == "/api/v1/auth/me":

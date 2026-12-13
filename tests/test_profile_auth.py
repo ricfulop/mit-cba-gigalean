@@ -123,6 +123,98 @@ def add_legacy_session(store, handle, token, provider="web", expiry="2099-01-01T
                      (hashlib.sha256(token.encode()).hexdigest(), handle, provider, expiry))
 
 
+EMAILS = "auth/backup-emails"
+
+
+def test_backup_emails_stay_private_and_survive_restarts(api, tmp_path):
+    app, store = api
+    owner, other = claim(app, "ada"), claim(app, "grace")
+    assert call(app, EMAILS, method="GET", token=owner)["emails"] == []
+    address = "Ada+work@example.org"
+    result = call(app, EMAILS, {"email": " Ada+work@EXAMPLE.ORG ", "handle": "grace", "verified": True}, token=owner)
+    first, = result["emails"]
+    assert first == {"id": first["id"], "email": address, "verified": False}
+    assert store.verified_backup_emails("ada") == []
+    call(app, EMAILS, {"email": address.lower()}, token=owner, status=409)
+    two = call(app, EMAILS, {"email": "another@example.net"}, token=owner)
+    assert len(two["emails"]) == 2
+    app = create_asgi_app(tmp_path)
+    assert call(app, EMAILS, method="GET", token=owner) == two
+    assert call(app, EMAILS, method="GET", token=other)["emails"] == []
+    for path, token in (("profiles/ada", ""), ("profiles", other), ("auth/me", owner), ("profiles/ada", owner)):
+        response = json.dumps(call(app, path, method="GET", token=token))
+        assert address not in response and first["id"] not in response and "backup_emails" not in response
+    for suffix in ("/verify", "/remove"):
+        call(app, EMAILS + suffix, {"id": first["id"], "code": "invalid"}, token=other, status=404)
+    assert call(app, EMAILS, method="GET", token=owner) == two
+    call(app, "auth/login", {"handle": "ada", "login_key": address}, status=401)
+
+
+def test_backup_email_confirmation_requires_code_from_that_inbox(api):
+    app, store = api
+    owner = claim(app, "ada")
+    for address in ("one@example.org", "two@example.org"):
+        rows = call(app, EMAILS, {"email": address}, token=owner)["emails"]
+    first, second = (e["id"] for e in rows)
+    with pytest.raises(ValueError):
+        store.issue_backup_email_code("other", first)
+    recipient, expired = store.issue_backup_email_code("ada", first)
+    assert recipient == "one@example.org"
+    with sqlite3.connect(store.db_path) as db:
+        assert expired not in str(db.execute("SELECT * FROM backup_emails").fetchall())
+        db.execute("UPDATE backup_emails SET expires_at = '2001-01-01T00:00:00Z'")
+    def confirm(code, *, ref=first, status=400):
+        return call(app, EMAILS + "/verify", {"id": ref, "code": code}, token=owner, status=status)
+    confirm(expired)
+    _, replaced = store.issue_backup_email_code("ada", first)
+    _, code = store.issue_backup_email_code("ada", first)
+    confirm(replaced)
+    confirm(code, ref=second)
+    confirm({"code": code})
+    assert store.verified_backup_emails("ada") == []
+    result = confirm(code, status=200)
+    assert [e["verified"] for e in result["emails"]] == [True, False]
+    assert code not in json.dumps(result)
+    assert store.verified_backup_emails("ada") == [recipient]
+    confirm(code)
+    with pytest.raises(ValueError):
+        store.issue_backup_email_code("ada", first)
+    _, pending = store.issue_backup_email_code("ada", second)
+    for ref in (first, second):
+        result = call(app, EMAILS + "/remove", {"id": ref}, token=owner)
+    assert result["emails"] == [] and store.verified_backup_emails("ada") == []
+    new = call(app, EMAILS, {"email": "two@example.org"}, token=owner)["emails"][0]
+    assert new["id"] != second and not new["verified"]
+    confirm(pending, ref=second, status=404)
+    confirm(pending, ref=new["id"])
+
+
+def test_backup_email_permissions_and_validation(api):
+    app, store = api
+    owner = claim(app, "ada")
+    add_legacy_session(store, "ada", "legacy")
+    for address in (None, {}, 42, "a@b", "two@@example.org", "a x@example.org", ".x@example.org",
+                    "a..z@example.org", "x@-a.org", "a@ex.org\r\nCc:b@ex.org", "a" * 65 + "@test.org"):
+        call(app, EMAILS, {"email": address}, token=owner, status=400)
+    call(app, EMAILS + "/remove", {"id": []}, token=owner, status=400)
+    call(app, "auth/logout", token=owner)
+    for route, method in (("", "GET"), ("", "POST"), ("/verify", "POST"), ("/remove", "POST")):
+        for token, status in [("", 401), ("legacy", 403), (owner, 401)]:
+            call(app, EMAILS + route, {"email": "new@example.org"}, method=method, token=token, status=status)
+
+
+def test_backup_email_limit_across_concurrent_requests(api):
+    app, _ = api
+    token = claim(app, "ada")
+    limit = call(app, EMAILS, method="GET", token=token)["limit"]
+    def add(i):
+        return call(app, EMAILS, {"email": f"inbox{i}@example.org"}, token=token, status=(200, 409))
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        results = list(pool.map(add, range(limit + 2)))
+    assert sum(r["ok"] for r in results) == limit
+    assert len(call(app, EMAILS, method="GET", token=token)["emails"]) == limit
+
+
 def test_legacy_session_requires_offline_recovery(api):
     app, store = api
     store.import_snapshot([{"handle": "older", "claimed": True}])

@@ -57,6 +57,7 @@ _S2_ID_RE = re.compile(r"(?:semanticscholar\.org/author/[^/]+/)?(\d{5,15})", re.
 _EPRINT_ARXIV_RE = re.compile(r"\b(\d{4}\.\d{4,5})(?:v\d+)?\b")
 _LEGACY_SESSIONS = frozenset({"web", "github", "orcid"})
 _OWNER_SESSIONS = frozenset({"claim", "login_key", "recovered"})
+_BACKUP_EMAIL_LIMIT = 5
 _OAUTH_REDIRECTS = frozenset({"https://gigalean.org", "https://www.gigalean.org"})
 
 
@@ -64,6 +65,22 @@ class ProfileAuthError(Exception):
     def __init__(self, message: str, status: int = 401):
         super().__init__(message)
         self.status = status
+
+
+def _backup_address(value: Any) -> str:
+    """Accept a single mailbox, preserving the local part for delivery."""
+    address = value.strip(" ") if isinstance(value, str) else ""
+    local, _, domain = address.partition("@")
+    labels = domain.split(".")
+    if (
+        len(address) > 254 or not address.isascii() or not 1 <= len(local) <= 64
+        or not re.fullmatch(r"[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+", local)
+        or local.startswith(".") or local.endswith(".") or ".." in local
+        or len(labels) < 2 or labels[-1].isdigit()
+        or not all(re.fullmatch(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?", label) for label in labels)
+    ):
+        raise ProfileAuthError("Enter a valid email address.", 400)
+    return f"{local}@{domain.lower()}"
 
 
 def normalize_handle(raw: str) -> str:
@@ -828,6 +845,15 @@ class GigaLeanProfileStore:
                 CREATE TABLE IF NOT EXISTS login_keys (
                     profile_handle TEXT PRIMARY KEY REFERENCES profiles(handle) ON DELETE CASCADE,
                     key_hash TEXT NOT NULL
+                );
+                CREATE TABLE IF NOT EXISTS backup_emails (
+                    id TEXT PRIMARY KEY,
+                    profile_handle TEXT NOT NULL REFERENCES profiles(handle) ON DELETE CASCADE,
+                    email TEXT NOT NULL COLLATE NOCASE,
+                    code_hash TEXT,
+                    expires_at TEXT,
+                    verified_at TEXT,
+                    UNIQUE(profile_handle, email)
                 );
                 CREATE TABLE IF NOT EXISTS oauth_states (
                     state TEXT PRIMARY KEY,
@@ -2504,6 +2530,103 @@ class GigaLeanProfileStore:
     def logout(self, token: str) -> None:
         with self._connect() as conn:
             conn.execute("DELETE FROM sessions WHERE token_hash = ?", (_hash_token(token),))
+
+    @staticmethod
+    def _backup_email_list(conn: sqlite3.Connection, handle: str) -> dict[str, Any]:
+        # Never hydrate public profiles, directory search or exports with this information.
+        rows = conn.execute(
+            "SELECT id, email, verified_at FROM backup_emails WHERE profile_handle = ? ORDER BY rowid",
+            (handle,),
+        )
+        return {
+            "emails": [{"id": r["id"], "email": r["email"], "verified": bool(r["verified_at"])} for r in rows],
+            "limit": _BACKUP_EMAIL_LIMIT,
+        }
+
+    def list_backup_emails(self, token: str) -> dict[str, Any]:
+        with self._connect() as conn:
+            conn.execute("BEGIN")
+            return self._backup_email_list(conn, self._require_owner(conn, token))
+
+    def add_backup_email(self, token: str, address: str) -> dict[str, Any]:
+        with self._connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            handle = self._require_owner(conn, token)
+            email = _backup_address(address)
+            count, = conn.execute("SELECT count(*) FROM backup_emails WHERE profile_handle = ?", (handle,)).fetchone()
+            if count >= _BACKUP_EMAIL_LIMIT:
+                raise ProfileAuthError("Remove a backup email before adding another.", 409)
+            added = conn.execute(
+                "INSERT INTO backup_emails(id, profile_handle, email) VALUES (?, ?, ?) "
+                "ON CONFLICT(profile_handle, email) DO NOTHING",
+                (secrets.token_hex(12), handle, email),
+            )
+            if not added.rowcount:
+                raise ProfileAuthError("This email is already on your profile.", 409)
+            return self._backup_email_list(conn, handle)
+
+    @staticmethod
+    def _backup_email(conn: sqlite3.Connection, handle: str, email_id: str) -> sqlite3.Row:
+        if not isinstance(email_id, str) or not re.fullmatch(r"[0-9a-f]{24}", email_id):
+            raise ProfileAuthError("Invalid backup email reference.", 400)
+        row = conn.execute(
+            "SELECT * FROM backup_emails WHERE profile_handle = ? AND id = ?", (handle, email_id),
+        ).fetchone()
+        if not row:
+            raise ProfileAuthError("Backup email not found.", 404)
+        return row
+
+    def remove_backup_email(self, token: str, email_id: str) -> dict[str, Any]:
+        with self._connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            handle = self._require_owner(conn, token)
+            self._backup_email(conn, handle, email_id)
+            conn.execute("DELETE FROM backup_emails WHERE profile_handle = ? AND id = ?", (handle, email_id))
+            return self._backup_email_list(conn, handle)
+
+    def issue_backup_email_code(self, handle: str, email_id: str) -> tuple[str, str]:
+        """Operator only. Deliver the code exclusively to the saved destination returned here."""
+        with self._connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            row = conn.execute(
+                "SELECT email FROM backup_emails WHERE id = ? AND profile_handle = ? AND verified_at IS NULL",
+                (email_id, handle),
+            ).fetchone()
+            if not row:
+                raise ValueError("No pending backup email with that handle and reference.")
+            code = secrets.token_urlsafe(18)
+            expires = datetime.now(timezone.utc) + timedelta(hours=24)
+            conn.execute(
+                "UPDATE backup_emails SET code_hash = ?, expires_at = ? WHERE id = ?",
+                (_hash_token(code), expires.strftime("%Y-%m-%dT%H:%M:%SZ"), email_id),
+            )
+            return row["email"], code
+
+    def verify_backup_email(self, token: str, email_id: str, code: str) -> dict[str, Any]:
+        with self._connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            handle = self._require_owner(conn, token)
+            row = self._backup_email(conn, handle, email_id)
+            now = utcnow_iso()
+            if (
+                not row["code_hash"] or not row["expires_at"] or row["expires_at"] <= now
+                or not isinstance(code, str) or not re.fullmatch(r"[a-zA-Z0-9_-]{24}", code)
+                or not secrets.compare_digest(row["code_hash"], _hash_token(code))
+            ):
+                raise ProfileAuthError("This code is invalid or expired. Check the latest code or request a new one.", 400)
+            conn.execute(
+                "UPDATE backup_emails SET verified_at = ?, code_hash = NULL, expires_at = NULL WHERE id = ?",
+                (now, email_id),
+            )
+            return self._backup_email_list(conn, handle)
+
+    def verified_backup_emails(self, handle: str) -> list[str]:
+        """Operator-only contact options for independent ownership checks. Never a login credential."""
+        with self._connect() as conn:
+            return [row["email"] for row in conn.execute(
+                "SELECT email FROM backup_emails WHERE profile_handle = ? AND verified_at IS NOT NULL ORDER BY rowid",
+                (handle,),
+            )]
 
     @staticmethod
     def _replace_login_key(conn: sqlite3.Connection, handle: str, keep_token: str = "") -> str:
