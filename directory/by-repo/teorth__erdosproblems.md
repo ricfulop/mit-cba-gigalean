@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/teorth/erdosproblems
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `94ee21c86da70595f52f97b8e50eab170d969d01`
+- **Pinned Commit (`main`):** `c2505214873aa47743e5241d7e49afa0d496bb07`
 - **Formal Proof Files:** `0` (out of `85` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teorth__erdosproblems.jsonl.gz` (20 B)
 - **Upstream Git Size:** `23.08 MB` | **Stars:** `898` | **License:** `Apache-2.0`
