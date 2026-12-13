@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a035fea0c2d86e6f6dbcfc5a11e596daba2e0a7a`
 - **Formal Proof Files:** `1` (out of `6` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/1337isnot1337__riemann-hypothesis-minimal.jsonl.gz` (158 B)
-- **Upstream Git Size:** `2.53 MB` | **Stars:** `38` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.53 MB` | **Stars:** `37` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-26T03:13:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

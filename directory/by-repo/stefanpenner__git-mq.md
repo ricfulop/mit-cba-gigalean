@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/stefanpenner/git-mq
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `aa6d656707f5a8e4e6162641a2f3be6a3e455992`
-- **Formal Proof Files:** `1` (out of `117` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `163266c4ce8f78684953135499718f9d68605f1d`
+- **Formal Proof Files:** `1` (out of `120` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stefanpenner__git-mq.jsonl.gz` (159 B)
-- **Upstream Git Size:** `1.26 MB` | **Stars:** `94` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T08:46:45Z`
+- **Upstream Git Size:** `1.32 MB` | **Stars:** `99` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T06:21:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch stefanpenner/git-mq --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`formal/lean/MergeQueue.lean`](https://github.com/stefanpenner/git-mq/blob/aa6d656707f5a8e4e6162641a2f3be6a3e455992/formal/lean/MergeQueue.lean)
+- `tactics-meta-infrastructure`: [`formal/lean/MergeQueue.lean`](https://github.com/stefanpenner/git-mq/blob/163266c4ce8f78684953135499718f9d68605f1d/formal/lean/MergeQueue.lean)

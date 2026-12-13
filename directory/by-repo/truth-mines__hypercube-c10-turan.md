@@ -1,0 +1,33 @@
+# truth-mines/hypercube-c10-turan
+
+- **Upstream URL:** https://github.com/truth-mines/hypercube-c10-turan
+- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `89fd3e9fcabe95047aa6789e932f2c172f69955d`
+- **Formal Proof Files:** `33` (out of `43` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/truth-mines__hypercube-c10-turan.jsonl.gz` (582 B)
+- **Upstream Git Size:** `1.24 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-11T18:49:39Z`
+- **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Upper Bound on the Hypercube C10 Edge Turán Density (< 27/100) and Negative Resolution of Pejić's Question.
+
+## Agent Commands
+```bash
+python3 scripts/gigalean.py search "<query>" --repo truth-mines/hypercube-c10-turan
+python3 scripts/gigalean.py fetch truth-mines/hypercube-c10-turan --dest .cache/checkouts
+```
+
+## Auto-Classified Domains
+| Domain | Files |
+|---|---:|
+| [`combinatorics`](../by-domain/combinatorics.md) | 33 |
+
+## Top Subareas
+| Domain | Subarea | Files |
+|---|---|---:|
+| `combinatorics` | `HypercubeC10Turan` | 30 |
+| `combinatorics` | `Root` | 3 |
+
+## Sample Module Links (Pinned SHA)
+
+- `combinatorics`: [`Challenge.lean`](https://github.com/truth-mines/hypercube-c10-turan/blob/89fd3e9fcabe95047aa6789e932f2c172f69955d/Challenge.lean)
+- `combinatorics`: [`HypercubeC10Turan.lean`](https://github.com/truth-mines/hypercube-c10-turan/blob/89fd3e9fcabe95047aa6789e932f2c172f69955d/HypercubeC10Turan.lean)
+- `combinatorics`: [`HypercubeC10Turan/Averaging.lean`](https://github.com/truth-mines/hypercube-c10-turan/blob/89fd3e9fcabe95047aa6789e932f2c172f69955d/HypercubeC10Turan/Averaging.lean)

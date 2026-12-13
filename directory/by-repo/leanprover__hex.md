@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/hex
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7750a15d0c076fce443ffc84f855a7ecaca0aff7`
+- **Pinned Commit (`main`):** `ee8456cd62179399b5678b1c20027099d55c186b`
 - **Formal Proof Files:** `1` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__hex.jsonl.gz` (129 B)
-- **Upstream Git Size:** `119.0 KB` | **Stars:** `48` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-01T12:34:48Z`
+- **Upstream Git Size:** `125.0 KB` | **Stars:** `48` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T03:27:52Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch leanprover/hex --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Hex.lean`](https://github.com/leanprover/hex/blob/7750a15d0c076fce443ffc84f855a7ecaca0aff7/Hex.lean)
+- `algebra`: [`Hex.lean`](https://github.com/leanprover/hex/blob/ee8456cd62179399b5678b1c20027099d55c186b/Hex.lean)

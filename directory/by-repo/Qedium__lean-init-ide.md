@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Qedium/lean-init-ide
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e5d2e0f203159cd5ef65386db189d884022cb65d`
-- **Formal Proof Files:** `1` (out of `397` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e54a389b3211308c7698ba9cedac2d4b556244e6`
+- **Formal Proof Files:** `1` (out of `399` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Qedium__lean-init-ide.jsonl.gz` (152 B)
 - **Upstream Git Size:** `4.30 MB` | **Stars:** `40` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T18:05:12Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T05:59:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch Qedium/lean-init-ide --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/AxiomaticReal.lean`](https://github.com/Qedium/lean-init-ide/blob/e5d2e0f203159cd5ef65386db189d884022cb65d/lean/AxiomaticReal.lean)
+- `tactics-meta-infrastructure`: [`lean/AxiomaticReal.lean`](https://github.com/Qedium/lean-init-ide/blob/e54a389b3211308c7698ba9cedac2d4b556244e6/lean/AxiomaticReal.lean)
