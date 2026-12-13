@@ -147,9 +147,13 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
           <span class="nav-label">Submit Proof</span>
         </button>
-        <button class="btn" type="button" id="rail-profile-btn" style="width:100%;margin-top:8px;" data-open-profile-modal>
+        <button class="btn" type="button" id="rail-profile-btn" aria-label="Create profile" style="width:100%;margin-top:8px;" data-open-profile-modal>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
           <span class="nav-label" id="rail-profile-label">Create Profile</span>
+        </button>
+        <button class="nav-item subtle" type="button" data-access title="Sign in">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v16h-6M4 12h11m-5-5 5 5-5 5"/></svg>
+          <span class="nav-label">Sign in</span>
         </button>
       </div>
 
@@ -294,7 +298,9 @@
               </div>
               <div style="display:flex;gap:8px;flex-wrap:wrap;">
                 <button class="btn primary sm" type="button" data-open-profile-modal>+ Create / Claim Profile</button>
-                <button class="btn sm" type="button" id="researchers-my-profile-btn" style="display:none;">My Profile</button>
+                <button class="btn sm" type="button" id="researchers-my-profile-btn" hidden>My Profile</button>
+                <button class="btn tinted sm" type="button" data-login-key hidden>Sign-in key</button>
+                <button class="btn sm" type="button" data-access>Sign in</button>
               </div>
             </div>
             <div class="seg-tabs" role="tablist" style="margin-bottom:12px;">
@@ -324,8 +330,10 @@
 
         <!-- VIEW 1D: INDIVIDUAL RESEARCHER PROFILE (https://gigalean.org/@handle) -->
         <section class="view-section" id="view-profile" aria-labelledby="profile-display-name">
-          <div style="margin-bottom:10px;">
+          <div class="profile-access-actions">
             <button class="btn sm" type="button" data-nav="researchers">← All Researchers</button>
+            <button class="btn tinted sm" type="button" data-login-key hidden>Sign-in key</button>
+            <button class="btn sm" type="button" data-access>Sign in</button>
           </div>
           <div id="profile-detail-root">
             <div class="panel-card">Loading researcher profile...</div>
@@ -1556,6 +1564,57 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
     </div>
   </div>
 
+  <dialog class="modal" id="access-dialog" aria-labelledby="access-title" aria-describedby="access-hint">
+    <div class="modal-head">
+      <div>
+        <h2 id="access-title">Sign in</h2>
+        <p class="modal-sub" id="access-hint"></p>
+      </div>
+      <button class="icon-btn" type="button" id="close-access" aria-label="Close account dialog">✕</button>
+    </div>
+    <div id="legacy-recovery" hidden>
+      <div class="form-field">
+        <label for="recovery-reference">Recovery reference</label>
+        <input class="field-input" id="recovery-reference" readonly autocomplete="off" spellcheck="false" />
+      </div>
+      <p class="modal-sub"><a href="mailto:ricfulop@mit.edu?subject=GigaLean%20profile%20recovery">Contact GigaLean privately</a> with only your handle and reference. Never share a sign-in key or session token. After ownership verification and approval, reload this browser.</p>
+      <div class="profile-access-actions">
+        <button class="btn sm" type="button" id="copy-reference">Copy reference</button>
+        <button class="btn sm" type="button" id="view-public-profile">Public profile</button>
+      </div>
+    </div>
+    <form id="sign-in-form" method="post">
+      <div class="form-field">
+        <label for="login-handle">GigaLean handle</label>
+        <input class="field-input" id="login-handle" required autocapitalize="none" autocomplete="username" spellcheck="false" placeholder="@handle" />
+      </div>
+      <div class="form-field">
+        <label for="login-key">Sign-in key</label>
+        <input class="field-input" id="login-key" required type="password" autocomplete="current-password" />
+      </div>
+      <div class="profile-access-actions">
+        <button class="btn primary" type="submit">Sign in</button>
+        <button class="btn" type="button" id="retry-session" hidden>Retry session</button>
+      </div>
+      <p class="modal-sub" id="no-key-hint">No key? Use your signed-in browser to create one. For an earlier claim or a lost key, <a href="mailto:ricfulop@mit.edu?subject=GigaLean%20profile%20recovery">request ownership verification</a>. Include your public handle only.</p>
+    </form>
+    <div id="saved-key" hidden>
+      <div class="form-field">
+        <label for="issued-key">Your sign-in key</label>
+        <input class="field-input" id="issued-key" readonly autocomplete="off" spellcheck="false" />
+      </div>
+      <div class="profile-access-actions">
+        <button class="btn" type="button" id="copy-key">Copy key</button>
+        <button class="btn primary" type="button" id="saved-key-done">I saved it</button>
+      </div>
+    </div>
+    <div class="profile-access-actions">
+      <button class="btn primary" type="button" id="make-key" hidden>Create sign-in key</button>
+      <button class="btn" type="button" id="sign-out" hidden>Sign out</button>
+    </div>
+    <p id="access-status" class="modal-sub" role="status"></p>
+  </dialog>
+
   <!-- CREATE / CLAIM RESEARCHER PROFILE & CONNECT SERVICES MODAL -->
   <div class="backdrop" id="profile-backdrop" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title">
     <div class="modal">
@@ -1567,10 +1626,9 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
         <button class="icon-btn" type="button" id="close-profile-modal" aria-label="Close profile dialog">✕</button>
       </div>
 
-      <div class="oauth-bar" id="profile-oauth-bar">
-        <button class="btn tinted sm" type="button" id="oauth-github-btn">Connect via GitHub OAuth</button>
-        <button class="btn tinted sm" type="button" id="oauth-orcid-btn">Connect via ORCID OAuth</button>
-        <span class="form-hint" id="oauth-status-hint" style="margin:0;">Or connect public accounts below to auto-build immediately</span>
+      <div class="oauth-bar" id="profile-login-hint">
+        Already claimed a profile?
+        <button class="btn tinted sm" type="button" data-access>Sign in</button>
       </div>
 
       <form id="profile-builder-form">

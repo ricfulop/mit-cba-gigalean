@@ -341,9 +341,9 @@
     statsMode: "linear",
     liveLean4Files: 2113370,
     liveDeclCount: 74452934,
-    myHandle: localStorage.getItem("gigalean_my_handle") || "",
-    sessionToken: localStorage.getItem("gigalean_session_token") || "",
-    followingSet: new Set(JSON.parse(localStorage.getItem("gigalean_following") || "[]")),
+    session: { status: "guest" },
+    get myHandle() { return this.session.profile?.handle || ""; },
+    followingSet: new Set(),
     profilesList: [],
     profilesByHandle: new Map(),
     repoResearchers: {},
@@ -351,7 +351,6 @@
     researchersPage: 1,
     activeProfileHandle: "",
     activeProfileTab: "repos",
-    oauthProviders: { github: { enabled: false }, orcid: { enabled: false } },
   };
 
   function loadSaved() {
@@ -976,7 +975,7 @@
       .map(
         (r) => `
       <button class="author-chip" type="button" data-open-profile="${esc(r.handle)}" title="Open @${esc(r.handle)} researcher profile">
-        ${r.avatar_url ? `<img src="${esc(r.avatar_url)}" alt="" loading="lazy" />` : ""}
+        ${profileUrl(r.avatar_url) ? `<img src="${esc(profileUrl(r.avatar_url))}" alt="" loading="lazy" />` : ""}
         <span>${esc(r.display_name || r.handle)}</span>
         <span style="color:var(--taste-ink-soft);font-weight:500;">${esc(roleLabel[r.role] || r.role || "")}</span>
       </button>`
@@ -3279,15 +3278,7 @@
     });
 
     const profileBackdrop = document.getElementById("profile-backdrop");
-    document.querySelectorAll("[data-open-profile-modal]").forEach((btn) =>
-      btn.addEventListener("click", () => {
-        if (btn.id === "rail-profile-btn" && state.myHandle) {
-          openProfile(state.myHandle);
-          return;
-        }
-        openProfileModal();
-      })
-    );
+    bindProfileAccess();
     document.getElementById("close-profile-modal")?.addEventListener("click", () => profileBackdrop?.classList.remove("open"));
     document.getElementById("cancel-profile-btn")?.addEventListener("click", () => profileBackdrop?.classList.remove("open"));
     profileBackdrop?.addEventListener("click", (e) => {
@@ -3302,8 +3293,6 @@
       if (ta) ta.value = text;
       showToast(`Loaded ${file.name} (${fmt(text.length)} chars)`);
     });
-    document.getElementById("oauth-github-btn")?.addEventListener("click", () => startOAuthFlow("github"));
-    document.getElementById("oauth-orcid-btn")?.addEventListener("click", () => startOAuthFlow("orcid"));
 
     const claimBackdrop = document.getElementById("claim-proof-backdrop");
     document.getElementById("close-claim-proof-modal")?.addEventListener("click", () => claimBackdrop?.classList.remove("open"));
@@ -3594,6 +3583,11 @@
         toggleFollow(followBtn.dataset.followHandle);
         return;
       }
+      if (e.target.closest("[data-open-profile-modal]")) {
+        if (state.myHandle) openProfile(state.myHandle);
+        else openProfileModal();
+        return;
+      }
       const editProfBtn = e.target.closest("[data-edit-profile]");
       if (editProfBtn) {
         e.preventDefault();
@@ -3644,23 +3638,257 @@
     website: { label: "Website", prefix: "" },
   };
 
-  function persistMyIdentity() {
-    if (state.myHandle) localStorage.setItem("gigalean_my_handle", state.myHandle);
-    if (state.sessionToken) localStorage.setItem("gigalean_session_token", state.sessionToken);
-    localStorage.setItem("gigalean_following", JSON.stringify([...state.followingSet]));
-    const lbl = document.getElementById("rail-profile-label");
-    if (lbl) lbl.textContent = state.myHandle ? `@${state.myHandle}` : "Create Profile";
-    const myBtn = document.getElementById("researchers-my-profile-btn");
-    if (myBtn) {
-      myBtn.style.display = state.myHandle ? "" : "none";
-      myBtn.textContent = state.myHandle ? `@${state.myHandle}` : "My Profile";
+  const PROFILE_API = defaultApiBase() || (location.protocol.startsWith("http") ? location.origin : "");
+  const SESSION_KEY = "gigalean_session_token";
+  const HANDLE_KEY = "gigalean_my_handle";
+  const byId = (id) => document.getElementById(id);
+
+  // A custom search server must never receive profile credentials.
+  async function profileRequest(path, payload, token = "") {
+    const headers = { Accept: "application/json" };
+    if (token) headers.Authorization = `Bearer ${token}`;
+    if (payload) headers["Content-Type"] = "application/json";
+    const resp = await fetch(`${PROFILE_API}/api/v1/${path}`, {
+      method: payload ? "POST" : "GET",
+      body: payload ? JSON.stringify(payload) : undefined,
+      headers, cache: "no-store", redirect: "error", signal: AbortSignal.timeout(20000),
+    });
+    const data = await resp.json();
+    return { resp, data };
+  }
+
+  function resetAccessDialog() {
+    byId("sign-in-form").reset();
+    byId("issued-key").value = "";
+    byId("access-status").textContent = "";
+    byId("recovery-reference").value = "";
+    if (byId("access-dialog").open) byId("access-dialog").close();
+  }
+
+  function setSession(next) {
+    state.session = next;
+    const handle = state.myHandle;
+    if (handle) {
+      localStorage.setItem(HANDLE_KEY, handle);
+      state.profilesByHandle.set(handle, next.profile);
     }
+    if (!next.token) {
+      localStorage.removeItem(SESSION_KEY);
+      localStorage.removeItem(HANDLE_KEY);
+    }
+    localStorage.removeItem("gigalean_following");
+    state.followingSet = new Set((next.profile?.following || []).map((p) => p.handle));
+    const pending = next.status === "checking";
+    const label = handle ? `@${handle}` : next.token ? "Profile access" : "Create Profile";
+    byId("rail-profile-label").textContent = label;
+    byId("rail-profile-btn").setAttribute("aria-label", label);
+    byId("rail-profile-btn").disabled = pending;
+    const myBtn = byId("researchers-my-profile-btn");
+    myBtn.hidden = !handle;
+    myBtn.textContent = label;
+    byId("view-researchers").querySelector("[data-open-profile-modal]").hidden = !!next.token;
+    byId("profile-login-hint").hidden = !!next.token;
+    document.querySelectorAll("[data-access]").forEach((btn) => {
+      const action = pending ? "Checking session…" : handle ? "Sign out" : "Sign in";
+      btn.disabled = pending;
+      btn.title = action;
+      btn.setAttribute("aria-label", action);
+      (btn.querySelector(".nav-label") || btn).textContent = action;
+    });
+    document.querySelectorAll("[data-login-key]").forEach((btn) => {
+      btn.hidden = !handle || !next.can_create_login_key;
+      btn.textContent = next.has_login_key ? "Sign-in key" : "Create sign-in key";
+    });
+    resetAccessDialog();
+    byId("profile-backdrop").classList.remove("open");
+    byId("claim-proof-backdrop").classList.remove("open");
+    byId("profile-builder-form").reset();
+    byId("claim-proof-form").reset();
+    delete byId("claim-proof-form").dataset.targetHandle;
+    byId("researchers-list").replaceChildren();
+    byId("researchers-status").textContent = "";
+    byId("following-feed-list").replaceChildren();
+    byId("profile-detail-root").replaceChildren();
+    if (state.activeView === "researchers") renderResearchers();
+    if (state.activeView === "profile" && state.activeProfileHandle) openProfile(state.activeProfileHandle, { skipHash: true });
+  }
+
+  async function restoreSession() {
+    const token = localStorage.getItem(SESSION_KEY);
+    if (!token) {
+      setSession({ status: "guest" });
+      return;
+    }
+    const checking = { status: "checking", token };
+    setSession(checking);
+    try {
+      const { resp, data } = await profileRequest("auth/me", null, token);
+      if (state.session !== checking || token !== localStorage.getItem(SESSION_KEY)) return;
+      if (resp.ok && data.authenticated === true && data.can_create_login_key === true && data.profile?.handle) {
+        setSession({ status: "owner", token, profile: data.profile,
+          has_login_key: data.has_login_key, can_create_login_key: data.can_create_login_key });
+      } else if (resp.status === 401 && data.recovery_required) {
+        setSession({ status: "legacy", token, handle: data.recovery_handle, reference: data.recovery_reference });
+        openAccess();
+      } else if (resp.status === 401) {
+        setSession({ status: "guest" });
+        showToast("Your session expired. Sign in to manage your profile.");
+      } else {
+        throw new Error();
+      }
+    } catch {
+      if (state.session !== checking || token !== localStorage.getItem(SESSION_KEY)) return;
+      setSession({ status: "offline", token });
+      showToast("Couldn’t check your session. Retry under Sign in.");
+    }
+  }
+
+  function openAccess(manageKey = false) {
+    const session = state.session;
+    if (session.status === "checking" || byId("access-dialog").open) return;
+    const owner = !!state.myHandle;
+    const hasKey = session.has_login_key;
+    const legacy = session.status === "legacy";
+    let title = "Sign in";
+    let hint = "Use the key you saved when you claimed your profile.";
+    if (owner) {
+      title = `${manageKey ? "Sign-in key" : "Sign out"} · @${state.myHandle}`;
+      hint = hasKey ? "Make sure you have your sign-in key before signing out on this browser."
+        : "Create and save a sign-in key before signing out. Without it, returning requires ownership verification.";
+      if (manageKey && hasKey) hint = "Replacing your key disables the old key and signs out other sessions.";
+    } else if (legacy) {
+      title = `Recover @${session.handle}`;
+      hint = "Your earlier claim needs ownership verification. Signing out cancels this browser’s recovery reference.";
+    } else if (session.status === "offline") {
+      hint = "Couldn’t check your saved session. Retry or sign in with your key.";
+    }
+    byId("access-title").textContent = title;
+    byId("legacy-recovery").hidden = !legacy;
+    byId("no-key-hint").hidden = legacy;
+    byId("recovery-reference").value = session.reference || "";
+    byId("access-hint").textContent = hint;
+    byId("access-status").textContent = "";
+    byId("sign-in-form").hidden = owner;
+    byId("retry-session").hidden = session.status !== "offline";
+    byId("login-handle").value = session.handle || localStorage.getItem(HANDLE_KEY) || "";
+    byId("saved-key").hidden = true;
+    byId("make-key").hidden = !session.can_create_login_key || (!manageKey && hasKey);
+    byId("make-key").textContent = hasKey ? "Replace sign-in key" : "Create sign-in key";
+    byId("sign-out").hidden = !session.token || manageKey;
+    byId("sign-out").textContent = owner && !hasKey ? "Sign out without a key" : "Sign out";
+    byId("profile-backdrop").classList.remove("open");
+    byId("access-dialog").showModal();
+    if (!owner && !legacy) {
+      const handle = byId("login-handle");
+      (handle.value ? byId("login-key") : handle).focus();
+    }
+  }
+
+  function bindProfileAccess() {
+    const dialog = byId("access-dialog");
+    const status = byId("access-status");
+    const key = byId("issued-key");
+    dialog.addEventListener("cancel", (e) => {
+      e.preventDefault();
+      if (!dialog.hasAttribute("aria-busy")) resetAccessDialog();
+    });
+    byId("close-access").addEventListener("click", resetAccessDialog);
+    byId("saved-key-done").addEventListener("click", resetAccessDialog);
+    byId("retry-session").addEventListener("click", restoreSession);
+    document.querySelectorAll("[data-access]").forEach((btn) => btn.addEventListener("click", () => openAccess()));
+    document.querySelectorAll("[data-login-key]").forEach((btn) => btn.addEventListener("click", () => openAccess(true)));
+    byId("view-public-profile").addEventListener("click", () => {
+      resetAccessDialog();
+      openProfile(state.session.handle);
+    });
+    async function copyField(input, message) {
+      try {
+        await navigator.clipboard.writeText(input.value);
+        status.textContent = message;
+      } catch {
+        input.select();
+        status.textContent = "Copy the selected text manually.";
+      }
+    }
+    byId("copy-key").addEventListener("click", () => copyField(key, "Copied. Save it in your password manager."));
+    byId("copy-reference").addEventListener("click", () => copyField(byId("recovery-reference"), "Recovery reference copied."));
+
+    async function handleAccess(action) {
+      if (dialog.hasAttribute("aria-busy")) return;
+      const session = state.session;
+      const login = action === "login";
+      const logout = action === "logout";
+      const body = login ? {
+        handle: byId("login-handle").value.trim().replace(/^@/, "").toLowerCase(),
+        login_key: byId("login-key").value.trim(),
+      } : {};
+      byId("login-key").value = "";
+      dialog.setAttribute("aria-busy", "true");
+      dialog.querySelectorAll("button").forEach((b) => { b.disabled = true; });
+      status.textContent = "Please wait…";
+      let revoked = false;
+      try {
+        const { resp, data } = await profileRequest(`auth/${action}`, body, login ? "" : session.token);
+        if (session !== state.session || (!logout && !dialog.open)) return;
+        if (logout) {
+          revoked = resp.ok && data.ok;
+        } else if (!resp.ok || !data.ok) {
+          if (!login && resp.status === 401) return restoreSession();
+          status.textContent = login ? "Couldn’t sign in. Check your handle and key." : "Couldn’t create a key. Please retry.";
+        } else if (login && data.session_token) {
+          localStorage.setItem(SESSION_KEY, data.session_token);
+          await restoreSession();
+          if (state.session.token === data.session_token && state.myHandle) openProfile(state.myHandle);
+        } else if (!login && data.login_key && data.handle === state.myHandle) {
+          session.has_login_key = true;
+          byId("access-title").textContent = "Save your sign-in key";
+          byId("access-hint").textContent = `Store this key with @${state.myHandle} in a password manager. You won’t see it again.`;
+          byId("make-key").hidden = byId("sign-out").hidden = true;
+          document.querySelectorAll("[data-login-key]").forEach((btn) => { btn.textContent = "Sign-in key"; });
+          byId("saved-key").hidden = false;
+          key.value = data.login_key;
+          key.select();
+          status.textContent = "";
+        } else {
+          status.textContent = "Couldn’t confirm this change. Please retry.";
+        }
+      } catch {
+        if (session === state.session) status.textContent = "Couldn’t reach GigaLean. Check your connection and retry.";
+      } finally {
+        dialog.removeAttribute("aria-busy");
+        dialog.querySelectorAll("button").forEach((b) => { b.disabled = false; });
+        if (logout && session === state.session) {
+          setSession({ status: "guest" });
+          showToast(revoked ? "Signed out." : "Signed out locally. Server revocation could not be confirmed.");
+        }
+      }
+    }
+    byId("sign-in-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      handleAccess("login");
+    });
+    byId("make-key").addEventListener("click", () => handleAccess("key"));
+    byId("sign-out").addEventListener("click", () => handleAccess("logout"));
+    window.addEventListener("storage", (e) => {
+      if (e.key === SESSION_KEY || e.key === null) restoreSession();
+    });
+    window.addEventListener("pagehide", resetAccessDialog);
+    window.addEventListener("pageshow", (e) => { if (e.persisted) restoreSession(); });
+  }
+
+  function profileUrl(value) {
+    try {
+      const url = new URL(value);
+      if (url.protocol === "https:" || url.protocol === "http:") return url.href;
+    } catch {}
+    return "";
   }
 
   function avatarHtml(prof, large = false) {
     const cls = large ? "researcher-avatar-lg" : "researcher-avatar";
-    if (prof.avatar_url) {
-      return `<img class="${cls}" src="${esc(prof.avatar_url)}" alt="${esc(prof.display_name || prof.handle)}" loading="lazy" />`;
+    const avatar = profileUrl(prof.avatar_url);
+    if (avatar) {
+      return `<img class="${cls}" src="${esc(avatar)}" alt="${esc(prof.display_name || prof.handle)}" loading="lazy" />`;
     }
     const initials = String(prof.display_name || prof.handle || "?")
       .split(/[\s._-]+/)
@@ -3685,7 +3913,8 @@
       .map((a) => {
         const meta = SERVICE_META[a.provider] || { label: a.provider };
         const tip = a.external_handle ? `${meta.label}: ${a.external_handle}` : meta.label;
-        const url = a.external_url || "#";
+        const url = profileUrl(a.external_url);
+        if (!url) return `<span class="service-pill">${esc(meta.label)}</span>`;
         return `<a class="service-pill" href="${esc(url)}" target="_blank" rel="noopener" title="${esc(tip)}">${esc(meta.label)}${a.verified ? " ✓" : ""} ↗</a>`;
       })
       .join("")}</div>`;
@@ -3732,30 +3961,13 @@
     }
 
     // 2. Hydrate live from api.gigalean.org (picks up newly created profiles, follows & claims)
-    const apiBase = getApiBase();
+    const apiBase = PROFILE_API;
     if (apiBase) {
       try {
-        const [idxResp, provResp] = await Promise.all([
-          fetch(`${apiBase}/api/v1/profiles/repo-index`),
-          fetch(`${apiBase}/api/v1/auth/providers`),
-        ]);
+        const idxResp = await fetch(`${apiBase}/api/v1/profiles/repo-index`);
         if (idxResp.ok) {
           const d = await idxResp.json();
           if (d && d.repo_researchers) state.repoResearchers = { ...state.repoResearchers, ...d.repo_researchers };
-        }
-        if (provResp.ok) {
-          const pd = await provResp.json();
-          if (pd && pd.providers) state.oauthProviders = pd.providers;
-        }
-        if (state.myHandle) {
-          const meResp = await fetch(`${apiBase}/api/v1/profiles/${encodeURIComponent(state.myHandle)}`);
-          if (meResp.ok) {
-            const md = await meResp.json();
-            if (md.profile && Array.isArray(md.profile.following)) {
-              state.followingSet = new Set(md.profile.following.map((x) => x.handle));
-              persistMyIdentity();
-            }
-          }
         }
       } catch {
         // stay with static snapshot
@@ -3801,6 +4013,7 @@
   }
 
   async function renderResearchers() {
+    const session = state.session;
     const listEl = document.getElementById("researchers-list");
     const pagerEl = document.getElementById("researchers-pager");
     const feedEl = document.getElementById("following-feed-list");
@@ -3836,7 +4049,7 @@
     let total = 0;
 
     // Prefer live API so newly claimed/created profiles & follower counts show immediately
-    const apiBase = getApiBase();
+    const apiBase = PROFILE_API;
     let loadedFromApi = false;
     if (apiBase) {
       try {
@@ -3847,6 +4060,7 @@
         const resp = await fetch(`${apiBase}/api/v1/profiles?${params.toString()}`);
         if (resp.ok) {
           const data = await resp.json();
+          if (session !== state.session) return;
           items = data.profiles || [];
           total = data.total ?? items.length;
           loadedFromApi = true;
@@ -3867,6 +4081,7 @@
       }
     }
 
+    if (session !== state.session) return;
     if (!loadedFromApi) {
       updateClaimedProfilesTab(state.profilesList.filter((p) => p.claimed).length);
       const ql = q.toLowerCase();
@@ -3911,7 +4126,7 @@
       ? `Showing ${fmt(startNum)}–${fmt(endNum)} of ${fmt(total)} ${entityLabel}${q ? ` matching "${q}"` : ""}`
       : `Showing 0 of 0 ${entityLabel}${q ? ` matching "${q}"` : ""}`;
     if (!items.length) {
-      listEl.innerHTML = `<div class="panel-card" style="grid-column:1 / -1;">No researchers matched your filter. <button class="btn primary sm" type="button" data-open-profile-modal style="margin-left:8px;">Create Profile</button></div>`;
+      listEl.innerHTML = `<div class="panel-card" style="grid-column:1 / -1;">No researchers matched your filter.</div>`;
       if (pagerEl) pagerEl.innerHTML = "";
       return;
     }
@@ -3979,19 +4194,15 @@
     if (!feedEl) return;
 
     if (!state.myHandle) {
-      statusEl.textContent = "Create or claim your profile to follow researchers and track their latest Lean 4 proofs.";
-      feedEl.innerHTML = `
-        <div class="panel-card" style="text-align:center;padding:28px 20px;">
-          <h3 style="margin:0 0 8px;">Follow Researchers Working on Lean 4 Proofs</h3>
-          <p style="margin:0 0 14px;color:var(--taste-ink-soft);font-size:13.5px;">Create your <code>gigalean.org/@handle</code> profile (connecting GitHub, ORCID, or alphaXiv) to follow mathematicians and AI formalization teams across GigaLean.</p>
-          <button class="btn primary" type="button" data-open-profile-modal>+ Create / Claim Your Profile</button>
-        </div>`;
+      statusEl.textContent = "Sign in to see updates from researchers you follow.";
+      feedEl.innerHTML = "";
       return;
     }
 
+    const session = state.session;
     statusEl.textContent = `Loading Following Feed for @${state.myHandle}...`;
     let items = [];
-    const apiBase = getApiBase();
+    const apiBase = PROFILE_API;
     if (apiBase) {
       try {
         const resp = await fetch(`${apiBase}/api/v1/profiles/${encodeURIComponent(state.myHandle)}/following-feed?limit=40`);
@@ -4004,6 +4215,7 @@
       }
     }
 
+    if (session !== state.session || state.researchersTab !== "following") return;
     if (!items.length && state.followingSet.size > 0) {
       // Static fallback from followed profiles' attributions
       for (const h of state.followingSet) {
@@ -4049,14 +4261,14 @@
             .map(
               (r) => `
             <button class="author-chip" type="button" data-open-profile="${esc(r.handle)}">
-              ${r.avatar_url ? `<img src="${esc(r.avatar_url)}" alt="" />` : ""}
+              ${profileUrl(r.avatar_url) ? `<img src="${esc(profileUrl(r.avatar_url))}" alt="" />` : ""}
               <span>${esc(r.display_name || r.handle)}</span>
               <span style="color:var(--taste-ink-soft);">@${esc(r.handle)}</span>
             </button>`
             )
             .join("")}
         </div>
-        <h3 class="card-title"><a href="${esc(it.html_url)}" target="_blank" rel="noopener">${esc(it.repo || it.paper_id)}</a></h3>
+        <h3 class="card-title"><a href="${esc(profileUrl(it.html_url))}" target="_blank" rel="noopener">${esc(it.repo || it.paper_id)}</a></h3>
         <div class="card-meta">
           ${it.primary_domain ? `<span class="tag crimson">${esc(it.primary_domain)}</span>` : ""}
           ${it.paper_id ? `<span class="tag good mono">${esc(it.paper_id)}</span>` : ""}
@@ -4070,7 +4282,7 @@
             ${arxivLinks(it.paper_id)}
           </div>
           <div class="footer-right">
-            <a class="act-pill" href="${esc(it.html_url)}" target="_blank" rel="noopener">Source ↗</a>
+            <a class="act-pill" href="${esc(profileUrl(it.html_url))}" target="_blank" rel="noopener">Source ↗</a>
           </div>
         </div>
       </article>`
@@ -4088,8 +4300,9 @@
     const root = document.getElementById("profile-detail-root");
     if (root) root.innerHTML = `<div class="panel-card">Loading <code>@${esc(handle)}</code>...</div>`;
 
+    const session = state.session;
     let prof = null;
-    const apiBase = getApiBase();
+    const apiBase = PROFILE_API;
     if (apiBase) {
       try {
         const viewerQs = state.myHandle ? `?viewer=${encodeURIComponent(state.myHandle)}` : "";
@@ -4103,6 +4316,7 @@
       }
     }
 
+    if (state.session !== session || state.activeProfileHandle !== handle) return;
     if (!prof) {
       const cached = state.profilesByHandle.get(handle);
       if (cached) {
@@ -4145,16 +4359,15 @@
         root.innerHTML = `
           <div class="panel-card">
             <h2 style="margin-top:0;">@${esc(handle)} isn't on GigaLean yet</h2>
-            <p style="color:var(--taste-ink-soft);">Want to claim <code>gigalean.org/@${esc(handle)}</code> and automatically build your profile from GitHub, ORCID, or alphaXiv?</p>
-            <button class="btn primary" type="button" data-edit-profile="${esc(handle)}">Claim @${esc(handle)}</button>
+            ${!state.session.token ? `<button class="btn primary" type="button" data-edit-profile="${esc(handle)}">Claim @${esc(handle)}</button>` : ""}
           </div>`;
       }
       return;
     }
 
     state.profilesByHandle.set(prof.handle, prof);
-    if (prof.viewer_is_following === true) state.followingSet.add(prof.handle);
-    if (prof.viewer_is_following === false) state.followingSet.delete(prof.handle);
+    if (state.myHandle && prof.viewer_is_following === true) state.followingSet.add(prof.handle);
+    if (state.myHandle && prof.viewer_is_following === false) state.followingSet.delete(prof.handle);
     renderProfileDetail(prof);
   }
 
@@ -4175,7 +4388,7 @@
             .map(
               (r) => `
             <article class="feed-card">
-              <h3 class="card-title"><a href="${esc(r.html_url || `https://github.com/${r.repo}`)}" target="_blank" rel="noopener">${esc(r.repo)}</a></h3>
+              <h3 class="card-title"><a href="${esc(profileUrl(r.html_url) || `https://github.com/${r.repo}`)}" target="_blank" rel="noopener">${esc(r.repo)}</a></h3>
               <div class="card-meta">
                 ${(r.roles || []).map((role) => `<span class="tag good">${esc(role.replace(/_/g, " "))}</span>`).join("")}
                 ${r.primary_domain ? `<span class="tag crimson">${esc(r.primary_domain)}</span>` : ""}
@@ -4189,13 +4402,13 @@
                   <button class="act-pill" type="button" data-ts-repo-jump="${esc(r.repo)}">Search Declarations</button>
                 </div>
                 <div class="footer-right">
-                  <a class="act-pill" href="${esc(r.html_url || `https://github.com/${r.repo}`)}" target="_blank" rel="noopener">GitHub ↗</a>
+                  <a class="act-pill" href="${esc(profileUrl(r.html_url) || `https://github.com/${r.repo}`)}" target="_blank" rel="noopener">GitHub ↗</a>
                 </div>
               </div>
             </article>`
             )
             .join("")}</div>`
-        : `<div class="panel-card">No attributed Lean 4 repositories yet. <button class="btn sm tinted" type="button" data-open-claim-proof="${esc(prof.handle)}" style="margin-left:8px;">+ Link a Proof or Repo</button></div>`;
+        : `<div class="panel-card">No attributed Lean 4 repositories yet.</div>`;
     } else if (tab === "papers") {
       const papers = prof.papers || [];
       const importedPubs = (metrics.imported_publications || []).slice(0, 60);
@@ -4228,7 +4441,7 @@
              .map(
                (pub) => `
              <article class="feed-card">
-               <h3 class="card-title">${pub.url ? `<a href="${esc(pub.url)}" target="_blank" rel="noopener">${esc(pub.title)}</a>` : esc(pub.title)}</h3>
+               <h3 class="card-title">${profileUrl(pub.url) ? `<a href="${esc(profileUrl(pub.url))}" target="_blank" rel="noopener">${esc(pub.title)}</a>` : esc(pub.title)}</h3>
                <div class="card-meta">
                  ${pub.formalized_repo ? `<span class="tag good">Formalized in Lean 4</span>` : ""}
                  ${pub.arxiv_id ? `<span class="tag mono">${esc(pub.arxiv_id)}</span>` : ""}
@@ -4292,7 +4505,7 @@
                 ? `<button class="btn primary sm" type="button" data-edit-profile="${esc(prof.handle)}">Edit / Connect Services</button>
                    <button class="btn sm tinted" type="button" data-open-claim-proof="${esc(prof.handle)}">+ Link Proof</button>`
                 : `<button class="btn sm ${isFollowing ? "following-active" : "primary"}" type="button" data-follow-handle="${esc(prof.handle)}">${isFollowing ? "Following ✓" : "+ Follow"}</button>
-                   ${!prof.claimed ? `<button class="btn sm tinted" type="button" data-edit-profile="${esc(prof.handle)}">Claim Profile</button>` : ""}`
+                   ${!state.session.token && !prof.claimed ? `<button class="btn sm tinted" type="button" data-edit-profile="${esc(prof.handle)}">Claim Profile</button>` : ""}`
             }
             <button class="btn sm" type="button" data-copy-vbm="https://gigalean.org/@${esc(prof.handle)}">Share URL</button>
           </div>
@@ -4345,62 +4558,34 @@
 
   async function toggleFollow(targetHandle) {
     const th = String(targetHandle || "").replace(/^@/, "").toLowerCase();
-    if (!th) return;
-    if (!state.myHandle) {
-      showToast("Create your profile first so you can follow researchers!");
-      openProfileModal();
-      return;
-    }
-    if (state.myHandle === th) {
-      showToast("You can't follow your own profile.");
-      return;
-    }
-    const currentlyFollowing = state.followingSet.has(th);
-    const apiBase = getApiBase();
-    if (apiBase) {
-      try {
-        const endpoint = currentlyFollowing
-          ? `${apiBase}/api/v1/profiles/${encodeURIComponent(th)}/unfollow`
-          : `${apiBase}/api/v1/profiles/${encodeURIComponent(th)}/follow`;
-        const headers = { "Content-Type": "application/json", "X-GigaLean-Handle": state.myHandle };
-        if (state.sessionToken) headers.Authorization = `Bearer ${state.sessionToken}`;
-        const resp = await fetch(endpoint, {
-          method: "POST",
-          headers,
-          body: JSON.stringify({ follower: state.myHandle }),
-        });
-        if (resp.ok) {
-          const data = await resp.json();
-          if (data.following) state.followingSet.add(th);
-          else state.followingSet.delete(th);
-          persistMyIdentity();
-          showToast(data.following ? `Now following @${th}` : `Unfollowed @${th}`);
-          if (state.activeView === "profile" && state.activeProfileHandle === th) {
-            openProfile(th, { skipHash: true });
-          } else {
-            renderResearchers();
-          }
-          return;
-        }
-      } catch {
-        // fallback locally
-      }
-    }
-    if (currentlyFollowing) state.followingSet.delete(th);
-    else state.followingSet.add(th);
-    persistMyIdentity();
-    showToast(currentlyFollowing ? `Unfollowed @${th}` : `Following @${th}`);
-    if (state.activeView === "profile" && state.activeProfileHandle === th) {
-      openProfile(th, { skipHash: true });
-    } else {
-      renderResearchers();
+    if (!state.myHandle) return openAccess();
+    if (!th || th === state.myHandle) return;
+    const session = state.session;
+    const action = state.followingSet.has(th) ? "unfollow" : "follow";
+    try {
+      const { resp, data } = await profileRequest(`profiles/${encodeURIComponent(th)}/${action}`, {}, session.token);
+      if (state.session !== session) return;
+      if (resp.status === 401) return restoreSession();
+      if (!resp.ok || !data.ok) throw new Error();
+      if (data.following) state.followingSet.add(th);
+      else state.followingSet.delete(th);
+      showToast(data.following ? `Now following @${th}` : `Unfollowed @${th}`);
+      if (state.activeView === "profile" && state.activeProfileHandle === th) openProfile(th, { skipHash: true });
+      else renderResearchers();
+    } catch {
+      if (session === state.session) showToast("Couldn’t update your follows. Please retry.");
     }
   }
 
   function openProfileModal(prefillHandle = "") {
     const backdrop = document.getElementById("profile-backdrop");
     if (!backdrop) return;
+    if (state.session.token && !state.myHandle) return openAccess();
+    if (state.myHandle && prefillHandle !== state.myHandle) return;
     const existing = prefillHandle ? state.profilesByHandle.get(prefillHandle.toLowerCase()) : null;
+    if (!state.myHandle && existing?.claimed) return openAccess();
+    byId("profile-modal-title").textContent = state.myHandle ? "Edit your profile" : "Create or claim your profile";
+    byId("prof-handle").readOnly = !!state.myHandle;
     const setVal = (id, v) => {
       const el = document.getElementById(id);
       if (el) el.value = v || "";
@@ -4426,28 +4611,29 @@
       resEl.className = "submit-result";
       resEl.innerHTML = "";
     }
-    const ghBtn = document.getElementById("oauth-github-btn");
-    const orcidBtn = document.getElementById("oauth-orcid-btn");
-    if (ghBtn) ghBtn.title = state.oauthProviders.github?.enabled ? "Sign in & verify via GitHub OAuth" : "Enable GITHUB_OAUTH_CLIENT_ID on Fly.io for one-click OAuth";
-    if (orcidBtn) orcidBtn.title = state.oauthProviders.orcid?.enabled ? "Sign in & verify via ORCID OAuth" : "Enable ORCID_OAUTH_CLIENT_ID on Fly.io for one-click OAuth";
-
     backdrop.classList.add("open");
   }
 
-  function startOAuthFlow(provider) {
-    const apiBase = getApiBase();
-    const claim = (document.getElementById("prof-handle")?.value || "").trim();
-    if (!state.oauthProviders?.[provider]?.enabled) {
-      showToast(`${provider.toUpperCase()} OAuth activates once client credentials are set — use the auto-build form below right now!`);
-      return;
+  async function finishProfileImport(payload, owner) {
+    const handle = owner.profile.handle;
+    try {
+      const { resp, data } = await profileRequest("profiles", { ...payload, handle }, owner.token);
+      if (state.session !== owner) return;
+      if (!resp.ok || !data.ok) throw new Error("Import failed");
+      state.profilesByHandle.set(handle, data.profile);
+      if (state.activeView === "profile" && state.activeProfileHandle === handle) {
+        openProfile(handle, { skipHash: true });
+      }
+      showToast("Public account details imported.");
+    } catch {
+      if (state.session === owner) showToast("Your profile is saved. Retry the account import from Edit Profile.");
     }
-    const qs = new URLSearchParams({ redirect: window.location.origin });
-    if (claim) qs.set("claim", claim);
-    window.location.href = `${apiBase}/api/v1/auth/${provider}?${qs.toString()}`;
   }
 
   async function handleProfileFormSubmit(e) {
     e.preventDefault();
+    const session = state.session;
+    if (session.token && !state.myHandle) return openAccess();
     const btn = document.getElementById("save-profile-btn");
     const resEl = document.getElementById("profile-modal-result");
     const payload = {
@@ -4472,13 +4658,9 @@
       btn.textContent = "Building profile & matching proofs...";
     }
     try {
-      const apiBase = getApiBase();
-      const resp = await fetch(`${apiBase}/api/v1/profiles`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-      });
-      const data = await resp.json();
+      const { resp, data } = await profileRequest("profiles", payload, session.token);
+      if (session !== state.session) return;
+      if (resp.status === 401 && session.token) return restoreSession();
       if (!resp.ok || !data.ok) {
         if (resEl) {
           resEl.className = "submit-result visible";
@@ -4487,10 +4669,12 @@
         return;
       }
       const prof = data.profile;
-      state.myHandle = prof.handle;
-      if (data.session_token) state.sessionToken = data.session_token;
       state.profilesByHandle.set(prof.handle, prof);
-      persistMyIdentity();
+      if (data.session_token) {
+        localStorage.setItem(SESSION_KEY, data.session_token);
+        await restoreSession();
+        if (state.session.token !== data.session_token || state.myHandle !== prof.handle) return;
+      }
 
       const summaryBits = (data.enrichment || []).map((x) => {
         if (x.provider === "github") return `GitHub @${x.handle} (${x.matched_repos || 0} repos matched)`;
@@ -4505,7 +4689,12 @@
       document.getElementById("profile-backdrop")?.classList.remove("open");
       showToast(`Profile @${prof.handle} ready!${summaryBits.length ? " Synced: " + summaryBits.join(", ") : ""}`);
       openProfile(prof.handle);
+      if (data.session_token && state.session.can_create_login_key) {
+        openAccess(true);
+        if (data.enrichment_pending) finishProfileImport(payload, state.session);
+      }
     } catch (err) {
+      if (session !== state.session) return;
       if (resEl) {
         resEl.className = "submit-result visible";
         resEl.innerHTML = `<strong style="color:var(--taste-accent);">Network error:</strong> ${esc(err.message)}`;
@@ -4520,10 +4709,7 @@
 
   function openClaimProofModal(handle) {
     const h = String(handle || state.myHandle || "").replace(/^@/, "");
-    if (!h) {
-      openProfileModal();
-      return;
-    }
+    if (!state.myHandle || h !== state.myHandle) return openAccess();
     const lbl = document.getElementById("claim-proof-handle-lbl");
     if (lbl) lbl.textContent = `@${h}`;
     const form = document.getElementById("claim-proof-form");
@@ -4539,7 +4725,9 @@
   async function handleClaimProofSubmit(e) {
     e.preventDefault();
     const form = e.currentTarget;
-    const handle = form.dataset.targetHandle || state.myHandle;
+    const session = state.session;
+    const handle = form.dataset.targetHandle;
+    if (!state.myHandle || handle !== state.myHandle) return;
     const resEl = document.getElementById("claim-proof-result");
     const payload = {
       repo: (document.getElementById("claim-repo")?.value || "").trim(),
@@ -4548,13 +4736,9 @@
       evidence: (document.getElementById("claim-evidence")?.value || "").trim(),
     };
     try {
-      const apiBase = getApiBase();
-      const resp = await fetch(`${apiBase}/api/v1/profiles/${encodeURIComponent(handle)}/claim-proof`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-      });
-      const data = await resp.json();
+      const { resp, data } = await profileRequest(`profiles/${encodeURIComponent(handle)}/claim-proof`, payload, session.token);
+      if (session !== state.session) return;
+      if (resp.status === 401) return restoreSession();
       if (!resp.ok || !data.ok) {
         if (resEl) {
           resEl.className = "submit-result visible";
@@ -4566,6 +4750,7 @@
       showToast(`Linked proof to @${handle}!`);
       openProfile(handle, { skipHash: true });
     } catch (err) {
+      if (session !== state.session) return;
       if (resEl) {
         resEl.className = "submit-result visible";
         resEl.innerHTML = `<strong style="color:var(--taste-accent);">Error:</strong> ${esc(err.message)}`;
@@ -4577,23 +4762,9 @@
   async function init() {
     initTheme();
     updateSavedBadge();
-    persistMyIdentity();
     bindEvents();
-
-    // Capture OAuth callback token from URL hash (#auth_token=...&auth_handle=...)
-    const rawHashFull = (window.location.hash || "").replace(/^#/, "");
-    if (rawHashFull.includes("auth_token=")) {
-      const hp = new URLSearchParams(rawHashFull);
-      const tok = hp.get("auth_token");
-      const ah = hp.get("auth_handle");
-      if (tok && ah) {
-        state.sessionToken = tok;
-        state.myHandle = ah;
-        persistMyIdentity();
-        showToast(`Signed in as @${ah}`);
-        history.replaceState(null, "", `/@${encodeURIComponent(ah)}`);
-      }
-    }
+    if (window.location.hash.includes("auth_token=")) history.replaceState(null, "", window.location.pathname);
+    restoreSession();
 
     // Handle /@handle (and Cloudflare-encoded /%40handle) clean profile URLs & deep links
     const decPath = decodeURIComponent(window.location.pathname || "");
@@ -4710,7 +4881,7 @@
     // Close drawer automatically when any nav/action item inside it is tapped
     rail.addEventListener("click", (e) => {
       if (!document.body.classList.contains("mobile-nav-open")) return;
-      const interactive = e.target.closest("button[data-nav], a[data-nav], button[data-open-submit], button[data-open-profile-modal], a[href]");
+      const interactive = e.target.closest("button[data-nav], a[data-nav], button[data-open-submit], button[data-open-profile-modal], button[data-access], a[href]");
       if (interactive) setOpen(false);
     });
 

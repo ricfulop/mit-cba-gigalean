@@ -1,0 +1,255 @@
+const { JSDOM } = require("jsdom");
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const docs = path.resolve(process.argv[2] || "docs");
+const markup = fs.readFileSync(path.join(docs, "index.html"), "utf8");
+const script = fs.readFileSync(path.join(docs, "assets/app.js"), "utf8");
+const nextTick = () => new Promise((resolve) => setImmediate(resolve));
+const tokenKey = "gigalean_session_token";
+const handleKey = "gigalean_my_handle";
+const followKey = "gigalean_following";
+const profile = {
+  handle: "alice", display_name: "Alice", claimed: true, following: [{ handle: "bob" }],
+  connected_accounts: [{ provider: "website", external_url: "javascript:bad()" }],
+};
+const key = "glk_test-only";
+const json = (data, status = 200) => ({ ok: status >= 200 && status < 300, status, json: async () => data });
+const me = (hasKey = false) => json({ authenticated: true, profile, has_login_key: hasKey, can_create_login_key: true });
+const guest = () => json({ authenticated: false }, 401);
+const offline = () => { throw Error("offline"); };
+
+async function scenario(name, { token = "", url = "/#researchers", routes = {} }, run) {
+  const dom = new JSDOM(markup, { url: `https://gigalean.org${url}`, runScripts: "outside-only" });
+  const { window: w } = dom;
+  const $ = (selector) => w.document.querySelector(selector);
+  const requests = [];
+  const errors = [];
+  const storage = w.localStorage;
+  w.matchMedia = () => ({ matches: false });
+  w.scrollTo = () => {};
+  w.HTMLDialogElement.prototype.showModal ??= function () { this.open = true; };
+  w.HTMLDialogElement.prototype.close ??= function () { this.open = false; };
+  w.AbortSignal.timeout ??= () => new w.AbortController().signal;
+  w.addEventListener("error", (e) => errors.push(e.message));
+  storage.setItem("gigalean_api_base", "https://untrusted.example");
+  storage.setItem(handleKey, "remembered");
+  storage.setItem(followKey, '["mallory"]');
+  storage.setItem("gigalean_saved", "[]");
+  if (token) storage.setItem(tokenKey, token);
+  w.fetch = async (href, options = {}) => {
+    const u = new URL(href, w.location.href);
+    const resource = u.pathname.replace(/^\/api\/v1\//, "");
+    const method = options.method || "GET";
+    const entry = { resource, method, origin: u.origin, headers: options.headers || {}, body: JSON.parse(options.body || "null"), href, cache: options.cache, redirect: options.redirect };
+    requests.push(entry);
+    const route = routes[`${method} ${resource}`];
+    if (route) return route(entry);
+    if (resource === "auth/me") return me();
+    if (resource === "auth/login") return json({ ok: true, profile, session_token: "fresh-token" });
+    if (resource === "auth/logout") return json({ ok: true });
+    if (resource === "auth/key") return json({ ok: true, handle: "alice", login_key: key });
+    if (resource === "profiles" && method === "POST") return json({ ok: true, profile });
+    if (resource === "profiles/alice") return json({ profile });
+    if (resource === "profiles/bob") return json({ profile: { ...profile, handle: "bob" } });
+    if (resource === "profiles") return json({ profiles: [profile, { ...profile, handle: "bob" }], total: 2 });
+    if (resource === "/api/repos.json") return json({ repositories: [] });
+    if (resource === "/api/taxonomy.json") return json({ domains: [] });
+    if (resource === "/api/profiles.json") return json({ profiles: [] });
+    if (resource === "health") return json({ status: "ok" });
+    return json({});
+  };
+  const click = async (selector) => {
+    const button = $(selector);
+    assert.ok(button && !button.disabled && !button.closest("[hidden]"), `Missing or disabled ${selector}`);
+    button.click();
+    await nextTick();
+  };
+  const send = async (selector) => {
+    $(selector).dispatchEvent(new w.Event("submit", { bubbles: true, cancelable: true }));
+    await nextTick();
+  };
+  try {
+    w.eval(script);
+    await nextTick();
+    await run({ $, w, storage, requests, routes, click, send });
+    for (const r of requests) {
+      if (r.resource.startsWith("auth/") || r.headers.Authorization || r.method === "POST") {
+        assert.equal(r.origin, "https://api.gigalean.org");
+        assert.equal(r.cache, "no-store");
+        assert.equal(r.redirect, "error");
+      }
+      assert.equal(r.href.includes(key), false);
+    }
+    assert.equal(JSON.stringify(storage).includes(key), false);
+    assert.equal(w.document.documentElement.innerHTML.includes(key), false);
+    assert.equal(w.location.href.includes(key), false);
+    assert.deepEqual(errors, []);
+    console.log(`PASS ${name}`);
+  } finally {
+    w.close();
+  }
+}
+
+async function runTests() {
+  await scenario("no identity from a saved handle or URL fragment", { url: "/@alice#auth_token=untrusted&auth_handle=alice" }, async ({ $, storage, requests, w }) => {
+    assert.equal($("[data-access]").textContent.trim(), "Sign in");
+    assert.equal(storage.getItem(tokenKey), null);
+    assert.equal($("#profile-detail-root [data-edit-profile]"), null);
+    assert.equal($("#profile-detail-root [data-open-claim-proof]"), null);
+    assert.equal($("a[href^='javascript:']"), null);
+    assert.equal(requests.some((r) => r.headers.Authorization), false);
+    assert.equal(w.location.hash, "");
+  });
+  await scenario("restored session confirmed by server and early logout warning", { token: "real-token", url: "/@alice" }, async ({ $, requests, storage, click }) => {
+    assert.equal(requests.find((r) => r.resource === "auth/me").headers.Authorization, "Bearer real-token");
+    assert.equal($("#rail-profile-label").textContent, "@alice");
+    assert.ok($("#profile-detail-root [data-edit-profile]"));
+    await click("#view-profile [data-access]");
+    assert.match($("#access-hint").textContent, /before signing out/);
+    await click("#make-key");
+    assert.equal(requests.find((r) => r.resource === "auth/key").headers.Authorization, "Bearer real-token");
+    assert.equal($("#issued-key").value, key);
+    assert.equal($("#sign-out").hidden, true);
+    await click("#saved-key-done");
+    assert.equal($("#issued-key").value, "");
+    await click("#primary-left-rail [data-access]");
+    await click("#sign-out");
+    assert.equal(requests.find((r) => r.resource === "auth/logout").headers.Authorization, "Bearer real-token");
+    for (const id of [tokenKey, handleKey, followKey]) assert.equal(storage.getItem(id), null);
+    assert.equal(storage.getItem("gigalean_saved"), "[]");
+    assert.equal($("#rail-profile-label").textContent, "Create Profile");
+    assert.equal($("#profile-detail-root [data-edit-profile]"), null);
+  });
+  await scenario("login, rotate, edit and link a proof", { routes: { "GET auth/me": () => me(true) } }, async ({ $, click, send, storage, requests }) => {
+    await click("#view-researchers [data-access]");
+    $("#login-handle").value = "@Alice";
+    $("#login-key").value = key;
+    await send("#sign-in-form");
+    const login = requests.find((r) => r.resource === "auth/login");
+    assert.deepEqual(login.body, { handle: "alice", login_key: key });
+    assert.equal(login.headers.Authorization, undefined);
+    assert.equal($("#login-key").value, "");
+    assert.equal(storage.getItem(tokenKey), "fresh-token");
+    assert.equal($("#rail-profile-label").textContent, "@alice");
+    await click("#view-profile [data-login-key]");
+    assert.match($("#access-hint").textContent, /other sessions/);
+    await click("#make-key");
+    assert.equal($("#issued-key").value, key);
+    await click("#close-access");
+    await click("#profile-detail-root [data-edit-profile]");
+    assert.ok($("#prof-handle").readOnly);
+    await send("#profile-builder-form");
+    await click("#profile-detail-root [data-open-claim-proof]");
+    $("#claim-repo").value = "a/b";
+    await send("#claim-proof-form");
+    for (const endpoint of ["profiles", "profiles/alice/claim-proof"]) {
+      assert.equal(requests.find((r) => r.method === "POST" && r.resource === endpoint).headers.Authorization, "Bearer fresh-token");
+    }
+    assert.equal(storage.getItem(tokenKey), "fresh-token");
+  });
+  await scenario("expired and revoked tokens", { token: "expired", routes: { "GET auth/me": guest } }, async ({ $, storage }) => {
+    assert.equal(storage.getItem(tokenKey), null);
+    assert.equal($("#researchers-my-profile-btn").hidden, true);
+  });
+  await scenario("legacy claim cannot create a key, retains revocation", { token: "legacy", url: "/@alice", routes: { "GET auth/me": () => json({ authenticated: false, recovery_required: true, recovery_handle: "alice", recovery_reference: "f0123456789abcdef0123456" }, 401) } }, async ({ $, storage, click, requests }) => {
+    assert.equal($("#make-key").hidden, true);
+    assert.match($("#access-hint").textContent, /verification/);
+    assert.equal($("#profile-detail-root [data-edit-profile]"), null);
+    assert.equal(storage.getItem(tokenKey), "legacy");
+    await click("#sign-out");
+    assert.equal(requests.find((r) => r.resource === "auth/logout").headers.Authorization, "Bearer legacy");
+    assert.equal(storage.getItem(tokenKey), null);
+  });
+  await scenario("login failure never signs in or leaks the key", { routes: { "POST auth/login": () => json({ ok: false, error: key }, 401) } }, async ({ $, storage, click, send }) => {
+    await click("[data-access]");
+    $("#login-key").value = key;
+    $("#login-handle").value = "alice";
+    await send("#sign-in-form");
+    assert.match($("#access-status").textContent, /Check your handle/);
+    assert.equal($("#login-key").value, "");
+    assert.equal(storage.getItem(tokenKey), null);
+  });
+  await scenario("network failures preserve sessions, explicit offline logout clears locally", { token: "saved", routes: { "GET auth/me": offline, "POST auth/logout": offline } }, async ({ $, storage, click, routes }) => {
+    assert.equal(storage.getItem(tokenKey), "saved");
+    await click("[data-access]");
+    assert.equal($("#retry-session").hidden, false);
+    routes["GET auth/me"] = () => me(true);
+    await click("#retry-session");
+    assert.equal($("#rail-profile-label").textContent, "@alice");
+    await click("[data-access]");
+    await click("#sign-out");
+    assert.match($("#toast").textContent, /locally/);
+    assert.equal(storage.getItem(tokenKey), null);
+  });
+  await scenario("claim opens key setup, edits preserve existing token", { routes: { "POST profiles": () => json({ ok: true, profile, session_token: "new" }, 201) } }, async ({ $, click, send, storage }) => {
+    await click("#view-researchers [data-open-profile-modal]");
+    $("#prof-handle").value = "alice";
+    await send("#profile-builder-form");
+    assert.equal(storage.getItem(tokenKey), "new");
+    assert.ok($("#access-dialog").open);
+    assert.equal($("#make-key").hidden, false);
+  });
+  await scenario("verified recovery reference is not proof of control", { token: "legacy", routes: { "GET auth/me": () => json({ authenticated: false, recovery_required: true, recovery_handle: "alice", recovery_reference: "f0123456789abcdef0123456" }, 401) } }, async ({ $, storage, w, click, routes }) => {
+    assert.equal($("#access-title").textContent, "Recover @alice");
+    assert.equal($("#legacy-recovery").hidden, false);
+    assert.equal($("#recovery-reference").value, "f0123456789abcdef0123456");
+    assert.equal($("#login-key").value, "");
+    assert.equal($("#make-key").hidden, true);
+    assert.match($("#access-hint").textContent, /Signing out cancels/);
+    let copied;
+    w.navigator.clipboard = { writeText: async (text) => { copied = text; } };
+    await click("#copy-reference");
+    assert.equal(copied, "f0123456789abcdef0123456");
+    await click("#view-public-profile");
+    assert.equal(w.location.pathname, "/@alice");
+    assert.equal($("#recovery-reference").value, "");
+    assert.equal($("#profile-detail-root [data-edit-profile]"), null);
+    assert.equal(storage.getItem(tokenKey), "legacy");
+    routes["GET auth/me"] = () => me(false);
+    w.dispatchEvent(new w.PageTransitionEvent("pageshow", { persisted: true }));
+    await nextTick();
+    assert.equal($("#rail-profile-label").textContent, "@alice");
+    assert.ok($("#profile-detail-root [data-edit-profile]"));
+    assert.equal($("#view-profile [data-login-key]").hidden, false);
+  });
+  await scenario("failed external lookup preserves the first session and key setup", { routes: {
+    "POST profiles": (req) => req.headers.Authorization ? offline()
+      : json({ ok: true, profile, session_token: "new", enrichment_pending: true }, 201),
+  } }, async ({ $, click, send, storage, requests }) => {
+    await click("#view-researchers [data-open-profile-modal]");
+    $("#prof-handle").value = "alice";
+    $("#prof-github").value = "example";
+    await send("#profile-builder-form");
+    const posts = requests.filter((r) => r.method === "POST" && r.resource === "profiles");
+    assert.equal(posts.length, 2);
+    assert.equal(posts[1].headers.Authorization, "Bearer new");
+    assert.equal(storage.getItem(tokenKey), "new");
+    assert.ok($("#access-dialog").open);
+    assert.equal($("#make-key").hidden, false);
+    assert.match($("#toast").textContent, /profile is saved/);
+  });
+  let finish;
+  await scenario("cross-tab sign-out while auth check is pending", { token: "old", routes: { "GET auth/me": () => new Promise((res) => { finish = res; }) } }, async ({ $, storage, w }) => {
+    assert.equal($("#researchers-my-profile-btn").hidden, true);
+    storage.removeItem(tokenKey);
+    w.dispatchEvent(new w.StorageEvent("storage", { key: tokenKey }));
+    finish(me());
+    await nextTick();
+    assert.equal($("#researchers-my-profile-btn").hidden, true);
+    assert.equal(storage.getItem(tokenKey), null);
+  });
+  await scenario("late follow result after logout cannot restore the old session", { token: "saved", routes: { "POST profiles/bob/unfollow": () => new Promise((res) => { finish = res; }) } }, async ({ $, storage, requests, click }) => {
+    await click("[data-follow-handle=bob]");
+    const follow = requests.find((r) => r.resource === "profiles/bob/unfollow");
+    assert.equal(follow.headers.Authorization, "Bearer saved");
+    await click("[data-access]");
+    await click("#sign-out");
+    finish(json({ ok: true, following: false }));
+    await nextTick();
+    assert.equal(storage.getItem(tokenKey), null);
+    assert.equal(storage.getItem(followKey), null);
+    assert.equal($("#rail-profile-label").textContent, "Create Profile");
+  });
+}
+runTests().catch((e) => { console.error(e); process.exitCode = 1; });

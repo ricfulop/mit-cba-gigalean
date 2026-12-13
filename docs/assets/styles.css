@@ -1981,7 +1981,24 @@ code, pre { font-family: var(--taste-mono); }
   border-radius: 50%;
   object-fit: cover;
 }
-.oauth-bar {
+#access-dialog {
+  color: var(--taste-ink);
+  max-width: min(430px, calc(100vw - 32px));
+  line-height: 1.5;
+}
+#access-dialog::backdrop { background: rgba(14, 12, 12, 0.55); }
+#access-dialog .modal-sub { margin-top: 10px; }
+#access-dialog a { color: var(--taste-accent); text-decoration: underline; }
+#access-dialog .field-input { font-size: 16px; }
+#issued-key, #recovery-reference { font-family: var(--taste-mono); }
+#legacy-recovery .profile-access-actions { margin-top: 8px; }
+#access-status:empty { display: none; }
+#rail-profile-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.profile-access-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+#view-profile > .profile-access-actions [data-nav] { margin-right: auto; }
+#access-dialog .btn[hidden], #view-researchers .btn[hidden],
+#view-profile .btn[hidden], #profile-login-hint[hidden] { display: none; }
+#profile-login-hint {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
