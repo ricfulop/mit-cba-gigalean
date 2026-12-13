@@ -163,6 +163,60 @@ async function runTests() {
     assert.equal(requests.find((r) => r.resource === "auth/logout").headers.Authorization, "Bearer legacy");
     assert.equal(storage.getItem(tokenKey), null);
   });
+  const pending = () => json({ authenticated: false, recovery_required: true,
+    recovery_handle: "alice", recovery_reference: "f0123456789abcdef0123456" }, 401);
+  const approved = (hasKey = false) => json({ authenticated: true, can_create_login_key: true,
+    has_login_key: hasKey, profile: { ...profile, session_provider: "recovered" } });
+  await scenario("check approval in place, create a key only by explicit click", {
+    token: "legacy", routes: { "GET auth/me": pending },
+  }, async ({ $, routes, requests, click, storage }) => {
+    assert.equal($("#sign-in-form").hidden, true);
+    await click("#check-approval");
+    assert.match($("#access-status").textContent, /pending/);
+    routes["GET auth/me"] = offline;
+    await click("#check-approval");
+    assert.match($("#access-status").textContent, /online/);
+    assert.equal($("#recovery-reference").value, "f0123456789abcdef0123456");
+    assert.equal($("#make-key").hidden, true);
+    assert.equal(storage.getItem(tokenKey), "legacy");
+    routes["GET auth/me"] = () => approved();
+    await click("#check-approval");
+    assert.equal($("#access-dialog").open, true);
+    assert.equal($("#make-key").hidden, false);
+    assert.equal($("#sign-out").hidden, true);
+    assert.equal($("#recovery-reference").value, "");
+    assert.equal(requests.filter(r => r.resource === "auth/key").length, 0);
+    await click("#make-key");
+    assert.equal($("#issued-key").value, key);
+    assert.equal(requests.filter(r => r.resource === "auth/key").length, 1);
+  });
+  await scenario("approved browser prompts at startup once, never replaces a key automatically", {
+    url: "/", token: "approved", routes: { "GET auth/me": () => approved() },
+  }, async ({ $, routes, requests, w }) => {
+    assert.equal($("#access-dialog").open, true);
+    assert.equal($("#make-key").hidden, false);
+    assert.equal($("#sign-in-form").hidden, true);
+    routes["GET auth/me"] = () => approved(true);
+    w.dispatchEvent(new w.PageTransitionEvent("pageshow", { persisted: true }));
+    await nextTick();
+    assert.equal($("#access-dialog").open, false);
+    assert.ok(!requests.some(r => r.resource === "auth/key"));
+  });
+  await scenario("pending focus check cannot reopen a dismissed dialog", {
+    token: "legacy", routes: { "GET auth/me": pending },
+  }, async ({ $, routes, w, click }) => {
+    let complete;
+    routes["GET auth/me"] = () => new Promise(res => { complete = res; });
+    w.dispatchEvent(new w.Event("focus"));
+    await click("#close-access");
+    complete(approved());
+    await nextTick();
+    assert.equal($("#access-dialog").open, false);
+    await click("[data-access]");
+    await click("#use-saved-key");
+    assert.equal($("#sign-in-form").hidden, false);
+    assert.equal($("#legacy-recovery").hidden, true);
+  });
   await scenario("login failure never signs in or leaks the key", { routes: { "POST auth/login": () => json({ ok: false, error: key }, 401) } }, async ({ $, storage, click, send }) => {
     await click("[data-access]");
     $("#login-key").value = key;

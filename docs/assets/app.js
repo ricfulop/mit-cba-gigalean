@@ -3663,7 +3663,10 @@
     return { resp, data };
   }
 
+  let approvalTimer;
   function resetAccessDialog() {
+    clearInterval(approvalTimer);
+    byId("check-approval").disabled = false;
     byId("sign-in-form").reset();
     byId("issued-key").value = "";
     byId("access-status").textContent = "";
@@ -3721,21 +3724,35 @@
     if (state.activeView === "profile" && state.activeProfileHandle) openProfile(state.activeProfileHandle, { skipHash: true });
   }
 
-  async function restoreSession() {
+  async function restoreSession({ checkApproval = false } = {}) {
+    if (checkApproval && state.session.status !== "legacy") return;
     const token = localStorage.getItem(SESSION_KEY);
+    const dialog = byId("access-dialog");
+    const check = byId("check-approval");
+    const waiting = () => dialog.open && !dialog.hasAttribute("aria-busy") && byId("sign-in-form").hidden;
+    if (checkApproval && (!waiting() || check.disabled || state.session.token !== token)) return;
     if (!token) {
       setSession({ status: "guest" });
       return;
     }
-    const checking = { status: "checking", token };
-    setSession(checking);
+    // Leave the reference visible while checking an open recovery dialog.
+    const checking = checkApproval ? state.session : { status: "checking", token };
+    if (checkApproval) check.disabled = true;
+    else setSession(checking);
+    const current = () => state.session === checking && token === localStorage.getItem(SESSION_KEY) &&
+      (!checkApproval || waiting());
     try {
       const { resp, data } = await profileRequest("auth/me", null, token);
-      if (state.session !== checking || token !== localStorage.getItem(SESSION_KEY)) return;
+      if (!current()) return;
       if (resp.ok && data.authenticated === true && data.can_create_login_key === true && data.profile?.handle) {
         setSession({ status: "owner", token, profile: data.profile,
           has_login_key: data.has_login_key, can_create_login_key: data.can_create_login_key });
+        if (data.profile.session_provider === "recovered" && data.has_login_key === false) openAccess(true);
       } else if (resp.status === 401 && data.recovery_required) {
+        if (checkApproval) {
+          byId("access-status").textContent = "Approval is still pending. Keep this browser signed in.";
+          return;
+        }
         setSession({ status: "legacy", token, handle: data.recovery_handle, reference: data.recovery_reference });
         openAccess();
       } else if (resp.status === 401) {
@@ -3745,9 +3762,15 @@
         throw new Error();
       }
     } catch {
-      if (state.session !== checking || token !== localStorage.getItem(SESSION_KEY)) return;
+      if (!current()) return;
+      if (checkApproval) {
+        byId("access-status").textContent = "Couldn’t check approval. Try again when you’re online.";
+        return;
+      }
       setSession({ status: "offline", token });
       showToast("Couldn’t check your session. Retry under Sign in.");
+    } finally {
+      if (checkApproval && state.session === checking) check.disabled = false;
     }
   }
 
@@ -3764,9 +3787,16 @@
       hint = hasKey ? "Make sure you have your sign-in key before signing out on this browser."
         : "Create and save a sign-in key before signing out. Without it, returning requires ownership verification.";
       if (manageKey && hasKey) hint = "Replacing your key disables the old key and signs out other sessions.";
+      if (manageKey && !hasKey) {
+        title = "Create your sign-in key";
+        hint = `You’re signed in as @${state.myHandle}. Create a key to sign in on other devices. Save it in your password manager. You’ll see it only once.`;
+      }
     } else if (legacy) {
       title = `Recover @${session.handle}`;
       hint = "Your earlier claim needs ownership verification. Signing out cancels this browser’s recovery reference.";
+      approvalTimer = setInterval(() => {
+        if (!document.hidden) restoreSession({ checkApproval: true });
+      }, 20000);
     } else if (session.status === "offline") {
       hint = "Couldn’t check your saved session. Retry or sign in with your key.";
     }
@@ -3776,7 +3806,7 @@
     byId("recovery-reference").value = session.reference || "";
     byId("access-hint").textContent = hint;
     byId("access-status").textContent = "";
-    byId("sign-in-form").hidden = owner;
+    byId("sign-in-form").hidden = owner || legacy;
     byId("retry-session").hidden = session.status !== "offline";
     byId("login-handle").value = session.handle || localStorage.getItem(HANDLE_KEY) || "";
     byId("saved-key").hidden = true;
@@ -3803,6 +3833,18 @@
     byId("close-access").addEventListener("click", resetAccessDialog);
     byId("saved-key-done").addEventListener("click", resetAccessDialog);
     byId("retry-session").addEventListener("click", restoreSession);
+    const checkApproval = () => restoreSession({ checkApproval: true });
+    byId("check-approval").addEventListener("click", checkApproval);
+    window.addEventListener("focus", checkApproval);
+    byId("use-saved-key").addEventListener("click", () => {
+      clearInterval(approvalTimer);
+      byId("legacy-recovery").hidden = true;
+      byId("access-title").textContent = "Sign in";
+      byId("access-hint").textContent = "Enter your existing sign-in key. Close this dialog to return to recovery.";
+      status.textContent = "";
+      byId("sign-in-form").hidden = false;
+      byId("login-key").focus();
+    });
     document.querySelectorAll("[data-access]").forEach((btn) => btn.addEventListener("click", () => openAccess()));
     document.querySelectorAll("[data-login-key]").forEach((btn) => btn.addEventListener("click", () => openAccess(true)));
     byId("view-public-profile").addEventListener("click", () => {

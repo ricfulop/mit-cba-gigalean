@@ -1600,10 +1600,12 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
         <label for="recovery-reference">Recovery reference</label>
         <input class="field-input" id="recovery-reference" readonly autocomplete="off" spellcheck="false" />
       </div>
-      <p class="modal-sub"><a href="mailto:ricfulop@mit.edu?subject=GigaLean%20profile%20recovery">Contact GigaLean privately</a> with only your handle and reference. Never share a sign-in key or session token. After ownership verification and approval, reload this browser.</p>
+      <p class="modal-sub"><a href="mailto:ricfulop@mit.edu?subject=GigaLean%20profile%20recovery">Contact GigaLean privately</a> with only your handle and reference. Keep this browser signed in. Once approved, you can create your sign-in key here.</p>
       <div class="profile-access-actions">
+        <button class="btn primary sm" type="button" id="check-approval">Check approval</button>
         <button class="btn sm" type="button" id="copy-reference">Copy reference</button>
         <button class="btn sm" type="button" id="view-public-profile">Public profile</button>
+        <button class="btn sm" type="button" id="use-saved-key">Sign in with an existing key</button>
       </div>
     </div>
     <form id="sign-in-form" method="post">

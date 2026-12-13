@@ -6,7 +6,7 @@ In **Researchers**, choose **Sign in** and enter your public handle and private 
 
 A first claim starts a 30-day session. Choose **Create sign-in key** and save the key in your password manager. GigaLean shows it only once. To replace it, use **Sign-in key** in **Researchers** or on your profile. Replacing a key invalidates the previous one and signs out other sessions. **Sign out** ends the current session and keeps the public profile and key.
 
-Earlier claims require independent verification once. On the original browser, copy the recovery reference in the **Recover** dialog. Contact the project privately with your public handle and that reference. If the original session is gone, provide only your public handle to start verification. Never send a sign-in key or session token.
+Earlier claims require independent verification once. In the original browser, copy the recovery reference in the **Recover** dialog. Contact the project privately with your public handle and that reference. Keep the dialog open. It checks periodically and when you return to the tab. You can also select **Check approval**. Once approved, the same browser prompts you to **Create sign-in key**. If you already have a key, choose **Sign in with an existing key**. If the original session is gone, provide only your public handle to start verification. Never send a sign-in key or session token.
 
 ## Backup emails
 
@@ -87,7 +87,7 @@ store.approve_legacy_session(handle, reference)
 '
 ```
 
-Approval preserves that session's original expiry and revokes sibling sessions. The owner should reload the same browser, generate and save a sign-in key, and then test it in a second browser before signing out. If the session has expired, been revoked, or already been promoted, the same reference cannot be reused.
+Approval preserves that session's original expiry and revokes sibling sessions. The owner can select **Check approval** or reload the original tab, generate and save a sign-in key, and then test it in a second browser before signing out. If the session has expired, been revoked, or already been promoted, the same reference cannot be reused.
 
 ### No usable browser or key
 
