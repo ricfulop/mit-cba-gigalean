@@ -92,6 +92,28 @@ async function scenario(name, { token = "", url = "/#researchers", routes = {} }
 }
 
 async function runTests() {
+  const paper = {
+    role: "paper_author", paper_id: "mit-cba:gigalean", repo: "",
+    title: "GigaLean: Toward a Global Library of Formal Knowledge",
+    authors: "Ric Fulop and Neil Gershenfeld", url: "https://gigalean.org/paper/gigalean_paper.pdf",
+  };
+  const neil = { handle: "neil-gershenfeld", display_name: "Neil Gershenfeld", attributions: [paper] };
+  for (const source of ["static", "API"]) {
+    await scenario(`paper-only profile via ${source}`, { url: "/@neil-gershenfeld", routes: {
+      "GET /api/profiles.json": () => json({ profiles: [neil] }),
+      "GET profiles/neil-gershenfeld": source === "static" ? offline
+        : () => json({ profile: { ...neil, repositories: [], papers: [{ ...paper, roles: [paper.role] }] } }),
+    } }, async ({ $, click }) => {
+      const root = $("#profile-detail-root");
+      assert.equal(root.querySelector(".card-title a")?.href, paper.url);
+      assert.ok(root.textContent.includes(paper.authors));
+      assert.equal(root.querySelector("[data-open-shard]"), null);
+      assert.equal(root.querySelector("[data-profile-tab=papers]").textContent, "Papers (1)");
+      await click("#profile-detail-root [data-profile-tab=repos]");
+      assert.match(root.textContent, /No attributed Lean 4 repositories/);
+    });
+  }
+
   await scenario("no identity from a saved handle or URL fragment", { url: "/@alice#auth_token=untrusted&auth_handle=alice" }, async ({ $, storage, requests, w }) => {
     assert.equal($("[data-access]").textContent.trim(), "Sign in");
     assert.equal(storage.getItem(tokenKey), null);
