@@ -2,8 +2,8 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `32,949`
-- **Contributing Repositories:** `289`
+- **Total Formal Files:** `32,470`
+- **Contributing Repositories:** `284`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
@@ -28,7 +28,7 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 410 | 26,485 | `a21e8204` |
 | [`jtraverso/lovasz-theta`](../by-repo/jtraverso__lovasz-theta.md) | 407 | 1,142 | `60ecc9f7` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 401 | 77,176 | `2aac888d` |
-| [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 389 | 14,919 | `0ae9afde` |
+| [`Sounio-lang/sounio`](../by-repo/Sounio-lang__sounio.md) | 383 | 512 | `19e39d21` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -49,10 +49,10 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `AmericanPutConvexity` | 435 |
 | `preprints` | 407 |
 | `GRWTSK` | 401 |
-| `Qatlib` | 389 |
 | `C1aLowerBound` | 343 |
 | `MorewTest` | 341 |
 | `Theory` | 280 |
+| `tests` | 251 |
 
 ## Sample Indexed Modules
 

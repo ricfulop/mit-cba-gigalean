@@ -2,8 +2,8 @@
 
 Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.
 
-- **Total Formal Files:** `42,123`
-- **Contributing Repositories:** `164`
+- **Total Formal Files:** `41,953`
+- **Contributing Repositories:** `163`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain category-theory`
 
 ## Contributing Repositories
@@ -25,10 +25,10 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 407 | 43,527 | `6fbdced1` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 230 | 10,651 | `b839bf45` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 215 | 175,187 | `7cbf7a0c` |
-| [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 170 | 14,919 | `0ae9afde` |
 | [`AxiomMath/Weil`](../by-repo/AxiomMath__Weil.md) | 153 | 980 | `27cdb204` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 142 | 88,781 | `840543b0` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 142 | 60,500 | `f3d93617` |
+| [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 122 | 60,478 | `6e837e75` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -50,9 +50,9 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | `formalizations` | 279 |
 | `PolyFunTest` | 221 |
 | `Development` | 192 |
-| `Qatlib` | 170 |
 | `Lemma` | 160 |
 | `results` | 159 |
+| `Weil` | 153 |
 
 ## Sample Indexed Modules
 

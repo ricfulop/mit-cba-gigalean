@@ -12,7 +12,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
 
-from .classifier import CANONICAL_DOMAINS, DOMAIN_BY_SLUG, classify_file, module_name_from_path
+from .classifier import CANONICAL_DOMAINS, DOMAIN_BY_SLUG, REVIEWED_DOMAINS, classify_file, module_name_from_path
 from .common import github_blob_url, github_tree_url, read_json, repo_slug, sha256_file, write_json
 
 SHARD_MAX_ROWS = 25_000
@@ -176,6 +176,7 @@ def write_repo_shards(
 
     return {
         "formal_files": len(sorted_paths),
+        **({"reviewed_domains": REVIEWED_DOMAINS[full_name]} if full_name in REVIEWED_DOMAINS else {}),
         "shard_files": shard_rel_paths,
         "index_gz_bytes": total_gz_bytes,
         "domain_counts": dict(sorted(domain_counts.items())),
@@ -504,6 +505,7 @@ def write_catalog_and_apis(
                 "head_sha": r.get("head_sha"),
                 "formal_files": r["formal_files"],
                 "files": r.get("shard_files", []),
+                **({"reviewed_domains": r["reviewed_domains"]} if r.get("reviewed_domains") else {}),
             }
             for r in sorted(repo_records, key=lambda x: (-x["formal_files"], x["full_name"]))
         ],

@@ -62,6 +62,11 @@ CANONICAL_DOMAINS: list[dict[str, str]] = [
         "description": "Formal models of statutes, authorization policy languages, and compliance rules.",
     },
     {
+        "slug": "materials-science-mechanics",
+        "label": "Materials Science & Mechanics",
+        "description": "Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase transitions, thermodynamics, transport, and computational design of composites and multiscale materials.",
+    },
+    {
         "slug": "measure-dynamics",
         "label": "Measure Theory & Dynamical Systems",
         "description": "Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.",
@@ -139,6 +144,59 @@ CANONICAL_DOMAINS: list[dict[str, str]] = [
 ]
 
 DOMAIN_BY_SLUG: dict[str, dict[str, str]] = {d["slug"]: d for d in CANONICAL_DOMAINS}
+
+# Reviewed project contexts. An empty prefix covers a specialist repository.
+# Mixed collections use only named directories, never ambiguous words such as
+# "lattice", "ideal", "transport" or "elasticity" anywhere in a filename.
+MATERIALS = "materials-science-mechanics"
+REVIEWED_DOMAINS: dict[str, dict[str, str]] = {
+    "lamm-mit/multiscale-fracture-lean": {"": MATERIALS},
+    "lamm-mit/FormalGen": {"": MATERIALS},
+    "lamm-mit/Principia": {"": MATERIALS},
+    "openai/math": {"lean/OAI/MathematicalPhysics/Elasticity/": MATERIALS},
+    "google-deepmind/formal-papers": {"PaperLib/Analysis/Elasticity/": MATERIALS},
+    "leanprover-community/physlib": {"Physlib/CondensedMatter/": MATERIALS},
+    "facebookresearch/atlas-lean": {
+        "Domains/MaterialsScience/": MATERIALS,
+        "DomainsTest/MaterialsScience/": MATERIALS,
+        **{
+            f"{root}/{area}/": MATERIALS
+            for root in ("PhyslibExt", "PhyslibExtTest")
+            for area in ("CondensedMatter", "ContinuumMechanics", "Elasticity", "Thermodynamics")
+        },
+    },
+    "lanyonai/IdealMHD": {"": "theoretical-physics-quantum-gravity"},
+    "lanyonai/AdvectionDiffusion": {"": "analysis"},
+    "lanyonai/BurgersEquation": {"": "analysis"},
+    "lanyonai/CompressibleEuler": {"": "analysis"},
+    "Easyoakland/HDLean": {"": "hardware-circuits-zk"},
+    **{
+        repo: {"": "quantum-computation-info"}
+        for repo in (
+            "quantum-atlas-ai/qatlib",
+            "QudeLeap/Lean-QuantumAlg",
+            "LionSR/QICLean",
+            "Timeroot/Lean-QuantumInfo",
+            "qedia/quantum-formal-verification",
+            "Hayata-Yamasaki-Group/lean-quantum",
+            "DakeBU/QuantumComputinglib-QuantumComputingBench",
+            "inQWIRE/LeanQuantum",
+            "duckki/quantum-computing-lean",
+            "Maokami/vqc_in_lean",
+        )
+    },
+}
+
+
+def contextual_domain(full_name: str, rel_path: str) -> str | None:
+    """Resolve the same reviewed subject for shards and previously indexed declarations."""
+    rules = REVIEWED_DOMAINS.get(full_name)
+    if rules:
+        for prefix, domain in rules.items():
+            if rel_path.startswith(prefix):
+                return domain
+    return None
+
 
 # Direct directory segment -> canonical domain mapping (PaperLib, TauCeti, Mathlib, Physlib, Cslib).
 NAMESPACE_AREA_MAP: dict[str, str] = {
@@ -651,6 +709,9 @@ def infer_repo_default_domain(
     keywords: list[str] | None = None,
 ) -> str:
     """Infer a canonical domain slug from repository name, description, and metadata keywords."""
+    reviewed = contextual_domain(full_name, "")
+    if reviewed:
+        return reviewed
     repo_part = full_name.split("/")[-1]
     for seg in [repo_part] + list(keywords or []):
         key = re.sub(r"[^a-z0-9]", "", str(seg).lower())
@@ -658,6 +719,9 @@ def infer_repo_default_domain(
             return NAMESPACE_AREA_MAP[key]
 
     joined = " ".join([repo_part, description or "", " ".join(keywords or [])])
+    if re.search(r"\b(materials science|lattice fracture|fracture mechanics|computational materials design)\b",
+                 " ".join(split_tokens(joined))):
+        return MATERIALS
     tokens = set(split_tokens(joined))
     if "formal" in tokens and ("conjecture" in tokens or "conjectures" in tokens or "erdos" in tokens):
         return "open-conjectures"
@@ -682,8 +746,13 @@ def classify_file(repo_cfg: dict[str, Any], rel_path: str) -> tuple[str, str, st
     tier = repo_cfg.get("tier", "")
     default_domain = repo_cfg.get("default_domain", "formalized-papers-general")
 
+    reviewed = contextual_domain(full_name, rel_path)
+    if reviewed:
+        method = "repo_prior" if "" in REVIEWED_DOMAINS[full_name] else "namespace"
+        return reviewed, subarea, paper_id, method
+
     # These curated corpora model laws or policies even when paths contain generic logic terms.
-    if default_domain == "law-policy-compliance":
+    if default_domain in {"law-policy-compliance", MATERIALS}:
         return default_domain, subarea, paper_id, "repo_prior"
 
     # MIT CBA original repos and AI prover suites preserve curated domain unless narrow sub-domain overrides.

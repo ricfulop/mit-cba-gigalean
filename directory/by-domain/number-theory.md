@@ -2,8 +2,8 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `342,250`
-- **Contributing Repositories:** `497`
+- **Total Formal Files:** `341,553`
+- **Contributing Repositories:** `493`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
 ## Contributing Repositories

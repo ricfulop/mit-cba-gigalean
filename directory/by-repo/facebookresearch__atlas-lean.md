@@ -4,7 +4,7 @@
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `d9aadbb1c8fa5997feb3b9889d4cb7ff9921dc5a`
 - **Formal Proof Files:** `55,252` (out of `303,424` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/facebookresearch__atlas-lean__part01.jsonl.gz`, `index/repos/facebookresearch__atlas-lean__part02.jsonl.gz`, `index/repos/facebookresearch__atlas-lean__part03.jsonl.gz` (832.0 KB)
+- **Compressed Shard(s):** `index/repos/facebookresearch__atlas-lean__part01.jsonl.gz`, `index/repos/facebookresearch__atlas-lean__part02.jsonl.gz`, `index/repos/facebookresearch__atlas-lean__part03.jsonl.gz` (832.2 KB)
 - **Upstream Git Size:** `15.22 GB` | **Stars:** `373` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T12:19:08Z`
 - **Notes:** Meta FAIR large-scale formalized mathematics corpus in Lean 4.
@@ -20,18 +20,19 @@ python3 scripts/gigalean.py fetch facebookresearch/atlas-lean --dest .cache/chec
 |---|---:|
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 9,193 |
 | [`number-theory`](../by-domain/number-theory.md) | 7,058 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 6,635 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 6,613 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 5,727 |
 | [`algebra`](../by-domain/algebra.md) | 4,604 |
 | [`analysis`](../by-domain/analysis.md) | 3,770 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 3,647 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 2,940 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 2,316 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 2,250 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 2,164 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1,791 |
 | [`category-theory`](../by-domain/category-theory.md) | 1,545 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 1,317 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 1,024 |
+| [`materials-science-mechanics`](../by-domain/materials-science-mechanics.md) | 547 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 512 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 226 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 145 |
@@ -52,16 +53,16 @@ python3 scripts/gigalean.py fetch facebookresearch/atlas-lean --dest .cache/chec
 | `analysis` | `MathlibExt` | 2,037 |
 | `computer-science-verification` | `WantedExt` | 1,805 |
 | `algebraic-geometry` | `MathlibExt` | 1,710 |
-| `formalized-papers-general` | `Domains` | 1,643 |
+| `formalized-papers-general` | `Domains` | 1,642 |
 | `algebra` | `MathlibExtTest` | 1,613 |
-| `formalized-papers-general` | `DomainsTest` | 1,595 |
+| `formalized-papers-general` | `DomainsTest` | 1,594 |
 | `probability-statistics` | `MathlibExt` | 1,507 |
 | `analysis` | `MathlibExtTest` | 1,477 |
 | `probability-statistics` | `MathlibExtTest` | 1,376 |
 | `geometry-topology` | `MathlibExt` | 1,228 |
 | `formalized-papers-general` | `WantedExt` | 1,100 |
 | `category-theory` | `MathlibExt` | 1,086 |
-| `theoretical-physics-quantum-gravity` | `PhyslibExt` | 1,079 |
+| `information-game-theory` | `MathlibExt` | 1,012 |
 
 ## Sample Module Links (Pinned SHA)
 

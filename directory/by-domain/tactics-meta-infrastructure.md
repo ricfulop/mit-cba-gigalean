@@ -2,14 +2,14 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `690,131`
-- **Contributing Repositories:** `536`
+- **Total Formal Files:** `689,756`
+- **Contributing Repositories:** `528`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`openai/math`](../by-repo/openai__math.md) | 211,642 | 211,642 | `0a7d702b` |
+| [`openai/math`](../by-repo/openai__math.md) | 211,600 | 211,642 | `0a7d702b` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | 148,626 | 148,626 | `4db4bf95` |
 | [`zariuq/MeTTapedia`](../by-repo/zariuq__MeTTapedia.md) | 37,258 | 37,625 | `057625be` |
 | [`lluiseriksson/frontier-knowledge-hub`](../by-repo/lluiseriksson__frontier-knowledge-hub.md) | 33,384 | 35,018 | `12b6266a` |
@@ -33,11 +33,11 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `lean` | 516,358 |
+| `lean` | 516,307 |
 | `contributions` | 33,384 |
 | `GRWTSK` | 22,863 |
 | `compiler` | 7,328 |
-| `benchmarks` | 7,258 |
+| `benchmarks` | 7,257 |
 | `tests` | 7,167 |
 | `preprints` | 5,816 |
 | `D5` | 5,500 |

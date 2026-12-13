@@ -84,7 +84,7 @@
           <button class="nav-item" type="button" data-nav="verticals">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
             <span class="nav-label">Applied Verticals</span>
-            <span class="nav-badge" id="badge-verticals">11</span>
+            <span class="nav-badge" id="badge-verticals">12</span>
           </button>
           <button class="nav-item" type="button" data-nav="researchers">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
@@ -268,9 +268,9 @@
         <section class="view-section" id="view-verticals" aria-labelledby="applied-verticals-title">
           <div class="panel-card" style="margin-bottom:14px;">
             <h2 id="applied-verticals-title" style="margin:0 0 6px;">Applied &amp; Commercial Verticals</h2>
-            <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Dedicated Lean 4 vertical subcategories spanning formal law, policy &amp; access control, economics &amp; finance, quantum computing, classical hardware/RTL, materials science (FormalGen), theoretical physics, ZK proofs, blockchain VMs, GPU/ML kernels, and systems security.</p>
+            <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Explore Lean by application, from materials science and mechanics to finance, hardware and law. Choose a repository to browse its modules or inspect a sample proof.</p>
             <div class="controls-bar">
-              <input type="search" class="field-input grow" id="verticals-q" placeholder="Filter verticals or repositories (e.g. law, policy, econ, quantum, hardware, FormalGen, zk, rust)..." aria-label="Filter applied and commercial verticals" />
+              <input type="search" class="field-input grow" id="verticals-q" placeholder="Filter by field, lab or repository (e.g. fracture, LAMM, quantum, law)" aria-label="Filter applied and commercial verticals" />
               <div class="sort-toggle" id="verticals-sort-controls" role="group" aria-label="Sort applied verticals">
                 <span class="sort-toggle-label">Sort:</span>
                 <button class="sort-pill active" type="button" data-verticals-sort="size" aria-pressed="true">Size</button>
@@ -339,7 +339,7 @@
             <p style="margin:0 0 12px;color:var(--taste-ink-soft);font-size:13.5px;">Decompressed directly in your browser from <code>index/papers.jsonl.gz</code>. Every arXiv entry cross-links to both its pinned Lean 4 formalization and alphaXiv.</p>
             <div class="controls-bar">
               <input type="search" class="field-input grow" id="paper-q" placeholder="Filter by arXiv ID, topic, repo (e.g. 2601, 2505, fuzzy, afp:Prime)..." />
-              <select class="field-select" id="paper-domain"><option value="">All 22 domains</option></select>
+              <select class="field-select" id="paper-domain"><option value="">All domains</option></select>
               <select class="field-select" id="paper-source">
                 <option value="">All sources</option>
                 <option value="arXiv:">arXiv papers</option>
@@ -1294,7 +1294,7 @@ python3 scripts/gigalean_mcp.py --transport http --host 127.0.0.1 --port 8420</p
                   <tr><td><code>gigalean_read_decls</code></td><td><code>GET /api/v1/decls</code></td><td>Layer 2 RLM declaration slicer (strips proof bodies; 3.87× fewer tokens + sorry/axiom counts)</td></tr>
                   <tr><td><code>gigalean_imports</code></td><td><code>GET /api/v1/imports</code></td><td>Resolve Lean 4 imports back to upstream Mathlib/TauCeti/PaperLib/Physlib repos</td></tr>
                   <tr><td><code>gigalean_megatheorems</code></td><td><code>GET /api/v1/megatheorems</code></td><td>Audit <code>@[megatheorem]</code> declarations and unproved axioms in a module</td></tr>
-                  <tr><td><code>gigalean_stats</code> / <code>domains</code> / <code>repos</code></td><td><code>GET /api/v1/stats</code> · <code>domains</code> · <code>repos</code></td><td>Live totals, 25 canonical domains, and SHA-pinned repository catalog</td></tr>
+                  <tr><td><code>gigalean_stats</code> / <code>domains</code> / <code>repos</code></td><td><code>GET /api/v1/stats</code> · <code>domains</code> · <code>repos</code></td><td>Live totals, searchable domains, and SHA-pinned repository catalog</td></tr>
                   <tr><td><code>gigalean_vbm_register</code> / <code>audit</code></td><td><code>GET /api/v1/vbm/audit</code></td><td>Layer 3 Verified Block Model (VBM) SHA-pinned persistence &amp; retraction cascade audit</td></tr>
                   <tr><td><code>gigalean_submit_proof</code></td><td><code>POST /api/v1/submissions</code></td><td>Submit a Lean 4 proof snippet or repo with static sorry/axiom audit &amp; <code>formalization.yaml</code></td></tr>
                 </tbody>

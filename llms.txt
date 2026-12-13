@@ -6,7 +6,7 @@
 - [OpenAPI 3.1 Specification (Typed Schemas)](https://api.gigalean.org/api/openapi.json): Full machine-readable schemas for all REST, submission, and MCP endpoints
 - `GET https://api.gigalean.org/api/v1/health`: Service health check and MCP endpoint metadata
 - `GET https://api.gigalean.org/api/v1/stats`: Live corpus totals, domain counts, and sync deltas
-- `GET https://api.gigalean.org/api/v1/domains`: 25 canonical formal proof domains with counts and top repos
+- `GET https://api.gigalean.org/api/v1/domains`: 27 formal proof domains with counts and top repositories
 - `GET https://api.gigalean.org/api/v1/repos?tier=&domain=&assistant=`: Filterable repository catalog with pinned commit SHAs
 - `GET https://api.gigalean.org/api/v1/search?q=<query>&domain=&repo=&assistant=&tier=&limit=25`: Sub-10ms SQLite FTS5 search over all formal modules
 - `GET https://api.gigalean.org/api/v1/typesearch?q=<pattern>&repo=&domain=&kind=&include_upstream=true&limit=25`: Type Search — Lean 4 declaration, type-signature & conclusion (`|- ...`, `(?a -> ?b) -> List ?a -> List ?b`, `"substr"`) search across GigaLean decl shards + optional live Mathlib4 `.olean` pass-through
@@ -41,7 +41,7 @@
 - [Summary Totals](api/summary.json): Live Lean 4 & grand totals, tier & trust counts, compression metrics, and deltas
 - [Missing Lemma & Megatheorem Leaderboard](api/leaderboard.json): Ranked high-impact sorrys, PaperLib `@[megatheorem]` axioms, and blueprint axioms with downstream fan-out
 - [Repository Catalog](api/repos.json): Every linked repo with exact pinned commit SHA, Lean toolchain, trust level, and domain counts
-- [Domain Taxonomy](api/taxonomy.json): 26-domain autoclassified breakdown with subareas and sample modules
+- [Domain Taxonomy](api/taxonomy.json): 27-domain autoclassified breakdown with subareas and sample modules
 - [Latest Sync Changes](api/changes.json): Newly updated commits, file deltas, and added repositories
 - [Shard Manifest](index/manifest.json): Compressed `.jsonl.gz` shard directory (one file per repo)
 - [Domain-to-Shard Map](index/domains.json): Map from domain slug to relevant `.jsonl.gz` shards for scoped search
@@ -53,30 +53,31 @@
 - `gigalean/vbm_bridge.py` (`VBMVerifiedStore`): `register_block()`, `audit_upstream_changes()`, `retract_affected()`
 - CLI: `python3 scripts/gigalean.py {stats,domains,repos,search,papers,typesearch,decl,decls,imports,fetch,rlm-demo} --json`
 
-## Auto-Classified Domains (26)
-- [Tactics, Meta-Programming & Core Infrastructure (690,131 files)](directory/by-domain/tactics-meta-infrastructure.md): `tactics-meta-infrastructure`
-- [Formalized Research Papers (General / Multi-Domain) (622,025 files)](directory/by-domain/formalized-papers-general.md): `formalized-papers-general`
-- [Algebra, Rings, Groups & Fields (383,665 files)](directory/by-domain/algebra.md): `algebra`
-- [Number Theory (342,250 files)](directory/by-domain/number-theory.md): `number-theory`
-- [Computer Science, Complexity & Verification (277,160 files)](directory/by-domain/computer-science-verification.md): `computer-science-verification`
-- [Algebraic Geometry & Commutative Algebra (209,808 files)](directory/by-domain/algebraic-geometry.md): `algebraic-geometry`
-- [Combinatorics & Graph Theory (207,869 files)](directory/by-domain/combinatorics.md): `combinatorics`
+## Auto-Classified Domains (27)
+- [Tactics, Meta-Programming & Core Infrastructure (689,756 files)](directory/by-domain/tactics-meta-infrastructure.md): `tactics-meta-infrastructure`
+- [Formalized Research Papers (General / Multi-Domain) (621,936 files)](directory/by-domain/formalized-papers-general.md): `formalized-papers-general`
+- [Algebra, Rings, Groups & Fields (383,044 files)](directory/by-domain/algebra.md): `algebra`
+- [Number Theory (341,553 files)](directory/by-domain/number-theory.md): `number-theory`
+- [Computer Science, Complexity & Verification (275,356 files)](directory/by-domain/computer-science-verification.md): `computer-science-verification`
+- [Algebraic Geometry & Commutative Algebra (209,803 files)](directory/by-domain/algebraic-geometry.md): `algebraic-geometry`
+- [Combinatorics & Graph Theory (206,420 files)](directory/by-domain/combinatorics.md): `combinatorics`
 - [Open Mathematical Conjectures (120,527 files)](directory/by-domain/open-conjectures.md): `open-conjectures`
-- [Analysis & PDEs (119,339 files)](directory/by-domain/analysis.md): `analysis`
+- [Analysis & PDEs (117,888 files)](directory/by-domain/analysis.md): `analysis`
 - [Law, Policy & Compliance (106,472 files)](directory/by-domain/law-policy-compliance.md): `law-policy-compliance`
-- [Geometry & Topology (103,401 files)](directory/by-domain/geometry-topology.md): `geometry-topology`
-- [Theoretical Physics & Quantum Gravity (100,054 files)](directory/by-domain/theoretical-physics-quantum-gravity.md): `theoretical-physics-quantum-gravity`
-- [Tensors, GPU Kernels & Verified ML (96,360 files)](directory/by-domain/tensors-ml-gpu.md): `tensors-ml-gpu`
-- [Linear Algebra & Representation Theory (76,660 files)](directory/by-domain/linear-representation.md): `linear-representation`
-- [Probability & Statistics (66,726 files)](directory/by-domain/probability-statistics.md): `probability-statistics`
-- [Category Theory & Homological Algebra (42,123 files)](directory/by-domain/category-theory.md): `category-theory`
-- [Optimization & Numerical Analysis (32,949 files)](directory/by-domain/optimization-numerical.md): `optimization-numerical`
-- [Logic, Set Theory & Model Theory (27,837 files)](directory/by-domain/logic-foundations.md): `logic-foundations`
-- [Measure Theory & Dynamical Systems (27,310 files)](directory/by-domain/measure-dynamics.md): `measure-dynamics`
-- [Hardware, Circuit Design & ZK Systems (26,540 files)](directory/by-domain/hardware-circuits-zk.md): `hardware-circuits-zk`
-- [Information Theory & Game Theory (17,164 files)](directory/by-domain/information-game-theory.md): `information-game-theory`
+- [Geometry & Topology (103,171 files)](directory/by-domain/geometry-topology.md): `geometry-topology`
+- [Tensors, GPU Kernels & Verified ML (96,199 files)](directory/by-domain/tensors-ml-gpu.md): `tensors-ml-gpu`
+- [Theoretical Physics & Quantum Gravity (84,834 files)](directory/by-domain/theoretical-physics-quantum-gravity.md): `theoretical-physics-quantum-gravity`
+- [Linear Algebra & Representation Theory (75,658 files)](directory/by-domain/linear-representation.md): `linear-representation`
+- [Probability & Statistics (66,036 files)](directory/by-domain/probability-statistics.md): `probability-statistics`
+- [Category Theory & Homological Algebra (41,953 files)](directory/by-domain/category-theory.md): `category-theory`
+- [Optimization & Numerical Analysis (32,470 files)](directory/by-domain/optimization-numerical.md): `optimization-numerical`
+- [Quantum Computing, Information & Error Correction (30,637 files)](directory/by-domain/quantum-computation-info.md): `quantum-computation-info`
+- [Logic, Set Theory & Model Theory (27,722 files)](directory/by-domain/logic-foundations.md): `logic-foundations`
+- [Measure Theory & Dynamical Systems (27,167 files)](directory/by-domain/measure-dynamics.md): `measure-dynamics`
+- [Hardware, Circuit Design & ZK Systems (26,045 files)](directory/by-domain/hardware-circuits-zk.md): `hardware-circuits-zk`
+- [Information Theory & Game Theory (16,454 files)](directory/by-domain/information-game-theory.md): `information-game-theory`
 - [Isabelle/HOL Archive of Formal Proofs (6,930 files)](directory/by-domain/isabelle-afp.md): `isabelle-afp`
-- [Quantum Computing, Information & Error Correction (6,437 files)](directory/by-domain/quantum-computation-info.md): `quantum-computation-info`
+- [Materials Science & Mechanics (1,706 files)](directory/by-domain/materials-science-mechanics.md): `materials-science-mechanics`
 - [AI Provers, Autoformalization & Benchmarks (1,055 files)](directory/by-domain/ai-provers-benchmarks.md): `ai-provers-benchmarks`
 - [Rocq / Coq Mathematical Components (57 files)](directory/by-domain/rocq-mathcomp.md): `rocq-mathcomp`
 - [Metamath Formal Database (8 files)](directory/by-domain/metamath-foundations.md): `metamath-foundations`

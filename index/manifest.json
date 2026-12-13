@@ -45,7 +45,10 @@
         "index/repos/openai__math__part07.jsonl.gz",
         "index/repos/openai__math__part08.jsonl.gz",
         "index/repos/openai__math__part09.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "lean/OAI/MathematicalPhysics/Elasticity/": "materials-science-mechanics"
+      }
     },
     {
       "repo": "CocoSgt/riemann-hypothesis-lean",
@@ -331,7 +334,19 @@
         "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
         "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
         "index/repos/facebookresearch__atlas-lean__part03.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "Domains/MaterialsScience/": "materials-science-mechanics",
+        "DomainsTest/MaterialsScience/": "materials-science-mechanics",
+        "PhyslibExt/CondensedMatter/": "materials-science-mechanics",
+        "PhyslibExt/ContinuumMechanics/": "materials-science-mechanics",
+        "PhyslibExt/Elasticity/": "materials-science-mechanics",
+        "PhyslibExt/Thermodynamics/": "materials-science-mechanics",
+        "PhyslibExtTest/CondensedMatter/": "materials-science-mechanics",
+        "PhyslibExtTest/ContinuumMechanics/": "materials-science-mechanics",
+        "PhyslibExtTest/Elasticity/": "materials-science-mechanics",
+        "PhyslibExtTest/Thermodynamics/": "materials-science-mechanics"
+      }
     },
     {
       "repo": "reaganm99/China-Local-Law-in-Lean",
@@ -358,7 +373,10 @@
       "files": [
         "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
         "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "PaperLib/Analysis/Elasticity/": "materials-science-mechanics"
+      }
     },
     {
       "repo": "google-deepmind/formal-papers-2026",
@@ -637,7 +655,10 @@
       "formal_files": 14919,
       "files": [
         "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "repo": "platypii/integer-mult-bounds-lean",
@@ -1129,7 +1150,10 @@
       "formal_files": 6307,
       "files": [
         "index/repos/QudeLeap__Lean-QuantumAlg.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "repo": "kaminskypavel/lean-israeli-law",
@@ -1717,7 +1741,10 @@
       "formal_files": 2481,
       "files": [
         "index/repos/LionSR__QICLean.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "repo": "ethereum/EthLib",
@@ -2137,7 +2164,10 @@
       "formal_files": 1786,
       "files": [
         "index/repos/leanprover-community__physlib.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "Physlib/CondensedMatter/": "materials-science-mechanics"
+      }
     },
     {
       "repo": "AxiomMath/CFSG-applications",
@@ -2713,7 +2743,10 @@
       "formal_files": 1074,
       "files": [
         "index/repos/lamm-mit__multiscale-fracture-lean.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "materials-science-mechanics"
+      }
     },
     {
       "repo": "methuku-git-hub/erdos-nesetril-lean-foundation",
@@ -3769,7 +3802,10 @@
       "formal_files": 507,
       "files": [
         "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "repo": "macgregor-sudo/finite-quantum-memory",
@@ -4213,7 +4249,10 @@
       "formal_files": 410,
       "files": [
         "index/repos/Timeroot__Lean-QuantumInfo.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "repo": "etheorem/etheorem",
@@ -5341,7 +5380,10 @@
       "formal_files": 256,
       "files": [
         "index/repos/qedia__quantum-formal-verification.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "repo": "CoolRmal/transitive-operators",
@@ -7417,7 +7459,10 @@
       "formal_files": 109,
       "files": [
         "index/repos/Hayata-Yamasaki-Group__lean-quantum.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "repo": "naype888-cloud/nava-robertson-schrodinger",
@@ -11641,7 +11686,10 @@
       "formal_files": 31,
       "files": [
         "index/repos/inQWIRE__LeanQuantum.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "repo": "joehendrix/lean-crypto",
@@ -11881,7 +11929,10 @@
       "formal_files": 29,
       "files": [
         "index/repos/Easyoakland__HDLean.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "hardware-circuits-zk"
+      }
     },
     {
       "repo": "HemangKumawat/bioem-rs",
@@ -13357,7 +13408,10 @@
       "formal_files": 21,
       "files": [
         "index/repos/duckki__quantum-computing-lean.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "repo": "evolving-machines-lab/echelon-lean",
@@ -13393,7 +13447,10 @@
       "formal_files": 21,
       "files": [
         "index/repos/lanyonai__AdvectionDiffusion.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "analysis"
+      }
     },
     {
       "repo": "lanyonai/BurgersEquation",
@@ -13405,7 +13462,10 @@
       "formal_files": 21,
       "files": [
         "index/repos/lanyonai__BurgersEquation.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "analysis"
+      }
     },
     {
       "repo": "leanprover-community/flt-regular",
@@ -16465,7 +16525,10 @@
       "formal_files": 9,
       "files": [
         "index/repos/lamm-mit__FormalGen.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "materials-science-mechanics"
+      }
     },
     {
       "repo": "lean-dojo/LeanDojo-v2",
@@ -16717,7 +16780,10 @@
       "formal_files": 8,
       "files": [
         "index/repos/Maokami__vqc_in_lean.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "repo": "NethermindEth/CompPoly",
@@ -17533,7 +17599,10 @@
       "formal_files": 6,
       "files": [
         "index/repos/lanyonai__CompressibleEuler.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "analysis"
+      }
     },
     {
       "repo": "lanyonai/ElectrostaticVlasov",
@@ -17569,7 +17638,10 @@
       "formal_files": 6,
       "files": [
         "index/repos/lanyonai__IdealMHD.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "theoretical-physics-quantum-gravity"
+      }
     },
     {
       "repo": "lanyonai/MaxwellEquations",
@@ -18409,7 +18481,10 @@
       "formal_files": 4,
       "files": [
         "index/repos/lamm-mit__Principia.jsonl.gz"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "materials-science-mechanics"
+      }
     },
     {
       "repo": "leanprover-community/doc-gen",

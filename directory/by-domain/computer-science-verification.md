@@ -2,8 +2,8 @@
 
 Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.
 
-- **Total Formal Files:** `277,160`
-- **Contributing Repositories:** `466`
+- **Total Formal Files:** `275,356`
+- **Contributing Repositories:** `459`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain computer-science-verification`
 
 ## Contributing Repositories
@@ -28,7 +28,7 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 | [`vihren-dev/belay`](../by-repo/vihren-dev__belay.md) | 2,234 | 2,310 | `6cc78de7` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 2,173 | 77,176 | `2aac888d` |
 | [`MilesCranmer/julia-in-lean`](../by-repo/MilesCranmer__julia-in-lean.md) | 1,760 | 1,821 | `de862b56` |
-| [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 1,664 | 6,307 | `971dc8be` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,420 | 88,781 | `840543b0` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |

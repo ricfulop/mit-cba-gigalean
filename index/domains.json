@@ -1,7 +1,7 @@
 {
   "analysis": {
     "label": "Analysis & PDEs",
-    "formal_files": 119339,
+    "formal_files": 117888,
     "repos": [
       {
         "repo": "lean-dojo/BlowupZoo",
@@ -21,7 +21,7 @@
       },
       {
         "repo": "google-deepmind/formal-papers",
-        "count": 9698,
+        "count": 9684,
         "shards": [
           "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
           "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
@@ -223,13 +223,6 @@
         ]
       },
       {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 725,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
-        ]
-      },
-      {
         "repo": "anthropics/fermats-last-theorem",
         "count": 627,
         "shards": [
@@ -250,13 +243,6 @@
         "count": 567,
         "shards": [
           "index/repos/AxiomMath__DedekindZetaZeroFree.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "LionSR/QICLean",
-        "count": 541,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
         ]
       },
       {
@@ -378,13 +364,6 @@
         "count": 203,
         "shards": [
           "index/repos/manolesc__ExoticFourSphere.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "QudeLeap/Lean-QuantumAlg",
-        "count": 201,
-        "shards": [
-          "index/repos/QudeLeap__Lean-QuantumAlg.jsonl.gz"
         ]
       },
       {
@@ -966,6 +945,20 @@
         ]
       },
       {
+        "repo": "lanyonai/AdvectionDiffusion",
+        "count": 21,
+        "shards": [
+          "index/repos/lanyonai__AdvectionDiffusion.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "lanyonai/BurgersEquation",
+        "count": 21,
+        "shards": [
+          "index/repos/lanyonai__BurgersEquation.jsonl.gz"
+        ]
+      },
+      {
         "repo": "google-deepmind/formal-conjectures",
         "count": 20,
         "shards": [
@@ -1390,13 +1383,6 @@
         ]
       },
       {
-        "repo": "lamm-mit/multiscale-fracture-lean",
-        "count": 8,
-        "shards": [
-          "index/repos/lamm-mit__multiscale-fracture-lean.jsonl.gz"
-        ]
-      },
-      {
         "repo": "macgregor-sudo/finite-quantum-memory",
         "count": 8,
         "shards": [
@@ -1481,13 +1467,6 @@
         ]
       },
       {
-        "repo": "qedia/quantum-formal-verification",
-        "count": 7,
-        "shards": [
-          "index/repos/qedia__quantum-formal-verification.jsonl.gz"
-        ]
-      },
-      {
         "repo": "syz51/rh-critical-khalf-micro-window-mvt-palomar",
         "count": 7,
         "shards": [
@@ -1548,6 +1527,13 @@
         "count": 6,
         "shards": [
           "index/repos/jtraverso__weighted-edge-recoloring.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "lanyonai/CompressibleEuler",
+        "count": 6,
+        "shards": [
+          "index/repos/lanyonai__CompressibleEuler.jsonl.gz"
         ]
       },
       {
@@ -2013,13 +1999,6 @@
         ]
       },
       {
-        "repo": "DakeBU/QuantumComputinglib-QuantumComputingBench",
-        "count": 2,
-        "shards": [
-          "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
-        ]
-      },
-      {
         "repo": "Dominik-O22/open-problems",
         "count": 2,
         "shards": [
@@ -2220,13 +2199,6 @@
         "count": 1,
         "shards": [
           "index/repos/GregoryMorse__dyngraph.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "Hayata-Yamasaki-Group/lean-quantum",
-        "count": 1,
-        "shards": [
-          "index/repos/Hayata-Yamasaki-Group__lean-quantum.jsonl.gz"
         ]
       },
       {
@@ -2548,7 +2520,7 @@
   },
   "algebra": {
     "label": "Algebra, Rings, Groups & Fields",
-    "formal_files": 383665,
+    "formal_files": 383044,
     "repos": [
       {
         "repo": "AxiomMath/CFSG",
@@ -2927,13 +2899,6 @@
         ]
       },
       {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 250,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
-        ]
-      },
-      {
         "repo": "anthropics/formal-math",
         "count": 244,
         "shards": [
@@ -2959,13 +2924,6 @@
         "count": 235,
         "shards": [
           "index/repos/leanprover__lean4.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "LionSR/QICLean",
-        "count": 231,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
         ]
       },
       {
@@ -3073,13 +3031,6 @@
         "count": 136,
         "shards": [
           "index/repos/ilyasergey__vermilion.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "DakeBU/QuantumComputinglib-QuantumComputingBench",
-        "count": 133,
-        "shards": [
-          "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
         ]
       },
       {
@@ -4558,13 +4509,6 @@
         "count": 6,
         "shards": [
           "index/repos/katydid__regex-deriv-lean.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "lanyonai/IdealMHD",
-        "count": 6,
-        "shards": [
-          "index/repos/lanyonai__IdealMHD.jsonl.gz"
         ]
       },
       {
@@ -6083,13 +6027,6 @@
         ]
       },
       {
-        "repo": "lamm-mit/multiscale-fracture-lean",
-        "count": 1,
-        "shards": [
-          "index/repos/lamm-mit__multiscale-fracture-lean.jsonl.gz"
-        ]
-      },
-      {
         "repo": "lanxinge/YesMetaZFC",
         "count": 1,
         "shards": [
@@ -6415,7 +6352,7 @@
   },
   "number-theory": {
     "label": "Number Theory",
-    "formal_files": 342250,
+    "formal_files": 341553,
     "repos": [
       {
         "repo": "michael-haufschild-gib/hgt",
@@ -6825,13 +6762,6 @@
         ]
       },
       {
-        "repo": "QudeLeap/Lean-QuantumAlg",
-        "count": 414,
-        "shards": [
-          "index/repos/QudeLeap__Lean-QuantumAlg.jsonl.gz"
-        ]
-      },
-      {
         "repo": "nil-commits/maynardlean4",
         "count": 411,
         "shards": [
@@ -6907,13 +6837,6 @@
         "count": 265,
         "shards": [
           "index/repos/leanprover-community__mathlib4.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 264,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
         ]
       },
       {
@@ -7738,13 +7661,6 @@
         "count": 18,
         "shards": [
           "index/repos/Corrram__leanify.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "LionSR/QICLean",
-        "count": 18,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
         ]
       },
       {
@@ -9662,13 +9578,6 @@
         ]
       },
       {
-        "repo": "lamm-mit/multiscale-fracture-lean",
-        "count": 1,
-        "shards": [
-          "index/repos/lamm-mit__multiscale-fracture-lean.jsonl.gz"
-        ]
-      },
-      {
         "repo": "leanprover-community/iris-lean",
         "count": 1,
         "shards": [
@@ -9973,7 +9882,7 @@
   },
   "probability-statistics": {
     "label": "Probability & Statistics",
-    "formal_files": 66726,
+    "formal_files": 66036,
     "repos": [
       {
         "repo": "leobon12/lean-formalizations",
@@ -10127,13 +10036,6 @@
           "index/repos/nickgou-nuke__info-geometry-lean__part01.jsonl.gz",
           "index/repos/nickgou-nuke__info-geometry-lean__part02.jsonl.gz",
           "index/repos/nickgou-nuke__info-geometry-lean__part03.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 566,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
         ]
       },
       {
@@ -10343,13 +10245,6 @@
         "count": 106,
         "shards": [
           "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "LionSR/QICLean",
-        "count": 103,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
         ]
       },
       {
@@ -10866,13 +10761,6 @@
         ]
       },
       {
-        "repo": "lanyonai/AdvectionDiffusion",
-        "count": 14,
-        "shards": [
-          "index/repos/lanyonai__AdvectionDiffusion.jsonl.gz"
-        ]
-      },
-      {
         "repo": "mbrcic/ai-safety-formalization-atlas",
         "count": 14,
         "shards": [
@@ -11263,13 +11151,6 @@
         "count": 5,
         "shards": [
           "index/repos/ChironTheCentaur__rh-lab-rh-criteria.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "DakeBU/QuantumComputinglib-QuantumComputingBench",
-        "count": 5,
-        "shards": [
-          "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
         ]
       },
       {
@@ -11971,13 +11852,6 @@
         ]
       },
       {
-        "repo": "QudeLeap/Lean-QuantumAlg",
-        "count": 1,
-        "shards": [
-          "index/repos/QudeLeap__Lean-QuantumAlg.jsonl.gz"
-        ]
-      },
-      {
         "repo": "RemyDegenne/CLT",
         "count": 1,
         "shards": [
@@ -12258,13 +12132,6 @@
         ]
       },
       {
-        "repo": "qedia/quantum-formal-verification",
-        "count": 1,
-        "shards": [
-          "index/repos/qedia__quantum-formal-verification.jsonl.gz"
-        ]
-      },
-      {
         "repo": "roigecode/formal-quant",
         "count": 1,
         "shards": [
@@ -12387,7 +12254,7 @@
   },
   "combinatorics": {
     "label": "Combinatorics & Graph Theory",
-    "formal_files": 207869,
+    "formal_files": 206420,
     "repos": [
       {
         "repo": "lefttosolve2/open-math-agents",
@@ -12628,13 +12495,6 @@
         ]
       },
       {
-        "repo": "lamm-mit/multiscale-fracture-lean",
-        "count": 1058,
-        "shards": [
-          "index/repos/lamm-mit__multiscale-fracture-lean.jsonl.gz"
-        ]
-      },
-      {
         "repo": "kim-em/hex-dev",
         "count": 959,
         "shards": [
@@ -12802,13 +12662,6 @@
         "count": 344,
         "shards": [
           "index/repos/jtraverso__lovasz-theta.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 343,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
         ]
       },
       {
@@ -13316,13 +13169,6 @@
         "count": 45,
         "shards": [
           "index/repos/Jiyuan-Tan__CausalSmith.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "LionSR/QICLean",
-        "count": 45,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
         ]
       },
       {
@@ -15014,13 +14860,6 @@
         ]
       },
       {
-        "repo": "qedia/quantum-formal-verification",
-        "count": 2,
-        "shards": [
-          "index/repos/qedia__quantum-formal-verification.jsonl.gz"
-        ]
-      },
-      {
         "repo": "raidwaleed/wowii-310",
         "count": 2,
         "shards": [
@@ -15195,13 +15034,6 @@
         "count": 1,
         "shards": [
           "index/repos/DICTOR-Master__goldberg-revisited-lean.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "DakeBU/QuantumComputinglib-QuantumComputingBench",
-        "count": 1,
-        "shards": [
-          "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
         ]
       },
       {
@@ -15762,7 +15594,7 @@
   },
   "geometry-topology": {
     "label": "Geometry & Topology",
-    "formal_files": 103401,
+    "formal_files": 103171,
     "repos": [
       {
         "repo": "qinz1yang/differential-geometry",
@@ -16156,13 +15988,6 @@
         ]
       },
       {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 199,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
-        ]
-      },
-      {
         "repo": "FloatingPragma/observer-patch-holography",
         "count": 181,
         "shards": [
@@ -16436,13 +16261,6 @@
         "count": 31,
         "shards": [
           "index/repos/LeanMachineLearning__LMLExplore.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "LionSR/QICLean",
-        "count": 31,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
         ]
       },
       {
@@ -17967,7 +17785,7 @@
   },
   "algebraic-geometry": {
     "label": "Algebraic Geometry & Commutative Algebra",
-    "formal_files": 209808,
+    "formal_files": 209803,
     "repos": [
       {
         "repo": "CocoSgt/riemann-hypothesis-lean",
@@ -18645,13 +18463,6 @@
         ]
       },
       {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 5,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
-        ]
-      },
-      {
         "repo": "1337isnot1337/solved-conjectures",
         "count": 4,
         "shards": [
@@ -19110,7 +18921,7 @@
   },
   "linear-representation": {
     "label": "Linear Algebra & Representation Theory",
-    "formal_files": 76660,
+    "formal_files": 75658,
     "repos": [
       {
         "repo": "Qiuzhen-CFSG/CFSG",
@@ -19258,13 +19069,6 @@
         "count": 893,
         "shards": [
           "index/repos/macgregor-sudo__albert-sequential-measurements.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 864,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
         ]
       },
       {
@@ -19526,13 +19330,6 @@
         ]
       },
       {
-        "repo": "LionSR/QICLean",
-        "count": 91,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
-        ]
-      },
-      {
         "repo": "AxiomMath/CFSGCorollary",
         "count": 87,
         "shards": [
@@ -19684,13 +19481,6 @@
         "count": 44,
         "shards": [
           "index/repos/CloK-Lab__OpenGA.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "DakeBU/QuantumComputinglib-QuantumComputingBench",
-        "count": 44,
-        "shards": [
-          "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
         ]
       },
       {
@@ -20789,13 +20579,6 @@
         ]
       },
       {
-        "repo": "Timeroot/Lean-QuantumInfo",
-        "count": 2,
-        "shards": [
-          "index/repos/Timeroot__Lean-QuantumInfo.jsonl.gz"
-        ]
-      },
-      {
         "repo": "VTrelat/BEer",
         "count": 2,
         "shards": [
@@ -21122,13 +20905,6 @@
         "count": 1,
         "shards": [
           "index/repos/QECLean__QECLean.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "QudeLeap/Lean-QuantumAlg",
-        "count": 1,
-        "shards": [
-          "index/repos/QudeLeap__Lean-QuantumAlg.jsonl.gz"
         ]
       },
       {
@@ -21566,7 +21342,7 @@
   },
   "category-theory": {
     "label": "Category Theory & Homological Algebra",
-    "formal_files": 42123,
+    "formal_files": 41953,
     "repos": [
       {
         "repo": "nickgou-nuke/info-geometry-lean",
@@ -21716,13 +21492,6 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 170,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
         ]
       },
       {
@@ -22783,7 +22552,7 @@
   },
   "logic-foundations": {
     "label": "Logic, Set Theory & Model Theory",
-    "formal_files": 27837,
+    "formal_files": 27722,
     "repos": [
       {
         "repo": "hiloopai/silmaril-lean",
@@ -22956,13 +22725,6 @@
         "count": 118,
         "shards": [
           "index/repos/eunomia-bpf__bpf-benchmark.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "qedia/quantum-formal-verification",
-        "count": 107,
-        "shards": [
-          "index/repos/qedia__quantum-formal-verification.jsonl.gz"
         ]
       },
       {
@@ -23395,13 +23157,6 @@
         "shards": [
           "index/repos/CBirkbeck__resolutionOfSingularities__part01.jsonl.gz",
           "index/repos/CBirkbeck__resolutionOfSingularities__part02.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 8,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
         ]
       },
       {
@@ -24357,9 +24112,75 @@
       }
     ]
   },
+  "materials-science-mechanics": {
+    "label": "Materials Science & Mechanics",
+    "formal_files": 1706,
+    "repos": [
+      {
+        "repo": "lamm-mit/multiscale-fracture-lean",
+        "count": 1074,
+        "shards": [
+          "index/repos/lamm-mit__multiscale-fracture-lean.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "facebookresearch/atlas-lean",
+        "count": 547,
+        "shards": [
+          "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
+          "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
+          "index/repos/facebookresearch__atlas-lean__part03.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "openai/math",
+        "count": 42,
+        "shards": [
+          "index/repos/openai__math__part01.jsonl.gz",
+          "index/repos/openai__math__part02.jsonl.gz",
+          "index/repos/openai__math__part03.jsonl.gz",
+          "index/repos/openai__math__part04.jsonl.gz",
+          "index/repos/openai__math__part05.jsonl.gz",
+          "index/repos/openai__math__part06.jsonl.gz",
+          "index/repos/openai__math__part07.jsonl.gz",
+          "index/repos/openai__math__part08.jsonl.gz",
+          "index/repos/openai__math__part09.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover-community/physlib",
+        "count": 16,
+        "shards": [
+          "index/repos/leanprover-community__physlib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "google-deepmind/formal-papers",
+        "count": 14,
+        "shards": [
+          "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
+          "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "lamm-mit/FormalGen",
+        "count": 9,
+        "shards": [
+          "index/repos/lamm-mit__FormalGen.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "lamm-mit/Principia",
+        "count": 4,
+        "shards": [
+          "index/repos/lamm-mit__Principia.jsonl.gz"
+        ]
+      }
+    ]
+  },
   "measure-dynamics": {
     "label": "Measure Theory & Dynamical Systems",
-    "formal_files": 27310,
+    "formal_files": 27167,
     "repos": [
       {
         "repo": "mahdi-jfri/MinCostFlowAlmostLinear",
@@ -24581,13 +24402,6 @@
         ]
       },
       {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 113,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
-        ]
-      },
-      {
         "repo": "AnandGokhale/ControlLib",
         "count": 111,
         "shards": [
@@ -24802,13 +24616,6 @@
         "count": 32,
         "shards": [
           "index/repos/sam-xif__ruby-lean.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "LionSR/QICLean",
-        "count": 29,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
         ]
       },
       {
@@ -26157,13 +25964,6 @@
         ]
       },
       {
-        "repo": "qedia/quantum-formal-verification",
-        "count": 1,
-        "shards": [
-          "index/repos/qedia__quantum-formal-verification.jsonl.gz"
-        ]
-      },
-      {
         "repo": "reaganm99/China-Local-Law-in-Lean",
         "count": 1,
         "shards": [
@@ -26260,7 +26060,7 @@
   },
   "optimization-numerical": {
     "label": "Optimization & Numerical Analysis",
-    "formal_files": 32949,
+    "formal_files": 32470,
     "repos": [
       {
         "repo": "eunomia-bpf/bpf-benchmark",
@@ -26426,13 +26226,6 @@
           "index/repos/grwtsk__math__part02.jsonl.gz",
           "index/repos/grwtsk__math__part03.jsonl.gz",
           "index/repos/grwtsk__math__part04.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 389,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
         ]
       },
       {
@@ -26687,13 +26480,6 @@
         ]
       },
       {
-        "repo": "LionSR/QICLean",
-        "count": 56,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
-        ]
-      },
-      {
         "repo": "LeanMachineLearning/LMLExplore",
         "count": 55,
         "shards": [
@@ -26939,13 +26725,6 @@
         "count": 22,
         "shards": [
           "index/repos/google-deepmind__formal-papers-2017.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "lanyonai/BurgersEquation",
-        "count": 21,
-        "shards": [
-          "index/repos/lanyonai__BurgersEquation.jsonl.gz"
         ]
       },
       {
@@ -27337,13 +27116,6 @@
         ]
       },
       {
-        "repo": "lanyonai/AdvectionDiffusion",
-        "count": 7,
-        "shards": [
-          "index/repos/lanyonai__AdvectionDiffusion.jsonl.gz"
-        ]
-      },
-      {
         "repo": "madvorak/duality",
         "count": 7,
         "shards": [
@@ -27383,13 +27155,6 @@
         "count": 6,
         "shards": [
           "index/repos/kanicoro0__triangle-square-dissection.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "lanyonai/CompressibleEuler",
-        "count": 6,
-        "shards": [
-          "index/repos/lanyonai__CompressibleEuler.jsonl.gz"
         ]
       },
       {
@@ -28358,7 +28123,7 @@
   },
   "information-game-theory": {
     "label": "Information Theory & Game Theory",
-    "formal_files": 17164,
+    "formal_files": 16454,
     "repos": [
       {
         "repo": "AxiomMath/CFSG",
@@ -28407,13 +28172,6 @@
         "count": 807,
         "shards": [
           "index/repos/elazarg__GameTheory.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "LionSR/QICLean",
-        "count": 555,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
         ]
       },
       {
@@ -28567,13 +28325,6 @@
         "count": 163,
         "shards": [
           "index/repos/leanprover-community__NNG4.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 153,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
         ]
       },
       {
@@ -29831,13 +29582,6 @@
         ]
       },
       {
-        "repo": "Easyoakland/HDLean",
-        "count": 1,
-        "shards": [
-          "index/repos/Easyoakland__HDLean.jsonl.gz"
-        ]
-      },
-      {
         "repo": "ImperialCollegeLondon/M40001_lean",
         "count": 1,
         "shards": [
@@ -29919,13 +29663,6 @@
         "count": 1,
         "shards": [
           "index/repos/Sun16z__erdos789.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "Timeroot/Lean-QuantumInfo",
-        "count": 1,
-        "shards": [
-          "index/repos/Timeroot__Lean-QuantumInfo.jsonl.gz"
         ]
       },
       {
@@ -30206,7 +29943,7 @@
   },
   "computer-science-verification": {
     "label": "Computer Science, Complexity & Verification",
-    "formal_files": 277160,
+    "formal_files": 275356,
     "repos": [
       {
         "repo": "VladimirReshetnikov/ProveIt",
@@ -30351,13 +30088,6 @@
         "count": 1760,
         "shards": [
           "index/repos/MilesCranmer__julia-in-lean.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "QudeLeap/Lean-QuantumAlg",
-        "count": 1664,
-        "shards": [
-          "index/repos/QudeLeap__Lean-QuantumAlg.jsonl.gz"
         ]
       },
       {
@@ -30883,13 +30613,6 @@
         "count": 116,
         "shards": [
           "index/repos/benbrastmckie__BimodalLogic.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 114,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
         ]
       },
       {
@@ -31895,13 +31618,6 @@
         ]
       },
       {
-        "repo": "LionSR/QICLean",
-        "count": 10,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
-        ]
-      },
-      {
         "repo": "Sounio-lang/sounio",
         "count": 10,
         "shards": [
@@ -32083,20 +31799,6 @@
         "count": 7,
         "shards": [
           "index/repos/Catenaris-Labs__deepseek-harness-proof.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "DakeBU/QuantumComputinglib-QuantumComputingBench",
-        "count": 7,
-        "shards": [
-          "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "Easyoakland/HDLean",
-        "count": 7,
-        "shards": [
-          "index/repos/Easyoakland__HDLean.jsonl.gz"
         ]
       },
       {
@@ -33003,13 +32705,6 @@
         ]
       },
       {
-        "repo": "Timeroot/Lean-QuantumInfo",
-        "count": 1,
-        "shards": [
-          "index/repos/Timeroot__Lean-QuantumInfo.jsonl.gz"
-        ]
-      },
-      {
         "repo": "VanGogh7777/c173-lean",
         "count": 1,
         "shards": [
@@ -33402,13 +33097,6 @@
         ]
       },
       {
-        "repo": "qedia/quantum-formal-verification",
-        "count": 1,
-        "shards": [
-          "index/repos/qedia__quantum-formal-verification.jsonl.gz"
-        ]
-      },
-      {
         "repo": "reaganm99/China-Local-Law-in-Lean",
         "count": 1,
         "shards": [
@@ -33547,7 +33235,7 @@
   },
   "theoretical-physics-quantum-gravity": {
     "label": "Theoretical Physics & Quantum Gravity",
-    "formal_files": 100054,
+    "formal_files": 84834,
     "repos": [
       {
         "repo": "math-proof/lemma",
@@ -33556,13 +33244,6 @@
           "index/repos/math-proof__lemma__part01.jsonl.gz",
           "index/repos/math-proof__lemma__part02.jsonl.gz",
           "index/repos/math-proof__lemma__part03.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 9966,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
         ]
       },
       {
@@ -33597,13 +33278,6 @@
         ]
       },
       {
-        "repo": "QudeLeap/Lean-QuantumAlg",
-        "count": 3725,
-        "shards": [
-          "index/repos/QudeLeap__Lean-QuantumAlg.jsonl.gz"
-        ]
-      },
-      {
         "repo": "nickgou-nuke/info-geometry-lean",
         "count": 3244,
         "shards": [
@@ -33628,19 +33302,19 @@
         ]
       },
       {
-        "repo": "facebookresearch/atlas-lean",
-        "count": 2316,
-        "shards": [
-          "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
-          "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
-          "index/repos/facebookresearch__atlas-lean__part03.jsonl.gz"
-        ]
-      },
-      {
         "repo": "Pauli-Group/Hegemon",
         "count": 2252,
         "shards": [
           "index/repos/Pauli-Group__Hegemon.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "facebookresearch/atlas-lean",
+        "count": 1791,
+        "shards": [
+          "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
+          "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
+          "index/repos/facebookresearch__atlas-lean__part03.jsonl.gz"
         ]
       },
       {
@@ -33676,7 +33350,7 @@
       },
       {
         "repo": "leanprover-community/physlib",
-        "count": 934,
+        "count": 918,
         "shards": [
           "index/repos/leanprover-community__physlib.jsonl.gz"
         ]
@@ -33745,13 +33419,6 @@
         ]
       },
       {
-        "repo": "Timeroot/Lean-QuantumInfo",
-        "count": 386,
-        "shards": [
-          "index/repos/Timeroot__Lean-QuantumInfo.jsonl.gz"
-        ]
-      },
-      {
         "repo": "google-deepmind/formal-papers-2024",
         "count": 384,
         "shards": [
@@ -33815,13 +33482,6 @@
         ]
       },
       {
-        "repo": "LionSR/QICLean",
-        "count": 300,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
-        ]
-      },
-      {
         "repo": "benblackthorn/formalizations",
         "count": 283,
         "shards": [
@@ -33872,13 +33532,6 @@
         ]
       },
       {
-        "repo": "DakeBU/QuantumComputinglib-QuantumComputingBench",
-        "count": 161,
-        "shards": [
-          "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
-        ]
-      },
-      {
         "repo": "jaalonso/Calculemus2",
         "count": 156,
         "shards": [
@@ -33924,13 +33577,6 @@
           "index/repos/AxiomMath__CFSG__part08.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part09.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part10.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "Hayata-Yamasaki-Group/lean-quantum",
-        "count": 106,
-        "shards": [
-          "index/repos/Hayata-Yamasaki-Group__lean-quantum.jsonl.gz"
         ]
       },
       {
@@ -34196,13 +33842,6 @@
         ]
       },
       {
-        "repo": "duckki/quantum-computing-lean",
-        "count": 21,
-        "shards": [
-          "index/repos/duckki__quantum-computing-lean.jsonl.gz"
-        ]
-      },
-      {
         "repo": "mrdouglasny/lgt",
         "count": 21,
         "shards": [
@@ -34347,13 +33986,6 @@
         "count": 13,
         "shards": [
           "index/repos/mathdiscoveries__lovasz-vt-hamiltonian.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "qedia/quantum-formal-verification",
-        "count": 13,
-        "shards": [
-          "index/repos/qedia__quantum-formal-verification.jsonl.gz"
         ]
       },
       {
@@ -34518,13 +34150,6 @@
         ]
       },
       {
-        "repo": "Maokami/vqc_in_lean",
-        "count": 7,
-        "shards": [
-          "index/repos/Maokami__vqc_in_lean.jsonl.gz"
-        ]
-      },
-      {
         "repo": "Shreyas4991/Algolean",
         "count": 7,
         "shards": [
@@ -34620,6 +34245,13 @@
         "count": 6,
         "shards": [
           "index/repos/lanyonai__GeneralRelativisticMaxwell.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "lanyonai/IdealMHD",
+        "count": 6,
+        "shards": [
+          "index/repos/lanyonai__IdealMHD.jsonl.gz"
         ]
       },
       {
@@ -35958,7 +35590,7 @@
   },
   "formalized-papers-general": {
     "label": "Formalized Research Papers (General / Multi-Domain)",
-    "formal_files": 622025,
+    "formal_files": 621936,
     "repos": [
       {
         "repo": "AxiomMath/LeanEval-solutions",
@@ -36106,7 +35738,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 6635,
+        "count": 6613,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -37844,13 +37476,6 @@
         ]
       },
       {
-        "repo": "qedia/quantum-formal-verification",
-        "count": 44,
-        "shards": [
-          "index/repos/qedia__quantum-formal-verification.jsonl.gz"
-        ]
-      },
-      {
         "repo": "sdiehl/zero-to-qed",
         "count": 44,
         "shards": [
@@ -39076,13 +38701,6 @@
         ]
       },
       {
-        "repo": "Easyoakland/HDLean",
-        "count": 13,
-        "shards": [
-          "index/repos/Easyoakland__HDLean.jsonl.gz"
-        ]
-      },
-      {
         "repo": "Seasawher/mk-exercise",
         "count": 13,
         "shards": [
@@ -39916,13 +39534,6 @@
         ]
       },
       {
-        "repo": "Timeroot/Lean-QuantumInfo",
-        "count": 5,
-        "shards": [
-          "index/repos/Timeroot__Lean-QuantumInfo.jsonl.gz"
-        ]
-      },
-      {
         "repo": "WenVil/bridge-and-torch-generalizations",
         "count": 5,
         "shards": [
@@ -40124,13 +39735,6 @@
         "count": 4,
         "shards": [
           "index/repos/google-deepmind__miniF2F.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "lamm-mit/FormalGen",
-        "count": 4,
-        "shards": [
-          "index/repos/lamm-mit__FormalGen.jsonl.gz"
         ]
       },
       {
@@ -40565,13 +40169,6 @@
         ]
       },
       {
-        "repo": "DakeBU/QuantumComputinglib-QuantumComputingBench",
-        "count": 1,
-        "shards": [
-          "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
-        ]
-      },
-      {
         "repo": "Mnehmos/llm-driven-proof-search",
         "count": 1,
         "shards": [
@@ -40905,11 +40502,11 @@
   },
   "tactics-meta-infrastructure": {
     "label": "Tactics, Meta-Programming & Core Infrastructure",
-    "formal_files": 690131,
+    "formal_files": 689756,
     "repos": [
       {
         "repo": "openai/math",
-        "count": 211642,
+        "count": 211600,
         "shards": [
           "index/repos/openai__math__part01.jsonl.gz",
           "index/repos/openai__math__part02.jsonl.gz",
@@ -41496,13 +41093,6 @@
         "count": 289,
         "shards": [
           "index/repos/spicylemonade__c-hd-proof.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "QudeLeap/Lean-QuantumAlg",
-        "count": 284,
-        "shards": [
-          "index/repos/QudeLeap__Lean-QuantumAlg.jsonl.gz"
         ]
       },
       {
@@ -42452,13 +42042,6 @@
         "count": 31,
         "shards": [
           "index/repos/david44hello__paper_mps-horseshoe-conjecture.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "inQWIRE/LeanQuantum",
-        "count": 31,
-        "shards": [
-          "index/repos/inQWIRE__LeanQuantum.jsonl.gz"
         ]
       },
       {
@@ -43822,13 +43405,6 @@
         ]
       },
       {
-        "repo": "lamm-mit/FormalGen",
-        "count": 5,
-        "shards": [
-          "index/repos/lamm-mit__FormalGen.jsonl.gz"
-        ]
-      },
-      {
         "repo": "leanprover-community/ProofWidgets4",
         "count": 5,
         "shards": [
@@ -43955,13 +43531,6 @@
         ]
       },
       {
-        "repo": "Timeroot/Lean-QuantumInfo",
-        "count": 4,
-        "shards": [
-          "index/repos/Timeroot__Lean-QuantumInfo.jsonl.gz"
-        ]
-      },
-      {
         "repo": "cleverlang/cleverlang",
         "count": 4,
         "shards": [
@@ -44029,13 +43598,6 @@
         "count": 4,
         "shards": [
           "index/repos/lambdaclass__truth_research.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "lamm-mit/Principia",
-        "count": 4,
-        "shards": [
-          "index/repos/lamm-mit__Principia.jsonl.gz"
         ]
       },
       {
@@ -44228,13 +43790,6 @@
         ]
       },
       {
-        "repo": "LionSR/QICLean",
-        "count": 2,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
-        ]
-      },
-      {
         "repo": "LionSR/TNLean",
         "count": 2,
         "shards": [
@@ -44424,13 +43979,6 @@
         ]
       },
       {
-        "repo": "qedia/quantum-formal-verification",
-        "count": 2,
-        "shards": [
-          "index/repos/qedia__quantum-formal-verification.jsonl.gz"
-        ]
-      },
-      {
         "repo": "siddhartha-gadgil/Polylean",
         "count": 2,
         "shards": [
@@ -44491,13 +44039,6 @@
         "count": 1,
         "shards": [
           "index/repos/Beneficial-AI-Foundation__PostQuantumeXtendedDiffieHellman-model.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "DakeBU/QuantumComputinglib-QuantumComputingBench",
-        "count": 1,
-        "shards": [
-          "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
         ]
       },
       {
@@ -44767,7 +44308,7 @@
   },
   "tensors-ml-gpu": {
     "label": "Tensors, GPU Kernels & Verified ML",
-    "formal_files": 96360,
+    "formal_files": 96199,
     "repos": [
       {
         "repo": "AxiomMath/CFSG",
@@ -45116,13 +44657,6 @@
         "count": 130,
         "shards": [
           "index/repos/lean-dojo__FloatLib.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 127,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
         ]
       },
       {
@@ -45556,13 +45090,6 @@
         ]
       },
       {
-        "repo": "DakeBU/QuantumComputinglib-QuantumComputingBench",
-        "count": 17,
-        "shards": [
-          "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
-        ]
-      },
-      {
         "repo": "emberian/dregg",
         "count": 17,
         "shards": [
@@ -45728,13 +45255,6 @@
         "count": 12,
         "shards": [
           "index/repos/roigecode__formal-quant.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "LionSR/QICLean",
-        "count": 11,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
         ]
       },
       {
@@ -45973,13 +45493,6 @@
         "count": 6,
         "shards": [
           "index/repos/kongtou20070406__proofline.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "lamm-mit/multiscale-fracture-lean",
-        "count": 6,
-        "shards": [
-          "index/repos/lamm-mit__multiscale-fracture-lean.jsonl.gz"
         ]
       },
       {
@@ -47173,7 +46686,7 @@
   },
   "hardware-circuits-zk": {
     "label": "Hardware, Circuit Design & ZK Systems",
-    "formal_files": 26540,
+    "formal_files": 26045,
     "repos": [
       {
         "repo": "SlopDotCash/proximityprize",
@@ -47290,24 +46803,10 @@
         ]
       },
       {
-        "repo": "LionSR/QICLean",
-        "count": 266,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
-        ]
-      },
-      {
         "repo": "blueshift-gg/xark",
         "count": 256,
         "shards": [
           "index/repos/blueshift-gg__xark.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 232,
-        "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
         ]
       },
       {
@@ -47590,6 +47089,13 @@
         ]
       },
       {
+        "repo": "Easyoakland/HDLean",
+        "count": 29,
+        "shards": [
+          "index/repos/Easyoakland__HDLean.jsonl.gz"
+        ]
+      },
+      {
         "repo": "Koukyosyumei/Runwai",
         "count": 29,
         "shards": [
@@ -47734,13 +47240,6 @@
         "count": 17,
         "shards": [
           "index/repos/Pauli-Group__Hegemon.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "QudeLeap/Lean-QuantumAlg",
-        "count": 17,
-        "shards": [
-          "index/repos/QudeLeap__Lean-QuantumAlg.jsonl.gz"
         ]
       },
       {
@@ -47973,13 +47472,6 @@
         "shards": [
           "index/repos/CBirkbeck__resolutionOfSingularities__part01.jsonl.gz",
           "index/repos/CBirkbeck__resolutionOfSingularities__part02.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "Easyoakland/HDLean",
-        "count": 8,
-        "shards": [
-          "index/repos/Easyoakland__HDLean.jsonl.gz"
         ]
       },
       {
@@ -48471,13 +47963,6 @@
         ]
       },
       {
-        "repo": "DakeBU/QuantumComputinglib-QuantumComputingBench",
-        "count": 1,
-        "shards": [
-          "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
-        ]
-      },
-      {
         "repo": "FloatingPragma/observer-patch-holography",
         "count": 1,
         "shards": [
@@ -48796,8 +48281,29 @@
   },
   "quantum-computation-info": {
     "label": "Quantum Computing, Information & Error Correction",
-    "formal_files": 6437,
+    "formal_files": 30637,
     "repos": [
+      {
+        "repo": "quantum-atlas-ai/qatlib",
+        "count": 14919,
+        "shards": [
+          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "QudeLeap/Lean-QuantumAlg",
+        "count": 6307,
+        "shards": [
+          "index/repos/QudeLeap__Lean-QuantumAlg.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "LionSR/QICLean",
+        "count": 2481,
+        "shards": [
+          "index/repos/LionSR__QICLean.jsonl.gz"
+        ]
+      },
       {
         "repo": "CocoSgt/riemann-hypothesis-lean",
         "count": 1562,
@@ -48823,6 +48329,13 @@
         ]
       },
       {
+        "repo": "DakeBU/QuantumComputinglib-QuantumComputingBench",
+        "count": 507,
+        "shards": [
+          "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
+        ]
+      },
+      {
         "repo": "michael-haufschild-gib/hgt",
         "count": 469,
         "shards": [
@@ -48832,10 +48345,10 @@
         ]
       },
       {
-        "repo": "quantum-atlas-ai/qatlib",
-        "count": 431,
+        "repo": "Timeroot/Lean-QuantumInfo",
+        "count": 410,
         "shards": [
-          "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
+          "index/repos/Timeroot__Lean-QuantumInfo.jsonl.gz"
         ]
       },
       {
@@ -48846,6 +48359,13 @@
           "index/repos/LeanPool__lean-pool__part02.jsonl.gz",
           "index/repos/LeanPool__lean-pool__part03.jsonl.gz",
           "index/repos/LeanPool__lean-pool__part04.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "qedia/quantum-formal-verification",
+        "count": 256,
+        "shards": [
+          "index/repos/qedia__quantum-formal-verification.jsonl.gz"
         ]
       },
       {
@@ -48862,13 +48382,6 @@
           "index/repos/anthropics__fermats-last-theorem__part01.jsonl.gz",
           "index/repos/anthropics__fermats-last-theorem__part02.jsonl.gz",
           "index/repos/anthropics__fermats-last-theorem__part03.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "LionSR/QICLean",
-        "count": 192,
-        "shards": [
-          "index/repos/LionSR__QICLean.jsonl.gz"
         ]
       },
       {
@@ -48909,13 +48422,6 @@
         ]
       },
       {
-        "repo": "DakeBU/QuantumComputinglib-QuantumComputingBench",
-        "count": 134,
-        "shards": [
-          "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
-        ]
-      },
-      {
         "repo": "math-yiluo/Langlands-lib",
         "count": 111,
         "shards": [
@@ -48924,6 +48430,13 @@
           "index/repos/math-yiluo__Langlands-lib__part03.jsonl.gz",
           "index/repos/math-yiluo__Langlands-lib__part04.jsonl.gz",
           "index/repos/math-yiluo__Langlands-lib__part05.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Hayata-Yamasaki-Group/lean-quantum",
+        "count": 109,
+        "shards": [
+          "index/repos/Hayata-Yamasaki-Group__lean-quantum.jsonl.gz"
         ]
       },
       {
@@ -48973,13 +48486,6 @@
         "shards": [
           "index/repos/google-deepmind__formal-papers-2024__part01.jsonl.gz",
           "index/repos/google-deepmind__formal-papers-2024__part02.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "qedia/quantum-formal-verification",
-        "count": 78,
-        "shards": [
-          "index/repos/qedia__quantum-formal-verification.jsonl.gz"
         ]
       },
       {
@@ -49053,6 +48559,13 @@
         ]
       },
       {
+        "repo": "inQWIRE/LeanQuantum",
+        "count": 31,
+        "shards": [
+          "index/repos/inQWIRE__LeanQuantum.jsonl.gz"
+        ]
+      },
+      {
         "repo": "Alektronnik/Quantum4Lean",
         "count": 25,
         "shards": [
@@ -49076,6 +48589,13 @@
           "index/repos/lefttosolve2__open-math-agents__part04.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part06.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "duckki/quantum-computing-lean",
+        "count": 21,
+        "shards": [
+          "index/repos/duckki__quantum-computing-lean.jsonl.gz"
         ]
       },
       {
@@ -49114,13 +48634,6 @@
         ]
       },
       {
-        "repo": "Timeroot/Lean-QuantumInfo",
-        "count": 11,
-        "shards": [
-          "index/repos/Timeroot__Lean-QuantumInfo.jsonl.gz"
-        ]
-      },
-      {
         "repo": "google-deepmind/formal-papers-2020",
         "count": 11,
         "shards": [
@@ -49155,6 +48668,13 @@
         "count": 8,
         "shards": [
           "index/repos/MColbrook__kiselev-last-simon-conjecture-lean.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Maokami/vqc_in_lean",
+        "count": 8,
+        "shards": [
+          "index/repos/Maokami__vqc_in_lean.jsonl.gz"
         ]
       },
       {
@@ -49310,13 +48830,6 @@
         ]
       },
       {
-        "repo": "Hayata-Yamasaki-Group/lean-quantum",
-        "count": 2,
-        "shards": [
-          "index/repos/Hayata-Yamasaki-Group__lean-quantum.jsonl.gz"
-        ]
-      },
-      {
         "repo": "QECLean/bb-distance-lean",
         "count": 2,
         "shards": [
@@ -49398,13 +48911,6 @@
         "count": 1,
         "shards": [
           "index/repos/ImperialCollegeLondon__group-theory-game.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "Maokami/vqc_in_lean",
-        "count": 1,
-        "shards": [
-          "index/repos/Maokami__vqc_in_lean.jsonl.gz"
         ]
       },
       {

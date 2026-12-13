@@ -223,7 +223,7 @@ def _render_llms_txt(
         "- [OpenAPI 3.1 Specification (Typed Schemas)](https://api.gigalean.org/api/openapi.json): Full machine-readable schemas for all REST, submission, and MCP endpoints",
         "- `GET https://api.gigalean.org/api/v1/health`: Service health check and MCP endpoint metadata",
         "- `GET https://api.gigalean.org/api/v1/stats`: Live corpus totals, domain counts, and sync deltas",
-        "- `GET https://api.gigalean.org/api/v1/domains`: 25 canonical formal proof domains with counts and top repos",
+        f"- `GET https://api.gigalean.org/api/v1/domains`: {len(domains)} formal proof domains with counts and top repositories",
         "- `GET https://api.gigalean.org/api/v1/repos?tier=&domain=&assistant=`: Filterable repository catalog with pinned commit SHAs",
         "- `GET https://api.gigalean.org/api/v1/search?q=<query>&domain=&repo=&assistant=&tier=&limit=25`: Sub-10ms SQLite FTS5 search over all formal modules",
         "- `GET https://api.gigalean.org/api/v1/typesearch?q=<pattern>&repo=&domain=&kind=&include_upstream=true&limit=25`: Type Search — Lean 4 declaration, type-signature & conclusion (`|- ...`, `(?a -> ?b) -> List ?a -> List ?b`, `\"substr\"`) search across GigaLean decl shards + optional live Mathlib4 `.olean` pass-through",

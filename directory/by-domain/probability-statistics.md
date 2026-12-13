@@ -2,8 +2,8 @@
 
 Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.
 
-- **Total Formal Files:** `66,726`
-- **Contributing Repositories:** `335`
+- **Total Formal Files:** `66,036`
+- **Contributing Repositories:** `329`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain probability-statistics`
 
 ## Contributing Repositories
@@ -28,7 +28,7 @@ Stochastic processes, martingales, Markov diffusions, concentration, and statist
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 647 | 30,783 | `07aeb630` |
 | [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 641 | 6,493 | `a7085d88` |
 | [`nickgou-nuke/info-geometry-lean`](../by-repo/nickgou-nuke__info-geometry-lean.md) | 626 | 58,522 | `73513a3e` |
-| [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 566 | 14,919 | `0ae9afde` |
+| [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 565 | 23,885 | `44d59df0` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |

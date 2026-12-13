@@ -2,8 +2,8 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `119,339`
-- **Contributing Repositories:** `353`
+- **Total Formal Files:** `117,888`
+- **Contributing Repositories:** `349`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
 ## Contributing Repositories
@@ -11,7 +11,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 |---|---:|---:|---|
 | [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | 22,166 | 24,452 | `22ceb7f5` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 11,227 | 69,129 | `5979d7ef` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,698 | 43,527 | `6fbdced1` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,684 | 43,527 | `6fbdced1` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 8,638 | 88,781 | `840543b0` |
 | [`lean-dojo/PDEAtlas`](../by-repo/lean-dojo__PDEAtlas.md) | 6,676 | 6,939 | `5937d4df` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 6,004 | 175,187 | `7cbf7a0c` |
@@ -33,7 +33,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Analysis` | 23,115 |
+| `Analysis` | 23,101 |
 | `NavierStokes` | 18,618 |
 | `LeanPool` | 8,638 |
 | `PDE` | 6,558 |

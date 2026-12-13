@@ -15,16 +15,16 @@
   "mit_cba_lean_files": 533,
   "megatheorem_decl_files": 193,
   "megatheorem_corollary_files": 244,
-  "domain_count": 26,
-  "index_gz_bytes": 45157565,
-  "repos_index_gz_bytes": 44324478,
-  "papers_index_gz_bytes": 833087,
+  "domain_count": 27,
+  "index_gz_bytes": 45138111,
+  "repos_index_gz_bytes": 44305006,
+  "papers_index_gz_bytes": 833105,
   "upstream_size_kb_lean4": 165344272,
   "upstream_size_kb_all": 178777810,
   "classifier_method_counts": {
-    "keyword": 950453,
-    "namespace": 1257934,
-    "repo_prior": 1502470
+    "keyword": 937194,
+    "namespace": 1254360,
+    "repo_prior": 1519303
   },
   "tier_counts": {
     "mit-cba": {
@@ -39,28 +39,28 @@
       "repositories": 30,
       "formal_files": 221837,
       "upstream_size_kb": 35638714,
-      "index_gz_bytes": 2985132
+      "index_gz_bytes": 2985320
     },
     "formalized-papers": {
       "label": "Formalized Research Papers Archives",
       "repositories": 86,
       "formal_files": 455286,
       "upstream_size_kb": 2584001,
-      "index_gz_bytes": 6582011
+      "index_gz_bytes": 6582040
     },
     "conjectures-blueprints": {
       "label": "Open Conjectures, Domain Libraries & Blueprints",
       "repositories": 76,
       "formal_files": 901520,
       "upstream_size_kb": 25963217,
-      "index_gz_bytes": 9363305
+      "index_gz_bytes": 9363320
     },
     "systems-hardware-physics": {
       "label": "Hardware, Circuits, Tensor/GPU & Applied Physics",
       "repositories": 121,
       "formal_files": 224062,
       "upstream_size_kb": 7461490,
-      "index_gz_bytes": 2057739
+      "index_gz_bytes": 2056780
     },
     "ai-provers": {
       "label": "AI Provers, Autoformalization & Toolchains",
@@ -81,7 +81,7 @@
       "repositories": 1300,
       "formal_files": 1878417,
       "upstream_size_kb": 92357412,
-      "index_gz_bytes": 22966871
+      "index_gz_bytes": 22948126
     }
   },
   "trust_level_counts": {
@@ -121,29 +121,30 @@
     }
   },
   "domain_counts": {
-    "tactics-meta-infrastructure": 690131,
-    "formalized-papers-general": 622025,
-    "algebra": 383665,
-    "number-theory": 342250,
-    "computer-science-verification": 277160,
-    "algebraic-geometry": 209808,
-    "combinatorics": 207869,
+    "tactics-meta-infrastructure": 689756,
+    "formalized-papers-general": 621936,
+    "algebra": 383044,
+    "number-theory": 341553,
+    "computer-science-verification": 275356,
+    "algebraic-geometry": 209803,
+    "combinatorics": 206420,
     "open-conjectures": 120527,
-    "analysis": 119339,
+    "analysis": 117888,
     "law-policy-compliance": 106472,
-    "geometry-topology": 103401,
-    "theoretical-physics-quantum-gravity": 100054,
-    "tensors-ml-gpu": 96360,
-    "linear-representation": 76660,
-    "probability-statistics": 66726,
-    "category-theory": 42123,
-    "optimization-numerical": 32949,
-    "logic-foundations": 27837,
-    "measure-dynamics": 27310,
-    "hardware-circuits-zk": 26540,
-    "information-game-theory": 17164,
+    "geometry-topology": 103171,
+    "tensors-ml-gpu": 96199,
+    "theoretical-physics-quantum-gravity": 84834,
+    "linear-representation": 75658,
+    "probability-statistics": 66036,
+    "category-theory": 41953,
+    "optimization-numerical": 32470,
+    "quantum-computation-info": 30637,
+    "logic-foundations": 27722,
+    "measure-dynamics": 27167,
+    "hardware-circuits-zk": 26045,
+    "information-game-theory": 16454,
     "isabelle-afp": 6930,
-    "quantum-computation-info": 6437,
+    "materials-science-mechanics": 1706,
     "ai-provers-benchmarks": 1055,
     "rocq-mathcomp": 57,
     "metamath-foundations": 8

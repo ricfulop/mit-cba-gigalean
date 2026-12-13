@@ -643,7 +643,7 @@
         "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
         "index/repos/facebookresearch__atlas-lean__part03.jsonl.gz"
       ],
-      "index_gz_bytes": 851964,
+      "index_gz_bytes": 852130,
       "domain_counts": {
         "algebra": 4604,
         "algebraic-geometry": 2940,
@@ -651,12 +651,13 @@
         "category-theory": 1545,
         "combinatorics": 5727,
         "computer-science-verification": 9193,
-        "formalized-papers-general": 6635,
+        "formalized-papers-general": 6613,
         "geometry-topology": 2164,
         "hardware-circuits-zk": 93,
         "information-game-theory": 2250,
         "linear-representation": 1317,
         "logic-foundations": 512,
+        "materials-science-mechanics": 547,
         "measure-dynamics": 1024,
         "number-theory": 7058,
         "optimization-numerical": 226,
@@ -664,12 +665,12 @@
         "quantum-computation-info": 38,
         "tactics-meta-infrastructure": 145,
         "tensors-ml-gpu": 48,
-        "theoretical-physics-quantum-gravity": 2316
+        "theoretical-physics-quantum-gravity": 1791
       },
       "method_counts": {
         "keyword": 3208,
-        "namespace": 45409,
-        "repo_prior": 6635
+        "namespace": 45431,
+        "repo_prior": 6613
       },
       "top_subareas": [
         {
@@ -725,7 +726,7 @@
         {
           "domain": "formalized-papers-general",
           "subarea": "Domains",
-          "count": 1643
+          "count": 1642
         },
         {
           "domain": "algebra",
@@ -735,7 +736,7 @@
         {
           "domain": "formalized-papers-general",
           "subarea": "DomainsTest",
-          "count": 1595
+          "count": 1594
         },
         {
           "domain": "probability-statistics",
@@ -768,11 +769,6 @@
           "count": 1086
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "PhyslibExt",
-          "count": 1079
-        },
-        {
           "domain": "information-game-theory",
           "subarea": "MathlibExt",
           "count": 1012
@@ -788,14 +784,19 @@
           "count": 753
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "PhyslibExtTest",
-          "count": 745
-        },
-        {
           "domain": "formalized-papers-general",
           "subarea": "CSLibExt",
           "count": 725
+        },
+        {
+          "domain": "linear-representation",
+          "subarea": "MathlibExt",
+          "count": 707
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "PhyslibExt",
+          "count": 687
         }
       ],
       "paper_count": 0,
@@ -896,6 +897,14 @@
           "CSLibExt/Logic/DPLLFuelSuffices.lean",
           "CSLibExt/Logic/SLDResolution.lean"
         ],
+        "materials-science-mechanics": [
+          "Domains/MaterialsScience/Quantities/Composition.lean",
+          "DomainsTest/MaterialsScience/Quantities/Composition.lean",
+          "PhyslibExt/CondensedMatter/Bonding/PairPotentials.lean",
+          "PhyslibExt/CondensedMatter/CrystalPacking.lean",
+          "PhyslibExt/CondensedMatter/Crystallography/BravaisLattice.lean",
+          "PhyslibExt/CondensedMatter/Crystallography/CubicPlaneSpacing.lean"
+        ],
         "measure-dynamics": [
           "CSLibExt/Bioinformatics/TranscriptExpression/OffsetFlow.lean",
           "CSLibExt/Logics/DL/EvolutionFlow.lean",
@@ -961,7 +970,19 @@
           "CSLibExt/Bioinformatics/Assembly/DeBruijn.lean"
         ]
       },
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "Domains/MaterialsScience/": "materials-science-mechanics",
+        "DomainsTest/MaterialsScience/": "materials-science-mechanics",
+        "PhyslibExt/CondensedMatter/": "materials-science-mechanics",
+        "PhyslibExt/ContinuumMechanics/": "materials-science-mechanics",
+        "PhyslibExt/Elasticity/": "materials-science-mechanics",
+        "PhyslibExt/Thermodynamics/": "materials-science-mechanics",
+        "PhyslibExtTest/CondensedMatter/": "materials-science-mechanics",
+        "PhyslibExtTest/ContinuumMechanics/": "materials-science-mechanics",
+        "PhyslibExtTest/Elasticity/": "materials-science-mechanics",
+        "PhyslibExtTest/Thermodynamics/": "materials-science-mechanics"
+      }
     },
     {
       "full_name": "google-deepmind/formal-papers",
@@ -996,11 +1017,11 @@
         "index/repos/google-deepmind__formal-papers__part01.jsonl.gz",
         "index/repos/google-deepmind__formal-papers__part02.jsonl.gz"
       ],
-      "index_gz_bytes": 596816,
+      "index_gz_bytes": 596838,
       "domain_counts": {
         "algebra": 4681,
         "algebraic-geometry": 615,
-        "analysis": 9698,
+        "analysis": 9684,
         "category-theory": 407,
         "combinatorics": 7750,
         "computer-science-verification": 629,
@@ -1009,6 +1030,7 @@
         "information-game-theory": 985,
         "linear-representation": 1541,
         "logic-foundations": 982,
+        "materials-science-mechanics": 14,
         "measure-dynamics": 1988,
         "number-theory": 2549,
         "optimization-numerical": 3164,
@@ -1025,7 +1047,7 @@
         {
           "domain": "analysis",
           "subarea": "Analysis",
-          "count": 9698
+          "count": 9684
         },
         {
           "domain": "combinatorics",
@@ -1237,6 +1259,14 @@
           "PaperLib/Logic/AlgebraicLogic/BridgeEDPC.lean",
           "PaperLib/Logic/AlgebraicLogic/BridgeInterpolation.lean"
         ],
+        "materials-science-mechanics": [
+          "PaperLib/Analysis/Elasticity/BiotPoroelasticity.lean",
+          "PaperLib/Analysis/Elasticity/GreenSymbol.lean",
+          "PaperLib/Analysis/Elasticity/HyperelasticPotential.lean",
+          "PaperLib/Analysis/Elasticity/IncompressibleKinematics.lean",
+          "PaperLib/Analysis/Elasticity/IsotropicMonotonicity.lean",
+          "PaperLib/Analysis/Elasticity/IsotropicStrongMonotonicity.lean"
+        ],
         "measure-dynamics": [
           "PaperLib/Dynamics/Algebraic/LaurentPolynomial.lean",
           "PaperLib/Dynamics/Amenable/BanachDensity.lean",
@@ -1286,7 +1316,10 @@
         "implemented_by_or_extern"
       ],
       "integrity_summary": "5 implemented_by/extern/unsafe",
-      "integrity_sample": "scripts/Axioms.lean:L158"
+      "integrity_sample": "scripts/Axioms.lean:L158",
+      "reviewed_domains": {
+        "PaperLib/Analysis/Elasticity/": "materials-science-mechanics"
+      }
     },
     {
       "full_name": "cslib-community/cslib-frontier",
@@ -6175,9 +6208,10 @@
         "index/repos/openai__math__part08.jsonl.gz",
         "index/repos/openai__math__part09.jsonl.gz"
       ],
-      "index_gz_bytes": 2422629,
+      "index_gz_bytes": 2422658,
       "domain_counts": {
-        "tactics-meta-infrastructure": 211642
+        "materials-science-mechanics": 42,
+        "tactics-meta-infrastructure": 211600
       },
       "method_counts": {
         "namespace": 211642
@@ -6186,11 +6220,24 @@
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "lean",
-          "count": 211642
+          "count": 211600
+        },
+        {
+          "domain": "materials-science-mechanics",
+          "subarea": "lean",
+          "count": 42
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
+        "materials-science-mechanics": [
+          "lean/OAI/MathematicalPhysics/Elasticity/Augmented.lean",
+          "lean/OAI/MathematicalPhysics/Elasticity/Basic.lean",
+          "lean/OAI/MathematicalPhysics/Elasticity/Bessel.lean",
+          "lean/OAI/MathematicalPhysics/Elasticity/BoundaryCalculus.lean",
+          "lean/OAI/MathematicalPhysics/Elasticity/BoundaryCharts.lean",
+          "lean/OAI/MathematicalPhysics/Elasticity/BoundaryData.lean"
+        ],
         "tactics-meta-infrastructure": [
           "lean/ComparatorChallenges/AbhyankarSathaye.lean",
           "lean/ComparatorChallenges/AffineBernstein.lean",
@@ -6203,7 +6250,10 @@
       "integrity_status": "clean",
       "integrity_flags": [
         "contains_sorry"
-      ]
+      ],
+      "reviewed_domains": {
+        "lean/OAI/MathematicalPhysics/Elasticity/": "materials-science-mechanics"
+      }
     },
     {
       "full_name": "google-deepmind/formal-papers-2026",
@@ -23375,7 +23425,7 @@
       "shard_files": [
         "index/repos/leanprover-community__physlib.jsonl.gz"
       ],
-      "index_gz_bytes": 26206,
+      "index_gz_bytes": 26221,
       "domain_counts": {
         "algebra": 163,
         "analysis": 38,
@@ -23383,6 +23433,7 @@
         "formalized-papers-general": 4,
         "geometry-topology": 6,
         "linear-representation": 6,
+        "materials-science-mechanics": 16,
         "measure-dynamics": 10,
         "number-theory": 6,
         "optimization-numerical": 1,
@@ -23390,7 +23441,7 @@
         "quantum-computation-info": 81,
         "tactics-meta-infrastructure": 267,
         "tensors-ml-gpu": 9,
-        "theoretical-physics-quantum-gravity": 934
+        "theoretical-physics-quantum-gravity": 918
       },
       "method_counts": {
         "keyword": 577,
@@ -23489,7 +23540,7 @@
           "count": 17
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "materials-science-mechanics",
           "subarea": "CondensedMatter",
           "count": 16
         },
@@ -23567,6 +23618,14 @@
           "PhyslibAlpha/ProbabilisticTheory/JordanOrderUnit/Examples/SpinFactor.lean",
           "PhyslibAlpha/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean"
         ],
+        "materials-science-mechanics": [
+          "Physlib/CondensedMatter/BandTheory/Basic.lean",
+          "Physlib/CondensedMatter/Basic.lean",
+          "Physlib/CondensedMatter/Crystal/Basic.lean",
+          "Physlib/CondensedMatter/Crystal/Bonds.lean",
+          "Physlib/CondensedMatter/Crystal/Bravais/Basic.lean",
+          "Physlib/CondensedMatter/Crystal/Embedding.lean"
+        ],
         "measure-dynamics": [
           "Physlib/FluidDynamics/FluidFlow/Basic.lean",
           "Physlib/FluidDynamics/FluidFlow/Continuity.lean",
@@ -23632,7 +23691,10 @@
         "implemented_by_or_extern"
       ],
       "integrity_summary": "1 implemented_by/extern/unsafe",
-      "integrity_sample": "scripts/lint/required/theorem_lint.lean:L563"
+      "integrity_sample": "scripts/lint/required/theorem_lint.lean:L563",
+      "reviewed_domains": {
+        "Physlib/CondensedMatter/": "materials-science-mechanics"
+      }
     },
     {
       "full_name": "deancureton/MovingSofa",
@@ -36124,7 +36186,7 @@
       "discovery_source": "curated",
       "proof_assistant": "lean4",
       "default_domain": "quantum-computation-info",
-      "primary_domain": "theoretical-physics-quantum-gravity",
+      "primary_domain": "quantum-computation-info",
       "paper_style": null,
       "notes": "Lean 4 library and benchmark for gate-level block-encoding and oracle-construction certificates.",
       "auto_discovered": false,
@@ -36148,41 +36210,33 @@
       "shard_files": [
         "index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz"
       ],
-      "index_gz_bytes": 8522,
+      "index_gz_bytes": 8123,
       "domain_counts": {
-        "algebra": 133,
-        "analysis": 2,
-        "combinatorics": 1,
-        "computer-science-verification": 7,
-        "formalized-papers-general": 1,
-        "hardware-circuits-zk": 1,
-        "linear-representation": 44,
-        "probability-statistics": 5,
-        "quantum-computation-info": 134,
-        "tactics-meta-infrastructure": 1,
-        "tensors-ml-gpu": 17,
-        "theoretical-physics-quantum-gravity": 161
+        "quantum-computation-info": 507
       },
       "method_counts": {
-        "keyword": 371,
-        "namespace": 2,
-        "repo_prior": 134
+        "repo_prior": 507
       },
       "top_subareas": [
         {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "QuantumBlockEncoding",
-          "count": 142
+          "domain": "quantum-computation-info",
+          "subarea": "experiments",
+          "count": 178
         },
         {
-          "domain": "algebra",
-          "subarea": "experiments",
-          "count": 129
+          "domain": "quantum-computation-info",
+          "subarea": "QuantumBlockEncoding",
+          "count": 143
         },
         {
           "domain": "quantum-computation-info",
           "subarea": "ABEISTests",
-          "count": 43
+          "count": 61
+        },
+        {
+          "domain": "quantum-computation-info",
+          "subarea": "reviews",
+          "count": 46
         },
         {
           "domain": "quantum-computation-info",
@@ -36190,157 +36244,33 @@
           "count": 41
         },
         {
-          "domain": "linear-representation",
-          "subarea": "reviews",
-          "count": 32
-        },
-        {
-          "domain": "tensors-ml-gpu",
-          "subarea": "experiments",
-          "count": 15
-        },
-        {
           "domain": "quantum-computation-info",
-          "subarea": "experiments",
+          "subarea": "ABEISBlueprint",
           "count": 14
         },
         {
           "domain": "quantum-computation-info",
-          "subarea": "ABEISBlueprint",
-          "count": 13
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "experiments",
-          "count": 11
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "ABEISTests",
-          "count": 9
-        },
-        {
-          "domain": "quantum-computation-info",
           "subarea": "tools",
-          "count": 8
-        },
-        {
-          "domain": "quantum-computation-info",
-          "subarea": "reviews",
-          "count": 6
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "reviews",
-          "count": 6
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "experiments",
-          "count": 5
+          "count": 13
         },
         {
           "domain": "quantum-computation-info",
           "subarea": "Root",
-          "count": 4
-        },
-        {
-          "domain": "algebra",
-          "subarea": "ABEISTests",
-          "count": 4
+          "count": 5
         },
         {
           "domain": "quantum-computation-info",
           "subarea": "benchmarks",
-          "count": 4
+          "count": 5
         },
         {
-          "domain": "computer-science-verification",
-          "subarea": "tools",
-          "count": 3
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "ABEISTests",
-          "count": 2
-        },
-        {
-          "domain": "analysis",
-          "subarea": "experiments",
-          "count": 2
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "experiments",
-          "count": 2
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "reviews",
-          "count": 2
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "ABEISBlueprint",
-          "count": 1
-        },
-        {
-          "domain": "combinatorics",
-          "subarea": "ABEISTests",
-          "count": 1
-        },
-        {
-          "domain": "hardware-circuits-zk",
-          "subarea": "ABEISTests",
+          "domain": "quantum-computation-info",
+          "subarea": "scripts",
           "count": 1
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "algebra": [
-          "ABEISTests/HermitePolynomial.lean",
-          "ABEISTests/HermitePolynomialPreparation.lean",
-          "ABEISTests/HermitePolynomialResources.lean",
-          "ABEISTests/StoredHermiteStageFields.lean",
-          "experiments/hermite-polynomial/mps/EmitSelectedRyTraces.lean",
-          "experiments/hermite-polynomial/precision/NormalizationStability.lean"
-        ],
-        "analysis": [
-          "experiments/hermite-polynomial/precision/bridge-review-c14/AnalyticDiscriminators.lean",
-          "experiments/hermite-polynomial/precision/saved-stage-interpreter/StageOperatorBound.lean"
-        ],
-        "combinatorics": [
-          "ABEISTests/LatticeRotationTree.lean"
-        ],
-        "computer-science-verification": [
-          "ABEISTests/GrayGivensCompiler.lean",
-          "ABEISTests/TensorTrainLocalCompiler.lean",
-          "reviews/publication/finite-real-tt-physical/decoder-c26/ProbeTensorTrainLocalCompilerV2.lean",
-          "reviews/publication/primitive-compiler-c31/decoder-c31/NativeSignatureProbe.pending.lean",
-          "tools/primitive_compiler_native_profile_v1/Collector.lean",
-          "tools/primitive_compiler_native_profile_v1/pending-drivers/Probe.lean"
-        ],
-        "formalized-papers-general": [
-          "QuantumBlockEncoding/Examples/RobinHeat.lean"
-        ],
-        "hardware-circuits-zk": [
-          "ABEISTests/PrimitiveCircuitPerturbation.lean"
-        ],
-        "linear-representation": [
-          "ABEISBlueprint/Catalog/ExperimentalRobinMatrix.lean",
-          "ABEISTests/ConstructiveTensorTrain.lean",
-          "ABEISTests/MatrixProductChain.lean",
-          "ABEISTests/StoredMatrixProductChain.lean",
-          "ABEISTests/StoredTensorTrain.lean",
-          "ABEISTests/StoredTensorTrainNorm.lean"
-        ],
-        "probability-statistics": [
-          "experiments/uncompute-2610-22367/gaussian-constancy-c230/ConstancyProofChecks.lean",
-          "experiments/uncompute-2610-22367/gaussian-constancy-c230/GaussianConstancyProof.lean",
-          "experiments/uncompute-2610-22367/gaussian-integer-model-c206/GaussianDefinitionChecks.lean",
-          "experiments/uncompute-2610-22367/gaussian-integer-model-c206/GaussianFixedWords.lean",
-          "experiments/uncompute-2610-22367/gaussian-integer-model-c206/GaussianIntegerCore.lean"
-        ],
         "quantum-computation-info": [
           "ABEISBlueprint.lean",
           "ABEISBlueprint/Assembly.lean",
@@ -36348,28 +36278,12 @@
           "ABEISBlueprint/Catalog/AutomationAndMemory.lean",
           "ABEISBlueprint/Catalog/CertifiedCases.lean",
           "ABEISBlueprint/Catalog/ClassicRoutes.lean"
-        ],
-        "tactics-meta-infrastructure": [
-          "benchmarks/quantumcomputingbench/lean/ReferenceChecks.lean"
-        ],
-        "tensors-ml-gpu": [
-          "ABEISTests/StoredHermiteKernelTable.lean",
-          "experiments/basis-kernel/KernelPrimitiveBasisLE.lean",
-          "experiments/hermite-polynomial/precision/piecewise-kernel-assembly-c21/ActualAssembly.lean",
-          "experiments/hermite-polynomial/precision/piecewise-kernel-assembly-c21/ActualCoefficients.lean",
-          "experiments/hermite-polynomial/precision/piecewise-kernel-assembly-c21/ApiChecks.lean",
-          "experiments/hermite-polynomial/precision/piecewise-kernel-assembly-c21/AssemblyConsumerChecks.lean"
-        ],
-        "theoretical-physics-quantum-gravity": [
-          "QuantumBlockEncoding.lean",
-          "QuantumBlockEncoding/AdjacentGivens.lean",
-          "QuantumBlockEncoding/Automation.lean",
-          "QuantumBlockEncoding/AutomationTrace.lean",
-          "QuantumBlockEncoding/BandedSparseAccess.lean",
-          "QuantumBlockEncoding/BandedSparseAccessPrimitive.lean"
         ]
       },
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "full_name": "Verilean/hesper",
@@ -36630,7 +36544,7 @@
       "discovery_source": "curated",
       "proof_assistant": "lean4",
       "default_domain": "quantum-computation-info",
-      "primary_domain": "theoretical-physics-quantum-gravity",
+      "primary_domain": "quantum-computation-info",
       "paper_style": null,
       "notes": "Quantum information theory, channels, and entanglement in Lean 4.",
       "auto_discovered": false,
@@ -36653,102 +36567,28 @@
       "shard_files": [
         "index/repos/Timeroot__Lean-QuantumInfo.jsonl.gz"
       ],
-      "index_gz_bytes": 5615,
+      "index_gz_bytes": 5445,
       "domain_counts": {
-        "computer-science-verification": 1,
-        "formalized-papers-general": 5,
-        "information-game-theory": 1,
-        "linear-representation": 2,
-        "quantum-computation-info": 11,
-        "tactics-meta-infrastructure": 4,
-        "theoretical-physics-quantum-gravity": 386
+        "quantum-computation-info": 410
       },
       "method_counts": {
-        "keyword": 390,
-        "namespace": 19,
-        "repo_prior": 1
+        "repo_prior": 410
       },
       "top_subareas": [
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "quantum-computation-info",
           "subarea": "QuantumLib",
-          "count": 385
+          "count": 408
         },
         {
           "domain": "quantum-computation-info",
-          "subarea": "QuantumLib",
-          "count": 10
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "QuantumLib",
-          "count": 5
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "QuantumLib",
-          "count": 4
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "QuantumLib",
+          "subarea": "Root",
           "count": 2
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "Root",
-          "count": 1
-        },
-        {
-          "domain": "information-game-theory",
-          "subarea": "QuantumLib",
-          "count": 1
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "QuantumLib",
-          "count": 1
-        },
-        {
-          "domain": "quantum-computation-info",
-          "subarea": "Root",
-          "count": 1
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "computer-science-verification": [
-          "QuantumLib/LeanQIT/Protocols/StateMerging/DirectProtocol.lean"
-        ],
-        "formalized-papers-general": [
-          "QuantumLib/LeanQEC/Examples/BB54.lean",
-          "QuantumLib/LeanQEC/Examples/BB72.lean",
-          "QuantumLib/LeanQEC/Examples/Planar.lean",
-          "QuantumLib/LeanQEC/Examples/Steane.lean",
-          "QuantumLib/LeanQEC/Examples/Toric.lean"
-        ],
-        "information-game-theory": [
-          "QuantumLib/LeanQIT/Information/Entropy/MutualInformationDPI.lean"
-        ],
-        "linear-representation": [
-          "QuantumLib/CliffordProject/Chapters/WeylRepresentation.lean",
-          "QuantumLib/CliffordProject/Tools/MatrixAlgebra.lean"
-        ],
         "quantum-computation-info": [
-          "QuantumLib/LeanQEC/Stabilizer/Basic.lean",
-          "QuantumLib/LeanQEC/Stabilizer/BivariateBicycle.lean",
-          "QuantumLib/LeanQEC/Stabilizer/CSS.lean",
-          "QuantumLib/LeanQuantum/Bridge.lean",
-          "QuantumLib/LeanQuantum/Entropy/SandwichedRenyi/Defs.lean",
-          "QuantumLib/LeanQuantum/Entropy/SandwichedRenyi/NonNeg.lean"
-        ],
-        "tactics-meta-infrastructure": [
-          "QuantumLib/LeanQIT/Util/SDP/HermitianPSDTraceDuality.lean",
-          "QuantumLib/LeanQIT/Util/SDP/PSDCone.lean",
-          "QuantumLib/LeanQIT/Util/SDP/StrongDuality.lean",
-          "QuantumLib/LeanQIT/Util/TensorPower.lean"
-        ],
-        "theoretical-physics-quantum-gravity": [
           "QuantumLib.lean",
           "QuantumLib/CliffordProject.lean",
           "QuantumLib/CliffordProject/Chapters/Clifford.lean",
@@ -36758,7 +36598,10 @@
         ]
       },
       "has_diffo_config": false,
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "full_name": "cedar-policy/cedar-spec",
@@ -37881,7 +37724,7 @@
       "discovery_source": "curated",
       "proof_assistant": "lean4",
       "default_domain": "quantum-computation-info",
-      "primary_domain": "logic-foundations",
+      "primary_domain": "quantum-computation-info",
       "paper_style": null,
       "notes": "Quantum program verification in Lean 4: QHL+, quantum mathematics, and verified quantum protocols.",
       "auto_discovered": false,
@@ -37905,49 +37748,18 @@
       "shard_files": [
         "index/repos/qedia__quantum-formal-verification.jsonl.gz"
       ],
-      "index_gz_bytes": 3386,
+      "index_gz_bytes": 3116,
       "domain_counts": {
-        "analysis": 7,
-        "combinatorics": 2,
-        "computer-science-verification": 1,
-        "formalized-papers-general": 44,
-        "logic-foundations": 107,
-        "measure-dynamics": 1,
-        "probability-statistics": 1,
-        "quantum-computation-info": 78,
-        "tactics-meta-infrastructure": 2,
-        "theoretical-physics-quantum-gravity": 13
+        "quantum-computation-info": 256
       },
       "method_counts": {
-        "keyword": 35,
-        "namespace": 153,
-        "repo_prior": 68
+        "repo_prior": 256
       },
       "top_subareas": [
         {
-          "domain": "logic-foundations",
-          "subarea": "Qhl",
-          "count": 107
-        },
-        {
           "domain": "quantum-computation-info",
           "subarea": "Qhl",
-          "count": 74
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Qhl",
-          "count": 44
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "Qhl",
-          "count": 13
-        },
-        {
-          "domain": "analysis",
-          "subarea": "Qhl",
-          "count": 7
+          "count": 252
         },
         {
           "domain": "quantum-computation-info",
@@ -37955,97 +37767,26 @@
           "count": 3
         },
         {
-          "domain": "combinatorics",
-          "subarea": "Qhl",
-          "count": 2
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "Qhl",
-          "count": 2
-        },
-        {
           "domain": "quantum-computation-info",
           "subarea": "Root",
-          "count": 1
-        },
-        {
-          "domain": "measure-dynamics",
-          "subarea": "Qhl",
-          "count": 1
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "Qhl",
-          "count": 1
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "Qhl",
           "count": 1
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "analysis": [
-          "Qhl/HSpace/OperatorExp.lean",
-          "Qhl/HSpace/OperatorExpUnitary.lean",
-          "Qhl/HSpace/SpectralCoefficients.lean",
-          "Qhl/HSpace/SpectralPerturbation.lean",
-          "Qhl/Register/Fourier.lean",
-          "Qhl/Register/FourierProfiles.lean"
-        ],
-        "combinatorics": [
-          "Qhl/Gate/Permutation.lean",
-          "Qhl/Register/GraphState.lean"
-        ],
-        "computer-science-verification": [
-          "Qhl/HSpace/CoherentCompression.lean"
-        ],
-        "formalized-papers-general": [
-          "Qhl/Examples/BKTransformClosedTriple.lean",
-          "Qhl/Examples/BKTransformData.lean",
-          "Qhl/Examples/BKTransformFormulaSource.lean",
-          "Qhl/Examples/BKTransformIntervalData.lean",
-          "Qhl/Examples/BKTransformIntervals.lean",
-          "Qhl/Examples/BKTransformPartialTriple.lean"
-        ],
-        "logic-foundations": [
-          "Qhl/Logic/AlmostSure.lean",
-          "Qhl/Logic/AncillaEmbed.lean",
-          "Qhl/Logic/Approximation.lean",
-          "Qhl/Logic/Assertion.lean",
-          "Qhl/Logic/CoherentEmbedding.lean",
-          "Qhl/Logic/CoherentInitialization.lean"
-        ],
-        "measure-dynamics": [
-          "Qhl/Gate/Measure.lean"
-        ],
-        "probability-statistics": [
-          "Qhl/HSpace/LCUWeightedVariance.lean"
-        ],
         "quantum-computation-info": [
           "Qhl.lean",
-          "Qhl/Foundations/Basic.lean",
-          "Qhl/Foundations/BigOps.lean",
-          "Qhl/Foundations/Order.lean",
-          "Qhl/Foundations/UnitNorm.lean",
-          "Qhl/Gate/ControlledU.lean"
-        ],
-        "tactics-meta-infrastructure": [
-          "Qhl/Tactic/Attr.lean",
-          "Qhl/Tactic/FinsetDec.lean"
-        ],
-        "theoretical-physics-quantum-gravity": [
           "Qhl/Dirac/Basic.lean",
           "Qhl/Dirac/BigOps.lean",
           "Qhl/Dirac/Constructors.lean",
           "Qhl/Dirac/Laws.lean",
-          "Qhl/Dirac/ONB.lean",
-          "Qhl/Dirac/Order.lean"
+          "Qhl/Dirac/ONB.lean"
         ]
       },
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "full_name": "QECLean/QECLean",
@@ -39831,7 +39572,7 @@
       "discovery_source": "curated",
       "proof_assistant": "lean4",
       "default_domain": "quantum-computation-info",
-      "primary_domain": "theoretical-physics-quantum-gravity",
+      "primary_domain": "quantum-computation-info",
       "paper_style": null,
       "notes": "Lean 4 formalization of quantum information theory.",
       "auto_discovered": false,
@@ -39854,22 +39595,18 @@
       "shard_files": [
         "index/repos/Hayata-Yamasaki-Group__lean-quantum.jsonl.gz"
       ],
-      "index_gz_bytes": 1802,
+      "index_gz_bytes": 1744,
       "domain_counts": {
-        "analysis": 1,
-        "quantum-computation-info": 2,
-        "theoretical-physics-quantum-gravity": 106
+        "quantum-computation-info": 109
       },
       "method_counts": {
-        "keyword": 93,
-        "namespace": 14,
-        "repo_prior": 2
+        "repo_prior": 109
       },
       "top_subareas": [
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "quantum-computation-info",
           "subarea": "Quantum",
-          "count": 105
+          "count": 106
         },
         {
           "domain": "quantum-computation-info",
@@ -39877,39 +39614,30 @@
           "count": 2
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "quantum-computation-info",
           "subarea": "Root",
-          "count": 1
-        },
-        {
-          "domain": "analysis",
-          "subarea": "Quantum",
           "count": 1
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "analysis": [
-          "Quantum/TraceInequality/HilbertSchmidtOperatorSpace.lean"
-        ],
         "quantum-computation-info": [
           "ComparatorChallenges/Paper1.lean",
-          "ComparatorChallenges/Paper1Solution.lean"
-        ],
-        "theoretical-physics-quantum-gravity": [
+          "ComparatorChallenges/Paper1Solution.lean",
           "Quantum.lean",
           "Quantum/QuantumEntropy/CFCDeriv.lean",
           "Quantum/QuantumEntropy/CFCTransport.lean",
-          "Quantum/QuantumEntropy/Common/FaithfulApproximation.lean",
-          "Quantum/QuantumEntropy/Common/OperatorScalarTower.lean",
-          "Quantum/QuantumEntropy/Common/PositiveDefiniteCertificates.lean"
+          "Quantum/QuantumEntropy/Common/FaithfulApproximation.lean"
         ]
       },
       "has_diffo_config": false,
       "integrity_status": "clean",
       "integrity_flags": [
         "contains_sorry"
-      ]
+      ],
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "full_name": "leanprover/SampCert",
@@ -42558,8 +42286,8 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "default_domain": "optimization-numerical",
-      "primary_domain": "probability-statistics",
+      "default_domain": "analysis",
+      "primary_domain": "analysis",
       "paper_style": null,
       "notes": "Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 + C solvers for 1D/2D/3D linear and anisotropic advection-diffusion PDEs.",
       "auto_discovered": false,
@@ -42582,38 +42310,23 @@
       "shard_files": [
         "index/repos/lanyonai__AdvectionDiffusion.jsonl.gz"
       ],
-      "index_gz_bytes": 361,
+      "index_gz_bytes": 327,
       "domain_counts": {
-        "optimization-numerical": 7,
-        "probability-statistics": 14
+        "analysis": 21
       },
       "method_counts": {
-        "keyword": 14,
-        "repo_prior": 7
+        "repo_prior": 21
       },
       "top_subareas": [
         {
-          "domain": "probability-statistics",
+          "domain": "analysis",
           "subarea": "proofs",
-          "count": 14
-        },
-        {
-          "domain": "optimization-numerical",
-          "subarea": "proofs",
-          "count": 7
+          "count": 21
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "optimization-numerical": [
-          "proofs/linear_advection_1d.lean",
-          "proofs/linear_advection_1d_dg_p1.lean",
-          "proofs/linear_advection_1d_dg_p2.lean",
-          "proofs/linear_advection_2d.lean",
-          "proofs/linear_advection_2d_dg_p1.lean",
-          "proofs/linear_advection_2d_dg_p2.lean"
-        ],
-        "probability-statistics": [
+        "analysis": [
           "proofs/advection_diffusion_full_1d.lean",
           "proofs/advection_diffusion_full_1d_dg_p1.lean",
           "proofs/advection_diffusion_full_1d_dg_p2.lean",
@@ -42623,7 +42336,10 @@
         ]
       },
       "has_diffo_config": false,
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "analysis"
+      }
     },
     {
       "full_name": "lanyonai/BurgersEquation",
@@ -42632,8 +42348,8 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "default_domain": "optimization-numerical",
-      "primary_domain": "optimization-numerical",
+      "default_domain": "analysis",
+      "primary_domain": "analysis",
       "paper_style": null,
       "notes": "Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 + C solvers for 1D/2D/3D inviscid and anisotropic viscous Burgers' equations.",
       "auto_discovered": false,
@@ -42656,23 +42372,23 @@
       "shard_files": [
         "index/repos/lanyonai__BurgersEquation.jsonl.gz"
       ],
-      "index_gz_bytes": 344,
+      "index_gz_bytes": 333,
       "domain_counts": {
-        "optimization-numerical": 21
+        "analysis": 21
       },
       "method_counts": {
         "repo_prior": 21
       },
       "top_subareas": [
         {
-          "domain": "optimization-numerical",
+          "domain": "analysis",
           "subarea": "proofs",
           "count": 21
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "optimization-numerical": [
+        "analysis": [
           "proofs/inviscid_burgers_1d.lean",
           "proofs/inviscid_burgers_1d_dg_p1.lean",
           "proofs/inviscid_burgers_1d_dg_p2.lean",
@@ -42682,7 +42398,10 @@
         ]
       },
       "has_diffo_config": false,
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "analysis"
+      }
     },
     {
       "full_name": "leanprover/TensorLib",
@@ -43311,8 +43030,8 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "default_domain": "theoretical-physics-quantum-gravity",
-      "primary_domain": "tactics-meta-infrastructure",
+      "default_domain": "materials-science-mechanics",
+      "primary_domain": "materials-science-mechanics",
       "paper_style": null,
       "notes": "MIT LAMM (Lee Marom & Markus J. Buehler, arXiv:2611.41809): FormalGen — agentic Lean 4 formalization and verification of physical mechanisms for compositional design.",
       "auto_discovered": false,
@@ -43335,44 +43054,41 @@
       "shard_files": [
         "index/repos/lamm-mit__FormalGen.jsonl.gz"
       ],
-      "index_gz_bytes": 364,
+      "index_gz_bytes": 345,
       "domain_counts": {
-        "formalized-papers-general": 4,
-        "tactics-meta-infrastructure": 5
+        "materials-science-mechanics": 9
       },
       "method_counts": {
-        "namespace": 9
+        "repo_prior": 9
       },
       "top_subareas": [
         {
-          "domain": "tactics-meta-infrastructure",
+          "domain": "materials-science-mechanics",
           "subarea": "lean",
           "count": 5
         },
         {
-          "domain": "formalized-papers-general",
+          "domain": "materials-science-mechanics",
           "subarea": "examples",
           "count": 4
         }
       ],
       "paper_count": 1,
       "sample_paths_by_domain": {
-        "formalized-papers-general": [
+        "materials-science-mechanics": [
           "examples/compositions/bamboo_radial_gradient/certificate.lean",
           "examples/compositions/bamboo_radial_gradient/static_supplement/radial_certificate.lean",
           "examples/compositions/plant_phototropism/certificate.lean",
-          "examples/sunflower_bamboo/certificate.lean"
-        ],
-        "tactics-meta-infrastructure": [
+          "examples/sunflower_bamboo/certificate.lean",
           "lean/Dyn.lean",
-          "lean/DynTest.lean",
-          "lean/Prelude.lean",
-          "lean/Static.lean",
-          "lean/lakefile.lean"
+          "lean/DynTest.lean"
         ]
       },
       "has_diffo_config": false,
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "materials-science-mechanics"
+      }
     },
     {
       "full_name": "abreheret/lzstring-lean",
@@ -43518,8 +43234,8 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "default_domain": "optimization-numerical",
-      "primary_domain": "optimization-numerical",
+      "default_domain": "analysis",
+      "primary_domain": "analysis",
       "paper_style": null,
       "notes": "Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1D/2D/3D isothermal and full compressible Euler fluid equations.",
       "auto_discovered": false,
@@ -43542,23 +43258,23 @@
       "shard_files": [
         "index/repos/lanyonai__CompressibleEuler.jsonl.gz"
       ],
-      "index_gz_bytes": 220,
+      "index_gz_bytes": 207,
       "domain_counts": {
-        "optimization-numerical": 6
+        "analysis": 6
       },
       "method_counts": {
         "repo_prior": 6
       },
       "top_subareas": [
         {
-          "domain": "optimization-numerical",
+          "domain": "analysis",
           "subarea": "proofs",
           "count": 6
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "optimization-numerical": [
+        "analysis": [
           "proofs/compressible_euler_1d.lean",
           "proofs/compressible_euler_2d.lean",
           "proofs/compressible_euler_3d.lean",
@@ -43568,7 +43284,10 @@
         ]
       },
       "has_diffo_config": false,
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "analysis"
+      }
     },
     {
       "full_name": "lanyonai/ElectrostaticVlasov",
@@ -43696,7 +43415,7 @@
       "discovery_source": "curated",
       "proof_assistant": "lean4",
       "default_domain": "theoretical-physics-quantum-gravity",
-      "primary_domain": "algebra",
+      "primary_domain": "theoretical-physics-quantum-gravity",
       "paper_style": null,
       "notes": "Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1D/2D/3D ideal magnetohydrodynamics (with hyperbolic divergence cleaning).",
       "auto_discovered": false,
@@ -43719,23 +43438,23 @@
       "shard_files": [
         "index/repos/lanyonai__IdealMHD.jsonl.gz"
       ],
-      "index_gz_bytes": 201,
+      "index_gz_bytes": 216,
       "domain_counts": {
-        "algebra": 6
+        "theoretical-physics-quantum-gravity": 6
       },
       "method_counts": {
-        "keyword": 6
+        "repo_prior": 6
       },
       "top_subareas": [
         {
-          "domain": "algebra",
+          "domain": "theoretical-physics-quantum-gravity",
           "subarea": "proofs",
           "count": 6
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "algebra": [
+        "theoretical-physics-quantum-gravity": [
           "proofs/hyperbolic_ideal_mhd_1d.lean",
           "proofs/hyperbolic_ideal_mhd_2d.lean",
           "proofs/hyperbolic_ideal_mhd_3d.lean",
@@ -43745,7 +43464,10 @@
         ]
       },
       "has_diffo_config": false,
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "theoretical-physics-quantum-gravity"
+      }
     },
     {
       "full_name": "lanyonai/MaxwellEquations",
@@ -52582,8 +52304,8 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "default_domain": "theoretical-physics-quantum-gravity",
-      "primary_domain": "theoretical-physics-quantum-gravity",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "quantum-computation-info",
       "paper_style": null,
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
@@ -52607,272 +52329,33 @@
       "shard_files": [
         "index/repos/quantum-atlas-ai__qatlib.jsonl.gz"
       ],
-      "index_gz_bytes": 248545,
+      "index_gz_bytes": 231713,
       "domain_counts": {
-        "algebra": 250,
-        "algebraic-geometry": 5,
-        "analysis": 725,
-        "category-theory": 170,
-        "combinatorics": 343,
-        "computer-science-verification": 114,
-        "geometry-topology": 199,
-        "hardware-circuits-zk": 232,
-        "information-game-theory": 153,
-        "linear-representation": 864,
-        "logic-foundations": 8,
-        "measure-dynamics": 113,
-        "number-theory": 264,
-        "optimization-numerical": 389,
-        "probability-statistics": 566,
-        "quantum-computation-info": 431,
-        "tensors-ml-gpu": 127,
-        "theoretical-physics-quantum-gravity": 9966
+        "quantum-computation-info": 14919
       },
       "method_counts": {
-        "keyword": 5971,
-        "namespace": 8,
-        "repo_prior": 8940
+        "repo_prior": 14919
       },
       "top_subareas": [
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "quantum-computation-info",
           "subarea": "Qatlib",
-          "count": 9961
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "Qatlib",
-          "count": 864
-        },
-        {
-          "domain": "analysis",
-          "subarea": "Qatlib",
-          "count": 725
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "Qatlib",
-          "count": 566
+          "count": 14914
         },
         {
           "domain": "quantum-computation-info",
-          "subarea": "Qatlib",
-          "count": 431
-        },
-        {
-          "domain": "optimization-numerical",
-          "subarea": "Qatlib",
-          "count": 389
-        },
-        {
-          "domain": "combinatorics",
-          "subarea": "Qatlib",
-          "count": 343
-        },
-        {
-          "domain": "number-theory",
-          "subarea": "Qatlib",
-          "count": 264
-        },
-        {
-          "domain": "algebra",
-          "subarea": "Qatlib",
-          "count": 250
-        },
-        {
-          "domain": "hardware-circuits-zk",
-          "subarea": "Qatlib",
-          "count": 232
-        },
-        {
-          "domain": "geometry-topology",
-          "subarea": "Qatlib",
-          "count": 199
-        },
-        {
-          "domain": "category-theory",
-          "subarea": "Qatlib",
-          "count": 170
-        },
-        {
-          "domain": "information-game-theory",
-          "subarea": "Qatlib",
-          "count": 153
-        },
-        {
-          "domain": "tensors-ml-gpu",
-          "subarea": "Qatlib",
-          "count": 127
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "Qatlib",
-          "count": 114
-        },
-        {
-          "domain": "measure-dynamics",
-          "subarea": "Qatlib",
-          "count": 113
-        },
-        {
-          "domain": "logic-foundations",
-          "subarea": "Qatlib",
-          "count": 8
-        },
-        {
-          "domain": "algebraic-geometry",
-          "subarea": "Qatlib",
-          "count": 5
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
           "subarea": "scripts",
           "count": 4
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "quantum-computation-info",
           "subarea": "Root",
           "count": 1
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "algebra": [
-          "Qatlib/Concepts/AlgebraicOracle/BlackBoxRingHom.lean",
-          "Qatlib/Concepts/AmplitudeSearch/Amplification/TiedGroupBounds.lean",
-          "Qatlib/Concepts/BooleanAnalysis/BoundedPolyInfluence.lean",
-          "Qatlib/Concepts/CodeCert/PermBlocks/Algebra.lean",
-          "Qatlib/Concepts/CoherentSim/CoherentOAA/SingularPolynomial.lean",
-          "Qatlib/Concepts/CostModels/UnitAlgebra.lean"
-        ],
-        "algebraic-geometry": [
-          "Qatlib/Foundations/AssocScheme/BoseMesner.lean",
-          "Qatlib/Papers/AlgGeomCode25/MainResults/DivisorLemmas.lean",
-          "Qatlib/Papers/ContDiscWalk08/SchemeAlgebra/BoseMesnerConverse.lean",
-          "Qatlib/Papers/ContDiscWalk08/SchemeAlgebra/BoseMesnerUnitary.lean",
-          "Qatlib/Papers/MUBCompletion26/SchemeFinite/BoundaryIsolation/BoundaryEquations.lean"
-        ],
-        "analysis": [
-          "Qatlib/Concepts/AbelianDecoders/FourierSupport/FourierSupportUncertaintyAmplification.lean",
-          "Qatlib/Concepts/AbelianDecoders/FourierSupport/FourierSupportUncertaintyStat.lean",
-          "Qatlib/Concepts/AbelianDecoders/FourierSupport/NoConsecutiveFourierZerosAmplification.lean",
-          "Qatlib/Concepts/AbelianDecoders/FourierSupport/NoConsecutiveFourierZerosStat.lean",
-          "Qatlib/Concepts/AbelianDecoders/FourierSupport/SparseFourierSupport.lean",
-          "Qatlib/Concepts/AdiabaticFlow/SpectralGapSchedule.lean"
-        ],
-        "category-theory": [
-          "Qatlib/Concepts/AbelianDecoders/SelectiveQFT.lean",
-          "Qatlib/Concepts/AbelianDecoders/SimonDecoding/SimonDecoderConsumers.lean",
-          "Qatlib/Concepts/AbelianDecoders/SimonDecoding/VerifiedSimonRetry.lean",
-          "Qatlib/Concepts/HspRecovery/AbelianSampling/ClassicalBasisRecovery.lean",
-          "Qatlib/Concepts/HspRecovery/AbelianSampling/ContinuedFractionRecoveryCorrected.lean",
-          "Qatlib/Concepts/HspRecovery/AbelianSampling/EigenbasisReadoutSamplingSubgoalQuan.lean"
-        ],
-        "combinatorics": [
-          "Qatlib/Concepts/ClusterPatterns/ClusterCompile/UniversalLocalGraphCompilationQuan.lean",
-          "Qatlib/Concepts/ClusterPatterns/ClusterCompile/UniversalLocalGraphCompilationStat.lean",
-          "Qatlib/Concepts/ClusterPatterns/Preentangled/PreentangledGraphCompiler.lean",
-          "Qatlib/Concepts/ClusterPatterns/Preentangled/PreentangledGraphConsumers.lean",
-          "Qatlib/Concepts/ClusterPatterns/Preentangled/PreentangledGraphLayout.lean",
-          "Qatlib/Concepts/FiniteLattice/ManhattanPaths/LongRangeManhattanPath.lean"
-        ],
-        "computer-science-verification": [
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/ObservedSeedCompiler.lean",
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/TmCopyRunResetCompiler.lean",
-          "Qatlib/Concepts/BitWordCompiler/CanonicalCodec/BitWordCompiler.lean",
-          "Qatlib/Concepts/BitWordCompiler/CanonicalCodec/BitWordEmitterDefs.lean",
-          "Qatlib/Concepts/BitWordCompiler/StackCost/PaidPointwiseScale.lean",
-          "Qatlib/Concepts/BitWordCompiler/StackCost/StackMaterializationCost.lean"
-        ],
-        "geometry-topology": [
-          "Qatlib/Concepts/CountingClasses/CountingClasses/AffineBuckets.lean",
-          "Qatlib/Concepts/CurveGroups/AffineAdd/CheckedBits.lean",
-          "Qatlib/Concepts/CurveGroups/AffineAdd/CyclicBitRun.lean",
-          "Qatlib/Concepts/CurveGroups/AffineAdd/EncodedOracle.lean",
-          "Qatlib/Concepts/CurveGroups/AffineAdd/FiniteCurve.lean",
-          "Qatlib/Concepts/CurveGroups/AffineAdd/NativeCurve.lean"
-        ],
-        "hardware-circuits-zk": [
-          "Qatlib/Concepts/AdaptiveQuery/RawProcess/ObservedCircuitLaws.lean",
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/KrausCircuitCompile.lean",
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/KrausCircuitDefs.lean",
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/KrausCircuitMixed.lean",
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/ObservedCircuit.lean",
-          "Qatlib/Concepts/ChannelTheory/Naimark/CircuitReadout.lean"
-        ],
-        "information-game-theory": [
-          "Qatlib/Concepts/ChannelTheory/Naimark/ChannelStructureMeasurement.lean",
-          "Qatlib/Concepts/ChannelTheory/Naimark/ChannelStructureNaimark.lean",
-          "Qatlib/Concepts/ChannelTheory/Naimark/ContractionBorn.lean",
-          "Qatlib/Concepts/ChannelTheory/Naimark/ContractionInstrument.lean",
-          "Qatlib/Concepts/ChannelTheory/Naimark/EtaProjection.lean",
-          "Qatlib/Concepts/ChannelTheory/Naimark/ProjectionBorn.lean"
-        ],
-        "linear-representation": [
-          "Qatlib/Concepts/AdversaryBounds/LabelProgress/RelabelGram.lean",
-          "Qatlib/Concepts/AmplitudeCore/PreparedReadout/PhysicalHistory/TensorResidual.lean",
-          "Qatlib/Concepts/CarlemanODE/DissipLift/TensorInsertions.lean",
-          "Qatlib/Concepts/CharacterSums/FiniteFieldPhaseOracle.lean",
-          "Qatlib/Concepts/CliffordTheory/PauliGroup/UnitaryRepresentation.lean",
-          "Qatlib/Concepts/CliffordTheory/TableauSim.lean"
-        ],
-        "logic-foundations": [
-          "Qatlib/Foundations/CbmdAnalysis/Residue/TauCeti/Analysis/Contour/TangentForcing.lean",
-          "Qatlib/Papers/GridWalk16/MainResults/CardinalLocalization.lean",
-          "Qatlib/Papers/NonlinearDE20/ForcingModel/ClockPostselect.lean",
-          "Qatlib/Papers/NonlinearDE20/ForcingModel/ForcingHistoryBridge.lean",
-          "Qatlib/Papers/NonlinearDE20/ForcingModel/ForcingMarginal.lean",
-          "Qatlib/Papers/NonlinearDE20/PolynomialStep/PolynomialForcingInteraction.lean"
-        ],
-        "measure-dynamics": [
-          "Qatlib/Concepts/ImaginaryFlow/Continuum.lean",
-          "Qatlib/Concepts/ImaginaryFlow/GroundLimit/GroundSpaceDamping.lean",
-          "Qatlib/Concepts/ImaginaryFlow/LeastSquares/ComplexAnsatz.lean",
-          "Qatlib/Concepts/ImaginaryFlow/LeastSquares/EulerError.lean",
-          "Qatlib/Concepts/ImaginaryFlow/LeastSquares/TangentResidual.lean",
-          "Qatlib/Concepts/ImaginaryFlow/Normalize.lean"
-        ],
-        "number-theory": [
-          "Qatlib/Concepts/AEMeanReadout/RankOneSubspace/Theorem2QuadraticSpeedupRestrictedQuan.lean",
-          "Qatlib/Concepts/AEMeanReadout/RankOneSubspace/Theorem2QuadraticSpeedupRestrictedStat.lean",
-          "Qatlib/Concepts/AEMeanReadout/RankOneSubspace/Theorem3QuadraticSpeedupUnknownAQuan.lean",
-          "Qatlib/Concepts/AEMeanReadout/RankOneSubspace/Theorem3QuadraticSpeedupUnknownAStat.lean",
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/SqRationalArithmetic.lean",
-          "Qatlib/Concepts/AmplitudeCore/AmplifyCore/Theorem2QuadraticSpeedupAuxiliary.lean"
-        ],
-        "optimization-numerical": [
-          "Qatlib/Concepts/AdiabaticPaths/GapDelay/InterpolationSpectrum.lean",
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/GeneralAdversaryInstrumentMinimax.lean",
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/GeneralAdversarySdpDuality.lean",
-          "Qatlib/Concepts/AmplitudeCore/PreparedReadout/PhysicalHistory/MidpointQuadrature.lean",
-          "Qatlib/Concepts/ClusterPatterns/ClusterCompile/ClusterEigenvalueEquations.lean",
-          "Qatlib/Concepts/DyadicOverlap/ArithLedger/MatrixOptimization.lean"
-        ],
-        "probability-statistics": [
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/BernoulliRare.lean",
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/RandomBitsNative.lean",
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/RandomBitsNativeDefs.lean",
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/RandomBitsRemainder.lean",
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/RandomBitsRemainderDefs.lean",
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/SqRationalGaussianProgram.lean"
-        ],
         "quantum-computation-info": [
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/KrausMemoryReset.lean",
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/VariableKrausStatistics.lean",
-          "Qatlib/Concepts/AmplitudeCore/PreparedReadout/MultiSource/DenseHistoryOracleGrover.lean",
-          "Qatlib/Concepts/AmplitudeCore/PreparedReadout/TokenPreservingGrover.lean",
-          "Qatlib/Concepts/ChannelTheory/Stinespring/ChannelStructureKraus.lean",
-          "Qatlib/Concepts/ChoiKraus/ChoiKrausChar/ChannelStructureContext.lean"
-        ],
-        "tensors-ml-gpu": [
-          "Qatlib/Concepts/AdversaryBounds/AdvDuality/SqRationalMachineKernel.lean",
-          "Qatlib/Concepts/CodingDecoding/FamilyAssembly/FilteredKernels/KernelFamily.lean",
-          "Qatlib/Concepts/CodingDecoding/FamilyAssembly/FilteredKernels/KernelTransport.lean",
-          "Qatlib/Concepts/DensityKernels/MatrixProducts/KernelEvolution.lean",
-          "Qatlib/Concepts/GibbsMetropolis/RationalBath/DiagonalMetropolisKernel.lean",
-          "Qatlib/Concepts/GibbsSource/SourceForms/FullSourceKernel.lean"
-        ],
-        "theoretical-physics-quantum-gravity": [
           "Qatlib.lean",
           "Qatlib/Concepts/AEMeanReadout/AELawStability/MontanaroClaim17Mont.lean",
           "Qatlib/Concepts/AEMeanReadout/AELawStability/MontanaroClaim17Stat.lean",
@@ -52886,7 +52369,10 @@
         "implemented_by_or_extern"
       ],
       "integrity_summary": "3 implemented_by/extern/unsafe",
-      "integrity_sample": "scripts/export_theorem_dependencies.lean:L25"
+      "integrity_sample": "scripts/export_theorem_dependencies.lean:L25",
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "full_name": "platypii/integer-mult-bounds-lean",
@@ -56564,8 +56050,8 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "default_domain": "theoretical-physics-quantum-gravity",
-      "primary_domain": "theoretical-physics-quantum-gravity",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "quantum-computation-info",
       "paper_style": null,
       "notes": "Auto-discovered via daily GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
@@ -56588,127 +56074,41 @@
       "shard_files": [
         "index/repos/QudeLeap__Lean-QuantumAlg.jsonl.gz"
       ],
-      "index_gz_bytes": 72687,
+      "index_gz_bytes": 72193,
       "domain_counts": {
-        "analysis": 201,
-        "computer-science-verification": 1664,
-        "hardware-circuits-zk": 17,
-        "linear-representation": 1,
-        "number-theory": 414,
-        "probability-statistics": 1,
-        "tactics-meta-infrastructure": 284,
-        "theoretical-physics-quantum-gravity": 3725
+        "quantum-computation-info": 6307
       },
       "method_counts": {
-        "keyword": 3997,
-        "namespace": 2310
+        "repo_prior": 6307
       },
       "top_subareas": [
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "quantum-computation-info",
           "subarea": "QuantumAlg",
-          "count": 3724
+          "count": 6306
         },
         {
-          "domain": "computer-science-verification",
-          "subarea": "QuantumAlg",
-          "count": 1664
-        },
-        {
-          "domain": "number-theory",
-          "subarea": "QuantumAlg",
-          "count": 414
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "QuantumAlg",
-          "count": 284
-        },
-        {
-          "domain": "analysis",
-          "subarea": "QuantumAlg",
-          "count": 201
-        },
-        {
-          "domain": "hardware-circuits-zk",
-          "subarea": "QuantumAlg",
-          "count": 17
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "quantum-computation-info",
           "subarea": "Root",
-          "count": 1
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "QuantumAlg",
-          "count": 1
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "QuantumAlg",
           "count": 1
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "analysis": [
-          "QuantumAlg/Analysis/FTQC/CliffordT/CertificateData.lean",
-          "QuantumAlg/Analysis/FTQC/CliffordT/Certificates.lean",
-          "QuantumAlg/Analysis/FTQC/CliffordT/Certificates/Checks.lean",
-          "QuantumAlg/Analysis/FTQC/CliffordT/Certificates/Checks/Index10.lean",
-          "QuantumAlg/Analysis/FTQC/CliffordT/Certificates/Checks/Index11.lean",
-          "QuantumAlg/Analysis/FTQC/CliffordT/Certificates/Checks/Index12.lean"
-        ],
-        "computer-science-verification": [
+        "quantum-computation-info": [
+          "QuantumAlg.lean",
+          "QuantumAlg/Algorithms.lean",
           "QuantumAlg/Algorithms/AmplitudeEstimation.lean",
           "QuantumAlg/Algorithms/AmplitudeEstimation/Basic.lean",
           "QuantumAlg/Algorithms/AmplitudeEstimation/Construction.lean",
-          "QuantumAlg/Algorithms/AmplitudeEstimation/Context.lean",
-          "QuantumAlg/Algorithms/AmplitudeEstimation/Distribution.lean",
-          "QuantumAlg/Algorithms/AmplitudeEstimation/Elementary/Bounds.lean"
-        ],
-        "hardware-circuits-zk": [
-          "QuantumAlg/Components/Encoded/BitGates/WindowLookup/Cycle/Circuit.lean",
-          "QuantumAlg/Components/Encoded/BitGates/WindowLookup/Measured/Circuit.lean",
-          "QuantumAlg/Components/Encoded/BitGates/WindowLookup/Runtime/Cycle/Circuit.lean",
-          "QuantumAlg/Components/Encoded/BitGates/WindowLookup/Runtime/Unlookup/Circuit.lean",
-          "QuantumAlg/Components/Encoded/BitGates/WindowLookup/Selector/Circuit.lean",
-          "QuantumAlg/Components/Encoded/BitGates/WindowLookup/Selector/Circuit/Count.lean"
-        ],
-        "linear-representation": [
-          "QuantumAlg/Core/Base/UnitaryCircuit/Tensor/Matrix.lean"
-        ],
-        "number-theory": [
-          "QuantumAlg/Components/Classical/EllipticCurve/WindowTables/Batch/Arithmetic.lean",
-          "QuantumAlg/Components/Classical/EllipticCurve/WindowTables/Builder/Arithmetic.lean",
-          "QuantumAlg/Components/Classical/EllipticCurve/WindowTables/Coordinates/Arithmetic.lean",
-          "QuantumAlg/Components/Classical/EllipticCurve/WindowTables/Outer/Quantum/Arithmetic.lean",
-          "QuantumAlg/Components/Classical/EllipticCurve/WindowTables/Outer/Space/Arithmetic.lean",
-          "QuantumAlg/Components/Classical/Modular/NativePower/Arithmetic.lean"
-        ],
-        "probability-statistics": [
-          "QuantumAlg/Core/Execution/Random/Probability.lean"
-        ],
-        "tactics-meta-infrastructure": [
-          "QuantumAlg/Components/Control/Entries.lean",
-          "QuantumAlg/Util/Asymptotics.lean",
-          "QuantumAlg/Util/BinomialTail.lean",
-          "QuantumAlg/Util/Bool/DirtyConjunction.lean",
-          "QuantumAlg/Util/Classical.lean",
-          "QuantumAlg/Util/Classical/Arithmetic.lean"
-        ],
-        "theoretical-physics-quantum-gravity": [
-          "QuantumAlg.lean",
-          "QuantumAlg/Algorithms.lean",
-          "QuantumAlg/Analysis.lean",
-          "QuantumAlg/Components.lean",
-          "QuantumAlg/Components/BinaryLabelEncoding.lean",
-          "QuantumAlg/Components/Classical.lean"
+          "QuantumAlg/Algorithms/AmplitudeEstimation/Context.lean"
         ]
       },
       "has_diffo_config": false,
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "full_name": "kaminskypavel/lean-israeli-law",
@@ -62749,8 +62149,8 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "default_domain": "theoretical-physics-quantum-gravity",
-      "primary_domain": "information-game-theory",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "quantum-computation-info",
       "paper_style": null,
       "notes": "Auto-discovered via daily GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
@@ -62774,250 +62174,45 @@
       "shard_files": [
         "index/repos/LionSR__QICLean.jsonl.gz"
       ],
-      "index_gz_bytes": 34867,
+      "index_gz_bytes": 33610,
       "domain_counts": {
-        "algebra": 231,
-        "analysis": 541,
-        "combinatorics": 45,
-        "computer-science-verification": 10,
-        "geometry-topology": 31,
-        "hardware-circuits-zk": 266,
-        "information-game-theory": 555,
-        "linear-representation": 91,
-        "measure-dynamics": 29,
-        "number-theory": 18,
-        "optimization-numerical": 56,
-        "probability-statistics": 103,
-        "quantum-computation-info": 192,
-        "tactics-meta-infrastructure": 2,
-        "tensors-ml-gpu": 11,
-        "theoretical-physics-quantum-gravity": 300
+        "quantum-computation-info": 2481
       },
       "method_counts": {
-        "keyword": 1287,
-        "namespace": 1037,
-        "repo_prior": 157
+        "repo_prior": 2481
       },
       "top_subareas": [
         {
-          "domain": "information-game-theory",
+          "domain": "quantum-computation-info",
           "subarea": "QICLean",
-          "count": 555
-        },
-        {
-          "domain": "analysis",
-          "subarea": "QICLean",
-          "count": 541
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "QICLean",
-          "count": 298
-        },
-        {
-          "domain": "hardware-circuits-zk",
-          "subarea": "QICLean",
-          "count": 266
-        },
-        {
-          "domain": "algebra",
-          "subarea": "QICLean",
-          "count": 231
+          "count": 2479
         },
         {
           "domain": "quantum-computation-info",
-          "subarea": "QICLean",
-          "count": 192
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "QICLean",
-          "count": 103
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "QICLean",
-          "count": 91
-        },
-        {
-          "domain": "optimization-numerical",
-          "subarea": "QICLean",
-          "count": 56
-        },
-        {
-          "domain": "combinatorics",
-          "subarea": "QICLean",
-          "count": 45
-        },
-        {
-          "domain": "geometry-topology",
-          "subarea": "QICLean",
-          "count": 31
-        },
-        {
-          "domain": "measure-dynamics",
-          "subarea": "QICLean",
-          "count": 29
-        },
-        {
-          "domain": "number-theory",
-          "subarea": "QICLean",
-          "count": 18
-        },
-        {
-          "domain": "tensors-ml-gpu",
-          "subarea": "QICLean",
-          "count": 11
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "QICLean",
-          "count": 10
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "QICLean",
-          "count": 2
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
           "subarea": "Root",
           "count": 1
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "quantum-computation-info",
           "subarea": "scripts",
           "count": 1
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "algebra": [
+        "quantum-computation-info": [
+          "QICLean.lean",
           "QICLean/Algebra.lean",
           "QICLean/Algebra/Cohomology.lean",
           "QICLean/Algebra/Cohomology/CocycleCohomology.lean",
           "QICLean/Algebra/Cohomology/CocycleCommPhase.lean",
-          "QICLean/Algebra/Cohomology/CocycleRestriction.lean",
-          "QICLean/Algebra/Cohomology/ConjugateProjectiveRepresentation.lean"
-        ],
-        "analysis": [
-          "QICLean/Analysis/Calculus.lean",
-          "QICLean/Analysis/Calculus/CauchyTransform.lean",
-          "QICLean/Analysis/Calculus/DifferentiableInnerAction.lean",
-          "QICLean/Analysis/Calculus/Kernel.lean",
-          "QICLean/Analysis/Calculus/LiebScalarIntegral.lean",
-          "QICLean/Analysis/Calculus/MatrixEntrywiseDeriv.lean"
-        ],
-        "combinatorics": [
-          "QICLean/Channel/FixedPoint/DirectSum/DirectSumBlockPermutation.lean",
-          "QICLean/Channel/Peripheral/Cycles/DensityBlockFacePermutation.lean",
-          "QICLean/Channel/Peripheral/Cycles/DirectSumFacePermutation.lean",
-          "QICLean/Entropy/VonNeumann/Bipartite.lean",
-          "QICLean/ManyBody/Sites/GraphBall.lean",
-          "QICLean/ManyBody/Sites/GraphBoundary.lean"
-        ],
-        "computer-science-verification": [
-          "QICLean/Channel/PartialTrace/ProtocolDensityError.lean",
-          "QICLean/Channel/Schwarz/ChoiCompression.lean",
-          "QICLean/Channel/Semigroup/ReducibleQDS/GeneratorCompression.lean",
-          "QICLean/Entropy/Typical/PureCompression.lean",
-          "QICLean/ManyBody/Replica/Bell/SchmidtBellEnumeratedCompression.lean",
-          "QICLean/Representation/Replica/ExcitationCompression.lean"
-        ],
-        "geometry-topology": [
-          "QICLean/ManyBody/Replica/BandMetric.lean",
-          "QICLean/ManyBody/Replica/BandMetric/Energy.lean",
-          "QICLean/ManyBody/Replica/BandMetric/LeafMeasure.lean",
-          "QICLean/ManyBody/Replica/BandMetric/OldLeafIntegral.lean",
-          "QICLean/ManyBody/Replica/BandMetric/Prerequisites.lean",
-          "QICLean/ManyBody/Replica/BandMetric/Proposition.lean"
-        ],
-        "hardware-circuits-zk": [
-          "QICLean/Circuit.lean",
-          "QICLean/Circuit/Algorithm.lean",
-          "QICLean/Circuit/Algorithm/PhaseAmplitude.lean",
-          "QICLean/Circuit/Algorithm/PhaseEstimation.lean",
-          "QICLean/Circuit/Algorithm/QFT.lean",
-          "QICLean/Circuit/Algorithm/QFTParallel.lean"
-        ],
-        "information-game-theory": [
-          "QICLean/Channel.lean",
-          "QICLean/Channel/Basic.lean",
-          "QICLean/Channel/Choi.lean",
-          "QICLean/Channel/Choi/Jamiolkowski.lean",
-          "QICLean/Channel/Choi/JamiolkowskiSpectrum.lean",
-          "QICLean/Channel/Choi/MatrixSylvesterBound.lean"
-        ],
-        "linear-representation": [
-          "QICLean/Channel/Irreducible/PerronFrobenius.lean",
-          "QICLean/ManyBody/Replica/AddedSite/TensorInsertion.lean",
-          "QICLean/ManyBody/Replica/AddedSite/TensorInsertionNorm.lean",
-          "QICLean/ManyBody/Replica/AddedSite/TensorInsertionSymmetry.lean",
-          "QICLean/ManyBody/Replica/Bell/SchmidtBellPhysicalWitness.lean",
-          "QICLean/ManyBody/Replica/Bell/SchmidtBellPrevectorOverlap.lean"
-        ],
-        "measure-dynamics": [
-          "QICLean/ManyBody/Dynamics/BoundedDegreeImaginaryTime.lean",
-          "QICLean/ManyBody/Dynamics/ChannelWord.lean",
-          "QICLean/ManyBody/Dynamics/ChannelWord/ComponentOscillation.lean",
-          "QICLean/ManyBody/Dynamics/ChannelWord/ExponentialShells.lean",
-          "QICLean/ManyBody/Dynamics/ChannelWord/GroundVectors.lean",
-          "QICLean/ManyBody/Dynamics/ChannelWord/LocalOscillation.lean"
-        ],
-        "number-theory": [
-          "QICLean/Channel/Irreducible/CollatzWielandt.lean",
-          "QICLean/Entropy/Conditional/ModularDistance.lean",
-          "QICLean/Entropy/Relative/SupportLeftRightQuadratic.lean",
-          "QICLean/Entropy/Relative/SupportLeftRightRelativeModular.lean",
-          "QICLean/Entropy/Relative/SupportRelativeModular.lean",
-          "QICLean/ManyBody/Sites/Dyadic/CappedDyadicPartition.lean"
-        ],
-        "optimization-numerical": [
-          "QICLean/Channel/BoundarySDP.lean",
-          "QICLean/Channel/BoundarySDP/ApproximateCertificates.lean",
-          "QICLean/Channel/BoundarySDP/Basic.lean",
-          "QICLean/Channel/BoundarySDP/CanonicalSearch.lean",
-          "QICLean/Channel/BoundarySDP/CertificateRounding.lean",
-          "QICLean/Channel/BoundarySDP/CertificateSearch.lean"
-        ],
-        "probability-statistics": [
-          "QICLean/Channel/Peripheral/Irreducible/SchwarzCovariance.lean",
-          "QICLean/Channel/Wigner/Upstream/TransitionProbability.lean",
-          "QICLean/Entropy/Classical/ProbabilityEntropy.lean",
-          "QICLean/Entropy/Classical/ProbabilityEntropyConcentration.lean",
-          "QICLean/Entropy/Classical/ProbabilityEntropyRankTails.lean",
-          "QICLean/Entropy/Conditional/UnitaryCovariance.lean"
-        ],
-        "quantum-computation-info": [
-          "QICLean/Channel/Determinant/KrausRankTwo.lean",
-          "QICLean/Channel/Dilation/KrausFamilyTraceNorm.lean",
-          "QICLean/Channel/FixedPoint/DirectSum/DirectSumInverseKraus.lean",
-          "QICLean/Channel/FixedPoint/DirectSum/DirectSumKraus.lean",
-          "QICLean/Channel/Irreducible/KrausSetup.lean",
-          "QICLean/Channel/KoashiImoto/PooledKrausFamily.lean"
-        ],
-        "tactics-meta-infrastructure": [
-          "QICLean/Init/Irreducible.lean",
-          "QICLean/Kraus/Tactic/Attr.lean"
-        ],
-        "tensors-ml-gpu": [
-          "QICLean/Channel/Irreducible/Growth/KernelDescent.lean",
-          "QICLean/Channel/Semigroup/Kernel.lean",
-          "QICLean/Channel/Semigroup/LiouvillianKernel.lean",
-          "QICLean/Kraus/Wielandt/ConfusabilityElevenKrausLeftKernel.lean",
-          "QICLean/Kraus/Wielandt/ConfusabilityKernelCompression.lean",
-          "QICLean/Kraus/Wielandt/ConfusabilityLeftKernelRigidity.lean"
-        ],
-        "theoretical-physics-quantum-gravity": [
-          "QICLean.lean",
-          "QICLean/Analysis.lean",
-          "QICLean/Channel/Entanglement.lean",
-          "QICLean/Channel/Entanglement/BellBasis.lean",
-          "QICLean/Channel/Entanglement/BellOverlapBound.lean",
-          "QICLean/Channel/Entanglement/BipartiteChoi.lean"
+          "QICLean/Algebra/Cohomology/CocycleRestriction.lean"
         ]
       },
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "full_name": "leanprover/lean-eval",
@@ -74754,8 +73949,8 @@
       "trust_level": "community",
       "discovery_source": "org_lean",
       "proof_assistant": "lean4",
-      "default_domain": "combinatorics",
-      "primary_domain": "combinatorics",
+      "default_domain": "materials-science-mechanics",
+      "primary_domain": "materials-science-mechanics",
       "paper_style": null,
       "notes": "Auto-discovered active Lean 4 repository from watched organization.",
       "auto_discovered": true,
@@ -74779,94 +73974,50 @@
       "shard_files": [
         "index/repos/lamm-mit__multiscale-fracture-lean.jsonl.gz"
       ],
-      "index_gz_bytes": 9015,
+      "index_gz_bytes": 9005,
       "domain_counts": {
-        "algebra": 1,
-        "analysis": 8,
-        "combinatorics": 1058,
-        "number-theory": 1,
-        "tensors-ml-gpu": 6
+        "materials-science-mechanics": 1074
       },
       "method_counts": {
-        "keyword": 1064,
-        "repo_prior": 10
+        "repo_prior": 1074
       },
       "top_subareas": [
         {
-          "domain": "combinatorics",
+          "domain": "materials-science-mechanics",
           "subarea": "LatticeFracture",
-          "count": 1047
+          "count": 1063
         },
         {
-          "domain": "combinatorics",
+          "domain": "materials-science-mechanics",
           "subarea": "sim",
           "count": 9
         },
         {
-          "domain": "analysis",
-          "subarea": "LatticeFracture",
-          "count": 8
-        },
-        {
-          "domain": "tensors-ml-gpu",
-          "subarea": "LatticeFracture",
-          "count": 6
-        },
-        {
-          "domain": "combinatorics",
+          "domain": "materials-science-mechanics",
           "subarea": "Root",
           "count": 1
         },
         {
-          "domain": "algebra",
-          "subarea": "LatticeFracture",
-          "count": 1
-        },
-        {
-          "domain": "number-theory",
-          "subarea": "LatticeFracture",
-          "count": 1
-        },
-        {
-          "domain": "combinatorics",
+          "domain": "materials-science-mechanics",
           "subarea": "scripts",
           "count": 1
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "algebra": [
-          "LatticeFracture/Analytic/SysFields.lean"
-        ],
-        "analysis": [
-          "LatticeFracture/Analytic/CrossingWave.lean",
-          "LatticeFracture/Analytic/CutWave.lean",
-          "LatticeFracture/Analytic/RestWave.lean",
-          "LatticeFracture/Analytic/RootWave.lean",
-          "LatticeFracture/Analytic/WaveForm.lean",
-          "LatticeFracture/Analytic/WaveIntegrals.lean"
-        ],
-        "combinatorics": [
+        "materials-science-mechanics": [
           "LatticeFracture.lean",
           "LatticeFracture/Analytic/A9750.lean",
           "LatticeFracture/Analytic/A9760.lean",
           "LatticeFracture/Analytic/A9770.lean",
           "LatticeFracture/Analytic/Apriori9750.lean",
           "LatticeFracture/Analytic/Apriori9760.lean"
-        ],
-        "number-theory": [
-          "LatticeFracture/Fracture/WindowDirichlet.lean"
-        ],
-        "tensors-ml-gpu": [
-          "LatticeFracture/WienerHopf/Kernel.lean",
-          "LatticeFracture/WienerHopf/SoftKernel.lean",
-          "LatticeFracture/WienerHopf/SupKernel.lean",
-          "LatticeFracture/WienerHopf/SuperKernel.lean",
-          "LatticeFracture/WienerHopf/ViscKernel.lean",
-          "LatticeFracture/WienerHopf/WeakKernel.lean"
         ]
       },
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "materials-science-mechanics"
+      }
     },
     {
       "full_name": "methuku-git-hub/erdos-nesetril-lean-foundation",
@@ -143787,7 +142938,7 @@
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
       "default_domain": "quantum-computation-info",
-      "primary_domain": "tactics-meta-infrastructure",
+      "primary_domain": "quantum-computation-info",
       "paper_style": null,
       "notes": "Auto-discovered via daily GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
@@ -143810,22 +142961,21 @@
       "shard_files": [
         "index/repos/inQWIRE__LeanQuantum.jsonl.gz"
       ],
-      "index_gz_bytes": 548,
+      "index_gz_bytes": 531,
       "domain_counts": {
-        "tactics-meta-infrastructure": 31
+        "quantum-computation-info": 31
       },
       "method_counts": {
-        "namespace": 27,
-        "repo_prior": 4
+        "repo_prior": 31
       },
       "top_subareas": [
         {
-          "domain": "tactics-meta-infrastructure",
+          "domain": "quantum-computation-info",
           "subarea": "Quantumlib",
           "count": 29
         },
         {
-          "domain": "tactics-meta-infrastructure",
+          "domain": "quantum-computation-info",
           "subarea": "Root",
           "count": 2
         }
@@ -143836,19 +142986,16 @@
           "Quantumlib.lean",
           "Quantumlib/Basic.lean",
           "Quantumlib/Computation.lean",
-          "lakefile.lean"
-        ],
-        "tactics-meta-infrastructure": [
           "Quantumlib/Data/Basic.lean",
           "Quantumlib/Data/Basis/Basic.lean",
-          "Quantumlib/Data/Basis/Equivs.lean",
-          "Quantumlib/Data/Basis/Notation.lean",
-          "Quantumlib/Data/Error/Operator.lean",
-          "Quantumlib/Data/Gate/Basic.lean"
+          "Quantumlib/Data/Basis/Equivs.lean"
         ]
       },
       "has_diffo_config": false,
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "full_name": "joehendrix/lean-crypto",
@@ -145583,7 +144730,7 @@
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
       "default_domain": "hardware-circuits-zk",
-      "primary_domain": "formalized-papers-general",
+      "primary_domain": "hardware-circuits-zk",
       "paper_style": null,
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
@@ -145606,52 +144753,37 @@
       "shard_files": [
         "index/repos/Easyoakland__HDLean.jsonl.gz"
       ],
-      "index_gz_bytes": 613,
+      "index_gz_bytes": 532,
       "domain_counts": {
-        "computer-science-verification": 7,
-        "formalized-papers-general": 13,
-        "hardware-circuits-zk": 8,
-        "information-game-theory": 1
+        "hardware-circuits-zk": 29
       },
       "method_counts": {
-        "keyword": 10,
-        "namespace": 13,
-        "repo_prior": 6
+        "repo_prior": 29
       },
       "top_subareas": [
         {
-          "domain": "formalized-papers-general",
+          "domain": "hardware-circuits-zk",
           "subarea": "examples",
           "count": 13
         },
         {
-          "domain": "computer-science-verification",
+          "domain": "hardware-circuits-zk",
           "subarea": "Compiler",
-          "count": 6
+          "count": 8
         },
         {
           "domain": "hardware-circuits-zk",
           "subarea": "Hdlean",
-          "count": 3
+          "count": 4
         },
         {
           "domain": "hardware-circuits-zk",
-          "subarea": "Compiler",
-          "count": 2
-        },
-        {
-          "domain": "computer-science-verification",
           "subarea": "Compiler.lean",
           "count": 1
         },
         {
           "domain": "hardware-circuits-zk",
           "subarea": "Hdlean.lean",
-          "count": 1
-        },
-        {
-          "domain": "information-game-theory",
-          "subarea": "Hdlean",
           "count": 1
         },
         {
@@ -145667,36 +144799,20 @@
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "computer-science-verification": [
-          "src/Compiler.lean",
-          "src/Compiler/ANF.lean",
-          "src/Compiler/BitShape.lean",
-          "src/Compiler/BitVecThm.lean",
-          "src/Compiler/ImplementedByHWAttr.lean",
-          "src/Compiler/Trace.lean"
-        ],
-        "formalized-papers-general": [
+        "hardware-circuits-zk": [
           "examples/RISCV/Main.lean",
           "examples/RISCV/RISCV.lean",
           "examples/RISCV/RISCV/Alu.lean",
           "examples/RISCV/RISCV/AluDecode.lean",
           "examples/RISCV/RISCV/Basic.lean",
           "examples/RISCV/RISCV/ForwardingUnit.lean"
-        ],
-        "hardware-circuits-zk": [
-          "src/Compiler/Netlist.lean",
-          "src/Compiler/ToSystemVerilog.lean",
-          "src/Hdlean.lean",
-          "src/Hdlean/Basic.lean",
-          "src/Hdlean/SigmaMealy.lean",
-          "src/Hdlean/Tactic.lean"
-        ],
-        "information-game-theory": [
-          "src/Hdlean/Arrow.lean"
         ]
       },
       "has_diffo_config": false,
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "hardware-circuits-zk"
+      }
     },
     {
       "full_name": "HemangKumawat/bioem-rs",
@@ -155106,8 +154222,8 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "default_domain": "tactics-meta-infrastructure",
-      "primary_domain": "theoretical-physics-quantum-gravity",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "quantum-computation-info",
       "paper_style": null,
       "notes": "Auto-discovered via daily GitHub Lean 4 ecosystem sweep.",
       "auto_discovered": true,
@@ -155130,32 +154246,28 @@
       "shard_files": [
         "index/repos/duckki__quantum-computing-lean.jsonl.gz"
       ],
-      "index_gz_bytes": 442,
+      "index_gz_bytes": 422,
       "domain_counts": {
-        "theoretical-physics-quantum-gravity": 21
+        "quantum-computation-info": 21
       },
       "method_counts": {
-        "keyword": 20,
-        "repo_prior": 1
+        "repo_prior": 21
       },
       "top_subareas": [
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "quantum-computation-info",
           "subarea": "QuantumComputing",
           "count": 19
         },
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "quantum-computation-info",
           "subarea": "Root",
           "count": 2
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "tactics-meta-infrastructure": [
-          "lakefile.lean"
-        ],
-        "theoretical-physics-quantum-gravity": [
+        "quantum-computation-info": [
           "QuantumComputing.lean",
           "QuantumComputing/Gates.lean",
           "QuantumComputing/Gates/Actions.lean",
@@ -155165,7 +154277,10 @@
         ]
       },
       "has_diffo_config": false,
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "full_name": "evolving-machines-lab/echelon-lean",
@@ -173318,8 +172433,8 @@
       "trust_level": "community",
       "discovery_source": "reservoir_index",
       "proof_assistant": "lean4",
-      "default_domain": "theoretical-physics-quantum-gravity",
-      "primary_domain": "theoretical-physics-quantum-gravity",
+      "default_domain": "quantum-computation-info",
+      "primary_domain": "quantum-computation-info",
       "paper_style": null,
       "notes": "Auto-discovered Lean 4 library indexed in official Lean Reservoir.",
       "auto_discovered": true,
@@ -173342,38 +172457,28 @@
       "shard_files": [
         "index/repos/Maokami__vqc_in_lean.jsonl.gz"
       ],
-      "index_gz_bytes": 266,
+      "index_gz_bytes": 231,
       "domain_counts": {
-        "quantum-computation-info": 1,
-        "theoretical-physics-quantum-gravity": 7
+        "quantum-computation-info": 8
       },
       "method_counts": {
-        "keyword": 1,
-        "repo_prior": 7
+        "repo_prior": 8
       },
       "top_subareas": [
         {
-          "domain": "theoretical-physics-quantum-gravity",
+          "domain": "quantum-computation-info",
           "subarea": "VqcInLean",
-          "count": 5
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "Root",
-          "count": 2
+          "count": 6
         },
         {
           "domain": "quantum-computation-info",
-          "subarea": "VqcInLean",
-          "count": 1
+          "subarea": "Root",
+          "count": 2
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
         "quantum-computation-info": [
-          "VqcInLean/Qubit.lean"
-        ],
-        "theoretical-physics-quantum-gravity": [
           "Main.lean",
           "VqcInLean.lean",
           "VqcInLean/Basic.lean",
@@ -173383,7 +172488,10 @@
         ]
       },
       "has_diffo_config": false,
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "quantum-computation-info"
+      }
     },
     {
       "full_name": "NethermindEth/CompPoly",
@@ -181562,8 +180670,8 @@
       "trust_level": "community",
       "discovery_source": "org_lean",
       "proof_assistant": "lean4",
-      "default_domain": "optimization-numerical",
-      "primary_domain": "tactics-meta-infrastructure",
+      "default_domain": "materials-science-mechanics",
+      "primary_domain": "materials-science-mechanics",
       "paper_style": null,
       "notes": "Auto-discovered active Lean 4 repository from watched organization.",
       "auto_discovered": true,
@@ -181586,23 +180694,23 @@
       "shard_files": [
         "index/repos/lamm-mit__Principia.jsonl.gz"
       ],
-      "index_gz_bytes": 186,
+      "index_gz_bytes": 187,
       "domain_counts": {
-        "tactics-meta-infrastructure": 4
+        "materials-science-mechanics": 4
       },
       "method_counts": {
-        "namespace": 4
+        "repo_prior": 4
       },
       "top_subareas": [
         {
-          "domain": "tactics-meta-infrastructure",
+          "domain": "materials-science-mechanics",
           "subarea": "lean",
           "count": 4
         }
       ],
       "paper_count": 0,
       "sample_paths_by_domain": {
-        "tactics-meta-infrastructure": [
+        "materials-science-mechanics": [
           "lean/Principia.lean",
           "lean/Principia/Category.lean",
           "lean/Principia/Dim.lean",
@@ -181610,7 +180718,10 @@
         ]
       },
       "has_diffo_config": false,
-      "integrity_status": "clean"
+      "integrity_status": "clean",
+      "reviewed_domains": {
+        "": "materials-science-mechanics"
+      }
     },
     {
       "full_name": "leanprover-community/doc-gen",

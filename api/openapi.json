@@ -108,10 +108,10 @@
           "System"
         ],
         "operationId": "getTaxonomySnapshot",
-        "summary": "25-domain auto-classified taxonomy",
+        "summary": "Current formal proof taxonomy",
         "responses": {
           "200": {
-            "description": "Canonical 25-domain breakdown, top repositories, subareas, and sample modules.",
+            "description": "Canonical domains with counts, top repositories, subareas, and sample modules.",
             "content": {
               "application/json": {
                 "schema": {
@@ -255,7 +255,7 @@
           "Discovery"
         ],
         "operationId": "listDomains",
-        "summary": "List all 25 canonical auto-classified formal proof domains",
+        "summary": "List all current formal proof domains",
         "responses": {
           "200": {
             "description": "Domain list ordered by indexed formal files.",

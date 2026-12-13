@@ -2,8 +2,8 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `622,025`
-- **Contributing Repositories:** `685`
+- **Total Formal Files:** `621,936`
+- **Contributing Repositories:** `680`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
@@ -27,7 +27,7 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`Queuingtheorydotcom/11SquaresFormalized`](../by-repo/Queuingtheorydotcom__11SquaresFormalized.md) | 7,861 | 7,928 | `cdc746ed` |
 | [`Beneficial-AI-Foundation/vericoding-benchmark`](../by-repo/Beneficial-AI-Foundation__vericoding-benchmark.md) | 7,767 | 7,807 | `387cd699` |
 | [`Visio-Vanitas/buchstab-switching`](../by-repo/Visio-Vanitas__buchstab-switching.md) | 6,836 | 7,134 | `9ec62da6` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 6,635 | 55,252 | `d9aadbb1` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 6,613 | 55,252 | `d9aadbb1` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 5,552 | 8,118 | `399dad55` |
 
 ## Top Auto-Classified Subareas

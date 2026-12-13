@@ -2,8 +2,8 @@
 
 Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.
 
-- **Total Formal Files:** `103,401`
-- **Contributing Repositories:** `304`
+- **Total Formal Files:** `103,171`
+- **Contributing Repositories:** `302`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain geometry-topology`
 
 ## Contributing Repositories

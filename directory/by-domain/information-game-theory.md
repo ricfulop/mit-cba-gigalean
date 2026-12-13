@@ -2,8 +2,8 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `17,164`
-- **Contributing Repositories:** `254`
+- **Total Formal Files:** `16,454`
+- **Contributing Repositories:** `250`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
 ## Contributing Repositories
@@ -14,7 +14,6 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 991 | 60,500 | `f3d93617` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 985 | 43,527 | `6fbdced1` |
 | [`elazarg/GameTheory`](../by-repo/elazarg__GameTheory.md) | 807 | 1,247 | `8aab006e` |
-| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 555 | 2,481 | `f806e295` |
 | [`google-research/symmetric-q-stability-lean`](../by-repo/google-research__symmetric-q-stability-lean.md) | 507 | 546 | `d891d0d7` |
 | [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 489 | 20,791 | `d8591b19` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 488 | 88,781 | `840543b0` |
@@ -29,6 +28,7 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | [`spitters/CatCrypt-core`](../by-repo/spitters__CatCrypt-core.md) | 267 | 2,153 | `afa3fdca` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 240 | 26,485 | `a21e8204` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | 229 | 23,885 | `44d59df0` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 227 | 34,275 | `657c60ed` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -40,7 +40,6 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | `MathlibExt` | 1,012 |
 | `MathlibExtTest` | 951 |
 | `Silmaril` | 904 |
-| `QICLean` | 555 |
 | `LeanPool` | 488 |
 | `browse` | 477 |
 | `storage-readout` | 343 |
@@ -49,10 +48,11 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | `D5` | 189 |
 | `Benchmarks` | 188 |
 | `game` | 164 |
-| `Qatlib` | 153 |
 | `Computational` | 143 |
 | `MathEconLib` | 141 |
 | `CslibFrontierTests` | 130 |
+| `Perennial` | 129 |
+| `scripts` | 111 |
 
 ## Sample Indexed Modules
 

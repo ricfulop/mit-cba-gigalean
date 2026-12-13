@@ -352,6 +352,51 @@ def test_new_vertical_classification_and_inference() -> None:
     assert infer_repo_default_domain("QECLean/QECLean", "Quantum error correction stabilizer codes") == "quantum-computation-info"
 
 
+def test_project_subject_precedes_ambiguous_tokens_only_in_reviewed_contexts() -> None:
+    from gigalean.classifier import DOMAIN_BY_SLUG, MATERIALS, REVIEWED_DOMAINS, infer_repo_default_domain
+
+    for name, rules in REVIEWED_DOMAINS.items():
+        for prefix, domain in rules.items():
+            assert domain in DOMAIN_BY_SLUG
+            assert not prefix or prefix.endswith("/")
+            assert classify_file({"full_name": name}, prefix + "Lattice.lean")[0] == domain
+    assert infer_repo_default_domain("lamm-mit/multiscale-fracture-lean") == MATERIALS
+    assert infer_repo_default_domain("another/lattice-fracture") == MATERIALS
+    assert classify_file({"full_name": "lanyonai/IdealMHD"}, "proofs/ideal_mhd_1d.lean")[0] == "theoretical-physics-quantum-gravity"
+    assert classify_file({"full_name": "openai/math"}, "lean/OAI/MathematicalPhysics/Elasticity/Basic.lean")[0] == MATERIALS
+    for name, path in [
+        ("leanprover-community/mathlib4", "Mathlib/Order/Lattice/Basic.lean"),
+        ("example/lattice-crypto", "Lattice/Encryption.lean"),
+        ("facebookresearch/atlas-lean", "Domains/Economics/Consumer/Elasticity.lean"),
+        ("facebookresearch/atlas-lean", "Domains/MaterialsScienceFiction/Example.lean"),
+        ("openai/math", "lean/OAI/Combinatorics/Lattice.lean"),
+        ("example/demo", "Lectures/Materials.lean"),
+    ]:
+        assert classify_file({"full_name": name}, path)[0] != MATERIALS
+
+
+def test_reviewed_prefix_reclassifies_unchanged_sha_once(tmp_path: Path, monkeypatch) -> None:
+    from gigalean import crawler
+    from gigalean.classifier import MATERIALS, REVIEWED_DOMAINS
+
+    repo = {"full_name": "sample/research", "tier": "community-discovered",
+            "proof_assistant": "lean4", "default_domain": "combinatorics"}
+    paths = ["Lattice.lean", "Crystals/Lattice.lean"]
+    previous = {**repo, **write_repo_shards(tmp_path, repo, paths), "head_sha": "same-sha"}
+    monkeypatch.setattr(crawler, "resolve_remote_head_sha", lambda *args, **kwargs: "same-sha")
+    monkeypatch.setitem(REVIEWED_DOMAINS, repo["full_name"], {"Crystals/": MATERIALS})
+
+    def scan(record):
+        return crawler._scan_and_shard_one(tmp_path, repo, None, (".lean",), record, False, False)
+
+    updated, status = scan(previous)
+    assert status == "reclassified"
+    assert updated["domain_counts"] == {MATERIALS: 1, "combinatorics": 1}
+    assert scan(updated)[1] == "cached_sha_hit"
+    monkeypatch.delitem(REVIEWED_DOMAINS, repo["full_name"])
+    assert scan(updated)[0]["domain_counts"] == {"combinatorics": 2}
+
+
 def test_corpus_domain_change_reclassifies_cached_commit(tmp_path: Path, monkeypatch) -> None:
     from gigalean import crawler
 

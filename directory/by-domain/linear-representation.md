@@ -2,8 +2,8 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `76,660`
-- **Contributing Repositories:** `340`
+- **Total Formal Files:** `75,658`
+- **Contributing Repositories:** `335`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
 ## Contributing Repositories
@@ -24,11 +24,11 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,317 | 55,252 | `d9aadbb1` |
 | [`methuku-git-hub/erdos-nesetril-lean-blocks-000-325`](../by-repo/methuku-git-hub__erdos-nesetril-lean-blocks-000-325.md) | 1,041 | 16,979 | `7bc2daf0` |
 | [`macgregor-sudo/albert-sequential-measurements`](../by-repo/macgregor-sudo__albert-sequential-measurements.md) | 893 | 1,236 | `4bdf2176` |
-| [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 864 | 14,919 | `0ae9afde` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 732 | 38,418 | `35194a3e` |
 | [`formal-arithmetic-geometry/weil-conjectures`](../by-repo/formal-arithmetic-geometry__weil-conjectures.md) | 687 | 27,739 | `bcc73827` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 534 | 41,833 | `704d409a` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 491 | 5,528 | `15f9d0d3` |
+| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 485 | 35,128 | `ddfd8d4f` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -49,10 +49,10 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | `Formalism` | 1,414 |
 | `P2M` | 1,119 |
 | `Theorems` | 1,119 |
-| `Qatlib` | 864 |
 | `MathlibExt` | 707 |
 | `WeilConjectures` | 687 |
 | `Desingularization` | 619 |
+| `Def` | 590 |
 
 ## Sample Indexed Modules
 

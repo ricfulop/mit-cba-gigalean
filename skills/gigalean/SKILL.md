@@ -1,6 +1,6 @@
 ---
 name: gigalean
-description: Query, type-search, slice, audit, and submit verified Lean 4 proofs across 2.1M+ files, 468+ repositories, 26 domains, 28,000+ formalized papers, and millions of declarations via the MIT CBA GigaLean Directory (gigalean.org / api.gigalean.org). Works natively with alphaXiv OpenResearch (`orx`), Claude Code, Cursor, Codex, Gemini CLI, and Lean 4 toolchains (`lean-lsp-mcp`, `lean4-skills`, Lake).
+description: Query, type-search, slice, audit, and submit verified Lean 4 proofs across 2.1M+ files, 468+ repositories, searchable domains, 28,000+ formalized papers, and millions of declarations via the MIT CBA GigaLean Directory (gigalean.org / api.gigalean.org). Works natively with alphaXiv OpenResearch (`orx`), Claude Code, Cursor, Codex, Gemini CLI, and Lean 4 toolchains (`lean-lsp-mcp`, `lean4-skills`, Lake).
 ---
 
 # MIT CBA GigaLean Skill (`gigalean.org`)
@@ -70,11 +70,11 @@ python3 scripts/gigalean_mcp.py --transport http --host 127.0.0.1 --port 8420
 
 ### Option C — Static CDN Orientation (`https://gigalean.org`)
 Fetch live static snapshots directly from Cloudflare Edge:
-- `GET https://gigalean.org/llms.txt` — agent orientation, REST/MCP endpoints, and 26-domain map
+- `GET https://gigalean.org/llms.txt` — agent orientation, REST/MCP endpoints, and current domain map
 - `GET https://gigalean.org/.well-known/mcp.json` — machine-readable MCP & OpenAPI discovery manifest
 - `GET https://gigalean.org/api/summary.json` — live corpus totals, deltas, and domain counts
 - `GET https://gigalean.org/api/repos.json` — all 468+ tracked repositories with exact pinned commit SHAs
-- `GET https://gigalean.org/api/taxonomy.json` — 26 canonical domains (including `law-policy-compliance`, `hardware-circuits-zk`, `tensors-ml-gpu`, `quantum-computation-info`)
+- `GET https://gigalean.org/api/taxonomy.json` — canonical domains (including `materials-science-mechanics`, `law-policy-compliance`, `hardware-circuits-zk`, `tensors-ml-gpu`, `quantum-computation-info`)
 - `GET https://gigalean.org/index/papers.jsonl.gz` — 28,195+ formalized papers & 1,043 AFP entries
 
 ## 2. Standard Agent Protocol (Index-First, RLM-Second)

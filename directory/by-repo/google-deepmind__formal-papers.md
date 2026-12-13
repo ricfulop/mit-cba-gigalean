@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers --dest .cache/ch
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`analysis`](../by-domain/analysis.md) | 9,698 |
+| [`analysis`](../by-domain/analysis.md) | 9,684 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 7,750 |
 | [`algebra`](../by-domain/algebra.md) | 4,681 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 4,461 |
@@ -33,13 +33,14 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers --dest .cache/ch
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 615 |
 | [`category-theory`](../by-domain/category-theory.md) | 407 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 85 |
+| [`materials-science-mechanics`](../by-domain/materials-science-mechanics.md) | 14 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 5 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `analysis` | `Analysis` | 9,698 |
+| `analysis` | `Analysis` | 9,684 |
 | `combinatorics` | `Combinatorics` | 7,750 |
 | `probability-statistics` | `Probability` | 3,886 |
 | `number-theory` | `NumberTheory` | 2,549 |

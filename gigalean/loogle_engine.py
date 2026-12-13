@@ -29,6 +29,7 @@ from collections.abc import Iterable
 from pathlib import Path
 from typing import Any
 
+from .classifier import REVIEWED_DOMAINS, contextual_domain
 from .common import github_blob_url, read_json, repo_slug, utcnow_iso
 from .decl_identity import DeclKey, module_info
 from .lean_source import DECL_START, SCOPE_COMMAND, LeanScopes
@@ -477,6 +478,24 @@ def get_indexed_repo_shas(db_path: Path) -> dict[str, str]:
 def _repo_match(repo: str) -> str:
     phrase = repo.replace('"', '""')
     return f'repo : "{phrase}"'
+
+
+def _domain_match(domain: str, repo: str | None) -> str | None:
+    """Include reviewed sources whose indexed domain predates the catalog correction."""
+    phrase = domain.replace('"', '""')
+    candidates = [f'domain : "{phrase}"']
+    for owner, rules in REVIEWED_DOMAINS.items():
+        if repo and owner != repo:
+            continue
+        prefixes = [p.replace('"', '""') for p, target in rules.items() if target == domain]
+        if "" in prefixes:
+            if repo:
+                return None  # The repo filter already admits every matching file.
+            candidates.append(_repo_match(owner))
+        elif prefixes:
+            paths = " OR ".join(f'^"{p}"*' for p in prefixes)
+            candidates.append(f'({_repo_match(owner)} AND path : ({paths}))')
+    return "(" + " OR ".join(candidates) + ")"
 
 
 def upsert_repo_decls(
@@ -1121,12 +1140,20 @@ class GigaLeanLoogleEngine:
         filters: list[str] = []
         clauses: list[str] = []
         params: list[str] = []
-        for column, value in (("repo", repo), ("domain", domain), ("kind", kind)):
+        for column, value in (("repo", repo), ("kind", kind)):
             if value:
                 phrase = value.replace('"', '""')
                 filters.append(f'{column} : "{phrase}"')
                 clauses.append(f"{column} = ?")
                 params.append(value)
+        if domain:
+            match = _domain_match(domain, repo)
+            if match:
+                filters.append(match)
+            # Exact-name lookups skip the FTS filters. Enforce the same reviewed
+            # domain before every LIMIT, including case-sensitive path prefixes.
+            clauses.append("COALESCE(contextual_domain(repo, path), domain) = ?")
+            params.append(domain)
 
         # Bound each posting list independently, then rank in Python. Sorting in
         # SQLite would require scanning millions of signatures for common names.
@@ -1158,6 +1185,8 @@ class GigaLeanLoogleEngine:
         # the deadline for the more expensive fallback search.
         deadline_mono = started + max(10, query_timeout) if repo and qualified else fallback_deadline
         with sqlite3.connect(f"file:{db}?mode=ro", uri=True, timeout=15.0) as conn:
+            if domain:
+                conn.create_function("contextual_domain", 2, contextual_domain, deterministic=True)
             conn.execute("PRAGMA busy_timeout=15000")
             conn.execute("PRAGMA mmap_size=536870912")
             conn.execute("PRAGMA cache_size=-65536")
@@ -1244,7 +1273,7 @@ class GigaLeanLoogleEngine:
                 "doc": row[4],
                 "repo": row[5],
                 "path": row[6],
-                "domain": row[7],
+                "domain": contextual_domain(row[5], row[6]) or row[7],
                 "line": int(row[8]) if row[8] else None,
                 "sorry_free": bool(row[9]),
                 "attributes": [a for a in (row[10] or "").split() if a],

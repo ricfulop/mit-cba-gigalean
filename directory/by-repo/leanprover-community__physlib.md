@@ -18,12 +18,13 @@ python3 scripts/gigalean.py fetch leanprover-community/physlib --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 934 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 918 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 267 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 260 |
 | [`algebra`](../by-domain/algebra.md) | 163 |
 | [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 81 |
 | [`analysis`](../by-domain/analysis.md) | 38 |
+| [`materials-science-mechanics`](../by-domain/materials-science-mechanics.md) | 16 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 10 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 9 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 6 |
@@ -54,7 +55,7 @@ python3 scripts/gigalean.py fetch leanprover-community/physlib --dest .cache/che
 | `theoretical-physics-quantum-gravity` | `Units` | 25 |
 | `analysis` | `PhyslibAlpha` | 24 |
 | `tactics-meta-infrastructure` | `Meta` | 17 |
-| `theoretical-physics-quantum-gravity` | `CondensedMatter` | 16 |
+| `materials-science-mechanics` | `CondensedMatter` | 16 |
 | `theoretical-physics-quantum-gravity` | `Cosmology` | 15 |
 
 ## Sample Module Links (Pinned SHA)
@@ -75,5 +76,5 @@ python3 scripts/gigalean.py fetch leanprover-community/physlib --dest .cache/che
 - `linear-representation`: [`Physlib/Particles/BeyondTheStandardModel/TwoHDM/GramMatrix.lean`](https://github.com/leanprover-community/physlib/blob/70378f5d7387a7bf5c8251f08e2f8be988fe00a9/Physlib/Particles/BeyondTheStandardModel/TwoHDM/GramMatrix.lean)
 - `linear-representation`: [`Physlib/SpaceAndTime/Space/Derivatives/MatrixDiv.lean`](https://github.com/leanprover-community/physlib/blob/70378f5d7387a7bf5c8251f08e2f8be988fe00a9/Physlib/SpaceAndTime/Space/Derivatives/MatrixDiv.lean)
 - `linear-representation`: [`Physlib/SpaceAndTime/Time/MatrixDerivatives.lean`](https://github.com/leanprover-community/physlib/blob/70378f5d7387a7bf5c8251f08e2f8be988fe00a9/Physlib/SpaceAndTime/Time/MatrixDerivatives.lean)
-- `measure-dynamics`: [`Physlib/FluidDynamics/FluidFlow/Basic.lean`](https://github.com/leanprover-community/physlib/blob/70378f5d7387a7bf5c8251f08e2f8be988fe00a9/Physlib/FluidDynamics/FluidFlow/Basic.lean)
-- `measure-dynamics`: [`Physlib/FluidDynamics/FluidFlow/Continuity.lean`](https://github.com/leanprover-community/physlib/blob/70378f5d7387a7bf5c8251f08e2f8be988fe00a9/Physlib/FluidDynamics/FluidFlow/Continuity.lean)
+- `materials-science-mechanics`: [`Physlib/CondensedMatter/BandTheory/Basic.lean`](https://github.com/leanprover-community/physlib/blob/70378f5d7387a7bf5c8251f08e2f8be988fe00a9/Physlib/CondensedMatter/BandTheory/Basic.lean)
+- `materials-science-mechanics`: [`Physlib/CondensedMatter/Basic.lean`](https://github.com/leanprover-community/physlib/blob/70378f5d7387a7bf5c8251f08e2f8be988fe00a9/Physlib/CondensedMatter/Basic.lean)

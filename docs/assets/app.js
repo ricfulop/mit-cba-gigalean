@@ -169,6 +169,8 @@
       sampleRepo: "Timeroot/Lean-QuantumInfo",
       samplePath: "QuantumLib.lean",
       repos: [
+        "quantum-atlas-ai/qatlib",
+        "qedia/quantum-formal-verification",
         "QudeLeap/Lean-QuantumAlg",
         "LionSR/QICLean",
         "Timeroot/Lean-QuantumInfo",
@@ -187,6 +189,8 @@
       samplePath: "Examples/Sparkle16/ISA.lean",
       repos: [
         "Verilean/sparkle",
+        "Easyoakland/HDLean",
+        "opencompl/sail-riscv-lean",
         "VCA-EPFL/graphiti",
         "aquariuslab/computer",
         "verilog-proof/VerilLean",
@@ -194,13 +198,20 @@
       ],
     },
     {
+      id: "materials-science-mechanics",
+      label: "Materials Science & Mechanics",
+      description: "Markus Buehler’s MIT LAMM work on fracture and computational materials design, plus elasticity, atomistic and molecular mechanics, crystallography, phase transitions, thermodynamics, transport, composites and multiscale modeling.",
+      domain: "materials-science-mechanics",
+      sampleRepo: "lamm-mit/multiscale-fracture-lean",
+      samplePath: "LatticeFracture/Main.lean",
+    },
+    {
       id: "materials-physics-control",
-      label: "Materials Science, Scientific Computing, PDEs & Control",
-      description: "Compositional physical mechanism certificates (MIT LAMM FormalGen), formally verified PDE/plasma/MHD solvers (Lanyon AI), scientific computing, and control co-design.",
-      sampleRepo: "lamm-mit/FormalGen",
-      samplePath: "examples/compositions/bamboo_radial_gradient/certificate.lean",
+      label: "Scientific Computing, PDEs & Control",
+      description: "Numerical solvers for advection, diffusion, plasma flow and electromagnetism, plus scientific computing and control design.",
+      sampleRepo: "lanyonai/AdvectionDiffusion",
+      samplePath: "proofs/advection_diffusion_full_1d.lean",
       repos: [
-        "lamm-mit/FormalGen",
         "lanyonai/AdvectionDiffusion",
         "lanyonai/MaxwellEquations",
         "lanyonai/GeneralRelativisticMaxwell",
@@ -712,9 +723,12 @@
     const sortMode = state.verticalsSort === "repos" ? "repos" : "size";
 
     const items = APPLIED_VERTICALS.map((v) => {
-      const featured = v.repos
-        .map((name) => state.reposByName.get(name))
-        .filter((r) => r?.shard_files?.length);
+      // A subject inside a mixed library contributes only its own files.
+      const featured = v.domain
+        ? state.repos
+            .filter((r) => r.shard_files?.length && r.domain_counts?.[v.domain] > 0)
+            .map((r) => ({ ...r, formal_files: r.domain_counts[v.domain] }))
+        : v.repos.map((name) => state.reposByName.get(name)).filter((r) => r?.shard_files?.length);
       const files = featured.reduce((total, r) => total + (r.formal_files || 0), 0);
       return { ...v, featured, files, repoCount: featured.length };
     }).filter((v) => v.repoCount > 0);
@@ -736,8 +750,11 @@
         : b.files - a.files || b.repoCount - a.repoCount || a.label.localeCompare(b.label)
     );
 
-    const totalFiles = filtered.reduce((acc, v) => acc + v.files, 0);
+    const wholeRepos = new Set(filtered.filter((v) => !v.domain).flatMap((v) => v.featured.map((r) => r.full_name)));
     const uniqueRepos = new Set(filtered.flatMap((v) => v.featured.map((r) => r.full_name))).size;
+    const totalFiles = [...wholeRepos].reduce((n, name) => n + state.reposByName.get(name).formal_files, 0)
+      + filtered.filter((v) => v.domain).flatMap((v) => v.featured)
+          .reduce((n, r) => n + (wholeRepos.has(r.full_name) ? 0 : r.formal_files), 0);
     const maxMetric = Math.max(1, ...filtered.map((v) => (sortMode === "repos" ? v.repoCount : v.files)));
 
     if (statusEl) {
@@ -750,7 +767,7 @@
     }
 
     cardsEl.innerHTML = filtered
-      .map(({ label, description, featured, files, repoCount, sampleRepo, samplePath }) => {
+      .map(({ label, description, domain, featured, files, repoCount, sampleRepo, samplePath }) => {
         const hasSampleRepo = featured.some((r) => r.full_name === sampleRepo);
         const metricVal = sortMode === "repos" ? repoCount : files;
         const barW = Math.max(3, (100 * metricVal) / maxMetric).toFixed(1);
@@ -776,7 +793,7 @@
               ${sortedRepos
                 .map(
                   (r) => `
-                <button class="act-pill" type="button" data-open-shard="${esc(r.full_name)}"
+                <button class="act-pill" type="button" data-open-shard="${esc(r.full_name)}" data-shard-q="${esc(domain || "")}"
                   title="${esc(r.full_name)} (${fmt(r.formal_files)} files)"
                   aria-label="Browse module shards for ${esc(r.full_name)}">${esc(r.full_name.split("/")[1])}</button>
               `
@@ -910,7 +927,7 @@
         const badgeText = sortMode === "repos" ? `${fmt(d.active_repos)} repos` : fmt(d.active_files);
         const topRepo = (d.top_repos || [])[0]?.repo || "";
         const sample = (d.sample_modules || []).find((m) => m.repo && m.path);
-        const dirUrl = `${FORGEJO_REPO}/src/branch/main/directory/by-domain/${encodeURIComponent(d.slug)}.md`;
+        const dirUrl = `${GITHUB_REPO}/blob/main/directory/by-domain/${encodeURIComponent(d.slug)}.md`;
         return `
         <article class="domain-card">
           <div>

@@ -18,7 +18,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
-from .classifier import infer_repo_default_domain
+from .classifier import REVIEWED_DOMAINS, infer_repo_default_domain
 from .common import raw_github_url, read_json, utcnow_iso, write_json
 from .decl_identity import is_commit, valid_location
 from .indexer import derive_trust_level, read_shard_paths, write_catalog_and_apis, write_repo_shards
@@ -1166,6 +1166,9 @@ def _scan_and_shard_one(
 ) -> tuple[dict[str, Any], str]:
     """Scan one repository (cache-hit, reclassify, or blobless clone) and write its shard."""
     full_name = repo_cfg["full_name"]
+    rules = REVIEWED_DOMAINS.get(full_name, {})
+    if "" in rules:
+        repo_cfg = {**repo_cfg, "default_domain": rules[""]}
     default_branch = (gh_meta or {}).get("default_branch") or (prev_repo or {}).get("default_branch") or "main"
     upstream_size_kb = int((gh_meta or {}).get("size", (prev_repo or {}).get("upstream_size_kb", 0)))
     stars = int((gh_meta or {}).get("stargazers_count", (prev_repo or {}).get("stars", 0)))
@@ -1207,7 +1210,10 @@ def _scan_and_shard_one(
         shards_exist = bool(prev_shards) and all((repo_root / s).exists() for s in prev_shards)
 
         classification_changed = bool(
-            prev_repo and prev_repo.get("default_domain") != repo_cfg["default_domain"]
+            prev_repo and (
+                prev_repo.get("default_domain") != repo_cfg["default_domain"]
+                or prev_repo.get("reviewed_domains", {}) != rules
+            )
         )
 
         # Case 1: Clean SHA cache hit when metadata and classification inputs are unchanged.

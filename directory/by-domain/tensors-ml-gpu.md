@@ -2,8 +2,8 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `96,360`
-- **Contributing Repositories:** `334`
+- **Total Formal Files:** `96,199`
+- **Contributing Repositories:** `330`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
@@ -49,7 +49,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `TorchLean` | 1,113 |
 | `Development` | 1,049 |
 | `vendor` | 1,038 |
-| `experiments` | 881 |
+| `experiments` | 866 |
 | `Langlands` | 770 |
 | `SeLe4n` | 737 |
 | `formal` | 702 |

@@ -2,8 +2,8 @@
 
 Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.
 
-- **Total Formal Files:** `207,869`
-- **Contributing Repositories:** `471`
+- **Total Formal Files:** `206,420`
+- **Contributing Repositories:** `466`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain combinatorics`
 
 ## Contributing Repositories

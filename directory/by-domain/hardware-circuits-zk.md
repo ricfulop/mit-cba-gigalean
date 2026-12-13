@@ -2,8 +2,8 @@
 
 Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.
 
-- **Total Formal Files:** `26,540`
-- **Contributing Repositories:** `223`
+- **Total Formal Files:** `26,045`
+- **Contributing Repositories:** `219`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain hardware-circuits-zk`
 
 ## Contributing Repositories
@@ -25,10 +25,10 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | [`Verified-zkEVM/clean`](../by-repo/Verified-zkEVM__clean.md) | 348 | 373 | `5555f218` |
 | [`reilabs/lampe`](../by-repo/reilabs__lampe.md) | 336 | 366 | `3d7668f7` |
 | [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 295 | 60,500 | `f3d93617` |
-| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 266 | 2,481 | `f806e295` |
 | [`blueshift-gg/xark`](../by-repo/blueshift-gg__xark.md) | 256 | 268 | `666558a9` |
-| [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 232 | 14,919 | `0ae9afde` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 224 | 3,510 | `5cb57613` |
+| [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 204 | 6,480 | `6bb031d7` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 184 | 88,781 | `840543b0` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -48,11 +48,11 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | `IP` | 294 |
 | `Silmaril` | 294 |
 | `LeanRV64D` | 268 |
-| `QICLean` | 266 |
-| `Qatlib` | 232 |
 | `VCVio` | 184 |
 | `LeanPool` | 184 |
 | `ArkLibTest` | 177 |
+| `RiscvZkvm` | 167 |
+| `VCVioTest` | 163 |
 
 ## Sample Indexed Modules
 

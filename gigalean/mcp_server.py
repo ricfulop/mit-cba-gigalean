@@ -293,7 +293,7 @@ MCP_RESOURCES: list[dict[str, Any]] = [
     {
         "uri": "gigalean://llms.txt",
         "name": "GigaLean llms.txt",
-        "description": "Single-fetch agent orientation manifest with live corpus totals and 22-domain links.",
+        "description": "Single-fetch agent orientation manifest with live corpus totals and domain links.",
         "mimeType": "text/markdown",
     },
     {
