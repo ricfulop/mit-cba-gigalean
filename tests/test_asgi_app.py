@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import asyncio
+import hashlib
 import json
 import subprocess
 import sys
@@ -111,7 +112,17 @@ def test_cloudflare_pages_build_script(tmp_path: Path) -> None:
     assert (out_dir / "CNAME").is_file()
     assert (out_dir / "llms.txt").is_file()
     assert (out_dir / "api" / "summary.json").is_file()
-    assert (out_dir / "paper" / "gigalean_paper.pdf").is_file()
+    paper = "paper/gigalean_paper.pdf"
+    pdf = (out_dir / paper).read_bytes()
+    v5_sha256 = "53d2018fbc3a660999489297eae3fe56109c73dcf07f5d74543561ef9f7d709f"
+    assert hashlib.sha256(pdf).hexdigest() == v5_sha256
+    assert (REPO_ROOT / "docs" / paper).read_bytes() == pdf
+    html = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert "GigaLean: Toward a Global Library of Formal Knowledge" in html
+    assert "fulop2026gigalean" in html and f"https://gigalean.org/{paper}" in html
+    for number in range(1, 7):
+        figure = f"assets/figs/gigalean-v5-fig{number}.png"
+        assert figure in html and (out_dir / figure).is_file()
     assert (out_dir / "skills" / "gigalean" / "SKILL.md").is_file()
     headers_txt = (out_dir / "_headers").read_text(encoding="utf-8")
     assert "Access-Control-Allow-Origin: *" in headers_txt
