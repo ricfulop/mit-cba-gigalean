@@ -6,14 +6,6 @@
 
   const FORGEJO_REPO = "https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean";
   const GITHUB_REPO = "https://github.com/ricfulop/mit-cba-gigalean";
-  const BIBTEX = `@article{fulop2026gigalean,
-  title   = {GigaLean.org: Agent Friendly Real Time Inference and Chaining over Millions of Formal Proofs},
-  author  = {Fulop, Ric and Gershenfeld, Neil},
-  journal = {MIT Center for Bits and Atoms Technical Report},
-  year    = {2026},
-  month   = dec,
-  url     = {https://gigalean.org}
-}`;
 
   const CURATED_HIGHLIGHTS = [
     {
@@ -3387,10 +3379,6 @@
       });
     });
 
-    // BibTeX + code block copy buttons
-    ["copy-bibtex-btn", "copy-bibtex-btn-2"].forEach((id) =>
-      document.getElementById(id)?.addEventListener("click", () => copyText(BIBTEX, "BibTeX citation copied"))
-    );
     document.querySelectorAll("[data-guide-target]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const target = document.getElementById(btn.dataset.guideTarget);
@@ -3402,7 +3390,7 @@
     document.querySelectorAll("[data-copy-target]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const target = document.getElementById(btn.dataset.copyTarget);
-        if (target) copyText(target.textContent, "Snippet copied");
+        if (target) copyText(target.textContent, btn.dataset.copyLabel || "Snippet copied");
       });
     });
 
