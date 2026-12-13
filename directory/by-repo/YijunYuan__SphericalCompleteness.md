@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `365a829e59d3a1bf6a0d838d14399b3c59f5d0a8`
 - **Formal Proof Files:** `25` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YijunYuan__SphericalCompleteness.jsonl.gz` (559 B)
-- **Upstream Git Size:** `1.12 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-22T22:27:14Z`
+- **Upstream Git Size:** `1.13 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T12:30:21Z`
 - **Notes:** Auto-discovered via Lean Zulip (#maths).
 
 ## Agent Commands
