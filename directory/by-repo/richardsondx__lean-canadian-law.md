@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/richardsondx/lean-canadian-law
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `51424a15b25c3eff0bdef6bc72935deea552627c`
+- **Pinned Commit (`main`):** `116dea5fa9eefefbb0573bc4dc0357a7298445df`
 - **Formal Proof Files:** `252` (out of `711` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/richardsondx__lean-canadian-law.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `27.68 MB` | **Stars:** `277` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-13T00:36:54Z`
+- **Upstream Git Size:** `28.05 MB` | **Stars:** `277` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-13T01:34:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,6 +32,6 @@ python3 scripts/gigalean.py fetch richardsondx/lean-canadian-law --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`Bills/C43.lean`](https://github.com/richardsondx/lean-canadian-law/blob/51424a15b25c3eff0bdef6bc72935deea552627c/Bills/C43.lean)
-- `tensors-ml-gpu`: [`CaLaw.lean`](https://github.com/richardsondx/lean-canadian-law/blob/51424a15b25c3eff0bdef6bc72935deea552627c/CaLaw.lean)
-- `tensors-ml-gpu`: [`CaLaw/Basic.lean`](https://github.com/richardsondx/lean-canadian-law/blob/51424a15b25c3eff0bdef6bc72935deea552627c/CaLaw/Basic.lean)
+- `tensors-ml-gpu`: [`Bills/C43.lean`](https://github.com/richardsondx/lean-canadian-law/blob/116dea5fa9eefefbb0573bc4dc0357a7298445df/Bills/C43.lean)
+- `tensors-ml-gpu`: [`CaLaw.lean`](https://github.com/richardsondx/lean-canadian-law/blob/116dea5fa9eefefbb0573bc4dc0357a7298445df/CaLaw.lean)
+- `tensors-ml-gpu`: [`CaLaw/Basic.lean`](https://github.com/richardsondx/lean-canadian-law/blob/116dea5fa9eefefbb0573bc4dc0357a7298445df/CaLaw/Basic.lean)

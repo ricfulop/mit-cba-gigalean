@@ -2,13 +2,13 @@
 
 Neural theorem provers, Lean REPL environments, corpora extractors, and cross-prover translators.
 
-- **Repositories:** `26` | **Total Formal Files:** `18,315`
+- **Repositories:** `26` | **Total Formal Files:** `18,318`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`Beneficial-AI-Foundation/vericoding`](../by-repo/Beneficial-AI-Foundation__vericoding.md) | `lean4` | `curated` | 8,683 | `tactics-meta-infrastructure` | `b265a3b2bc` |
 | [`Uncharted-Intelligence/leaner`](../by-repo/Uncharted-Intelligence__leaner.md) | `lean4` | `curated` | 7,443 | `tactics-meta-infrastructure` | `73098b0e16` |
-| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 535 | `tactics-meta-infrastructure` | `1ddb61cfb9` |
+| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 538 | `tactics-meta-infrastructure` | `49d27845af` |
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | `lean4` | `curated` | 503 | `ai-provers-benchmarks` | `38c59cebaf` |
 | [`mortarsanjaya/IMOSLLean4`](../by-repo/mortarsanjaya__IMOSLLean4.md) | `lean4` | `curated` | 230 | `ai-provers-benchmarks` | `883b0326e5` |
 | [`sunblaze-ucb/verina`](../by-repo/sunblaze-ucb__verina.md) | `lean4` | `curated` | 192 | `ai-provers-benchmarks` | `66b3ce5014` |

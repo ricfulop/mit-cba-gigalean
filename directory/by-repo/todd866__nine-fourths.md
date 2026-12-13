@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/todd866/nine-fourths
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e900b03d802b9d8708bcdd4de8a1de95df2d13a7`
+- **Pinned Commit (`main`):** `1dcb2f143dda64835c57b97bffd8231d069fbaec`
 - **Formal Proof Files:** `656` (out of `1,173` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/todd866__nine-fourths.jsonl.gz` (8.8 KB)
 - **Upstream Git Size:** `47.09 MB` | **Stars:** `9` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T00:10:57Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T01:27:33Z`
 - **Notes:** Machine-checked Lean 4 theory of measurement, matrix multiplication (ω = 9/4), clocks, and turbulence.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch todd866/nine-fourths --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `optimization-numerical`: [`rust/games/scripts/export_lean_goldens.lean`](https://github.com/todd866/nine-fourths/blob/e900b03d802b9d8708bcdd4de8a1de95df2d13a7/rust/games/scripts/export_lean_goldens.lean)
-- `tactics-meta-infrastructure`: [`lean/core/BracketSides.lean`](https://github.com/todd866/nine-fourths/blob/e900b03d802b9d8708bcdd4de8a1de95df2d13a7/lean/core/BracketSides.lean)
-- `tactics-meta-infrastructure`: [`lean/core/Chain.lean`](https://github.com/todd866/nine-fourths/blob/e900b03d802b9d8708bcdd4de8a1de95df2d13a7/lean/core/Chain.lean)
-- `tactics-meta-infrastructure`: [`lean/core/ClockTheorem.lean`](https://github.com/todd866/nine-fourths/blob/e900b03d802b9d8708bcdd4de8a1de95df2d13a7/lean/core/ClockTheorem.lean)
+- `optimization-numerical`: [`rust/games/scripts/export_lean_goldens.lean`](https://github.com/todd866/nine-fourths/blob/1dcb2f143dda64835c57b97bffd8231d069fbaec/rust/games/scripts/export_lean_goldens.lean)
+- `tactics-meta-infrastructure`: [`lean/core/BracketSides.lean`](https://github.com/todd866/nine-fourths/blob/1dcb2f143dda64835c57b97bffd8231d069fbaec/lean/core/BracketSides.lean)
+- `tactics-meta-infrastructure`: [`lean/core/Chain.lean`](https://github.com/todd866/nine-fourths/blob/1dcb2f143dda64835c57b97bffd8231d069fbaec/lean/core/Chain.lean)
+- `tactics-meta-infrastructure`: [`lean/core/ClockTheorem.lean`](https://github.com/todd866/nine-fourths/blob/1dcb2f143dda64835c57b97bffd8231d069fbaec/lean/core/ClockTheorem.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6731819f85d2f25b8527b31b11c6b994302adf65`
 - **Formal Proof Files:** `4,019` (out of `4,594` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MathePhysics__4D_Wilson_Loop_RG.jsonl.gz` (38.2 KB)
-- **Upstream Git Size:** `329.99 MB` | **Stars:** `42` | **License:** `CC0-1.0`
+- **Upstream Git Size:** `352.16 MB` | **Stars:** `42` | **License:** `CC0-1.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T23:42:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

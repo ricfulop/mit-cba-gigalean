@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/max-otc/crx-erdos-782
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6e3699add70d4919d3a21366e646d659a28af18a`
-- **Formal Proof Files:** `6` (out of `17` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/max-otc__crx-erdos-782.jsonl.gz` (224 B)
+- **Pinned Commit (`main`):** `4521d5124f12c3c9aafe16ee1f1153bd0e8dea08`
+- **Formal Proof Files:** `530` (out of `541` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/max-otc__crx-erdos-782.jsonl.gz` (6.6 KB)
 - **Upstream Git Size:** `36.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-08T18:55:02Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-13T01:39:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 782, parts (i) and (ii) (negative answers), from a uniform bound for points on curves of genus 5.
 
 ## Agent Commands
@@ -18,16 +18,30 @@ python3 scripts/gigalean.py fetch max-otc/crx-erdos-782 --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`open-conjectures`](../by-domain/open-conjectures.md) | 6 |
+| [`number-theory`](../by-domain/number-theory.md) | 518 |
+| [`open-conjectures`](../by-domain/open-conjectures.md) | 8 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 2 |
+| [`algebra`](../by-domain/algebra.md) | 1 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `open-conjectures` | `Root` | 3 |
-| `open-conjectures` | `AbcCond` | 3 |
+| `number-theory` | `OAI` | 518 |
+| `open-conjectures` | `Root` | 8 |
+| `linear-representation` | `OAI` | 2 |
+| `optimization-numerical` | `Root` | 1 |
+| `algebra` | `OAI` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `open-conjectures`: [`AbcCond.lean`](https://github.com/max-otc/crx-erdos-782/blob/6e3699add70d4919d3a21366e646d659a28af18a/AbcCond.lean)
-- `open-conjectures`: [`AbcCond/Erdos782.lean`](https://github.com/max-otc/crx-erdos-782/blob/6e3699add70d4919d3a21366e646d659a28af18a/AbcCond/Erdos782.lean)
-- `open-conjectures`: [`AbcCond/Erdos782UBL.lean`](https://github.com/max-otc/crx-erdos-782/blob/6e3699add70d4919d3a21366e646d659a28af18a/AbcCond/Erdos782UBL.lean)
+- `algebra`: [`OAI/RingTheory/AdditivePolynomial.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/OAI/RingTheory/AdditivePolynomial.lean)
+- `linear-representation`: [`OAI/LinearAlgebra/Determinant/Jacobi.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/OAI/LinearAlgebra/Determinant/Jacobi.lean)
+- `linear-representation`: [`OAI/LinearAlgebra/Unitriangular/Basic.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/OAI/LinearAlgebra/Unitriangular/Basic.lean)
+- `number-theory`: [`OAI/NumberTheory/ABC/Assembly/Assemble.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/OAI/NumberTheory/ABC/Assembly/Assemble.lean)
+- `number-theory`: [`OAI/NumberTheory/ABC/Assembly/Decode.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/OAI/NumberTheory/ABC/Assembly/Decode.lean)
+- `number-theory`: [`OAI/NumberTheory/ABC/Assembly/Estimates.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/OAI/NumberTheory/ABC/Assembly/Estimates.lean)
+- `open-conjectures`: [`Access.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/Access.lean)
+- `open-conjectures`: [`Challenge.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/Challenge.lean)
+- `open-conjectures`: [`Definitions.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/Definitions.lean)
+- `optimization-numerical`: [`GridDescent.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/GridDescent.lean)

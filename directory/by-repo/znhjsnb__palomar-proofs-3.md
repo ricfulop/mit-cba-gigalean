@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a7e44d7899639bffc8be52bdee3671021335bb27`
 - **Formal Proof Files:** `28` (out of `99` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/znhjsnb__palomar-proofs-3.jsonl.gz` (420 B)
-- **Upstream Git Size:** `122.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `133.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T00:29:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdos Problem 1128: Prikry-Mills Counterexamples (Abstract & Explicit omega_1).
 
