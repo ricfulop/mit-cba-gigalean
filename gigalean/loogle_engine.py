@@ -1151,7 +1151,12 @@ class GigaLeanLoogleEngine:
         seen_row_keys: set[tuple[str, str, str, int]] = set()
         query_timeout = max(0.2, float(os.environ.get("GIGALEAN_SQLITE_QUERY_TIMEOUT_SEC", "3.0") or "3.0"))
         quoted_name = re.fullmatch(r'"([A-Za-z0-9_.]+)"', query.strip())
-        deadline_mono = time.monotonic() + (max(10, query_timeout) if repo and quoted_name else query_timeout)
+        started = time.monotonic()
+        fallback_deadline = started + (max(10, query_timeout) if repo and quoted_name else query_timeout)
+        # Cold volume reads can exceed the broad-search budget. Give scoped
+        # exact names the same allowance as quoted names, without extending
+        # the deadline for the more expensive fallback search.
+        deadline_mono = started + max(10, query_timeout) if repo and qualified else fallback_deadline
         with sqlite3.connect(f"file:{db}?mode=ro", uri=True, timeout=15.0) as conn:
             conn.execute("PRAGMA busy_timeout=15000")
             conn.execute("PRAGMA mmap_size=536870912")
@@ -1164,7 +1169,12 @@ class GigaLeanLoogleEngine:
                 """Merge one candidate list and report whether it finished below its cap."""
                 predicates = clauses.copy()
                 args = params.copy()
-                parts = [f"({expr})", *filters] if expr else filters
+                # The anchored name is already selective. Intersecting it
+                # with millions of repo postings wastes cold reads. The SQL
+                # predicates above still enforce every filter before LIMIT.
+                parts = [] if exact_name else filters
+                if expr:
+                    parts = [f"({expr})", *parts]
                 if parts:
                     predicates.insert(0, "decls_fts MATCH ?")
                     args.insert(0, " AND ".join(parts))
@@ -1193,7 +1203,8 @@ class GigaLeanLoogleEngine:
             # declaration. FTS folds case and punctuation, so also check equality.
             if qualified:
                 collect(f'name : ^"{qualified}"', 150, exact_name=qualified)
-                if not (repo and limit == 1 and rows):
+                deadline_mono = fallback_deadline
+                if not (repo and limit == 1 and rows) and time.monotonic() < deadline_mono:
                     # A complete broad pass already contains the suffix matches.
                     # Keep the name pass when capped or skipping scoped quoted signatures.
                     skip_broad = repo and quoted_name and rows

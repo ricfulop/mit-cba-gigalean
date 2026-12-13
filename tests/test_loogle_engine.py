@@ -267,6 +267,43 @@ def test_scoped_exact_constant_skips_only_redundant_fts(tmp_path, monkeypatch):
     assert search("Nat.add_comm") == (["Nat.add_comm"], 1)
 
 
+def test_cold_scoped_lookup_keeps_exact_hits_and_bounds_fallback(tmp_path, monkeypatch):
+    import sqlite3
+    from types import SimpleNamespace
+    from gigalean import loogle_engine
+
+    repo, name = "org/math", "OAI.NumberTheory.ABC.abc"
+    db = tmp_path / "index.db"
+    rows = extract_lean_declarations(
+        f"theorem {name} : True := trivial\ndef uses : {name} := by sorry",
+        repo=repo, rel_path="A.lean", domain="math",
+    )
+    # The equality checks must precede LIMIT even when another repository
+    # saturates the same full-name posting list.
+    other = [dict(rows[0], r="other/math", l=i + 1) for i in range(200)]
+    upsert_repo_decls(db, "other/math", "other", 1, other)
+    upsert_repo_decls(db, repo, "pin", 1, rows)
+    engine = GigaLeanLoogleEngine(tmp_path, db_path=db)
+    connect = sqlite3.connect
+    timer = [0.0]
+    monkeypatch.setenv("GIGALEAN_SQLITE_QUERY_TIMEOUT_SEC", "3.0")
+    monkeypatch.setattr(loogle_engine, "time", SimpleNamespace(monotonic=lambda: timer[0]))
+
+    class ColdConnection(sqlite3.Connection):
+        def set_progress_handler(self, handler, n):
+            # Run the real SQLite interrupt check even on this tiny database.
+            return super().set_progress_handler(handler, 1 if handler else 0)
+
+        def execute(self, sql, *args):
+            if "WHERE decls_fts MATCH" in sql:
+                timer[0] = 4.0
+            return super().execute(sql, *args)
+
+    monkeypatch.setattr(sqlite3, "connect", lambda *a, **kw: connect(*a, factory=ColdConnection, **kw))
+    hits = engine.search_local_decls(name, repo=repo, domain="math", limit=25)
+    assert [(h["repo"], h["name"]) for h in hits] == [(repo, name)]
+
+
 def test_qualified_match_precedes_case_variants_and_challenges(tmp_path):
     repo = "org/math"
     name = "Test.fourExponentials"
