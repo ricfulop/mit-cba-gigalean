@@ -508,6 +508,7 @@
 
   /* Navigation */
   function switchView(viewName, opts = {}) {
+    if (byId("backup-dialog").open) closeBackupEmails();
     state.activeView = viewName;
     document.querySelectorAll(".view-section").forEach((el) => el.classList.remove("active"));
     const target = document.getElementById(`view-${viewName}`);
@@ -3279,6 +3280,7 @@
 
     const profileBackdrop = document.getElementById("profile-backdrop");
     bindProfileAccess();
+    bindBackupEmails();
     document.getElementById("close-profile-modal")?.addEventListener("click", () => profileBackdrop?.classList.remove("open"));
     document.getElementById("cancel-profile-btn")?.addEventListener("click", () => profileBackdrop?.classList.remove("open"));
     profileBackdrop?.addEventListener("click", (e) => {
@@ -3588,6 +3590,10 @@
         else openProfileModal();
         return;
       }
+      if (e.target.closest("[data-backup-emails]")) {
+        openBackupEmails();
+        return;
+      }
       const editProfBtn = e.target.closest("[data-edit-profile]");
       if (editProfBtn) {
         e.preventDefault();
@@ -3666,6 +3672,7 @@
   }
 
   function setSession(next) {
+    closeBackupEmails();
     state.session = next;
     const handle = state.myHandle;
     if (handle) {
@@ -3686,6 +3693,7 @@
     const myBtn = byId("researchers-my-profile-btn");
     myBtn.hidden = !handle;
     myBtn.textContent = label;
+    byId("view-researchers").querySelector("[data-backup-emails]").hidden = !handle;
     byId("view-researchers").querySelector("[data-open-profile-modal]").hidden = !!next.token;
     byId("profile-login-hint").hidden = !!next.token;
     document.querySelectorAll("[data-access]").forEach((btn) => {
@@ -3874,6 +3882,129 @@
     });
     window.addEventListener("pagehide", resetAccessDialog);
     window.addEventListener("pageshow", (e) => { if (e.persisted) restoreSession(); });
+  }
+
+  // Keep private contact information out of the public profile cache and browser storage.
+  let backupRequest = 0;
+  function closeBackupEmails() {
+    ++backupRequest;
+    const dialog = byId("backup-dialog");
+    if (dialog.open) dialog.close();
+    byId("backup-owner").textContent = "";
+    byId("backup-list").replaceChildren();
+    byId("backup-add").reset();
+    byId("backup-status").textContent = "";
+    byId("backup-retry").hidden = true;
+    byId("backup-controls").disabled = true;
+  }
+
+  function openBackupEmails() {
+    if (!state.myHandle || byId("backup-dialog").open) return;
+    byId("backup-owner").textContent = `@${state.myHandle}`;
+    byId("backup-dialog").showModal();
+    updateBackupEmails();
+  }
+
+  function renderBackupEmails({ emails, limit }, added) {
+    const list = byId("backup-list");
+    const previous = new Set(Array.from(list.children, row => row.dataset.emailId));
+    byId("backup-add").hidden = emails.length >= limit;
+    list.replaceChildren();
+    for (const { id, email, verified } of emails) {
+      const item = document.createElement("li");
+      item.dataset.emailId = id;
+      const message = `Please send a backup email verification code for @${state.myHandle}. Reference ${id}.`;
+      const contact = byId("no-key-hint").querySelector("a").href.split("?")[0];
+      item.innerHTML = `
+        <div class="backup-row">
+          <strong>${esc(email)}</strong>
+          <span class="tag ${verified ? "good" : "warn"}">${verified ? "Verified" : "Pending"}</span>
+          <button class="btn sm" type="button" data-remove-email aria-label="Remove ${esc(email)}">Remove</button>
+        </div>
+        ${verified ? "" : `<details ${added && !previous.has(id) ? "open" : ""}>
+          <summary>Verify this email</summary>
+          <p class="modal-sub"><a href="${esc(contact)}?subject=GigaLean%20backup%20email&amp;body=${encodeURIComponent(message)}">Request a code from support</a> using this address. Support will send the code to the saved inbox. It expires after 24 hours.</p>
+          <p class="modal-sub">Reference <code>${esc(id)}</code></p>
+          <form method="post" autocomplete="off">
+            <label for="code-${esc(id)}">Verification code</label>
+            <div class="backup-row">
+              <input class="field-input" id="code-${esc(id)}" type="text" required maxlength="24" autocapitalize="none" spellcheck="false">
+              <button class="btn sm primary" type="submit">Verify</button>
+            </div>
+          </form>
+        </details>`}`;
+      list.append(item);
+    }
+  }
+
+  async function updateBackupEmails(action = "list", body = null) {
+    const dialog = byId("backup-dialog");
+    const controls = byId("backup-controls");
+    const status = byId("backup-status");
+    const session = state.session;
+    if (!dialog.open || !state.myHandle || (action !== "list" && controls.disabled)) return;
+    const request = ++backupRequest;
+    const current = () => request === backupRequest && session === state.session && dialog.open;
+    controls.disabled = true;
+    byId("backup-retry").hidden = true;
+    status.textContent = action === "list" ? "Loading emails…" : "Saving…";
+    try {
+      const suffix = action === "verify" || action === "remove" ? `/${action}` : "";
+      const { resp, data } = await profileRequest("auth/backup-emails" + suffix, body, session.token);
+      if (!current()) return;
+      if (resp.status === 401 || resp.status === 403) return restoreSession();
+      if (!resp.ok || !data.ok || !Array.isArray(data.emails)) {
+        status.textContent = data.error || "Couldn’t update backup emails. Please reload.";
+        byId("backup-retry").hidden = action !== "list" && resp.status !== 404 && resp.status !== 409;
+        controls.disabled = action === "list";
+        return;
+      }
+      renderBackupEmails(data, action === "add");
+      byId("backup-add").reset();
+      controls.disabled = false;
+      const verified = data.emails.find(entry => entry.id === body?.id && entry.verified);
+      status.textContent = {
+        list: data.emails.length ? "" : "No backup emails yet.",
+        add: "Email saved. Verify it before using it for recovery.",
+        verify: verified ? `Verified ${verified.email}.` : "Check the verification status above.",
+        remove: "Backup email removed.",
+      }[action];
+      if (data.emails.length >= data.limit) status.textContent += " Remove an email to add another.";
+      if (action === "list" && !data.emails.length) byId("backup-address").focus();
+    } catch {
+      if (!current()) return;
+      status.textContent = "Couldn’t confirm your backup emails. Reload to check the saved list.";
+      byId("backup-retry").hidden = false;
+    }
+  }
+
+  function bindBackupEmails() {
+    byId("close-backup").addEventListener("click", closeBackupEmails);
+    byId("backup-dialog").addEventListener("cancel", (e) => {
+      e.preventDefault();
+      closeBackupEmails();
+    });
+    window.addEventListener("pagehide", closeBackupEmails);
+    byId("backup-retry").addEventListener("click", () => updateBackupEmails());
+    byId("backup-add").addEventListener("submit", (e) => {
+      e.preventDefault();
+      updateBackupEmails("add", { email: byId("backup-address").value.trim() });
+    });
+    byId("backup-list").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const input = e.target.querySelector("input");
+      const code = input.value.trim();
+      input.value = "";
+      updateBackupEmails("verify", { id: e.target.closest("li").dataset.emailId, code });
+    });
+    byId("backup-list").addEventListener("click", (e) => {
+      const button = e.target.closest("[data-remove-email]");
+      if (!button) return;
+      const item = button.closest("li");
+      if (window.confirm(`Remove ${item.querySelector("strong").textContent} from your backup emails?`)) {
+        updateBackupEmails("remove", { id: item.dataset.emailId });
+      }
+    });
   }
 
   function profileUrl(value) {
@@ -4503,6 +4634,7 @@
             ${
               isMe
                 ? `<button class="btn primary sm" type="button" data-edit-profile="${esc(prof.handle)}">Edit / Connect Services</button>
+                   <button class="btn sm" type="button" data-backup-emails>Backup emails</button>
                    <button class="btn sm tinted" type="button" data-open-claim-proof="${esc(prof.handle)}">+ Link Proof</button>`
                 : `<button class="btn sm ${isFollowing ? "following-active" : "primary"}" type="button" data-follow-handle="${esc(prof.handle)}">${isFollowing ? "Following ✓" : "+ Follow"}</button>
                    ${!state.session.token && !prof.claimed ? `<button class="btn sm tinted" type="button" data-edit-profile="${esc(prof.handle)}">Claim Profile</button>` : ""}`

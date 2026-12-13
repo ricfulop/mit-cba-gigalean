@@ -299,6 +299,7 @@
               <div style="display:flex;gap:8px;flex-wrap:wrap;">
                 <button class="btn primary sm" type="button" data-open-profile-modal>+ Create / Claim Profile</button>
                 <button class="btn sm" type="button" id="researchers-my-profile-btn" hidden>My Profile</button>
+                <button class="btn sm" type="button" data-backup-emails hidden>Backup emails</button>
                 <button class="btn tinted sm" type="button" data-login-key hidden>Sign-in key</button>
                 <button class="btn sm" type="button" data-access>Sign in</button>
               </div>
@@ -1564,7 +1565,29 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
     </div>
   </div>
 
-  <dialog class="modal" id="access-dialog" aria-labelledby="access-title" aria-describedby="access-hint">
+  <dialog class="modal account-dialog" id="backup-dialog" aria-labelledby="backup-title" aria-describedby="backup-hint">
+    <div class="modal-head">
+      <div>
+        <h2 id="backup-title">Backup emails <span id="backup-owner"></span></h2>
+        <p class="modal-sub" id="backup-hint">Only you and GigaLean support can see these addresses. Support can contact you at a verified address if you lose your sign-in key.</p>
+      </div>
+      <button class="icon-btn" type="button" id="close-backup" aria-label="Close backup emails">✕</button>
+    </div>
+    <fieldset id="backup-controls" disabled>
+      <form id="backup-add" method="post" autocomplete="off">
+        <label for="backup-address">Email address</label>
+        <div class="backup-row">
+          <input class="field-input" id="backup-address" type="email" maxlength="254" placeholder="you@example.org" required autocapitalize="none" spellcheck="false" />
+          <button class="btn primary" type="submit">Add email</button>
+        </div>
+      </form>
+      <ul id="backup-list" aria-label="Saved backup emails"></ul>
+    </fieldset>
+    <p class="modal-sub" id="backup-status" role="status"></p>
+    <button class="btn sm" type="button" id="backup-retry" hidden>Reload emails</button>
+  </dialog>
+
+  <dialog class="modal account-dialog" id="access-dialog" aria-labelledby="access-title" aria-describedby="access-hint">
     <div class="modal-head">
       <div>
         <h2 id="access-title">Sign in</h2>
@@ -1596,7 +1619,7 @@ vbm.register_block("Bridge lemma", "theorem ...", "algebraic-geometry", [
         <button class="btn primary" type="submit">Sign in</button>
         <button class="btn" type="button" id="retry-session" hidden>Retry session</button>
       </div>
-      <p class="modal-sub" id="no-key-hint">No key? Use your signed-in browser to create one. For an earlier claim or a lost key, <a href="mailto:ricfulop@mit.edu?subject=GigaLean%20profile%20recovery">request ownership verification</a>. Include your public handle only.</p>
+      <p class="modal-sub" id="no-key-hint">No key? Use your signed-in browser to create one. For an earlier claim or a lost key, <a href="mailto:ricfulop@mit.edu?subject=GigaLean%20profile%20recovery">request ownership verification</a>. Write from a verified backup email if you have one. Include only your public handle.</p>
     </form>
     <div id="saved-key" hidden>
       <div class="form-field">

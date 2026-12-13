@@ -97,6 +97,8 @@ async function runTests() {
     assert.equal(storage.getItem(tokenKey), null);
     assert.equal($("#profile-detail-root [data-edit-profile]"), null);
     assert.equal($("#profile-detail-root [data-open-claim-proof]"), null);
+    assert.equal($("#view-researchers [data-backup-emails]").hidden, true);
+    assert.equal($("#profile-detail-root [data-backup-emails]"), null);
     assert.equal($("a[href^='javascript:']"), null);
     assert.equal(requests.some((r) => r.headers.Authorization), false);
     assert.equal(w.location.hash, "");
@@ -192,6 +194,7 @@ async function runTests() {
   });
   await scenario("verified recovery reference is not proof of control", { token: "legacy", routes: { "GET auth/me": () => json({ authenticated: false, recovery_required: true, recovery_handle: "alice", recovery_reference: "f0123456789abcdef0123456" }, 401) } }, async ({ $, storage, w, click, routes }) => {
     assert.equal($("#access-title").textContent, "Recover @alice");
+    assert.equal($("#view-researchers [data-backup-emails]").hidden, true);
     assert.equal($("#legacy-recovery").hidden, false);
     assert.equal($("#recovery-reference").value, "f0123456789abcdef0123456");
     assert.equal($("#login-key").value, "");
@@ -237,6 +240,83 @@ async function runTests() {
     finish(me());
     await nextTick();
     assert.equal($("#researchers-my-profile-btn").hidden, true);
+    assert.equal(storage.getItem(tokenKey), null);
+  });
+  const backup = { id: "1234567890abcdef12345678", email: "alice+home@example.net", verified: false };
+  const emails = (...entries) => json({ ok: true, emails: entries, limit: 5 });
+  await scenario("private backup email add, verify and removal", {
+    url: "/@alice", token: "saved", routes: {
+      "GET auth/backup-emails": () => emails(),
+      "POST auth/backup-emails": () => emails(backup),
+      "POST auth/backup-emails/verify": () => emails({ ...backup, verified: true }),
+      "POST auth/backup-emails/remove": () => emails(),
+    },
+  }, async ({ $, storage, requests, click, send, w }) => {
+    assert.equal(requests.some(r => r.resource.includes("backup-emails")), false);
+    await click("#profile-detail-root [data-backup-emails]");
+    assert.ok($("#backup-dialog").open);
+    assert.equal($("#backup-controls").disabled, false);
+    $("#backup-address").value = backup.email;
+    await send("#backup-add");
+    assert.equal($("#backup-list strong").textContent, backup.email);
+    assert.equal($("#backup-list .tag").textContent, "Pending");
+    assert.ok($("#backup-list details").open);
+    const link = new URL($("#backup-list a").href);
+    assert.equal(link.protocol, "mailto:");
+    assert.equal(link.pathname, "ricfulop@mit.edu");
+    assert.ok(link.searchParams.get("body").includes(backup.id));
+    assert.equal(decodeURIComponent(link.href).includes(backup.email), false);
+    const code = "private-verification-code";
+    $("#backup-list input").value = code;
+    await send("#backup-list form");
+    assert.equal($("#backup-list .tag").textContent, "Verified");
+    assert.equal($("#backup-list form"), null);
+    assert.equal($("#profile-detail-root").textContent.includes(backup.email), false);
+    w.confirm = () => false;
+    await click("[data-remove-email]");
+    assert.ok($("#backup-list li"));
+    w.confirm = () => true;
+    await click("[data-remove-email]");
+    assert.equal($("#backup-list li"), null);
+    const calls = requests.filter(r => r.resource.includes("backup-emails"));
+    assert.deepEqual(calls.map(r => r.body), [null, { email: backup.email }, { id: backup.id, code }, { id: backup.id }]);
+    for (const r of calls) assert.equal(r.headers.Authorization, "Bearer saved");
+    for (const secret of [backup.email, code]) {
+      assert.equal(JSON.stringify(storage).includes(secret), false);
+      assert.equal(requests.some(r => decodeURIComponent(r.href).includes(secret)), false);
+    }
+    await click("#close-backup");
+    assert.equal($("#backup-dialog").open, false);
+  });
+  await scenario("backup email failures, stale responses and cross-tab logout", {
+    token: "saved", routes: { "GET auth/backup-emails": offline },
+  }, async ({ $, routes, click, storage, w }) => {
+    await click("#view-researchers [data-backup-emails]");
+    assert.ok($("#backup-controls").disabled);
+    routes["GET auth/backup-emails"] = () => emails(backup);
+    await click("#backup-retry");
+    assert.equal($("#backup-list strong").textContent, backup.email);
+    $("#backup-address").value = "not-saved@example.org";
+    await click("#close-backup");
+    assert.equal($("#backup-address").value, "");
+    assert.equal($("#backup-list").textContent, "");
+    routes["GET auth/backup-emails"] = () => new Promise(res => { finish = res; });
+    await click("#view-researchers [data-backup-emails]");
+    storage.removeItem(tokenKey);
+    w.dispatchEvent(new w.StorageEvent("storage", { key: tokenKey }));
+    finish(emails(backup));
+    await nextTick();
+    assert.equal($("#backup-dialog").open, false);
+    assert.equal(w.document.body.innerHTML.includes(backup.email), false);
+    assert.ok($("#view-researchers [data-backup-emails]").hidden);
+  });
+  await scenario("email revalidation after session expiry", {
+    token: "saved", url: "/@bob", routes: { "GET auth/backup-emails": guest },
+  }, async ({ $, routes, click, storage }) => {
+    assert.equal($("#profile-detail-root [data-backup-emails]"), null);
+    routes["GET auth/me"] = guest;
+    await click("#view-researchers [data-backup-emails]");
+    assert.equal($("#backup-dialog").open, false);
     assert.equal(storage.getItem(tokenKey), null);
   });
   await scenario("late follow result after logout cannot restore the old session", { token: "saved", routes: { "POST profiles/bob/unfollow": () => new Promise((res) => { finish = res; }) } }, async ({ $, storage, requests, click }) => {
