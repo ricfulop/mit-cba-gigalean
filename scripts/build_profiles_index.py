@@ -28,8 +28,16 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from gigalean.common import read_json, utcnow_iso, write_json
-from gigalean.profiles import _fetch_alphaxiv_og, _fetch_openalex_author, normalize_handle
+from gigalean.profiles import GIGALEAN_PAPER, _fetch_alphaxiv_og, _fetch_openalex_author, curated_paper_metadata, normalize_handle
 
+
+GIGALEAN_AUTHOR = {
+    "paper_id": GIGALEAN_PAPER["paper_id"],
+    "role": "paper_author",
+    "repo": "",
+    "verified": True,
+    "evidence": f"Manuscript byline: {GIGALEAN_PAPER['authors']}",
+}
 
 # Curated human researcher enrichments that link org-hosted repos & papers to the exact researchers
 CURATED_RESEARCHERS: list[dict[str, Any]] = [
@@ -49,6 +57,7 @@ CURATED_RESEARCHERS: list[dict[str, Any]] = [
         "extra_attributions": [
             {"role": "paper_author", "repo": "ricfulop/fuzzy-null-cone-gravity", "paper_id": "mit-cba:fuzzy-gravity", "verified": True, "evidence": "MIT CBA manuscript & Lean 4 author"},
             {"role": "formalizer", "repo": "ricfulop/fuzzy-null-cone-gravity", "paper_id": "", "verified": True, "evidence": "MIT CBA primary Lean 4 author"},
+            GIGALEAN_AUTHOR,
         ],
     },
     {
@@ -63,9 +72,7 @@ CURATED_RESEARCHERS: list[dict[str, Any]] = [
         "connected_accounts": [
             {"provider": "website", "external_handle": "cba.mit.edu", "external_url": "https://cba.mit.edu", "verified": False},
         ],
-        "extra_attributions": [
-            {"role": "paper_author", "repo": "ricfulop/fuzzy-null-cone-gravity", "paper_id": "mit-cba:fuzzy-gravity", "verified": True, "evidence": "MIT CBA co-author"},
-        ],
+        "extra_attributions": [GIGALEAN_AUTHOR],
     },
     {
         "handle": "markus-j-buehler",
@@ -547,6 +554,7 @@ def build_profiles_snapshot(
                     "decl_count": int(decl_counts.get(rname, 0)),
                     "verified": bool(ea.get("verified", True)),
                     "evidence": ea.get("evidence") or "",
+                    **curated_paper_metadata(pid),
                 }
             )
             existing_attr_keys.add((role, rname, pid))

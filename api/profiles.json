@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-13T18:20:48Z",
+  "generated_at_utc": "2026-12-13T22:44:56Z",
   "profile_count": 907,
-  "attribution_count": 1683,
+  "attribution_count": 1684,
   "profiles": [
     {
       "handle": "ricfulop",
@@ -88,6 +88,19 @@
           "decl_count": 23002,
           "verified": true,
           "evidence": "MIT CBA primary Lean 4 author"
+        },
+        {
+          "role": "paper_author",
+          "repo": "",
+          "path": "",
+          "paper_id": "mit-cba:gigalean",
+          "file_count": 0,
+          "decl_count": 0,
+          "verified": true,
+          "evidence": "Manuscript byline: Ric Fulop and Neil Gershenfeld",
+          "title": "GigaLean: Toward a Global Library of Formal Knowledge",
+          "url": "https://gigalean.org/paper/gigalean_paper.pdf",
+          "authors": "Ric Fulop and Neil Gershenfeld"
         }
       ]
     },
@@ -14121,39 +14134,6 @@
           "decl_count": 942,
           "verified": true,
           "evidence": "GitHub repository owner (@jsamar)"
-        }
-      ]
-    },
-    {
-      "handle": "neil-gershenfeld",
-      "display_name": "Neil Gershenfeld",
-      "bio": "Professor and Director of MIT's Center for Bits and Atoms. Co-author of GigaLean and research across physical computation, digital fabrication, and formal physics.",
-      "affiliation": "Director, MIT Center for Bits and Atoms",
-      "location": "Cambridge, MA",
-      "avatar_url": "",
-      "website_url": "",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "website",
-          "external_handle": "cba.mit.edu",
-          "external_url": "https://cba.mit.edu",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "paper_author",
-          "repo": "ricfulop/fuzzy-null-cone-gravity",
-          "path": "",
-          "paper_id": "mit-cba:fuzzy-gravity",
-          "file_count": 529,
-          "decl_count": 23002,
-          "verified": true,
-          "evidence": "MIT CBA co-author"
         }
       ]
     },
@@ -43018,6 +42998,42 @@
           "evidence": "GitHub repository owner (@swodig112)"
         }
       ]
+    },
+    {
+      "handle": "neil-gershenfeld",
+      "display_name": "Neil Gershenfeld",
+      "bio": "Professor and Director of MIT's Center for Bits and Atoms. Co-author of GigaLean and research across physical computation, digital fabrication, and formal physics.",
+      "affiliation": "Director, MIT Center for Bits and Atoms",
+      "location": "Cambridge, MA",
+      "avatar_url": "",
+      "website_url": "",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "website",
+          "external_handle": "cba.mit.edu",
+          "external_url": "https://cba.mit.edu",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "paper_author",
+          "repo": "",
+          "path": "",
+          "paper_id": "mit-cba:gigalean",
+          "file_count": 0,
+          "decl_count": 0,
+          "verified": true,
+          "evidence": "Manuscript byline: Ric Fulop and Neil Gershenfeld",
+          "title": "GigaLean: Toward a Global Library of Formal Knowledge",
+          "url": "https://gigalean.org/paper/gigalean_paper.pdf",
+          "authors": "Ric Fulop and Neil Gershenfeld"
+        }
+      ]
     }
   ],
   "repo_researchers": {
@@ -43027,13 +43043,6 @@
         "display_name": "Ric Fulop",
         "avatar_url": "https://avatars.githubusercontent.com/u/37522547?v=4",
         "role": "repo_owner",
-        "verified": true
-      },
-      {
-        "handle": "neil-gershenfeld",
-        "display_name": "Neil Gershenfeld",
-        "avatar_url": "",
-        "role": "paper_author",
         "verified": true
       }
     ],

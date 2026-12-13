@@ -6,6 +6,79 @@ import json
 from pathlib import Path
 
 from gigalean.profiles import GigaLeanProfileStore
+from scripts import build_profiles_index
+
+
+NEIL = "neil-gershenfeld"
+FUZZY_REPO = "ricfulop/fuzzy-null-cone-gravity"
+GIGALEAN = {
+    "paper_id": "mit-cba:gigalean",
+    "title": "GigaLean: Toward a Global Library of Formal Knowledge",
+    "url": "https://gigalean.org/paper/gigalean_paper.pdf",
+    "authors": "Ric Fulop and Neil Gershenfeld",
+}
+
+
+def test_gigalean_paper_only_credit_in_snapshot_profile_and_feed(tmp_path, monkeypatch):
+    api = tmp_path / "api"
+    api.mkdir()
+    repos = [{"full_name": FUZZY_REPO, "formal_files": 529}]
+    (api / "repos.json").write_text(json.dumps({"repositories": repos}))
+    monkeypatch.setattr(build_profiles_index, "_fetch_decl_counts", lambda root: {FUZZY_REPO: 23002})
+    monkeypatch.setattr(build_profiles_index, "_fetch_openalex_author", lambda **kwargs: None)
+    snap = build_profiles_index.build_profiles_snapshot(tmp_path, fetch_github=False)
+    profiles = {p["handle"]: p for p in snap["profiles"]}
+    credit, = profiles[NEIL]["attributions"]
+    assert (credit["paper_id"], credit["repo"], credit["file_count"], credit["decl_count"]) == (
+        "mit-cba:gigalean", "", 0, 0,
+    )
+    assert credit["role"] == "paper_author"
+    assert GIGALEAN.items() <= credit.items()
+    assert credit in profiles["ricfulop"]["attributions"]
+    assert [p["handle"] for p in snap["repo_researchers"][FUZZY_REPO]] == ["ricfulop"]
+
+    (api / "profiles.json").write_text(json.dumps(snap))
+    store = GigaLeanProfileStore(tmp_path, tmp_path / "profiles.db")
+    neil = store.get_profile(NEIL)
+    assert not neil["claimed"] and not neil["repositories"]
+    assert neil["stats"]["formal_files"] == neil["stats"]["decl_count"] == 0
+    paper, = neil["papers"]
+    assert GIGALEAN.items() <= paper.items()
+    authors = store.get_attributions(paper_id="mit-cba:gigalean")
+    assert {a["handle"] for a in authors} == {NEIL, "ricfulop"}
+    ric, = store.get_attributions(repo=FUZZY_REPO)
+    assert ric["handle"] == "ricfulop"
+    assert set(ric["roles"]) == {"repo_owner", "paper_author", "formalizer"}
+    assert store.follow("ricfulop", NEIL)[0]
+    item, = store.following_feed("ricfulop")["items"]
+    assert GIGALEAN.items() <= item.items()
+    assert item["html_url"] == GIGALEAN["url"] and not item["repo"]
+
+
+def test_gigalean_upgrade_retires_only_unchanged_generated_credit(tmp_path):
+    old = {
+        "role": "paper_author", "repo": FUZZY_REPO, "path": "", "paper_id": "mit-cba:fuzzy-gravity",
+        "verified": True, "file_count": 529, "decl_count": 23002, "evidence": "MIT CBA co-author",
+    }
+    corrected = {"handle": NEIL, "attributions": [
+        {**GIGALEAN, "role": "paper_author", "repo": "", "path": "", "verified": True},
+    ]}
+    store = GigaLeanProfileStore(tmp_path, tmp_path / "profiles.db")
+    store.import_snapshot([{"handle": NEIL, "attributions": [old]}])
+    assert store.get_profile(NEIL)["stats"]["formal_files"] == 529
+    store.import_snapshot([corrected])
+    store.import_snapshot([corrected])
+    assert store.get_attributions(repo=FUZZY_REPO) == []
+    assert [a["paper_id"] for a in store.get_profile(NEIL)["attributions"]] == ["mit-cba:gigalean"]
+
+    edits = [{**old, "evidence": "Researcher note"}, {**old, "path": "Example.lean"}]
+    with store._connect() as conn:
+        conn.execute("UPDATE profiles SET claimed = 1, bio = 'My bio' WHERE handle = ?", (NEIL,))
+    store.import_snapshot([{"handle": NEIL, "attributions": edits}])
+    store.import_snapshot([corrected])
+    neil = store.get_profile(NEIL)
+    assert neil["claimed"] and neil["bio"] == "My bio"
+    assert {a["path"]: a for a in neil["attributions"] if a["repo"]} == {a["path"]: a for a in edits}
 
 
 def test_ensure_seeded_merges_updated_snapshot_without_overwriting_claimed(tmp_path: Path):

@@ -60,6 +60,17 @@ _OWNER_SESSIONS = frozenset({"claim", "login_key", "recovered"})
 _BACKUP_EMAIL_LIMIT = 5
 _OAUTH_REDIRECTS = frozenset({"https://gigalean.org", "https://www.gigalean.org"})
 
+GIGALEAN_PAPER = {
+    "paper_id": "mit-cba:gigalean",
+    "title": "GigaLean: Toward a Global Library of Formal Knowledge",
+    "url": "https://gigalean.org/paper/gigalean_paper.pdf",
+    "authors": "Ric Fulop and Neil Gershenfeld",
+}
+
+
+def curated_paper_metadata(paper_id: str) -> dict[str, str]:
+    return GIGALEAN_PAPER if paper_id == GIGALEAN_PAPER["paper_id"] else {}
+
 
 class ProfileAuthError(Exception):
     def __init__(self, message: str, status: int = 401):
@@ -1154,6 +1165,20 @@ class GigaLeanProfileStore:
                         )
                 for attr in item.get("attributions") or []:
                     role = str(attr.get("role") or "repo_owner")
+                    if (
+                        handle == "neil-gershenfeld" and role == "paper_author"
+                        and attr.get("paper_id") == GIGALEAN_PAPER["paper_id"]
+                        and not attr.get("repo") and not attr.get("path")
+                    ):
+                        conn.execute(
+                            """
+                            DELETE FROM proof_attributions
+                            WHERE profile_handle = ? AND role = 'paper_author' AND path = ''
+                              AND repo = 'ricfulop/fuzzy-null-cone-gravity' AND paper_id = 'mit-cba:fuzzy-gravity'
+                              AND evidence = 'MIT CBA co-author' AND verified = 1
+                            """,
+                            (handle,),
+                        )
                     if role not in VALID_ROLES:
                         role = "contributor" if role == "contributor" else "formalizer"
                         if role not in VALID_ROLES:
@@ -1258,6 +1283,7 @@ class GigaLeanProfileStore:
                         "verified": bool(a["verified"]),
                         "evidence": a["evidence"],
                         "url": f"https://arxiv.org/abs/{pid.split(':', 1)[1]}" if pid.startswith("arXiv:") else ((rmeta or {}).get("html_url") or ""),
+                        **curated_paper_metadata(pid),
                     }
                 elif role not in paper_entries[pid]["roles"]:
                     paper_entries[pid]["roles"].append(role)
@@ -1310,6 +1336,7 @@ class GigaLeanProfileStore:
                     "repo": a["repo"],
                     "path": a["path"],
                     "paper_id": a["paper_id"],
+                    **curated_paper_metadata(a["paper_id"]),
                     "file_count": int(a["file_count"] or 0),
                     "decl_count": int(a["decl_count"] or 0),
                     "verified": bool(a["verified"]),
@@ -2196,7 +2223,7 @@ class GigaLeanProfileStore:
         }
 
     def following_feed(self, follower_handle: str, *, limit: int = 40) -> dict[str, Any]:
-        """Return recent attributed Lean 4 repos and formalized papers from followed researchers."""
+        """Return recent attributed Lean 4 repos and papers from followed researchers."""
         fh = normalize_handle(follower_handle)
         if not fh:
             return {"follower": "", "following_count": 0, "items": []}
@@ -2241,9 +2268,11 @@ class GigaLeanProfileStore:
                 "verified": bool(r["verified"]),
             }
             if key not in grouped:
+                paper = curated_paper_metadata(r["paper_id"])
                 grouped[key] = {
                     "repo": r["repo"],
                     "paper_id": r["paper_id"],
+                    **paper,
                     "path": r["path"],
                     "file_count": fc,
                     "decl_count": int(r["decl_count"] or 0),
@@ -2251,7 +2280,7 @@ class GigaLeanProfileStore:
                     "tier": (rmeta or {}).get("tier") or "",
                     "description": (rmeta or {}).get("description") or (rmeta or {}).get("notes") or "",
                     "pushed_at": pushed_at,
-                    "html_url": (rmeta or {}).get("html_url") or (f"https://github.com/{r['repo']}" if r["repo"] else ""),
+                    "html_url": (rmeta or {}).get("html_url") or (f"https://github.com/{r['repo']}" if r["repo"] else paper.get("url", "")),
                     "head_sha": (rmeta or {}).get("head_sha") or "",
                     "researchers": [researcher],
                 }
