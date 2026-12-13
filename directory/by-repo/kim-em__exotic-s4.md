@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kim-em/exotic-s4
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0c3db61565368452494d8d95454d7f7cd95d5bf6`
-- **Formal Proof Files:** `3,088` (out of `3,369` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/kim-em__exotic-s4.jsonl.gz` (37.1 KB)
-- **Upstream Git Size:** `23.05 MB` | **Stars:** `8` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-13T12:18:33Z`
+- **Pinned Commit (`main`):** `0321551cdf5d96958e9edae319b714df96a39487`
+- **Formal Proof Files:** `3,270` (out of `3,572` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/kim-em__exotic-s4.jsonl.gz` (38.9 KB)
+- **Upstream Git Size:** `22.87 MB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-13T18:17:07Z`
 - **Notes:** Lean 4 formalization of the claimed Khovanov-homology disproof of the smooth 4D Poincare conjecture.
 
 ## Agent Commands
@@ -18,13 +18,13 @@ python3 scripts/gigalean.py fetch kim-em/exotic-s4 --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 2,558 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 2,732 |
 | [`algebra`](../by-domain/algebra.md) | 272 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 106 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 112 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 42 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 36 |
+| [`number-theory`](../by-domain/number-theory.md) | 19 |
 | [`category-theory`](../by-domain/category-theory.md) | 18 |
-| [`number-theory`](../by-domain/number-theory.md) | 17 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 15 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 12 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 3 |
@@ -37,13 +37,13 @@ python3 scripts/gigalean.py fetch kim-em/exotic-s4 --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `geometry-topology` | `ExoticS4` | 2,555 |
+| `geometry-topology` | `ExoticS4` | 2,729 |
 | `algebra` | `ExoticS4` | 272 |
-| `combinatorics` | `ExoticS4` | 106 |
+| `combinatorics` | `ExoticS4` | 112 |
 | `optimization-numerical` | `ExoticS4` | 42 |
 | `linear-representation` | `ExoticS4` | 36 |
+| `number-theory` | `ExoticS4` | 19 |
 | `category-theory` | `ExoticS4` | 18 |
-| `number-theory` | `ExoticS4` | 17 |
 | `theoretical-physics-quantum-gravity` | `ExoticS4` | 15 |
 | `tensors-ml-gpu` | `ExoticS4` | 12 |
 | `computer-science-verification` | `ExoticS4` | 3 |
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch kim-em/exotic-s4 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ExoticS4/Lib/Algebra/AdLocallyNilpotent.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Lib/Algebra/AdLocallyNilpotent.lean)
-- `algebra`: [`ExoticS4/Lib/Algebra/AdNilpotentOre.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Lib/Algebra/AdNilpotentOre.lean)
-- `algebra`: [`ExoticS4/Lib/Algebra/AdNilpotentOre/Adjoint.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Lib/Algebra/AdNilpotentOre/Adjoint.lean)
-- `algebraic-geometry`: [`ExoticS4/Lib/ArcGroup/Reduction/EtaleRotation.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Lib/ArcGroup/Reduction/EtaleRotation.lean)
-- `algebraic-geometry`: [`ExoticS4/Lib/ArcGroup/Unipotent/EtaleJetKernels.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Lib/ArcGroup/Unipotent/EtaleJetKernels.lean)
-- `category-theory`: [`ExoticS4/Lib/Annular/DerivedAdjunction.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Lib/Annular/DerivedAdjunction.lean)
-- `category-theory`: [`ExoticS4/Lib/Annular/DerivedYoneda.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Lib/Annular/DerivedYoneda.lean)
-- `category-theory`: [`ExoticS4/Lib/Annular/RadialAdjunctionDefectAssembly.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Lib/Annular/RadialAdjunctionDefectAssembly.lean)
-- `combinatorics`: [`ExoticS4/Lib/Annular/MatchingCupAdjoints.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Lib/Annular/MatchingCupAdjoints.lean)
-- `combinatorics`: [`ExoticS4/Lib/Annular/MatchingFoamCut.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Lib/Annular/MatchingFoamCut.lean)
-- `combinatorics`: [`ExoticS4/Lib/Annular/MatchingTraceComparison.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Lib/Annular/MatchingTraceComparison.lean)
-- `computer-science-verification`: [`ExoticS4/Lib/Gl2/Tangle/Movie/MM14Compression.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Lib/Gl2/Tangle/Movie/MM14Compression.lean)
-- `computer-science-verification`: [`ExoticS4/Lib/Gluing/SweepAlgebra/CapCompression.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Lib/Gluing/SweepAlgebra/CapCompression.lean)
-- `computer-science-verification`: [`ExoticS4/Paper/Heart/PerverseSorting.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Paper/Heart/PerverseSorting.lean)
-- `geometry-topology`: [`ExoticS4.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4.lean)
-- `geometry-topology`: [`ExoticS4/Basic.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Basic.lean)
-- `geometry-topology`: [`ExoticS4/Certificate/Data.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Certificate/Data.lean)
-- `hardware-circuits-zk`: [`ExoticS4/Paper/Manifold/FourPlatCrossingInnerCircuit.lean`](https://github.com/kim-em/exotic-s4/blob/0c3db61565368452494d8d95454d7f7cd95d5bf6/ExoticS4/Paper/Manifold/FourPlatCrossingInnerCircuit.lean)
+- `algebra`: [`ExoticS4/Lib/Algebra/AdLocallyNilpotent.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Lib/Algebra/AdLocallyNilpotent.lean)
+- `algebra`: [`ExoticS4/Lib/Algebra/AdNilpotentOre.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Lib/Algebra/AdNilpotentOre.lean)
+- `algebra`: [`ExoticS4/Lib/Algebra/AdNilpotentOre/Adjoint.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Lib/Algebra/AdNilpotentOre/Adjoint.lean)
+- `algebraic-geometry`: [`ExoticS4/Lib/ArcGroup/Reduction/EtaleRotation.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Lib/ArcGroup/Reduction/EtaleRotation.lean)
+- `algebraic-geometry`: [`ExoticS4/Lib/ArcGroup/Unipotent/EtaleJetKernels.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Lib/ArcGroup/Unipotent/EtaleJetKernels.lean)
+- `category-theory`: [`ExoticS4/Lib/Annular/DerivedAdjunction.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Lib/Annular/DerivedAdjunction.lean)
+- `category-theory`: [`ExoticS4/Lib/Annular/DerivedYoneda.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Lib/Annular/DerivedYoneda.lean)
+- `category-theory`: [`ExoticS4/Lib/Annular/RadialAdjunctionDefectAssembly.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Lib/Annular/RadialAdjunctionDefectAssembly.lean)
+- `combinatorics`: [`ExoticS4/Lib/Annular/MatchingCupAdjoints.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Lib/Annular/MatchingCupAdjoints.lean)
+- `combinatorics`: [`ExoticS4/Lib/Annular/MatchingFoamCut.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Lib/Annular/MatchingFoamCut.lean)
+- `combinatorics`: [`ExoticS4/Lib/Annular/MatchingTraceComparison.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Lib/Annular/MatchingTraceComparison.lean)
+- `computer-science-verification`: [`ExoticS4/Lib/Gl2/Tangle/Movie/MM14Compression.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Lib/Gl2/Tangle/Movie/MM14Compression.lean)
+- `computer-science-verification`: [`ExoticS4/Lib/Gluing/SweepAlgebra/CapCompression.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Lib/Gluing/SweepAlgebra/CapCompression.lean)
+- `computer-science-verification`: [`ExoticS4/Paper/Heart/PerverseSorting.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Paper/Heart/PerverseSorting.lean)
+- `geometry-topology`: [`ExoticS4.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4.lean)
+- `geometry-topology`: [`ExoticS4/Basic.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Basic.lean)
+- `geometry-topology`: [`ExoticS4/Certificate/Data.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Certificate/Data.lean)
+- `hardware-circuits-zk`: [`ExoticS4/Paper/Manifold/FourPlatCrossingInnerCircuit.lean`](https://github.com/kim-em/exotic-s4/blob/0321551cdf5d96958e9edae319b714df96a39487/ExoticS4/Paper/Manifold/FourPlatCrossingInnerCircuit.lean)

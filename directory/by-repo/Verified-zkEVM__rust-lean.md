@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `49a83d2a231c24f8a26a694ca2badaa36fb3914d`
 - **Formal Proof Files:** `86` (out of `203` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verified-zkEVM__rust-lean.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `290.0 KB` | **Stars:** `16` | **License:** `Unknown`
+- **Upstream Git Size:** `290.0 KB` | **Stars:** `17` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-04-18T22:47:59Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leobon12/lean-formalizations
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7650b5a2995526ec1f19efb3ba4bb3edaf7a6253`
-- **Formal Proof Files:** `25,798` (out of `25,894` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/leobon12__lean-formalizations__part01.jsonl.gz`, `index/repos/leobon12__lean-formalizations__part02.jsonl.gz` (265.3 KB)
+- **Pinned Commit (`main`):** `7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3`
+- **Formal Proof Files:** `25,876` (out of `25,974` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/leobon12__lean-formalizations__part01.jsonl.gz`, `index/repos/leobon12__lean-formalizations__part02.jsonl.gz` (266.4 KB)
 - **Upstream Git Size:** `95.00 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-13T07:44:10Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-13T17:56:21Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,18 +18,18 @@ python3 scripts/gigalean.py fetch leobon12/lean-formalizations --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 20,289 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 20,359 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 3,011 |
-| [`algebra`](../by-domain/algebra.md) | 648 |
-| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 406 |
-| [`analysis`](../by-domain/analysis.md) | 376 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 285 |
+| [`algebra`](../by-domain/algebra.md) | 649 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 407 |
+| [`analysis`](../by-domain/analysis.md) | 378 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 286 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 277 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 165 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 141 |
 | [`number-theory`](../by-domain/number-theory.md) | 78 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 40 |
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 35 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 38 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 23 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 11 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 7 |
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch leobon12/lean-formalizations --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`BouRabeeGwynne/CorrectedSurfaceField.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/BouRabeeGwynne/CorrectedSurfaceField.lean)
-- `algebra`: [`BouRabeeGwynne/PolynomialBallIdentity.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/BouRabeeGwynne/PolynomialBallIdentity.lean)
-- `algebra`: [`BouRabeeGwynne/PolynomialBoundaryApproximation.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/BouRabeeGwynne/PolynomialBoundaryApproximation.lean)
-- `algebraic-geometry`: [`HigherDimLQGContinuity/Routing/ArcModuli.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/HigherDimLQGContinuity/Routing/ArcModuli.lean)
-- `algebraic-geometry`: [`PositiveQMetric/S20/S20cModuli.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/PositiveQMetric/S20/S20cModuli.lean)
-- `algebraic-geometry`: [`PositiveQMetric/S20/S20cModuliCross.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/PositiveQMetric/S20/S20cModuliCross.lean)
-- `analysis`: [`BouRabeeGwynne/AffineDiscreteHarmonic.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/BouRabeeGwynne/AffineDiscreteHarmonic.lean)
-- `analysis`: [`BouRabeeGwynne/DiscreteHarmonicMeasure.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/BouRabeeGwynne/DiscreteHarmonicMeasure.lean)
-- `analysis`: [`BouRabeeGwynne/Harmonic.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/BouRabeeGwynne/Harmonic.lean)
-- `combinatorics`: [`BouRabeeGwynne/GraphMeasure.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/BouRabeeGwynne/GraphMeasure.lean)
-- `combinatorics`: [`BouRabeeGwynne/HyperplaneGraph.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/BouRabeeGwynne/HyperplaneGraph.lean)
-- `combinatorics`: [`BouRabeeGwynne/Section3GraphPaths.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/BouRabeeGwynne/Section3GraphPaths.lean)
-- `computer-science-verification`: [`HigherDimLQGMetric/DGZ/NondegLambdaComparable.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/HigherDimLQGMetric/DGZ/NondegLambdaComparable.lean)
-- `computer-science-verification`: [`HigherDimLQGMetric/DGZ/NondegLambdaEventually.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/HigherDimLQGMetric/DGZ/NondegLambdaEventually.lean)
-- `computer-science-verification`: [`InteractingSLE/Frozen/Spec/sleLambda.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/InteractingSLE/Frozen/Spec/sleLambda.lean)
-- `geometry-topology`: [`BouRabeeGwynne/EuclideanWienerLaw.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/BouRabeeGwynne/EuclideanWienerLaw.lean)
-- `geometry-topology`: [`BouRabeeGwynne/FacetAffineResidual.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/BouRabeeGwynne/FacetAffineResidual.lean)
-- `geometry-topology`: [`ConformalDimension/Frozen/MetricOn.lean`](https://github.com/leobon12/lean-formalizations/blob/7650b5a2995526ec1f19efb3ba4bb3edaf7a6253/ConformalDimension/Frozen/MetricOn.lean)
+- `algebra`: [`BouRabeeGwynne/CorrectedSurfaceField.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/BouRabeeGwynne/CorrectedSurfaceField.lean)
+- `algebra`: [`BouRabeeGwynne/PolynomialBallIdentity.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/BouRabeeGwynne/PolynomialBallIdentity.lean)
+- `algebra`: [`BouRabeeGwynne/PolynomialBoundaryApproximation.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/BouRabeeGwynne/PolynomialBoundaryApproximation.lean)
+- `algebraic-geometry`: [`HigherDimLQGContinuity/Routing/ArcModuli.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/HigherDimLQGContinuity/Routing/ArcModuli.lean)
+- `algebraic-geometry`: [`PositiveQMetric/S20/S20cModuli.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/PositiveQMetric/S20/S20cModuli.lean)
+- `algebraic-geometry`: [`PositiveQMetric/S20/S20cModuliCross.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/PositiveQMetric/S20/S20cModuliCross.lean)
+- `analysis`: [`BouRabeeGwynne/AffineDiscreteHarmonic.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/BouRabeeGwynne/AffineDiscreteHarmonic.lean)
+- `analysis`: [`BouRabeeGwynne/DiscreteHarmonicMeasure.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/BouRabeeGwynne/DiscreteHarmonicMeasure.lean)
+- `analysis`: [`BouRabeeGwynne/Harmonic.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/BouRabeeGwynne/Harmonic.lean)
+- `combinatorics`: [`BouRabeeGwynne/GraphMeasure.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/BouRabeeGwynne/GraphMeasure.lean)
+- `combinatorics`: [`BouRabeeGwynne/HyperplaneGraph.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/BouRabeeGwynne/HyperplaneGraph.lean)
+- `combinatorics`: [`BouRabeeGwynne/Section3GraphPaths.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/BouRabeeGwynne/Section3GraphPaths.lean)
+- `computer-science-verification`: [`HigherDimLQGMetric/DGZ/NondegLambdaComparable.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/HigherDimLQGMetric/DGZ/NondegLambdaComparable.lean)
+- `computer-science-verification`: [`HigherDimLQGMetric/DGZ/NondegLambdaEventually.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/HigherDimLQGMetric/DGZ/NondegLambdaEventually.lean)
+- `computer-science-verification`: [`InteractingSLE/Frozen/Spec/sleLambda.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/InteractingSLE/Frozen/Spec/sleLambda.lean)
+- `geometry-topology`: [`BouRabeeGwynne/EuclideanWienerLaw.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/BouRabeeGwynne/EuclideanWienerLaw.lean)
+- `geometry-topology`: [`BouRabeeGwynne/FacetAffineResidual.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/BouRabeeGwynne/FacetAffineResidual.lean)
+- `geometry-topology`: [`ConformalDimension/Frozen/MetricOn.lean`](https://github.com/leobon12/lean-formalizations/blob/7a6e17afaabfc0d2c2a44ae4d507ce009b0117e3/ConformalDimension/Frozen/MetricOn.lean)

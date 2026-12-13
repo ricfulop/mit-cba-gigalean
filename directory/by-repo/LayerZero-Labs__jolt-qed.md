@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LayerZero-Labs/jolt-qed
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `88f1ea7f380f907adb5bf8729a78906cdc39abe2`
-- **Formal Proof Files:** `743` (out of `866` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/LayerZero-Labs__jolt-qed.jsonl.gz` (8.9 KB)
-- **Upstream Git Size:** `10.20 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-11T16:35:39Z`
+- **Pinned Commit (`main`):** `5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299`
+- **Formal Proof Files:** `771` (out of `895` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/LayerZero-Labs__jolt-qed.jsonl.gz` (9.3 KB)
+- **Upstream Git Size:** `10.21 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T13:52:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch LayerZero-Labs/jolt-qed --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 471 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 499 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 259 |
 | [`number-theory`](../by-domain/number-theory.md) | 7 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 2 |
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch LayerZero-Labs/jolt-qed --dest .cache/checkout
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `hardware-circuits-zk` | `JoltConstraints` | 355 |
+| `hardware-circuits-zk` | `JoltConstraints` | 383 |
 | `computer-science-verification` | `JoltBytecode` | 226 |
 | `hardware-circuits-zk` | `LeanRV64D` | 111 |
 | `computer-science-verification` | `JoltConstraints` | 31 |
@@ -50,18 +50,18 @@ python3 scripts/gigalean.py fetch LayerZero-Labs/jolt-qed --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`JoltConstraints/theorems/Soundness/Layer0/Field.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/JoltConstraints/theorems/Soundness/Layer0/Field.lean)
-- `algebraic-geometry`: [`JoltConstraints/theorems/Soundness/FieldModuli.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/JoltConstraints/theorems/Soundness/FieldModuli.lean)
-- `computer-science-verification`: [`JoltBytecode.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/JoltBytecode.lean)
-- `computer-science-verification`: [`JoltBytecode/Assumptions.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/JoltBytecode/Assumptions.lean)
-- `computer-science-verification`: [`JoltBytecode/Bundles.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/JoltBytecode/Bundles.lean)
-- `hardware-circuits-zk`: [`JoltBytecode/InstructionEquivalence/ProofSupport/ExpansionBlocks/ALU.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/JoltBytecode/InstructionEquivalence/ProofSupport/ExpansionBlocks/ALU.lean)
-- `hardware-circuits-zk`: [`JoltBytecode/JoltISA/Expansions/ALU.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/JoltBytecode/JoltISA/Expansions/ALU.lean)
-- `hardware-circuits-zk`: [`JoltConstraints.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/JoltConstraints.lean)
-- `information-game-theory`: [`JoltConstraints/theorems/Completeness/InstructionRaChunkHammingWeight.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/JoltConstraints/theorems/Completeness/InstructionRaChunkHammingWeight.lean)
-- `information-game-theory`: [`JoltConstraints/translation/Constraints/InstructionRaChunkHammingWeight.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/JoltConstraints/translation/Constraints/InstructionRaChunkHammingWeight.lean)
-- `logic-foundations`: [`JoltConstraints/theorems/Soundness/Layer5/ImmediateLogic.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/JoltConstraints/theorems/Soundness/Layer5/ImmediateLogic.lean)
-- `measure-dynamics`: [`LeanRV64D/Flow.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/LeanRV64D/Flow.lean)
-- `number-theory`: [`JoltBytecode/InstructionEquivalence/Instructions/LoadFamily/DwordArithmetic.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/JoltBytecode/InstructionEquivalence/Instructions/LoadFamily/DwordArithmetic.lean)
-- `number-theory`: [`JoltConstraints/theorems/Soundness/Layer4/Arithmetic.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/JoltConstraints/theorems/Soundness/Layer4/Arithmetic.lean)
-- `number-theory`: [`JoltConstraints/theorems/Soundness/Layer4/WordArithmetic.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/88f1ea7f380f907adb5bf8729a78906cdc39abe2/JoltConstraints/theorems/Soundness/Layer4/WordArithmetic.lean)
+- `algebra`: [`JoltConstraints/theorems/Soundness/Layer0/Field.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/JoltConstraints/theorems/Soundness/Layer0/Field.lean)
+- `algebraic-geometry`: [`JoltConstraints/theorems/Soundness/FieldModuli.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/JoltConstraints/theorems/Soundness/FieldModuli.lean)
+- `computer-science-verification`: [`JoltBytecode.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/JoltBytecode.lean)
+- `computer-science-verification`: [`JoltBytecode/Assumptions.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/JoltBytecode/Assumptions.lean)
+- `computer-science-verification`: [`JoltBytecode/Bundles.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/JoltBytecode/Bundles.lean)
+- `hardware-circuits-zk`: [`JoltBytecode/InstructionEquivalence/ProofSupport/ExpansionBlocks/ALU.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/JoltBytecode/InstructionEquivalence/ProofSupport/ExpansionBlocks/ALU.lean)
+- `hardware-circuits-zk`: [`JoltBytecode/JoltISA/Expansions/ALU.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/JoltBytecode/JoltISA/Expansions/ALU.lean)
+- `hardware-circuits-zk`: [`JoltConstraints.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/JoltConstraints.lean)
+- `information-game-theory`: [`JoltConstraints/theorems/Completeness/InstructionRaChunkHammingWeight.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/JoltConstraints/theorems/Completeness/InstructionRaChunkHammingWeight.lean)
+- `information-game-theory`: [`JoltConstraints/translation/Constraints/InstructionRaChunkHammingWeight.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/JoltConstraints/translation/Constraints/InstructionRaChunkHammingWeight.lean)
+- `logic-foundations`: [`JoltConstraints/theorems/Soundness/Layer5/ImmediateLogic.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/JoltConstraints/theorems/Soundness/Layer5/ImmediateLogic.lean)
+- `measure-dynamics`: [`LeanRV64D/Flow.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/LeanRV64D/Flow.lean)
+- `number-theory`: [`JoltBytecode/InstructionEquivalence/Instructions/LoadFamily/DwordArithmetic.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/JoltBytecode/InstructionEquivalence/Instructions/LoadFamily/DwordArithmetic.lean)
+- `number-theory`: [`JoltConstraints/theorems/Soundness/Layer4/Arithmetic.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/JoltConstraints/theorems/Soundness/Layer4/Arithmetic.lean)
+- `number-theory`: [`JoltConstraints/theorems/Soundness/Layer4/WordArithmetic.lean`](https://github.com/LayerZero-Labs/jolt-qed/blob/5fedd4b847e6c367d43c48fd7ebb06d5fe7fa299/JoltConstraints/theorems/Soundness/Layer4/WordArithmetic.lean)

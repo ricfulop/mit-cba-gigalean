@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `37fb82b9d0efddf855fe444f36efd77cfca9e76f`
 - **Formal Proof Files:** `355` (out of `373` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ChironTheCentaur__rh-lab-rh-criteria.jsonl.gz` (4.2 KB)
-- **Upstream Git Size:** `1.98 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-09T19:01:52Z`
+- **Upstream Git Size:** `1.99 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T17:12:00Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Analytic Equivalences to the Riemann Hypothesis: Distinct-Zero Li, L² Beurling–Nyman, and Weil Positivity Criteria.
 
 ## Agent Commands
