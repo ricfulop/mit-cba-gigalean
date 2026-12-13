@@ -4242,7 +4242,7 @@
           if (data.summary && typeof data.summary.claimed_profiles === "number") {
             updateClaimedProfilesTab(data.summary.claimed_profiles);
           }
-          items.forEach((p) => state.profilesByHandle.set(p.handle, p));
+          items.forEach(cacheProfileSummary);
           const maxPage = Math.max(1, Math.ceil(total / pageSize));
           if (currentPage > maxPage) {
             state.researchersPage = maxPage;
@@ -4361,6 +4361,27 @@
       .join("");
   }
 
+  function cacheProfileSummary(profile) {
+    const attributions = state.profilesByHandle.get(profile.handle)?.attributions;
+    state.profilesByHandle.set(profile.handle, attributions?.some(isStandalonePaper) ? { attributions, ...profile } : profile);
+  }
+
+  function isStandalonePaper(paper) {
+    return !paper.repo && paper.paper_id && paper.title;
+  }
+
+  function paperSummaryHtml(paper) {
+    const url = profileUrl(paper.url);
+    const title = esc(paper.title);
+    return `
+      <h3 class="card-title">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${title}</a>` : title}</h3>
+      ${paper.authors ? `<p class="card-desc">${esc(paper.authors)}</p>` : ""}
+      <div class="card-meta">
+        ${(paper.roles || []).map((role) => `<span class="tag good">${esc(role.replace(/_/g, " "))}</span>`).join("")}
+        ${url ? `<a class="act-pill" href="${esc(url)}" target="_blank" rel="noopener">Read paper${url.endsWith(".pdf") ? " (PDF)" : ""} ↗</a>` : ""}
+      </div>`;
+  }
+
   async function renderFollowingFeed() {
     const feedEl = document.getElementById("following-feed-list");
     const statusEl = document.getElementById("researchers-status");
@@ -4391,11 +4412,18 @@
     if (session !== state.session || state.researchersTab !== "following") return;
     if (!items.length && state.followingSet.size > 0) {
       // Static fallback from followed profiles' attributions
+      const papers = new Map();
       for (const h of state.followingSet) {
         const prof = state.profilesByHandle.get(h);
         if (!prof) continue;
         for (const a of prof.attributions || prof.top_repos || []) {
-          if (!a.repo) continue;
+          const researcher = { handle: prof.handle, display_name: prof.display_name, avatar_url: prof.avatar_url, role: a.role || "repo_owner" };
+          if (!a.repo) {
+            if (!isStandalonePaper(a)) continue;
+            if (!papers.has(a.paper_id)) papers.set(a.paper_id, { ...a, researchers: [] });
+            papers.get(a.paper_id).researchers.push(researcher);
+            continue;
+          }
           const rm = state.reposByName.get(a.repo) || {};
           items.push({
             repo: a.repo,
@@ -4406,10 +4434,11 @@
             pushed_at: rm.pushed_at || "",
             html_url: rm.html_url || `https://github.com/${a.repo}`,
             head_sha: rm.head_sha || "",
-            researchers: [{ handle: prof.handle, display_name: prof.display_name, avatar_url: prof.avatar_url, role: a.role || "repo_owner" }],
+            researchers: [researcher],
           });
         }
       }
+      items.push(...papers.values());
     }
 
     if (!items.length) {
@@ -4424,7 +4453,9 @@
       return;
     }
 
-    statusEl.textContent = `Following Feed for @${state.myHandle} · ${items.length} proofs & repositories from ${state.followingSet.size} followed researchers`;
+    const content = items.some(isStandalonePaper) ? (items.length === 1 ? "paper" : "items") : "proofs & repositories";
+    const followed = state.followingSet.size;
+    statusEl.textContent = `Following Feed for @${state.myHandle} · ${items.length} ${content} from ${followed} followed ${followed === 1 ? "researcher" : "researchers"}`;
     feedEl.innerHTML = items
       .map(
         (it) => `
@@ -4441,6 +4472,7 @@
             )
             .join("")}
         </div>
+        ${isStandalonePaper(it) ? paperSummaryHtml(it) : `
         <h3 class="card-title"><a href="${esc(profileUrl(it.html_url))}" target="_blank" rel="noopener">${esc(it.repo || it.paper_id)}</a></h3>
         <div class="card-meta">
           ${it.primary_domain ? `<span class="tag crimson">${esc(it.primary_domain)}</span>` : ""}
@@ -4457,7 +4489,7 @@
           <div class="footer-right">
             <a class="act-pill" href="${esc(profileUrl(it.html_url))}" target="_blank" rel="noopener">Source ↗</a>
           </div>
-        </div>
+        </div>`}
       </article>`
       )
       .join("");
@@ -4513,14 +4545,7 @@
             }),
           papers: (cached.attributions || [])
             .filter((a) => a.paper_id)
-            .map((a) => ({
-              paper_id: a.paper_id,
-              repo: a.repo,
-              roles: [a.role],
-              file_count: a.file_count || 0,
-              verified: a.verified,
-              evidence: a.evidence || "",
-            })),
+            .map((a) => ({ ...a, roles: [a.role] })),
           followers: [],
           following: [],
         };
@@ -4538,6 +4563,7 @@
       return;
     }
 
+    if (!prof.repositories?.length && prof.papers?.some(isStandalonePaper)) state.activeProfileTab = "papers";
     state.profilesByHandle.set(prof.handle, prof);
     if (state.myHandle && prof.viewer_is_following === true) state.followingSet.add(prof.handle);
     if (state.myHandle && prof.viewer_is_following === false) state.followingSet.delete(prof.handle);
@@ -4585,10 +4611,10 @@
     } else if (tab === "papers") {
       const papers = prof.papers || [];
       const importedPubs = (metrics.imported_publications || []).slice(0, 60);
-      const formalizedHtml = papers.length
+      const papersHtml = papers.length
         ? `<div class="feed-list">${papers
             .map(
-              (p) => `
+              (p) => isStandalonePaper(p) ? `<article class="feed-card">${paperSummaryHtml(p)}</article>` : `
             <article class="feed-card">
               <h3 class="card-title">${esc(p.paper_id)}</h3>
               <div class="card-meta">
@@ -4633,7 +4659,7 @@
              )
              .join("")}</div>`
         : "";
-      tabBody = formalizedHtml + pubsHtml;
+      tabBody = papersHtml + pubsHtml;
     } else if (tab === "following" || tab === "followers") {
       const people = tab === "following" ? prof.following || [] : prof.followers || [];
       tabBody = people.length
@@ -4713,7 +4739,7 @@
 
         <div class="seg-tabs" role="tablist">
           <button class="seg-tab ${tab === "repos" ? "active" : ""}" type="button" data-profile-tab="repos">Proofs &amp; Repos (${fmt(st.repo_count)})</button>
-          <button class="seg-tab ${tab === "papers" ? "active" : ""}" type="button" data-profile-tab="papers">Formalized Papers (${fmt(st.paper_count)})</button>
+          <button class="seg-tab ${tab === "papers" ? "active" : ""}" type="button" data-profile-tab="papers">${prof.papers?.some(isStandalonePaper) ? "Papers" : "Formalized Papers"} (${fmt(st.paper_count)})</button>
           <button class="seg-tab ${tab === "following" ? "active" : ""}" type="button" data-profile-tab="following">Following (${fmt(st.following_count)})</button>
           <button class="seg-tab ${tab === "followers" ? "active" : ""}" type="button" data-profile-tab="followers">Followers (${fmt(st.followers_count)})</button>
         </div>
