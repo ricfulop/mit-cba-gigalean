@@ -157,7 +157,7 @@
         <div class="rail-bottom">
           <a class="nav-item subtle" href="#code" data-nav="code">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>
-            <span class="nav-label">Editor Extension</span>
+            <span class="nav-label">Editors &amp; Integrations</span>
           </a>
           <button class="nav-item subtle" type="button" data-nav="mcp">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v6M12 16v6M4.93 10.93l4.24 4.24M14.83 8.83l4.24 4.24M2 12h6M16 12h6"/></svg>
@@ -238,7 +238,7 @@
             </div>
             <div class="spotlight-actions">
               <button class="btn primary sm" type="button" data-nav="mcp">Connect OpenResearch / MCP</button>
-              <a class="btn sm" href="#code" data-nav="code">Editor Extension</a>
+              <a class="btn sm" href="#code" data-nav="code">Editors &amp; Integrations</a>
               <button class="btn sm" type="button" data-nav="researchers">Researchers</button>
               <button class="btn sm" type="button" data-nav="verticals">Applied Verticals</button>
               <button class="btn sm" type="button" data-nav="leaderboard">Missing Lemma Leaderboard</button>
@@ -842,8 +842,8 @@ curl -s "https://api.gigalean.org/api/v1/translate?repo=ricfulop/fuzzy-null-cone
                     <p>Official Lean 4 toolchain manager, VS Code extension setup, and Lake build tool.</p>
                   </a>
                   <a class="res-card" href="#code" data-nav="code">
-                    <div class="res-card-head"><strong>GigaLean Code</strong><span class="tag crimson">VSIX</span></div>
-                    <p>Download the Lean 4 extension for VS Code, Cursor and VSCodium. Search theorems and check proof suggestions locally.</p>
+                    <div class="res-card-head"><strong>Editors &amp; Integrations</strong><span class="tag crimson">Setup</span></div>
+                    <p>Get GigaLean Code for VS Code, Cursor and VSCodium. Set up Neovim, Emacs, Lean 4, Zed, Codex, Claude Code and JetBrains.</p>
                   </a>
                   <a class="res-card" href="https://live.lean-lang.org/" target="_blank" rel="noopener">
                     <div class="res-card-head"><strong>Lean 4 Web Playground</strong><span class="tag">Browser</span></div>
@@ -981,57 +981,255 @@ curl -s "https://api.gigalean.org/api/v1/translate?repo=ricfulop/fuzzy-null-cone
           </div>
         </section>
 
-        <section class="view-section" id="view-code" aria-labelledby="code-title">
-          <article class="panel-card extension-guide">
-            <h2 id="code-title">GigaLean Code</h2>
-            <p>Search Lean 4 theorems across repositories, find formalizations of papers and check proof suggestions in VS Code, Cursor or VSCodium.</p>
+        <section class="view-section" id="view-code" aria-label="Editor setup">
+          <article class="panel-card extension-guide" id="integrations" aria-labelledby="code-title">
+            <h2 id="code-title">Editors &amp; Integrations</h2>
+            <p>Choose your editor or tool for installation steps and a first search. Native clients work directly in your editor or Lean project. MCP connects an AI assistant to GigaLean’s hosted tools.</p>
+            <div class="controls-bar">
+              <button class="btn sm" type="button" data-guide-target="editor-setup">Editor setup</button>
+              <button class="btn sm" type="button" data-guide-target="agent-setup">AI assistants</button>
+              <button class="btn sm" type="button" data-guide-target="native-guide">Build a native integration</button>
+            </div>
+            <h3>GigaLean Code</h3>
+            <p>One extension for VS Code, Cursor and VSCodium. It works without MCP. The GitHub package is unsigned.</p>
             <div class="controls-bar">
               <a class="btn primary" href="https://github.com/ricfulop/gigalean-vscode/releases/download/v1.0.1/gigalean-1.0.1.vsix">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
                 Download VSIX · 1.0.1
               </a>
-              <a class="btn" href="https://github.com/ricfulop/gigalean-vscode/blob/v1.0.1/README.md">Full documentation</a>
+              <a class="btn" href="https://github.com/ricfulop/gigalean-vscode/blob/v1.0.1/README.md">VSIX manual</a>
               <a class="btn" href="https://github.com/ricfulop/gigalean-vscode/releases/tag/v1.0.1">Release notes &amp; checksums</a>
             </div>
-            <h3>Install the extension</h3>
-            <ol>
-              <li>Download <code>gigalean-1.0.1.vsix</code> above. This GitHub build is unsigned.</li>
-              <li>Open the <strong>Extensions</strong> view. From its <strong>…</strong> menu, choose <strong>Install from VSIX…</strong> and select the file.</li>
-              <li>Open <strong>GigaLean</strong> in the activity bar. Choose <strong>Search Theorems</strong> and try <code>Nat.add_comm</code>, or use <strong>Find Formalized Paper</strong> with an arXiv ID.</li>
-            </ol>
-            <p>If you installed a preview, remove <code>ricfulop.gigalean</code> or <code>gigalean.gigalean</code> and reload the window. Keep <code>MITGigaLean.gigalean</code>.</p>
-
-            <h3>Try a proof with local Lean</h3>
-            <p>With <a href="https://lean-lang.org/install/">Lean 4 installed</a>, save this example in a <code>.lean</code> file in a trusted workspace.</p>
-            <div class="code-block-wrap">
-              <button class="copy-btn" type="button" data-copy-target="code-lean-example" aria-label="Copy Lean example">Copy</button>
-              <pre class="code-block" id="code-lean-example">theorem example_theorem (a b : Nat) :
+            <p class="guide-note">Keep <code>MITGigaLean.gigalean</code>. If you installed <code>ricfulop.gigalean</code> or <code>gigalean.gigalean</code> during the preview, remove the earlier copy and reload your editor.</p>
+            <h3 id="editor-setup" tabindex="-1">Installation and usage</h3>
+            <p class="guide-note">Checks from December 12, 2026 on macOS. Select a row to see what was tested.</p>
+            <details class="platform">
+              <summary><strong>VS Code</strong><span class="platform-kind">Native extension</span><span class="tag good">Proof edit tested</span></summary>
+              <div class="platform-body">
+                <p>In VS Code, open <strong>Extensions → … → Install from VSIX…</strong> and choose the downloaded file. Alternatively, run this from the download folder with the editor CLI on your path.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-vscode" aria-label="Copy VS Code install command">Copy</button>
+                  <pre class="code-block" id="code-vscode">code --install-extension ./gigalean-1.0.1.vsix</pre>
+                </div>
+                <p>Open the GigaLean sidebar and run <strong>Search Theorems</strong> for <code>Nat.add_comm</code>. The VS Code test applied a Lean-checked replacement, undid it and checked consent before a remote query.</p>
+                <p><a href="https://github.com/ricfulop/gigalean-vscode/releases/download/v1.0.1/gigalean-1.0.1.vsix">Download VSIX</a> · <a href="https://github.com/ricfulop/gigalean-vscode/blob/v1.0.1/README.md#commands">Command reference</a></p>
+              </div>
+            </details>
+            <details class="platform">
+              <summary><strong>Cursor</strong><span class="platform-kind">VSIX extension</span><span class="tag good">Installed and verified</span></summary>
+              <div class="platform-body">
+                <p>In Cursor, open <strong>Extensions → … → Install from VSIX…</strong> and choose the downloaded file. Alternatively, run this from the download folder with the editor CLI on your path.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-cursor" aria-label="Copy Cursor install command">Copy</button>
+                  <pre class="code-block" id="code-cursor">cursor --install-extension ./gigalean-1.0.1.vsix</pre>
+                </div>
+                <p>Open <strong>GigaLean → Find Formalized Paper</strong> and enter <code>2501.03234</code>. Cursor listed the installed extension at 1.0.1. Agent access through MCP is optional.</p>
+                <p><a href="https://github.com/ricfulop/gigalean-vscode/releases/download/v1.0.1/gigalean-1.0.1.vsix">Download VSIX</a> · <a href="https://github.com/ricfulop/gigalean-vscode/blob/v1.0.1/README.md#commands">Command reference</a></p>
+              </div>
+            </details>
+            <details class="platform">
+              <summary><strong>VSCodium</strong><span class="platform-kind">VSIX extension</span><span class="tag good">Install verified</span></summary>
+              <div class="platform-body">
+                <p>In VSCodium, open <strong>Extensions → … → Install from VSIX…</strong> and choose the downloaded file. Alternatively, run this from the download folder with the editor CLI on your path.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-codium" aria-label="Copy VSCodium install command">Copy</button>
+                  <pre class="code-block" id="code-codium">codium --install-extension ./gigalean-1.0.1.vsix</pre>
+                </div>
+                <p>Choose <strong>Search by Type</strong> in the GigaLean sidebar and enter <code>Nat.add_comm</code>. Installation was checked in a clean VSCodium profile.</p>
+                <p><a href="https://github.com/ricfulop/gigalean-vscode/releases/download/v1.0.1/gigalean-1.0.1.vsix">Download VSIX</a> · <a href="https://github.com/ricfulop/gigalean-vscode/blob/v1.0.1/README.md#commands">Command reference</a></p>
+              </div>
+            </details>
+            <details class="guide-extra">
+              <summary>Try a local proof in GigaLean Code</summary>
+              <p>With <a href="https://lean-lang.org/install/">Lean 4 installed</a>, save this example in a <code>.lean</code> file in a trusted workspace.</p>
+              <div class="code-block-wrap">
+                <button class="copy-btn" type="button" data-copy-target="code-lean-example" aria-label="Copy Lean example">Copy</button>
+                <pre class="code-block" id="code-lean-example">theorem example_theorem (a b : Nat) :
     a + b = b + a := by
   sorry</pre>
-            </div>
-            <p>Right-click <code>sorry</code>, choose <strong>Find Matching Lemmas</strong> and select <strong>Keep local</strong>. Lean can suggest <code>exact Nat.add_comm a b</code>. Review the axiom report, then choose <strong>Apply replacement</strong>. Lean checks the edit again before applying it. You can undo it.</p>
+              </div>
+              <p>Right-click <code>sorry</code>, choose <strong>Find Matching Lemmas</strong> and select <strong>Keep local</strong>. Lean can suggest <code>exact Nat.add_comm a b</code>. Review the axiom report, then choose <strong>Apply replacement</strong>. Lean checks the edit again before applying it. You can undo it.</p>
 
-            <h3>What leaves your editor?</h3>
-            <p><strong>Keep local</strong> runs Lean on your machine. For remote search, review and edit the query before pressing Enter. Searches go to <code>api.gigalean.org</code> by default. Set <code>gigalean.server</code> to use your own instance.</p>
-            <p><a href="https://github.com/ricfulop/gigalean-vscode">Source on GitHub</a> · <a href="https://github.com/ricfulop/gigalean.nvim">Neovim plugin</a> · <a href="#mcp" data-nav="mcp">MCP &amp; API setup</a></p>
+              <h3>What leaves your editor?</h3>
+              <p><strong>Keep local</strong> runs Lean on your machine. For remote search, review and edit the query before pressing Enter. Searches go to <code>api.gigalean.org</code> by default. Set <code>gigalean.server</code> to use your own instance.</p>
+            </details>
+            <details class="platform">
+              <summary><strong>Neovim</strong><span class="platform-kind">Lua plugin</span><span class="tag good">Telescope tested</span></summary>
+              <div class="platform-body">
+                <p>Add <code>ricfulop/gigalean.nvim</code> at <code>v1.0.0</code> to your plugin manager. Use Neovim 0.11+ with curl. For Telescope, install <code>nvim-telescope/telescope.nvim</code> and <code>nvim-lua/plenary.nvim</code>, then add this to your Lua configuration.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-nvim" aria-label="Copy Telescope setup">Copy</button>
+                  <pre class="code-block" id="code-nvim">require('gigalean').setup({ telescope = true })
+require('telescope').load_extension('gigalean')</pre>
+                </div>
+                <p>Run <code>:Telescope gigalean paper</code>, enter <code>2501.03234</code> and confirm the query. Press Enter on a result to open the pinned source. The test opened live results in Telescope. Without Telescope, use <code>:GigaLeanPaper 2501.03234</code>.</p>
+                <p><a href="https://github.com/ricfulop/gigalean.nvim/archive/refs/tags/v1.0.0.zip">Download plugin ZIP</a> · <a href="https://github.com/ricfulop/gigalean.nvim/tree/v1.0.0">Neovim guide</a></p>
+              </div>
+            </details>
+            <details class="platform">
+              <summary><strong>Lean 4</strong><span class="platform-kind">Lake library</span><span class="tag good">Built and tested</span></summary>
+              <div class="platform-body">
+                <p>For Lean 4.36, add this dependency to <code>lakefile.toml</code>. Run <code>lake update GigaLean</code> and <code>lake build GigaLean</code> in your trusted project.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-lake" aria-label="Copy Lake dependency">Copy</button>
+                  <pre class="code-block" id="code-lake">[[require]]
+name = "GigaLean"
+git = "https://github.com/ricfulop/gigalean-lean4.git"
+rev = "v1.0.0"</pre>
+                </div>
+                <p>Save this in <code>Example.lean</code> and run <code>lake env lean Example.lean</code>. The tested <code>gl_goal</code> tactic prints the local target without a network request.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-lean-local" aria-label="Copy local Lean example">Copy</button>
+                  <pre class="code-block" id="code-lean-local">import GigaLean
+
+example (a b : Nat) : a + b = b + a := by
+  gl_goal
+  exact Nat.add_comm a b</pre>
+                </div>
+                <p>For a live search, add <code>#gl_paper "2501.03234"</code> and run <code>GIGALEAN_ALLOW_SEARCH=1 lake env lean Example.lean</code> in a POSIX shell. This enables all search commands in that process.</p>
+                <p><a href="https://github.com/ricfulop/gigalean-lean4/archive/refs/tags/v1.0.0.zip">Download library ZIP</a> · <a href="https://github.com/ricfulop/gigalean-lean4/tree/v1.0.0">Lean guide</a></p>
+              </div>
+            </details>
+            <details class="platform">
+              <summary><strong>Emacs</strong><span class="platform-kind">Emacs Lisp</span><span class="tag good">Live search tested</span></summary>
+              <div class="platform-body">
+                <p>Download <a href="https://raw.githubusercontent.com/ricfulop/gigalean-vscode/v1.0.1/integrations/gigalean.el">gigalean.el</a> to <code>~/.emacs.d/</code>. In Emacs 29+ with curl, add this line to your init file and evaluate it.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-emacs" aria-label="Copy Emacs setup">Copy</button>
+                  <pre class="code-block" id="code-emacs">(load-file (expand-file-name "~/.emacs.d/gigalean.el"))</pre>
+                </div>
+                <p>Run <code>M-x gigalean-search</code>, choose <code>papers</code> and confirm <code>2501.03234</code>. The live test returned a matching paper. Select a result to open its source. <a href="https://github.com/ricfulop/gigalean-vscode/blob/v1.0.1/integrations/README.md">Emacs guide</a></p>
+              </div>
+            </details>
+            <h3 id="agent-setup" tabindex="-1">AI assistants via MCP</h3>
+            <p>Keep approval prompts enabled. Review each call before sending project context. The server also offers tools that submit data. For a private instance, replace the host below with your own.</p>
+            <div class="code-block-wrap">
+              <button class="copy-btn" type="button" data-copy-target="code-mcp-prompt" aria-label="Copy sample MCP prompt">Copy</button>
+              <pre class="code-block" id="code-mcp-prompt">Use gigalean_search_papers with query "2501.03234" and limit 1. Show the matching repository and pinned source URL.</pre>
+            </div>
+            <details class="platform">
+              <summary><strong>Zed</strong><span class="platform-kind">MCP</span><span class="tag warn">Configured</span></summary>
+              <div class="platform-body">
+                <p>Open <strong>Settings → AI → MCP Servers → Add Server → Add Remote Server</strong>, or merge the following entry into your settings file. Preserve any existing servers.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-zed" aria-label="Copy Zed configuration">Copy</button>
+                  <pre class="code-block" id="code-zed">{
+  "context_servers": {
+    "gigalean": { "url": "https://api.gigalean.org/mcp/v1" }
+  }
+}</pre>
+                </div>
+                <p>Try the paper prompt above in the Agent panel. The settings entry was verified. An in-editor request is still untested. <a href="https://raw.githubusercontent.com/ricfulop/gigalean-vscode/v1.0.1/integrations/zed.json">Zed JSON</a> · <a href="https://zed.dev/docs/ai/mcp">Zed guide</a></p>
+              </div>
+            </details>
+            <details class="platform">
+              <summary><strong>Codex</strong><span class="platform-kind">MCP</span><span class="tag good">Live query tested</span></summary>
+              <div class="platform-body">
+                <p>Register the server once with the Codex CLI. If it is already listed, skip the add command.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-codex" aria-label="Copy Codex commands">Copy</button>
+                  <pre class="code-block" id="code-codex">codex mcp add gigalean --url https://api.gigalean.org/mcp/v1
+codex mcp get gigalean</pre>
+                </div>
+                <p>Start a new session and try the paper prompt. The connected tool returned a matching repository. <a href="https://raw.githubusercontent.com/ricfulop/gigalean-vscode/v1.0.1/integrations/codex.toml">TOML configuration</a> · <a href="https://developers.openai.com/codex/mcp/">Codex guide</a></p>
+              </div>
+            </details>
+            <details class="platform">
+              <summary><strong>Claude Code</strong><span class="platform-kind">MCP</span><span class="tag good">Connection verified</span></summary>
+              <div class="platform-body">
+                <p>Use the Claude Code CLI to add the server for your user account. Skip the first command if already configured.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-claude" aria-label="Copy Claude Code commands">Copy</button>
+                  <pre class="code-block" id="code-claude">claude mcp add --transport http --scope user gigalean https://api.gigalean.org/mcp/v1
+claude mcp get gigalean</pre>
+                </div>
+                <p>The connection check reported <strong>Connected</strong>. Run <code>/mcp</code> in Claude Code and try the paper prompt. <a href="https://code.claude.com/docs/en/mcp">Claude Code guide</a></p>
+              </div>
+            </details>
+            <details class="platform">
+              <summary><strong>JetBrains</strong><span class="platform-kind">AI Assistant MCP</span><span class="tag warn">Config only</span></summary>
+              <div class="platform-body">
+                <p>In <strong>Settings → Tools → AI Assistant → Model Context Protocol (MCP)</strong>, click <strong>Add</strong>. Use this JSON for a Streamable HTTP server.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-jetbrains" aria-label="Copy JetBrains configuration">Copy</button>
+                  <pre class="code-block" id="code-jetbrains">{
+  "mcpServers": {
+    "gigalean": { "url": "https://api.gigalean.org/mcp/v1" }
+  }
+}</pre>
+                </div>
+                <p>Enable the server and try the paper prompt in AI Assistant. The JSON was validated. The IDE connection is untested. <a href="https://raw.githubusercontent.com/ricfulop/gigalean-vscode/v1.0.1/integrations/jetbrains.json">JetBrains JSON</a> · <a href="https://www.jetbrains.com/help/ai-assistant/mcp.html">JetBrains guide</a></p>
+              </div>
+            </details>
+            <details class="guide-extra" id="native-guide">
+              <summary>Build a native integration</summary>
+              <div class="platform-body">
+                <p>For editor commands without an AI assistant, install the VSIX, Neovim plugin or Emacs package above. For tactics inside Lean, use the Lake library. MCP settings alone won’t add editor commands or a proof sidebar.</p>
+                <h3>Connect an editor command to REST</h3>
+                <p>Start with a public declaration. This read-only example searches the GigaLean index without forwarding the query upstream.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-native-rest" aria-label="Copy REST search">Copy</button>
+                  <pre class="code-block" id="code-native-rest">curl -fsSG https://api.gigalean.org/api/v1/typesearch \
+  --data-urlencode 'q="Nat.add_comm"' \
+  --data 'include_upstream=false' --data 'limit=1'</pre>
+                </div>
+                <p>Read <code>hits</code>. Show the name, signature and repository. Use the returned <code>decl_id</code> with <code>GET /api/v1/decl</code> for a header pinned to the indexed revision. If the revision changed, search again.</p>
+                <p>For a TypeScript or Node.js extension, install the <a href="https://github.com/ricfulop/gigalean-js/tree/v1.0.0">GigaLean SDK</a> with Node 20.3 or later.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-native-install" aria-label="Copy SDK installation">Copy</button>
+                  <pre class="code-block" id="code-native-install">npm install https://github.com/ricfulop/gigalean-js/releases/download/v1.0.0/gigalean-js-1.0.0.tgz</pre>
+                </div>
+                <p>Save this example as <code>search.cjs</code> and run <code>node search.cjs</code>. It prints a pinned link and the declaration header.</p>
+                <div class="code-block-wrap">
+                  <button class="copy-btn" type="button" data-copy-target="code-native-source" aria-label="Copy Node.js example">Copy</button>
+                  <pre class="code-block" id="code-native-source">const { GigaLean, sourceUrl } = require('gigalean-js')
+
+async function search() {
+  const api = new GigaLean()
+  const [hit] = await api.search('"Nat.add_comm"', { limit: 1 })
+  if (!hit) return console.log('No matches')
+  console.log(sourceUrl(hit), await api.declaration(hit))
+}
+
+search().catch(error =&gt; {
+  console.error(error.message)
+  process.exitCode = 1
+})</pre>
+                </div>
+                <h3>Wire it into the editor</h3>
+                <ol>
+                  <li>Register a search command. Prefill a prompt with the selected text and let the user review it before sending.</li>
+                  <li>Request matches asynchronously. Handle cancellation, empty results and server errors separately. Open the selected source at its indexed commit and line.</li>
+                  <li>For proof edits, run Lean locally in a trusted project. Recheck the current buffer before applying an undoable change. Never install dependencies automatically.</li>
+                </ol>
+                <p>Start with the <a href="https://github.com/ricfulop/gigalean-vscode/tree/v1.0.1/src">VS Code implementation</a>. For JetBrains, build an <a href="https://plugins.jetbrains.com/docs/intellij/creating-plugin-project.html">IntelliJ Platform plugin</a> with a search action. For Zed, check the <a href="https://zed.dev/docs/extensions/developing-extensions">Rust extension API</a> for supported features. GigaLean currently provides MCP setups for these two editors.</p>
+              </div>
+            </details>
+            <p class="guide-links"><a href="#mcp" data-nav="mcp">MCP &amp; REST API reference</a> · <a href="/api/openapi.json">OpenAPI schema</a> · <a href="https://github.com/ricfulop/gigalean-vscode/tree/v1.0.1/integrations">Configuration files</a></p>
           </article>
         </section>
 
         <!-- VIEW 8: MCP SERVER, OPENRESEARCH & LEAN ECOSYSTEM HUB -->
         <section class="view-section" id="view-mcp">
-          <div class="panel-card">
-            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
-              <h2>MCP Server, OpenResearch &amp; Lean 4 Integrations</h2>
-              <span class="tag crimson">MCP 2025-11-25 · Streamable HTTP &amp; stdio</span>
+          <div class="panel-card extension-guide">
+            <h2>MCP Server &amp; REST API</h2>
+            <p>Use MCP to search from an AI assistant. Choose a platform below for setup, or open <strong>Build a native integration</strong> for REST and SDK examples that work without an assistant.</p>
+            <h3>Hosted MCP endpoint · Streamable HTTP</h3>
+            <div class="code-block-wrap">
+              <button class="copy-btn" type="button" data-copy-target="code-mcp-endpoint" aria-label="Copy MCP endpoint">Copy</button>
+              <pre class="code-block" id="code-mcp-endpoint">https://api.gigalean.org/mcp/v1</pre>
             </div>
-            <p style="color:var(--taste-ink-soft);font-size:13.5px;margin:6px 0 14px;">Connect GigaLean directly to <strong>alphaXiv OpenResearch (<code>orx</code>)</strong>, Claude Code, Cursor, Codex, Gemini CLI, <strong>Lean 4 (<code>lean-lsp-mcp</code>, <code>lean4-skills</code>, Lake)</strong>, and autonomous theorem provers with zero-latency SQLite FTS5 search and RLM declaration slicing.</p>
-
-            <a class="res-card" href="#code" data-nav="code">
-              <div class="res-card-head"><strong>GigaLean Code for VS Code, Cursor and VSCodium</strong><span class="tag crimson">VSIX</span></div>
-              <p>Download the editor extension and try a locally checked proof. No CLI or MCP setup required.</p>
-            </a>
-
-            <h3>0. One-Command Install (CLI + MCP Server + Agent Skill)</h3>
+            <p>After connecting, try the paper prompt under <strong>AI assistants via MCP</strong>. For declaration search, call <code>gigalean_type_search</code> with <code>include_upstream</code> set to <code>false</code>. Pass a result’s <code>decl_id</code> to <code>gigalean_get_decl</code> to read its pinned header.</p>
+            <div class="controls-bar">
+              <a class="btn sm" href="#code" data-nav="code">Editors &amp; Integrations</a>
+              <button class="btn sm" type="button" data-guide-target="native-guide">Build a native integration</button>
+              <button class="btn sm" type="button" data-guide-target="cli-setup">CLI setup</button>
+              <button class="btn sm" type="button" data-guide-target="api-tools">Tool reference</button>
+            </div>
+          </div>
+          <div id="mcp-integrations"></div>
+          <div class="panel-card">
+            <h3 id="cli-setup" tabindex="-1">0. One-Command Install (CLI + MCP Server + Agent Skill)</h3>
             <p style="font-size:13px;color:var(--taste-ink-soft);margin:0 0 8px;">Installs the zero-dependency <code>gigalean</code> CLI into <code>~/.local/bin</code>, downloads <code>SKILL.md</code>, and auto-configures the hosted Streamable HTTP MCP server (<code>https://api.gigalean.org/mcp/v1</code>) for detected agents (Claude Code, Cursor, Codex, Gemini CLI, OpenResearch):</p>
             <div class="code-block-wrap">
               <button class="copy-btn" type="button" data-copy-target="code-curl-install">Copy</button>
@@ -1046,7 +1244,8 @@ gigalean doctor
 gigalean leaderboard --kind megatheorem --limit 10</pre>
             </div>
 
-            <h3>1. Connect to OpenResearch (<code>orx</code>), Claude Code, Cursor &amp; Codex via MCP</h3>
+            <h3>1. MCP configuration for OpenResearch and compatible clients</h3>
+            <p>For clients that use <code>mcpServers</code>, merge the hosted <code>gigalean</code> entry into your settings. The local stdio and alphaXiv entries are optional. Remove the local entry unless you have a checkout and replace its placeholder path with your own.</p>
             <div class="code-block-wrap">
               <button class="copy-btn" type="button" data-copy-target="code-mcp-stdio">Copy</button>
               <pre class="code-block" id="code-mcp-stdio">{
@@ -1079,7 +1278,7 @@ python3 scripts/gigalean.py typesearch '|- _ * _ = _ * _' --json
 python3 scripts/gigalean_mcp.py --transport http --host 127.0.0.1 --port 8420</pre>
             </div>
 
-            <h3>3. Available MCP Tools (16 Tools at <code>POST https://api.gigalean.org/mcp/v1</code>)</h3>
+            <h3 id="api-tools" tabindex="-1">3. MCP tools and REST endpoints</h3>
             <div class="data-table-wrap" style="margin-bottom:14px;">
               <table class="data-table">
                 <thead>
@@ -1089,6 +1288,7 @@ python3 scripts/gigalean_mcp.py --transport http --host 127.0.0.1 --port 8420</p
                   <tr><td><code>gigalean_lean_to_english</code></td><td><code>POST / GET /api/v1/translate</code></td><td>Deterministic zero-LLM Lean 4 → English reader (EST / STE) for raw Lean declarations or SHA-pinned GigaLean files (inspired by FVLT)</td></tr>
                   <tr><td><code>gigalean_leaderboard</code></td><td><code>GET /api/v1/leaderboard</code></td><td>Missing Lemma &amp; <code>@[megatheorem]</code> Leaderboard ranked by downstream corollary fan-out &amp; references for proving fleets</td></tr>
                   <tr><td><code>gigalean_type_search</code></td><td><code>GET /api/v1/typesearch</code></td><td>Type Search: Lean 4 declaration, type-signature &amp; <code>|-</code> conclusion search across GigaLean decls + Mathlib4 <code>.olean</code> pass-through</td></tr>
+                  <tr><td><code>gigalean_get_decl</code></td><td><code>GET /api/v1/decl</code></td><td>Read the pinned declaration header using a type search result’s <code>decl_id</code>.</td></tr>
                   <tr><td><code>gigalean_search</code></td><td><code>GET /api/v1/search</code></td><td>Sub-10ms SQLite FTS5 search across 2.08M+ formal modules with domain/repo/tier filters</td></tr>
                   <tr><td><code>gigalean_search_papers</code></td><td><code>GET /api/v1/papers</code></td><td>Search 28,170+ formalized research papers and 1,043 Isabelle AFP entries</td></tr>
                   <tr><td><code>gigalean_read_decls</code></td><td><code>GET /api/v1/decls</code></td><td>Layer 2 RLM declaration slicer (strips proof bodies; 3.87× fewer tokens + sorry/axiom counts)</td></tr>

@@ -502,6 +502,10 @@
     document.querySelectorAll(".view-section").forEach((el) => el.classList.remove("active"));
     const target = document.getElementById(`view-${viewName}`);
     if (target) target.classList.add("active");
+    if (viewName === "code" || viewName === "mcp") {
+      const slot = viewName === "code" ? target : document.getElementById("mcp-integrations");
+      slot.append(document.getElementById("integrations"));
+    }
 
     document.querySelectorAll("[data-nav]").forEach((btn) => {
       const isActive =
@@ -3379,6 +3383,14 @@
     ["copy-bibtex-btn", "copy-bibtex-btn-2"].forEach((id) =>
       document.getElementById(id)?.addEventListener("click", () => copyText(BIBTEX, "BibTeX citation copied"))
     );
+    document.querySelectorAll("[data-guide-target]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = document.getElementById(btn.dataset.guideTarget);
+        if (target instanceof HTMLDetailsElement) target.open = true;
+        (target.querySelector("summary") || target).focus({ preventScroll: true });
+        target.scrollIntoView({ block: "start" });
+      });
+    });
     document.querySelectorAll("[data-copy-target]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const target = document.getElementById(btn.dataset.copyTarget);
