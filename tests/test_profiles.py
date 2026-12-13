@@ -210,6 +210,7 @@ def test_scholar_bibtex_parser_and_import_endpoint(tmp_path: Path, monkeypatch) 
             "POST",
             "/api/v1/profiles/scholar-tester/import-bibtex",
             body={"bibtex": sample_bib},
+            headers=[(b"authorization", ("Bearer " + created["session_token"]).encode("ascii"))],
         )
     )
     assert st == 200 and imp["ok"] is True

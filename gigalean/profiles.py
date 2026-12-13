@@ -55,6 +55,15 @@ VALID_PROVIDERS = frozenset(
 )
 _S2_ID_RE = re.compile(r"(?:semanticscholar\.org/author/[^/]+/)?(\d{5,15})", re.I)
 _EPRINT_ARXIV_RE = re.compile(r"\b(\d{4}\.\d{4,5})(?:v\d+)?\b")
+_LEGACY_SESSIONS = frozenset({"web", "github", "orcid"})
+_OWNER_SESSIONS = frozenset({"claim", "login_key", "recovered"})
+_OAUTH_REDIRECTS = frozenset({"https://gigalean.org", "https://www.gigalean.org"})
+
+
+class ProfileAuthError(Exception):
+    def __init__(self, message: str, status: int = 401):
+        super().__init__(message)
+        self.status = status
 
 
 def normalize_handle(raw: str) -> str:
@@ -816,6 +825,10 @@ class GigaLeanProfileStore:
                     created_at TEXT NOT NULL,
                     expires_at TEXT NOT NULL
                 );
+                CREATE TABLE IF NOT EXISTS login_keys (
+                    profile_handle TEXT PRIMARY KEY REFERENCES profiles(handle) ON DELETE CASCADE,
+                    key_hash TEXT NOT NULL
+                );
                 CREATE TABLE IF NOT EXISTS oauth_states (
                     state TEXT PRIMARY KEY,
                     provider TEXT NOT NULL,
@@ -1441,6 +1454,7 @@ class GigaLeanProfileStore:
         self,
         payload: dict[str, Any],
         *,
+        session_token: str = "",
         verified_provider: str | None = None,
         auto_enrich: bool = True,
     ) -> tuple[bool, list[str], dict[str, Any] | None]:
@@ -1474,7 +1488,12 @@ class GigaLeanProfileStore:
             verified_level = "orcid_verified"
 
         with self._connect() as conn:
+            # Only the transaction that wins the first claim may issue a session.
+            conn.execute("BEGIN IMMEDIATE")
             existing = conn.execute("SELECT * FROM profiles WHERE handle = ?", (handle,)).fetchone()
+            first_claim = not existing or not existing["claimed"]
+            if not first_claim:
+                self._require_owner(conn, session_token, handle)
             if existing:
                 new_vl = existing["verified_level"]
                 if verified_level in ("github_verified", "orcid_verified") or new_vl == "unclaimed":
@@ -1530,6 +1549,9 @@ class GigaLeanProfileStore:
                     ),
                 )
 
+            if first_claim:
+                session_token = self._new_session(conn, handle, "claim")
+
         # Connect & auto-enrich any provided external services
         service_inputs: dict[str, str] = {}
         for key in ("github", "orcid", "openalex", "semanticscholar", "scholar", "alphaxiv", "x", "linkedin", "website"):
@@ -1542,18 +1564,29 @@ class GigaLeanProfileStore:
                 if k in VALID_PROVIDERS and str(v or "").strip():
                     service_inputs[k] = str(v).strip()
 
+        # Return the first session before any external lookup. Once the claim
+        # commits, a timeout here would leave the owner without credentials.
+        bibtex_raw = str(payload.get("bibtex") or "").strip()
+        if first_claim and auto_enrich and not verified_provider and (service_inputs or bibtex_raw):
+            return True, [], {
+                "profile": self.get_profile(handle),
+                "session_token": session_token,
+                "enrichment": [],
+                "enrichment_pending": True,
+            }
+
         enrichment_log: list[dict[str, Any]] = []
         if service_inputs:
             enrichment_log = self.connect_services(
                 handle,
                 service_inputs,
+                session_token=session_token,
                 verified_provider=verified_provider,
                 auto_enrich=auto_enrich,
             )
 
-        bibtex_raw = str(payload.get("bibtex") or "").strip()
         if bibtex_raw:
-            bib_ok, _, bib_res = self.import_bibtex(handle, bibtex_raw)
+            bib_ok, _, bib_res = self.import_bibtex(handle, bibtex_raw, session_token=session_token)
             if bib_ok and bib_res:
                 enrichment_log.append(
                     {
@@ -1564,13 +1597,17 @@ class GigaLeanProfileStore:
                 )
 
         prof = self.get_profile(handle)
-        return True, [], {"profile": prof, "enrichment": enrichment_log}
+        result = {"profile": prof, "enrichment": enrichment_log}
+        if first_claim:
+            result["session_token"] = session_token
+        return True, [], result
 
     def connect_services(
         self,
         handle: str,
         services: dict[str, str],
         *,
+        session_token: str,
         verified_provider: str | None = None,
         auto_enrich: bool = True,
     ) -> list[dict[str, Any]]:
@@ -1593,6 +1630,7 @@ class GigaLeanProfileStore:
         matched_papers: list[tuple[str, str, str, int, int, str]] = []
 
         with self._connect() as conn:
+            self._require_owner(conn, session_token, norm)
             prof_row = conn.execute("SELECT * FROM profiles WHERE handle = ?", (norm,)).fetchone()
             if not prof_row:
                 return []
@@ -1634,7 +1672,9 @@ class GigaLeanProfileStore:
                         ON CONFLICT(profile_handle, provider) DO UPDATE SET
                           external_id=excluded.external_id, external_handle=excluded.external_handle,
                           external_url=excluded.external_url, meta_json=excluded.meta_json,
-                          verified=MAX(connected_accounts.verified, excluded.verified), synced_at=excluded.synced_at
+                        verified=CASE WHEN connected_accounts.external_id = excluded.external_id
+                            THEN MAX(connected_accounts.verified, excluded.verified) ELSE excluded.verified END,
+                        synced_at=excluded.synced_at
                         """,
                         (norm, gh_login.lower(), gh_login, gh_url, json.dumps(gh_meta), gh_verified, now),
                     )
@@ -1645,7 +1685,7 @@ class GigaLeanProfileStore:
                         owner = rname.split("/")[0].lower()
                         if owner == gh_low and int(rmeta.get("formal_files") or 0) > 0:
                             matched_repos.append(
-                                (rname, "repo_owner", int(rmeta.get("formal_files") or 0), gh_verified or 1, f"GitHub owner @{gh_login}")
+                                (rname, "repo_owner", int(rmeta.get("formal_files") or 0), gh_verified, f"GitHub owner @{gh_login}")
                             )
                             repo_matches += 1
                     log.append({"provider": "github", "handle": gh_login, "matched_repos": repo_matches, "enriched": bool(gh_meta)})
@@ -1671,7 +1711,9 @@ class GigaLeanProfileStore:
                     ON CONFLICT(profile_handle, provider) DO UPDATE SET
                       external_id=excluded.external_id, external_handle=excluded.external_handle,
                       external_url=excluded.external_url, meta_json=excluded.meta_json,
-                      verified=MAX(connected_accounts.verified, excluded.verified), synced_at=excluded.synced_at
+                      verified=CASE WHEN connected_accounts.external_id = excluded.external_id
+                          THEN MAX(connected_accounts.verified, excluded.verified) ELSE excluded.verified END,
+                      synced_at=excluded.synced_at
                     """,
                     (norm, orcid_val, orcid_val, orcid_url, json.dumps(orcid_meta), orcid_verified, now),
                 )
@@ -2021,6 +2063,8 @@ class GigaLeanProfileStore:
                     """,
                     (norm, role, rname, pid, fc, ver, ev, now),
                 )
+            # The session may have been revoked during a remote lookup before the first write.
+            self._require_owner(conn, session_token, norm)
 
         return log
 
@@ -2028,6 +2072,7 @@ class GigaLeanProfileStore:
         self,
         handle: str,
         *,
+        session_token: str,
         repo: str = "",
         paper_id: str = "",
         path: str = "",
@@ -2054,6 +2099,8 @@ class GigaLeanProfileStore:
 
         now = utcnow_iso()
         with self._connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            self._require_owner(conn, session_token, norm)
             row = conn.execute("SELECT handle FROM profiles WHERE handle = ?", (norm,)).fetchone()
             if not row:
                 return False, f"Profile @{norm} not found", None
@@ -2065,7 +2112,7 @@ class GigaLeanProfileStore:
                     "SELECT verified FROM connected_accounts WHERE profile_handle = ? AND provider = 'github' AND LOWER(external_handle) = ?",
                     (norm, owner),
                 ).fetchone()
-                if gh:
+                if gh and gh["verified"]:
                     verified = 1
             conn.execute(
                 """
@@ -2083,53 +2130,39 @@ class GigaLeanProfileStore:
         return True, "", self.get_profile(norm)
 
     def follow(self, follower_handle: str, target_handle: str) -> tuple[bool, str, dict[str, Any]]:
-        fh = normalize_handle(follower_handle)
-        th = normalize_handle(target_handle)
-        if not fh or not th:
-            return False, "Both follower and target handles are required.", {}
-        if fh == th:
-            return False, "A profile cannot follow itself.", {}
-        now = utcnow_iso()
-        with self._connect() as conn:
-            for h in (fh, th):
-                if not conn.execute("SELECT 1 FROM profiles WHERE handle = ?", (h,)).fetchone():
-                    return False, f"Profile @{h} not found.", {}
-            conn.execute(
-                "INSERT OR IGNORE INTO follows (follower_handle, following_handle, created_at) VALUES (?, ?, ?)",
-                (fh, th, now),
-            )
-            followers_count = int(
-                conn.execute("SELECT COUNT(*) FROM follows WHERE following_handle = ?", (th,)).fetchone()[0]
-            )
-            following_count = int(
-                conn.execute("SELECT COUNT(*) FROM follows WHERE follower_handle = ?", (fh,)).fetchone()[0]
-            )
-        return True, "", {
-            "following": True,
-            "follower": fh,
-            "target": th,
-            "target_followers_count": followers_count,
-            "follower_following_count": following_count,
-        }
+        return self._set_follow(follower_handle, target_handle, True)
 
     def unfollow(self, follower_handle: str, target_handle: str) -> tuple[bool, str, dict[str, Any]]:
-        fh = normalize_handle(follower_handle)
+        return self._set_follow(follower_handle, target_handle, False)
+
+    def set_session_follow(self, token: str, target_handle: str, following: bool) -> tuple[bool, str, dict[str, Any]]:
+        return self._set_follow("", target_handle, following, session_token=token)
+
+    def _set_follow(
+        self, follower_handle: str, target_handle: str, following: bool, *, session_token: str | None = None,
+    ) -> tuple[bool, str, dict[str, Any]]:
         th = normalize_handle(target_handle)
-        if not fh or not th:
-            return False, "Both follower and target handles are required.", {}
         with self._connect() as conn:
-            conn.execute(
-                "DELETE FROM follows WHERE follower_handle = ? AND following_handle = ?",
-                (fh, th),
-            )
-            followers_count = int(
-                conn.execute("SELECT COUNT(*) FROM follows WHERE following_handle = ?", (th,)).fetchone()[0]
-            )
-            following_count = int(
-                conn.execute("SELECT COUNT(*) FROM follows WHERE follower_handle = ?", (fh,)).fetchone()[0]
-            )
+            conn.execute("BEGIN IMMEDIATE")
+            fh = self._require_owner(conn, session_token) if session_token is not None else normalize_handle(follower_handle)
+            if not fh or not th:
+                return False, "Both follower and target handles are required.", {}
+            if fh == th:
+                return False, "A profile cannot follow itself.", {}
+            if following:
+                for h in (fh, th):
+                    if not conn.execute("SELECT 1 FROM profiles WHERE handle = ?", (h,)).fetchone():
+                        return False, f"Profile @{h} not found.", {}
+                conn.execute(
+                    "INSERT OR IGNORE INTO follows (follower_handle, following_handle, created_at) VALUES (?, ?, ?)",
+                    (fh, th, utcnow_iso()),
+                )
+            else:
+                conn.execute("DELETE FROM follows WHERE follower_handle = ? AND following_handle = ?", (fh, th))
+            followers_count = conn.execute("SELECT COUNT(*) FROM follows WHERE following_handle = ?", (th,)).fetchone()[0]
+            following_count = conn.execute("SELECT COUNT(*) FROM follows WHERE follower_handle = ?", (fh,)).fetchone()[0]
         return True, "", {
-            "following": False,
+            "following": following,
             "follower": fh,
             "target": th,
             "target_followers_count": followers_count,
@@ -2280,7 +2313,7 @@ class GigaLeanProfileStore:
             )
         return out
 
-    def import_bibtex(self, handle: str, bibtex_text: str) -> tuple[bool, str, dict[str, Any]]:
+    def import_bibtex(self, handle: str, bibtex_text: str, *, session_token: str) -> tuple[bool, str, dict[str, Any]]:
         """Import publications from a Google Scholar / BibTeX export and cross-match against formalized papers."""
         norm = normalize_handle(handle)
         if not norm:
@@ -2295,6 +2328,8 @@ class GigaLeanProfileStore:
         stored_pubs: list[dict[str, Any]] = []
 
         with self._connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            self._require_owner(conn, session_token, norm)
             row = conn.execute("SELECT metrics_json FROM profiles WHERE handle = ?", (norm,)).fetchone()
             if not row:
                 return False, f"Profile @{norm} not found.", {}
@@ -2367,14 +2402,9 @@ class GigaLeanProfileStore:
 
     def oauth_providers_status(self) -> dict[str, Any]:
         return {
-            "github": {
-                "enabled": bool(os.environ.get("GITHUB_OAUTH_CLIENT_ID") and os.environ.get("GITHUB_OAUTH_CLIENT_SECRET")),
-                "start_url": "/api/v1/auth/github",
-            },
-            "orcid": {
-                "enabled": bool(os.environ.get("ORCID_OAUTH_CLIENT_ID") and os.environ.get("ORCID_OAUTH_CLIENT_SECRET")),
-                "start_url": "/api/v1/auth/orcid",
-            },
+            "login_key": {"enabled": True, "start_url": "/api/v1/auth/login"},
+            "github": {"enabled": False, "start_url": "/api/v1/auth/github"},
+            "orcid": {"enabled": False, "start_url": "/api/v1/auth/orcid"},
             "scholar_serpapi": {
                 "enabled": bool(os.environ.get("SEARCHAPI_API_KEY") or os.environ.get("SERPAPI_API_KEY")),
             },
@@ -2386,35 +2416,133 @@ class GigaLeanProfileStore:
             },
         }
 
-    def create_session(self, profile_handle: str, provider: str = "local") -> str:
-        norm = normalize_handle(profile_handle)
+    @staticmethod
+    def _new_session(conn: sqlite3.Connection, handle: str, provider: str) -> str:
         token = secrets.token_urlsafe(32)
         now = datetime.now(timezone.utc)
         expires = now + timedelta(days=30)
-        with self._connect() as conn:
-            conn.execute(
-                "INSERT INTO sessions (token_hash, profile_handle, provider, created_at, expires_at) VALUES (?, ?, ?, ?, ?)",
-                (_hash_token(token), norm, provider, now.strftime("%Y-%m-%dT%H:%M:%SZ"), expires.strftime("%Y-%m-%dT%H:%M:%SZ")),
-            )
+        conn.execute(
+            "INSERT INTO sessions (token_hash, profile_handle, provider, created_at, expires_at) VALUES (?, ?, ?, ?, ?)",
+            (_hash_token(token), handle, provider, now.strftime("%Y-%m-%dT%H:%M:%SZ"), expires.strftime("%Y-%m-%dT%H:%M:%SZ")),
+        )
         return token
 
-    def get_session_profile(self, token: str) -> dict[str, Any] | None:
-        if not token:
-            return None
-        th = _hash_token(token)
-        now_iso = utcnow_iso()
+    @staticmethod
+    def _session(conn: sqlite3.Connection, token: str) -> sqlite3.Row | None:
+        return conn.execute(
+            "SELECT profile_handle, provider, token_hash FROM sessions "
+            "JOIN profiles ON handle = profile_handle "
+            "WHERE token_hash = ? AND expires_at > ? AND claimed = 1",
+            (_hash_token(token), utcnow_iso()),
+        ).fetchone()
+
+    def _require_owner(self, conn: sqlite3.Connection, token: str, handle: str | None = None) -> str:
+        row = self._session(conn, token)
+        if not row:
+            raise ProfileAuthError("Sign in to manage this profile.")
+        if row["provider"] not in _OWNER_SESSIONS:
+            raise ProfileAuthError("This older profile needs manual owner verification.", 403)
+        if handle is not None and row["profile_handle"] != handle:
+            raise ProfileAuthError("This session belongs to a different profile.", 403)
+        return row["profile_handle"]
+
+    @staticmethod
+    def _legacy_reference(handle: str, token_hash: str) -> str:
+        data = f"gigalean:legacy-session:v1:{handle}:{token_hash}"
+        return hashlib.sha256(data.encode("utf-8")).hexdigest()[:24]
+
+    def session_status(self, token: str) -> dict[str, Any]:
         with self._connect() as conn:
-            row = conn.execute(
-                "SELECT profile_handle, provider, expires_at FROM sessions WHERE token_hash = ?",
-                (th,),
-            ).fetchone()
-            if not row or str(row["expires_at"]) < now_iso:
-                return None
+            conn.execute("BEGIN")
+            row = self._session(conn, token)
+            if not row:
+                return {"authenticated": False}
             handle = row["profile_handle"]
-        prof = self.get_profile(handle)
-        if prof:
-            prof["session_provider"] = row["provider"]
-        return prof
+            # Old claim sessions could be issued to anyone who knew a profile handle.
+            if row["provider"] in _LEGACY_SESSIONS:
+                return {
+                    "authenticated": False, "can_create_login_key": False, "has_login_key": False,
+                    "recovery_required": True, "recovery_handle": handle,
+                    "recovery_reference": self._legacy_reference(handle, row["token_hash"]),
+                }
+            if row["provider"] not in _OWNER_SESSIONS:
+                return {"authenticated": False}
+            has_key = conn.execute("SELECT 1 FROM login_keys WHERE profile_handle = ?", (handle,)).fetchone()
+            profile_row = conn.execute("SELECT * FROM profiles WHERE handle = ?", (handle,)).fetchone()
+            profile = self._hydrate_profile_row(conn, profile_row, include_details=True)
+        profile["session_provider"] = row["provider"]
+        return {
+            "authenticated": True,
+            "profile": profile,
+            "has_login_key": bool(has_key),
+            "can_create_login_key": True,
+        }
+
+    def approve_legacy_session(self, handle: str, reference: str) -> None:
+        """Local operator only. Verify ownership independently before approving the owner's browser."""
+        if not re.fullmatch(r"[0-9a-f]{24}", reference):
+            raise ValueError("Expected an exact recovery reference.")
+        with self._connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            rows = conn.execute(
+                "SELECT provider, token_hash FROM sessions JOIN profiles ON handle = profile_handle "
+                "WHERE handle = ? AND claimed = 1 AND expires_at > ? "
+                "AND NOT EXISTS (SELECT 1 FROM login_keys WHERE profile_handle = ?)",
+                (handle, utcnow_iso(), handle),
+            ).fetchall()
+            if not rows or any(row["provider"] not in _LEGACY_SESSIONS for row in rows):
+                raise ValueError("No eligible legacy session.")
+            matches = [
+                row["token_hash"] for row in rows
+                if secrets.compare_digest(self._legacy_reference(handle, row["token_hash"]), reference)
+            ]
+            if len(matches) != 1:
+                raise ValueError("Recovery reference did not identify one live legacy session.")
+            conn.execute("UPDATE sessions SET provider = 'recovered' WHERE token_hash = ?", (matches[0],))
+            conn.execute("DELETE FROM sessions WHERE profile_handle = ? AND token_hash != ?", (handle, matches[0]))
+
+    def logout(self, token: str) -> None:
+        with self._connect() as conn:
+            conn.execute("DELETE FROM sessions WHERE token_hash = ?", (_hash_token(token),))
+
+    @staticmethod
+    def _replace_login_key(conn: sqlite3.Connection, handle: str, keep_token: str = "") -> str:
+        key = "glk_" + secrets.token_urlsafe(32)
+        conn.execute(
+            "INSERT INTO login_keys(profile_handle, key_hash) VALUES (?, ?) "
+            "ON CONFLICT(profile_handle) DO UPDATE SET key_hash = excluded.key_hash",
+            (handle, _hash_token(key)),
+        )
+        conn.execute(
+            "DELETE FROM sessions WHERE profile_handle = ? AND token_hash != ?",
+            (handle, _hash_token(keep_token)),
+        )
+        return key
+
+    def rotate_login_key(self, token: str) -> dict[str, str]:
+        with self._connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            handle = self._require_owner(conn, token)
+            return {"handle": handle, "login_key": self._replace_login_key(conn, handle, token)}
+
+    def provision_login_key(self, handle: str) -> str:
+        """Local operator recovery only. Verify ownership independently before using this method."""
+        with self._connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            if not conn.execute("SELECT 1 FROM profiles WHERE handle = ? AND claimed = 1", (handle,)).fetchone():
+                raise ValueError("Expected an exact, claimed profile handle.")
+            return self._replace_login_key(conn, handle)
+
+    def login(self, handle: str, key: str) -> dict[str, Any]:
+        handle = normalize_handle(handle)
+        with self._connect() as conn:
+            # A key rotation must not interleave credential verification and session issuance.
+            conn.execute("BEGIN IMMEDIATE")
+            row = conn.execute("SELECT key_hash FROM login_keys WHERE profile_handle = ?", (handle,)).fetchone()
+            if not row or not secrets.compare_digest(row["key_hash"], _hash_token(key)):
+                raise ProfileAuthError("Invalid handle or sign-in key.")
+            token = self._new_session(conn, handle, "login_key")
+        return {"profile": self.get_profile(handle), "session_token": token}
 
     def build_oauth_authorize_url(
         self,
@@ -2423,6 +2551,8 @@ class GigaLeanProfileStore:
         claim_handle: str = "",
         redirect_url: str = "https://gigalean.org",
     ) -> tuple[bool, str]:
+        if redirect_url not in _OAUTH_REDIRECTS:
+            return False, "Invalid OAuth redirect origin."
         api_origin = os.environ.get("GIGALEAN_PUBLIC_API_URL", "https://api.gigalean.org").rstrip("/")
         state = secrets.token_urlsafe(24)
         now = utcnow_iso()
@@ -2474,8 +2604,10 @@ class GigaLeanProfileStore:
         if not code or not state:
             return False, "Missing OAuth code or state.", {}
         with self._connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
             st = conn.execute(
-                "SELECT provider, claim_handle, redirect_url FROM oauth_states WHERE state = ? AND provider = ?",
+                "SELECT provider, claim_handle, redirect_url FROM oauth_states WHERE state = ? AND provider = ? "
+                "AND created_at > strftime('%Y-%m-%dT%H:%M:%SZ', 'now', '-10 minutes')",
                 (state, provider),
             ).fetchone()
             if not st:
@@ -2483,6 +2615,8 @@ class GigaLeanProfileStore:
             conn.execute("DELETE FROM oauth_states WHERE state = ?", (state,))
             claim_handle = st["claim_handle"] or ""
             redirect_url = st["redirect_url"] or "https://gigalean.org"
+            if redirect_url not in _OAUTH_REDIRECTS:
+                return False, "Invalid OAuth redirect origin.", {}
 
         api_origin = os.environ.get("GIGALEAN_PUBLIC_API_URL", "https://api.gigalean.org").rstrip("/")
 
@@ -2524,8 +2658,7 @@ class GigaLeanProfileStore:
             )
             if not ok or not res:
                 return False, "; ".join(errs), {}
-            session_token = self.create_session(target_handle, provider="github")
-            return True, "", {"handle": target_handle, "token": session_token, "redirect_url": redirect_url}
+            return True, "", {"handle": target_handle, "token": res["session_token"], "redirect_url": redirect_url}
 
         if provider == "orcid":
             tok_resp = _http_post_form_json(
@@ -2554,7 +2687,6 @@ class GigaLeanProfileStore:
             )
             if not ok or not res:
                 return False, "; ".join(errs), {}
-            session_token = self.create_session(target_handle, provider="orcid")
-            return True, "", {"handle": target_handle, "token": session_token, "redirect_url": redirect_url}
+            return True, "", {"handle": target_handle, "token": res["session_token"], "redirect_url": redirect_url}
 
         return False, f"Unsupported provider: {provider}", {}
