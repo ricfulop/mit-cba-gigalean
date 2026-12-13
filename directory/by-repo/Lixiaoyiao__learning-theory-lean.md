@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Lixiaoyiao/learning-theory-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1b627a4fe8d60f539210695f9a0724f1daa75798`
+- **Pinned Commit (`main`):** `6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b`
 - **Formal Proof Files:** `1,410` (out of `1,452` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Lixiaoyiao__learning-theory-lean.jsonl.gz` (17.1 KB)
-- **Upstream Git Size:** `127.04 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-11T18:51:44Z`
+- **Upstream Git Size:** `127.96 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-13T06:45:08Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 
 ## Agent Commands
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch Lixiaoyiao/learning-theory-lean --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanPapers/DirectSums/Risk/CofullIdeal.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/DirectSums/Risk/CofullIdeal.lean)
-- `algebra`: [`LeanPapers/DirectSums/Risk/MeasureBooleanAlgebra.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/DirectSums/Risk/MeasureBooleanAlgebra.lean)
-- `algebra`: [`LeanPapers/LowRankCuts/DNFBlockerPolynomial.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/LowRankCuts/DNFBlockerPolynomial.lean)
-- `analysis`: [`LeanPapers/DirectSums/Risk/BorelAsymptoticSeparation.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/DirectSums/Risk/BorelAsymptoticSeparation.lean)
-- `analysis`: [`LeanPapers/LowRankCuts/BinarySpectralArchiveSize.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/LowRankCuts/BinarySpectralArchiveSize.lean)
-- `analysis`: [`LeanPapers/LowRankCuts/BinarySpectralBoost.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/LowRankCuts/BinarySpectralBoost.lean)
-- `category-theory`: [`LeanPapers/DirectSums/OmegaOneCategoryTruth.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/DirectSums/OmegaOneCategoryTruth.lean)
-- `combinatorics`: [`LeanPapers/DirectSums/FiniteSubsetRamsey.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/DirectSums/FiniteSubsetRamsey.lean)
-- `combinatorics`: [`LeanPapers/DirectSums/Graph.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/DirectSums/Graph.lean)
-- `combinatorics`: [`LeanPapers/DirectSums/GraphLogLower.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/DirectSums/GraphLogLower.lean)
-- `computer-science-verification`: [`LeanPapers/DirectSums/CompressionCompactness.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/DirectSums/CompressionCompactness.lean)
-- `computer-science-verification`: [`LeanPapers/DirectSums/CompressionPAC.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/DirectSums/CompressionPAC.lean)
-- `computer-science-verification`: [`LeanPapers/DirectSums/CoverCompressionEndpoints.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/DirectSums/CoverCompressionEndpoints.lean)
-- `geometry-topology`: [`LeanPapers/DirectSums/Risk/DominatedMeasureCompactness.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/DirectSums/Risk/DominatedMeasureCompactness.lean)
-- `geometry-topology`: [`LeanPapers/LowRankCuts/EuclideanMatrixRankTail.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/LowRankCuts/EuclideanMatrixRankTail.lean)
-- `geometry-topology`: [`vendor/flypitch4/Flypitch4/Compactness.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/vendor/flypitch4/Flypitch4/Compactness.lean)
-- `hardware-circuits-zk`: [`LeanPapers/DirectSums/DSDegreeFourCircuit.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/DirectSums/DSDegreeFourCircuit.lean)
-- `hardware-circuits-zk`: [`LeanPapers/DirectSums/DSSixCircuits.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/1b627a4fe8d60f539210695f9a0724f1daa75798/LeanPapers/DirectSums/DSSixCircuits.lean)
+- `algebra`: [`LeanPapers/DirectSums/Risk/CofullIdeal.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/DirectSums/Risk/CofullIdeal.lean)
+- `algebra`: [`LeanPapers/DirectSums/Risk/MeasureBooleanAlgebra.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/DirectSums/Risk/MeasureBooleanAlgebra.lean)
+- `algebra`: [`LeanPapers/LowRankCuts/DNFBlockerPolynomial.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/LowRankCuts/DNFBlockerPolynomial.lean)
+- `analysis`: [`LeanPapers/DirectSums/Risk/BorelAsymptoticSeparation.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/DirectSums/Risk/BorelAsymptoticSeparation.lean)
+- `analysis`: [`LeanPapers/LowRankCuts/BinarySpectralArchiveSize.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/LowRankCuts/BinarySpectralArchiveSize.lean)
+- `analysis`: [`LeanPapers/LowRankCuts/BinarySpectralBoost.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/LowRankCuts/BinarySpectralBoost.lean)
+- `category-theory`: [`LeanPapers/DirectSums/OmegaOneCategoryTruth.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/DirectSums/OmegaOneCategoryTruth.lean)
+- `combinatorics`: [`LeanPapers/DirectSums/FiniteSubsetRamsey.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/DirectSums/FiniteSubsetRamsey.lean)
+- `combinatorics`: [`LeanPapers/DirectSums/Graph.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/DirectSums/Graph.lean)
+- `combinatorics`: [`LeanPapers/DirectSums/GraphLogLower.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/DirectSums/GraphLogLower.lean)
+- `computer-science-verification`: [`LeanPapers/DirectSums/CompressionCompactness.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/DirectSums/CompressionCompactness.lean)
+- `computer-science-verification`: [`LeanPapers/DirectSums/CompressionPAC.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/DirectSums/CompressionPAC.lean)
+- `computer-science-verification`: [`LeanPapers/DirectSums/CoverCompressionEndpoints.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/DirectSums/CoverCompressionEndpoints.lean)
+- `geometry-topology`: [`LeanPapers/DirectSums/Risk/DominatedMeasureCompactness.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/DirectSums/Risk/DominatedMeasureCompactness.lean)
+- `geometry-topology`: [`LeanPapers/LowRankCuts/EuclideanMatrixRankTail.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/LowRankCuts/EuclideanMatrixRankTail.lean)
+- `geometry-topology`: [`vendor/flypitch4/Flypitch4/Compactness.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/vendor/flypitch4/Flypitch4/Compactness.lean)
+- `hardware-circuits-zk`: [`LeanPapers/DirectSums/DSDegreeFourCircuit.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/DirectSums/DSDegreeFourCircuit.lean)
+- `hardware-circuits-zk`: [`LeanPapers/DirectSums/DSSixCircuits.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/6cbf94cbefc8ab1ba58d8972bcd77a3851331e6b/LeanPapers/DirectSums/DSSixCircuits.lean)

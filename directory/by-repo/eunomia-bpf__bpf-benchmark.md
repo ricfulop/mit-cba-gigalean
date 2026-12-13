@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/eunomia-bpf/bpf-benchmark
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `088209610bc2966c87be4b9510ccd973e85b37f0`
-- **Formal Proof Files:** `4,160` (out of `242,690` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `9ebbfd855228423377c679c5c1c420922246f4f1`
+- **Formal Proof Files:** `4,160` (out of `242,733` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eunomia-bpf__bpf-benchmark.jsonl.gz` (39.4 KB)
 - **Upstream Git Size:** `20.92 GB` | **Stars:** `29` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T05:52:31Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T08:43:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -47,21 +47,21 @@ python3 scripts/gigalean.py fetch eunomia-bpf/bpf-benchmark --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`kprog/formal/KProgFormal/ClightRefinement/Arm64ProgramEntryFields.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/KProgFormal/ClightRefinement/Arm64ProgramEntryFields.lean)
-- `algebra`: [`kprog/formal/KProgFormal/Generated/NativeLinkFields.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/KProgFormal/Generated/NativeLinkFields.lean)
-- `algebra`: [`kprog/formal/results/m5-cilium-caller-xdp-field/Query.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/results/m5-cilium-caller-xdp-field/Query.lean)
-- `computer-science-verification`: [`kprog/formal/results/m5-producer-push-storage-chain-20261203/Hash.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/results/m5-producer-push-storage-chain-20261203/Hash.lean)
-- `computer-science-verification`: [`kprog/formal/results/m5-producer-sub-closure-20261203/Hash.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/results/m5-producer-sub-closure-20261203/Hash.lean)
-- `hardware-circuits-zk`: [`kprog/formal/KProgFormal/ClightRefinement/Arm64CiliumCallerConfigNextALU.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/KProgFormal/ClightRefinement/Arm64CiliumCallerConfigNextALU.lean)
-- `hardware-circuits-zk`: [`kprog/formal/KProgFormal/ClightRefinement/X86AluDecode.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/KProgFormal/ClightRefinement/X86AluDecode.lean)
-- `hardware-circuits-zk`: [`kprog/formal/KProgFormal/ClightRefinement/X86AluEntry.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/KProgFormal/ClightRefinement/X86AluEntry.lean)
-- `linear-representation`: [`kprog/formal/results/m5-register-representation/Axioms.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/results/m5-register-representation/Axioms.lean)
-- `logic-foundations`: [`kprog/formal/KProgFormal/ClightRefinement/X86LogicByteOperands.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/KProgFormal/ClightRefinement/X86LogicByteOperands.lean)
-- `logic-foundations`: [`kprog/formal/KProgFormal/ClightRefinement/X86LogicByteReference.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/KProgFormal/ClightRefinement/X86LogicByteReference.lean)
-- `logic-foundations`: [`kprog/formal/KProgFormal/ClightRefinement/X86LogicByteTail.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/KProgFormal/ClightRefinement/X86LogicByteTail.lean)
-- `measure-dynamics`: [`kprog/formal/KProgFormal/ClightRefinement/Arm64CiliumCallerNativeConfigFlow.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/KProgFormal/ClightRefinement/Arm64CiliumCallerNativeConfigFlow.lean)
-- `measure-dynamics`: [`kprog/formal/KProgFormal/ClightRefinement/Arm64CiliumCallerNativeEntryFlow.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/KProgFormal/ClightRefinement/Arm64CiliumCallerNativeEntryFlow.lean)
-- `measure-dynamics`: [`kprog/formal/KProgFormal/ClightRefinement/Arm64MemcpyReadContextFlow.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/KProgFormal/ClightRefinement/Arm64MemcpyReadContextFlow.lean)
-- `number-theory`: [`kprog/formal/KProgFormal/ClightRefinement/Arm64CompareFlagArithmetic.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/KProgFormal/ClightRefinement/Arm64CompareFlagArithmetic.lean)
-- `number-theory`: [`kprog/formal/KProgFormal/ClightRefinement/Arm64ProgramEntryCmpArithmetic.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/KProgFormal/ClightRefinement/Arm64ProgramEntryCmpArithmetic.lean)
-- `number-theory`: [`kprog/formal/results/m5-program-entry-cmp-arithmetic/Query.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/088209610bc2966c87be4b9510ccd973e85b37f0/kprog/formal/results/m5-program-entry-cmp-arithmetic/Query.lean)
+- `algebra`: [`kprog/formal/KProgFormal/ClightRefinement/Arm64ProgramEntryFields.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/KProgFormal/ClightRefinement/Arm64ProgramEntryFields.lean)
+- `algebra`: [`kprog/formal/KProgFormal/Generated/NativeLinkFields.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/KProgFormal/Generated/NativeLinkFields.lean)
+- `algebra`: [`kprog/formal/results/m5-cilium-caller-xdp-field/Query.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/results/m5-cilium-caller-xdp-field/Query.lean)
+- `computer-science-verification`: [`kprog/formal/results/m5-producer-push-storage-chain-20261203/Hash.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/results/m5-producer-push-storage-chain-20261203/Hash.lean)
+- `computer-science-verification`: [`kprog/formal/results/m5-producer-sub-closure-20261203/Hash.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/results/m5-producer-sub-closure-20261203/Hash.lean)
+- `hardware-circuits-zk`: [`kprog/formal/KProgFormal/ClightRefinement/Arm64CiliumCallerConfigNextALU.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/KProgFormal/ClightRefinement/Arm64CiliumCallerConfigNextALU.lean)
+- `hardware-circuits-zk`: [`kprog/formal/KProgFormal/ClightRefinement/X86AluDecode.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/KProgFormal/ClightRefinement/X86AluDecode.lean)
+- `hardware-circuits-zk`: [`kprog/formal/KProgFormal/ClightRefinement/X86AluEntry.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/KProgFormal/ClightRefinement/X86AluEntry.lean)
+- `linear-representation`: [`kprog/formal/results/m5-register-representation/Axioms.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/results/m5-register-representation/Axioms.lean)
+- `logic-foundations`: [`kprog/formal/KProgFormal/ClightRefinement/X86LogicByteOperands.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/KProgFormal/ClightRefinement/X86LogicByteOperands.lean)
+- `logic-foundations`: [`kprog/formal/KProgFormal/ClightRefinement/X86LogicByteReference.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/KProgFormal/ClightRefinement/X86LogicByteReference.lean)
+- `logic-foundations`: [`kprog/formal/KProgFormal/ClightRefinement/X86LogicByteTail.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/KProgFormal/ClightRefinement/X86LogicByteTail.lean)
+- `measure-dynamics`: [`kprog/formal/KProgFormal/ClightRefinement/Arm64CiliumCallerNativeConfigFlow.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/KProgFormal/ClightRefinement/Arm64CiliumCallerNativeConfigFlow.lean)
+- `measure-dynamics`: [`kprog/formal/KProgFormal/ClightRefinement/Arm64CiliumCallerNativeEntryFlow.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/KProgFormal/ClightRefinement/Arm64CiliumCallerNativeEntryFlow.lean)
+- `measure-dynamics`: [`kprog/formal/KProgFormal/ClightRefinement/Arm64MemcpyReadContextFlow.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/KProgFormal/ClightRefinement/Arm64MemcpyReadContextFlow.lean)
+- `number-theory`: [`kprog/formal/KProgFormal/ClightRefinement/Arm64CompareFlagArithmetic.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/KProgFormal/ClightRefinement/Arm64CompareFlagArithmetic.lean)
+- `number-theory`: [`kprog/formal/KProgFormal/ClightRefinement/Arm64ProgramEntryCmpArithmetic.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/KProgFormal/ClightRefinement/Arm64ProgramEntryCmpArithmetic.lean)
+- `number-theory`: [`kprog/formal/results/m5-program-entry-cmp-arithmetic/Query.lean`](https://github.com/eunomia-bpf/bpf-benchmark/blob/9ebbfd855228423377c679c5c1c420922246f4f1/kprog/formal/results/m5-program-entry-cmp-arithmetic/Query.lean)
