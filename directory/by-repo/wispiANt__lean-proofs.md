@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/wispiANt/lean-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `28d9aa07788b452c05277e5fab75a6b5e0f13eba`
-- **Formal Proof Files:** `466` (out of `575` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/wispiANt__lean-proofs.jsonl.gz` (4.3 KB)
-- **Upstream Git Size:** `6.59 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T17:24:21Z`
+- **Pinned Commit (`main`):** `c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5`
+- **Formal Proof Files:** `1,260` (out of `1,385` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/wispiANt__lean-proofs.jsonl.gz` (11.2 KB)
+- **Upstream Git Size:** `9.29 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T04:56:03Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (10 entries) — Packing directed 4-cycles in Eulerian bipartite tournaments and regular tournaments.
 
 ## Agent Commands
@@ -18,15 +18,19 @@ python3 scripts/gigalean.py fetch wispiANt/lean-proofs --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`combinatorics`](../by-domain/combinatorics.md) | 462 |
-| [`algebra`](../by-domain/algebra.md) | 2 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 1,247 |
+| [`algebra`](../by-domain/algebra.md) | 4 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 4 |
+| [`number-theory`](../by-domain/number-theory.md) | 3 |
 | [`analysis`](../by-domain/analysis.md) | 1 |
-| [`number-theory`](../by-domain/number-theory.md) | 1 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
+| `combinatorics` | `alspach-cycle-decomposition` | 549 |
 | `combinatorics` | `fractional-tt4-packing` | 256 |
+| `combinatorics` | `sarvate-zhang-embedding` | 236 |
 | `combinatorics` | `tuza-tournaments` | 93 |
 | `combinatorics` | `rainbow-diamonds` | 23 |
 | `combinatorics` | `frucht-cubic` | 22 |
@@ -39,18 +43,25 @@ python3 scripts/gigalean.py fetch wispiANt/lean-proofs --dest .cache/checkouts
 | `combinatorics` | `sidon-char3` | 5 |
 | `combinatorics` | `fractional-triangle-decomposition` | 4 |
 | `combinatorics` | `fractional-tt3-packing` | 4 |
+| `tensors-ml-gpu` | `sarvate-zhang-embedding` | 4 |
 | `combinatorics` | `rainbow-path-q5` | 2 |
-| `algebra` | `frucht-cubic` | 1 |
-| `number-theory` | `rainbow-diamonds` | 1 |
-| `analysis` | `weighted-directed-triangle-cover` | 1 |
-| `algebra` | `yuster-directed-c4` | 1 |
+| `number-theory` | `sarvate-zhang-embedding` | 2 |
+| `theoretical-physics-quantum-gravity` | `alspach-cycle-decomposition` | 1 |
+| `algebra` | `alspach-cycle-decomposition` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`frucht-cubic/Frucht/Rings.lean`](https://github.com/wispiANt/lean-proofs/blob/28d9aa07788b452c05277e5fab75a6b5e0f13eba/frucht-cubic/Frucht/Rings.lean)
-- `algebra`: [`yuster-directed-c4/YC4/Field.lean`](https://github.com/wispiANt/lean-proofs/blob/28d9aa07788b452c05277e5fab75a6b5e0f13eba/yuster-directed-c4/YC4/Field.lean)
-- `analysis`: [`weighted-directed-triangle-cover/Tuza/LP.lean`](https://github.com/wispiANt/lean-proofs/blob/28d9aa07788b452c05277e5fab75a6b5e0f13eba/weighted-directed-triangle-cover/Tuza/LP.lean)
-- `combinatorics`: [`baranyai-general/Baranyai.lean`](https://github.com/wispiANt/lean-proofs/blob/28d9aa07788b452c05277e5fab75a6b5e0f13eba/baranyai-general/Baranyai.lean)
-- `combinatorics`: [`baranyai-general/Baranyai/Final.lean`](https://github.com/wispiANt/lean-proofs/blob/28d9aa07788b452c05277e5fab75a6b5e0f13eba/baranyai-general/Baranyai/Final.lean)
-- `combinatorics`: [`baranyai-general/Baranyai/Rounding.lean`](https://github.com/wispiANt/lean-proofs/blob/28d9aa07788b452c05277e5fab75a6b5e0f13eba/baranyai-general/Baranyai/Rounding.lean)
-- `number-theory`: [`rainbow-diamonds/Diamond6/LinkArithmetic.lean`](https://github.com/wispiANt/lean-proofs/blob/28d9aa07788b452c05277e5fab75a6b5e0f13eba/rainbow-diamonds/Diamond6/LinkArithmetic.lean)
+- `algebra`: [`alspach-cycle-decomposition/Alspach/AsymRing.lean`](https://github.com/wispiANt/lean-proofs/blob/c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5/alspach-cycle-decomposition/Alspach/AsymRing.lean)
+- `algebra`: [`frucht-cubic/Frucht/Rings.lean`](https://github.com/wispiANt/lean-proofs/blob/c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5/frucht-cubic/Frucht/Rings.lean)
+- `algebra`: [`sarvate-zhang-embedding/SarvateZhang/ThreeGroups.lean`](https://github.com/wispiANt/lean-proofs/blob/c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5/sarvate-zhang-embedding/SarvateZhang/ThreeGroups.lean)
+- `analysis`: [`weighted-directed-triangle-cover/Tuza/LP.lean`](https://github.com/wispiANt/lean-proofs/blob/c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5/weighted-directed-triangle-cover/Tuza/LP.lean)
+- `combinatorics`: [`alspach-cycle-decomposition/Alspach.lean`](https://github.com/wispiANt/lean-proofs/blob/c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5/alspach-cycle-decomposition/Alspach.lean)
+- `combinatorics`: [`alspach-cycle-decomposition/Alspach/AsymChainLocal.lean`](https://github.com/wispiANt/lean-proofs/blob/c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5/alspach-cycle-decomposition/Alspach/AsymChainLocal.lean)
+- `combinatorics`: [`alspach-cycle-decomposition/Alspach/AsymEquit.lean`](https://github.com/wispiANt/lean-proofs/blob/c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5/alspach-cycle-decomposition/Alspach/AsymEquit.lean)
+- `number-theory`: [`rainbow-diamonds/Diamond6/LinkArithmetic.lean`](https://github.com/wispiANt/lean-proofs/blob/c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5/rainbow-diamonds/Diamond6/LinkArithmetic.lean)
+- `number-theory`: [`sarvate-zhang-embedding/SarvateZhang/CountingCongruence.lean`](https://github.com/wispiANt/lean-proofs/blob/c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5/sarvate-zhang-embedding/SarvateZhang/CountingCongruence.lean)
+- `number-theory`: [`sarvate-zhang-embedding/SarvateZhang/GapPartition.lean`](https://github.com/wispiANt/lean-proofs/blob/c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5/sarvate-zhang-embedding/SarvateZhang/GapPartition.lean)
+- `tensors-ml-gpu`: [`sarvate-zhang-embedding/SarvateZhang/FastKernelCertificate.lean`](https://github.com/wispiANt/lean-proofs/blob/c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5/sarvate-zhang-embedding/SarvateZhang/FastKernelCertificate.lean)
+- `tensors-ml-gpu`: [`sarvate-zhang-embedding/SarvateZhang/KernelCertificate.lean`](https://github.com/wispiANt/lean-proofs/blob/c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5/sarvate-zhang-embedding/SarvateZhang/KernelCertificate.lean)
+- `tensors-ml-gpu`: [`sarvate-zhang-embedding/SarvateZhang/KernelLift.lean`](https://github.com/wispiANt/lean-proofs/blob/c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5/sarvate-zhang-embedding/SarvateZhang/KernelLift.lean)
+- `theoretical-physics-quantum-gravity`: [`alspach-cycle-decomposition/Alspach/AsymDiamond.lean`](https://github.com/wispiANt/lean-proofs/blob/c30d4c2361dc63fad7d8c95967f96ae78f0a6bb5/alspach-cycle-decomposition/Alspach/AsymDiamond.lean)

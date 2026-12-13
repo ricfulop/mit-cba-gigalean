@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `31584afc51a02142c2f64c2e8ea116ac4f7faa78`
 - **Formal Proof Files:** `329` (out of `958` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jtraverso__poisson-matchings.jsonl.gz` (4.4 KB)
-- **Upstream Git Size:** `19.22 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T15:34:40Z`
+- **Upstream Git Size:** `19.23 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T03:51:40Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Poisson bounds for marked matchings and the optimal retained mass.
 
 ## Agent Commands

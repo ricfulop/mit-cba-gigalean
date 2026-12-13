@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1c0fbc2fa5772f43b69f09262a7e3f9f66021d2e`
 - **Formal Proof Files:** `9,466` (out of `15,746` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SlopDotCash__proximityprize.jsonl.gz` (132.5 KB)
-- **Upstream Git Size:** `227.64 MB` | **Stars:** `29` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `227.65 MB` | **Stars:** `29` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T01:29:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

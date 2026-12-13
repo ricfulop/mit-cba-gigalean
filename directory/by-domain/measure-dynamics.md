@@ -2,31 +2,31 @@
 
 Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integration.
 
-- **Total Formal Files:** `26,634`
-- **Contributing Repositories:** `252`
+- **Total Formal Files:** `26,647`
+- **Contributing Repositories:** `255`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain measure-dynamics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`mahdi-jfri/MinCostFlowAlmostLinear`](../by-repo/mahdi-jfri__MinCostFlowAlmostLinear.md) | 4,645 | 4,794 | `f9954ce0` |
-| [`grwtsk/math`](../by-repo/grwtsk__math.md) | 4,593 | 77,174 | `5b1fa1b0` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,194 | 68,714 | `73bedd1e` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,096 | 88,764 | `1e218c54` |
+| [`grwtsk/math`](../by-repo/grwtsk__math.md) | 4,593 | 77,176 | `2aac888d` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 2,202 | 69,003 | `f7445797` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 2,096 | 88,781 | `3affaa30` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 1,988 | 43,527 | `6fbdced1` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,010 | 55,183 | `b00c0830` |
 | [`mlc-ai/tx-verify`](../by-repo/mlc-ai__tx-verify.md) | 995 | 8,118 | `399dad55` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 829 | 93,940 | `0c663552` |
-| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 705 | 72,393 | `43ee6fb9` |
+| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 705 | 72,372 | `032ddb07` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 524 | 60,478 | `6e837e75` |
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 497 | 12,734 | `5b7e1288` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 492 | 175,187 | `7cbf7a0c` |
-| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 382 | 9,400 | `1748a529` |
+| [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 382 | 9,400 | `52aa05ef` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 364 | 229,751 | `b74053fd` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 309 | 41,833 | `704d409a` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 294 | 36,963 | `c35046c6` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 287 | 30,783 | `07aeb630` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 273 | 34,159 | `8c088245` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 273 | 34,201 | `419cce7d` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 242 | 35,128 | `ddfd8d4f` |
 | [`Apsiape/fixed-noise-ergodicity`](../by-repo/Apsiape__fixed-noise-ergodicity.md) | 222 | 322 | `7d7eeb1a` |
 
@@ -35,7 +35,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 |---|---:|
 | `MinCostFlow` | 4,638 |
 | `GRWTSK` | 4,593 |
-| `MeasureTheory` | 2,735 |
+| `MeasureTheory` | 2,743 |
 | `LeanPool` | 2,096 |
 | `Dynamics` | 1,832 |
 | `CFSG` | 794 |
@@ -56,15 +56,15 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Annulus/RotationalInvariantCurve.lean`](https://github.com/TauCetiProject/TauCeti/blob/73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1/TauCeti/Dynamics/Annulus/RotationalInvariantCurve.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/Chain.lean`](https://github.com/TauCetiProject/TauCeti/blob/73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1/TauCeti/Dynamics/Billiard/Chain.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/Circle.lean`](https://github.com/TauCetiProject/TauCeti/blob/73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1/TauCeti/Dynamics/Billiard/Circle.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/Circle/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1/TauCeti/Dynamics/Billiard/Circle/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/Circle/Polygon.lean`](https://github.com/TauCetiProject/TauCeti/blob/73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1/TauCeti/Dynamics/Billiard/Circle/Polygon.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/ClosedCylinder.lean`](https://github.com/TauCetiProject/TauCeti/blob/73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1/TauCeti/Dynamics/Billiard/ClosedCylinder.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/Continuous.lean`](https://github.com/TauCetiProject/TauCeti/blob/73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1/TauCeti/Dynamics/Billiard/Continuous.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/ConvexTable.lean`](https://github.com/TauCetiProject/TauCeti/blob/73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1/TauCeti/Dynamics/Billiard/ConvexTable.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/ConvexTable/BilliardMap.lean`](https://github.com/TauCetiProject/TauCeti/blob/73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1/TauCeti/Dynamics/Billiard/ConvexTable/BilliardMap.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/ConvexTable/ChordLength.lean`](https://github.com/TauCetiProject/TauCeti/blob/73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1/TauCeti/Dynamics/Billiard/ConvexTable/ChordLength.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/ConvexTable/ClosedCylinder.lean`](https://github.com/TauCetiProject/TauCeti/blob/73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1/TauCeti/Dynamics/Billiard/ConvexTable/ClosedCylinder.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/ConvexTable/Comparison.lean`](https://github.com/TauCetiProject/TauCeti/blob/73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1/TauCeti/Dynamics/Billiard/ConvexTable/Comparison.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Annulus/RotationalInvariantCurve.lean`](https://github.com/TauCetiProject/TauCeti/blob/f74457977c579a70189bbd9e9a3652958481f6e6/TauCeti/Dynamics/Annulus/RotationalInvariantCurve.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/Chain.lean`](https://github.com/TauCetiProject/TauCeti/blob/f74457977c579a70189bbd9e9a3652958481f6e6/TauCeti/Dynamics/Billiard/Chain.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/Circle.lean`](https://github.com/TauCetiProject/TauCeti/blob/f74457977c579a70189bbd9e9a3652958481f6e6/TauCeti/Dynamics/Billiard/Circle.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/Circle/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/f74457977c579a70189bbd9e9a3652958481f6e6/TauCeti/Dynamics/Billiard/Circle/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/Circle/Polygon.lean`](https://github.com/TauCetiProject/TauCeti/blob/f74457977c579a70189bbd9e9a3652958481f6e6/TauCeti/Dynamics/Billiard/Circle/Polygon.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/ClosedCylinder.lean`](https://github.com/TauCetiProject/TauCeti/blob/f74457977c579a70189bbd9e9a3652958481f6e6/TauCeti/Dynamics/Billiard/ClosedCylinder.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/Continuous.lean`](https://github.com/TauCetiProject/TauCeti/blob/f74457977c579a70189bbd9e9a3652958481f6e6/TauCeti/Dynamics/Billiard/Continuous.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/ConvexTable.lean`](https://github.com/TauCetiProject/TauCeti/blob/f74457977c579a70189bbd9e9a3652958481f6e6/TauCeti/Dynamics/Billiard/ConvexTable.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/ConvexTable/BilliardMap.lean`](https://github.com/TauCetiProject/TauCeti/blob/f74457977c579a70189bbd9e9a3652958481f6e6/TauCeti/Dynamics/Billiard/ConvexTable/BilliardMap.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/ConvexTable/ChordLength.lean`](https://github.com/TauCetiProject/TauCeti/blob/f74457977c579a70189bbd9e9a3652958481f6e6/TauCeti/Dynamics/Billiard/ConvexTable/ChordLength.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/ConvexTable/ClosedCylinder.lean`](https://github.com/TauCetiProject/TauCeti/blob/f74457977c579a70189bbd9e9a3652958481f6e6/TauCeti/Dynamics/Billiard/ConvexTable/ClosedCylinder.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Dynamics/Billiard/ConvexTable/Comparison.lean`](https://github.com/TauCetiProject/TauCeti/blob/f74457977c579a70189bbd9e9a3652958481f6e6/TauCeti/Dynamics/Billiard/ConvexTable/Comparison.lean)

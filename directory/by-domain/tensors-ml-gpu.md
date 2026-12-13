@@ -2,15 +2,15 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `95,008`
-- **Contributing Repositories:** `320`
+- **Total Formal Files:** `95,336`
+- **Contributing Repositories:** `326`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 26,862 | 229,751 | `b74053fd` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 9,521 | 60,488 | `745929f6` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 9,521 | 60,500 | `f3d93617` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | 9,446 | 9,449 | `b8c4a771` |
 | [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 6,347 | 6,349 | `948dc9e9` |
 | [`kaminskypavel/lean-israeli-law`](../by-repo/kaminskypavel__lean-israeli-law.md) | 6,248 | 6,248 | `48385812` |
@@ -20,11 +20,11 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 175,187 | `7cbf7a0c` |
 | [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | 1,385 | 1,487 | `41562cf0` |
 | [`philipp-svinger/Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds`](../by-repo/philipp-svinger__Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds.md) | 1,292 | 1,979 | `0ca79aee` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,228 | 88,764 | `1e218c54` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 1,048 | 100,356 | `580a8852` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,228 | 88,781 | `3affaa30` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 1,055 | 101,056 | `061db95a` |
 | [`deancureton/MovingSofa`](../by-repo/deancureton__MovingSofa.md) | 1,026 | 1,425 | `4d556913` |
-| [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | 951 | 6,499 | `227e7a8b` |
-| [`hatter6822/seLe4n`](../by-repo/hatter6822__seLe4n.md) | 812 | 852 | `633447e7` |
+| [`kim-em/hex-dev`](../by-repo/kim-em__hex-dev.md) | 951 | 6,500 | `314ef1b4` |
+| [`hatter6822/seLe4n`](../by-repo/hatter6822__seLe4n.md) | 812 | 852 | `2382d7ad` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 757 | 3,510 | `5cb57613` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 724 | 60,478 | `6e837e75` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 684 | 72,661 | `29a3784a` |
@@ -50,7 +50,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `Development` | 1,049 |
 | `vendor` | 1,038 |
 | `experiments` | 881 |
-| `Langlands` | 762 |
+| `Langlands` | 769 |
 | `SeLe4n` | 737 |
 | `formal` | 702 |
 

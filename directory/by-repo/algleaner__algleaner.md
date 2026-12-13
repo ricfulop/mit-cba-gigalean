@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/algleaner/algleaner
 - **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `378606d13ddcb156222804df416ceaf0536a0995`
-- **Formal Proof Files:** `130` (out of `540` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `24e06b0738cc8a5553a326caaf6923a65fc61a84`
+- **Formal Proof Files:** `130` (out of `539` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/algleaner__algleaner.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `24.23 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T21:08:02Z`
+- **Upstream Git Size:** `24.23 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T03:24:44Z`
 - **Notes:** Algorithm discovery with Lean-checked runtime bounds (Leanec4: combinatorial drift, optimization, and runtime analysis).
 
 ## Agent Commands
@@ -31,10 +31,10 @@ python3 scripts/gigalean.py fetch algleaner/algleaner --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/2026-12-10-resumed-onemax/final.lean`](https://github.com/algleaner/algleaner/blob/378606d13ddcb156222804df416ceaf0536a0995/verification/2026-12-10-resumed-onemax/final.lean)
-- `optimization-numerical`: [`runs/01_OneMax_Opus5/final.lean`](https://github.com/algleaner/algleaner/blob/378606d13ddcb156222804df416ceaf0536a0995/runs/01_OneMax_Opus5/final.lean)
-- `optimization-numerical`: [`runs/02_LeadingOnes_Opus55/accepted_declarations.lean`](https://github.com/algleaner/algleaner/blob/378606d13ddcb156222804df416ceaf0536a0995/runs/02_LeadingOnes_Opus55/accepted_declarations.lean)
-- `optimization-numerical`: [`runs/02_LeadingOnes_Opus55/final.lean`](https://github.com/algleaner/algleaner/blob/378606d13ddcb156222804df416ceaf0536a0995/runs/02_LeadingOnes_Opus55/final.lean)
-- `tactics-meta-infrastructure`: [`lean/Leanec4.lean`](https://github.com/algleaner/algleaner/blob/378606d13ddcb156222804df416ceaf0536a0995/lean/Leanec4.lean)
-- `tactics-meta-infrastructure`: [`lean/Leanec4/CombinatorialDrift.lean`](https://github.com/algleaner/algleaner/blob/378606d13ddcb156222804df416ceaf0536a0995/lean/Leanec4/CombinatorialDrift.lean)
-- `tactics-meta-infrastructure`: [`lean/Leanec4/CombinatorialOptimisation.lean`](https://github.com/algleaner/algleaner/blob/378606d13ddcb156222804df416ceaf0536a0995/lean/Leanec4/CombinatorialOptimisation.lean)
+- `computer-science-verification`: [`verification/2026-12-10-resumed-onemax/final.lean`](https://github.com/algleaner/algleaner/blob/24e06b0738cc8a5553a326caaf6923a65fc61a84/verification/2026-12-10-resumed-onemax/final.lean)
+- `optimization-numerical`: [`runs/01_OneMax_Opus5/final.lean`](https://github.com/algleaner/algleaner/blob/24e06b0738cc8a5553a326caaf6923a65fc61a84/runs/01_OneMax_Opus5/final.lean)
+- `optimization-numerical`: [`runs/02_LeadingOnes_Opus55/accepted_declarations.lean`](https://github.com/algleaner/algleaner/blob/24e06b0738cc8a5553a326caaf6923a65fc61a84/runs/02_LeadingOnes_Opus55/accepted_declarations.lean)
+- `optimization-numerical`: [`runs/02_LeadingOnes_Opus55/final.lean`](https://github.com/algleaner/algleaner/blob/24e06b0738cc8a5553a326caaf6923a65fc61a84/runs/02_LeadingOnes_Opus55/final.lean)
+- `tactics-meta-infrastructure`: [`lean/Leanec4.lean`](https://github.com/algleaner/algleaner/blob/24e06b0738cc8a5553a326caaf6923a65fc61a84/lean/Leanec4.lean)
+- `tactics-meta-infrastructure`: [`lean/Leanec4/CombinatorialDrift.lean`](https://github.com/algleaner/algleaner/blob/24e06b0738cc8a5553a326caaf6923a65fc61a84/lean/Leanec4/CombinatorialDrift.lean)
+- `tactics-meta-infrastructure`: [`lean/Leanec4/CombinatorialOptimisation.lean`](https://github.com/algleaner/algleaner/blob/24e06b0738cc8a5553a326caaf6923a65fc61a84/lean/Leanec4/CombinatorialOptimisation.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3095af08cf2189d8e494784f08906d47693f7c7d`
 - **Formal Proof Files:** `342` (out of `1,603` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LuminaBench__solved-conjectures.jsonl.gz` (4.8 KB)
-- **Upstream Git Size:** `129.08 MB` | **Stars:** `26` | **License:** `MIT`
+- **Upstream Git Size:** `129.08 MB` | **Stars:** `27` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T00:21:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

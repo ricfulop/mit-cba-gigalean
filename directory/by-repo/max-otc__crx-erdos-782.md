@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4521d5124f12c3c9aafe16ee1f1153bd0e8dea08`
 - **Formal Proof Files:** `530` (out of `541` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/max-otc__crx-erdos-782.jsonl.gz` (6.6 KB)
-- **Upstream Git Size:** `36.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.55 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-13T01:39:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 782, parts (i) and (ii) (negative answers), from a uniform bound for points on curves of genus 5.
 

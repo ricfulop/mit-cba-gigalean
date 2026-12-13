@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lukstafi/invargent
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `d8b8f0344c0b53eef3e12a71291213cb1c748c78`
+- **Pinned Commit (`master`):** `b12191dd03ad72d7f2b0fc363e2b5d5f070b4ca5`
 - **Formal Proof Files:** `2,191` (out of `3,636` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lukstafi__invargent.jsonl.gz` (20.9 KB)
-- **Upstream Git Size:** `40.16 MB` | **Stars:** `18` | **License:** `GPL-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T01:23:35Z`
+- **Upstream Git Size:** `40.91 MB` | **Stars:** `18` | **License:** `GPL-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T05:58:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch lukstafi/invargent --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`jca/agent-collab/refined-datatypes/Search.lean`](https://github.com/lukstafi/invargent/blob/d8b8f0344c0b53eef3e12a71291213cb1c748c78/jca/agent-collab/refined-datatypes/Search.lean)
-- `formalized-papers-general`: [`jca/agent-collab/refined-datatypes/Unique.lean`](https://github.com/lukstafi/invargent/blob/d8b8f0344c0b53eef3e12a71291213cb1c748c78/jca/agent-collab/refined-datatypes/Unique.lean)
-- `formalized-papers-general`: [`jca/agent-collab/round-14-reduction.lean`](https://github.com/lukstafi/invargent/blob/d8b8f0344c0b53eef3e12a71291213cb1c748c78/jca/agent-collab/round-14-reduction.lean)
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/lukstafi/invargent/blob/d8b8f0344c0b53eef3e12a71291213cb1c748c78/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/DatatypeInvariants.lean`](https://github.com/lukstafi/invargent/blob/d8b8f0344c0b53eef3e12a71291213cb1c748c78/lean/DatatypeInvariants.lean)
-- `tactics-meta-infrastructure`: [`lean/InvarGenT.lean`](https://github.com/lukstafi/invargent/blob/d8b8f0344c0b53eef3e12a71291213cb1c748c78/lean/InvarGenT.lean)
+- `formalized-papers-general`: [`jca/agent-collab/refined-datatypes/Search.lean`](https://github.com/lukstafi/invargent/blob/b12191dd03ad72d7f2b0fc363e2b5d5f070b4ca5/jca/agent-collab/refined-datatypes/Search.lean)
+- `formalized-papers-general`: [`jca/agent-collab/refined-datatypes/Unique.lean`](https://github.com/lukstafi/invargent/blob/b12191dd03ad72d7f2b0fc363e2b5d5f070b4ca5/jca/agent-collab/refined-datatypes/Unique.lean)
+- `formalized-papers-general`: [`jca/agent-collab/round-14-reduction.lean`](https://github.com/lukstafi/invargent/blob/b12191dd03ad72d7f2b0fc363e2b5d5f070b4ca5/jca/agent-collab/round-14-reduction.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/lukstafi/invargent/blob/b12191dd03ad72d7f2b0fc363e2b5d5f070b4ca5/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/DatatypeInvariants.lean`](https://github.com/lukstafi/invargent/blob/b12191dd03ad72d7f2b0fc363e2b5d5f070b4ca5/lean/DatatypeInvariants.lean)
+- `tactics-meta-infrastructure`: [`lean/InvarGenT.lean`](https://github.com/lukstafi/invargent/blob/b12191dd03ad72d7f2b0fc363e2b5d5f070b4ca5/lean/InvarGenT.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `d3d74939e0304a4448fb6d72b9be00af3b3ae357`
 - **Formal Proof Files:** `320` (out of `2,540` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Th0rgal__orb.jsonl.gz` (3.7 KB)
-- **Upstream Git Size:** `282.13 MB` | **Stars:** `736` | **License:** `Unknown`
+- **Upstream Git Size:** `282.13 MB` | **Stars:** `737` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T18:19:09Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

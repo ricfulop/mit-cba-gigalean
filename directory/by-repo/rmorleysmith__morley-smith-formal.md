@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5f90c5db43870f3f917aa7726b20ad6a92482cc9`
 - **Formal Proof Files:** `823` (out of `1,282` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rmorleysmith__morley-smith-formal.jsonl.gz` (10.9 KB)
-- **Upstream Git Size:** `8.67 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-11T14:54:25Z`
+- **Upstream Git Size:** `9.27 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T02:14:12Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The hexagonal lattice minimises the theta and Epstein zeta functions; y⁶|Δ| is largest at ρ.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9ec62da6f397948f98a60e16ab9a62d982e5eaa2`
 - **Formal Proof Files:** `7,134` (out of `7,337` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Visio-Vanitas__buchstab-switching.jsonl.gz` (48.4 KB)
-- **Upstream Git Size:** `281.13 MB` | **Stars:** `8` | **License:** `Unknown`
+- **Upstream Git Size:** `281.13 MB` | **Stars:** `9` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-04T18:03:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

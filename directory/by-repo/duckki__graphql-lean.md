@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/duckki/graphql-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b45ed27b98df575e99773a8575bab4f33a103f53`
-- **Formal Proof Files:** `1,682` (out of `1,723` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/duckki__graphql-lean.jsonl.gz` (19.6 KB)
-- **Upstream Git Size:** `13.65 MB` | **Stars:** `13` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T22:32:55Z`
+- **Pinned Commit (`main`):** `6146c2f1c54376461a59f77555610d1ae968a371`
+- **Formal Proof Files:** `1,684` (out of `1,726` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/duckki__graphql-lean.jsonl.gz` (19.7 KB)
+- **Upstream Git Size:** `13.78 MB` | **Stars:** `13` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T04:42:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch duckki/graphql-lean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`combinatorics`](../by-domain/combinatorics.md) | 1,560 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 1,562 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 86 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 11 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 9 |
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch duckki/graphql-lean --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `combinatorics` | `Proofs` | 1,242 |
+| `combinatorics` | `Proofs` | 1,244 |
 | `combinatorics` | `Tests` | 277 |
 | `computer-science-verification` | `Proofs` | 77 |
 | `combinatorics` | `GraphQL` | 40 |
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch duckki/graphql-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Proofs/GraphQL/Execution/FieldGroups.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/Proofs/GraphQL/Execution/FieldGroups.lean)
-- `algebra`: [`Proofs/GraphQL/Theories/NormalForm/CompleteNormalization/StaticFieldGroups.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/Proofs/GraphQL/Theories/NormalForm/CompleteNormalization/StaticFieldGroups.lean)
-- `algebra`: [`Proofs/GraphQL/Theories/QueryInclusion/GuardedFieldGroup.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/Proofs/GraphQL/Theories/QueryInclusion/GuardedFieldGroup.lean)
-- `combinatorics`: [`GraphQL.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/GraphQL.lean)
-- `combinatorics`: [`GraphQL/Execution.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/GraphQL/Execution.lean)
-- `combinatorics`: [`GraphQL/IncrementalDelivery.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/GraphQL/IncrementalDelivery.lean)
-- `computer-science-verification`: [`GraphQL/Algorithms/Common.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/GraphQL/Algorithms/Common.lean)
-- `computer-science-verification`: [`GraphQL/Algorithms/ExecutionBreadth.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/GraphQL/Algorithms/ExecutionBreadth.lean)
-- `computer-science-verification`: [`GraphQL/Algorithms/ExecutionCancelingSiblings.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/GraphQL/Algorithms/ExecutionCancelingSiblings.lean)
-- `hardware-circuits-zk`: [`Proofs/GraphQL/IncrementalDelivery/WorkQueueImplementation/BufferedLookupPreservation.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/Proofs/GraphQL/IncrementalDelivery/WorkQueueImplementation/BufferedLookupPreservation.lean)
-- `hardware-circuits-zk`: [`Proofs/GraphQL/NamedFragment/Validation/Lookup.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/Proofs/GraphQL/NamedFragment/Validation/Lookup.lean)
-- `hardware-circuits-zk`: [`Proofs/GraphQL/SchemaWellFormedness/FieldLookup.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/Proofs/GraphQL/SchemaWellFormedness/FieldLookup.lean)
-- `number-theory`: [`Proofs/GraphQL/IncrementalDelivery/Correctness/RootPartitionFailureCoverage.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/Proofs/GraphQL/IncrementalDelivery/Correctness/RootPartitionFailureCoverage.lean)
-- `number-theory`: [`Tests/GraphQL/IncrementalDelivery/RootPartitionFailureCoverage.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/Tests/GraphQL/IncrementalDelivery/RootPartitionFailureCoverage.lean)
-- `probability-statistics`: [`Tests/GraphQL/SchemaWellFormedness/OutputCovariance.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/Tests/GraphQL/SchemaWellFormedness/OutputCovariance.lean)
-- `probability-statistics`: [`Tests/GraphQL/Theories/NormalForm/OutputCovariance.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/Tests/GraphQL/Theories/NormalForm/OutputCovariance.lean)
-- `tactics-meta-infrastructure`: [`Benchmarks/ExactCases.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/Benchmarks/ExactCases.lean)
-- `tactics-meta-infrastructure`: [`Benchmarks/QueryInclusion.lean`](https://github.com/duckki/graphql-lean/blob/b45ed27b98df575e99773a8575bab4f33a103f53/Benchmarks/QueryInclusion.lean)
+- `algebra`: [`Proofs/GraphQL/Execution/FieldGroups.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/Proofs/GraphQL/Execution/FieldGroups.lean)
+- `algebra`: [`Proofs/GraphQL/Theories/NormalForm/CompleteNormalization/StaticFieldGroups.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/Proofs/GraphQL/Theories/NormalForm/CompleteNormalization/StaticFieldGroups.lean)
+- `algebra`: [`Proofs/GraphQL/Theories/QueryInclusion/GuardedFieldGroup.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/Proofs/GraphQL/Theories/QueryInclusion/GuardedFieldGroup.lean)
+- `combinatorics`: [`GraphQL.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/GraphQL.lean)
+- `combinatorics`: [`GraphQL/Execution.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/GraphQL/Execution.lean)
+- `combinatorics`: [`GraphQL/IncrementalDelivery.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/GraphQL/IncrementalDelivery.lean)
+- `computer-science-verification`: [`GraphQL/Algorithms/Common.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/GraphQL/Algorithms/Common.lean)
+- `computer-science-verification`: [`GraphQL/Algorithms/ExecutionBreadth.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/GraphQL/Algorithms/ExecutionBreadth.lean)
+- `computer-science-verification`: [`GraphQL/Algorithms/ExecutionCancelingSiblings.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/GraphQL/Algorithms/ExecutionCancelingSiblings.lean)
+- `hardware-circuits-zk`: [`Proofs/GraphQL/IncrementalDelivery/WorkQueueImplementation/BufferedLookupPreservation.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/Proofs/GraphQL/IncrementalDelivery/WorkQueueImplementation/BufferedLookupPreservation.lean)
+- `hardware-circuits-zk`: [`Proofs/GraphQL/NamedFragment/Validation/Lookup.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/Proofs/GraphQL/NamedFragment/Validation/Lookup.lean)
+- `hardware-circuits-zk`: [`Proofs/GraphQL/SchemaWellFormedness/FieldLookup.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/Proofs/GraphQL/SchemaWellFormedness/FieldLookup.lean)
+- `number-theory`: [`Proofs/GraphQL/IncrementalDelivery/Correctness/RootPartitionFailureCoverage.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/Proofs/GraphQL/IncrementalDelivery/Correctness/RootPartitionFailureCoverage.lean)
+- `number-theory`: [`Tests/GraphQL/IncrementalDelivery/RootPartitionFailureCoverage.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/Tests/GraphQL/IncrementalDelivery/RootPartitionFailureCoverage.lean)
+- `probability-statistics`: [`Tests/GraphQL/SchemaWellFormedness/OutputCovariance.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/Tests/GraphQL/SchemaWellFormedness/OutputCovariance.lean)
+- `probability-statistics`: [`Tests/GraphQL/Theories/NormalForm/OutputCovariance.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/Tests/GraphQL/Theories/NormalForm/OutputCovariance.lean)
+- `tactics-meta-infrastructure`: [`Benchmarks/ExactCases.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/Benchmarks/ExactCases.lean)
+- `tactics-meta-infrastructure`: [`Benchmarks/QueryInclusion.lean`](https://github.com/duckki/graphql-lean/blob/6146c2f1c54376461a59f77555610d1ae968a371/Benchmarks/QueryInclusion.lean)

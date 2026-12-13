@@ -2,18 +2,18 @@
 
 Neural theorem provers, Lean REPL environments, corpora extractors, and cross-prover translators.
 
-- **Repositories:** `26` | **Total Formal Files:** `18,370`
+- **Repositories:** `26` | **Total Formal Files:** `18,378`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`Beneficial-AI-Foundation/vericoding`](../by-repo/Beneficial-AI-Foundation__vericoding.md) | `lean4` | `curated` | 8,686 | `tactics-meta-infrastructure` | `b265a3b2bc` |
 | [`Uncharted-Intelligence/leaner`](../by-repo/Uncharted-Intelligence__leaner.md) | `lean4` | `curated` | 7,441 | `tactics-meta-infrastructure` | `73098b0e16` |
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | `lean4` | `curated` | 553 | `ai-provers-benchmarks` | `38c59cebaf` |
-| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 538 | `tactics-meta-infrastructure` | `49d27845af` |
+| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 546 | `tactics-meta-infrastructure` | `0635fbd316` |
 | [`mortarsanjaya/IMOSLLean4`](../by-repo/mortarsanjaya__IMOSLLean4.md) | `lean4` | `curated` | 230 | `ai-provers-benchmarks` | `883b0326e5` |
 | [`sunblaze-ucb/verina`](../by-repo/sunblaze-ucb__verina.md) | `lean4` | `curated` | 192 | `ai-provers-benchmarks` | `66b3ce5014` |
 | [`stubbi/qed`](../by-repo/stubbi__qed.md) | `lean4` | `curated` | 136 | `tactics-meta-infrastructure` | `cdfdd99225` |
-| [`algleaner/algleaner`](../by-repo/algleaner__algleaner.md) | `lean4` | `curated` | 130 | `optimization-numerical` | `378606d13d` |
+| [`algleaner/algleaner`](../by-repo/algleaner__algleaner.md) | `lean4` | `curated` | 130 | `optimization-numerical` | `24e06b0738` |
 | [`sciencraft/LeanCat`](../by-repo/sciencraft__LeanCat.md) | `lean4` | `curated` | 102 | `category-theory` | `4e136a13e5` |
 | [`google-deepmind/superhuman`](../by-repo/google-deepmind__superhuman.md) | `lean4` | `curated` | 82 | `ai-provers-benchmarks` | `40c1a885f5` |
 | [`google-deepmind/alphaproof-nexus-results`](../by-repo/google-deepmind__alphaproof-nexus-results.md) | `lean4` | `curated` | 71 | `formalized-papers-general` | `0647711a71` |

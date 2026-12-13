@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3b9ef4dbf984d5e81f85115e1b73d5b1d987ab2d`
 - **Formal Proof Files:** `528` (out of `570` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xishan2024__lean-formalizations.jsonl.gz` (6.4 KB)
-- **Upstream Git Size:** `5.14 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `3.90 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T01:13:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact POVM Steering Bound for High-Dimensional Werner States.
 

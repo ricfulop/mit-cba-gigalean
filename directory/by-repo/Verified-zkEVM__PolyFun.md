@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f6eebb367f2a35a3940c5f6b09e802e49e2e3e04`
 - **Formal Proof Files:** `1,057` (out of `1,181` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verified-zkEVM__PolyFun.jsonl.gz` (13.2 KB)
-- **Upstream Git Size:** `9.19 MB` | **Stars:** `22` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `9.29 MB` | **Stars:** `22` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T01:34:22Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
