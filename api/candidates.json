@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-13T01:43:33Z",
+  "checked_at_utc": "2026-12-13T04:13:49Z",
   "lookback_days": 14,
-  "candidate_count": 65,
+  "candidate_count": 66,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -92,7 +92,7 @@
     {
       "full_name": "CAIMEOX/QuantumCapacity",
       "html_url": "https://github.com/CAIMEOX/QuantumCapacity",
-      "stars": 6,
+      "stars": 9,
       "default_branch": "main",
       "pushed_at": "2026-12-12T14:35:30Z",
       "description": "Lean 4 formalization of the uncomputability of unassisted quantum channel capacity",
@@ -208,18 +208,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "MettaMazza/SFT-v4-LEAN-VERIFIED",
-        "head_sha": "dace92facb7f0755d577431e857871ab00afca0c",
-        "status": "queued",
-        "default_branch": "main",
-        "stars": 4,
-        "pushed_at": "2026-12-12T08:37:53Z",
-        "formal_files": 24531,
-        "distinct_files": 23649,
-        "source_files": 23649
-      },
-      "head_sha": "dace92facb7f0755d577431e857871ab00afca0c"
+      "head_sha": "65cdc31abb2d4ea5cf4dce97f51a2adf03b29357"
     },
     {
       "full_name": "vive-code-lang/vive",
@@ -321,17 +310,6 @@
       "head_sha": "4c0bcf2dd0d360f6eb899a58ff5e6579c27bc0bf"
     },
     {
-      "full_name": "jeffgurd888/thet-logos",
-      "html_url": "https://github.com/jeffgurd888/thet-logos",
-      "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-11T22:07:10Z",
-      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
-      "suggested_domain": "category-theory",
-      "discovery_source": "github_search",
-      "head_sha": "fd55d3b8214dfb4241008050b460e11e3c2e6574"
-    },
-    {
       "full_name": "nickgou-nuke/info-geometry-lean",
       "html_url": "https://github.com/nickgou-nuke/info-geometry-lean",
       "default_branch": "main",
@@ -376,22 +354,33 @@
       "head_sha": "5aa16e2168daa0d6bfe9ae7fe003a5b17ff1708b"
     },
     {
+      "full_name": "jeffgurd888/thet-logos",
+      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "stars": 3,
+      "default_branch": "master",
+      "pushed_at": "2026-12-13T02:57:27Z",
+      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
+      "suggested_domain": "category-theory",
+      "discovery_source": "github_search",
+      "head_sha": "70b95b5e9025e937f2e8cacad4010f8a46f1dfa6"
+    },
+    {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-13T01:11:00Z",
+      "pushed_at": "2026-12-13T03:10:23Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "9df72565905f4eba540fa5bc210a763075d49a7f"
+      "head_sha": "a1df8d6a7a12d304819f0523068ba569adeb4865"
     },
     {
       "full_name": "Th0rgal/lean-native",
       "html_url": "https://github.com/Th0rgal/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-13T01:42:40Z",
+      "pushed_at": "2026-12-13T04:11:53Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
@@ -429,17 +418,6 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "968c8e048dfe3e8ae7a193e83e1169ad2334d357"
-    },
-    {
-      "full_name": "mischa-thisness/physproof-system",
-      "html_url": "https://github.com/mischa-thisness/physproof-system",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-10T05:04:39Z",
-      "description": "Zero-Mathlib Lean 4 (v4.36.0) verified systems stack (322 theorems, 0 sorry): RV64IMW+Sv39 ISA, Stage-3 microkernel, Aeneas+rustc validation, CE-gated Vault RTL, 11/11 killed mutants & SKY130A GDSII",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "5d8c7ba274bd4877c326615eb013c3ac647444c2"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -563,7 +541,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "831ee90705fda2b926b62e07db59e4166248be02"
+      "head_sha": "afe3c9f40e35a80c29cfa66f8e91475da659bdc4"
     },
     {
       "full_name": "djsaunde/tilecert",
@@ -607,7 +585,18 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "82fed2be813dd2b01d91f6e18d87686fc1d25fc6"
+      "head_sha": "9fac5bda29c2ecbbf00ff6673facc9d887f0f440"
+    },
+    {
+      "full_name": "mischa-thisness/physproof-system",
+      "html_url": "https://github.com/mischa-thisness/physproof-system",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-13T03:49:53Z",
+      "description": "Zero-Mathlib Lean 4 (v4.36.0) verified systems stack (322 theorems, 0 sorry): RV64IMW+Sv39 ISA, Stage-3 microkernel, Aeneas+rustc validation, CE-gated Vault RTL, 11/11 killed mutants & SKY130A GDSII",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "40747bb09cf1f7dc64e872c235b4733344b01579"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -781,7 +770,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "b9863fa4ab692d746a878429a89131ac8b4b2662"
+      "head_sha": "e765aec826b3081a1d36c2635c063a3778d3d23f"
     },
     {
       "full_name": "SolidiKeY/solidity-lean",
@@ -792,7 +781,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "d7e669b0def3f59dad613c8c2ad1ce6c57510faa"
+      "head_sha": "a6dd2c90343a30ebf17131c30a3378c51fac220f"
     },
     {
       "full_name": "sthubbar/lean-lab-ci",
@@ -836,7 +825,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "71f19f5fb1ee625ab80a556336a1db4a2b9e0a77"
+      "head_sha": "be003da94284e388121b7a70cfbd642357ff3a7f"
     },
     {
       "full_name": "lluiseriksson/frontier-knowledge-hub",
@@ -847,18 +836,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "lluiseriksson/frontier-knowledge-hub",
-        "head_sha": "4315ad10080f2a05c4f4d3de5685893d995423a9",
-        "status": "queued",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-13T00:37:00Z",
-        "formal_files": 32348,
-        "distinct_files": 32348,
-        "source_files": 32348
-      },
-      "head_sha": "4315ad10080f2a05c4f4d3de5685893d995423a9"
+      "head_sha": "f882c95109b4bd378fa1efe8edc07b56a8cb7b3c"
     },
     {
       "full_name": "leobon12/lean-formalizations",
@@ -891,18 +869,7 @@
       "description": "",
       "suggested_domain": "algebraic-geometry",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "arthurpetron/ym_mass_gap_sheaf",
-        "head_sha": "2c17f4cea56b6a3afbd215af17b37ccc0eef7644",
-        "status": "queued",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-13T01:34:53Z",
-        "formal_files": 12911,
-        "distinct_files": 12906,
-        "source_files": 12905
-      },
-      "head_sha": "2c17f4cea56b6a3afbd215af17b37ccc0eef7644"
+      "head_sha": "4d05b4f5b0daff8275e753741c5b39520befb670"
     },
     {
       "full_name": "VladimirReshetnikov/RH",
@@ -913,7 +880,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "2ca330758491453cd257ac382e8e3a8006c577b9"
+      "head_sha": "5b1afd32c697db9a3903e051bce378dea8f24ac2"
     },
     {
       "full_name": "rainwangphy/aftd-platform",
@@ -964,6 +931,20 @@
       "zulip_topic": "tool for searching lean theorems",
       "zulip_mentions": 1,
       "head_sha": "436279cad03bbe999408beae88e777c136195779"
+    },
+    {
+      "full_name": "corsur/kuznetsov-topological-completeness-lean",
+      "html_url": "https://github.com/corsur/kuznetsov-topological-completeness-lean",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-13T04:11:55Z",
+      "description": "Machine-verified Lean 4 disproof of Kuznetsov's Problem (Holliday Q6.3.9) and point-free localic extension (Q6.3.10)",
+      "suggested_domain": "logic-foundations",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "maths",
+      "zulip_topic": "Lean 4 disproof of Kuznetsov's Problem (Q6.3.9) & localic...",
+      "zulip_mentions": 1,
+      "head_sha": "beed2f376c0c454fc2cae97afab8cf13c10ca937"
     },
     {
       "full_name": "joangorting/lean-danish-law",
@@ -1087,18 +1068,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "Edward388/totality-chain",
-        "head_sha": "7a2b28b898c7840601552ca1aab0c3e2dec7ec07",
-        "status": "queued",
-        "default_branch": "main",
-        "stars": 0,
-        "pushed_at": "2026-12-12T16:07:20Z",
-        "formal_files": 20801,
-        "distinct_files": 19545,
-        "source_files": 19545
-      },
-      "head_sha": "7a2b28b898c7840601552ca1aab0c3e2dec7ec07"
+      "head_sha": "df7c121d68879f42e0d48fad608beb971d9f8429"
     },
     {
       "full_name": "reaganm99/China-Local-Law-in-Lean",
@@ -1109,18 +1079,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "reaganm99/China-Local-Law-in-Lean",
-        "head_sha": "37b565dd77cff971fc75e5cedc79817eb074219c",
-        "status": "queued",
-        "default_branch": "main",
-        "stars": 0,
-        "pushed_at": "2026-12-12T17:13:02Z",
-        "formal_files": 22352,
-        "distinct_files": 22352,
-        "source_files": 22351
-      },
-      "head_sha": "37b565dd77cff971fc75e5cedc79817eb074219c"
+      "head_sha": "480867c02e4991c44c797281d3b2b75091c6214d"
     }
   ]
 }
