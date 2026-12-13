@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `86` | **Total Formal Files:** `455,283`
+- **Repositories:** `86` | **Total Formal Files:** `455,284`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -29,7 +29,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`Apsiape/explicit-game-exponential-entanglement`](../by-repo/Apsiape__explicit-game-exponential-entanglement.md) | `lean4` | `curated` | 727 | `tactics-meta-infrastructure` | `238e4c2a7b` |
 | [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | `lean4` | `community` | 726 | `formalized-papers-general` | `995836181b` |
 | [`google-deepmind/formal-papers-2010`](../by-repo/google-deepmind__formal-papers-2010.md) | `lean4` | `community` | 659 | `formalized-papers-general` | `d8b2ba32c2` |
-| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 656 | `tactics-meta-infrastructure` | `1dcb2f143d` |
+| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 657 | `tactics-meta-infrastructure` | `bbbdb2b60d` |
 | [`google-deepmind/formal-papers-2009`](../by-repo/google-deepmind__formal-papers-2009.md) | `lean4` | `community` | 489 | `formalized-papers-general` | `718bb52956` |
 | [`Apsiape/perfect-play-arithmetical-hierarchy`](../by-repo/Apsiape__perfect-play-arithmetical-hierarchy.md) | `lean4` | `curated` | 480 | `tactics-meta-infrastructure` | `b4bf52f9c9` |
 | [`google-deepmind/formal-papers-2011`](../by-repo/google-deepmind__formal-papers-2011.md) | `lean4` | `community` | 454 | `formalized-papers-general` | `d434bb9af4` |
@@ -91,4 +91,4 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`google-deepmind/formal-papers-1960s`](../by-repo/google-deepmind__formal-papers-1960s.md) | `lean4` | `community` | 1 | `optimization-numerical` | `5b77d0782c` |
 | [`google-deepmind/formal-papers-1970s`](../by-repo/google-deepmind__formal-papers-1970s.md) | `lean4` | `community` | 1 | `formalized-papers-general` | `b08b202955` |
 | [`google-deepmind/formal-papers-pre1500`](../by-repo/google-deepmind__formal-papers-pre1500.md) | `lean4` | `community` | 1 | `formalized-papers-general` | `ca3dc62855` |
-| [`Apsiape/robust-spectral-gap-undecidability`](../by-repo/Apsiape__robust-spectral-gap-undecidability.md) | `lean4` | `curated` | 0 | `theoretical-physics-quantum-gravity` | `23239141b7` |
+| [`Apsiape/robust-spectral-gap-undecidability`](../by-repo/Apsiape__robust-spectral-gap-undecidability.md) | `lean4` | `curated` | 0 | `theoretical-physics-quantum-gravity` | `0c3f885df4` |
