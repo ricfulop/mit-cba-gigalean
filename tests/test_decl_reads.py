@@ -244,8 +244,29 @@ def test_repair_names_is_pinned_repeatable_and_preserves_prior_ids(tmp_path):
     assert env.get_decl(key.encode())["ok"]
     assert env.get_decl(key._replace(name="answer").encode())["error"] == "unknown_decl"
     assert env.get_decl(key._replace(line=3).encode())["error"] == "unknown_decl"
+    blob = tmp_path / ".cache/blobs" / repo_slug(REPO) / SHA / FILE
+    blob.write_text(src.replace("Demo", "Other"))
+    for token in (key.encode(), first()["decl_id"]):
+        assert env.get_decl(token)["error"] == "stale_snapshot"
+    blob.write_text(src)
     upsert_repo_decls(db, REPO, "b" * 40, 1, rows)
     assert env.get_decl(key.encode())["error"] == "stale_snapshot"
+
+
+def test_short_alias_after_section_and_unicode_qualified_search(tmp_path):
+    from scripts.repair_decl_names import repair_names
+
+    src = "namespace Demo\nsection\nend\ntheorem α : True := trivial\nend Demo"
+    env = seed(tmp_path, {FILE: src})
+    rows = extract_lean_declarations(src, repo=REPO, rel_path=FILE)
+    rows[0]["n"] = "α"
+    upsert_repo_decls(env.loogle.db_path, REPO, SHA, 1, rows)
+    alias = DeclKey(REPO, SHA, FILE, 4, "α").encode()
+    assert len(repair_names(env, REPO, SHA, [FILE], apply=True)) == 1
+    assert env.get_decl(alias)["decl_id"] == alias
+    for query in ("Demo.α", '"Demo.α"'):
+        hit = env.type_search(query, repo=REPO, include_upstream=False)["hits"][0]
+        assert hit["name"] == "Demo.α" and env.get_decl(hit["decl_id"])["ok"]
 
 
 @pytest.mark.skipif(not os.environ.get("GIGALEAN_LEAN_LEMMAS"), reason="optional pinned Lean source")

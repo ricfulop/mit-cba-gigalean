@@ -36,7 +36,7 @@ from .lean_source import DECL_START, SCOPE_COMMAND, LeanScopes
 LOOGLE_UPSTREAM_URL = "https://loogle.lean-lang.org/json"
 
 _ATTR_LINE_RE = re.compile(r"^\s*@\[([^\]]+)\]")
-_IDENT_RE = re.compile(r"[A-Za-z_][A-Za-z0-9_'.]*")
+_IDENT_RE = re.compile(r"[^\W\d][\w']*(?:\.[\w']+)*")
 
 _ASCII_TO_UNICODE_OPS: tuple[tuple[str, str], ...] = (
     ("<->", "↔"),
@@ -769,7 +769,7 @@ def parse_loogle_query(query: str) -> dict[str, Any]:
 
         norm = normalize_lean_expr(clause)
         # Pure identifier / qualified constant name (e.g. `List.map`, `ContinuousOn`)
-        if re.fullmatch(r"[A-Za-z_][A-Za-z0-9_'.]*", norm) and not norm.startswith("?"):
+        if _IDENT_RE.fullmatch(norm):
             constants.append(norm)
             continue
 
@@ -1028,8 +1028,8 @@ class GigaLeanLoogleEngine:
     def ensure_db(self, *, force: bool = False) -> Path:
         return build_decls_sqlite_fts(self.repo_root, self.db_path, force=force)
 
-    def lookup_decl(self, key: DeclKey) -> tuple[str, bool] | None:
-        """Check the source coordinates against one SQLite snapshot, without a scan or rebuild."""
+    def lookup_decl(self, key: DeclKey) -> tuple[str, bool, str | None] | None:
+        """Return the kind, syntax flag and optional canonical alias target from a single snapshot."""
         db = build_decls_sqlite_fts(self.repo_root, self.db_path, read_only=True)
         with sqlite3.connect(f"{db.as_uri()}?mode=ro", uri=True) as conn:
             conn.execute("BEGIN")
@@ -1047,7 +1047,7 @@ class GigaLeanLoogleEngine:
                     "AND repo = ? AND path = ? AND line = ? AND name = ?", (hint, *coords)
                 ).fetchone()
                 if row:
-                    return row[0], bool(row[1])
+                    return row[0], bool(row[1]), None
             phrase = key.name.rstrip(".").rsplit(".", 1)[-1].replace('"', '""')
             narrow = f'name : "{phrase}"' if re.search(r"[^\W_]", phrase) else _repo_match(key.repo)
             row = conn.execute(
@@ -1061,13 +1061,14 @@ class GigaLeanLoogleEngine:
                 alias = conn.execute("SELECT name FROM decl_name_alias WHERE old_id=?", (key.encode(),)).fetchone()
                 if alias:
                     row = conn.execute(
-                        "SELECT kind, sorry_free, rowid FROM decls_fts WHERE decls_fts MATCH ? "
+                        "SELECT kind, sorry_free, name FROM decls_fts WHERE decls_fts MATCH ? "
                         "AND repo=? AND path=? AND line=? AND name=? LIMIT 1",
                         (f'{narrow} AND {_repo_match(key.repo)}', key.repo, key.path, key.line, alias[0]),
                     ).fetchone()
+                    return (row[0], bool(row[1]), row[2]) if row else None
             if row:
                 self._remember_row(key, row[2])
-            return (row[0], bool(row[1])) if row else None
+            return (row[0], bool(row[1]), None) if row else None
 
     def _remember_row(self, key: DeclKey, rowid: int) -> None:
         with self._hint_lock:

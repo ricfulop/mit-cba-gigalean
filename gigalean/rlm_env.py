@@ -396,10 +396,12 @@ class GigaLeanRLMEnv:
             return read_error("stale_snapshot")
         if src["head_sha"] != key.sha:
             return read_error("stale_snapshot")
-        kind, sorry_free = row
+        kind, sorry_free, alias_target = row
         lines = list(uncomment(src["text"]))
-        item = next(declarations(lines, key.line, indexed_name=key.name), None)
-        if not item or (item["line"], item["qualified_name"], item["kind"]) != (key.line, key.name, kind):
+        # A repaired ID must validate against its canonical scope, even when the
+        # old token happens to match the unqualified spelling in the source.
+        item = next(declarations(lines, key.line, indexed_name=None if alias_target else key.name), None)
+        if not item or (item["line"], item["qualified_name"], item["kind"]) != (key.line, alias_target or key.name, kind):
             return read_error("stale_snapshot")
         if item["header_status"] != "complete":
             return {**read_error("uncertain_header"), "header_status": "uncertain"}
