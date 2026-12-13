@@ -3,7 +3,7 @@
 - **Upstream URL:** https://github.com/FormalizedFormalLogic/Foundation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`master`):** `14119ba5988abb0b18853362c94f7cde76673b50`
-- **Formal Proof Files:** `327` (out of `371` total files; `truncated: false`)
+- **Formal Proof Files:** `328` (out of `370` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FormalizedFormalLogic__Foundation.jsonl.gz` (4.3 KB)
 - **Upstream Git Size:** `11.49 MB` | **Stars:** `307` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T10:10:16Z`
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch FormalizedFormalLogic/Foundation --dest .cache
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`logic-foundations`](../by-domain/logic-foundations.md) | 208 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 209 |
 | [`number-theory`](../by-domain/number-theory.md) | 96 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 9 |
 | [`algebra`](../by-domain/algebra.md) | 5 |
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch FormalizedFormalLogic/Foundation --dest .cache
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `logic-foundations` | `Foundation` | 203 |
+| `logic-foundations` | `Foundation` | 204 |
 | `number-theory` | `Foundation` | 95 |
 | `tactics-meta-infrastructure` | `Foundation` | 9 |
 | `algebra` | `Foundation` | 5 |

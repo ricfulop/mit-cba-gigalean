@@ -2,7 +2,7 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `73,525`
+- **Total Formal Files:** `73,526`
 - **Contributing Repositories:** `330`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
@@ -13,7 +13,7 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 10,325 | 229,751 | `b74053fd` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 7,029 | 68,714 | `73bedd1e` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 4,992 | 89,563 | `88fe48fb` |
-| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 4,540 | 174,793 | `7cbf7a0c` |
+| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 4,540 | 175,187 | `7cbf7a0c` |
 | [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 4,158 | 100,356 | `580a8852` |
 | [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 3,516 | 72,393 | `43ee6fb9` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 3,442 | 77,174 | `5b1fa1b0` |
@@ -24,7 +24,7 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`methuku-git-hub/erdos-nesetril-lean-blocks-000-325`](../by-repo/methuku-git-hub__erdos-nesetril-lean-blocks-000-325.md) | 1,041 | 16,979 | `7bc2daf0` |
 | [`macgregor-sudo/albert-sequential-measurements`](../by-repo/macgregor-sudo__albert-sequential-measurements.md) | 893 | 1,236 | `4bdf2176` |
 | [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 864 | 14,919 | `0ae9afde` |
-| [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 732 | 38,417 | `35194a3e` |
+| [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 732 | 38,418 | `35194a3e` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 534 | 41,833 | `704d409a` |
 | [`AxiomMath/DedekindZetaZeroFree`](../by-repo/AxiomMath__DedekindZetaZeroFree.md) | 491 | 5,528 | `15f9d0d3` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 485 | 35,128 | `ddfd8d4f` |

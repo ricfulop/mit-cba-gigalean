@@ -17,7 +17,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`lexifina/lean-tax-models`](../by-repo/lexifina__lean-tax-models.md) | 5,860 | 5,999 | `f74a18be` |
 | [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 4,287 | 4,296 | `eb647661` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 3,745 | 93,940 | `0c663552` |
-| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 174,793 | `7cbf7a0c` |
+| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 175,187 | `7cbf7a0c` |
 | [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | 1,385 | 1,487 | `41562cf0` |
 | [`philipp-svinger/Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds`](../by-repo/philipp-svinger__Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds.md) | 1,292 | 1,979 | `0ca79aee` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,228 | 88,764 | `1e218c54` |

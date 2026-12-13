@@ -20,7 +20,7 @@ Ergodic theory, chaos, ODE/PDE flows, invariant measures, and Lebesgue integrati
 | [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 705 | 72,393 | `43ee6fb9` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 524 | 60,478 | `6e837e75` |
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 497 | 12,734 | `5b7e1288` |
-| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 492 | 174,793 | `7cbf7a0c` |
+| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 492 | 175,187 | `7cbf7a0c` |
 | [`leanprover-community/mathlib4`](../by-repo/leanprover-community__mathlib4.md) | 382 | 9,400 | `1748a529` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 364 | 229,751 | `b74053fd` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 309 | 41,833 | `704d409a` |

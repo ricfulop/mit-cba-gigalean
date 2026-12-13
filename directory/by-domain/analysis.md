@@ -2,7 +2,7 @@
 
 Real, complex, functional, harmonic, and PDE analysis.
 
-- **Total Formal Files:** `116,075`
+- **Total Formal Files:** `116,088`
 - **Contributing Repositories:** `339`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain analysis`
 
@@ -14,7 +14,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 9,698 | 43,527 | `6fbdced1` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 8,634 | 88,764 | `1e218c54` |
 | [`lean-dojo/PDEAtlas`](../by-repo/lean-dojo__PDEAtlas.md) | 6,676 | 6,939 | `5937d4df` |
-| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 6,000 | 174,793 | `7cbf7a0c` |
+| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 6,004 | 175,187 | `7cbf7a0c` |
 | [`qinz1yang/differential-geometry`](../by-repo/qinz1yang__differential-geometry.md) | 4,973 | 27,130 | `260d78bd` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 3,763 | 55,183 | `b00c0830` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 3,706 | 77,174 | `5b1fa1b0` |
@@ -42,7 +42,7 @@ Real, complex, functional, harmonic, and PDE analysis.
 | `Euler` | 3,537 |
 | `1,zeta(2),L(2,chi_-3)` | 2,719 |
 | `Langlands` | 2,704 |
-| `Development` | 2,623 |
+| `Development` | 2,627 |
 | `MathlibExt` | 2,034 |
 | `GroundTheory` | 1,956 |
 | `BoussinesqBlowup` | 1,476 |

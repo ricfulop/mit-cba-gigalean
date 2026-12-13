@@ -3,7 +3,7 @@
 - **Upstream URL:** https://github.com/zinan-huang/Ripple
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `f344d588c690fd68f4ca80751e4ad3265610c530`
-- **Formal Proof Files:** `2,417` (out of `2,756` total files; `truncated: false`)
+- **Formal Proof Files:** `2,418` (out of `2,756` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zinan-huang__Ripple.jsonl.gz` (29.3 KB)
 - **Upstream Git Size:** `47.58 MB` | **Stars:** `6` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-11-27T15:45:20Z`
@@ -22,7 +22,7 @@ python3 scripts/gigalean.py fetch zinan-huang/Ripple --dest .cache/checkouts
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,001 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 248 |
 | [`number-theory`](../by-domain/number-theory.md) | 61 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 21 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 22 |
 | [`algebra`](../by-domain/algebra.md) | 15 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 14 |
 | [`analysis`](../by-domain/analysis.md) | 12 |
@@ -42,7 +42,7 @@ python3 scripts/gigalean.py fetch zinan-huang/Ripple --dest .cache/checkouts
 | `formalized-papers-general` | `Tri` | 419 |
 | `probability-statistics` | `Ripple` | 247 |
 | `number-theory` | `Ripple` | 59 |
-| `linear-representation` | `Ripple` | 21 |
+| `linear-representation` | `Ripple` | 22 |
 | `computer-science-verification` | `Tri` | 19 |
 | `algebra` | `Ripple` | 13 |
 | `analysis` | `Ripple` | 12 |

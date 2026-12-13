@@ -1,7 +1,7 @@
 {
   "analysis": {
     "label": "Analysis & PDEs",
-    "formal_files": 116075,
+    "formal_files": 116088,
     "repos": [
       {
         "repo": "lean-dojo/BlowupZoo",
@@ -46,7 +46,7 @@
       },
       {
         "repo": "CocoSgt/riemann-hypothesis-lean",
-        "count": 6000,
+        "count": 6004,
         "shards": [
           "index/repos/CocoSgt__riemann-hypothesis-lean__part01.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part02.jsonl.gz",
@@ -54,7 +54,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -570,6 +571,13 @@
         ]
       },
       {
+        "repo": "ByteDance-Seed/Seed-Prover",
+        "count": 75,
+        "shards": [
+          "index/repos/ByteDance-Seed__Seed-Prover.jsonl.gz"
+        ]
+      },
+      {
         "repo": "sascha2718/nonAnalyticDrop-lean",
         "count": 73,
         "shards": [
@@ -595,13 +603,6 @@
         "count": 70,
         "shards": [
           "index/repos/lecopivo__SciLean.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "ByteDance-Seed/Seed-Prover",
-        "count": 68,
-        "shards": [
-          "index/repos/ByteDance-Seed__Seed-Prover.jsonl.gz"
         ]
       },
       {
@@ -816,6 +817,13 @@
         ]
       },
       {
+        "repo": "AItoBit/mathematics",
+        "count": 29,
+        "shards": [
+          "index/repos/AItoBit__mathematics.jsonl.gz"
+        ]
+      },
+      {
         "repo": "VanGogh7777/c181-lean",
         "count": 29,
         "shards": [
@@ -827,13 +835,6 @@
         "count": 28,
         "shards": [
           "index/repos/tomdif__eml-lean.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "AItoBit/mathematics",
-        "count": 27,
-        "shards": [
-          "index/repos/AItoBit__mathematics.jsonl.gz"
         ]
       },
       {
@@ -2441,7 +2442,7 @@
   },
   "algebra": {
     "label": "Algebra, Rings, Groups & Fields",
-    "formal_files": 377098,
+    "formal_files": 377106,
     "repos": [
       {
         "repo": "AxiomMath/CFSG",
@@ -2517,7 +2518,7 @@
       },
       {
         "repo": "CocoSgt/riemann-hypothesis-lean",
-        "count": 7224,
+        "count": 7232,
         "shards": [
           "index/repos/CocoSgt__riemann-hypothesis-lean__part01.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part02.jsonl.gz",
@@ -2525,7 +2526,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -6192,7 +6194,7 @@
   },
   "number-theory": {
     "label": "Number Theory",
-    "formal_files": 313450,
+    "formal_files": 334765,
     "repos": [
       {
         "repo": "michael-haufschild-gib/hgt",
@@ -6215,17 +6217,8 @@
         ]
       },
       {
-        "repo": "anthropics/fermats-last-theorem",
-        "count": 39061,
-        "shards": [
-          "index/repos/anthropics__fermats-last-theorem__part01.jsonl.gz",
-          "index/repos/anthropics__fermats-last-theorem__part02.jsonl.gz",
-          "index/repos/anthropics__fermats-last-theorem__part03.jsonl.gz"
-        ]
-      },
-      {
         "repo": "CocoSgt/riemann-hypothesis-lean",
-        "count": 30425,
+        "count": 51738,
         "shards": [
           "index/repos/CocoSgt__riemann-hypothesis-lean__part01.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part02.jsonl.gz",
@@ -6233,7 +6226,17 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "anthropics/fermats-last-theorem",
+        "count": 39061,
+        "shards": [
+          "index/repos/anthropics__fermats-last-theorem__part01.jsonl.gz",
+          "index/repos/anthropics__fermats-last-theorem__part02.jsonl.gz",
+          "index/repos/anthropics__fermats-last-theorem__part03.jsonl.gz"
         ]
       },
       {
@@ -6476,7 +6479,7 @@
       },
       {
         "repo": "lpkralv/phase-cone",
-        "count": 671,
+        "count": 672,
         "shards": [
           "index/repos/lpkralv__phase-cone.jsonl.gz"
         ]
@@ -7699,6 +7702,13 @@
         ]
       },
       {
+        "repo": "AItoBit/mathematics",
+        "count": 10,
+        "shards": [
+          "index/repos/AItoBit__mathematics.jsonl.gz"
+        ]
+      },
+      {
         "repo": "AxiomMath/ClusterAlgebras",
         "count": 10,
         "shards": [
@@ -7745,13 +7755,6 @@
         "count": 10,
         "shards": [
           "index/repos/math-inc__RiemannHypothesisCurves.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "AItoBit/mathematics",
-        "count": 9,
-        "shards": [
-          "index/repos/AItoBit__mathematics.jsonl.gz"
         ]
       },
       {
@@ -9820,7 +9823,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -12002,7 +12006,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -15218,7 +15223,7 @@
   },
   "geometry-topology": {
     "label": "Geometry & Topology",
-    "formal_files": 99471,
+    "formal_files": 99472,
     "repos": [
       {
         "repo": "qinz1yang/differential-geometry",
@@ -15265,7 +15270,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -15775,17 +15781,17 @@
         ]
       },
       {
+        "repo": "AItoBit/mathematics",
+        "count": 36,
+        "shards": [
+          "index/repos/AItoBit__mathematics.jsonl.gz"
+        ]
+      },
+      {
         "repo": "mccorvie/riemann-masullo",
         "count": 36,
         "shards": [
           "index/repos/mccorvie__riemann-masullo.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "AItoBit/mathematics",
-        "count": 35,
-        "shards": [
-          "index/repos/AItoBit__mathematics.jsonl.gz"
         ]
       },
       {
@@ -17366,11 +17372,11 @@
   },
   "algebraic-geometry": {
     "label": "Algebraic Geometry & Commutative Algebra",
-    "formal_files": 214356,
+    "formal_files": 193415,
     "repos": [
       {
         "repo": "CocoSgt/riemann-hypothesis-lean",
-        "count": 104303,
+        "count": 83360,
         "shards": [
           "index/repos/CocoSgt__riemann-hypothesis-lean__part01.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part02.jsonl.gz",
@@ -17378,7 +17384,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -17392,7 +17399,7 @@
       },
       {
         "repo": "CBirkbeck/resolutionOfSingularities",
-        "count": 23022,
+        "count": 23024,
         "shards": [
           "index/repos/CBirkbeck__resolutionOfSingularities__part01.jsonl.gz",
           "index/repos/CBirkbeck__resolutionOfSingularities__part02.jsonl.gz"
@@ -18459,7 +18466,7 @@
   },
   "linear-representation": {
     "label": "Linear Algebra & Representation Theory",
-    "formal_files": 73525,
+    "formal_files": 73526,
     "repos": [
       {
         "repo": "Qiuzhen-CFSG/CFSG",
@@ -18516,7 +18523,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -19185,17 +19193,17 @@
         ]
       },
       {
+        "repo": "zinan-huang/Ripple",
+        "count": 22,
+        "shards": [
+          "index/repos/zinan-huang__Ripple.jsonl.gz"
+        ]
+      },
+      {
         "repo": "isitsolved/journal",
         "count": 21,
         "shards": [
           "index/repos/isitsolved__journal.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "zinan-huang/Ripple",
-        "count": 21,
-        "shards": [
-          "index/repos/zinan-huang__Ripple.jsonl.gz"
         ]
       },
       {
@@ -20838,7 +20846,7 @@
   },
   "category-theory": {
     "label": "Category Theory & Homological Algebra",
-    "formal_files": 27837,
+    "formal_files": 27839,
     "repos": [
       {
         "repo": "AxiomMath/Stacks",
@@ -20961,7 +20969,7 @@
       },
       {
         "repo": "CocoSgt/riemann-hypothesis-lean",
-        "count": 213,
+        "count": 215,
         "shards": [
           "index/repos/CocoSgt__riemann-hypothesis-lean__part01.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part02.jsonl.gz",
@@ -20969,7 +20977,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -22020,7 +22029,7 @@
   },
   "logic-foundations": {
     "label": "Logic, Set Theory & Model Theory",
-    "formal_files": 27631,
+    "formal_files": 27632,
     "repos": [
       {
         "repo": "hiloopai/silmaril-lean",
@@ -22132,7 +22141,7 @@
       },
       {
         "repo": "FormalizedFormalLogic/Foundation",
-        "count": 208,
+        "count": 209,
         "shards": [
           "index/repos/FormalizedFormalLogic__Foundation.jsonl.gz"
         ]
@@ -23654,7 +23663,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -25415,7 +25425,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -27715,7 +27726,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -29146,7 +29158,7 @@
   },
   "computer-science-verification": {
     "label": "Computer Science, Complexity & Verification",
-    "formal_files": 265637,
+    "formal_files": 265644,
     "repos": [
       {
         "repo": "VladimirReshetnikov/ProveIt",
@@ -29768,7 +29780,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -30374,6 +30387,13 @@
         ]
       },
       {
+        "repo": "mtoohey31/tabular-types",
+        "count": 24,
+        "shards": [
+          "index/repos/mtoohey31__tabular-types.jsonl.gz"
+        ]
+      },
+      {
         "repo": "opencompl/veir",
         "count": 23,
         "shards": [
@@ -30501,13 +30521,6 @@
         "count": 17,
         "shards": [
           "index/repos/google-deepmind__formal-quantum-computation.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "mtoohey31/tabular-types",
-        "count": 17,
-        "shards": [
-          "index/repos/mtoohey31__tabular-types.jsonl.gz"
         ]
       },
       {
@@ -32376,7 +32389,7 @@
   },
   "theoretical-physics-quantum-gravity": {
     "label": "Theoretical Physics & Quantum Gravity",
-    "formal_files": 93523,
+    "formal_files": 93533,
     "repos": [
       {
         "repo": "math-proof/lemma",
@@ -32457,7 +32470,7 @@
       },
       {
         "repo": "CocoSgt/riemann-hypothesis-lean",
-        "count": 1601,
+        "count": 1611,
         "shards": [
           "index/repos/CocoSgt__riemann-hypothesis-lean__part01.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part02.jsonl.gz",
@@ -32465,7 +32478,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -34696,7 +34710,7 @@
   },
   "formalized-papers-general": {
     "label": "Formalized Research Papers (General / Multi-Domain)",
-    "formal_files": 481012,
+    "formal_files": 481036,
     "repos": [
       {
         "repo": "AxiomMath/LeanEval-solutions",
@@ -35697,17 +35711,17 @@
         ]
       },
       {
+        "repo": "jaalonso/Calculemus2",
+        "count": 172,
+        "shards": [
+          "index/repos/jaalonso__Calculemus2.jsonl.gz"
+        ]
+      },
+      {
         "repo": "VeriInfra-Lab/VeriTile",
         "count": 170,
         "shards": [
           "index/repos/VeriInfra-Lab__VeriTile.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "jaalonso/Calculemus2",
-        "count": 170,
-        "shards": [
-          "index/repos/jaalonso__Calculemus2.jsonl.gz"
         ]
       },
       {
@@ -36335,6 +36349,13 @@
         ]
       },
       {
+        "repo": "mtoohey31/tabular-types",
+        "count": 55,
+        "shards": [
+          "index/repos/mtoohey31__tabular-types.jsonl.gz"
+        ]
+      },
+      {
         "repo": "cmu-l3/llmlean",
         "count": 54,
         "shards": [
@@ -36815,13 +36836,6 @@
         "count": 33,
         "shards": [
           "index/repos/leanprover__verso-templates.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "mtoohey31/tabular-types",
-        "count": 33,
-        "shards": [
-          "index/repos/mtoohey31__tabular-types.jsonl.gz"
         ]
       },
       {
@@ -39437,11 +39451,11 @@
   },
   "ai-provers-benchmarks": {
     "label": "AI Provers, Autoformalization & Benchmarks",
-    "formal_files": 1012,
+    "formal_files": 1055,
     "repos": [
       {
         "repo": "ByteDance-Seed/Seed-Prover",
-        "count": 378,
+        "count": 421,
         "shards": [
           "index/repos/ByteDance-Seed__Seed-Prover.jsonl.gz"
         ]
@@ -39541,11 +39555,11 @@
   },
   "tactics-meta-infrastructure": {
     "label": "Tactics, Meta-Programming & Core Infrastructure",
-    "formal_files": 589408,
+    "formal_files": 589416,
     "repos": [
       {
         "repo": "openai/math",
-        "count": 211641,
+        "count": 211642,
         "shards": [
           "index/repos/openai__math__part01.jsonl.gz",
           "index/repos/openai__math__part02.jsonl.gz",
@@ -39597,7 +39611,7 @@
       },
       {
         "repo": "Beneficial-AI-Foundation/vericoding",
-        "count": 8682,
+        "count": 8685,
         "shards": [
           "index/repos/Beneficial-AI-Foundation__vericoding.jsonl.gz"
         ]
@@ -39611,7 +39625,7 @@
       },
       {
         "repo": "leanprover/lean4",
-        "count": 8036,
+        "count": 8034,
         "shards": [
           "index/repos/leanprover__lean4.jsonl.gz"
         ]
@@ -39633,7 +39647,7 @@
       },
       {
         "repo": "Uncharted-Intelligence/leaner",
-        "count": 7379,
+        "count": 7377,
         "shards": [
           "index/repos/Uncharted-Intelligence__leaner.jsonl.gz"
         ]
@@ -40202,6 +40216,13 @@
         ]
       },
       {
+        "repo": "marcusrossel/lean-egg",
+        "count": 200,
+        "shards": [
+          "index/repos/marcusrossel__lean-egg.jsonl.gz"
+        ]
+      },
+      {
         "repo": "Apsiape/kaplansky-conjectures-hyperbolic-groups",
         "count": 199,
         "shards": [
@@ -40216,13 +40237,6 @@
         ]
       },
       {
-        "repo": "marcusrossel/lean-egg",
-        "count": 195,
-        "shards": [
-          "index/repos/marcusrossel__lean-egg.jsonl.gz"
-        ]
-      },
-      {
         "repo": "Kuberwastaken/leanvidhan",
         "count": 176,
         "shards": [
@@ -40230,17 +40244,17 @@
         ]
       },
       {
+        "repo": "AItoBit/mathematics",
+        "count": 172,
+        "shards": [
+          "index/repos/AItoBit__mathematics.jsonl.gz"
+        ]
+      },
+      {
         "repo": "charlielidbury/ochre",
         "count": 172,
         "shards": [
           "index/repos/charlielidbury__ochre.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "AItoBit/mathematics",
-        "count": 171,
-        "shards": [
-          "index/repos/AItoBit__mathematics.jsonl.gz"
         ]
       },
       {
@@ -40317,7 +40331,7 @@
       },
       {
         "repo": "stubbi/qed",
-        "count": 135,
+        "count": 136,
         "shards": [
           "index/repos/stubbi__qed.jsonl.gz"
         ]
@@ -42421,6 +42435,13 @@
         ]
       },
       {
+        "repo": "mtoohey31/tabular-types",
+        "count": 5,
+        "shards": [
+          "index/repos/mtoohey31__tabular-types.jsonl.gz"
+        ]
+      },
+      {
         "repo": "rzrn/ground_zero",
         "count": 5,
         "shards": [
@@ -42628,13 +42649,6 @@
         "count": 4,
         "shards": [
           "index/repos/mkaratarakis__HopfieldNet.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "mtoohey31/tabular-types",
-        "count": 4,
-        "shards": [
-          "index/repos/mtoohey31__tabular-types.jsonl.gz"
         ]
       },
       {
@@ -43399,7 +43413,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -46858,7 +46873,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {
@@ -47192,7 +47208,8 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+          "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
         ]
       },
       {

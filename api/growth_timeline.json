@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-13T01:43:33Z",
+  "generated_at_utc": "2026-12-13T01:50:18Z",
   "snapshot_date": "2026-12-13",
   "total_lean4_repos": 1601,
-  "total_lean4_files": 3352713,
+  "total_lean4_files": 3353204,
   "exact_git_repos_count": 41,
   "exact_git_files_covered": 1596905,
   "exact_git_coverage_pct": 47.6,
   "summary_metrics": {
-    "growth_2022_to_now_x": 750.6,
+    "growth_2022_to_now_x": 750.7,
     "growth_2026_ytd_x": 63.8,
     "cagr_2022_to_2026_jan_pct": 85.2,
-    "added_since_2026_09_01": 3192037,
+    "added_since_2026_09_01": 3192528,
     "days_since_2026_09_01": 103,
-    "added_since_2026_11_01": 2578593,
-    "added_since_2026_12_01": 1860750,
+    "added_since_2026_11_01": 2579084,
+    "added_since_2026_12_01": 1861241,
     "q4_2026_doubling_time_days": 23.5,
     "repos_added_in_2026": 1386,
     "cohort_shares_pct": {
@@ -125,11 +125,11 @@
     },
     {
       "date": "2026-12-13",
-      "total_files": 3352713,
+      "total_files": 3353204,
       "repo_count": 1601,
-      "core": 40815,
-      "community": 1412984,
-      "frontier": 1642488,
+      "core": 40813,
+      "community": 1413081,
+      "frontier": 1642884,
       "papers": 256426
     }
   ],
@@ -145,7 +145,7 @@
     },
     {
       "repo": "openai/math",
-      "formal_files": 211641,
+      "formal_files": 211642,
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
@@ -154,7 +154,7 @@
     },
     {
       "repo": "CocoSgt/riemann-hypothesis-lean",
-      "formal_files": 174793,
+      "formal_files": 175187,
       "launch_date": "2026-11-20",
       "cohort": "frontier",
       "primary_domain": "algebraic-geometry",
@@ -1083,11 +1083,11 @@
     },
     {
       "date": "2026-12-13",
-      "total_files": 3352713,
+      "total_files": 3353204,
       "repo_count": 1601,
-      "core": 40815,
-      "community": 1412984,
-      "frontier": 1642488,
+      "core": 40813,
+      "community": 1413081,
+      "frontier": 1642884,
       "papers": 256426
     }
   ]

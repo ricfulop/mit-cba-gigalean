@@ -2,7 +2,7 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `313,450`
+- **Total Formal Files:** `334,765`
 - **Contributing Repositories:** `482`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
@@ -11,8 +11,8 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 |---|---:|---:|---|
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 61,441 | 72,661 | `29a3784a` |
 | [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 55,202 | 100,356 | `580a8852` |
+| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 51,738 | 175,187 | `7cbf7a0c` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 39,061 | 60,478 | `6e837e75` |
-| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 30,425 | 174,793 | `7cbf7a0c` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 16,371 | 77,174 | `5b1fa1b0` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 13,499 | 88,764 | `1e218c54` |
 | [`jamesyc/BusyBeaver`](../by-repo/jamesyc__BusyBeaver.md) | 8,177 | 11,027 | `57740c6f` |
@@ -35,15 +35,17 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 |---|---:|
 | `formal` | 61,491 |
 | `Langlands` | 45,896 |
-| `Development` | 24,523 |
+| `Development` | 35,757 |
 | `P2M` | 19,007 |
 | `Theorems` | 19,005 |
 | `GRWTSK` | 16,370 |
 | `LeanPool` | 13,499 |
 | `NumberTheory` | 8,581 |
 | `external` | 8,569 |
+| `Formalism` | 6,752 |
 | `stacks` | 5,565 |
 | `research` | 5,255 |
+| `GroundTheory` | 4,630 |
 | `CFSG` | 4,426 |
 | `ReciprocityTheory` | 3,635 |
 | `MathlibExt` | 3,398 |
@@ -51,8 +53,6 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 | `LeanBridge` | 3,138 |
 | `MathlibExtTest` | 3,106 |
 | `DedekindZetaZeroFree` | 2,740 |
-| `receipts` | 2,250 |
-| `D5` | 2,052 |
 
 ## Sample Indexed Modules
 

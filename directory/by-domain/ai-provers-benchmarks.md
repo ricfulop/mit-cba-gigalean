@@ -2,14 +2,14 @@
 
 Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-prover translation.
 
-- **Total Formal Files:** `1,012`
+- **Total Formal Files:** `1,055`
 - **Contributing Repositories:** `14`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain ai-provers-benchmarks`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | 378 | 503 | `38c59ceb` |
+| [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | 421 | 553 | `38c59ceb` |
 | [`mortarsanjaya/IMOSLLean4`](../by-repo/mortarsanjaya__IMOSLLean4.md) | 230 | 230 | `883b0326` |
 | [`sunblaze-ucb/verina`](../by-repo/sunblaze-ucb__verina.md) | 192 | 192 | `66b3ce50` |
 | [`google-deepmind/superhuman`](../by-repo/google-deepmind__superhuman.md) | 82 | 82 | `40c1a885` |
@@ -21,13 +21,13 @@ Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-pro
 | [`SAIRcompetition/equational-theories-lean-stage2`](../by-repo/SAIRcompetition__equational-theories-lean-stage2.md) | 5 | 5 | `817a4653` |
 | [`Sanexxxx777/ProofForge`](../by-repo/Sanexxxx777__ProofForge.md) | 2 | 2 | `4c07d6fa` |
 | [`lean-dojo/LeanDojo`](../by-repo/lean-dojo__LeanDojo.md) | 2 | 2 | `7a9f600b` |
-| [`Beneficial-AI-Foundation/vericoding`](../by-repo/Beneficial-AI-Foundation__vericoding.md) | 1 | 8,683 | `b265a3b2` |
+| [`Beneficial-AI-Foundation/vericoding`](../by-repo/Beneficial-AI-Foundation__vericoding.md) | 1 | 8,686 | `b265a3b2` |
 | [`InternLM/InternLM-Math`](../by-repo/InternLM__InternLM-Math.md) | 1 | 1 | `eaead17b` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `SeedProver` | 377 |
+| `SeedProver` | 420 |
 | `IMOSLLean4` | 228 |
 | `datasets` | 190 |
 | `leap` | 58 |

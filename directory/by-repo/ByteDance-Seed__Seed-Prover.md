@@ -3,8 +3,8 @@
 - **Upstream URL:** https://github.com/ByteDance-Seed/Seed-Prover
 - **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `38c59cebaf969ac259196eb091757518d5b54c67`
-- **Formal Proof Files:** `503` (out of `579` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/ByteDance-Seed__Seed-Prover.jsonl.gz` (7.8 KB)
+- **Formal Proof Files:** `553` (out of `579` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/ByteDance-Seed__Seed-Prover.jsonl.gz` (8.4 KB)
 - **Upstream Git Size:** `13.71 MB` | **Stars:** `444` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-02-13T15:03:35Z`
 - **Notes:** Seed-Prover lemma-based formal theorem prover in Lean 4.
@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch ByteDance-Seed/Seed-Prover --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`ai-provers-benchmarks`](../by-domain/ai-provers-benchmarks.md) | 378 |
-| [`analysis`](../by-domain/analysis.md) | 68 |
+| [`ai-provers-benchmarks`](../by-domain/ai-provers-benchmarks.md) | 421 |
+| [`analysis`](../by-domain/analysis.md) | 75 |
 | [`number-theory`](../by-domain/number-theory.md) | 57 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `ai-provers-benchmarks` | `SeedProver` | 377 |
-| `analysis` | `SeedProver` | 68 |
+| `ai-provers-benchmarks` | `SeedProver` | 420 |
+| `analysis` | `SeedProver` | 75 |
 | `number-theory` | `SeedProver` | 57 |
 | `ai-provers-benchmarks` | `SeedProver-1.5` | 1 |
 

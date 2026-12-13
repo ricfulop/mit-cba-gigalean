@@ -3,7 +3,7 @@
 - **Upstream URL:** https://github.com/CBirkbeck/resolutionOfSingularities
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `35194a3ea0eb25d45fab281b61c0c5dab68ecfb7`
-- **Formal Proof Files:** `38,417` (out of `38,440` total files; `truncated: false`)
+- **Formal Proof Files:** `38,418` (out of `38,440` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CBirkbeck__resolutionOfSingularities__part01.jsonl.gz`, `index/repos/CBirkbeck__resolutionOfSingularities__part02.jsonl.gz` (560.2 KB)
 - **Upstream Git Size:** `123.86 MB` | **Stars:** `24` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-09T16:37:09Z`
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch CBirkbeck/resolutionOfSingularities --dest .ca
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 23,023 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 23,024 |
 | [`algebra`](../by-domain/algebra.md) | 10,371 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 2,127 |
 | [`number-theory`](../by-domain/number-theory.md) | 874 |
@@ -39,7 +39,7 @@ python3 scripts/gigalean.py fetch CBirkbeck/resolutionOfSingularities --dest .ca
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `algebraic-geometry` | `Desingularization` | 19,909 |
+| `algebraic-geometry` | `Desingularization` | 19,910 |
 | `algebra` | `Desingularization` | 9,552 |
 | `algebraic-geometry` | `Foliation` | 2,119 |
 | `optimization-numerical` | `Desingularization` | 1,859 |

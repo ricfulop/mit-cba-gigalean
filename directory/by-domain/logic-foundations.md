@@ -2,7 +2,7 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `27,631`
+- **Total Formal Files:** `27,632`
 - **Contributing Repositories:** `196`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
@@ -22,7 +22,7 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 479 | 20,319 | `274755de` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 412 | 68,714 | `73bedd1e` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 330 | 10,651 | `b839bf45` |
-| [`FormalizedFormalLogic/Foundation`](../by-repo/FormalizedFormalLogic__Foundation.md) | 208 | 327 | `14119ba5` |
+| [`FormalizedFormalLogic/Foundation`](../by-repo/FormalizedFormalLogic__Foundation.md) | 209 | 328 | `14119ba5` |
 | [`apgoucher/z2_eq_bm4`](../by-repo/apgoucher__z2_eq_bm4.md) | 202 | 217 | `9bd7bb00` |
 | [`collinzrj/sts_lean`](../by-repo/collinzrj__sts_lean.md) | 174 | 174 | `7abc75b9` |
 | [`leanprover-community/con-nf`](../by-repo/leanprover-community__con-nf.md) | 167 | 171 | `73f4033c` |
@@ -45,7 +45,7 @@ Mathematical logic, proof theory, computability theory, ZFC sets, and model theo
 | `Turing` | 502 |
 | `Logics` | 452 |
 | `I0-469` | 259 |
-| `Foundation` | 203 |
+| `Foundation` | 204 |
 | `Z2BM4` | 201 |
 | `StSVerify` | 173 |
 | `Boneyard` | 161 |

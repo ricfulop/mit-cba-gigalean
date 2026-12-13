@@ -3,7 +3,7 @@
 - **Upstream URL:** https://github.com/leanprover/lean4
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`master`):** `98f26184b4d8308ee0c68a0f6eb1c894cff15e5f`
-- **Formal Proof Files:** `8,640` (out of `15,967` total files; `truncated: false`)
+- **Formal Proof Files:** `8,638` (out of `15,956` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__lean4.jsonl.gz` (92.3 KB)
 - **Upstream Git Size:** `7.88 GB` | **Stars:** `10,909` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `build/release/stage1` | **Last Pushed:** `2026-12-12T23:57:02Z`
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch leanprover/lean4 --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 8,036 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 8,034 |
 | [`algebra`](../by-domain/algebra.md) | 235 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 113 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 96 |
@@ -38,7 +38,7 @@ python3 scripts/gigalean.py fetch leanprover/lean4 --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `tests` | 5,165 |
+| `tactics-meta-infrastructure` | `tests` | 5,163 |
 | `tactics-meta-infrastructure` | `Lean` | 1,492 |
 | `tactics-meta-infrastructure` | `Init` | 686 |
 | `tactics-meta-infrastructure` | `Std` | 454 |

@@ -2,7 +2,7 @@
 
 Abstract algebra, groups, rings, fields, order theory, and equational theories.
 
-- **Total Formal Files:** `377,098`
+- **Total Formal Files:** `377,106`
 - **Contributing Repositories:** `526`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebra`
 
@@ -12,11 +12,11 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 177,374 | 229,751 | `b74053fd` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 64,883 | 93,940 | `0c663552` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 14,864 | 68,714 | `73bedd1e` |
-| [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 10,371 | 38,417 | `35194a3e` |
+| [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 10,371 | 38,418 | `35194a3e` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 9,625 | 60,478 | `6e837e75` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 8,087 | 64,216 | `0fda2261` |
 | [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 7,704 | 100,356 | `580a8852` |
-| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 7,224 | 174,793 | `7cbf7a0c` |
+| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 7,232 | 175,187 | `7cbf7a0c` |
 | [`VladimirReshetnikov/ProveIt`](../by-repo/VladimirReshetnikov__ProveIt.md) | 6,780 | 109,487 | `734ca6d5` |
 | [`vlad902/dart-lean`](../by-repo/vlad902__dart-lean.md) | 6,318 | 6,704 | `2a367e8c` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 4,681 | 43,527 | `6fbdced1` |
@@ -45,11 +45,11 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | `Theorems` | 4,712 |
 | `GRWTSK` | 4,576 |
 | `formal` | 3,914 |
-| `Formalism` | 3,440 |
+| `Formalism` | 3,442 |
 | `LeanPool` | 3,041 |
 | `Nyll` | 2,814 |
 | `GroupTheory` | 2,793 |
-| `Development` | 2,754 |
+| `Development` | 2,760 |
 | `external` | 2,726 |
 | `Langlands` | 2,563 |
 | `Stellmacher` | 2,530 |

@@ -2,7 +2,7 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `93,523`
+- **Total Formal Files:** `93,533`
 - **Contributing Repositories:** `267`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
@@ -19,7 +19,7 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | [`LightLikeProject/lightlike`](../by-repo/LightLikeProject__lightlike.md) | 2,425 | 3,671 | `d1b22247` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,314 | 55,183 | `b00c0830` |
 | [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 2,252 | 4,027 | `b3a9582e` |
-| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,601 | 174,793 | `7cbf7a0c` |
+| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,611 | 175,187 | `7cbf7a0c` |
 | [`FloatingPragma/observer-patch-holography`](../by-repo/FloatingPragma__observer-patch-holography.md) | 1,190 | 2,109 | `d8821387` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,038 | 88,764 | `1e218c54` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 930 | 1,782 | `9dca6d99` |
@@ -48,7 +48,7 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `model` | 1,075 |
 | `Causalean` | 1,070 |
 | `LeanPool` | 1,038 |
-| `Development` | 989 |
+| `Development` | 999 |
 | `Instance` | 899 |
 | `CsdLean4` | 772 |
 | `PhyslibExtTest` | 745 |

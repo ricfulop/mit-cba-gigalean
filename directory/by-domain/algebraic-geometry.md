@@ -2,16 +2,16 @@
 
 Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.
 
-- **Total Formal Files:** `214,356`
+- **Total Formal Files:** `193,415`
 - **Contributing Repositories:** `147`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebraic-geometry`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 104,303 | 174,793 | `7cbf7a0c` |
+| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 83,360 | 175,187 | `7cbf7a0c` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 45,820 | 64,216 | `0fda2261` |
-| [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 23,022 | 38,417 | `35194a3e` |
+| [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 23,024 | 38,418 | `35194a3e` |
 | [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 14,380 | 100,356 | `580a8852` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 3,919 | 60,478 | `6e837e75` |
 | [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 3,664 | 68,714 | `73bedd1e` |
@@ -33,14 +33,12 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Development` | 94,024 |
+| `Development` | 83,156 |
 | `StacksFrontier` | 48,975 |
-| `Desingularization` | 19,907 |
-| `Formalism` | 5,799 |
+| `Desingularization` | 19,910 |
 | `external` | 5,753 |
 | `Langlands` | 5,216 |
 | `AlgebraicGeometry` | 4,608 |
-| `GroundTheory` | 3,768 |
 | `GRWTSK` | 3,174 |
 | `MordellLang` | 2,759 |
 | `Foliation` | 2,119 |
@@ -53,6 +51,8 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | `Weil` | 631 |
 | `LargeCharacteristic` | 556 |
 | `stacks` | 544 |
+| `Formal` | 499 |
+| `WantedExt` | 459 |
 
 ## Sample Indexed Modules
 

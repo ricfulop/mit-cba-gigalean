@@ -1,17 +1,17 @@
 {
   "domain_count": 26,
-  "total_formal_files": 3363738,
+  "total_formal_files": 3364230,
   "domains": [
     {
       "slug": "tactics-meta-infrastructure",
       "label": "Tactics, Meta-Programming & Core Infrastructure",
       "description": "Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.",
-      "formal_files": 589408,
+      "formal_files": 589416,
       "repo_count": 525,
       "top_repos": [
         {
           "repo": "openai/math",
-          "count": 211641
+          "count": 211642
         },
         {
           "repo": "open-goat/pequalnp-proofs",
@@ -31,7 +31,7 @@
         },
         {
           "repo": "Beneficial-AI-Foundation/vericoding",
-          "count": 8682
+          "count": 8685
         },
         {
           "repo": "kumagi/tinylamb",
@@ -39,7 +39,7 @@
         },
         {
           "repo": "leanprover/lean4",
-          "count": 8036
+          "count": 8034
         },
         {
           "repo": "the-omega-institute/trureturing",
@@ -51,7 +51,7 @@
         },
         {
           "repo": "Uncharted-Intelligence/leaner",
-          "count": 7379
+          "count": 7377
         },
         {
           "repo": "1337isnot1337/solved-conjectures",
@@ -93,7 +93,7 @@
       "top_subareas": [
         {
           "subarea": "lean",
-          "count": 449697
+          "count": 449698
         },
         {
           "subarea": "GRWTSK",
@@ -101,15 +101,15 @@
         },
         {
           "subarea": "compiler",
-          "count": 7330
+          "count": 7328
         },
         {
           "subarea": "benchmarks",
-          "count": 7255
+          "count": 7258
         },
         {
           "subarea": "tests",
-          "count": 7139
+          "count": 7137
         },
         {
           "subarea": "preprints",
@@ -137,7 +137,7 @@
         },
         {
           "subarea": "Lean",
-          "count": 4096
+          "count": 4101
         },
         {
           "subarea": "problems",
@@ -269,7 +269,7 @@
       "slug": "formalized-papers-general",
       "label": "Formalized Research Papers (General / Multi-Domain)",
       "description": "Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.",
-      "formal_files": 481012,
+      "formal_files": 481036,
       "repo_count": 672,
       "top_repos": [
         {
@@ -532,7 +532,7 @@
       "slug": "algebra",
       "label": "Algebra, Rings, Groups & Fields",
       "description": "Abstract algebra, groups, rings, fields, order theory, and equational theories.",
-      "formal_files": 377098,
+      "formal_files": 377106,
       "repo_count": 526,
       "top_repos": [
         {
@@ -565,7 +565,7 @@
         },
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
-          "count": 7224
+          "count": 7232
         },
         {
           "repo": "VladimirReshetnikov/ProveIt",
@@ -667,7 +667,7 @@
         },
         {
           "subarea": "Formalism",
-          "count": 3440
+          "count": 3442
         },
         {
           "subarea": "LeanPool",
@@ -683,7 +683,7 @@
         },
         {
           "subarea": "Development",
-          "count": 2754
+          "count": 2760
         },
         {
           "subarea": "external",
@@ -795,7 +795,7 @@
       "slug": "number-theory",
       "label": "Number Theory",
       "description": "Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.",
-      "formal_files": 313450,
+      "formal_files": 334765,
       "repo_count": 482,
       "top_repos": [
         {
@@ -807,12 +807,12 @@
           "count": 55202
         },
         {
-          "repo": "anthropics/fermats-last-theorem",
-          "count": 39061
+          "repo": "CocoSgt/riemann-hypothesis-lean",
+          "count": 51738
         },
         {
-          "repo": "CocoSgt/riemann-hypothesis-lean",
-          "count": 30425
+          "repo": "anthropics/fermats-last-theorem",
+          "count": 39061
         },
         {
           "repo": "grwtsk/math",
@@ -890,7 +890,7 @@
         },
         {
           "subarea": "Development",
-          "count": 24523
+          "count": 35757
         },
         {
           "subarea": "P2M",
@@ -917,12 +917,20 @@
           "count": 8569
         },
         {
+          "subarea": "Formalism",
+          "count": 6752
+        },
+        {
           "subarea": "stacks",
           "count": 5565
         },
         {
           "subarea": "research",
           "count": 5255
+        },
+        {
+          "subarea": "GroundTheory",
+          "count": 4630
         },
         {
           "subarea": "CFSG",
@@ -951,14 +959,6 @@
         {
           "subarea": "DedekindZetaZeroFree",
           "count": 2740
-        },
-        {
-          "subarea": "receipts",
-          "count": 2250
-        },
-        {
-          "subarea": "D5",
-          "count": 2052
         }
       ],
       "sample_modules": [
@@ -1058,7 +1058,7 @@
       "slug": "computer-science-verification",
       "label": "Computer Science, Complexity & Verification",
       "description": "Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.",
-      "formal_files": 265637,
+      "formal_files": 265644,
       "repo_count": 452,
       "top_repos": [
         {
@@ -1313,269 +1313,6 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Computability/AutomaticSequence/PowerBase.lean",
           "module": "TauCeti.Computability.AutomaticSequence.PowerBase",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        }
-      ]
-    },
-    {
-      "slug": "algebraic-geometry",
-      "label": "Algebraic Geometry & Commutative Algebra",
-      "description": "Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.",
-      "formal_files": 214356,
-      "repo_count": 147,
-      "top_repos": [
-        {
-          "repo": "CocoSgt/riemann-hypothesis-lean",
-          "count": 104303
-        },
-        {
-          "repo": "AxiomMath/Stacks",
-          "count": 45820
-        },
-        {
-          "repo": "CBirkbeck/resolutionOfSingularities",
-          "count": 23022
-        },
-        {
-          "repo": "math-yiluo/Langlands-lib",
-          "count": 14380
-        },
-        {
-          "repo": "anthropics/fermats-last-theorem",
-          "count": 3919
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "count": 3664
-        },
-        {
-          "repo": "grwtsk/math",
-          "count": 3174
-        },
-        {
-          "repo": "facebookresearch/atlas-lean",
-          "count": 2940
-        },
-        {
-          "repo": "frenzymath/FormalPantheon",
-          "count": 2763
-        },
-        {
-          "repo": "AxiomMath/MMP",
-          "count": 1932
-        },
-        {
-          "repo": "math-proof/lemma",
-          "count": 1528
-        },
-        {
-          "repo": "AxiomMath/Weil",
-          "count": 632
-        },
-        {
-          "repo": "google-deepmind/formal-papers",
-          "count": 615
-        },
-        {
-          "repo": "AxiomMath/LeanEval-solutions",
-          "count": 550
-        },
-        {
-          "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
-          "count": 499
-        },
-        {
-          "repo": "n-yamaguchi-0729/ClassFieldTheory",
-          "count": 423
-        },
-        {
-          "repo": "LeanPool/lean-pool",
-          "count": 325
-        },
-        {
-          "repo": "AxiomMath/RamanujanPetersson",
-          "count": 303
-        },
-        {
-          "repo": "leanprover-community/lean-liquid",
-          "count": 275
-        },
-        {
-          "repo": "CBirkbeck/LeanBridge",
-          "count": 212
-        }
-      ],
-      "top_subareas": [
-        {
-          "subarea": "Development",
-          "count": 94024
-        },
-        {
-          "subarea": "StacksFrontier",
-          "count": 48975
-        },
-        {
-          "subarea": "Desingularization",
-          "count": 19907
-        },
-        {
-          "subarea": "Formalism",
-          "count": 5799
-        },
-        {
-          "subarea": "external",
-          "count": 5753
-        },
-        {
-          "subarea": "Langlands",
-          "count": 5216
-        },
-        {
-          "subarea": "AlgebraicGeometry",
-          "count": 4608
-        },
-        {
-          "subarea": "GroundTheory",
-          "count": 3768
-        },
-        {
-          "subarea": "GRWTSK",
-          "count": 3174
-        },
-        {
-          "subarea": "MordellLang",
-          "count": 2759
-        },
-        {
-          "subarea": "Foliation",
-          "count": 2119
-        },
-        {
-          "subarea": "P2M",
-          "count": 1946
-        },
-        {
-          "subarea": "Theorems",
-          "count": 1946
-        },
-        {
-          "subarea": "MMP",
-          "count": 1931
-        },
-        {
-          "subarea": "MathlibExt",
-          "count": 1710
-        },
-        {
-          "subarea": "Lemma",
-          "count": 756
-        },
-        {
-          "subarea": "MathlibExtTest",
-          "count": 753
-        },
-        {
-          "subarea": "Weil",
-          "count": 631
-        },
-        {
-          "subarea": "LargeCharacteristic",
-          "count": 556
-        },
-        {
-          "subarea": "stacks",
-          "count": 544
-        }
-      ],
-      "sample_modules": [
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/AbelianVariety.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.AbelianVariety",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/BaseChange.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.BaseChange",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Basic.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Basic",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Frobenius.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Frobenius",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/InfinitesimalRigidity.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.InfinitesimalRigidity",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Basic.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Basic",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Degree.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Degree",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Fiber.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Fiber",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Quotient.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Quotient",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Torsor.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Torsor",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/MulBy.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.MulBy",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Points.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Points",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Product.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Product",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Reduction.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Reduction",
-          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
-        },
-        {
-          "repo": "TauCetiProject/TauCeti",
-          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/RelativeDimension.lean",
-          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.RelativeDimension",
           "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
         }
       ]
@@ -1839,6 +1576,269 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "TauCeti/Combinatorics/Additive/GowersNorm/Integrability.lean",
           "module": "TauCeti.Combinatorics.Additive.GowersNorm.Integrability",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        }
+      ]
+    },
+    {
+      "slug": "algebraic-geometry",
+      "label": "Algebraic Geometry & Commutative Algebra",
+      "description": "Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.",
+      "formal_files": 193415,
+      "repo_count": 147,
+      "top_repos": [
+        {
+          "repo": "CocoSgt/riemann-hypothesis-lean",
+          "count": 83360
+        },
+        {
+          "repo": "AxiomMath/Stacks",
+          "count": 45820
+        },
+        {
+          "repo": "CBirkbeck/resolutionOfSingularities",
+          "count": 23024
+        },
+        {
+          "repo": "math-yiluo/Langlands-lib",
+          "count": 14380
+        },
+        {
+          "repo": "anthropics/fermats-last-theorem",
+          "count": 3919
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "count": 3664
+        },
+        {
+          "repo": "grwtsk/math",
+          "count": 3174
+        },
+        {
+          "repo": "facebookresearch/atlas-lean",
+          "count": 2940
+        },
+        {
+          "repo": "frenzymath/FormalPantheon",
+          "count": 2763
+        },
+        {
+          "repo": "AxiomMath/MMP",
+          "count": 1932
+        },
+        {
+          "repo": "math-proof/lemma",
+          "count": 1528
+        },
+        {
+          "repo": "AxiomMath/Weil",
+          "count": 632
+        },
+        {
+          "repo": "google-deepmind/formal-papers",
+          "count": 615
+        },
+        {
+          "repo": "AxiomMath/LeanEval-solutions",
+          "count": 550
+        },
+        {
+          "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
+          "count": 499
+        },
+        {
+          "repo": "n-yamaguchi-0729/ClassFieldTheory",
+          "count": 423
+        },
+        {
+          "repo": "LeanPool/lean-pool",
+          "count": 325
+        },
+        {
+          "repo": "AxiomMath/RamanujanPetersson",
+          "count": 303
+        },
+        {
+          "repo": "leanprover-community/lean-liquid",
+          "count": 275
+        },
+        {
+          "repo": "CBirkbeck/LeanBridge",
+          "count": 212
+        }
+      ],
+      "top_subareas": [
+        {
+          "subarea": "Development",
+          "count": 83156
+        },
+        {
+          "subarea": "StacksFrontier",
+          "count": 48975
+        },
+        {
+          "subarea": "Desingularization",
+          "count": 19910
+        },
+        {
+          "subarea": "external",
+          "count": 5753
+        },
+        {
+          "subarea": "Langlands",
+          "count": 5216
+        },
+        {
+          "subarea": "AlgebraicGeometry",
+          "count": 4608
+        },
+        {
+          "subarea": "GRWTSK",
+          "count": 3174
+        },
+        {
+          "subarea": "MordellLang",
+          "count": 2759
+        },
+        {
+          "subarea": "Foliation",
+          "count": 2119
+        },
+        {
+          "subarea": "P2M",
+          "count": 1946
+        },
+        {
+          "subarea": "Theorems",
+          "count": 1946
+        },
+        {
+          "subarea": "MMP",
+          "count": 1931
+        },
+        {
+          "subarea": "MathlibExt",
+          "count": 1710
+        },
+        {
+          "subarea": "Lemma",
+          "count": 756
+        },
+        {
+          "subarea": "MathlibExtTest",
+          "count": 753
+        },
+        {
+          "subarea": "Weil",
+          "count": 631
+        },
+        {
+          "subarea": "LargeCharacteristic",
+          "count": 556
+        },
+        {
+          "subarea": "stacks",
+          "count": 544
+        },
+        {
+          "subarea": "Formal",
+          "count": 499
+        },
+        {
+          "subarea": "WantedExt",
+          "count": 459
+        }
+      ],
+      "sample_modules": [
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/AbelianVariety.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.AbelianVariety",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/BaseChange.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.BaseChange",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Basic.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Basic",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Frobenius.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Frobenius",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/InfinitesimalRigidity.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.InfinitesimalRigidity",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Basic.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Basic",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Degree.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Degree",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Fiber.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Fiber",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Quotient.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Quotient",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Torsor.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Isogeny.Torsor",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/MulBy.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.MulBy",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Points.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Points",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Product.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Product",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/Reduction.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.Reduction",
+          "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
+        },
+        {
+          "repo": "TauCetiProject/TauCeti",
+          "path": "TauCeti/AlgebraicGeometry/AbelianScheme/RelativeDimension.lean",
+          "module": "TauCeti.AlgebraicGeometry.AbelianScheme.RelativeDimension",
           "head_sha": "73bedd1e65d124ebe1d7c604c8c39b36bbcce7d1"
         }
       ]
@@ -2110,7 +2110,7 @@
       "slug": "analysis",
       "label": "Analysis & PDEs",
       "description": "Real, complex, functional, harmonic, and PDE analysis.",
-      "formal_files": 116075,
+      "formal_files": 116088,
       "repo_count": 339,
       "top_repos": [
         {
@@ -2135,7 +2135,7 @@
         },
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
-          "count": 6000
+          "count": 6004
         },
         {
           "repo": "qinz1yang/differential-geometry",
@@ -2233,7 +2233,7 @@
         },
         {
           "subarea": "Development",
-          "count": 2623
+          "count": 2627
         },
         {
           "subarea": "MathlibExt",
@@ -2608,7 +2608,7 @@
       "slug": "geometry-topology",
       "label": "Geometry & Topology",
       "description": "Euclidean, differential, symplectic, low-dimensional geometry, knots, and algebraic topology.",
-      "formal_files": 99471,
+      "formal_files": 99472,
       "repo_count": 297,
       "top_repos": [
         {
@@ -3134,7 +3134,7 @@
       "slug": "theoretical-physics-quantum-gravity",
       "label": "Theoretical Physics & Quantum Gravity",
       "description": "Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.",
-      "formal_files": 93523,
+      "formal_files": 93533,
       "repo_count": 267,
       "top_repos": [
         {
@@ -3179,7 +3179,7 @@
         },
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
-          "count": 1601
+          "count": 1611
         },
         {
           "repo": "FloatingPragma/observer-patch-holography",
@@ -3281,7 +3281,7 @@
         },
         {
           "subarea": "Development",
-          "count": 989
+          "count": 999
         },
         {
           "subarea": "Instance",
@@ -3397,7 +3397,7 @@
       "slug": "linear-representation",
       "label": "Linear Algebra & Representation Theory",
       "description": "Matrices, spectral theory, Lie/group representations, and quantum groups.",
-      "formal_files": 73525,
+      "formal_files": 73526,
       "repo_count": 330,
       "top_repos": [
         {
@@ -4186,7 +4186,7 @@
       "slug": "category-theory",
       "label": "Category Theory & Homological Algebra",
       "description": "Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.",
-      "formal_files": 27837,
+      "formal_files": 27839,
       "repo_count": 160,
       "top_repos": [
         {
@@ -4243,7 +4243,7 @@
         },
         {
           "repo": "CocoSgt/riemann-hypothesis-lean",
-          "count": 213
+          "count": 215
         },
         {
           "repo": "quantum-atlas-ai/qatlib",
@@ -4321,7 +4321,7 @@
         },
         {
           "subarea": "Development",
-          "count": 190
+          "count": 192
         },
         {
           "subarea": "Qatlib",
@@ -4449,7 +4449,7 @@
       "slug": "logic-foundations",
       "label": "Logic, Set Theory & Model Theory",
       "description": "Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.",
-      "formal_files": 27631,
+      "formal_files": 27632,
       "repo_count": 196,
       "top_repos": [
         {
@@ -4506,7 +4506,7 @@
         },
         {
           "repo": "FormalizedFormalLogic/Foundation",
-          "count": 208
+          "count": 209
         },
         {
           "repo": "apgoucher/z2_eq_bm4",
@@ -4584,7 +4584,7 @@
         },
         {
           "subarea": "Foundation",
-          "count": 203
+          "count": 204
         },
         {
           "subarea": "Z2BM4",
@@ -5951,12 +5951,12 @@
       "slug": "ai-provers-benchmarks",
       "label": "AI Provers, Autoformalization & Benchmarks",
       "description": "Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-prover translation.",
-      "formal_files": 1012,
+      "formal_files": 1055,
       "repo_count": 14,
       "top_repos": [
         {
           "repo": "ByteDance-Seed/Seed-Prover",
-          "count": 378
+          "count": 421
         },
         {
           "repo": "mortarsanjaya/IMOSLLean4",
@@ -6014,7 +6014,7 @@
       "top_subareas": [
         {
           "subarea": "SeedProver",
-          "count": 377
+          "count": 420
         },
         {
           "subarea": "IMOSLLean4",

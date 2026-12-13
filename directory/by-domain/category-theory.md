@@ -2,7 +2,7 @@
 
 Categories, functors, monads, topoi, infinity-categories, and noncommutative geometry.
 
-- **Total Formal Files:** `27,837`
+- **Total Formal Files:** `27,839`
 - **Contributing Repositories:** `160`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain category-theory`
 
@@ -22,7 +22,7 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 542 | 72,393 | `43ee6fb9` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 407 | 43,527 | `6fbdced1` |
 | [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | 230 | 10,651 | `b839bf45` |
-| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 213 | 174,793 | `7cbf7a0c` |
+| [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 215 | 175,187 | `7cbf7a0c` |
 | [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 170 | 14,919 | `0ae9afde` |
 | [`AxiomMath/Weil`](../by-repo/AxiomMath__Weil.md) | 153 | 980 | `27cdb204` |
 | [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 142 | 88,764 | `1e218c54` |
@@ -45,7 +45,7 @@ Categories, functors, monads, topoi, infinity-categories, and noncommutative geo
 | `Langlands` | 334 |
 | `formalizations` | 279 |
 | `PolyFunTest` | 221 |
-| `Development` | 190 |
+| `Development` | 192 |
 | `Qatlib` | 170 |
 | `Lemma` | 160 |
 | `results` | 159 |

@@ -3,7 +3,7 @@
 - **Upstream URL:** https://github.com/Uncharted-Intelligence/leaner
 - **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `73098b0e1685e8f178775e0c2ae681f750b53b05`
-- **Formal Proof Files:** `7,443` (out of `14,129` total files; `truncated: false`)
+- **Formal Proof Files:** `7,441` (out of `14,121` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Uncharted-Intelligence__leaner.jsonl.gz` (78.0 KB)
 - **Upstream Git Size:** `149.88 MB` | **Stars:** `8` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T03:35:06Z`
@@ -18,13 +18,13 @@ python3 scripts/gigalean.py fetch Uncharted-Intelligence/leaner --dest .cache/ch
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 7,379 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 7,377 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 64 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `compiler` | 7,330 |
+| `tactics-meta-infrastructure` | `compiler` | 7,328 |
 | `formalized-papers-general` | `compiler` | 60 |
 | `tactics-meta-infrastructure` | `scripts` | 25 |
 | `tactics-meta-infrastructure` | `overlays` | 12 |

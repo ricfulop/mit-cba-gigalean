@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-13T01:42:32Z",
+  "checked_at_utc": "2026-12-13T01:50:09Z",
   "repository_count": 1605,
   "repositories": [
     {
@@ -1952,14 +1952,14 @@
       "has_formalization_yaml": false,
       "has_diffo_config": false,
       "upstream_size_kb": 8263427,
-      "total_repo_files": 15967,
+      "total_repo_files": 15956,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 8640,
+      "sync_status": "cloned_fresh",
+      "formal_files": 8638,
       "shard_files": [
         "index/repos/leanprover__lean4.jsonl.gz"
       ],
-      "index_gz_bytes": 94480,
+      "index_gz_bytes": 94481,
       "domain_counts": {
         "algebra": 235,
         "algebraic-geometry": 1,
@@ -1974,20 +1974,20 @@
         "number-theory": 20,
         "optimization-numerical": 2,
         "probability-statistics": 16,
-        "tactics-meta-infrastructure": 8036,
+        "tactics-meta-infrastructure": 8034,
         "tensors-ml-gpu": 28,
         "theoretical-physics-quantum-gravity": 18
       },
       "method_counts": {
         "keyword": 508,
         "namespace": 2564,
-        "repo_prior": 5568
+        "repo_prior": 5566
       },
       "top_subareas": [
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "tests",
-          "count": 5165
+          "count": 5163
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -6162,8 +6162,8 @@
       "upstream_size_kb": 1085442,
       "total_repo_files": 223487,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 211641,
+      "sync_status": "cloned_fresh",
+      "formal_files": 211642,
       "shard_files": [
         "index/repos/openai__math__part01.jsonl.gz",
         "index/repos/openai__math__part02.jsonl.gz",
@@ -6175,18 +6175,18 @@
         "index/repos/openai__math__part08.jsonl.gz",
         "index/repos/openai__math__part09.jsonl.gz"
       ],
-      "index_gz_bytes": 2422619,
+      "index_gz_bytes": 2422629,
       "domain_counts": {
-        "tactics-meta-infrastructure": 211641
+        "tactics-meta-infrastructure": 211642
       },
       "method_counts": {
-        "namespace": 211641
+        "namespace": 211642
       },
       "top_subareas": [
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "lean",
-          "count": 211641
+          "count": 211642
         }
       ],
       "paper_count": 0,
@@ -19462,16 +19462,16 @@
       "upstream_size_kb": 126832,
       "total_repo_files": 38440,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 38417,
+      "sync_status": "cloned_fresh",
+      "formal_files": 38418,
       "shard_files": [
         "index/repos/CBirkbeck__resolutionOfSingularities__part01.jsonl.gz",
         "index/repos/CBirkbeck__resolutionOfSingularities__part02.jsonl.gz"
       ],
-      "index_gz_bytes": 573657,
+      "index_gz_bytes": 573670,
       "domain_counts": {
         "algebra": 10371,
-        "algebraic-geometry": 23023,
+        "algebraic-geometry": 23024,
         "analysis": 51,
         "category-theory": 19,
         "combinatorics": 159,
@@ -19491,13 +19491,13 @@
       "method_counts": {
         "keyword": 17792,
         "namespace": 277,
-        "repo_prior": 20348
+        "repo_prior": 20349
       },
       "top_subareas": [
         {
           "domain": "algebraic-geometry",
           "subarea": "Desingularization",
-          "count": 19909
+          "count": 19910
         },
         {
           "domain": "algebra",
@@ -44147,27 +44147,27 @@
       "has_lakefile": true,
       "has_formalization_yaml": false,
       "upstream_size_kb": 164885,
-      "total_repo_files": 38087,
+      "total_repo_files": 38086,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 8683,
+      "sync_status": "cloned_fresh",
+      "formal_files": 8686,
       "shard_files": [
         "index/repos/Beneficial-AI-Foundation__vericoding.jsonl.gz"
       ],
-      "index_gz_bytes": 71468,
+      "index_gz_bytes": 71556,
       "domain_counts": {
         "ai-provers-benchmarks": 1,
-        "tactics-meta-infrastructure": 8682
+        "tactics-meta-infrastructure": 8685
       },
       "method_counts": {
-        "namespace": 8682,
+        "namespace": 8685,
         "repo_prior": 1
       },
       "top_subareas": [
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "benchmarks",
-          "count": 7139
+          "count": 7142
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -44229,27 +44229,27 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "upstream_size_kb": 153480,
-      "total_repo_files": 14129,
+      "total_repo_files": 14121,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 7443,
+      "sync_status": "cloned_fresh",
+      "formal_files": 7441,
       "shard_files": [
         "index/repos/Uncharted-Intelligence__leaner.jsonl.gz"
       ],
-      "index_gz_bytes": 79913,
+      "index_gz_bytes": 79911,
       "domain_counts": {
         "formalized-papers-general": 64,
-        "tactics-meta-infrastructure": 7379
+        "tactics-meta-infrastructure": 7377
       },
       "method_counts": {
         "namespace": 1981,
-        "repo_prior": 5462
+        "repo_prior": 5460
       },
       "top_subareas": [
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "compiler",
-          "count": 7330
+          "count": 7328
         },
         {
           "domain": "formalized-papers-general",
@@ -44308,6 +44308,102 @@
       ],
       "integrity_summary": "red-team/negative test fixtures",
       "integrity_sample": "compiler/tests/elab/collectAxioms.lean:L3"
+    },
+    {
+      "full_name": "ByteDance-Seed/Seed-Prover",
+      "html_url": "https://github.com/ByteDance-Seed/Seed-Prover",
+      "tier": "ai-provers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "default_domain": "ai-provers-benchmarks",
+      "primary_domain": "ai-provers-benchmarks",
+      "paper_style": null,
+      "notes": "Seed-Prover lemma-based formal theorem prover in Lean 4.",
+      "auto_discovered": false,
+      "default_branch": "main",
+      "head_sha": "38c59cebaf969ac259196eb091757518d5b54c67",
+      "pushed_at": "2026-02-13T15:03:35Z",
+      "stars": 444,
+      "open_issues": 3,
+      "license": "Apache-2.0",
+      "description": "",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 14034,
+      "total_repo_files": 579,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 553,
+      "shard_files": [
+        "index/repos/ByteDance-Seed__Seed-Prover.jsonl.gz"
+      ],
+      "index_gz_bytes": 8568,
+      "domain_counts": {
+        "ai-provers-benchmarks": 421,
+        "analysis": 75,
+        "number-theory": 57
+      },
+      "method_counts": {
+        "namespace": 132,
+        "repo_prior": 421
+      },
+      "top_subareas": [
+        {
+          "domain": "ai-provers-benchmarks",
+          "subarea": "SeedProver",
+          "count": 420
+        },
+        {
+          "domain": "analysis",
+          "subarea": "SeedProver",
+          "count": 75
+        },
+        {
+          "domain": "number-theory",
+          "subarea": "SeedProver",
+          "count": 57
+        },
+        {
+          "domain": "ai-provers-benchmarks",
+          "subarea": "SeedProver-1.5",
+          "count": 1
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "ai-provers-benchmarks": [
+          "SeedProver-1.5/erdos_1051.lean",
+          "SeedProver/imo2025/IMO2025.lean",
+          "SeedProver/imo2025/IMO2025/P1.lean",
+          "SeedProver/imo2025/IMO2025/P3.lean",
+          "SeedProver/imo2025/IMO2025/P4.lean",
+          "SeedProver/imo2025/IMO2025/P5.lean"
+        ],
+        "analysis": [
+          "SeedProver/miniCTX-v2/carleson/C5_1_2_optimized_le'.lean",
+          "SeedProver/miniCTX-v2/carleson/C6_forest'.lean",
+          "SeedProver/miniCTX-v2/carleson/ConvexOn_rpow_left.lean",
+          "SeedProver/miniCTX-v2/carleson/Grid.scale_succ.lean",
+          "SeedProver/miniCTX-v2/carleson/MeasureTheory.AEStronglyMeasurable.enorm'.lean",
+          "SeedProver/miniCTX-v2/carleson/MeasureTheory.AESubadditiveOn.zero.lean"
+        ],
+        "number-theory": [
+          "SeedProver/miniCTX-v2/FLT/AddSubgroup.index_smul.lean",
+          "SeedProver/miniCTX-v2/FLT/Complex.volume_complex_smul.lean",
+          "SeedProver/miniCTX-v2/FLT/DenseRange.piMap.lean",
+          "SeedProver/miniCTX-v2/FLT/IsDedekindDomain.HeightOneSpectrum.adicCompletionComapSemialgHom_coe.lean",
+          "SeedProver/miniCTX-v2/FLT/IsDedekindDomain.HeightOneSpectrum.tensorAdicCompletionComapAlgHom_tmul_apply.lean",
+          "SeedProver/miniCTX-v2/FLT/LinearMap.det_mul.lean"
+        ]
+      },
+      "has_diffo_config": false,
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
     },
     {
       "full_name": "vjeux/slean",
@@ -44378,102 +44474,6 @@
       ],
       "integrity_summary": "red-team/negative test fixtures",
       "integrity_sample": "tests/lean/meta/collect_axioms_generic.lean:L10"
-    },
-    {
-      "full_name": "ByteDance-Seed/Seed-Prover",
-      "html_url": "https://github.com/ByteDance-Seed/Seed-Prover",
-      "tier": "ai-provers",
-      "trust_level": "curated",
-      "discovery_source": "curated",
-      "proof_assistant": "lean4",
-      "default_domain": "ai-provers-benchmarks",
-      "primary_domain": "ai-provers-benchmarks",
-      "paper_style": null,
-      "notes": "Seed-Prover lemma-based formal theorem prover in Lean 4.",
-      "auto_discovered": false,
-      "default_branch": "main",
-      "head_sha": "38c59cebaf969ac259196eb091757518d5b54c67",
-      "pushed_at": "2026-02-13T15:03:35Z",
-      "stars": 444,
-      "open_issues": 3,
-      "license": "Apache-2.0",
-      "description": "",
-      "lean_toolchain": null,
-      "has_lean_toolchain": false,
-      "has_lakefile": false,
-      "has_formalization_yaml": false,
-      "upstream_size_kb": 14034,
-      "total_repo_files": 579,
-      "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 503,
-      "shard_files": [
-        "index/repos/ByteDance-Seed__Seed-Prover.jsonl.gz"
-      ],
-      "index_gz_bytes": 7945,
-      "domain_counts": {
-        "ai-provers-benchmarks": 378,
-        "analysis": 68,
-        "number-theory": 57
-      },
-      "method_counts": {
-        "namespace": 125,
-        "repo_prior": 378
-      },
-      "top_subareas": [
-        {
-          "domain": "ai-provers-benchmarks",
-          "subarea": "SeedProver",
-          "count": 377
-        },
-        {
-          "domain": "analysis",
-          "subarea": "SeedProver",
-          "count": 68
-        },
-        {
-          "domain": "number-theory",
-          "subarea": "SeedProver",
-          "count": 57
-        },
-        {
-          "domain": "ai-provers-benchmarks",
-          "subarea": "SeedProver-1.5",
-          "count": 1
-        }
-      ],
-      "paper_count": 0,
-      "sample_paths_by_domain": {
-        "ai-provers-benchmarks": [
-          "SeedProver-1.5/erdos_1051.lean",
-          "SeedProver/imo2025/IMO2025.lean",
-          "SeedProver/imo2025/IMO2025/P1.lean",
-          "SeedProver/imo2025/IMO2025/P3.lean",
-          "SeedProver/imo2025/IMO2025/P4.lean",
-          "SeedProver/imo2025/IMO2025/P5.lean"
-        ],
-        "analysis": [
-          "SeedProver/miniCTX-v2/carleson/C5_1_2_optimized_le'.lean",
-          "SeedProver/miniCTX-v2/carleson/C6_forest'.lean",
-          "SeedProver/miniCTX-v2/carleson/ConvexOn_rpow_left.lean",
-          "SeedProver/miniCTX-v2/carleson/Grid.scale_succ.lean",
-          "SeedProver/miniCTX-v2/carleson/MeasureTheory.AEStronglyMeasurable.enorm'.lean",
-          "SeedProver/miniCTX-v2/carleson/MeasureTheory.AESubadditiveOn.zero.lean"
-        ],
-        "number-theory": [
-          "SeedProver/miniCTX-v2/FLT/AddSubgroup.index_smul.lean",
-          "SeedProver/miniCTX-v2/FLT/Complex.volume_complex_smul.lean",
-          "SeedProver/miniCTX-v2/FLT/DenseRange.piMap.lean",
-          "SeedProver/miniCTX-v2/FLT/IsDedekindDomain.HeightOneSpectrum.adicCompletionComapSemialgHom_coe.lean",
-          "SeedProver/miniCTX-v2/FLT/IsDedekindDomain.HeightOneSpectrum.tensorAdicCompletionComapAlgHom_tmul_apply.lean",
-          "SeedProver/miniCTX-v2/FLT/LinearMap.det_mul.lean"
-        ]
-      },
-      "has_diffo_config": false,
-      "integrity_status": "clean",
-      "integrity_flags": [
-        "contains_sorry"
-      ]
     },
     {
       "full_name": "mortarsanjaya/IMOSLLean4",
@@ -44630,26 +44630,26 @@
       "has_lakefile": false,
       "has_formalization_yaml": false,
       "upstream_size_kb": 28489,
-      "total_repo_files": 1107,
+      "total_repo_files": 1106,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 135,
+      "sync_status": "cloned_fresh",
+      "formal_files": 136,
       "shard_files": [
         "index/repos/stubbi__qed.jsonl.gz"
       ],
-      "index_gz_bytes": 2202,
+      "index_gz_bytes": 2221,
       "domain_counts": {
-        "tactics-meta-infrastructure": 135
+        "tactics-meta-infrastructure": 136
       },
       "method_counts": {
         "namespace": 33,
-        "repo_prior": 102
+        "repo_prior": 103
       },
       "top_subareas": [
         {
           "domain": "tactics-meta-infrastructure",
           "subarea": "crates",
-          "count": 96
+          "count": 97
         },
         {
           "domain": "tactics-meta-infrastructure",
@@ -46583,8 +46583,8 @@
       "upstream_size_kb": 317419,
       "total_repo_files": 175192,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 174793,
+      "sync_status": "cloned_fresh",
+      "formal_files": 175187,
       "shard_files": [
         "index/repos/CocoSgt__riemann-hypothesis-lean__part01.jsonl.gz",
         "index/repos/CocoSgt__riemann-hypothesis-lean__part02.jsonl.gz",
@@ -46592,14 +46592,15 @@
         "index/repos/CocoSgt__riemann-hypothesis-lean__part04.jsonl.gz",
         "index/repos/CocoSgt__riemann-hypothesis-lean__part05.jsonl.gz",
         "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
-        "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz"
+        "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
+        "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
       ],
-      "index_gz_bytes": 2610659,
+      "index_gz_bytes": 2616570,
       "domain_counts": {
-        "algebra": 7224,
-        "algebraic-geometry": 104303,
-        "analysis": 6000,
-        "category-theory": 213,
+        "algebra": 7232,
+        "algebraic-geometry": 83360,
+        "analysis": 6004,
+        "category-theory": 215,
         "combinatorics": 9984,
         "computer-science-verification": 124,
         "geometry-topology": 4512,
@@ -46607,28 +46608,28 @@
         "information-game-theory": 46,
         "linear-representation": 4540,
         "measure-dynamics": 492,
-        "number-theory": 30425,
+        "number-theory": 51738,
         "optimization-numerical": 1792,
         "probability-statistics": 393,
         "quantum-computation-info": 1562,
         "tensors-ml-gpu": 1581,
-        "theoretical-physics-quantum-gravity": 1601
+        "theoretical-physics-quantum-gravity": 1611
       },
       "method_counts": {
-        "keyword": 153603,
+        "keyword": 153981,
         "namespace": 26,
-        "repo_prior": 21164
+        "repo_prior": 21180
       },
       "top_subareas": [
         {
           "domain": "algebraic-geometry",
           "subarea": "Development",
-          "count": 94024
+          "count": 83156
         },
         {
           "domain": "number-theory",
           "subarea": "Development",
-          "count": 24523
+          "count": 35757
         },
         {
           "domain": "combinatorics",
@@ -46636,14 +46637,14 @@
           "count": 7889
         },
         {
-          "domain": "algebraic-geometry",
+          "domain": "number-theory",
           "subarea": "Formalism",
-          "count": 5799
+          "count": 6752
         },
         {
-          "domain": "algebraic-geometry",
+          "domain": "number-theory",
           "subarea": "GroundTheory",
-          "count": 3768
+          "count": 4630
         },
         {
           "domain": "number-theory",
@@ -46653,7 +46654,7 @@
         {
           "domain": "algebra",
           "subarea": "Formalism",
-          "count": 3440
+          "count": 3442
         },
         {
           "domain": "linear-representation",
@@ -46663,12 +46664,12 @@
         {
           "domain": "algebra",
           "subarea": "Development",
-          "count": 2754
+          "count": 2760
         },
         {
           "domain": "analysis",
           "subarea": "Development",
-          "count": 2623
+          "count": 2627
         },
         {
           "domain": "geometry-topology",
@@ -46711,19 +46712,9 @@
           "count": 1049
         },
         {
-          "domain": "number-theory",
-          "subarea": "GroundTheory",
-          "count": 1007
-        },
-        {
           "domain": "theoretical-physics-quantum-gravity",
           "subarea": "Development",
-          "count": 989
-        },
-        {
-          "domain": "number-theory",
-          "subarea": "Formalism",
-          "count": 977
+          "count": 999
         },
         {
           "domain": "quantum-computation-info",
@@ -46744,6 +46735,16 @@
           "domain": "theoretical-physics-quantum-gravity",
           "subarea": "Formalism",
           "count": 520
+        },
+        {
+          "domain": "geometry-topology",
+          "subarea": "GroundTheory",
+          "count": 495
+        },
+        {
+          "domain": "tensors-ml-gpu",
+          "subarea": "Formalism",
+          "count": 486
         }
       ],
       "paper_count": 0,
@@ -61257,12 +61258,12 @@
       "upstream_size_kb": 48725,
       "total_repo_files": 2756,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 2417,
+      "sync_status": "cloned_fresh",
+      "formal_files": 2418,
       "shard_files": [
         "index/repos/zinan-huang__Ripple.jsonl.gz"
       ],
-      "index_gz_bytes": 30010,
+      "index_gz_bytes": 30032,
       "domain_counts": {
         "algebra": 15,
         "analysis": 12,
@@ -61272,7 +61273,7 @@
         "geometry-topology": 4,
         "hardware-circuits-zk": 6,
         "information-game-theory": 8,
-        "linear-representation": 21,
+        "linear-representation": 22,
         "measure-dynamics": 1,
         "number-theory": 61,
         "optimization-numerical": 2,
@@ -61281,7 +61282,7 @@
         "theoretical-physics-quantum-gravity": 1
       },
       "method_counts": {
-        "keyword": 1367,
+        "keyword": 1368,
         "namespace": 29,
         "repo_prior": 1021
       },
@@ -61314,7 +61315,7 @@
         {
           "domain": "linear-representation",
           "subarea": "Ripple",
-          "count": 21
+          "count": 22
         },
         {
           "domain": "computer-science-verification",
@@ -77090,31 +77091,31 @@
       "upstream_size_kb": 1764,
       "total_repo_files": 700,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
+      "sync_status": "cloned_fresh",
       "palomar_verified": true,
       "palomar_trust": "high",
       "palomar_entries_count": 2,
       "palomar_latest_id": "PALOMAR-2026-12-08-000006",
       "palomar_url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000006&version=1",
-      "formal_files": 681,
+      "formal_files": 682,
       "shard_files": [
         "index/repos/lpkralv__phase-cone.jsonl.gz"
       ],
-      "index_gz_bytes": 9186,
+      "index_gz_bytes": 9212,
       "domain_counts": {
         "analysis": 1,
-        "number-theory": 671,
+        "number-theory": 672,
         "tensors-ml-gpu": 9
       },
       "method_counts": {
-        "keyword": 678,
+        "keyword": 679,
         "repo_prior": 3
       },
       "top_subareas": [
         {
           "domain": "number-theory",
           "subarea": "GoldbachBoundaries",
-          "count": 667
+          "count": 668
         },
         {
           "domain": "tensors-ml-gpu",
@@ -84298,6 +84299,275 @@
       "integrity_status": "clean"
     },
     {
+      "full_name": "AItoBit/mathematics",
+      "html_url": "https://github.com/AItoBit/mathematics",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
+      "auto_discovered": true,
+      "default_branch": "main",
+      "head_sha": "18864285e68a6fa27bd9a294659cf79518f14324",
+      "pushed_at": "2026-12-12T08:26:59Z",
+      "stars": 21,
+      "open_issues": 0,
+      "license": "Apache-2.0",
+      "description": "mathematics degree in lean4",
+      "lean_toolchain": null,
+      "has_lean_toolchain": false,
+      "has_lakefile": false,
+      "has_formalization_yaml": false,
+      "has_diffo_config": false,
+      "upstream_size_kb": 27594,
+      "total_repo_files": 837,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 434,
+      "shard_files": [
+        "index/repos/AItoBit__mathematics.jsonl.gz"
+      ],
+      "index_gz_bytes": 9663,
+      "domain_counts": {
+        "algebra": 97,
+        "analysis": 29,
+        "geometry-topology": 36,
+        "information-game-theory": 6,
+        "linear-representation": 15,
+        "logic-foundations": 1,
+        "measure-dynamics": 5,
+        "number-theory": 10,
+        "optimization-numerical": 15,
+        "probability-statistics": 47,
+        "tactics-meta-infrastructure": 172,
+        "theoretical-physics-quantum-gravity": 1
+      },
+      "method_counts": {
+        "keyword": 237,
+        "namespace": 25,
+        "repo_prior": 172
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "1st year",
+          "count": 115
+        },
+        {
+          "domain": "algebra",
+          "subarea": "1st year",
+          "count": 74
+        },
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "3rd year",
+          "count": 41
+        },
+        {
+          "domain": "algebra",
+          "subarea": "2nd year",
+          "count": 22
+        },
+        {
+          "domain": "optimization-numerical",
+          "subarea": "3rd year",
+          "count": 15
+        },
+        {
+          "domain": "probability-statistics",
+          "subarea": "3rd year",
+          "count": 14
+        },
+        {
+          "domain": "geometry-topology",
+          "subarea": "4th year",
+          "count": 14
+        },
+        {
+          "domain": "linear-representation",
+          "subarea": "1st year",
+          "count": 13
+        },
+        {
+          "domain": "analysis",
+          "subarea": "4th year",
+          "count": 13
+        },
+        {
+          "domain": "geometry-topology",
+          "subarea": "1st year",
+          "count": 12
+        },
+        {
+          "domain": "probability-statistics",
+          "subarea": "2nd year",
+          "count": 12
+        },
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "4th year",
+          "count": 12
+        },
+        {
+          "domain": "probability-statistics",
+          "subarea": "4th year",
+          "count": 11
+        },
+        {
+          "domain": "probability-statistics",
+          "subarea": "1st year",
+          "count": 10
+        },
+        {
+          "domain": "analysis",
+          "subarea": "3rd year",
+          "count": 10
+        },
+        {
+          "domain": "geometry-topology",
+          "subarea": "2nd year",
+          "count": 7
+        },
+        {
+          "domain": "information-game-theory",
+          "subarea": "1st year",
+          "count": 5
+        },
+        {
+          "domain": "analysis",
+          "subarea": "2nd year",
+          "count": 5
+        },
+        {
+          "domain": "measure-dynamics",
+          "subarea": "4th year",
+          "count": 5
+        },
+        {
+          "domain": "number-theory",
+          "subarea": "1st year",
+          "count": 4
+        },
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "2nd year",
+          "count": 4
+        },
+        {
+          "domain": "number-theory",
+          "subarea": "2nd year",
+          "count": 4
+        },
+        {
+          "domain": "geometry-topology",
+          "subarea": "3rd year",
+          "count": 3
+        },
+        {
+          "domain": "linear-representation",
+          "subarea": "2nd year",
+          "count": 2
+        },
+        {
+          "domain": "analysis",
+          "subarea": "1st year",
+          "count": 1
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "algebra": [
+          "1st year/Calculus Vol2 Tom Apostol/08_Differential_Calculus_of_Scalar_and_Vector_Fields/ApostolChapter08ScalarFields.lean",
+          "1st year/Calculus Vol2 Tom Apostol/08_Differential_Calculus_of_Scalar_and_Vector_Fields/ApostolChapter08VectorFields.lean",
+          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Construction Problems and Field Extensions/HartshorneSection28.lean",
+          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Construction Problems and Field Extensions/HartshorneSection29.lean",
+          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Construction Problems and Field Extensions/HartshorneSection30.lean",
+          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Construction Problems and Field Extensions/HartshorneSection31.lean"
+        ],
+        "analysis": [
+          "1st year/Calculus Vol2 Tom Apostol/05_Eigenvalues_of_Operators_Acting_on_Euclidean_Spaces/ApostolChapter05Spectral.lean",
+          "2nd year/Analysis on Manifolds Munkres/7. Stokes' Theorem/MunkresChapter07.lean",
+          "2nd year/Complex Analysis Shakarchi   /02. Cauchy’s Theorem and Its Applications/SteinShakarchiChapter02.lean",
+          "2nd year/Complex Analysis Shakarchi   /03. Meromorphic Functions and the Logarithm/SteinShakarchiChapter03.lean",
+          "2nd year/Complex Analysis Shakarchi   /04. The Fourier Transform/SteinShakarchiChapter04.lean",
+          "2nd year/Complex Analysis Shakarchi   /10. Applications of Theta Functions/AnalyticTripleProduct.lean"
+        ],
+        "geometry-topology": [
+          "1st year/Calculus Vol2 Tom Apostol/01_Linear_Spaces/ApostolChapter01EuclideanSpaces.lean",
+          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Non-Euclidean Geometry/HartshorneSection33.lean",
+          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Non-Euclidean Geometry/HartshorneSection34.lean",
+          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Non-Euclidean Geometry/HartshorneSection35.lean",
+          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Non-Euclidean Geometry/HartshorneSection36.lean",
+          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Non-Euclidean Geometry/HartshorneSection37.lean"
+        ],
+        "information-game-theory": [
+          "1st year/Linear Algebra Strang/08_Linear_Programming_and_Game_Theory/StrangSection08_01.lean",
+          "1st year/Linear Algebra Strang/08_Linear_Programming_and_Game_Theory/StrangSection08_02.lean",
+          "1st year/Linear Algebra Strang/08_Linear_Programming_and_Game_Theory/StrangSection08_03.lean",
+          "1st year/Linear Algebra Strang/08_Linear_Programming_and_Game_Theory/StrangSection08_04.lean",
+          "1st year/Linear Algebra Strang/08_Linear_Programming_and_Game_Theory/StrangSection08_05.lean",
+          "3rd year/Introduction to Operations Research/14. Game Theory/HillierChapter14.lean"
+        ],
+        "linear-representation": [
+          "1st year/Calculus Vol2 Tom Apostol/02_Linear_Transformations_and_Matrices/ApostolChapter02LinearTransformations.lean",
+          "1st year/Calculus Vol2 Tom Apostol/02_Linear_Transformations_and_Matrices/ApostolChapter02Matrices.lean",
+          "1st year/Calculus Vol2 Tom Apostol/04_Eigenvalues_and_Eigenvectors/ApostolChapter04Matrices.lean",
+          "1st year/Calculus Vol2 Tom Apostol/07_Systems_of_Differential_Equations/ApostolChapter07MatrixExponential.lean",
+          "1st year/Linear Algebra Strang/06_Positive_Definite_Matrices/StrangSection06_01.lean",
+          "1st year/Linear Algebra Strang/06_Positive_Definite_Matrices/StrangSection06_02.lean"
+        ],
+        "logic-foundations": [
+          "3rd year/Topology Munkres/01. Set Theory and Logic/MunkresTopologyChapter01.lean"
+        ],
+        "measure-dynamics": [
+          "4th year/Measure, Integration & Real Analysis Axler/02. Measures/Measures.lean",
+          "4th year/Measure, Integration & Real Analysis Axler/03. Integration/Integration.lean",
+          "4th year/Measure, Integration & Real Analysis Axler/04. Differentiation/Differentiation.lean",
+          "4th year/Measure, Integration & Real Analysis Axler/05. Product Measures/ProductMeasures.lean",
+          "4th year/Measure, Integration & Real Analysis Axler/09. Real and Complex Measures/RealAndComplexMeasures.lean"
+        ],
+        "number-theory": [
+          "1st year/Calculus Vol2 Tom Apostol/05_Eigenvalues_of_Operators_Acting_on_Euclidean_Spaces/ApostolChapter05QuadraticForms.lean",
+          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Segment Arithmetic/HartshorneSection19.lean",
+          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Segment Arithmetic/HartshorneSection20.lean",
+          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Segment Arithmetic/HartshorneSection21.lean",
+          "2nd year/Complex Analysis Shakarchi   /06. The Gamma and Zeta Functions/SteinShakarchiChapter06.lean",
+          "2nd year/Complex Analysis Shakarchi   /07. The Zeta Function and Prime Number Theorem/SteinShakarchiChapter07.lean"
+        ],
+        "optimization-numerical": [
+          "3rd year/Introduction to Operations Research/04. Solving Linear Programming Problems The Simplex Method/HillierChapter04.lean",
+          "3rd year/Introduction to Operations Research/05. The Theory of the Simplex Method/HillierChapter05.lean",
+          "3rd year/Introduction to Operations Research/09. Network Optimization Models/HillierChapter09.lean",
+          "3rd year/Numerical Analysis/01. Mathematical Preliminaries/BurdenFairesChapter01.lean",
+          "3rd year/Numerical Analysis/02. Solutions of Equations of One Variable/BurdenFairesChapter02.lean",
+          "3rd year/Numerical Analysis/03. Interpolation and Polynomial Approximation/BurdenFairesChapter03.lean"
+        ],
+        "probability-statistics": [
+          "1st year/Calculus Vol2 Tom Apostol/13_Set_Functions_and_Elementary_Probability/ApostolChapter13ElementaryProbability.lean",
+          "1st year/Linear Algebra Strang/01_Matrices_and_Gaussian_Elimination/StrangChapter01.lean",
+          "1st year/Linear Algebra Strang/01_Matrices_and_Gaussian_Elimination/StrangChapter01Review.lean",
+          "1st year/Linear Algebra Strang/01_Matrices_and_Gaussian_Elimination/StrangSection01_01.lean",
+          "1st year/Linear Algebra Strang/01_Matrices_and_Gaussian_Elimination/StrangSection01_02.lean",
+          "1st year/Linear Algebra Strang/01_Matrices_and_Gaussian_Elimination/StrangSection01_03.lean"
+        ],
+        "tactics-meta-infrastructure": [
+          "1st year/Calculus Vol2 Tom Apostol/01_Linear_Spaces/ApostolChapter01LinearSpaces.lean",
+          "1st year/Calculus Vol2 Tom Apostol/03_Determinants/ApostolChapter03Determinants.lean",
+          "1st year/Calculus Vol2 Tom Apostol/04_Eigenvalues_and_Eigenvectors/ApostolChapter04Eigenvalues.lean",
+          "1st year/Calculus Vol2 Tom Apostol/06_Linear_Differential_Equations/ApostolChapter06ConstantCoefficients.lean",
+          "1st year/Calculus Vol2 Tom Apostol/06_Linear_Differential_Equations/ApostolChapter06LinearTheory.lean",
+          "1st year/Calculus Vol2 Tom Apostol/07_Systems_of_Differential_Equations/ApostolChapter07Systems.lean"
+        ],
+        "theoretical-physics-quantum-gravity": [
+          "4th year/Introduction to Smooth Manifolds/18. The de Rham Theorem/TheDeRhamTheorem.lean"
+        ]
+      },
+      "integrity_status": "clean"
+    },
+    {
       "full_name": "AxiomMath/Mordell",
       "html_url": "https://github.com/AxiomMath/Mordell",
       "tier": "community-discovered",
@@ -84577,275 +84847,6 @@
         ]
       },
       "has_diffo_config": false,
-      "integrity_status": "clean"
-    },
-    {
-      "full_name": "AItoBit/mathematics",
-      "html_url": "https://github.com/AItoBit/mathematics",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "default_domain": "tactics-meta-infrastructure",
-      "primary_domain": "tactics-meta-infrastructure",
-      "paper_style": null,
-      "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
-      "auto_discovered": true,
-      "default_branch": "main",
-      "head_sha": "18864285e68a6fa27bd9a294659cf79518f14324",
-      "pushed_at": "2026-12-12T08:26:59Z",
-      "stars": 21,
-      "open_issues": 0,
-      "license": "Apache-2.0",
-      "description": "mathematics degree in lean4",
-      "lean_toolchain": null,
-      "has_lean_toolchain": false,
-      "has_lakefile": false,
-      "has_formalization_yaml": false,
-      "has_diffo_config": false,
-      "upstream_size_kb": 27594,
-      "total_repo_files": 837,
-      "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 429,
-      "shard_files": [
-        "index/repos/AItoBit__mathematics.jsonl.gz"
-      ],
-      "index_gz_bytes": 9498,
-      "domain_counts": {
-        "algebra": 97,
-        "analysis": 27,
-        "geometry-topology": 35,
-        "information-game-theory": 6,
-        "linear-representation": 15,
-        "logic-foundations": 1,
-        "measure-dynamics": 5,
-        "number-theory": 9,
-        "optimization-numerical": 15,
-        "probability-statistics": 47,
-        "tactics-meta-infrastructure": 171,
-        "theoretical-physics-quantum-gravity": 1
-      },
-      "method_counts": {
-        "keyword": 234,
-        "namespace": 24,
-        "repo_prior": 171
-      },
-      "top_subareas": [
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "1st year",
-          "count": 115
-        },
-        {
-          "domain": "algebra",
-          "subarea": "1st year",
-          "count": 74
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "3rd year",
-          "count": 40
-        },
-        {
-          "domain": "algebra",
-          "subarea": "2nd year",
-          "count": 22
-        },
-        {
-          "domain": "optimization-numerical",
-          "subarea": "3rd year",
-          "count": 15
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "3rd year",
-          "count": 14
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "1st year",
-          "count": 13
-        },
-        {
-          "domain": "geometry-topology",
-          "subarea": "4th year",
-          "count": 13
-        },
-        {
-          "domain": "geometry-topology",
-          "subarea": "1st year",
-          "count": 12
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "2nd year",
-          "count": 12
-        },
-        {
-          "domain": "analysis",
-          "subarea": "4th year",
-          "count": 12
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "4th year",
-          "count": 12
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "4th year",
-          "count": 11
-        },
-        {
-          "domain": "probability-statistics",
-          "subarea": "1st year",
-          "count": 10
-        },
-        {
-          "domain": "analysis",
-          "subarea": "3rd year",
-          "count": 10
-        },
-        {
-          "domain": "geometry-topology",
-          "subarea": "2nd year",
-          "count": 7
-        },
-        {
-          "domain": "information-game-theory",
-          "subarea": "1st year",
-          "count": 5
-        },
-        {
-          "domain": "measure-dynamics",
-          "subarea": "4th year",
-          "count": 5
-        },
-        {
-          "domain": "number-theory",
-          "subarea": "1st year",
-          "count": 4
-        },
-        {
-          "domain": "analysis",
-          "subarea": "2nd year",
-          "count": 4
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "2nd year",
-          "count": 4
-        },
-        {
-          "domain": "number-theory",
-          "subarea": "2nd year",
-          "count": 4
-        },
-        {
-          "domain": "geometry-topology",
-          "subarea": "3rd year",
-          "count": 3
-        },
-        {
-          "domain": "linear-representation",
-          "subarea": "2nd year",
-          "count": 2
-        },
-        {
-          "domain": "analysis",
-          "subarea": "1st year",
-          "count": 1
-        }
-      ],
-      "paper_count": 0,
-      "sample_paths_by_domain": {
-        "algebra": [
-          "1st year/Calculus Vol2 Tom Apostol/08_Differential_Calculus_of_Scalar_and_Vector_Fields/ApostolChapter08ScalarFields.lean",
-          "1st year/Calculus Vol2 Tom Apostol/08_Differential_Calculus_of_Scalar_and_Vector_Fields/ApostolChapter08VectorFields.lean",
-          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Construction Problems and Field Extensions/HartshorneSection28.lean",
-          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Construction Problems and Field Extensions/HartshorneSection29.lean",
-          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Construction Problems and Field Extensions/HartshorneSection30.lean",
-          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Construction Problems and Field Extensions/HartshorneSection31.lean"
-        ],
-        "analysis": [
-          "1st year/Calculus Vol2 Tom Apostol/05_Eigenvalues_of_Operators_Acting_on_Euclidean_Spaces/ApostolChapter05Spectral.lean",
-          "2nd year/Analysis on Manifolds Munkres/7. Stokes' Theorem/MunkresChapter07.lean",
-          "2nd year/Complex Analysis Shakarchi   /03. Meromorphic Functions and the Logarithm/SteinShakarchiChapter03.lean",
-          "2nd year/Complex Analysis Shakarchi   /04. The Fourier Transform/SteinShakarchiChapter04.lean",
-          "2nd year/Complex Analysis Shakarchi   /10. Applications of Theta Functions/AnalyticTripleProduct.lean",
-          "3rd year/Elementary Differential Equations and Boundary Value Problems/06. The Laplace Transform/BoyceChapter06.lean"
-        ],
-        "geometry-topology": [
-          "1st year/Calculus Vol2 Tom Apostol/01_Linear_Spaces/ApostolChapter01EuclideanSpaces.lean",
-          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Non-Euclidean Geometry/HartshorneSection33.lean",
-          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Non-Euclidean Geometry/HartshorneSection34.lean",
-          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Non-Euclidean Geometry/HartshorneSection35.lean",
-          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Non-Euclidean Geometry/HartshorneSection36.lean",
-          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Non-Euclidean Geometry/HartshorneSection37.lean"
-        ],
-        "information-game-theory": [
-          "1st year/Linear Algebra Strang/08_Linear_Programming_and_Game_Theory/StrangSection08_01.lean",
-          "1st year/Linear Algebra Strang/08_Linear_Programming_and_Game_Theory/StrangSection08_02.lean",
-          "1st year/Linear Algebra Strang/08_Linear_Programming_and_Game_Theory/StrangSection08_03.lean",
-          "1st year/Linear Algebra Strang/08_Linear_Programming_and_Game_Theory/StrangSection08_04.lean",
-          "1st year/Linear Algebra Strang/08_Linear_Programming_and_Game_Theory/StrangSection08_05.lean",
-          "3rd year/Introduction to Operations Research/14. Game Theory/HillierChapter14.lean"
-        ],
-        "linear-representation": [
-          "1st year/Calculus Vol2 Tom Apostol/02_Linear_Transformations_and_Matrices/ApostolChapter02LinearTransformations.lean",
-          "1st year/Calculus Vol2 Tom Apostol/02_Linear_Transformations_and_Matrices/ApostolChapter02Matrices.lean",
-          "1st year/Calculus Vol2 Tom Apostol/04_Eigenvalues_and_Eigenvectors/ApostolChapter04Matrices.lean",
-          "1st year/Calculus Vol2 Tom Apostol/07_Systems_of_Differential_Equations/ApostolChapter07MatrixExponential.lean",
-          "1st year/Linear Algebra Strang/06_Positive_Definite_Matrices/StrangSection06_01.lean",
-          "1st year/Linear Algebra Strang/06_Positive_Definite_Matrices/StrangSection06_02.lean"
-        ],
-        "logic-foundations": [
-          "3rd year/Topology Munkres/01. Set Theory and Logic/MunkresTopologyChapter01.lean"
-        ],
-        "measure-dynamics": [
-          "4th year/Measure, Integration & Real Analysis Axler/02. Measures/Measures.lean",
-          "4th year/Measure, Integration & Real Analysis Axler/03. Integration/Integration.lean",
-          "4th year/Measure, Integration & Real Analysis Axler/04. Differentiation/Differentiation.lean",
-          "4th year/Measure, Integration & Real Analysis Axler/05. Product Measures/ProductMeasures.lean",
-          "4th year/Measure, Integration & Real Analysis Axler/09. Real and Complex Measures/RealAndComplexMeasures.lean"
-        ],
-        "number-theory": [
-          "1st year/Calculus Vol2 Tom Apostol/05_Eigenvalues_of_Operators_Acting_on_Euclidean_Spaces/ApostolChapter05QuadraticForms.lean",
-          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Segment Arithmetic/HartshorneSection19.lean",
-          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Segment Arithmetic/HartshorneSection20.lean",
-          "1st year/Geometry: Euclid and Beyond   Robin Hartshorne/Segment Arithmetic/HartshorneSection21.lean",
-          "2nd year/Complex Analysis Shakarchi   /06. The Gamma and Zeta Functions/SteinShakarchiChapter06.lean",
-          "2nd year/Complex Analysis Shakarchi   /07. The Zeta Function and Prime Number Theorem/SteinShakarchiChapter07.lean"
-        ],
-        "optimization-numerical": [
-          "3rd year/Introduction to Operations Research/04. Solving Linear Programming Problems The Simplex Method/HillierChapter04.lean",
-          "3rd year/Introduction to Operations Research/05. The Theory of the Simplex Method/HillierChapter05.lean",
-          "3rd year/Introduction to Operations Research/09. Network Optimization Models/HillierChapter09.lean",
-          "3rd year/Numerical Analysis/01. Mathematical Preliminaries/BurdenFairesChapter01.lean",
-          "3rd year/Numerical Analysis/02. Solutions of Equations of One Variable/BurdenFairesChapter02.lean",
-          "3rd year/Numerical Analysis/03. Interpolation and Polynomial Approximation/BurdenFairesChapter03.lean"
-        ],
-        "probability-statistics": [
-          "1st year/Calculus Vol2 Tom Apostol/13_Set_Functions_and_Elementary_Probability/ApostolChapter13ElementaryProbability.lean",
-          "1st year/Linear Algebra Strang/01_Matrices_and_Gaussian_Elimination/StrangChapter01.lean",
-          "1st year/Linear Algebra Strang/01_Matrices_and_Gaussian_Elimination/StrangChapter01Review.lean",
-          "1st year/Linear Algebra Strang/01_Matrices_and_Gaussian_Elimination/StrangSection01_01.lean",
-          "1st year/Linear Algebra Strang/01_Matrices_and_Gaussian_Elimination/StrangSection01_02.lean",
-          "1st year/Linear Algebra Strang/01_Matrices_and_Gaussian_Elimination/StrangSection01_03.lean"
-        ],
-        "tactics-meta-infrastructure": [
-          "1st year/Calculus Vol2 Tom Apostol/01_Linear_Spaces/ApostolChapter01LinearSpaces.lean",
-          "1st year/Calculus Vol2 Tom Apostol/03_Determinants/ApostolChapter03Determinants.lean",
-          "1st year/Calculus Vol2 Tom Apostol/04_Eigenvalues_and_Eigenvectors/ApostolChapter04Eigenvalues.lean",
-          "1st year/Calculus Vol2 Tom Apostol/06_Linear_Differential_Equations/ApostolChapter06ConstantCoefficients.lean",
-          "1st year/Calculus Vol2 Tom Apostol/06_Linear_Differential_Equations/ApostolChapter06LinearTheory.lean",
-          "1st year/Calculus Vol2 Tom Apostol/07_Systems_of_Differential_Equations/ApostolChapter07Systems.lean"
-        ],
-        "theoretical-physics-quantum-gravity": [
-          "4th year/Introduction to Smooth Manifolds/18. The de Rham Theorem/TheDeRhamTheorem.lean"
-        ]
-      },
       "integrity_status": "clean"
     },
     {
@@ -90194,6 +90195,206 @@
       ]
     },
     {
+      "full_name": "jaalonso/Calculemus2",
+      "html_url": "https://github.com/jaalonso/Calculemus2",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "reservoir_index",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "primary_domain": "formalized-papers-general",
+      "paper_style": null,
+      "notes": "Auto-discovered Lean 4 library indexed in official Lean Reservoir.",
+      "auto_discovered": true,
+      "default_branch": "main",
+      "head_sha": "492ffa863d76c2dda4aa395d5bc565cd4b2be084",
+      "pushed_at": "2026-10-25T16:47:27Z",
+      "stars": 10,
+      "open_issues": 0,
+      "license": "GPL-3.0",
+      "description": "Proof exercises in Lean4 and Isabelle/HOL",
+      "lean_toolchain": "leanprover/lean4:v4.35.0",
+      "has_lean_toolchain": true,
+      "has_lakefile": true,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 18756,
+      "total_repo_files": 790,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 330,
+      "shard_files": [
+        "index/repos/jaalonso__Calculemus2.jsonl.gz"
+      ],
+      "index_gz_bytes": 6877,
+      "domain_counts": {
+        "algebraic-geometry": 1,
+        "formalized-papers-general": 172,
+        "number-theory": 1,
+        "theoretical-physics-quantum-gravity": 156
+      },
+      "method_counts": {
+        "keyword": 158,
+        "repo_prior": 172
+      },
+      "top_subareas": [
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "A2021",
+          "count": 24
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "A2021",
+          "count": 4
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "enunciados",
+          "count": 1
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "(a+b)(a+b)_eq_aa+2ab+bb.lean",
+          "count": 1
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "(a+b)(a-b)_eq_aa-bb.lean",
+          "count": 1
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "(a+b)(c+d)_eq_ac+ad+bc+bd.lean",
+          "count": 1
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "(cb)a_eq_b(ac).lean",
+          "count": 1
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "5²ⁿ_-_2³ⁿ_es_divisible_por_17.lean",
+          "count": 1
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "Acotacion_de_convergentes.lean",
+          "count": 1
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "Acotacion_del_producto.lean",
+          "count": 1
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "Acotacion_del_valor_absoluto.lean",
+          "count": 1
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "Acotada_si_convergente.lean",
+          "count": 1
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "Asimetria_de_menor.lean",
+          "count": 1
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "Asociativa_conmutativa_de_los_reales.lean",
+          "count": 1
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "Asociatividad_de_la_concatenacion_de_listas.lean",
+          "count": 1
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "Asociatividad_del_infimo.lean",
+          "count": 1
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "Asociatividad_del_minimo.lean",
+          "count": 1
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "Asociatividad_del_supremo.lean",
+          "count": 1
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "Brahmagupta-Fibonacci_identity.lean",
+          "count": 1
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "CNS_de_distintos.lean",
+          "count": 1
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "CNS_de_no_monotona.lean",
+          "count": 1
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "CN_de_monotona.lean",
+          "count": 1
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "CN_de_no_monotona.lean",
+          "count": 1
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "CN_no_acotada_superiormente.lean",
+          "count": 1
+        },
+        {
+          "domain": "theoretical-physics-quantum-gravity",
+          "subarea": "CS_de_acotada_superiormente.lean",
+          "count": 1
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "algebraic-geometry": [
+          "src/Divisor_del_mcd.lean"
+        ],
+        "formalized-papers-general": [
+          "src/(a+b)(a+b)_eq_aa+2ab+bb.lean",
+          "src/(a+b)(a-b)_eq_aa-bb.lean",
+          "src/(a+b)(c+d)_eq_ac+ad+bc+bd.lean",
+          "src/(cb)a_eq_b(ac).lean",
+          "src/5²ⁿ_-_2³ⁿ_es_divisible_por_17.lean",
+          "src/A2021/M05/Interseccion_con_su_union.lean"
+        ],
+        "number-theory": [
+          "src/Sum_of_arithmetic_progression.lean"
+        ],
+        "theoretical-physics-quantum-gravity": [
+          "enunciados/Convergencia_de_la_sucesion_1_div_n.lean",
+          "src/A2021/M05/Conmutatividad_de_la_interseccion.lean",
+          "src/A2021/M05/Diferencia_de_diferencia_de_conjuntos.lean",
+          "src/A2021/M05/Diferencia_de_diferencia_de_conjuntos_2.lean",
+          "src/A2021/M05/Diferencia_de_union_e_interseccion.lean",
+          "src/A2021/M05/Propiedad_de_monotonia_de_la_interseccion.lean"
+        ]
+      },
+      "has_diffo_config": false,
+      "integrity_status": "clean",
+      "integrity_flags": [
+        "contains_sorry"
+      ]
+    },
+    {
       "full_name": "jtraverso/poisson-matchings",
       "html_url": "https://github.com/jtraverso/poisson-matchings",
       "tier": "community-discovered",
@@ -90308,206 +90509,6 @@
       ]
     },
     {
-      "full_name": "jaalonso/Calculemus2",
-      "html_url": "https://github.com/jaalonso/Calculemus2",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "reservoir_index",
-      "proof_assistant": "lean4",
-      "default_domain": "formalized-papers-general",
-      "primary_domain": "formalized-papers-general",
-      "paper_style": null,
-      "notes": "Auto-discovered Lean 4 library indexed in official Lean Reservoir.",
-      "auto_discovered": true,
-      "default_branch": "main",
-      "head_sha": "492ffa863d76c2dda4aa395d5bc565cd4b2be084",
-      "pushed_at": "2026-10-25T16:47:27Z",
-      "stars": 10,
-      "open_issues": 0,
-      "license": "GPL-3.0",
-      "description": "Proof exercises in Lean4 and Isabelle/HOL",
-      "lean_toolchain": "leanprover/lean4:v4.35.0",
-      "has_lean_toolchain": true,
-      "has_lakefile": true,
-      "has_formalization_yaml": false,
-      "upstream_size_kb": 18756,
-      "total_repo_files": 790,
-      "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 328,
-      "shard_files": [
-        "index/repos/jaalonso__Calculemus2.jsonl.gz"
-      ],
-      "index_gz_bytes": 6774,
-      "domain_counts": {
-        "algebraic-geometry": 1,
-        "formalized-papers-general": 170,
-        "number-theory": 1,
-        "theoretical-physics-quantum-gravity": 156
-      },
-      "method_counts": {
-        "keyword": 158,
-        "repo_prior": 170
-      },
-      "top_subareas": [
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "A2021",
-          "count": 24
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "A2021",
-          "count": 4
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "enunciados",
-          "count": 1
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "(a+b)(a+b)_eq_aa+2ab+bb.lean",
-          "count": 1
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "(a+b)(a-b)_eq_aa-bb.lean",
-          "count": 1
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "(a+b)(c+d)_eq_ac+ad+bc+bd.lean",
-          "count": 1
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "(cb)a_eq_b(ac).lean",
-          "count": 1
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "Acotacion_de_convergentes.lean",
-          "count": 1
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Acotacion_del_producto.lean",
-          "count": 1
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Acotacion_del_valor_absoluto.lean",
-          "count": 1
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Acotada_si_convergente.lean",
-          "count": 1
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "Asimetria_de_menor.lean",
-          "count": 1
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "Asociativa_conmutativa_de_los_reales.lean",
-          "count": 1
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "Asociatividad_de_la_concatenacion_de_listas.lean",
-          "count": 1
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Asociatividad_del_infimo.lean",
-          "count": 1
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Asociatividad_del_minimo.lean",
-          "count": 1
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Asociatividad_del_supremo.lean",
-          "count": 1
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Brahmagupta-Fibonacci_identity.lean",
-          "count": 1
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "CNS_de_distintos.lean",
-          "count": 1
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "CNS_de_no_monotona.lean",
-          "count": 1
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "CN_de_monotona.lean",
-          "count": 1
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "CN_de_no_monotona.lean",
-          "count": 1
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "CN_no_acotada_superiormente.lean",
-          "count": 1
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "CS_de_acotada_superiormente.lean",
-          "count": 1
-        },
-        {
-          "domain": "theoretical-physics-quantum-gravity",
-          "subarea": "CS_de_divisibilidad_del_producto.lean",
-          "count": 1
-        }
-      ],
-      "paper_count": 0,
-      "sample_paths_by_domain": {
-        "algebraic-geometry": [
-          "src/Divisor_del_mcd.lean"
-        ],
-        "formalized-papers-general": [
-          "src/(a+b)(a+b)_eq_aa+2ab+bb.lean",
-          "src/(a+b)(a-b)_eq_aa-bb.lean",
-          "src/(a+b)(c+d)_eq_ac+ad+bc+bd.lean",
-          "src/(cb)a_eq_b(ac).lean",
-          "src/A2021/M05/Interseccion_con_su_union.lean",
-          "src/A2021/M05/Union_con_su_diferencia.lean"
-        ],
-        "number-theory": [
-          "src/Sum_of_arithmetic_progression.lean"
-        ],
-        "theoretical-physics-quantum-gravity": [
-          "enunciados/Convergencia_de_la_sucesion_1_div_n.lean",
-          "src/A2021/M05/Conmutatividad_de_la_interseccion.lean",
-          "src/A2021/M05/Diferencia_de_diferencia_de_conjuntos.lean",
-          "src/A2021/M05/Diferencia_de_diferencia_de_conjuntos_2.lean",
-          "src/A2021/M05/Diferencia_de_union_e_interseccion.lean",
-          "src/A2021/M05/Propiedad_de_monotonia_de_la_interseccion.lean"
-        ]
-      },
-      "has_diffo_config": false,
-      "integrity_status": "clean",
-      "integrity_flags": [
-        "contains_sorry"
-      ]
-    },
-    {
       "full_name": "FormalizedFormalLogic/Foundation",
       "html_url": "https://github.com/FormalizedFormalLogic/Foundation",
       "tier": "community-discovered",
@@ -90532,26 +90533,26 @@
       "has_formalization_yaml": false,
       "has_diffo_config": false,
       "upstream_size_kb": 11764,
-      "total_repo_files": 371,
+      "total_repo_files": 370,
       "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 327,
+      "sync_status": "cloned_fresh",
+      "formal_files": 328,
       "shard_files": [
         "index/repos/FormalizedFormalLogic__Foundation.jsonl.gz"
       ],
-      "index_gz_bytes": 4353,
+      "index_gz_bytes": 4368,
       "domain_counts": {
         "algebra": 5,
         "analysis": 3,
         "combinatorics": 1,
         "computer-science-verification": 2,
         "linear-representation": 3,
-        "logic-foundations": 208,
+        "logic-foundations": 209,
         "number-theory": 96,
         "tactics-meta-infrastructure": 9
       },
       "method_counts": {
-        "keyword": 196,
+        "keyword": 197,
         "namespace": 52,
         "repo_prior": 79
       },
@@ -90559,7 +90560,7 @@
         {
           "domain": "logic-foundations",
           "subarea": "Foundation",
-          "count": 203
+          "count": 204
         },
         {
           "domain": "number-theory",
@@ -100890,6 +100891,71 @@
       "integrity_status": "clean"
     },
     {
+      "full_name": "marcusrossel/lean-egg",
+      "html_url": "https://github.com/marcusrossel/lean-egg",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "reservoir_index",
+      "proof_assistant": "lean4",
+      "default_domain": "tactics-meta-infrastructure",
+      "primary_domain": "tactics-meta-infrastructure",
+      "paper_style": null,
+      "notes": "Auto-discovered Lean 4 library indexed in official Lean Reservoir.",
+      "auto_discovered": true,
+      "default_branch": "main",
+      "head_sha": "2605a63b6a78407114c692f5dc626531ff62df55",
+      "pushed_at": "2026-10-20T11:37:31Z",
+      "stars": 89,
+      "open_issues": 0,
+      "license": "Apache-2.0",
+      "description": "A deprecated equality saturation tactic for Lean based on egg.",
+      "lean_toolchain": "leanprover/lean4:v4.30.0-rc2",
+      "has_lean_toolchain": true,
+      "has_lakefile": true,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 5085,
+      "total_repo_files": 255,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 200,
+      "shard_files": [
+        "index/repos/marcusrossel__lean-egg.jsonl.gz"
+      ],
+      "index_gz_bytes": 2483,
+      "domain_counts": {
+        "tactics-meta-infrastructure": 200
+      },
+      "method_counts": {
+        "namespace": 199,
+        "repo_prior": 1
+      },
+      "top_subareas": [
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "Lean",
+          "count": 199
+        },
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "Root",
+          "count": 1
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "tactics-meta-infrastructure": [
+          "Lean/Egg.lean",
+          "Lean/Egg/Benchmarks/Crash 4.lean",
+          "Lean/Egg/Benchmarks/Explosion Failure.lean",
+          "Lean/Egg/Benchmarks/Freshman Calc.lean",
+          "Lean/Egg/Benchmarks/Freshman Pow.lean",
+          "Lean/Egg/Benchmarks/Freshman Tags.lean"
+        ]
+      },
+      "has_diffo_config": false,
+      "integrity_status": "clean"
+    },
+    {
       "full_name": "AnandGokhale/ControlLib",
       "html_url": "https://github.com/AnandGokhale/ControlLib",
       "tier": "community-discovered",
@@ -101365,71 +101431,6 @@
       "integrity_flags": [
         "contains_sorry"
       ]
-    },
-    {
-      "full_name": "marcusrossel/lean-egg",
-      "html_url": "https://github.com/marcusrossel/lean-egg",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "reservoir_index",
-      "proof_assistant": "lean4",
-      "default_domain": "tactics-meta-infrastructure",
-      "primary_domain": "tactics-meta-infrastructure",
-      "paper_style": null,
-      "notes": "Auto-discovered Lean 4 library indexed in official Lean Reservoir.",
-      "auto_discovered": true,
-      "default_branch": "main",
-      "head_sha": "2605a63b6a78407114c692f5dc626531ff62df55",
-      "pushed_at": "2026-10-20T11:37:31Z",
-      "stars": 89,
-      "open_issues": 0,
-      "license": "Apache-2.0",
-      "description": "A deprecated equality saturation tactic for Lean based on egg.",
-      "lean_toolchain": "leanprover/lean4:v4.30.0-rc2",
-      "has_lean_toolchain": true,
-      "has_lakefile": true,
-      "has_formalization_yaml": false,
-      "upstream_size_kb": 5085,
-      "total_repo_files": 255,
-      "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 195,
-      "shard_files": [
-        "index/repos/marcusrossel__lean-egg.jsonl.gz"
-      ],
-      "index_gz_bytes": 2396,
-      "domain_counts": {
-        "tactics-meta-infrastructure": 195
-      },
-      "method_counts": {
-        "namespace": 194,
-        "repo_prior": 1
-      },
-      "top_subareas": [
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "Lean",
-          "count": 194
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "Root",
-          "count": 1
-        }
-      ],
-      "paper_count": 0,
-      "sample_paths_by_domain": {
-        "tactics-meta-infrastructure": [
-          "Lean/Egg.lean",
-          "Lean/Egg/Benchmarks/Crash 4.lean",
-          "Lean/Egg/Benchmarks/Explosion Failure.lean",
-          "Lean/Egg/Benchmarks/Freshman Calc.lean",
-          "Lean/Egg/Benchmarks/Freshman Pow.lean",
-          "Lean/Egg/Benchmarks/Freshman Tags.lean"
-        ]
-      },
-      "has_diffo_config": false,
-      "integrity_status": "clean"
     },
     {
       "full_name": "DominikPeters/HardnessReductionsLean",
@@ -117881,6 +117882,117 @@
       "integrity_status": "clean"
     },
     {
+      "full_name": "mtoohey31/tabular-types",
+      "html_url": "https://github.com/mtoohey31/tabular-types",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "reservoir_index",
+      "proof_assistant": "lean4",
+      "default_domain": "formalized-papers-general",
+      "primary_domain": "formalized-papers-general",
+      "paper_style": null,
+      "notes": "Auto-discovered Lean 4 library indexed in official Lean Reservoir.",
+      "auto_discovered": true,
+      "default_branch": "main",
+      "head_sha": "9e69b2ec0b62531eb1a11d789c0e5222228cec59",
+      "pushed_at": "2025-11-21T19:47:23Z",
+      "stars": 9,
+      "open_issues": 3,
+      "license": "Apache-2.0",
+      "description": "Proofs for Extensible Data Types with Ad-Hoc Polymorphism",
+      "lean_toolchain": "leanprover/lean4:v4.17.0",
+      "has_lean_toolchain": true,
+      "has_lakefile": true,
+      "has_formalization_yaml": false,
+      "upstream_size_kb": 1551,
+      "total_repo_files": 186,
+      "truncated": false,
+      "sync_status": "cloned_fresh",
+      "formal_files": 86,
+      "shard_files": [
+        "index/repos/mtoohey31__tabular-types.jsonl.gz"
+      ],
+      "index_gz_bytes": 1205,
+      "domain_counts": {
+        "combinatorics": 1,
+        "computer-science-verification": 24,
+        "formalized-papers-general": 55,
+        "logic-foundations": 1,
+        "tactics-meta-infrastructure": 5
+      },
+      "method_counts": {
+        "keyword": 1,
+        "namespace": 30,
+        "repo_prior": 55
+      },
+      "top_subareas": [
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "TabularTypes",
+          "count": 53
+        },
+        {
+          "domain": "computer-science-verification",
+          "subarea": "TabularTypes",
+          "count": 24
+        },
+        {
+          "domain": "tactics-meta-infrastructure",
+          "subarea": "TabularTypes",
+          "count": 5
+        },
+        {
+          "domain": "formalized-papers-general",
+          "subarea": "Root",
+          "count": 2
+        },
+        {
+          "domain": "combinatorics",
+          "subarea": "TabularTypes",
+          "count": 1
+        },
+        {
+          "domain": "logic-foundations",
+          "subarea": "TabularTypes",
+          "count": 1
+        }
+      ],
+      "paper_count": 0,
+      "sample_paths_by_domain": {
+        "combinatorics": [
+          "TabularTypes/Elab/Permutation.lean"
+        ],
+        "computer-science-verification": [
+          "TabularTypes/F⊗⊕ω/Semantics/Basic.lean",
+          "TabularTypes/F⊗⊕ω/Semantics/Environment.lean",
+          "TabularTypes/F⊗⊕ω/Semantics/Environment/Basic.lean",
+          "TabularTypes/F⊗⊕ω/Semantics/Environment/WellFormedness.lean",
+          "TabularTypes/F⊗⊕ω/Semantics/Term.lean",
+          "TabularTypes/F⊗⊕ω/Semantics/Type.lean"
+        ],
+        "formalized-papers-general": [
+          "TabularTypes.lean",
+          "TabularTypes/F⊗⊕ω.lean",
+          "TabularTypes/F⊗⊕ω/Lemmas.lean",
+          "TabularTypes/F⊗⊕ω/Lemmas/Environment.lean",
+          "TabularTypes/F⊗⊕ω/Lemmas/Environment/Basic.lean",
+          "TabularTypes/F⊗⊕ω/Lemmas/Environment/EnvironmentWellFormedness.lean"
+        ],
+        "logic-foundations": [
+          "TabularTypes/Logic/Relation.lean"
+        ],
+        "tactics-meta-infrastructure": [
+          "TabularTypes/Data/List.lean",
+          "TabularTypes/Data/Nat.lean",
+          "TabularTypes/Data/Option.lean",
+          "TabularTypes/Data/Range.lean",
+          "TabularTypes/F⊗⊕ω/Tactics/Basic.lean"
+        ]
+      },
+      "has_diffo_config": false,
+      "integrity_status": "clean"
+    },
+    {
       "full_name": "AeneasVerif/kraken",
       "html_url": "https://github.com/AeneasVerif/kraken",
       "tier": "community-discovered",
@@ -125876,116 +125988,6 @@
       ],
       "integrity_summary": "1 custom axiom(s); 15 sorry/admit",
       "integrity_sample": "lean/LoVe/LoVe02_ProgramsAndTheorems_Demo.lean:L242"
-    },
-    {
-      "full_name": "mtoohey31/tabular-types",
-      "html_url": "https://github.com/mtoohey31/tabular-types",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "reservoir_index",
-      "proof_assistant": "lean4",
-      "default_domain": "formalized-papers-general",
-      "primary_domain": "formalized-papers-general",
-      "paper_style": null,
-      "notes": "Auto-discovered Lean 4 library indexed in official Lean Reservoir.",
-      "auto_discovered": true,
-      "default_branch": "main",
-      "head_sha": "9e69b2ec0b62531eb1a11d789c0e5222228cec59",
-      "pushed_at": "2025-11-21T19:47:23Z",
-      "stars": 9,
-      "open_issues": 3,
-      "license": "Apache-2.0",
-      "description": "Proofs for Extensible Data Types with Ad-Hoc Polymorphism",
-      "lean_toolchain": "leanprover/lean4:v4.17.0",
-      "has_lean_toolchain": true,
-      "has_lakefile": true,
-      "has_formalization_yaml": false,
-      "upstream_size_kb": 1551,
-      "total_repo_files": 186,
-      "truncated": false,
-      "sync_status": "cached_sha_hit",
-      "formal_files": 56,
-      "shard_files": [
-        "index/repos/mtoohey31__tabular-types.jsonl.gz"
-      ],
-      "index_gz_bytes": 909,
-      "domain_counts": {
-        "combinatorics": 1,
-        "computer-science-verification": 17,
-        "formalized-papers-general": 33,
-        "logic-foundations": 1,
-        "tactics-meta-infrastructure": 4
-      },
-      "method_counts": {
-        "keyword": 1,
-        "namespace": 22,
-        "repo_prior": 33
-      },
-      "top_subareas": [
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "TabularTypes",
-          "count": 31
-        },
-        {
-          "domain": "computer-science-verification",
-          "subarea": "TabularTypes",
-          "count": 17
-        },
-        {
-          "domain": "tactics-meta-infrastructure",
-          "subarea": "TabularTypes",
-          "count": 4
-        },
-        {
-          "domain": "formalized-papers-general",
-          "subarea": "Root",
-          "count": 2
-        },
-        {
-          "domain": "combinatorics",
-          "subarea": "TabularTypes",
-          "count": 1
-        },
-        {
-          "domain": "logic-foundations",
-          "subarea": "TabularTypes",
-          "count": 1
-        }
-      ],
-      "paper_count": 0,
-      "sample_paths_by_domain": {
-        "combinatorics": [
-          "TabularTypes/Elab/Permutation.lean"
-        ],
-        "computer-science-verification": [
-          "TabularTypes/Semantics/Basic.lean",
-          "TabularTypes/Semantics/ClassEnvironment.lean",
-          "TabularTypes/Semantics/ClassEnvironment/Basic.lean",
-          "TabularTypes/Semantics/ClassEnvironment/WellFormedness.lean",
-          "TabularTypes/Semantics/InstanceEnvironment.lean",
-          "TabularTypes/Semantics/Kind.lean"
-        ],
-        "formalized-papers-general": [
-          "TabularTypes.lean",
-          "TabularTypes/Lemmas.lean",
-          "TabularTypes/Lemmas/ClassEnvironment.lean",
-          "TabularTypes/Lemmas/InstanceEnvironment.lean",
-          "TabularTypes/Lemmas/Type.lean",
-          "TabularTypes/Lemmas/Type/Basic.lean"
-        ],
-        "logic-foundations": [
-          "TabularTypes/Logic/Relation.lean"
-        ],
-        "tactics-meta-infrastructure": [
-          "TabularTypes/Data/List.lean",
-          "TabularTypes/Data/Nat.lean",
-          "TabularTypes/Data/Option.lean",
-          "TabularTypes/Data/Range.lean"
-        ]
-      },
-      "has_diffo_config": false,
-      "integrity_status": "clean"
     },
     {
       "full_name": "PatrickMassot/verbose-lean4",
