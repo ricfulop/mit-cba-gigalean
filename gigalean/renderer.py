@@ -120,7 +120,7 @@ def _render_readme(
             "2. **Layer 2 — RLM Inference REPL (`gigalean/rlm_env.py`):** Exposes `search()`, `papers()`, `domain_slice()`, `type_search()`, `get_decl()`, `read_decls()`, `imports()`, and `megatheorems()` for Recursive Language Models (narrow with FTS5/metadata first; invoke recursive sub-calls only on verified candidate modules).",
             "3. **Layer 3 — VBM Verified Persistence & Retraction (`gigalean/vbm_bridge.py`):** Stores Lean-verified cross-repo bridges pinned to exact upstream SHAs in the Verified Block Model (VBM) store and cascades retractions cleanly whenever upstream repos or `@[megatheorem]` statuses shift.",
             "",
-            "- **Technical Paper:** [paper/gigalean_paper.tex](paper/gigalean_paper.tex) | [paper/gigalean_paper.pdf](paper/gigalean_paper.pdf)",
+            "- [GigaLean: Toward a Global Library of Formal Knowledge (preprint v5, PDF)](paper/gigalean_paper.pdf) · [LaTeX for the earlier draft](paper/gigalean_paper.tex)",
             "- **Agent Guide & Single-Fetch Discovery:** [AGENTS.md](AGENTS.md) · [llms.txt](llms.txt) · [Interactive Web Search UI](docs/index.html)",
             "",
         ]

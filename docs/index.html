@@ -227,8 +227,8 @@
                 </span>
               </a>
             </div>
-            <h2>GigaLean.org: Agent Friendly Real Time Inference and Chaining over Millions of Formal Proofs</h2>
-            <p>ms access for agents to all the world's Lean proofs with index-first RLM declaration slicing (3.87× fewer tokens), and SHA-pinned VBM persistence across all proof repositories.</p>
+            <h2>GigaLean: Toward a Global Library of Formal Knowledge</h2>
+            <p>GigaLean lets agents search Lean proofs across repositories and retrieve declarations at a specific commit. In our benchmark of 100 Lean modules, full files contained 4.99 times as many lexical tokens as their declaration summaries.</p>
             <div class="spotlight-metrics" id="spotlight-kpis">
               <div class="mini-kpi"><div class="v" id="kpi-decls">74,452,934</div><div class="k">Lean 4 declarations</div></div>
               <div class="mini-kpi"><div class="v" id="kpi-lean4">2,113,370</div><div class="k">Lean 4 .lean files</div></div>
@@ -754,74 +754,87 @@ curl -s "https://api.gigalean.org/api/v1/translate?repo=ricfulop/fuzzy-null-cone
           </div>
         </section>
 
-        <!-- VIEW 6: TECHNICAL PAPER & BENCHMARKS -->
+        <!-- VIEW 6: PREPRINT -->
         <section class="view-section" id="view-paper">
-          <div class="panel-card">
-            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
-              <span class="eyebrow-pill">MIT Center for Bits and Atoms · December 8, 2026</span>
+          <article class="panel-card">
+            <div class="spotlight-eyebrow">
+              <span class="eyebrow-pill">Preprint v5</span>
+              <span>December 2026 · 26 pages</span>
             </div>
-            <h2 style="font-size:23px;line-height:1.25;font-family:var(--taste-serif);">GigaLean.org: Agent Friendly Real Time Inference and Chaining over Millions of Formal Proofs</h2>
-            <p style="margin:4px 0 14px;color:var(--taste-ink-soft);font-size:13.5px;"><strong>Ric Fulop</strong> (<code>ricfulop@mit.edu</code>) &amp; <strong>Neil Gershenfeld</strong> · Center for Bits and Atoms, Massachusetts Institute of Technology</p>
+            <h2>GigaLean: Toward a Global Library of Formal Knowledge</h2>
+            <p class="paper-byline">
+              <a href="/@ricfulop">Ric Fulop</a> and <a href="/@neil-gershenfeld">Neil Gershenfeld</a><br />
+              Center for Bits and Atoms, Massachusetts Institute of Technology, Cambridge, MA, USA
+            </p>
+            <div class="spotlight-actions">
+              <a class="btn primary" href="paper/gigalean_paper.pdf" target="_blank" rel="noopener">Read preprint (PDF)</a>
+              <button class="btn" type="button" data-copy-target="paper-bibtex" data-copy-label="BibTeX citation copied">Copy BibTeX</button>
+            </div>
+            <details>
+              <summary>BibTeX citation</summary>
+              <pre class="code-block" id="paper-bibtex">@misc{fulop2026gigalean,
+  title  = {{GigaLean}: Toward a Global Library of Formal Knowledge},
+  author = {Fulop, Ric and Gershenfeld, Neil},
+  year   = {2026},
+  month  = dec,
+  note   = {Preprint v5},
+  url    = {https://gigalean.org/paper/gigalean_paper.pdf}
+}</pre>
+            </details>
 
             <h3>Abstract</h3>
-            <p style="font-size:14px;line-height:1.65;margin:0 0 10px;">The rapid growth of machine-generated formal mathematics has created a problem of discovery and reuse. Mathematical results that previously resided primarily in established libraries such as Mathlib are increasingly distributed across hundreds of independently developed Lean repositories.</p>
-            <p style="font-size:14px;line-height:1.65;margin:0 0 10px;">We introduce GigaLean, an open infrastructure for searching, retrieving, and composing formal mathematical results across repositories. As of December 8, 2026, GigaLean indexes 2.12 million formal source files, 74.45 million Lean declarations, and a catalog of 28,195 papers across 468 repositories.</p>
-            <p style="font-size:14px;line-height:1.65;margin:0 0 10px;">The system combines automated repository discovery, declaration-level search, recursive language model interfaces, and provenance tracking for the reuse of formally verified results. Local benchmarks yield median file and declaration search latencies of 2.74 ms and 196 ms, respectively. Extracting declaration signatures rather than complete source files reduces the character count by a factor of 3.87 across six representative modules.</p>
-            <p style="font-size:14px;line-height:1.65;margin:0;">GigaLean is publicly accessible at <code>https://gigalean.org</code> and provides programmatic interfaces for automated theorem provers and research agents.</p>
+            <p class="paper-abstract">
+              Can a lemma proved by one language model become part of the working library of another? Between
+              January 2022 and December 2026, the estimated number of Lean 4 files in 1,480 public repositories rose
+              from 5,452 to 2.86 million. From September 2026, the implied doubling time was 30.5 days. The share
+              in core libraries fell from 41.7% to 1.4%. We developed GigaLean to search across repositories and retain
+              checked proofs with links to their dependencies. Across three model families, the full system raised proof
+              success outside Mathlib from an unaided 50.9% to 78.3%. On 25 theorems with eight prerequisites removed,
+              models solved 14.7% of attempts unaided, 46.7% with searchable proof text and 60.0% with their own
+              verified lemmas in scope. With lemmas supplied by another model family, they solved 97 of 150 attempts
+              (64.7%) without retraining. All 97 proofs failed rechecking without the supplied lemmas.
+            </p>
 
-            <h3>Empirical Benchmarks (Table 4 · 15:11:14 UTC)</h3>
-            <div class="data-table-wrap">
-              <table class="data-table">
-                <thead><tr><th>Metric</th><th class="num">Measured Result</th><th>Condition / Scope</th></tr></thead>
-                <tbody>
-                  <tr><td>Delta reclassify sync (468 repos)</td><td class="num"><strong>3.19 s</strong></td><td>2 repos reclassified, 0 truncations</td></tr>
-                  <tr><td>Local SQLite FTS5 cold build</td><td class="num"><strong>23.47 s</strong></td><td>2,124,217 files + 29,238 papers (749.6 MiB)</td></tr>
-                  <tr><td>Index compression vs. Lean 4</td><td class="num"><strong>3,520.3×</strong></td><td>25.04 MiB shards vs. 86.08 GiB upstream</td></tr>
-                  <tr><td>Index compression vs. all 468</td><td class="num"><strong>4,044.2×</strong></td><td>25.04 MiB shards vs. 98.89 GiB upstream</td></tr>
-                  <tr><td>Shard ceiling (530 shards)</td><td class="num"><strong>537,386 B max</strong></td><td>Under 650 KB cap (750 KB proxy limit)</td></tr>
-                  <tr><td>FTS5 latency (all 50 queries)</td><td class="num"><strong>2.74 ms p50 / 10.94 ms p95</strong></td><td>Mean 5.55 ms, max 82.92 ms (Riemann)</td></tr>
-                  <tr><td>FTS5 latency (global, n = 20)</td><td class="num"><strong>3.20 ms p50 / 32.21 ms p95</strong></td><td>Unfiltered over 2,124,217 files</td></tr>
-                  <tr><td>FTS5 latency (domain, n = 15)</td><td class="num"><strong>3.63 ms p50 / 10.07 ms p95</strong></td><td>Filtered across 26 canonical domains</td></tr>
-                  <tr><td>FTS5 paper catalog (n = 15)</td><td class="num"><strong>1.54 ms p50 / 2.28 ms p95</strong></td><td>29,238 paper &amp; AFP entries</td></tr>
-                  <tr><td>Type Search portable (4.37M decls)</td><td class="num"><strong>13.33 ms p50 / 120.98 ms p95</strong></td><td>31 repos; 76.12 MiB → 1.43 GiB (n = 10)</td></tr>
-                  <tr><td>Type Search full (74.45M decls)</td><td class="num"><strong>196.30 ms p50 / 646.81 ms p95</strong></td><td>454 repos; 42.33 GiB; min 9.01 ms (n = 10)</td></tr>
-                  <tr><td>RLM decl. slice (6 files)</td><td class="num"><strong>3.87× aggregate</strong></td><td>183,084 raw → 47,337 slice chars (2.4×–9.6×)</td></tr>
-                </tbody>
-              </table>
-            </div>
-
-            <h3>Publication Figures</h3>
+            <h3>Figures</h3>
             <div class="fig-grid">
-              <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig0_mathocalypse_surge.svg" alt="Figure 1: Top-100 and Top-300 open mathematical problem resolutions 1975-2026" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 1.</strong> More top-100 mathematical problems were resolved in seven months of 2026 (32) than in the previous 34 years combined (31), while 42 of 95 top-300 claims still lack formal or peer verification.</figcaption>
+              <figure class="fig-box">
+                <a href="paper/gigalean_paper.pdf#page=3" target="_blank" rel="noopener">
+                  <img src="assets/figs/gigalean-v5-fig1.png" width="1416" height="1053" loading="lazy" alt="Resolutions of open problems and growth of Lean files by project group and domain (PDF, page 3)" />
+                </a>
+                <figcaption class="fig-cap"><strong>Figure 1.</strong> Most of the growth in indexed Lean files occurred outside core libraries.</figcaption>
               </figure>
-              <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig_economics_lean_growth.svg?v=20261208-1511" alt="Figure 2: AI inference cost reduction and 2.11M Lean 4 corpus scale" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 2.</strong> AI inference cuts discovery cost by three orders of magnitude ($110 solve / $940 Lean proof vs. $30k human paper) while indexed Lean 4 code scales past 2.11 million modules across 464 Lean 4 repositories.</figcaption>
+              <figure class="fig-box">
+                <a href="paper/gigalean_paper.pdf#page=4" target="_blank" rel="noopener">
+                  <img src="assets/figs/gigalean-v5-fig2.png" width="1416" height="810" loading="lazy" alt="How GigaLean indexes repositories, checks proofs and retracts dependent proofs after edits (PDF, page 4)" />
+                </a>
+                <figcaption class="fig-cap"><strong>Figure 2.</strong> GigaLean separates global discovery, bounded retrieval, kernel verification, and revocable persistence.</figcaption>
               </figure>
-              <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig_lean4_phase_transition.svg" alt="Figure 3: Empirical commit-tree telemetry across 452 Lean 4 repositories showing Q4 2026 acceleration and cohort inversion" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 3.</strong> Empirical commit-tree telemetry across 452 Lean 4 repositories reveals a 15.5× Q4 2026 acceleration (85.2% CAGR / 410d doubling → 26.5d doubling, +19,733 files/day) and structural cohort inversion (Core falling from 51.6% to 1.9%).</figcaption>
+              <figure class="fig-box">
+                <a href="paper/gigalean_paper.pdf#page=6" target="_blank" rel="noopener">
+                  <img src="assets/figs/gigalean-v5-fig3.png" width="1416" height="774" loading="lazy" alt="Proof success by repository count and by search method on tasks inside and outside Mathlib (PDF, page 6)" />
+                </a>
+                <figcaption class="fig-cap"><strong>Figure 3.</strong> Proof success increases as more repositories become searchable.</figcaption>
               </figure>
-              <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig2_corpus_scale.svg?v=20261208-1511" alt="Figure 4: Autoclassification across 26 domains and storage compression" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 4.</strong> Autoclassification maps 59.9% of 2,124,217 modules into 26 domains while byte-capped sharding compresses 98.89 GiB of upstream history to 25.04 MiB (3,520.3× Lean 4 / 4,044.2× overall).</figcaption>
+              <figure class="fig-box">
+                <a href="paper/gigalean_paper.pdf#page=7" target="_blank" rel="noopener">
+                  <img src="assets/figs/gigalean-v5-fig4.png" width="1416" height="1026" loading="lazy" alt="Success on capstone theorems and four-step proof chains with text search or verified lemmas (PDF, page 7)" />
+                </a>
+                <figcaption class="fig-cap"><strong>Figure 4.</strong> Models solve more capstones as verified prerequisites accumulate.</figcaption>
               </figure>
-              <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig3_papers_timeline.svg?v=20261208-1511" alt="Figure 5: Annual formalized paper output timeline" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 5.</strong> Annual formalized paper output jumps 3.9× in 2021 (710 → 2,788) and reaches 4,912 papers (42,257 Lean 4 modules) for 2026 alone across 28,195 cataloged formalized papers.</figcaption>
+              <figure class="fig-box">
+                <a href="paper/gigalean_paper.pdf#page=8" target="_blank" rel="noopener">
+                  <img src="assets/figs/gigalean-v5-fig5.png" width="1416" height="537" loading="lazy" alt="Proof transfer between model families and overlap in the prerequisites they solved (PDF, page 8)" />
+                </a>
+                <figcaption class="fig-cap"><strong>Figure 5.</strong> Each model family reused proofs from both others without retraining.</figcaption>
               </figure>
-              <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig1_architecture.png?v=20261208-1511" alt="Figure 6: Three-layer GigaLean architecture (Daily Auto-Sync, Index-First RLM Slicing + Type Search, SHA-Pinned VBM Persistence)" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 6.</strong> GigaLean separates daily auto-discovery, clone deduplication, &amp; byte-capped sharding (Layer 1), index-first RLM slicing, 74.45M-decl Type Search, &amp; 12-tool MCP (Layer 2), and SHA-pinned Verified Block Model (VBM) fast-loop persistence with atomic retraction cascades (Layer 3).</figcaption>
-              </figure>
-              <figure class="fig-box" style="margin:0;">
-                <img src="assets/figs/fig4_query_latency.svg?v=20261208-1511" alt="Figure 7: SQLite FTS5 latency at 2.12M scale and RLM declaration slicing reduction" loading="lazy" />
-                <figcaption class="fig-cap"><strong>Figure 7.</strong> Warm SQLite FTS5 maintains 2.74 ms median latency at 2.12M-file scale while RLM declaration slicing shrinks module payloads 2.4×–9.6× (3.87× aggregate).</figcaption>
+              <figure class="fig-box">
+                <a href="paper/gigalean_paper.pdf#page=9" target="_blank" rel="noopener">
+                  <img src="assets/figs/gigalean-v5-fig6.png" width="1416" height="738" loading="lazy" alt="Projected cost per solution across reuse rounds, model costs and tool errors (PDF, page 9)" />
+                </a>
+                <figcaption class="fig-cap"><strong>Figure 6.</strong> Cost per solved capstone depends on how often a library is reused.</figcaption>
               </figure>
             </div>
-          </div>
+          </article>
         </section>
 
         <!-- VIEW 7: SAVED LIBRARY -->
@@ -1300,7 +1313,7 @@ python3 scripts/gigalean_mcp.py --transport http --host 127.0.0.1 --port 8420</p
                   <tr><td><code>gigalean_get_decl</code></td><td><code>GET /api/v1/decl</code></td><td>Read the pinned declaration header using a type search result’s <code>decl_id</code>.</td></tr>
                   <tr><td><code>gigalean_search</code></td><td><code>GET /api/v1/search</code></td><td>Sub-10ms SQLite FTS5 search across 2.08M+ formal modules with domain/repo/tier filters</td></tr>
                   <tr><td><code>gigalean_search_papers</code></td><td><code>GET /api/v1/papers</code></td><td>Search 28,170+ formalized research papers and 1,043 Isabelle AFP entries</td></tr>
-                  <tr><td><code>gigalean_read_decls</code></td><td><code>GET /api/v1/decls</code></td><td>Layer 2 RLM declaration slicer (strips proof bodies; 3.87× fewer tokens + sorry/axiom counts)</td></tr>
+                  <tr><td><code>gigalean_read_decls</code></td><td><code>GET /api/v1/decls</code></td><td>Returns signatures, imports and local <code>sorry</code> and axiom counts without proof bodies.</td></tr>
                   <tr><td><code>gigalean_imports</code></td><td><code>GET /api/v1/imports</code></td><td>Resolve Lean 4 imports back to upstream Mathlib/TauCeti/PaperLib/Physlib repos</td></tr>
                   <tr><td><code>gigalean_megatheorems</code></td><td><code>GET /api/v1/megatheorems</code></td><td>Audit <code>@[megatheorem]</code> declarations and unproved axioms in a module</td></tr>
                   <tr><td><code>gigalean_stats</code> / <code>domains</code> / <code>repos</code></td><td><code>GET /api/v1/stats</code> · <code>domains</code> · <code>repos</code></td><td>Live totals, searchable domains, and SHA-pinned repository catalog</td></tr>
