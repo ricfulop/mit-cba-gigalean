@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c99013de01bcbc71c50cd0771b0efd7ab7b595d3`
 - **Formal Proof Files:** `15` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__moving-shift-erdos-kac.jsonl.gz` (377 B)
-- **Upstream Git Size:** `70.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Upstream Git Size:** `70.0 KB` | **Stars:** `9` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T04:31:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

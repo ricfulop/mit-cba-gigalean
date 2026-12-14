@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `14711eefeaeffba72899e76a0aec84a91a7c72aa`
 - **Formal Proof Files:** `45` (out of `128` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leonardoalt__evm-smith.jsonl.gz` (729 B)
-- **Upstream Git Size:** `1.10 MB` | **Stars:** `39` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.10 MB` | **Stars:** `40` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-06-24T15:26:26Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

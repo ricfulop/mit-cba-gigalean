@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dwrensha/compfiles
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f9cbca754b6a447564cbd7f7504b406a16a334f6`
+- **Pinned Commit (`main`):** `b5dd7bc532de9f0bfbf64f003a9f49f52ad6b170`
 - **Formal Proof Files:** `569` (out of `587` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dwrensha__compfiles.jsonl.gz` (4.1 KB)
-- **Upstream Git Size:** `8.26 MB` | **Stars:** `261` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-14T12:09:11Z`
+- **Upstream Git Size:** `8.33 MB` | **Stars:** `261` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-14T12:47:30Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -32,6 +32,6 @@ python3 scripts/gigalean.py fetch dwrensha/compfiles --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Compfiles.lean`](https://github.com/dwrensha/compfiles/blob/f9cbca754b6a447564cbd7f7504b406a16a334f6/Compfiles.lean)
-- `formalized-papers-general`: [`Compfiles/Bulgaria1998P1.lean`](https://github.com/dwrensha/compfiles/blob/f9cbca754b6a447564cbd7f7504b406a16a334f6/Compfiles/Bulgaria1998P1.lean)
-- `formalized-papers-general`: [`Compfiles/Bulgaria1998P11.lean`](https://github.com/dwrensha/compfiles/blob/f9cbca754b6a447564cbd7f7504b406a16a334f6/Compfiles/Bulgaria1998P11.lean)
+- `formalized-papers-general`: [`Compfiles.lean`](https://github.com/dwrensha/compfiles/blob/b5dd7bc532de9f0bfbf64f003a9f49f52ad6b170/Compfiles.lean)
+- `formalized-papers-general`: [`Compfiles/Bulgaria1998P1.lean`](https://github.com/dwrensha/compfiles/blob/b5dd7bc532de9f0bfbf64f003a9f49f52ad6b170/Compfiles/Bulgaria1998P1.lean)
+- `formalized-papers-general`: [`Compfiles/Bulgaria1998P11.lean`](https://github.com/dwrensha/compfiles/blob/b5dd7bc532de9f0bfbf64f003a9f49f52ad6b170/Compfiles/Bulgaria1998P11.lean)

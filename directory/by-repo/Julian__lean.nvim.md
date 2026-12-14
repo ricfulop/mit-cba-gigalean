@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `58` (out of `331` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Julian__lean.nvim.jsonl.gz` (949 B)
 - **Upstream Git Size:** `3.36 MB` | **Stars:** `652` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T07:07:01Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T17:53:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

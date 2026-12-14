@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f0a20e14c1eeccd859d51bb4c2b3ee487889c303`
 - **Formal Proof Files:** `4` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__miniF2F.jsonl.gz` (209 B)
-- **Upstream Git Size:** `60.0 KB` | **Stars:** `15` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `60.0 KB` | **Stars:** `16` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-04-23T14:22:20Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

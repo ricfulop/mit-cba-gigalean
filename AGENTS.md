@@ -3,7 +3,7 @@
 ## Purpose
 GigaLean gives autonomous agents, provers, and Recursive Language Models (RLMs) real-time, untruncated discovery across the global Lean 4 and cross-assistant proof ecosystem without multi-GB blind clones.
 
-- Current indexed scale (`2026-12-14T12:25:19Z`): **4,123,513** `.lean` files (**4,134,360** total formal files across **1717** repos).
+- Current indexed scale (`2026-12-14T18:21:33Z`): **4,182,745** `.lean` files (**4,193,592** total formal files across **1737** repos).
 
 ## Standard Agent Workflow (Index-First, RLM-Second)
 1. **Check totals / pinned SHAs:** Read `api/summary.json` or run `python3 scripts/gigalean.py stats --json`.
