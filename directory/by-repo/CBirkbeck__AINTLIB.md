@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c3bc9bfafaf32cf281da174a7ec287c1e56acc99`
 - **Formal Proof Files:** `2,826` (out of `4,338` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CBirkbeck__AINTLIB.jsonl.gz` (39.3 KB)
-- **Upstream Git Size:** `106.40 MB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `106.40 MB` | **Stars:** `9` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-11-05T05:51:15Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

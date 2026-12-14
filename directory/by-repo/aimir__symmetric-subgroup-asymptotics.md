@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3bd3514ac55b23cfb2dfc212fdc3710bfc2c0353`
 - **Formal Proof Files:** `12,608` (out of `12,888` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aimir__symmetric-subgroup-asymptotics.jsonl.gz` (176.5 KB)
-- **Upstream Git Size:** `144.00 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `144.07 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T12:04:59Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

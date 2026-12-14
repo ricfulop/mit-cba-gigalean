@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0d2f464bcb8179c040a53ef84a0dc9a2fc56b0ea`
 - **Formal Proof Files:** `72,334` (out of `72,856` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-proof__lemma__part01.jsonl.gz`, `index/repos/math-proof__lemma__part02.jsonl.gz`, `index/repos/math-proof__lemma__part03.jsonl.gz` (946.6 KB)
-- **Upstream Git Size:** `292.62 MB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T12:13:46Z`
+- **Upstream Git Size:** `292.87 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T18:06:46Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

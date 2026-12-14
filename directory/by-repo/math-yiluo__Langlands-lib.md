@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d969928a693617429e8fb08e59d3f754bb83ae10`
 - **Formal Proof Files:** `103,353` (out of `180,291` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-yiluo__Langlands-lib__part01.jsonl.gz`, `index/repos/math-yiluo__Langlands-lib__part02.jsonl.gz`, `index/repos/math-yiluo__Langlands-lib__part03.jsonl.gz`, `index/repos/math-yiluo__Langlands-lib__part04.jsonl.gz`, `index/repos/math-yiluo__Langlands-lib__part05.jsonl.gz` (1.27 MB)
-- **Upstream Git Size:** `416.08 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Upstream Git Size:** `418.21 MB` | **Stars:** `2` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T11:35:59Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

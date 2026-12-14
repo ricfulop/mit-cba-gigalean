@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `87c21bb4fc1850e4008020b21dc35b8d2e913655`
 - **Formal Proof Files:** `6,973` (out of `7,231` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shuxuezhuyi__lean-low-dimensional-topology.jsonl.gz` (98.0 KB)
-- **Upstream Git Size:** `27.96 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `27.96 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T01:22:46Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 

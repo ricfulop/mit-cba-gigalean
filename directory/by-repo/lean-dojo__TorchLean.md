@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lean-dojo/TorchLean
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `41562cf021e8419ecc57f18065d2d4485a5444a6`
-- **Formal Proof Files:** `1,487` (out of `1,797` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lean-dojo__TorchLean.jsonl.gz` (18.0 KB)
-- **Upstream Git Size:** `74.10 MB` | **Stars:** `245` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T01:00:06Z`
+- **Pinned Commit (`main`):** `156e6a2235666c8ed4a34eecbe7b502af2db32a8`
+- **Formal Proof Files:** `1,538` (out of `1,856` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lean-dojo__TorchLean.jsonl.gz` (18.5 KB)
+- **Upstream Git Size:** `75.32 MB` | **Stars:** `246` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T16:47:14Z`
 - **Notes:** Unified Lean 4 framework for verified tensors, autograd, neural networks, and CUDA execution.
 
 ## Agent Commands
@@ -18,13 +18,13 @@ python3 scripts/gigalean.py fetch lean-dojo/TorchLean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1,385 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1,435 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 56 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 10 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 9 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 9 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 6 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 4 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 5 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 3 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 2 |
 | [`analysis`](../by-domain/analysis.md) | 1 |
@@ -34,9 +34,9 @@ python3 scripts/gigalean.py fetch lean-dojo/TorchLean --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `TorchLean` | 1,113 |
-| `tensors-ml-gpu` | `TorchLeanTest` | 107 |
-| `tensors-ml-gpu` | `TorchLeanExamples` | 96 |
+| `tensors-ml-gpu` | `TorchLean` | 1,143 |
+| `tensors-ml-gpu` | `TorchLeanTest` | 125 |
+| `tensors-ml-gpu` | `TorchLeanExamples` | 98 |
 | `tensors-ml-gpu` | `home_page` | 65 |
 | `computer-science-verification` | `TorchLeanExamples` | 38 |
 | `computer-science-verification` | `TorchLeanTest` | 18 |
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch lean-dojo/TorchLean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`home_page/blueprint/TorchLeanBlueprint/Guide/Ch3_Backend/OperatorSemantics.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/home_page/blueprint/TorchLeanBlueprint/Guide/Ch3_Backend/OperatorSemantics.lean)
-- `category-theory`: [`TorchLeanExamples/Models/Supervised/KAN.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanExamples/Models/Supervised/KAN.lean)
-- `combinatorics`: [`TorchLeanExamples/DeepDives/Floats/GraphNumericalCertificate.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanExamples/DeepDives/Floats/GraphNumericalCertificate.lean)
-- `combinatorics`: [`TorchLeanExamples/DeepDives/GraphSemantics.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanExamples/DeepDives/GraphSemantics.lean)
-- `combinatorics`: [`TorchLeanExamples/Models/Graph/GAT.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanExamples/Models/Graph/GAT.lean)
-- `computer-science-verification`: [`TorchLeanExamples/Verification/BoundArithmetic.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanExamples/Verification/BoundArithmetic.lean)
-- `computer-science-verification`: [`TorchLeanExamples/Verification/CLI.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanExamples/Verification/CLI.lean)
-- `computer-science-verification`: [`TorchLeanExamples/Verification/CROWNOpsWorkflow.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanExamples/Verification/CROWNOpsWorkflow.lean)
-- `formalized-papers-general`: [`TorchLeanTest/Examples/Generative.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanTest/Examples/Generative.lean)
-- `formalized-papers-general`: [`TorchLeanTest/Examples/Operators.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanTest/Examples/Operators.lean)
-- `formalized-papers-general`: [`TorchLeanTest/Examples/Sequence.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanTest/Examples/Sequence.lean)
-- `linear-representation`: [`TorchLeanExamples/DeepDives/TensorOperations.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanExamples/DeepDives/TensorOperations.lean)
-- `linear-representation`: [`TorchLeanExamples/Quickstart/Tensors.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanExamples/Quickstart/Tensors.lean)
-- `linear-representation`: [`TorchLeanTest/Tensor/Elementary.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanTest/Tensor/Elementary.lean)
-- `measure-dynamics`: [`TorchLeanExamples/Models/Generative/NormalizingFlow.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanExamples/Models/Generative/NormalizingFlow.lean)
-- `measure-dynamics`: [`TorchLeanTest/Models/Flow.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanTest/Models/Flow.lean)
-- `optimization-numerical`: [`TorchLeanTest/Harness/Gradient.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/TorchLeanTest/Harness/Gradient.lean)
-- `optimization-numerical`: [`home_page/blueprint/TorchLeanBlueprint/Guide/Ch4_Verification/FactorizationsCholeskyQR.lean`](https://github.com/lean-dojo/TorchLean/blob/41562cf021e8419ecc57f18065d2d4485a5444a6/home_page/blueprint/TorchLeanBlueprint/Guide/Ch4_Verification/FactorizationsCholeskyQR.lean)
+- `analysis`: [`home_page/blueprint/TorchLeanBlueprint/Guide/Ch3_Backend/OperatorSemantics.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/home_page/blueprint/TorchLeanBlueprint/Guide/Ch3_Backend/OperatorSemantics.lean)
+- `category-theory`: [`TorchLeanExamples/Models/Supervised/KAN.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanExamples/Models/Supervised/KAN.lean)
+- `combinatorics`: [`TorchLeanExamples/DeepDives/Floats/GraphNumericalCertificate.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanExamples/DeepDives/Floats/GraphNumericalCertificate.lean)
+- `combinatorics`: [`TorchLeanExamples/DeepDives/GraphSemantics.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanExamples/DeepDives/GraphSemantics.lean)
+- `combinatorics`: [`TorchLeanExamples/Models/Graph/GAT.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanExamples/Models/Graph/GAT.lean)
+- `computer-science-verification`: [`TorchLeanExamples/Verification/BoundArithmetic.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanExamples/Verification/BoundArithmetic.lean)
+- `computer-science-verification`: [`TorchLeanExamples/Verification/CLI.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanExamples/Verification/CLI.lean)
+- `computer-science-verification`: [`TorchLeanExamples/Verification/CROWNOpsWorkflow.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanExamples/Verification/CROWNOpsWorkflow.lean)
+- `formalized-papers-general`: [`TorchLeanTest/Examples/Generative.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanTest/Examples/Generative.lean)
+- `formalized-papers-general`: [`TorchLeanTest/Examples/Operators.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanTest/Examples/Operators.lean)
+- `formalized-papers-general`: [`TorchLeanTest/Examples/Sequence.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanTest/Examples/Sequence.lean)
+- `linear-representation`: [`TorchLeanExamples/DeepDives/TensorOperations.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanExamples/DeepDives/TensorOperations.lean)
+- `linear-representation`: [`TorchLeanExamples/Quickstart/Tensors.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanExamples/Quickstart/Tensors.lean)
+- `linear-representation`: [`TorchLeanTest/Tensor/Elementary.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanTest/Tensor/Elementary.lean)
+- `measure-dynamics`: [`TorchLeanExamples/Models/Generative/NormalizingFlow.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanExamples/Models/Generative/NormalizingFlow.lean)
+- `measure-dynamics`: [`TorchLeanTest/Models/Flow.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanTest/Models/Flow.lean)
+- `optimization-numerical`: [`TorchLeanTest/Harness/Gradient.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/TorchLeanTest/Harness/Gradient.lean)
+- `optimization-numerical`: [`home_page/blueprint/TorchLeanBlueprint/Guide/Ch4_Verification/FactorizationsCholeskyQR.lean`](https://github.com/lean-dojo/TorchLean/blob/156e6a2235666c8ed4a34eecbe7b502af2db32a8/home_page/blueprint/TorchLeanBlueprint/Guide/Ch4_Verification/FactorizationsCholeskyQR.lean)
