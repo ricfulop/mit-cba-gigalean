@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `267` (out of `283` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ChironTheCentaur__rh-lab-littlewood-mod4.jsonl.gz` (3.3 KB)
 - **Upstream Git Size:** `1.63 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T17:12:09Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T22:59:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Chebyshev's Bias Modulo 4: Littlewood's Sign Changes and Kaczorowski's Refutation of Knapowski–Turán.
 
 ## Agent Commands

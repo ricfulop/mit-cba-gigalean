@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Lean-Client/lean-Solana-client
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `325a5bf4257278f18257059a5db78a1a74338274`
-- **Formal Proof Files:** `340` (out of `495` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a8e3b5c9128766c5bc6eff474d7b2db74b750a0e`
+- **Formal Proof Files:** `340` (out of `502` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Lean-Client__lean-Solana-client.jsonl.gz` (4.2 KB)
-- **Upstream Git Size:** `6.61 MB` | **Stars:** `28` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T17:13:41Z`
+- **Upstream Git Size:** `6.72 MB` | **Stars:** `28` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T23:10:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,10 +39,10 @@ python3 scripts/gigalean.py fetch Lean-Client/lean-Solana-client --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`client/BlockTile.lean`](https://github.com/Lean-Client/lean-Solana-client/blob/325a5bf4257278f18257059a5db78a1a74338274/client/BlockTile.lean)
-- `computer-science-verification`: [`client/Dashboard.lean`](https://github.com/Lean-Client/lean-Solana-client/blob/325a5bf4257278f18257059a5db78a1a74338274/client/Dashboard.lean)
-- `computer-science-verification`: [`client/Directory.lean`](https://github.com/Lean-Client/lean-Solana-client/blob/325a5bf4257278f18257059a5db78a1a74338274/client/Directory.lean)
-- `hardware-circuits-zk`: [`lib/Crypto/Poseidon.lean`](https://github.com/Lean-Client/lean-Solana-client/blob/325a5bf4257278f18257059a5db78a1a74338274/lib/Crypto/Poseidon.lean)
-- `hardware-circuits-zk`: [`lib/Solana/ZkProof.lean`](https://github.com/Lean-Client/lean-Solana-client/blob/325a5bf4257278f18257059a5db78a1a74338274/lib/Solana/ZkProof.lean)
-- `information-game-theory`: [`lib/Crypto/ReedSolomon.lean`](https://github.com/Lean-Client/lean-Solana-client/blob/325a5bf4257278f18257059a5db78a1a74338274/lib/Crypto/ReedSolomon.lean)
-- `tensors-ml-gpu`: [`tests/kernel.lean`](https://github.com/Lean-Client/lean-Solana-client/blob/325a5bf4257278f18257059a5db78a1a74338274/tests/kernel.lean)
+- `computer-science-verification`: [`client/BlockTile.lean`](https://github.com/Lean-Client/lean-Solana-client/blob/a8e3b5c9128766c5bc6eff474d7b2db74b750a0e/client/BlockTile.lean)
+- `computer-science-verification`: [`client/Dashboard.lean`](https://github.com/Lean-Client/lean-Solana-client/blob/a8e3b5c9128766c5bc6eff474d7b2db74b750a0e/client/Dashboard.lean)
+- `computer-science-verification`: [`client/Directory.lean`](https://github.com/Lean-Client/lean-Solana-client/blob/a8e3b5c9128766c5bc6eff474d7b2db74b750a0e/client/Directory.lean)
+- `hardware-circuits-zk`: [`lib/Crypto/Poseidon.lean`](https://github.com/Lean-Client/lean-Solana-client/blob/a8e3b5c9128766c5bc6eff474d7b2db74b750a0e/lib/Crypto/Poseidon.lean)
+- `hardware-circuits-zk`: [`lib/Solana/ZkProof.lean`](https://github.com/Lean-Client/lean-Solana-client/blob/a8e3b5c9128766c5bc6eff474d7b2db74b750a0e/lib/Solana/ZkProof.lean)
+- `information-game-theory`: [`lib/Crypto/ReedSolomon.lean`](https://github.com/Lean-Client/lean-Solana-client/blob/a8e3b5c9128766c5bc6eff474d7b2db74b750a0e/lib/Crypto/ReedSolomon.lean)
+- `tensors-ml-gpu`: [`tests/kernel.lean`](https://github.com/Lean-Client/lean-Solana-client/blob/a8e3b5c9128766c5bc6eff474d7b2db74b750a0e/tests/kernel.lean)

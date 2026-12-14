@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3c04fc887c064386ae1e76b50e286bb57c93368e`
 - **Formal Proof Files:** `38` (out of `399` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jongwony__epistemic-protocols.jsonl.gz` (587 B)
-- **Upstream Git Size:** `46.55 MB` | **Stars:** `178` | **License:** `MIT`
+- **Upstream Git Size:** `46.55 MB` | **Stars:** `179` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-13T03:07:01Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

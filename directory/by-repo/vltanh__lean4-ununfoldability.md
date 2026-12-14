@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vltanh/lean4-ununfoldability
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a8ab3d00e2287912079c85b9efe8dca1bf00ba0a`
+- **Pinned Commit (`main`):** `cb6963f597e5501978b2153e1e02f726ce5a34be`
 - **Formal Proof Files:** `764` (out of `897` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vltanh__lean4-ununfoldability.jsonl.gz` (6.5 KB)
-- **Upstream Git Size:** `22.98 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T17:09:50Z`
+- **Upstream Git Size:** `23.24 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T21:29:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A five-face polyhedron with no edge unfolding.
 
 ## Agent Commands
@@ -35,15 +35,15 @@ python3 scripts/gigalean.py fetch vltanh/lean4-ununfoldability --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Ununfoldability/Edge/Combinatorics.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/a8ab3d00e2287912079c85b9efe8dca1bf00ba0a/Ununfoldability/Edge/Combinatorics.lean)
-- `combinatorics`: [`Ununfoldability/Vertex/Minima/FanEdgeIncidence.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/a8ab3d00e2287912079c85b9efe8dca1bf00ba0a/Ununfoldability/Vertex/Minima/FanEdgeIncidence.lean)
-- `combinatorics`: [`Ununfoldability/Vertex/Minima/FastIncidence.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/a8ab3d00e2287912079c85b9efe8dca1bf00ba0a/Ununfoldability/Vertex/Minima/FastIncidence.lean)
-- `geometry-topology`: [`Ununfoldability.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/a8ab3d00e2287912079c85b9efe8dca1bf00ba0a/Ununfoldability.lean)
-- `geometry-topology`: [`Ununfoldability/Edge.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/a8ab3d00e2287912079c85b9efe8dca1bf00ba0a/Ununfoldability/Edge.lean)
-- `geometry-topology`: [`Ununfoldability/Edge/Cells.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/a8ab3d00e2287912079c85b9efe8dca1bf00ba0a/Ununfoldability/Edge/Cells.lean)
-- `optimization-numerical`: [`Palomar/Edge/TopologicallyConvex/Challenge.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/a8ab3d00e2287912079c85b9efe8dca1bf00ba0a/Palomar/Edge/TopologicallyConvex/Challenge.lean)
-- `optimization-numerical`: [`Palomar/Edge/TopologicallyConvex/Solution.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/a8ab3d00e2287912079c85b9efe8dca1bf00ba0a/Palomar/Edge/TopologicallyConvex/Solution.lean)
-- `optimization-numerical`: [`Palomar/Vertex/TopologicallyConvex/Challenge.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/a8ab3d00e2287912079c85b9efe8dca1bf00ba0a/Palomar/Vertex/TopologicallyConvex/Challenge.lean)
-- `tactics-meta-infrastructure`: [`Ununfoldability/Edge/Data/Part00.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/a8ab3d00e2287912079c85b9efe8dca1bf00ba0a/Ununfoldability/Edge/Data/Part00.lean)
-- `tactics-meta-infrastructure`: [`Ununfoldability/Edge/Data/Part01.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/a8ab3d00e2287912079c85b9efe8dca1bf00ba0a/Ununfoldability/Edge/Data/Part01.lean)
-- `tactics-meta-infrastructure`: [`Ununfoldability/Edge/Data/Part02.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/a8ab3d00e2287912079c85b9efe8dca1bf00ba0a/Ununfoldability/Edge/Data/Part02.lean)
+- `combinatorics`: [`Ununfoldability/Edge/Combinatorics.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/cb6963f597e5501978b2153e1e02f726ce5a34be/Ununfoldability/Edge/Combinatorics.lean)
+- `combinatorics`: [`Ununfoldability/Vertex/Minima/FanEdgeIncidence.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/cb6963f597e5501978b2153e1e02f726ce5a34be/Ununfoldability/Vertex/Minima/FanEdgeIncidence.lean)
+- `combinatorics`: [`Ununfoldability/Vertex/Minima/FastIncidence.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/cb6963f597e5501978b2153e1e02f726ce5a34be/Ununfoldability/Vertex/Minima/FastIncidence.lean)
+- `geometry-topology`: [`Ununfoldability.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/cb6963f597e5501978b2153e1e02f726ce5a34be/Ununfoldability.lean)
+- `geometry-topology`: [`Ununfoldability/Edge.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/cb6963f597e5501978b2153e1e02f726ce5a34be/Ununfoldability/Edge.lean)
+- `geometry-topology`: [`Ununfoldability/Edge/Cells.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/cb6963f597e5501978b2153e1e02f726ce5a34be/Ununfoldability/Edge/Cells.lean)
+- `optimization-numerical`: [`Palomar/Edge/TopologicallyConvex/Challenge.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/cb6963f597e5501978b2153e1e02f726ce5a34be/Palomar/Edge/TopologicallyConvex/Challenge.lean)
+- `optimization-numerical`: [`Palomar/Edge/TopologicallyConvex/Solution.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/cb6963f597e5501978b2153e1e02f726ce5a34be/Palomar/Edge/TopologicallyConvex/Solution.lean)
+- `optimization-numerical`: [`Palomar/Vertex/TopologicallyConvex/Challenge.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/cb6963f597e5501978b2153e1e02f726ce5a34be/Palomar/Vertex/TopologicallyConvex/Challenge.lean)
+- `tactics-meta-infrastructure`: [`Ununfoldability/Edge/Data/Part00.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/cb6963f597e5501978b2153e1e02f726ce5a34be/Ununfoldability/Edge/Data/Part00.lean)
+- `tactics-meta-infrastructure`: [`Ununfoldability/Edge/Data/Part01.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/cb6963f597e5501978b2153e1e02f726ce5a34be/Ununfoldability/Edge/Data/Part01.lean)
+- `tactics-meta-infrastructure`: [`Ununfoldability/Edge/Data/Part02.lean`](https://github.com/vltanh/lean4-ununfoldability/blob/cb6963f597e5501978b2153e1e02f726ce5a34be/Ununfoldability/Edge/Data/Part02.lean)

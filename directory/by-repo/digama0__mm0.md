@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/digama0/mm0
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `9e41e02c953660d25f3e05e94960033ded8717fa`
+- **Pinned Commit (`master`):** `d2ba6e7d019bdd6134dd89b477becb7fc6e71e43`
 - **Formal Proof Files:** `27` (out of `470` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/digama0__mm0.jsonl.gz` (501 B)
-- **Upstream Git Size:** `34.65 MB` | **Stars:** `443` | **License:** `CC0-1.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T15:14:04Z`
+- **Upstream Git Size:** `34.72 MB` | **Stars:** `442` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T18:21:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -36,11 +36,11 @@ python3 scripts/gigalean.py fetch digama0/mm0 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`mm0-lean/x86/matching.lean`](https://github.com/digama0/mm0/blob/9e41e02c953660d25f3e05e94960033ded8717fa/mm0-lean/x86/matching.lean)
-- `computer-science-verification`: [`mm0-lean/x86/compiler.lean`](https://github.com/digama0/mm0/blob/9e41e02c953660d25f3e05e94960033ded8717fa/mm0-lean/x86/compiler.lean)
-- `formalized-papers-general`: [`mm0-lean/mm0/fol.lean`](https://github.com/digama0/mm0/blob/9e41e02c953660d25f3e05e94960033ded8717fa/mm0-lean/mm0/fol.lean)
-- `formalized-papers-general`: [`mm0-lean/mm0/mm0.lean`](https://github.com/digama0/mm0/blob/9e41e02c953660d25f3e05e94960033ded8717fa/mm0-lean/mm0/mm0.lean)
-- `formalized-papers-general`: [`mm0-lean/mm0/mm0b.lean`](https://github.com/digama0/mm0/blob/9e41e02c953660d25f3e05e94960033ded8717fa/mm0-lean/mm0/mm0b.lean)
-- `logic-foundations`: [`mm0-lean/mm0/set/zfc_extra.lean`](https://github.com/digama0/mm0/blob/9e41e02c953660d25f3e05e94960033ded8717fa/mm0-lean/mm0/set/zfc_extra.lean)
-- `tactics-meta-infrastructure`: [`mm0-lean/mm0/meta/basic.lean`](https://github.com/digama0/mm0/blob/9e41e02c953660d25f3e05e94960033ded8717fa/mm0-lean/mm0/meta/basic.lean)
-- `tactics-meta-infrastructure`: [`mm0-lean/mm0/meta/meta.lean`](https://github.com/digama0/mm0/blob/9e41e02c953660d25f3e05e94960033ded8717fa/mm0-lean/mm0/meta/meta.lean)
+- `combinatorics`: [`mm0-lean/x86/matching.lean`](https://github.com/digama0/mm0/blob/d2ba6e7d019bdd6134dd89b477becb7fc6e71e43/mm0-lean/x86/matching.lean)
+- `computer-science-verification`: [`mm0-lean/x86/compiler.lean`](https://github.com/digama0/mm0/blob/d2ba6e7d019bdd6134dd89b477becb7fc6e71e43/mm0-lean/x86/compiler.lean)
+- `formalized-papers-general`: [`mm0-lean/mm0/fol.lean`](https://github.com/digama0/mm0/blob/d2ba6e7d019bdd6134dd89b477becb7fc6e71e43/mm0-lean/mm0/fol.lean)
+- `formalized-papers-general`: [`mm0-lean/mm0/mm0.lean`](https://github.com/digama0/mm0/blob/d2ba6e7d019bdd6134dd89b477becb7fc6e71e43/mm0-lean/mm0/mm0.lean)
+- `formalized-papers-general`: [`mm0-lean/mm0/mm0b.lean`](https://github.com/digama0/mm0/blob/d2ba6e7d019bdd6134dd89b477becb7fc6e71e43/mm0-lean/mm0/mm0b.lean)
+- `logic-foundations`: [`mm0-lean/mm0/set/zfc_extra.lean`](https://github.com/digama0/mm0/blob/d2ba6e7d019bdd6134dd89b477becb7fc6e71e43/mm0-lean/mm0/set/zfc_extra.lean)
+- `tactics-meta-infrastructure`: [`mm0-lean/mm0/meta/basic.lean`](https://github.com/digama0/mm0/blob/d2ba6e7d019bdd6134dd89b477becb7fc6e71e43/mm0-lean/mm0/meta/basic.lean)
+- `tactics-meta-infrastructure`: [`mm0-lean/mm0/meta/meta.lean`](https://github.com/digama0/mm0/blob/d2ba6e7d019bdd6134dd89b477becb7fc6e71e43/mm0-lean/mm0/meta/meta.lean)

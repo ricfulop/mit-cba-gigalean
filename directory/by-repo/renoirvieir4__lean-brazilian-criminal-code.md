@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7546837ae4649382827c0ba71309836c53bdb0b1`
 - **Formal Proof Files:** `65` (out of `1,518` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/renoirvieir4__lean-brazilian-criminal-code.jsonl.gz` (815 B)
-- **Upstream Git Size:** `3.90 MB` | **Stars:** `17` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `3.91 MB` | **Stars:** `17` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-13T17:59:07Z`
 - **Notes:** Lean 4 formalization of the Brazilian Criminal Code and financial/anti-money-laundering statutes.
 
