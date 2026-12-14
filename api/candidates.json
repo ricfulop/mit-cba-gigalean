@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-14T00:43:18Z",
+  "checked_at_utc": "2026-12-14T04:15:57Z",
   "lookback_days": 14,
   "candidate_count": 46,
   "candidates": [
@@ -105,7 +105,7 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 6,
       "default_branch": "master",
-      "pushed_at": "2026-12-14T00:33:50Z",
+      "pushed_at": "2026-12-14T04:15:01Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
@@ -222,26 +222,26 @@
       "head_sha": "b70c8586b94f29b0ed51b58341e1441b557079f6"
     },
     {
-      "full_name": "brandonrdug/holonics",
-      "html_url": "https://github.com/brandonrdug/holonics",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-14T00:01:00Z",
-      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "10bdcfef42c772b9f4c8b881fd1049d258586dde"
-    },
-    {
       "full_name": "Th0rgal/lean-native",
       "html_url": "https://github.com/Th0rgal/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-14T00:42:21Z",
+      "pushed_at": "2026-12-14T03:43:50Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "68c5de687655c3e12b4c8a2780316d77705b66c2"
+    },
+    {
+      "full_name": "brandonrdug/holonics",
+      "html_url": "https://github.com/brandonrdug/holonics",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T03:51:21Z",
+      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "db5ba7a23366950812f956128a955e1762cb168d"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -324,17 +324,6 @@
       "head_sha": "6810100a8c732fb8682b33455ca6545add174c77"
     },
     {
-      "full_name": "mischa-thisness/physproof-system",
-      "html_url": "https://github.com/mischa-thisness/physproof-system",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-13T05:29:10Z",
-      "description": "Zero-Mathlib Lean 4 (v4.36.0) verified systems stack (322 theorems, 0 sorry): RV64IMW+Sv39 ISA, Stage-3 microkernel, Aeneas+rustc validation, CE-gated Vault RTL, 11/11 killed mutants & SKY130A GDSII",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "8d09c74e9e8dfcdbc05010dd84a44183b149731b"
-    },
-    {
       "full_name": "mvp593/math",
       "html_url": "https://github.com/mvp593/math",
       "default_branch": "main",
@@ -343,18 +332,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "mvp593/math",
-        "head_sha": "a0c23d509fece3dc91ca467266887c263511a3d4",
-        "status": "queued",
-        "default_branch": "main",
-        "stars": 2,
-        "pushed_at": "2026-12-13T13:29:55Z",
-        "formal_files": 15419,
-        "distinct_files": 15341,
-        "source_files": 15257
-      },
-      "head_sha": "a0c23d509fece3dc91ca467266887c263511a3d4"
+      "head_sha": "721090d304f6409c7de6835f553e410ae74bf149"
     },
     {
       "full_name": "djsaunde/tilecert",
@@ -398,18 +376,18 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "dzhang314/RKResearch",
-        "head_sha": "f1466deb28a396d04c9a1b9caf85cfe617c393ac",
-        "status": "queued",
-        "default_branch": "main",
-        "stars": 2,
-        "pushed_at": "2026-12-14T00:35:22Z",
-        "formal_files": 16784,
-        "distinct_files": 16490,
-        "source_files": 16490
-      },
-      "head_sha": "f1466deb28a396d04c9a1b9caf85cfe617c393ac"
+      "head_sha": "8e5d8cf37ffb0eed04351a9f0a8ea1e1dba6ffa6"
+    },
+    {
+      "full_name": "mischa-thisness/physproof-system",
+      "html_url": "https://github.com/mischa-thisness/physproof-system",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T03:10:12Z",
+      "description": "Zero-Mathlib Lean 4 (v4.36.0) verified systems stack (322 theorems, 0 sorry): RV64IMW+Sv39 ISA, Stage-3 microkernel, Aeneas+rustc validation, CE-gated Vault RTL, 11/11 killed mutants & SKY130A GDSII",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "46854b5f80245f04382a39d497106ba7f9208a14"
     },
     {
       "full_name": "KellyJDavis/RiemannHypothesis",
@@ -597,18 +575,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "sthubbar/lean-lab-ci",
-        "head_sha": "32940a74a8e5d7f9ad829bab993aadf6e632071e",
-        "status": "queued",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-14T00:06:14Z",
-        "formal_files": 12507,
-        "distinct_files": 12493,
-        "source_files": 12491
-      },
-      "head_sha": "32940a74a8e5d7f9ad829bab993aadf6e632071e"
+      "head_sha": "9746d48ea7624b90da70d0d68d0879ac7221b875"
     },
     {
       "full_name": "SolidiKeY/solidity-lean",
@@ -619,18 +586,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "SolidiKeY/solidity-lean",
-        "head_sha": "41f6e5a3d192a64703053d43172d7edc651dcbdf",
-        "status": "queued",
-        "default_branch": "master",
-        "stars": 1,
-        "pushed_at": "2026-12-14T00:25:47Z",
-        "formal_files": 10233,
-        "distinct_files": 10229,
-        "source_files": 10120
-      },
-      "head_sha": "41f6e5a3d192a64703053d43172d7edc651dcbdf"
+      "head_sha": "7d6d9ff8555b40f401682ed3406496fb2ce9b2c3"
     },
     {
       "full_name": "gexahedron/unit-vector-flows-lean",
@@ -641,18 +597,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "gexahedron/unit-vector-flows-lean",
-        "head_sha": "e649dbd00f6ec461656a63d9d5f4025647ba1554",
-        "status": "queued",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-14T00:32:55Z",
-        "formal_files": 13221,
-        "distinct_files": 12911,
-        "source_files": 12888
-      },
-      "head_sha": "e649dbd00f6ec461656a63d9d5f4025647ba1554"
+      "head_sha": "65ee8b740cef0109134560a0e6684d1c2d4a1968"
     },
     {
       "full_name": "litlfred/qou",
@@ -663,18 +608,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "litlfred/qou",
-        "head_sha": "b37aa221ff280c4c87ecce3e3c8be59ef8539e8f",
-        "status": "queued",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-14T00:34:53Z",
-        "formal_files": 10620,
-        "distinct_files": 10618,
-        "source_files": 10616
-      },
-      "head_sha": "b37aa221ff280c4c87ecce3e3c8be59ef8539e8f"
+      "head_sha": "41b7dc5df96ae9b4d84153f1c22d866a97665e9c"
     },
     {
       "full_name": "vltanh/phylogenetics-open-questions",
@@ -685,18 +619,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "vltanh/phylogenetics-open-questions",
-        "head_sha": "21bf7168180cb7c6aa1e2290d127ea9451fea15a",
-        "status": "queued",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-14T00:34:59Z",
-        "formal_files": 12136,
-        "distinct_files": 11785,
-        "source_files": 11785
-      },
-      "head_sha": "21bf7168180cb7c6aa1e2290d127ea9451fea15a"
+      "head_sha": "7e4a2549bdd43547da4fab5a5632b4acc994120b"
     },
     {
       "full_name": "rbastiaanssen-tech/mathlib4-deduction-topology",
