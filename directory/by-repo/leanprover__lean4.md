@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/lean4
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `c3e75225f45312caa51d28f179efb29728fbc6ee`
-- **Formal Proof Files:** `8,639` (out of `15,957` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `345a0dfb005e8ece9c062edbc9950a1ba9e72aaf`
+- **Formal Proof Files:** `8,640` (out of `15,958` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__lean4.jsonl.gz` (92.3 KB)
-- **Upstream Git Size:** `7.89 GB` | **Stars:** `10,924` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `build/release/stage1` | **Last Pushed:** `2026-12-13T17:44:27Z`
+- **Upstream Git Size:** `7.89 GB` | **Stars:** `10,932` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `build/release/stage1` | **Last Pushed:** `2026-12-14T00:06:41Z`
 - **Notes:** Official Lean 4 programming language, standard library (Init/Std), kernel, and theorem prover.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch leanprover/lean4 --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 8,035 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 8,036 |
 | [`algebra`](../by-domain/algebra.md) | 235 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 113 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 96 |
@@ -38,7 +38,7 @@ python3 scripts/gigalean.py fetch leanprover/lean4 --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `tests` | 5,164 |
+| `tactics-meta-infrastructure` | `tests` | 5,165 |
 | `tactics-meta-infrastructure` | `Lean` | 1,492 |
 | `tactics-meta-infrastructure` | `Init` | 686 |
 | `tactics-meta-infrastructure` | `Std` | 454 |
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch leanprover/lean4 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`src/lake/Lake/Build/Module.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/src/lake/Lake/Build/Module.lean)
-- `algebra`: [`src/lake/Lake/Build/ModuleArtifacts.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/src/lake/Lake/Build/ModuleArtifacts.lean)
-- `algebra`: [`src/lake/Lake/Config/Module.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/src/lake/Lake/Config/Module.lean)
-- `algebraic-geometry`: [`tests/elab/ppMotives.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/tests/elab/ppMotives.lean)
-- `category-theory`: [`src/Std/Do/WP/Monad.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/src/Std/Do/WP/Monad.lean)
-- `category-theory`: [`src/Std/WP/Monad.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/src/Std/WP/Monad.lean)
-- `category-theory`: [`src/Std/WP/Monad/Basic.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/src/Std/WP/Monad/Basic.lean)
-- `combinatorics`: [`tests/elab/grindLatticeNorm.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/tests/elab/grindLatticeNorm.lean)
-- `combinatorics`: [`tests/elab/vcgenDepAssertionLattice.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/tests/elab/vcgenDepAssertionLattice.lean)
-- `combinatorics`: [`tests/pkg/find_matching_decl/FindMatchingDecl.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/tests/pkg/find_matching_decl/FindMatchingDecl.lean)
-- `computer-science-verification`: [`src/Std/Http/Data/URI/Parser.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/src/Std/Http/Data/URI/Parser.lean)
-- `computer-science-verification`: [`src/Std/Http/Protocol/H1.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/src/Std/Http/Protocol/H1.lean)
-- `computer-science-verification`: [`src/Std/Http/Protocol/H1/Config.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/src/Std/Http/Protocol/H1/Config.lean)
-- `formalized-papers-general`: [`doc/examples/Certora2022/ex1.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/doc/examples/Certora2022/ex1.lean)
-- `formalized-papers-general`: [`doc/examples/Certora2022/ex10.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/doc/examples/Certora2022/ex10.lean)
-- `formalized-papers-general`: [`doc/examples/Certora2022/ex11.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/doc/examples/Certora2022/ex11.lean)
-- `hardware-circuits-zk`: [`tests/elab/irDeclLookup.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/tests/elab/irDeclLookup.lean)
-- `hardware-circuits-zk`: [`tests/elab/timeZoneLookup.lean`](https://github.com/leanprover/lean4/blob/c3e75225f45312caa51d28f179efb29728fbc6ee/tests/elab/timeZoneLookup.lean)
+- `algebra`: [`src/lake/Lake/Build/Module.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/src/lake/Lake/Build/Module.lean)
+- `algebra`: [`src/lake/Lake/Build/ModuleArtifacts.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/src/lake/Lake/Build/ModuleArtifacts.lean)
+- `algebra`: [`src/lake/Lake/Config/Module.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/src/lake/Lake/Config/Module.lean)
+- `algebraic-geometry`: [`tests/elab/ppMotives.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/tests/elab/ppMotives.lean)
+- `category-theory`: [`src/Std/Do/WP/Monad.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/src/Std/Do/WP/Monad.lean)
+- `category-theory`: [`src/Std/WP/Monad.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/src/Std/WP/Monad.lean)
+- `category-theory`: [`src/Std/WP/Monad/Basic.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/src/Std/WP/Monad/Basic.lean)
+- `combinatorics`: [`tests/elab/grindLatticeNorm.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/tests/elab/grindLatticeNorm.lean)
+- `combinatorics`: [`tests/elab/vcgenDepAssertionLattice.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/tests/elab/vcgenDepAssertionLattice.lean)
+- `combinatorics`: [`tests/pkg/find_matching_decl/FindMatchingDecl.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/tests/pkg/find_matching_decl/FindMatchingDecl.lean)
+- `computer-science-verification`: [`src/Std/Http/Data/URI/Parser.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/src/Std/Http/Data/URI/Parser.lean)
+- `computer-science-verification`: [`src/Std/Http/Protocol/H1.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/src/Std/Http/Protocol/H1.lean)
+- `computer-science-verification`: [`src/Std/Http/Protocol/H1/Config.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/src/Std/Http/Protocol/H1/Config.lean)
+- `formalized-papers-general`: [`doc/examples/Certora2022/ex1.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/doc/examples/Certora2022/ex1.lean)
+- `formalized-papers-general`: [`doc/examples/Certora2022/ex10.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/doc/examples/Certora2022/ex10.lean)
+- `formalized-papers-general`: [`doc/examples/Certora2022/ex11.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/doc/examples/Certora2022/ex11.lean)
+- `hardware-circuits-zk`: [`tests/elab/irDeclLookup.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/tests/elab/irDeclLookup.lean)
+- `hardware-circuits-zk`: [`tests/elab/timeZoneLookup.lean`](https://github.com/leanprover/lean4/blob/345a0dfb005e8ece9c062edbc9950a1ba9e72aaf/tests/elab/timeZoneLookup.lean)

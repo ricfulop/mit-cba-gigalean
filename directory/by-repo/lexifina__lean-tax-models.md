@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lexifina/lean-tax-models
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `35dadb1a7a89a8897a351c884f6eb67a31afdf65`
+- **Pinned Commit (`main`):** `4771f36b001581fd91cce1a6bb836fdf4b467364`
 - **Formal Proof Files:** `6,515` (out of `7,358` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lexifina__lean-tax-models.jsonl.gz` (64.6 KB)
 - **Upstream Git Size:** `55.27 MB` | **Stars:** `15` | **License:** `CC0-1.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T14:05:38Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T00:11:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -47,21 +47,21 @@ python3 scripts/gigalean.py fetch lexifina/lean-tax-models --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`global/europe/pt/lean/PtGlobal/GroupStateBase.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/europe/pt/lean/PtGlobal/GroupStateBase.lean)
-- `algebraic-geometry`: [`global/europe/it/lean/ITTax/EmployeeScheme.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/europe/it/lean/ITTax/EmployeeScheme.lean)
-- `algebraic-geometry`: [`global/europe/it/lean/ItGlobal/EmployeeScheme.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/europe/it/lean/ItGlobal/EmployeeScheme.lean)
-- `computer-science-verification`: [`global/americas/us/lean/TaxCode/Individual/A/SocialSecurity.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/americas/us/lean/TaxCode/Individual/A/SocialSecurity.lean)
-- `computer-science-verification`: [`global/americas/us/lean/UsGlobal/Y2026/Pit/TaxCode/Individual/A/SocialSecurity.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/americas/us/lean/UsGlobal/Y2026/Pit/TaxCode/Individual/A/SocialSecurity.lean)
-- `formalized-papers-general`: [`kernel/examples/Global.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/kernel/examples/Global.lean)
-- `formalized-papers-general`: [`kernel/examples/Global2.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/kernel/examples/Global2.lean)
-- `formalized-papers-general`: [`kernel/examples/InputUse.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/kernel/examples/InputUse.lean)
-- `hardware-circuits-zk`: [`global/R4/ss/lean/SsGlobal/AirService.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/R4/ss/lean/SsGlobal/AirService.lean)
-- `hardware-circuits-zk`: [`global/americas/us/lean/UsGlobal/MassachusettsCircuitBreaker.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/americas/us/lean/UsGlobal/MassachusettsCircuitBreaker.lean)
-- `information-game-theory`: [`global/R4/na/lean/NaGlobal/InterestCapacity.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/R4/na/lean/NaGlobal/InterestCapacity.lean)
-- `linear-representation`: [`global/americas/co/lean/CoGlobal/IncomeCharacterConcepts.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/americas/co/lean/CoGlobal/IncomeCharacterConcepts.lean)
-- `linear-representation`: [`global/europe/at/lean/AtGlobal/IncomeCharacterConcepts.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/europe/at/lean/AtGlobal/IncomeCharacterConcepts.lean)
-- `linear-representation`: [`global/europe/es/lean/EsGlobal/IncomeCharacterConcepts.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/europe/es/lean/EsGlobal/IncomeCharacterConcepts.lean)
-- `optimization-numerical`: [`global/europe/lu/lean/LuGlobal.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/europe/lu/lean/LuGlobal.lean)
-- `optimization-numerical`: [`global/europe/lu/lean/LuGlobal/Anchors.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/europe/lu/lean/LuGlobal/Anchors.lean)
-- `optimization-numerical`: [`global/europe/lu/lean/LuGlobal/BondDiscount.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/europe/lu/lean/LuGlobal/BondDiscount.lean)
-- `tensors-ml-gpu`: [`global/R4/ao/lean/AoGlobal.lean`](https://github.com/lexifina/lean-tax-models/blob/35dadb1a7a89a8897a351c884f6eb67a31afdf65/global/R4/ao/lean/AoGlobal.lean)
+- `algebra`: [`global/europe/pt/lean/PtGlobal/GroupStateBase.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/europe/pt/lean/PtGlobal/GroupStateBase.lean)
+- `algebraic-geometry`: [`global/europe/it/lean/ITTax/EmployeeScheme.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/europe/it/lean/ITTax/EmployeeScheme.lean)
+- `algebraic-geometry`: [`global/europe/it/lean/ItGlobal/EmployeeScheme.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/europe/it/lean/ItGlobal/EmployeeScheme.lean)
+- `computer-science-verification`: [`global/americas/us/lean/TaxCode/Individual/A/SocialSecurity.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/americas/us/lean/TaxCode/Individual/A/SocialSecurity.lean)
+- `computer-science-verification`: [`global/americas/us/lean/UsGlobal/Y2026/Pit/TaxCode/Individual/A/SocialSecurity.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/americas/us/lean/UsGlobal/Y2026/Pit/TaxCode/Individual/A/SocialSecurity.lean)
+- `formalized-papers-general`: [`kernel/examples/Global.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/kernel/examples/Global.lean)
+- `formalized-papers-general`: [`kernel/examples/Global2.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/kernel/examples/Global2.lean)
+- `formalized-papers-general`: [`kernel/examples/InputUse.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/kernel/examples/InputUse.lean)
+- `hardware-circuits-zk`: [`global/R4/ss/lean/SsGlobal/AirService.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/R4/ss/lean/SsGlobal/AirService.lean)
+- `hardware-circuits-zk`: [`global/americas/us/lean/UsGlobal/MassachusettsCircuitBreaker.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/americas/us/lean/UsGlobal/MassachusettsCircuitBreaker.lean)
+- `information-game-theory`: [`global/R4/na/lean/NaGlobal/InterestCapacity.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/R4/na/lean/NaGlobal/InterestCapacity.lean)
+- `linear-representation`: [`global/americas/co/lean/CoGlobal/IncomeCharacterConcepts.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/americas/co/lean/CoGlobal/IncomeCharacterConcepts.lean)
+- `linear-representation`: [`global/europe/at/lean/AtGlobal/IncomeCharacterConcepts.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/europe/at/lean/AtGlobal/IncomeCharacterConcepts.lean)
+- `linear-representation`: [`global/europe/es/lean/EsGlobal/IncomeCharacterConcepts.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/europe/es/lean/EsGlobal/IncomeCharacterConcepts.lean)
+- `optimization-numerical`: [`global/europe/lu/lean/LuGlobal.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/europe/lu/lean/LuGlobal.lean)
+- `optimization-numerical`: [`global/europe/lu/lean/LuGlobal/Anchors.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/europe/lu/lean/LuGlobal/Anchors.lean)
+- `optimization-numerical`: [`global/europe/lu/lean/LuGlobal/BondDiscount.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/europe/lu/lean/LuGlobal/BondDiscount.lean)
+- `tensors-ml-gpu`: [`global/R4/ao/lean/AoGlobal.lean`](https://github.com/lexifina/lean-tax-models/blob/4771f36b001581fd91cce1a6bb836fdf4b467364/global/R4/ao/lean/AoGlobal.lean)
