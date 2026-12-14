@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e12ccbd00303eccc24196b8afa7c403c0fc8f20b`
 - **Formal Proof Files:** `76` (out of `139` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/iamwilhelm__garo.jsonl.gz` (894 B)
-- **Upstream Git Size:** `959.0 KB` | **Stars:** `13` | **License:** `Unknown`
+- **Upstream Git Size:** `959.0 KB` | **Stars:** `14` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T17:09:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

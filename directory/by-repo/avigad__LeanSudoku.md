@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c5d60b817e68dd0efebe93abb9271af752bbcd36`
 - **Formal Proof Files:** `5` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/avigad__LeanSudoku.jsonl.gz` (202 B)
-- **Upstream Git Size:** `574.0 KB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `574.0 KB` | **Stars:** `10` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.13.0-rc3` | **Last Pushed:** `2024-10-25T18:12:16Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

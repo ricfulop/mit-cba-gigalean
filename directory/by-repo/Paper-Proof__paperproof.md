@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `86dd2b804aec63768b6f2359f570c912abfdbf06`
 - **Formal Proof Files:** `23` (out of `200` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Paper-Proof__paperproof.jsonl.gz` (536 B)
-- **Upstream Git Size:** `59.89 MB` | **Stars:** `562` | **License:** `MIT`
+- **Upstream Git Size:** `59.89 MB` | **Stars:** `563` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc8` | **Last Pushed:** `2026-11-24T17:52:07Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
