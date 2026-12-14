@@ -2,29 +2,29 @@
 
 Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.
 
-- **Total Formal Files:** `27,258`
-- **Contributing Repositories:** `225`
+- **Total Formal Files:** `27,445`
+- **Contributing Repositories:** `229`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain hardware-circuits-zk`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`SlopDotCash/proximityprize`](../by-repo/SlopDotCash__proximityprize.md) | 7,782 | 10,537 | `b3c559ad` |
-| [`leanEthereum/leanVM`](../by-repo/leanEthereum__leanVM.md) | 3,014 | 3,525 | `59d879e6` |
+| [`SlopDotCash/proximityprize`](../by-repo/SlopDotCash__proximityprize.md) | 7,789 | 10,544 | `d68fcf4a` |
+| [`leanEthereum/leanVM`](../by-repo/leanEthereum__leanVM.md) | 3,014 | 3,525 | `ee8618e2` |
 | [`emberian/dregg`](../by-repo/emberian__dregg.md) | 2,998 | 3,656 | `83908efd` |
-| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,047 | 2,481 | `75b114db` |
-| [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | 1,041 | 1,974 | `0a4c017b` |
+| [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | 1,053 | 1,989 | `02f8d0f7` |
+| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,048 | 2,482 | `fa4aff3b` |
 | [`Verilean/sparkle`](../by-repo/Verilean__sparkle.md) | 1,016 | 1,396 | `33e72442` |
 | [`longfellow-zk/longfellow-zk`](../by-repo/longfellow-zk__longfellow-zk.md) | 963 | 1,214 | `fde2947a` |
 | [`SamuelSchlesinger/complexitylib-v1`](../by-repo/SamuelSchlesinger__complexitylib-v1.md) | 849 | 4,235 | `1d31cd76` |
 | [`zksecurity/zk-golf-challenges`](../by-repo/zksecurity__zk-golf-challenges.md) | 559 | 583 | `482bf6d8` |
-| [`thomasnormal/proglib`](../by-repo/thomasnormal__proglib.md) | 523 | 2,133 | `9dc18745` |
+| [`thomasnormal/proglib`](../by-repo/thomasnormal__proglib.md) | 523 | 2,136 | `c0b5fda6` |
 | [`LayerZero-Labs/jolt-qed`](../by-repo/LayerZero-Labs__jolt-qed.md) | 499 | 771 | `5fedd4b8` |
 | [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 478 | 2,499 | `d724b86e` |
 | [`succinctlabs/sp1-lean`](../by-repo/succinctlabs__sp1-lean.md) | 396 | 396 | `512e944a` |
 | [`Verified-zkEVM/clean`](../by-repo/Verified-zkEVM__clean.md) | 348 | 373 | `5555f218` |
 | [`reilabs/lampe`](../by-repo/reilabs__lampe.md) | 336 | 366 | `3d7668f7` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 295 | 60,783 | `b4409429` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 295 | 60,843 | `1571bfe7` |
 | [`blueshift-gg/xark`](../by-repo/blueshift-gg__xark.md) | 256 | 268 | `666558a9` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 224 | 3,510 | `5cb57613` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | 204 | 6,480 | `6bb031d7` |
@@ -33,10 +33,10 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `ArkLib` | 8,606 |
+| `ArkLib` | 8,621 |
 | `formal` | 4,383 |
 | `metatheory` | 2,201 |
-| `EthLib` | 1,007 |
+| `EthLib` | 1,008 |
 | `Complexitylib` | 849 |
 | `orb` | 772 |
 | `Tests` | 725 |
@@ -50,7 +50,7 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | `LeanRV64D` | 268 |
 | `VCVio` | 184 |
 | `LeanPool` | 184 |
-| `ArkLibTest` | 178 |
+| `ArkLibTest` | 182 |
 | `RiscvZkvm` | 167 |
 | `VCVioTest` | 163 |
 

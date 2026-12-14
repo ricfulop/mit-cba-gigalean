@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9dbef107d4ffc5d1e9b0816c5b3f70d97c4de57e`
 - **Formal Proof Files:** `214` (out of `266` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__LNSym.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `488.40 MB` | **Stars:** `131` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `488.40 MB` | **Stars:** `132` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-29T00:09:47Z`
 - **Notes:** AWS / Lean FRO Armv8 native code symbolic simulator and cryptographic binary verifier in Lean 4.
 

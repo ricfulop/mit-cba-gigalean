@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4fd69c451d84407b975c7289f424a9069b36fc26`
 - **Formal Proof Files:** `447` (out of `586` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/graydon__millipede.jsonl.gz` (4.4 KB)
-- **Upstream Git Size:** `11.28 MB` | **Stars:** `59` | **License:** `MIT`
+- **Upstream Git Size:** `12.60 MB` | **Stars:** `59` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T00:34:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

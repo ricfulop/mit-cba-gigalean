@@ -13,7 +13,7 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 547 | 56,030 | `2921d1ae` |
 | [`lamm-mit/FormalGen`](../by-repo/lamm-mit__FormalGen.md) | 66 | 66 | `270a0992` |
 | [`openai/math`](../by-repo/openai__math.md) | 42 | 211,642 | `0a7d702b` |
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 16 | 1,786 | `70378f5d` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 16 | 1,792 | `d2676031` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 14 | 43,527 | `6fbdced1` |
 | [`lamm-mit/Principia`](../by-repo/lamm-mit__Principia.md) | 4 | 4 | `ab1cecc1` |
 

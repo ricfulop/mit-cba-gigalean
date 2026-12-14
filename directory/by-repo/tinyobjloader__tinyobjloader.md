@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tinyobjloader/tinyobjloader
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`release`):** `b34dbcc1ae1caf4b3946b4e44246c0347dc6aa0b`
-- **Formal Proof Files:** `230` (out of `755` total files; `truncated: false`)
+- **Pinned Commit (`release`):** `942d7a63de5806a78b11b77dda668594f17a79e6`
+- **Formal Proof Files:** `230` (out of `754` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tinyobjloader__tinyobjloader.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `6.78 MB` | **Stars:** `3,916` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T00:00:05Z`
+- **Upstream Git Size:** `6.90 MB` | **Stars:** `3,916` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T01:19:40Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -35,12 +35,12 @@ python3 scripts/gigalean.py fetch tinyobjloader/tinyobjloader --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`formal/Tess/C/IncidenceOrder.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/b34dbcc1ae1caf4b3946b4e44246c0347dc6aa0b/formal/Tess/C/IncidenceOrder.lean)
-- `combinatorics`: [`formal/Tess/Graph.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/b34dbcc1ae1caf4b3946b4e44246c0347dc6aa0b/formal/Tess/Graph.lean)
-- `formalized-papers-general`: [`formal/BalanceProbe.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/b34dbcc1ae1caf4b3946b4e44246c0347dc6aa0b/formal/BalanceProbe.lean)
-- `formalized-papers-general`: [`formal/CDiff.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/b34dbcc1ae1caf4b3946b4e44246c0347dc6aa0b/formal/CDiff.lean)
-- `formalized-papers-general`: [`formal/DPDiff.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/b34dbcc1ae1caf4b3946b4e44246c0347dc6aa0b/formal/DPDiff.lean)
-- `geometry-topology`: [`formal/Tess/AffineBound.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/b34dbcc1ae1caf4b3946b4e44246c0347dc6aa0b/formal/Tess/AffineBound.lean)
-- `geometry-topology`: [`formal/Tess/AffineBoundSoundness.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/b34dbcc1ae1caf4b3946b4e44246c0347dc6aa0b/formal/Tess/AffineBoundSoundness.lean)
-- `logic-foundations`: [`formal/Obj/C/Logic.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/b34dbcc1ae1caf4b3946b4e44246c0347dc6aa0b/formal/Obj/C/Logic.lean)
-- `number-theory`: [`formal/Tess/C/Arithmetic.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/b34dbcc1ae1caf4b3946b4e44246c0347dc6aa0b/formal/Tess/C/Arithmetic.lean)
+- `combinatorics`: [`formal/Tess/C/IncidenceOrder.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/942d7a63de5806a78b11b77dda668594f17a79e6/formal/Tess/C/IncidenceOrder.lean)
+- `combinatorics`: [`formal/Tess/Graph.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/942d7a63de5806a78b11b77dda668594f17a79e6/formal/Tess/Graph.lean)
+- `formalized-papers-general`: [`formal/BalanceProbe.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/942d7a63de5806a78b11b77dda668594f17a79e6/formal/BalanceProbe.lean)
+- `formalized-papers-general`: [`formal/CDiff.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/942d7a63de5806a78b11b77dda668594f17a79e6/formal/CDiff.lean)
+- `formalized-papers-general`: [`formal/DPDiff.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/942d7a63de5806a78b11b77dda668594f17a79e6/formal/DPDiff.lean)
+- `geometry-topology`: [`formal/Tess/AffineBound.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/942d7a63de5806a78b11b77dda668594f17a79e6/formal/Tess/AffineBound.lean)
+- `geometry-topology`: [`formal/Tess/AffineBoundSoundness.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/942d7a63de5806a78b11b77dda668594f17a79e6/formal/Tess/AffineBoundSoundness.lean)
+- `logic-foundations`: [`formal/Obj/C/Logic.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/942d7a63de5806a78b11b77dda668594f17a79e6/formal/Obj/C/Logic.lean)
+- `number-theory`: [`formal/Tess/C/Arithmetic.lean`](https://github.com/tinyobjloader/tinyobjloader/blob/942d7a63de5806a78b11b77dda668594f17a79e6/formal/Tess/C/Arithmetic.lean)

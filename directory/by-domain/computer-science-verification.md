@@ -2,16 +2,16 @@
 
 Automata, algorithms, complexity, compilers, cryptography, concurrency, and formal verification.
 
-- **Total Formal Files:** `282,617`
-- **Contributing Repositories:** `469`
+- **Total Formal Files:** `282,817`
+- **Contributing Repositories:** `474`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain computer-science-verification`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`VladimirReshetnikov/ProveIt`](../by-repo/VladimirReshetnikov__ProveIt.md) | 93,229 | 109,487 | `734ca6d5` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 40,085 | 60,783 | `b4409429` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 15,663 | 21,203 | `13da55f1` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 40,133 | 60,843 | `1571bfe7` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 15,756 | 21,332 | `f4a531a7` |
 | [`platypii/integer-mult-bounds-lean`](../by-repo/platypii__integer-mult-bounds-lean.md) | 12,957 | 13,585 | `47580a68` |
 | [`mit-pdos/etcd-grove`](../by-repo/mit-pdos__etcd-grove.md) | 10,600 | 36,724 | `8dacde40` |
 | [`argotorg/EquiVM`](../by-repo/argotorg__EquiVM.md) | 9,967 | 11,321 | `6ca0dfaf` |
@@ -24,7 +24,7 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 | [`deterministicstatemachine/dsm`](../by-repo/deterministicstatemachine__dsm.md) | 3,248 | 3,378 | `01c40650` |
 | [`mit-pdos/perennial`](../by-repo/mit-pdos__perennial.md) | 2,789 | 3,039 | `f90eafd5` |
 | [`PierreSenellart/descriptive-complexity`](../by-repo/PierreSenellart__descriptive-complexity.md) | 2,771 | 3,202 | `f1e38976` |
-| [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | 2,350 | 2,533 | `eda53c14` |
+| [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | 2,351 | 2,534 | `278e04bd` |
 | [`argumentcomputer/ix`](../by-repo/argumentcomputer__ix.md) | 2,272 | 3,510 | `5cb57613` |
 | [`vihren-dev/belay`](../by-repo/vihren-dev__belay.md) | 2,234 | 2,310 | `6cc78de7` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 2,173 | 77,176 | `2aac888d` |
@@ -33,8 +33,8 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Computability` | 101,711 |
-| `Silmaril` | 38,639 |
+| `Computability` | 101,762 |
+| `Silmaril` | 38,687 |
 | `IntegerMultBounds` | 12,951 |
 | `Benchmarks` | 10,025 |
 | `Flapjack` | 7,166 |
@@ -48,23 +48,23 @@ Automata, algorithms, complexity, compilers, cryptography, concurrency, and form
 | `CslibFrontierTests` | 2,670 |
 | `Vulnology` | 2,450 |
 | `packages` | 2,257 |
+| `Crypto` | 2,208 |
 | `tests` | 2,202 |
-| `Crypto` | 2,172 |
 | `GRWTSK` | 1,929 |
 | `verification` | 1,877 |
-| `formal` | 1,845 |
+| `formal` | 1,839 |
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/Computability/AlgebraicCircuit/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/3615c5f481198ec7221d9b7c1e70bec6315e4266/TauCeti/Computability/AlgebraicCircuit/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Computability/AlgebraicCircuit/MulComplexity.lean`](https://github.com/TauCetiProject/TauCeti/blob/3615c5f481198ec7221d9b7c1e70bec6315e4266/TauCeti/Computability/AlgebraicCircuit/MulComplexity.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Computability/AlgebraicCircuit/Valiant.lean`](https://github.com/TauCetiProject/TauCeti/blob/3615c5f481198ec7221d9b7c1e70bec6315e4266/TauCeti/Computability/AlgebraicCircuit/Valiant.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Computability/Approximation/CEDegree.lean`](https://github.com/TauCetiProject/TauCeti/blob/3615c5f481198ec7221d9b7c1e70bec6315e4266/TauCeti/Computability/Approximation/CEDegree.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Computability/Approximation/CEOracle.lean`](https://github.com/TauCetiProject/TauCeti/blob/3615c5f481198ec7221d9b7c1e70bec6315e4266/TauCeti/Computability/Approximation/CEOracle.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Computability/Approximation/Instability.lean`](https://github.com/TauCetiProject/TauCeti/blob/3615c5f481198ec7221d9b7c1e70bec6315e4266/TauCeti/Computability/Approximation/Instability.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Computability/Approximation/Jump.lean`](https://github.com/TauCetiProject/TauCeti/blob/3615c5f481198ec7221d9b7c1e70bec6315e4266/TauCeti/Computability/Approximation/Jump.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Computability/Approximation/Limit.lean`](https://github.com/TauCetiProject/TauCeti/blob/3615c5f481198ec7221d9b7c1e70bec6315e4266/TauCeti/Computability/Approximation/Limit.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Computability/Approximation/Modulus.lean`](https://github.com/TauCetiProject/TauCeti/blob/3615c5f481198ec7221d9b7c1e70bec6315e4266/TauCeti/Computability/Approximation/Modulus.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Computability/AutomaticSequence.lean`](https://github.com/TauCetiProject/TauCeti/blob/3615c5f481198ec7221d9b7c1e70bec6315e4266/TauCeti/Computability/AutomaticSequence.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Computability/AutomaticSequence/BoundedDigits.lean`](https://github.com/TauCetiProject/TauCeti/blob/3615c5f481198ec7221d9b7c1e70bec6315e4266/TauCeti/Computability/AutomaticSequence/BoundedDigits.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Computability/AutomaticSequence/Cobham.lean`](https://github.com/TauCetiProject/TauCeti/blob/3615c5f481198ec7221d9b7c1e70bec6315e4266/TauCeti/Computability/AutomaticSequence/Cobham.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Computability/AlgebraicCircuit/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/22551463964c5558f34eb05c0bf847b3daa36760/TauCeti/Computability/AlgebraicCircuit/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Computability/AlgebraicCircuit/MulComplexity.lean`](https://github.com/TauCetiProject/TauCeti/blob/22551463964c5558f34eb05c0bf847b3daa36760/TauCeti/Computability/AlgebraicCircuit/MulComplexity.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Computability/AlgebraicCircuit/Valiant.lean`](https://github.com/TauCetiProject/TauCeti/blob/22551463964c5558f34eb05c0bf847b3daa36760/TauCeti/Computability/AlgebraicCircuit/Valiant.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Computability/Approximation/CEDegree.lean`](https://github.com/TauCetiProject/TauCeti/blob/22551463964c5558f34eb05c0bf847b3daa36760/TauCeti/Computability/Approximation/CEDegree.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Computability/Approximation/CEOracle.lean`](https://github.com/TauCetiProject/TauCeti/blob/22551463964c5558f34eb05c0bf847b3daa36760/TauCeti/Computability/Approximation/CEOracle.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Computability/Approximation/Instability.lean`](https://github.com/TauCetiProject/TauCeti/blob/22551463964c5558f34eb05c0bf847b3daa36760/TauCeti/Computability/Approximation/Instability.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Computability/Approximation/Jump.lean`](https://github.com/TauCetiProject/TauCeti/blob/22551463964c5558f34eb05c0bf847b3daa36760/TauCeti/Computability/Approximation/Jump.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Computability/Approximation/Limit.lean`](https://github.com/TauCetiProject/TauCeti/blob/22551463964c5558f34eb05c0bf847b3daa36760/TauCeti/Computability/Approximation/Limit.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Computability/Approximation/Modulus.lean`](https://github.com/TauCetiProject/TauCeti/blob/22551463964c5558f34eb05c0bf847b3daa36760/TauCeti/Computability/Approximation/Modulus.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Computability/AutomaticSequence.lean`](https://github.com/TauCetiProject/TauCeti/blob/22551463964c5558f34eb05c0bf847b3daa36760/TauCeti/Computability/AutomaticSequence.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Computability/AutomaticSequence/BoundedDigits.lean`](https://github.com/TauCetiProject/TauCeti/blob/22551463964c5558f34eb05c0bf847b3daa36760/TauCeti/Computability/AutomaticSequence/BoundedDigits.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Computability/AutomaticSequence/Cobham.lean`](https://github.com/TauCetiProject/TauCeti/blob/22551463964c5558f34eb05c0bf847b3daa36760/TauCeti/Computability/AutomaticSequence/Cobham.lean)

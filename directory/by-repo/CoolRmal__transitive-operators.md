@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `255` (out of `270` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CoolRmal__transitive-operators.jsonl.gz` (3.3 KB)
 - **Upstream Git Size:** `1.43 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-13T23:05:02Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-14T06:18:00Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Transitive operators on classical Banach spaces: prescribed spectra, inversion, dense orbits and norm closure.
 
 ## Agent Commands

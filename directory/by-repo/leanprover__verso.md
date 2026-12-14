@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0dc22a32aa36ca4efb582da772723a869aac52a9`
 - **Formal Proof Files:** `494` (out of `872` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__verso.jsonl.gz` (6.7 KB)
-- **Upstream Git Size:** `19.45 MB` | **Stars:** `431` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-13T22:53:59Z`
+- **Upstream Git Size:** `19.45 MB` | **Stars:** `432` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-14T00:55:39Z`
 - **Notes:** Official Lean 4 documentation, manual, and formal proof blueprint authoring toolchain.
 
 ## Agent Commands

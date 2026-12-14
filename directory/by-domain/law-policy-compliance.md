@@ -2,7 +2,7 @@
 
 Formal models of statutes, authorization policy languages, and compliance rules.
 
-- **Total Formal Files:** `106,580`
+- **Total Formal Files:** `106,600`
 - **Contributing Repositories:** `13`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain law-policy-compliance`
 
@@ -11,11 +11,11 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 |---|---:|---:|---|
 | [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 84,152 | 84,152 | `07d1dc15` |
 | [`andrewkoumoudjian/lean-qc-law`](../by-repo/andrewkoumoudjian__lean-qc-law.md) | 12,275 | 12,275 | `5ae47a69` |
-| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,283 | 2,283 | `91dc7833` |
+| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,283 | 2,283 | `761d25f6` |
 | [`lukaskawerau/lean4germanlaw`](../by-repo/lukaskawerau__lean4germanlaw.md) | 2,262 | 2,262 | `4c8d3d75` |
-| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 2,044 | 2,044 | `4c38ce03` |
-| [`lean-cn-law/lean-cn-law`](../by-repo/lean-cn-law__lean-cn-law.md) | 2,044 | 2,044 | `4c38ce03` |
-| [`CoyStan/lean-mexican-law`](../by-repo/CoyStan__lean-mexican-law.md) | 862 | 862 | `062eb401` |
+| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 2,053 | 2,053 | `635c0004` |
+| [`lean-cn-law/lean-cn-law`](../by-repo/lean-cn-law__lean-cn-law.md) | 2,053 | 2,053 | `635c0004` |
+| [`CoyStan/lean-mexican-law`](../by-repo/CoyStan__lean-mexican-law.md) | 864 | 864 | `3424cede` |
 | [`cedar-policy/cedar-spec`](../by-repo/cedar-policy__cedar-spec.md) | 408 | 408 | `b182068f` |
 | [`richardsondx/lean-ontario-law`](../by-repo/richardsondx__lean-ontario-law.md) | 84 | 84 | `560dff10` |
 | [`renoirvieir4/lean-brazilian-criminal-code`](../by-repo/renoirvieir4__lean-brazilian-criminal-code.md) | 65 | 65 | `7546837a` |
@@ -31,9 +31,9 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 | `UsLaw` | 6,599 |
 | `lean` | 2,283 |
 | `GermanLegalLean` | 2,256 |
-| `CnLaw` | 2,186 |
+| `CnLaw` | 2,202 |
 | `CnLawNational` | 1,836 |
-| `MxLaw` | 849 |
+| `MxLaw` | 851 |
 | `cedar-lean` | 408 |
 | `Logic` | 84 |
 | `Gen` | 81 |
@@ -43,7 +43,7 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 | `Root` | 30 |
 | `Godel` | 29 |
 | `MontrealLaw` | 24 |
-| `CnLawNormVerify` | 18 |
+| `CnLawNormVerify` | 20 |
 | `HukumID` | 15 |
 | `app` | 7 |
 

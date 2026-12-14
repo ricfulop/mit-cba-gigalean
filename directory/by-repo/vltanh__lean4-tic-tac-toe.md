@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1a370e0883bc52ebbe3ae9a1362bb830c4f57477`
 - **Formal Proof Files:** `1,640` (out of `1,700` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vltanh__lean4-tic-tac-toe.jsonl.gz` (12.1 KB)
-- **Upstream Git Size:** `726.15 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T00:12:39Z`
+- **Upstream Git Size:** `736.71 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T06:20:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A drawing strategy for ordinary six-cube tic-tac-toe.
 
 ## Agent Commands

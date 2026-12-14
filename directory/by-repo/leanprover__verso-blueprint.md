@@ -5,8 +5,8 @@
 - **Pinned Commit (`v4.37.0`):** `63be2296d175bc753a9f2d32bea0582c562ba452`
 - **Formal Proof Files:** `477` (out of `731` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__verso-blueprint.jsonl.gz` (6.0 KB)
-- **Upstream Git Size:** `10.06 MB` | **Stars:** `52` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-14T00:02:25Z`
+- **Upstream Git Size:** `10.15 MB` | **Stars:** `52` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-14T01:18:54Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

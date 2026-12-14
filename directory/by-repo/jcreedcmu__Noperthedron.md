@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jcreedcmu/Noperthedron
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5c4867547a043fb9485a9fa718d13e3d350508d9`
-- **Formal Proof Files:** `129` (out of `181` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/jcreedcmu__Noperthedron.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `23.15 MB` | **Stars:** `23` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-25T18:20:31Z`
+- **Pinned Commit (`main`):** `b5d6a8d1ca1e03d5cb9e4749da84a64c6db4f677`
+- **Formal Proof Files:** `63` (out of `107` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/jcreedcmu__Noperthedron.jsonl.gz` (887 B)
+- **Upstream Git Size:** `16.06 MB` | **Stars:** `23` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T02:46:40Z`
 - **Notes:** Machine-checked Lean 4 proof that the Noperthedron lacks Rupert's property.
 
 ## Agent Commands
@@ -18,25 +18,26 @@ python3 scripts/gigalean.py fetch jcreedcmu/Noperthedron --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 87 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 41 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 42 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 20 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `CayleyKernel` | 87 |
 | `geometry-topology` | `Cayley` | 26 |
+| `tensors-ml-gpu` | `CayleyKernel` | 19 |
 | `geometry-topology` | `Noperthedron` | 10 |
-| `geometry-topology` | `Root` | 5 |
+| `geometry-topology` | `Root` | 6 |
 | `linear-representation` | `Cayley` | 1 |
+| `tensors-ml-gpu` | `Root` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `geometry-topology`: [`Cayley.lean`](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/Cayley.lean)
-- `geometry-topology`: [`Cayley/Checker/Data.lean`](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/Cayley/Checker/Data.lean)
-- `geometry-topology`: [`Cayley/Checker/EvalNat.lean`](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/Cayley/Checker/EvalNat.lean)
-- `linear-representation`: [`Cayley/Soundness/Reduction/CayleyMatrix.lean`](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/Cayley/Soundness/Reduction/CayleyMatrix.lean)
-- `tensors-ml-gpu`: [`CayleyKernel/Gen/All.lean`](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/CayleyKernel/Gen/All.lean)
-- `tensors-ml-gpu`: [`CayleyKernel/Gen/C0.lean`](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/CayleyKernel/Gen/C0.lean)
-- `tensors-ml-gpu`: [`CayleyKernel/Gen/C1.lean`](https://github.com/jcreedcmu/Noperthedron/blob/5c4867547a043fb9485a9fa718d13e3d350508d9/CayleyKernel/Gen/C1.lean)
+- `geometry-topology`: [`Cayley.lean`](https://github.com/jcreedcmu/Noperthedron/blob/b5d6a8d1ca1e03d5cb9e4749da84a64c6db4f677/Cayley.lean)
+- `geometry-topology`: [`Cayley/Checker/Data.lean`](https://github.com/jcreedcmu/Noperthedron/blob/b5d6a8d1ca1e03d5cb9e4749da84a64c6db4f677/Cayley/Checker/Data.lean)
+- `geometry-topology`: [`Cayley/Checker/EvalNat.lean`](https://github.com/jcreedcmu/Noperthedron/blob/b5d6a8d1ca1e03d5cb9e4749da84a64c6db4f677/Cayley/Checker/EvalNat.lean)
+- `linear-representation`: [`Cayley/Soundness/Reduction/CayleyMatrix.lean`](https://github.com/jcreedcmu/Noperthedron/blob/b5d6a8d1ca1e03d5cb9e4749da84a64c6db4f677/Cayley/Soundness/Reduction/CayleyMatrix.lean)
+- `tensors-ml-gpu`: [`CayleyKernel/All.lean`](https://github.com/jcreedcmu/Noperthedron/blob/b5d6a8d1ca1e03d5cb9e4749da84a64c6db4f677/CayleyKernel/All.lean)
+- `tensors-ml-gpu`: [`CayleyKernel/Batch0.lean`](https://github.com/jcreedcmu/Noperthedron/blob/b5d6a8d1ca1e03d5cb9e4749da84a64c6db4f677/CayleyKernel/Batch0.lean)
+- `tensors-ml-gpu`: [`CayleyKernel/Batch1.lean`](https://github.com/jcreedcmu/Noperthedron/blob/b5d6a8d1ca1e03d5cb9e4749da84a64c6db4f677/CayleyKernel/Batch1.lean)
