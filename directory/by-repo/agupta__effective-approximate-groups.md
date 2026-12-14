@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b6f1508f7711b7e26a09a5b8e89b9a037b34c355`
 - **Formal Proof Files:** `250` (out of `267` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/agupta__effective-approximate-groups.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `1.80 MB` | **Stars:** `0` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `1.80 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T22:57:38Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
