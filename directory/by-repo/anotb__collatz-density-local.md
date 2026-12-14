@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/anotb/collatz-density-local
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `71f5850426af2ca6e1cd61380e5911019e96f785`
-- **Formal Proof Files:** `1,804` (out of `1,820` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/anotb__collatz-density-local.jsonl.gz` (17.9 KB)
-- **Upstream Git Size:** `126.65 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-14T04:27:14Z`
+- **Pinned Commit (`main`):** `13d5a77337e26bec24e11c0b70c441deddf3a15c`
+- **Formal Proof Files:** `3,232` (out of `3,248` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/anotb__collatz-density-local.jsonl.gz` (29.6 KB)
+- **Upstream Git Size:** `126.67 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-14T06:51:00Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Collatz density by additive routing.
 
 ## Agent Commands
@@ -18,45 +18,55 @@ python3 scripts/gigalean.py fetch anotb/collatz-density-local --dest .cache/chec
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 1,589 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 191 |
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 12 |
+| [`number-theory`](../by-domain/number-theory.md) | 2,972 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 205 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 15 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 14 |
+| [`algebra`](../by-domain/algebra.md) | 8 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 6 |
-| [`analysis`](../by-domain/analysis.md) | 3 |
-| [`algebra`](../by-domain/algebra.md) | 2 |
+| [`analysis`](../by-domain/analysis.md) | 5 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 2 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 2 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 1 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
+| `number-theory` | `Level` | 1,935 |
 | `number-theory` | `CollatzPosDens` | 1,035 |
-| `number-theory` | `Level` | 552 |
-| `optimization-numerical` | `Level` | 191 |
-| `information-game-theory` | `Level` | 12 |
+| `optimization-numerical` | `Level` | 205 |
+| `tactics-meta-infrastructure` | `Level` | 15 |
+| `information-game-theory` | `Level` | 14 |
+| `algebra` | `Level` | 8 |
+| `analysis` | `Level` | 5 |
 | `tensors-ml-gpu` | `CollatzPosDens` | 4 |
-| `analysis` | `Level` | 3 |
 | `number-theory` | `Root` | 2 |
 | `tensors-ml-gpu` | `Level` | 2 |
-| `algebra` | `Level` | 2 |
+| `theoretical-physics-quantum-gravity` | `Level` | 2 |
+| `probability-statistics` | `Level` | 2 |
+| `geometry-topology` | `Level` | 1 |
+| `measure-dynamics` | `Level` | 1 |
 | `computer-science-verification` | `Level` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Level/Dyadic/Group.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/Level/Dyadic/Group.lean)
-- `algebra`: [`Level/Five/PrefixMarkGroup.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/Level/Five/PrefixMarkGroup.lean)
-- `analysis`: [`Level/Five/MarkedBandFourier.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/Level/Five/MarkedBandFourier.lean)
-- `analysis`: [`Level/KorobovProof/Holder.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/Level/KorobovProof/Holder.lean)
-- `analysis`: [`Level/Six/BandFourier.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/Level/Six/BandFourier.lean)
-- `computer-science-verification`: [`Level/Descent/Coupling/Compression.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/Level/Descent/Coupling/Compression.lean)
-- `information-game-theory`: [`Level/Five/Capacity.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/Level/Five/Capacity.lean)
-- `information-game-theory`: [`Level/Five/CapacityBasic.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/Level/Five/CapacityBasic.lean)
-- `information-game-theory`: [`Level/Five/CapacityEdge.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/Level/Five/CapacityEdge.lean)
-- `number-theory`: [`Challenge.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/Challenge.lean)
-- `number-theory`: [`CollatzPosDens/Attr.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/CollatzPosDens/Attr.lean)
-- `number-theory`: [`CollatzPosDens/BlackSet/BkAlphaBounds.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/CollatzPosDens/BlackSet/BkAlphaBounds.lean)
-- `optimization-numerical`: [`Level/Descent/Base/Ceiling.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/Level/Descent/Base/Ceiling.lean)
-- `optimization-numerical`: [`Level/Descent/Base/CurveMax.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/Level/Descent/Base/CurveMax.lean)
-- `optimization-numerical`: [`Level/Descent/Base/CurveMoment.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/Level/Descent/Base/CurveMoment.lean)
-- `tensors-ml-gpu`: [`CollatzPosDens/Mixing/MxDyadicKernel.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/CollatzPosDens/Mixing/MxDyadicKernel.lean)
-- `tensors-ml-gpu`: [`CollatzPosDens/StoppingTrace/TrKernel.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/CollatzPosDens/StoppingTrace/TrKernel.lean)
-- `tensors-ml-gpu`: [`CollatzPosDens/StoppingTrace/TrKernelOne.lean`](https://github.com/anotb/collatz-density-local/blob/71f5850426af2ca6e1cd61380e5911019e96f785/CollatzPosDens/StoppingTrace/TrKernelOne.lean)
+- `algebra`: [`Level/Count/Base/GateBatchFields.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Count/Base/GateBatchFields.lean)
+- `algebra`: [`Level/Count/Comparison/CompactFields.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Count/Comparison/CompactFields.lean)
+- `algebra`: [`Level/Count/Estimate/TwinClaimGroup.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Count/Estimate/TwinClaimGroup.lean)
+- `analysis`: [`Level/Count/Comparison/ErrorFourier.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Count/Comparison/ErrorFourier.lean)
+- `analysis`: [`Level/Count/Selection/SelectFourier.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Count/Selection/SelectFourier.lean)
+- `analysis`: [`Level/Five/MarkedBandFourier.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Five/MarkedBandFourier.lean)
+- `computer-science-verification`: [`Level/Descent/Coupling/Compression.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Descent/Coupling/Compression.lean)
+- `geometry-topology`: [`Level/Count/Angles/PrefixCW.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Count/Angles/PrefixCW.lean)
+- `information-game-theory`: [`Level/Count/Forecast/BudgetCapacity.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Count/Forecast/BudgetCapacity.lean)
+- `information-game-theory`: [`Level/Count/Tree/TreeEntropy.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Count/Tree/TreeEntropy.lean)
+- `information-game-theory`: [`Level/Five/Capacity.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Five/Capacity.lean)
+- `measure-dynamics`: [`Level/Count/Selection/ProfileFlow.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Count/Selection/ProfileFlow.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Challenge.lean)
+- `number-theory`: [`CollatzPosDens/Attr.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/CollatzPosDens/Attr.lean)
+- `number-theory`: [`CollatzPosDens/BlackSet/BkAlphaBounds.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/CollatzPosDens/BlackSet/BkAlphaBounds.lean)
+- `optimization-numerical`: [`Level/Descent/Base/Ceiling.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Descent/Base/Ceiling.lean)
+- `optimization-numerical`: [`Level/Descent/Base/CurveMax.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Descent/Base/CurveMax.lean)
+- `optimization-numerical`: [`Level/Descent/Base/CurveMoment.lean`](https://github.com/anotb/collatz-density-local/blob/13d5a77337e26bec24e11c0b70c441deddf3a15c/Level/Descent/Base/CurveMoment.lean)

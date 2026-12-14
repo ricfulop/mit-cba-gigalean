@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `131fe0f921d4eefd1ba65be460cd4036ded60763`
 - **Formal Proof Files:** `389` (out of `449` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__cslib.jsonl.gz` (5.5 KB)
-- **Upstream Git Size:** `16.09 MB` | **Stars:** `903` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-12T20:11:04Z`
+- **Upstream Git Size:** `16.03 MB` | **Stars:** `903` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-14T09:43:27Z`
 - **Notes:** Lean Computer Science Library covering automata, complexity, logic, and verification.
 
 ## Agent Commands

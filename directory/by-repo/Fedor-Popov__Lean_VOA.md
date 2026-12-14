@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b38cd3d8adb991088a070cd1621d0fb2a6f0eee3`
 - **Formal Proof Files:** `12,402` (out of `12,478` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Fedor-Popov__Lean_VOA.jsonl.gz` (112.4 KB)
-- **Upstream Git Size:** `111.02 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `111.02 MB` | **Stars:** `12` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-14T03:49:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

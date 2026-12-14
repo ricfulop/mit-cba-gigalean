@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4,027` (out of `6,434` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Pauli-Group__Hegemon.jsonl.gz` (48.9 KB)
 - **Upstream Git Size:** `876.65 MB` | **Stars:** `18` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T22:31:42Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T09:59:37Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

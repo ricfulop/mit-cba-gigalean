@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Corrram/leanify
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c184d32ac7262db0770f45ca33a0d0fce95a4401`
-- **Formal Proof Files:** `1,891` (out of `4,568` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c4114789b0de8c89775f626e932d9efcdb0f1a6b`
+- **Formal Proof Files:** `1,891` (out of `4,570` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Corrram__leanify.jsonl.gz` (16.2 KB)
-- **Upstream Git Size:** `20.27 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-13T23:00:45Z`
+- **Upstream Git Size:** `20.37 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-14T11:41:23Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch Corrram/leanify --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Leanify/Library/Fields.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/Leanify/Library/Fields.lean)
-- `algebra`: [`Leanify/Library/FiniteFields.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/Leanify/Library/FiniteFields.lean)
-- `algebra`: [`Leanify/Library/FiniteFieldsModel.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/Leanify/Library/FiniteFieldsModel.lean)
-- `analysis`: [`Leanify/Library/AnalyticNumberTheory.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/Leanify/Library/AnalyticNumberTheory.lean)
-- `analysis`: [`Leanify/Library/Fourier.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/Leanify/Library/Fourier.lean)
-- `analysis`: [`Leanify/Library/Hilbert.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/Leanify/Library/Hilbert.lean)
-- `category-theory`: [`tests/GapCategories/Article.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/tests/GapCategories/Article.lean)
-- `category-theory`: [`tests/GapCategories/Certified.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/tests/GapCategories/Certified.lean)
-- `category-theory`: [`tests/GapCategories/Compiled.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/tests/GapCategories/Compiled.lean)
-- `combinatorics`: [`Leanify/Library/CombinatorialGames.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/Leanify/Library/CombinatorialGames.lean)
-- `combinatorics`: [`Leanify/Library/CombinatorialGamesModel.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/Leanify/Library/CombinatorialGamesModel.lean)
-- `combinatorics`: [`Leanify/Library/Combinatorics.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/Leanify/Library/Combinatorics.lean)
-- `computer-science-verification`: [`tests/Algorithms/Article.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/tests/Algorithms/Article.lean)
-- `computer-science-verification`: [`tests/Algorithms/Compiled.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/tests/Algorithms/Compiled.lean)
-- `computer-science-verification`: [`tests/Cryptography/Article.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/tests/Cryptography/Article.lean)
-- `formalized-papers-general`: [`GlossaryMain.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/GlossaryMain.lean)
-- `formalized-papers-general`: [`Leanify.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/Leanify.lean)
-- `formalized-papers-general`: [`Leanify/Certify.lean`](https://github.com/Corrram/leanify/blob/c184d32ac7262db0770f45ca33a0d0fce95a4401/Leanify/Certify.lean)
+- `algebra`: [`Leanify/Library/Fields.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/Leanify/Library/Fields.lean)
+- `algebra`: [`Leanify/Library/FiniteFields.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/Leanify/Library/FiniteFields.lean)
+- `algebra`: [`Leanify/Library/FiniteFieldsModel.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/Leanify/Library/FiniteFieldsModel.lean)
+- `analysis`: [`Leanify/Library/AnalyticNumberTheory.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/Leanify/Library/AnalyticNumberTheory.lean)
+- `analysis`: [`Leanify/Library/Fourier.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/Leanify/Library/Fourier.lean)
+- `analysis`: [`Leanify/Library/Hilbert.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/Leanify/Library/Hilbert.lean)
+- `category-theory`: [`tests/GapCategories/Article.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/tests/GapCategories/Article.lean)
+- `category-theory`: [`tests/GapCategories/Certified.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/tests/GapCategories/Certified.lean)
+- `category-theory`: [`tests/GapCategories/Compiled.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/tests/GapCategories/Compiled.lean)
+- `combinatorics`: [`Leanify/Library/CombinatorialGames.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/Leanify/Library/CombinatorialGames.lean)
+- `combinatorics`: [`Leanify/Library/CombinatorialGamesModel.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/Leanify/Library/CombinatorialGamesModel.lean)
+- `combinatorics`: [`Leanify/Library/Combinatorics.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/Leanify/Library/Combinatorics.lean)
+- `computer-science-verification`: [`tests/Algorithms/Article.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/tests/Algorithms/Article.lean)
+- `computer-science-verification`: [`tests/Algorithms/Compiled.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/tests/Algorithms/Compiled.lean)
+- `computer-science-verification`: [`tests/Cryptography/Article.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/tests/Cryptography/Article.lean)
+- `formalized-papers-general`: [`GlossaryMain.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/GlossaryMain.lean)
+- `formalized-papers-general`: [`Leanify.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/Leanify.lean)
+- `formalized-papers-general`: [`Leanify/Certify.lean`](https://github.com/Corrram/leanify/blob/c4114789b0de8c89775f626e932d9efcdb0f1a6b/Leanify/Certify.lean)

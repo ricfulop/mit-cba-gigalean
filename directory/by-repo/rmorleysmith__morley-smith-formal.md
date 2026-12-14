@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rmorleysmith/morley-smith-formal
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `21c2ee3f4e14e54f66539b5bfdad21604ff6f032`
-- **Formal Proof Files:** `885` (out of `1,360` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/rmorleysmith__morley-smith-formal.jsonl.gz` (11.8 KB)
-- **Upstream Git Size:** `12.19 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T00:35:39Z`
+- **Pinned Commit (`main`):** `71ccaa7aa308fc83feff80771e4016456f814f77`
+- **Formal Proof Files:** `891` (out of `1,369` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/rmorleysmith__morley-smith-formal.jsonl.gz` (11.9 KB)
+- **Upstream Git Size:** `12.21 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T10:26:22Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The hexagonal lattice minimises the theta and Epstein zeta functions; y⁶|Δ| is largest at ρ.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch rmorleysmith/morley-smith-formal --dest .cache
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 679 |
+| [`number-theory`](../by-domain/number-theory.md) | 685 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 60 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 49 |
 | [`analysis`](../by-domain/analysis.md) | 24 |
@@ -34,7 +34,7 @@ python3 scripts/gigalean.py fetch rmorleysmith/morley-smith-formal --dest .cache
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `number-theory` | `tau-track` | 643 |
+| `number-theory` | `tau-track` | 649 |
 | `combinatorics` | `tau-track` | 57 |
 | `optimization-numerical` | `tau-track` | 46 |
 | `number-theory` | `MorleySmithFormal` | 35 |
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch rmorleysmith/morley-smith-formal --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`tau-track/TauTrack/GrossZagier/QuaternionBrandtSystem.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/tau-track/TauTrack/GrossZagier/QuaternionBrandtSystem.lean)
-- `algebra`: [`tau-track/TauTrack/HurwitzQuaternions/QuaternionNeighbours.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/tau-track/TauTrack/HurwitzQuaternions/QuaternionNeighbours.lean)
-- `algebra`: [`tau-track/TauTrack/HurwitzQuaternions/QuaternionOrders.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/tau-track/TauTrack/HurwitzQuaternions/QuaternionOrders.lean)
-- `analysis`: [`tau-track/TauTrack/BirchSwinnertonDyer/AnalyticRank37.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/tau-track/TauTrack/BirchSwinnertonDyer/AnalyticRank37.lean)
-- `analysis`: [`tau-track/TauTrack/BirchSwinnertonDyer/AnalyticRank389.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/tau-track/TauTrack/BirchSwinnertonDyer/AnalyticRank389.lean)
-- `analysis`: [`tau-track/TauTrack/CauchyDirichlet/OperatorBell.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/tau-track/TauTrack/CauchyDirichlet/OperatorBell.lean)
-- `combinatorics`: [`MorleySmithFormal/LatticeMetricDivergence/Basic.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/MorleySmithFormal/LatticeMetricDivergence/Basic.lean)
-- `combinatorics`: [`MorleySmithFormal/LatticeMetricDivergence/Challenge.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/MorleySmithFormal/LatticeMetricDivergence/Challenge.lean)
-- `combinatorics`: [`MorleySmithFormal/LatticeMetricDivergence/Solution.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/MorleySmithFormal/LatticeMetricDivergence/Solution.lean)
-- `computer-science-verification`: [`tau-track/TauTrack/EisensteinLine/LambdaLine.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/tau-track/TauTrack/EisensteinLine/LambdaLine.lean)
-- `geometry-topology`: [`tau-track/TauTrack/BirchSwinnertonDyer/GeodesicFive.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/tau-track/TauTrack/BirchSwinnertonDyer/GeodesicFive.lean)
-- `geometry-topology`: [`tau-track/TauTrack/Cohomology/BinaryPairing.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/tau-track/TauTrack/Cohomology/BinaryPairing.lean)
-- `geometry-topology`: [`tau-track/TauTrack/Cohomology/DeltaBasis.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/tau-track/TauTrack/Cohomology/DeltaBasis.lean)
-- `linear-representation`: [`tau-track/TauTrack/Dedekind/CharacterProduct.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/tau-track/TauTrack/Dedekind/CharacterProduct.lean)
-- `linear-representation`: [`tau-track/TauTrack/Hub/FrobeniusPencil.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/tau-track/TauTrack/Hub/FrobeniusPencil.lean)
-- `linear-representation`: [`tau-track/TauTrack/Siegel/EvenQuatGram.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/tau-track/TauTrack/Siegel/EvenQuatGram.lean)
-- `measure-dynamics`: [`tau-track/TauTrack/Siegel/InvariantMeasure.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/tau-track/TauTrack/Siegel/InvariantMeasure.lean)
-- `number-theory`: [`MorleySmithFormal.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/21c2ee3f4e14e54f66539b5bfdad21604ff6f032/MorleySmithFormal.lean)
+- `algebra`: [`tau-track/TauTrack/GrossZagier/QuaternionBrandtSystem.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/tau-track/TauTrack/GrossZagier/QuaternionBrandtSystem.lean)
+- `algebra`: [`tau-track/TauTrack/HurwitzQuaternions/QuaternionNeighbours.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/tau-track/TauTrack/HurwitzQuaternions/QuaternionNeighbours.lean)
+- `algebra`: [`tau-track/TauTrack/HurwitzQuaternions/QuaternionOrders.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/tau-track/TauTrack/HurwitzQuaternions/QuaternionOrders.lean)
+- `analysis`: [`tau-track/TauTrack/BirchSwinnertonDyer/AnalyticRank37.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/tau-track/TauTrack/BirchSwinnertonDyer/AnalyticRank37.lean)
+- `analysis`: [`tau-track/TauTrack/BirchSwinnertonDyer/AnalyticRank389.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/tau-track/TauTrack/BirchSwinnertonDyer/AnalyticRank389.lean)
+- `analysis`: [`tau-track/TauTrack/CauchyDirichlet/OperatorBell.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/tau-track/TauTrack/CauchyDirichlet/OperatorBell.lean)
+- `combinatorics`: [`MorleySmithFormal/LatticeMetricDivergence/Basic.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/MorleySmithFormal/LatticeMetricDivergence/Basic.lean)
+- `combinatorics`: [`MorleySmithFormal/LatticeMetricDivergence/Challenge.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/MorleySmithFormal/LatticeMetricDivergence/Challenge.lean)
+- `combinatorics`: [`MorleySmithFormal/LatticeMetricDivergence/Solution.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/MorleySmithFormal/LatticeMetricDivergence/Solution.lean)
+- `computer-science-verification`: [`tau-track/TauTrack/EisensteinLine/LambdaLine.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/tau-track/TauTrack/EisensteinLine/LambdaLine.lean)
+- `geometry-topology`: [`tau-track/TauTrack/BirchSwinnertonDyer/GeodesicFive.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/tau-track/TauTrack/BirchSwinnertonDyer/GeodesicFive.lean)
+- `geometry-topology`: [`tau-track/TauTrack/Cohomology/BinaryPairing.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/tau-track/TauTrack/Cohomology/BinaryPairing.lean)
+- `geometry-topology`: [`tau-track/TauTrack/Cohomology/DeltaBasis.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/tau-track/TauTrack/Cohomology/DeltaBasis.lean)
+- `linear-representation`: [`tau-track/TauTrack/Dedekind/CharacterProduct.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/tau-track/TauTrack/Dedekind/CharacterProduct.lean)
+- `linear-representation`: [`tau-track/TauTrack/Hub/FrobeniusPencil.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/tau-track/TauTrack/Hub/FrobeniusPencil.lean)
+- `linear-representation`: [`tau-track/TauTrack/Siegel/EvenQuatGram.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/tau-track/TauTrack/Siegel/EvenQuatGram.lean)
+- `measure-dynamics`: [`tau-track/TauTrack/Siegel/InvariantMeasure.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/tau-track/TauTrack/Siegel/InvariantMeasure.lean)
+- `number-theory`: [`MorleySmithFormal.lean`](https://github.com/rmorleysmith/morley-smith-formal/blob/71ccaa7aa308fc83feff80771e4016456f814f77/MorleySmithFormal.lean)
