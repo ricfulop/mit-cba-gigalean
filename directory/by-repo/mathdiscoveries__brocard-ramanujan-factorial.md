@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/brocard-ramanujan-factorial
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `299288a9ddb092c354a3b3878a43c05138b4e0a6`
+- **Pinned Commit (`main`):** `62f3984eb510ad5f53ca1e96a10787d9bcce45a0`
 - **Formal Proof Files:** `39` (out of `58` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__brocard-ramanujan-factorial.jsonl.gz` (577 B)
-- **Upstream Git Size:** `1.41 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-10T17:26:32Z`
+- **Upstream Git Size:** `1.42 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T01:09:10Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Brocard-Ramanujan Rising-Factorial Theory: 2-Adic Laurent Trichotomy, Linear Non-Square Cutoff, ABC Barrier, Local Solub.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/brocard-ramanujan-factorial --
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`BrocardFactorial.lean`](https://github.com/mathdiscoveries/brocard-ramanujan-factorial/blob/299288a9ddb092c354a3b3878a43c05138b4e0a6/BrocardFactorial.lean)
-- `number-theory`: [`BrocardFactorial/Basic.lean`](https://github.com/mathdiscoveries/brocard-ramanujan-factorial/blob/299288a9ddb092c354a3b3878a43c05138b4e0a6/BrocardFactorial/Basic.lean)
-- `number-theory`: [`BrocardFactorial/Box10.lean`](https://github.com/mathdiscoveries/brocard-ramanujan-factorial/blob/299288a9ddb092c354a3b3878a43c05138b4e0a6/BrocardFactorial/Box10.lean)
-- `optimization-numerical`: [`BrocardFactorial/RungeAndShifts.lean`](https://github.com/mathdiscoveries/brocard-ramanujan-factorial/blob/299288a9ddb092c354a3b3878a43c05138b4e0a6/BrocardFactorial/RungeAndShifts.lean)
+- `number-theory`: [`BrocardFactorial.lean`](https://github.com/mathdiscoveries/brocard-ramanujan-factorial/blob/62f3984eb510ad5f53ca1e96a10787d9bcce45a0/BrocardFactorial.lean)
+- `number-theory`: [`BrocardFactorial/Basic.lean`](https://github.com/mathdiscoveries/brocard-ramanujan-factorial/blob/62f3984eb510ad5f53ca1e96a10787d9bcce45a0/BrocardFactorial/Basic.lean)
+- `number-theory`: [`BrocardFactorial/Box10.lean`](https://github.com/mathdiscoveries/brocard-ramanujan-factorial/blob/62f3984eb510ad5f53ca1e96a10787d9bcce45a0/BrocardFactorial/Box10.lean)
+- `optimization-numerical`: [`BrocardFactorial/RungeAndShifts.lean`](https://github.com/mathdiscoveries/brocard-ramanujan-factorial/blob/62f3984eb510ad5f53ca1e96a10787d9bcce45a0/BrocardFactorial/RungeAndShifts.lean)
