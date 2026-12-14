@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "checked_at_utc": "2026-12-14T06:36:53Z",
-  "total_formal_files": 4045177,
-  "lean4_total_files": 4034330,
-  "total_papers": 29622,
+  "checked_at_utc": "2026-12-14T12:25:19Z",
+  "total_formal_files": 4134360,
+  "lean4_total_files": 4123513,
+  "total_papers": 29627,
   "papers_shard": "index/papers.jsonl.gz",
   "shards": [
     {
@@ -75,8 +75,8 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "627f1791171ef0cbdc3d7bb45334ab3aac012cad",
-      "formal_files": 152005,
+      "head_sha": "f15c4f4ea46d792de2b262525300bf16157645b4",
+      "formal_files": 152787,
       "files": [
         "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
         "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -126,8 +126,8 @@
       "trust_level": "community",
       "discovery_source": "active_lean",
       "proof_assistant": "lean4",
-      "head_sha": "f7e67cb573332873b66ed108581d08f6dc3fbb2d",
-      "formal_files": 102925,
+      "head_sha": "d969928a693617429e8fb08e59d3f754bb83ae10",
+      "formal_files": 103353,
       "files": [
         "index/repos/math-yiluo__Langlands-lib__part01.jsonl.gz",
         "index/repos/math-yiluo__Langlands-lib__part02.jsonl.gz",
@@ -202,8 +202,8 @@
       "trust_level": "community",
       "discovery_source": "active_lean",
       "proof_assistant": "lean4",
-      "head_sha": "2aac888daa1c40e5508677cf06a2146c685209b2",
-      "formal_files": 77176,
+      "head_sha": "37c16b5f279bd77bd07dc40590d04defc30f75e8",
+      "formal_files": 77272,
       "files": [
         "index/repos/grwtsk__math__part01.jsonl.gz",
         "index/repos/grwtsk__math__part02.jsonl.gz",
@@ -217,8 +217,8 @@
       "trust_level": "community",
       "discovery_source": "active_lean",
       "proof_assistant": "lean4",
-      "head_sha": "be0b34435e83774e6850c2a6541c79f82708873a",
-      "formal_files": 74664,
+      "head_sha": "cb3f5ca783bab51e6481fb516a942c2ab0e13bb8",
+      "formal_files": 74714,
       "files": [
         "index/repos/crowdsharp__slices__part01.jsonl.gz",
         "index/repos/crowdsharp__slices__part02.jsonl.gz",
@@ -245,8 +245,8 @@
       "trust_level": "community",
       "discovery_source": "active_lean",
       "proof_assistant": "lean4",
-      "head_sha": "8a20f0bd8897b0524d61525b9a437fcd6777bf72",
-      "formal_files": 72327,
+      "head_sha": "0d2f464bcb8179c040a53ef84a0dc9a2fc56b0ea",
+      "formal_files": 72334,
       "files": [
         "index/repos/math-proof__lemma__part01.jsonl.gz",
         "index/repos/math-proof__lemma__part02.jsonl.gz",
@@ -259,8 +259,8 @@
       "trust_level": "verified_core",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "22551463964c5558f34eb05c0bf847b3daa36760",
-      "formal_files": 69628,
+      "head_sha": "5d765cbcf944d5c0281663ce9d2d841a58d28e94",
+      "formal_files": 69785,
       "files": [
         "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
         "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz",
@@ -287,8 +287,8 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "1571bfe77175ba13c2622d277b51467f962c9225",
-      "formal_files": 60843,
+      "head_sha": "71f6ebd68da154c35a937fe7628f0ad4e18d1c8e",
+      "formal_files": 60904,
       "files": [
         "index/repos/hiloopai__silmaril-lean__part01.jsonl.gz",
         "index/repos/hiloopai__silmaril-lean__part02.jsonl.gz",
@@ -357,8 +357,8 @@
       "trust_level": "verified_core",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "2921d1ae59af668cab4b330ef1a033ca0f8ff16f",
-      "formal_files": 56030,
+      "head_sha": "b71c2dc14f21fe62afc70d4f96a0ad96b900229a",
+      "formal_files": 56187,
       "files": [
         "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
         "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -412,8 +412,8 @@
       "trust_level": "community",
       "discovery_source": "active_lean",
       "proof_assistant": "lean4",
-      "head_sha": "6057f152bbd947e48712903a230189d134b4edd3",
-      "formal_files": 39023,
+      "head_sha": "561f227d4a8b11ff65f256dfc66734aef87151a6",
+      "formal_files": 40803,
       "files": [
         "index/repos/lluiseriksson__frontier-knowledge-hub__part01.jsonl.gz",
         "index/repos/lluiseriksson__frontier-knowledge-hub__part02.jsonl.gz",
@@ -465,8 +465,8 @@
       "trust_level": "community",
       "discovery_source": "active_lean",
       "proof_assistant": "lean4",
-      "head_sha": "8dacde408dee6ae120a5eb93f29981523e09696a",
-      "formal_files": 36724,
+      "head_sha": "33610c016153adb17370030746fc1a0bb3a992f0",
+      "formal_files": 36725,
       "files": [
         "index/repos/mit-pdos__etcd-grove__part01.jsonl.gz",
         "index/repos/mit-pdos__etcd-grove__part02.jsonl.gz"
@@ -478,8 +478,8 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "fc139ff406980203c7fd8fa5eee97332c1281d2d",
-      "formal_files": 36119,
+      "head_sha": "c4b76dc21534dfd9d04e2392ce89369c891fc412",
+      "formal_files": 36534,
       "files": [
         "index/repos/the-omega-institute__trureturing__part01.jsonl.gz",
         "index/repos/the-omega-institute__trureturing__part02.jsonl.gz"
@@ -496,6 +496,19 @@
       "files": [
         "index/repos/google-deepmind__formal-papers-2024__part01.jsonl.gz",
         "index/repos/google-deepmind__formal-papers-2024__part02.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "alizeisnotalice/four-corner-favard-lean",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "active_lean",
+      "proof_assistant": "lean4",
+      "head_sha": "8d365dbafa154e08b92c37f61758d6128f1f98c9",
+      "formal_files": 31493,
+      "files": [
+        "index/repos/alizeisnotalice__four-corner-favard-lean__part01.jsonl.gz",
+        "index/repos/alizeisnotalice__four-corner-favard-lean__part02.jsonl.gz"
       ]
     },
     {
@@ -530,8 +543,8 @@
       "trust_level": "community",
       "discovery_source": "active_lean",
       "proof_assistant": "lean4",
-      "head_sha": "db9a968591b0f4e3eb4227cf0705bd0cec454810",
-      "formal_files": 27739,
+      "head_sha": "e4fe60b6eafc609f6e1f3386e01e34cfbea60230",
+      "formal_files": 27742,
       "files": [
         "index/repos/formal-arithmetic-geometry__weil-conjectures__part01.jsonl.gz",
         "index/repos/formal-arithmetic-geometry__weil-conjectures__part02.jsonl.gz"
@@ -655,8 +668,8 @@
       "trust_level": "verified_core",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "f4a531a7cdcd5b9aeb6542a9413ca139b03a4898",
-      "formal_files": 21332,
+      "head_sha": "842d573ab31d54f259470ad8549ff1d57f39a232",
+      "formal_files": 21381,
       "files": [
         "index/repos/cslib-community__cslib-frontier.jsonl.gz"
       ]
@@ -667,8 +680,8 @@
       "trust_level": "community",
       "discovery_source": "lean_zulip",
       "proof_assistant": "lean4",
-      "head_sha": "7c4ffab55a6c6bd909b7316d6f89a00b2222fbd5",
-      "formal_files": 20653,
+      "head_sha": "efc2bd2933385d621d294427e4568a3318a77407",
+      "formal_files": 20975,
       "files": [
         "index/repos/chenson2018__finite-integral-ra.jsonl.gz"
       ]
@@ -679,8 +692,8 @@
       "trust_level": "community",
       "discovery_source": "active_lean",
       "proof_assistant": "lean4",
-      "head_sha": "b386f85752be8f46ec48617f50039d2cbe9a7c35",
-      "formal_files": 19348,
+      "head_sha": "cc5da64fff67d37a2d958ae66a50b104a0fd5ebb",
+      "formal_files": 19794,
       "files": [
         "index/repos/VladimirReshetnikov__RH.jsonl.gz"
       ]
@@ -727,8 +740,8 @@
       "trust_level": "community",
       "discovery_source": "active_lean",
       "proof_assistant": "lean4",
-      "head_sha": "5da98159f18e5d3ab1a994ab73234ea931e1bd90",
-      "formal_files": 16869,
+      "head_sha": "99d750fb521b3ebb2dc05ec1f136e8e88e28fb6e",
+      "formal_files": 16950,
       "files": [
         "index/repos/dzhang314__RKResearch.jsonl.gz"
       ]
@@ -775,10 +788,34 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "7f4b795ce07c9d5318fa052b767281559d46b321",
+      "head_sha": "bfe21deebedc685f668a3043bbdc2c05106e60f8",
       "formal_files": 15423,
       "files": [
         "index/repos/Mira-Cult__math.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "mvp593/math",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "active_lean",
+      "proof_assistant": "lean4",
+      "head_sha": "be67db6d1f6386735b434c22225ef1135999a3f9",
+      "formal_files": 15237,
+      "files": [
+        "index/repos/mvp593__math.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "vjdad4m/maths",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "active_lean",
+      "proof_assistant": "lean4",
+      "head_sha": "5cc240ae7ae392bb9f5435e8fac2212ba32e5720",
+      "formal_files": 15153,
+      "files": [
+        "index/repos/vjdad4m__maths.jsonl.gz"
       ]
     },
     {
@@ -806,6 +843,18 @@
       "formal_files": 13585,
       "files": [
         "index/repos/platypii__integer-mult-bounds-lean.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "vive-code-lang/vive",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "active_lean",
+      "proof_assistant": "lean4",
+      "head_sha": "909abda2d8ebb2e030e574c51fc78ad12e47ee42",
+      "formal_files": 13447,
+      "files": [
+        "index/repos/vive-code-lang__vive.jsonl.gz"
       ]
     },
     {
@@ -1006,7 +1055,7 @@
       "trust_level": "verified_core",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "bcc06535f883616dc5bbe0d6717b96c876d316f6",
+      "head_sha": "afe3708f17f5fbedbbda746a6a5d4d8d74e40a89",
       "formal_files": 9403,
       "files": [
         "index/repos/leanprover-community__mathlib4.jsonl.gz"
@@ -1030,7 +1079,7 @@
       "trust_level": "verified_core",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "253896bd3a512273d1a65f9a2c1e137725feff79",
+      "head_sha": "c605ad3fffebf2e6c380f0181936d02e22e948f8",
       "formal_files": 8640,
       "files": [
         "index/repos/leanprover__lean4.jsonl.gz"
@@ -1042,8 +1091,8 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "e4222492a39da7920aa84e5d3e34a075a7f3397b",
-      "formal_files": 8479,
+      "head_sha": "4c36ec3a2781af73f5d3037a9ba1917adc886681",
+      "formal_files": 8489,
       "files": [
         "index/repos/1337isnot1337__solved-conjectures.jsonl.gz"
       ]
@@ -1241,6 +1290,18 @@
       ]
     },
     {
+      "repo": "kim-em/hex-dev",
+      "tier": "core-foundation",
+      "trust_level": "verified_core",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "head_sha": "50b0c538ef0235ca7da9520a2538e7fd7c5e8f27",
+      "formal_files": 6611,
+      "files": [
+        "index/repos/kim-em__hex-dev.jsonl.gz"
+      ]
+    },
+    {
       "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -1250,18 +1311,6 @@
       "formal_files": 6582,
       "files": [
         "index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "kim-em/hex-dev",
-      "tier": "core-foundation",
-      "trust_level": "verified_core",
-      "discovery_source": "curated",
-      "proof_assistant": "lean4",
-      "head_sha": "d904d32f9c1ee8c28a2ff77773eccaf0e1222912",
-      "formal_files": 6569,
-      "files": [
-        "index/repos/kim-em__hex-dev.jsonl.gz"
       ]
     },
     {
@@ -1405,8 +1454,8 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "1255aaffd9eab084043f4e191f1c6c30301a0c82",
-      "formal_files": 5320,
+      "head_sha": "afa9b93f06b0c7dbf5073bdb0da8d2d7ab54ae94",
+      "formal_files": 5360,
       "files": [
         "index/repos/k3nfalt__longtails.jsonl.gz"
       ]
@@ -1496,6 +1545,18 @@
       ]
     },
     {
+      "repo": "lanxinge/YesMetaZFC",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "reservoir_index",
+      "proof_assistant": "lean4",
+      "head_sha": "cce4b9748698ad67a1250d1e823a7f2bcf89574d",
+      "formal_files": 4417,
+      "files": [
+        "index/repos/lanxinge__YesMetaZFC.jsonl.gz"
+      ]
+    },
+    {
       "repo": "n-yamaguchi-0729/ClassFieldTheory",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -1549,10 +1610,22 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "9ebbfd855228423377c679c5c1c420922246f4f1",
+      "head_sha": "aacd698ad2d2a6955498d2c794251996865ae08c",
       "formal_files": 4160,
       "files": [
         "index/repos/eunomia-bpf__bpf-benchmark.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "MathePhysics/4D_Wilson_Loop_RG",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "0120280ccf54ced8f948a3e522298043636a4cc7",
+      "formal_files": 4142,
+      "files": [
+        "index/repos/MathePhysics__4D_Wilson_Loop_RG.jsonl.gz"
       ]
     },
     {
@@ -1565,18 +1638,6 @@
       "formal_files": 4027,
       "files": [
         "index/repos/Pauli-Group__Hegemon.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "MathePhysics/4D_Wilson_Loop_RG",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "6731819f85d2f25b8527b31b11c6b994302adf65",
-      "formal_files": 4019,
-      "files": [
-        "index/repos/MathePhysics__4D_Wilson_Loop_RG.jsonl.gz"
       ]
     },
     {
@@ -1616,13 +1677,25 @@
       ]
     },
     {
+      "repo": "kim-em/exotic-s4",
+      "tier": "conjectures-blueprints",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "head_sha": "282e4a8c9dc674230c0be8ff954cf05851e7c57a",
+      "formal_files": 3693,
+      "files": [
+        "index/repos/kim-em__exotic-s4.jsonl.gz"
+      ]
+    },
+    {
       "repo": "LightLikeProject/lightlike",
       "tier": "systems-hardware-physics",
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "8008e0f88684bf4c2b35b5692490d3bb1a1b6f0f",
-      "formal_files": 3685,
+      "head_sha": "c129f4fd5db2962366336fb84b09b3d6aa77198f",
+      "formal_files": 3691,
       "files": [
         "index/repos/LightLikeProject__lightlike.jsonl.gz"
       ]
@@ -1649,30 +1722,6 @@
       "formal_files": 3656,
       "files": [
         "index/repos/emberian__dregg.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "kim-em/exotic-s4",
-      "tier": "conjectures-blueprints",
-      "trust_level": "curated",
-      "discovery_source": "curated",
-      "proof_assistant": "lean4",
-      "head_sha": "7e21b4ec4e47d2b60733d370f814425f3ce61ded",
-      "formal_files": 3612,
-      "files": [
-        "index/repos/kim-em__exotic-s4.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "lanxinge/YesMetaZFC",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "reservoir_index",
-      "proof_assistant": "lean4",
-      "head_sha": "7b7a99ed15fc877936e71d97396066f94c7c4fea",
-      "formal_files": 3553,
-      "files": [
-        "index/repos/lanxinge__YesMetaZFC.jsonl.gz"
       ]
     },
     {
@@ -1724,6 +1773,18 @@
       ]
     },
     {
+      "repo": "anotb/collatz-density-local",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "13d5a77337e26bec24e11c0b70c441deddf3a15c",
+      "formal_files": 3232,
+      "files": [
+        "index/repos/anotb__collatz-density-local.jsonl.gz"
+      ]
+    },
+    {
       "repo": "PierreSenellart/descriptive-complexity",
       "tier": "systems-hardware-physics",
       "trust_level": "curated",
@@ -1765,8 +1826,8 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "f90eafd53ba12618c189fb98e4fffed6d66cc2d9",
-      "formal_files": 3039,
+      "head_sha": "b2c4e69a63ab60e06af16af168f792ca4b696e1c",
+      "formal_files": 3059,
       "files": [
         "index/repos/mit-pdos__perennial.jsonl.gz"
       ]
@@ -1781,6 +1842,18 @@
       "formal_files": 3035,
       "files": [
         "index/repos/mit-pdos__xv6iris.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "IgorBlink/kz-law-lean",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "56d30bb185e444f35f07a2cbba871a4a107f25f4",
+      "formal_files": 2887,
+      "files": [
+        "index/repos/IgorBlink__kz-law-lean.jsonl.gz"
       ]
     },
     {
@@ -1885,8 +1958,8 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "278e04bdd02ed2adf402610f57ea0380e8b04750",
-      "formal_files": 2534,
+      "head_sha": "bd7b3adbe9552e5b9639093403668ccbdc0af0da",
+      "formal_files": 2545,
       "files": [
         "index/repos/strata-org__Strata.jsonl.gz"
       ]
@@ -1909,8 +1982,8 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "fa4aff3b52f62c5fa0f5104d400e7d8db0c98d4e",
-      "formal_files": 2482,
+      "head_sha": "cb0645fa8f2a5149a299652cb10421719e49ea98",
+      "formal_files": 2483,
       "files": [
         "index/repos/ethereum__EthLib.jsonl.gz"
       ]
@@ -1960,8 +2033,8 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "1cb942dd555764d5e0f3e6c52f8fe9410107b3c8",
-      "formal_files": 2398,
+      "head_sha": "3a717b71b67443671ba09d555b9dbf2a22bcc1ea",
+      "formal_files": 2412,
       "files": [
         "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
       ]
@@ -2020,7 +2093,7 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "761d25f6d9597be8809e30807043954b01e9f022",
+      "head_sha": "4db7c397fda3e48ca3ffaa8ee76ed8b3df1a7e0d",
       "formal_files": 2283,
       "files": [
         "index/repos/michalasobczak__nomystria-polskie-prawo-lean.jsonl.gz"
@@ -2104,8 +2177,8 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "e476407943bd304b3f526c9540d90a98b23fccec",
-      "formal_files": 2201,
+      "head_sha": "c56febcadeecfb6d4de4d8756893eb1b0a5cc848",
+      "formal_files": 2221,
       "files": [
         "index/repos/hypatiaa__FVLT.jsonl.gz"
       ]
@@ -2116,8 +2189,8 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "b58482bccf3aa2afdaf765b35d5dccbbc224d78b",
-      "formal_files": 2192,
+      "head_sha": "33ce3607032a5040c717e244de7b6aa72ccdc699",
+      "formal_files": 2204,
       "files": [
         "index/repos/lukstafi__invargent.jsonl.gz"
       ]
@@ -2128,8 +2201,8 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "017614dde95c0c8a553e5830bf4aefc61bb18a93",
-      "formal_files": 2173,
+      "head_sha": "4815780592098e44c644de7c35997c22eb6b7854",
+      "formal_files": 2195,
       "files": [
         "index/repos/FloatingPragma__observer-patch-holography.jsonl.gz"
       ]
@@ -2152,8 +2225,8 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "c0b5fda64067be1afe617378153ceac7eef745fa",
-      "formal_files": 2136,
+      "head_sha": "2af6d2e28e9a5d356c1416de9ae6351131fd41f9",
+      "formal_files": 2141,
       "files": [
         "index/repos/thomasnormal__proglib.jsonl.gz"
       ]
@@ -2200,10 +2273,22 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "abd32424912e1e393e00d8d9088574e2b7f8a556",
-      "formal_files": 2075,
+      "head_sha": "73b96a53f3801b12af3fb9f0113834d55aaf4e7a",
+      "formal_files": 2099,
       "files": [
         "index/repos/Broyojo__python-formalization.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "ValentinStrach/eu-law-lean",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "45dd67f8459432f14e2850b28d6f06625688a3a1",
+      "formal_files": 2096,
+      "files": [
+        "index/repos/ValentinStrach__eu-law-lean.jsonl.gz"
       ]
     },
     {
@@ -2212,7 +2297,7 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "635c0004035fd50fceeae36bf58b1b387685f743",
+      "head_sha": "579eef73d17e7223edb03c509b1aa414ecbd7ec4",
       "formal_files": 2053,
       "files": [
         "index/repos/YinkaiYu__lean-cn-law.jsonl.gz"
@@ -2224,22 +2309,10 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "635c0004035fd50fceeae36bf58b1b387685f743",
+      "head_sha": "579eef73d17e7223edb03c509b1aa414ecbd7ec4",
       "formal_files": 2053,
       "files": [
         "index/repos/lean-cn-law__lean-cn-law.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "ValentinStrach/eu-law-lean",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "3ad6d1a3b6016c777941bfff8d2669a41a411600",
-      "formal_files": 2042,
-      "files": [
-        "index/repos/ValentinStrach__eu-law-lean.jsonl.gz"
       ]
     },
     {
@@ -2296,7 +2369,7 @@
       "trust_level": "community",
       "discovery_source": "reservoir_index",
       "proof_assistant": "lean4",
-      "head_sha": "c184d32ac7262db0770f45ca33a0d0fce95a4401",
+      "head_sha": "c4114789b0de8c89775f626e932d9efcdb0f1a6b",
       "formal_files": 1891,
       "files": [
         "index/repos/Corrram__leanify.jsonl.gz"
@@ -2336,18 +2409,6 @@
       "formal_files": 1811,
       "files": [
         "index/repos/AlexeyMilovanov__kolmogorov-complexity-lean.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "anotb/collatz-density-local",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "palomar_registry",
-      "proof_assistant": "lean4",
-      "head_sha": "71f5850426af2ca6e1cd61380e5911019e96f785",
-      "formal_files": 1804,
-      "files": [
-        "index/repos/anotb__collatz-density-local.jsonl.gz"
       ]
     },
     {
@@ -2623,7 +2684,7 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "9a8857a5710a4b8067cb690a01d28c2938823478",
+      "head_sha": "87cb54cd0f2642075770d65b665d30957d0032d6",
       "formal_files": 1357,
       "files": [
         "index/repos/google__anneal.jsonl.gz"
@@ -2647,10 +2708,22 @@
       "trust_level": "community",
       "discovery_source": "reservoir_index",
       "proof_assistant": "lean4",
-      "head_sha": "89be6c0c35da37d3af041f0e700af5a7cd224832",
-      "formal_files": 1343,
+      "head_sha": "a7de558b176e299faf3c820c57597a64b41f8c40",
+      "formal_files": 1347,
       "files": [
         "index/repos/zblore__csd-lean4.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "nllerpark/riemann-hypothesis-grh",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "016d66a5ae6ac471915c35715fb4942966540639",
+      "formal_files": 1343,
+      "files": [
+        "index/repos/nllerpark__riemann-hypothesis-grh.jsonl.gz"
       ]
     },
     {
@@ -2690,6 +2763,18 @@
       ]
     },
     {
+      "repo": "TauCetiProject/TauCetiRoadmap",
+      "tier": "core-foundation",
+      "trust_level": "verified_core",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "head_sha": "a342989f135f47a183077897640a65308000c7f4",
+      "formal_files": 1275,
+      "files": [
+        "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+      ]
+    },
+    {
       "repo": "AxiomMath/RamanujanPetersson",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -2702,18 +2787,6 @@
       ]
     },
     {
-      "repo": "TauCetiProject/TauCetiRoadmap",
-      "tier": "core-foundation",
-      "trust_level": "verified_core",
-      "discovery_source": "curated",
-      "proof_assistant": "lean4",
-      "head_sha": "1ba381ce422105f6d674b7629f0f5c8e1a7b0adb",
-      "formal_files": 1260,
-      "files": [
-        "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
-      ]
-    },
-    {
       "repo": "wispiANt/lean-proofs",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -2723,18 +2796,6 @@
       "formal_files": 1260,
       "files": [
         "index/repos/wispiANt__lean-proofs.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "nllerpark/riemann-hypothesis-grh",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "d287bebcb02f62a8cd823f569d579df1a1aed849",
-      "formal_files": 1254,
-      "files": [
-        "index/repos/nllerpark__riemann-hypothesis-grh.jsonl.gz"
       ]
     },
     {
@@ -2822,6 +2883,18 @@
       ]
     },
     {
+      "repo": "aeyakovenko/percolator-lean",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "0934ef72138e6aa03bda5a735984801c61fceef1",
+      "formal_files": 1179,
+      "files": [
+        "index/repos/aeyakovenko__percolator-lean.jsonl.gz"
+      ]
+    },
+    {
       "repo": "djachoc/hansen-books-lean",
       "tier": "formalized-papers",
       "trust_level": "curated",
@@ -2863,8 +2936,8 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "b04a2530fc8afc7f6ba9accfa8a636495cb42893",
-      "formal_files": 1137,
+      "head_sha": "8a25b7302335f287f2e8fb94580814f0a093bbe3",
+      "formal_files": 1141,
       "files": [
         "index/repos/h5i-dev__NoCompiler.jsonl.gz"
       ]
@@ -3034,7 +3107,7 @@
       "trust_level": "community",
       "discovery_source": "lean_zulip",
       "proof_assistant": "lean4",
-      "head_sha": "5cb4b60ea31e8b0d0ac60bd4dc2db20653b839db",
+      "head_sha": "2b92f896aa0ac5dc359b7c76bc72593bfe7bd033",
       "formal_files": 1039,
       "files": [
         "index/repos/LeanMachineLearning__LMLExplore.jsonl.gz"
@@ -3098,6 +3171,18 @@
       "formal_files": 975,
       "files": [
         "index/repos/sunblaze-ucb__vero.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "agerko1729/hilbert-16-quadratic",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "1770aeafe42859e59ddb47054e515a213ff05801",
+      "formal_files": 970,
+      "files": [
+        "index/repos/agerko1729__hilbert-16-quadratic.jsonl.gz"
       ]
     },
     {
@@ -3178,8 +3263,8 @@
       "trust_level": "community",
       "discovery_source": "palomar_registry",
       "proof_assistant": "lean4",
-      "head_sha": "21c2ee3f4e14e54f66539b5bfdad21604ff6f032",
-      "formal_files": 885,
+      "head_sha": "71ccaa7aa308fc83feff80771e4016456f814f77",
+      "formal_files": 891,
       "files": [
         "index/repos/rmorleysmith__morley-smith-formal.jsonl.gz"
       ]
@@ -3226,7 +3311,7 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "2382d7adfae447b93167cef559a978b0f3e4bf3d",
+      "head_sha": "1b8677a95576b6c22498576176298a971c17f6f8",
       "formal_files": 852,
       "files": [
         "index/repos/hatter6822__seLe4n.jsonl.gz"
@@ -3262,7 +3347,7 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "6866944e1a67216b63769ec2f5e06109669655c9",
+      "head_sha": "c384b27e29d376e8a35fb633bf4cfa2bd4d3bbbd",
       "formal_files": 827,
       "files": [
         "index/repos/leanprover-community__riemann-hypothesis.jsonl.gz"
@@ -3274,7 +3359,7 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "631ef17a1a11c6d78557cf7d6fc6f5f2a9eeae6e",
+      "head_sha": "ed8973cdab5372e520a9be0f301d96791eddc615",
       "formal_files": 820,
       "files": [
         "index/repos/Goldbach-Proofs__binary-goldbach-chowla.jsonl.gz"
@@ -3290,6 +3375,18 @@
       "formal_files": 819,
       "files": [
         "index/repos/NethermindEth__LeanCIL.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "goldbach-proofs-resources/goldbach-grh-circle-toolkit",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "302a1662ca4400d19f00ac8f0f23d7b50b9592e8",
+      "formal_files": 818,
+      "files": [
+        "index/repos/goldbach-proofs-resources__goldbach-grh-circle-toolkit.jsonl.gz"
       ]
     },
     {
@@ -3374,18 +3471,6 @@
       "formal_files": 771,
       "files": [
         "index/repos/LayerZero-Labs__jolt-qed.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "goldbach-proofs-resources/goldbach-grh-circle-toolkit",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "ba0b0af228ca1c608d1218fe69b5d6369aec64c0",
-      "formal_files": 766,
-      "files": [
-        "index/repos/goldbach-proofs-resources__goldbach-grh-circle-toolkit.jsonl.gz"
       ]
     },
     {
@@ -3497,6 +3582,18 @@
       ]
     },
     {
+      "repo": "FalkorDB/FalkorDB",
+      "tier": "systems-hardware-physics",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "head_sha": "a833d8ed264889a70537e2fd3579886d4c6670c7",
+      "formal_files": 721,
+      "files": [
+        "index/repos/FalkorDB__FalkorDB.jsonl.gz"
+      ]
+    },
+    {
       "repo": "lambdaclass/concrete",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -3506,18 +3603,6 @@
       "formal_files": 720,
       "files": [
         "index/repos/lambdaclass__concrete.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "FalkorDB/FalkorDB",
-      "tier": "systems-hardware-physics",
-      "trust_level": "curated",
-      "discovery_source": "curated",
-      "proof_assistant": "lean4",
-      "head_sha": "b0aa2d19459fb36fbd906046afa3538a465c827f",
-      "formal_files": 719,
-      "files": [
-        "index/repos/FalkorDB__FalkorDB.jsonl.gz"
       ]
     },
     {
@@ -3533,18 +3618,6 @@
       ]
     },
     {
-      "repo": "aeyakovenko/percolator-lean",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "afb9d036004e83dfcd21475357a6aa3a34fa709d",
-      "formal_files": 694,
-      "files": [
-        "index/repos/aeyakovenko__percolator-lean.jsonl.gz"
-      ]
-    },
-    {
       "repo": "debe/libpetri",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -3554,6 +3627,18 @@
       "formal_files": 694,
       "files": [
         "index/repos/debe__libpetri.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "todd866/nine-fourths",
+      "tier": "formalized-papers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "head_sha": "3a9556e191f498539267f063e913aadcfceeaee0",
+      "formal_files": 694,
+      "files": [
+        "index/repos/todd866__nine-fourths.jsonl.gz"
       ]
     },
     {
@@ -3590,18 +3675,6 @@
       "formal_files": 684,
       "files": [
         "index/repos/mccorvie__riemann-masullo.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "todd866/nine-fourths",
-      "tier": "formalized-papers",
-      "trust_level": "curated",
-      "discovery_source": "curated",
-      "proof_assistant": "lean4",
-      "head_sha": "e5bd2caefe2f4c72874c058f1aaaaa5f991df8f2",
-      "formal_files": 683,
-      "files": [
-        "index/repos/todd866__nine-fourths.jsonl.gz"
       ]
     },
     {
@@ -3725,6 +3798,18 @@
       ]
     },
     {
+      "repo": "tacitresearch/lanes",
+      "tier": "systems-hardware-physics",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "head_sha": "94062d68663de04c178724e6639f066d33a3c6fe",
+      "formal_files": 637,
+      "files": [
+        "index/repos/tacitresearch__lanes.jsonl.gz"
+      ]
+    },
+    {
       "repo": "robertmartin8/AmericanPutConvexity",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -3737,15 +3822,15 @@
       ]
     },
     {
-      "repo": "tacitresearch/lanes",
+      "repo": "OpenPremise/openpremise",
       "tier": "systems-hardware-physics",
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "142b01e7f0577c60fc2341e9915f21da697cc8e4",
-      "formal_files": 617,
+      "head_sha": "8d028b67a5aa869300318d239d0caf0bd80eeee2",
+      "formal_files": 622,
       "files": [
-        "index/repos/tacitresearch__lanes.jsonl.gz"
+        "index/repos/OpenPremise__openpremise.jsonl.gz"
       ]
     },
     {
@@ -3761,6 +3846,18 @@
       ]
     },
     {
+      "repo": "vjeux/slean",
+      "tier": "ai-provers",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "head_sha": "f69763a2f3c3ee97a5e168080e5aae44197f8afb",
+      "formal_files": 606,
+      "files": [
+        "index/repos/vjeux__slean.jsonl.gz"
+      ]
+    },
+    {
       "repo": "nasa-jpl/PropertyKindCalculus",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -3770,18 +3867,6 @@
       "formal_files": 594,
       "files": [
         "index/repos/nasa-jpl__PropertyKindCalculus.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "vjeux/slean",
-      "tier": "ai-provers",
-      "trust_level": "curated",
-      "discovery_source": "curated",
-      "proof_assistant": "lean4",
-      "head_sha": "c573313d72cd875cab245815ecfce269205e75ee",
-      "formal_files": 592,
-      "files": [
-        "index/repos/vjeux__slean.jsonl.gz"
       ]
     },
     {
@@ -3826,7 +3911,7 @@
       "trust_level": "community",
       "discovery_source": "reservoir_index",
       "proof_assistant": "lean4",
-      "head_sha": "77326776b5c57ae93f48035b2b04cd1af2702cbc",
+      "head_sha": "f9cbca754b6a447564cbd7f7504b406a16a334f6",
       "formal_files": 569,
       "files": [
         "index/repos/dwrensha__compfiles.jsonl.gz"
@@ -3910,7 +3995,7 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "a6d1db60a25539857124079b45ddc0c08d9fca65",
+      "head_sha": "e0ba56ae5e2c2688ad429adcb950169286317530",
       "formal_files": 548,
       "files": [
         "index/repos/ethereum__lean-sphincs.jsonl.gz"
@@ -4069,7 +4154,7 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "afe73dd88a3692c41cdb9759341974ac016e8664",
+      "head_sha": "c98bdecd00deffd7e8c6c190e23ad67780081c20",
       "formal_files": 500,
       "files": [
         "index/repos/Sounio-lang__sounio.jsonl.gz"
@@ -4085,6 +4170,18 @@
       "formal_files": 498,
       "files": [
         "index/repos/alerad__leancert.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "graydon/millipede",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "a3a74ff78156965f29ce6a6446ff7292b5cdfa72",
+      "formal_files": 495,
+      "files": [
+        "index/repos/graydon__millipede.jsonl.gz"
       ]
     },
     {
@@ -4136,6 +4233,18 @@
       ]
     },
     {
+      "repo": "leanprover/verso-blueprint",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "org_lean",
+      "proof_assistant": "lean4",
+      "head_sha": "46a9d9649312451dffcb11aa84280a9b3eb991b5",
+      "formal_files": 483,
+      "files": [
+        "index/repos/leanprover__verso-blueprint.jsonl.gz"
+      ]
+    },
+    {
       "repo": "Apsiape/perfect-play-arithmetical-hierarchy",
       "tier": "formalized-papers",
       "trust_level": "curated",
@@ -4160,18 +4269,6 @@
       ]
     },
     {
-      "repo": "leanprover/verso-blueprint",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "org_lean",
-      "proof_assistant": "lean4",
-      "head_sha": "63be2296d175bc753a9f2d32bea0582c562ba452",
-      "formal_files": 477,
-      "files": [
-        "index/repos/leanprover__verso-blueprint.jsonl.gz"
-      ]
-    },
-    {
       "repo": "maebli/m-bus-parser",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -4189,8 +4286,8 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "2afc9f060f1713c20a0a53cb5c56467b50978ebf",
-      "formal_files": 466,
+      "head_sha": "4492d36265d138854865563537e1a15a1efe94dd",
+      "formal_files": 469,
       "files": [
         "index/repos/opencompl__veir.jsonl.gz"
       ]
@@ -4265,18 +4362,6 @@
       "formal_files": 447,
       "files": [
         "index/repos/cristianoc__TScert.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "graydon/millipede",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "4fd69c451d84407b975c7289f424a9069b36fc26",
-      "formal_files": 447,
-      "files": [
-        "index/repos/graydon__millipede.jsonl.gz"
       ]
     },
     {
@@ -4457,6 +4542,18 @@
       "formal_files": 424,
       "files": [
         "index/repos/xliu2022__turan-universality-lean.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "ccc-lean/leanai",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "517c92da3a0b6da9401f548bebc3ea0f3a86b8f1",
+      "formal_files": 420,
+      "files": [
+        "index/repos/ccc-lean__leanai.jsonl.gz"
       ]
     },
     {
@@ -4643,18 +4740,6 @@
       ]
     },
     {
-      "repo": "OpenPremise/openpremise",
-      "tier": "systems-hardware-physics",
-      "trust_level": "curated",
-      "discovery_source": "curated",
-      "proof_assistant": "lean4",
-      "head_sha": "b461df90d4f9673029e2e5dc7362f41a0d5f6bc8",
-      "formal_files": 385,
-      "files": [
-        "index/repos/OpenPremise__openpremise.jsonl.gz"
-      ]
-    },
-    {
       "repo": "okcontract/zean",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -4664,6 +4749,18 @@
       "formal_files": 385,
       "files": [
         "index/repos/okcontract__zean.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "Justus42/matmul-rank-n2m",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "57b3558b6861c78d7e37872d14884c0048cc5369",
+      "formal_files": 383,
+      "files": [
+        "index/repos/Justus42__matmul-rank-n2m.jsonl.gz"
       ]
     },
     {
@@ -4688,18 +4785,6 @@
       "formal_files": 379,
       "files": [
         "index/repos/ckuemmerle__ExplicitRIPTwoThirds.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "ccc-lean/leanai",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "2131fefd3c197b789e3d8f4b4271a395e38cf179",
-      "formal_files": 378,
-      "files": [
-        "index/repos/ccc-lean__leanai.jsonl.gz"
       ]
     },
     {
@@ -4768,7 +4853,7 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "8b7e62ed7eb7f1c5a5e0f9d136c574c85614649b",
+      "head_sha": "d800a7ec0305f11cec0752db4223fddeb06593d6",
       "formal_files": 363,
       "files": [
         "index/repos/conao3__lean-leanfran.jsonl.gz"
@@ -4796,6 +4881,18 @@
       "formal_files": 358,
       "files": [
         "index/repos/jtraverso__dense-triangle-decompositions.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "F1Justin/MathLab",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "ca827f257368c80c404b1eeae616ad51a79a193f",
+      "formal_files": 357,
+      "files": [
+        "index/repos/F1Justin__MathLab.jsonl.gz"
       ]
     },
     {
@@ -4943,15 +5040,15 @@
       ]
     },
     {
-      "repo": "Justus42/matmul-rank-n2m",
+      "repo": "rishigajjala/weighted-misr-lean",
       "tier": "community-discovered",
       "trust_level": "community",
       "discovery_source": "palomar_registry",
       "proof_assistant": "lean4",
-      "head_sha": "2dcf30e693b8b8d43188fc83d7c1e9c65cdcb055",
-      "formal_files": 331,
+      "head_sha": "8bae6e56e2a377efef8d37adb7ab24d487b815b8",
+      "formal_files": 335,
       "files": [
-        "index/repos/Justus42__matmul-rank-n2m.jsonl.gz"
+        "index/repos/rishigajjala__weighted-misr-lean.jsonl.gz"
       ]
     },
     {
@@ -5008,7 +5105,7 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "65ce8a923cff0137b728ac0edaf16efab0707ba9",
+      "head_sha": "cfac18edff81e6d6f65dcd08159c77aac46e373f",
       "formal_files": 328,
       "files": [
         "index/repos/Th0rgal__orb.jsonl.gz"
@@ -5195,6 +5292,18 @@
       ]
     },
     {
+      "repo": "richardsondx/lean-canadian-law",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "96506d54a313eedbe2fa590ed806f6be47c9b4cf",
+      "formal_files": 306,
+      "files": [
+        "index/repos/richardsondx__lean-canadian-law.jsonl.gz"
+      ]
+    },
+    {
       "repo": "ilyasergey/langlib",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -5240,18 +5349,6 @@
       "formal_files": 300,
       "files": [
         "index/repos/MrMineev__erdos725.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "richardsondx/lean-canadian-law",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "07b1b329b23ad04f4742a14dd030625bc5d8c0e8",
-      "formal_files": 297,
-      "files": [
-        "index/repos/richardsondx__lean-canadian-law.jsonl.gz"
       ]
     },
     {
@@ -5404,7 +5501,7 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "93c2140e3d21335e28f6af10e17d856fc5ff978e",
+      "head_sha": "a0b73f746ee802edf1adef45022a945098185e50",
       "formal_files": 281,
       "files": [
         "index/repos/momonpya__eggshell.jsonl.gz"
@@ -5432,6 +5529,18 @@
       "formal_files": 275,
       "files": [
         "index/repos/syz51__hardgap-gonek-hejhal-barrier1-palomar.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "aeyakovenko/lean-svm",
+      "tier": "systems-hardware-physics",
+      "trust_level": "curated",
+      "discovery_source": "curated",
+      "proof_assistant": "lean4",
+      "head_sha": "15349b5f3c4f6ed8a14ef88f915919f0c2526ab4",
+      "formal_files": 272,
+      "files": [
+        "index/repos/aeyakovenko__lean-svm.jsonl.gz"
       ]
     },
     {
@@ -5572,7 +5681,7 @@
       "trust_level": "community",
       "discovery_source": "reservoir_index",
       "proof_assistant": "lean4",
-      "head_sha": "dbf0194dcedda2a6ed369a52df5830b2f6297f47",
+      "head_sha": "8489522341370777556c6e8e1e27355c96332c34",
       "formal_files": 261,
       "files": [
         "index/repos/input-output-hk__Lean-blaster.jsonl.gz"
@@ -5588,18 +5697,6 @@
       "formal_files": 260,
       "files": [
         "index/repos/tejasvi__lean4body.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "aeyakovenko/lean-svm",
-      "tier": "systems-hardware-physics",
-      "trust_level": "curated",
-      "discovery_source": "curated",
-      "proof_assistant": "lean4",
-      "head_sha": "28c76855da2a806aa21e65674d8b1a8407a4bc79",
-      "formal_files": 259,
-      "files": [
-        "index/repos/aeyakovenko__lean-svm.jsonl.gz"
       ]
     },
     {
@@ -5707,7 +5804,7 @@
       "trust_level": "verified_core",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "c14ef9c26f8dc79742b41efd7e5da75e281e9ef6",
+      "head_sha": "cc4732dbb3b82f27f3741f539462b3d00cb55261",
       "formal_files": 250,
       "files": [
         "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
@@ -5774,6 +5871,18 @@
       ]
     },
     {
+      "repo": "totomanov/sortforge",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5",
+      "formal_files": 244,
+      "files": [
+        "index/repos/totomanov__sortforge.jsonl.gz"
+      ]
+    },
+    {
       "repo": "palladin/lean-cloud",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -5815,7 +5924,7 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "6f7c23053bf6e1b2c66291eb4784b75188806246",
+      "head_sha": "3cae4d236940985b9a02ee041784e5729ddba208",
       "formal_files": 238,
       "files": [
         "index/repos/aurora-silicon__vane.jsonl.gz"
@@ -6127,8 +6236,8 @@
       "trust_level": "community",
       "discovery_source": "org_lean",
       "proof_assistant": "lean4",
-      "head_sha": "3e423fd02e7bcb78bcba6e1f77efa64fd323561f",
-      "formal_files": 206,
+      "head_sha": "bc0be986df2553139e9a2c6436faeb762b9ba2f2",
+      "formal_files": 209,
       "files": [
         "index/repos/Verilean__lean-tea.jsonl.gz"
       ]
@@ -6139,7 +6248,7 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "041462d429f036ead8b81a1be5a361d2c5a9720f",
+      "head_sha": "04efb528c3c37c373f5ab4dbe8bc32be8b162bb6",
       "formal_files": 206,
       "files": [
         "index/repos/jamiebullock__LibXtract.jsonl.gz"
@@ -6326,6 +6435,18 @@
       ]
     },
     {
+      "repo": "epfl-lara/inox",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "89de4e60cdbfd6e1a7f5652cc416452f4bf5993b",
+      "formal_files": 189,
+      "files": [
+        "index/repos/epfl-lara__inox.jsonl.gz"
+      ]
+    },
+    {
       "repo": "nocompiler-dev/h5i",
       "tier": "systems-hardware-physics",
       "trust_level": "curated",
@@ -6367,7 +6488,7 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "668f23432151119db161a8f6c165b2026798c86e",
+      "head_sha": "158cb3d9862ba700ef5f13795b276d3430969da8",
       "formal_files": 187,
       "files": [
         "index/repos/josevalim__lynx.jsonl.gz"
@@ -6383,18 +6504,6 @@
       "formal_files": 186,
       "files": [
         "index/repos/gdahia__ExistenceOfSteinerSystems.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "epfl-lara/inox",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "8170ed5f3de860191d3862c2657684702beb5da9",
-      "formal_files": 184,
-      "files": [
-        "index/repos/epfl-lara__inox.jsonl.gz"
       ]
     },
     {
@@ -6419,18 +6528,6 @@
       "formal_files": 182,
       "files": [
         "index/repos/atodorov284__carlitz-independence.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "intgrah/metalean",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "4f8b0520e1ad4a51c0a4deeaae97a953cfb33f2f",
-      "formal_files": 182,
-      "files": [
-        "index/repos/intgrah__metalean.jsonl.gz"
       ]
     },
     {
@@ -6554,15 +6651,15 @@
       ]
     },
     {
-      "repo": "totomanov/sortforge",
+      "repo": "intgrah/metalean",
       "tier": "community-discovered",
       "trust_level": "community",
-      "discovery_source": "palomar_registry",
+      "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "85b47085cde809cbcc1bb3bad04027cb0ee1ceee",
+      "head_sha": "dee45c7d53ec06ca0923640d6f39fe780f2a1db9",
       "formal_files": 175,
       "files": [
-        "index/repos/totomanov__sortforge.jsonl.gz"
+        "index/repos/intgrah__metalean.jsonl.gz"
       ]
     },
     {
@@ -6895,7 +6992,7 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "d5229fe4410a0ddc6ca308181dae6ca87ce91d7e",
+      "head_sha": "d41898f52cecc4bd0beb8fd1451d4652a98d8118",
       "formal_files": 152,
       "files": [
         "index/repos/stubbi__qed.jsonl.gz"
@@ -6967,7 +7064,7 @@
       "trust_level": "verified_core",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "1ef864be0f48cd8b2a9da069e8cb8e733d088b53",
+      "head_sha": "f5edbf1a16063469eec6d4bee992109ac104ebff",
       "formal_files": 147,
       "files": [
         "index/repos/vjeux__lean-bench.jsonl.gz"
@@ -7214,6 +7311,18 @@
       ]
     },
     {
+      "repo": "zemse/poseidon2-evm",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "428df96fd6eab8de4f74547d281254f6e0e5ffa2",
+      "formal_files": 134,
+      "files": [
+        "index/repos/zemse__poseidon2-evm.jsonl.gz"
+      ]
+    },
+    {
       "repo": "Miyamoto-Renya/ABC-RESEARCH",
       "tier": "conjectures-blueprints",
       "trust_level": "curated",
@@ -7447,7 +7556,7 @@
       "trust_level": "community",
       "discovery_source": "lean_zulip",
       "proof_assistant": "lean4",
-      "head_sha": "2a6fb4b8859e176160888db68dc349d6c5e776b5",
+      "head_sha": "681ce407a94ed1a8881c0fae2a2d60ff4d4376c2",
       "formal_files": 122,
       "files": [
         "index/repos/fgdorais__lean4-mpn.jsonl.gz"
@@ -7805,6 +7914,18 @@
       ]
     },
     {
+      "repo": "pannous/hyper-lean",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "46165f95a9b2b72877b47a5af262e0dce8d5ac79",
+      "formal_files": 108,
+      "files": [
+        "index/repos/pannous__hyper-lean.jsonl.gz"
+      ]
+    },
+    {
       "repo": "LeanMachineLearning/LML",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -7814,18 +7935,6 @@
       "formal_files": 107,
       "files": [
         "index/repos/LeanMachineLearning__LML.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "pannous/hyper-lean",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "fc33ee020b1e3bbdaa24f8a0d43442da2626e246",
-      "formal_files": 107,
-      "files": [
-        "index/repos/pannous__hyper-lean.jsonl.gz"
       ]
     },
     {
@@ -8002,7 +8111,7 @@
       "trust_level": "community",
       "discovery_source": "org_lean",
       "proof_assistant": "lean4",
-      "head_sha": "2c2ca943c0a69ace956da5da3cb110912d9dd2c5",
+      "head_sha": "96f60f68221ebfc16b0e593fe5c1cf6da4e96b36",
       "formal_files": 101,
       "files": [
         "index/repos/leanprover__lean-kernel-arena.jsonl.gz"
@@ -8350,7 +8459,7 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "141da1a7fc3f5caefb40a559a60e6ba71a8e3f9c",
+      "head_sha": "6cf016e6f08ea9ae8135b4adab6c294ccaf64fd2",
       "formal_files": 90,
       "files": [
         "index/repos/ooovi__Polyhedral.jsonl.gz"
@@ -9161,6 +9270,18 @@
       ]
     },
     {
+      "repo": "vihdzp/combinatorial-games",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "reservoir_index",
+      "proof_assistant": "lean4",
+      "head_sha": "8bb7cc8dbb21e7a060a3de0af3a7cc1df59d18d9",
+      "formal_files": 72,
+      "files": [
+        "index/repos/vihdzp__combinatorial-games.jsonl.gz"
+      ]
+    },
+    {
       "repo": "auto-res/lean-rademacher",
       "tier": "systems-hardware-physics",
       "trust_level": "curated",
@@ -9269,18 +9390,6 @@
       ]
     },
     {
-      "repo": "vihdzp/combinatorial-games",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "reservoir_index",
-      "proof_assistant": "lean4",
-      "head_sha": "19a24c1e392f4c26083dbab98b7113d58b6415a9",
-      "formal_files": 70,
-      "files": [
-        "index/repos/vihdzp__combinatorial-games.jsonl.gz"
-      ]
-    },
-    {
       "repo": "adamtopaz/NeukirchUchida",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -9298,7 +9407,7 @@
       "trust_level": "community",
       "discovery_source": "lean_zulip",
       "proof_assistant": "lean4",
-      "head_sha": "a5768d412a3f8cc94a9ec9e0fa25f582a7f18b8c",
+      "head_sha": "e80e987e0e74a6081b6729bbdb98af75df5f35de",
       "formal_files": 69,
       "files": [
         "index/repos/dsteele3141__Dynamic-Theory-YM.jsonl.gz"
@@ -9596,6 +9705,18 @@
       ]
     },
     {
+      "repo": "twinheterodox/diophantine-approximation",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "c577279ca013f169801f4895ab85d913828cb8ce",
+      "formal_files": 64,
+      "files": [
+        "index/repos/twinheterodox__diophantine-approximation.jsonl.gz"
+      ]
+    },
+    {
       "repo": "NitheeshWorks/lean-jinja2",
       "tier": "systems-hardware-physics",
       "trust_level": "curated",
@@ -9605,6 +9726,18 @@
       "formal_files": 63,
       "files": [
         "index/repos/NitheeshWorks__lean-jinja2.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "VictorTaelin/polyregular-lean",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "98ce848503b3b3ff7bdedc6eb031255165e49cb6",
+      "formal_files": 63,
+      "files": [
+        "index/repos/VictorTaelin__polyregular-lean.jsonl.gz"
       ]
     },
     {
@@ -10712,6 +10845,18 @@
       ]
     },
     {
+      "repo": "netrondev/leancad",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "lean_zulip",
+      "proof_assistant": "lean4",
+      "head_sha": "71cfdef56b70b535e32464c7f5ee69dfac5a562c",
+      "formal_files": 44,
+      "files": [
+        "index/repos/netrondev__leancad.jsonl.gz"
+      ]
+    },
+    {
       "repo": "rewire-hardware/ReWire",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -10837,7 +10982,7 @@
       "trust_level": "community",
       "discovery_source": "reservoir_index",
       "proof_assistant": "lean4",
-      "head_sha": "d27a45b5170412a0d8ef492c0f18deecf1ef6d1c",
+      "head_sha": "4ab7afa35b8f0e0d7902d7c660875d93af4ad88e",
       "formal_files": 42,
       "files": [
         "index/repos/cryspen__hax-lean.jsonl.gz"
@@ -11113,7 +11258,7 @@
       "trust_level": "community",
       "discovery_source": "reservoir_index",
       "proof_assistant": "lean4",
-      "head_sha": "398905ecd3d0480782702a5e247badd8b29c295b",
+      "head_sha": "9b34456e58adda048a72aaaae9f521fb8b5e2b74",
       "formal_files": 39,
       "files": [
         "index/repos/bergmannjg__time.jsonl.gz"
@@ -11161,7 +11306,7 @@
       "trust_level": "community",
       "discovery_source": "palomar_registry",
       "proof_assistant": "lean4",
-      "head_sha": "62f3984eb510ad5f53ca1e96a10787d9bcce45a0",
+      "head_sha": "441b52dcecf04c568104eea496e2b82fbb423c9e",
       "formal_files": 39,
       "files": [
         "index/repos/mathdiscoveries__brocard-ramanujan-factorial.jsonl.gz"
@@ -11257,10 +11402,22 @@
       "trust_level": "community",
       "discovery_source": "reservoir_index",
       "proof_assistant": "lean4",
-      "head_sha": "cf5d10b59591a0752ce1ba871382a4258f604f49",
+      "head_sha": "309aacc67e1509de42641cc593d6f53c0765a79b",
       "formal_files": 38,
       "files": [
         "index/repos/jongwony__epistemic-protocols.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "madeyexz/taiwan-law-lean",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "fe415df7a26dc00a8758922b7bf69773e7e612a9",
+      "formal_files": 38,
+      "files": [
+        "index/repos/madeyexz__taiwan-law-lean.jsonl.gz"
       ]
     },
     {
@@ -11924,18 +12081,6 @@
       ]
     },
     {
-      "repo": "madeyexz/taiwan-law-lean",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "0107f7f232c75f8e498ff1657c5bcd5542d3853e",
-      "formal_files": 32,
-      "files": [
-        "index/repos/madeyexz__taiwan-law-lean.jsonl.gz"
-      ]
-    },
-    {
       "repo": "mrdouglasny/seiberg-witten",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -12326,6 +12471,18 @@
       ]
     },
     {
+      "repo": "jjtripodo-lgtm/qubit-spectral-sharing",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "654943dfde30af481d5412fc6c3f017002233729",
+      "formal_files": 29,
+      "files": [
+        "index/repos/jjtripodo-lgtm__qubit-spectral-sharing.jsonl.gz"
+      ]
+    },
+    {
       "repo": "katydid/regex-deriv-lean",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -12359,6 +12516,18 @@
       "formal_files": 29,
       "files": [
         "index/repos/siddhartha-gadgil__proofs-and-programs-2023.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "sortforge/ttsort",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "394c4b6902bc0845b470ab8f4ca02950bbbcd4fe",
+      "formal_files": 29,
+      "files": [
+        "index/repos/sortforge__ttsort.jsonl.gz"
       ]
     },
     {
@@ -12743,6 +12912,18 @@
       "formal_files": 26,
       "files": [
         "index/repos/AxiomMath__Putnam2025.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "QuinnWilton/burnish",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "20b716d0b632dc45b31ce53c4f98443e1ee91643",
+      "formal_files": 26,
+      "files": [
+        "index/repos/QuinnWilton__burnish.jsonl.gz"
       ]
     },
     {
@@ -13322,24 +13503,12 @@
       ]
     },
     {
-      "repo": "QuinnWilton/burnish",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "github_search",
-      "proof_assistant": "lean4",
-      "head_sha": "bf2eb8bf1a71a45dc2573bf424382a4681d23838",
-      "formal_files": 23,
-      "files": [
-        "index/repos/QuinnWilton__burnish.jsonl.gz"
-      ]
-    },
-    {
       "repo": "aquariuslab/aquarius",
       "tier": "community-discovered",
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "564179ede7f734fb541fa6da19f05bd02c1a018d",
+      "head_sha": "54b87078a09b25ec7011c561c64bb7d72ba1da7a",
       "formal_files": 23,
       "files": [
         "index/repos/aquariuslab__aquarius.jsonl.gz"
@@ -13351,7 +13520,7 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "564179ede7f734fb541fa6da19f05bd02c1a018d",
+      "head_sha": "54b87078a09b25ec7011c561c64bb7d72ba1da7a",
       "formal_files": 23,
       "files": [
         "index/repos/aquariuslab__computer.jsonl.gz"
@@ -13523,6 +13692,18 @@
       "formal_files": 22,
       "files": [
         "index/repos/adamtopaz__NodeGraph.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "anotb/kempton-counting",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "7ac52ede2d84fe3958174865ef4a1ad4d6b321cc",
+      "formal_files": 22,
+      "files": [
+        "index/repos/anotb__kempton-counting.jsonl.gz"
       ]
     },
     {
@@ -14543,6 +14724,18 @@
       ]
     },
     {
+      "repo": "OurGoldbachProofs/adjacent-divisor-ratio",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "9077c0164f620460eb93f409b26751aecdef6f3a",
+      "formal_files": 17,
+      "files": [
+        "index/repos/OurGoldbachProofs__adjacent-divisor-ratio.jsonl.gz"
+      ]
+    },
+    {
       "repo": "Seasawher/mdgen",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -14759,6 +14952,18 @@
       ]
     },
     {
+      "repo": "zhenlin/fppf-local-rings",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "12d7f6b56dea50003defd96fd50447d42a5663c0",
+      "formal_files": 17,
+      "files": [
+        "index/repos/zhenlin__fppf-local-rings.jsonl.gz"
+      ]
+    },
+    {
       "repo": "0thernes/catalytic-register-frontiers",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -14876,6 +15081,30 @@
       "formal_files": 16,
       "files": [
         "index/repos/innov8ion__tokareva-derivative-n8.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "jtraverso/ohba-conjecture-noel-reed-wu",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "98dcae82a3cb294cfcf131118dbba1af7701e6de",
+      "formal_files": 16,
+      "files": [
+        "index/repos/jtraverso__ohba-conjecture-noel-reed-wu.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "kpcpark/multislope-ski-rental",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "9029075a1b30cbad69ffe3dfa9d2a750b974031d",
+      "formal_files": 16,
+      "files": [
+        "index/repos/kpcpark__multislope-ski-rental.jsonl.gz"
       ]
     },
     {
@@ -15008,6 +15237,18 @@
       "formal_files": 15,
       "files": [
         "index/repos/GritMeng__Value-Chain-Physics.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "OurGoldbachProofs/moving-shift-erdos-kac",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "github_search",
+      "proof_assistant": "lean4",
+      "head_sha": "c99013de01bcbc71c50cd0771b0efd7ab7b595d3",
+      "formal_files": 15,
+      "files": [
+        "index/repos/OurGoldbachProofs__moving-shift-erdos-kac.jsonl.gz"
       ]
     },
     {
@@ -15695,6 +15936,18 @@
       ]
     },
     {
+      "repo": "physlib-community/PhyslibFrontier_mirror",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "lean_zulip",
+      "proof_assistant": "lean4",
+      "head_sha": "410265e9733adb0108e69eeb53aa14fc3acaa87d",
+      "formal_files": 13,
+      "files": [
+        "index/repos/physlib-community__PhyslibFrontier_mirror.jsonl.gz"
+      ]
+    },
+    {
       "repo": "rahul3613/ProofNet-lean4",
       "tier": "ai-provers",
       "trust_level": "curated",
@@ -16012,7 +16265,7 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "4367552c9141ccb794cc7a6b3c8b64de8aea56c9",
+      "head_sha": "aa10b9d07bb42213dc29c9563cad14c800908d63",
       "formal_files": 12,
       "files": [
         "index/repos/microchipgnu__portugalean.jsonl.gz"
@@ -16300,7 +16553,7 @@
       "trust_level": "verified_core",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "cb5ee2de95e90cce2fff82af4445c4a8c7cf2123",
+      "head_sha": "12a9089e2e7a542d7c6f5af389e984e9a4a7e019",
       "formal_files": 11,
       "files": [
         "index/repos/leanprover__hex-lll.jsonl.gz"
@@ -17068,7 +17321,7 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "metamath",
-      "head_sha": "4117c0ced28d4395f52d6f28021dbd4e7ee37e20",
+      "head_sha": "e731dd2f4a0ef7c8832721de78656c9a12c0b9d2",
       "formal_files": 9,
       "files": [
         "index/repos/metamath__set.mm.jsonl.gz"
@@ -17407,7 +17660,7 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "b9fe02b6c36c4082ab9a1aca4c4f0c23d0879355",
+      "head_sha": "658f6ff66dd94a5bc01d5f85bc618c8f83a05573",
       "formal_files": 8,
       "files": [
         "index/repos/kongtou20070406__proofline.jsonl.gz"
@@ -17495,6 +17748,18 @@
       "formal_files": 8,
       "files": [
         "index/repos/math-inc__strongpnt.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "math-optimization-problems/c51a-erdos-maximum-term-constant",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "4a894cd8627da9c60113be42073393e28e3a53ff",
+      "formal_files": 8,
+      "files": [
+        "index/repos/math-optimization-problems__c51a-erdos-maximum-term-constant.jsonl.gz"
       ]
     },
     {
@@ -17939,6 +18204,18 @@
       "formal_files": 6,
       "files": [
         "index/repos/WuProver__GroebnerTactic.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "XLHsy/palomar-lane-6",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "34b9ede931ead158d5b5b7b90dfa23898c29bcfb",
+      "formal_files": 6,
+      "files": [
+        "index/repos/XLHsy__palomar-lane-6.jsonl.gz"
       ]
     },
     {
@@ -18569,6 +18846,18 @@
       "formal_files": 5,
       "files": [
         "index/repos/b-mehta__ABC-Exceptions.jsonl.gz"
+      ]
+    },
+    {
+      "repo": "benkeene/sink-reset-thresholds",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "b09ffa52d602e441b1e0f9877fbd5811839c63b6",
+      "formal_files": 5,
+      "files": [
+        "index/repos/benkeene__sink-reset-thresholds.jsonl.gz"
       ]
     },
     {
@@ -19631,6 +19920,18 @@
       ]
     },
     {
+      "repo": "XLHsy/palomar-lane-5",
+      "tier": "community-discovered",
+      "trust_level": "community",
+      "discovery_source": "palomar_registry",
+      "proof_assistant": "lean4",
+      "head_sha": "f0bbde5be0a16f98347545edf3d6e1bec0511bd6",
+      "formal_files": 2,
+      "files": [
+        "index/repos/XLHsy__palomar-lane-5.jsonl.gz"
+      ]
+    },
+    {
       "repo": "argumentcomputer/RustFFI.lean",
       "tier": "community-discovered",
       "trust_level": "community",
@@ -19928,18 +20229,6 @@
       "formal_files": 2,
       "files": [
         "index/repos/openai__PrimeGaps186.jsonl.gz"
-      ]
-    },
-    {
-      "repo": "physlib-community/PhyslibFrontier_mirror",
-      "tier": "community-discovered",
-      "trust_level": "community",
-      "discovery_source": "lean_zulip",
-      "proof_assistant": "lean4",
-      "head_sha": "121747cbe7a65021843867551e714d776695c089",
-      "formal_files": 2,
-      "files": [
-        "index/repos/physlib-community__PhyslibFrontier_mirror.jsonl.gz"
       ]
     },
     {
@@ -20332,7 +20621,7 @@
       "trust_level": "community",
       "discovery_source": "reservoir_index",
       "proof_assistant": "lean4",
-      "head_sha": "589caa14fa4298e84ae963f4a856e4a8bc41c4fe",
+      "head_sha": "d3dc6a9eb4c4bb03bbed7c2a716425d7261e83a3",
       "formal_files": 1,
       "files": [
         "index/repos/leanprover__hex.jsonl.gz"
@@ -20392,7 +20681,7 @@
       "trust_level": "community",
       "discovery_source": "github_search",
       "proof_assistant": "lean4",
-      "head_sha": "56960f44d281c4c044f660e2bcc0503c3c5055e6",
+      "head_sha": "2da9bf42256446c934519c783d6558f505f3cd97",
       "formal_files": 1,
       "files": [
         "index/repos/stefanpenner__git-mq.jsonl.gz"
@@ -20488,7 +20777,7 @@
       "trust_level": "curated",
       "discovery_source": "curated",
       "proof_assistant": "lean4",
-      "head_sha": "44cb5b070a717a893b825e8b673b5ee2945a2eea",
+      "head_sha": "9c94cad054d286c938c5c133a56b38f5a03c2f74",
       "formal_files": 0,
       "files": [
         "index/repos/teorth__erdosproblems.jsonl.gz"
