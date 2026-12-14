@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cc8efa81359cef052d1f71aa88c0ff240440cf2e`
 - **Formal Proof Files:** `431` (out of `439` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nathanael-fijalkow__ParityGamesInPtime.jsonl.gz` (4.6 KB)
-- **Upstream Git Size:** `1.33 MB` | **Stars:** `11` | **License:** `Unknown`
+- **Upstream Git Size:** `1.33 MB` | **Stars:** `12` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-11-25T12:26:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
