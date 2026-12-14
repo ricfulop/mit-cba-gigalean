@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `58,522` (out of `76,337` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nickgou-nuke__info-geometry-lean__part01.jsonl.gz`, `index/repos/nickgou-nuke__info-geometry-lean__part02.jsonl.gz`, `index/repos/nickgou-nuke__info-geometry-lean__part03.jsonl.gz` (940.6 KB)
 - **Upstream Git Size:** `558.77 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-13T23:37:21Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-14T06:22:37Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
