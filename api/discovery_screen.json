@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-14T12:25:11Z",
-  "reference_count": 853,
+  "checked_at_utc": "2026-12-14T18:21:29Z",
+  "reference_count": 863,
   "repositories": [
     {
       "full_name": "1337isnot1337/riemann-hypothesis-solved",
@@ -67,14 +67,14 @@
     },
     {
       "full_name": "DRMacIver/topology-by-example",
-      "head_sha": "ed21e16809ce8d825eb718b75ffb4909c6386bb3",
+      "head_sha": "3e48bcd01da22d4c79a7bdea9998e919ef2e751d",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 4,
-      "pushed_at": "2026-12-14T12:21:43Z",
-      "formal_files": 8472,
-      "distinct_files": 8472,
-      "source_files": 8458
+      "pushed_at": "2026-12-14T18:07:31Z",
+      "formal_files": 8703,
+      "distinct_files": 8703,
+      "source_files": 8689
     },
     {
       "full_name": "DreamingOfClouds/collatz-ray40-witness",
@@ -89,14 +89,14 @@
     },
     {
       "full_name": "FlareZ123/sniper",
-      "head_sha": "7d68b2312cd283a26e89c36e628578c603903abc",
-      "status": "queued",
+      "head_sha": "7336fe4ccb77b2139779bac0f3d87a885056b9af",
+      "status": "admitted",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-14T12:21:57Z",
-      "formal_files": 12195,
-      "distinct_files": 12189,
-      "source_files": 12189
+      "pushed_at": "2026-12-14T18:17:38Z",
+      "formal_files": 12909,
+      "distinct_files": 12899,
+      "source_files": 12899
     },
     {
       "full_name": "GPT-AGI/Claude-Riemann-Hypothesis",
@@ -113,47 +113,47 @@
     },
     {
       "full_name": "OnixResearch/noble-lang",
-      "head_sha": "ca560d77d2b56bdfee19b7583eb7487894c8b198",
+      "head_sha": "0412c4b602a4eb0e794dbb9c9af00131d226d9fc",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 2,
-      "pushed_at": "2026-12-14T11:56:52Z",
-      "formal_files": 753,
-      "distinct_files": 680,
-      "source_files": 680
+      "pushed_at": "2026-12-14T17:36:21Z",
+      "formal_files": 756,
+      "distinct_files": 683,
+      "source_files": 683
     },
     {
       "full_name": "Pratikn03/Fianince",
-      "head_sha": "8332a2c89166deaeb680c5d4aba2b05d7de9f568",
+      "head_sha": "20c792e6b6274c7d91c6e4f18db55f7b84470070",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 0,
-      "pushed_at": "2026-12-14T04:37:33Z",
+      "pushed_at": "2026-12-14T14:05:05Z",
       "formal_files": 872,
       "distinct_files": 712,
       "source_files": 712
     },
     {
       "full_name": "Sodelin/Research-Commons",
-      "head_sha": "3e58883b44958fb0b00aa9497e752010b2f7778a",
+      "head_sha": "ade1aec67c3b07457451c5a42e0eedec70ccf7e1",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-14T12:16:09Z",
-      "formal_files": 58521,
-      "distinct_files": 4565,
-      "source_files": 4400
+      "pushed_at": "2026-12-14T18:16:24Z",
+      "formal_files": 58750,
+      "distinct_files": 4794,
+      "source_files": 4629
     },
     {
       "full_name": "SolidiKeY/solidity-lean",
-      "head_sha": "285ce83e19669f1c488d22f21e591993d831aa15",
+      "head_sha": "39c0b551e09f25ebf4c23b938d64ada47c809612",
       "status": "queued",
       "default_branch": "master",
       "stars": 1,
-      "pushed_at": "2026-12-14T12:22:08Z",
-      "formal_files": 10233,
-      "distinct_files": 10229,
-      "source_files": 10120
+      "pushed_at": "2026-12-14T18:17:12Z",
+      "formal_files": 10239,
+      "distinct_files": 10235,
+      "source_files": 10126
     },
     {
       "full_name": "TUMcps/CORALean",
@@ -168,17 +168,17 @@
     },
     {
       "full_name": "aaddbda/collatz-explicit-density-e146",
-      "head_sha": "10811bde1b93cbebfa05e0240860dcdd6c6d31d7",
+      "head_sha": "60981ea32629f20645c2bbe2b3643cbc6e46c070",
       "status": "review_overlap",
       "default_branch": "main",
       "stars": 0,
-      "pushed_at": "2026-12-14T05:59:37Z",
-      "formal_files": 1073,
-      "distinct_files": 1073,
-      "source_files": 1073,
+      "pushed_at": "2026-12-14T13:39:22Z",
+      "formal_files": 1130,
+      "distinct_files": 1130,
+      "source_files": 1130,
       "overlaps": "AxiomMath/CollatzPositiveDensity",
       "reference_sha": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
-      "estimated_jaccard": 0.921875
+      "estimated_jaccard": 0.875
     },
     {
       "full_name": "agenticsnz/unsorry",
@@ -193,17 +193,6 @@
       "overlaps": "eureka-aii/eureka",
       "reference_sha": "dd28768083f264b0ff5114ecdf420323be1bc14d",
       "estimated_jaccard": 0.96875
-    },
-    {
-      "full_name": "alizeisnotalice/four-corner-favard-lean",
-      "head_sha": "8d365dbafa154e08b92c37f61758d6128f1f98c9",
-      "status": "admitted",
-      "default_branch": "main",
-      "stars": 0,
-      "pushed_at": "2026-12-14T08:56:07Z",
-      "formal_files": 31493,
-      "distinct_files": 31493,
-      "source_files": 31493
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -250,7 +239,7 @@
     {
       "full_name": "arthurpetron/ym_mass_gap_sheaf",
       "head_sha": "33eeab1f757e26a45046ba313b3ff93154552d0b",
-      "status": "queued",
+      "status": "admitted",
       "default_branch": "main",
       "stars": 1,
       "pushed_at": "2026-12-14T05:53:28Z",
@@ -259,12 +248,23 @@
       "source_files": 12905
     },
     {
-      "full_name": "birationalclass/shengmeng",
-      "head_sha": "c48a27fc92c02e8bfe7e0c3dec4d787fa2fc288a",
+      "full_name": "berkeleynerd/silver",
+      "head_sha": "c83ebc8f4890e0aae09a732b9d670c5abdad0ac5",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-14T08:53:38Z",
+      "pushed_at": "2026-12-14T16:17:04Z",
+      "formal_files": 2580,
+      "distinct_files": 2580,
+      "source_files": 2580
+    },
+    {
+      "full_name": "birationalclass/shengmeng",
+      "head_sha": "a8a0436a680071861155a956550d7be20cf1dbcf",
+      "status": "below_threshold",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-14T16:40:53Z",
       "formal_files": 49931,
       "distinct_files": 3847,
       "source_files": 3507
@@ -279,6 +279,17 @@
       "formal_files": 6996,
       "distinct_files": 6996,
       "source_files": 1070
+    },
+    {
+      "full_name": "caiusdfolkerts/research",
+      "head_sha": "026258442a4c0a3eb331668ec7167b0c798ee405",
+      "status": "below_threshold",
+      "default_branch": "main",
+      "stars": 4,
+      "pushed_at": "2026-12-14T17:53:26Z",
+      "formal_files": 6797,
+      "distinct_files": 6055,
+      "source_files": 6055
     },
     {
       "full_name": "danbri/factoidal",
@@ -297,7 +308,7 @@
       "status": "below_threshold",
       "default_branch": "master",
       "stars": 1,
-      "pushed_at": "2026-12-14T11:57:38Z",
+      "pushed_at": "2026-12-14T17:08:18Z",
       "formal_files": 3945,
       "distinct_files": 3624,
       "source_files": 3624
@@ -315,11 +326,11 @@
     },
     {
       "full_name": "evgwpw/qedra-bench",
-      "head_sha": "684ee004505ba9849909b431fa6705a3c83ddcea",
+      "head_sha": "5ebb5a03727aec58e5164fcb6bff543e99b20c4c",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-13T19:39:56Z",
+      "pushed_at": "2026-12-14T13:07:48Z",
       "formal_files": 16,
       "distinct_files": 16,
       "source_files": 16
@@ -327,7 +338,7 @@
     {
       "full_name": "gexahedron/unit-vector-flows-lean",
       "head_sha": "8d6ad53cf0b07b6a8b9f9c5be3e8a64e2575279e",
-      "status": "queued",
+      "status": "admitted",
       "default_branch": "main",
       "stars": 1,
       "pushed_at": "2026-12-14T06:49:10Z",
@@ -337,11 +348,11 @@
     },
     {
       "full_name": "gormb/www.aigap.no",
-      "head_sha": "b0e3a3e8c255b5f237a6263d3883600716bdf560",
+      "head_sha": "7f8f2fb35c358fd7215579a8c86bb38cdf76845b",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 0,
-      "pushed_at": "2026-12-14T12:19:16Z",
+      "pushed_at": "2026-12-14T17:03:54Z",
       "formal_files": 797,
       "distinct_files": 797,
       "source_files": 797
@@ -360,11 +371,11 @@
     },
     {
       "full_name": "huaxiin/huaxin_math_lab",
-      "head_sha": "48555b29f2693489fbaa60e3b4281ba9611bfd08",
+      "head_sha": "a3bc41c56eb26920d81bea715ee553b5e9c0e2b3",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 0,
-      "pushed_at": "2026-12-13T06:58:42Z",
+      "pushed_at": "2026-12-14T14:41:05Z",
       "formal_files": 334,
       "distinct_files": 280,
       "source_files": 280
@@ -383,28 +394,39 @@
       "reference_sha": "2911906ce9e7adcb4682e62960ae45641beaf5e2"
     },
     {
+      "full_name": "janhubicka/EPPA-III",
+      "head_sha": "95bde63580728764009c76828225a881bb529f36",
+      "status": "below_threshold",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-14T18:14:30Z",
+      "formal_files": 564,
+      "distinct_files": 564,
+      "source_files": 564
+    },
+    {
       "full_name": "lean-cn-law/lean-cn-law",
-      "head_sha": "579eef73d17e7223edb03c509b1aa414ecbd7ec4",
+      "head_sha": "465589770cd301cfa943409fadfd4272941e84a4",
       "status": "retained",
       "default_branch": "main",
-      "stars": 164,
-      "pushed_at": "2026-12-14T11:15:55Z",
-      "formal_files": 2053,
-      "distinct_files": 2053,
-      "source_files": 2053,
+      "stars": 165,
+      "pushed_at": "2026-12-14T17:15:02Z",
+      "formal_files": 2088,
+      "distinct_files": 2088,
+      "source_files": 2088,
       "duplicate_of": "YinkaiYu/lean-cn-law",
-      "reference_sha": "579eef73d17e7223edb03c509b1aa414ecbd7ec4"
+      "reference_sha": "465589770cd301cfa943409fadfd4272941e84a4"
     },
     {
       "full_name": "litlfred/qou",
-      "head_sha": "8e94c409b7c016ed35d1c93f83b92bcb6ecef7cf",
+      "head_sha": "8fbcc5e56d676f2c0dd509ff96c4f30d9b375618",
       "status": "queued",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-14T12:20:01Z",
-      "formal_files": 10648,
-      "distinct_files": 10646,
-      "source_files": 10644
+      "pushed_at": "2026-12-14T18:12:32Z",
+      "formal_files": 10728,
+      "distinct_files": 10726,
+      "source_files": 10724
     },
     {
       "full_name": "liyiliuxingyu/riemann-lean-archive",
@@ -468,28 +490,17 @@
       "estimated_jaccard": 0.984375
     },
     {
-      "full_name": "mvp593/math",
-      "head_sha": "be67db6d1f6386735b434c22225ef1135999a3f9",
-      "status": "admitted",
-      "default_branch": "main",
-      "stars": 2,
-      "pushed_at": "2026-12-14T12:07:39Z",
-      "formal_files": 15237,
-      "distinct_files": 15177,
-      "source_files": 15092
-    },
-    {
       "full_name": "nocompiler-dev/NoCompiler",
-      "head_sha": "8a25b7302335f287f2e8fb94580814f0a093bbe3",
+      "head_sha": "3c2dc7a546f601b77bf8d119577bf2b06f3f515b",
       "status": "duplicate",
       "default_branch": "main",
-      "stars": 175,
-      "pushed_at": "2026-12-14T09:06:28Z",
-      "formal_files": 1141,
-      "distinct_files": 1140,
-      "source_files": 1140,
+      "stars": 177,
+      "pushed_at": "2026-12-14T18:04:48Z",
+      "formal_files": 1145,
+      "distinct_files": 1144,
+      "source_files": 1144,
       "duplicate_of": "h5i-dev/NoCompiler",
-      "reference_sha": "8a25b7302335f287f2e8fb94580814f0a093bbe3"
+      "reference_sha": "3c2dc7a546f601b77bf8d119577bf2b06f3f515b"
     },
     {
       "full_name": "sortforge/sortforge",
@@ -506,27 +517,27 @@
     },
     {
       "full_name": "sthubbar/lean-lab-ci",
-      "head_sha": "4bd893732da3264e07f74fa611c1b1f1e2d65432",
-      "status": "queued",
+      "head_sha": "fa13b9ae4e5b96859f62715c8846c29176656f4c",
+      "status": "admitted",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-14T12:07:12Z",
-      "formal_files": 12564,
-      "distinct_files": 12550,
-      "source_files": 12548
+      "pushed_at": "2026-12-14T18:16:11Z",
+      "formal_files": 12611,
+      "distinct_files": 12598,
+      "source_files": 12596
     },
     {
       "full_name": "swva-technologies/seLe4n",
-      "head_sha": "1b8677a95576b6c22498576176298a971c17f6f8",
+      "head_sha": "92c029559cd60aa3fd5f6b89bd9348e93fb66ff7",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 23,
-      "pushed_at": "2026-12-14T12:12:30Z",
+      "pushed_at": "2026-12-14T17:15:02Z",
       "formal_files": 852,
       "distinct_files": 852,
       "source_files": 852,
       "duplicate_of": "hatter6822/seLe4n",
-      "reference_sha": "1b8677a95576b6c22498576176298a971c17f6f8"
+      "reference_sha": "92c029559cd60aa3fd5f6b89bd9348e93fb66ff7"
     },
     {
       "full_name": "tavisrudd/othello",
@@ -545,7 +556,7 @@
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-14T12:20:45Z",
+      "pushed_at": "2026-12-14T18:13:05Z",
       "formal_files": 2294,
       "distinct_files": 2123,
       "source_files": 2045
@@ -562,37 +573,15 @@
       "source_files": 11957
     },
     {
-      "full_name": "vive-code-lang/vive",
-      "head_sha": "909abda2d8ebb2e030e574c51fc78ad12e47ee42",
-      "status": "admitted",
-      "default_branch": "main",
-      "stars": 4,
-      "pushed_at": "2026-12-12T13:02:53Z",
-      "formal_files": 13447,
-      "distinct_files": 13440,
-      "source_files": 13257
-    },
-    {
-      "full_name": "vjdad4m/maths",
-      "head_sha": "5cc240ae7ae392bb9f5435e8fac2212ba32e5720",
-      "status": "admitted",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-12-13T20:33:16Z",
-      "formal_files": 15153,
-      "distinct_files": 15003,
-      "source_files": 15003
-    },
-    {
       "full_name": "vltanh/phylogenetics-open-questions",
-      "head_sha": "8f1d5bad3cb58cd93e864383709a6bea17dc1bc1",
+      "head_sha": "d1e7561ef8eca4db3179f6b9d693f372c3525044",
       "status": "queued",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-14T12:14:13Z",
-      "formal_files": 12413,
-      "distinct_files": 12062,
-      "source_files": 12062
+      "pushed_at": "2026-12-14T17:55:14Z",
+      "formal_files": 12633,
+      "distinct_files": 12282,
+      "source_files": 12282
     },
     {
       "full_name": "yang-mills-group/YM",
