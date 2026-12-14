@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/momonpya/eggshell
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `93c2140e3d21335e28f6af10e17d856fc5ff978e`
+- **Pinned Commit (`main`):** `a0b73f746ee802edf1adef45022a945098185e50`
 - **Formal Proof Files:** `281` (out of `351` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/momonpya__eggshell.jsonl.gz` (3.8 KB)
-- **Upstream Git Size:** `76.31 MB` | **Stars:** `29` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-14T03:29:49Z`
+- **Upstream Git Size:** `76.46 MB` | **Stars:** `29` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-14T10:43:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -48,19 +48,19 @@ python3 scripts/gigalean.py fetch momonpya/eggshell --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `category-theory`: [`Eggshell/Retrieval/RetrievalCategories.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/Eggshell/Retrieval/RetrievalCategories.lean)
-- `combinatorics`: [`Eggshell/DB/GraphCodec.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/Eggshell/DB/GraphCodec.lean)
-- `combinatorics`: [`Eggshell/DB/GraphStore.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/Eggshell/DB/GraphStore.lean)
-- `combinatorics`: [`Eggshell/Graph/AtomQuotient.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/Eggshell/Graph/AtomQuotient.lean)
-- `computer-science-verification`: [`Eggshell/Retrieval/Vector/KeyedProtocol.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/Eggshell/Retrieval/Vector/KeyedProtocol.lean)
-- `computer-science-verification`: [`adapters/native/Adapter/Protocol.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/adapters/native/Adapter/Protocol.lean)
-- `computer-science-verification`: [`benchmarks/Runner/ArtifactHash.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/benchmarks/Runner/ArtifactHash.lean)
-- `hardware-circuits-zk`: [`Eggshell/Graph/WorkClassLookup.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/Eggshell/Graph/WorkClassLookup.lean)
-- `linear-representation`: [`Eggshell/Retrieval/Vector/VectorMatrix.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/Eggshell/Retrieval/Vector/VectorMatrix.lean)
-- `number-theory`: [`Eggshell/Graph/CongruenceComplete.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/Eggshell/Graph/CongruenceComplete.lean)
-- `number-theory`: [`Eggshell/Graph/CongruenceFixed.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/Eggshell/Graph/CongruenceFixed.lean)
-- `number-theory`: [`Eggshell/Graph/CongruenceSound.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/Eggshell/Graph/CongruenceSound.lean)
-- `tactics-meta-infrastructure`: [`Eggshell.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/Eggshell.lean)
-- `tactics-meta-infrastructure`: [`Eggshell/Codex/Config.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/Eggshell/Codex/Config.lean)
-- `tactics-meta-infrastructure`: [`Eggshell/Codex/Daemon.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/Eggshell/Codex/Daemon.lean)
-- `tensors-ml-gpu`: [`tests/proofs/KernelFixtures.lean`](https://github.com/momonpya/eggshell/blob/93c2140e3d21335e28f6af10e17d856fc5ff978e/tests/proofs/KernelFixtures.lean)
+- `category-theory`: [`Eggshell/Retrieval/RetrievalCategories.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/Eggshell/Retrieval/RetrievalCategories.lean)
+- `combinatorics`: [`Eggshell/DB/GraphCodec.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/Eggshell/DB/GraphCodec.lean)
+- `combinatorics`: [`Eggshell/DB/GraphStore.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/Eggshell/DB/GraphStore.lean)
+- `combinatorics`: [`Eggshell/Graph/AtomQuotient.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/Eggshell/Graph/AtomQuotient.lean)
+- `computer-science-verification`: [`Eggshell/Retrieval/Vector/KeyedProtocol.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/Eggshell/Retrieval/Vector/KeyedProtocol.lean)
+- `computer-science-verification`: [`adapters/native/Adapter/Protocol.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/adapters/native/Adapter/Protocol.lean)
+- `computer-science-verification`: [`benchmarks/Runner/ArtifactHash.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/benchmarks/Runner/ArtifactHash.lean)
+- `hardware-circuits-zk`: [`Eggshell/Graph/WorkClassLookup.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/Eggshell/Graph/WorkClassLookup.lean)
+- `linear-representation`: [`Eggshell/Retrieval/Vector/VectorMatrix.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/Eggshell/Retrieval/Vector/VectorMatrix.lean)
+- `number-theory`: [`Eggshell/Graph/CongruenceComplete.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/Eggshell/Graph/CongruenceComplete.lean)
+- `number-theory`: [`Eggshell/Graph/CongruenceFixed.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/Eggshell/Graph/CongruenceFixed.lean)
+- `number-theory`: [`Eggshell/Graph/CongruenceSound.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/Eggshell/Graph/CongruenceSound.lean)
+- `tactics-meta-infrastructure`: [`Eggshell.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/Eggshell.lean)
+- `tactics-meta-infrastructure`: [`Eggshell/Codex/Config.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/Eggshell/Codex/Config.lean)
+- `tactics-meta-infrastructure`: [`Eggshell/Codex/Daemon.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/Eggshell/Codex/Daemon.lean)
+- `tensors-ml-gpu`: [`tests/proofs/KernelFixtures.lean`](https://github.com/momonpya/eggshell/blob/a0b73f746ee802edf1adef45022a945098185e50/tests/proofs/KernelFixtures.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dwrensha/compfiles
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `77326776b5c57ae93f48035b2b04cd1af2702cbc`
+- **Pinned Commit (`main`):** `f9cbca754b6a447564cbd7f7504b406a16a334f6`
 - **Formal Proof Files:** `569` (out of `587` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dwrensha__compfiles.jsonl.gz` (4.1 KB)
 - **Upstream Git Size:** `8.26 MB` | **Stars:** `261` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-14T03:08:59Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-14T12:09:11Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -32,6 +32,6 @@ python3 scripts/gigalean.py fetch dwrensha/compfiles --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Compfiles.lean`](https://github.com/dwrensha/compfiles/blob/77326776b5c57ae93f48035b2b04cd1af2702cbc/Compfiles.lean)
-- `formalized-papers-general`: [`Compfiles/Bulgaria1998P1.lean`](https://github.com/dwrensha/compfiles/blob/77326776b5c57ae93f48035b2b04cd1af2702cbc/Compfiles/Bulgaria1998P1.lean)
-- `formalized-papers-general`: [`Compfiles/Bulgaria1998P11.lean`](https://github.com/dwrensha/compfiles/blob/77326776b5c57ae93f48035b2b04cd1af2702cbc/Compfiles/Bulgaria1998P11.lean)
+- `formalized-papers-general`: [`Compfiles.lean`](https://github.com/dwrensha/compfiles/blob/f9cbca754b6a447564cbd7f7504b406a16a334f6/Compfiles.lean)
+- `formalized-papers-general`: [`Compfiles/Bulgaria1998P1.lean`](https://github.com/dwrensha/compfiles/blob/f9cbca754b6a447564cbd7f7504b406a16a334f6/Compfiles/Bulgaria1998P1.lean)
+- `formalized-papers-general`: [`Compfiles/Bulgaria1998P11.lean`](https://github.com/dwrensha/compfiles/blob/f9cbca754b6a447564cbd7f7504b406a16a334f6/Compfiles/Bulgaria1998P11.lean)

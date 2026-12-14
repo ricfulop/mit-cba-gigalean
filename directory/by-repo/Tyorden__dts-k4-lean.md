@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `da37502d3b7deff6410d16b5ed457da43a067fc0`
 - **Formal Proof Files:** `9` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Tyorden__dts-k4-lean.jsonl.gz` (268 B)
-- **Upstream Git Size:** `44.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `47.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T05:51:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Optimal (n,4) difference triangle sets for n = 16 to 22 and n = 24, and four perfect sets with small sum of lengths.
 

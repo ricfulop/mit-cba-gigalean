@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `32079a83a2dd4334386e26250c0bac9cdd740622`
 - **Formal Proof Files:** `10` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__lehmer-mahler-measure.jsonl.gz` (289 B)
-- **Upstream Git Size:** `772.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `772.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-12T08:57:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Lehmer Mahler Measure and Salem Polynomial Theory: Sparsity Barriers, Coupled Mod-8 Salem Congruences, Degree-8 Salem Cr.
 

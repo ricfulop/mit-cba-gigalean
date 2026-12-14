@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a1fb905b38178542ba1682a2f2909ebecc7a01ab`
 - **Formal Proof Files:** `1,062` (out of `1,507` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VeriInfra-Lab__VeriTile.jsonl.gz` (12.2 KB)
-- **Upstream Git Size:** `32.46 MB` | **Stars:** `36` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-12-14T05:45:52Z`
+- **Upstream Git Size:** `31.90 MB` | **Stars:** `36` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-12-14T11:15:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

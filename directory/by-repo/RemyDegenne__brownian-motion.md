@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `94` (out of `173` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RemyDegenne__brownian-motion.jsonl.gz` (1.4 KB)
 - **Upstream Git Size:** `9.05 MB` | **Stars:** `74` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-13T13:37:09Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-14T11:51:11Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

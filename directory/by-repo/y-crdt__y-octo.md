@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1210cf6f38472e14edbc8cdb864be9913e3c20ed`
 - **Formal Proof Files:** `58` (out of `385` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/y-crdt__y-octo.jsonl.gz` (844 B)
-- **Upstream Git Size:** `5.21 MB` | **Stars:** `363` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `5.21 MB` | **Stars:** `364` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T23:08:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

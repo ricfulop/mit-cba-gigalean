@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `808a1a7c696bb79a9dabba021de0a499000e3a04`
 - **Formal Proof Files:** `17,553` (out of `29,348` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pyca__verified-garbage.jsonl.gz` (165.6 KB)
-- **Upstream Git Size:** `630.52 MB` | **Stars:** `67` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T06:33:07Z`
+- **Upstream Git Size:** `638.63 MB` | **Stars:** `67` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T12:21:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5669c36f075db6f7f958d2b1ce6f5cc33545f1db`
 - **Formal Proof Files:** `26` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thoriqakbar0__hukum-id-lean.jsonl.gz` (466 B)
-- **Upstream Git Size:** `1.53 MB` | **Stars:** `10` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-12T07:10:28Z`
+- **Upstream Git Size:** `1.63 MB` | **Stars:** `10` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-14T08:58:29Z`
 - **Notes:** Versioned Indonesian statutory law and tax rules formalized in Lean 4.
 
 ## Agent Commands

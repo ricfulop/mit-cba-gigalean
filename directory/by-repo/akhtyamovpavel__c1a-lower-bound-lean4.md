@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `60bee91e05b788c44e31c576f9b6c50983cee5bb`
 - **Formal Proof Files:** `346` (out of `355` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/akhtyamovpavel__c1a-lower-bound-lean4.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `1.30 GB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-13T22:32:55Z`
+- **Upstream Git Size:** `1.31 GB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-14T07:06:56Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unconditional lower bound C1a >= 138/100 for Tao's Sidon autocorrelation constant.
 
 ## Agent Commands
