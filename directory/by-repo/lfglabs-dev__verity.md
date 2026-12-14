@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lfglabs-dev/verity
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c34c3a7bd96b77021f80a662dfc20ea27d76e73a`
-- **Formal Proof Files:** `1,398` (out of `2,886` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b9c2a997435cac53ca462c0f8c2510fd9b71a363`
+- **Formal Proof Files:** `1,399` (out of `2,881` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lfglabs-dev__verity.jsonl.gz` (17.2 KB)
-- **Upstream Git Size:** `52.27 MB` | **Stars:** `183` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T14:53:29Z`
+- **Upstream Git Size:** `52.34 MB` | **Stars:** `183` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T14:50:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch lfglabs-dev/verity --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 984 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 985 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 314 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 88 |
 | [`number-theory`](../by-domain/number-theory.md) | 4 |
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch lfglabs-dev/verity --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Contracts` | 564 |
+| `formalized-papers-general` | `Contracts` | 565 |
 | `computer-science-verification` | `Compiler` | 300 |
 | `formalized-papers-general` | `packages` | 274 |
 | `formalized-papers-general` | `Verity` | 107 |
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch lfglabs-dev/verity --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Contracts/SolidityImportSmoke/StructFieldTypeSurveyChecks.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Contracts/SolidityImportSmoke/StructFieldTypeSurveyChecks.lean)
-- `algebra`: [`Contracts/SolidityImportSmoke/StructParamFieldsSequenceModel.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Contracts/SolidityImportSmoke/StructParamFieldsSequenceModel.lean)
-- `algebra`: [`Verity/Specs/ObsAlgebra.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Verity/Specs/ObsAlgebra.lean)
-- `computer-science-verification`: [`Compiler.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Compiler.lean)
-- `computer-science-verification`: [`Compiler/ABI.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Compiler/ABI.lean)
-- `computer-science-verification`: [`Compiler/ABI/Frame.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Compiler/ABI/Frame.lean)
-- `formalized-papers-general`: [`Contracts.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Contracts.lean)
-- `formalized-papers-general`: [`Contracts/BytesEqSmoke.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Contracts/BytesEqSmoke.lean)
-- `formalized-papers-general`: [`Contracts/Common.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Contracts/Common.lean)
-- `hardware-circuits-zk`: [`Compiler/Autoresearch/EvmYulGasAdapter.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Compiler/Autoresearch/EvmYulGasAdapter.lean)
-- `hardware-circuits-zk`: [`Compiler/CompilationModel/YulImporter.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Compiler/CompilationModel/YulImporter.lean)
-- `hardware-circuits-zk`: [`Compiler/Keccak/Circuit.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Compiler/Keccak/Circuit.lean)
-- `number-theory`: [`Compiler/Proofs/ArithmeticProfile.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Compiler/Proofs/ArithmeticProfile.lean)
-- `number-theory`: [`Contracts/Smoke/Arithmetic.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Contracts/Smoke/Arithmetic.lean)
-- `number-theory`: [`Contracts/Smoke/ArithmeticPanicSmoke.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Contracts/Smoke/ArithmeticPanicSmoke.lean)
-- `probability-statistics`: [`Compiler/PanicCodeRegressionTest.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Compiler/PanicCodeRegressionTest.lean)
-- `probability-statistics`: [`Compiler/Proofs/IRGeneration/HelperVoidCallCatalogRegression.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Compiler/Proofs/IRGeneration/HelperVoidCallCatalogRegression.lean)
-- `probability-statistics`: [`Compiler/RandomGen.lean`](https://github.com/lfglabs-dev/verity/blob/c34c3a7bd96b77021f80a662dfc20ea27d76e73a/Compiler/RandomGen.lean)
+- `algebra`: [`Contracts/SolidityImportSmoke/StructFieldTypeSurveyChecks.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Contracts/SolidityImportSmoke/StructFieldTypeSurveyChecks.lean)
+- `algebra`: [`Contracts/SolidityImportSmoke/StructParamFieldsSequenceModel.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Contracts/SolidityImportSmoke/StructParamFieldsSequenceModel.lean)
+- `algebra`: [`Verity/Specs/ObsAlgebra.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Verity/Specs/ObsAlgebra.lean)
+- `computer-science-verification`: [`Compiler.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Compiler.lean)
+- `computer-science-verification`: [`Compiler/ABI.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Compiler/ABI.lean)
+- `computer-science-verification`: [`Compiler/ABI/Frame.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Compiler/ABI/Frame.lean)
+- `formalized-papers-general`: [`Contracts.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Contracts.lean)
+- `formalized-papers-general`: [`Contracts/BytesEqSmoke.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Contracts/BytesEqSmoke.lean)
+- `formalized-papers-general`: [`Contracts/Common.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Contracts/Common.lean)
+- `hardware-circuits-zk`: [`Compiler/Autoresearch/EvmYulGasAdapter.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Compiler/Autoresearch/EvmYulGasAdapter.lean)
+- `hardware-circuits-zk`: [`Compiler/CompilationModel/YulImporter.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Compiler/CompilationModel/YulImporter.lean)
+- `hardware-circuits-zk`: [`Compiler/Keccak/Circuit.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Compiler/Keccak/Circuit.lean)
+- `number-theory`: [`Compiler/Proofs/ArithmeticProfile.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Compiler/Proofs/ArithmeticProfile.lean)
+- `number-theory`: [`Contracts/Smoke/Arithmetic.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Contracts/Smoke/Arithmetic.lean)
+- `number-theory`: [`Contracts/Smoke/ArithmeticPanicSmoke.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Contracts/Smoke/ArithmeticPanicSmoke.lean)
+- `probability-statistics`: [`Compiler/PanicCodeRegressionTest.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Compiler/PanicCodeRegressionTest.lean)
+- `probability-statistics`: [`Compiler/Proofs/IRGeneration/HelperVoidCallCatalogRegression.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Compiler/Proofs/IRGeneration/HelperVoidCallCatalogRegression.lean)
+- `probability-statistics`: [`Compiler/RandomGen.lean`](https://github.com/lfglabs-dev/verity/blob/b9c2a997435cac53ca462c0f8c2510fd9b71a363/Compiler/RandomGen.lean)

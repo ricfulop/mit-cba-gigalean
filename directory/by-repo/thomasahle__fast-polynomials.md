@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `09a36b0e7a6c153462bd43b91d4a3bb7ac886bef`
 - **Formal Proof Files:** `373` (out of `936` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thomasahle__fast-polynomials.jsonl.gz` (4.1 KB)
-- **Upstream Git Size:** `6.83 MB` | **Stars:** `30` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-12-14T12:00:00Z`
+- **Upstream Git Size:** `6.87 MB` | **Stars:** `30` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-12-14T18:05:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

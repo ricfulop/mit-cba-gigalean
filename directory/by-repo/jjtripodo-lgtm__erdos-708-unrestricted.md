@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jjtripodo-lgtm/erdos-708-unrestricted
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa`
+- **Pinned Commit (`main`):** `9d880a33c07913f30051921ede85b029f5a9fc2c`
 - **Formal Proof Files:** `318` (out of `344` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__erdos-708-unrestricted.jsonl.gz` (3.1 KB)
 - **Upstream Git Size:** `1.41 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-12T07:52:11Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-14T17:37:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 708: the unrestricted factor-two bound.
 
 ## Agent Commands
@@ -36,14 +36,14 @@ python3 scripts/gigalean.py fetch jjtripodo-lgtm/erdos-708-unrestricted --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Erdos708/DoubleGroups.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa/Erdos708/DoubleGroups.lean)
-- `analysis`: [`Erdos708/DeepMind4388Asymptotic.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa/Erdos708/DeepMind4388Asymptotic.lean)
-- `analysis`: [`Erdos708/FloorLP.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa/Erdos708/FloorLP.lean)
-- `analysis`: [`Erdos708/HarmonicActual.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa/Erdos708/HarmonicActual.lean)
-- `combinatorics`: [`Challenge.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa/Challenge.lean)
-- `combinatorics`: [`Erdos708/BlockCohort.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa/Erdos708/BlockCohort.lean)
-- `combinatorics`: [`Erdos708/BlockEdge.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa/Erdos708/BlockEdge.lean)
-- `number-theory`: [`Erdos708/ClockCellArithmetic.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa/Erdos708/ClockCellArithmetic.lean)
-- `number-theory`: [`Erdos708/ClockSieve.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa/Erdos708/ClockSieve.lean)
-- `number-theory`: [`Erdos708/RampPrimeTest.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa/Erdos708/RampPrimeTest.lean)
-- `optimization-numerical`: [`Erdos708/ClockGradient.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa/Erdos708/ClockGradient.lean)
+- `algebra`: [`Erdos708/DoubleGroups.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/9d880a33c07913f30051921ede85b029f5a9fc2c/Erdos708/DoubleGroups.lean)
+- `analysis`: [`Erdos708/DeepMind4388Asymptotic.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/9d880a33c07913f30051921ede85b029f5a9fc2c/Erdos708/DeepMind4388Asymptotic.lean)
+- `analysis`: [`Erdos708/FloorLP.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/9d880a33c07913f30051921ede85b029f5a9fc2c/Erdos708/FloorLP.lean)
+- `analysis`: [`Erdos708/HarmonicActual.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/9d880a33c07913f30051921ede85b029f5a9fc2c/Erdos708/HarmonicActual.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/9d880a33c07913f30051921ede85b029f5a9fc2c/Challenge.lean)
+- `combinatorics`: [`Erdos708/BlockCohort.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/9d880a33c07913f30051921ede85b029f5a9fc2c/Erdos708/BlockCohort.lean)
+- `combinatorics`: [`Erdos708/BlockEdge.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/9d880a33c07913f30051921ede85b029f5a9fc2c/Erdos708/BlockEdge.lean)
+- `number-theory`: [`Erdos708/ClockCellArithmetic.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/9d880a33c07913f30051921ede85b029f5a9fc2c/Erdos708/ClockCellArithmetic.lean)
+- `number-theory`: [`Erdos708/ClockSieve.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/9d880a33c07913f30051921ede85b029f5a9fc2c/Erdos708/ClockSieve.lean)
+- `number-theory`: [`Erdos708/RampPrimeTest.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/9d880a33c07913f30051921ede85b029f5a9fc2c/Erdos708/RampPrimeTest.lean)
+- `optimization-numerical`: [`Erdos708/ClockGradient.lean`](https://github.com/jjtripodo-lgtm/erdos-708-unrestricted/blob/9d880a33c07913f30051921ede85b029f5a9fc2c/Erdos708/ClockGradient.lean)

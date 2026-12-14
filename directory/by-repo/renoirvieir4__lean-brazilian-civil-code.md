@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `830a4b538a4e865d2237575b952d977adbcc246b`
 - **Formal Proof Files:** `96` (out of `5,953` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/renoirvieir4__lean-brazilian-civil-code.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `13.36 MB` | **Stars:** `100` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `13.36 MB` | **Stars:** `99` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-13T17:59:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

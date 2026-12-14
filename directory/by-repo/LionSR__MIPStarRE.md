@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6203928569d45956b9c3e1f808e8e1a9f0116f70`
 - **Formal Proof Files:** `341` (out of `704` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LionSR__MIPStarRE.jsonl.gz` (5.4 KB)
-- **Upstream Git Size:** `19.98 MB` | **Stars:** `10` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-15T05:34:47Z`
+- **Upstream Git Size:** `17.93 MB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-14T15:31:35Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

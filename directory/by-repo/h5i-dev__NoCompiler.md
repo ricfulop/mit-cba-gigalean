@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nocompiler-dev/NoCompiler
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8a25b7302335f287f2e8fb94580814f0a093bbe3`
-- **Formal Proof Files:** `1,141` (out of `3,373` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3c2dc7a546f601b77bf8d119577bf2b06f3f515b`
+- **Formal Proof Files:** `1,145` (out of `3,397` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/h5i-dev__NoCompiler.jsonl.gz` (13.4 KB)
-- **Upstream Git Size:** `97.85 MB` | **Stars:** `175` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T09:06:28Z`
+- **Upstream Git Size:** `98.78 MB` | **Stars:** `177` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T18:04:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch h5i-dev/NoCompiler --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 924 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 928 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 181 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 33 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3 |
@@ -26,7 +26,7 @@ python3 scripts/gigalean.py fetch h5i-dev/NoCompiler --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 854 |
+| `tactics-meta-infrastructure` | `lean` | 858 |
 | `optimization-numerical` | `benchmarks` | 181 |
 | `tactics-meta-infrastructure` | `experiments` | 59 |
 | `computer-science-verification` | `benchmarks` | 28 |
@@ -39,15 +39,15 @@ python3 scripts/gigalean.py fetch h5i-dev/NoCompiler --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`benchmarks/equivalence/a64/neon/LoopCarry.lean`](https://github.com/h5i-dev/NoCompiler/blob/8a25b7302335f287f2e8fb94580814f0a093bbe3/benchmarks/equivalence/a64/neon/LoopCarry.lean)
-- `computer-science-verification`: [`benchmarks/equivalence/tflm/rdpot_Proof.lean`](https://github.com/h5i-dev/NoCompiler/blob/8a25b7302335f287f2e8fb94580814f0a093bbe3/benchmarks/equivalence/tflm/rdpot_Proof.lean)
-- `computer-science-verification`: [`benchmarks/memory-safety/musl-rv64/lean/Examples/Musl/Memcpy.lean`](https://github.com/h5i-dev/NoCompiler/blob/8a25b7302335f287f2e8fb94580814f0a093bbe3/benchmarks/memory-safety/musl-rv64/lean/Examples/Musl/Memcpy.lean)
-- `formalized-papers-general`: [`examples/equivalence/goals/parity.lean`](https://github.com/h5i-dev/NoCompiler/blob/8a25b7302335f287f2e8fb94580814f0a093bbe3/examples/equivalence/goals/parity.lean)
-- `formalized-papers-general`: [`examples/equivalence/lemmas/preshift13.lean`](https://github.com/h5i-dev/NoCompiler/blob/8a25b7302335f287f2e8fb94580814f0a093bbe3/examples/equivalence/lemmas/preshift13.lean)
-- `formalized-papers-general`: [`examples/typed/thumb/copy_pair.lean`](https://github.com/h5i-dev/NoCompiler/blob/8a25b7302335f287f2e8fb94580814f0a093bbe3/examples/typed/thumb/copy_pair.lean)
-- `optimization-numerical`: [`benchmarks/optimization/octomap/lean/ByteLoad.lean`](https://github.com/h5i-dev/NoCompiler/blob/8a25b7302335f287f2e8fb94580814f0a093bbe3/benchmarks/optimization/octomap/lean/ByteLoad.lean)
-- `optimization-numerical`: [`benchmarks/optimization/octomap/lean/ColorAvg.lean`](https://github.com/h5i-dev/NoCompiler/blob/8a25b7302335f287f2e8fb94580814f0a093bbe3/benchmarks/optimization/octomap/lean/ColorAvg.lean)
-- `optimization-numerical`: [`benchmarks/optimization/octomap/lean/ColorDiv.lean`](https://github.com/h5i-dev/NoCompiler/blob/8a25b7302335f287f2e8fb94580814f0a093bbe3/benchmarks/optimization/octomap/lean/ColorDiv.lean)
-- `tactics-meta-infrastructure`: [`crates/nocompiler-audit/lean/Statements.lean`](https://github.com/h5i-dev/NoCompiler/blob/8a25b7302335f287f2e8fb94580814f0a093bbe3/crates/nocompiler-audit/lean/Statements.lean)
-- `tactics-meta-infrastructure`: [`examples/lean/LeanExamples/A64Safe.lean`](https://github.com/h5i-dev/NoCompiler/blob/8a25b7302335f287f2e8fb94580814f0a093bbe3/examples/lean/LeanExamples/A64Safe.lean)
-- `tactics-meta-infrastructure`: [`examples/lean/LeanExamples/AsyncLoop.lean`](https://github.com/h5i-dev/NoCompiler/blob/8a25b7302335f287f2e8fb94580814f0a093bbe3/examples/lean/LeanExamples/AsyncLoop.lean)
+- `computer-science-verification`: [`benchmarks/equivalence/a64/neon/LoopCarry.lean`](https://github.com/h5i-dev/NoCompiler/blob/3c2dc7a546f601b77bf8d119577bf2b06f3f515b/benchmarks/equivalence/a64/neon/LoopCarry.lean)
+- `computer-science-verification`: [`benchmarks/equivalence/tflm/rdpot_Proof.lean`](https://github.com/h5i-dev/NoCompiler/blob/3c2dc7a546f601b77bf8d119577bf2b06f3f515b/benchmarks/equivalence/tflm/rdpot_Proof.lean)
+- `computer-science-verification`: [`benchmarks/memory-safety/musl-rv64/lean/Examples/Musl/Memcpy.lean`](https://github.com/h5i-dev/NoCompiler/blob/3c2dc7a546f601b77bf8d119577bf2b06f3f515b/benchmarks/memory-safety/musl-rv64/lean/Examples/Musl/Memcpy.lean)
+- `formalized-papers-general`: [`examples/equivalence/goals/parity.lean`](https://github.com/h5i-dev/NoCompiler/blob/3c2dc7a546f601b77bf8d119577bf2b06f3f515b/examples/equivalence/goals/parity.lean)
+- `formalized-papers-general`: [`examples/equivalence/lemmas/preshift13.lean`](https://github.com/h5i-dev/NoCompiler/blob/3c2dc7a546f601b77bf8d119577bf2b06f3f515b/examples/equivalence/lemmas/preshift13.lean)
+- `formalized-papers-general`: [`examples/typed/thumb/copy_pair.lean`](https://github.com/h5i-dev/NoCompiler/blob/3c2dc7a546f601b77bf8d119577bf2b06f3f515b/examples/typed/thumb/copy_pair.lean)
+- `optimization-numerical`: [`benchmarks/optimization/octomap/lean/ByteLoad.lean`](https://github.com/h5i-dev/NoCompiler/blob/3c2dc7a546f601b77bf8d119577bf2b06f3f515b/benchmarks/optimization/octomap/lean/ByteLoad.lean)
+- `optimization-numerical`: [`benchmarks/optimization/octomap/lean/ColorAvg.lean`](https://github.com/h5i-dev/NoCompiler/blob/3c2dc7a546f601b77bf8d119577bf2b06f3f515b/benchmarks/optimization/octomap/lean/ColorAvg.lean)
+- `optimization-numerical`: [`benchmarks/optimization/octomap/lean/ColorDiv.lean`](https://github.com/h5i-dev/NoCompiler/blob/3c2dc7a546f601b77bf8d119577bf2b06f3f515b/benchmarks/optimization/octomap/lean/ColorDiv.lean)
+- `tactics-meta-infrastructure`: [`crates/nocompiler-audit/lean/Statements.lean`](https://github.com/h5i-dev/NoCompiler/blob/3c2dc7a546f601b77bf8d119577bf2b06f3f515b/crates/nocompiler-audit/lean/Statements.lean)
+- `tactics-meta-infrastructure`: [`examples/lean/LeanExamples/A64Safe.lean`](https://github.com/h5i-dev/NoCompiler/blob/3c2dc7a546f601b77bf8d119577bf2b06f3f515b/examples/lean/LeanExamples/A64Safe.lean)
+- `tactics-meta-infrastructure`: [`examples/lean/LeanExamples/AsyncLoop.lean`](https://github.com/h5i-dev/NoCompiler/blob/3c2dc7a546f601b77bf8d119577bf2b06f3f515b/examples/lean/LeanExamples/AsyncLoop.lean)

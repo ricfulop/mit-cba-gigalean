@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lean-dojo/SymLean
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f654d89a28ced5f78c1631d0f6034d28f0d262c3`
-- **Formal Proof Files:** `793` (out of `1,168` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ba169afb583ca619921d82a8321b4c5f9886116d`
+- **Formal Proof Files:** `794` (out of `1,169` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-dojo__SymLean.jsonl.gz` (9.9 KB)
 - **Upstream Git Size:** `4.98 MB` | **Stars:** `26` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T05:11:24Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T17:44:48Z`
 - **Notes:** LeanDojo LeanPDE companion repository for symbolic PDE reasoning and formalization in Lean 4 (leandojo.org/leanpde.html).
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch lean-dojo/SymLean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`analysis`](../by-domain/analysis.md) | 374 |
+| [`analysis`](../by-domain/analysis.md) | 375 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 133 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 126 |
 | [`algebra`](../by-domain/algebra.md) | 49 |
@@ -33,7 +33,7 @@ python3 scripts/gigalean.py fetch lean-dojo/SymLean --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `analysis` | `CAS` | 266 |
+| `analysis` | `CAS` | 267 |
 | `optimization-numerical` | `CAS` | 133 |
 | `formalized-papers-general` | `CAS` | 124 |
 | `analysis` | `tests` | 86 |
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch lean-dojo/SymLean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CAS/ClosedForm/Expression/Polynomial/Normalization.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/ClosedForm/Expression/Polynomial/Normalization.lean)
-- `algebra`: [`CAS/Command/Algebra/Apart.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/Command/Algebra/Apart.lean)
-- `algebra`: [`CAS/Command/Algebra/Basic.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/Command/Algebra/Basic.lean)
-- `analysis`: [`CAS.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS.lean)
-- `analysis`: [`CAS/Analysis/Approximation/Splines/Hermite.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/Analysis/Approximation/Splines/Hermite.lean)
-- `analysis`: [`CAS/Analysis/Approximation/Splines/HermiteRational.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/Analysis/Approximation/Splines/HermiteRational.lean)
-- `formalized-papers-general`: [`CAS/Examples/Algebra.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/Examples/Algebra.lean)
-- `formalized-papers-general`: [`CAS/Examples/AlgebraGoals.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/Examples/AlgebraGoals.lean)
-- `formalized-papers-general`: [`CAS/Examples/AsymptoticCancel.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/Examples/AsymptoticCancel.lean)
-- `geometry-topology`: [`CAS/Calculus/Euclidean.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/Calculus/Euclidean.lean)
-- `geometry-topology`: [`CAS/Polynomial/Sparse/Euclidean.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/Polynomial/Sparse/Euclidean.lean)
-- `hardware-circuits-zk`: [`CAS/ClosedForm/Pipeline/AdvancedPasses.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/ClosedForm/Pipeline/AdvancedPasses.lean)
-- `hardware-circuits-zk`: [`CAS/ClosedForm/Pipeline/BottomUp.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/ClosedForm/Pipeline/BottomUp.lean)
-- `hardware-circuits-zk`: [`CAS/ClosedForm/Pipeline/Configured.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/ClosedForm/Pipeline/Configured.lean)
-- `linear-representation`: [`CAS/Calculus/TensorOperators.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/Calculus/TensorOperators.lean)
-- `linear-representation`: [`CAS/Command/LinearAlgebra/Basic.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/Command/LinearAlgebra/Basic.lean)
-- `linear-representation`: [`CAS/Command/LinearAlgebra/Eigen.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/Command/LinearAlgebra/Eigen.lean)
-- `number-theory`: [`CAS/CEGA/Arithmetic.lean`](https://github.com/lean-dojo/SymLean/blob/f654d89a28ced5f78c1631d0f6034d28f0d262c3/CAS/CEGA/Arithmetic.lean)
+- `algebra`: [`CAS/ClosedForm/Expression/Polynomial/Normalization.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/ClosedForm/Expression/Polynomial/Normalization.lean)
+- `algebra`: [`CAS/Command/Algebra/Apart.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/Command/Algebra/Apart.lean)
+- `algebra`: [`CAS/Command/Algebra/Basic.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/Command/Algebra/Basic.lean)
+- `analysis`: [`CAS.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS.lean)
+- `analysis`: [`CAS/Analysis/Approximation/Splines/Hermite.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/Analysis/Approximation/Splines/Hermite.lean)
+- `analysis`: [`CAS/Analysis/Approximation/Splines/HermiteRational.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/Analysis/Approximation/Splines/HermiteRational.lean)
+- `formalized-papers-general`: [`CAS/Examples/Algebra.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/Examples/Algebra.lean)
+- `formalized-papers-general`: [`CAS/Examples/AlgebraGoals.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/Examples/AlgebraGoals.lean)
+- `formalized-papers-general`: [`CAS/Examples/AsymptoticCancel.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/Examples/AsymptoticCancel.lean)
+- `geometry-topology`: [`CAS/Calculus/Euclidean.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/Calculus/Euclidean.lean)
+- `geometry-topology`: [`CAS/Polynomial/Sparse/Euclidean.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/Polynomial/Sparse/Euclidean.lean)
+- `hardware-circuits-zk`: [`CAS/ClosedForm/Pipeline/AdvancedPasses.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/ClosedForm/Pipeline/AdvancedPasses.lean)
+- `hardware-circuits-zk`: [`CAS/ClosedForm/Pipeline/BottomUp.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/ClosedForm/Pipeline/BottomUp.lean)
+- `hardware-circuits-zk`: [`CAS/ClosedForm/Pipeline/Configured.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/ClosedForm/Pipeline/Configured.lean)
+- `linear-representation`: [`CAS/Calculus/TensorOperators.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/Calculus/TensorOperators.lean)
+- `linear-representation`: [`CAS/Command/LinearAlgebra/Basic.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/Command/LinearAlgebra/Basic.lean)
+- `linear-representation`: [`CAS/Command/LinearAlgebra/Eigen.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/Command/LinearAlgebra/Eigen.lean)
+- `number-theory`: [`CAS/CEGA/Arithmetic.lean`](https://github.com/lean-dojo/SymLean/blob/ba169afb583ca619921d82a8321b4c5f9886116d/CAS/CEGA/Arithmetic.lean)

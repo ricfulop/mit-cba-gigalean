@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `98ce848503b3b3ff7bdedc6eb031255165e49cb6`
 - **Formal Proof Files:** `63` (out of `67` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VictorTaelin__polyregular-lean.jsonl.gz` (836 B)
-- **Upstream Git Size:** `186.0 KB` | **Stars:** `12` | **License:** `Unknown`
+- **Upstream Git Size:** `186.0 KB` | **Stars:** `14` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-13T18:21:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
