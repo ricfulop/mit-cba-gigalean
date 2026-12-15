@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-15T00:43:10Z",
+  "checked_at_utc": "2026-12-15T01:52:14Z",
   "lookback_days": 14,
-  "candidate_count": 34,
+  "candidate_count": 33,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -105,7 +105,7 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 6,
       "default_branch": "master",
-      "pushed_at": "2026-12-15T00:32:35Z",
+      "pushed_at": "2026-12-15T01:49:36Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
@@ -189,37 +189,37 @@
       "head_sha": "586e7b1815132507004e6f8ed259e5b7dbd6122e"
     },
     {
+      "full_name": "brandonrdug/holonics",
+      "html_url": "https://github.com/brandonrdug/holonics",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-15T01:12:47Z",
+      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "c7572526c6cf066dab5e67e7149e86fba17e6407"
+    },
+    {
       "full_name": "Th0rgal/lean-native",
       "html_url": "https://github.com/Th0rgal/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-14T20:59:09Z",
+      "pushed_at": "2026-12-15T01:32:07Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "ab7e9c10368db49e5781810b92224279ffb76264"
     },
     {
-      "full_name": "brandonrdug/holonics",
-      "html_url": "https://github.com/brandonrdug/holonics",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-14T22:12:34Z",
-      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "b25540f278453a2b231252df48b0ca96d9fd0e33"
-    },
-    {
       "full_name": "jeffgurd888/thet-logos",
       "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-14T23:45:29Z",
+      "pushed_at": "2026-12-15T01:46:51Z",
       "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "1b116e3bd7843434e57a5b071274967989d70ed1"
+      "head_sha": "5e922251c84d93402b274919425709f9140d6e4e"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -295,11 +295,11 @@
       "html_url": "https://github.com/djsaunde/tilecert",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-14T22:50:12Z",
+      "pushed_at": "2026-12-15T01:15:28Z",
       "description": "Lean 4 verifier and static analyzer for GPU memory layouts, swizzles, descriptors, PTX, AMDGPU, and Triton TTGIR",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "eeb1270da431547d4fc688e83a9cb12d964073b0"
+      "head_sha": "d6ffc6a7b81f23ecbc11493df769e71692dde9a6"
     },
     {
       "full_name": "KellyJDavis/RiemannHypothesis",
@@ -416,33 +416,11 @@
       "head_sha": "9b5bec868169a654a1ffe16fe3d689097106b608"
     },
     {
-      "full_name": "litlfred/qou",
-      "html_url": "https://github.com/litlfred/qou",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-12-15T00:32:52Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "litlfred/qou",
-        "head_sha": "4cdaea1810e4c486cff18a02643d1a861adb89e5",
-        "status": "queued",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-15T00:32:52Z",
-        "formal_files": 10896,
-        "distinct_files": 10894,
-        "source_files": 10892
-      },
-      "head_sha": "4cdaea1810e4c486cff18a02643d1a861adb89e5"
-    },
-    {
       "full_name": "SolidiKeY/solidity-lean",
       "html_url": "https://github.com/SolidiKeY/solidity-lean",
       "default_branch": "master",
       "stars": 1,
-      "pushed_at": "2026-12-15T00:35:54Z",
+      "pushed_at": "2026-12-15T01:46:20Z",
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
@@ -452,12 +430,34 @@
         "status": "queued",
         "default_branch": "master",
         "stars": 1,
-        "pushed_at": "2026-12-15T00:35:54Z",
+        "pushed_at": "2026-12-15T01:46:20Z",
         "formal_files": 10246,
         "distinct_files": 10242,
         "source_files": 10133
       },
       "head_sha": "6a9059baa81cbbee7a216b5ba8864efe9211b5e6"
+    },
+    {
+      "full_name": "litlfred/qou",
+      "html_url": "https://github.com/litlfred/qou",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-15T01:46:26Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "litlfred/qou",
+        "head_sha": "d53b08bfae8651f58f5f2c07c70baa0861bc8f18",
+        "status": "queued",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-15T01:46:26Z",
+        "formal_files": 10897,
+        "distinct_files": 10895,
+        "source_files": 10893
+      },
+      "head_sha": "d53b08bfae8651f58f5f2c07c70baa0861bc8f18"
     },
     {
       "full_name": "rbastiaanssen-tech/mathlib4-deduction-topology",
@@ -500,28 +500,6 @@
       "zulip_topic": "Physlib website update",
       "zulip_mentions": 1,
       "head_sha": "f6b9bbac006f72b6ad6ae76da65bb368941c70c6"
-    },
-    {
-      "full_name": "51mns/Local-TP2",
-      "html_url": "https://github.com/51mns/Local-TP2",
-      "default_branch": "main",
-      "stars": 0,
-      "pushed_at": "2026-12-12T15:59:43Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "51mns/Local-TP2",
-        "head_sha": "f6b3098ee3f5c7626da139f7702079db4600e0e7",
-        "status": "queued",
-        "default_branch": "main",
-        "stars": 0,
-        "pushed_at": "2026-12-12T15:59:43Z",
-        "formal_files": 10949,
-        "distinct_files": 10949,
-        "source_files": 10949
-      },
-      "head_sha": "f6b3098ee3f5c7626da139f7702079db4600e0e7"
     },
     {
       "full_name": "aaddbda/collatz-explicit-density-e146",
