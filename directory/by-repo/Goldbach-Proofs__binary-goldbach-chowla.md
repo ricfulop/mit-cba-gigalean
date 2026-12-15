@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ed8973cdab5372e520a9be0f301d96791eddc615`
 - **Formal Proof Files:** `820` (out of `844` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Goldbach-Proofs__binary-goldbach-chowla.jsonl.gz` (13.5 KB)
-- **Upstream Git Size:** `11.07 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `11.07 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T09:03:42Z`
 - **Notes:** Lean 4 formalized proof of the binary Corradi-Kátai conjecture for positive integer targets.
 

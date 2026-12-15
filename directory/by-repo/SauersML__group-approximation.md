@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/SauersML/group-approximation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57`
-- **Formal Proof Files:** `11,687` (out of `74,149` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `eb396ee988c77be8cd82942a256868dc34bd565e`
+- **Formal Proof Files:** `11,687` (out of `74,277` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SauersML__group-approximation.jsonl.gz` (143.5 KB)
-- **Upstream Git Size:** `633.80 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-15T12:02:53Z`
+- **Upstream Git Size:** `622.90 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-15T17:39:18Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch SauersML/group-approximation --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`GroupApproximation.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation.lean)
-- `algebra`: [`GroupApproximation/AlgTop/BundleCalculusInvariant.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/AlgTop/BundleCalculusInvariant.lean)
-- `algebra`: [`GroupApproximation/AlgTop/BundleCalculusModelBridge.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/AlgTop/BundleCalculusModelBridge.lean)
-- `algebraic-geometry`: [`GroupApproximation/Criterion/Scheme.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/Criterion/Scheme.lean)
-- `algebraic-geometry`: [`GroupApproximation/CuTensor/ObstructionGrothendieck.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/CuTensor/ObstructionGrothendieck.lean)
-- `algebraic-geometry`: [`GroupApproximation/GGT/KazhdanHypGQSevenScheme.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/GGT/KazhdanHypGQSevenScheme.lean)
-- `analysis`: [`GroupApproximation/Analysis/AbstractSpectralGap.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/Analysis/AbstractSpectralGap.lean)
-- `analysis`: [`GroupApproximation/Analysis/AdjointDefectEstimate.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/Analysis/AdjointDefectEstimate.lean)
-- `analysis`: [`GroupApproximation/Analysis/AmenableExtensionAmenableTrace.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/Analysis/AmenableExtensionAmenableTrace.lean)
-- `category-theory`: [`GroupApproximation/CharClass/CartanSourceFunctor.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/CharClass/CartanSourceFunctor.lean)
-- `category-theory`: [`GroupApproximation/CharClass/OddPSourceFunctor.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/CharClass/OddPSourceFunctor.lean)
-- `category-theory`: [`GroupApproximation/CharClass/OddPTupleFunctor.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/CharClass/OddPTupleFunctor.lean)
-- `combinatorics`: [`GroupApproximation/BHPalomar/GraphProducts/Embedding.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/BHPalomar/GraphProducts/Embedding.lean)
-- `combinatorics`: [`GroupApproximation/BHPalomar/GraphProducts/EnvelopeSplit.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/BHPalomar/GraphProducts/EnvelopeSplit.lean)
-- `combinatorics`: [`GroupApproximation/BHPalomar/GraphProducts/FreeProductMap.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/BHPalomar/GraphProducts/FreeProductMap.lean)
-- `computer-science-verification`: [`GroupApproximation/CharClass/SteenrodDiagonalLambda.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/CharClass/SteenrodDiagonalLambda.lean)
-- `computer-science-verification`: [`GroupApproximation/Computability/AbelianEnumeratedPi02.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/Computability/AbelianEnumeratedPi02.lean)
-- `computer-science-verification`: [`GroupApproximation/Computability/AdianRabinGeneral.lean`](https://github.com/SauersML/group-approximation/blob/e9ffd27d10a2936613ce7abfe1d5c2824cb0bb57/GroupApproximation/Computability/AdianRabinGeneral.lean)
+- `algebra`: [`GroupApproximation.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation.lean)
+- `algebra`: [`GroupApproximation/AlgTop/BundleCalculusInvariant.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/AlgTop/BundleCalculusInvariant.lean)
+- `algebra`: [`GroupApproximation/AlgTop/BundleCalculusModelBridge.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/AlgTop/BundleCalculusModelBridge.lean)
+- `algebraic-geometry`: [`GroupApproximation/Criterion/Scheme.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/Criterion/Scheme.lean)
+- `algebraic-geometry`: [`GroupApproximation/CuTensor/ObstructionGrothendieck.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/CuTensor/ObstructionGrothendieck.lean)
+- `algebraic-geometry`: [`GroupApproximation/GGT/KazhdanHypGQSevenScheme.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/GGT/KazhdanHypGQSevenScheme.lean)
+- `analysis`: [`GroupApproximation/Analysis/AbstractSpectralGap.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/Analysis/AbstractSpectralGap.lean)
+- `analysis`: [`GroupApproximation/Analysis/AdjointDefectEstimate.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/Analysis/AdjointDefectEstimate.lean)
+- `analysis`: [`GroupApproximation/Analysis/AmenableExtensionAmenableTrace.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/Analysis/AmenableExtensionAmenableTrace.lean)
+- `category-theory`: [`GroupApproximation/CharClass/CartanSourceFunctor.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/CharClass/CartanSourceFunctor.lean)
+- `category-theory`: [`GroupApproximation/CharClass/OddPSourceFunctor.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/CharClass/OddPSourceFunctor.lean)
+- `category-theory`: [`GroupApproximation/CharClass/OddPTupleFunctor.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/CharClass/OddPTupleFunctor.lean)
+- `combinatorics`: [`GroupApproximation/BHPalomar/GraphProducts/Embedding.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/BHPalomar/GraphProducts/Embedding.lean)
+- `combinatorics`: [`GroupApproximation/BHPalomar/GraphProducts/EnvelopeSplit.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/BHPalomar/GraphProducts/EnvelopeSplit.lean)
+- `combinatorics`: [`GroupApproximation/BHPalomar/GraphProducts/FreeProductMap.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/BHPalomar/GraphProducts/FreeProductMap.lean)
+- `computer-science-verification`: [`GroupApproximation/CharClass/SteenrodDiagonalLambda.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/CharClass/SteenrodDiagonalLambda.lean)
+- `computer-science-verification`: [`GroupApproximation/Computability/AbelianEnumeratedPi02.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/Computability/AbelianEnumeratedPi02.lean)
+- `computer-science-verification`: [`GroupApproximation/Computability/AdianRabinGeneral.lean`](https://github.com/SauersML/group-approximation/blob/eb396ee988c77be8cd82942a256868dc34bd565e/GroupApproximation/Computability/AdianRabinGeneral.lean)

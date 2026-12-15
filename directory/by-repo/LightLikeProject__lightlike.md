@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LightLikeProject/lightlike
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5c98710a6e783395bd709edfe2f70bca1de1d59f`
-- **Formal Proof Files:** `3,788` (out of `4,346` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/LightLikeProject__lightlike.jsonl.gz` (44.3 KB)
-- **Upstream Git Size:** `23.37 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T12:11:19Z`
+- **Pinned Commit (`main`):** `9c364766f4ac909841f5b8e485d46fe161a3c708`
+- **Formal Proof Files:** `3,799` (out of `4,357` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/LightLikeProject__lightlike.jsonl.gz` (44.4 KB)
+- **Upstream Git Size:** `26.44 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T17:14:12Z`
 - **Notes:** Large-scale Lean 4 formalization of fundamental physics: general relativity, cosmology, and Lorentzian geometry.
 
 ## Agent Commands
@@ -18,10 +18,10 @@ python3 scripts/gigalean.py fetch LightLikeProject/lightlike --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 2,494 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 2,504 |
 | [`analysis`](../by-domain/analysis.md) | 439 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 365 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 199 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 200 |
 | [`algebra`](../by-domain/algebra.md) | 95 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 39 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 38 |
@@ -37,10 +37,10 @@ python3 scripts/gigalean.py fetch LightLikeProject/lightlike --dest .cache/check
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `theoretical-physics-quantum-gravity` | `Lightlike` | 2,414 |
+| `theoretical-physics-quantum-gravity` | `Lightlike` | 2,424 |
 | `analysis` | `Lightlike` | 439 |
 | `geometry-topology` | `Lightlike` | 365 |
-| `linear-representation` | `Lightlike` | 199 |
+| `linear-representation` | `Lightlike` | 200 |
 | `algebra` | `Lightlike` | 95 |
 | `theoretical-physics-quantum-gravity` | `Tasks` | 74 |
 | `probability-statistics` | `Lightlike` | 39 |
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch LightLikeProject/lightlike --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Lightlike/Bundles/FiberBundle/GroupCocycle.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Bundles/FiberBundle/GroupCocycle.lean)
-- `algebra`: [`Lightlike/CFT/FreeFieldCentralCharges.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/CFT/FreeFieldCentralCharges.lean)
-- `algebra`: [`Lightlike/Canonical/ALRepresentation/Algebra.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Canonical/ALRepresentation/Algebra.lean)
-- `analysis`: [`Lightlike/Asymptotics/KummerSum/Asymptotic.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Asymptotics/KummerSum/Asymptotic.lean)
-- `analysis`: [`Lightlike/Asymptotics/KummerSum/Laplace.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Asymptotics/KummerSum/Laplace.lean)
-- `analysis`: [`Lightlike/Asymptotics/Tauberian/Assembly.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Asymptotics/Tauberian/Assembly.lean)
-- `category-theory`: [`Lightlike/Asymptotics/Karamata/Abelian.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Asymptotics/Karamata/Abelian.lean)
-- `combinatorics`: [`Lightlike/Asymptotics/EPRL/HaarGraph.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Asymptotics/EPRL/HaarGraph.lean)
-- `combinatorics`: [`Lightlike/Asymptotics/Stirling.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Asymptotics/Stirling.lean)
-- `combinatorics`: [`Lightlike/Asymptotics/StirlingTests.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Asymptotics/StirlingTests.lean)
-- `geometry-topology`: [`Lightlike/Bundles/Manifold/VectorBundle/Scalar.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Bundles/Manifold/VectorBundle/Scalar.lean)
-- `geometry-topology`: [`Lightlike/Bundles/Manifold/VectorBundle/SectionAlongMap/Regularity.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Bundles/Manifold/VectorBundle/SectionAlongMap/Regularity.lean)
-- `geometry-topology`: [`Lightlike/CFT/WittCohomology.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/CFT/WittCohomology.lean)
-- `information-game-theory`: [`Lightlike/Canonical/BlackHoleEntropyCounting/Bounds.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Canonical/BlackHoleEntropyCounting/Bounds.lean)
-- `information-game-theory`: [`Lightlike/Canonical/BlackHoleEntropyCounting/Counting.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Canonical/BlackHoleEntropyCounting/Counting.lean)
-- `information-game-theory`: [`Lightlike/Canonical/BlackHoleEntropyCounting/Main.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Canonical/BlackHoleEntropyCounting/Main.lean)
-- `linear-representation`: [`Lightlike/Asymptotics/RacahSaddles/RacahZeroSpin.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Asymptotics/RacahSaddles/RacahZeroSpin.lean)
-- `linear-representation`: [`Lightlike/Asymptotics/RacahSaddles/ZeroSpinOutside.lean`](https://github.com/LightLikeProject/lightlike/blob/5c98710a6e783395bd709edfe2f70bca1de1d59f/Lightlike/Asymptotics/RacahSaddles/ZeroSpinOutside.lean)
+- `algebra`: [`Lightlike/Bundles/FiberBundle/GroupCocycle.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Bundles/FiberBundle/GroupCocycle.lean)
+- `algebra`: [`Lightlike/CFT/FreeFieldCentralCharges.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/CFT/FreeFieldCentralCharges.lean)
+- `algebra`: [`Lightlike/Canonical/ALRepresentation/Algebra.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Canonical/ALRepresentation/Algebra.lean)
+- `analysis`: [`Lightlike/Asymptotics/KummerSum/Asymptotic.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Asymptotics/KummerSum/Asymptotic.lean)
+- `analysis`: [`Lightlike/Asymptotics/KummerSum/Laplace.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Asymptotics/KummerSum/Laplace.lean)
+- `analysis`: [`Lightlike/Asymptotics/Tauberian/Assembly.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Asymptotics/Tauberian/Assembly.lean)
+- `category-theory`: [`Lightlike/Asymptotics/Karamata/Abelian.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Asymptotics/Karamata/Abelian.lean)
+- `combinatorics`: [`Lightlike/Asymptotics/EPRL/HaarGraph.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Asymptotics/EPRL/HaarGraph.lean)
+- `combinatorics`: [`Lightlike/Asymptotics/Stirling.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Asymptotics/Stirling.lean)
+- `combinatorics`: [`Lightlike/Asymptotics/StirlingTests.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Asymptotics/StirlingTests.lean)
+- `geometry-topology`: [`Lightlike/Bundles/Manifold/VectorBundle/Scalar.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Bundles/Manifold/VectorBundle/Scalar.lean)
+- `geometry-topology`: [`Lightlike/Bundles/Manifold/VectorBundle/SectionAlongMap/Regularity.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Bundles/Manifold/VectorBundle/SectionAlongMap/Regularity.lean)
+- `geometry-topology`: [`Lightlike/CFT/WittCohomology.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/CFT/WittCohomology.lean)
+- `information-game-theory`: [`Lightlike/Canonical/BlackHoleEntropyCounting/Bounds.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Canonical/BlackHoleEntropyCounting/Bounds.lean)
+- `information-game-theory`: [`Lightlike/Canonical/BlackHoleEntropyCounting/Counting.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Canonical/BlackHoleEntropyCounting/Counting.lean)
+- `information-game-theory`: [`Lightlike/Canonical/BlackHoleEntropyCounting/Main.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Canonical/BlackHoleEntropyCounting/Main.lean)
+- `linear-representation`: [`Lightlike/Asymptotics/RacahSaddles/RacahZeroSpin.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Asymptotics/RacahSaddles/RacahZeroSpin.lean)
+- `linear-representation`: [`Lightlike/Asymptotics/RacahSaddles/ZeroSpinOutside.lean`](https://github.com/LightLikeProject/lightlike/blob/9c364766f4ac909841f5b8e485d46fe161a3c708/Lightlike/Asymptotics/RacahSaddles/ZeroSpinOutside.lean)

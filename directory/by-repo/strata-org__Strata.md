@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ed7824d23fe5fd21e2774b12eeab1ae4d5f440e7`
 - **Formal Proof Files:** `2,563` (out of `2,822` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/strata-org__Strata.jsonl.gz` (32.0 KB)
-- **Upstream Git Size:** `119.80 MB` | **Stars:** `326` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `120.39 MB` | **Stars:** `326` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T12:09:08Z`
 - **Notes:** Strata formal verification intermediate language and verification framework in Lean 4.
 

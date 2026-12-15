@@ -2,56 +2,56 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `106,536`
-- **Contributing Repositories:** `320`
+- **Total Formal Files:** `107,225`
+- **Contributing Repositories:** `325`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 30,704 | 72,328 | `7526b3ce` |
-| [`MettaMazza/SFT-v4-LEAN-VERIFIED`](../by-repo/MettaMazza__SFT-v4-LEAN-VERIFIED.md) | 7,918 | 25,794 | `65cdc31a` |
+| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 30,704 | 72,322 | `3464331e` |
+| [`MettaMazza/SFT-v4-LEAN-VERIFIED`](../by-repo/MettaMazza__SFT-v4-LEAN-VERIFIED.md) | 7,918 | 25,809 | `cd278052` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | 7,618 | 9,477 | `3456e5e7` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,184 | 37,097 | `ffbcb35c` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,192 | 37,233 | `54346077` |
 | [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 5,026 | 6,635 | `cf971ab5` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 4,641 | 72,661 | `29a3784a` |
 | [`yimeng2026/TOE-SYLVA`](../by-repo/yimeng2026__TOE-SYLVA.md) | 4,052 | 22,453 | `d85d1d68` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 3,397 | 288,404 | `c037b16b` |
 | [`nickgou-nuke/info-geometry-lean`](../by-repo/nickgou-nuke__info-geometry-lean.md) | 3,244 | 58,522 | `73513a3e` |
 | [`leobon12/lean-formalizations`](../by-repo/leobon12__lean-formalizations.md) | 3,011 | 25,876 | `7a6e17af` |
-| [`LightLikeProject/lightlike`](../by-repo/LightLikeProject__lightlike.md) | 2,494 | 3,788 | `5c98710a` |
+| [`LightLikeProject/lightlike`](../by-repo/LightLikeProject__lightlike.md) | 2,504 | 3,799 | `9c364766` |
 | [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 2,252 | 4,027 | `b3a9582e` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,792 | 56,333 | `db9d1ccd` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,792 | 56,627 | `c5362ac3` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,611 | 175,187 | `7cbf7a0c` |
-| [`FloatingPragma/observer-patch-holography`](../by-repo/FloatingPragma__observer-patch-holography.md) | 1,327 | 2,263 | `65b08faf` |
-| [`litlfred/qou`](../by-repo/litlfred__qou.md) | 1,227 | 10,906 | `868dba75` |
-| [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 1,179 | 95,627 | `5e559ad2` |
+| [`FloatingPragma/observer-patch-holography`](../by-repo/FloatingPragma__observer-patch-holography.md) | 1,372 | 2,310 | `68f5c73a` |
+| [`litlfred/qou`](../by-repo/litlfred__qou.md) | 1,228 | 11,084 | `7523c7bf` |
+| [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 1,179 | 95,631 | `1d39d5a6` |
 | [`bruc314/SFC-Lean`](../by-repo/bruc314__SFC-Lean.md) | 1,172 | 1,543 | `72fe5305` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,078 | 97,166 | `0ccfef3e` |
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 962 | 1,839 | `f7a12c13` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,086 | 98,027 | `d68a429a` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 967 | 1,845 | `9e41c325` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Theorem` | 16,225 |
 | `Def` | 12,085 |
-| `model` | 9,130 |
+| `model` | 9,175 |
 | `YM` | 7,602 |
 | `formal` | 6,725 |
-| `D5` | 5,438 |
+| `D5` | 5,442 |
 | `sylva_formalization` | 4,046 |
 | `CausalSmith` | 3,793 |
 | `QuantumZipper` | 2,784 |
 | `InfoGeometry` | 2,658 |
-| `Lightlike` | 2,414 |
-| `Reg` | 1,746 |
+| `Lightlike` | 2,424 |
+| `Reg` | 1,750 |
 | `_ports` | 1,625 |
-| `Root` | 1,289 |
+| `Root` | 1,295 |
 | `.agent` | 1,096 |
+| `LeanPool` | 1,086 |
 | `Causalean` | 1,084 |
-| `LeanPool` | 1,078 |
 | `Development` | 999 |
-| `folio` | 994 |
+| `folio` | 995 |
 | `Instance` | 899 |
 
 ## Sample Indexed Modules

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fedd2869fb592a52935018fecbb767c43d965cc0`
 - **Formal Proof Files:** `1,357` (out of `1,593` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/formal-applied-math__formal-mathfin.jsonl.gz` (18.8 KB)
-- **Upstream Git Size:** `49.57 MB` | **Stars:** `64` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `47.42 MB` | **Stars:** `64` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T12:20:41Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
