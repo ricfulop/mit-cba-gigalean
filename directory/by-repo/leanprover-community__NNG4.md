@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b56754f48f3fd614a07b5bc12f1fe565b292c333`
 - **Formal Proof Files:** `176` (out of `220` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__NNG4.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `4.15 MB` | **Stars:** `428` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.15 MB` | **Stars:** `429` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T14:38:55Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

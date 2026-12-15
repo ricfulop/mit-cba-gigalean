@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `e24286f51bd9ee207197d47ec587d592cdfb0ddc`
 - **Formal Proof Files:** `16` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verse-lab__splean.jsonl.gz` (350 B)
-- **Upstream Git Size:** `652.0 KB` | **Stars:** `63` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `652.0 KB` | **Stars:** `64` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.11.0` | **Last Pushed:** `2026-01-28T07:17:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

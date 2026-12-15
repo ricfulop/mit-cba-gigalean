@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `865edc14486c3388e9225daa971da8e157488c3e`
 - **Formal Proof Files:** `46` (out of `95` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__comparator.jsonl.gz` (662 B)
-- **Upstream Git Size:** `111.0 KB` | **Stars:** `253` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `111.0 KB` | **Stars:** `254` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-14T08:49:12Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

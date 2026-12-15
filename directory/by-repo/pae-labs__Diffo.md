@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3a743f9b80467c326d12a77e0617946d53c2c1dd`
 - **Formal Proof Files:** `25` (out of `249` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pae-labs__Diffo.jsonl.gz` (598 B)
-- **Upstream Git Size:** `728.0 KB` | **Stars:** `26` | **License:** `MIT`
+- **Upstream Git Size:** `728.0 KB` | **Stars:** `27` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T18:20:46Z`
 - **Notes:** Diffo (UC Davis PAE Lab, arXiv:2612.15219, MIT): differential testing & LibAFL fuzzing of executable Lean 4 models against real C/Rust/Python/Go/JS/Julia programs.
 

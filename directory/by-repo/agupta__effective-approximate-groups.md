@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/agupta/effective-approximate-groups
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `715d9441f8cf5ba3e93072d2169c911e79d1b0a4`
+- **Pinned Commit (`main`):** `ad950e5137cd9e9b883ff79a61a70d6c1cac9c65`
 - **Formal Proof Files:** `327` (out of `344` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/agupta__effective-approximate-groups.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `2.68 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T01:08:12Z`
+- **Upstream Git Size:** `3.25 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T05:13:07Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch agupta/effective-approximate-groups --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Action.lean`](https://github.com/agupta/effective-approximate-groups/blob/715d9441f8cf5ba3e93072d2169c911e79d1b0a4/lean/Action.lean)
-- `tactics-meta-infrastructure`: [`lean/AdjointRank.lean`](https://github.com/agupta/effective-approximate-groups/blob/715d9441f8cf5ba3e93072d2169c911e79d1b0a4/lean/AdjointRank.lean)
-- `tactics-meta-infrastructure`: [`lean/Boundary.lean`](https://github.com/agupta/effective-approximate-groups/blob/715d9441f8cf5ba3e93072d2169c911e79d1b0a4/lean/Boundary.lean)
+- `tactics-meta-infrastructure`: [`lean/EffectiveBGT/Action.lean`](https://github.com/agupta/effective-approximate-groups/blob/ad950e5137cd9e9b883ff79a61a70d6c1cac9c65/lean/EffectiveBGT/Action.lean)
+- `tactics-meta-infrastructure`: [`lean/EffectiveBGT/AdjointRank.lean`](https://github.com/agupta/effective-approximate-groups/blob/ad950e5137cd9e9b883ff79a61a70d6c1cac9c65/lean/EffectiveBGT/AdjointRank.lean)
+- `tactics-meta-infrastructure`: [`lean/EffectiveBGT/Boundary.lean`](https://github.com/agupta/effective-approximate-groups/blob/ad950e5137cd9e9b883ff79a61a70d6c1cac9c65/lean/EffectiveBGT/Boundary.lean)

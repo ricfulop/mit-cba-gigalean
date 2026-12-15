@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9077c0164f620460eb93f409b26751aecdef6f3a`
 - **Formal Proof Files:** `17` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__adjacent-divisor-ratio.jsonl.gz` (396 B)
-- **Upstream Git Size:** `82.0 KB` | **Stars:** `9` | **License:** `Unknown`
+- **Upstream Git Size:** `82.0 KB` | **Stars:** `12` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T04:31:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

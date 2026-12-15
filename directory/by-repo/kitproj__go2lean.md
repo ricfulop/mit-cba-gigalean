@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9443995bbfbe8d774ffeffac646ce80b804c8fd6`
 - **Formal Proof Files:** `215` (out of `717` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kitproj__go2lean.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `1.99 MB` | **Stars:** `15` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T20:27:48Z`
+- **Upstream Git Size:** `2.00 MB` | **Stars:** `15` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T05:11:19Z`
 - **Notes:** Translate Go programs to Lean 4 for formal verification.
 
 ## Agent Commands

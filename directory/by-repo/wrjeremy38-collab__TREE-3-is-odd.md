@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `abde9c7401dfce074226b76e0332c97c2a0d234e`
 - **Formal Proof Files:** `3` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wrjeremy38-collab__TREE-3-is-odd.jsonl.gz` (191 B)
-- **Upstream Git Size:** `227.0 KB` | **Stars:** `0` | **License:** `MIT`
+- **Upstream Git Size:** `227.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T22:56:30Z`
 - **Notes:** Auto-discovered via Lean Zulip (#maths).
 
