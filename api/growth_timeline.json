@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-15T06:31:39Z",
+  "generated_at_utc": "2026-12-15T12:28:41Z",
   "snapshot_date": "2026-12-15",
-  "total_lean4_repos": 1782,
-  "total_lean4_files": 4809523,
+  "total_lean4_repos": 1804,
+  "total_lean4_files": 4887981,
   "exact_git_repos_count": 41,
   "exact_git_files_covered": 1596905,
-  "exact_git_coverage_pct": 33.2,
+  "exact_git_coverage_pct": 32.7,
   "summary_metrics": {
-    "growth_2022_to_now_x": 1076.7,
-    "growth_2026_ytd_x": 91.5,
+    "growth_2022_to_now_x": 1094.2,
+    "growth_2026_ytd_x": 93.0,
     "cagr_2022_to_2026_jan_pct": 85.2,
-    "added_since_2026_09_01": 4648847,
+    "added_since_2026_09_01": 4727305,
     "days_since_2026_09_01": 105,
-    "added_since_2026_11_01": 4035403,
-    "added_since_2026_12_01": 3317560,
-    "q4_2026_doubling_time_days": 21.4,
-    "repos_added_in_2026": 1567,
+    "added_since_2026_11_01": 4113861,
+    "added_since_2026_12_01": 3396018,
+    "q4_2026_doubling_time_days": 21.3,
+    "repos_added_in_2026": 1589,
     "cohort_shares_pct": {
-      "frontier": 34.6,
-      "papers": 5.3,
-      "community": 59.2,
+      "frontier": 34.2,
+      "papers": 5.2,
+      "community": 59.7,
       "core": 0.9
     }
   },
@@ -125,11 +125,11 @@
     },
     {
       "date": "2026-12-15",
-      "total_files": 4809523,
-      "repo_count": 1782,
-      "core": 42164,
-      "community": 2848158,
-      "frontier": 1662775,
+      "total_files": 4887981,
+      "repo_count": 1804,
+      "core": 42195,
+      "community": 2919168,
+      "frontier": 1670192,
       "papers": 256426
     }
   ],
@@ -154,11 +154,11 @@
     },
     {
       "repo": "openai/math",
-      "formal_files": 211642,
+      "formal_files": 212303,
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 20867,
+      "stars": 21071,
       "exact_git_history": true
     },
     {
@@ -185,7 +185,7 @@
       "launch_date": "2026-11-22",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 423,
+      "stars": 424,
       "exact_git_history": false
     },
     {
@@ -199,7 +199,7 @@
     },
     {
       "repo": "math-yiluo/Langlands-lib",
-      "formal_files": 104519,
+      "formal_files": 104684,
       "launch_date": "2026-12-12",
       "cohort": "community",
       "primary_domain": "number-theory",
@@ -212,7 +212,25 @@
       "launch_date": "2026-12-14",
       "cohort": "community",
       "primary_domain": "number-theory",
-      "stars": 13,
+      "stars": 15,
+      "exact_git_history": false
+    },
+    {
+      "repo": "LeanPool/lean-pool",
+      "formal_files": 97166,
+      "launch_date": "2026-05-09",
+      "cohort": "frontier",
+      "primary_domain": "formalized-papers-general",
+      "stars": 164,
+      "exact_git_history": true
+    },
+    {
+      "repo": "crowdsharp/slices",
+      "formal_files": 95627,
+      "launch_date": "2026-12-15",
+      "cohort": "community",
+      "primary_domain": "formalized-papers-general",
+      "stars": 1,
       "exact_git_history": false
     },
     {
@@ -223,24 +241,6 @@
       "primary_domain": "algebra",
       "stars": 23,
       "exact_git_history": false
-    },
-    {
-      "repo": "LeanPool/lean-pool",
-      "formal_files": 92497,
-      "launch_date": "2026-05-09",
-      "cohort": "frontier",
-      "primary_domain": "formalized-papers-general",
-      "stars": 164,
-      "exact_git_history": true
-    },
-    {
-      "repo": "AxiomMath/LeanEval-solutions",
-      "formal_files": 89563,
-      "launch_date": "2026-12-01",
-      "cohort": "frontier",
-      "primary_domain": "formalized-papers-general",
-      "stars": 15,
-      "exact_git_history": true
     }
   ],
   "series": [
@@ -1101,11 +1101,11 @@
     },
     {
       "date": "2026-12-15",
-      "total_files": 4809523,
-      "repo_count": 1782,
-      "core": 42164,
-      "community": 2848158,
-      "frontier": 1662775,
+      "total_files": 4887981,
+      "repo_count": 1804,
+      "core": 42195,
+      "community": 2919168,
+      "frontier": 1670192,
       "papers": 256426
     }
   ]
