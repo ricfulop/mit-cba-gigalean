@@ -15,13 +15,17 @@ import concurrent.futures
 import json
 import math
 import subprocess
+import sys
 import tempfile
 import time
+import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
 
 def classify_cohort(full_name: str) -> str:
@@ -447,6 +451,32 @@ def main() -> None:
 
     out_path.write_text(json.dumps(doc, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {out_path} ({out_path.stat().st_size:,} bytes) | {doc['total_lean4_files']:,} files | {doc['total_lean4_repos']} repos")
+
+    # Opportunistically refresh api/typesearch_stats.json from hosted Fly.io API so README decl counts stay live
+    try:
+        req = urllib.request.Request(
+            "https://api.gigalean.org/api/v1/typesearch/stats",
+            headers={"User-Agent": "gigalean-sync/1.0", "Accept": "application/json"},
+        )
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            ts_live = json.loads(resp.read().decode("utf-8"))
+        if int(ts_live.get("decl_count") or 0) > 0:
+            ts_out = root / "api" / "typesearch_stats.json"
+            ts_out.write_text(
+                json.dumps(
+                    {
+                        "decl_count": int(ts_live["decl_count"]),
+                        "repo_count": int(ts_live.get("repo_count") or 0),
+                        "built_at_utc": ts_live.get("built_at_utc"),
+                        "source": "https://api.gigalean.org/api/v1/typesearch/stats",
+                    },
+                    indent=2,
+                )
+                + "\n",
+                encoding="utf-8",
+            )
+    except Exception:
+        pass
 
     # Keep README.md growth stats and SVG chart synchronized with api/growth_timeline.json
     try:

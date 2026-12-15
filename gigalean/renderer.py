@@ -279,16 +279,152 @@ def _render_readme(
     idx_bytes = int(summary.get("index_gz_bytes", 0))
     comp_ratio = (upstream_lean4_kb * 1024 / max(idx_bytes, 1)) if upstream_lean4_kb else 0.0
 
+    # Live declaration / lemma counts (prefer api/typesearch_stats.json from Fly.io full corpus, fallback to decls_manifest.json)
+    ts_stats = read_json(repo_root / "api" / "typesearch_stats.json", {}) or {}
+    decl_manifest = read_json(repo_root / "index" / "decls_manifest.json", {}) or {}
+    decl_count = int(
+        summary.get("typesearch_decl_count")
+        or ts_stats.get("decl_count")
+        or decl_manifest.get("decl_count")
+        or 0
+    )
+    decl_repos = int(
+        summary.get("typesearch_repo_count")
+        or ts_stats.get("repo_count")
+        or decl_manifest.get("repo_count")
+        or 0
+    )
+    profiles_doc = read_json(repo_root / "api" / "profiles.json", {}) or {}
+    profile_count = int(profiles_doc.get("profile_count") or len(profiles_doc.get("profiles") or []))
+    lb_doc = read_json(repo_root / "api" / "leaderboard.json", {}) or {}
+    lb_sum = lb_doc.get("summary") or {}
+    lb_total = int(lb_sum.get("total_entries") or 0)
+    lb_mega = int(lb_sum.get("megatheorem_count") or 0)
+    lb_cor = int(lb_sum.get("total_downstream_corollaries") or 0)
+    lb_sorry = int(lb_sum.get("sorry_count") or 0)
+
+    decl_short = _fmt_short_count(decl_count) if decl_count else "100M+"
+    lean4_short = _fmt_short_count(lean4_total) if lean4_total else "4M+"
+
     lines: list[str] = [
-        "# MIT CBA GigaLean Repository",
+        "# MIT CBA GigaLean (`gigalean.org`)",
         "",
-        "**A continually auto-updated, auto-classified, agent-searchable megarepo and 3-layer RLM–VBM inference substrate linking the global Lean 4 & formal proof ecosystem.**",
+        f"**Agent-native real-time search, Type Search, RLM declaration slicing, and SHA-pinned proof chaining across {decl_short}+ Lean 4 lemmas & declarations and {lean4_short}+ formal proof files across {summary.get('total_repositories', 0):,} repositories.** Built at the [MIT Center for Bits and Atoms](https://cba.mit.edu).",
         "",
-        f"> **Last Sync:** `{summary.get('checked_at_utc', '')}` · **Tracked Repositories:** `{summary.get('total_repositories', 0)}` · **Auto-Classified Domains:** `{summary.get('domain_count', 0)}` · **Search Index:** `{_fmt_bytes(idx_bytes)}` (`{comp_ratio:,.0f}x` smaller than Lean 4 upstream git history)",
+        f"> **Last Sync:** `{summary.get('checked_at_utc', '')}` · **Lemmas & Decls:** `{decl_count:,}` · **Lean 4 Files:** `{lean4_total:,}` · **Repos:** `{summary.get('total_repositories', 0):,}` · **Papers:** `{summary.get('total_formalized_papers', 0):,}` · **Search Index:** `{_fmt_bytes(idx_bytes)}` (`{comp_ratio:,.0f}x` smaller than upstream git)",
         "",
-        "[**Live Portal (`gigalean.org`)**](https://www.gigalean.org) · [**Interactive Growth Stats (`#stats`)**](https://www.gigalean.org/#stats) · [**Missing Lemma Leaderboard**](https://www.gigalean.org/#leaderboard) · [**MCP & REST API (`api.gigalean.org`)**](https://www.gigalean.org/#mcp) · Quick install: `curl -fsSL https://gigalean.org/install.sh | sh`",
+        "[**Live Portal (`gigalean.org`)**](https://www.gigalean.org) · [**Type Search (`#typesearch`)**](https://www.gigalean.org/#typesearch) · [**Growth Stats (`#stats`)**](https://www.gigalean.org/#stats) · [**Missing Lemma Leaderboard (`#leaderboard`)**](https://www.gigalean.org/#leaderboard) · [**Lean → English (`#translate`)**](https://www.gigalean.org/#translate) · [**MCP & REST API (`#mcp`)**](https://www.gigalean.org/#mcp)",
         "",
         "---",
+        "",
+        "## What GigaLean Indexes",
+        "",
+        "GigaLean gives autonomous theorem provers, coding agents, and mathematicians sub-10 ms, untruncated access to the global Lean 4 and cross-assistant proof ecosystem without multi-hundred-GB clones.",
+        "",
+        "| Capability / Corpus | Live Scale | Where to Use |",
+        "|---|---:|---|",
+        f"| **Lean 4 Lemmas & Declarations (Type Search)** | **{decl_count:,}** (`{decl_short}+`) | Across `{decl_repos:,}` repos + live Mathlib4 `.olean` pass-through ([Type Search](https://www.gigalean.org/#typesearch)) |",
+        f"| **Lean 4 `.lean` Proof Files** | **{lean4_total:,}** (`{lean4_short}+`) | Across `{summary.get('lean4_repositories', 0):,}` Lean 4 repos (`{summary.get('grand_total_formal_files', 0):,}` incl. Isabelle AFP, Rocq, Metamath) |",
+        f"| **Formalized Research Papers** | **{summary.get('total_formalized_papers', 0):,}** | Plus `{summary.get('afp_entries', 0):,}` Isabelle/HOL AFP entries, cross-linked to arXiv & alphaXiv ([Papers](https://www.gigalean.org/#papers)) |",
+        f"| **Researcher Profiles** | **{profile_count:,}** | Verified `@handle` profiles linking GitHub, ORCID, and formalized papers ([Researchers](https://www.gigalean.org/#researchers)) |",
+        f"| **Missing Lemma / `@[megatheorem]` Leaderboard** | **{lb_total:,} targets** | `{lb_mega:,}` PaperLib `@[megatheorem]` axioms (`{lb_cor:,}` corollaries unlocked) + `{lb_sorry:,}` flagship `sorry`s ([Leaderboard](https://www.gigalean.org/#leaderboard)) |",
+        f"| **Auto-Classified Domains & Applied Verticals** | **{summary.get('domain_count', 0)} domains** | Pure math, physics, ZK/crypto, verified GPU kernels & compilers, hardware/RTL, quantum, law & materials ([Verticals](https://www.gigalean.org/#verticals)) |",
+        "",
+        "## Quick Start: Install, MCP Server & REST API",
+        "",
+        "### 1. One-Command Install (`gigalean` CLI + MCP + Agent `SKILL.md`)",
+        "",
+        "Installs the zero-dependency `gigalean` CLI to `~/.local/bin`, downloads [`SKILL.md`](skills/gigalean/SKILL.md), and auto-configures the hosted Streamable HTTP MCP server (`https://api.gigalean.org/mcp/v1`) for detected agents (Claude Code, Cursor, Codex, Gemini CLI, OpenResearch):",
+        "",
+        "```sh",
+        "curl -fsSL https://gigalean.org/install.sh | sh",
+        "",
+        "# Optional: also clone mit-cba-gigalean locally for offline SQLite FTS5 & private Layer-3 VBM",
+        "curl -fsSL https://gigalean.org/install.sh | sh -s -- --local",
+        "",
+        "# Verify setup and query 100M+ lemmas from your terminal",
+        "gigalean doctor",
+        "gigalean typesearch '|- _ * _ = _ * _'",
+        "gigalean leaderboard --kind megatheorem --limit 10",
+        "```",
+        "",
+        "### 2. Connect via MCP (`https://api.gigalean.org/mcp/v1` · 17 Tools · Zero Local Setup)",
+        "",
+        "GigaLean runs a hosted **MCP 2025-11-25 Streamable HTTP** server—no local clone or API key required:",
+        "",
+        "**Claude Code:**",
+        "```sh",
+        "claude mcp add -s user --transport http gigalean https://api.gigalean.org/mcp/v1",
+        "```",
+        "",
+        "**Cursor, Codex, OpenResearch (`orx`), Gemini CLI (`mcp.json`):**",
+        "```json",
+        "{",
+        '  "mcpServers": {',
+        '    "gigalean": {',
+        '      "url": "https://api.gigalean.org/mcp/v1"',
+        "    }",
+        "  }",
+        "}",
+        "```",
+        "",
+        "<details>",
+        "<summary><strong>All 17 Hosted MCP Tools &amp; Local Stdio Option</strong> — click to expand</summary>",
+        "",
+        "| MCP Tool | REST Equivalent | What It Does |",
+        "|---|---|---|",
+        f"| `gigalean_type_search` | `GET /api/v1/typesearch` | Search `{decl_short}+` Lean 4 lemma/theorem names, type signatures &amp; `\\|-` conclusions + Mathlib4 `.olean` |",
+        "| `gigalean_get_decl` | `GET /api/v1/decls` | Fetch one proof-free Lean 4 declaration header by pinned `decl_id` |",
+        "| `gigalean_read_decls` | `GET /api/v1/decls` | Layer-2 RLM declaration slicer (strips proof bodies, ~3.9× fewer tokens + sorry/axiom counts) |",
+        "| `gigalean_search` | `GET /api/v1/search` | Sub-10 ms SQLite FTS5 search across 4.3M+ formal proof modules |",
+        "| `gigalean_search_papers` | `GET /api/v1/papers` | Search 28,000+ formalized research papers and 1,043 Isabelle AFP entries |",
+        "| `gigalean_lean_to_english` | `POST /api/v1/translate` | Deterministic zero-LLM Lean 4 → English mathematical statement reader (EST / STE) |",
+        "| `gigalean_leaderboard` | `GET /api/v1/leaderboard` | Ranked Missing Lemma &amp; `@[megatheorem]` targets for autonomous proving fleets |",
+        "| `gigalean_imports` | `GET /api/v1/imports` | Resolve Lean 4 imports back to upstream Mathlib/TauCeti/PaperLib/Physlib repos |",
+        "| `gigalean_megatheorems` | `GET /api/v1/megatheorems` | Audit `@[megatheorem]` axioms and corollaries in a pinned Lean 4 module |",
+        "| `gigalean_search_researchers` / `get_researcher` | `GET /api/v1/researchers` | Look up verified `@handle` researcher profiles, ORCID, repos &amp; papers |",
+        "| `gigalean_vbm_register` / `vbm_audit` | `GET /api/v1/vbm/audit` | Layer-3 Verified Block Model SHA-pinned dependency persistence &amp; retraction audit |",
+        "| `gigalean_submit_proof` | `POST /api/v1/submissions` | Submit a Lean 4 proof or repository with static sorry/axiom audit &amp; `formalization.yaml` |",
+        "| `gigalean_stats` / `domains` / `repos` | `GET /api/v1/stats` | Live corpus totals, 27 domains, and SHA-pinned repository catalog |",
+        "",
+        "For private Layer-3 VBM persistence on disk, run the local stdio/HTTP server:",
+        "```sh",
+        "python3 scripts/gigalean_mcp.py --transport stdio",
+        "# or Streamable HTTP + REST on localhost:8420",
+        "python3 scripts/gigalean_mcp.py --transport http --host 127.0.0.1 --port 8420",
+        "```",
+        "",
+        "</details>",
+        "",
+        "### 3. Hosted REST API (`https://api.gigalean.org` · OpenAPI 3.1)",
+        "",
+        "```sh",
+        "# Type Search across 106M+ Lean 4 lemmas & declarations (+ Mathlib4 .olean)",
+        'curl -s "https://api.gigalean.org/api/v1/typesearch?q=%7C-+_+*+_+%3D+_+*_&limit=10"',
+        "",
+        "# Sub-10 ms FTS5 module search by topic & domain",
+        'curl -s "https://api.gigalean.org/api/v1/search?q=Riemann&domain=number-theory&limit=10"',
+        "",
+        "# Layer-2 RLM declaration slice (signatures only + sorry/axiom audit)",
+        'curl -s "https://api.gigalean.org/api/v1/decls?repo=ricfulop/fuzzy-null-cone-gravity&path=paper1/lean4/lean4_path2_uv_completion.lean"',
+        "",
+        "# Deterministic Lean 4 -> English mathematical statement reading",
+        'curl -s -X POST https://api.gigalean.org/api/v1/translate -H "Content-Type: application/json" \\',
+        """  -d '{"source":"theorem positive_step : ∀ n : ℕ, n > 0 → n + 1 > 1 := by omega","register":"est"}'""",
+        "",
+        "# Missing Lemma & @[megatheorem] proving-fleet feed",
+        'curl -s "https://api.gigalean.org/api/v1/leaderboard?kind=megatheorem&limit=10"',
+        "```",
+        "",
+        "**Discovery manifests & editors:** [OpenAPI 3.1 (`api/openapi.json`)](https://api.gigalean.org/api/openapi.json) · [`.well-known/mcp.json`](https://gigalean.org/.well-known/mcp.json) · [`llms.txt`](https://gigalean.org/llms.txt) · [`SKILL.md`](https://gigalean.org/skills/gigalean/SKILL.md) · [GigaLean Code for VS Code / Cursor](https://github.com/ricfulop/gigalean-vscode) · [Native Lean 4 Client (`gigalean-lean4`)](https://github.com/ricfulop/gigalean-lean4)",
+        "",
+        "## Key Features on `gigalean.org`",
+        "",
+        f"- **[Type & Declaration Search (`#typesearch`)](https://www.gigalean.org/#typesearch):** Query `{decl_count:,}` Lean 4 lemmas, theorems, definitions, and axioms by name substring, constant, structural type pattern, or `|-` conclusion across `{decl_repos:,}` repositories plus live Mathlib4 `.olean` unification.",
+        "- **[RLM Declaration Slicer & Lean → English (`#translate`)](https://www.gigalean.org/#translate):** Strip proof bodies on demand (~3.9× fewer context tokens) with live `sorry`/axiom audits, and translate Lean 4 declarations deterministically into readable EST/STE English.",
+        "- **[Missing Lemma / `@[megatheorem]` Leaderboard (`#leaderboard`)](https://www.gigalean.org/#leaderboard):** High-impact unproved `sorry`s, PaperLib `@[megatheorem]` axioms, and blueprint axioms ranked by downstream corollary fan-out—ready to feed autonomous proving fleets like Left to Solve and OpenResearch.",
+        "- **[Applied Verticals (`#verticals`)](https://www.gigalean.org/#verticals):** Dedicated showcases for ZK circuits & crypto (`ArkLib`, `EthLib`), verified GPU kernels & compilers (`lean-mlir`, `TorchLean`, `NoCompiler`), hardware/RTL & quantum (`sparkle`, `QECLean`, `InVeil`), formal law & policy (`lean-us-law`, `cedar-spec`), and materials science.",
+        "- **[SHA-Pinned VBM Persistence & Proof Submissions (`#submit`)](https://www.gigalean.org/#submit):** Every file, declaration, and citation pins to an exact upstream commit SHA; submit standalone Lean 4 proofs or Git repositories with instant static `sorry`/axiom auditing and `formalization.yaml` generation.",
         "",
     ]
 
@@ -363,6 +499,7 @@ def _render_readme(
         "",
         "| Headline Metric | Exact Count | Delta (Prev Sync) | Notes |",
         "|---|---:|---:|---|",
+        f"| **Lean 4 Lemmas & Declarations** | **{decl_count:,}** | — | Indexed across {decl_repos:,} repos + live Mathlib4 `.olean` pass-through |",
         f"| **Lean 4 `.lean` Files** | **{lean4_total:,}** | `{_fmt_delta(deltas.get('lean4_files_delta', 0))}` | Across {summary.get('lean4_repositories', 0)} Lean 4 repositories (`truncated: false`) |",
         f"| **Grand Total Formal Proof Files** | **{summary.get('grand_total_formal_files', 0):,}** | `{_fmt_delta(deltas.get('grand_total_delta', 0))}` | Lean 4 + Isabelle AFP + Rocq MathComp + Metamath |",
         f"| **Tracked Repositories** | **{summary.get('total_repositories', 0)}** | `{_fmt_delta(deltas.get('repos_delta', 0))}` | Incl. {summary.get('formal_papers_period_repos', 0)} `google-deepmind/formal-papers-*` period archives |",
