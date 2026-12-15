@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/crowdsharp/slices
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ee679f00e84a8c7260d41ed62ee3b0a3ffc35533`
-- **Formal Proof Files:** `74,766` (out of `186,261` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/crowdsharp__slices__part01.jsonl.gz`, `index/repos/crowdsharp__slices__part02.jsonl.gz`, `index/repos/crowdsharp__slices__part03.jsonl.gz` (785.6 KB)
-- **Upstream Git Size:** `178.50 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T00:11:18Z`
+- **Pinned Commit (`main`):** `1396b5f10eed4c5fe17676334f90c5e2e0f184bb`
+- **Formal Proof Files:** `74,772` (out of `186,276` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/crowdsharp__slices__part01.jsonl.gz`, `index/repos/crowdsharp__slices__part02.jsonl.gz`, `index/repos/crowdsharp__slices__part03.jsonl.gz` (785.7 KB)
+- **Upstream Git Size:** `183.18 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T01:46:28Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch crowdsharp/slices --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 52,364 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 52,370 |
 | [`number-theory`](../by-domain/number-theory.md) | 4,949 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 4,373 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 2,401 |
@@ -44,7 +44,7 @@ python3 scripts/gigalean.py fetch crowdsharp/slices --dest .cache/checkouts
 | `formalized-papers-general` | `lemmas` | 8,230 |
 | `formalized-papers-general` | `b1` | 6,826 |
 | `formalized-papers-general` | `w1` | 3,788 |
-| `formalized-papers-general` | `modules` | 2,779 |
+| `formalized-papers-general` | `modules` | 2,781 |
 | `formalized-papers-general` | `b2` | 2,552 |
 | `formalized-papers-general` | `b3` | 2,326 |
 | `formalized-papers-general` | `pareto` | 1,600 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch crowdsharp/slices --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`b2/b24-hilbert10-poonen-ring-of-integers/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/b2/b24-hilbert10-poonen-ring-of-integers/SharpBoundsTarget.lean)
-- `algebra`: [`b2/b24-hilbert10-poonen-ring-of-integers/lakefile.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/b2/b24-hilbert10-poonen-ring-of-integers/lakefile.lean)
-- `algebra`: [`b3/b35-davenport-constant-cyclic-group-coeff/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/b3/b35-davenport-constant-cyclic-group-coeff/SharpBoundsTarget.lean)
-- `algebraic-geometry`: [`b2/b201-divisor-sq-sum-n10/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/b2/b201-divisor-sq-sum-n10/SharpBoundsTarget.lean)
-- `algebraic-geometry`: [`b2/b201-divisor-sq-sum-n10/lakefile.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/b2/b201-divisor-sq-sum-n10/lakefile.lean)
-- `algebraic-geometry`: [`b2/b201-divisor-sq-sum-n100/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/b2/b201-divisor-sq-sum-n100/SharpBoundsTarget.lean)
-- `analysis`: [`al/b55-alternating-harmonic-log2/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/al/b55-alternating-harmonic-log2/SharpBoundsTarget.lean)
-- `analysis`: [`al/b55-alternating-harmonic-log2/lakefile.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/al/b55-alternating-harmonic-log2/lakefile.lean)
-- `analysis`: [`ap/b68-apollonius-median-hilbert/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/ap/b68-apollonius-median-hilbert/SharpBoundsTarget.lean)
-- `category-theory`: [`ab/b59-abelian-groups-order-16/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/ab/b59-abelian-groups-order-16/SharpBoundsTarget.lean)
-- `category-theory`: [`ab/b59-abelian-groups-order-16/lakefile.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/ab/b59-abelian-groups-order-16/lakefile.lean)
-- `category-theory`: [`b5/b59-abelian-groups-order-16/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/b5/b59-abelian-groups-order-16/SharpBoundsTarget.lean)
-- `combinatorics`: [`al/aldous-star-graph-spectral-gap/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/al/aldous-star-graph-spectral-gap/SharpBoundsTarget.lean)
-- `combinatorics`: [`al/aldous-star-graph-spectral-gap/lakefile.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/al/aldous-star-graph-spectral-gap/lakefile.lean)
-- `combinatorics`: [`al/b46-alaoglu-erdos-superabundant-count-le-1000/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/al/b46-alaoglu-erdos-superabundant-count-le-1000/SharpBoundsTarget.lean)
-- `computer-science-verification`: [`al/b36-alweiss-lovett-spread-log-compression-upper/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/al/b36-alweiss-lovett-spread-log-compression-upper/SharpBoundsTarget.lean)
-- `computer-science-verification`: [`al/b36-alweiss-lovett-spread-log-compression-upper/lakefile.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/al/b36-alweiss-lovett-spread-log-compression-upper/lakefile.lean)
-- `computer-science-verification`: [`b1/b101-carmichael-lambda-12/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/ee679f00e84a8c7260d41ed62ee3b0a3ffc35533/b1/b101-carmichael-lambda-12/SharpBoundsTarget.lean)
+- `algebra`: [`b2/b24-hilbert10-poonen-ring-of-integers/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/b2/b24-hilbert10-poonen-ring-of-integers/SharpBoundsTarget.lean)
+- `algebra`: [`b2/b24-hilbert10-poonen-ring-of-integers/lakefile.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/b2/b24-hilbert10-poonen-ring-of-integers/lakefile.lean)
+- `algebra`: [`b3/b35-davenport-constant-cyclic-group-coeff/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/b3/b35-davenport-constant-cyclic-group-coeff/SharpBoundsTarget.lean)
+- `algebraic-geometry`: [`b2/b201-divisor-sq-sum-n10/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/b2/b201-divisor-sq-sum-n10/SharpBoundsTarget.lean)
+- `algebraic-geometry`: [`b2/b201-divisor-sq-sum-n10/lakefile.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/b2/b201-divisor-sq-sum-n10/lakefile.lean)
+- `algebraic-geometry`: [`b2/b201-divisor-sq-sum-n100/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/b2/b201-divisor-sq-sum-n100/SharpBoundsTarget.lean)
+- `analysis`: [`al/b55-alternating-harmonic-log2/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/al/b55-alternating-harmonic-log2/SharpBoundsTarget.lean)
+- `analysis`: [`al/b55-alternating-harmonic-log2/lakefile.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/al/b55-alternating-harmonic-log2/lakefile.lean)
+- `analysis`: [`ap/b68-apollonius-median-hilbert/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/ap/b68-apollonius-median-hilbert/SharpBoundsTarget.lean)
+- `category-theory`: [`ab/b59-abelian-groups-order-16/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/ab/b59-abelian-groups-order-16/SharpBoundsTarget.lean)
+- `category-theory`: [`ab/b59-abelian-groups-order-16/lakefile.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/ab/b59-abelian-groups-order-16/lakefile.lean)
+- `category-theory`: [`b5/b59-abelian-groups-order-16/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/b5/b59-abelian-groups-order-16/SharpBoundsTarget.lean)
+- `combinatorics`: [`al/aldous-star-graph-spectral-gap/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/al/aldous-star-graph-spectral-gap/SharpBoundsTarget.lean)
+- `combinatorics`: [`al/aldous-star-graph-spectral-gap/lakefile.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/al/aldous-star-graph-spectral-gap/lakefile.lean)
+- `combinatorics`: [`al/b46-alaoglu-erdos-superabundant-count-le-1000/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/al/b46-alaoglu-erdos-superabundant-count-le-1000/SharpBoundsTarget.lean)
+- `computer-science-verification`: [`al/b36-alweiss-lovett-spread-log-compression-upper/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/al/b36-alweiss-lovett-spread-log-compression-upper/SharpBoundsTarget.lean)
+- `computer-science-verification`: [`al/b36-alweiss-lovett-spread-log-compression-upper/lakefile.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/al/b36-alweiss-lovett-spread-log-compression-upper/lakefile.lean)
+- `computer-science-verification`: [`b1/b101-carmichael-lambda-12/SharpBoundsTarget.lean`](https://github.com/crowdsharp/slices/blob/1396b5f10eed4c5fe17676334f90c5e2e0f184bb/b1/b101-carmichael-lambda-12/SharpBoundsTarget.lean)

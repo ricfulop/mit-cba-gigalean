@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Lixiaoyiao/learning-theory-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `13d980af802035394a540bf211f43eed49aeb5fe`
-- **Formal Proof Files:** `1,410` (out of `1,454` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Lixiaoyiao__learning-theory-lean.jsonl.gz` (17.1 KB)
+- **Pinned Commit (`main`):** `cb1a551860214020d9894b7d89ecf31aeef668ca`
+- **Formal Proof Files:** `1,901` (out of `1,971` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Lixiaoyiao__learning-theory-lean.jsonl.gz` (22.2 KB)
 - **Upstream Git Size:** `129.22 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-14T12:36:44Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-15T01:27:13Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 
 ## Agent Commands
@@ -18,21 +18,22 @@ python3 scripts/gigalean.py fetch Lixiaoyiao/learning-theory-lean --dest .cache/
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 633 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 604 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1,048 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 637 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 39 |
-| [`analysis`](../by-domain/analysis.md) | 27 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 27 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 25 |
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 10 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 8 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 37 |
+| [`analysis`](../by-domain/analysis.md) | 31 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 27 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 15 |
+| [`algebra`](../by-domain/algebra.md) | 9 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 9 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 9 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 8 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 7 |
+| [`number-theory`](../by-domain/number-theory.md) | 7 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 7 |
-| [`algebra`](../by-domain/algebra.md) | 6 |
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 4 |
-| [`number-theory`](../by-domain/number-theory.md) | 4 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 3 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 3 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 6 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 2 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 2 |
 | [`category-theory`](../by-domain/category-theory.md) | 1 |
 
@@ -41,42 +42,42 @@ python3 scripts/gigalean.py fetch Lixiaoyiao/learning-theory-lean --dest .cache/
 |---|---|---:|
 | `computer-science-verification` | `verification` | 624 |
 | `tactics-meta-infrastructure` | `LeanPapers` | 582 |
+| `tactics-meta-infrastructure` | `JuntasLean` | 398 |
+| `tactics-meta-infrastructure` | `DecisionTreesLean` | 46 |
 | `measure-dynamics` | `LeanPapers` | 39 |
 | `probability-statistics` | `LeanPapers` | 27 |
 | `analysis` | `LeanPapers` | 27 |
 | `combinatorics` | `LeanPapers` | 25 |
 | `tactics-meta-infrastructure` | `vendor` | 19 |
+| `probability-statistics` | `JuntasLean` | 10 |
 | `information-game-theory` | `LeanPapers` | 10 |
 | `computer-science-verification` | `LeanPapers` | 9 |
 | `optimization-numerical` | `LeanPapers` | 8 |
 | `theoretical-physics-quantum-gravity` | `LeanPapers` | 7 |
+| `geometry-topology` | `JuntasLean` | 6 |
 | `algebra` | `LeanPapers` | 5 |
+| `information-game-theory` | `JuntasLean` | 4 |
+| `hardware-circuits-zk` | `JuntasLean` | 4 |
+| `analysis` | `JuntasLean` | 4 |
 | `hardware-circuits-zk` | `LeanPapers` | 4 |
-| `number-theory` | `LeanPapers` | 4 |
-| `logic-foundations` | `vendor` | 4 |
-| `logic-foundations` | `LeanPapers` | 3 |
-| `linear-representation` | `LeanPapers` | 3 |
-| `tensors-ml-gpu` | `LeanPapers` | 2 |
-| `geometry-topology` | `LeanPapers` | 2 |
-| `tactics-meta-infrastructure` | `PublicInterface` | 2 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanPapers/DirectSums/Risk/CofullIdeal.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/DirectSums/Risk/CofullIdeal.lean)
-- `algebra`: [`LeanPapers/DirectSums/Risk/MeasureBooleanAlgebra.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/DirectSums/Risk/MeasureBooleanAlgebra.lean)
-- `algebra`: [`LeanPapers/LowRankCuts/DNFBlockerPolynomial.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/LowRankCuts/DNFBlockerPolynomial.lean)
-- `analysis`: [`LeanPapers/DirectSums/Risk/BorelAsymptoticSeparation.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/DirectSums/Risk/BorelAsymptoticSeparation.lean)
-- `analysis`: [`LeanPapers/LowRankCuts/BinarySpectralArchiveSize.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/LowRankCuts/BinarySpectralArchiveSize.lean)
-- `analysis`: [`LeanPapers/LowRankCuts/BinarySpectralBoost.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/LowRankCuts/BinarySpectralBoost.lean)
-- `category-theory`: [`LeanPapers/DirectSums/OmegaOneCategoryTruth.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/DirectSums/OmegaOneCategoryTruth.lean)
-- `combinatorics`: [`LeanPapers/DirectSums/FiniteSubsetRamsey.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/DirectSums/FiniteSubsetRamsey.lean)
-- `combinatorics`: [`LeanPapers/DirectSums/Graph.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/DirectSums/Graph.lean)
-- `combinatorics`: [`LeanPapers/DirectSums/GraphLogLower.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/DirectSums/GraphLogLower.lean)
-- `computer-science-verification`: [`LeanPapers/DirectSums/CompressionCompactness.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/DirectSums/CompressionCompactness.lean)
-- `computer-science-verification`: [`LeanPapers/DirectSums/CompressionPAC.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/DirectSums/CompressionPAC.lean)
-- `computer-science-verification`: [`LeanPapers/DirectSums/CoverCompressionEndpoints.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/DirectSums/CoverCompressionEndpoints.lean)
-- `geometry-topology`: [`LeanPapers/DirectSums/Risk/DominatedMeasureCompactness.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/DirectSums/Risk/DominatedMeasureCompactness.lean)
-- `geometry-topology`: [`LeanPapers/LowRankCuts/EuclideanMatrixRankTail.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/LowRankCuts/EuclideanMatrixRankTail.lean)
-- `geometry-topology`: [`vendor/flypitch4/Flypitch4/Compactness.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/vendor/flypitch4/Flypitch4/Compactness.lean)
-- `hardware-circuits-zk`: [`LeanPapers/DirectSums/DSDegreeFourCircuit.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/DirectSums/DSDegreeFourCircuit.lean)
-- `hardware-circuits-zk`: [`LeanPapers/DirectSums/DSSixCircuits.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/13d980af802035394a540bf211f43eed49aeb5fe/LeanPapers/DirectSums/DSSixCircuits.lean)
+- `algebra`: [`JuntasLean/Juntas/GroupRelations.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/JuntasLean/Juntas/GroupRelations.lean)
+- `algebra`: [`JuntasLean/Juntas/Polynomial.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/JuntasLean/Juntas/Polynomial.lean)
+- `algebra`: [`JuntasLean/Juntas/XorIdeal.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/JuntasLean/Juntas/XorIdeal.lean)
+- `algebraic-geometry`: [`JuntasLean/Juntas/Moduli.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/JuntasLean/Juntas/Moduli.lean)
+- `algebraic-geometry`: [`JuntasLean/Juntas/Scheme.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/JuntasLean/Juntas/Scheme.lean)
+- `analysis`: [`JuntasLean/Juntas/Fourier.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/JuntasLean/Juntas/Fourier.lean)
+- `analysis`: [`JuntasLean/Juntas/FourierFactor.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/JuntasLean/Juntas/FourierFactor.lean)
+- `analysis`: [`JuntasLean/Juntas/Spectral.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/JuntasLean/Juntas/Spectral.lean)
+- `category-theory`: [`LeanPapers/DirectSums/OmegaOneCategoryTruth.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/LeanPapers/DirectSums/OmegaOneCategoryTruth.lean)
+- `combinatorics`: [`DecisionTreesLean/DT/Graph.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/DecisionTreesLean/DT/Graph.lean)
+- `combinatorics`: [`DecisionTreesLean/DT/GraphTest.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/DecisionTreesLean/DT/GraphTest.lean)
+- `combinatorics`: [`LeanPapers/DirectSums/FiniteSubsetRamsey.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/LeanPapers/DirectSums/FiniteSubsetRamsey.lean)
+- `computer-science-verification`: [`DecisionTreesLean/DT/Protocol.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/DecisionTreesLean/DT/Protocol.lean)
+- `computer-science-verification`: [`JuntasLean/Juntas/HashDecay.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/JuntasLean/Juntas/HashDecay.lean)
+- `computer-science-verification`: [`JuntasLean/Juntas/Protocol.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/JuntasLean/Juntas/Protocol.lean)
+- `geometry-topology`: [`JuntasLean/Juntas/Affine.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/JuntasLean/Juntas/Affine.lean)
+- `geometry-topology`: [`JuntasLean/Juntas/AffineIndices.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/JuntasLean/Juntas/AffineIndices.lean)
+- `geometry-topology`: [`JuntasLean/Juntas/AffineRows.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/cb1a551860214020d9894b7d89ecf31aeef668ca/JuntasLean/Juntas/AffineRows.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b871d5ab06c00218b7a7c256c3a7d18fdd6dd446`
 - **Formal Proof Files:** `15` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/UPerna__hilbert-smith-lean.jsonl.gz` (477 B)
-- **Upstream Git Size:** `531.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `534.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-14T23:40:15Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unrestricted Hilbert–Smith in Lean: a source-based extension.
 

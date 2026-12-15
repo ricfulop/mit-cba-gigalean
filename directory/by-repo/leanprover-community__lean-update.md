@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/lean-update
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `49ff8bba1bdb2295a5ab841541e379268dbd6dec`
+- **Pinned Commit (`main`):** `6df73d7ea5be5a91c902f934827962c6919ccf86`
 - **Formal Proof Files:** `48` (out of `97` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__lean-update.jsonl.gz` (756 B)
-- **Upstream Git Size:** `418.0 KB` | **Stars:** `9` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T00:04:26Z`
+- **Upstream Git Size:** `419.0 KB` | **Stars:** `9` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-15T00:55:35Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch leanprover-community/lean-update --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`LeanUpdate/Deriving/HasParser.lean`](https://github.com/leanprover-community/lean-update/blob/49ff8bba1bdb2295a5ab841541e379268dbd6dec/LeanUpdate/Deriving/HasParser.lean)
-- `computer-science-verification`: [`LeanUpdate/HasParser.lean`](https://github.com/leanprover-community/lean-update/blob/49ff8bba1bdb2295a5ab841541e379268dbd6dec/LeanUpdate/HasParser.lean)
-- `formalized-papers-general`: [`Fixtures/Fail/Fail.lean`](https://github.com/leanprover-community/lean-update/blob/49ff8bba1bdb2295a5ab841541e379268dbd6dec/Fixtures/Fail/Fail.lean)
-- `formalized-papers-general`: [`Fixtures/Fail/Fail/Basic.lean`](https://github.com/leanprover-community/lean-update/blob/49ff8bba1bdb2295a5ab841541e379268dbd6dec/Fixtures/Fail/Fail/Basic.lean)
-- `formalized-papers-general`: [`Fixtures/Fail/Main.lean`](https://github.com/leanprover-community/lean-update/blob/49ff8bba1bdb2295a5ab841541e379268dbd6dec/Fixtures/Fail/Main.lean)
+- `computer-science-verification`: [`LeanUpdate/Deriving/HasParser.lean`](https://github.com/leanprover-community/lean-update/blob/6df73d7ea5be5a91c902f934827962c6919ccf86/LeanUpdate/Deriving/HasParser.lean)
+- `computer-science-verification`: [`LeanUpdate/HasParser.lean`](https://github.com/leanprover-community/lean-update/blob/6df73d7ea5be5a91c902f934827962c6919ccf86/LeanUpdate/HasParser.lean)
+- `formalized-papers-general`: [`Fixtures/Fail/Fail.lean`](https://github.com/leanprover-community/lean-update/blob/6df73d7ea5be5a91c902f934827962c6919ccf86/Fixtures/Fail/Fail.lean)
+- `formalized-papers-general`: [`Fixtures/Fail/Fail/Basic.lean`](https://github.com/leanprover-community/lean-update/blob/6df73d7ea5be5a91c902f934827962c6919ccf86/Fixtures/Fail/Fail/Basic.lean)
+- `formalized-papers-general`: [`Fixtures/Fail/Main.lean`](https://github.com/leanprover-community/lean-update/blob/6df73d7ea5be5a91c902f934827962c6919ccf86/Fixtures/Fail/Main.lean)

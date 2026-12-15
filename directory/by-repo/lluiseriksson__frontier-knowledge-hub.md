@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lluiseriksson/frontier-knowledge-hub
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9b9e76870f8844f523275e80e5dcce84a78cd98e`
-- **Formal Proof Files:** `43,918` (out of `177,764` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lluiseriksson__frontier-knowledge-hub__part01.jsonl.gz`, `index/repos/lluiseriksson__frontier-knowledge-hub__part02.jsonl.gz`, `index/repos/lluiseriksson__frontier-knowledge-hub__part03.jsonl.gz`, `index/repos/lluiseriksson__frontier-knowledge-hub__part04.jsonl.gz` (1.49 MB)
+- **Pinned Commit (`main`):** `6a4bac51f3fc71aca96e1826ba28ac15b81fa90a`
+- **Formal Proof Files:** `44,363` (out of `179,544` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lluiseriksson__frontier-knowledge-hub__part01.jsonl.gz`, `index/repos/lluiseriksson__frontier-knowledge-hub__part02.jsonl.gz`, `index/repos/lluiseriksson__frontier-knowledge-hub__part03.jsonl.gz`, `index/repos/lluiseriksson__frontier-knowledge-hub__part04.jsonl.gz` (1.50 MB)
 - **Upstream Git Size:** `864.80 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T23:36:35Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T01:13:27Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch lluiseriksson/frontier-knowledge-hub --dest .c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 42,284 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 42,729 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,054 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 71 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 61 |
@@ -42,7 +42,7 @@ python3 scripts/gigalean.py fetch lluiseriksson/frontier-knowledge-hub --dest .c
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `contributions` | 42,284 |
+| `tactics-meta-infrastructure` | `contributions` | 42,729 |
 | `formalized-papers-general` | `contributions` | 1,054 |
 | `theoretical-physics-quantum-gravity` | `contributions` | 71 |
 | `combinatorics` | `contributions` | 61 |
@@ -65,21 +65,21 @@ python3 scripts/gigalean.py fetch lluiseriksson/frontier-knowledge-hub --dest .c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`contributions/2026-12-04_algebraic_field_extensions_acl2/AlgebraicFieldExtensionsAcl2.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-04_algebraic_field_extensions_acl2/AlgebraicFieldExtensionsAcl2.lean)
-- `algebra`: [`contributions/2026-12-04_boolean_derivative_certificates/BooleanDerivativeCertificates.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-04_boolean_derivative_certificates/BooleanDerivativeCertificates.lean)
-- `algebra`: [`contributions/2026-12-04_constructive_linear_algebra_acl2/ConstructiveLinearAlgebraAcl2.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-04_constructive_linear_algebra_acl2/ConstructiveLinearAlgebraAcl2.lean)
-- `algebraic-geometry`: [`contributions/2026-12-04_zassenhaus_enveloping/ZassenhausEnvelopingNoetherian.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-04_zassenhaus_enveloping/ZassenhausEnvelopingNoetherian.lean)
-- `algebraic-geometry`: [`contributions/2026-12-05_affine_post_group_schemes/AffinePostGroupSchemes.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-05_affine_post_group_schemes/AffinePostGroupSchemes.lean)
-- `algebraic-geometry`: [`contributions/2026-12-05_bunke_volpe_six_functor_sheaves/BunkeVolpeSixFunctorSheaves.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-05_bunke_volpe_six_functor_sheaves/BunkeVolpeSixFunctorSheaves.lean)
-- `analysis`: [`contributions/2026-12-04_matrix_besov_herz_multipliers/MatrixBesovHerz.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-04_matrix_besov_herz_multipliers/MatrixBesovHerz.lean)
-- `analysis`: [`contributions/2026-12-04_sobolev_trace_thresholds/SobolevTraceThresholds.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-04_sobolev_trace_thresholds/SobolevTraceThresholds.lean)
-- `analysis`: [`contributions/2026-12-05_bourne_real_hilbert_spectral_flow/BourneRealHilbertSpectralFlow.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-05_bourne_real_hilbert_spectral_flow/BourneRealHilbertSpectralFlow.lean)
-- `category-theory`: [`contributions/2026-12-05_bivariant_k_reflection_functors/BivariantKReflectionFunctors.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-05_bivariant_k_reflection_functors/BivariantKReflectionFunctors.lean)
-- `category-theory`: [`contributions/2026-12-05_constructive_trust_lax_monad/ConstructiveTrustLaxMonad.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-05_constructive_trust_lax_monad/ConstructiveTrustLaxMonad.lean)
-- `category-theory`: [`contributions/2026-12-05_dold_kan_morita_normalization/DoldKanMoritaNormalization.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-05_dold_kan_morita_normalization/DoldKanMoritaNormalization.lean)
-- `combinatorics`: [`contributions/2026-12-04_small_ramsey_numbers_lean/SmallRamseyNumbersLean.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-04_small_ramsey_numbers_lean/SmallRamseyNumbersLean.lean)
-- `combinatorics`: [`contributions/2026-12-04_stirling_acl2r/StirlingAcl2r.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-04_stirling_acl2r/StirlingAcl2r.lean)
-- `combinatorics`: [`contributions/2026-12-05_anosov_lattice_infranilmanifold_curvature/AnosovLatticeInfranilmanifoldCurvature.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-05_anosov_lattice_infranilmanifold_curvature/AnosovLatticeInfranilmanifoldCurvature.lean)
-- `computer-science-verification`: [`contributions/2026-12-05_distributed_lean_logical_clocks/DistributedLeanLogicalClocks.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-05_distributed_lean_logical_clocks/DistributedLeanLogicalClocks.lean)
-- `computer-science-verification`: [`contributions/2026-12-05_greedy_uno_turing_complete/GreedyUnoTuringComplete.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-05_greedy_uno_turing_complete/GreedyUnoTuringComplete.lean)
-- `computer-science-verification`: [`contributions/2026-12-05_hyperoptimal_concurrent_games/HyperoptimalConcurrentGames.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/9b9e76870f8844f523275e80e5dcce84a78cd98e/contributions/2026-12-05_hyperoptimal_concurrent_games/HyperoptimalConcurrentGames.lean)
+- `algebra`: [`contributions/2026-12-04_algebraic_field_extensions_acl2/AlgebraicFieldExtensionsAcl2.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-04_algebraic_field_extensions_acl2/AlgebraicFieldExtensionsAcl2.lean)
+- `algebra`: [`contributions/2026-12-04_boolean_derivative_certificates/BooleanDerivativeCertificates.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-04_boolean_derivative_certificates/BooleanDerivativeCertificates.lean)
+- `algebra`: [`contributions/2026-12-04_constructive_linear_algebra_acl2/ConstructiveLinearAlgebraAcl2.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-04_constructive_linear_algebra_acl2/ConstructiveLinearAlgebraAcl2.lean)
+- `algebraic-geometry`: [`contributions/2026-12-04_zassenhaus_enveloping/ZassenhausEnvelopingNoetherian.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-04_zassenhaus_enveloping/ZassenhausEnvelopingNoetherian.lean)
+- `algebraic-geometry`: [`contributions/2026-12-05_affine_post_group_schemes/AffinePostGroupSchemes.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-05_affine_post_group_schemes/AffinePostGroupSchemes.lean)
+- `algebraic-geometry`: [`contributions/2026-12-05_bunke_volpe_six_functor_sheaves/BunkeVolpeSixFunctorSheaves.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-05_bunke_volpe_six_functor_sheaves/BunkeVolpeSixFunctorSheaves.lean)
+- `analysis`: [`contributions/2026-12-04_matrix_besov_herz_multipliers/MatrixBesovHerz.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-04_matrix_besov_herz_multipliers/MatrixBesovHerz.lean)
+- `analysis`: [`contributions/2026-12-04_sobolev_trace_thresholds/SobolevTraceThresholds.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-04_sobolev_trace_thresholds/SobolevTraceThresholds.lean)
+- `analysis`: [`contributions/2026-12-05_bourne_real_hilbert_spectral_flow/BourneRealHilbertSpectralFlow.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-05_bourne_real_hilbert_spectral_flow/BourneRealHilbertSpectralFlow.lean)
+- `category-theory`: [`contributions/2026-12-05_bivariant_k_reflection_functors/BivariantKReflectionFunctors.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-05_bivariant_k_reflection_functors/BivariantKReflectionFunctors.lean)
+- `category-theory`: [`contributions/2026-12-05_constructive_trust_lax_monad/ConstructiveTrustLaxMonad.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-05_constructive_trust_lax_monad/ConstructiveTrustLaxMonad.lean)
+- `category-theory`: [`contributions/2026-12-05_dold_kan_morita_normalization/DoldKanMoritaNormalization.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-05_dold_kan_morita_normalization/DoldKanMoritaNormalization.lean)
+- `combinatorics`: [`contributions/2026-12-04_small_ramsey_numbers_lean/SmallRamseyNumbersLean.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-04_small_ramsey_numbers_lean/SmallRamseyNumbersLean.lean)
+- `combinatorics`: [`contributions/2026-12-04_stirling_acl2r/StirlingAcl2r.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-04_stirling_acl2r/StirlingAcl2r.lean)
+- `combinatorics`: [`contributions/2026-12-05_anosov_lattice_infranilmanifold_curvature/AnosovLatticeInfranilmanifoldCurvature.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-05_anosov_lattice_infranilmanifold_curvature/AnosovLatticeInfranilmanifoldCurvature.lean)
+- `computer-science-verification`: [`contributions/2026-12-05_distributed_lean_logical_clocks/DistributedLeanLogicalClocks.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-05_distributed_lean_logical_clocks/DistributedLeanLogicalClocks.lean)
+- `computer-science-verification`: [`contributions/2026-12-05_greedy_uno_turing_complete/GreedyUnoTuringComplete.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-05_greedy_uno_turing_complete/GreedyUnoTuringComplete.lean)
+- `computer-science-verification`: [`contributions/2026-12-05_hyperoptimal_concurrent_games/HyperoptimalConcurrentGames.lean`](https://github.com/lluiseriksson/frontier-knowledge-hub/blob/6a4bac51f3fc71aca96e1826ba28ac15b81fa90a/contributions/2026-12-05_hyperoptimal_concurrent_games/HyperoptimalConcurrentGames.lean)

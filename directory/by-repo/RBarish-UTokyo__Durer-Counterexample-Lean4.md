@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `132dd0d232c418237538c28371c514cc646e8d7a`
 - **Formal Proof Files:** `175` (out of `196` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RBarish-UTokyo__Durer-Counterexample-Lean4.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `3.00 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.00 MB` | **Stars:** `6` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-13T04:00:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Counterexamples to Dürer's conjecture and its flat variants.
 
