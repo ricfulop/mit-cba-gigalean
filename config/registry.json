@@ -1180,6 +1180,13 @@
       "notes": "Verse Lab Loom2 weakest-precondition and program verification framework in Lean 4."
     },
     {
+      "full_name": "verse-lab/InVeil",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Verse Lab InVeil: agent-driven inductive invariant inference and distributed protocol verification in Lean 4 / Veil (https://verse-lab.org/InVeil/)."
+    },
+    {
       "full_name": "lunsong/JaxProof",
       "tier": "systems-hardware-physics",
       "proof_assistant": "lean4",
@@ -2497,6 +2504,13 @@
       "notes": "Rust framework for building and formally verifying applications with Lean 4."
     },
     {
+      "full_name": "nocompiler-dev/NoCompiler",
+      "tier": "systems-hardware-physics",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "AI-agent machine-code optimization with Lean 4 formal functional-equivalence proofs (transferred from h5i-dev/NoCompiler)."
+    },
+    {
       "full_name": "lean-cn-law/lean-cn-law",
       "tier": "systems-hardware-physics",
       "proof_assistant": "lean4",
@@ -2588,6 +2602,7 @@
       "exclude": [
         "TomasOrtega/RH",
         "Tomodovodoo/Riemann",
+        "h5i-dev/NoCompiler",
         "homeowmorphism/riemann-hypothesis-original",
         "jsmorph/rh",
         "leanprover-community/leanprover-community.github.io",
@@ -2613,6 +2628,7 @@
       "exclude": [
         "TomasOrtega/RH",
         "Tomodovodoo/Riemann",
+        "h5i-dev/NoCompiler",
         "homeowmorphism/riemann-hypothesis-original",
         "jsmorph/rh",
         "leanprover-community/leanprover-community.github.io",
@@ -2789,6 +2805,7 @@
       "exclude": [
         "TomasOrtega/RH",
         "Tomodovodoo/Riemann",
+        "h5i-dev/NoCompiler",
         "homeowmorphism/riemann-hypothesis-original",
         "jsmorph/rh",
         "leanprover-community/leanprover-community.github.io",
@@ -2905,6 +2922,7 @@
       "exclude": [
         "TomasOrtega/RH",
         "Tomodovodoo/Riemann",
+        "h5i-dev/NoCompiler",
         "homeowmorphism/riemann-hypothesis-original",
         "jsmorph/rh",
         "leanprover-community/leanprover-community.github.io",
@@ -2928,6 +2946,7 @@
       "exclude": [
         "TomasOrtega/RH",
         "Tomodovodoo/Riemann",
+        "h5i-dev/NoCompiler",
         "homeowmorphism/riemann-hypothesis-original",
         "jsmorph/rh",
         "leanprover-community/leanprover-community.github.io",
