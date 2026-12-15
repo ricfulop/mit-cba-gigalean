@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vihdzp/combinatorial-games
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `cea266b38ed700b38453128246a713458aeff41e`
+- **Pinned Commit (`master`):** `ec8d1b20978beca496f23b88239ea6fff8066200`
 - **Formal Proof Files:** `72` (out of `85` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vihdzp__combinatorial-games.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `4.41 MB` | **Stars:** `118` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-15T07:23:22Z`
+- **Upstream Git Size:** `4.28 MB` | **Stars:** `118` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-15T18:13:00Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch vihdzp/combinatorial-games --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CombinatorialGames/NatOrdinal/AddMonoidAlgebra.lean`](https://github.com/vihdzp/combinatorial-games/blob/cea266b38ed700b38453128246a713458aeff41e/CombinatorialGames/NatOrdinal/AddMonoidAlgebra.lean)
-- `combinatorics`: [`CombinatorialGames.lean`](https://github.com/vihdzp/combinatorial-games/blob/cea266b38ed700b38453128246a713458aeff41e/CombinatorialGames.lean)
-- `combinatorics`: [`CombinatorialGames/Counterexamples/Multiplication.lean`](https://github.com/vihdzp/combinatorial-games/blob/cea266b38ed700b38453128246a713458aeff41e/CombinatorialGames/Counterexamples/Multiplication.lean)
-- `combinatorics`: [`CombinatorialGames/Counterexamples/OrdinalSum.lean`](https://github.com/vihdzp/combinatorial-games/blob/cea266b38ed700b38453128246a713458aeff41e/CombinatorialGames/Counterexamples/OrdinalSum.lean)
-- `tactics-meta-infrastructure`: [`CombinatorialGames/Tactic/AddInstances.lean`](https://github.com/vihdzp/combinatorial-games/blob/cea266b38ed700b38453128246a713458aeff41e/CombinatorialGames/Tactic/AddInstances.lean)
-- `tactics-meta-infrastructure`: [`CombinatorialGames/Tactic/GameCmp.lean`](https://github.com/vihdzp/combinatorial-games/blob/cea266b38ed700b38453128246a713458aeff41e/CombinatorialGames/Tactic/GameCmp.lean)
-- `tactics-meta-infrastructure`: [`CombinatorialGames/Tactic/OrdinalAlias.lean`](https://github.com/vihdzp/combinatorial-games/blob/cea266b38ed700b38453128246a713458aeff41e/CombinatorialGames/Tactic/OrdinalAlias.lean)
+- `algebra`: [`CombinatorialGames/NatOrdinal/AddMonoidAlgebra.lean`](https://github.com/vihdzp/combinatorial-games/blob/ec8d1b20978beca496f23b88239ea6fff8066200/CombinatorialGames/NatOrdinal/AddMonoidAlgebra.lean)
+- `combinatorics`: [`CombinatorialGames.lean`](https://github.com/vihdzp/combinatorial-games/blob/ec8d1b20978beca496f23b88239ea6fff8066200/CombinatorialGames.lean)
+- `combinatorics`: [`CombinatorialGames/Counterexamples/Multiplication.lean`](https://github.com/vihdzp/combinatorial-games/blob/ec8d1b20978beca496f23b88239ea6fff8066200/CombinatorialGames/Counterexamples/Multiplication.lean)
+- `combinatorics`: [`CombinatorialGames/Counterexamples/OrdinalSum.lean`](https://github.com/vihdzp/combinatorial-games/blob/ec8d1b20978beca496f23b88239ea6fff8066200/CombinatorialGames/Counterexamples/OrdinalSum.lean)
+- `tactics-meta-infrastructure`: [`CombinatorialGames/Tactic/AddInstances.lean`](https://github.com/vihdzp/combinatorial-games/blob/ec8d1b20978beca496f23b88239ea6fff8066200/CombinatorialGames/Tactic/AddInstances.lean)
+- `tactics-meta-infrastructure`: [`CombinatorialGames/Tactic/GameCmp.lean`](https://github.com/vihdzp/combinatorial-games/blob/ec8d1b20978beca496f23b88239ea6fff8066200/CombinatorialGames/Tactic/GameCmp.lean)
+- `tactics-meta-infrastructure`: [`CombinatorialGames/Tactic/OrdinalAlias.lean`](https://github.com/vihdzp/combinatorial-games/blob/ec8d1b20978beca496f23b88239ea6fff8066200/CombinatorialGames/Tactic/OrdinalAlias.lean)

@@ -2,17 +2,17 @@
 
 Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.
 
-- **Total Formal Files:** `163,270`
-- **Contributing Repositories:** `61`
+- **Total Formal Files:** `164,056`
+- **Contributing Repositories:** `64`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain open-conjectures`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 112,136 | 154,346 | `0b35c7b2` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 112,851 | 155,493 | `14930e39` |
 | [`elinalise-dragonroad/open-math-agents`](../by-repo/elinalise-dragonroad__open-math-agents.md) | 37,904 | 53,247 | `f94bf83a` |
-| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 8,908 | 13,593 | `ad1c784a` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 903 | 2,529 | `d861241e` |
+| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 8,948 | 13,642 | `6cdca526` |
+| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 909 | 2,543 | `3bc39c3c` |
 | [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 413 | 4,915 | `7ab4f7d8` |
 | [`VictorLiwentao/fc-palomar-proofs`](../by-repo/VictorLiwentao__fc-palomar-proofs.md) | 345 | 550 | `abdf6f9f` |
 | [`ChironTheCentaur/rh-lab-rh-criteria`](../by-repo/ChironTheCentaur__rh-lab-rh-criteria.md) | 286 | 355 | `37fb82b9` |
@@ -33,10 +33,10 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `statements` | 64,304 |
-| `proofs` | 61,107 |
-| `reductions` | 15,914 |
-| `receipts` | 8,885 |
+| `statements` | 64,486 |
+| `proofs` | 61,343 |
+| `reductions` | 16,178 |
+| `receipts` | 8,925 |
 | `Zeta23` | 698 |
 | `integrations` | 412 |
 | `LeanClassics` | 412 |
@@ -45,8 +45,8 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 | `FormalConjecturesProofs` | 228 |
 | `LatinAsymptotics` | 194 |
 | `arXiv:0805.3777` | 188 |
-| `Wikipedia` | 178 |
-| `Root` | 147 |
+| `Wikipedia` | 181 |
+| `Root` | 155 |
 | `Robin1984` | 111 |
 | `research_corpus` | 101 |
 | `Proofs` | 101 |
@@ -56,15 +56,15 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 
 ## Sample Indexed Modules
 
-- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/0b35c7b29eecd5df1164365695595a9efdbdd81f/proofs/ABC.abc.R1.H1.lean)
-- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.R1.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/0b35c7b29eecd5df1164365695595a9efdbdd81f/proofs/ABC.abc.R1.H2.R1.H1.lean)
-- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.R1.H2.R1.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/0b35c7b29eecd5df1164365695595a9efdbdd81f/proofs/ABC.abc.R1.H2.R1.H2.R1.H1.lean)
-- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.R1.H2.R2.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/0b35c7b29eecd5df1164365695595a9efdbdd81f/proofs/ABC.abc.R1.H2.R2.H1.lean)
-- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.R1.H2.R2.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/0b35c7b29eecd5df1164365695595a9efdbdd81f/proofs/ABC.abc.R1.H2.R2.H2.lean)
-- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.R2.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/0b35c7b29eecd5df1164365695595a9efdbdd81f/proofs/ABC.abc.R2.H1.lean)
-- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.R2.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/0b35c7b29eecd5df1164365695595a9efdbdd81f/proofs/ABC.abc.R2.H2.R1.H1.lean)
-- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.variants.lt_constant_mul.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/0b35c7b29eecd5df1164365695595a9efdbdd81f/proofs/ABC.abc.variants.lt_constant_mul.R1.H1.lean)
-- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/0b35c7b29eecd5df1164365695595a9efdbdd81f/proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1.lean)
-- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/0b35c7b29eecd5df1164365695595a9efdbdd81f/proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2.lean)
-- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.variants.quality.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/0b35c7b29eecd5df1164365695595a9efdbdd81f/proofs/ABC.abc.variants.quality.R1.H1.lean)
-- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.variants.quality.R1.H2.R1.H1.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/0b35c7b29eecd5df1164365695595a9efdbdd81f/proofs/ABC.abc.variants.quality.R1.H2.R1.H1.R1.H1.lean)
+- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/14930e39af4cba66bd858557ccac1c5ea0048061/proofs/ABC.abc.R1.H1.lean)
+- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.R1.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/14930e39af4cba66bd858557ccac1c5ea0048061/proofs/ABC.abc.R1.H2.R1.H1.lean)
+- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.R1.H2.R1.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/14930e39af4cba66bd858557ccac1c5ea0048061/proofs/ABC.abc.R1.H2.R1.H2.R1.H1.lean)
+- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.R1.H2.R2.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/14930e39af4cba66bd858557ccac1c5ea0048061/proofs/ABC.abc.R1.H2.R2.H1.lean)
+- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.R1.H2.R2.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/14930e39af4cba66bd858557ccac1c5ea0048061/proofs/ABC.abc.R1.H2.R2.H2.lean)
+- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.R2.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/14930e39af4cba66bd858557ccac1c5ea0048061/proofs/ABC.abc.R2.H1.lean)
+- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.R2.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/14930e39af4cba66bd858557ccac1c5ea0048061/proofs/ABC.abc.R2.H2.R1.H1.lean)
+- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.variants.lt_constant_mul.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/14930e39af4cba66bd858557ccac1c5ea0048061/proofs/ABC.abc.variants.lt_constant_mul.R1.H1.lean)
+- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/14930e39af4cba66bd858557ccac1c5ea0048061/proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H1.lean)
+- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/14930e39af4cba66bd858557ccac1c5ea0048061/proofs/ABC.abc.variants.lt_constant_mul.R1.H2.R1.H2.lean)
+- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.variants.quality.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/14930e39af4cba66bd858557ccac1c5ea0048061/proofs/ABC.abc.variants.quality.R1.H1.lean)
+- [`lefttosolve2/open-math-agents` `proofs/ABC.abc.variants.quality.R1.H2.R1.H1.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/14930e39af4cba66bd858557ccac1c5ea0048061/proofs/ABC.abc.variants.quality.R1.H2.R1.H1.R1.H1.lean)

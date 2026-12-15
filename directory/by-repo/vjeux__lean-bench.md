@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3cd70c85a6030e7a87ebf4180351b192bebe9b6b`
 - **Formal Proof Files:** `147` (out of `229` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vjeux__lean-bench.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `4.36 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.38 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T12:22:13Z`
 - **Notes:** Performance benchmark suite for Lean 4 toolchains across 20 Lean programs.
 

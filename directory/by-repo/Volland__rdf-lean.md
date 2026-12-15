@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Volland/rdf-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4552b95a9fc41f2c3990eb2cdb393f888df4f2bc`
-- **Formal Proof Files:** `427` (out of `4,566` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `952b6e3f946de5c84477ba1e492caa1049aad9c4`
+- **Formal Proof Files:** `427` (out of `4,567` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Volland__rdf-lean.jsonl.gz` (5.0 KB)
 - **Upstream Git Size:** `5.87 MB` | **Stars:** `65` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-15T12:01:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-15T17:40:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -50,17 +50,17 @@ python3 scripts/gigalean.py fetch Volland/rdf-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Tests/Module/Import.lean`](https://github.com/Volland/rdf-lean/blob/4552b95a9fc41f2c3990eb2cdb393f888df4f2bc/Tests/Module/Import.lean)
-- `algebra`: [`owl/OwlTests/Module.lean`](https://github.com/Volland/rdf-lean/blob/4552b95a9fc41f2c3990eb2cdb393f888df4f2bc/owl/OwlTests/Module.lean)
-- `algebra`: [`shacl/ShaclTests/Module.lean`](https://github.com/Volland/rdf-lean/blob/4552b95a9fc41f2c3990eb2cdb393f888df4f2bc/shacl/ShaclTests/Module.lean)
-- `combinatorics`: [`LeanRDF/Core/Graph.lean`](https://github.com/Volland/rdf-lean/blob/4552b95a9fc41f2c3990eb2cdb393f888df4f2bc/LeanRDF/Core/Graph.lean)
-- `combinatorics`: [`Tests/Core/Graph.lean`](https://github.com/Volland/rdf-lean/blob/4552b95a9fc41f2c3990eb2cdb393f888df4f2bc/Tests/Core/Graph.lean)
-- `computer-science-verification`: [`LeanRDF/Canon/Hash.lean`](https://github.com/Volland/rdf-lean/blob/4552b95a9fc41f2c3990eb2cdb393f888df4f2bc/LeanRDF/Canon/Hash.lean)
-- `computer-science-verification`: [`LeanRDF/Parse/NQuads/Parser.lean`](https://github.com/Volland/rdf-lean/blob/4552b95a9fc41f2c3990eb2cdb393f888df4f2bc/LeanRDF/Parse/NQuads/Parser.lean)
-- `computer-science-verification`: [`LeanRDF/Parse/NTriples/Parser.lean`](https://github.com/Volland/rdf-lean/blob/4552b95a9fc41f2c3990eb2cdb393f888df4f2bc/LeanRDF/Parse/NTriples/Parser.lean)
-- `formalized-papers-general`: [`LeanRDF.lean`](https://github.com/Volland/rdf-lean/blob/4552b95a9fc41f2c3990eb2cdb393f888df4f2bc/LeanRDF.lean)
-- `formalized-papers-general`: [`LeanRDF/Canon/Digest.lean`](https://github.com/Volland/rdf-lean/blob/4552b95a9fc41f2c3990eb2cdb393f888df4f2bc/LeanRDF/Canon/Digest.lean)
-- `formalized-papers-general`: [`LeanRDF/Canon/Label.lean`](https://github.com/Volland/rdf-lean/blob/4552b95a9fc41f2c3990eb2cdb393f888df4f2bc/LeanRDF/Canon/Label.lean)
-- `tensors-ml-gpu`: [`LeanRDF/Cert/Kernel.lean`](https://github.com/Volland/rdf-lean/blob/4552b95a9fc41f2c3990eb2cdb393f888df4f2bc/LeanRDF/Cert/Kernel.lean)
-- `tensors-ml-gpu`: [`Tests/Cert/Kernel.lean`](https://github.com/Volland/rdf-lean/blob/4552b95a9fc41f2c3990eb2cdb393f888df4f2bc/Tests/Cert/Kernel.lean)
-- `tensors-ml-gpu`: [`check/CheckTests/Kernel/ElOnEl.lean`](https://github.com/Volland/rdf-lean/blob/4552b95a9fc41f2c3990eb2cdb393f888df4f2bc/check/CheckTests/Kernel/ElOnEl.lean)
+- `algebra`: [`Tests/Module/Import.lean`](https://github.com/Volland/rdf-lean/blob/952b6e3f946de5c84477ba1e492caa1049aad9c4/Tests/Module/Import.lean)
+- `algebra`: [`owl/OwlTests/Module.lean`](https://github.com/Volland/rdf-lean/blob/952b6e3f946de5c84477ba1e492caa1049aad9c4/owl/OwlTests/Module.lean)
+- `algebra`: [`shacl/ShaclTests/Module.lean`](https://github.com/Volland/rdf-lean/blob/952b6e3f946de5c84477ba1e492caa1049aad9c4/shacl/ShaclTests/Module.lean)
+- `combinatorics`: [`LeanRDF/Core/Graph.lean`](https://github.com/Volland/rdf-lean/blob/952b6e3f946de5c84477ba1e492caa1049aad9c4/LeanRDF/Core/Graph.lean)
+- `combinatorics`: [`Tests/Core/Graph.lean`](https://github.com/Volland/rdf-lean/blob/952b6e3f946de5c84477ba1e492caa1049aad9c4/Tests/Core/Graph.lean)
+- `computer-science-verification`: [`LeanRDF/Canon/Hash.lean`](https://github.com/Volland/rdf-lean/blob/952b6e3f946de5c84477ba1e492caa1049aad9c4/LeanRDF/Canon/Hash.lean)
+- `computer-science-verification`: [`LeanRDF/Parse/NQuads/Parser.lean`](https://github.com/Volland/rdf-lean/blob/952b6e3f946de5c84477ba1e492caa1049aad9c4/LeanRDF/Parse/NQuads/Parser.lean)
+- `computer-science-verification`: [`LeanRDF/Parse/NTriples/Parser.lean`](https://github.com/Volland/rdf-lean/blob/952b6e3f946de5c84477ba1e492caa1049aad9c4/LeanRDF/Parse/NTriples/Parser.lean)
+- `formalized-papers-general`: [`LeanRDF.lean`](https://github.com/Volland/rdf-lean/blob/952b6e3f946de5c84477ba1e492caa1049aad9c4/LeanRDF.lean)
+- `formalized-papers-general`: [`LeanRDF/Canon/Digest.lean`](https://github.com/Volland/rdf-lean/blob/952b6e3f946de5c84477ba1e492caa1049aad9c4/LeanRDF/Canon/Digest.lean)
+- `formalized-papers-general`: [`LeanRDF/Canon/Label.lean`](https://github.com/Volland/rdf-lean/blob/952b6e3f946de5c84477ba1e492caa1049aad9c4/LeanRDF/Canon/Label.lean)
+- `tensors-ml-gpu`: [`LeanRDF/Cert/Kernel.lean`](https://github.com/Volland/rdf-lean/blob/952b6e3f946de5c84477ba1e492caa1049aad9c4/LeanRDF/Cert/Kernel.lean)
+- `tensors-ml-gpu`: [`Tests/Cert/Kernel.lean`](https://github.com/Volland/rdf-lean/blob/952b6e3f946de5c84477ba1e492caa1049aad9c4/Tests/Cert/Kernel.lean)
+- `tensors-ml-gpu`: [`check/CheckTests/Kernel/ElOnEl.lean`](https://github.com/Volland/rdf-lean/blob/952b6e3f946de5c84477ba1e492caa1049aad9c4/check/CheckTests/Kernel/ElOnEl.lean)

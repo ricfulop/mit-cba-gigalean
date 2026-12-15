@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3bd14197bb0734d200de0c45b3635ce3017f97be`
 - **Formal Proof Files:** `507` (out of `6,497` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz` (7.9 KB)
-- **Upstream Git Size:** `114.25 MB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-08T12:53:49Z`
+- **Upstream Git Size:** `115.42 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-15T16:16:17Z`
 - **Notes:** Lean 4 library and benchmark for gate-level block-encoding and oracle-construction certificates.
 
 ## Agent Commands

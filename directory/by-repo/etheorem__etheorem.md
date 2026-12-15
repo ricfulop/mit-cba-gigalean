@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `28c7e8695dcb7e52d1110370c26a6c4a546a2bba`
 - **Formal Proof Files:** `415` (out of `559` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/etheorem__etheorem.jsonl.gz` (5.2 KB)
-- **Upstream Git Size:** `9.35 MB` | **Stars:** `40` | **License:** `LGPL-3.0`
+- **Upstream Git Size:** `9.50 MB` | **Stars:** `40` | **License:** `LGPL-3.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T11:59:38Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

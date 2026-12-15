@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/lean-beam
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `af3ebb9e7a45ce788762ce1739c5bd0ec165c647`
-- **Formal Proof Files:** `320` (out of `529` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `55d39e2a4b73a8815122fca8bbd90650674d65b2`
+- **Formal Proof Files:** `320` (out of `531` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__lean-beam.jsonl.gz` (4.1 KB)
-- **Upstream Git Size:** `5.04 MB` | **Stars:** `71` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-15T11:08:55Z`
+- **Upstream Git Size:** `4.99 MB` | **Stars:** `71` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-15T12:33:18Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -40,16 +40,16 @@ python3 scripts/gigalean.py fetch leanprover/lean-beam --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Beam/JsonFields.lean`](https://github.com/leanprover/lean-beam/blob/af3ebb9e7a45ce788762ce1739c5bd0ec165c647/Beam/JsonFields.lean)
-- `algebra`: [`tests/save_olean_project/CheckModuleB.lean`](https://github.com/leanprover/lean-beam/blob/af3ebb9e7a45ce788762ce1739c5bd0ec165c647/tests/save_olean_project/CheckModuleB.lean)
-- `algebra`: [`tests/save_olean_project/CheckModuleBNative.lean`](https://github.com/leanprover/lean-beam/blob/af3ebb9e7a45ce788762ce1739c5bd0ec165c647/tests/save_olean_project/CheckModuleBNative.lean)
-- `computer-science-verification`: [`Beam/Broker/Protocol.lean`](https://github.com/leanprover/lean-beam/blob/af3ebb9e7a45ce788762ce1739c5bd0ec165c647/Beam/Broker/Protocol.lean)
-- `computer-science-verification`: [`Beam/CompilerRevision.lean`](https://github.com/leanprover/lean-beam/blob/af3ebb9e7a45ce788762ce1739c5bd0ec165c647/Beam/CompilerRevision.lean)
-- `computer-science-verification`: [`Beam/Daemon/Protocol.lean`](https://github.com/leanprover/lean-beam/blob/af3ebb9e7a45ce788762ce1739c5bd0ec165c647/Beam/Daemon/Protocol.lean)
-- `formalized-papers-general`: [`Beam.lean`](https://github.com/leanprover/lean-beam/blob/af3ebb9e7a45ce788762ce1739c5bd0ec165c647/Beam.lean)
-- `formalized-papers-general`: [`Beam/Broker/BackendProcess.lean`](https://github.com/leanprover/lean-beam/blob/af3ebb9e7a45ce788762ce1739c5bd0ec165c647/Beam/Broker/BackendProcess.lean)
-- `formalized-papers-general`: [`Beam/Broker/Client.lean`](https://github.com/leanprover/lean-beam/blob/af3ebb9e7a45ce788762ce1739c5bd0ec165c647/Beam/Broker/Client.lean)
-- `hardware-circuits-zk`: [`Beam/Installation/Lookup.lean`](https://github.com/leanprover/lean-beam/blob/af3ebb9e7a45ce788762ce1739c5bd0ec165c647/Beam/Installation/Lookup.lean)
-- `tactics-meta-infrastructure`: [`Beam/Lean/Operation.lean`](https://github.com/leanprover/lean-beam/blob/af3ebb9e7a45ce788762ce1739c5bd0ec165c647/Beam/Lean/Operation.lean)
-- `tactics-meta-infrastructure`: [`Beam/Lean/Workspace.lean`](https://github.com/leanprover/lean-beam/blob/af3ebb9e7a45ce788762ce1739c5bd0ec165c647/Beam/Lean/Workspace.lean)
-- `tactics-meta-infrastructure`: [`tests/lean/BeamPrivateSaveGate.lean`](https://github.com/leanprover/lean-beam/blob/af3ebb9e7a45ce788762ce1739c5bd0ec165c647/tests/lean/BeamPrivateSaveGate.lean)
+- `algebra`: [`Beam/JsonFields.lean`](https://github.com/leanprover/lean-beam/blob/55d39e2a4b73a8815122fca8bbd90650674d65b2/Beam/JsonFields.lean)
+- `algebra`: [`tests/save_olean_project/CheckModuleB.lean`](https://github.com/leanprover/lean-beam/blob/55d39e2a4b73a8815122fca8bbd90650674d65b2/tests/save_olean_project/CheckModuleB.lean)
+- `algebra`: [`tests/save_olean_project/CheckModuleBNative.lean`](https://github.com/leanprover/lean-beam/blob/55d39e2a4b73a8815122fca8bbd90650674d65b2/tests/save_olean_project/CheckModuleBNative.lean)
+- `computer-science-verification`: [`Beam/Broker/Protocol.lean`](https://github.com/leanprover/lean-beam/blob/55d39e2a4b73a8815122fca8bbd90650674d65b2/Beam/Broker/Protocol.lean)
+- `computer-science-verification`: [`Beam/CompilerRevision.lean`](https://github.com/leanprover/lean-beam/blob/55d39e2a4b73a8815122fca8bbd90650674d65b2/Beam/CompilerRevision.lean)
+- `computer-science-verification`: [`Beam/Daemon/Protocol.lean`](https://github.com/leanprover/lean-beam/blob/55d39e2a4b73a8815122fca8bbd90650674d65b2/Beam/Daemon/Protocol.lean)
+- `formalized-papers-general`: [`Beam.lean`](https://github.com/leanprover/lean-beam/blob/55d39e2a4b73a8815122fca8bbd90650674d65b2/Beam.lean)
+- `formalized-papers-general`: [`Beam/Broker/BackendProcess.lean`](https://github.com/leanprover/lean-beam/blob/55d39e2a4b73a8815122fca8bbd90650674d65b2/Beam/Broker/BackendProcess.lean)
+- `formalized-papers-general`: [`Beam/Broker/Client.lean`](https://github.com/leanprover/lean-beam/blob/55d39e2a4b73a8815122fca8bbd90650674d65b2/Beam/Broker/Client.lean)
+- `hardware-circuits-zk`: [`Beam/Installation/Lookup.lean`](https://github.com/leanprover/lean-beam/blob/55d39e2a4b73a8815122fca8bbd90650674d65b2/Beam/Installation/Lookup.lean)
+- `tactics-meta-infrastructure`: [`Beam/Lean/Operation.lean`](https://github.com/leanprover/lean-beam/blob/55d39e2a4b73a8815122fca8bbd90650674d65b2/Beam/Lean/Operation.lean)
+- `tactics-meta-infrastructure`: [`Beam/Lean/Workspace.lean`](https://github.com/leanprover/lean-beam/blob/55d39e2a4b73a8815122fca8bbd90650674d65b2/Beam/Lean/Workspace.lean)
+- `tactics-meta-infrastructure`: [`tests/lean/BeamPrivateSaveGate.lean`](https://github.com/leanprover/lean-beam/blob/55d39e2a4b73a8815122fca8bbd90650674d65b2/tests/lean/BeamPrivateSaveGate.lean)

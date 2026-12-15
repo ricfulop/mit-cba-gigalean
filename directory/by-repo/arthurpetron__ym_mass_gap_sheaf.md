@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/arthurpetron/ym_mass_gap_sheaf
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f67ad1e467834d5de5a8b938a6678901261008bb`
-- **Formal Proof Files:** `12,911` (out of `17,779` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `2df5b696946bc18f5152bbf605a4ffec792d1e08`
+- **Formal Proof Files:** `12,911` (out of `17,787` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/arthurpetron__ym_mass_gap_sheaf.jsonl.gz` (143.2 KB)
-- **Upstream Git Size:** `118.18 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T09:04:11Z`
+- **Upstream Git Size:** `119.27 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T17:09:41Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch arthurpetron/ym_mass_gap_sheaf --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/DP3M2Ledger.lean`](https://github.com/arthurpetron/ym_mass_gap_sheaf/blob/f67ad1e467834d5de5a8b938a6678901261008bb/lean/DP3M2Ledger.lean)
-- `tactics-meta-infrastructure`: [`lean/OSCSLedger.lean`](https://github.com/arthurpetron/ym_mass_gap_sheaf/blob/f67ad1e467834d5de5a8b938a6678901261008bb/lean/OSCSLedger.lean)
-- `tactics-meta-infrastructure`: [`lean/ScratchAxisUnionEval.lean`](https://github.com/arthurpetron/ym_mass_gap_sheaf/blob/f67ad1e467834d5de5a8b938a6678901261008bb/lean/ScratchAxisUnionEval.lean)
-- `theoretical-physics-quantum-gravity`: [`cat_structural_spike/CatStructural.lean`](https://github.com/arthurpetron/ym_mass_gap_sheaf/blob/f67ad1e467834d5de5a8b938a6678901261008bb/cat_structural_spike/CatStructural.lean)
-- `theoretical-physics-quantum-gravity`: [`cat_structural_spike/CatStructural/DomOver.lean`](https://github.com/arthurpetron/ym_mass_gap_sheaf/blob/f67ad1e467834d5de5a8b938a6678901261008bb/cat_structural_spike/CatStructural/DomOver.lean)
-- `theoretical-physics-quantum-gravity`: [`cat_structural_spike/CatStructural/DominatedGrowth.lean`](https://github.com/arthurpetron/ym_mass_gap_sheaf/blob/f67ad1e467834d5de5a8b938a6678901261008bb/cat_structural_spike/CatStructural/DominatedGrowth.lean)
+- `tactics-meta-infrastructure`: [`lean/DP3M2Ledger.lean`](https://github.com/arthurpetron/ym_mass_gap_sheaf/blob/2df5b696946bc18f5152bbf605a4ffec792d1e08/lean/DP3M2Ledger.lean)
+- `tactics-meta-infrastructure`: [`lean/OSCSLedger.lean`](https://github.com/arthurpetron/ym_mass_gap_sheaf/blob/2df5b696946bc18f5152bbf605a4ffec792d1e08/lean/OSCSLedger.lean)
+- `tactics-meta-infrastructure`: [`lean/ScratchAxisUnionEval.lean`](https://github.com/arthurpetron/ym_mass_gap_sheaf/blob/2df5b696946bc18f5152bbf605a4ffec792d1e08/lean/ScratchAxisUnionEval.lean)
+- `theoretical-physics-quantum-gravity`: [`cat_structural_spike/CatStructural.lean`](https://github.com/arthurpetron/ym_mass_gap_sheaf/blob/2df5b696946bc18f5152bbf605a4ffec792d1e08/cat_structural_spike/CatStructural.lean)
+- `theoretical-physics-quantum-gravity`: [`cat_structural_spike/CatStructural/DomOver.lean`](https://github.com/arthurpetron/ym_mass_gap_sheaf/blob/2df5b696946bc18f5152bbf605a4ffec792d1e08/cat_structural_spike/CatStructural/DomOver.lean)
+- `theoretical-physics-quantum-gravity`: [`cat_structural_spike/CatStructural/DominatedGrowth.lean`](https://github.com/arthurpetron/ym_mass_gap_sheaf/blob/2df5b696946bc18f5152bbf605a4ffec792d1e08/cat_structural_spike/CatStructural/DominatedGrowth.lean)

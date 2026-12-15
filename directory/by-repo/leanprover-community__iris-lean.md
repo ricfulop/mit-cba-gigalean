@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `675fa39db8f9f829b452742e2ca04518d3abc8df`
 - **Formal Proof Files:** `350` (out of `393` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__iris-lean.jsonl.gz` (4.0 KB)
-- **Upstream Git Size:** `6.49 MB` | **Stars:** `273` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T18:34:54Z`
+- **Upstream Git Size:** `6.51 MB` | **Stars:** `273` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T16:25:34Z`
 - **Notes:** Lean 4 port of Iris higher-order concurrent separation logic.
 
 ## Agent Commands

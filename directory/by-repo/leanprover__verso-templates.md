@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/verso-templates
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `64ae35bc7bb8092f6d07905946012bbe163fd441`
+- **Pinned Commit (`main`):** `4227fbd0e07cf0bb1d57fa47f49ad65031c6d6a7`
 - **Formal Proof Files:** `35` (out of `93` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__verso-templates.jsonl.gz` (710 B)
-- **Upstream Git Size:** `239.0 KB` | **Stars:** `48` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T07:06:44Z`
+- **Upstream Git Size:** `244.0 KB` | **Stars:** `48` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T14:30:37Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -36,8 +36,8 @@ python3 scripts/gigalean.py fetch leanprover/verso-templates --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `category-theory`: [`blog-features/blog/Blog/Categories.lean`](https://github.com/leanprover/verso-templates/blob/64ae35bc7bb8092f6d07905946012bbe163fd441/blog-features/blog/Blog/Categories.lean)
-- `formalized-papers-general`: [`basic-blog/Blog.lean`](https://github.com/leanprover/verso-templates/blob/64ae35bc7bb8092f6d07905946012bbe163fd441/basic-blog/Blog.lean)
-- `formalized-papers-general`: [`basic-blog/Blog/About.lean`](https://github.com/leanprover/verso-templates/blob/64ae35bc7bb8092f6d07905946012bbe163fd441/basic-blog/Blog/About.lean)
-- `formalized-papers-general`: [`basic-blog/Blog/FrontPage.lean`](https://github.com/leanprover/verso-templates/blob/64ae35bc7bb8092f6d07905946012bbe163fd441/basic-blog/Blog/FrontPage.lean)
-- `tactics-meta-infrastructure`: [`textbook/TextbookTemplate/Meta/Lean.lean`](https://github.com/leanprover/verso-templates/blob/64ae35bc7bb8092f6d07905946012bbe163fd441/textbook/TextbookTemplate/Meta/Lean.lean)
+- `category-theory`: [`blog-features/blog/Blog/Categories.lean`](https://github.com/leanprover/verso-templates/blob/4227fbd0e07cf0bb1d57fa47f49ad65031c6d6a7/blog-features/blog/Blog/Categories.lean)
+- `formalized-papers-general`: [`basic-blog/Blog.lean`](https://github.com/leanprover/verso-templates/blob/4227fbd0e07cf0bb1d57fa47f49ad65031c6d6a7/basic-blog/Blog.lean)
+- `formalized-papers-general`: [`basic-blog/Blog/About.lean`](https://github.com/leanprover/verso-templates/blob/4227fbd0e07cf0bb1d57fa47f49ad65031c6d6a7/basic-blog/Blog/About.lean)
+- `formalized-papers-general`: [`basic-blog/Blog/FrontPage.lean`](https://github.com/leanprover/verso-templates/blob/4227fbd0e07cf0bb1d57fa47f49ad65031c6d6a7/basic-blog/Blog/FrontPage.lean)
+- `tactics-meta-infrastructure`: [`textbook/TextbookTemplate/Meta/Lean.lean`](https://github.com/leanprover/verso-templates/blob/4227fbd0e07cf0bb1d57fa47f49ad65031c6d6a7/textbook/TextbookTemplate/Meta/Lean.lean)

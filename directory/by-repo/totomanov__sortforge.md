@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sortforge/sortforge
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5`
+- **Pinned Commit (`main`):** `9399aec276c44d87ee8361e077ae47ec67d6c49b`
 - **Formal Proof Files:** `244` (out of `1,197` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/totomanov__sortforge.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `13.01 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T08:06:35Z`
+- **Upstream Git Size:** `13.17 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T13:04:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (9 entries) — Stride-Preserving Flip-Last-Layer map_b Networks and Decimated Even-4k Boolean Medians.
 
 ## Agent Commands
@@ -37,17 +37,17 @@ python3 scripts/gigalean.py fetch totomanov/sortforge --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/NetAlgebra.lean`](https://github.com/totomanov/sortforge/blob/c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5/proofs/NetAlgebra.lean)
-- `algebra`: [`proofs/TerminalCapsAlgebra.lean`](https://github.com/totomanov/sortforge/blob/c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5/proofs/TerminalCapsAlgebra.lean)
-- `analysis`: [`proofs/AsymptoticBound.lean`](https://github.com/totomanov/sortforge/blob/c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5/proofs/AsymptoticBound.lean)
-- `analysis`: [`proofs/SplitPriceSpectral.lean`](https://github.com/totomanov/sortforge/blob/c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5/proofs/SplitPriceSpectral.lean)
-- `computer-science-verification`: [`proofs/AlgebraicHalvers.lean`](https://github.com/totomanov/sortforge/blob/c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5/proofs/AlgebraicHalvers.lean)
-- `computer-science-verification`: [`proofs/AntipodalModK.lean`](https://github.com/totomanov/sortforge/blob/c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5/proofs/AntipodalModK.lean)
-- `computer-science-verification`: [`proofs/B2Pair.lean`](https://github.com/totomanov/sortforge/blob/c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5/proofs/B2Pair.lean)
-- `number-theory`: [`proofs/SubQuadraticSort.lean`](https://github.com/totomanov/sortforge/blob/c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5/proofs/SubQuadraticSort.lean)
-- `number-theory`: [`proofs/SubQuadraticSortBase.lean`](https://github.com/totomanov/sortforge/blob/c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5/proofs/SubQuadraticSortBase.lean)
-- `number-theory`: [`proofs/SubQuadraticSortCHWrap.lean`](https://github.com/totomanov/sortforge/blob/c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5/proofs/SubQuadraticSortCHWrap.lean)
-- `optimization-numerical`: [`proofs/SplineCertData.lean`](https://github.com/totomanov/sortforge/blob/c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5/proofs/SplineCertData.lean)
-- `optimization-numerical`: [`proofs/SplinePotential.lean`](https://github.com/totomanov/sortforge/blob/c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5/proofs/SplinePotential.lean)
-- `optimization-numerical`: [`proofs/SplitPriceSplineAA.lean`](https://github.com/totomanov/sortforge/blob/c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5/proofs/SplitPriceSplineAA.lean)
-- `probability-statistics`: [`proofs/EntropyVariancePotential.lean`](https://github.com/totomanov/sortforge/blob/c020e88e2dbfa5c81c7bd54b25b59cc5c21711f5/proofs/EntropyVariancePotential.lean)
+- `algebra`: [`proofs/NetAlgebra.lean`](https://github.com/totomanov/sortforge/blob/9399aec276c44d87ee8361e077ae47ec67d6c49b/proofs/NetAlgebra.lean)
+- `algebra`: [`proofs/TerminalCapsAlgebra.lean`](https://github.com/totomanov/sortforge/blob/9399aec276c44d87ee8361e077ae47ec67d6c49b/proofs/TerminalCapsAlgebra.lean)
+- `analysis`: [`proofs/AsymptoticBound.lean`](https://github.com/totomanov/sortforge/blob/9399aec276c44d87ee8361e077ae47ec67d6c49b/proofs/AsymptoticBound.lean)
+- `analysis`: [`proofs/SplitPriceSpectral.lean`](https://github.com/totomanov/sortforge/blob/9399aec276c44d87ee8361e077ae47ec67d6c49b/proofs/SplitPriceSpectral.lean)
+- `computer-science-verification`: [`proofs/AlgebraicHalvers.lean`](https://github.com/totomanov/sortforge/blob/9399aec276c44d87ee8361e077ae47ec67d6c49b/proofs/AlgebraicHalvers.lean)
+- `computer-science-verification`: [`proofs/AntipodalModK.lean`](https://github.com/totomanov/sortforge/blob/9399aec276c44d87ee8361e077ae47ec67d6c49b/proofs/AntipodalModK.lean)
+- `computer-science-verification`: [`proofs/B2Pair.lean`](https://github.com/totomanov/sortforge/blob/9399aec276c44d87ee8361e077ae47ec67d6c49b/proofs/B2Pair.lean)
+- `number-theory`: [`proofs/SubQuadraticSort.lean`](https://github.com/totomanov/sortforge/blob/9399aec276c44d87ee8361e077ae47ec67d6c49b/proofs/SubQuadraticSort.lean)
+- `number-theory`: [`proofs/SubQuadraticSortBase.lean`](https://github.com/totomanov/sortforge/blob/9399aec276c44d87ee8361e077ae47ec67d6c49b/proofs/SubQuadraticSortBase.lean)
+- `number-theory`: [`proofs/SubQuadraticSortCHWrap.lean`](https://github.com/totomanov/sortforge/blob/9399aec276c44d87ee8361e077ae47ec67d6c49b/proofs/SubQuadraticSortCHWrap.lean)
+- `optimization-numerical`: [`proofs/SplineCertData.lean`](https://github.com/totomanov/sortforge/blob/9399aec276c44d87ee8361e077ae47ec67d6c49b/proofs/SplineCertData.lean)
+- `optimization-numerical`: [`proofs/SplinePotential.lean`](https://github.com/totomanov/sortforge/blob/9399aec276c44d87ee8361e077ae47ec67d6c49b/proofs/SplinePotential.lean)
+- `optimization-numerical`: [`proofs/SplitPriceSplineAA.lean`](https://github.com/totomanov/sortforge/blob/9399aec276c44d87ee8361e077ae47ec67d6c49b/proofs/SplitPriceSplineAA.lean)
+- `probability-statistics`: [`proofs/EntropyVariancePotential.lean`](https://github.com/totomanov/sortforge/blob/9399aec276c44d87ee8361e077ae47ec67d6c49b/proofs/EntropyVariancePotential.lean)

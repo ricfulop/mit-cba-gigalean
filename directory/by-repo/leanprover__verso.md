@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/verso
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5`
+- **Pinned Commit (`main`):** `df1f1b371ac1dddb9f817ac91e54f4745ab6e0df`
 - **Formal Proof Files:** `494` (out of `872` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__verso.jsonl.gz` (6.7 KB)
-- **Upstream Git Size:** `19.46 MB` | **Stars:** `432` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-14T14:59:33Z`
+- **Upstream Git Size:** `19.71 MB` | **Stars:** `432` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-15T13:08:26Z`
 - **Notes:** Official Lean 4 documentation, manual, and formal proof blueprint authoring toolchain.
 
 ## Agent Commands
@@ -52,18 +52,18 @@ python3 scripts/gigalean.py fetch leanprover/verso --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`doc/UsersGuide/Releases/Entries/DocstringLabeledGroups.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/doc/UsersGuide/Releases/Entries/DocstringLabeledGroups.lean)
-- `algebra`: [`src/verso-blog/VersoBlog/LiterateModuleDocs.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/src/verso-blog/VersoBlog/LiterateModuleDocs.lean)
-- `algebra`: [`src/verso-literate/VersoLiterate/Module.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/src/verso-literate/VersoLiterate/Module.lean)
-- `category-theory`: [`src/verso/Verso/Doc/Elab/Monad.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/src/verso/Verso/Doc/Elab/Monad.lean)
-- `category-theory`: [`test-projects/website/DemoSite/Categories.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/test-projects/website/DemoSite/Categories.lean)
-- `computer-science-verification`: [`doc/UsersGuide/Releases/Entries/ContentSecurityPolicy.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/doc/UsersGuide/Releases/Entries/ContentSecurityPolicy.lean)
-- `computer-science-verification`: [`doc/UsersGuide/Releases/Entries/UpstreamParser.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/doc/UsersGuide/Releases/Entries/UpstreamParser.lean)
-- `computer-science-verification`: [`src/tests/VersoTests/ContentSecurityPolicy.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/src/tests/VersoTests/ContentSecurityPolicy.lean)
-- `formalized-papers-general`: [`test-projects/website-examples/Examples/Basic.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/test-projects/website-examples/Examples/Basic.lean)
-- `geometry-topology`: [`doc/UsersGuide/Releases/Entries/MissingDocstringMetric.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/doc/UsersGuide/Releases/Entries/MissingDocstringMetric.lean)
-- `geometry-topology`: [`src/tests/VersoTests/DocstringMissingMetric.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/src/tests/VersoTests/DocstringMissingMetric.lean)
-- `probability-statistics`: [`src/tests/VersoTests/ParserRegression.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/src/tests/VersoTests/ParserRegression.lean)
-- `tactics-meta-infrastructure`: [`UsersGuideMain.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/UsersGuideMain.lean)
-- `tactics-meta-infrastructure`: [`doc/UsersGuide.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/doc/UsersGuide.lean)
-- `tactics-meta-infrastructure`: [`doc/UsersGuide/Basic.lean`](https://github.com/leanprover/verso/blob/cc2f6bdb5048af57b7469aaf47ea14a8f1ae2fe5/doc/UsersGuide/Basic.lean)
+- `algebra`: [`doc/UsersGuide/Releases/Entries/DocstringLabeledGroups.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/doc/UsersGuide/Releases/Entries/DocstringLabeledGroups.lean)
+- `algebra`: [`src/verso-blog/VersoBlog/LiterateModuleDocs.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/src/verso-blog/VersoBlog/LiterateModuleDocs.lean)
+- `algebra`: [`src/verso-literate/VersoLiterate/Module.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/src/verso-literate/VersoLiterate/Module.lean)
+- `category-theory`: [`src/verso/Verso/Doc/Elab/Monad.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/src/verso/Verso/Doc/Elab/Monad.lean)
+- `category-theory`: [`test-projects/website/DemoSite/Categories.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/test-projects/website/DemoSite/Categories.lean)
+- `computer-science-verification`: [`doc/UsersGuide/Releases/Entries/ContentSecurityPolicy.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/doc/UsersGuide/Releases/Entries/ContentSecurityPolicy.lean)
+- `computer-science-verification`: [`doc/UsersGuide/Releases/Entries/UpstreamParser.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/doc/UsersGuide/Releases/Entries/UpstreamParser.lean)
+- `computer-science-verification`: [`src/tests/VersoTests/ContentSecurityPolicy.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/src/tests/VersoTests/ContentSecurityPolicy.lean)
+- `formalized-papers-general`: [`test-projects/website-examples/Examples/Basic.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/test-projects/website-examples/Examples/Basic.lean)
+- `geometry-topology`: [`doc/UsersGuide/Releases/Entries/MissingDocstringMetric.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/doc/UsersGuide/Releases/Entries/MissingDocstringMetric.lean)
+- `geometry-topology`: [`src/tests/VersoTests/DocstringMissingMetric.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/src/tests/VersoTests/DocstringMissingMetric.lean)
+- `probability-statistics`: [`src/tests/VersoTests/ParserRegression.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/src/tests/VersoTests/ParserRegression.lean)
+- `tactics-meta-infrastructure`: [`UsersGuideMain.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/UsersGuideMain.lean)
+- `tactics-meta-infrastructure`: [`doc/UsersGuide.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/doc/UsersGuide.lean)
+- `tactics-meta-infrastructure`: [`doc/UsersGuide/Basic.lean`](https://github.com/leanprover/verso/blob/df1f1b371ac1dddb9f817ac91e54f4745ab6e0df/doc/UsersGuide/Basic.lean)

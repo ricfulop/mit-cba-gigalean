@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/verso-slides
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `538005139dab642df15956b9352e6b83d56fee15`
+- **Pinned Commit (`main`):** `803b9b2999de78811c6d8ee39ea749b4029f75f1`
 - **Formal Proof Files:** `47` (out of `283` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__verso-slides.jsonl.gz` (787 B)
-- **Upstream Git Size:** `2.46 MB` | **Stars:** `22` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-11T19:34:35Z`
+- **Upstream Git Size:** `2.47 MB` | **Stars:** `22` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-15T13:57:25Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -34,8 +34,8 @@ python3 scripts/gigalean.py fetch leanprover/verso-slides --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`VersoSlides/LibModule.lean`](https://github.com/leanprover/verso-slides/blob/538005139dab642df15956b9352e6b83d56fee15/VersoSlides/LibModule.lean)
-- `algebra`: [`VersoSlides/ModuleExample.lean`](https://github.com/leanprover/verso-slides/blob/538005139dab642df15956b9352e6b83d56fee15/VersoSlides/ModuleExample.lean)
-- `formalized-papers-general`: [`Demo.lean`](https://github.com/leanprover/verso-slides/blob/538005139dab642df15956b9352e6b83d56fee15/Demo.lean)
-- `formalized-papers-general`: [`ExtractLakefile.lean`](https://github.com/leanprover/verso-slides/blob/538005139dab642df15956b9352e6b83d56fee15/ExtractLakefile.lean)
-- `formalized-papers-general`: [`Main.lean`](https://github.com/leanprover/verso-slides/blob/538005139dab642df15956b9352e6b83d56fee15/Main.lean)
+- `algebra`: [`VersoSlides/LibModule.lean`](https://github.com/leanprover/verso-slides/blob/803b9b2999de78811c6d8ee39ea749b4029f75f1/VersoSlides/LibModule.lean)
+- `algebra`: [`VersoSlides/ModuleExample.lean`](https://github.com/leanprover/verso-slides/blob/803b9b2999de78811c6d8ee39ea749b4029f75f1/VersoSlides/ModuleExample.lean)
+- `formalized-papers-general`: [`Demo.lean`](https://github.com/leanprover/verso-slides/blob/803b9b2999de78811c6d8ee39ea749b4029f75f1/Demo.lean)
+- `formalized-papers-general`: [`ExtractLakefile.lean`](https://github.com/leanprover/verso-slides/blob/803b9b2999de78811c6d8ee39ea749b4029f75f1/ExtractLakefile.lean)
+- `formalized-papers-general`: [`Main.lean`](https://github.com/leanprover/verso-slides/blob/803b9b2999de78811c6d8ee39ea749b4029f75f1/Main.lean)

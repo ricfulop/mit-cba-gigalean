@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `556d5b31c6031047f48bc0dcd9e2a975a84b29a8`
 - **Formal Proof Files:** `22` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jackyreaps__X-files.jsonl.gz` (546 B)
-- **Upstream Git Size:** `530.0 KB` | **Stars:** `11` | **License:** `Unknown`
+- **Upstream Git Size:** `530.0 KB` | **Stars:** `12` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-13T19:06:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
