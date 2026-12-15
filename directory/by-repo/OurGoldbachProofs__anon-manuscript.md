@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2659b5099ce3c6258b5b88ed482863fc71409740`
 - **Formal Proof Files:** `1,484` (out of `1,660` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__anon-manuscript.jsonl.gz` (24.7 KB)
-- **Upstream Git Size:** `27.17 MB` | **Stars:** `10` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `27.17 MB` | **Stars:** `13` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T12:35:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
