@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-15T12:28:41Z",
+  "checked_at_utc": "2026-12-15T18:24:15Z",
   "lookback_days": 14,
-  "candidate_count": 29,
+  "candidate_count": 31,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -105,11 +105,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 6,
       "default_branch": "master",
-      "pushed_at": "2026-12-15T11:44:19Z",
+      "pushed_at": "2026-12-15T18:03:04Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "765f4eddb9218c7bb95ed61215bdd410d05fa3c9"
+      "head_sha": "13b819346fc28cdfc23615a5d67bbe9280cc0529"
     },
     {
       "full_name": "0thernes/quantum-phasespace-rigidity",
@@ -167,17 +167,6 @@
       "head_sha": "ac82a70bc0df5d2fcebc24425586b32a580397c0"
     },
     {
-      "full_name": "tytolabs/umst-formal",
-      "html_url": "https://github.com/tytolabs/umst-formal",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-11T15:41:52Z",
-      "description": "Formal verification and categorical semantics for the Unified Material-State Tensor (UMST) — Agda, Coq, Lean 4, Haskell QuickCheck",
-      "suggested_domain": "category-theory",
-      "discovery_source": "github_search",
-      "head_sha": "4c0bcf2dd0d360f6eb899a58ff5e6579c27bc0bf"
-    },
-    {
       "full_name": "troyjlee/quantum-query-complexity",
       "html_url": "https://github.com/troyjlee/quantum-query-complexity",
       "stars": 3,
@@ -193,33 +182,44 @@
       "html_url": "https://github.com/Th0rgal/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-15T10:34:30Z",
+      "pushed_at": "2026-12-15T15:30:24Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "32bb9042c617b96fc0048934a3b5bc1409308c2a"
+      "head_sha": "6cc9e8e991d241703a347dd1e3368a8d17902fe9"
     },
     {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-15T11:36:35Z",
+      "pushed_at": "2026-12-15T15:47:52Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "86b33e6508417a23c904fcc1b51ab4b8ae345c1b"
+      "head_sha": "bb9c257b1668fe92d3e66bf7cc76af3ca8cab4bb"
+    },
+    {
+      "full_name": "tytolabs/umst-formal",
+      "html_url": "https://github.com/tytolabs/umst-formal",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-15T16:15:56Z",
+      "description": "Formal verification and categorical semantics for the Unified Material-State Tensor (UMST) — Agda, Coq, Lean 4, Haskell QuickCheck",
+      "suggested_domain": "category-theory",
+      "discovery_source": "github_search",
+      "head_sha": "1c93620837d172b717da4b8134278a43ab6a8283"
     },
     {
       "full_name": "jeffgurd888/thet-logos",
       "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-15T12:08:15Z",
+      "pushed_at": "2026-12-15T18:18:15Z",
       "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "7b90e47ee3af8d5ccbe10dc3761ed89f593b7bae"
+      "head_sha": "120b5ce3b48c7a5862ba9b1e17d6512b48774eff"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -258,17 +258,6 @@
       "head_sha": "1e07bee2e765b237301ef8e69491dc4f3957f010"
     },
     {
-      "full_name": "inSeas0n/lattice-quantizer-records",
-      "html_url": "https://github.com/inSeas0n/lattice-quantizer-records",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-14T16:29:19Z",
-      "description": "High-dimensional lattice (n=17..23) & periodic (n=7,9..20) quantizers: Steiner parametric Lambda_17*..19*, rigid Lambda_20*..23*, zero-MC Lean 4 + Arb Multi-Shell Deeb proofs, and zero-MC G(NR_16)<G(BW_16) & pure-Lean G(D_7^+)<G(E_7^*)",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "3d7ecc72d016aa4b23d335e60fbc60bd20f55081"
-    },
-    {
       "full_name": "mischa-thisness/physproof-system",
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
@@ -284,11 +273,22 @@
       "html_url": "https://github.com/Th0rgal/lean-infer",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-15T09:27:53Z",
+      "pushed_at": "2026-12-15T14:14:09Z",
       "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "9cfed5f6e037223c6715c5b04026414456db37ae"
+      "head_sha": "781fd949ce0c70dddba87754bba44f225a9591f6"
+    },
+    {
+      "full_name": "inSeas0n/lattice-quantizer-records",
+      "html_url": "https://github.com/inSeas0n/lattice-quantizer-records",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-15T17:58:48Z",
+      "description": "High-dimensional lattice (n=17..23) & periodic (n=7,9..20) quantizers: Steiner parametric Lambda_17*..19*, rigid Lambda_20*..23*, zero-MC Lean 4 + Arb Multi-Shell Deeb proofs, and zero-MC G(NR_16)<G(BW_16) & pure-Lean G(D_7^+)<G(E_7^*)",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "da8f241ded37172f55dd4f01614f6338f50b47f8"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -389,6 +389,56 @@
         "estimated_jaccard": 0.984375
       },
       "head_sha": "9b5bec868169a654a1ffe16fe3d689097106b608"
+    },
+    {
+      "full_name": "markprizmic1-source/erdos393-lean",
+      "html_url": "https://github.com/markprizmic1-source/erdos393-lean",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-12T21:54:48Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "markprizmic1-source/erdos393-lean",
+        "head_sha": "e78c82a592812d0846bcea18b4701cffccd52a4c",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-12T21:54:48Z",
+        "formal_files": 588,
+        "distinct_files": 588,
+        "source_files": 588,
+        "overlaps": "markprizmic1-source/erdos373-lean",
+        "reference_sha": "95789428061ba23a3fcda5509c0dbede0acbbc17",
+        "estimated_jaccard": 0.984375
+      },
+      "head_sha": "e78c82a592812d0846bcea18b4701cffccd52a4c"
+    },
+    {
+      "full_name": "max-otc/crx-erdos-373",
+      "html_url": "https://github.com/max-otc/crx-erdos-373",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-13T09:06:45Z",
+      "description": "",
+      "suggested_domain": "combinatorics",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "max-otc/crx-erdos-373",
+        "head_sha": "4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-13T09:06:45Z",
+        "formal_files": 508,
+        "distinct_files": 508,
+        "source_files": 508,
+        "overlaps": "max-otc/crx-erdos-782",
+        "reference_sha": "698d18e379cad44b27665bb0515d64f1d411c50e",
+        "estimated_jaccard": 0.875
+      },
+      "head_sha": "4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557"
     },
     {
       "full_name": "rbastiaanssen-tech/mathlib4-deduction-topology",
