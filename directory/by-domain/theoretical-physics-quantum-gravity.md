@@ -2,8 +2,8 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `106,175`
-- **Contributing Repositories:** `314`
+- **Total Formal Files:** `106,536`
+- **Contributing Repositories:** `320`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
@@ -12,44 +12,44 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 30,704 | 72,328 | `7526b3ce` |
 | [`MettaMazza/SFT-v4-LEAN-VERIFIED`](../by-repo/MettaMazza__SFT-v4-LEAN-VERIFIED.md) | 7,918 | 25,794 | `65cdc31a` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | 7,618 | 9,477 | `3456e5e7` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,153 | 36,999 | `66514721` |
-| [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 5,026 | 6,635 | `409b01f0` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,184 | 37,097 | `ffbcb35c` |
+| [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 5,026 | 6,635 | `cf971ab5` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 4,641 | 72,661 | `29a3784a` |
-| [`yimeng2026/TOE-SYLVA`](../by-repo/yimeng2026__TOE-SYLVA.md) | 4,052 | 22,453 | `326a4737` |
+| [`yimeng2026/TOE-SYLVA`](../by-repo/yimeng2026__TOE-SYLVA.md) | 4,052 | 22,453 | `d85d1d68` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 3,397 | 288,404 | `c037b16b` |
 | [`nickgou-nuke/info-geometry-lean`](../by-repo/nickgou-nuke__info-geometry-lean.md) | 3,244 | 58,522 | `73513a3e` |
 | [`leobon12/lean-formalizations`](../by-repo/leobon12__lean-formalizations.md) | 3,011 | 25,876 | `7a6e17af` |
-| [`LightLikeProject/lightlike`](../by-repo/LightLikeProject__lightlike.md) | 2,490 | 3,772 | `9e1b4ec2` |
+| [`LightLikeProject/lightlike`](../by-repo/LightLikeProject__lightlike.md) | 2,494 | 3,788 | `5c98710a` |
 | [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 2,252 | 4,027 | `b3a9582e` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,792 | 56,333 | `f1d9016b` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,792 | 56,333 | `db9d1ccd` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,611 | 175,187 | `7cbf7a0c` |
-| [`FloatingPragma/observer-patch-holography`](../by-repo/FloatingPragma__observer-patch-holography.md) | 1,301 | 2,232 | `2ba84c7e` |
-| [`litlfred/qou`](../by-repo/litlfred__qou.md) | 1,227 | 10,903 | `02547b14` |
+| [`FloatingPragma/observer-patch-holography`](../by-repo/FloatingPragma__observer-patch-holography.md) | 1,327 | 2,263 | `65b08faf` |
+| [`litlfred/qou`](../by-repo/litlfred__qou.md) | 1,227 | 10,906 | `868dba75` |
+| [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 1,179 | 95,627 | `5e559ad2` |
 | [`bruc314/SFC-Lean`](../by-repo/bruc314__SFC-Lean.md) | 1,172 | 1,543 | `72fe5305` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,051 | 92,497 | `ca47d875` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,078 | 97,166 | `0ccfef3e` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 962 | 1,839 | `f7a12c13` |
-| [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 955 | 74,776 | `8f14dfb0` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Theorem` | 16,225 |
 | `Def` | 12,085 |
-| `model` | 9,104 |
+| `model` | 9,130 |
 | `YM` | 7,602 |
-| `formal` | 6,723 |
-| `D5` | 5,414 |
+| `formal` | 6,725 |
+| `D5` | 5,438 |
 | `sylva_formalization` | 4,046 |
 | `CausalSmith` | 3,793 |
 | `QuantumZipper` | 2,784 |
 | `InfoGeometry` | 2,658 |
-| `Lightlike` | 2,410 |
-| `Reg` | 1,739 |
+| `Lightlike` | 2,414 |
+| `Reg` | 1,746 |
 | `_ports` | 1,625 |
-| `Root` | 1,281 |
+| `Root` | 1,289 |
 | `.agent` | 1,096 |
 | `Causalean` | 1,084 |
-| `LeanPool` | 1,051 |
+| `LeanPool` | 1,078 |
 | `Development` | 999 |
 | `folio` | 994 |
 | `Instance` | 899 |

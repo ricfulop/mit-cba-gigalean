@@ -2,8 +2,8 @@
 
 Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.
 
-- **Total Formal Files:** `163,237`
-- **Contributing Repositories:** `60`
+- **Total Formal Files:** `163,270`
+- **Contributing Repositories:** `61`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain open-conjectures`
 
 ## Contributing Repositories
@@ -12,8 +12,8 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 | [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 112,136 | 154,346 | `0b35c7b2` |
 | [`elinalise-dragonroad/open-math-agents`](../by-repo/elinalise-dragonroad__open-math-agents.md) | 37,904 | 53,247 | `f94bf83a` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 8,908 | 13,593 | `ad1c784a` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 877 | 2,502 | `91804c04` |
-| [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 413 | 4,915 | `0f77022c` |
+| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 903 | 2,529 | `d861241e` |
+| [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 413 | 4,915 | `7ab4f7d8` |
 | [`VictorLiwentao/fc-palomar-proofs`](../by-repo/VictorLiwentao__fc-palomar-proofs.md) | 345 | 550 | `abdf6f9f` |
 | [`ChironTheCentaur/rh-lab-rh-criteria`](../by-repo/ChironTheCentaur__rh-lab-rh-criteria.md) | 286 | 355 | `37fb82b9` |
 | [`MrMineev/erdos725`](../by-repo/MrMineev__erdos725.md) | 276 | 300 | `0f1d00c1` |
@@ -40,13 +40,13 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 | `Zeta23` | 698 |
 | `integrations` | 412 |
 | `LeanClassics` | 412 |
-| `OEIS` | 404 |
+| `OEIS` | 406 |
 | `FCPalomar` | 345 |
 | `FormalConjecturesProofs` | 228 |
 | `LatinAsymptotics` | 194 |
 | `arXiv:0805.3777` | 188 |
 | `Wikipedia` | 178 |
-| `Root` | 144 |
+| `Root` | 147 |
 | `Robin1984` | 111 |
 | `research_corpus` | 101 |
 | `Proofs` | 101 |

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/PierreSenellart/descriptive-complexity
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `f1e389762cf26c27e831e99b750521545fbe05dc`
+- **Pinned Commit (`master`):** `7241dddb3ac469105d1061f3c118939b496423e1`
 - **Formal Proof Files:** `3,202` (out of `3,525` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PierreSenellart__descriptive-complexity.jsonl.gz` (37.1 KB)
 - **Upstream Git Size:** `23.17 MB` | **Stars:** `19` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T15:25:04Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T08:42:19Z`
 - **Notes:** Descriptive complexity in Lean 4: machine-model-free NP-completeness via first-order reductions, and the polynomial hierarchy via second-order alternation
 
 ## Agent Commands
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch PierreSenellart/descriptive-complexity --dest 
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`DescriptiveComplexity/LogTime/Fields.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/LogTime/Fields.lean)
-- `algebra`: [`DescriptiveComplexity/PSpaceBoolean.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/PSpaceBoolean.lean)
-- `algebra`: [`DescriptiveComplexity/Problems/Csp/BooleanClone.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/Problems/Csp/BooleanClone.lean)
-- `algebraic-geometry`: [`DescriptiveComplexity/Randomized/PIT/Moduli.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/Randomized/PIT/Moduli.lean)
-- `combinatorics`: [`DescriptiveComplexity/Counting/Solve/Graph.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/Counting/Solve/Graph.lean)
-- `combinatorics`: [`DescriptiveComplexity/Exponential/GameGraph.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/Exponential/GameGraph.lean)
-- `combinatorics`: [`DescriptiveComplexity/Isolation/Graph.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/Isolation/Graph.lean)
-- `computer-science-verification`: [`DescriptiveComplexity.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity.lean)
-- `computer-science-verification`: [`DescriptiveComplexity/AbiteboulVianu.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/AbiteboulVianu.lean)
-- `computer-science-verification`: [`DescriptiveComplexity/AbiteboulVianuOrdered.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/AbiteboulVianuOrdered.lean)
-- `formalized-papers-general`: [`DescriptiveComplexity/Examples/ConjunctiveQueries.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/Examples/ConjunctiveQueries.lean)
-- `formalized-papers-general`: [`DescriptiveComplexity/Examples/GraphCrawling.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/Examples/GraphCrawling.lean)
-- `formalized-papers-general`: [`DescriptiveComplexity/Examples/ProbabilisticQueries.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/Examples/ProbabilisticQueries.lean)
-- `geometry-topology`: [`DescriptiveComplexity/Problems/Csp/Affine.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/Problems/Csp/Affine.lean)
-- `hardware-circuits-zk`: [`DescriptiveComplexity/Problems/CircuitNumber.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/Problems/CircuitNumber.lean)
-- `hardware-circuits-zk`: [`DescriptiveComplexity/Problems/CircuitNumber/Defs.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/Problems/CircuitNumber/Defs.lean)
-- `hardware-circuits-zk`: [`DescriptiveComplexity/Problems/CircuitNumber/Draw.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/Problems/CircuitNumber/Draw.lean)
-- `information-game-theory`: [`DescriptiveComplexity/Exponential/Game.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/f1e389762cf26c27e831e99b750521545fbe05dc/DescriptiveComplexity/Exponential/Game.lean)
+- `algebra`: [`DescriptiveComplexity/LogTime/Fields.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/LogTime/Fields.lean)
+- `algebra`: [`DescriptiveComplexity/PSpaceBoolean.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/PSpaceBoolean.lean)
+- `algebra`: [`DescriptiveComplexity/Problems/Csp/BooleanClone.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/Problems/Csp/BooleanClone.lean)
+- `algebraic-geometry`: [`DescriptiveComplexity/Randomized/PIT/Moduli.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/Randomized/PIT/Moduli.lean)
+- `combinatorics`: [`DescriptiveComplexity/Counting/Solve/Graph.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/Counting/Solve/Graph.lean)
+- `combinatorics`: [`DescriptiveComplexity/Exponential/GameGraph.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/Exponential/GameGraph.lean)
+- `combinatorics`: [`DescriptiveComplexity/Isolation/Graph.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/Isolation/Graph.lean)
+- `computer-science-verification`: [`DescriptiveComplexity.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity.lean)
+- `computer-science-verification`: [`DescriptiveComplexity/AbiteboulVianu.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/AbiteboulVianu.lean)
+- `computer-science-verification`: [`DescriptiveComplexity/AbiteboulVianuOrdered.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/AbiteboulVianuOrdered.lean)
+- `formalized-papers-general`: [`DescriptiveComplexity/Examples/ConjunctiveQueries.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/Examples/ConjunctiveQueries.lean)
+- `formalized-papers-general`: [`DescriptiveComplexity/Examples/GraphCrawling.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/Examples/GraphCrawling.lean)
+- `formalized-papers-general`: [`DescriptiveComplexity/Examples/ProbabilisticQueries.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/Examples/ProbabilisticQueries.lean)
+- `geometry-topology`: [`DescriptiveComplexity/Problems/Csp/Affine.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/Problems/Csp/Affine.lean)
+- `hardware-circuits-zk`: [`DescriptiveComplexity/Problems/CircuitNumber.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/Problems/CircuitNumber.lean)
+- `hardware-circuits-zk`: [`DescriptiveComplexity/Problems/CircuitNumber/Defs.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/Problems/CircuitNumber/Defs.lean)
+- `hardware-circuits-zk`: [`DescriptiveComplexity/Problems/CircuitNumber/Draw.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/Problems/CircuitNumber/Draw.lean)
+- `information-game-theory`: [`DescriptiveComplexity/Exponential/Game.lean`](https://github.com/PierreSenellart/descriptive-complexity/blob/7241dddb3ac469105d1061f3c118939b496423e1/DescriptiveComplexity/Exponential/Game.lean)

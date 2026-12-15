@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/verso-blueprint
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`v4.37.0`):** `c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402`
-- **Formal Proof Files:** `490` (out of `742` total files; `truncated: false`)
+- **Pinned Commit (`v4.37.0`):** `80b7cb2e211c31ba75aef555e65d0183bfb112c3`
+- **Formal Proof Files:** `496` (out of `748` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__verso-blueprint.jsonl.gz` (6.2 KB)
-- **Upstream Git Size:** `10.92 MB` | **Stars:** `52` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-14T20:11:50Z`
+- **Upstream Git Size:** `11.52 MB` | **Stars:** `52` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-15T12:19:34Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch leanprover/verso-blueprint --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 453 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 459 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 16 |
 | [`algebra`](../by-domain/algebra.md) | 5 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 5 |
@@ -31,8 +31,8 @@ python3 scripts/gigalean.py fetch leanprover/verso-blueprint --dest .cache/check
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `tests` | 273 |
-| `formalized-papers-general` | `VersoBlueprint` | 146 |
+| `formalized-papers-general` | `tests` | 274 |
+| `formalized-papers-general` | `VersoBlueprint` | 151 |
 | `formalized-papers-general` | `VersoBlueprintVir` | 16 |
 | `combinatorics` | `tests` | 12 |
 | `formalized-papers-general` | `VersoBlueprintRuntime` | 8 |
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch leanprover/verso-blueprint --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`src/VersoBlueprint/ExternalModuleSource.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/src/VersoBlueprint/ExternalModuleSource.lean)
-- `algebra`: [`src/VersoBlueprint/Informal/Group.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/src/VersoBlueprint/Informal/Group.lean)
-- `algebra`: [`src/VersoBlueprint/Informal/GroupData.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/src/VersoBlueprint/Informal/GroupData.lean)
-- `combinatorics`: [`src/VersoBlueprint/Commands/Graph.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/src/VersoBlueprint/Commands/Graph.lean)
-- `combinatorics`: [`src/VersoBlueprint/Graph.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/src/VersoBlueprint/Graph.lean)
-- `combinatorics`: [`src/VersoBlueprint/GraphApi.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/src/VersoBlueprint/GraphApi.lean)
-- `computer-science-verification`: [`tests/VersoBlueprintTests/BlueprintMerkle.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/tests/VersoBlueprintTests/BlueprintMerkle.lean)
-- `computer-science-verification`: [`tests/VersoBlueprintTests/BlueprintRealizationAdapter/ParserSource.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/tests/VersoBlueprintTests/BlueprintRealizationAdapter/ParserSource.lean)
-- `computer-science-verification`: [`tests/verification/AssemblyAxiomAudit.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/tests/verification/AssemblyAxiomAudit.lean)
-- `formalized-papers-general`: [`lakefile.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/lakefile.lean)
-- `formalized-papers-general`: [`project_template/ProjectTemplate.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/project_template/ProjectTemplate.lean)
-- `formalized-papers-general`: [`project_template/ProjectTemplate/Blueprint.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/project_template/ProjectTemplate/Blueprint.lean)
-- `linear-representation`: [`tests/VersoBlueprintTests/BlueprintCodeRenderMatrix.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/tests/VersoBlueprintTests/BlueprintCodeRenderMatrix.lean)
-- `linear-representation`: [`tests/test_blueprints/visual_inspection/VisualInspection/Chapters/StatusMatrix.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/tests/test_blueprints/visual_inspection/VisualInspection/Chapters/StatusMatrix.lean)
-- `number-theory`: [`project_template/ProjectTemplate/Chapters/Collatz.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/project_template/ProjectTemplate/Chapters/Collatz.lean)
-- `tactics-meta-infrastructure`: [`src/VersoBlueprint/Util/Array.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/src/VersoBlueprint/Util/Array.lean)
-- `tactics-meta-infrastructure`: [`src/VersoBlueprint/Util/Merkle.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/src/VersoBlueprint/Util/Merkle.lean)
-- `tactics-meta-infrastructure`: [`src/VersoBlueprint/Util/NameMapLaws.lean`](https://github.com/leanprover/verso-blueprint/blob/c42aa5cf8b0e106ab7bf97797a32d33c7a5fe402/src/VersoBlueprint/Util/NameMapLaws.lean)
+- `algebra`: [`src/VersoBlueprint/ExternalModuleSource.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/src/VersoBlueprint/ExternalModuleSource.lean)
+- `algebra`: [`src/VersoBlueprint/Informal/Group.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/src/VersoBlueprint/Informal/Group.lean)
+- `algebra`: [`src/VersoBlueprint/Informal/GroupData.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/src/VersoBlueprint/Informal/GroupData.lean)
+- `combinatorics`: [`src/VersoBlueprint/Commands/Graph.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/src/VersoBlueprint/Commands/Graph.lean)
+- `combinatorics`: [`src/VersoBlueprint/Graph.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/src/VersoBlueprint/Graph.lean)
+- `combinatorics`: [`src/VersoBlueprint/GraphApi.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/src/VersoBlueprint/GraphApi.lean)
+- `computer-science-verification`: [`tests/VersoBlueprintTests/BlueprintMerkle.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/tests/VersoBlueprintTests/BlueprintMerkle.lean)
+- `computer-science-verification`: [`tests/VersoBlueprintTests/BlueprintRealizationAdapter/ParserSource.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/tests/VersoBlueprintTests/BlueprintRealizationAdapter/ParserSource.lean)
+- `computer-science-verification`: [`tests/verification/AssemblyAxiomAudit.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/tests/verification/AssemblyAxiomAudit.lean)
+- `formalized-papers-general`: [`lakefile.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/lakefile.lean)
+- `formalized-papers-general`: [`project_template/ProjectTemplate.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/project_template/ProjectTemplate.lean)
+- `formalized-papers-general`: [`project_template/ProjectTemplate/Blueprint.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/project_template/ProjectTemplate/Blueprint.lean)
+- `linear-representation`: [`tests/VersoBlueprintTests/BlueprintCodeRenderMatrix.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/tests/VersoBlueprintTests/BlueprintCodeRenderMatrix.lean)
+- `linear-representation`: [`tests/test_blueprints/visual_inspection/VisualInspection/Chapters/StatusMatrix.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/tests/test_blueprints/visual_inspection/VisualInspection/Chapters/StatusMatrix.lean)
+- `number-theory`: [`project_template/ProjectTemplate/Chapters/Collatz.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/project_template/ProjectTemplate/Chapters/Collatz.lean)
+- `tactics-meta-infrastructure`: [`src/VersoBlueprint/Util/Array.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/src/VersoBlueprint/Util/Array.lean)
+- `tactics-meta-infrastructure`: [`src/VersoBlueprint/Util/Merkle.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/src/VersoBlueprint/Util/Merkle.lean)
+- `tactics-meta-infrastructure`: [`src/VersoBlueprint/Util/NameMapLaws.lean`](https://github.com/leanprover/verso-blueprint/blob/80b7cb2e211c31ba75aef555e65d0183bfb112c3/src/VersoBlueprint/Util/NameMapLaws.lean)
