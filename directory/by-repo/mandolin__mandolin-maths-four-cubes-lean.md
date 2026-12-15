@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c0848673a0a4ad1d9c1031d40b8cc58cc45c6276`
 - **Formal Proof Files:** `9` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mandolin__mandolin-maths-four-cubes-lean.jsonl.gz` (268 B)
-- **Upstream Git Size:** `216.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-11T20:00:51Z`
+- **Upstream Git Size:** `218.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-15T12:40:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A Complete Integer Polynomial Parametrization of the Four-Cube Equation.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `f58251eee72364516c2aaae837beefced1efd360`
 - **Formal Proof Files:** `11` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dupuisf__BibtexQuery.jsonl.gz` (296 B)
-- **Upstream Git Size:** `152.0 KB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `154.0 KB` | **Stars:** `12` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-15T12:22:45Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

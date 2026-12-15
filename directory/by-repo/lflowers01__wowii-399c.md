@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lflowers01/wowii-399c
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a5e31cb5bdb141ddee19cb3fab90d0a5e5cf3fb0`
+- **Pinned Commit (`main`):** `2e0e683d2f498a9a32f0b401ad87fe73e0b6b9eb`
 - **Formal Proof Files:** `2` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lflowers01__wowii-399c.jsonl.gz` (181 B)
-- **Upstream Git Size:** `916.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T21:14:32Z`
+- **Upstream Git Size:** `1.42 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T16:03:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Lean 4 disproof and repaired bound for WOWII Conjecture 399c.
 
 ## Agent Commands
@@ -27,5 +27,5 @@ python3 scripts/gigalean.py fetch lflowers01/wowii-399c --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/lflowers01/wowii-399c/blob/a5e31cb5bdb141ddee19cb3fab90d0a5e5cf3fb0/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/lflowers01/wowii-399c/blob/a5e31cb5bdb141ddee19cb3fab90d0a5e5cf3fb0/Solution.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/lflowers01/wowii-399c/blob/2e0e683d2f498a9a32f0b401ad87fe73e0b6b9eb/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/lflowers01/wowii-399c/blob/2e0e683d2f498a9a32f0b401ad87fe73e0b6b9eb/Solution.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0b660ed66774e23c4e954aa56663b67c71db1e84`
 - **Formal Proof Files:** `57` (out of `229` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/EricDarve__NLA.jsonl.gz` (760 B)
-- **Upstream Git Size:** `71.52 MB` | **Stars:** `39` | **License:** `Unknown`
+- **Upstream Git Size:** `71.52 MB` | **Stars:** `38` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-02T16:48:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

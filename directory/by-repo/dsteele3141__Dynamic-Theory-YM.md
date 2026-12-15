@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c606e55c40d24c05f97c6a4da760fe5aecfea950`
 - **Formal Proof Files:** `69` (out of `202` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dsteele3141__Dynamic-Theory-YM.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `4.72 MB` | **Stars:** `0` | **License:** `MIT`
+- **Upstream Git Size:** `4.75 MB` | **Stars:** `0` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T12:01:37Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Physlib).
 

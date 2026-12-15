@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `28` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ISTA-PLV__coinductive.jsonl.gz` (466 B)
 - **Upstream Git Size:** `110.0 KB` | **Stars:** `22` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-03T23:40:14Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T18:13:45Z`
 - **Notes:** Co-inductive datatypes for Lean
 
 ## Agent Commands

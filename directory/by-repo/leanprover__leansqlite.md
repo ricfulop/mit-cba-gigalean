@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/leansqlite
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2d58529003998db1e00636269760bc632823c438`
+- **Pinned Commit (`main`):** `fe21fb8a3baa933605fbf827719237b7ab8191dc`
 - **Formal Proof Files:** `20` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__leansqlite.jsonl.gz` (408 B)
-- **Upstream Git Size:** `2.71 MB` | **Stars:** `58` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-03T00:41:15Z`
+- **Upstream Git Size:** `2.71 MB` | **Stars:** `57` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-15T12:30:59Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -31,7 +31,7 @@ python3 scripts/gigalean.py fetch leanprover/leansqlite --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`SQLite.lean`](https://github.com/leanprover/leansqlite/blob/2d58529003998db1e00636269760bc632823c438/SQLite.lean)
-- `formalized-papers-general`: [`SQLite/Blob.lean`](https://github.com/leanprover/leansqlite/blob/2d58529003998db1e00636269760bc632823c438/SQLite/Blob.lean)
-- `formalized-papers-general`: [`SQLite/Blob/Classes.lean`](https://github.com/leanprover/leansqlite/blob/2d58529003998db1e00636269760bc632823c438/SQLite/Blob/Classes.lean)
-- `optimization-numerical`: [`SQLite/Interpolation.lean`](https://github.com/leanprover/leansqlite/blob/2d58529003998db1e00636269760bc632823c438/SQLite/Interpolation.lean)
+- `formalized-papers-general`: [`SQLite.lean`](https://github.com/leanprover/leansqlite/blob/fe21fb8a3baa933605fbf827719237b7ab8191dc/SQLite.lean)
+- `formalized-papers-general`: [`SQLite/Blob.lean`](https://github.com/leanprover/leansqlite/blob/fe21fb8a3baa933605fbf827719237b7ab8191dc/SQLite/Blob.lean)
+- `formalized-papers-general`: [`SQLite/Blob/Classes.lean`](https://github.com/leanprover/leansqlite/blob/fe21fb8a3baa933605fbf827719237b7ab8191dc/SQLite/Blob/Classes.lean)
+- `optimization-numerical`: [`SQLite/Interpolation.lean`](https://github.com/leanprover/leansqlite/blob/fe21fb8a3baa933605fbf827719237b7ab8191dc/SQLite/Interpolation.lean)

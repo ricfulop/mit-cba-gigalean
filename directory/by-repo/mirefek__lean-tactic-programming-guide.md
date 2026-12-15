@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a6c1b880df9fb938619832f5a043966bcb8c636c`
 - **Formal Proof Files:** `4` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mirefek__lean-tactic-programming-guide.jsonl.gz` (220 B)
-- **Upstream Git Size:** `224.0 KB` | **Stars:** `100` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `224.0 KB` | **Stars:** `101` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-04-24T21:32:01Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
