@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1294051cfadac724b43c6c0ef5b732b0cbcf925a`
 - **Formal Proof Files:** `1,299` (out of `1,489` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyllios__lean_dft.jsonl.gz` (17.3 KB)
-- **Upstream Git Size:** `8.92 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `9.46 MB` | **Stars:** `11` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T17:35:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

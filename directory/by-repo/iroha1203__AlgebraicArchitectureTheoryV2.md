@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `869a8de761e8017919df6502adc75a0de7f7eccf`
 - **Formal Proof Files:** `6,582` (out of `8,808` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz` (78.5 KB)
-- **Upstream Git Size:** `312.34 MB` | **Stars:** `12` | **License:** `MIT`
+- **Upstream Git Size:** `312.38 MB` | **Stars:** `12` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-14T18:13:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
