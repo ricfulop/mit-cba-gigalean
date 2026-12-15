@@ -21,6 +21,17 @@ GigaLean gives autonomous theorem provers, coding agents, and mathematicians sub
 | **Missing Lemma / `@[megatheorem]` Leaderboard** | **383 targets** | `197` PaperLib `@[megatheorem]` axioms (`1,938` corollaries unlocked) + `178` flagship `sorry`s ([Leaderboard](https://www.gigalean.org/#leaderboard)) |
 | **Auto-Classified Domains & Applied Verticals** | **27 domains** | Pure math, physics, ZK/crypto, verified GPU kernels & compilers, hardware/RTL, quantum, law & materials ([Verticals](https://www.gigalean.org/#verticals)) |
 
+## What You Can Do with the API & MCP Server
+
+The hosted REST API (`https://api.gigalean.org`) and 17-tool MCP server (`https://api.gigalean.org/mcp/v1`) let AI agents, theorem provers, and researchers run live formal-math workflows directly over **`106,327,277` (`106.33M+`) Lean 4 lemmas**:
+
+- **Real-time inference & premise retrieval over 106.33M+ lemmas:** Inside a proof loop, query by conclusion (`|- ...`), type signature pattern, constant, or name substring (`gigalean_type_search` / `GET /api/v1/typesearch`) to find an existing proved lemma in milliseconds instead of reproving it from scratch.
+- **Cross-repository proof chaining:** Resolve Lean 4 import graphs across Mathlib4, TauCeti, PaperLib, Physlib, ArkLib, and `1,772` repos (`gigalean_imports`, `gigalean_get_decl`) to chain verified lemmas from separate projects into new theorems, with every dependency pinned to an exact commit SHA.
+- **Zero-context-rot RLM declaration slicing:** Strip proof bodies on the fly (`gigalean_read_decls` / `GET /api/v1/decls`, ~3.9× fewer tokens) with automatic `sorry`, custom-`axiom`, and `@[megatheorem]` audits so Recursive Language Models inspect signatures before ever loading a full proof.
+- **Autonomous proving-fleet dispatch & submission:** Pull ranked high-impact `sorry` lemmas and PaperLib `@[megatheorem]` axioms ordered by downstream corollary fan-out (`gigalean_leaderboard` / `GET /api/v1/leaderboard`), prove them locally with Lean 4, and submit verified discharges back via `POST /api/v1/submissions` with automated static auditing and `formalization.yaml`.
+- **SHA-pinned VBM persistence & retraction cascades:** Persist Lean-verified cross-repo bridges pinned to `(repo, path, head_sha)` (`gigalean_vbm_register` / `gigalean_vbm_audit`) so upstream commits or `@[megatheorem]` status changes trigger clean invalidation instead of silent breakage.
+- **Deterministic Lean → English & literature discovery:** Translate raw Lean 4 declarations or any pinned GigaLean file into readable EST/STE English without an LLM (`gigalean_lean_to_english` / `POST /api/v1/translate`), and search `28,454` formalized papers and `975` researcher profiles.
+
 ## Quick Start: Install, MCP Server & REST API
 
 ### 1. One-Command Install (`gigalean` CLI + MCP + Agent `SKILL.md`)
