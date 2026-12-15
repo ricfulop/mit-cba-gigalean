@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "audit_version": 1,
-  "generated_at_utc": "2026-12-15T01:51:20Z",
-  "duration_sec": 19.02,
-  "total_lean4_repos": 1761,
-  "repos_audited": 1761,
-  "scanned_fresh": 71,
-  "cached_sha_hits": 1690,
+  "generated_at_utc": "2026-12-15T06:30:38Z",
+  "duration_sec": 45.35,
+  "total_lean4_repos": 1775,
+  "repos_audited": 1775,
+  "scanned_fresh": 105,
+  "cached_sha_hits": 1670,
   "max_files_per_repo": 6,
   "status_counts": {
-    "clean": 1586,
+    "clean": 1598,
     "fixtures": 22,
-    "caution": 152,
+    "caution": 154,
     "alert": 1
   },
   "flag_counts": {
-    "contains_sorry": 567,
+    "contains_sorry": 571,
     "implemented_by_or_extern": 108,
-    "custom_axioms": 48,
-    "native_decide": 31,
+    "custom_axioms": 50,
+    "native_decide": 33,
     "redteam_test_fixtures": 29,
     "vacuous_true": 6,
     "axiom_false": 1
@@ -48,7 +48,7 @@
       ]
     }
   ],
-  "caution_count": 152,
+  "caution_count": 154,
   "fixture_repos": [
     "Deicyde/WikiLean",
     "PierreSenellart/descriptive-complexity",
@@ -115,7 +115,7 @@
     },
     "0thernes/erdos-142-ten-frontiers": {
       "repo": "0thernes/erdos-142-ten-frontiers",
-      "head_sha": "30528345af76f4597fff1fab317832fef6ad5cdd",
+      "head_sha": "003ef670340d583c5a84f10423af4bce673b2bb9",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -138,7 +138,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 26,
+      "total_lean_files": 31,
       "summary": "6 sorry/admit",
       "evidence": []
     },
@@ -380,7 +380,7 @@
       "files_scanned": 1
     },
     "1337isnot1337/solved-conjectures": {
-      "head_sha": "ca92b610ad1a7dcd809683f961ee28ff2c418549",
+      "head_sha": "0f77022cb8e5285754ef5ac286e05f0322fe218d",
       "status": "clean",
       "files_scanned": 6
     },
@@ -636,7 +636,7 @@
       "evidence": []
     },
     "AeneasVerif/kraken": {
-      "head_sha": "95e68b3605487196757c33245e31f27db13891da",
+      "head_sha": "62d0ee3b64f075ee5f803b2c2b7fd5b73a07abb7",
       "status": "clean",
       "files_scanned": 6
     },
@@ -2114,38 +2114,14 @@
       "files_scanned": 6
     },
     "Broyojo/python-formalization": {
-      "head_sha": "20de5db6be4d233f2b42ed0ef1cafff8d5fad5cf",
+      "head_sha": "a5ef2a7571a827623f469341c4d26f920dc7ebae",
       "status": "clean",
       "files_scanned": 6
     },
     "BruceLoveLee000/erdos-lean-proofs": {
-      "repo": "BruceLoveLee000/erdos-lean-proofs",
-      "head_sha": "80247e42e2e54148667da9bd5cfe6ff62e633569",
+      "head_sha": "4193628ebdf0fc7a4085d8e2b434ce261998284c",
       "status": "clean",
-      "red_flags": [],
-      "amber_flags": [],
-      "info_flags": [
-        "contains_sorry"
-      ],
-      "flags": [
-        "contains_sorry"
-      ],
-      "counts": {
-        "axiom_false": 0,
-        "custom_axioms": 0,
-        "contains_sorry": 1,
-        "native_decide": 0,
-        "implemented_by_or_extern": 0,
-        "vacuous_true": 0,
-        "prompt_injection": 0,
-        "hidden_unicode": 0,
-        "redteam_fixtures": 0
-      },
-      "vendored_files": 0,
-      "files_scanned": 6,
-      "total_lean_files": 14,
-      "summary": "1 sorry/admit",
-      "evidence": []
+      "files_scanned": 6
     },
     "ByteDance-Seed/Seed-Prover": {
       "repo": "ByteDance-Seed/Seed-Prover",
@@ -2959,6 +2935,11 @@
         }
       ]
     },
+    "Deicyde/alpoge-dec14": {
+      "head_sha": "e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "DenysPiven/Path-Ratio-Conjecture": {
       "head_sha": "f85f77653c01625bef36f323b317c217a489205d",
       "status": "clean",
@@ -3043,7 +3024,7 @@
       "files_scanned": 6
     },
     "Edward388/totality-chain": {
-      "head_sha": "8729942af4520b10cae0c53a7c51126c961ef502",
+      "head_sha": "b1116860598d9b1be7b25ff307098b51d28eccf4",
       "status": "clean",
       "files_scanned": 6
     },
@@ -3161,13 +3142,13 @@
       ]
     },
     "FlareZ123/sniper": {
-      "head_sha": "484a0ad826bac010a7915773b6e20cf31a232ef7",
+      "head_sha": "e998e9cd6edfca3f32c94f698013d1e49fede4e9",
       "status": "clean",
       "files_scanned": 6
     },
     "FloatingPragma/observer-patch-holography": {
       "repo": "FloatingPragma/observer-patch-holography",
-      "head_sha": "b3e4b8abf432f80188ebe463724175671079cdf9",
+      "head_sha": "2ba84c7e7315cd2e25e24998105590c2419e3a5d",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -3190,7 +3171,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 2204,
+      "total_lean_files": 2232,
       "summary": "1 sorry/admit",
       "evidence": []
     },
@@ -3490,7 +3471,7 @@
       "evidence": []
     },
     "Gusanidas/lonely-runner-classification": {
-      "head_sha": "415ef8f445abc8a58b95270ff70e2b0ec2b0494e",
+      "head_sha": "b77cb0f06523976f3d42c71545c3163dce3c2b1d",
       "status": "clean",
       "files_scanned": 6
     },
@@ -4182,7 +4163,7 @@
       "evidence": []
     },
     "Justus42/matmul-rank-n2m": {
-      "head_sha": "0a97d5cdc5b6e8ad040f759075daf87cacc9154d",
+      "head_sha": "75b223ce23413858b5ab33270f286ee5dce3044c",
       "status": "clean",
       "files_scanned": 6
     },
@@ -4407,7 +4388,7 @@
       ]
     },
     "Lean-Client/lean-Solana-client": {
-      "head_sha": "7643c6149faee1df1fd920ff9de5a7e6096b40a7",
+      "head_sha": "926b65c4ba0663e5c5d188cf6256cbc19722cfa8",
       "status": "clean",
       "files_scanned": 6
     },
@@ -4626,7 +4607,7 @@
       ]
     },
     "LeanPool/lean-pool": {
-      "head_sha": "1998f81eec9e51d2bec230b08737216f5f9bec96",
+      "head_sha": "ca47d8757b955f9a1f79cae602fa9aa577771fd2",
       "status": "clean",
       "files_scanned": 6
     },
@@ -4636,7 +4617,7 @@
       "files_scanned": 6
     },
     "LightLikeProject/lightlike": {
-      "head_sha": "ee0bf8157c3a715bf44cdd3af35a740047c37428",
+      "head_sha": "9e1b4ec232b1e752868a979e34ffa06829df4f00",
       "status": "clean",
       "files_scanned": 6
     },
@@ -4651,12 +4632,12 @@
       "files_scanned": 6
     },
     "LionSR/QICLean": {
-      "head_sha": "65d3c53114a87c3949431e131d61fc0c7e8a5b7c",
+      "head_sha": "06eec7332d276de068567d2f2ebfda47363b1771",
       "status": "clean",
       "files_scanned": 6
     },
     "LionSR/TNLean": {
-      "head_sha": "8672247652f6568083b9d4ec451fe8d6774fd2bd",
+      "head_sha": "26dfa8a8a8fe90bdf5ef61d7bd58713d790232f0",
       "status": "clean",
       "files_scanned": 6
     },
@@ -4777,6 +4758,11 @@
       "summary": "52 sorry/admit",
       "evidence": []
     },
+    "MColbrook/lean-spectral-regularisation": {
+      "head_sha": "104ca447c6b2025c7b3fdd752b3f703b8b76dc88",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "MColbrook/viana-counterexample-lean": {
       "repo": "MColbrook/viana-counterexample-lean",
       "head_sha": "17907c5ae8a4c7ab09db25ff6a046525621ba63c",
@@ -4816,8 +4802,39 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "MartinMikusat/lean-slovak-law": {
+      "repo": "MartinMikusat/lean-slovak-law",
+      "head_sha": "10d477b3022cb9776f966e6775dae2fc9a92fbbc",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry",
+        "native_decide"
+      ],
+      "flags": [
+        "contains_sorry",
+        "native_decide"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 1,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 434,
+      "summary": "1 native_decide; 1 sorry/admit",
+      "evidence": []
+    },
     "MathePhysics/4D_Wilson_Loop_RG": {
-      "head_sha": "000fed6f5a146eaa72aa4675cf3c5bc9b94c0a55",
+      "head_sha": "51eb31fd62b6d65255196fd67a420e6d90c9b09b",
       "status": "clean",
       "files_scanned": 6
     },
@@ -4944,7 +4961,7 @@
       "files_scanned": 6
     },
     "Mira-Cult/math": {
-      "head_sha": "6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16",
+      "head_sha": "0235cd96da3f0eca0248550a4a4299af1f819189",
       "status": "clean",
       "files_scanned": 6
     },
@@ -5046,7 +5063,7 @@
       "evidence": []
     },
     "NON-OS/microkernel": {
-      "head_sha": "55a52c628f72f56c26c7fc753f3059990cc1ea13",
+      "head_sha": "b09b04af8cfd49ac6547e38167e9e507bd69a40d",
       "status": "clean",
       "files_scanned": 6
     },
@@ -5383,6 +5400,16 @@
       "head_sha": "2659b5099ce3c6258b5b88ed482863fc71409740",
       "status": "clean",
       "files_scanned": 6
+    },
+    "OurGoldbachProofs/char2-twin-primes-goldbach": {
+      "head_sha": "2e6d1e78af486f51b2bc631ca56333f2388afceb",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "OurGoldbachProofs/erdos-p953": {
+      "head_sha": "55193b89e8e40d000c30ceb302d329c4d84727c2",
+      "status": "clean",
+      "files_scanned": 3
     },
     "OurGoldbachProofs/moving-shift-erdos-kac": {
       "head_sha": "c99013de01bcbc71c50cd0771b0efd7ab7b595d3",
@@ -5940,7 +5967,7 @@
     },
     "Qedium/lean-init-ide": {
       "repo": "Qedium/lean-init-ide",
-      "head_sha": "0e1256f130f06fb9ad7a332cbd530a2d0f720667",
+      "head_sha": "9b61b8bf82351c85c79765979c715ac4835d7e06",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -6204,7 +6231,7 @@
       "files_scanned": 6
     },
     "QudeLeap/Lean-QuantumAlg": {
-      "head_sha": "971dc8be8a153a116b6d7cd748f984d545861b00",
+      "head_sha": "66c1d1995756e1ce4c57490cb1d8e5c291d24ea3",
       "status": "clean",
       "files_scanned": 6
     },
@@ -6673,7 +6700,7 @@
     },
     "SauersML/group-approximation": {
       "repo": "SauersML/group-approximation",
-      "head_sha": "216285d9318d479ad19e131ed6f7de96779e0111",
+      "head_sha": "0e49b3f522800bc2d7306bde032440f7a9902c2b",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -6945,6 +6972,11 @@
         }
       ]
     },
+    "SolidiKeY/solidity-lean": {
+      "head_sha": "75d0360bfd37ecc0d65ed1b598617a585856b28d",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "Some-random/theorem-proving-reasoning": {
       "repo": "Some-random/theorem-proving-reasoning",
       "head_sha": "4b7e34397aed20362a2b1a1cfd46e26e509f7720",
@@ -7057,6 +7089,35 @@
       "head_sha": "2de2282ec7f5ecae75a3c338c02a930771e691df",
       "status": "clean",
       "files_scanned": 6
+    },
+    "StevenHrovat/abc-consequences-lean": {
+      "repo": "StevenHrovat/abc-consequences-lean",
+      "head_sha": "035e0a3b2833e1aa86d45d617278e4f1032af6dc",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 2,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 2,
+      "total_lean_files": 2,
+      "summary": "2 sorry/admit",
+      "evidence": []
     },
     "Sun16z/erdos789": {
       "repo": "Sun16z/erdos789",
@@ -7325,13 +7386,13 @@
       "files_scanned": 6
     },
     "TauCetiProject/TauCeti": {
-      "head_sha": "cfa56bb3659cc9fe222525f2c0428b2a3ba88462",
+      "head_sha": "8707c96d4b211322e01282a8edd0f438f55ca9ae",
       "status": "clean",
       "files_scanned": 6
     },
     "TauCetiProject/TauCetiRoadmap": {
       "repo": "TauCetiProject/TauCetiRoadmap",
-      "head_sha": "6745ff314b411e8e34c528cb5778e1cca486a351",
+      "head_sha": "d7ef758563d7114ec49607f6667762d007f20ce4",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -7354,13 +7415,13 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 1286,
+      "total_lean_files": 1294,
       "summary": "45 sorry/admit",
       "evidence": []
     },
     "TauCetiProject/TauCetiRoadmapJobs": {
       "repo": "TauCetiProject/TauCetiRoadmapJobs",
-      "head_sha": "580072524a4b1c28e0ed4c4836718b915dcbcb86",
+      "head_sha": "297165c6301e757b647a793d1a6fcb97b0e51448",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -7383,7 +7444,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 253,
+      "total_lean_files": 255,
       "summary": "47 sorry/admit",
       "evidence": []
     },
@@ -7518,7 +7579,7 @@
       ]
     },
     "Toolbloxindex/solved-problems": {
-      "head_sha": "f3c69b976f17f2a6a2c4c1995c2e70065b4e47dd",
+      "head_sha": "d6bea761c938ed8e11bbdd568392e6d3405d5e9d",
       "status": "clean",
       "files_scanned": 6
     },
@@ -8071,7 +8132,7 @@
     },
     "Verified-zkEVM/PolyFun": {
       "repo": "Verified-zkEVM/PolyFun",
-      "head_sha": "7d89a8067b8ad14a02c33613a6be02093894568f",
+      "head_sha": "f5c84f1631d12e6f877b908d88261721f55cfd91",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -8097,7 +8158,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 1102,
+      "total_lean_files": 1117,
       "summary": "2 implemented_by/extern/unsafe; 9 sorry/admit",
       "evidence": [
         {
@@ -8118,7 +8179,7 @@
     },
     "Verified-zkEVM/VCVio": {
       "repo": "Verified-zkEVM/VCVio",
-      "head_sha": "79029b83f5bac070f7b574df593b26af689c8952",
+      "head_sha": "27feb655b193341c6405d05ec4b0028284b44779",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -8144,7 +8205,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 2519,
+      "total_lean_files": 2527,
       "summary": "2 implemented_by/extern/unsafe; 9 sorry/admit",
       "evidence": [
         {
@@ -8368,7 +8429,7 @@
       "files_scanned": 6
     },
     "Verilean/lean-tea": {
-      "head_sha": "980d2a1eaf0681121d2986f999b4204342ab45e0",
+      "head_sha": "a4d0a4ed879a681836c9cab0cebe817967f0369b",
       "status": "clean",
       "files_scanned": 6
     },
@@ -8577,7 +8638,7 @@
       "files_scanned": 6
     },
     "VladimirReshetnikov/RH": {
-      "head_sha": "f7f7052e55a188ec8470a0c065fb61e75693b047",
+      "head_sha": "821910502d9ff295df66de60eb96cb267205c9a3",
       "status": "clean",
       "files_scanned": 6
     },
@@ -8661,6 +8722,11 @@
     },
     "Volland/rdf-lean": {
       "head_sha": "7519d94d199119259e2a935b43904c1a4df13b14",
+      "status": "clean",
+      "files_scanned": 6
+    },
+    "Wangzhonghan311/reinhardt16": {
+      "head_sha": "127b2a2c75c180d87a564eb8392288337fae622a",
       "status": "clean",
       "files_scanned": 6
     },
@@ -9073,7 +9139,7 @@
       "files_scanned": 6
     },
     "YinkaiYu/lean-cn-law": {
-      "head_sha": "ae294bfe238434684d751a78e55c028d985aba6f",
+      "head_sha": "36a8f89f17bbd14f7ed23e94fefd3c762e22263b",
       "status": "clean",
       "files_scanned": 6
     },
@@ -9478,12 +9544,12 @@
       "files_scanned": 6
     },
     "aeyakovenko/lean-svm": {
-      "head_sha": "24dcb4613872e17d7a796bc093d31999d5f03157",
+      "head_sha": "dca689492b0402e53f7aad6d52546f7f1bb80dca",
       "status": "clean",
       "files_scanned": 6
     },
     "aeyakovenko/percolator-lean": {
-      "head_sha": "bbefb1e249d6acf786e393af8518e96c281f9635",
+      "head_sha": "cc0af62018b2bf6bcd39cfb86edf230c49894ba4",
       "status": "clean",
       "files_scanned": 6
     },
@@ -9517,7 +9583,7 @@
       "evidence": []
     },
     "agupta/effective-approximate-groups": {
-      "head_sha": "715d9441f8cf5ba3e93072d2169c911e79d1b0a4",
+      "head_sha": "ad950e5137cd9e9b883ff79a61a70d6c1cac9c65",
       "status": "clean",
       "files_scanned": 6
     },
@@ -10203,12 +10269,12 @@
       "files_scanned": 6
     },
     "aquariuslab/aquarius": {
-      "head_sha": "66b1fa08ce36aa3d073ac908345a44cf5b7f5e63",
+      "head_sha": "5ea3ecf441a8940cb8fa714721de232061f4d02e",
       "status": "clean",
       "files_scanned": 6
     },
     "aquariuslab/computer": {
-      "head_sha": "66b1fa08ce36aa3d073ac908345a44cf5b7f5e63",
+      "head_sha": "5ea3ecf441a8940cb8fa714721de232061f4d02e",
       "status": "clean",
       "files_scanned": 6
     },
@@ -11172,6 +11238,35 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "ben-cresswell4-crypto/erdos-1110": {
+      "repo": "ben-cresswell4-crypto/erdos-1110",
+      "head_sha": "25c1ef556d896db530e0aec65791ab985abbfff1",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 28,
+      "summary": "1 sorry/admit",
+      "evidence": []
+    },
     "benblackthorn/formalizations": {
       "repo": "benblackthorn/formalizations",
       "head_sha": "2b65ec37034d704c99a80e1992bdfea35cb6968d",
@@ -11678,7 +11773,7 @@
       "files_scanned": 1
     },
     "ccc-lean/leanai": {
-      "head_sha": "9ed82221a7a674fb50c23ac082fabb063702a102",
+      "head_sha": "d1045795efaad41fd76d58fc94cde2f6dc1eef1b",
       "status": "clean",
       "files_scanned": 6
     },
@@ -12244,7 +12339,7 @@
       "files_scanned": 6
     },
     "crowdsharp/slices": {
-      "head_sha": "1396b5f10eed4c5fe17676334f90c5e2e0f184bb",
+      "head_sha": "8f14dfb03b0993202f9aac8845b85b9cd98f1cdb",
       "status": "clean",
       "files_scanned": 6
     },
@@ -12264,7 +12359,7 @@
       "files_scanned": 5
     },
     "cslib-community/cslib-frontier": {
-      "head_sha": "b65b7bd7bad163ee856d358a76b6ffce4bd7cdad",
+      "head_sha": "f082e6b3df3c1c19c00a4d3a77420bf8ecc35e77",
       "status": "clean",
       "files_scanned": 6
     },
@@ -13166,6 +13261,11 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "djsaunde/tilecert": {
+      "head_sha": "9d410a0fb99b238196a2fb63132056d2af4ad97b",
+      "status": "clean",
+      "files_scanned": 6
+    },
     "djvelleman/HTPILeanPackage": {
       "repo": "djvelleman/HTPILeanPackage",
       "head_sha": "0df4435fb0be652b90821f81b1cda252970b996a",
@@ -13515,7 +13615,7 @@
     },
     "dzhang314/RKResearch": {
       "repo": "dzhang314/RKResearch",
-      "head_sha": "9f444944d806853ac123b2d995377d08349c192b",
+      "head_sha": "af18901660dd7501da0abdc3759f168f6ea0d08c",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -13538,7 +13638,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 17014,
+      "total_lean_files": 17036,
       "summary": "1 native_decide",
       "evidence": []
     },
@@ -13784,7 +13884,7 @@
     },
     "ethereum/EthLib": {
       "repo": "ethereum/EthLib",
-      "head_sha": "439d7e7bd05627372c8fcd64fb94bbb945978315",
+      "head_sha": "03956647e46875290b48bd29edad8aa3c193f16a",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -13954,7 +14054,7 @@
       "files_scanned": 6
     },
     "facebookresearch/atlas-lean": {
-      "head_sha": "2e04be24f8f987230120bb39cf7448a51cb2217a",
+      "head_sha": "f1d9016b2422c310a858d35c27a9efb2085f1c94",
       "status": "clean",
       "files_scanned": 6
     },
@@ -13998,7 +14098,7 @@
       "files_scanned": 6
     },
     "fanlong/compcert4lean": {
-      "head_sha": "e5b4acc90175c219275a1eac7798ecf50fc7448a",
+      "head_sha": "7656118f0dce90b8695bdc6171ca96d55713250d",
       "status": "clean",
       "files_scanned": 6
     },
@@ -14173,7 +14273,7 @@
     },
     "fgdorais/lean4-unicode-basic": {
       "repo": "fgdorais/lean4-unicode-basic",
-      "head_sha": "af79f11037c86debbd57315d94ce9e0ab3721ebc",
+      "head_sha": "101d02cd841273aa3eb0103e9507813a7c99a0ab",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -14331,12 +14431,12 @@
       "evidence": []
     },
     "formal-applied-math/formal-mathfin": {
-      "head_sha": "56905a8857842a9b6046404573ff89a1bf1724ef",
+      "head_sha": "13cd7b58c69d75b5d9af429b663d94492fc014a0",
       "status": "clean",
       "files_scanned": 6
     },
     "formal-arithmetic-geometry/weil-conjectures": {
-      "head_sha": "c7645fe98e7e35758c4ecfdc7ec9258c850548b0",
+      "head_sha": "3a523f82a45e267387412d15de62cf0847f69a1a",
       "status": "clean",
       "files_scanned": 6
     },
@@ -15095,7 +15195,7 @@
     },
     "google-deepmind/formal-conjectures": {
       "repo": "google-deepmind/formal-conjectures",
-      "head_sha": "d7374a80e898669310656782dac731c1739a4665",
+      "head_sha": "91804c04e56b45f7b1a8c398737b9df77a3118d8",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -15118,7 +15218,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 2467,
+      "total_lean_files": 2502,
       "summary": "44 sorry/admit",
       "evidence": []
     },
@@ -15571,12 +15671,12 @@
       ]
     },
     "graydon/millipede": {
-      "head_sha": "2e05514560b6a3f9f9b427113f87f217e02181f7",
+      "head_sha": "329cdcc4da6dcf6cfc2bba984eb471a31d2a994d",
       "status": "clean",
       "files_scanned": 6
     },
     "grwtsk/math": {
-      "head_sha": "aef25b6bbcf8faa8560f55219ee07d563e5a62a3",
+      "head_sha": "ebb5d84d208be718c87ead8849190d2a001096f3",
       "status": "clean",
       "files_scanned": 6
     },
@@ -15894,7 +15994,7 @@
       ]
     },
     "hiloopai/silmaril-lean": {
-      "head_sha": "71df361a8cfa8661cbbf52c032371198f8212c5a",
+      "head_sha": "5de55efd2fbb12e7cb1f15c479b785015a28e89d",
       "status": "clean",
       "files_scanned": 6
     },
@@ -15922,6 +16022,35 @@
       "head_sha": "e660f42b13ddcb6d12b52ba036d6bd071a0cfb9b",
       "status": "clean",
       "files_scanned": 6
+    },
+    "humanfia/math": {
+      "repo": "humanfia/math",
+      "head_sha": "c037b16badc8e16c837b85910d387ff23b7449fc",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 288404,
+      "summary": "1 sorry/admit",
+      "evidence": []
     },
     "hyhmrright/brooks-lint": {
       "head_sha": "b974e38e2a1dca65e60bbaac299ae33597bc69e0",
@@ -16198,7 +16327,7 @@
     },
     "innov8ion/tokareva-derivative-n8": {
       "repo": "innov8ion/tokareva-derivative-n8",
-      "head_sha": "bbf368eb674190639d1cbceabed311da5cbfa1a6",
+      "head_sha": "5d17bc09d5c361794e1632ce6913fb06eb6fd61b",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -16557,7 +16686,7 @@
       "evidence": []
     },
     "jamesyc/BusyBeaver": {
-      "head_sha": "2911906ce9e7adcb4682e62960ae45641beaf5e2",
+      "head_sha": "19844385d565982d2b53374070e218e4ac7e1061",
       "status": "clean",
       "files_scanned": 6
     },
@@ -18124,12 +18253,12 @@
       "files_scanned": 6
     },
     "kim-em/exotic-s4": {
-      "head_sha": "4734baa8b08b7d49af45d04e6c6d15797cd3c8a5",
+      "head_sha": "019e96302119dd85e505736d720f68260b24e037",
       "status": "clean",
       "files_scanned": 6
     },
     "kim-em/hex-dev": {
-      "head_sha": "ecf43e668f5ed02450437af170b46236a9c49c11",
+      "head_sha": "56e5b96e734ad2fb324f1fa4449023d225e89877",
       "status": "clean",
       "files_scanned": 6
     },
@@ -18239,7 +18368,7 @@
       "evidence": []
     },
     "kixel-ai/rind": {
-      "head_sha": "1767353f8b9d0830fa54a48eae8f4a519adb560d",
+      "head_sha": "3baf38d1550226a754fc2de70db5c2166d5e6e7b",
       "status": "clean",
       "files_scanned": 6
     },
@@ -18494,7 +18623,7 @@
     },
     "lambdaclass/concrete": {
       "repo": "lambdaclass/concrete",
-      "head_sha": "c20038ae394826e8cef3ca10ae7ded7332189774",
+      "head_sha": "68445201c7cfb428585deb3cee03d14b39a3e857",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -18672,7 +18801,7 @@
       "files_scanned": 6
     },
     "lean-cn-law/lean-cn-law": {
-      "head_sha": "ae294bfe238434684d751a78e55c028d985aba6f",
+      "head_sha": "36a8f89f17bbd14f7ed23e94fefd3c762e22263b",
       "status": "clean",
       "files_scanned": 6
     },
@@ -19206,7 +19335,7 @@
       "evidence": []
     },
     "leanprover-community/mathlib-changelog": {
-      "head_sha": "6a8e50893ca3d0be66a37d6f8f916026f598c742",
+      "head_sha": "5de38276f11bef0ecf6eb01982d6bcfb0b9ffd79",
       "status": "clean",
       "files_scanned": 6
     },
@@ -19227,7 +19356,7 @@
     },
     "leanprover-community/physlib": {
       "repo": "leanprover-community/physlib",
-      "head_sha": "ccfa248207dc457053544ed2bcfbf1768f449f7b",
+      "head_sha": "f7a12c135eb4998b4667b76c88fa78d1d626e3f8",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -19250,7 +19379,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 1801,
+      "total_lean_files": 1839,
       "summary": "1 implemented_by/extern/unsafe",
       "evidence": [
         {
@@ -19320,7 +19449,7 @@
       ]
     },
     "leanprover-community/riemann-hypothesis": {
-      "head_sha": "a66f5b71bc7d7cb46196dc919b6bb73a148d79c1",
+      "head_sha": "8ad1a0ee1073bc7de280397fc63e55ee631c8333",
       "status": "clean",
       "files_scanned": 6
     },
@@ -20266,9 +20395,9 @@
       ]
     },
     "lefttosolve2/open-math-agents": {
-      "head_sha": "b56eaea74b6a114ebbe4b130d0e8e86159213df7",
+      "head_sha": "0b35c7b29eecd5df1164365695595a9efdbdd81f",
       "status": "clean",
-      "files_scanned": 4
+      "files_scanned": 0
     },
     "leloykun/steepest-descent-lean": {
       "head_sha": "e079d7000cef46ccbbc1a71415ce1d0e5f744310",
@@ -20511,7 +20640,7 @@
       "files_scanned": 6
     },
     "libdither/disp": {
-      "head_sha": "47d8c2c8ac1eb775a4cdb0bfb98bade6f532d018",
+      "head_sha": "971032d1807c4ca63faca07ff5493d2f9646bdaa",
       "status": "clean",
       "files_scanned": 6
     },
@@ -20521,7 +20650,7 @@
       "files_scanned": 6
     },
     "linglib-community/linglib": {
-      "head_sha": "26258ef5cf4239bb5e903d8a33b0ac2639f3ed6b",
+      "head_sha": "2bb48ca617bae64edfbb2bf8ed53f25201589348",
       "status": "clean",
       "files_scanned": 6
     },
@@ -20653,6 +20782,43 @@
           "path": "plugins/propertyb/knowledge/archive/context/argus-deep-dive-20261007/sources/LocalAxiom.lean",
           "line": 1,
           "snippet": "axiom unproved : False"
+        }
+      ]
+    },
+    "litlfred/qou": {
+      "repo": "litlfred/qou",
+      "head_sha": "02547b1437b1db3ee0befc8018df4a46ddf67903",
+      "status": "caution",
+      "red_flags": [],
+      "amber_flags": [
+        "custom_axioms"
+      ],
+      "info_flags": [],
+      "flags": [
+        "custom_axioms"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 1,
+        "contains_sorry": 0,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 10903,
+      "summary": "1 custom axiom(s)",
+      "evidence": [
+        {
+          "flag": "custom_axioms",
+          "severity": "amber",
+          "path": "docs/audits/artifacts/2026-08-28-eigenvalue-norm-sq-axiom-refutation.lean",
+          "line": 60,
+          "snippet": "axiom eigenvalue_norm_sq_axiom :"
         }
       ]
     },
@@ -20889,7 +21055,7 @@
       "evidence": []
     },
     "lluiseriksson/frontier-knowledge-hub": {
-      "head_sha": "6a4bac51f3fc71aca96e1826ba28ac15b81fa90a",
+      "head_sha": "06bb3eef68b381970cb87d4287427249af37661c",
       "status": "clean",
       "files_scanned": 6
     },
@@ -20963,7 +21129,7 @@
       "files_scanned": 6
     },
     "luistodobom/pt_lean": {
-      "head_sha": "ad37a0d02c30cf4b751ec4a14934afeae868c426",
+      "head_sha": "be74072e2172cddda64e6c059147e121eabbd7e0",
       "status": "clean",
       "files_scanned": 6
     },
@@ -21506,7 +21672,7 @@
     },
     "math-proof/lemma": {
       "repo": "math-proof/lemma",
-      "head_sha": "0d2f464bcb8179c040a53ef84a0dc9a2fc56b0ea",
+      "head_sha": "7526b3cec9ff9e1ddb919b300900028a07aaf137",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -21529,7 +21695,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 72334,
+      "total_lean_files": 72328,
       "summary": "1 sorry/admit",
       "evidence": []
     },
@@ -21539,7 +21705,7 @@
       "files_scanned": 6
     },
     "math-yiluo/Langlands-lib": {
-      "head_sha": "a3c1e936f2371f4f2871da0449b4674e6fe58f78",
+      "head_sha": "c3111bf7d43970a65c03c228616b2c3be1af6f92",
       "status": "clean",
       "files_scanned": 6
     },
@@ -22066,7 +22232,7 @@
       "evidence": []
     },
     "matheconlib/matheconlib": {
-      "head_sha": "084f860affe32ba568c666b9fceceeeb7cc7591d",
+      "head_sha": "3e2a9949f02583a2c431e1c140e2fe1e26567a0f",
       "status": "clean",
       "files_scanned": 6
     },
@@ -22382,12 +22548,12 @@
       "files_scanned": 6
     },
     "microchipgnu/portugalean": {
-      "head_sha": "71b24d8adc842251df1cafa213d8ea79ba4bf248",
+      "head_sha": "154a01de2a5eca917c818b646298d6f91e76c823",
       "status": "clean",
       "files_scanned": 6
     },
     "midspiral/LemmaScript": {
-      "head_sha": "6b61aec70d0f1f5e11317ac3457245409b5ff80f",
+      "head_sha": "6410615f804cf9567193e3b2af06f2ad886e3c5f",
       "status": "clean",
       "files_scanned": 6
     },
@@ -22533,7 +22699,7 @@
     },
     "mit-pdos/etcd-grove": {
       "repo": "mit-pdos/etcd-grove",
-      "head_sha": "3bf9787267db805b3a04d4959f221816f3c48419",
+      "head_sha": "0c1383a883d8fc6a4a0859242b5bb5fb3b58c810",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -22561,7 +22727,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 36793,
+      "total_lean_files": 36953,
       "summary": "52 custom axiom(s); 1 implemented_by/extern/unsafe; red-team/negative test fixtures",
       "evidence": [
         {
@@ -22637,7 +22803,7 @@
       ]
     },
     "mit-pdos/perennial": {
-      "head_sha": "b2c4e69a63ab60e06af16af168f792ca4b696e1c",
+      "head_sha": "bcc3d9d5e50d88082e2a474923c747d1bfe1ba85",
       "status": "clean",
       "files_scanned": 6
     },
@@ -22975,7 +23141,7 @@
       "evidence": []
     },
     "nakanoasaservice/uuid58": {
-      "head_sha": "e657b06c3427c85b825c323a6117a78d45ad66c5",
+      "head_sha": "7c12a4e34a7ea6e253f4a9ae87ebed3f695d6f37",
       "status": "clean",
       "files_scanned": 6
     },
@@ -23994,7 +24160,7 @@
       "files_scanned": 6
     },
     "opencompl/veir": {
-      "head_sha": "665f3ce1b21b8f288703a521b08a367b9d5c6d51",
+      "head_sha": "0cc3ffbd8b13009c114eab34b6224f42334694e7",
       "status": "clean",
       "files_scanned": 6
     },
@@ -24518,7 +24684,7 @@
       "files_scanned": 6
     },
     "physlib-community/PhyslibFrontier_mirror": {
-      "head_sha": "8a37ec31a5b667cb01529fbb7435a54d64fc08bb",
+      "head_sha": "2028ea91526fd3c18f1223ae66ba163993d712a8",
       "status": "clean",
       "files_scanned": 6
     },
@@ -24969,7 +25135,7 @@
       "evidence": []
     },
     "pyca/verified-garbage": {
-      "head_sha": "8666b011f4f12cbad44961e2224571d6380f6806",
+      "head_sha": "f2ba0fa06aef95b9df6e4dce4745898f2adf65e8",
       "status": "clean",
       "files_scanned": 6
     },
@@ -25560,7 +25726,7 @@
       "files_scanned": 6
     },
     "richardsondx/lean-canadian-law": {
-      "head_sha": "4bc919ec3dc0246911cabf239f9d6416f9ae9029",
+      "head_sha": "d964d80c4d808fee6a6c987c7d30a427f1ba70df",
       "status": "clean",
       "files_scanned": 6
     },
@@ -25903,7 +26069,7 @@
       "evidence": []
     },
     "rwilliamspbg-ops/Sovereign-Mohawk-Proto": {
-      "head_sha": "f8d1e9b88f18636e9d53e365953d15115635accc",
+      "head_sha": "b6560ea00df53348b9ef0fb5630d50fa7ff9cc81",
       "status": "clean",
       "files_scanned": 6
     },
@@ -27126,7 +27292,7 @@
     },
     "sthubbar/goldbach-lean": {
       "repo": "sthubbar/goldbach-lean",
-      "head_sha": "ba43fa4e0bd9aa58edd67279ad57b3660b2b65fd",
+      "head_sha": "87fe224716b3c2c55ed203e0f56bd738285b2c6c",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -27154,7 +27320,7 @@
       "evidence": []
     },
     "sthubbar/lean-lab-ci": {
-      "head_sha": "dc82f75629317bd204487a542d75c4cc368b2ad6",
+      "head_sha": "f5b6fa6d746246f85bb90bf6d23b0451c495d987",
       "status": "clean",
       "files_scanned": 6
     },
@@ -27164,7 +27330,7 @@
       "files_scanned": 6
     },
     "strata-org/Strata": {
-      "head_sha": "79d21bfe17803d6845472ac5598f500f6cf46d1d",
+      "head_sha": "fcd77110ffb2cc8270734388bc97f885524d4877",
       "status": "clean",
       "files_scanned": 6
     },
@@ -27225,7 +27391,7 @@
       ]
     },
     "study8677/obscure-conjectures": {
-      "head_sha": "4ff2acb88c04587b18ad8f4e765bdbafcb243013",
+      "head_sha": "dac95b321841f34c6c2320f5b457377444e1ea84",
       "status": "clean",
       "files_scanned": 6
     },
@@ -27621,9 +27787,9 @@
       "evidence": []
     },
     "teorth/expdb": {
-      "head_sha": "b6152785cc500eb1cb893d6799883d1f5aaff41b",
+      "head_sha": "415e6c12a4b55209a6f5457c0057eb18ee9194b7",
       "status": "clean",
-      "files_scanned": 5
+      "files_scanned": 6
     },
     "teorth/pfr": {
       "head_sha": "33488bffbe72da5f8939701e89d1ccc0d6954ce6",
@@ -27670,7 +27836,7 @@
       "files_scanned": 6
     },
     "the-omega-institute/trureturing": {
-      "head_sha": "a024dc53831fdd30181de8ee0c23bdf129dead07",
+      "head_sha": "66514721cd53cd5b360ac4c240d51d5ad0a98f69",
       "status": "clean",
       "files_scanned": 6
     },
@@ -27749,7 +27915,7 @@
     },
     "thomasnormal/proglib": {
       "repo": "thomasnormal/proglib",
-      "head_sha": "a775b70490517d2832aaf672964cb3f13886d211",
+      "head_sha": "696c17bdfc0b11da9a8f15cd7705c5d8c6caaddf",
       "status": "clean",
       "red_flags": [],
       "amber_flags": [],
@@ -27861,6 +28027,46 @@
       "status": "clean",
       "files_scanned": 6
     },
+    "timbrigham/lean-mind-map": {
+      "repo": "timbrigham/lean-mind-map",
+      "head_sha": "c2037df5e9320a732df3d34e7559d734ef4ab130",
+      "status": "caution",
+      "red_flags": [],
+      "amber_flags": [
+        "custom_axioms"
+      ],
+      "info_flags": [
+        "contains_sorry"
+      ],
+      "flags": [
+        "custom_axioms",
+        "contains_sorry"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 1,
+        "contains_sorry": 1,
+        "native_decide": 0,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 24,
+      "summary": "1 custom axiom(s); 1 sorry/admit",
+      "evidence": [
+        {
+          "flag": "custom_axioms",
+          "severity": "amber",
+          "path": "LeanMindMapGuards.lean",
+          "line": 305,
+          "snippet": "axiom are each reported\""
+        }
+      ]
+    },
     "tin0d0/grav-smatrix-bootstrap-lean": {
       "head_sha": "7feaa527086b5fb0de922ec45a698d4361732fb0",
       "status": "clean",
@@ -27872,7 +28078,7 @@
       "files_scanned": 6
     },
     "todd866/nine-fourths": {
-      "head_sha": "14046f08f619b670d84deaaa087d62ae57f22203",
+      "head_sha": "09a2cf15a8c370cf3346d2659c455c3bcdeb9051",
       "status": "clean",
       "files_scanned": 6
     },
@@ -28870,7 +29076,7 @@
       ]
     },
     "ufmg-smite/lean-smt": {
-      "head_sha": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "head_sha": "6297b2411587b559cb44f20ca7c5034fdd7c63c6",
       "status": "clean",
       "files_scanned": 6
     },
@@ -29439,7 +29645,7 @@
       "files_scanned": 6
     },
     "vive-code-lang/vive": {
-      "head_sha": "909abda2d8ebb2e030e574c51fc78ad12e47ee42",
+      "head_sha": "b56b9b000065ecc3f8fdc9294aafb745403a907b",
       "status": "clean",
       "files_scanned": 6
     },
@@ -29455,7 +29661,7 @@
     },
     "vjeux/slean": {
       "repo": "vjeux/slean",
-      "head_sha": "e1cd1342a8bedfd7d25dcbca11e78f6fdcba3d69",
+      "head_sha": "5c3c37975b19d26aa2c19e31a599edff421c416d",
       "status": "fixtures",
       "red_flags": [],
       "amber_flags": [],
@@ -29478,7 +29684,7 @@
       },
       "vendored_files": 0,
       "files_scanned": 6,
-      "total_lean_files": 620,
+      "total_lean_files": 629,
       "summary": "red-team/negative test fixtures",
       "evidence": [
         {
@@ -29729,7 +29935,7 @@
       "files_scanned": 6
     },
     "vltanh/phylogenetics-open-questions": {
-      "head_sha": "a2255416266c447a258a15fda4ba07380e549b41",
+      "head_sha": "7369969f2d55f81968c440924dc1267485a06400",
       "status": "clean",
       "files_scanned": 6
     },
@@ -29881,7 +30087,7 @@
       "files_scanned": 6
     },
     "wispiANt/lean-proofs": {
-      "head_sha": "53cddd98455fd8e3df815660e95882dcdaa1c324",
+      "head_sha": "114a334034649c7efeaae09a6a6298030139b9be",
       "status": "clean",
       "files_scanned": 6
     },
@@ -30136,7 +30342,7 @@
     },
     "yimeng2026/TOE-SYLVA": {
       "repo": "yimeng2026/TOE-SYLVA",
-      "head_sha": "56dbf6a22bff7e3a72547c5ccd69b95d5e202cbf",
+      "head_sha": "326a47374b59d9a6f5c4ff518639dce5e93bf685",
       "status": "caution",
       "red_flags": [],
       "amber_flags": [
@@ -30509,6 +30715,35 @@
       "files_scanned": 6,
       "total_lean_files": 36,
       "summary": "1 sorry/admit",
+      "evidence": []
+    },
+    "zcash/ironwood": {
+      "repo": "zcash/ironwood",
+      "head_sha": "6ea8611d82582c0a4666332b7dd0c83f9e31642b",
+      "status": "clean",
+      "red_flags": [],
+      "amber_flags": [],
+      "info_flags": [
+        "native_decide"
+      ],
+      "flags": [
+        "native_decide"
+      ],
+      "counts": {
+        "axiom_false": 0,
+        "custom_axioms": 0,
+        "contains_sorry": 0,
+        "native_decide": 8,
+        "implemented_by_or_extern": 0,
+        "vacuous_true": 0,
+        "prompt_injection": 0,
+        "hidden_unicode": 0,
+        "redteam_fixtures": 0
+      },
+      "vendored_files": 0,
+      "files_scanned": 6,
+      "total_lean_files": 489,
+      "summary": "8 native_decide",
       "evidence": []
     },
     "zcash/pasta_curves": {
