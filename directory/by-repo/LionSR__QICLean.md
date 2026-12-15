@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LionSR/QICLean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d622aa7da6c923b821c92a8ce7ff79348165a6e6`
+- **Pinned Commit (`main`):** `65d3c53114a87c3949431e131d61fc0c7e8a5b7c`
 - **Formal Proof Files:** `2,472` (out of `3,346` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LionSR__QICLean.jsonl.gz` (32.7 KB)
-- **Upstream Git Size:** `43.80 MB` | **Stars:** `15` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-15T00:22:21Z`
+- **Upstream Git Size:** `43.90 MB` | **Stars:** `15` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-15T01:45:13Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch LionSR/QICLean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `quantum-computation-info`: [`QICLean.lean`](https://github.com/LionSR/QICLean/blob/d622aa7da6c923b821c92a8ce7ff79348165a6e6/QICLean.lean)
-- `quantum-computation-info`: [`QICLean/Algebra.lean`](https://github.com/LionSR/QICLean/blob/d622aa7da6c923b821c92a8ce7ff79348165a6e6/QICLean/Algebra.lean)
-- `quantum-computation-info`: [`QICLean/Algebra/Cohomology.lean`](https://github.com/LionSR/QICLean/blob/d622aa7da6c923b821c92a8ce7ff79348165a6e6/QICLean/Algebra/Cohomology.lean)
+- `quantum-computation-info`: [`QICLean.lean`](https://github.com/LionSR/QICLean/blob/65d3c53114a87c3949431e131d61fc0c7e8a5b7c/QICLean.lean)
+- `quantum-computation-info`: [`QICLean/Algebra.lean`](https://github.com/LionSR/QICLean/blob/65d3c53114a87c3949431e131d61fc0c7e8a5b7c/QICLean/Algebra.lean)
+- `quantum-computation-info`: [`QICLean/Algebra/Cohomology.lean`](https://github.com/LionSR/QICLean/blob/65d3c53114a87c3949431e131d61fc0c7e8a5b7c/QICLean/Algebra/Cohomology.lean)
