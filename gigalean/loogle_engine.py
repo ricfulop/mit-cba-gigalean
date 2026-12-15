@@ -307,13 +307,18 @@ def extract_lean_declarations(
             i += 1
             continue
 
-        m_attr = _ATTR_LINE_RE.match(raw_line)
-        if m_attr:
+        work_line = raw_line
+        while True:
+            m_attr = _ATTR_LINE_RE.match(work_line)
+            if not m_attr:
+                break
             pending_attrs.extend(a.strip() for a in m_attr.group(1).split(",") if a.strip())
+            work_line = work_line[m_attr.end() :]
+        if work_line != raw_line and (not work_line.strip() or work_line.strip().startswith("--")):
             i += 1
             continue
 
-        m_decl = DECL_START.match(raw_line)
+        m_decl = DECL_START.match(work_line)
         if not m_decl:
             pending_doc = ""
             i += 1
@@ -324,7 +329,7 @@ def extract_lean_declarations(
         mods = m_decl.group("mods") or ""
         is_private = bool(re.search(r"\bprivate\b", mods))
         line_no = i + 1
-        after_name = raw_line[m_decl.end() :]
+        after_name = work_line[m_decl.end() :]
 
         # Gather continuation lines until `:=`, `where`, blank line, or next declaration (up to 12 lines)
         sig_parts = [after_name.split("--", 1)[0]]
@@ -1841,9 +1846,21 @@ class GigaLeanLoogleEngine:
                 elif short_exact:
                     if repo_id_filter is not None:
                         _fetch_from_index("short_name = ? AND repo_id = ?", [short_exact, repo_id_filter], max(limit * 6, 200))
+                        if len(raw_rows) < limit:
+                            _fetch_from_index(
+                                "short_name >= ? AND short_name < ? AND repo_id = ?",
+                                [short_exact, _prefix_upper_bound(short_exact), repo_id_filter],
+                                max(limit * 6, 200),
+                            )
                     else:
                         _fetch_from_index("short_name = ?", [short_exact], max(limit * 8, 250))
-                    if len(raw_rows) >= limit:
+                        if len(raw_rows) < limit:
+                            _fetch_from_index(
+                                "short_name >= ? AND short_name < ?",
+                                [short_exact, _prefix_upper_bound(short_exact)],
+                                max(limit * 6, 250),
+                            )
+                    if len(raw_rows) >= limit or (quoted_name and repo_id_filter is not None and raw_rows):
                         btree_satisfied = True
 
                 # Fast Path 3: Conclusion pattern (`|- _ + _ = _ + _`, `|- ContinuousOn _ _`)

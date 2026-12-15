@@ -88,8 +88,8 @@ def _seed_track_b_workspace(root: Path, *, lean4_catalog_sha: str | None = None)
         ),
         "src/Init/Data/List/Lemmas.lean": (
             "namespace List\n"
-            "theorem map_append (f : α → β) (l₁ l₂ : List α) : (l₁ ++ l₂).map f = l₁.map f ++ l₂.map f := by simp\n"
-            "theorem length_map (f : α → β) (l : List α) : (l.map f).length = l.length := by simp\n"
+            "@[simp, grind =] theorem map_append (f : α → β) (l₁ l₂ : List α) : (l₁ ++ l₂).map f = l₁.map f ++ l₂.map f := by simp\n"
+            "@[simp, grind =] theorem length_map (f : α → β) (l : List α) : (l.map f).length = l.length := by simp\n"
             "end List\n"
         ),
         "src/Init/Omega/IntList.lean": (
