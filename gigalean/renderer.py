@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 from collections import defaultdict
+from datetime import datetime
 from pathlib import Path
 from typing import Any
+from xml.sax.saxutils import escape as _xml_escape
 
 from .common import github_blob_url, read_json, repo_slug
 
@@ -38,19 +40,221 @@ def _sync_markdown_dir(target_dir: Path, files: dict[str, str]) -> None:
         (target_dir / name).write_text(content, encoding="utf-8")
 
 
-def render_all(repo_root: Path) -> None:
-    """Render README.md, llms.txt, AGENTS.md, and browsable directory/**/*.md."""
+def _fmt_short_count(val: int) -> str:
+    n = int(val)
+    if n >= 1_000_000:
+        return f"{n / 1_000_000:.2f}M".replace(".00M", "M")
+    if n >= 1_000:
+        return f"{round(n / 1_000)}k"
+    return str(n)
+
+
+def _parse_iso_day(date_str: str) -> float:
+    return datetime.strptime(date_str[:10], "%Y-%m-%d").timestamp()
+
+
+def render_growth_svg(repo_root: Path, growth: dict[str, Any]) -> Path | None:
+    """Render a deterministic dual-panel SVG growth chart for GitHub README light/dark display."""
+    series = growth.get("series") or []
+    if len(series) < 2:
+        return None
+
+    out_path = repo_root / "docs" / "assets" / "figs" / "growth_readme.svg"
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+
+    sm = growth.get("summary_metrics") or {}
+    snap = str(growth.get("snapshot_date") or series[-1].get("date") or "")
+    tot_files = int(growth.get("total_lean4_files") or series[-1].get("total_files") or 0)
+    tot_repos = int(growth.get("total_lean4_repos") or series[-1].get("repo_count") or 0)
+    ytd_x = sm.get("growth_2026_ytd_x", 0)
+    double_d = sm.get("q4_2026_doubling_time_days", 0)
+
+    # Dimensions: 960 x 350 with light rounded surface card so GitHub dark & light themes both look crisp
+    W, H = 960, 350
+    times = [_parse_iso_day(p["date"]) for p in series]
+    t_min, t_max = times[0], max(times[-1], times[0] + 86400.0)
+
+    # Left panel: stacked cumulative Lean 4 files (2022 -> now)
+    lp = {"x": 58, "y": 76, "w": 520, "h": 212}
+    max_y = max(int(p.get("total_files") or 0) for p in series) * 1.08
+    max_y = max(max_y, 1000.0)
+
+    def lx(t: float) -> float:
+        return lp["x"] + ((t - t_min) / (t_max - t_min)) * lp["w"]
+
+    def ly(v: float) -> float:
+        return lp["y"] + lp["h"] * (1.0 - v / max_y)
+
+    # Right panel: cumulative Lean 4 repos (2022 -> now)
+    rp = {"x": 640, "y": 76, "w": 292, "h": 212}
+    max_r = max(int(p.get("repo_count") or 0) for p in series) * 1.10
+    max_r = max(max_r, 50.0)
+
+    def rx(t: float) -> float:
+        return rp["x"] + ((t - t_min) / (t_max - t_min)) * rp["w"]
+
+    def ry(v: float) -> float:
+        return rp["y"] + rp["h"] * (1.0 - v / max_r)
+
+    # Build stacked polygons: core -> community -> papers -> frontier (bottom to top)
+    layers = [
+        ("core", "#4f46e5", "Core Foundations"),
+        ("community", "#d97706", "Community & Research"),
+        ("papers", "#0f766e", "DeepMind Formal Papers"),
+        ("frontier", "#b31b1b", "Frontier Lab & Agents"),
+    ]
+    cum_prev = [0.0] * len(series)
+    area_paths: list[str] = []
+    for key, color, _ in layers:
+        cum_curr = [cum_prev[i] + float(series[i].get(key) or 0) for i in range(len(series))]
+        top_pts = " ".join(f"{lx(times[i]):.1f},{ly(cum_curr[i]):.1f}" for i in range(len(series)))
+        bot_pts = " ".join(
+            f"{lx(times[i]):.1f},{ly(cum_prev[i]):.1f}" for i in range(len(series) - 1, -1, -1)
+        )
+        area_paths.append(f'  <polygon points="{top_pts} {bot_pts}" fill="{color}" fill-opacity="0.86" />')
+        cum_prev = cum_curr
+
+    total_line = " ".join(f"{lx(times[i]):.1f},{ly(float(series[i].get('total_files') or 0)):.1f}" for i in range(len(series)))
+
+    # Choose 4 clean Y grid ticks for left panel
+    raw_step = max_y / 4.0
+    mag = 10 ** int(len(str(int(raw_step))) - 1) if raw_step >= 1 else 1
+    step = max(mag, round(raw_step / mag) * mag)
+    l_ticks = [0]
+    v = step
+    while v < max_y * 0.99:
+        l_ticks.append(int(v))
+        v += step
+
+    # Choose 4 clean Y grid ticks for right panel
+    r_step_raw = max_r / 4.0
+    r_mag = 10 ** max(0, int(len(str(int(r_step_raw))) - 1)) if r_step_raw >= 1 else 1
+    r_step = max(r_mag, round(r_step_raw / r_mag) * r_mag)
+    r_ticks = [0]
+    rv = r_step
+    while rv < max_r * 0.99:
+        r_ticks.append(int(rv))
+        rv += r_step
+
+    # Year ticks on X axes
+    years = ["2022", "2023", "2024", "2025", "2026"]
+    x_ticks: list[tuple[float, str]] = []
+    for yr in years:
+        ts = _parse_iso_day(f"{yr}-01-01")
+        if t_min <= ts <= t_max:
+            x_ticks.append((ts, yr))
+
+    # Right panel area + line
+    r_top = " ".join(f"{rx(times[i]):.1f},{ry(float(series[i].get('repo_count') or 0)):.1f}" for i in range(len(series)))
+    r_area = f"{r_top} {rx(times[-1]):.1f},{ry(0):.1f} {rx(times[0]):.1f},{ry(0):.1f}"
+
+    svg: list[str] = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="GigaLean Lean 4 Ecosystem Growth and Telemetry">',
+        "  <style>",
+        "    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }",
+        "    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }",
+        "  </style>",
+        f'  <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" fill="#ffffff" stroke="#d8dee9" />',
+        '  <text x="24" y="30" font-size="16" font-weight="700" fill="#0e1a2b">Lean 4 Ecosystem Growth &amp; Telemetry (gigalean.org/#stats)</text>',
+        f'  <text x="24" y="48" font-size="12" fill="#4a5668">Snapshot {_xml_escape(snap)} · {tot_files:,} .lean files ({ytd_x}× 2026 YTD) · {double_d}-day Q4 doubling time · {tot_repos:,} Lean 4 repos</text>',
+        # Legend on top right
+        '  <g transform="translate(515, 18)">',
+        '    <rect x="0" y="0" width="10" height="10" rx="2" fill="#b31b1b" /><text x="14" y="9" font-size="11" fill="#334155">Frontier &amp; Agents</text>',
+        '    <rect x="115" y="0" width="10" height="10" rx="2" fill="#0f766e" /><text x="129" y="9" font-size="11" fill="#334155">DM Papers</text>',
+        '    <rect x="198" y="0" width="10" height="10" rx="2" fill="#d97706" /><text x="212" y="9" font-size="11" fill="#334155">Community</text>',
+        '    <rect x="282" y="0" width="10" height="10" rx="2" fill="#4f46e5" /><text x="296" y="9" font-size="11" fill="#334155">Core</text>',
+        "  </g>",
+        # Panel titles
+        f'  <text x="{lp["x"]}" y="{lp["y"] - 10}" font-size="12" font-weight="600" fill="#0e1a2b">Cumulative Lean 4 Proof Files (2022–2026)</text>',
+        f'  <text x="{rp["x"]}" y="{rp["y"] - 10}" font-size="12" font-weight="600" fill="#0e1a2b">Tracked Lean 4 Repositories</text>',
+    ]
+
+    # Left gridlines & Y labels
+    for tk in l_ticks:
+        yy = ly(float(tk))
+        svg.append(f'  <line x1="{lp["x"]}" y1="{yy:.1f}" x2="{lp["x"] + lp["w"]}" y2="{yy:.1f}" stroke="#e2e8f0" stroke-width="1" />')
+        svg.append(f'  <text x="{lp["x"] - 8}" y="{yy + 4:.1f}" text-anchor="end" font-size="10.5" class="mono" fill="#64748b">{_fmt_short_count(tk)}</text>')
+
+    # Stacked areas & top stroke
+    svg.extend(area_paths)
+    svg.append(f'  <polyline points="{total_line}" fill="none" stroke="#0e1a2b" stroke-width="1.6" />')
+
+    # Latest point callout on left chart
+    last_lx = lx(times[-1])
+    last_ly = ly(float(tot_files))
+    svg.append(f'  <circle cx="{last_lx:.1f}" cy="{last_ly:.1f}" r="3.5" fill="#1966ff" stroke="#ffffff" stroke-width="1.5" />')
+    svg.append(f'  <rect x="{last_lx - 88:.1f}" y="{max(lp["y"] + 2, last_ly - 24):.1f}" width="84" height="20" rx="4" fill="#0e1a2b" />')
+    svg.append(f'  <text x="{last_lx - 46:.1f}" y="{max(lp["y"] + 16, last_ly - 10):.1f}" text-anchor="middle" font-size="11" font-weight="600" class="mono" fill="#ffffff">{_fmt_short_count(tot_files)} files</text>')
+
+    # Left X labels
+    for ts, yr in x_ticks:
+        xx = lx(ts)
+        svg.append(f'  <text x="{xx:.1f}" y="{lp["y"] + lp["h"] + 18}" text-anchor="middle" font-size="11" class="mono" fill="#64748b">{yr}</text>')
+
+    # Right gridlines & Y labels
+    for tk in r_ticks:
+        yy = ry(float(tk))
+        svg.append(f'  <line x1="{rp["x"]}" y1="{yy:.1f}" x2="{rp["x"] + rp["w"]}" y2="{yy:.1f}" stroke="#e2e8f0" stroke-width="1" />')
+        svg.append(f'  <text x="{rp["x"] - 8}" y="{yy + 4:.1f}" text-anchor="end" font-size="10.5" class="mono" fill="#64748b">{tk:,}</text>')
+
+    # Right repo area + line + callout
+    svg.append(f'  <polygon points="{r_area}" fill="#1966ff" fill-opacity="0.16" />')
+    svg.append(f'  <polyline points="{r_top}" fill="none" stroke="#1966ff" stroke-width="2" />')
+    last_rx = rx(times[-1])
+    last_ry = ry(float(tot_repos))
+    svg.append(f'  <circle cx="{last_rx:.1f}" cy="{last_ry:.1f}" r="3.5" fill="#1966ff" stroke="#ffffff" stroke-width="1.5" />')
+    svg.append(f'  <rect x="{last_rx - 86:.1f}" y="{max(rp["y"] + 2, last_ry - 24):.1f}" width="82" height="20" rx="4" fill="#1966ff" />')
+    svg.append(f'  <text x="{last_rx - 45:.1f}" y="{max(rp["y"] + 16, last_ry - 10):.1f}" text-anchor="middle" font-size="11" font-weight="600" class="mono" fill="#ffffff">{tot_repos:,} repos</text>')
+
+    # Right X labels
+    for ts, yr in x_ticks:
+        xx = rx(ts)
+        svg.append(f'  <text x="{xx:.1f}" y="{rp["y"] + rp["h"] + 18}" text-anchor="middle" font-size="11" class="mono" fill="#64748b">{yr}</text>')
+
+    # Footer caption
+    svg.append(
+        f'  <text x="24" y="{H - 14}" font-size="10.5" fill="#64748b">Auto-updated every 6 hours from api/growth_timeline.json · MIT Center for Bits and Atoms · https://www.gigalean.org/#stats</text>'
+    )
+    svg.append("</svg>\n")
+
+    out_path.write_text("\n".join(svg), encoding="utf-8")
+    return out_path
+
+
+def render_readme_only(repo_root: Path) -> None:
+    """Re-render README.md and docs/assets/figs/growth_readme.svg from current api/*.json."""
     registry = read_json(repo_root / "config" / "registry.json", {})
     summary = read_json(repo_root / "api" / "summary.json", {})
     repos_doc = read_json(repo_root / "api" / "repos.json", {})
     taxonomy = read_json(repo_root / "api" / "taxonomy.json", {})
     changes = read_json(repo_root / "api" / "changes.json", {})
+    growth = read_json(repo_root / "api" / "growth_timeline.json", {})
 
     repos: list[dict[str, Any]] = repos_doc.get("repositories", [])
     domains: list[dict[str, Any]] = taxonomy.get("domains", [])
     tier_meta_by_slug = {t["slug"]: t for t in registry.get("tiers", [])}
 
-    _render_readme(repo_root, registry, summary, repos, domains, changes, tier_meta_by_slug)
+    if growth:
+        render_growth_svg(repo_root, growth)
+    _render_readme(repo_root, registry, summary, repos, domains, changes, tier_meta_by_slug, growth=growth)
+
+
+def render_all(repo_root: Path) -> None:
+    """Render README.md, llms.txt, AGENTS.md, growth_readme.svg, and browsable directory/**/*.md."""
+    registry = read_json(repo_root / "config" / "registry.json", {})
+    summary = read_json(repo_root / "api" / "summary.json", {})
+    repos_doc = read_json(repo_root / "api" / "repos.json", {})
+    taxonomy = read_json(repo_root / "api" / "taxonomy.json", {})
+    changes = read_json(repo_root / "api" / "changes.json", {})
+    growth = read_json(repo_root / "api" / "growth_timeline.json", {})
+
+    repos: list[dict[str, Any]] = repos_doc.get("repositories", [])
+    domains: list[dict[str, Any]] = taxonomy.get("domains", [])
+    tier_meta_by_slug = {t["slug"]: t for t in registry.get("tiers", [])}
+
+    if growth:
+        render_growth_svg(repo_root, growth)
+    _render_readme(repo_root, registry, summary, repos, domains, changes, tier_meta_by_slug, growth=growth)
     _render_llms_txt(repo_root, summary, repos, domains)
     _render_agents_md(repo_root, summary)
     _render_directory(repo_root, registry, summary, repos, domains, tier_meta_by_slug)
@@ -64,6 +268,8 @@ def _render_readme(
     domains: list[dict[str, Any]],
     changes: dict[str, Any],
     tier_meta_by_slug: dict[str, dict[str, Any]],
+    *,
+    growth: dict[str, Any] | None = None,
 ) -> None:
     deltas = summary.get("deltas_since_previous", {})
     grand_total = max(1, int(summary.get("grand_total_formal_files", 0)))
@@ -80,8 +286,79 @@ def _render_readme(
         "",
         f"> **Last Sync:** `{summary.get('checked_at_utc', '')}` · **Tracked Repositories:** `{summary.get('total_repositories', 0)}` · **Auto-Classified Domains:** `{summary.get('domain_count', 0)}` · **Search Index:** `{_fmt_bytes(idx_bytes)}` (`{comp_ratio:,.0f}x` smaller than Lean 4 upstream git history)",
         "",
+        "[**Live Portal (`gigalean.org`)**](https://www.gigalean.org) · [**Interactive Growth Stats (`#stats`)**](https://www.gigalean.org/#stats) · [**Missing Lemma Leaderboard**](https://www.gigalean.org/#leaderboard) · [**MCP & REST API (`api.gigalean.org`)**](https://www.gigalean.org/#mcp) · Quick install: `curl -fsSL https://gigalean.org/install.sh | sh`",
+        "",
         "---",
         "",
+    ]
+
+    # Top-of-README Lean 4 Ecosystem Growth & Telemetry (synced from api/growth_timeline.json)
+    if growth and growth.get("summary_metrics"):
+        sm = growth.get("summary_metrics") or {}
+        shares = sm.get("cohort_shares_pct") or {}
+        snap_date = growth.get("snapshot_date") or ""
+        g_files = int(growth.get("total_lean4_files") or lean4_total)
+        g_repos = int(growth.get("total_lean4_repos") or summary.get("lean4_repositories", 0))
+        svg_rel = "docs/assets/figs/growth_readme.svg"
+        lines.extend(
+            [
+                "## Lean 4 Ecosystem Growth & Telemetry",
+                "",
+                f"Live commit-tree telemetry from [**gigalean.org/#stats**](https://www.gigalean.org/#stats) (snapshot `{snap_date}` · [`api/growth_timeline.json`](api/growth_timeline.json)):",
+                "",
+            ]
+        )
+        if (repo_root / svg_rel).is_file():
+            lines.extend(
+                [
+                    f"[![Lean 4 Ecosystem Growth & Telemetry]({svg_rel})](https://www.gigalean.org/#stats)",
+                    "",
+                ]
+            )
+        lines.extend(
+            [
+                "| Lean 4 `.lean` Files | 2026 YTD Growth | Q4 2026 Doubling Time | Tracked Lean 4 Repos |",
+                "|---:|---:|---:|---:|",
+                f"| **{g_files:,}** (`{sm.get('growth_2022_to_now_x', 0)}×` since Jan 2022) | **{sm.get('growth_2026_ytd_x', 0)}×** (`+{int(sm.get('added_since_2026_09_01', 0)):,}` since Sep 1) | **{sm.get('q4_2026_doubling_time_days', 0)} days** (vs `{sm.get('cagr_2022_to_2026_jan_pct', 0)}%/yr` pre-2026 CAGR) | **{g_repos:,}** (`+{int(sm.get('repos_added_in_2026', 0)):,}` in 2026) |",
+                "",
+                f"**Cohort shares ({snap_date}):** Community & Research `{shares.get('community', 0)}%` · Frontier Lab & Agent Corpora `{shares.get('frontier', 0)}%` · DeepMind Formal Papers `{shares.get('papers', 0)}%` · Core Foundations `{shares.get('core', 0)}%`",
+                "",
+            ]
+        )
+        milestones = growth.get("milestones") or []
+        if milestones:
+            lines.extend(
+                [
+                    "<details>",
+                    "<summary><strong>Historical Milestones (2022–2026) &amp; Top Surge Repositories</strong> — click to expand</summary>",
+                    "",
+                    "| Date | Total `.lean` Files | Repos | Frontier &amp; Agents | DM Papers | Community | Core |",
+                    "|---|---:|---:|---:|---:|---:|---:|",
+                ]
+            )
+            for m in milestones:
+                lines.append(
+                    f"| `{m['date']}` | **{int(m.get('total_files', 0)):,}** | {int(m.get('repo_count', 0)):,} | {int(m.get('frontier', 0)):,} | {int(m.get('papers', 0)):,} | {int(m.get('community', 0)):,} | {int(m.get('core', 0)):,} |"
+                )
+            top_surge = growth.get("top_surge_repos") or []
+            if top_surge:
+                lines.extend(
+                    [
+                        "",
+                        "**Top Repositories Driving the 2026 Surge:**",
+                        "",
+                        "| Repository | `.lean` Files | Launch Date | Cohort |",
+                        "|---|---:|---|---|",
+                    ]
+                )
+                for tr in top_surge[:10]:
+                    lines.append(
+                        f"| [`{tr['repo']}`](https://github.com/{tr['repo']}) | **{int(tr.get('formal_files', 0)):,}** | `{tr.get('launch_date', '')}` | `{tr.get('cohort', '')}` |"
+                    )
+            lines.extend(["", "</details>", ""])
+
+    lines.extend(
+        [
         "## Live Corpus Totals",
         "",
         "| Headline Metric | Exact Count | Delta (Prev Sync) | Notes |",
@@ -95,7 +372,7 @@ def _render_readme(
         f"| **All Repository Files (Any Ext.)** | **{summary.get('total_all_repo_files', 0):,}** | — | Untruncated `git ls-tree` across all linked heads |",
         f"| **Upstream Source Mirror Footprint** | **{_fmt_kb(upstream_lean4_kb)}** (Lean 4) | — | **{_fmt_kb(upstream_all_kb)}** all {summary.get('total_repositories', len(repos))} repos; compressed index is **{_fmt_bytes(idx_bytes)}** |",
         "",
-    ]
+    ])
 
     # Featured MIT CBA section
     mit_repos = [r for r in repos if r["tier"] == "mit-cba"]

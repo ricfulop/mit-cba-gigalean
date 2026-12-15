@@ -4,7 +4,56 @@
 
 > **Last Sync:** `2026-12-15T01:50:46Z` · **Tracked Repositories:** `1772` · **Auto-Classified Domains:** `27` · **Search Index:** `50.40 MB` (`3,678x` smaller than Lean 4 upstream git history)
 
+[**Live Portal (`gigalean.org`)**](https://www.gigalean.org) · [**Interactive Growth Stats (`#stats`)**](https://www.gigalean.org/#stats) · [**Missing Lemma Leaderboard**](https://www.gigalean.org/#leaderboard) · [**MCP & REST API (`api.gigalean.org`)**](https://www.gigalean.org/#mcp) · Quick install: `curl -fsSL https://gigalean.org/install.sh | sh`
+
 ---
+
+## Lean 4 Ecosystem Growth & Telemetry
+
+Live commit-tree telemetry from [**gigalean.org/#stats**](https://www.gigalean.org/#stats) (snapshot `2026-12-15` · [`api/growth_timeline.json`](api/growth_timeline.json)):
+
+[![Lean 4 Ecosystem Growth & Telemetry](docs/assets/figs/growth_readme.svg)](https://www.gigalean.org/#stats)
+
+| Lean 4 `.lean` Files | 2026 YTD Growth | Q4 2026 Doubling Time | Tracked Lean 4 Repos |
+|---:|---:|---:|---:|
+| **4,378,872** (`980.3×` since Jan 2022) | **83.3×** (`+4,218,196` since Sep 1) | **22.0 days** (vs `85.2%/yr` pre-2026 CAGR) | **1,768** (`+1,553` in 2026) |
+
+**Cohort shares (2026-12-15):** Community & Research `55.2%` · Frontier Lab & Agent Corpora `37.9%` · DeepMind Formal Papers `5.9%` · Core Foundations `1.0%`
+
+<details>
+<summary><strong>Historical Milestones (2022–2026) &amp; Top Surge Repositories</strong> — click to expand</summary>
+
+| Date | Total `.lean` Files | Repos | Frontier &amp; Agents | DM Papers | Community | Core |
+|---|---:|---:|---:|---:|---:|---:|
+| `2022-01-01` | **4,467** | 41 | 0 | 0 | 2,162 | 2,305 |
+| `2023-01-01` | **6,794** | 63 | 0 | 0 | 3,486 | 3,308 |
+| `2024-01-01` | **12,786** | 106 | 2 | 0 | 5,857 | 6,927 |
+| `2025-01-01` | **23,385** | 153 | 19 | 0 | 12,864 | 10,502 |
+| `2026-01-01` | **52,577** | 215 | 1,137 | 0 | 36,149 | 15,291 |
+| `2026-06-01` | **75,170** | 273 | 4,506 | 0 | 53,400 | 17,264 |
+| `2026-09-01` | **160,676** | 305 | 50,079 | 0 | 92,261 | 18,336 |
+| `2026-10-01` | **267,449** | 320 | 141,930 | 0 | 106,642 | 18,877 |
+| `2026-11-01` | **774,120** | 336 | 621,497 | 0 | 127,995 | 24,628 |
+| `2026-11-15` | **907,317** | 353 | 733,350 | 0 | 144,074 | 29,893 |
+| `2026-12-01` | **1,491,963** | 398 | 1,265,673 | 0 | 189,717 | 36,573 |
+| `2026-12-15` | **4,378,872** | 1,768 | 1,661,612 | 256,426 | 2,418,795 | 42,039 |
+
+**Top Repositories Driving the 2026 Surge:**
+
+| Repository | `.lean` Files | Launch Date | Cohort |
+|---|---:|---|---|
+| [`AxiomMath/CFSG`](https://github.com/AxiomMath/CFSG) | **229,751** | `2026-10-27` | `frontier` |
+| [`openai/math`](https://github.com/openai/math) | **211,642** | `2026-10-06` | `frontier` |
+| [`CocoSgt/riemann-hypothesis-lean`](https://github.com/CocoSgt/riemann-hypothesis-lean) | **175,187** | `2026-11-20` | `frontier` |
+| [`lefttosolve2/open-math-agents`](https://github.com/lefttosolve2/open-math-agents) | **153,751** | `2026-11-25` | `frontier` |
+| [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) | **148,626** | `2026-11-22` | `frontier` |
+| [`VladimirReshetnikov/ProveIt`](https://github.com/VladimirReshetnikov/ProveIt) | **109,487** | `2026-12-10` | `community` |
+| [`math-yiluo/Langlands-lib`](https://github.com/math-yiluo/Langlands-lib) | **104,369** | `2026-12-12` | `community` |
+| [`Qiuzhen-CFSG/CFSG`](https://github.com/Qiuzhen-CFSG/CFSG) | **93,940** | `2026-10-28` | `community` |
+| [`LeanPool/lean-pool`](https://github.com/LeanPool/lean-pool) | **92,445** | `2026-05-09` | `frontier` |
+| [`AxiomMath/LeanEval-solutions`](https://github.com/AxiomMath/LeanEval-solutions) | **89,563** | `2026-12-01` | `frontier` |
+
+</details>
 
 ## Live Corpus Totals
 

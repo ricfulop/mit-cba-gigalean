@@ -448,6 +448,14 @@ def main() -> None:
     out_path.write_text(json.dumps(doc, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {out_path} ({out_path.stat().st_size:,} bytes) | {doc['total_lean4_files']:,} files | {doc['total_lean4_repos']} repos")
 
+    # Keep README.md growth stats and SVG chart synchronized with api/growth_timeline.json
+    try:
+        from gigalean.renderer import render_readme_only
+
+        render_readme_only(root)
+    except Exception as exc:
+        print(f"[warn] skipped README growth stats refresh: {exc}", file=sys.stderr)
+
 
 if __name__ == "__main__":
     main()
