@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-15T01:52:14Z",
+  "checked_at_utc": "2026-12-15T04:13:59Z",
   "lookback_days": 14,
-  "candidate_count": 33,
+  "candidate_count": 34,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -105,7 +105,7 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 6,
       "default_branch": "master",
-      "pushed_at": "2026-12-15T01:49:36Z",
+      "pushed_at": "2026-12-15T03:27:42Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
@@ -189,37 +189,73 @@
       "head_sha": "586e7b1815132507004e6f8ed259e5b7dbd6122e"
     },
     {
+      "full_name": "djsaunde/tilecert",
+      "html_url": "https://github.com/djsaunde/tilecert",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-15T02:37:41Z",
+      "description": "Lean 4 verifier and static analyzer for GPU memory layouts, swizzles, descriptors, PTX, AMDGPU, and Triton TTGIR",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "9d410a0fb99b238196a2fb63132056d2af4ad97b"
+    },
+    {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-15T01:12:47Z",
+      "pushed_at": "2026-12-15T03:36:21Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "c7572526c6cf066dab5e67e7149e86fba17e6407"
-    },
-    {
-      "full_name": "Th0rgal/lean-native",
-      "html_url": "https://github.com/Th0rgal/lean-native",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-15T01:32:07Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "ab7e9c10368db49e5781810b92224279ffb76264"
+      "head_sha": "269599e82fec462b26fe76c110dea6df808e1a5a"
     },
     {
       "full_name": "jeffgurd888/thet-logos",
       "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-15T01:46:51Z",
+      "pushed_at": "2026-12-15T03:44:44Z",
       "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "5e922251c84d93402b274919425709f9140d6e4e"
+      "head_sha": "1bdd3cc10f4a64a858bc681b15f55ff97a3bf52c"
+    },
+    {
+      "full_name": "Th0rgal/lean-native",
+      "html_url": "https://github.com/Th0rgal/lean-native",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-15T03:46:30Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "ab7e9c10368db49e5781810b92224279ffb76264"
+    },
+    {
+      "full_name": "timbrigham/lean-mind-map",
+      "html_url": "https://github.com/timbrigham/lean-mind-map",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-15T02:29:14Z",
+      "description": "Finds which principles of constructive reverse mathematics a Lean 4 proposition provably implies, and which imply it, with kernel-checked chains.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "AI authored projects",
+      "zulip_topic": "Mapping the non-constructive principles a statement implies",
+      "zulip_mentions": 1,
+      "head_sha": "c2037df5e9320a732df3d34e7559d734ef4ab130"
+    },
+    {
+      "full_name": "zblore/quantum-macwilliams-lean",
+      "html_url": "https://github.com/zblore/quantum-macwilliams-lean",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-05T10:20:03Z",
+      "description": "The quantum MacWilliams identity (Shor-Laflamme, Rains) in Lean 4, for qudits of any local dimension, with the code inequality K B_d >= A_d >= 0 and the qubit forms",
+      "suggested_domain": "quantum-computation-info",
+      "discovery_source": "github_search",
+      "head_sha": "f0c35e7287449fa888200512703c878604de0638"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -289,31 +325,6 @@
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "c14e776dd0677f64bfc627d70190c28299dfce92"
-    },
-    {
-      "full_name": "djsaunde/tilecert",
-      "html_url": "https://github.com/djsaunde/tilecert",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-15T01:15:28Z",
-      "description": "Lean 4 verifier and static analyzer for GPU memory layouts, swizzles, descriptors, PTX, AMDGPU, and Triton TTGIR",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "d6ffc6a7b81f23ecbc11493df769e71692dde9a6"
-    },
-    {
-      "full_name": "KellyJDavis/RiemannHypothesis",
-      "html_url": "https://github.com/KellyJDavis/RiemannHypothesis",
-      "stars": 1,
-      "default_branch": "main",
-      "pushed_at": "2026-11-20T15:51:36Z",
-      "description": "Levent Alpöge's Riemann Hypothesis Proof",
-      "suggested_domain": "number-theory",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "AI authored projects",
-      "zulip_topic": "Anthropic employee claims proof of the Riemann Hypothesis?",
-      "zulip_mentions": 1,
-      "head_sha": "4423fa2dad7e4546c9b97479b76eb8ea57020cbc"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -424,18 +435,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "SolidiKeY/solidity-lean",
-        "head_sha": "6a9059baa81cbbee7a216b5ba8864efe9211b5e6",
-        "status": "queued",
-        "default_branch": "master",
-        "stars": 1,
-        "pushed_at": "2026-12-15T01:46:20Z",
-        "formal_files": 10246,
-        "distinct_files": 10242,
-        "source_files": 10133
-      },
-      "head_sha": "6a9059baa81cbbee7a216b5ba8864efe9211b5e6"
+      "head_sha": "810a248e9b539052f77b531b551152c0b9703188"
     },
     {
       "full_name": "litlfred/qou",
@@ -446,18 +446,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "litlfred/qou",
-        "head_sha": "d53b08bfae8651f58f5f2c07c70baa0861bc8f18",
-        "status": "queued",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-15T01:46:26Z",
-        "formal_files": 10897,
-        "distinct_files": 10895,
-        "source_files": 10893
-      },
-      "head_sha": "d53b08bfae8651f58f5f2c07c70baa0861bc8f18"
+      "head_sha": "c39cb31eca58f63d00782147bdd4b158f14316fc"
     },
     {
       "full_name": "rbastiaanssen-tech/mathlib4-deduction-topology",
@@ -492,7 +481,7 @@
       "html_url": "https://github.com/physlib-community/physlib-web-demo",
       "stars": 0,
       "default_branch": "main",
-      "pushed_at": "2026-12-14T20:29:19Z",
+      "pushed_at": "2026-12-15T03:01:53Z",
       "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "lean_zulip",
