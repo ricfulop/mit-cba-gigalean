@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `42ff1c9eada0d815972577d3b9ce71c5009b5c23`
 - **Formal Proof Files:** `1,176` (out of `3,276` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verse-lab__InVeil.jsonl.gz` (15.1 KB)
-- **Upstream Git Size:** `6.99 MB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.99 MB` | **Stars:** `15` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T20:04:24Z`
 - **Notes:** Verse Lab InVeil: agent-driven inductive invariant inference and distributed protocol verification in Lean 4 / Veil (https://verse-lab.org/InVeil/).
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Mira-Cult/math
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16`
-- **Formal Proof Files:** `15,423` (out of `18,965` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0235cd96da3f0eca0248550a4a4299af1f819189`
+- **Formal Proof Files:** `15,423` (out of `19,028` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Mira-Cult__math.jsonl.gz` (137.1 KB)
-- **Upstream Git Size:** `85.84 MB` | **Stars:** `20` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T23:33:18Z`
+- **Upstream Git Size:** `89.21 MB` | **Stars:** `21` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T05:15:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch Mira-Cult/math --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`notes/sudes-first-conjecture/formalization/Sude/ActualUnusedKeepoutLineIdeal.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/sudes-first-conjecture/formalization/Sude/ActualUnusedKeepoutLineIdeal.lean)
-- `algebra`: [`notes/sudes-first-conjecture/formalization/Sude/FWAffineFullStockAlgebra.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/sudes-first-conjecture/formalization/Sude/FWAffineFullStockAlgebra.lean)
-- `algebra`: [`notes/sudes-first-conjecture/formalization/Sude/PrefixFractionalGroupIntegral.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/sudes-first-conjecture/formalization/Sude/PrefixFractionalGroupIntegral.lean)
-- `analysis`: [`notes/analysis/krzyz/lean/Audit.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/analysis/krzyz/lean/Audit.lean)
-- `analysis`: [`notes/analysis/krzyz/lean/Krzyz.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/analysis/krzyz/lean/Krzyz.lean)
-- `analysis`: [`notes/analysis/krzyz/lean/Krzyz/AbelData.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/analysis/krzyz/lean/Krzyz/AbelData.lean)
-- `category-theory`: [`notes/sudes-first-conjecture/formalization/Sude/FWSelectedEnrichedCYPrimeDiagonalRepair.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/sudes-first-conjecture/formalization/Sude/FWSelectedEnrichedCYPrimeDiagonalRepair.lean)
-- `category-theory`: [`notes/sudes-first-conjecture/formalization/Sude/FWSelectedEnrichedCYPrimeGrowthDiagonals.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/sudes-first-conjecture/formalization/Sude/FWSelectedEnrichedCYPrimeGrowthDiagonals.lean)
-- `category-theory`: [`notes/sudes-first-conjecture/formalization/Sude/FWSelectedEnrichedCYPrimeRepairBudget.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/sudes-first-conjecture/formalization/Sude/FWSelectedEnrichedCYPrimeRepairBudget.lean)
-- `combinatorics`: [`notes/sudes-first-conjecture/formalization/Sude/DisjointFamilyPermutation.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/sudes-first-conjecture/formalization/Sude/DisjointFamilyPermutation.lean)
-- `combinatorics`: [`notes/sudes-first-conjecture/formalization/Sude/FWAffineUniformStockMatching.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/sudes-first-conjecture/formalization/Sude/FWAffineUniformStockMatching.lean)
-- `combinatorics`: [`notes/sudes-first-conjecture/formalization/Sude/FWBridgeWideNetworkMatching.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/sudes-first-conjecture/formalization/Sude/FWBridgeWideNetworkMatching.lean)
-- `computer-science-verification`: [`turing-machines/np-equals-conp/beeper284/formalization/Shared.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/turing-machines/np-equals-conp/beeper284/formalization/Shared.lean)
-- `computer-science-verification`: [`turing-machines/np-equals-conp/beeper284/formalization/Shared/Beeping/BinaryBlockScan.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/turing-machines/np-equals-conp/beeper284/formalization/Shared/Beeping/BinaryBlockScan.lean)
-- `computer-science-verification`: [`turing-machines/np-equals-conp/beeper284/formalization/Shared/Beeping/BinaryBlockWrite.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/turing-machines/np-equals-conp/beeper284/formalization/Shared/Beeping/BinaryBlockWrite.lean)
-- `formalized-papers-general`: [`notes/sudes-first-conjecture/formalization/Sude.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/sudes-first-conjecture/formalization/Sude.lean)
-- `formalized-papers-general`: [`notes/sudes-first-conjecture/formalization/Sude/APBTEarlyFinish.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/sudes-first-conjecture/formalization/Sude/APBTEarlyFinish.lean)
-- `formalized-papers-general`: [`notes/sudes-first-conjecture/formalization/Sude/APBTMinimum.lean`](https://github.com/Mira-Cult/math/blob/6c1f1598f9bbe9fb2b8dd7aeb8653724b8f0cb16/notes/sudes-first-conjecture/formalization/Sude/APBTMinimum.lean)
+- `algebra`: [`notes/sudes-first-conjecture/formalization/Sude/ActualUnusedKeepoutLineIdeal.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/sudes-first-conjecture/formalization/Sude/ActualUnusedKeepoutLineIdeal.lean)
+- `algebra`: [`notes/sudes-first-conjecture/formalization/Sude/FWAffineFullStockAlgebra.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/sudes-first-conjecture/formalization/Sude/FWAffineFullStockAlgebra.lean)
+- `algebra`: [`notes/sudes-first-conjecture/formalization/Sude/PrefixFractionalGroupIntegral.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/sudes-first-conjecture/formalization/Sude/PrefixFractionalGroupIntegral.lean)
+- `analysis`: [`notes/analysis/krzyz/lean/Audit.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/analysis/krzyz/lean/Audit.lean)
+- `analysis`: [`notes/analysis/krzyz/lean/Krzyz.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/analysis/krzyz/lean/Krzyz.lean)
+- `analysis`: [`notes/analysis/krzyz/lean/Krzyz/AbelData.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/analysis/krzyz/lean/Krzyz/AbelData.lean)
+- `category-theory`: [`notes/sudes-first-conjecture/formalization/Sude/FWSelectedEnrichedCYPrimeDiagonalRepair.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/sudes-first-conjecture/formalization/Sude/FWSelectedEnrichedCYPrimeDiagonalRepair.lean)
+- `category-theory`: [`notes/sudes-first-conjecture/formalization/Sude/FWSelectedEnrichedCYPrimeGrowthDiagonals.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/sudes-first-conjecture/formalization/Sude/FWSelectedEnrichedCYPrimeGrowthDiagonals.lean)
+- `category-theory`: [`notes/sudes-first-conjecture/formalization/Sude/FWSelectedEnrichedCYPrimeRepairBudget.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/sudes-first-conjecture/formalization/Sude/FWSelectedEnrichedCYPrimeRepairBudget.lean)
+- `combinatorics`: [`notes/sudes-first-conjecture/formalization/Sude/DisjointFamilyPermutation.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/sudes-first-conjecture/formalization/Sude/DisjointFamilyPermutation.lean)
+- `combinatorics`: [`notes/sudes-first-conjecture/formalization/Sude/FWAffineUniformStockMatching.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/sudes-first-conjecture/formalization/Sude/FWAffineUniformStockMatching.lean)
+- `combinatorics`: [`notes/sudes-first-conjecture/formalization/Sude/FWBridgeWideNetworkMatching.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/sudes-first-conjecture/formalization/Sude/FWBridgeWideNetworkMatching.lean)
+- `computer-science-verification`: [`turing-machines/np-equals-conp/beeper284/formalization/Shared.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/turing-machines/np-equals-conp/beeper284/formalization/Shared.lean)
+- `computer-science-verification`: [`turing-machines/np-equals-conp/beeper284/formalization/Shared/Beeping/BinaryBlockScan.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/turing-machines/np-equals-conp/beeper284/formalization/Shared/Beeping/BinaryBlockScan.lean)
+- `computer-science-verification`: [`turing-machines/np-equals-conp/beeper284/formalization/Shared/Beeping/BinaryBlockWrite.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/turing-machines/np-equals-conp/beeper284/formalization/Shared/Beeping/BinaryBlockWrite.lean)
+- `formalized-papers-general`: [`notes/sudes-first-conjecture/formalization/Sude.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/sudes-first-conjecture/formalization/Sude.lean)
+- `formalized-papers-general`: [`notes/sudes-first-conjecture/formalization/Sude/APBTEarlyFinish.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/sudes-first-conjecture/formalization/Sude/APBTEarlyFinish.lean)
+- `formalized-papers-general`: [`notes/sudes-first-conjecture/formalization/Sude/APBTMinimum.lean`](https://github.com/Mira-Cult/math/blob/0235cd96da3f0eca0248550a4a4299af1f819189/notes/sudes-first-conjecture/formalization/Sude/APBTMinimum.lean)
