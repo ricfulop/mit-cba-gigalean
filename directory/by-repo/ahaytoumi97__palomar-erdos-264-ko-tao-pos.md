@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0d7b66b1a096044f541f5e1ddb080a519e614449`
 - **Formal Proof Files:** `3` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ahaytoumi97__palomar-erdos-264-ko-tao-pos.jsonl.gz` (208 B)
-- **Upstream Git Size:** `26.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `26.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T14:44:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Irrationality sequences with prescribed growth: Theorem 2.7 of Kovač–Tao (Erdős Problem 264).
 

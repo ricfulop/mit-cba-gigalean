@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2643ab43a86565cf56bcb0dbf050fdcfe8201159`
 - **Formal Proof Files:** `3` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dionyziuz__erdos291-palomar.jsonl.gz` (199 B)
-- **Upstream Git Size:** `727.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `740.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-14T17:30:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Power-Saving Support Bounds, Total Variation, Frozen Plateaus, and Exact p-Adic Rigidity for Erdős Problem #291.
 

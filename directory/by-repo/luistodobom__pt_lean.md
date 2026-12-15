@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ad37a0d02c30cf4b751ec4a14934afeae868c426`
 - **Formal Proof Files:** `978` (out of `7,324` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/luistodobom__pt_lean.jsonl.gz` (8.6 KB)
-- **Upstream Git Size:** `35.69 MB` | **Stars:** `11` | **License:** `MIT`
+- **Upstream Git Size:** `35.69 MB` | **Stars:** `14` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-14T06:43:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

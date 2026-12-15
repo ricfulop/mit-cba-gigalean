@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/twinheterodox/diophantine-approximation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c577279ca013f169801f4895ab85d913828cb8ce`
+- **Pinned Commit (`main`):** `33f52981c2ea5bef96beb93201c96057f695006e`
 - **Formal Proof Files:** `64` (out of `149` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/twinheterodox__diophantine-approximation.jsonl.gz` (964 B)
-- **Upstream Git Size:** `2.20 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T19:27:49Z`
+- **Upstream Git Size:** `2.22 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T23:36:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Growth criteria for reciprocal series with nonincreasing weights.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch twinheterodox/diophantine-approximation --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`mobius-sign-digits/lean/MobiusDigits.lean`](https://github.com/twinheterodox/diophantine-approximation/blob/c577279ca013f169801f4895ab85d913828cb8ce/mobius-sign-digits/lean/MobiusDigits.lean)
-- `tactics-meta-infrastructure`: [`mobius-sign-digits/lean/MobiusDigits/Bounds.lean`](https://github.com/twinheterodox/diophantine-approximation/blob/c577279ca013f169801f4895ab85d913828cb8ce/mobius-sign-digits/lean/MobiusDigits/Bounds.lean)
-- `tactics-meta-infrastructure`: [`mobius-sign-digits/lean/MobiusDigits/Center.lean`](https://github.com/twinheterodox/diophantine-approximation/blob/c577279ca013f169801f4895ab85d913828cb8ce/mobius-sign-digits/lean/MobiusDigits/Center.lean)
+- `tactics-meta-infrastructure`: [`mobius-sign-digits/lean/MobiusDigits.lean`](https://github.com/twinheterodox/diophantine-approximation/blob/33f52981c2ea5bef96beb93201c96057f695006e/mobius-sign-digits/lean/MobiusDigits.lean)
+- `tactics-meta-infrastructure`: [`mobius-sign-digits/lean/MobiusDigits/Bounds.lean`](https://github.com/twinheterodox/diophantine-approximation/blob/33f52981c2ea5bef96beb93201c96057f695006e/mobius-sign-digits/lean/MobiusDigits/Bounds.lean)
+- `tactics-meta-infrastructure`: [`mobius-sign-digits/lean/MobiusDigits/Center.lean`](https://github.com/twinheterodox/diophantine-approximation/blob/33f52981c2ea5bef96beb93201c96057f695006e/mobius-sign-digits/lean/MobiusDigits/Center.lean)

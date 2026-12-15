@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `408` (out of `905` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cedar-policy__cedar-spec.jsonl.gz` (4.3 KB)
 - **Upstream Git Size:** `11.12 MB` | **Stars:** `245` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `cedar-lean/lean-toolchain` | **Last Pushed:** `2026-12-11T21:27:58Z`
+- **Lean Toolchain:** `cedar-lean/lean-toolchain` | **Last Pushed:** `2026-12-14T22:58:36Z`
 - **Notes:** AWS Cedar authorization policy language definitional specification and Lean 4 proofs.
 
 ## Agent Commands

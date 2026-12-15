@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `f2595bb0f3abc058ade06117ac24e47d7ce753dc`
 - **Formal Proof Files:** `6,248` (out of `6,359` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kaminskypavel__lean-israeli-law.jsonl.gz` (38.5 KB)
-- **Upstream Git Size:** `40.56 MB` | **Stars:** `51` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `40.56 MB` | **Stars:** `52` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-13T14:33:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

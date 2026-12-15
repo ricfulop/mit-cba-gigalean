@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/CoyStan/lean-mexican-law
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8a424c37f9e77f8cd392467d693d298a39c05574`
-- **Formal Proof Files:** `865` (out of `952` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d38b04476f7d153be372779725eae284b0394060`
+- **Formal Proof Files:** `865` (out of `953` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CoyStan__lean-mexican-law.jsonl.gz` (12.9 KB)
-- **Upstream Git Size:** `22.35 MB` | **Stars:** `93` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T17:19:27Z`
+- **Upstream Git Size:** `22.39 MB` | **Stars:** `93` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T20:33:41Z`
 - **Notes:** Mexican statutory law structure and extracted citations in Lean 4.
 
 ## Agent Commands
@@ -32,6 +32,6 @@ python3 scripts/gigalean.py fetch CoyStan/lean-mexican-law --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `law-policy-compliance`: [`Audit.lean`](https://github.com/CoyStan/lean-mexican-law/blob/8a424c37f9e77f8cd392467d693d298a39c05574/Audit.lean)
-- `law-policy-compliance`: [`AuditCases.lean`](https://github.com/CoyStan/lean-mexican-law/blob/8a424c37f9e77f8cd392467d693d298a39c05574/AuditCases.lean)
-- `law-policy-compliance`: [`AuditIniciativas.lean`](https://github.com/CoyStan/lean-mexican-law/blob/8a424c37f9e77f8cd392467d693d298a39c05574/AuditIniciativas.lean)
+- `law-policy-compliance`: [`Audit.lean`](https://github.com/CoyStan/lean-mexican-law/blob/d38b04476f7d153be372779725eae284b0394060/Audit.lean)
+- `law-policy-compliance`: [`AuditCases.lean`](https://github.com/CoyStan/lean-mexican-law/blob/d38b04476f7d153be372779725eae284b0394060/AuditCases.lean)
+- `law-policy-compliance`: [`AuditIniciativas.lean`](https://github.com/CoyStan/lean-mexican-law/blob/d38b04476f7d153be372779725eae284b0394060/AuditIniciativas.lean)

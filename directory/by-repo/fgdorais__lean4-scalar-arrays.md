@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fgdorais/lean4-scalar-arrays
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c9c100c7a8ba88f155ea967101d4f86548b0bb0b`
-- **Formal Proof Files:** `246` (out of `275` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c56ea6bfdaa53f0aca4e392928737b91e1891dd3`
+- **Formal Proof Files:** `246` (out of `274` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__lean4-scalar-arrays.jsonl.gz` (2.1 KB)
 - **Upstream Git Size:** `23.16 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-14T02:04:56Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-15T00:04:44Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
@@ -31,6 +31,6 @@ python3 scripts/gigalean.py fetch fgdorais/lean4-scalar-arrays --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`ScalarArray.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/c9c100c7a8ba88f155ea967101d4f86548b0bb0b/ScalarArray.lean)
-- `formalized-papers-general`: [`ScalarArray/Bytes.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/c9c100c7a8ba88f155ea967101d4f86548b0bb0b/ScalarArray/Bytes.lean)
-- `formalized-papers-general`: [`ScalarArray/Conversions.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/c9c100c7a8ba88f155ea967101d4f86548b0bb0b/ScalarArray/Conversions.lean)
+- `formalized-papers-general`: [`ScalarArray.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/c56ea6bfdaa53f0aca4e392928737b91e1891dd3/ScalarArray.lean)
+- `formalized-papers-general`: [`ScalarArray/Bytes.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/c56ea6bfdaa53f0aca4e392928737b91e1891dd3/ScalarArray/Bytes.lean)
+- `formalized-papers-general`: [`ScalarArray/Conversions.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/c56ea6bfdaa53f0aca4e392928737b91e1891dd3/ScalarArray/Conversions.lean)

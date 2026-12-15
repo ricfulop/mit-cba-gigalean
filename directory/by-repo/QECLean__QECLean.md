@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `564bf7e82822d45e53a7b612715851c761840bc9`
 - **Formal Proof Files:** `247` (out of `292` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QECLean__QECLean.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `91.93 MB` | **Stars:** `55` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `91.93 MB` | **Stars:** `56` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-09T19:55:31Z`
 - **Notes:** Formalization of Quantum Error Correction (QEC) and stabilizer codes in Lean 4.
 
