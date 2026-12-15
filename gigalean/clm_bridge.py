@@ -34,7 +34,11 @@ class CLMVerifiedStore:
         self._init_schema()
 
     def _connect(self) -> sqlite3.Connection:
-        return sqlite3.connect(str(self.db_path))
+        conn = sqlite3.connect(str(self.db_path), timeout=15.0)
+        conn.execute("PRAGMA journal_mode=WAL")
+        conn.execute("PRAGMA synchronous=NORMAL")
+        conn.execute("PRAGMA busy_timeout=15000")
+        return conn
 
     def _init_schema(self) -> None:
         with self._connect() as conn:
@@ -129,6 +133,69 @@ class CLMVerifiedStore:
                 {"repo": d[0], "path": d[1], "pinned_sha": d[2], "is_megatheorem": bool(d[3])}
                 for d in deps
             ],
+        }
+
+    def get_block_with_receipt(
+        self,
+        block_id: str,
+        *,
+        snapshot_id: str | None = None,
+        resolve_dep: Any = None,
+    ) -> dict[str, Any] | None:
+        """Return a read-only block payload with T0 receipt and minimal dependency slice."""
+        blk = self.get_block(block_id)
+        if not blk:
+            return None
+        deps = blk.get("deps") or []
+        minimal_slice: list[dict[str, Any]] = []
+        all_pinned = True
+        for dep in deps:
+            sha = str(dep.get("pinned_sha") or "")
+            pinned_ok = bool(sha and sha != "HEAD" and len(sha) >= 7)
+            if not pinned_ok:
+                all_pinned = False
+            entry: dict[str, Any] = {
+                "repo": dep["repo"],
+                "path": dep["path"],
+                "pinned_sha": sha,
+                "is_megatheorem": bool(dep.get("is_megatheorem")),
+                "vbm_ref": f"{dep['repo']}:{dep['path']}@{sha}",
+                "source_url": f"https://github.com/{dep['repo']}/blob/{sha}/{dep['path']}",
+            }
+            if callable(resolve_dep):
+                extra = resolve_dep(dep["repo"], dep["path"], sha)
+                if isinstance(extra, dict):
+                    entry.update(extra)
+            minimal_slice.append(entry)
+
+        receipt_hash = hashlib.sha256(
+            json.dumps(
+                {
+                    "block_id": blk["block_id"],
+                    "statement_hash": blk["statement_hash"],
+                    "lean_code_sha256": hashlib.sha256((blk["lean_code"] or "").encode("utf-8")).hexdigest(),
+                    "deps": [(d["repo"], d["path"], d["pinned_sha"]) for d in deps],
+                },
+                sort_keys=True,
+            ).encode("utf-8")
+        ).hexdigest()
+
+        return {
+            "ok": True,
+            **blk,
+            "t0_receipt": {
+                "block_id": blk["block_id"],
+                "receipt_sha256": receipt_hash,
+                "statement_hash": blk["statement_hash"],
+                "lean_code_sha256": hashlib.sha256((blk["lean_code"] or "").encode("utf-8")).hexdigest(),
+                "verification_tier": blk["verification_tier"],
+                "status": blk["status"],
+                "created_at": blk["created_at"],
+                "snapshot_id": snapshot_id,
+                "dependency_count": len(deps),
+                "all_dependencies_pinned": all_pinned,
+            },
+            "minimal_dependency_slice": minimal_slice,
         }
 
     def list_blocks(self, *, status: str | None = None) -> list[dict[str, Any]]:

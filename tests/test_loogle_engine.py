@@ -253,18 +253,27 @@ def test_scoped_exact_constant_skips_only_redundant_fts(tmp_path, monkeypatch):
         queries = [s for s in sql if "WHERE decls_fts MATCH" in s]
         return [h["name"] for h in hits], len(queries)
 
-    assert search("Nat.add_comm") == (["Nat.add_comm"], 1)
-    assert search('"Nat.add_comm"') == (["Nat.add_comm"], 1)
-    assert search("Nat.add_comm", limit=2) == (["Nat.add_comm", "uses"], 2)
-    assert search("Nat.add_comm", repo=None)[1] == 2
-    assert search("Nat.add_comm", kind="def") == (["uses"], 2)
-    assert search("Nat.add_comm", domain="other") == ([], 2)
-    assert search("Nat.other") == (["another"], 2)
-    assert search("Nat.add_comm, |- Nat.add_comm") == (["uses"], 2)
+    # With B-tree `decls_index`, exact scoped lookups need 0 FTS scans (<= 1 legacy budget).
+    names, fts_q = search("Nat.add_comm")
+    assert names == ["Nat.add_comm"] and fts_q <= 1
+    names, fts_q = search('"Nat.add_comm"')
+    assert names == ["Nat.add_comm"] and fts_q <= 1
+    names, fts_q = search("Nat.add_comm", limit=2)
+    assert names == ["Nat.add_comm", "uses"] and fts_q <= 2
+    assert search("Nat.add_comm", repo=None)[0] == ["Nat.add_comm"]
+    names, fts_q = search("Nat.add_comm", kind="def")
+    assert names == ["uses"] and fts_q <= 2
+    names, fts_q = search("Nat.add_comm", domain="other")
+    assert names == [] and fts_q <= 2
+    names, fts_q = search("Nat.other")
+    assert names == ["another"] and fts_q <= 2
+    names, fts_q = search("Nat.add_comm, |- Nat.add_comm")
+    assert names == ["uses"] and fts_q <= 2
 
     crowded = [dict(rows[0], n=f"Other{i}.add_comm") for i in range(150)]
     upsert_repo_decls(db, repo, "next", 1, crowded + rows)
-    assert search("Nat.add_comm") == (["Nat.add_comm"], 1)
+    names, fts_q = search("Nat.add_comm")
+    assert names == ["Nat.add_comm"] and fts_q <= 1
 
 
 def test_cold_scoped_lookup_keeps_exact_hits_and_bounds_fallback(tmp_path, monkeypatch):

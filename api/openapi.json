@@ -785,6 +785,212 @@
         }
       }
     },
+    "/api/v1/decls/batch": {
+      "post": {
+        "tags": [
+          "RLM"
+        ],
+        "operationId": "getDeclsBatch",
+        "summary": "Resolve up to 256 (repo, qualified_name) pairs in a single B-tree query and single HTTP RTT",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BatchDeclsRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Batch declaration lookup results with inline source_header, is_private, module, commit_sha, lean_toolchain, and snapshot_id.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BatchDeclsResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid payload or >256 items requested.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Requested snapshot_id no longer matches active serving snapshot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/shards/{owner}/{repo}/{commit_sha}.jsonl.gz": {
+      "get": {
+        "tags": [
+          "RLM"
+        ],
+        "operationId": "getRepoDeclShard",
+        "summary": "Stream a commit-pinned gzipped JSONL shard of all non-private declaration headers for a repository",
+        "parameters": [
+          {
+            "name": "owner",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "repo",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "commit_sha",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Immutable gzip-compressed JSONL stream of declaration headers with ETag and X-Content-SHA256 headers.",
+            "content": {
+              "application/gzip": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RepoShardRecord"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown repository.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Commit SHA does not match active snapshot.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/vbm/blocks": {
+      "post": {
+        "tags": [
+          "VBM"
+        ],
+        "operationId": "registerVbmBlock",
+        "summary": "Register a Lean-verified VBM block on persistent storage (requires X-GigaLean-Key when write auth is enabled)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/VbmBlockRegisterRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Registered VBM block with T0 receipt and minimal pinned dependency slice.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VbmBlockReceiptResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid X-GigaLean-Key.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/vbm/blocks/{block_id}": {
+      "get": {
+        "tags": [
+          "VBM"
+        ],
+        "operationId": "getVbmBlock",
+        "summary": "Read-only lookup returning a VBM block's T0 cryptographic receipt and minimal pinned dependency slice",
+        "parameters": [
+          {
+            "name": "block_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "VBM block with T0 receipt and minimal dependency slice for local -t0 verification.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VbmBlockReceiptResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "VBM block not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/vbm/audit": {
       "get": {
         "tags": [
@@ -3087,6 +3293,175 @@
                 "type": "string"
               },
               "data": {}
+            }
+          }
+        }
+      },
+      "BatchDeclsRequest": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "snapshot_id": {
+            "type": "string"
+          },
+          "exclude_private": {
+            "type": "boolean"
+          },
+          "items": {
+            "type": "array",
+            "maxItems": 256,
+            "items": {
+              "type": "object",
+              "required": [
+                "repo",
+                "qualified_name"
+              ],
+              "properties": {
+                "repo": {
+                  "type": "string"
+                },
+                "qualified_name": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "BatchDeclsResponse": {
+        "type": "object",
+        "required": [
+          "ok",
+          "snapshot_id",
+          "count",
+          "found",
+          "results"
+        ],
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "snapshot_id": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer"
+          },
+          "found": {
+            "type": "integer"
+          },
+          "db_ms": {
+            "type": "number"
+          },
+          "results": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          }
+        }
+      },
+      "RepoShardRecord": {
+        "type": "object",
+        "required": [
+          "qualified_name",
+          "path",
+          "kind",
+          "source_header",
+          "is_private"
+        ],
+        "properties": {
+          "qualified_name": {
+            "type": "string"
+          },
+          "module": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "line": {
+            "type": "integer"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "source_header": {
+            "type": "string"
+          },
+          "is_private": {
+            "type": "boolean"
+          },
+          "commit_sha": {
+            "type": "string"
+          },
+          "lean_toolchain": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "snapshot_id": {
+            "type": "string"
+          }
+        }
+      },
+      "VbmBlockRegisterRequest": {
+        "type": "object",
+        "required": [
+          "statement_title",
+          "lean_statement",
+          "dependencies"
+        ],
+        "properties": {
+          "block_id": {
+            "type": "string"
+          },
+          "statement_title": {
+            "type": "string"
+          },
+          "lean_statement": {
+            "type": "string"
+          },
+          "verification_tier": {
+            "type": "string"
+          },
+          "dependencies": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          }
+        }
+      },
+      "VbmBlockReceiptResponse": {
+        "type": "object",
+        "required": [
+          "ok",
+          "block_id",
+          "t0_receipt",
+          "minimal_dependency_slice"
+        ],
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "block_id": {
+            "type": "string"
+          },
+          "t0_receipt": {
+            "type": "object",
+            "additionalProperties": true
+          },
+          "minimal_dependency_slice": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
             }
           }
         }

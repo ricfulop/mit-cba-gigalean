@@ -36,12 +36,14 @@ sys.path.insert(0, _REPO_ROOT_STR)
 from gigalean.common import read_json, utcnow_iso, write_json
 from gigalean.loogle_engine import (
     build_decls_sqlite_fts,
+    build_lookup_sidecar,
     extract_lean_declarations,
     get_indexed_repo_shas,
     init_incremental_decls_db,
     upsert_repo_decls,
     write_decl_shards,
 )
+from gigalean.snapshot import activate_snapshot_symlink, compute_snapshot_id
 
 DEFAULT_FLAGSHIP_REPOS: list[str] = [
     "ricfulop/fuzzy-null-cone-gravity",
@@ -308,6 +310,9 @@ def main() -> None:
     parser.add_argument("--all", dest="all_repos", action="store_true", help="Index ALL Lean 4 repositories in api/repos.json.")
     parser.add_argument("--incremental", action="store_true", help="Stream directly into SQLite DB, skipping repos whose head_sha is already indexed.")
     parser.add_argument("--db-path", type=Path, default=None, help="Target SQLite DB path (default: .cache/gigalean_decls.db).")
+    parser.add_argument("--seed-from", type=Path, default=None, help="Optional read-only source DB to copy into staging before incremental writes.")
+    parser.add_argument("--staging-swap", action="store_true", help="Publish completed staging DB + B-tree lookup sidecar via atomic snapshots/current symlink swap.")
+    parser.add_argument("--snapshots-dir", type=Path, default=None, help="Snapshots root directory for --staging-swap (default: <db_path.parent>/snapshots).")
     parser.add_argument("--max-workers", type=int, default=8)
     parser.add_argument("--max-files-per-repo", type=int, default=0)
     parser.add_argument("--clone-timeout", type=int, default=420)
@@ -372,6 +377,24 @@ def main() -> None:
 
     if args.incremental or args.all_repos:
         db_path = (args.db_path or (repo_root / ".cache" / "gigalean_decls_full.db")).resolve()
+        db_path.parent.mkdir(parents=True, exist_ok=True)
+        if args.seed_from:
+            seed_src = args.seed_from.resolve()
+            if seed_src.is_file() and seed_src != db_path:
+                # Copy the live read-only DB into staging only if staging does not exist yet
+                # and sufficient disk headroom is available.
+                if not db_path.is_file():
+                    need = seed_src.stat().st_size
+                    free = shutil.disk_usage(db_path.parent).free
+                    if free < int(need * 1.15):
+                        raise RuntimeError(
+                            f"Insufficient disk headroom to stage {seed_src} ({need/1e9:.1f} GB needed, {free/1e9:.1f} GB free); "
+                            "refusing to write in-place to the live serving DB."
+                        )
+                    print(f"[staging] Copying read-only baseline {seed_src} -> {db_path} ({need/1e9:.2f} GB)...", flush=True)
+                    tmp_copy = db_path.with_suffix(".seed.tmp")
+                    shutil.copy2(seed_src, tmp_copy)
+                    tmp_copy.replace(db_path)
         _seed_db_from_existing_shards(repo_root, db_path)
         init_incremental_decls_db(db_path)
         indexed_shas = get_indexed_repo_shas(db_path)
@@ -452,10 +475,10 @@ def main() -> None:
                             flush=True,
                         )
 
-        # Checkpoint WAL cleanly (ignore journal_mode lock if live API readers are attached)
+        # Checkpoint WAL cleanly to journal_mode=DELETE so immutable=1 readers never see a WAL
         try:
             with sqlite3.connect(str(db_path), timeout=60, isolation_level=None) as conn:
-                conn.execute("PRAGMA wal_checkpoint(PASSIVE)")
+                conn.execute("PRAGMA wal_checkpoint(TRUNCATE)")
                 try:
                     conn.execute("PRAGMA journal_mode=DELETE")
                 except sqlite3.OperationalError:
@@ -464,6 +487,35 @@ def main() -> None:
             pass
 
         manifest = _export_manifest_from_db(db_path, time.monotonic() - t0)
+        if args.staging_swap and (len(todo) > 0 or not (args.snapshots_dir or (db_path.parent / "snapshots")).joinpath("current").is_dir()):
+            snapshots_root = (args.snapshots_dir or (db_path.parent / "snapshots")).resolve()
+            repo_commits = {r["repo"]: str(r.get("head_sha") or "") for r in manifest["repositories"] if r.get("head_sha")}
+            snap_id = compute_snapshot_id(db_path, None, manifest, repo_commits)
+            snap_dir = snapshots_root / snap_id
+            snap_dir.mkdir(parents=True, exist_ok=True)
+            snap_decls = snap_dir / "decls.db"
+            snap_lookup = snap_dir / "lookup.db"
+            # Hard-link (O(1), 0 extra disk bytes on same volume) or move staging DB into versioned snapshot dir
+            if snap_decls.exists():
+                snap_decls.unlink()
+            try:
+                os.link(str(db_path), str(snap_decls))
+            except OSError:
+                shutil.copy2(db_path, snap_decls)
+            build_lookup_sidecar(snap_decls, snap_lookup, snapshot_id=snap_id)
+            write_json(
+                snap_dir / "snapshot.json",
+                {
+                    "snapshot_id": snap_id,
+                    "built_at_utc": manifest["checked_at_utc"],
+                    "decl_count": manifest["decl_count"],
+                    "repo_count": manifest["repo_count"],
+                    "decls_db": str(snap_decls),
+                    "lookup_db": str(snap_lookup),
+                },
+            )
+            activate_snapshot_symlink(snapshots_root, snap_dir)
+            print(f"[staging-swap] Activated atomic read-only snapshot {snap_id} -> {snap_dir}", flush=True)
         print(
             f"=== Full Declaration Index Complete: {manifest['decl_count']:,} decls across "
             f"{manifest['repo_count']} repos ({manifest['db_bytes']/1e9:.2f} GB DB, errors={errors}, {manifest['duration_sec']}s) ===",

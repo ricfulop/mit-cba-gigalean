@@ -7,6 +7,7 @@ import re
 import sqlite3
 import tarfile
 import tempfile
+import time
 import urllib.request
 from http.client import HTTPException
 from itertools import islice
@@ -18,7 +19,8 @@ from .common import github_blob_url, raw_github_url, read_json, repo_slug
 from .decl_identity import DeclKey, is_commit, module_info, page_cursor, read_error, valid_location
 from .indexer import build_sqlite_fts, iter_shard_records
 from .lean_source import declarations, import_statements, uncomment
-from .loogle_engine import GigaLeanLoogleEngine
+from .loogle_engine import GigaLeanLoogleEngine, StaleSnapshotError
+from .snapshot import SnapshotManager, lean_version_matches
 from .submissions import audit_lean_code
 
 # Maps Lean 4 top-level module root to canonical GigaLean repository.
@@ -86,21 +88,40 @@ class GigaLeanRLMEnv:
         mirror_root: Path | str | None = None,
         db_path: Path | str | None = None,
         decls_db_path: Path | str | None = None,
+        snapshot_manager: SnapshotManager | None = None,
     ) -> None:
         self.repo_root = Path(repo_root).resolve()
         self.mirror_root = Path(mirror_root).resolve() if mirror_root else None
         self.db_path = Path(db_path).resolve() if db_path else (self.repo_root / ".cache" / "gigalean.db")
-        self.loogle = GigaLeanLoogleEngine(self.repo_root, db_path=decls_db_path)
+        self.loogle = GigaLeanLoogleEngine(
+            self.repo_root,
+            db_path=decls_db_path,
+            snapshot_manager=snapshot_manager,
+        )
+        self.snapshots = self.loogle.snapshots
+        if self.snapshots._explicit_files_db is None:
+            self.snapshots._explicit_files_db = self.db_path
 
     def _ensure_db(self) -> Path:
-        return build_sqlite_fts(self.repo_root, self.db_path, force=False)
+        db = build_sqlite_fts(self.repo_root, self.db_path, force=False)
+        self.snapshots._explicit_files_db = db
+        return db
+
+    def snapshot_id(self) -> str:
+        """Return the active atomic snapshot identifier shared across all serving endpoints."""
+        return self.snapshots.get_active().snapshot_id
 
     def _repo_map(self) -> dict[str, dict[str, Any]]:
         return self.loogle.repo_map()
 
     def stats(self) -> dict[str, Any]:
-        """Return api/summary.json metrics."""
-        return read_json(self.repo_root / "api" / "summary.json", {})
+        """Return api/summary.json metrics bound to the active atomic snapshot_id."""
+        doc = read_json(self.repo_root / "api" / "summary.json", {})
+        if isinstance(doc, dict):
+            out = dict(doc)
+            out["snapshot_id"] = self.snapshot_id()
+            return out
+        return {}
 
     def domains(self) -> list[dict[str, Any]]:
         """Return auto-classified domains sorted by formal file count."""
@@ -108,8 +129,15 @@ class GigaLeanRLMEnv:
         return tax.get("domains", [])
 
     def repo_info(self, full_name: str) -> dict[str, Any] | None:
-        """Return metadata and pinned SHA record for one repository."""
-        return self._repo_map().get(full_name)
+        """Return metadata and atomic snapshot-consistent commit SHA for one repository."""
+        base = self._repo_map().get(full_name)
+        if base is None:
+            return None
+        handle = self.snapshots.get_active()
+        active_sha = handle.indexed_commit_sha_for(full_name)
+        if active_sha and active_sha != base.get("head_sha"):
+            return {**base, "head_sha": active_sha, "commit_sha": active_sha}
+        return base
 
     def repos(
         self,
@@ -151,10 +179,13 @@ class GigaLeanRLMEnv:
         trust_level: str | None = None,
         verified_only: bool = False,
         exclude_flagged: bool = False,
+        lean_version: str | None = None,
+        commit_sha: str | None = None,
         limit: int = 25,
+        timing_out: dict[str, float] | None = None,
     ) -> list[dict[str, Any]]:
-        """Sub-10ms FTS5 search across all indexed modules with optional scoped filters."""
-        db = self._ensure_db()
+        """Sub-10ms lock-free FTS5 search across all indexed modules with optional scoped filters."""
+        self._ensure_db()
         fts_expr = _sanitize_fts_query(query)
         clauses = ["files_fts MATCH ?"]
         params: list[Any] = [fts_expr]
@@ -175,49 +206,64 @@ class GigaLeanRLMEnv:
             params.append(trust_level)
         if verified_only:
             clauses.append("trust_level IN ('verified_core', 'curated')")
-        fetch_limit = int(limit) * 2 if exclude_flagged else int(limit)
+        needs_post_filter = bool(exclude_flagged or lean_version or commit_sha)
+        fetch_limit = min(500, int(limit) * 6) if needs_post_filter else int(limit)
         params.append(fetch_limit)
 
         sql = (
             "SELECT repo, path, module, ext, domain, subarea, paper_id, tier, assistant, trust_level, bm25(files_fts) AS rank "
             f"FROM files_fts WHERE {' AND '.join(clauses)} ORDER BY rank LIMIT ?"
         )
-        conn = sqlite3.connect(f"{db.resolve().as_uri()}?mode=ro", uri=True)
-        try:
-            rows = conn.execute(sql, params).fetchall()
-        finally:
-            conn.close()
+        t_db = time.monotonic()
+        with self.snapshots.acquire() as handle:
+            if handle.files_pool is None:
+                if timing_out is not None:
+                    timing_out["db_ms"] = 0.0
+                return []
+            with handle.files_pool.acquire() as conn:
+                rows = conn.execute(sql, params).fetchall()
+            if timing_out is not None:
+                timing_out["db_ms"] = round((time.monotonic() - t_db) * 1000.0, 2)
 
-        rmap = self._repo_map()
-        results: list[dict[str, Any]] = []
-        for r_name, path, module, ext, dom, sub, pid, t, a, tl, rank in rows:
-            rmeta = rmap.get(r_name, {})
-            if exclude_flagged and rmeta.get("integrity_status") == "alert":
-                continue
-            sha = rmeta.get("head_sha") or rmeta.get("default_branch", "main")
-            hit: dict[str, Any] = {
-                "repo": r_name,
-                "path": path,
-                "module": module,
-                "ext": ext,
-                "domain": dom,
-                "subarea": sub,
-                "paper_id": pid or None,
-                "tier": t,
-                "assistant": a,
-                "trust_level": tl,
-                "head_sha": sha,
-                "url": github_blob_url(r_name, sha, path),
-                "score": round(-float(rank), 4),
-            }
-            if rmeta.get("integrity_status") and rmeta.get("integrity_status") != "clean":
-                hit["integrity_status"] = rmeta["integrity_status"]
-                if rmeta.get("integrity_flags"):
-                    hit["integrity_flags"] = rmeta["integrity_flags"]
-            results.append(hit)
-            if len(results) >= int(limit):
-                break
-        return results
+            rmap = self._repo_map()
+            csha_filter = (commit_sha or "").strip().lower()
+            results: list[dict[str, Any]] = []
+            for r_name, path, module, ext, dom, sub, pid, t, a, tl, rank in rows:
+                rmeta = rmap.get(r_name, {})
+                if exclude_flagged and rmeta.get("integrity_status") == "alert":
+                    continue
+                sha = handle.commit_sha_for(r_name) or rmeta.get("default_branch", "main")
+                toolchain = handle.toolchain_for(r_name)
+                if lean_version and not lean_version_matches(toolchain, lean_version):
+                    continue
+                if csha_filter and not (sha.lower() == csha_filter or sha.lower().startswith(csha_filter)):
+                    continue
+                hit: dict[str, Any] = {
+                    "repo": r_name,
+                    "path": path,
+                    "module": module,
+                    "ext": ext,
+                    "domain": dom,
+                    "subarea": sub,
+                    "paper_id": pid or None,
+                    "tier": t,
+                    "assistant": a,
+                    "trust_level": tl,
+                    "head_sha": sha,
+                    "commit_sha": sha,
+                    "lean_toolchain": toolchain,
+                    "snapshot_id": handle.snapshot_id,
+                    "url": github_blob_url(r_name, sha, path),
+                    "score": round(-float(rank), 4),
+                }
+                if rmeta.get("integrity_status") and rmeta.get("integrity_status") != "clean":
+                    hit["integrity_status"] = rmeta["integrity_status"]
+                    if rmeta.get("integrity_flags"):
+                        hit["integrity_flags"] = rmeta["integrity_flags"]
+                results.append(hit)
+                if len(results) >= int(limit):
+                    break
+            return results
 
     def papers(
         self,
@@ -225,28 +271,34 @@ class GigaLeanRLMEnv:
         *,
         domain: str | None = None,
         limit: int = 25,
+        timing_out: dict[str, float] | None = None,
     ) -> list[dict[str, Any]]:
         """Search distinct formalized papers (arXiv, journals, MIT CBA, AFP)."""
-        db = self._ensure_db()
-        conn = sqlite3.connect(f"{db.resolve().as_uri()}?mode=ro", uri=True)
-        try:
-            clauses: list[str] = []
-            params: list[Any] = []
-            if query.strip():
-                clauses.append("papers_fts MATCH ?")
-                params.append(_sanitize_fts_query(query))
-            if domain:
-                clauses.append("primary_domain = ?")
-                params.append(domain)
-            where = f"WHERE {' AND '.join(clauses)}" if clauses else ""
-            params.append(int(limit))
-            rows = conn.execute(
-                f"SELECT paper_id, repo, primary_domain, subarea, CAST(file_count AS INTEGER), sample_path, url "
-                f"FROM papers_fts {where} ORDER BY CAST(file_count AS INTEGER) DESC LIMIT ?",
-                params,
-            ).fetchall()
-        finally:
-            conn.close()
+        self._ensure_db()
+        clauses: list[str] = []
+        params: list[Any] = []
+        if query.strip():
+            clauses.append("papers_fts MATCH ?")
+            params.append(_sanitize_fts_query(query))
+        if domain:
+            clauses.append("primary_domain = ?")
+            params.append(domain)
+        where = f"WHERE {' AND '.join(clauses)}" if clauses else ""
+        params.append(int(limit))
+        t_db = time.monotonic()
+        with self.snapshots.acquire() as handle:
+            if handle.files_pool is None:
+                if timing_out is not None:
+                    timing_out["db_ms"] = 0.0
+                return []
+            with handle.files_pool.acquire() as conn:
+                rows = conn.execute(
+                    f"SELECT paper_id, repo, primary_domain, subarea, CAST(file_count AS INTEGER), sample_path, url "
+                    f"FROM papers_fts {where} ORDER BY CAST(file_count AS INTEGER) DESC LIMIT ?",
+                    params,
+                ).fetchall()
+        if timing_out is not None:
+            timing_out["db_ms"] = round((time.monotonic() - t_db) * 1000.0, 2)
 
         return [
             {
@@ -316,7 +368,7 @@ class GigaLeanRLMEnv:
 
     def fetch_file(self, full_name: str, rel_path: str, *, revision: str | None = None) -> dict[str, Any]:
         """Fetch raw source text from local Forgejo mirror, LFS .tar.gz bundle, blob cache, or pinned URL."""
-        rmeta = self._repo_map().get(full_name, {})
+        rmeta = self.repo_info(full_name) or {}
         head_sha = revision or rmeta.get("head_sha") or rmeta.get("default_branch", "main")
         clean_path = rel_path.lstrip("/")
         if not valid_location(full_name, clean_path) or not valid_location(full_name, head_sha):
@@ -382,17 +434,22 @@ class GigaLeanRLMEnv:
         """Return indexed hits with stable IDs, plus optional unpinned upstream results."""
         return self.loogle.search(query, include_loogle=include_upstream, **filters)
 
-    def get_decl(self, decl_id: str) -> dict[str, Any]:
-        """Revalidate the indexed location on every read, even for warm source blobs."""
+    def get_decl(self, decl_id: str, *, timing_out: dict[str, float] | None = None) -> dict[str, Any]:
+        """Revalidate the indexed location on every read against the active immutable snapshot."""
         key = DeclKey.decode(decl_id)
         if not key or not self.repo_info(key.repo):
             return read_error("unknown_decl")
+        t_db = time.monotonic()
         try:
             row = self.loogle.lookup_decl(key)
+            if timing_out is not None:
+                timing_out["db_ms"] = round((time.monotonic() - t_db) * 1000.0, 2)
             if not row:
                 return read_error("unknown_decl")
             src = self.fetch_file(key.repo, key.path, revision=key.sha)
-        except (LookupError, OSError, HTTPException, ValueError, sqlite3.Error):
+        except (StaleSnapshotError, LookupError, OSError, HTTPException, ValueError):
+            if timing_out is not None:
+                timing_out["db_ms"] = round((time.monotonic() - t_db) * 1000.0, 2)
             return read_error("stale_snapshot")
         if src["head_sha"] != key.sha:
             return read_error("stale_snapshot")
@@ -405,11 +462,16 @@ class GigaLeanRLMEnv:
             return read_error("stale_snapshot")
         if item["header_status"] != "complete":
             return {**read_error("uncertain_header"), "header_status": "uncertain"}
+        handle = self.snapshots.get_active()
         return {
             "ok": True, "decl_id": decl_id, "pinned": True,
-            "repo": key.repo, "path": key.path, "head_sha": key.sha, "line": key.line,
+            "repo": key.repo, "path": key.path, "head_sha": key.sha, "commit_sha": key.sha,
+            "lean_toolchain": handle.toolchain_for(key.repo),
+            "snapshot_id": handle.snapshot_id,
+            "line": key.line,
             **module_info(key.repo, key.path),
             "url": f"{src['url']}#L{key.line}", "name": key.name, "kind": kind,
+            "is_private": bool(item.get("is_private", False)),
             "source_header": item["signature"], "header_status": "complete", "elaborated_type": None,
             "sorry_free": sorry_free, "sorry_scan_scope": "indexed_syntax_window",
             "transitive_status": "unknown",
@@ -434,8 +496,9 @@ class GigaLeanRLMEnv:
         text: str | None = None,
         max_decls: int = 200,
         cursor: str | None = None,
+        after_id: int | None = None,
     ) -> dict[str, Any]:
-        """Read a page of source headers. Legacy audits cover the whole file."""
+        """Read a page of source headers. Supports keyset pagination via `cursor` or `after_id` (line)."""
         if type(max_decls) is not int or max_decls < 1:
             return read_error("invalid_page_size")
         start = 1
@@ -447,6 +510,10 @@ class GigaLeanRLMEnv:
             start = int(number)
             if cursor != page_cursor(full_name, rel_path, revision, expected_digest, start):
                 return read_error("invalid_cursor")
+        elif after_id is not None:
+            if type(after_id) is not int or after_id < 0:
+                return read_error("invalid_cursor")
+            start = after_id + 1
         src = self._read_source(full_name, rel_path, text)
         if "error" in src:
             return src
@@ -465,16 +532,21 @@ class GigaLeanRLMEnv:
         next_cursor = token(decls.pop()["line"]) if len(decls) > max_decls else None
         slice_chars = sum(len(d["signature"]) + len(",".join(d["attributes"])) for d in decls)
         audit = audit_lean_code(text, cleaned_lines=lines) if rel_path.endswith(".lean") else None
+        handle = self.snapshots.get_active()
         return {
             "repo": full_name,
             "path": rel_path,
             "head_sha": head_sha,
+            "commit_sha": head_sha,
+            "lean_toolchain": handle.toolchain_for(full_name),
+            "snapshot_id": handle.snapshot_id,
             "url": src["url"],
             "raw_chars": len(text),
             "raw_lines": len(lines),
             "decl_count": len(decls),
             "truncated": next_cursor is not None,
             "next_cursor": next_cursor,
+            "last_line": decls[-1]["line"] if decls else None,
             "slice_chars": slice_chars,
             "compression_ratio": round(len(text) / max(slice_chars, 1), 2),
             "sorry_count": len(audit["sorry_lines"]) if audit else 0,

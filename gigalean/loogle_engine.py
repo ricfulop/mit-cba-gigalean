@@ -33,6 +33,41 @@ from .classifier import REVIEWED_DOMAINS, contextual_domain
 from .common import github_blob_url, read_json, repo_slug, utcnow_iso
 from .decl_identity import DeclKey, module_info
 from .lean_source import DECL_START, SCOPE_COMMAND, LeanScopes
+from .snapshot import (
+    SnapshotHandle,
+    SnapshotManager,
+    extract_conclusion_head,
+    lean_version_matches,
+    open_readonly_sqlite,
+)
+
+
+class StaleSnapshotError(LookupError):
+    """Raised when a caller requests a snapshot_id or commit_sha that no longer matches active state."""
+
+    def __init__(self, message: str, *, active_snapshot_id: str | None = None, active_commit_sha: str | None = None) -> None:
+        super().__init__(message)
+        self.active_snapshot_id = active_snapshot_id
+        self.active_commit_sha = active_commit_sha
+
+
+def _short_name(qname: str) -> str:
+    return (qname or "").rstrip(".").rsplit(".", 1)[-1]
+
+
+def _format_source_header(kind: str, name: str, type_sig: str, *, is_private: bool = False) -> str:
+    prefix = "private " if is_private else ""
+    kw = kind if kind and kind != "declaration" else "theorem"
+    sig = (type_sig or "").strip()
+    return f"{prefix}{kw} {name} {sig}".strip() if sig else f"{prefix}{kw} {name}".strip()
+
+
+def _infer_is_private(explicit_flag: int | bool | None, attrs: list[str], path: str, name: str) -> bool:
+    if explicit_flag is not None:
+        return bool(explicit_flag)
+    if any(a == "private" for a in attrs):
+        return True
+    return False
 
 LOOGLE_UPSTREAM_URL = "https://loogle.lean-lang.org/json"
 
@@ -286,6 +321,8 @@ def extract_lean_declarations(
 
         kind = m_decl.group("kind")
         short_name = m_decl.group("name")
+        mods = m_decl.group("mods") or ""
+        is_private = bool(re.search(r"\bprivate\b", mods))
         line_no = i + 1
         after_name = raw_line[m_decl.end() :]
 
@@ -333,6 +370,8 @@ def extract_lean_declarations(
         }
         if pending_attrs:
             rec["a"] = pending_attrs[:8]
+        if is_private:
+            rec["priv"] = 1
         if pending_doc:
             rec["doc"] = pending_doc
 
@@ -421,7 +460,60 @@ def resolve_decls_db_path(repo_root: Path, db_path: Path | str | None = None) ->
     return (repo_root / ".cache" / "gigalean_decls.db").resolve()
 
 
-def _create_decls_schema(conn: sqlite3.Connection) -> None:
+def _create_decls_index_schema(conn: sqlite3.Connection, *, with_indexes: bool = True) -> None:
+    conn.executescript(
+        """
+        CREATE TABLE IF NOT EXISTS decls_repos (
+            repo_id INTEGER PRIMARY KEY AUTOINCREMENT,
+            repo TEXT UNIQUE NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS decls_index (
+            decl_rowid INTEGER PRIMARY KEY,
+            repo_id INTEGER NOT NULL,
+            qualified_name TEXT NOT NULL COLLATE NOCASE,
+            short_name TEXT NOT NULL COLLATE NOCASE,
+            kind TEXT NOT NULL,
+            is_private INTEGER NOT NULL DEFAULT 0,
+            conclusion_head TEXT NOT NULL DEFAULT ''
+        );
+        """
+    )
+    if with_indexes:
+        _create_decls_indexes(conn)
+
+
+def _create_decls_indexes(conn: sqlite3.Connection, *, verbose: bool = False) -> None:
+    stmts = [
+        ("idx_decls_repo_qname", "CREATE INDEX IF NOT EXISTS idx_decls_repo_qname ON decls_index(repo_id, qualified_name)"),
+        ("idx_decls_qname", "CREATE INDEX IF NOT EXISTS idx_decls_qname ON decls_index(qualified_name)"),
+        ("idx_decls_short_repo", "CREATE INDEX IF NOT EXISTS idx_decls_short_repo ON decls_index(short_name, repo_id)"),
+        (
+            "idx_decls_concl_repo",
+            "CREATE INDEX IF NOT EXISTS idx_decls_concl_repo ON decls_index(conclusion_head, repo_id) WHERE conclusion_head != ''",
+        ),
+    ]
+    for name, sql in stmts:
+        t0 = time.monotonic()
+        conn.execute(sql)
+        if verbose:
+            print(f"[lookup] Created {name} in {time.monotonic() - t0:.1f}s", flush=True)
+
+
+def _get_or_create_repo_id(conn: sqlite3.Connection, repo_name: str, cache: dict[str, int] | None = None) -> int:
+    if cache is not None and repo_name in cache:
+        return cache[repo_name]
+    row = conn.execute("SELECT repo_id FROM decls_repos WHERE repo = ?", (repo_name,)).fetchone()
+    if row is not None:
+        rid = int(row[0])
+    else:
+        cur = conn.execute("INSERT INTO decls_repos (repo) VALUES (?)", (repo_name,))
+        rid = int(cur.lastrowid)
+    if cache is not None:
+        cache[repo_name] = rid
+    return rid
+
+
+def _create_decls_schema(conn: sqlite3.Connection, *, with_indexes: bool = True) -> None:
     conn.executescript(
         """
         CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
@@ -449,6 +541,131 @@ def _create_decls_schema(conn: sqlite3.Connection) -> None:
         );
         """
     )
+    _create_decls_index_schema(conn, with_indexes=with_indexes)
+
+
+def build_lookup_sidecar(
+    decls_db: Path,
+    out_lookup_db: Path,
+    *,
+    snapshot_id: str | None = None,
+    private_overrides: dict[tuple[str, str, int], int] | None = None,
+    only_repos: set[str] | None = None,
+    progress_cb: Any = None,
+) -> dict[str, Any]:
+    """Stream `decls_fts_content` from an existing decls DB into a compact immutable B-tree lookup sidecar.
+
+    Uses O(1) RAM and builds all 6 covering B-tree indexes after bulk insert for peak build throughput.
+    """
+    src_db = Path(decls_db).resolve()
+    dst_db = Path(out_lookup_db).resolve()
+    dst_db.parent.mkdir(parents=True, exist_ok=True)
+    tmp_db = dst_db.with_name(f"{dst_db.name}.{os.getpid()}.tmp")
+    if tmp_db.exists():
+        tmp_db.unlink()
+
+    t0 = time.monotonic()
+    src = open_readonly_sqlite(src_db, mmap_bytes=268435456, cache_kib=32768)
+    dst = sqlite3.connect(str(tmp_db))
+    rows_indexed = 0
+    try:
+        dst.execute("PRAGMA page_size=8192")
+        dst.execute("PRAGMA journal_mode=OFF")
+        dst.execute("PRAGMA synchronous=OFF")
+        dst.execute("PRAGMA temp_store=FILE")
+        dst.execute("PRAGMA cache_size=-131072")
+        dst.executescript(
+            """
+            CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+            CREATE TABLE repo_state (
+                repo TEXT PRIMARY KEY,
+                head_sha TEXT,
+                decl_count INTEGER NOT NULL DEFAULT 0,
+                files_parsed INTEGER NOT NULL DEFAULT 0,
+                updated_at TEXT NOT NULL
+            );
+            """
+        )
+        _create_decls_index_schema(dst, with_indexes=False)
+
+        # Copy meta & repo_state
+        meta_rows = src.execute("SELECT key, value FROM meta").fetchall()
+        dst.executemany("INSERT OR REPLACE INTO meta VALUES (?, ?)", meta_rows)
+        if snapshot_id:
+            dst.execute("INSERT OR REPLACE INTO meta VALUES ('snapshot_id', ?)", (snapshot_id,))
+        try:
+            rs_rows = src.execute("SELECT repo, head_sha, decl_count, files_parsed, updated_at FROM repo_state").fetchall()
+            dst.executemany("INSERT OR REPLACE INTO repo_state VALUES (?, ?, ?, ?, ?)", rs_rows)
+        except sqlite3.OperationalError:
+            pass
+
+        # Stream decls_fts_content (c0=name, c1=kind, c3=conclusion, c6=repo, c7=path, c9=line, c11=attrs)
+        has_src_idx = bool(
+            src.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='decls_index'").fetchone()
+        )
+        overrides = private_overrides or {}
+        repo_id_cache: dict[str, int] = {}
+        batch: list[tuple[Any, ...]] = []
+        if has_src_idx:
+            cursor = src.execute(
+                "SELECT c.id, c.c0, c.c1, c.c3, c.c6, c.c7, c.c9, c.c11, COALESCE(di.is_private, 0) "
+                "FROM decls_fts_content c LEFT JOIN decls_index di ON di.decl_rowid = c.id"
+            )
+        else:
+            cursor = src.execute("SELECT id, c0, c1, c3, c6, c7, c9, c11, 0 FROM decls_fts_content")
+        for row_id, name, kind, concl, repo, path, line_no, attrs, src_priv in cursor:
+            if only_repos and repo not in only_repos:
+                continue
+            qname = str(name or "")
+            sname = _short_name(qname)
+            lnum = int(line_no or 1)
+            attr_s = str(attrs or "")
+            r_s = str(repo or "")
+            p_s = str(path or "")
+            rid = _get_or_create_repo_id(dst, r_s, repo_id_cache)
+            priv = overrides.get((r_s, p_s, lnum, qname))
+            if priv is None:
+                priv = overrides.get((r_s, p_s, lnum))
+            if priv is None:
+                priv = 1 if (int(src_priv or 0) == 1 or "private" in attr_s.split()) else 0
+            chead = extract_conclusion_head(str(concl or ""))
+            batch.append((int(row_id), rid, qname, sname, str(kind or "theorem"), int(priv), chead))
+            if len(batch) >= 50000:
+                dst.executemany("INSERT INTO decls_index VALUES (?, ?, ?, ?, ?, ?, ?)", batch)
+                rows_indexed += len(batch)
+                batch.clear()
+                if progress_cb:
+                    progress_cb(rows_indexed)
+        if batch:
+            dst.executemany("INSERT INTO decls_index VALUES (?, ?, ?, ?, ?, ?, ?)", batch)
+            rows_indexed += len(batch)
+            batch.clear()
+        dst.commit()
+
+        _create_decls_indexes(dst, verbose=bool(progress_cb))
+        dst.execute("INSERT OR REPLACE INTO meta VALUES ('lookup_rows', ?)", (str(rows_indexed),))
+        dst.execute("INSERT OR REPLACE INTO meta VALUES ('lookup_built_at_utc', ?)", (utcnow_iso(),))
+        dst.execute("ANALYZE")
+        dst.commit()
+    finally:
+        src.close()
+        dst.close()
+
+    # Ensure DELETE journal mode for strict immutable=1 serving
+    with sqlite3.connect(str(tmp_db), isolation_level=None) as fin:
+        fin.execute("PRAGMA journal_mode=DELETE")
+
+    os.replace(tmp_db, dst_db)
+    sz = dst_db.stat().st_size
+    elapsed = round(time.monotonic() - t0, 2)
+    return {
+        "lookup_db": str(dst_db),
+        "rows_indexed": rows_indexed,
+        "size_bytes": sz,
+        "lookup_bytes": sz,
+        "duration_sec": elapsed,
+        "elapsed_sec": elapsed,
+    }
 
 
 def init_incremental_decls_db(db_path: Path) -> Path:
@@ -513,43 +730,78 @@ def upsert_repo_decls(
     with sqlite3.connect(str(db_path), timeout=120.0) as conn:
         conn.execute("PRAGMA synchronous=NORMAL")
         _create_decls_schema(conn)
+        repo_id = _get_or_create_repo_id(conn, repo)
         if conn.execute("SELECT 1 FROM repo_state WHERE repo = ?", (repo,)).fetchone():
             conn.execute(
                 "DELETE FROM decls_fts WHERE decls_fts MATCH ? AND repo = ?",
                 (_repo_match(repo), repo),
             )
-        batch: list[tuple[Any, ...]] = []
+            conn.execute("DELETE FROM decls_index WHERE repo_id = ?", (repo_id,))
+        next_rowid = int(conn.execute("SELECT COALESCE(MAX(rowid), 0) FROM decls_fts").fetchone()[0] or 0)
+        fts_batch: list[tuple[Any, ...]] = []
+        idx_batch: list[tuple[Any, ...]] = []
         for rec in decls:
-            batch.append(
+            next_rowid += 1
+            qname = rec.get("n", "")
+            kind = rec.get("k", "theorem")
+            t_sig = rec.get("t", "")[:360]
+            concl = rec.get("c", "")[:240]
+            path = rec.get("p", "")
+            lnum = int(rec.get("l") or 1)
+            attrs_list = list(rec.get("a") or [])
+            is_priv = 1 if (rec.get("priv") or "private" in attrs_list) else 0
+            fts_batch.append(
                 (
-                    rec.get("n", ""),
-                    rec.get("k", "theorem"),
-                    rec.get("t", "")[:360],
-                    rec.get("c", "")[:240],
-                    extract_op_tokens(rec.get("t", "")),
+                    next_rowid,
+                    qname,
+                    kind,
+                    t_sig,
+                    concl,
+                    extract_op_tokens(t_sig),
                     (rec.get("doc", "") or "")[:120],
                     repo,
-                    rec.get("p", ""),
+                    path,
                     rec.get("d", ""),
-                    int(rec.get("l") or 1),
+                    lnum,
                     int(rec.get("sf", 1)),
-                    " ".join(rec.get("a") or []),
+                    " ".join(attrs_list),
                 )
             )
-            if len(batch) >= 10000:
+            idx_batch.append(
+                (
+                    next_rowid,
+                    repo_id,
+                    qname,
+                    _short_name(qname),
+                    kind,
+                    is_priv,
+                    extract_conclusion_head(concl),
+                )
+            )
+            if len(fts_batch) >= 10000:
                 conn.executemany(
-                    "INSERT INTO decls_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
-                    batch,
+                    "INSERT INTO decls_fts (rowid, name, kind, type_sig, conclusion, op_tokens, doc, repo, path, domain, line, sorry_free, attrs) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                    fts_batch,
                 )
-                inserted += len(batch)
-                batch.clear()
-        if batch:
+                conn.executemany(
+                    "INSERT INTO decls_index VALUES (?, ?, ?, ?, ?, ?, ?)",
+                    idx_batch,
+                )
+                inserted += len(fts_batch)
+                fts_batch.clear()
+                idx_batch.clear()
+        if fts_batch:
             conn.executemany(
-                "INSERT INTO decls_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
-                batch,
+                "INSERT INTO decls_fts (rowid, name, kind, type_sig, conclusion, op_tokens, doc, repo, path, domain, line, sorry_free, attrs) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                fts_batch,
             )
-            inserted += len(batch)
-            batch.clear()
+            conn.executemany(
+                "INSERT INTO decls_index VALUES (?, ?, ?, ?, ?, ?, ?)",
+                idx_batch,
+            )
+            inserted += len(fts_batch)
+            fts_batch.clear()
+            idx_batch.clear()
         conn.execute(
             "INSERT OR REPLACE INTO repo_state (repo, head_sha, decl_count, files_parsed, updated_at) VALUES (?, ?, ?, ?, ?)",
             (repo, head_sha or "", inserted, int(files_parsed), now),
@@ -650,10 +902,11 @@ def build_decls_sqlite_fts(
         conn.execute("PRAGMA journal_mode=OFF")
         conn.execute("PRAGMA synchronous=OFF")
         conn.execute("PRAGMA temp_store=MEMORY")
-        _create_decls_schema(conn)
+        _create_decls_schema(conn, with_indexes=False)
 
         decls_dir = repo_root / "index" / "decls"
-        batch: list[tuple[Any, ...]] = []
+        fts_batch: list[tuple[Any, ...]] = []
+        idx_batch: list[tuple[Any, ...]] = []
         total = 0
         repo_counts: dict[str, int] = {}
 
@@ -664,41 +917,71 @@ def build_decls_sqlite_fts(
                         if not line.strip():
                             continue
                         rec = json.loads(line)
+                        total += 1
+                        qname = rec.get("n", "")
+                        kind = rec.get("k", "theorem")
                         t_sig = rec.get("t", "")[:360]
                         concl = rec.get("c", "")[:240]
                         ops = extract_op_tokens(t_sig)
                         repo_name = rec.get("r", "")
+                        path = rec.get("p", "")
+                        lnum = int(rec.get("l") or 1)
+                        attrs_list = list(rec.get("a") or [])
+                        is_priv = 1 if (rec.get("priv") or "private" in attrs_list) else 0
                         if repo_name:
                             repo_counts[repo_name] = repo_counts.get(repo_name, 0) + 1
-                        batch.append(
+                        fts_batch.append(
                             (
-                                rec.get("n", ""),
-                                rec.get("k", "theorem"),
+                                total,
+                                qname,
+                                kind,
                                 t_sig,
                                 concl,
                                 ops,
                                 (rec.get("doc", "") or "")[:120],
                                 repo_name,
-                                rec.get("p", ""),
+                                path,
                                 rec.get("d", ""),
-                                int(rec.get("l") or 1),
+                                lnum,
                                 int(rec.get("sf", 1)),
-                                " ".join(rec.get("a") or []),
+                                " ".join(attrs_list),
                             )
                         )
-                        if len(batch) >= 5000:
-                            conn.executemany(
-                                "INSERT INTO decls_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
-                                batch,
+                        idx_batch.append(
+                            (
+                                total,
+                                _get_or_create_repo_id(conn, repo_name),
+                                qname,
+                                _short_name(qname),
+                                kind,
+                                is_priv,
+                                extract_conclusion_head(concl),
                             )
-                            total += len(batch)
-                            batch.clear()
-            if batch:
+                        )
+                        if len(fts_batch) >= 5000:
+                            conn.executemany(
+                                "INSERT INTO decls_fts (rowid, name, kind, type_sig, conclusion, op_tokens, doc, repo, path, domain, line, sorry_free, attrs) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                                fts_batch,
+                            )
+                            conn.executemany(
+                                "INSERT INTO decls_index VALUES (?, ?, ?, ?, ?, ?, ?)",
+                                idx_batch,
+                            )
+                            fts_batch.clear()
+                            idx_batch.clear()
+            if fts_batch:
                 conn.executemany(
-                    "INSERT INTO decls_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
-                    batch,
+                    "INSERT INTO decls_fts (rowid, name, kind, type_sig, conclusion, op_tokens, doc, repo, path, domain, line, sorry_free, attrs) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                    fts_batch,
                 )
-                total += len(batch)
+                conn.executemany(
+                    "INSERT INTO decls_index VALUES (?, ?, ?, ?, ?, ?, ?)",
+                    idx_batch,
+                )
+                fts_batch.clear()
+                idx_batch.clear()
+
+        _create_decls_indexes(conn)
 
         now = utcnow_iso()
         manifest = read_json(repo_root / "index" / "decls_manifest.json", {}) or {}
@@ -986,6 +1269,8 @@ def query_upstream_loogle(query: str, *, limit: int = 20, timeout: float = 5.0) 
                 "name": str(item.get("name") or ""),
                 "kind": "declaration",
                 "type_sig": type_str,
+                "source_header": _format_source_header("declaration", str(item.get("name") or ""), type_str),
+                "is_private": False,
                 "conclusion": extract_conclusion(type_str),
                 "doc": item.get("doc") or "",
                 "module": mod,
@@ -994,6 +1279,9 @@ def query_upstream_loogle(query: str, *, limit: int = 20, timeout: float = 5.0) 
                 "domain": "tactics-meta-infrastructure" if root_pkg in ("Init", "Lean", "Std", "Batteries") else "formalized-papers-general",
                 "line": None,
                 "head_sha": None,
+                "commit_sha": None,
+                "lean_toolchain": None,
+                "snapshot_id": None,
                 "pinned": False,
                 "decl_id": None,
                 "module_inferred": False,
@@ -1019,17 +1307,41 @@ def query_upstream_loogle(query: str, *, limit: int = 20, timeout: float = 5.0) 
     return out
 
 
-class GigaLeanLoogleEngine:
-    """Unified Lean 4 declaration & type-signature search across GigaLean shards + optional Loogle pass-through."""
+def _register_decls_sqlite_fns(conn: sqlite3.Connection) -> None:
+    conn.create_function("contextual_domain", 2, contextual_domain, deterministic=True)
 
-    def __init__(self, repo_root: Path | str, *, db_path: Path | str | None = None) -> None:
+
+def _prefix_upper_bound(prefix: str) -> str:
+    """Compute exclusive lexicographical upper bound for COLLATE NOCASE B-tree prefix range scans."""
+    low = prefix.lower()
+    return low[:-1] + chr(ord(low[-1]) + 1) if low else "\uffff"
+
+
+class GigaLeanLoogleEngine:
+    """Lock-free, B-tree + FTS5 Lean 4 declaration & type-signature search engine."""
+
+    def __init__(
+        self,
+        repo_root: Path | str,
+        *,
+        db_path: Path | str | None = None,
+        snapshot_manager: SnapshotManager | None = None,
+    ) -> None:
         self.repo_root = Path(repo_root).resolve()
-        self.db_path = resolve_decls_db_path(self.repo_root, db_path)
+        self._configured_db_path = resolve_decls_db_path(self.repo_root, db_path)
+        self.db_path = self._configured_db_path
         self._repos_by_name: dict[str, dict[str, Any]] | None = None
         self._catalog_version: tuple[int, int] | None = None
         self._catalog_lock = threading.Lock()
         self._row_hints: OrderedDict[DeclKey, int] = OrderedDict()
         self._hint_lock = threading.Lock()
+        self._db_ensured_sig: tuple[int, int, int] | None = None
+        self._ensure_lock = threading.Lock()
+        self.snapshots = snapshot_manager or SnapshotManager(
+            self.repo_root,
+            decls_db_path=self.db_path,
+            register_decls_fns=_register_decls_sqlite_fns,
+        )
 
     def repo_map(self) -> dict[str, dict[str, Any]]:
         """Share a live catalog snapshot between search, source reads and cache keys."""
@@ -1046,50 +1358,209 @@ class GigaLeanLoogleEngine:
                 self._catalog_version = version
             return self._repos_by_name
 
+    def _configured_sig(self) -> tuple[int, int, int] | None:
+        try:
+            st = self._configured_db_path.stat()
+            return (st.st_ino, st.st_size, st.st_mtime_ns)
+        except OSError:
+            return None
+
     def ensure_db(self, *, force: bool = False) -> Path:
-        return build_decls_sqlite_fts(self.repo_root, self.db_path, force=force)
+        cur_sig = self._configured_sig()
+        if not force and self._db_ensured_sig is not None and cur_sig == self._db_ensured_sig and self.db_path.is_file():
+            return self.db_path
+        with self._ensure_lock:
+            cur_sig = self._configured_sig()
+            if not force and self._db_ensured_sig is not None and cur_sig == self._db_ensured_sig and self.db_path.is_file():
+                return self.db_path
+            resolved = build_decls_sqlite_fts(self.repo_root, self._configured_db_path, force=force)
+            self.db_path = resolved
+            self._db_ensured_sig = self._configured_sig()
+            self.snapshots._explicit_decls_db = resolved
+            if force:
+                self.snapshots.get_active(force_reload=True)
+            return resolved
+
+    def _fetch_content_by_rowids(
+        self,
+        handle: SnapshotHandle,
+        rowids: list[int],
+        priv_by_rowid: dict[int, int] | None = None,
+    ) -> list[tuple[Any, ...]]:
+        """Fetch full declaration columns from `decls_fts_content` by integer PRIMARY KEY in O(k log N)."""
+        if not rowids or handle.decls_pool is None:
+            return []
+        priv_map = priv_by_rowid or {}
+        by_id: dict[int, tuple[Any, ...]] = {}
+        with handle.decls_pool.acquire() as conn:
+            # SQLite variable limit safety: chunk at 900 ids
+            for off in range(0, len(rowids), 900):
+                chunk = rowids[off : off + 900]
+                placeholders = ",".join("?" for _ in chunk)
+                sql = (
+                    "SELECT c0, c1, c2, c3, c5, c6, c7, c8, c9, c10, c11, id "
+                    f"FROM decls_fts_content WHERE id IN ({placeholders})"
+                )
+                for r in conn.execute(sql, chunk):
+                    rid = int(r[11])
+                    by_id[rid] = (*r, priv_map.get(rid))
+        return [by_id[rid] for rid in rowids if rid in by_id]
+
+    def _materialize_hit(
+        self,
+        row: tuple[Any, ...],
+        handle: SnapshotHandle,
+        repo_map: dict[str, dict[str, Any]],
+    ) -> dict[str, Any]:
+        # row tuple: (name, kind, type_sig, conclusion, doc, repo, path, domain, line, sorry_free, attrs, rowid[, is_private])
+        attrs = [a for a in (row[10] or "").split() if a]
+        explicit_priv = row[12] if len(row) > 12 else None
+        is_priv = _infer_is_private(explicit_priv, attrs, str(row[6] or ""), str(row[0] or ""))
+        repo_name = str(row[5] or "")
+        path_str = str(row[6] or "")
+        name_str = str(row[0] or "")
+        kind_str = str(row[1] or "theorem")
+        type_sig = str(row[2] or "")
+        line_num = int(row[8]) if row[8] else None
+        rmeta = repo_map.get(repo_name, {})
+        sha = handle.indexed_commit_sha_for(repo_name)
+        toolchain = handle.toolchain_for(repo_name)
+        ref = sha or rmeta.get("default_branch") or "main"
+        quoted_path = urllib.parse.quote(path_str)
+        url = github_blob_url(repo_name, ref, quoted_path)
+        rec: dict[str, Any] = {
+            "name": name_str,
+            "_rowid": int(row[11]),
+            "kind": kind_str,
+            "type_sig": type_sig,
+            "source_header": _format_source_header(kind_str, name_str, type_sig, is_private=is_priv),
+            "is_private": is_priv,
+            "conclusion": str(row[3] or ""),
+            "doc": str(row[4] or ""),
+            "repo": repo_name,
+            "path": path_str,
+            "domain": contextual_domain(repo_name, path_str) or str(row[7] or ""),
+            "line": line_num,
+            "head_sha": sha,
+            "commit_sha": sha,
+            "lean_toolchain": toolchain,
+            "snapshot_id": handle.snapshot_id,
+            "sorry_free": bool(row[9]),
+            "attributes": attrs,
+            "url": f"{url}#L{line_num}" if line_num else url,
+            "source": "gigalean_decls",
+        }
+        rec.update(module_info(repo_name, path_str))
+        return rec
 
     def lookup_decl(self, key: DeclKey) -> tuple[str, bool, str | None] | None:
-        """Return the kind, syntax flag and optional canonical alias target from a single snapshot."""
-        db = build_decls_sqlite_fts(self.repo_root, self.db_path, read_only=True)
-        with sqlite3.connect(f"{db.as_uri()}?mode=ro", uri=True) as conn:
-            conn.execute("BEGIN")
-            state = conn.execute("SELECT head_sha FROM repo_state WHERE repo = ?", (key.repo,)).fetchone()
-            if state != (key.sha,):
-                raise LookupError("stale_snapshot")
-            # A hint only saves the posting-list lookup. Check every coordinate
-            # in the same snapshot even if a writer has reused the rowid.
+        """Return (kind, sorry_free, optional alias_target) from the active immutable snapshot."""
+        self.ensure_db()
+        with self.snapshots.acquire() as handle:
+            active_sha = handle.indexed_commit_sha_for(key.repo)
+            if active_sha != key.sha:
+                raise StaleSnapshotError(
+                    "stale_snapshot",
+                    active_snapshot_id=handle.snapshot_id,
+                    active_commit_sha=active_sha,
+                )
+            if handle.decls_pool is None:
+                return None
+
+            # Fast path 1: B-tree lookup via `decls_index` (O(log N), 0 FTS scan)
+            if handle.has_decls_index and handle.lookup_pool is not None:
+                key_rid = handle.repo_id_for(key.repo)
+                if key_rid is not None:
+                    with handle.lookup_pool.acquire() as lconn:
+                        lrows = lconn.execute(
+                            "SELECT decl_rowid FROM decls_index WHERE repo_id = ? AND qualified_name = ? LIMIT 64",
+                            (key_rid, key.name),
+                        ).fetchall()
+                    if lrows:
+                        cands = [int(x[0]) for x in lrows]
+                        ph = ",".join("?" for _ in cands)
+                        with handle.decls_pool.acquire() as dconn:
+                            crow = dconn.execute(
+                                f"SELECT id, c1, c10 FROM decls_fts_content WHERE id IN ({ph}) "
+                                "AND c6 = ? AND c7 = ? AND c9 = ? AND c0 = ? LIMIT 1",
+                                (*cands, key.repo, key.path, key.line, key.name),
+                            ).fetchone()
+                        if crow:
+                            self._remember_row(key, int(crow[0]))
+                            return str(crow[1]), bool(crow[2]), None
+
+            # Fast path 2: remembered rowid hint -> PK lookup
             with self._hint_lock:
                 hint = self._row_hints.get(key)
             coords = (key.repo, key.path, key.line, key.name)
-            if hint is not None:
-                row = conn.execute(
-                    "SELECT kind, sorry_free FROM decls_fts WHERE rowid = ? "
-                    "AND repo = ? AND path = ? AND line = ? AND name = ?", (hint, *coords)
-                ).fetchone()
-                if row:
-                    return row[0], bool(row[1]), None
-            phrase = key.name.rstrip(".").rsplit(".", 1)[-1].replace('"', '""')
-            narrow = f'name : "{phrase}"' if re.search(r"[^\W_]", phrase) else _repo_match(key.repo)
-            row = conn.execute(
-                "SELECT kind, sorry_free, rowid FROM decls_fts WHERE decls_fts MATCH ? "
-                "AND repo = ? AND path = ? AND line = ? AND name = ? LIMIT 1",
-                (f'{narrow} AND {_repo_match(key.repo)}', *coords),
-            ).fetchone()
-            if not row and conn.execute(
-                "SELECT 1 FROM sqlite_master WHERE type='table' AND name='decl_name_alias'"
-            ).fetchone():
-                alias = conn.execute("SELECT name FROM decl_name_alias WHERE old_id=?", (key.encode(),)).fetchone()
-                if alias:
+            with handle.decls_pool.acquire() as conn:
+                if hint is not None:
                     row = conn.execute(
-                        "SELECT kind, sorry_free, name FROM decls_fts WHERE decls_fts MATCH ? "
-                        "AND repo=? AND path=? AND line=? AND name=? LIMIT 1",
-                        (f'{narrow} AND {_repo_match(key.repo)}', key.repo, key.path, key.line, alias[0]),
+                        "SELECT c1, c10 FROM decls_fts_content WHERE id = ? "
+                        "AND c6 = ? AND c7 = ? AND c9 = ? AND c0 = ?",
+                        (hint, *coords),
                     ).fetchone()
-                    return (row[0], bool(row[1]), row[2]) if row else None
-            if row:
-                self._remember_row(key, row[2])
-            return (row[0], bool(row[1]), None) if row else None
+                    if row:
+                        return str(row[0]), bool(row[1]), None
+                phrase = key.name.rstrip(".").rsplit(".", 1)[-1].replace('"', '""')
+                narrow = f'name : "{phrase}"' if re.search(r"[^\W_]", phrase) else _repo_match(key.repo)
+                row = conn.execute(
+                    "SELECT kind, sorry_free, rowid FROM decls_fts WHERE decls_fts MATCH ? "
+                    "AND repo = ? AND path = ? AND line = ? AND name = ? LIMIT 1",
+                    (f"{narrow} AND {_repo_match(key.repo)}", *coords),
+                ).fetchone()
+                if not row and conn.execute(
+                    "SELECT 1 FROM sqlite_master WHERE type='table' AND name='decl_name_alias'"
+                ).fetchone():
+                    alias = conn.execute("SELECT name FROM decl_name_alias WHERE old_id=?", (key.encode(),)).fetchone()
+                    if alias:
+                        row = conn.execute(
+                            "SELECT kind, sorry_free, name FROM decls_fts WHERE decls_fts MATCH ? "
+                            "AND repo=? AND path=? AND line=? AND name=? LIMIT 1",
+                            (f"{narrow} AND {_repo_match(key.repo)}", key.repo, key.path, key.line, alias[0]),
+                        ).fetchone()
+                        return (str(row[0]), bool(row[1]), str(row[2])) if row else None
+                if row:
+                    self._remember_row(key, int(row[2]))
+                return (str(row[0]), bool(row[1]), None) if row else None
+
+    def lookup_decl_record(self, key: DeclKey) -> dict[str, Any] | None:
+        """Fast single-snapshot lookup returning full inline metadata for `get_decl`."""
+        self.ensure_db()
+        with self.snapshots.acquire() as handle:
+            active_sha = handle.indexed_commit_sha_for(key.repo)
+            if active_sha != key.sha:
+                raise StaleSnapshotError(
+                    "stale_snapshot",
+                    active_snapshot_id=handle.snapshot_id,
+                    active_commit_sha=active_sha,
+                )
+            if not handle.has_decls_index or handle.lookup_pool is None:
+                return None
+            key_rid = handle.repo_id_for(key.repo)
+            if key_rid is None:
+                return None
+            with handle.lookup_pool.acquire() as lconn:
+                lrows = lconn.execute(
+                    "SELECT decl_rowid, is_private FROM decls_index WHERE repo_id = ? AND qualified_name = ? LIMIT 64",
+                    (key_rid, key.name),
+                ).fetchall()
+            if not lrows:
+                return None
+            rids = [int(x[0]) for x in lrows]
+            pmap = {int(x[0]): int(x[1]) for x in lrows}
+            fetched = self._fetch_content_by_rowids(handle, rids, pmap)
+            matched = next(
+                (r for r in fetched if str(r[5]) == key.repo and str(r[6]) == key.path and int(r[8]) == key.line and str(r[0]) == key.name),
+                None,
+            )
+            if matched is None:
+                return None
+            hit = self._materialize_hit(matched, handle, self.repo_map())
+            hit.pop("_rowid", None)
+            hit["decl_id"] = key.encode()
+            hit["pinned"] = True
+            return hit
 
     def _remember_row(self, key: DeclKey, rowid: int) -> None:
         with self._hint_lock:
@@ -1098,30 +1569,32 @@ class GigaLeanLoogleEngine:
                 self._row_hints.popitem(last=False)
 
     def index_stats(self, *, include_repos: bool = False) -> dict[str, Any]:
-        db = self.ensure_db()
+        self.ensure_db()
         try:
-            with sqlite3.connect(f"file:{db}?mode=ro", uri=True, timeout=15.0) as conn:
-                conn.execute("PRAGMA busy_timeout=15000")
-                meta = dict(conn.execute("SELECT key, value FROM meta").fetchall())
+            with self.snapshots.acquire() as handle:
                 out: dict[str, Any] = {
-                    "decl_count": int(meta.get("decl_count", 0)),
-                    "repo_count": int(meta.get("repo_count", 0)),
-                    "built_at_utc": meta.get("built_at_utc"),
+                    "decl_count": handle.decl_count,
+                    "repo_count": handle.repo_count,
+                    "built_at_utc": handle.built_at_utc,
+                    "snapshot_id": handle.snapshot_id,
+                    "has_btree_index": handle.has_decls_index,
+                    "immutable_serving": handle.decls_immutable,
                 }
-                if include_repos:
-                    try:
-                        rows = conn.execute(
-                            "SELECT repo, decl_count, files_parsed, head_sha FROM repo_state WHERE decl_count > 0 ORDER BY decl_count DESC, repo ASC"
-                        ).fetchall()
-                        out["repositories"] = [
-                            {"repo": r[0], "decl_count": int(r[1]), "files_parsed": int(r[2]), "head_sha": r[3] or None}
-                            for r in rows
-                        ]
-                    except sqlite3.OperationalError:
-                        out["repositories"] = []
+                if include_repos and handle.decls_pool is not None:
+                    with handle.decls_pool.acquire() as conn:
+                        try:
+                            rows = conn.execute(
+                                "SELECT repo, decl_count, files_parsed, head_sha FROM repo_state WHERE decl_count > 0 ORDER BY decl_count DESC, repo ASC"
+                            ).fetchall()
+                            out["repositories"] = [
+                                {"repo": r[0], "decl_count": int(r[1]), "files_parsed": int(r[2]), "head_sha": r[3] or None}
+                                for r in rows
+                            ]
+                        except sqlite3.OperationalError:
+                            out["repositories"] = []
                 return out
         except Exception:
-            return {"decl_count": 0, "repo_count": 0, "built_at_utc": None}
+            return {"decl_count": 0, "repo_count": 0, "built_at_utc": None, "snapshot_id": None}
 
     def search_local_decls(
         self,
@@ -1130,41 +1603,28 @@ class GigaLeanLoogleEngine:
         repo: str | None = None,
         domain: str | None = None,
         kind: str | None = None,
+        exclude_private: bool = False,
+        lean_version: str | None = None,
+        commit_sha: str | None = None,
         limit: int = 25,
+        timing_out: dict[str, float] | None = None,
     ) -> list[dict[str, Any]]:
-        """Run Loogle-syntax search against GigaLean's local SQLite FTS5 declaration index."""
-        db = self.ensure_db()
+        """Run Loogle-syntax search using lock-free B-tree fast paths + bounded immutable FTS5."""
+        self.ensure_db()
         parsed = parse_loogle_query(query)
         compiled_concl = [_pattern_to_regex(p) for p in parsed["conclusion_patterns"]]
         compiled_type = [_pattern_to_regex(p) for p in parsed["type_patterns"]]
         fts_expr = _build_fts_narrowing_expr(parsed)
 
-        filters: list[str] = []
-        clauses: list[str] = []
-        params: list[str] = []
-        for column, value in (("repo", repo), ("kind", kind)):
-            if value:
-                phrase = value.replace('"', '""')
-                filters.append(f'{column} : "{phrase}"')
-                clauses.append(f"{column} = ?")
-                params.append(value)
-        if domain:
-            match = _domain_match(domain, repo, narrowed=bool(fts_expr))
-            if match:
-                filters.append(match)
-            # Exact-name lookups skip the FTS filters. Enforce the same reviewed
-            # domain before every LIMIT, including case-sensitive path prefixes.
-            clauses.append("COALESCE(contextual_domain(repo, path), domain) = ?")
-            params.append(domain)
-
-        # Bound each posting list independently, then rank in Python. Sorting in
-        # SQLite would require scanning millions of signatures for common names.
         fetch_cap = max(250, min(limit * 15, 1000))
         names = parsed["constants"] + parsed["name_substrings"]
         qualified = None
+        short_exact = None
         if len(names) == 1 and not compiled_concl and not compiled_type:
             if re.fullmatch(r"[\w']+(?:\.[\w']+)+", names[0]):
                 qualified = names[0]
+            elif re.fullmatch(r"[\w']+", names[0]):
+                short_exact = names[0]
 
         name_tokens: list[str] = []
         for sub in parsed["name_substrings"]:
@@ -1176,142 +1636,292 @@ class GigaLeanLoogleEngine:
                 name_tokens.append(f'name : "{parts[-1]}"')
         name_expr = " AND ".join(name_tokens[:4])
 
-        rows: list[tuple[Any, ...]] = []
-        seen_row_keys: set[tuple[str, str, str, int]] = set()
+        quoted_name = re.fullmatch(r'"([A-Za-z0-9_.\']+)"', query.strip())
         query_timeout = max(0.2, float(os.environ.get("GIGALEAN_SQLITE_QUERY_TIMEOUT_SEC", "3.0") or "3.0"))
-        quoted_name = re.fullmatch(r'"([A-Za-z0-9_.]+)"', query.strip())
-        started = time.monotonic()
-        fallback_deadline = started + (max(10, query_timeout) if repo and quoted_name else query_timeout)
-        # Cold volume reads can exceed the broad-search budget. Give scoped
-        # exact names the same allowance as quoted names, without extending
-        # the deadline for the more expensive fallback search.
-        deadline_mono = started + max(10, query_timeout) if repo and qualified else fallback_deadline
-        with sqlite3.connect(f"file:{db}?mode=ro", uri=True, timeout=15.0) as conn:
-            if domain:
-                conn.create_function("contextual_domain", 2, contextual_domain, deterministic=True)
-            conn.execute("PRAGMA busy_timeout=15000")
-            conn.execute("PRAGMA mmap_size=536870912")
-            conn.execute("PRAGMA cache_size=-65536")
-            # Keep rows and their repo_state pins together across concurrent incremental updates.
-            conn.execute("BEGIN")
-            conn.set_progress_handler(lambda: 1 if time.monotonic() > deadline_mono else 0, 10000)
 
-            def collect(expr: str | None, cap: int, *, exact_name: str | None = None) -> bool:
-                """Merge one candidate list and report whether it finished below its cap."""
-                predicates = clauses.copy()
-                args = params.copy()
-                # The anchored name is already selective. Intersecting it
-                # with millions of repo postings wastes cold reads. The SQL
-                # predicates above still enforce every filter before LIMIT.
-                parts = [] if exact_name else filters
-                if expr:
-                    parts = [f"({expr})", *parts]
-                if parts:
-                    predicates.insert(0, "decls_fts MATCH ?")
-                    args.insert(0, " AND ".join(parts))
-                if exact_name:
-                    predicates.append("name = ?")
-                    args.append(exact_name)
-                where = f"WHERE {' AND '.join(predicates)}" if predicates else ""
-                sql = f"""
-                    SELECT name, kind, type_sig, conclusion, doc, repo, path, domain, line, sorry_free, attrs, rowid
-                    FROM decls_fts
-                    {where}
-                    LIMIT ?
-                """
-                fetched = 0
-                try:
-                    for fetched, r in enumerate(conn.execute(sql, [*args, cap]), 1):
-                        rk = (r[5], r[6], r[0], int(r[8] or 1))
-                        if rk not in seen_row_keys:
-                            seen_row_keys.add(rk)
-                            rows.append(r)
-                    return fetched < cap
-                except sqlite3.OperationalError:
-                    return False
+        raw_rows: list[tuple[Any, ...]] = []
+        seen_row_keys: set[tuple[str, str, str, int]] = set()
+        t_db_start = time.monotonic()
 
-            # A common suffix can fill both ordinary passes before the exact
-            # declaration. FTS folds case and punctuation, so also check equality.
-            if qualified:
-                collect(f'name : ^"{qualified}"', 150, exact_name=qualified)
-                deadline_mono = fallback_deadline
-                if not (repo and limit == 1 and rows) and time.monotonic() < deadline_mono:
-                    # A complete broad pass already contains the suffix matches.
-                    # Keep the name pass when capped or skipping scoped quoted signatures.
-                    skip_broad = repo and quoted_name and rows
-                    if (skip_broad or not collect(fts_expr, fetch_cap)) and name_expr:
-                        collect(name_expr, 150)
-            else:
-                name_complete = bool(name_expr) and collect(name_expr, 150)
-                exact = repo and quoted_name and any(
-                    r[0] == quoted_name[1] or r[0].endswith("." + quoted_name[1]) for r in rows
-                )
-                identifier = query.strip()
-                if repo and limit == 1 and name_complete and parsed["constants"] == [identifier]:
-                    exact = any(r[0] == identifier for r in rows)
-                if not exact:
-                    collect(fts_expr, fetch_cap)
-            conn.set_progress_handler(None, 0)
-            has_repo_state = conn.execute(
-                "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'repo_state'"
-            ).fetchone()
-            indexed_shas = {}
-            if has_repo_state:
-                pins = "SELECT repo, head_sha FROM repo_state"
+        with self.snapshots.acquire() as handle:
+            if handle.decls_pool is None:
+                if timing_out is not None:
+                    timing_out["db_ms"] = 0.0
+                return []
+
+            # Fast reject if caller pinned commit_sha / lean_version incompatible with active repo snapshot
+            allowed_repos: set[str] | None = None
+            if commit_sha:
+                csha = commit_sha.strip().lower()
                 if repo:
-                    indexed_shas = dict(conn.execute(pins + " WHERE repo = ?", (repo,)))
+                    actual = (handle.indexed_commit_sha_for(repo) or "").lower()
+                    if not actual or not (actual == csha or actual.startswith(csha)):
+                        if timing_out is not None:
+                            timing_out["db_ms"] = round((time.monotonic() - t_db_start) * 1000.0, 2)
+                        return []
                 else:
-                    indexed_shas = dict(conn.execute(pins))
+                    allowed_repos = {
+                        r for r, s in handle.repo_commits.items() if s and (s.lower() == csha or s.lower().startswith(csha))
+                    }
+                    if not allowed_repos:
+                        if timing_out is not None:
+                            timing_out["db_ms"] = round((time.monotonic() - t_db_start) * 1000.0, 2)
+                        return []
 
-        repo_map = self.repo_map()
-        scored: list[tuple[float, dict[str, Any]]] = []
-        for row in rows:
-            rec = {
-                "name": row[0],
-                "_rowid": row[11],
-                "kind": row[1],
-                "type_sig": row[2],
-                "conclusion": row[3],
-                "doc": row[4],
-                "repo": row[5],
-                "path": row[6],
-                "domain": contextual_domain(row[5], row[6]) or row[7],
-                "line": int(row[8]) if row[8] else None,
-                "sorry_free": bool(row[9]),
-                "attributes": [a for a in (row[10] or "").split() if a],
-            }
-            sc = _match_parsed_query(rec, parsed, compiled_concl, compiled_type)
-            if sc is None:
-                continue
-            rmeta = repo_map.get(rec["repo"], {})
-            sha = indexed_shas.get(rec["repo"]) or None
-            rec["head_sha"] = sha
-            rec.update(module_info(rec["repo"], rec["path"]))
-            ref = sha or rmeta.get("default_branch") or "main"
-            path = urllib.parse.quote(rec["path"])
-            url = github_blob_url(rec["repo"], ref, path)
-            rec["url"] = f"{url}#L{rec['line']}" if rec["line"] else url
-            rec["source"] = "gigalean_decls"
-            scored.append((sc, rec))
+            if lean_version:
+                lv_repos = handle.repos_matching_lean_version(lean_version)
+                if repo:
+                    if repo not in lv_repos:
+                        if timing_out is not None:
+                            timing_out["db_ms"] = round((time.monotonic() - t_db_start) * 1000.0, 2)
+                        return []
+                else:
+                    allowed_repos = lv_repos if allowed_repos is None else (allowed_repos & lv_repos)
+                    if not allowed_repos:
+                        if timing_out is not None:
+                            timing_out["db_ms"] = round((time.monotonic() - t_db_start) * 1000.0, 2)
+                        return []
 
-        def rank(pair: tuple[float, dict[str, Any]]) -> tuple:
-            score, hit = pair
-            exact = hit["name"] == qualified
-            challenge = exact and "ComparatorChallenges" in hit["path"].split("/")[:-1]
-            return (not exact, challenge, -score, len(hit["type_sig"]), hit["name"])
+            def _add_rows(batch_rows: list[tuple[Any, ...]]) -> None:
+                for r in batch_rows:
+                    if allowed_repos is not None and r[5] not in allowed_repos:
+                        continue
+                    if domain and (contextual_domain(r[5], r[6]) or r[7]) != domain:
+                        continue
+                    rk = (r[5], r[6], r[0], int(r[8] or 1))
+                    if rk not in seen_row_keys:
+                        seen_row_keys.add(rk)
+                        raw_rows.append(r)
 
-        scored.sort(key=rank)
-        hits = [r for _, r in scored[: max(1, min(limit, 100))]]
-        for hit in hits:
-            key = DeclKey(hit["repo"], hit["head_sha"] or "", hit["path"], hit["line"] or 0, hit["name"])
-            hit["decl_id"] = key.encode() if key.repo in repo_map else None
-            rowid = hit.pop("_rowid")
-            if hit["decl_id"]:
-                self._remember_row(key, rowid)
-            hit["pinned"] = hit["decl_id"] is not None
-            hit["sorry_scan_scope"] = "indexed_syntax_window"
-            hit["transitive_status"] = "unknown"
-        return hits
+            btree_satisfied = False
+
+            # --- B-TREE FAST PATHS (0 FTS scan, <5 ms) ---
+            if handle.has_decls_index and handle.lookup_pool is not None:
+                repo_id_filter: int | None = None
+                if repo:
+                    repo_id_filter = handle.repo_id_for(repo)
+                    if repo_id_filter is None:
+                        if timing_out is not None:
+                            timing_out["db_ms"] = round((time.monotonic() - t_db_start) * 1000.0, 2)
+                        return []
+
+                index_extra_sql: list[str] = []
+                index_extra_params: list[Any] = []
+                if kind:
+                    index_extra_sql.append("kind = ?")
+                    index_extra_params.append(kind)
+                if exclude_private:
+                    index_extra_sql.append("is_private = 0")
+
+                def _fetch_from_index(where_sql: str, where_params: list[Any], cap: int) -> int:
+                    clauses_i = [where_sql, *index_extra_sql]
+                    sql_i = f"SELECT decl_rowid, is_private FROM decls_index WHERE {' AND '.join(clauses_i)} LIMIT ?"
+                    with handle.lookup_pool.acquire() as lconn:
+                        hits_i = lconn.execute(sql_i, [*where_params, *index_extra_params, cap]).fetchall()
+                    if not hits_i:
+                        return 0
+                    rids = [int(h[0]) for h in hits_i]
+                    pmap = {int(h[0]): int(h[1]) for h in hits_i}
+                    _add_rows(self._fetch_content_by_rowids(handle, rids, pmap))
+                    return len(hits_i)
+
+                # Fast Path 1: Qualified dotted name (`"Nat.add_comm"`, `"List.map_append"`, `Nat.add_comm`)
+                if qualified:
+                    if repo_id_filter is not None:
+                        _fetch_from_index("repo_id = ? AND qualified_name = ?", [repo_id_filter, qualified], max(limit * 4, 100))
+                        if len(raw_rows) < limit:
+                            _fetch_from_index(
+                                "repo_id = ? AND qualified_name >= ? AND qualified_name < ?",
+                                [repo_id_filter, qualified, _prefix_upper_bound(qualified)],
+                                max(limit * 4, 100),
+                            )
+                    else:
+                        _fetch_from_index("qualified_name = ?", [qualified], max(limit * 6, 150))
+                        if len(raw_rows) < limit:
+                            _fetch_from_index(
+                                "qualified_name >= ? AND qualified_name < ?",
+                                [qualified, _prefix_upper_bound(qualified)],
+                                max(limit * 4, 150),
+                            )
+                    if quoted_name:
+                        btree_satisfied = True
+                    else:
+                        matched_name_hits = sum(
+                            1
+                            for r in raw_rows
+                            if not domain or (contextual_domain(str(r[5] or ""), str(r[6] or "")) or str(r[7] or "")) == domain
+                        )
+                        if matched_name_hits >= limit:
+                            btree_satisfied = True
+                        elif not raw_rows:
+                            q_short = _short_name(qualified)
+                            if q_short and q_short != qualified:
+                                if repo_id_filter is not None:
+                                    _fetch_from_index("short_name = ? AND repo_id = ?", [q_short, repo_id_filter], max(limit * 6, 150))
+                                else:
+                                    _fetch_from_index("short_name = ?", [q_short], max(limit * 6, 150))
+
+                # Fast Path 2: Exact short name (`"add_comm"`, `add_comm`)
+                elif short_exact:
+                    if repo_id_filter is not None:
+                        _fetch_from_index("short_name = ? AND repo_id = ?", [short_exact, repo_id_filter], max(limit * 6, 200))
+                    else:
+                        _fetch_from_index("short_name = ?", [short_exact], max(limit * 8, 250))
+                    if len(raw_rows) >= limit:
+                        btree_satisfied = True
+
+                # Fast Path 3: Conclusion pattern (`|- _ + _ = _ + _`, `|- ContinuousOn _ _`)
+                elif compiled_concl:
+                    concl_head = extract_conclusion_head(parsed["conclusion_patterns"][0])
+                    if concl_head:
+                        concl_cap = max(350, min(limit * 25, 1200))
+                        if repo_id_filter is not None:
+                            _fetch_from_index(
+                                "conclusion_head = ? AND repo_id = ? AND conclusion_head != ''",
+                                [concl_head, repo_id_filter],
+                                concl_cap,
+                            )
+                        else:
+                            _fetch_from_index(
+                                "conclusion_head = ? AND conclusion_head != ''",
+                                [concl_head],
+                                concl_cap,
+                            )
+                        # Check if we already have >= limit true regex matches before falling back to FTS5
+                        matched_so_far = 0
+                        for r in raw_rows:
+                            tmp_rec = {
+                                "name": r[0], "kind": r[1], "type_sig": r[2], "conclusion": r[3],
+                                "doc": r[4], "repo": r[5], "path": r[6],
+                            }
+                            if _match_parsed_query(tmp_rec, parsed, compiled_concl, compiled_type) is not None:
+                                matched_so_far += 1
+                                if matched_so_far >= limit:
+                                    btree_satisfied = True
+                                    break
+
+            # --- BOUNDED IMMUTABLE FTS5 FALLBACK (only when B-tree didn't satisfy) ---
+            if not btree_satisfied:
+                filters: list[str] = []
+                clauses: list[str] = []
+                params: list[str] = []
+                for column, value in (("repo", repo), ("kind", kind)):
+                    if value:
+                        phrase = value.replace('"', '""')
+                        filters.append(f'{column} : "{phrase}"')
+                        clauses.append(f"{column} = ?")
+                        params.append(value)
+                if domain:
+                    match = _domain_match(domain, repo, narrowed=bool(fts_expr))
+                    if match:
+                        filters.append(match)
+                    clauses.append("COALESCE(contextual_domain(repo, path), domain) = ?")
+                    params.append(domain)
+
+                deadline_mono = time.monotonic() + query_timeout
+                with handle.decls_pool.acquire() as conn:
+                    conn.set_progress_handler(lambda: 1 if time.monotonic() > deadline_mono else 0, 10000)
+                    try:
+                        def collect(expr: str | None, cap: int, *, exact_name: str | None = None) -> bool:
+                            predicates = clauses.copy()
+                            args = params.copy()
+                            # ALWAYS keep repo/kind filters inside FTS5 MATCH so single-repo queries
+                            # never scan the other 1,700+ repos.
+                            parts = list(filters)
+                            if expr:
+                                parts = [f"({expr})", *parts]
+                            if parts:
+                                predicates.insert(0, "decls_fts MATCH ?")
+                                args.insert(0, " AND ".join(parts))
+                            if exact_name:
+                                predicates.append("name = ?")
+                                args.append(exact_name)
+                            where = f"WHERE {' AND '.join(predicates)}" if predicates else ""
+                            sql = f"""
+                                SELECT name, kind, type_sig, conclusion, doc, repo, path, domain, line, sorry_free, attrs, rowid
+                                FROM decls_fts
+                                {where}
+                                LIMIT ?
+                            """
+                            fetched = 0
+                            batch_out: list[tuple[Any, ...]] = []
+                            try:
+                                for fetched, r in enumerate(conn.execute(sql, [*args, cap]), 1):
+                                    batch_out.append(r)
+                                _add_rows(batch_out)
+                                return fetched < cap
+                            except sqlite3.OperationalError:
+                                _add_rows(batch_out)
+                                return False
+
+                        if qualified:
+                            if not handle.has_decls_index:
+                                collect(f'name : ^"{qualified}"', 150, exact_name=qualified)
+                            if not (repo and len(raw_rows) >= limit) and time.monotonic() < deadline_mono:
+                                if (not collect(fts_expr, fetch_cap)) and name_expr:
+                                    collect(name_expr, 150)
+                        else:
+                            if name_expr:
+                                collect(name_expr, 150)
+                            if len(raw_rows) < limit and time.monotonic() < deadline_mono:
+                                collect(fts_expr, fetch_cap)
+                    finally:
+                        conn.set_progress_handler(None, 0)
+
+                # Hydrate exact `is_private` flags for FTS-fetched rows if lookup sidecar is available
+                if raw_rows and handle.has_decls_index and handle.lookup_pool is not None:
+                    missing_priv_ids = [int(r[11]) for r in raw_rows if len(r) <= 12 or r[12] is None]
+                    if missing_priv_ids:
+                        pmap: dict[int, int] = {}
+                        with handle.lookup_pool.acquire() as lconn:
+                            for off in range(0, len(missing_priv_ids), 900):
+                                ch = missing_priv_ids[off : off + 900]
+                                ph = ",".join("?" for _ in ch)
+                                for rid, prv in lconn.execute(
+                                    f"SELECT decl_rowid, is_private FROM decls_index WHERE decl_rowid IN ({ph})",
+                                    ch,
+                                ):
+                                    pmap[int(rid)] = int(prv)
+                        raw_rows = [
+                            (*r[:12], pmap.get(int(r[11]), r[12] if len(r) > 12 else None))
+                            for r in raw_rows
+                        ]
+
+            db_ms = round((time.monotonic() - t_db_start) * 1000.0, 2)
+            if timing_out is not None:
+                timing_out["db_ms"] = db_ms
+
+            repo_map = self.repo_map()
+            scored: list[tuple[float, dict[str, Any]]] = []
+            for row in raw_rows:
+                rec = self._materialize_hit(row, handle, repo_map)
+                if exclude_private and rec["is_private"]:
+                    continue
+                sc = _match_parsed_query(rec, parsed, compiled_concl, compiled_type)
+                if sc is None:
+                    continue
+                scored.append((sc, rec))
+
+            def rank(pair: tuple[float, dict[str, Any]]) -> tuple:
+                score, hit = pair
+                exact_q = bool(qualified and hit["name"] == qualified)
+                exact_s = bool(short_exact and (hit["name"] == short_exact or hit["name"].endswith("." + short_exact)))
+                challenge = (exact_q or exact_s) and "ComparatorChallenges" in hit["path"].split("/")[:-1]
+                # Public declarations rank ahead of private homonyms
+                return (not exact_q, not exact_s, hit["is_private"], challenge, -score, len(hit["type_sig"]), hit["name"])
+
+            scored.sort(key=rank)
+            hits = [r for _, r in scored[: max(1, min(limit, 100))]]
+            for hit in hits:
+                key = DeclKey(hit["repo"], hit["head_sha"] or "", hit["path"], hit["line"] or 0, hit["name"])
+                hit["decl_id"] = key.encode() if key.repo in repo_map else None
+                rowid = hit.pop("_rowid")
+                if hit["decl_id"]:
+                    self._remember_row(key, rowid)
+                hit["pinned"] = hit["decl_id"] is not None
+                hit["sorry_scan_scope"] = "indexed_syntax_window"
+                hit["transitive_status"] = "unknown"
+            return hits
 
     def search(
         self,
@@ -1321,15 +1931,22 @@ class GigaLeanLoogleEngine:
         domain: str | None = None,
         kind: str | None = None,
         include_loogle: bool = True,
+        exclude_private: bool = False,
+        lean_version: str | None = None,
+        commit_sha: str | None = None,
         limit: int = 25,
+        timing_out: dict[str, float] | None = None,
     ) -> dict[str, Any]:
-        """Hybrid Loogle search combining GigaLean's cross-repo declaration index + live Loogle .olean pass-through."""
+        """Hybrid Loogle search combining GigaLean's lock-free declaration index + optional Loogle .olean pass-through."""
         q = query.strip()
         stats = self.index_stats()
+        timing: dict[str, float] = timing_out if timing_out is not None else {"db_ms": 0.0}
+        timing.setdefault("db_ms", 0.0)
         if not q:
             return {
                 "query": q,
                 "parsed": parse_loogle_query(q),
+                "snapshot_id": stats.get("snapshot_id"),
                 "count": 0,
                 "local_count": 0,
                 "loogle_count": 0,
@@ -1338,24 +1955,46 @@ class GigaLeanLoogleEngine:
                 "hits": [],
             }
 
-        should_call_loogle = include_loogle and (
-            not repo or repo in ("leanprover-community/mathlib4", "leanprover-community/batteries", "leanprover/lean4")
-        ) and not domain
+        should_call_loogle = (
+            include_loogle
+            and (not repo or repo in ("leanprover-community/mathlib4", "leanprover-community/batteries", "leanprover/lean4"))
+            and not domain
+            and not commit_sha
+        )
 
         local_hits: list[dict[str, Any]] = []
         loogle_resp: dict[str, Any] = {"ok": False, "count": 0, "header": None, "hits": []}
 
         if should_call_loogle:
             with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
-                f_local = ex.submit(self.search_local_decls, q, repo=repo, domain=domain, kind=kind, limit=limit)
+                f_local = ex.submit(
+                    self.search_local_decls,
+                    q,
+                    repo=repo,
+                    domain=domain,
+                    kind=kind,
+                    exclude_private=exclude_private,
+                    lean_version=lean_version,
+                    commit_sha=commit_sha,
+                    limit=limit,
+                    timing_out=timing,
+                )
                 f_loogle = ex.submit(query_upstream_loogle, q, limit=limit)
                 local_hits = f_local.result()
                 loogle_resp = f_loogle.result()
         else:
-            local_hits = self.search_local_decls(q, repo=repo, domain=domain, kind=kind, limit=limit)
+            local_hits = self.search_local_decls(
+                q,
+                repo=repo,
+                domain=domain,
+                kind=kind,
+                exclude_private=exclude_private,
+                lean_version=lean_version,
+                commit_sha=commit_sha,
+                limit=limit,
+                timing_out=timing,
+            )
 
-        # Keep distinct local locations (e.g. private homonyms). Prefer them over
-        # unpinned upstream duplicates even if the upstream hit appears first.
         merged: list[dict[str, Any]] = []
         local_names = {(h["repo"].lower(), h["name"]) for h in local_hits}
         seen_keys: set[tuple] = set()
@@ -1373,7 +2012,6 @@ class GigaLeanLoogleEngine:
             merged.append(hit)
             return True
 
-        # Interleave 2 GigaLean cross-repo hits : 1 Loogle .olean hit (or lead with Loogle when local is sparse)
         li, ui = 0, 0
         while len(merged) < limit and (li < len(local_hits) or ui < len(loogle_hits)):
             for _ in range(2):
@@ -1391,6 +2029,7 @@ class GigaLeanLoogleEngine:
         return {
             "query": q,
             "parsed": parse_loogle_query(q),
+            "snapshot_id": stats.get("snapshot_id"),
             "count": len(merged[:limit]),
             "local_count": len(local_hits),
             "loogle_count": len(loogle_hits),
@@ -1400,3 +2039,225 @@ class GigaLeanLoogleEngine:
             "index_stats": stats,
             "hits": merged[:limit],
         }
+
+    def batch_lookup_decls(
+        self,
+        items: list[dict[str, Any]],
+        *,
+        snapshot_id: str | None = None,
+        exclude_private: bool = False,
+    ) -> dict[str, Any]:
+        """Resolve up to 256 (repo, qualified_name) pairs in a single B-tree SQL query + single PK fetch."""
+        self.ensure_db()
+        if not isinstance(items, list):
+            raise ValueError("items must be a list")
+        if len(items) > 256:
+            raise ValueError("batch size exceeds maximum of 256 items")
+
+        t0 = time.monotonic()
+        with self.snapshots.acquire() as handle:
+            if snapshot_id and snapshot_id != handle.snapshot_id:
+                raise StaleSnapshotError("stale_snapshot", active_snapshot_id=handle.snapshot_id)
+
+            normalized: list[tuple[str, str]] = []
+            for it in items:
+                if not isinstance(it, dict):
+                    normalized.append(("", ""))
+                    continue
+                r = str(it.get("repo") or "").strip()
+                qn = str(it.get("qualified_name") or it.get("name") or "").strip()
+                normalized.append((r, qn))
+
+            unique_pairs = list(dict.fromkeys((r, qn) for r, qn in normalized if r and qn))
+            matches_by_pair: dict[tuple[str, str], list[dict[str, Any]]] = {}
+
+            if unique_pairs and handle.decls_pool is not None:
+                repo_map = self.repo_map()
+                if handle.has_decls_index and handle.lookup_pool is not None:
+                    # Single B-tree query using SQLite row-value IN (VALUES (?, ?), ...) over normalized (repo_id, qualified_name)
+                    id_pairs: list[tuple[int, str]] = []
+                    for r, qn in unique_pairs:
+                        rid = handle.repo_id_for(r)
+                        if rid is not None:
+                            id_pairs.append((rid, qn))
+                    idx_rows: list[tuple[Any, ...]] = []
+                    if id_pairs:
+                        values_sql = ",".join("(?, ?)" for _ in id_pairs)
+                        flat_params: list[Any] = []
+                        for rid, qn in id_pairs:
+                            flat_params.extend((rid, qn))
+                        priv_clause = " AND is_private = 0" if exclude_private else ""
+                        sql = (
+                            f"SELECT decl_rowid, is_private FROM decls_index "
+                            f"WHERE (repo_id, qualified_name) IN (VALUES {values_sql}){priv_clause}"
+                        )
+                        with handle.lookup_pool.acquire() as lconn:
+                            idx_rows = lconn.execute(sql, flat_params).fetchall()
+                    rids = [int(x[0]) for x in idx_rows]
+                    pmap = {int(x[0]): int(x[1]) for x in idx_rows}
+                    fetched = self._fetch_content_by_rowids(handle, rids, pmap)
+                    for row in fetched:
+                        hit = self._materialize_hit(row, handle, repo_map)
+                        if exclude_private and hit["is_private"]:
+                            continue
+                        key = DeclKey(hit["repo"], hit["head_sha"] or "", hit["path"], hit["line"] or 0, hit["name"])
+                        hit["decl_id"] = key.encode() if key.repo in repo_map else None
+                        hit["pinned"] = hit["decl_id"] is not None
+                        hit.pop("_rowid", None)
+                        matches_by_pair.setdefault((hit["repo"], hit["name"]), []).append(hit)
+                else:
+                    # Graceful fallback when decls_index not yet built
+                    for r, qn in unique_pairs:
+                        hits = self.search_local_decls(
+                            f'"{qn}"', repo=r, exclude_private=exclude_private, limit=5
+                        )
+                        exact = [h for h in hits if h["name"] == qn]
+                        if exact:
+                            matches_by_pair[(r, qn)] = exact
+
+            db_ms = round((time.monotonic() - t0) * 1000.0, 2)
+            results: list[dict[str, Any]] = []
+            found_count = 0
+            for r, qn in normalized:
+                cands = matches_by_pair.get((r, qn)) or []
+                if cands:
+                    # Prefer public declaration first
+                    cands_sorted = sorted(cands, key=lambda h: (h.get("is_private", False), h.get("path", ""), h.get("line") or 0))
+                    primary = cands_sorted[0]
+                    found_count += 1
+                    results.append(
+                        {
+                            "repo": r,
+                            "qualified_name": qn,
+                            "found": True,
+                            "declaration": primary,
+                            "matches": cands_sorted,
+                        }
+                    )
+                else:
+                    results.append(
+                        {
+                            "repo": r,
+                            "qualified_name": qn,
+                            "found": False,
+                            "declaration": None,
+                            "matches": [],
+                        }
+                    )
+
+            return {
+                "ok": True,
+                "snapshot_id": handle.snapshot_id,
+                "count": len(results),
+                "found": found_count,
+                "db_ms": db_ms,
+                "results": results,
+            }
+
+    def iter_repo_shard_rows(
+        self,
+        repo: str,
+        commit_sha: str,
+        *,
+        exclude_private: bool = True,
+    ) -> tuple[str, str, str | None, Iterable[dict[str, Any]]]:
+        """Return (snapshot_id, active_commit_sha, lean_toolchain, iterator_of_declaration_headers) for shard export."""
+        self.ensure_db()
+        handle = self.snapshots.get_active()
+        active_sha = handle.indexed_commit_sha_for(repo) or handle.commit_sha_for(repo)
+        if not active_sha:
+            raise LookupError("unknown_repo")
+        req_sha = commit_sha.strip().lower()
+        if not (active_sha.lower() == req_sha or active_sha.lower().startswith(req_sha)):
+            raise StaleSnapshotError(
+                "stale_snapshot",
+                active_snapshot_id=handle.snapshot_id,
+                active_commit_sha=active_sha,
+            )
+        toolchain = handle.toolchain_for(repo)
+        snap_id = handle.snapshot_id
+
+        def _gen() -> Iterable[dict[str, Any]]:
+            handle.inc_ref()
+            try:
+                if handle.decls_pool is None:
+                    return
+                if handle.has_decls_index and handle.lookup_pool is not None:
+                    shard_rid = handle.repo_id_for(repo)
+                    if shard_rid is None:
+                        return
+                    priv_sql = " AND is_private = 0" if exclude_private else ""
+                    with handle.lookup_pool.acquire() as lconn:
+                        cur = lconn.execute(
+                            f"SELECT decl_rowid, is_private FROM decls_index WHERE repo_id = ?{priv_sql}",
+                            (shard_rid,),
+                        )
+                        while True:
+                            chunk = cur.fetchmany(4000)
+                            if not chunk:
+                                break
+                            rids = [int(x[0]) for x in chunk]
+                            pmap = {int(x[0]): int(x[1]) for x in chunk}
+                            for row in self._fetch_content_by_rowids(handle, rids, pmap):
+                                attrs = [a for a in (row[10] or "").split() if a]
+                                is_priv = _infer_is_private(row[12], attrs, str(row[6] or ""), str(row[0] or ""))
+                                if exclude_private and is_priv:
+                                    continue
+                                name_s = str(row[0] or "")
+                                kind_s = str(row[1] or "theorem")
+                                type_s = str(row[2] or "")
+                                path_s = str(row[6] or "")
+                                line_n = int(row[8] or 1)
+                                minfo = module_info(repo, path_s)
+                                yield {
+                                    "qualified_name": name_s,
+                                    "module": minfo.get("module"),
+                                    "path": path_s,
+                                    "line": line_n,
+                                    "kind": kind_s,
+                                    "source_header": _format_source_header(kind_s, name_s, type_s, is_private=is_priv),
+                                    "is_private": is_priv,
+                                    "sorry_free": bool(row[9]),
+                                    "commit_sha": active_sha,
+                                    "lean_toolchain": toolchain,
+                                    "snapshot_id": snap_id,
+                                }
+                else:
+                    # Fallback when no decls_index exists yet: scan repo via FTS5
+                    with handle.decls_pool.acquire() as conn:
+                        cur = conn.execute(
+                            "SELECT name, kind, type_sig, path, line, sorry_free, attrs "
+                            "FROM decls_fts WHERE decls_fts MATCH ? AND repo = ?",
+                            (_repo_match(repo), repo),
+                        )
+                        while True:
+                            chunk = cur.fetchmany(4000)
+                            if not chunk:
+                                break
+                            for name_s, kind_s, type_s, path_s, line_n, sf, attrs_s in chunk:
+                                attrs = [a for a in (attrs_s or "").split() if a]
+                                is_priv = _infer_is_private(None, attrs, str(path_s or ""), str(name_s or ""))
+                                if exclude_private and is_priv:
+                                    continue
+                                minfo = module_info(repo, str(path_s or ""))
+                                yield {
+                                    "qualified_name": str(name_s or ""),
+                                    "module": minfo.get("module"),
+                                    "path": str(path_s or ""),
+                                    "line": int(line_n or 1),
+                                    "kind": str(kind_s or "theorem"),
+                                    "source_header": _format_source_header(str(kind_s or "theorem"), str(name_s or ""), str(type_s or ""), is_private=is_priv),
+                                    "is_private": is_priv,
+                                    "sorry_free": bool(sf),
+                                    "commit_sha": active_sha,
+                                    "lean_toolchain": toolchain,
+                                    "snapshot_id": snap_id,
+                                }
+            finally:
+                handle.dec_ref()
+
+        return snap_id, active_sha, toolchain, _gen()
+
+
+def rows_found(rows: list[Any]) -> bool:
+    return bool(rows)

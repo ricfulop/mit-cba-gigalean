@@ -22,9 +22,37 @@ from .clm_bridge import CLMVerifiedStore
 from .decl_identity import read_error, read_status
 from .leaderboard import GigaLeanLeaderboard
 from .lean_to_english import translate_declarations, translate_lean
+from .loogle_engine import StaleSnapshotError
 from .profiles import GigaLeanProfileStore
 from .rlm_env import GigaLeanRLMEnv
 from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
+
+
+def configured_write_keys() -> set[str]:
+    """Return configured API keys accepted for write endpoints (`X-GigaLean-Key`)."""
+    raw = os.environ.get("GIGALEAN_WRITE_API_KEYS", "").strip()
+    keys = {k.strip() for k in raw.split(",") if k.strip()}
+    if not keys and os.environ.get("GIGALEAN_REQUIRE_WRITE_AUTH", "").strip().lower() in ("1", "true", "yes", "on"):
+        keys = {k.strip() for k in os.environ.get("GIGALEAN_API_KEYS", "").split(",") if k.strip()}
+    return keys
+
+
+def write_auth_enforced() -> bool:
+    """True when write endpoints (`vbm_register`, `vbm_audit` retract, `submit_proof`) require `X-GigaLean-Key`."""
+    if os.environ.get("GIGALEAN_WRITE_API_KEYS", "").strip():
+        return True
+    return os.environ.get("GIGALEAN_REQUIRE_WRITE_AUTH", "").strip().lower() in ("1", "true", "yes", "on")
+
+
+def verify_write_key(api_key: str | None) -> bool:
+    """Verify `X-GigaLean-Key` when write auth is enabled."""
+    if not write_auth_enforced():
+        return True
+    key = (api_key or "").strip()
+    if not key:
+        return False
+    allowed = configured_write_keys()
+    return bool(allowed) and key in allowed
 
 MCP_PROTOCOL_VERSION = "2025-11-25"
 SUPPORTED_MCP_PROTOCOL_VERSIONS: tuple[str, ...] = (
@@ -69,6 +97,8 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "trust_level": {"type": "string", "enum": ["verified_core", "curated", "community"], "description": "Filter by trust tier."},
                 "verified_only": {"type": "boolean", "default": False, "description": "If true, exclude auto-discovered community repos and search only verified_core/curated repos."},
                 "exclude_flagged": {"type": "boolean", "default": False, "description": "If true, exclude repositories with high-severity Layer-1 integrity alerts (e.g. axiom : False, prompt injection, hidden bidi Unicode, lakefile shell exec)."},
+                "lean_version": {"type": "string", "description": "Optional Lean version filter (e.g. '4.28.0' or '4.36.0')."},
+                "commit_sha": {"type": "string", "description": "Optional commit SHA prefix filter."},
                 "limit": {"type": "integer", "minimum": 1, "maximum": 100, "default": 20},
             },
             "required": ["query"],
@@ -104,9 +134,34 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "repo": {"type": "string", "description": "Repository full name (owner/repo)."},
                 "path": {"type": "string", "description": "File path inside the repository."},
                 "cursor": {"type": "string", "description": "Opaque continuation for the same file and revision."},
+                "after_id": {"type": "integer", "minimum": 0, "description": "Optional line-number keyset cursor (returns declarations strictly after this line)."},
                 "max_decls": {"type": "integer", "default": 200, "minimum": 1, "maximum": 1000},
             },
             "required": ["repo", "path"],
+        },
+    },
+    {
+        "name": "gigalean_get_decls_batch",
+        "description": "Resolve up to 256 (repo, qualified_name) pairs in a single B-tree index lookup with inline source_header, is_private, module, commit_sha, lean_toolchain, and snapshot_id.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "snapshot_id": {"type": "string", "description": "Optional expected snapshot_id (returns stale_snapshot if changed)."},
+                "exclude_private": {"type": "boolean", "default": False, "description": "If true, exclude private declarations."},
+                "items": {
+                    "type": "array",
+                    "maxItems": 256,
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "repo": {"type": "string"},
+                            "qualified_name": {"type": "string"},
+                        },
+                        "required": ["repo", "qualified_name"],
+                    },
+                },
+            },
+            "required": ["items"],
         },
     },
     {
@@ -163,6 +218,9 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "repo": {"type": "string", "description": "Optional owner/repo scope filter."},
                 "domain": {"type": "string", "description": "Optional canonical domain slug filter."},
                 "kind": {"type": "string", "enum": ["theorem", "lemma", "def", "abbrev", "structure", "class", "inductive", "axiom", "opaque", "instance"], "description": "Optional declaration kind filter."},
+                "exclude_private": {"type": "boolean", "default": False, "description": "If true, filter out private declarations (e.g. private Init.Omega.IntList collisions)."},
+                "lean_version": {"type": "string", "description": "Optional Lean toolchain version filter (e.g. '4.28.0')."},
+                "commit_sha": {"type": "string", "description": "Optional commit SHA prefix filter."},
                 "include_upstream": {"type": "boolean", "default": True, "description": "Also merge live Mathlib4 .olean type-unification matches from external upstream."},
                 "limit": {"type": "integer", "default": 20, "minimum": 1, "maximum": 100},
             },
@@ -204,6 +262,17 @@ MCP_TOOLS: list[dict[str, Any]] = [
             "properties": {
                 "retract": {"type": "boolean", "default": False, "description": "If true, atomically retract affected blocks and downstream dependents."},
             },
+        },
+    },
+    {
+        "name": "gigalean_vbm_get_block",
+        "description": "Read-only Layer 3 VBM lookup: return a verified block's T0 cryptographic receipt and minimal pinned dependency slice for local -t0 verification.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "block_id": {"type": "string", "description": "VBM block identifier (e.g. 'vbm:0123456789')."},
+            },
+            "required": ["block_id"],
         },
     },
     {
@@ -330,7 +399,30 @@ class GigaLeanMCPCore:
         vbm_path = Path(vbm_env).resolve() if vbm_env else (self.repo_root / ".cache" / "clm_store.json")
         self.clm = CLMVerifiedStore(vbm_path)
 
-    def call_tool(self, name: str, args: dict[str, Any] | None = None) -> Any:
+    def get_vbm_block(self, block_id: str) -> dict[str, Any] | None:
+        """Return a VBM block with its T0 receipt and minimal dependency slice bound to the active snapshot."""
+        handle = self.env.snapshots.get_active()
+
+        def _resolve_dep(dep_repo: str, dep_path: str, pinned_sha: str | None = None) -> dict[str, Any]:
+            return {
+                "active_commit_sha": handle.commit_sha_for(dep_repo),
+                "lean_toolchain": handle.toolchain_for(dep_repo),
+            }
+
+        return self.clm.get_block_with_receipt(
+            block_id,
+            snapshot_id=handle.snapshot_id,
+            resolve_dep=_resolve_dep,
+        )
+
+    def call_tool(
+        self,
+        name: str,
+        args: dict[str, Any] | None = None,
+        *,
+        api_key: str = "",
+        timing_out: dict[str, float] | None = None,
+    ) -> Any:
         args = args or {}
         if name == "gigalean_stats":
             return self.env.stats()
@@ -344,21 +436,48 @@ class GigaLeanMCPCore:
                 trust_level=args.get("trust_level"),
                 verified_only=bool(args.get("verified_only", False)),
                 exclude_flagged=bool(args.get("exclude_flagged", False)),
+                lean_version=args.get("lean_version"),
+                commit_sha=args.get("commit_sha"),
                 limit=int(args.get("limit", 20)),
+                timing_out=timing_out,
             )
         if name == "gigalean_search_papers":
             return self.env.papers(
                 str(args.get("query", "")),
                 domain=args.get("domain"),
                 limit=int(args.get("limit", 20)),
+                timing_out=timing_out,
             )
         if name == "gigalean_get_decl":
-            return self.env.get_decl(args.get("decl_id", ""))
+            return self.env.get_decl(args.get("decl_id", ""), timing_out=timing_out)
         if name == "gigalean_read_decls":
             size = args.get("max_decls", 200)
             if type(size) is not int or not 1 <= size <= 1000:
                 return read_error("invalid_page_size")
-            return self.env.read_decls(str(args["repo"]), str(args["path"]), cursor=args.get("cursor"), max_decls=size)
+            after_id = args.get("after_id")
+            if after_id is not None and type(after_id) is not int:
+                return read_error("invalid_cursor")
+            return self.env.read_decls(
+                str(args["repo"]),
+                str(args["path"]),
+                cursor=args.get("cursor"),
+                after_id=after_id,
+                max_decls=size,
+            )
+        if name == "gigalean_get_decls_batch":
+            try:
+                res = self.loogle.batch_lookup_decls(
+                    list(args.get("items") or []),
+                    snapshot_id=args.get("snapshot_id"),
+                    exclude_private=bool(args.get("exclude_private", False)),
+                )
+                if timing_out is not None and "db_ms" in res:
+                    timing_out["db_ms"] = float(res["db_ms"])
+                return res
+            except StaleSnapshotError:
+                return read_error("stale_snapshot")
+            except ValueError as exc:
+                return {"ok": False, "error": str(exc)}
         if name == "gigalean_imports":
             return self.env.imports(str(args["repo"]), str(args["path"]))
         if name == "gigalean_megatheorems":
@@ -383,10 +502,16 @@ class GigaLeanMCPCore:
                 repo=args.get("repo"),
                 domain=args.get("domain"),
                 kind=args.get("kind"),
+                exclude_private=bool(args.get("exclude_private", False)),
+                lean_version=args.get("lean_version"),
+                commit_sha=args.get("commit_sha"),
                 include_upstream=bool(inc),
                 limit=int(args.get("limit", 20)),
+                timing_out=timing_out,
             )
         if name in ("gigalean_vbm_register", "gigalean_clm_register"):
+            if not verify_write_key(api_key):
+                return {"ok": False, "error": "Unauthorized: valid X-GigaLean-Key header required for VBM writes."}
             title = str(args["statement_title"])
             lean_stmt = str(args["lean_statement"])
             block_id = str(args.get("block_id") or f"vbm:{abs(hash((title, lean_stmt))) % 10**10:010d}")
@@ -397,6 +522,8 @@ class GigaLeanMCPCore:
                 deps=list(args["dependencies"]),
             )
         if name in ("gigalean_vbm_audit", "gigalean_clm_audit"):
+            if args.get("retract") and not verify_write_key(api_key):
+                return {"ok": False, "error": "Unauthorized: valid X-GigaLean-Key header required for VBM retraction."}
             changes_path = self.repo_root / "api" / "changes.json"
             affected = self.clm.audit_upstream_changes(changes_path)
             if args.get("retract") and affected.get("impacted_blocks"):
@@ -404,6 +531,14 @@ class GigaLeanMCPCore:
                 retracted = self.clm.retract_affected(seeds, reason="Upstream SHA changed in api/changes.json")
                 return {"affected": affected, "retracted": retracted, "stats": self.clm.stats()}
             return {"affected": affected, "retracted": [], "stats": self.clm.stats()}
+        if name == "gigalean_vbm_get_block":
+            bid = str(args.get("block_id") or "").strip()
+            if not bid:
+                return {"ok": False, "error": "Missing block_id"}
+            blk = self.get_vbm_block(bid)
+            if blk is None:
+                return {"ok": False, "error": "not_found", "block_id": bid}
+            return blk
         if name == "gigalean_leaderboard":
             return self.leaderboard.query(
                 kind=args.get("kind"),
@@ -415,6 +550,8 @@ class GigaLeanMCPCore:
                 offset=int(args.get("offset", 0)),
             )
         if name == "gigalean_submit_proof":
+            if not verify_write_key(api_key):
+                return {"ok": False, "error": "Unauthorized: valid X-GigaLean-Key header required for proof submissions."}
             ok, errors, record = save_submission(self.repo_root, args)
             if not ok:
                 return {"ok": False, "errors": errors, "submission": record}
@@ -477,7 +614,13 @@ class GigaLeanMCPCore:
         text = path.read_text(encoding="utf-8") if path.exists() else ""
         return {"uri": uri, "mimeType": mime, "text": text}
 
-    def handle_jsonrpc(self, req: dict[str, Any]) -> dict[str, Any] | None:
+    def handle_jsonrpc(
+        self,
+        req: dict[str, Any],
+        *,
+        api_key: str = "",
+        timing_out: dict[str, float] | None = None,
+    ) -> dict[str, Any] | None:
         req_id = req.get("id")
         method = req.get("method", "")
         params = req.get("params") or {}
@@ -506,7 +649,7 @@ class GigaLeanMCPCore:
             elif method == "tools/call":
                 tool_name = params.get("name")
                 tool_args = params.get("arguments") or {}
-                out = self.call_tool(tool_name, tool_args)
+                out = self.call_tool(tool_name, tool_args, api_key=api_key, timing_out=timing_out)
                 result = {
                     "content": [{"type": "text", "text": json.dumps(out, indent=2, ensure_ascii=False)}],
                     "structuredContent": out if isinstance(out, dict) else {"items": out},
@@ -559,7 +702,13 @@ READ_ROUTES = {
 }
 
 
-def read_request(core: GigaLeanMCPCore, path: str, query: dict[str, list[str]]) -> tuple[int, dict[str, Any]]:
+def read_request(
+    core: GigaLeanMCPCore,
+    path: str,
+    query: dict[str, list[str]],
+    *,
+    timing_out: dict[str, float] | None = None,
+) -> tuple[int, dict[str, Any]]:
     """Both HTTP implementations use the same parameters, dispatcher and error payloads."""
     args: dict[str, Any] = {k: v[0] for k, v in query.items() if v}
     if path == "/api/v1/decl":
@@ -572,7 +721,12 @@ def read_request(core: GigaLeanMCPCore, path: str, query: dict[str, list[str]]) 
             args["max_decls"] = int(args["max_decls"])
         except ValueError:
             return 400, read_error("invalid_page_size")
-    out = core.call_tool(READ_ROUTES[path], args)
+    if path == "/api/v1/decls" and "after_id" in args:
+        try:
+            args["after_id"] = int(args["after_id"])
+        except ValueError:
+            return 400, read_error("invalid_cursor")
+    out = core.call_tool(READ_ROUTES[path], args, timing_out=timing_out)
     return read_status(out), out
 
 

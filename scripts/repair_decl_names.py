@@ -55,6 +55,9 @@ def repair_names(env: GigaLeanRLMEnv, repo: str, sha: str, paths: list[str], *, 
         if conn.execute("SELECT head_sha FROM repo_state WHERE repo=?", (repo,)).fetchone() != (sha,):
             raise LookupError("stale_snapshot")
         conn.execute("CREATE TABLE IF NOT EXISTS decl_name_alias (old_id TEXT PRIMARY KEY, name TEXT NOT NULL)")
+        has_idx = bool(
+            conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='decls_index'").fetchone()
+        )
         for c in corrections:
             updated = conn.execute(
                 "UPDATE decls_fts SET name=? WHERE rowid=? AND repo=? AND path=? AND line=? AND kind=? AND name=?",
@@ -62,6 +65,12 @@ def repair_names(env: GigaLeanRLMEnv, repo: str, sha: str, paths: list[str], *, 
             )
             if updated.rowcount != 1:
                 raise LookupError("stale_snapshot")
+            if has_idx:
+                short_new = c["new"].rsplit(".", 1)[-1]
+                conn.execute(
+                    "UPDATE decls_index SET qualified_name=?, short_name=? WHERE decl_rowid=?",
+                    (c["new"], short_new, c["rowid"]),
+                )
             conn.execute("INSERT OR REPLACE INTO decl_name_alias VALUES (?, ?)", (c["old_id"], c["new"]))
     return corrections
 

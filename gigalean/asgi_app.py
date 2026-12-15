@@ -11,6 +11,8 @@ from __future__ import annotations
 
 import asyncio
 import fcntl
+import gzip
+import hashlib
 import json
 import mimetypes
 import os
@@ -18,6 +20,7 @@ import re
 import sqlite3
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 from collections import OrderedDict
@@ -25,11 +28,21 @@ from pathlib import Path
 from typing import Any, Awaitable, Callable
 from urllib.parse import parse_qs, unquote
 
-from .common import github_blob_url, raw_github_url, read_json, utcnow_iso, write_json
-from .decl_identity import is_commit
+from .common import github_blob_url, raw_github_url, read_json, repo_slug, utcnow_iso, write_json
+from .decl_identity import is_commit, read_error
 from .lean_to_english import translate_declarations, translate_lean
-from .mcp_server import GigaLeanMCPCore, MCP_PROTOCOL_VERSION, MCP_TOOLS, READ_ROUTES, SERVER_INFO, read_request
+from .loogle_engine import StaleSnapshotError
+from .mcp_server import (
+    GigaLeanMCPCore,
+    MCP_PROTOCOL_VERSION,
+    MCP_TOOLS,
+    READ_ROUTES,
+    SERVER_INFO,
+    read_request,
+    verify_write_key,
+)
 from .profiles import ProfileAuthError
+from .snapshot import lean_version_matches
 from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
 
 REPO_ROOT = Path(os.environ.get("GIGALEAN_ROOT", Path(__file__).resolve().parent.parent)).resolve()
@@ -94,9 +107,9 @@ class TieredRateLimiter:
         norm = path.rstrip("/") or "/"
         if method == "OPTIONS" or norm in {"/health", "/api/v1/health"}:
             return "exempt"
-        if method == "POST" and norm == "/api/v1/vbm/register":
+        if method == "POST" and norm in {"/api/v1/vbm/register", "/api/v1/vbm/blocks"}:
             return "vbm"
-        if method == "POST" and norm in {"/mcp", "/mcp/v1", "/api/v1/audit-lean", "/api/v1/translate"}:
+        if method == "POST" and norm in {"/mcp", "/mcp/v1", "/api/v1/audit-lean", "/api/v1/translate", "/api/v1/decls/batch"}:
             return "read"
         if method in {"POST", "DELETE", "PUT", "PATCH"} and norm.startswith("/api/v1/"):
             return "write"
@@ -226,6 +239,9 @@ class DeclAutoSyncManager:
         self.repo_root = Path(repo_root).resolve()
         self.decls_db_path = Path(decls_db_path).resolve()
         self.state_dir = self.decls_db_path.parent
+        self.staging_dir = self.state_dir / "staging"
+        self.staging_db_path = self.staging_dir / "gigalean_decls.staging.db"
+        self.snapshots_dir = self.state_dir / "snapshots"
         self.lock_path = self.state_dir / ".decl_autosync.lock"
         self.state_path = self.state_dir / ".decl_autosync_state.json"
         self.log_path = self.state_dir / "decl_autosync.log"
@@ -301,6 +317,10 @@ class DeclAutoSyncManager:
             return
 
         started_at = utcnow_iso()
+        # NEVER write in-place to the live serving SQLite file.
+        # Stage all incremental index writes into a separate DB and swap atomically via snapshots/current.
+        self.staging_dir.mkdir(parents=True, exist_ok=True)
+        self.snapshots_dir.mkdir(parents=True, exist_ok=True)
         cmd = [
             sys.executable,
             "-P",
@@ -314,7 +334,12 @@ class DeclAutoSyncManager:
             "--nice",
             "10",
             "--db-path",
+            str(self.staging_db_path),
+            "--seed-from",
             str(self.decls_db_path),
+            "--staging-swap",
+            "--snapshots-dir",
+            str(self.snapshots_dir),
             "--max-workers",
             str(self.workers),
             "--clone-timeout",
@@ -344,7 +369,9 @@ class DeclAutoSyncManager:
                         "started_at_utc": started_at,
                         "finished_at_utc": None,
                         "exit_code": None,
-                        "db_path": str(self.decls_db_path),
+                        "db_path": str(self.staging_db_path),
+                        "live_db_path": str(self.decls_db_path),
+                        "mode": "staging_swap",
                     }
                 )
                 exit_code = self._proc.wait()
@@ -367,7 +394,9 @@ class DeclAutoSyncManager:
                     "started_at_utc": started_at,
                     "finished_at_utc": utcnow_iso(),
                     "exit_code": exit_code,
-                    "db_path": str(self.decls_db_path),
+                    "db_path": str(self.staging_db_path),
+                    "live_db_path": str(self.decls_db_path),
+                    "mode": "staging_swap",
                 }
             )
             self._release_lock()
@@ -422,6 +451,8 @@ class DeclAutoSyncManager:
             "enabled": self.enabled,
             "running": running,
             "pid": pid if running else None,
+            "mode": "staging_swap",
+            "staging_db_path": str(self.staging_db_path),
             "workers": int(doc.get("workers") or self.workers),
             "started_at_utc": doc.get("started_at_utc"),
             "finished_at_utc": doc.get("finished_at_utc"),
@@ -431,17 +462,24 @@ class DeclAutoSyncManager:
 
 
 class ProductionGigaLeanRuntime:
-    """Hot-memory FTS5 reader + cached declaration/metadata dispatcher for ASGI workers."""
+    """Lock-free immutable SQLite reader + cached declaration/shard/metadata dispatcher for ASGI workers."""
 
     def __init__(self, repo_root: Path = REPO_ROOT, mirror_root: str | None = MIRROR_ROOT) -> None:
         self.repo_root = Path(repo_root).resolve()
         self.core = GigaLeanMCPCore(self.repo_root, mirror_root=mirror_root)
         self.db_path = self.core.env._ensure_db()
-        self._ro_conn: sqlite3.Connection | None = None
         self._decl_cache = _LRUCache(DECL_CACHE_MAX)
+        self._shard_locks_guard = threading.Lock()
+        self._shard_locks: dict[str, threading.Lock] = {}
+        shards_env = os.environ.get("GIGALEAN_SHARDS_DIR", "").strip()
+        self.shards_dir = (
+            Path(shards_env).resolve()
+            if shards_env
+            else (self.core.loogle.db_path.parent / "shards").resolve()
+        )
 
-        # Pre-load hot read-only JSON snapshots in RAM
-        self._summary_bytes = self._encode_json(self.core.env.stats())
+        # Pre-load hot read-only JSON snapshots in RAM (keyed by snapshot_id for /api/v1/stats)
+        self._summary_cache: tuple[str, bytes] | None = None
         self._domains_bytes = self._encode_json({"domains": self.core.env.domains()})
         self._trending_cache: tuple[float, dict[str, Any]] | None = None
         self._ts_stats_cache: dict[bool, tuple[float, dict[str, Any]]] = {}
@@ -457,6 +495,113 @@ class ProductionGigaLeanRuntime:
                 "docs": "https://gigalean.org/#mcp",
             }
         )
+
+    def snapshot_id(self) -> str:
+        return self.core.env.snapshot_id()
+
+    def summary_bytes(self) -> bytes:
+        snap_id = self.snapshot_id()
+        cached = self._summary_cache
+        if cached is not None and cached[0] == snap_id:
+            return cached[1]
+        data = self._encode_json(self.core.env.stats())
+        self._summary_cache = (snap_id, data)
+        return data
+
+    def warmup_pools(self) -> None:
+        """Warm immutable read-only SQLite pools on worker startup."""
+        with self.core.env.snapshots.acquire() as handle:
+            if handle.files_pool is not None:
+                with handle.files_pool.acquire() as conn:
+                    conn.execute("SELECT 1").fetchone()
+            if handle.lookup_pool is not None:
+                with handle.lookup_pool.acquire() as conn:
+                    conn.execute("SELECT 1").fetchone()
+            elif handle.decls_pool is not None:
+                with handle.decls_pool.acquire() as conn:
+                    conn.execute("SELECT 1").fetchone()
+
+    def close(self) -> None:
+        self.core.env.snapshots.close()
+
+    def _get_shard_lock(self, key: str) -> threading.Lock:
+        with self._shard_locks_guard:
+            lk = self._shard_locks.get(key)
+            if lk is None:
+                lk = threading.Lock()
+                self._shard_locks[key] = lk
+            return lk
+
+    def get_or_build_repo_shard(
+        self,
+        repo: str,
+        commit_sha: str,
+        *,
+        exclude_private: bool = True,
+        timing_out: dict[str, float] | None = None,
+    ) -> tuple[Path, str, str, str]:
+        """Return (shard_gz_path, sha256_hex, active_commit_sha, snapshot_id), caching atomically on disk."""
+        t0 = time.monotonic()
+        snap_id, active_sha, _tc, row_iter = self.core.loogle.iter_repo_shard_rows(
+            repo, commit_sha, exclude_private=exclude_private
+        )
+        suffix = "pub" if exclude_private else "all"
+        slug = repo_slug(repo)
+        shard_dir = self.shards_dir / snap_id
+        gz_path = shard_dir / f"{slug}-{active_sha}-{suffix}.jsonl.gz"
+        sha_path = shard_dir / f"{slug}-{active_sha}-{suffix}.sha256"
+
+        if gz_path.is_file() and sha_path.is_file():
+            digest = sha_path.read_text(encoding="utf-8").strip()
+            if len(digest) == 64:
+                if timing_out is not None:
+                    timing_out["db_ms"] = round((time.monotonic() - t0) * 1000.0, 2)
+                return gz_path, digest, active_sha, snap_id
+
+        lk = self._get_shard_lock(str(gz_path))
+        with lk:
+            if gz_path.is_file() and sha_path.is_file():
+                digest = sha_path.read_text(encoding="utf-8").strip()
+                if len(digest) == 64:
+                    if timing_out is not None:
+                        timing_out["db_ms"] = round((time.monotonic() - t0) * 1000.0, 2)
+                    return gz_path, digest, active_sha, snap_id
+
+            shard_dir.mkdir(parents=True, exist_ok=True)
+            fd, tmp_name = tempfile.mkstemp(dir=str(shard_dir), prefix=f".{slug}.", suffix=".jsonl.gz.tmp")
+            os.close(fd)
+            tmp_path = Path(tmp_name)
+            hasher = hashlib.sha256()
+            try:
+                # Stream JSONL directly through gzip + sha256 writer in O(1) RAM
+                class _HashingSink:
+                    def __init__(self, raw_fh: Any) -> None:
+                        self._fh = raw_fh
+
+                    def write(self, data: bytes) -> int:
+                        hasher.update(data)
+                        return self._fh.write(data)
+
+                    def flush(self) -> None:
+                        self._fh.flush()
+
+                with tmp_path.open("wb") as raw_fh:
+                    sink = _HashingSink(raw_fh)
+                    with gzip.GzipFile(filename="", mode="wb", fileobj=sink, compresslevel=5, mtime=0) as gz_fh:
+                        for rec in row_iter:
+                            line = (json.dumps(rec, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
+                            gz_fh.write(line)
+                digest = hasher.hexdigest()
+                tmp_path.replace(gz_path)
+                sha_tmp = shard_dir / f".{slug}.{os.getpid()}.sha256.tmp"
+                sha_tmp.write_text(digest + "\n", encoding="utf-8")
+                sha_tmp.replace(sha_path)
+            except Exception:
+                tmp_path.unlink(missing_ok=True)
+                raise
+            if timing_out is not None:
+                timing_out["db_ms"] = round((time.monotonic() - t0) * 1000.0, 2)
+            return gz_path, digest, active_sha, snap_id
 
     def get_trending(
         self,
@@ -508,17 +653,6 @@ class ProductionGigaLeanRuntime:
     def _encode_json(obj: Any) -> bytes:
         return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
 
-    def _get_ro_conn(self) -> sqlite3.Connection:
-        if self._ro_conn is None:
-            uri = f"file:{self.db_path}?mode=ro"
-            conn = sqlite3.connect(uri, uri=True, check_same_thread=False)
-            conn.execute("PRAGMA query_only = ON;")
-            conn.execute("PRAGMA mmap_size = 268435456;")  # 256 MiB memory-mapped I/O
-            conn.execute("PRAGMA cache_size = -65536;")    # 64 MiB page cache per worker
-            conn.execute("PRAGMA temp_store = MEMORY;")
-            self._ro_conn = conn
-        return self._ro_conn
-
     def typesearch_stats_cached(self, *, include_repos: bool = False) -> dict[str, Any]:
         """Cache `/api/v1/typesearch/stats` in RAM for 30s while keeping `auto_sync` live."""
         ttl = 30.0
@@ -544,7 +678,10 @@ class ProductionGigaLeanRuntime:
         repo: str | None = None,
         assistant: str | None = None,
         tier: str | None = None,
+        lean_version: str | None = None,
+        commit_sha: str | None = None,
         limit: int = 25,
+        timing_out: dict[str, float] | None = None,
     ) -> list[dict[str, Any]]:
         fts_expr = _sanitize_fts_query(query)
         clauses = ["files_fts MATCH ?"]
@@ -561,48 +698,75 @@ class ProductionGigaLeanRuntime:
         if tier:
             clauses.append("tier = ?")
             params.append(tier)
-        params.append(max(1, min(MAX_LIMIT, int(limit))))
+        lim = max(1, min(MAX_LIMIT, int(limit)))
+        fetch_lim = min(500, lim * 6) if (lean_version or commit_sha) else lim
+        params.append(fetch_lim)
 
         sql = (
             "SELECT repo, path, module, ext, domain, subarea, paper_id, tier, assistant, bm25(files_fts) AS rank "
             f"FROM files_fts WHERE {' AND '.join(clauses)} ORDER BY rank LIMIT ?"
         )
-        conn = self._get_ro_conn()
         timeout_sec = max(0.2, float(os.environ.get("GIGALEAN_SQLITE_QUERY_TIMEOUT_SEC", "3.0") or "3.0"))
-        deadline = time.monotonic() + timeout_sec
-        conn.set_progress_handler(lambda: 1 if time.monotonic() > deadline else 0, 10000)
-        try:
-            rows = conn.execute(sql, params).fetchall()
-        except sqlite3.OperationalError:
-            rows = []
-        finally:
-            conn.set_progress_handler(None, 0)
-        rmap = self.core.env._repo_map()
-        results: list[dict[str, Any]] = []
-        for r_name, path, module, ext, dom, sub, pid, t, a, rank in rows:
-            rmeta = rmap.get(r_name, {})
-            sha = rmeta.get("head_sha") or rmeta.get("default_branch", "main")
-            results.append(
-                {
-                    "repo": r_name,
-                    "path": path,
-                    "module": module,
-                    "ext": ext,
-                    "domain": dom,
-                    "subarea": sub,
-                    "paper_id": pid or None,
-                    "tier": t,
-                    "assistant": a,
-                    "head_sha": sha,
-                    "rank": round(float(rank), 4),
-                    "blob_url": github_blob_url(r_name, sha, path),
-                    "raw_url": raw_github_url(r_name, sha, path),
-                }
-            )
-        return results
+        t_db = time.monotonic()
+        with self.core.env.snapshots.acquire() as handle:
+            if handle.files_pool is None:
+                if timing_out is not None:
+                    timing_out["db_ms"] = 0.0
+                return []
+            with handle.files_pool.acquire() as conn:
+                deadline = time.monotonic() + timeout_sec
+                conn.set_progress_handler(lambda: 1 if time.monotonic() > deadline else 0, 10000)
+                try:
+                    rows = conn.execute(sql, params).fetchall()
+                except sqlite3.OperationalError:
+                    rows = []
+                finally:
+                    conn.set_progress_handler(None, 0)
+            if timing_out is not None:
+                timing_out["db_ms"] = round((time.monotonic() - t_db) * 1000.0, 2)
+            rmap = self.core.env._repo_map()
+            csha_filter = (commit_sha or "").strip().lower()
+            results: list[dict[str, Any]] = []
+            for r_name, path, module, ext, dom, sub, pid, t, a, rank in rows:
+                rmeta = rmap.get(r_name, {})
+                sha = handle.commit_sha_for(r_name) or rmeta.get("default_branch", "main")
+                toolchain = handle.toolchain_for(r_name)
+                if lean_version and not lean_version_matches(toolchain, lean_version):
+                    continue
+                if csha_filter and not (sha.lower() == csha_filter or sha.lower().startswith(csha_filter)):
+                    continue
+                results.append(
+                    {
+                        "repo": r_name,
+                        "path": path,
+                        "module": module,
+                        "ext": ext,
+                        "domain": dom,
+                        "subarea": sub,
+                        "paper_id": pid or None,
+                        "tier": t,
+                        "assistant": a,
+                        "head_sha": sha,
+                        "commit_sha": sha,
+                        "lean_toolchain": toolchain,
+                        "snapshot_id": handle.snapshot_id,
+                        "rank": round(float(rank), 4),
+                        "blob_url": github_blob_url(r_name, sha, path),
+                        "raw_url": raw_github_url(r_name, sha, path),
+                    }
+                )
+                if len(results) >= lim:
+                    break
+            return results
 
-    def papers_fast(self, query: str = "", *, domain: str | None = None, limit: int = 25) -> list[dict[str, Any]]:
-        conn = self._get_ro_conn()
+    def papers_fast(
+        self,
+        query: str = "",
+        *,
+        domain: str | None = None,
+        limit: int = 25,
+        timing_out: dict[str, float] | None = None,
+    ) -> list[dict[str, Any]]:
         clauses: list[str] = []
         params: list[Any] = []
         if query.strip():
@@ -618,7 +782,16 @@ class ProductionGigaLeanRuntime:
             "SELECT paper_id, repo, primary_domain, subarea, file_count, url "
             f"FROM papers_fts {where} {order} LIMIT ?"
         )
-        rows = conn.execute(sql, params).fetchall()
+        t_db = time.monotonic()
+        with self.core.env.snapshots.acquire() as handle:
+            if handle.files_pool is None:
+                if timing_out is not None:
+                    timing_out["db_ms"] = 0.0
+                return []
+            with handle.files_pool.acquire() as conn:
+                rows = conn.execute(sql, params).fetchall()
+        if timing_out is not None:
+            timing_out["db_ms"] = round((time.monotonic() - t_db) * 1000.0, 2)
         return [
             {
                 "paper_id": pid,
@@ -631,19 +804,26 @@ class ProductionGigaLeanRuntime:
             for pid, repo, dom, sub, fc, url in rows
         ]
 
-    def read_cached(self, route: str, qs: dict[str, list[str]]) -> tuple[int, dict[str, Any]]:
+    def read_cached(
+        self,
+        route: str,
+        qs: dict[str, list[str]],
+        *,
+        timing_out: dict[str, float] | None = None,
+    ) -> tuple[int, dict[str, Any]]:
         # Exact reads must revalidate repo_state. Unpinned mirrors may change in place.
         if route == "/api/v1/decl":
-            return read_request(self.core, route, qs)
+            return read_request(self.core, route, qs, timing_out=timing_out)
         repo = qs.get("repo", [""])[0]
         sha = (self.core.env.repo_info(repo) or {}).get("head_sha")
+        snap_id = self.snapshot_id()
         if not is_commit(sha):
-            return read_request(self.core, route, qs)
-        key = (route, repo, sha, *(qs.get(k, [None])[0] for k in ("path", "cursor", "max_decls")))
+            return read_request(self.core, route, qs, timing_out=timing_out)
+        key = (route, snap_id, repo, sha, *(qs.get(k, [None])[0] for k in ("path", "cursor", "after_id", "max_decls")))
         hit = self._decl_cache.get(key)
         if hit is not None:
             return 200, hit
-        status, out = read_request(self.core, route, qs)
+        status, out = read_request(self.core, route, qs, timing_out=timing_out)
         if status == 200 and out.get("head_sha") == sha:
             self._decl_cache.set(key, out)
         return status, out
@@ -658,7 +838,8 @@ class ProductionGigaLeanRuntime:
 _CORS_HEADERS: list[tuple[bytes, bytes]] = [
     (b"access-control-allow-origin", b"*"),
     (b"access-control-allow-methods", b"GET, HEAD, POST, DELETE, OPTIONS"),
-    (b"access-control-allow-headers", b"Content-Type, Authorization, X-GigaLean-Handle, X-GigaLean-Key, Mcp-Session-Id, MCP-Protocol-Version"),
+    (b"access-control-allow-headers", b"Content-Type, Authorization, X-GigaLean-Handle, X-GigaLean-Key, Mcp-Session-Id, MCP-Protocol-Version, If-None-Match"),
+    (b"access-control-expose-headers", b"X-Snapshot-Id, Server-Timing, X-Content-SHA256, ETag"),
     (b"x-content-type-options", b"nosniff"),
 ]
 
@@ -728,15 +909,13 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             while True:
                 msg = await receive()
                 if msg["type"] == "lifespan.startup":
-                    # Warm the read-only FTS5 connection on worker boot & resume incremental decl sync
-                    runtime._get_ro_conn()
+                    # Warm immutable read-only SQLite pools on worker boot & optional staging-only decl sync
+                    runtime.warmup_pools()
                     runtime.decl_autosync.start()
                     await send({"type": "lifespan.startup.complete"})
                 elif msg["type"] == "lifespan.shutdown":
                     runtime.decl_autosync.stop()
-                    if runtime._ro_conn is not None:
-                        runtime._ro_conn.close()
-                        runtime._ro_conn = None
+                    runtime.close()
                     await send({"type": "lifespan.shutdown.complete"})
                     return
             return
@@ -748,6 +927,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
         path: str = scope.get("path", "/")
         qs = parse_qs(scope.get("query_string", b"").decode("utf-8", errors="replace"), keep_blank_values=path in READ_ROUTES)
         head_only = method == "HEAD"
+        t_req_start = time.monotonic()
+        req_timing: dict[str, float] = {"db_ms": 0.0}
 
         def q1(key: str, default: str | None = None) -> str | None:
             vals = qs.get(key)
@@ -805,9 +986,17 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
         orig_send = send
 
         async def send_with_rl(message: dict[str, Any]) -> None:
-            if rl_headers and message.get("type") == "http.response.start":
+            if message.get("type") == "http.response.start":
                 hdrs = list(message.get("headers") or [])
-                hdrs.extend(rl_headers)
+                existing = {k.lower() for k, _ in hdrs}
+                if rl_headers:
+                    hdrs.extend(rl_headers)
+                if b"x-snapshot-id" not in existing:
+                    hdrs.append((b"x-snapshot-id", runtime.snapshot_id().encode("ascii", errors="ignore")))
+                if b"server-timing" not in existing:
+                    total_ms = round((time.monotonic() - t_req_start) * 1000.0, 2)
+                    db_ms = round(float(req_timing.get("db_ms", 0.0)), 2)
+                    hdrs.append((b"server-timing", f"db;dur={db_ms:.2f}, total;dur={total_ms:.2f}".encode("ascii")))
                 message = {**message, "headers": hdrs}
             await orig_send(message)
 
@@ -862,19 +1051,108 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         return
                     responses = []
                     for item in payload:
-                        response = await asyncio.to_thread(runtime.core.handle_jsonrpc, item)
+                        item_timing: dict[str, float] = {"db_ms": 0.0}
+                        response = await asyncio.to_thread(
+                            runtime.core.handle_jsonrpc, item, api_key=req_api_key, timing_out=item_timing
+                        )
+                        req_timing["db_ms"] = round(req_timing["db_ms"] + item_timing["db_ms"], 2)
                         if response is not None:
                             responses.append(response)
                     await _send_bytes(send, 200, runtime._encode_json(responses))
                     return
-                resp = await asyncio.to_thread(runtime.core.handle_jsonrpc, payload)
+                resp = await asyncio.to_thread(
+                    runtime.core.handle_jsonrpc, payload, api_key=req_api_key, timing_out=req_timing
+                )
                 if resp is None:
                     await _send_bytes(send, 202, b"", b"application/json", b"no-store", head_only=True)
                     return
                 await _send_bytes(send, 200, runtime._encode_json(resp))
                 return
 
+            if norm_path == "/api/v1/decls/batch":
+                if not isinstance(payload, dict) or not isinstance(payload.get("items"), list):
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": "Expected JSON object with 'items' array (max 256)."}),
+                    )
+                    return
+                items = payload.get("items") or []
+                if len(items) > 256:
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": f"Batch size {len(items)} exceeds maximum of 256 items."}),
+                    )
+                    return
+                try:
+                    res = await asyncio.to_thread(
+                        runtime.core.loogle.batch_lookup_decls,
+                        items,
+                        snapshot_id=payload.get("snapshot_id"),
+                        exclude_private=bool(payload.get("exclude_private", False)),
+                    )
+                except StaleSnapshotError as exc:
+                    await _send_bytes(
+                        send,
+                        409,
+                        runtime._encode_json(
+                            {
+                                **read_error("stale_snapshot"),
+                                "active_snapshot_id": exc.active_snapshot_id,
+                            }
+                        ),
+                    )
+                    return
+                except ValueError as exc:
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}))
+                    return
+                req_timing["db_ms"] = float(res.get("db_ms") or 0.0)
+                await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store")
+                return
+
+            if norm_path in {"/api/v1/vbm/blocks", "/api/v1/vbm/register"}:
+                if not verify_write_key(req_api_key):
+                    await _send_bytes(
+                        send,
+                        401,
+                        runtime._encode_json({"ok": False, "error": "Unauthorized: valid X-GigaLean-Key header required."}),
+                    )
+                    return
+                if not isinstance(payload, dict):
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": "Expected a JSON object."}))
+                    return
+                title = str(payload.get("statement_title") or payload.get("statement") or "").strip()
+                lean_stmt = str(payload.get("lean_statement") or payload.get("lean_code") or "").strip()
+                deps = payload.get("dependencies") or payload.get("deps") or []
+                if not title or not lean_stmt or not isinstance(deps, list):
+                    await _send_bytes(
+                        send,
+                        422,
+                        runtime._encode_json({"ok": False, "error": "Required fields: statement_title, lean_statement, dependencies."}),
+                    )
+                    return
+                block_id = str(payload.get("block_id") or f"vbm:{abs(hash((title, lean_stmt))) % 10**10:010d}")
+                await asyncio.to_thread(
+                    runtime.core.clm.register_block,
+                    block_id=block_id,
+                    statement=title,
+                    lean_code=lean_stmt,
+                    deps=deps,
+                    verification_tier=str(payload.get("verification_tier") or "t0"),
+                )
+                receipt = await asyncio.to_thread(runtime.core.get_vbm_block, block_id)
+                await _send_bytes(send, 201, runtime._encode_json(receipt or {"ok": True, "block_id": block_id}))
+                return
+
             if norm_path == "/api/v1/submissions":
+                if not verify_write_key(req_api_key):
+                    await _send_bytes(
+                        send,
+                        401,
+                        runtime._encode_json({"ok": False, "error": "Unauthorized: valid X-GigaLean-Key header required."}),
+                    )
+                    return
                 ok, errors, record = await asyncio.to_thread(save_submission, runtime.repo_root, payload)
                 if not ok:
                     await _send_bytes(send, 422, runtime._encode_json({"ok": False, "errors": errors, "submission": record}))
@@ -1068,7 +1346,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             await _send_bytes(
                 send,
                 200,
-                runtime._summary_bytes,
+                runtime.summary_bytes(),
                 cache_control=b"public, max-age=60, s-maxage=300, stale-while-revalidate=600",
                 head_only=head_only,
             )
@@ -1111,12 +1389,17 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 repo=q1("repo"),
                 assistant=q1("assistant"),
                 tier=q1("tier"),
+                lean_version=q1("lean_version"),
+                commit_sha=q1("commit_sha"),
                 limit=limit,
+                timing_out=req_timing,
             )
             await _send_bytes(
                 send,
                 200,
-                runtime._encode_json({"query": query, "count": len(hits), "results": hits}),
+                runtime._encode_json(
+                    {"query": query, "snapshot_id": runtime.snapshot_id(), "count": len(hits), "results": hits}
+                ),
                 cache_control=b"public, max-age=30, s-maxage=120, stale-while-revalidate=300",
                 head_only=head_only,
             )
@@ -1128,7 +1411,9 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 await _send_bytes(send, 400, runtime._encode_json({"error": f"Query too long (max {MAX_QUERY_CHARS} chars)"}), head_only=head_only)
                 return
             limit = _clamp_int(q1("limit"), 25, 1, MAX_LIMIT)
-            hits = await asyncio.to_thread(runtime.papers_fast, pq, domain=q1("domain"), limit=limit)
+            hits = await asyncio.to_thread(
+                runtime.papers_fast, pq, domain=q1("domain"), limit=limit, timing_out=req_timing
+            )
             await _send_bytes(
                 send,
                 200,
@@ -1139,8 +1424,92 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             return
 
         if path in READ_ROUTES:
-            status, out = await asyncio.to_thread(runtime.read_cached, path, qs)
+            status, out = await asyncio.to_thread(runtime.read_cached, path, qs, timing_out=req_timing)
             await _send_bytes(send, status, runtime._encode_json(out), head_only=head_only)
+            return
+
+        # Commit-pinned bulk repo shard export:
+        #   GET /api/v1/shards/{owner}/{repo}/{commit_sha}.jsonl.gz
+        #   GET /api/v1/shards/{owner%2Frepo}/{commit_sha}.jsonl.gz
+        m_shard2 = re.fullmatch(r"/api/v1/shards/([^/]+)/([^/]+)/([0-9a-fA-F]{7,40})\.jsonl\.gz", path)
+        m_shard1 = None if m_shard2 else re.fullmatch(r"/api/v1/shards/([^/]+)/([0-9a-fA-F]{7,40})\.jsonl\.gz", path)
+        if m_shard2 or m_shard1:
+            if m_shard2:
+                shard_repo = f"{unquote(m_shard2.group(1))}/{unquote(m_shard2.group(2))}"
+                shard_sha = m_shard2.group(3)
+            else:
+                shard_repo = unquote(m_shard1.group(1))  # type: ignore[union-attr]
+                shard_sha = m_shard1.group(2)  # type: ignore[union-attr]
+            inc_priv = (q1("include_private", "0") or "0").lower() in ("1", "true", "yes")
+            try:
+                gz_path, digest, active_sha, snap_id = await asyncio.to_thread(
+                    runtime.get_or_build_repo_shard,
+                    shard_repo,
+                    shard_sha,
+                    exclude_private=not inc_priv,
+                    timing_out=req_timing,
+                )
+            except StaleSnapshotError as exc:
+                await _send_bytes(
+                    send,
+                    409,
+                    runtime._encode_json(
+                        {
+                            **read_error("stale_snapshot"),
+                            "repo": shard_repo,
+                            "active_commit_sha": exc.active_commit_sha,
+                            "active_snapshot_id": exc.active_snapshot_id,
+                        }
+                    ),
+                    head_only=head_only,
+                )
+                return
+            except LookupError:
+                await _send_bytes(
+                    send,
+                    404,
+                    runtime._encode_json({"ok": False, "error": "unknown_repo", "repo": shard_repo}),
+                    head_only=head_only,
+                )
+                return
+            etag = f'"{digest}"'
+            inm = header_val(b"if-none-match")
+            shard_headers = [
+                (b"etag", etag.encode("ascii")),
+                (b"x-content-sha256", digest.encode("ascii")),
+                (b"x-commit-sha", active_sha.encode("ascii")),
+                (b"x-snapshot-id", snap_id.encode("ascii")),
+            ]
+            if inm and (inm == etag or inm == f"W/{etag}" or inm.strip('"') == digest):
+                await _send_bytes(
+                    send,
+                    304,
+                    b"",
+                    content_type=b"application/gzip",
+                    cache_control=b"public, max-age=31536000, immutable",
+                    head_only=True,
+                    extra_headers=shard_headers,
+                )
+                return
+            file_size = gz_path.stat().st_size
+            resp_headers = [
+                (b"content-type", b"application/gzip"),
+                (b"content-length", str(file_size).encode("ascii")),
+                (b"cache-control", b"public, max-age=31536000, immutable"),
+                *_CORS_HEADERS,
+                *shard_headers,
+            ]
+            await send({"type": "http.response.start", "status": 200, "headers": resp_headers})
+            if head_only:
+                await send({"type": "http.response.body", "body": b"", "more_body": False})
+                return
+            with gz_path.open("rb") as fh:
+                while True:
+                    chunk = fh.read(262144)
+                    if not chunk:
+                        break
+                    await send({"type": "http.response.body", "body": chunk, "more_body": True})
+            await send({"type": "http.response.body", "body": b"", "more_body": False})
             return
 
         if path == "/api/v1/translate":
@@ -1200,14 +1569,19 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             limit = _clamp_int(q1("limit"), 25, 1, MAX_LIMIT)
             inc_raw = (q1("include_upstream") or q1("include_loogle") or "true").lower()
             include_upstream = inc_raw not in ("0", "false", "no")
+            exclude_private = (q1("exclude_private", "0") or "0").lower() in ("1", "true", "yes")
             res = await asyncio.to_thread(
                 runtime.core.env.type_search,
                 query,
                 repo=q1("repo"),
                 domain=q1("domain"),
                 kind=q1("kind"),
+                exclude_private=exclude_private,
+                lean_version=q1("lean_version"),
+                commit_sha=q1("commit_sha"),
                 include_upstream=include_upstream,
                 limit=limit,
+                timing_out=req_timing,
             )
             await _send_bytes(
                 send,
@@ -1356,6 +1730,28 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
         if re.fullmatch(r"/api/v1/auth/(github|orcid)(/callback)?", path):
             await _send_bytes(
                 send, 501, runtime._encode_json({"ok": False, "error": "Use your GigaLean sign-in key."}),
+                head_only=head_only,
+            )
+            return
+
+        m_vbm_blk = re.fullmatch(r"/api/v1/vbm/blocks/([^/]+)", path.rstrip("/"))
+        if m_vbm_blk:
+            bid = unquote(m_vbm_blk.group(1))
+            blk = await asyncio.to_thread(runtime.core.get_vbm_block, bid)
+            if blk is None:
+                await _send_bytes(
+                    send,
+                    404,
+                    runtime._encode_json({"ok": False, "error": "not_found", "block_id": bid}),
+                    cache_control=b"no-store",
+                    head_only=head_only,
+                )
+                return
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json(blk),
+                cache_control=b"public, max-age=30, s-maxage=120",
                 head_only=head_only,
             )
             return

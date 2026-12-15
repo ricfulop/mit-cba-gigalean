@@ -15,7 +15,7 @@ _IMPORT = re.compile(
 )
 _ATTR = re.compile(r"^\s*@\[([^\]]+)\]\s*")
 DECL_START = re.compile(
-    r"^\s*(?:(?:public|private|protected|noncomputable|unsafe|partial|local|scoped)\s+)*"
+    r"^\s*(?P<mods>(?:(?:public|private|protected|noncomputable|unsafe|partial|local|scoped)\s+)*)"
     r"(?P<kind>theorem|lemma|def|abbrev|structure|class|inductive|axiom|instance|opaque|megatheorem)\s+"
     r"(?P<name>[\w']+(?:\.[\w']+)*)"
 )
@@ -165,6 +165,8 @@ def declarations(
         match = DECL_START.match(line)
         if match and number >= start_line:
             kind, name = match["kind"], match["name"]
+            mods = match.group("mods") or ""
+            is_private = bool(re.search(r"\bprivate\b", mods))
             qualified = scopes.qualify(name)
             if indexed_name is not None:
                 # Old rows treated dotted names as absolute and kept the dot of .{u}.
@@ -177,6 +179,7 @@ def declarations(
                 "kind": kind,
                 "name": name,
                 "qualified_name": qualified,
+                "is_private": is_private,
                 "attributes": attrs,
                 "signature": header or "",
                 "header_status": "complete" if header else "uncertain",

@@ -30,4 +30,4 @@ RUN python3 -c 'from pathlib import Path; from gigalean.indexer import build_sql
 
 EXPOSE 8420
 
-CMD ["sh", "-c", "uvicorn gigalean.asgi_app:app --host 0.0.0.0 --port ${PORT:-8420} --workers ${WEB_CONCURRENCY:-4} --http httptools --loop uvloop --proxy-headers --forwarded-allow-ips='*'"]
+CMD ["sh", "-c", "python3 scripts/finalize_serving_wal.py && uvicorn gigalean.asgi_app:app --host 0.0.0.0 --port ${PORT:-8420} --workers ${WEB_CONCURRENCY:-4} --http httptools --loop uvloop --proxy-headers --forwarded-allow-ips='*'"]

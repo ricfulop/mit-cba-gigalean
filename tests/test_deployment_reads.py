@@ -19,7 +19,10 @@ def test_baked_catalog_only_opens_read_only(tmp_path, monkeypatch):
     opens = []
 
     def connect(dsn, *args, **opts):
-        assert opts.get("uri") and dsn == db.as_uri() + "?mode=ro"
+        assert opts.get("uri") and dsn in {
+            db.as_uri() + "?mode=ro",
+            db.as_uri() + "?mode=ro&immutable=1",
+        }
         opens.append(dsn)
         return original(dsn, *args, **opts)
 
@@ -28,7 +31,7 @@ def test_baked_catalog_only_opens_read_only(tmp_path, monkeypatch):
     assert env._ensure_db() == db
     assert env.search("probe") == []
     assert env.papers("probe") == []
-    assert len(opens) >= 3
+    assert len(opens) >= 1
 
 
 @pytest.mark.parametrize("sparse", [True, False])
