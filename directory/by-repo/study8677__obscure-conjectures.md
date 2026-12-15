@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/study8677/obscure-conjectures
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4ff2acb88c04587b18ad8f4e765bdbafcb243013`
-- **Formal Proof Files:** `49,156` (out of `50,886` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/study8677__obscure-conjectures__part01.jsonl.gz`, `index/repos/study8677__obscure-conjectures__part02.jsonl.gz` (485.2 KB)
-- **Upstream Git Size:** `409.19 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T22:10:29Z`
+- **Pinned Commit (`main`):** `dac95b321841f34c6c2320f5b457377444e1ea84`
+- **Formal Proof Files:** `53,521` (out of `55,368` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/study8677__obscure-conjectures__part01.jsonl.gz`, `index/repos/study8677__obscure-conjectures__part02.jsonl.gz`, `index/repos/study8677__obscure-conjectures__part03.jsonl.gz` (521.3 KB)
+- **Upstream Git Size:** `418.38 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T06:00:52Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch study8677/obscure-conjectures --dest .cache/ch
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 48,510 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 52,875 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 542 |
 | [`algebra`](../by-domain/algebra.md) | 36 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 31 |
@@ -45,32 +45,32 @@ python3 scripts/gigalean.py fetch study8677/obscure-conjectures --dest .cache/ch
 | `tactics-meta-infrastructure` | `awgn-orthoplex-eighth-diagonal` | 1,176 |
 | `tactics-meta-infrastructure` | `awgn-orthoplex-seventh-diagonal` | 696 |
 | `tactics-meta-infrastructure` | `awgn-orthoplex-sixth-diagonal` | 675 |
-| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-613-619` | 465 |
-| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-605-611` | 462 |
-| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-597-603` | 456 |
-| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-589-595` | 453 |
-| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-581-587` | 450 |
-| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-573-579` | 444 |
-| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-565-571` | 441 |
-| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-557-563` | 438 |
+| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-685-691` | 501 |
+| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-677-683` | 498 |
+| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-669-675` | 492 |
+| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-661-667` | 489 |
+| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-653-659` | 486 |
+| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-645-651` | 480 |
+| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-637-643` | 477 |
+| `tactics-meta-infrastructure` | `oeis-a359009-odd-orders-629-635` | 474 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`awgn-orthoplex-first-five-diagonals/AWGNAntipodalPairAlgebra.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/awgn-orthoplex-first-five-diagonals/AWGNAntipodalPairAlgebra.lean)
-- `algebra`: [`awgn-orthoplex-first-five-diagonals/AWGNDegenerateThreeMixAlgebra.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/awgn-orthoplex-first-five-diagonals/AWGNDegenerateThreeMixAlgebra.lean)
-- `algebra`: [`awgn-orthoplex-first-five-diagonals/AWGNLimitAlgebra.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/awgn-orthoplex-first-five-diagonals/AWGNLimitAlgebra.lean)
-- `algebraic-geometry`: [`oeis-a280940-sigma-subparts/DivisorFold.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/oeis-a280940-sigma-subparts/DivisorFold.lean)
-- `analysis`: [`oeis-a238822-even-equilateral-triangles/RationalCauchy.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/oeis-a238822-even-equilateral-triangles/RationalCauchy.lean)
-- `analysis`: [`oeis-a238822-even-equilateral-triangles/SupportFourier.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/oeis-a238822-even-equilateral-triangles/SupportFourier.lean)
-- `analysis`: [`oeis-a238822-even-polygon-triangles/foundation/RationalCauchy.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/oeis-a238822-even-polygon-triangles/foundation/RationalCauchy.lean)
-- `combinatorics`: [`awgn-orthoplex-first-five-diagonals/AWGNBoundedPlanarCentroids.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/awgn-orthoplex-first-five-diagonals/AWGNBoundedPlanarCentroids.lean)
-- `combinatorics`: [`awgn-orthoplex-first-five-diagonals/AWGNGeneralPhysicalThreeSpanning.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/awgn-orthoplex-first-five-diagonals/AWGNGeneralPhysicalThreeSpanning.lean)
-- `combinatorics`: [`awgn-orthoplex-first-five-diagonals/AWGNGeneralPlanarDeletion.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/awgn-orthoplex-first-five-diagonals/AWGNGeneralPlanarDeletion.lean)
-- `computer-science-verification`: [`oeis-a238822-even-equilateral-triangles/CountConcurrent.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/oeis-a238822-even-equilateral-triangles/CountConcurrent.lean)
-- `geometry-topology`: [`awgn-orthoplex-first-five-diagonals/AWGNActualAffineBranch.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/awgn-orthoplex-first-five-diagonals/AWGNActualAffineBranch.lean)
-- `geometry-topology`: [`awgn-orthoplex-first-five-diagonals/AWGNPlanarAffineDependence.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/awgn-orthoplex-first-five-diagonals/AWGNPlanarAffineDependence.lean)
-- `geometry-topology`: [`awgn-orthoplex-first-five-diagonals/AWGNSphereCompactness.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/awgn-orthoplex-first-five-diagonals/AWGNSphereCompactness.lean)
-- `linear-representation`: [`awgn-orthoplex-first-five-diagonals/AWGNMaskedTensor.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/awgn-orthoplex-first-five-diagonals/AWGNMaskedTensor.lean)
-- `linear-representation`: [`awgn-orthoplex-first-five-diagonals/AWGNOwnedClippedThreeGram.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/awgn-orthoplex-first-five-diagonals/AWGNOwnedClippedThreeGram.lean)
-- `linear-representation`: [`awgn-orthoplex-first-five-diagonals/AWGNOwnedGramCorrection.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/awgn-orthoplex-first-five-diagonals/AWGNOwnedGramCorrection.lean)
-- `number-theory`: [`oeis-a401089-pentagons-in-5n-gon/EvenPartition.lean`](https://github.com/study8677/obscure-conjectures/blob/4ff2acb88c04587b18ad8f4e765bdbafcb243013/oeis-a401089-pentagons-in-5n-gon/EvenPartition.lean)
+- `algebra`: [`awgn-orthoplex-first-five-diagonals/AWGNAntipodalPairAlgebra.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/awgn-orthoplex-first-five-diagonals/AWGNAntipodalPairAlgebra.lean)
+- `algebra`: [`awgn-orthoplex-first-five-diagonals/AWGNDegenerateThreeMixAlgebra.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/awgn-orthoplex-first-five-diagonals/AWGNDegenerateThreeMixAlgebra.lean)
+- `algebra`: [`awgn-orthoplex-first-five-diagonals/AWGNLimitAlgebra.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/awgn-orthoplex-first-five-diagonals/AWGNLimitAlgebra.lean)
+- `algebraic-geometry`: [`oeis-a280940-sigma-subparts/DivisorFold.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/oeis-a280940-sigma-subparts/DivisorFold.lean)
+- `analysis`: [`oeis-a238822-even-equilateral-triangles/RationalCauchy.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/oeis-a238822-even-equilateral-triangles/RationalCauchy.lean)
+- `analysis`: [`oeis-a238822-even-equilateral-triangles/SupportFourier.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/oeis-a238822-even-equilateral-triangles/SupportFourier.lean)
+- `analysis`: [`oeis-a238822-even-polygon-triangles/foundation/RationalCauchy.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/oeis-a238822-even-polygon-triangles/foundation/RationalCauchy.lean)
+- `combinatorics`: [`awgn-orthoplex-first-five-diagonals/AWGNBoundedPlanarCentroids.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/awgn-orthoplex-first-five-diagonals/AWGNBoundedPlanarCentroids.lean)
+- `combinatorics`: [`awgn-orthoplex-first-five-diagonals/AWGNGeneralPhysicalThreeSpanning.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/awgn-orthoplex-first-five-diagonals/AWGNGeneralPhysicalThreeSpanning.lean)
+- `combinatorics`: [`awgn-orthoplex-first-five-diagonals/AWGNGeneralPlanarDeletion.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/awgn-orthoplex-first-five-diagonals/AWGNGeneralPlanarDeletion.lean)
+- `computer-science-verification`: [`oeis-a238822-even-equilateral-triangles/CountConcurrent.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/oeis-a238822-even-equilateral-triangles/CountConcurrent.lean)
+- `geometry-topology`: [`awgn-orthoplex-first-five-diagonals/AWGNActualAffineBranch.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/awgn-orthoplex-first-five-diagonals/AWGNActualAffineBranch.lean)
+- `geometry-topology`: [`awgn-orthoplex-first-five-diagonals/AWGNPlanarAffineDependence.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/awgn-orthoplex-first-five-diagonals/AWGNPlanarAffineDependence.lean)
+- `geometry-topology`: [`awgn-orthoplex-first-five-diagonals/AWGNSphereCompactness.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/awgn-orthoplex-first-five-diagonals/AWGNSphereCompactness.lean)
+- `linear-representation`: [`awgn-orthoplex-first-five-diagonals/AWGNMaskedTensor.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/awgn-orthoplex-first-five-diagonals/AWGNMaskedTensor.lean)
+- `linear-representation`: [`awgn-orthoplex-first-five-diagonals/AWGNOwnedClippedThreeGram.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/awgn-orthoplex-first-five-diagonals/AWGNOwnedClippedThreeGram.lean)
+- `linear-representation`: [`awgn-orthoplex-first-five-diagonals/AWGNOwnedGramCorrection.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/awgn-orthoplex-first-five-diagonals/AWGNOwnedGramCorrection.lean)
+- `number-theory`: [`oeis-a401089-pentagons-in-5n-gon/EvenPartition.lean`](https://github.com/study8677/obscure-conjectures/blob/dac95b321841f34c6c2320f5b457377444e1ea84/oeis-a401089-pentagons-in-5n-gon/EvenPartition.lean)

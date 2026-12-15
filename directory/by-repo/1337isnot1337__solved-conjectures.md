@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/1337isnot1337/solved-conjectures
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ca92b610ad1a7dcd809683f961ee28ff2c418549`
-- **Formal Proof Files:** `4,915` (out of `12,338` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0f77022cb8e5285754ef5ac286e05f0322fe218d`
+- **Formal Proof Files:** `4,915` (out of `12,505` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/1337isnot1337__solved-conjectures.jsonl.gz` (57.3 KB)
-- **Upstream Git Size:** `319.95 MB` | **Stars:** `259` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T01:47:03Z`
+- **Upstream Git Size:** `319.69 MB` | **Stars:** `261` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T06:24:15Z`
 - **Notes:** AI-curated Lean 4 formalizations of solved mathematical conjectures.
 
 ## Agent Commands
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch 1337isnot1337/solved-conjectures --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`integrations/prove2me/Definitions/Def_Prove2MeMaTangMixedGroupThreshold.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/prove2me/Definitions/Def_Prove2MeMaTangMixedGroupThreshold.lean)
-- `algebra`: [`integrations/prove2me/missions/almiron-moyano-wilf-module-questions/goal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/prove2me/missions/almiron-moyano-wilf-module-questions/goal.lean)
-- `algebra`: [`integrations/prove2me/missions/almiron-moyano-wilf-module-questions/uniform-at-generator-count.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/prove2me/missions/almiron-moyano-wilf-module-questions/uniform-at-generator-count.lean)
-- `algebraic-geometry`: [`integrations/mission-proofs/degree_two_scheme.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/mission-proofs/degree_two_scheme.lean)
-- `algebraic-geometry`: [`integrations/prove2me/Definitions/Def_Prove2MeChowStrictTypeD.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/prove2me/Definitions/Def_Prove2MeChowStrictTypeD.lean)
-- `algebraic-geometry`: [`integrations/prove2me/Definitions/Def_Prove2MeDivisorSumPreimages.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/prove2me/Definitions/Def_Prove2MeDivisorSumPreimages.lean)
-- `analysis`: [`integrations/prove2me/Definitions/Def_Prove2MeGreedyFourier.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/prove2me/Definitions/Def_Prove2MeGreedyFourier.lean)
-- `analysis`: [`integrations/prove2me/Definitions/Def_Prove2MeKovalevHardyDuality.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/prove2me/Definitions/Def_Prove2MeKovalevHardyDuality.lean)
-- `analysis`: [`integrations/prove2me/Definitions/Def_Prove2MeLineSizeAsymptotic.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/prove2me/Definitions/Def_Prove2MeLineSizeAsymptotic.lean)
-- `category-theory`: [`integrations/mission-proofs/abelian_multiplicity.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/mission-proofs/abelian_multiplicity.lean)
-- `category-theory`: [`integrations/prove2me/Definitions/Def_Prove2MeAbelianCoverPowerCycles.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/prove2me/Definitions/Def_Prove2MeAbelianCoverPowerCycles.lean)
-- `combinatorics`: [`integrations/mission-proofs/matching_components.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/mission-proofs/matching_components.lean)
-- `combinatorics`: [`integrations/prove2me/Definitions/Def_Prove2MeAlexanderssonFussCatalanSimpleRoots.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/prove2me/Definitions/Def_Prove2MeAlexanderssonFussCatalanSimpleRoots.lean)
-- `combinatorics`: [`integrations/prove2me/Definitions/Def_Prove2MeBollobasErdosTuzaTransversals.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/prove2me/Definitions/Def_Prove2MeBollobasErdosTuzaTransversals.lean)
-- `computer-science-verification`: [`docs/verification/ruzsa-uniform-20261213/TargetAudit.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/docs/verification/ruzsa-uniform-20261213/TargetAudit.lean)
-- `computer-science-verification`: [`docs/verification/six-speed-prime0257-rows-44533829046/Prime0257PilotAudit.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/docs/verification/six-speed-prime0257-rows-44533829046/Prime0257PilotAudit.lean)
-- `computer-science-verification`: [`docs/weighted-complete-graph-moments/verification/block-moebius-factorization/TargetAudit.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/docs/weighted-complete-graph-moments/verification/block-moebius-factorization/TargetAudit.lean)
-- `geometry-topology`: [`integrations/prove2me/Definitions/Def_Prove2MeErdos85AffinePolarityBarrier.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/ca92b610ad1a7dcd809683f961ee28ff2c418549/integrations/prove2me/Definitions/Def_Prove2MeErdos85AffinePolarityBarrier.lean)
+- `algebra`: [`integrations/prove2me/Definitions/Def_Prove2MeMaTangMixedGroupThreshold.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/prove2me/Definitions/Def_Prove2MeMaTangMixedGroupThreshold.lean)
+- `algebra`: [`integrations/prove2me/missions/almiron-moyano-wilf-module-questions/goal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/prove2me/missions/almiron-moyano-wilf-module-questions/goal.lean)
+- `algebra`: [`integrations/prove2me/missions/almiron-moyano-wilf-module-questions/uniform-at-generator-count.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/prove2me/missions/almiron-moyano-wilf-module-questions/uniform-at-generator-count.lean)
+- `algebraic-geometry`: [`integrations/mission-proofs/degree_two_scheme.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/mission-proofs/degree_two_scheme.lean)
+- `algebraic-geometry`: [`integrations/prove2me/Definitions/Def_Prove2MeChowStrictTypeD.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/prove2me/Definitions/Def_Prove2MeChowStrictTypeD.lean)
+- `algebraic-geometry`: [`integrations/prove2me/Definitions/Def_Prove2MeDivisorSumPreimages.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/prove2me/Definitions/Def_Prove2MeDivisorSumPreimages.lean)
+- `analysis`: [`integrations/prove2me/Definitions/Def_Prove2MeGreedyFourier.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/prove2me/Definitions/Def_Prove2MeGreedyFourier.lean)
+- `analysis`: [`integrations/prove2me/Definitions/Def_Prove2MeKovalevHardyDuality.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/prove2me/Definitions/Def_Prove2MeKovalevHardyDuality.lean)
+- `analysis`: [`integrations/prove2me/Definitions/Def_Prove2MeLineSizeAsymptotic.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/prove2me/Definitions/Def_Prove2MeLineSizeAsymptotic.lean)
+- `category-theory`: [`integrations/mission-proofs/abelian_multiplicity.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/mission-proofs/abelian_multiplicity.lean)
+- `category-theory`: [`integrations/prove2me/Definitions/Def_Prove2MeAbelianCoverPowerCycles.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/prove2me/Definitions/Def_Prove2MeAbelianCoverPowerCycles.lean)
+- `combinatorics`: [`integrations/mission-proofs/matching_components.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/mission-proofs/matching_components.lean)
+- `combinatorics`: [`integrations/prove2me/Definitions/Def_Prove2MeAlexanderssonFussCatalanSimpleRoots.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/prove2me/Definitions/Def_Prove2MeAlexanderssonFussCatalanSimpleRoots.lean)
+- `combinatorics`: [`integrations/prove2me/Definitions/Def_Prove2MeBollobasErdosTuzaTransversals.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/prove2me/Definitions/Def_Prove2MeBollobasErdosTuzaTransversals.lean)
+- `computer-science-verification`: [`docs/verification/ruzsa-uniform-20261213/TargetAudit.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/docs/verification/ruzsa-uniform-20261213/TargetAudit.lean)
+- `computer-science-verification`: [`docs/verification/six-speed-prime0257-rows-44533829046/Prime0257PilotAudit.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/docs/verification/six-speed-prime0257-rows-44533829046/Prime0257PilotAudit.lean)
+- `computer-science-verification`: [`docs/weighted-complete-graph-moments/verification/block-moebius-factorization/TargetAudit.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/docs/weighted-complete-graph-moments/verification/block-moebius-factorization/TargetAudit.lean)
+- `geometry-topology`: [`integrations/prove2me/Definitions/Def_Prove2MeErdos85AffinePolarityBarrier.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/0f77022cb8e5285754ef5ac286e05f0322fe218d/integrations/prove2me/Definitions/Def_Prove2MeErdos85AffinePolarityBarrier.lean)
