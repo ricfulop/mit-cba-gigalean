@@ -112,14 +112,14 @@ def _split_top_level_rel(expr: str) -> tuple[str, str, str] | None:
 
 
 def extract_conclusion_head(conclusion: str) -> str:
-    """Compute a compact, B-tree-indexable conclusion head key for fast `|-` pattern narrowing.
+    """Compute a compact, B-tree-indexable conclusion head key matching pure-SQL `build_lookup_sidecar`.
 
     Examples:
       `a + b = b + a`            -> `eq:+`
       `_ * _ = _ * _`            -> `eq:*`
-      `List.map f (l₁ ++ l₂) = ` -> `eq:List.map`
-      `ContinuousOn f s`         -> `ContinuousOn`
       `0 ≤ x ^ 2`                -> `le:^`
+      `a ↔ b`                    -> `iff`
+      `ContinuousOn f s`         -> `ContinuousOn`
     """
     s = (conclusion or "").strip()
     if not s:
@@ -127,40 +127,34 @@ def extract_conclusion_head(conclusion: str) -> str:
     for a, u in _ASCII_OPS:
         s = s.replace(a, u)
     s = re.sub(r"\s+", " ", s).strip()
-    # Peel leading quantifiers/parens
     while s.startswith("(") and s.endswith(")"):
         s = s[1:-1].strip()
-
-    rel = _split_top_level_rel(s)
-    if rel:
-        op_name, lhs, rhs = rel
-        # Prefer a prominent qualified/capitalized constant on LHS (e.g. List.map, Finset.sum)
-        for side in (lhs, rhs):
-            for ident in _IDENT_RE.findall(side):
-                if "." in ident and not ident.startswith("_"):
-                    return f"{op_name}:{ident}"
-        # Otherwise check arithmetic/symbolic operator in LHS/RHS (e.g. +, *, ^)
-        combined = lhs + " " + rhs
+    if "↔" in s:
+        return "iff"
+    if "=" in s and ":=" not in s:
         for sym, tag in _ARITH_OPS:
-            if sym in combined:
-                return f"{op_name}:{tag}"
-        # Otherwise first non-trivial capitalized identifier
-        for side in (lhs, rhs):
-            for ident in _IDENT_RE.findall(side):
-                if len(ident) >= 3 and ident[0].isupper() and ident not in _STOP_IDENTS:
-                    return f"{op_name}:{ident}"
-        return op_name
-
-    # Non-relational conclusion (e.g. `ContinuousOn f s`, `Function.Injective f`, `Nat.Prime p`)
-    m = _IDENT_RE.match(s)
-    if m:
-        tok = m.group(0)
-        if tok not in _STOP_IDENTS and len(tok) >= 2:
-            return tok
-    for ident in _IDENT_RE.findall(s):
-        if "." in ident or (len(ident) >= 3 and ident[0].isupper() and ident not in _STOP_IDENTS):
-            return ident
-    return ""
+            if sym in s:
+                return f"eq:{tag}"
+        return "eq"
+    if "≠" in s:
+        return "ne"
+    if "≤" in s:
+        for sym, tag in (("+", "+"), ("*", "*"), ("^", "^")):
+            if sym in s:
+                return f"le:{tag}"
+        return "le"
+    if "≥" in s:
+        return "ge"
+    if "<" in s:
+        return "lt"
+    if ">" in s:
+        return "gt"
+    if "∈" in s:
+        return "mem"
+    if "⊆" in s:
+        return "sub"
+    tok = s.split(" ", 1)[0][:32]
+    return tok
 
 
 def _can_open_immutable(db_path: Path) -> bool:
