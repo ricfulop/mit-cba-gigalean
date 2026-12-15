@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/quote4
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `7a1919c71246628c549c802b971212a21af77eb3`
+- **Pinned Commit (`master`):** `18f91fdfbd847b5caa9f53cab0431d61a070bb7e`
 - **Formal Proof Files:** `28` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__quote4.jsonl.gz` (508 B)
 - **Upstream Git Size:** `295.0 KB` | **Stars:** `116` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-09T18:18:17Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-15T12:21:06Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -31,8 +31,8 @@ python3 scripts/gigalean.py fetch leanprover-community/quote4 --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`QqTest/hoMatching.lean`](https://github.com/leanprover-community/quote4/blob/7a1919c71246628c549c802b971212a21af77eb3/QqTest/hoMatching.lean)
-- `combinatorics`: [`QqTest/matching.lean`](https://github.com/leanprover-community/quote4/blob/7a1919c71246628c549c802b971212a21af77eb3/QqTest/matching.lean)
-- `formalized-papers-general`: [`Qq.lean`](https://github.com/leanprover-community/quote4/blob/7a1919c71246628c549c802b971212a21af77eb3/Qq.lean)
-- `formalized-papers-general`: [`Qq/AssertInstancesCommute.lean`](https://github.com/leanprover-community/quote4/blob/7a1919c71246628c549c802b971212a21af77eb3/Qq/AssertInstancesCommute.lean)
-- `formalized-papers-general`: [`Qq/Commands.lean`](https://github.com/leanprover-community/quote4/blob/7a1919c71246628c549c802b971212a21af77eb3/Qq/Commands.lean)
+- `combinatorics`: [`QqTest/hoMatching.lean`](https://github.com/leanprover-community/quote4/blob/18f91fdfbd847b5caa9f53cab0431d61a070bb7e/QqTest/hoMatching.lean)
+- `combinatorics`: [`QqTest/matching.lean`](https://github.com/leanprover-community/quote4/blob/18f91fdfbd847b5caa9f53cab0431d61a070bb7e/QqTest/matching.lean)
+- `formalized-papers-general`: [`Qq.lean`](https://github.com/leanprover-community/quote4/blob/18f91fdfbd847b5caa9f53cab0431d61a070bb7e/Qq.lean)
+- `formalized-papers-general`: [`Qq/AssertInstancesCommute.lean`](https://github.com/leanprover-community/quote4/blob/18f91fdfbd847b5caa9f53cab0431d61a070bb7e/Qq/AssertInstancesCommute.lean)
+- `formalized-papers-general`: [`Qq/Commands.lean`](https://github.com/leanprover-community/quote4/blob/18f91fdfbd847b5caa9f53cab0431d61a070bb7e/Qq/Commands.lean)

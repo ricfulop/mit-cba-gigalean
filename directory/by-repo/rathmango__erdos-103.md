@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `20` (out of `100` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rathmango__erdos-103.jsonl.gz` (392 B)
 - **Upstream Git Size:** `135.00 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T15:23:03Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T11:50:21Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact minimum diameter and infinite multiplicity for Erdős Problem #103 at n = 11.
 
 ## Agent Commands

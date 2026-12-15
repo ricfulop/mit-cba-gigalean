@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0572fbcf863ede7dca7c2f328c6d4311d8701b48`
 - **Formal Proof Files:** `27` (out of `58` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aeeravsar__curve448.jsonl.gz` (468 B)
-- **Upstream Git Size:** `355.0 KB` | **Stars:** `3` | **License:** `Unlicense`
+- **Upstream Git Size:** `355.0 KB` | **Stars:** `4` | **License:** `Unlicense`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T14:24:31Z`
 - **Notes:** no_std, zero-unsafe Rust Curve448 (X448, Ed448) implementation with Lean 4 formal verification.
 

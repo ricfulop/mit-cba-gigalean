@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/reference-manual
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fe4b84742136e4fbc7aa07ebf22b30e83620e098`
+- **Pinned Commit (`main`):** `136893ddb3fa698f980bef1bf9c8622a063fc159`
 - **Formal Proof Files:** `283` (out of `691` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__reference-manual.jsonl.gz` (3.2 KB)
 - **Upstream Git Size:** `492.54 MB` | **Stars:** `147` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-14T15:38:30Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-15T12:14:35Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -36,11 +36,11 @@ python3 scripts/gigalean.py fetch leanprover/reference-manual --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Manual/ErrorExplanations/InvalidField.lean`](https://github.com/leanprover/reference-manual/blob/fe4b84742136e4fbc7aa07ebf22b30e83620e098/Manual/ErrorExplanations/InvalidField.lean)
-- `algebra`: [`Manual/Grind/Algebra.lean`](https://github.com/leanprover/reference-manual/blob/fe4b84742136e4fbc7aa07ebf22b30e83620e098/Manual/Grind/Algebra.lean)
-- `formalized-papers-general`: [`ExtractLakefile.lean`](https://github.com/leanprover/reference-manual/blob/fe4b84742136e4fbc7aa07ebf22b30e83620e098/ExtractLakefile.lean)
-- `formalized-papers-general`: [`Main.lean`](https://github.com/leanprover/reference-manual/blob/fe4b84742136e4fbc7aa07ebf22b30e83620e098/Main.lean)
-- `formalized-papers-general`: [`Manual.lean`](https://github.com/leanprover/reference-manual/blob/fe4b84742136e4fbc7aa07ebf22b30e83620e098/Manual.lean)
-- `tactics-meta-infrastructure`: [`Manual/Meta/Attribute.lean`](https://github.com/leanprover/reference-manual/blob/fe4b84742136e4fbc7aa07ebf22b30e83620e098/Manual/Meta/Attribute.lean)
-- `tactics-meta-infrastructure`: [`Manual/Meta/Basic.lean`](https://github.com/leanprover/reference-manual/blob/fe4b84742136e4fbc7aa07ebf22b30e83620e098/Manual/Meta/Basic.lean)
-- `tactics-meta-infrastructure`: [`Manual/Meta/CheckMessages.lean`](https://github.com/leanprover/reference-manual/blob/fe4b84742136e4fbc7aa07ebf22b30e83620e098/Manual/Meta/CheckMessages.lean)
+- `algebra`: [`Manual/ErrorExplanations/InvalidField.lean`](https://github.com/leanprover/reference-manual/blob/136893ddb3fa698f980bef1bf9c8622a063fc159/Manual/ErrorExplanations/InvalidField.lean)
+- `algebra`: [`Manual/Grind/Algebra.lean`](https://github.com/leanprover/reference-manual/blob/136893ddb3fa698f980bef1bf9c8622a063fc159/Manual/Grind/Algebra.lean)
+- `formalized-papers-general`: [`ExtractLakefile.lean`](https://github.com/leanprover/reference-manual/blob/136893ddb3fa698f980bef1bf9c8622a063fc159/ExtractLakefile.lean)
+- `formalized-papers-general`: [`Main.lean`](https://github.com/leanprover/reference-manual/blob/136893ddb3fa698f980bef1bf9c8622a063fc159/Main.lean)
+- `formalized-papers-general`: [`Manual.lean`](https://github.com/leanprover/reference-manual/blob/136893ddb3fa698f980bef1bf9c8622a063fc159/Manual.lean)
+- `tactics-meta-infrastructure`: [`Manual/Meta/Attribute.lean`](https://github.com/leanprover/reference-manual/blob/136893ddb3fa698f980bef1bf9c8622a063fc159/Manual/Meta/Attribute.lean)
+- `tactics-meta-infrastructure`: [`Manual/Meta/Basic.lean`](https://github.com/leanprover/reference-manual/blob/136893ddb3fa698f980bef1bf9c8622a063fc159/Manual/Meta/Basic.lean)
+- `tactics-meta-infrastructure`: [`Manual/Meta/CheckMessages.lean`](https://github.com/leanprover/reference-manual/blob/136893ddb3fa698f980bef1bf9c8622a063fc159/Manual/Meta/CheckMessages.lean)

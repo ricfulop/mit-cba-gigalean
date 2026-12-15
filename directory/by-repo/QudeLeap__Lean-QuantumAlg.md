@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `66c1d1995756e1ce4c57490cb1d8e5c291d24ea3`
 - **Formal Proof Files:** `9,024` (out of `9,040` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QudeLeap__Lean-QuantumAlg.jsonl.gz` (103.4 KB)
-- **Upstream Git Size:** `34.27 MB` | **Stars:** `19` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `42.75 MB` | **Stars:** `19` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T06:25:52Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

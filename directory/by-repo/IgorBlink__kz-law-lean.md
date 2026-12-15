@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `56d30bb185e444f35f07a2cbba871a4a107f25f4`
 - **Formal Proof Files:** `2,887` (out of `3,444` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/IgorBlink__kz-law-lean.jsonl.gz` (20.5 KB)
-- **Upstream Git Size:** `81.74 MB` | **Stars:** `20` | **License:** `Unknown`
+- **Upstream Git Size:** `81.74 MB` | **Stars:** `23` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T15:39:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

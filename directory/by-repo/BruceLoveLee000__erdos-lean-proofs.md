@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4193628ebdf0fc7a4085d8e2b434ce261998284c`
 - **Formal Proof Files:** `61` (out of `91` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BruceLoveLee000__erdos-lean-proofs.jsonl.gz` (856 B)
-- **Upstream Git Size:** `256.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `258.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-15T06:06:15Z`
 - **Notes:** Lean 4 proofs for Erdos conjecture statements.
 

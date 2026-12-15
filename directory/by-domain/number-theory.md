@@ -2,8 +2,8 @@
 
 Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.
 
-- **Total Formal Files:** `519,134`
-- **Contributing Repositories:** `562`
+- **Total Formal Files:** `521,295`
+- **Contributing Repositories:** `568`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain number-theory`
 
 ## Contributing Repositories
@@ -11,20 +11,20 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 |---|---:|---:|---|
 | [`Deicyde/alpoge-dec14`](../by-repo/Deicyde__alpoge-dec14.md) | 100,477 | 100,481 | `e4d4ff2f` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 61,441 | 72,661 | `29a3784a` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 58,883 | 104,519 | `c3111bf7` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 59,045 | 104,684 | `3e5c5049` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 51,738 | 175,187 | `7cbf7a0c` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 39,061 | 60,478 | `6e837e75` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 38,573 | 288,404 | `c037b16b` |
-| [`grwtsk/math`](../by-repo/grwtsk__math.md) | 17,332 | 78,348 | `ebb5d84d` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 14,589 | 92,497 | `ca47d875` |
+| [`grwtsk/math`](../by-repo/grwtsk__math.md) | 17,437 | 78,475 | `8ef1610e` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 14,602 | 97,166 | `0ccfef3e` |
 | [`visvirial/collatz-conjecture-lean`](../by-repo/visvirial__collatz-conjecture-lean.md) | 11,947 | 11,957 | `c7d1eb39` |
 | [`jamesyc/BusyBeaver`](../by-repo/jamesyc__BusyBeaver.md) | 8,211 | 11,073 | `19844385` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 7,293 | 56,333 | `f1d9016b` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 7,293 | 56,333 | `db9d1ccd` |
 | [`subfish-zhou/goldbach-lean`](../by-repo/subfish-zhou__goldbach-lean.md) | 6,962 | 7,347 | `9d4c3a40` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 5,763 | 70,337 | `8707c96d` |
+| [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 6,153 | 95,627 | `5e559ad2` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 5,787 | 70,579 | `b281fd37` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 5,630 | 89,563 | `88fe48fb` |
-| [`sthubbar/goldbach-lean`](../by-repo/sthubbar__goldbach-lean.md) | 4,985 | 5,273 | `87fe2247` |
-| [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 4,949 | 74,776 | `8f14dfb0` |
+| [`sthubbar/goldbach-lean`](../by-repo/sthubbar__goldbach-lean.md) | 4,987 | 5,275 | `d7855b5d` |
 | [`nickgou-nuke/info-geometry-lean`](../by-repo/nickgou-nuke__info-geometry-lean.md) | 4,634 | 58,522 | `73513a3e` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 4,614 | 93,940 | `0c663552` |
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 4,550 | 12,734 | `5b7e1288` |
@@ -35,36 +35,36 @@ Analytic and algebraic number theory, primes, zeta functions, and Diophantine ge
 |---|---:|
 | `Arithmetic` | 100,477 |
 | `formal` | 61,880 |
-| `Langlands` | 49,577 |
+| `Langlands` | 49,739 |
 | `Development` | 35,757 |
 | `_ports` | 30,885 |
 | `P2M` | 19,007 |
 | `Theorems` | 19,005 |
-| `GRWTSK` | 17,332 |
-| `LeanPool` | 14,589 |
+| `GRWTSK` | 17,437 |
+| `LeanPool` | 14,602 |
 | `CollatzBig` | 11,583 |
-| `NumberTheory` | 8,745 |
+| `NumberTheory` | 8,769 |
 | `external` | 8,569 |
 | `Formalism` | 6,752 |
 | `lean-eval` | 6,302 |
 | `stacks` | 5,565 |
 | `research` | 5,264 |
-| `entries` | 4,972 |
+| `entries` | 4,968 |
 | `GroundTheory` | 4,630 |
 | `CFSG` | 4,426 |
 | `ReciprocityTheory` | 3,635 |
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AbcConjecture.lean`](https://github.com/TauCetiProject/TauCeti/blob/8707c96d4b211322e01282a8edd0f438f55ca9ae/TauCeti/NumberTheory/AbcConjecture.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AbelSummation.lean`](https://github.com/TauCetiProject/TauCeti/blob/8707c96d4b211322e01282a8edd0f438f55ca9ae/TauCeti/NumberTheory/AbelSummation.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AddCharacter/Binary.lean`](https://github.com/TauCetiProject/TauCeti/blob/8707c96d4b211322e01282a8edd0f438f55ca9ae/TauCeti/NumberTheory/AddCharacter/Binary.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AddCharacter/Classification.lean`](https://github.com/TauCetiProject/TauCeti/blob/8707c96d4b211322e01282a8edd0f438f55ca9ae/TauCeti/NumberTheory/AddCharacter/Classification.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AddCharacter/FiniteField.lean`](https://github.com/TauCetiProject/TauCeti/blob/8707c96d4b211322e01282a8edd0f438f55ca9ae/TauCeti/NumberTheory/AddCharacter/FiniteField.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AddCharacter/LSeries.lean`](https://github.com/TauCetiProject/TauCeti/blob/8707c96d4b211322e01282a8edd0f438f55ca9ae/TauCeti/NumberTheory/AddCharacter/LSeries.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AddCharacter/LiftTrace.lean`](https://github.com/TauCetiProject/TauCeti/blob/8707c96d4b211322e01282a8edd0f438f55ca9ae/TauCeti/NumberTheory/AddCharacter/LiftTrace.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AddCharacter/Nondegenerate.lean`](https://github.com/TauCetiProject/TauCeti/blob/8707c96d4b211322e01282a8edd0f438f55ca9ae/TauCeti/NumberTheory/AddCharacter/Nondegenerate.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AddCharacter/Trace.lean`](https://github.com/TauCetiProject/TauCeti/blob/8707c96d4b211322e01282a8edd0f438f55ca9ae/TauCeti/NumberTheory/AddCharacter/Trace.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/Admissible/PrimeGaps.lean`](https://github.com/TauCetiProject/TauCeti/blob/8707c96d4b211322e01282a8edd0f438f55ca9ae/TauCeti/NumberTheory/Admissible/PrimeGaps.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/Admissible/Sets.lean`](https://github.com/TauCetiProject/TauCeti/blob/8707c96d4b211322e01282a8edd0f438f55ca9ae/TauCeti/NumberTheory/Admissible/Sets.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/Admissible/Tuples.lean`](https://github.com/TauCetiProject/TauCeti/blob/8707c96d4b211322e01282a8edd0f438f55ca9ae/TauCeti/NumberTheory/Admissible/Tuples.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AbcConjecture.lean`](https://github.com/TauCetiProject/TauCeti/blob/b281fd37cc89769532fe4f72d75d273cd5d888e3/TauCeti/NumberTheory/AbcConjecture.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AbelSummation.lean`](https://github.com/TauCetiProject/TauCeti/blob/b281fd37cc89769532fe4f72d75d273cd5d888e3/TauCeti/NumberTheory/AbelSummation.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AddCharacter/Binary.lean`](https://github.com/TauCetiProject/TauCeti/blob/b281fd37cc89769532fe4f72d75d273cd5d888e3/TauCeti/NumberTheory/AddCharacter/Binary.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AddCharacter/Classification.lean`](https://github.com/TauCetiProject/TauCeti/blob/b281fd37cc89769532fe4f72d75d273cd5d888e3/TauCeti/NumberTheory/AddCharacter/Classification.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AddCharacter/FiniteField.lean`](https://github.com/TauCetiProject/TauCeti/blob/b281fd37cc89769532fe4f72d75d273cd5d888e3/TauCeti/NumberTheory/AddCharacter/FiniteField.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AddCharacter/LSeries.lean`](https://github.com/TauCetiProject/TauCeti/blob/b281fd37cc89769532fe4f72d75d273cd5d888e3/TauCeti/NumberTheory/AddCharacter/LSeries.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AddCharacter/LiftTrace.lean`](https://github.com/TauCetiProject/TauCeti/blob/b281fd37cc89769532fe4f72d75d273cd5d888e3/TauCeti/NumberTheory/AddCharacter/LiftTrace.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AddCharacter/Nondegenerate.lean`](https://github.com/TauCetiProject/TauCeti/blob/b281fd37cc89769532fe4f72d75d273cd5d888e3/TauCeti/NumberTheory/AddCharacter/Nondegenerate.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/AddCharacter/Trace.lean`](https://github.com/TauCetiProject/TauCeti/blob/b281fd37cc89769532fe4f72d75d273cd5d888e3/TauCeti/NumberTheory/AddCharacter/Trace.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/Admissible/PrimeGaps.lean`](https://github.com/TauCetiProject/TauCeti/blob/b281fd37cc89769532fe4f72d75d273cd5d888e3/TauCeti/NumberTheory/Admissible/PrimeGaps.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/Admissible/Sets.lean`](https://github.com/TauCetiProject/TauCeti/blob/b281fd37cc89769532fe4f72d75d273cd5d888e3/TauCeti/NumberTheory/Admissible/Sets.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumberTheory/Admissible/Tuples.lean`](https://github.com/TauCetiProject/TauCeti/blob/b281fd37cc89769532fe4f72d75d273cd5d888e3/TauCeti/NumberTheory/Admissible/Tuples.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f34ebd15084ec5ffaaad3b28a489bca0b8032406`
 - **Formal Proof Files:** `32` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lambdaclass__truth_research.jsonl.gz` (570 B)
-- **Upstream Git Size:** `296.0 KB` | **Stars:** `16` | **License:** `MIT`
+- **Upstream Git Size:** `296.0 KB` | **Stars:** `17` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-06-10T18:59:33Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/stubbi/qed
 - **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2e6a6c1e4aed0a1a9cf6d2b28ea2779f7f798093`
-- **Formal Proof Files:** `152` (out of `1,073` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `55be912ee7e1525aabfe6857f6763402bac17920`
+- **Formal Proof Files:** `152` (out of `1,074` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stubbi__qed.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `30.72 MB` | **Stars:** `532` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T23:24:27Z`
+- **Upstream Git Size:** `30.72 MB` | **Stars:** `541` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T12:13:55Z`
 - **Notes:** QED formal proof registry and Lean 4 verification tooling.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch stubbi/qed --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`crates/qed-verify/lean/LakeFileHash.lean`](https://github.com/stubbi/qed/blob/2e6a6c1e4aed0a1a9cf6d2b28ea2779f7f798093/crates/qed-verify/lean/LakeFileHash.lean)
-- `tactics-meta-infrastructure`: [`crates/qed-verify/tests/fixtures/attacks/Statement.lean`](https://github.com/stubbi/qed/blob/2e6a6c1e4aed0a1a9cf6d2b28ea2779f7f798093/crates/qed-verify/tests/fixtures/attacks/Statement.lean)
-- `tactics-meta-infrastructure`: [`crates/qed-verify/tests/fixtures/attacks/StatementArith.lean`](https://github.com/stubbi/qed/blob/2e6a6c1e4aed0a1a9cf6d2b28ea2779f7f798093/crates/qed-verify/tests/fixtures/attacks/StatementArith.lean)
+- `tactics-meta-infrastructure`: [`crates/qed-verify/lean/LakeFileHash.lean`](https://github.com/stubbi/qed/blob/55be912ee7e1525aabfe6857f6763402bac17920/crates/qed-verify/lean/LakeFileHash.lean)
+- `tactics-meta-infrastructure`: [`crates/qed-verify/tests/fixtures/attacks/Statement.lean`](https://github.com/stubbi/qed/blob/55be912ee7e1525aabfe6857f6763402bac17920/crates/qed-verify/tests/fixtures/attacks/Statement.lean)
+- `tactics-meta-infrastructure`: [`crates/qed-verify/tests/fixtures/attacks/StatementArith.lean`](https://github.com/stubbi/qed/blob/55be912ee7e1525aabfe6857f6763402bac17920/crates/qed-verify/tests/fixtures/attacks/StatementArith.lean)

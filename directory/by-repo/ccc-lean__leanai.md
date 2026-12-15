@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ccc-lean/leanai
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d1045795efaad41fd76d58fc94cde2f6dc1eef1b`
+- **Pinned Commit (`main`):** `6e66b89434f96a349e773b628e95ba63e7e4dd3b`
 - **Formal Proof Files:** `413` (out of `652` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ccc-lean__leanai.jsonl.gz` (5.1 KB)
-- **Upstream Git Size:** `15.41 MB` | **Stars:** `8` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T06:24:11Z`
+- **Upstream Git Size:** `15.44 MB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T07:19:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch ccc-lean/leanai --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`sci/opt/Opt/LP.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/sci/opt/Opt/LP.lean)
-- `combinatorics`: [`sci/graph/Graph.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/sci/graph/Graph.lean)
-- `combinatorics`: [`sci/graph/Graph/Algorithms.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/sci/graph/Graph/Algorithms.lean)
-- `combinatorics`: [`sci/graph/Graph/Basic.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/sci/graph/Graph/Basic.lean)
-- `computer-science-verification`: [`sci/ct/Ct/Automata.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/sci/ct/Ct/Automata.lean)
-- `computer-science-verification`: [`sci/ct/Ct/Lambda.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/sci/ct/Ct/Lambda.lean)
-- `computer-science-verification`: [`sci/ct/Ct/MuEqTuring.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/sci/ct/Ct/MuEqTuring.lean)
-- `formalized-papers-general`: [`Leanai.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/Leanai.lean)
-- `formalized-papers-general`: [`ai/agent/Agent.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/ai/agent/Agent.lean)
-- `formalized-papers-general`: [`ai/agent/Agent/Api.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/ai/agent/Agent/Api.lean)
-- `information-game-theory`: [`ai/game/gomoku/examples/Gomoku.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/ai/game/gomoku/examples/Gomoku.lean)
-- `information-game-theory`: [`web/gaming/Game.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/web/gaming/Game.lean)
-- `information-game-theory`: [`web/gaming/Game/Canvas.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/web/gaming/Game/Canvas.lean)
-- `linear-representation`: [`ai/llm/LLM/SafeTensors.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/ai/llm/LLM/SafeTensors.lean)
-- `linear-representation`: [`sci/sym/Sym/Matrix.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/sci/sym/Sym/Matrix.lean)
-- `linear-representation`: [`sci/tensor/Tensor/AutoDiff.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/sci/tensor/Tensor/AutoDiff.lean)
-- `optimization-numerical`: [`sci/opt/Opt/Gradient.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/sci/opt/Opt/Gradient.lean)
-- `probability-statistics`: [`ai/ml/ML/NaiveBayes.lean`](https://github.com/ccc-lean/leanai/blob/d1045795efaad41fd76d58fc94cde2f6dc1eef1b/ai/ml/ML/NaiveBayes.lean)
+- `analysis`: [`sci/opt/Opt/LP.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/sci/opt/Opt/LP.lean)
+- `combinatorics`: [`sci/graph/Graph.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/sci/graph/Graph.lean)
+- `combinatorics`: [`sci/graph/Graph/Algorithms.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/sci/graph/Graph/Algorithms.lean)
+- `combinatorics`: [`sci/graph/Graph/Basic.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/sci/graph/Graph/Basic.lean)
+- `computer-science-verification`: [`sci/ct/Ct/Automata.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/sci/ct/Ct/Automata.lean)
+- `computer-science-verification`: [`sci/ct/Ct/Lambda.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/sci/ct/Ct/Lambda.lean)
+- `computer-science-verification`: [`sci/ct/Ct/MuEqTuring.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/sci/ct/Ct/MuEqTuring.lean)
+- `formalized-papers-general`: [`Leanai.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/Leanai.lean)
+- `formalized-papers-general`: [`ai/agent/Agent.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/ai/agent/Agent.lean)
+- `formalized-papers-general`: [`ai/agent/Agent/Api.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/ai/agent/Agent/Api.lean)
+- `information-game-theory`: [`ai/game/gomoku/examples/Gomoku.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/ai/game/gomoku/examples/Gomoku.lean)
+- `information-game-theory`: [`web/gaming/Game.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/web/gaming/Game.lean)
+- `information-game-theory`: [`web/gaming/Game/Canvas.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/web/gaming/Game/Canvas.lean)
+- `linear-representation`: [`ai/llm/LLM/SafeTensors.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/ai/llm/LLM/SafeTensors.lean)
+- `linear-representation`: [`sci/sym/Sym/Matrix.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/sci/sym/Sym/Matrix.lean)
+- `linear-representation`: [`sci/tensor/Tensor/AutoDiff.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/sci/tensor/Tensor/AutoDiff.lean)
+- `optimization-numerical`: [`sci/opt/Opt/Gradient.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/sci/opt/Opt/Gradient.lean)
+- `probability-statistics`: [`ai/ml/ML/NaiveBayes.lean`](https://github.com/ccc-lean/leanai/blob/6e66b89434f96a349e773b628e95ba63e7e4dd3b/ai/ml/ML/NaiveBayes.lean)

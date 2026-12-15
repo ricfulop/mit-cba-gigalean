@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/charlielidbury/ochre
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5e58cf95751cee86f90e6daa47743478f83cd300`
-- **Formal Proof Files:** `306` (out of `1,182` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/charlielidbury__ochre.jsonl.gz` (3.7 KB)
-- **Upstream Git Size:** `162.80 MB` | **Stars:** `17` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T17:02:00Z`
+- **Pinned Commit (`main`):** `8b6868f20a3a4f629a5fa7428fee325437083bc3`
+- **Formal Proof Files:** `308` (out of `1,189` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/charlielidbury__ochre.jsonl.gz` (3.8 KB)
+- **Upstream Git Size:** `154.46 MB` | **Stars:** `17` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T12:16:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -19,7 +19,7 @@ python3 scripts/gigalean.py fetch charlielidbury/ochre --dest .cache/checkouts
 | Domain | Files |
 |---|---:|
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 172 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 123 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 125 |
 | [`algebra`](../by-domain/algebra.md) | 4 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 4 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 1 |
@@ -35,6 +35,7 @@ python3 scripts/gigalean.py fetch charlielidbury/ochre --dest .cache/checkouts
 | `tactics-meta-infrastructure` | `lean` | 42 |
 | `formalized-papers-general` | `pss` | 33 |
 | `algebra` | `dllbc` | 2 |
+| `formalized-papers-general` | `mut-lean` | 2 |
 | `computer-science-verification` | `ochr` | 2 |
 | `algebra` | `ochr` | 2 |
 | `computer-science-verification` | `dllbc` | 1 |
@@ -45,18 +46,18 @@ python3 scripts/gigalean.py fetch charlielidbury/ochre --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`dllbc/Dllbc/Tests/ModuleStates.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/dllbc/Dllbc/Tests/ModuleStates.lean)
-- `algebra`: [`dllbc/Dllbc/Tests/ProbeModuleStates.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/dllbc/Dllbc/Tests/ProbeModuleStates.lean)
-- `algebra`: [`ochr/core/probes/block-entry-first/DepFields.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/ochr/core/probes/block-entry-first/DepFields.lean)
-- `computer-science-verification`: [`dllbc/Dllbc/Tests/HashMap.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/dllbc/Dllbc/Tests/HashMap.lean)
-- `computer-science-verification`: [`ochr/bench/hashmap/ochr-2p/HashMap.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/ochr/bench/hashmap/ochr-2p/HashMap.lean)
-- `computer-science-verification`: [`ochr/bench/hashmap/ochr/HashMap.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/ochr/bench/hashmap/ochr/HashMap.lean)
-- `formalized-papers-general`: [`dllbc/Dllbc.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/dllbc/Dllbc.lean)
-- `formalized-papers-general`: [`dllbc/Dllbc/Boundary.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/dllbc/Dllbc/Boundary.lean)
-- `formalized-papers-general`: [`dllbc/Dllbc/ElabCheck.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/dllbc/Dllbc/ElabCheck.lean)
-- `geometry-topology`: [`pss/Pss/Semantic/Fundamental.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/pss/Pss/Semantic/Fundamental.lean)
-- `measure-dynamics`: [`dllbc/Measure.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/dllbc/Measure.lean)
-- `tactics-meta-infrastructure`: [`lean/Och.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/lean/Och.lean)
-- `tactics-meta-infrastructure`: [`lean/Och/API.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/lean/Och/API.lean)
-- `tactics-meta-infrastructure`: [`lean/Och/AppendVecPath.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/lean/Och/AppendVecPath.lean)
-- `tensors-ml-gpu`: [`dllbc/Dllbc/Tests/KernelFloor.lean`](https://github.com/charlielidbury/ochre/blob/5e58cf95751cee86f90e6daa47743478f83cd300/dllbc/Dllbc/Tests/KernelFloor.lean)
+- `algebra`: [`dllbc/Dllbc/Tests/ModuleStates.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/dllbc/Dllbc/Tests/ModuleStates.lean)
+- `algebra`: [`dllbc/Dllbc/Tests/ProbeModuleStates.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/dllbc/Dllbc/Tests/ProbeModuleStates.lean)
+- `algebra`: [`ochr/core/probes/block-entry-first/DepFields.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/ochr/core/probes/block-entry-first/DepFields.lean)
+- `computer-science-verification`: [`dllbc/Dllbc/Tests/HashMap.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/dllbc/Dllbc/Tests/HashMap.lean)
+- `computer-science-verification`: [`ochr/bench/hashmap/ochr-2p/HashMap.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/ochr/bench/hashmap/ochr-2p/HashMap.lean)
+- `computer-science-verification`: [`ochr/bench/hashmap/ochr/HashMap.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/ochr/bench/hashmap/ochr/HashMap.lean)
+- `formalized-papers-general`: [`dllbc/Dllbc.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/dllbc/Dllbc.lean)
+- `formalized-papers-general`: [`dllbc/Dllbc/Boundary.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/dllbc/Dllbc/Boundary.lean)
+- `formalized-papers-general`: [`dllbc/Dllbc/ElabCheck.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/dllbc/Dllbc/ElabCheck.lean)
+- `geometry-topology`: [`pss/Pss/Semantic/Fundamental.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/pss/Pss/Semantic/Fundamental.lean)
+- `measure-dynamics`: [`dllbc/Measure.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/dllbc/Measure.lean)
+- `tactics-meta-infrastructure`: [`lean/Och.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/lean/Och.lean)
+- `tactics-meta-infrastructure`: [`lean/Och/API.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/lean/Och/API.lean)
+- `tactics-meta-infrastructure`: [`lean/Och/AppendVecPath.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/lean/Och/AppendVecPath.lean)
+- `tensors-ml-gpu`: [`dllbc/Dllbc/Tests/KernelFloor.lean`](https://github.com/charlielidbury/ochre/blob/8b6868f20a3a4f629a5fa7428fee325437083bc3/dllbc/Dllbc/Tests/KernelFloor.lean)

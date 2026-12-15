@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `10d477b3022cb9776f966e6775dae2fc9a92fbbc`
 - **Formal Proof Files:** `434` (out of `494` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MartinMikusat__lean-slovak-law.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `46.58 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Upstream Git Size:** `46.58 MB` | **Stars:** `7` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-11T07:55:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

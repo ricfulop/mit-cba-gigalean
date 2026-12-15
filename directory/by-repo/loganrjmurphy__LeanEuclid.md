@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `33a72c0fa83914202532998a2e7b8771295c3cc7`
 - **Formal Proof Files:** `235` (out of `1,080` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/loganrjmurphy__LeanEuclid.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `3.70 MB` | **Stars:** `150` | **License:** `MIT`
+- **Upstream Git Size:** `3.70 MB` | **Stars:** `151` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-10-13T10:55:54Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

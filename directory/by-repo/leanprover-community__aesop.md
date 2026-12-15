@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/aesop
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `b6c08e4ab3d2e53692e6ff1d59c05756b30633a7`
+- **Pinned Commit (`master`):** `ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2`
 - **Formal Proof Files:** `250` (out of `258` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__aesop.jsonl.gz` (2.9 KB)
 - **Upstream Git Size:** `4.67 MB` | **Stars:** `428` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-10T14:00:02Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-15T12:21:16Z`
 - **Notes:** Canonical white-box best-first proof search tactic automation for Lean 4.
 
 ## Agent Commands
@@ -18,28 +18,23 @@ python3 scripts/gigalean.py fetch leanprover-community/aesop --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 238 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 10 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 248 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 1 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Aesop` | 126 |
-| `formalized-papers-general` | `AesopTest` | 111 |
-| `tactics-meta-infrastructure` | `Aesop` | 10 |
-| `formalized-papers-general` | `Root` | 1 |
+| `tactics-meta-infrastructure` | `Aesop` | 136 |
+| `tactics-meta-infrastructure` | `AesopTest` | 111 |
+| `tactics-meta-infrastructure` | `Root` | 1 |
 | `optimization-numerical` | `Aesop` | 1 |
 | `logic-foundations` | `AesopTest` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Aesop.lean`](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop.lean)
-- `formalized-papers-general`: [`Aesop/BaseM.lean`](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/BaseM.lean)
-- `formalized-papers-general`: [`Aesop/Builder.lean`](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Builder.lean)
-- `logic-foundations`: [`AesopTest/Logic.lean`](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/AesopTest/Logic.lean)
-- `optimization-numerical`: [`Aesop/Script/OptimizeSyntax.lean`](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Script/OptimizeSyntax.lean)
-- `tactics-meta-infrastructure`: [`Aesop/Tree/Data/ForwardRuleMatches.lean`](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Tree/Data/ForwardRuleMatches.lean)
-- `tactics-meta-infrastructure`: [`Aesop/Util/Basic.lean`](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/Basic.lean)
-- `tactics-meta-infrastructure`: [`Aesop/Util/EqualUpToIds.lean`](https://github.com/leanprover-community/aesop/blob/b6c08e4ab3d2e53692e6ff1d59c05756b30633a7/Aesop/Util/EqualUpToIds.lean)
+- `logic-foundations`: [`AesopTest/Logic.lean`](https://github.com/leanprover-community/aesop/blob/ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2/AesopTest/Logic.lean)
+- `optimization-numerical`: [`Aesop/Script/OptimizeSyntax.lean`](https://github.com/leanprover-community/aesop/blob/ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2/Aesop/Script/OptimizeSyntax.lean)
+- `tactics-meta-infrastructure`: [`Aesop.lean`](https://github.com/leanprover-community/aesop/blob/ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2/Aesop.lean)
+- `tactics-meta-infrastructure`: [`Aesop/BaseM.lean`](https://github.com/leanprover-community/aesop/blob/ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2/Aesop/BaseM.lean)
+- `tactics-meta-infrastructure`: [`Aesop/Builder.lean`](https://github.com/leanprover-community/aesop/blob/ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2/Aesop/Builder.lean)
