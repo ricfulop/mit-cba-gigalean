@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/mathlib-changelog
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6a8e50893ca3d0be66a37d6f8f916026f598c742`
+- **Pinned Commit (`main`):** `5de38276f11bef0ecf6eb01982d6bcfb0b9ffd79`
 - **Formal Proof Files:** `12` (out of `102` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__mathlib-changelog.jsonl.gz` (310 B)
-- **Upstream Git Size:** `198.13 MB` | **Stars:** `17` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T03:49:12Z`
+- **Upstream Git Size:** `173.20 MB` | **Stars:** `17` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T03:46:16Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -29,8 +29,8 @@ python3 scripts/gigalean.py fetch leanprover-community/mathlib-changelog --dest 
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`crawler/tests/fixtures_v3/algebra.lean`](https://github.com/leanprover-community/mathlib-changelog/blob/6a8e50893ca3d0be66a37d6f8f916026f598c742/crawler/tests/fixtures_v3/algebra.lean)
-- `algebra`: [`crawler/tests/fixtures_v4/algebra.lean`](https://github.com/leanprover-community/mathlib-changelog/blob/6a8e50893ca3d0be66a37d6f8f916026f598c742/crawler/tests/fixtures_v4/algebra.lean)
-- `tactics-meta-infrastructure`: [`crawler/tests/fixtures_v3/cont_mdiff.lean`](https://github.com/leanprover-community/mathlib-changelog/blob/6a8e50893ca3d0be66a37d6f8f916026f598c742/crawler/tests/fixtures_v3/cont_mdiff.lean)
-- `tactics-meta-infrastructure`: [`crawler/tests/fixtures_v3/ess_sup.lean`](https://github.com/leanprover-community/mathlib-changelog/blob/6a8e50893ca3d0be66a37d6f8f916026f598c742/crawler/tests/fixtures_v3/ess_sup.lean)
-- `tactics-meta-infrastructure`: [`crawler/tests/fixtures_v3/fermat4.lean`](https://github.com/leanprover-community/mathlib-changelog/blob/6a8e50893ca3d0be66a37d6f8f916026f598c742/crawler/tests/fixtures_v3/fermat4.lean)
+- `algebra`: [`crawler/tests/fixtures_v3/algebra.lean`](https://github.com/leanprover-community/mathlib-changelog/blob/5de38276f11bef0ecf6eb01982d6bcfb0b9ffd79/crawler/tests/fixtures_v3/algebra.lean)
+- `algebra`: [`crawler/tests/fixtures_v4/algebra.lean`](https://github.com/leanprover-community/mathlib-changelog/blob/5de38276f11bef0ecf6eb01982d6bcfb0b9ffd79/crawler/tests/fixtures_v4/algebra.lean)
+- `tactics-meta-infrastructure`: [`crawler/tests/fixtures_v3/cont_mdiff.lean`](https://github.com/leanprover-community/mathlib-changelog/blob/5de38276f11bef0ecf6eb01982d6bcfb0b9ffd79/crawler/tests/fixtures_v3/cont_mdiff.lean)
+- `tactics-meta-infrastructure`: [`crawler/tests/fixtures_v3/ess_sup.lean`](https://github.com/leanprover-community/mathlib-changelog/blob/5de38276f11bef0ecf6eb01982d6bcfb0b9ffd79/crawler/tests/fixtures_v3/ess_sup.lean)
+- `tactics-meta-infrastructure`: [`crawler/tests/fixtures_v3/fermat4.lean`](https://github.com/leanprover-community/mathlib-changelog/blob/5de38276f11bef0ecf6eb01982d6bcfb0b9ffd79/crawler/tests/fixtures_v3/fermat4.lean)
