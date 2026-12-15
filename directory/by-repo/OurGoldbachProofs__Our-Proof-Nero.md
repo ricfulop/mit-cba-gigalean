@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/OurGoldbachProofs/Our-Proof-Nero
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ccef4a31264da7da5c36ccd1a1a7efdd298638c2`
-- **Formal Proof Files:** `5,124` (out of `7,105` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/OurGoldbachProofs__Our-Proof-Nero.jsonl.gz` (67.1 KB)
-- **Upstream Git Size:** `32.96 MB` | **Stars:** `11` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T11:29:03Z`
+- **Pinned Commit (`main`):** `d88b84db3e8979b9251d8cd083f716fa94392fac`
+- **Formal Proof Files:** `5,877` (out of `8,043` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/OurGoldbachProofs__Our-Proof-Nero.jsonl.gz` (76.3 KB)
+- **Upstream Git Size:** `34.77 MB` | **Stars:** `11` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T19:36:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,13 +18,14 @@ python3 scripts/gigalean.py fetch OurGoldbachProofs/Our-Proof-Nero --dest .cache
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 5,124 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 5,877 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
 | `tactics-meta-infrastructure` | `Erdős Problem： The order of consecutive prime gaps` | 1,130 |
 | `tactics-meta-infrastructure` | `Counting prime pyramids` | 995 |
+| `tactics-meta-infrastructure` | `The Goel conjecture on sparse powers and quotients` | 753 |
 | `tactics-meta-infrastructure` | `Effective dynamical Mordell-Lang for surface maps of small topological degree` | 720 |
 | `tactics-meta-infrastructure` | `Erdős Problem 949： Sum-free sets and the size of the continuum` | 528 |
 | `tactics-meta-infrastructure` | `Uniform torsion over solvable extensions` | 526 |
@@ -45,6 +46,6 @@ python3 scripts/gigalean.py fetch OurGoldbachProofs/Our-Proof-Nero --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Base.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/ccef4a31264da7da5c36ccd1a1a7efdd298638c2/A counterexample to Czipszer's translation conjecture/Lean/Base.lean)
-- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Blow.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/ccef4a31264da7da5c36ccd1a1a7efdd298638c2/A counterexample to Czipszer's translation conjecture/Lean/Blow.lean)
-- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Cert.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/ccef4a31264da7da5c36ccd1a1a7efdd298638c2/A counterexample to Czipszer's translation conjecture/Lean/Cert.lean)
+- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Base.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/d88b84db3e8979b9251d8cd083f716fa94392fac/A counterexample to Czipszer's translation conjecture/Lean/Base.lean)
+- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Blow.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/d88b84db3e8979b9251d8cd083f716fa94392fac/A counterexample to Czipszer's translation conjecture/Lean/Blow.lean)
+- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Cert.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/d88b84db3e8979b9251d8cd083f716fa94392fac/A counterexample to Czipszer's translation conjecture/Lean/Cert.lean)

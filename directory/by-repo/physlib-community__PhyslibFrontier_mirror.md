@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/physlib-community/PhyslibFrontier_mirror
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7262ab1ad95c2bec74c1177070fc30b1d4b55ace`
+- **Pinned Commit (`main`):** `65bb0fc8c33590c924f87e7e2c56fb152904909a`
 - **Formal Proof Files:** `16` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/physlib-community__PhyslibFrontier_mirror.jsonl.gz` (586 B)
-- **Upstream Git Size:** `91.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T16:23:07Z`
+- **Upstream Git Size:** `109.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T22:59:59Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Physlib).
 
 ## Agent Commands
@@ -36,11 +36,11 @@ python3 scripts/gigalean.py fetch physlib-community/PhyslibFrontier_mirror --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`PhyslibFrontier.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/7262ab1ad95c2bec74c1177070fc30b1d4b55ace/PhyslibFrontier.lean)
-- `formalized-papers-general`: [`PhyslibFrontier/Basic.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/7262ab1ad95c2bec74c1177070fc30b1d4b55ace/PhyslibFrontier/Basic.lean)
-- `geometry-topology`: [`PhyslibFrontier/SpaceAndTime/Space/SymplecticForm.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/7262ab1ad95c2bec74c1177070fc30b1d4b55ace/PhyslibFrontier/SpaceAndTime/Space/SymplecticForm.lean)
-- `linear-representation`: [`Goals/ccr-car-and-weyl-algebras/Evidence/Challenge.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/7262ab1ad95c2bec74c1177070fc30b1d4b55ace/Goals/ccr-car-and-weyl-algebras/Evidence/Challenge.lean)
-- `tactics-meta-infrastructure`: [`PhyslibFrontier/Mathematics/ForMathlib/FreeAlgebra/ConjStar.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/7262ab1ad95c2bec74c1177070fc30b1d4b55ace/PhyslibFrontier/Mathematics/ForMathlib/FreeAlgebra/ConjStar.lean)
-- `theoretical-physics-quantum-gravity`: [`PhyslibFrontier/QuantumMechanics/CARSystem.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/7262ab1ad95c2bec74c1177070fc30b1d4b55ace/PhyslibFrontier/QuantumMechanics/CARSystem.lean)
-- `theoretical-physics-quantum-gravity`: [`PhyslibFrontier/QuantumMechanics/CCRSystem/Basic.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/7262ab1ad95c2bec74c1177070fc30b1d4b55ace/PhyslibFrontier/QuantumMechanics/CCRSystem/Basic.lean)
-- `theoretical-physics-quantum-gravity`: [`PhyslibFrontier/QuantumMechanics/CCRSystem/PolynomialCCRAlgebra.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/7262ab1ad95c2bec74c1177070fc30b1d4b55ace/PhyslibFrontier/QuantumMechanics/CCRSystem/PolynomialCCRAlgebra.lean)
+- `formalized-papers-general`: [`PhyslibFrontier.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/65bb0fc8c33590c924f87e7e2c56fb152904909a/PhyslibFrontier.lean)
+- `formalized-papers-general`: [`PhyslibFrontier/Basic.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/65bb0fc8c33590c924f87e7e2c56fb152904909a/PhyslibFrontier/Basic.lean)
+- `geometry-topology`: [`PhyslibFrontier/SpaceAndTime/Space/SymplecticForm.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/65bb0fc8c33590c924f87e7e2c56fb152904909a/PhyslibFrontier/SpaceAndTime/Space/SymplecticForm.lean)
+- `linear-representation`: [`Goals/ccr-car-and-weyl-algebras/Evidence/Challenge.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/65bb0fc8c33590c924f87e7e2c56fb152904909a/Goals/ccr-car-and-weyl-algebras/Evidence/Challenge.lean)
+- `tactics-meta-infrastructure`: [`PhyslibFrontier/Mathematics/ForMathlib/FreeAlgebra/ConjStar.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/65bb0fc8c33590c924f87e7e2c56fb152904909a/PhyslibFrontier/Mathematics/ForMathlib/FreeAlgebra/ConjStar.lean)
+- `theoretical-physics-quantum-gravity`: [`PhyslibFrontier/QuantumMechanics/CARSystem.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/65bb0fc8c33590c924f87e7e2c56fb152904909a/PhyslibFrontier/QuantumMechanics/CARSystem.lean)
+- `theoretical-physics-quantum-gravity`: [`PhyslibFrontier/QuantumMechanics/CCRSystem/Basic.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/65bb0fc8c33590c924f87e7e2c56fb152904909a/PhyslibFrontier/QuantumMechanics/CCRSystem/Basic.lean)
+- `theoretical-physics-quantum-gravity`: [`PhyslibFrontier/QuantumMechanics/CCRSystem/PolynomialCCRAlgebra.lean`](https://github.com/physlib-community/PhyslibFrontier_mirror/blob/65bb0fc8c33590c924f87e7e2c56fb152904909a/PhyslibFrontier/QuantumMechanics/CCRSystem/PolynomialCCRAlgebra.lean)

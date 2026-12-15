@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Verified-zkEVM/VCVio
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8a5a6d90edcf559e894a8f6826a1de981b673fb5`
-- **Formal Proof Files:** `2,515` (out of `2,833` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `951ad5143e17a45d8bdcd48780bdda547b21c0e7`
+- **Formal Proof Files:** `2,517` (out of `2,835` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verified-zkEVM__VCVio.jsonl.gz` (32.4 KB)
-- **Upstream Git Size:** `82.03 MB` | **Stars:** `191` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T16:26:05Z`
+- **Upstream Git Size:** `82.15 MB` | **Stars:** `191` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T00:11:37Z`
 - **Notes:** Machine-checked cryptographic proofs and oracle computation library in Lean 4.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch Verified-zkEVM/VCVio --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,015 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,017 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 483 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 234 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 181 |
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch Verified-zkEVM/VCVio --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Extern/Falcon/Expm/Polynomial.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/Extern/Falcon/Expm/Polynomial.lean)
-- `algebra`: [`LatticeCrypto/Ring/Core.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/LatticeCrypto/Ring/Core.lean)
-- `algebra`: [`LatticeCrypto/Ring/IntegralLift.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/LatticeCrypto/Ring/IntegralLift.lean)
-- `algebraic-geometry`: [`VCVio/Schemes/BLS/AGM/Adversary.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/VCVio/Schemes/BLS/AGM/Adversary.lean)
-- `algebraic-geometry`: [`VCVio/Schemes/BLS/AGM/Reductions.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/VCVio/Schemes/BLS/AGM/Reductions.lean)
-- `algebraic-geometry`: [`VCVio/Schemes/BLS/Abort.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/VCVio/Schemes/BLS/Abort.lean)
-- `analysis`: [`ToMathlib/Analysis/MeanInequalities.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/ToMathlib/Analysis/MeanInequalities.lean)
-- `analysis`: [`ToMathlib/Analysis/SumIntegralComparisons.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/ToMathlib/Analysis/SumIntegralComparisons.lean)
-- `analysis`: [`VCVio/Schemes/PointerChainPuzzle/AsymptoticHiding.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/VCVio/Schemes/PointerChainPuzzle/AsymptoticHiding.lean)
-- `category-theory`: [`ToMathlib/OrderEnrichedCategory.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/ToMathlib/OrderEnrichedCategory.lean)
-- `category-theory`: [`VCVio/EvalDist/Monad/Basic.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/VCVio/EvalDist/Monad/Basic.lean)
-- `category-theory`: [`VCVio/EvalDist/Monad/Bool.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/VCVio/EvalDist/Monad/Bool.lean)
-- `combinatorics`: [`HashSig/SLHDSA/Graph/Children.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/HashSig/SLHDSA/Graph/Children.lean)
-- `combinatorics`: [`HashSig/SLHDSA/Graph/Encoding.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/HashSig/SLHDSA/Graph/Encoding.lean)
-- `combinatorics`: [`HashSig/SLHDSA/Graph/Fors/Dependencies.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/HashSig/SLHDSA/Graph/Fors/Dependencies.lean)
-- `computer-science-verification`: [`Extern/MLDSA/SecurityCMA.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/Extern/MLDSA/SecurityCMA.lean)
-- `computer-science-verification`: [`HashSig.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/HashSig.lean)
-- `computer-science-verification`: [`HashSig/GXMSS/Chain.lean`](https://github.com/Verified-zkEVM/VCVio/blob/8a5a6d90edcf559e894a8f6826a1de981b673fb5/HashSig/GXMSS/Chain.lean)
+- `algebra`: [`Extern/Falcon/Expm/Polynomial.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/Extern/Falcon/Expm/Polynomial.lean)
+- `algebra`: [`LatticeCrypto/Ring/Core.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/LatticeCrypto/Ring/Core.lean)
+- `algebra`: [`LatticeCrypto/Ring/IntegralLift.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/LatticeCrypto/Ring/IntegralLift.lean)
+- `algebraic-geometry`: [`VCVio/Schemes/BLS/AGM/Adversary.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/VCVio/Schemes/BLS/AGM/Adversary.lean)
+- `algebraic-geometry`: [`VCVio/Schemes/BLS/AGM/Reductions.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/VCVio/Schemes/BLS/AGM/Reductions.lean)
+- `algebraic-geometry`: [`VCVio/Schemes/BLS/Abort.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/VCVio/Schemes/BLS/Abort.lean)
+- `analysis`: [`ToMathlib/Analysis/MeanInequalities.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/ToMathlib/Analysis/MeanInequalities.lean)
+- `analysis`: [`ToMathlib/Analysis/SumIntegralComparisons.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/ToMathlib/Analysis/SumIntegralComparisons.lean)
+- `analysis`: [`VCVio/Schemes/PointerChainPuzzle/AsymptoticHiding.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/VCVio/Schemes/PointerChainPuzzle/AsymptoticHiding.lean)
+- `category-theory`: [`ToMathlib/OrderEnrichedCategory.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/ToMathlib/OrderEnrichedCategory.lean)
+- `category-theory`: [`VCVio/EvalDist/Monad/Basic.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/VCVio/EvalDist/Monad/Basic.lean)
+- `category-theory`: [`VCVio/EvalDist/Monad/Bool.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/VCVio/EvalDist/Monad/Bool.lean)
+- `combinatorics`: [`HashSig/SLHDSA/Graph/Children.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/HashSig/SLHDSA/Graph/Children.lean)
+- `combinatorics`: [`HashSig/SLHDSA/Graph/Encoding.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/HashSig/SLHDSA/Graph/Encoding.lean)
+- `combinatorics`: [`HashSig/SLHDSA/Graph/Fors/Dependencies.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/HashSig/SLHDSA/Graph/Fors/Dependencies.lean)
+- `computer-science-verification`: [`Extern/MLDSA/SecurityCMA.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/Extern/MLDSA/SecurityCMA.lean)
+- `computer-science-verification`: [`HashSig.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/HashSig.lean)
+- `computer-science-verification`: [`HashSig/GXMSS/Chain.lean`](https://github.com/Verified-zkEVM/VCVio/blob/951ad5143e17a45d8bdcd48780bdda547b21c0e7/HashSig/GXMSS/Chain.lean)

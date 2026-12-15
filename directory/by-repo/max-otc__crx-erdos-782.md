@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/max-otc/crx-erdos-782
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4521d5124f12c3c9aafe16ee1f1153bd0e8dea08`
+- **Pinned Commit (`main`):** `698d18e379cad44b27665bb0515d64f1d411c50e`
 - **Formal Proof Files:** `530` (out of `541` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/max-otc__crx-erdos-782.jsonl.gz` (6.6 KB)
 - **Upstream Git Size:** `1.55 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-13T01:39:27Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-14T19:39:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 782, parts (i) and (ii) (negative answers), from a uniform bound for points on curves of genus 5.
 
 ## Agent Commands
@@ -35,13 +35,13 @@ python3 scripts/gigalean.py fetch max-otc/crx-erdos-782 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`OAI/RingTheory/AdditivePolynomial.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/OAI/RingTheory/AdditivePolynomial.lean)
-- `linear-representation`: [`OAI/LinearAlgebra/Determinant/Jacobi.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/OAI/LinearAlgebra/Determinant/Jacobi.lean)
-- `linear-representation`: [`OAI/LinearAlgebra/Unitriangular/Basic.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/OAI/LinearAlgebra/Unitriangular/Basic.lean)
-- `number-theory`: [`OAI/NumberTheory/ABC/Assembly/Assemble.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/OAI/NumberTheory/ABC/Assembly/Assemble.lean)
-- `number-theory`: [`OAI/NumberTheory/ABC/Assembly/Decode.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/OAI/NumberTheory/ABC/Assembly/Decode.lean)
-- `number-theory`: [`OAI/NumberTheory/ABC/Assembly/Estimates.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/OAI/NumberTheory/ABC/Assembly/Estimates.lean)
-- `open-conjectures`: [`Access.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/Access.lean)
-- `open-conjectures`: [`Challenge.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/Challenge.lean)
-- `open-conjectures`: [`Definitions.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/Definitions.lean)
-- `optimization-numerical`: [`GridDescent.lean`](https://github.com/max-otc/crx-erdos-782/blob/4521d5124f12c3c9aafe16ee1f1153bd0e8dea08/GridDescent.lean)
+- `algebra`: [`OAI/RingTheory/AdditivePolynomial.lean`](https://github.com/max-otc/crx-erdos-782/blob/698d18e379cad44b27665bb0515d64f1d411c50e/OAI/RingTheory/AdditivePolynomial.lean)
+- `linear-representation`: [`OAI/LinearAlgebra/Determinant/Jacobi.lean`](https://github.com/max-otc/crx-erdos-782/blob/698d18e379cad44b27665bb0515d64f1d411c50e/OAI/LinearAlgebra/Determinant/Jacobi.lean)
+- `linear-representation`: [`OAI/LinearAlgebra/Unitriangular/Basic.lean`](https://github.com/max-otc/crx-erdos-782/blob/698d18e379cad44b27665bb0515d64f1d411c50e/OAI/LinearAlgebra/Unitriangular/Basic.lean)
+- `number-theory`: [`OAI/NumberTheory/ABC/Assembly/Assemble.lean`](https://github.com/max-otc/crx-erdos-782/blob/698d18e379cad44b27665bb0515d64f1d411c50e/OAI/NumberTheory/ABC/Assembly/Assemble.lean)
+- `number-theory`: [`OAI/NumberTheory/ABC/Assembly/Decode.lean`](https://github.com/max-otc/crx-erdos-782/blob/698d18e379cad44b27665bb0515d64f1d411c50e/OAI/NumberTheory/ABC/Assembly/Decode.lean)
+- `number-theory`: [`OAI/NumberTheory/ABC/Assembly/Estimates.lean`](https://github.com/max-otc/crx-erdos-782/blob/698d18e379cad44b27665bb0515d64f1d411c50e/OAI/NumberTheory/ABC/Assembly/Estimates.lean)
+- `open-conjectures`: [`Access.lean`](https://github.com/max-otc/crx-erdos-782/blob/698d18e379cad44b27665bb0515d64f1d411c50e/Access.lean)
+- `open-conjectures`: [`Challenge.lean`](https://github.com/max-otc/crx-erdos-782/blob/698d18e379cad44b27665bb0515d64f1d411c50e/Challenge.lean)
+- `open-conjectures`: [`Definitions.lean`](https://github.com/max-otc/crx-erdos-782/blob/698d18e379cad44b27665bb0515d64f1d411c50e/Definitions.lean)
+- `optimization-numerical`: [`GridDescent.lean`](https://github.com/max-otc/crx-erdos-782/blob/698d18e379cad44b27665bb0515d64f1d411c50e/GridDescent.lean)

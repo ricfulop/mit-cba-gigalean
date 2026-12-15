@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5dabcb0a3c4988d05079d1fe40fc4634218ac69e`
 - **Formal Proof Files:** `627` (out of `673` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/robertmartin8__AmericanPutConvexity.jsonl.gz` (7.5 KB)
-- **Upstream Git Size:** `2.84 MB` | **Stars:** `23` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.84 MB` | **Stars:** `24` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-12T20:05:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

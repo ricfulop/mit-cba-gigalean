@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `194ff52b3079bb2d05faf8a36d6b32be1e417e2a`
 - **Formal Proof Files:** `72` (out of `105` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/junchi2022__kcolorable-spectral-radius.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `526.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `533.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-14T17:38:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The spectral radius of k-colorable uniform hypergraphs.
 

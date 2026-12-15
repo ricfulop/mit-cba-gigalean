@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/UPerna/hilbert-smith-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f21786e888d65deadee5bb058ced8103fbc36580`
+- **Pinned Commit (`main`):** `b871d5ab06c00218b7a7c256c3a7d18fdd6dd446`
 - **Formal Proof Files:** `15` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/UPerna__hilbert-smith-lean.jsonl.gz` (477 B)
 - **Upstream Git Size:** `531.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-14T07:11:51Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-14T23:40:15Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unrestricted Hilbert–Smith in Lean: a source-based extension.
 
 ## Agent Commands
@@ -33,9 +33,9 @@ python3 scripts/gigalean.py fetch UPerna/hilbert-smith-lean --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`HSBridge/AnalyticNSS.lean`](https://github.com/UPerna/hilbert-smith-lean/blob/f21786e888d65deadee5bb058ced8103fbc36580/HSBridge/AnalyticNSS.lean)
-- `geometry-topology`: [`FormalConjecturesForMathlib/Geometry/Manifold/LieGroupPresentation.lean`](https://github.com/UPerna/hilbert-smith-lean/blob/f21786e888d65deadee5bb058ced8103fbc36580/FormalConjecturesForMathlib/Geometry/Manifold/LieGroupPresentation.lean)
-- `geometry-topology`: [`HSBridge/ManifoldNeighborhoods.lean`](https://github.com/UPerna/hilbert-smith-lean/blob/f21786e888d65deadee5bb058ced8103fbc36580/HSBridge/ManifoldNeighborhoods.lean)
-- `open-conjectures`: [`HSBridge/ChartControl.lean`](https://github.com/UPerna/hilbert-smith-lean/blob/f21786e888d65deadee5bb058ced8103fbc36580/HSBridge/ChartControl.lean)
-- `open-conjectures`: [`HSBridge/ChartSmallTorsion.lean`](https://github.com/UPerna/hilbert-smith-lean/blob/f21786e888d65deadee5bb058ced8103fbc36580/HSBridge/ChartSmallTorsion.lean)
-- `open-conjectures`: [`HSBridge/CompactAction.lean`](https://github.com/UPerna/hilbert-smith-lean/blob/f21786e888d65deadee5bb058ced8103fbc36580/HSBridge/CompactAction.lean)
+- `analysis`: [`HSBridge/AnalyticNSS.lean`](https://github.com/UPerna/hilbert-smith-lean/blob/b871d5ab06c00218b7a7c256c3a7d18fdd6dd446/HSBridge/AnalyticNSS.lean)
+- `geometry-topology`: [`FormalConjecturesForMathlib/Geometry/Manifold/LieGroupPresentation.lean`](https://github.com/UPerna/hilbert-smith-lean/blob/b871d5ab06c00218b7a7c256c3a7d18fdd6dd446/FormalConjecturesForMathlib/Geometry/Manifold/LieGroupPresentation.lean)
+- `geometry-topology`: [`HSBridge/ManifoldNeighborhoods.lean`](https://github.com/UPerna/hilbert-smith-lean/blob/b871d5ab06c00218b7a7c256c3a7d18fdd6dd446/HSBridge/ManifoldNeighborhoods.lean)
+- `open-conjectures`: [`HSBridge/ChartControl.lean`](https://github.com/UPerna/hilbert-smith-lean/blob/b871d5ab06c00218b7a7c256c3a7d18fdd6dd446/HSBridge/ChartControl.lean)
+- `open-conjectures`: [`HSBridge/ChartSmallTorsion.lean`](https://github.com/UPerna/hilbert-smith-lean/blob/b871d5ab06c00218b7a7c256c3a7d18fdd6dd446/HSBridge/ChartSmallTorsion.lean)
+- `open-conjectures`: [`HSBridge/CompactAction.lean`](https://github.com/UPerna/hilbert-smith-lean/blob/b871d5ab06c00218b7a7c256c3a7d18fdd6dd446/HSBridge/CompactAction.lean)
