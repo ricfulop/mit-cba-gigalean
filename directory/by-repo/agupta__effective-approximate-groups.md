@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `327` (out of `344` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/agupta__effective-approximate-groups.jsonl.gz` (2.9 KB)
 - **Upstream Git Size:** `2.68 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T23:13:49Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T01:08:12Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands

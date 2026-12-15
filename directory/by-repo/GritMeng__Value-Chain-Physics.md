@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/GritMeng/Value-Chain-Physics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6a571b255d761dc2b1b1aaa9793c8fa20ef2c309`
-- **Formal Proof Files:** `15` (out of `104` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b6633e994ab5888e1831827b5f5478f334fdb8d5`
+- **Formal Proof Files:** `15` (out of `110` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GritMeng__Value-Chain-Physics.jsonl.gz` (486 B)
 - **Upstream Git Size:** `350.82 MB` | **Stars:** `8` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-01T00:28:00Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T01:26:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch GritMeng/Value-Chain-Physics --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`formal-verification/VCPVerify.lean`](https://github.com/GritMeng/Value-Chain-Physics/blob/6a571b255d761dc2b1b1aaa9793c8fa20ef2c309/formal-verification/VCPVerify.lean)
-- `theoretical-physics-quantum-gravity`: [`formal-verification/VCPVerify/Law1_5DCompleteness.lean`](https://github.com/GritMeng/Value-Chain-Physics/blob/6a571b255d761dc2b1b1aaa9793c8fa20ef2c309/formal-verification/VCPVerify/Law1_5DCompleteness.lean)
-- `theoretical-physics-quantum-gravity`: [`formal-verification/VCPVerify/Law2_SequencingCoupling.lean`](https://github.com/GritMeng/Value-Chain-Physics/blob/6a571b255d761dc2b1b1aaa9793c8fa20ef2c309/formal-verification/VCPVerify/Law2_SequencingCoupling.lean)
+- `theoretical-physics-quantum-gravity`: [`formal-verification/VCPVerify.lean`](https://github.com/GritMeng/Value-Chain-Physics/blob/b6633e994ab5888e1831827b5f5478f334fdb8d5/formal-verification/VCPVerify.lean)
+- `theoretical-physics-quantum-gravity`: [`formal-verification/VCPVerify/Law1_5DCompleteness.lean`](https://github.com/GritMeng/Value-Chain-Physics/blob/b6633e994ab5888e1831827b5f5478f334fdb8d5/formal-verification/VCPVerify/Law1_5DCompleteness.lean)
+- `theoretical-physics-quantum-gravity`: [`formal-verification/VCPVerify/Law2_SequencingCoupling.lean`](https://github.com/GritMeng/Value-Chain-Physics/blob/b6633e994ab5888e1831827b5f5478f334fdb8d5/formal-verification/VCPVerify/Law2_SequencingCoupling.lean)

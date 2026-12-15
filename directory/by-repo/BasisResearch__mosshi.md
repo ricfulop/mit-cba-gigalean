@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ca10d242f69786c7c159c1f34bd7d79352ecfbba`
 - **Formal Proof Files:** `23` (out of `103` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BasisResearch__mosshi.jsonl.gz` (411 B)
-- **Upstream Git Size:** `327.0 KB` | **Stars:** `46` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `327.0 KB` | **Stars:** `47` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T06:56:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vjeux/slean
 - **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f4fe7a366f060aac169761f4cca472641e22f334`
-- **Formal Proof Files:** `620` (out of `7,710` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e1cd1342a8bedfd7d25dcbca11e78f6fdcba3d69`
+- **Formal Proof Files:** `620` (out of `7,743` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vjeux__slean.jsonl.gz` (8.6 KB)
-- **Upstream Git Size:** `94.01 MB` | **Stars:** `58` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T00:36:27Z`
+- **Upstream Git Size:** `99.04 MB` | **Stars:** `58` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T01:47:35Z`
 - **Notes:** Fast, experimental Lean 4-compatible implementation and test suite in Rust.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch vjeux/slean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`crates/slean-build/tests/data/toml-golden.lean`](https://github.com/vjeux/slean/blob/f4fe7a366f060aac169761f4cca472641e22f334/crates/slean-build/tests/data/toml-golden.lean)
-- `tactics-meta-infrastructure`: [`crates/slean-compiler/tests/diff/ConstantFoldTable.lean`](https://github.com/vjeux/slean/blob/f4fe7a366f060aac169761f4cca472641e22f334/crates/slean-compiler/tests/diff/ConstantFoldTable.lean)
-- `tactics-meta-infrastructure`: [`crates/slean-compiler/tests/diff/InferBorrowLitJoinPoint.lean`](https://github.com/vjeux/slean/blob/f4fe7a366f060aac169761f4cca472641e22f334/crates/slean-compiler/tests/diff/InferBorrowLitJoinPoint.lean)
+- `tactics-meta-infrastructure`: [`crates/slean-build/tests/data/toml-golden.lean`](https://github.com/vjeux/slean/blob/e1cd1342a8bedfd7d25dcbca11e78f6fdcba3d69/crates/slean-build/tests/data/toml-golden.lean)
+- `tactics-meta-infrastructure`: [`crates/slean-compiler/tests/diff/ConstantFoldTable.lean`](https://github.com/vjeux/slean/blob/e1cd1342a8bedfd7d25dcbca11e78f6fdcba3d69/crates/slean-compiler/tests/diff/ConstantFoldTable.lean)
+- `tactics-meta-infrastructure`: [`crates/slean-compiler/tests/diff/InferBorrowLitJoinPoint.lean`](https://github.com/vjeux/slean/blob/e1cd1342a8bedfd7d25dcbca11e78f6fdcba3d69/crates/slean-compiler/tests/diff/InferBorrowLitJoinPoint.lean)

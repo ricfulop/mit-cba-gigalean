@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `64` (out of `149` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/twinheterodox__diophantine-approximation.jsonl.gz` (964 B)
 - **Upstream Git Size:** `2.22 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T23:36:41Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T00:57:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Growth criteria for reciprocal series with nonincreasing weights.
 
 ## Agent Commands
