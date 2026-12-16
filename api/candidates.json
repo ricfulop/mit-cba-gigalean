@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-16T04:10:17Z",
+  "checked_at_utc": "2026-12-16T06:24:06Z",
   "lookback_days": 14,
-  "candidate_count": 36,
+  "candidate_count": 37,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -105,11 +105,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 6,
       "default_branch": "master",
-      "pushed_at": "2026-12-16T02:07:14Z",
+      "pushed_at": "2026-12-16T05:16:22Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "2e37c65b30acb0bd190fe15eff76c11c8e6d1d74"
+      "head_sha": "e8a9b9f2017d69b025546782e3f187e8dcc6decc"
     },
     {
       "full_name": "0thernes/quantum-phasespace-rigidity",
@@ -200,26 +200,26 @@
       "head_sha": "1c93620837d172b717da4b8134278a43ab6a8283"
     },
     {
-      "full_name": "jeffgurd888/thet-logos",
-      "html_url": "https://github.com/jeffgurd888/thet-logos",
-      "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-16T03:31:28Z",
-      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
-      "suggested_domain": "category-theory",
-      "discovery_source": "github_search",
-      "head_sha": "7ee66fab9796b47c8bc32b2e0e362c94b775a320"
-    },
-    {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-16T03:47:36Z",
+      "pushed_at": "2026-12-16T05:12:28Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "18e8e65bf10271a3f5f31891ee6c1af5c6b4be7a"
+      "head_sha": "676c912046e9c0e617b83e3e328aca08b4c4ddc5"
+    },
+    {
+      "full_name": "jeffgurd888/thet-logos",
+      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "stars": 3,
+      "default_branch": "master",
+      "pushed_at": "2026-12-16T06:07:24Z",
+      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
+      "suggested_domain": "category-theory",
+      "discovery_source": "github_search",
+      "head_sha": "90f8338e94b6041210eba3a6791dbce7eb65d132"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -324,17 +324,6 @@
       "head_sha": "781fd949ce0c70dddba87754bba44f225a9591f6"
     },
     {
-      "full_name": "inSeas0n/lattice-quantizer-records",
-      "html_url": "https://github.com/inSeas0n/lattice-quantizer-records",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-15T19:56:50Z",
-      "description": "High-dimensional lattice (n=17..23) & periodic (n=7,9..20) quantizers: Steiner parametric Lambda_17*..19*, rigid Lambda_20*..23*, zero-MC Lean 4 + Arb Multi-Shell Deeb proofs, and zero-MC G(NR_16)<G(BW_16) & pure-Lean G(D_7^+)<G(E_7^*)",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "1470da8e2075b644d821439aa04825e9ae638f30"
-    },
-    {
       "full_name": "mischa-thisness/physproof-system",
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
@@ -344,6 +333,17 @@
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
       "head_sha": "57cdd1ad5b1d5b2819cb38315af68eee5766c1a1"
+    },
+    {
+      "full_name": "inSeas0n/lattice-quantizer-records",
+      "html_url": "https://github.com/inSeas0n/lattice-quantizer-records",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-16T04:26:56Z",
+      "description": "High-D lattice (n=17..23) & periodic quantizers + zero-MC Lean 4/Arb Multi-Shell Deeb, G(NR16)<G(BW16) & pure-Lean G(D7+)<G(E7*) proofs.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "184495081738225d5bacc21d510c163c8485adf3"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -490,10 +490,35 @@
         "distinct_files": 508,
         "source_files": 508,
         "overlaps": "max-otc/crx-erdos-782",
-        "reference_sha": "698d18e379cad44b27665bb0515d64f1d411c50e",
+        "reference_sha": "cf3763956ca32972debf8275b24070c542a75d74",
         "estimated_jaccard": 0.875
       },
       "head_sha": "4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557"
+    },
+    {
+      "full_name": "flamingoponderado/init-e",
+      "html_url": "https://github.com/flamingoponderado/init-e",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-15T20:01:23Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "flamingoponderado/init-e",
+        "head_sha": "6a33cd05291fad613086df258825496a3ba32660",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-15T20:01:23Z",
+        "formal_files": 56419,
+        "distinct_files": 56419,
+        "source_files": 56419,
+        "overlaps": "Layr-Labs/evm.fast",
+        "reference_sha": "99e49d664391975b60e9dcadf4e52f1e54d452d7",
+        "estimated_jaccard": 0.96875
+      },
+      "head_sha": "6a33cd05291fad613086df258825496a3ba32660"
     },
     {
       "full_name": "rbastiaanssen-tech/mathlib4-deduction-topology",

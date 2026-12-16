@@ -1,28 +1,17 @@
 {
-  "checked_at_utc": "2026-12-16T00:35:08Z",
-  "reference_count": 926,
+  "checked_at_utc": "2026-12-16T06:22:27Z",
+  "reference_count": 936,
   "repositories": [
     {
       "full_name": "0thernes/erdos-142-atlas",
-      "head_sha": "9160f61c5ae252844f0a2f07c218842debf2028c",
+      "head_sha": "a4b2054309daa94be588aee5c9cf931340573d69",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-15T17:42:07Z",
-      "formal_files": 1190,
-      "distinct_files": 1174,
-      "source_files": 1174
-    },
-    {
-      "full_name": "0xd6cb6d73/beaconcrypt",
-      "head_sha": "da89e54505dfd8d3c8c778be918f7172f9d1f44e",
-      "status": "admitted",
-      "default_branch": "main",
-      "stars": 2,
-      "pushed_at": "2026-12-15T22:16:31Z",
-      "formal_files": 10774,
-      "distinct_files": 10768,
-      "source_files": 10768
+      "pushed_at": "2026-12-16T04:11:41Z",
+      "formal_files": 1246,
+      "distinct_files": 1230,
+      "source_files": 1230
     },
     {
       "full_name": "1000sapients/Trisduction",
@@ -65,25 +54,36 @@
     },
     {
       "full_name": "Casey-allard/shannon",
-      "head_sha": "e829b453cea8fab671a892ca7a8092be7c9b5dac",
+      "head_sha": "bb9cd8796a84d26a9411b2d39b6b4667453f8cb4",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-16T00:00:50Z",
+      "pushed_at": "2026-12-16T06:13:39Z",
       "formal_files": 119,
       "distinct_files": 119,
       "source_files": 119
     },
     {
+      "full_name": "Centauria/Elkies28",
+      "head_sha": "aeda085cbfd239ddedd4e6b919951eb73acbe832",
+      "status": "admitted",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": "2026-12-16T01:23:52Z",
+      "formal_files": 16211,
+      "distinct_files": 14782,
+      "source_files": 14782
+    },
+    {
       "full_name": "DRMacIver/topology-by-example",
-      "head_sha": "85ad1bda40c5eb3c5f2a40ca80c6fdab0fe8f1a7",
+      "head_sha": "876cd3a371541e68bfd49dc624e1744d39abf647",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 4,
-      "pushed_at": "2026-12-16T00:09:06Z",
-      "formal_files": 9907,
-      "distinct_files": 9907,
-      "source_files": 9893
+      "pushed_at": "2026-12-16T03:36:53Z",
+      "formal_files": 9988,
+      "distinct_files": 9988,
+      "source_files": 9974
     },
     {
       "full_name": "DakeBU/Auto-Bandit-RL-Proof-In-Sleep",
@@ -120,36 +120,47 @@
     },
     {
       "full_name": "JesseJShaffer/ExactFlickerTheorem",
-      "head_sha": "a3a38758443dd3d26abd7e2d5adb724ea469d63b",
+      "head_sha": "b7cd31d11489386856b7cc1429c257ffcd5bd143",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 0,
-      "pushed_at": "2026-12-15T21:20:53Z",
-      "formal_files": 3520,
-      "distinct_files": 2909,
-      "source_files": 2909
+      "pushed_at": "2026-12-16T06:03:30Z",
+      "formal_files": 3732,
+      "distinct_files": 3121,
+      "source_files": 3121
     },
     {
       "full_name": "JewJitsu11B/Liorhybrid",
-      "head_sha": "2faf45dd5d45bb964774071cde2d06e73ae0fdc7",
+      "head_sha": "5db1ee9e9b6a14c8bbcb33b27d6b4f878f0191c4",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 5,
-      "pushed_at": "2026-12-15T22:59:13Z",
-      "formal_files": 166,
-      "distinct_files": 161,
-      "source_files": 160
+      "pushed_at": "2026-12-16T05:40:45Z",
+      "formal_files": 167,
+      "distinct_files": 162,
+      "source_files": 161
+    },
+    {
+      "full_name": "Kepler16f/AI4Math-Exploration",
+      "head_sha": "a26ed85d65a6de4adda53b14bb1f80bc03b8ac23",
+      "status": "below_threshold",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": "2026-12-16T06:06:13Z",
+      "formal_files": 131,
+      "distinct_files": 124,
+      "source_files": 124
     },
     {
       "full_name": "MGYamada/Vastitas",
-      "head_sha": "d7a66b0d1dea2c12348051a36551a4ef6b466de3",
+      "head_sha": "840c3369ed2435e6349a2d48b3b3780dbbb6cc2f",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 2,
-      "pushed_at": "2026-12-15T20:44:19Z",
-      "formal_files": 733,
-      "distinct_files": 733,
-      "source_files": 732
+      "pushed_at": "2026-12-16T06:09:18Z",
+      "formal_files": 737,
+      "distinct_files": 737,
+      "source_files": 736
     },
     {
       "full_name": "NetRxn/SK_EFT_Hawking",
@@ -172,6 +183,17 @@
       "formal_files": 208,
       "distinct_files": 208,
       "source_files": 208
+    },
+    {
+      "full_name": "PolloXDDD/linear-pequalnp-finder",
+      "head_sha": "0de1dce1a07686195a0b823c647a3413d02f5425",
+      "status": "below_threshold",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-16T03:38:55Z",
+      "formal_files": 5,
+      "distinct_files": 5,
+      "source_files": 5
     },
     {
       "full_name": "Pratikn03/Fianince",
@@ -197,14 +219,14 @@
     },
     {
       "full_name": "Sodelin/Research-Commons",
-      "head_sha": "b0216bf7184ddf4796a776d228ec4672cac8150c",
+      "head_sha": "341a603fbc35db81a29b9491ecd89795dcbb6938",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-16T00:27:09Z",
-      "formal_files": 60565,
-      "distinct_files": 6609,
-      "source_files": 6444
+      "pushed_at": "2026-12-16T06:17:00Z",
+      "formal_files": 61068,
+      "distinct_files": 7112,
+      "source_files": 6947
     },
     {
       "full_name": "SofiaSL/ellipsoid_CLT",
@@ -300,14 +322,14 @@
     },
     {
       "full_name": "berkeleynerd/silver",
-      "head_sha": "c5536ea9c63586da8d8230780a6c1944ecbb69ab",
+      "head_sha": "9dfe91205c1a3ceb4521c5891562d009d2c5e8f4",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-15T02:24:17Z",
-      "formal_files": 2981,
-      "distinct_files": 2981,
-      "source_files": 2981
+      "pushed_at": "2026-12-16T04:40:50Z",
+      "formal_files": 3034,
+      "distinct_files": 3034,
+      "source_files": 3034
     },
     {
       "full_name": "birationalclass/shengmeng",
@@ -344,14 +366,14 @@
     },
     {
       "full_name": "consulojichannel/-jp-houritu",
-      "head_sha": "dc43625cb76eaf347b0d027c3d648202dc98c017",
+      "head_sha": "246ee93d122fd3b213fb46cca7df9c25fdd590ae",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 0,
-      "pushed_at": "2026-12-16T00:28:01Z",
-      "formal_files": 241,
-      "distinct_files": 239,
-      "source_files": 239
+      "pushed_at": "2026-12-16T06:18:49Z",
+      "formal_files": 270,
+      "distinct_files": 268,
+      "source_files": 268
     },
     {
       "full_name": "csuf-dr-k/area-p-center-exact-optimality-p8",
@@ -366,25 +388,14 @@
     },
     {
       "full_name": "danbri/factoidal",
-      "head_sha": "e1d9faefc620a26119b4b83d6add7e6faf30bb5e",
+      "head_sha": "bef580b80ff118ee385607b8503b8848759a2f99",
       "status": "below_threshold",
       "default_branch": "claude/main",
       "stars": 3,
-      "pushed_at": "2026-12-14T21:24:12Z",
+      "pushed_at": "2026-12-16T00:57:44Z",
       "formal_files": 674,
       "distinct_files": 674,
       "source_files": 0
-    },
-    {
-      "full_name": "derekblair/math-proofs",
-      "head_sha": "b587f10d13a2a6b209d7b8a7d5fab533466c6459",
-      "status": "admitted",
-      "default_branch": "master",
-      "stars": 1,
-      "pushed_at": "2026-12-16T00:23:36Z",
-      "formal_files": 28545,
-      "distinct_files": 28221,
-      "source_files": 28221
     },
     {
       "full_name": "edemaine/lean-rubik",
@@ -398,15 +409,40 @@
       "source_files": 1348
     },
     {
-      "full_name": "evgwpw/qedra-bench",
-      "head_sha": "c09d2fa71d2e774770fa5859b9ca54ecda058e8e",
+      "full_name": "emberian/dregg-winter-workshop",
+      "head_sha": "cbdef749ea5114d2fe76a69456776b6a48568d0f",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-15T23:24:48Z",
+      "pushed_at": "2026-12-16T06:14:05Z",
+      "formal_files": 1750,
+      "distinct_files": 1750,
+      "source_files": 1750
+    },
+    {
+      "full_name": "evgwpw/qedra-bench",
+      "head_sha": "904210b458dcf3c0170b403f19efcf6ddfc89a0a",
+      "status": "below_threshold",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-16T06:17:15Z",
       "formal_files": 16,
       "distinct_files": 15,
       "source_files": 15
+    },
+    {
+      "full_name": "flamingoponderado/init-e",
+      "head_sha": "6a33cd05291fad613086df258825496a3ba32660",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-15T20:01:23Z",
+      "formal_files": 56419,
+      "distinct_files": 56419,
+      "source_files": 56419,
+      "overlaps": "Layr-Labs/evm.fast",
+      "reference_sha": "99e49d664391975b60e9dcadf4e52f1e54d452d7",
+      "estimated_jaccard": 0.96875
     },
     {
       "full_name": "fxeqxmulfx/transformer",
@@ -440,7 +476,7 @@
       "formal_files": 27952,
       "distinct_files": 27025,
       "source_files": 27025,
-      "failed_rechecks": 6
+      "failed_rechecks": 7
     },
     {
       "full_name": "hodge-computer/sextics",
@@ -490,38 +526,38 @@
     },
     {
       "full_name": "joshlf/pnp",
-      "head_sha": "02fd33d759cb1f9fa0685efd2203409cda610938",
+      "head_sha": "df177985e432adca248f03cf32de1eb8bacbcdf9",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 2,
-      "pushed_at": "2026-12-15T15:55:30Z",
-      "formal_files": 5940,
-      "distinct_files": 5940,
-      "source_files": 5940
+      "pushed_at": "2026-12-16T01:57:17Z",
+      "formal_files": 5992,
+      "distinct_files": 5992,
+      "source_files": 5992
     },
     {
       "full_name": "lean-cn-law/lean-cn-law",
-      "head_sha": "1664528c6db79239605a050d8427778968229394",
+      "head_sha": "ea6e365ca8736dca078cef97262f98b16c4b8023",
       "status": "retained",
       "default_branch": "main",
-      "stars": 182,
-      "pushed_at": "2026-12-16T00:20:53Z",
-      "formal_files": 2187,
-      "distinct_files": 2187,
-      "source_files": 2187,
+      "stars": 185,
+      "pushed_at": "2026-12-16T06:17:28Z",
+      "formal_files": 2207,
+      "distinct_files": 2207,
+      "source_files": 2206,
       "duplicate_of": "YinkaiYu/lean-cn-law",
-      "reference_sha": "1664528c6db79239605a050d8427778968229394"
+      "reference_sha": "ea6e365ca8736dca078cef97262f98b16c4b8023"
     },
     {
       "full_name": "lispc/kepler-conjecture-lean4",
-      "head_sha": "061a466c2081f28f0112cb8ad6ee5d4e87bda8c2",
+      "head_sha": "ca5bab6e641540c4b86b91f02efc81245c77b6fc",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-16T00:05:45Z",
-      "formal_files": 1194,
-      "distinct_files": 1189,
-      "source_files": 1187
+      "pushed_at": "2026-12-16T06:05:00Z",
+      "formal_files": 1195,
+      "distinct_files": 1190,
+      "source_files": 1188
     },
     {
       "full_name": "liyiliuxingyu/riemann-lean-archive",
@@ -539,14 +575,14 @@
     },
     {
       "full_name": "lluiseriksson/THE-ERIKSSON-PROGRAMME",
-      "head_sha": "ff0d1a0f258be8f3a3ea55f31e72b1a09699fbf9",
+      "head_sha": "f72ff7340e726a86b23e61ec88680b7da1d033a2",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 5,
-      "pushed_at": "2026-12-15T23:27:15Z",
-      "formal_files": 4078,
-      "distinct_files": 4077,
-      "source_files": 4077
+      "pushed_at": "2026-12-16T03:28:47Z",
+      "formal_files": 4099,
+      "distinct_files": 4098,
+      "source_files": 4098
     },
     {
       "full_name": "lukasliehr/Thomson-11-Points",
@@ -583,11 +619,11 @@
     },
     {
       "full_name": "maomlab/game_of_life_density_conjecture",
-      "head_sha": "e97dc989400b96c3312bd0633b224f1c5ef6ad62",
+      "head_sha": "fd477672dfa35c2101fdc7085b2506a53e4dd688",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-15T20:44:29Z",
+      "pushed_at": "2026-12-16T03:50:36Z",
       "formal_files": 1706,
       "distinct_files": 1706,
       "source_files": 1706
@@ -628,7 +664,7 @@
       "distinct_files": 508,
       "source_files": 508,
       "overlaps": "max-otc/crx-erdos-782",
-      "reference_sha": "698d18e379cad44b27665bb0515d64f1d411c50e",
+      "reference_sha": "cf3763956ca32972debf8275b24070c542a75d74",
       "estimated_jaccard": 0.875
     },
     {
@@ -637,24 +673,24 @@
       "status": "retained",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-14T19:39:44Z",
+      "pushed_at": "2026-12-16T05:49:31Z",
       "formal_files": 530,
       "distinct_files": 530,
       "source_files": 530,
       "overlaps": "max-otc/crx-erdos-782",
-      "reference_sha": "698d18e379cad44b27665bb0515d64f1d411c50e",
+      "reference_sha": "cf3763956ca32972debf8275b24070c542a75d74",
       "estimated_jaccard": 0.984375
     },
     {
       "full_name": "naoki-cpp/LeanCondensedMatter",
-      "head_sha": "a1ae1e949d6a167336a3f50403a26c2bbfb657fd",
+      "head_sha": "f6eeea94f41f75105338473efde0b7314655d9dc",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 2,
-      "pushed_at": "2026-12-16T00:24:43Z",
-      "formal_files": 751,
-      "distinct_files": 751,
-      "source_files": 751
+      "pushed_at": "2026-12-16T06:11:48Z",
+      "formal_files": 767,
+      "distinct_files": 767,
+      "source_files": 767
     },
     {
       "full_name": "nazeeh111/open-mathematics",
@@ -691,11 +727,11 @@
     },
     {
       "full_name": "siddhartha-gadgil/PlasmaLean",
-      "head_sha": "fa3867b6f1be0a8716d22283e5bcb45551c7b075",
+      "head_sha": "03428ccf5c39d2d63ec7b63f8b6f28b55af98a52",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 4,
-      "pushed_at": "2026-12-15T11:03:24Z",
+      "pushed_at": "2026-12-16T05:03:45Z",
       "formal_files": 2442,
       "distinct_files": 2440,
       "source_files": 2440
@@ -706,7 +742,7 @@
       "status": "duplicate",
       "default_branch": "main",
       "stars": 3,
-      "pushed_at": "2026-12-16T00:12:19Z",
+      "pushed_at": "2026-12-16T02:36:34Z",
       "formal_files": 244,
       "distinct_files": 244,
       "source_files": 244,
@@ -715,16 +751,16 @@
     },
     {
       "full_name": "swva-technologies/seLe4n",
-      "head_sha": "16e30ed7ad14c9e690dfd07dfadcc6ef7ed2a7ce",
+      "head_sha": "6fee2fbd62df0c0e10ee1850db6876eb17f8d282",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 24,
-      "pushed_at": "2026-12-16T00:20:51Z",
-      "formal_files": 859,
-      "distinct_files": 859,
-      "source_files": 859,
+      "pushed_at": "2026-12-16T05:32:15Z",
+      "formal_files": 861,
+      "distinct_files": 861,
+      "source_files": 861,
       "duplicate_of": "hatter6822/seLe4n",
-      "reference_sha": "16e30ed7ad14c9e690dfd07dfadcc6ef7ed2a7ce"
+      "reference_sha": "6fee2fbd62df0c0e10ee1850db6876eb17f8d282"
     },
     {
       "full_name": "tavisrudd/othello",
@@ -750,14 +786,14 @@
     },
     {
       "full_name": "tomato414941/truth-mines",
-      "head_sha": "d36b0cdc4accda89a68e475aca37d729a72e8c80",
+      "head_sha": "6249b321e7e423c8ebf9e3a65edbb02341985011",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-16T00:12:17Z",
-      "formal_files": 8410,
-      "distinct_files": 8410,
-      "source_files": 8410
+      "pushed_at": "2026-12-16T06:18:58Z",
+      "formal_files": 8983,
+      "distinct_files": 8983,
+      "source_files": 8983
     },
     {
       "full_name": "vltanh/lean4-heilbronn",
@@ -786,14 +822,14 @@
     },
     {
       "full_name": "yang-wc25/global-isometric-embedding-lean",
-      "head_sha": "aad6e3090b1a8d1cc84517d90b142c22214b32f1",
+      "head_sha": "0b65d6f83f2963d2789504c17c72b078060ef205",
       "status": "below_threshold",
       "default_branch": "main",
       "stars": 0,
-      "pushed_at": "2026-12-15T23:02:00Z",
-      "formal_files": 3555,
-      "distinct_files": 3534,
-      "source_files": 3534
+      "pushed_at": "2026-12-16T06:18:55Z",
+      "formal_files": 3581,
+      "distinct_files": 3560,
+      "source_files": 3560
     },
     {
       "full_name": "znhjsnb/palomar-proofs-7",
