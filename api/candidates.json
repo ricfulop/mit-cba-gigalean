@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-16T00:37:10Z",
+  "checked_at_utc": "2026-12-16T04:10:17Z",
   "lookback_days": 14,
-  "candidate_count": 31,
+  "candidate_count": 36,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -105,7 +105,7 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 6,
       "default_branch": "master",
-      "pushed_at": "2026-12-15T23:48:11Z",
+      "pushed_at": "2026-12-16T02:07:14Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
@@ -204,22 +204,77 @@
       "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-15T23:32:36Z",
+      "pushed_at": "2026-12-16T03:31:28Z",
       "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "61103b1d75a74ac84174da71d2360e33beb8cf64"
+      "head_sha": "7ee66fab9796b47c8bc32b2e0e362c94b775a320"
     },
     {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-16T00:18:51Z",
+      "pushed_at": "2026-12-16T03:47:36Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "929ee9c12af8804f053ad592a0b29ef459f38ebf"
+      "head_sha": "18e8e65bf10271a3f5f31891ee6c1af5c6b4be7a"
+    },
+    {
+      "full_name": "Tongji708A/verified-trinocchio",
+      "html_url": "https://github.com/Tongji708A/verified-trinocchio",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-07T00:37:49Z",
+      "description": "Lean 4.31.0 formalization of selected algebraic lemmas from Trinocchio (Schoenmakers, Veeningen & de Vreede, ACNS 2016) Shamir-secret-shared MPC Pinocchio SNARK prover. Simplified model; not a full verification of the paper's theorems.",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "9b1575fa6942b48b6796ba9684a6f2da8821b86c"
+    },
+    {
+      "full_name": "Tongji708A/verified-piranha",
+      "html_url": "https://github.com/Tongji708A/verified-piranha",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-07T09:53:27Z",
+      "description": "Lean 4.31.0 formalization of selected algebraic lemmas from Piranha (Watson, Wagh & Popa, USENIX Security 2022) native integer-ring GPU kernels and memory-efficient multi-party computation. Simplified model; not a full verification of the paper's theorems.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "bd56ea153f408f082c6a2c4925790190e4a024d5"
+    },
+    {
+      "full_name": "Tongji708A/verified-lowmc",
+      "html_url": "https://github.com/Tongji708A/verified-lowmc",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-07T16:26:26Z",
+      "description": "Lean 4.31.0 formalization of selected algebraic lemmas from LowMC (Albrecht, Rechberger, Schneider, Tiessen & Zohner, EUROCRYPT 2015) minimal-AND block cipher for MPC, FHE, and Picnic ZK signatures. Simplified model; not a full verification of the paper's theorems.",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "f255d1ed0f3fce430481049fdb3d8d3fa3999178"
+    },
+    {
+      "full_name": "Tongji708A/verified-ciminion",
+      "html_url": "https://github.com/Tongji708A/verified-ciminion",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-07T17:13:44Z",
+      "description": "Lean 4.31.0 formalization of selected algebraic lemmas from Ciminion (Dobraunig, Grassi, Guinet & Kuijsters, EUROCRYPT 2021) 1-multiplication-per-round Toffoli-gate MPC and ZK cipher. Simplified model; not a full verification of the paper's theorems.",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "1d0a72d48914f5a0ab2f8c5b6ec9713231e398cd"
+    },
+    {
+      "full_name": "Tongji708A/verified-gmimc",
+      "html_url": "https://github.com/Tongji708A/verified-gmimc",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-07T21:00:32Z",
+      "description": "Lean 4.31.0 formalization of selected algebraic lemmas from GMiMC (Albrecht et al., ESORICS 2019) generalized unbalanced Feistel x^d block cipher and sponge permutation for MPC and ZK. Simplified model; not a full verification of the paper's theorems.",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "4e3b9a6a502d51ad38a9a7f5856fe743c21164e0"
     },
     {
       "full_name": "anotb/collatz-density-87",
