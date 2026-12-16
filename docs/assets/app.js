@@ -1868,6 +1868,7 @@
     }
     const d = state.growthData;
     const sm = d.summary_metrics || {};
+    const fmtK = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(2).replace(/\.00$/, "")}M` : n >= 1e3 ? `${Math.round(n / 1e3)}k` : String(n));
     syncAllLiveStats();
     const declNote = state.liveDeclCount ? ` · ${fmt(state.liveDeclCount)} declarations` : "";
     const resNote = state.liveResearcherCount ? ` · ${fmt(state.liveResearcherCount)} researchers` : "";
