@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e81170143f19c18a309b80e44577790b1fbf4e80`
 - **Formal Proof Files:** `660` (out of `7,553` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/brettkoonce__lean4-mlir.jsonl.gz` (7.6 KB)
-- **Upstream Git Size:** `298.44 MB` | **Stars:** `52` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T01:33:21Z`
+- **Upstream Git Size:** `298.53 MB` | **Stars:** `52` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T14:23:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

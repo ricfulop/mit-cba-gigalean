@@ -13,8 +13,8 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 | [`andrewkoumoudjian/lean-qc-law`](../by-repo/andrewkoumoudjian__lean-qc-law.md) | 12,275 | 12,275 | `5ae47a69` |
 | [`lukaskawerau/lean4germanlaw`](../by-repo/lukaskawerau__lean4germanlaw.md) | 2,466 | 2,466 | `fbbdd77d` |
 | [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,284 | 2,284 | `a1002167` |
-| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 2,209 | 2,209 | `22a3141e` |
-| [`lean-cn-law/lean-cn-law`](../by-repo/lean-cn-law__lean-cn-law.md) | 2,209 | 2,209 | `22a3141e` |
+| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 2,209 | 2,209 | `7320abd2` |
+| [`lean-cn-law/lean-cn-law`](../by-repo/lean-cn-law__lean-cn-law.md) | 2,209 | 2,209 | `7320abd2` |
 | [`CoyStan/lean-mexican-law`](../by-repo/CoyStan__lean-mexican-law.md) | 865 | 865 | `d38b0447` |
 | [`cedar-policy/cedar-spec`](../by-repo/cedar-policy__cedar-spec.md) | 408 | 408 | `b182068f` |
 | [`richardsondx/lean-ontario-law`](../by-repo/richardsondx__lean-ontario-law.md) | 84 | 84 | `560dff10` |

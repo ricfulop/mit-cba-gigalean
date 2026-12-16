@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a36f5b3e04f88cc7febc1432ed698d73374dd4c8`
 - **Formal Proof Files:** `960` (out of `969` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/deancureton__TuringJump.jsonl.gz` (12.1 KB)
-- **Upstream Git Size:** `1.15 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.15 MB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-01T19:00:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Definability of the Turing jump.
 

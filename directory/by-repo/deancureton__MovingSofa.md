@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4d5569131940815f47a9ccf3e90a4c5043c56127`
 - **Formal Proof Files:** `1,425` (out of `1,444` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/deancureton__MovingSofa.jsonl.gz` (17.6 KB)
-- **Upstream Git Size:** `1.69 MB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.69 MB` | **Stars:** `14` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc1` | **Last Pushed:** `2026-09-22T05:31:57Z`
 - **Notes:** Lean 4 autoformalization of Jineon Baek's solution to the moving sofa problem.
 

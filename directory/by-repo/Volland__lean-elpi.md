@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Volland/lean-elpi
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `707b20012b03c309941873e00ccb87d131f572de`
-- **Formal Proof Files:** `138` (out of `843` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a74db9a8797182584b13130fd33257e5a0cbb631`
+- **Formal Proof Files:** `138` (out of `844` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Volland__lean-elpi.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `1.77 MB` | **Stars:** `15` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T18:59:15Z`
+- **Upstream Git Size:** `1.76 MB` | **Stars:** `16` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T17:42:50Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -36,12 +36,12 @@ python3 scripts/gigalean.py fetch Volland/lean-elpi --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `category-theory`: [`tests/Core/Monad.lean`](https://github.com/Volland/lean-elpi/blob/707b20012b03c309941873e00ccb87d131f572de/tests/Core/Monad.lean)
-- `category-theory`: [`tests/Core/MonadMeta.lean`](https://github.com/Volland/lean-elpi/blob/707b20012b03c309941873e00ccb87d131f572de/tests/Core/MonadMeta.lean)
-- `computer-science-verification`: [`Elpi/Core/Parser.lean`](https://github.com/Volland/lean-elpi/blob/707b20012b03c309941873e00ccb87d131f572de/Elpi/Core/Parser.lean)
-- `computer-science-verification`: [`Elpi/Core/Typecheck.lean`](https://github.com/Volland/lean-elpi/blob/707b20012b03c309941873e00ccb87d131f572de/Elpi/Core/Typecheck.lean)
-- `computer-science-verification`: [`tests/Typecheck/Errors.lean`](https://github.com/Volland/lean-elpi/blob/707b20012b03c309941873e00ccb87d131f572de/tests/Typecheck/Errors.lean)
-- `formalized-papers-general`: [`examples/lf/StlcExport.lean`](https://github.com/Volland/lean-elpi/blob/707b20012b03c309941873e00ccb87d131f572de/examples/lf/StlcExport.lean)
-- `tactics-meta-infrastructure`: [`Elpi.lean`](https://github.com/Volland/lean-elpi/blob/707b20012b03c309941873e00ccb87d131f572de/Elpi.lean)
-- `tactics-meta-infrastructure`: [`Elpi/Cli/Main.lean`](https://github.com/Volland/lean-elpi/blob/707b20012b03c309941873e00ccb87d131f572de/Elpi/Cli/Main.lean)
-- `tactics-meta-infrastructure`: [`Elpi/Core/Builtins.lean`](https://github.com/Volland/lean-elpi/blob/707b20012b03c309941873e00ccb87d131f572de/Elpi/Core/Builtins.lean)
+- `category-theory`: [`tests/Core/Monad.lean`](https://github.com/Volland/lean-elpi/blob/a74db9a8797182584b13130fd33257e5a0cbb631/tests/Core/Monad.lean)
+- `category-theory`: [`tests/Core/MonadMeta.lean`](https://github.com/Volland/lean-elpi/blob/a74db9a8797182584b13130fd33257e5a0cbb631/tests/Core/MonadMeta.lean)
+- `computer-science-verification`: [`Elpi/Core/Parser.lean`](https://github.com/Volland/lean-elpi/blob/a74db9a8797182584b13130fd33257e5a0cbb631/Elpi/Core/Parser.lean)
+- `computer-science-verification`: [`Elpi/Core/Typecheck.lean`](https://github.com/Volland/lean-elpi/blob/a74db9a8797182584b13130fd33257e5a0cbb631/Elpi/Core/Typecheck.lean)
+- `computer-science-verification`: [`tests/Typecheck/Errors.lean`](https://github.com/Volland/lean-elpi/blob/a74db9a8797182584b13130fd33257e5a0cbb631/tests/Typecheck/Errors.lean)
+- `formalized-papers-general`: [`examples/lf/StlcExport.lean`](https://github.com/Volland/lean-elpi/blob/a74db9a8797182584b13130fd33257e5a0cbb631/examples/lf/StlcExport.lean)
+- `tactics-meta-infrastructure`: [`Elpi.lean`](https://github.com/Volland/lean-elpi/blob/a74db9a8797182584b13130fd33257e5a0cbb631/Elpi.lean)
+- `tactics-meta-infrastructure`: [`Elpi/Cli/Main.lean`](https://github.com/Volland/lean-elpi/blob/a74db9a8797182584b13130fd33257e5a0cbb631/Elpi/Cli/Main.lean)
+- `tactics-meta-infrastructure`: [`Elpi/Core/Builtins.lean`](https://github.com/Volland/lean-elpi/blob/a74db9a8797182584b13130fd33257e5a0cbb631/Elpi/Core/Builtins.lean)

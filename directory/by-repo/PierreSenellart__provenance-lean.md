@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e129074e768f217dda611fda43fb47741d868af1`
 - **Formal Proof Files:** `182` (out of `343` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PierreSenellart__provenance-lean.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `9.27 MB` | **Stars:** `20` | **License:** `MIT`
+- **Upstream Git Size:** `9.27 MB` | **Stars:** `21` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-27T07:47:02Z`
 - **Notes:** Database provenance in Lean 4: the semiring framework, an annotated relational algebra with difference and aggregation, ProvSQL's provenance-aware query rewriting, and HAVING provenance
 

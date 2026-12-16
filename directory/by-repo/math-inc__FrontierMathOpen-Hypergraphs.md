@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0f5a301e61492e0751a9ed8a04dc946f706941a5`
 - **Formal Proof Files:** `5` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-inc__FrontierMathOpen-Hypergraphs.jsonl.gz` (229 B)
-- **Upstream Git Size:** `87.0 KB` | **Stars:** `62` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `87.0 KB` | **Stars:** `63` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-13T20:48:27Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

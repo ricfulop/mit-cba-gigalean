@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `51c635c460125ac87955d061fcd902ce03b8011f`
 - **Formal Proof Files:** `161` (out of `171` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/opencompl__sail-riscv-lean.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `34.48 MB` | **Stars:** `46` | **License:** `Unknown`
+- **Upstream Git Size:** `34.48 MB` | **Stars:** `47` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-08-20T06:16:02Z`
 - **Notes:** OpenCompl Sail RISC-V ISA formalization in Lean 4.
 

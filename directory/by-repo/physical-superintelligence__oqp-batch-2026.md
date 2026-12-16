@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e5dd29ca987a15c883f3a19a97372acf155b617c`
 - **Formal Proof Files:** `5,230` (out of `7,198` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/physical-superintelligence__oqp-batch-2026.jsonl.gz` (52.3 KB)
-- **Upstream Git Size:** `30.57 MB` | **Stars:** `30` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `30.57 MB` | **Stars:** `31` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-13T19:04:52Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

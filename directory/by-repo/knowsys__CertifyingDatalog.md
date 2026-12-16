@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `26` (out of `132` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/knowsys__CertifyingDatalog.jsonl.gz` (511 B)
 - **Upstream Git Size:** `86.16 MB` | **Stars:** `16` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T10:21:26Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T12:59:54Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

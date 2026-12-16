@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ericmj/decimal
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e4c6204a588974fe339eae6f07423fb297bad5d3`
+- **Pinned Commit (`main`):** `ae9c16427f7cd42556606f2be4f0f8515d794619`
 - **Formal Proof Files:** `155` (out of `206` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ericmj__decimal.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `1.37 MB` | **Stars:** `479` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T21:41:11Z`
+- **Upstream Git Size:** `1.38 MB` | **Stars:** `479` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T14:25:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch ericmj/decimal --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`laws/test/laws/algebra/postlude/DecimalLaws/Algebra.lean`](https://github.com/ericmj/decimal/blob/e4c6204a588974fe339eae6f07423fb297bad5d3/laws/test/laws/algebra/postlude/DecimalLaws/Algebra.lean)
-- `number-theory`: [`laws/test/laws/add/postlude/DecimalLaws/AddRounded.lean`](https://github.com/ericmj/decimal/blob/e4c6204a588974fe339eae6f07423fb297bad5d3/laws/test/laws/add/postlude/DecimalLaws/AddRounded.lean)
-- `number-theory`: [`laws/test/laws/add/postlude/DecimalLaws/Laws.lean`](https://github.com/ericmj/decimal/blob/e4c6204a588974fe339eae6f07423fb297bad5d3/laws/test/laws/add/postlude/DecimalLaws/Laws.lean)
-- `number-theory`: [`laws/test/laws/compare/postlude/DecimalLaws/Align.lean`](https://github.com/ericmj/decimal/blob/e4c6204a588974fe339eae6f07423fb297bad5d3/laws/test/laws/compare/postlude/DecimalLaws/Align.lean)
+- `algebra`: [`laws/test/laws/algebra/postlude/DecimalLaws/Algebra.lean`](https://github.com/ericmj/decimal/blob/ae9c16427f7cd42556606f2be4f0f8515d794619/laws/test/laws/algebra/postlude/DecimalLaws/Algebra.lean)
+- `number-theory`: [`laws/test/laws/add/postlude/DecimalLaws/AddRounded.lean`](https://github.com/ericmj/decimal/blob/ae9c16427f7cd42556606f2be4f0f8515d794619/laws/test/laws/add/postlude/DecimalLaws/AddRounded.lean)
+- `number-theory`: [`laws/test/laws/add/postlude/DecimalLaws/Laws.lean`](https://github.com/ericmj/decimal/blob/ae9c16427f7cd42556606f2be4f0f8515d794619/laws/test/laws/add/postlude/DecimalLaws/Laws.lean)
+- `number-theory`: [`laws/test/laws/compare/postlude/DecimalLaws/Align.lean`](https://github.com/ericmj/decimal/blob/ae9c16427f7cd42556606f2be4f0f8515d794619/laws/test/laws/compare/postlude/DecimalLaws/Align.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5892f56397e2e58b70488622b6455754cfb63392`
 - **Formal Proof Files:** `17,849` (out of `30,389` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pyca__verified-garbage.jsonl.gz` (168.3 KB)
-- **Upstream Git Size:** `640.72 MB` | **Stars:** `108` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `640.72 MB` | **Stars:** `112` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T16:23:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

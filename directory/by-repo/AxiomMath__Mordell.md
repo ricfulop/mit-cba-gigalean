@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5678849972bbad0fb58362c61b553f413a33c86a`
 - **Formal Proof Files:** `432` (out of `439` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__Mordell.jsonl.gz` (6.0 KB)
-- **Upstream Git Size:** `1.87 MB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.87 MB` | **Stars:** `9` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-02T12:24:59Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
