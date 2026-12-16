@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `802f9bb9d390319439d1d64692dd25a2d6f17a3e`
 - **Formal Proof Files:** `2,335` (out of `2,954` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-dojo__FloatLib.jsonl.gz` (26.8 KB)
-- **Upstream Git Size:** `88.32 MB` | **Stars:** `106` | **License:** `MIT`
+- **Upstream Git Size:** `88.32 MB` | **Stars:** `107` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T06:30:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
