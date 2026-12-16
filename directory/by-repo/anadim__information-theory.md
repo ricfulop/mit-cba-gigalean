@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `58f8126baba668a02b5b0f0b219582420eab58aa`
 - **Formal Proof Files:** `847` (out of `996` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anadim__information-theory.jsonl.gz` (8.5 KB)
-- **Upstream Git Size:** `123.91 MB` | **Stars:** `14` | **License:** `Unknown`
+- **Upstream Git Size:** `123.91 MB` | **Stars:** `29` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T04:42:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

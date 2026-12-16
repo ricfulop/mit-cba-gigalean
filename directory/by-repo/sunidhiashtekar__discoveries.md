@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sunidhiashtekar/discoveries
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `505635b329c749b26efc4059b6a68f9d83555796`
+- **Pinned Commit (`main`):** `ae67c87fb16202fe177419a8192c717dbd0ef819`
 - **Formal Proof Files:** `810` (out of `1,603` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sunidhiashtekar__discoveries.jsonl.gz` (19.6 KB)
-- **Upstream Git Size:** `45.73 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T16:41:00Z`
+- **Upstream Git Size:** `45.75 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T07:05:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — A counterexample to the normal abelian Sylow 2-subgroup question.
 
 ## Agent Commands
@@ -48,15 +48,15 @@ python3 scripts/gigalean.py fetch sunidhiashtekar/discoveries --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`solves/planar-perfect-graphs/PlanarPerfect.lean`](https://github.com/sunidhiashtekar/discoveries/blob/505635b329c749b26efc4059b6a68f9d83555796/solves/planar-perfect-graphs/PlanarPerfect.lean)
-- `geometry-topology`: [`solves/left-to-solve/packages/tangential-odd-spheres/CoincidenceHomotopy.lean`](https://github.com/sunidhiashtekar/discoveries/blob/505635b329c749b26efc4059b6a68f9d83555796/solves/left-to-solve/packages/tangential-odd-spheres/CoincidenceHomotopy.lean)
-- `hardware-circuits-zk`: [`evidence/small-circuits/upstream/119964/L_meta_114500.lean`](https://github.com/sunidhiashtekar/discoveries/blob/505635b329c749b26efc4059b6a68f9d83555796/evidence/small-circuits/upstream/119964/L_meta_114500.lean)
-- `hardware-circuits-zk`: [`evidence/small-circuits/upstream/119997/L_meta_115162.lean`](https://github.com/sunidhiashtekar/discoveries/blob/505635b329c749b26efc4059b6a68f9d83555796/evidence/small-circuits/upstream/119997/L_meta_115162.lean)
-- `hardware-circuits-zk`: [`evidence/small-circuits/upstream/120037/L_meta_115430.lean`](https://github.com/sunidhiashtekar/discoveries/blob/505635b329c749b26efc4059b6a68f9d83555796/evidence/small-circuits/upstream/120037/L_meta_115430.lean)
-- `linear-representation`: [`manuscripts/annulus-exit/CorrectedMaximum.lean`](https://github.com/sunidhiashtekar/discoveries/blob/505635b329c749b26efc4059b6a68f9d83555796/manuscripts/annulus-exit/CorrectedMaximum.lean)
-- `linear-representation`: [`manuscripts/annulus-exit/OccupationGap.lean`](https://github.com/sunidhiashtekar/discoveries/blob/505635b329c749b26efc4059b6a68f9d83555796/manuscripts/annulus-exit/OccupationGap.lean)
-- `linear-representation`: [`manuscripts/lcm-interval/Padding.lean`](https://github.com/sunidhiashtekar/discoveries/blob/505635b329c749b26efc4059b6a68f9d83555796/manuscripts/lcm-interval/Padding.lean)
-- `number-theory`: [`manuscripts/prime-generators/Expansion.lean`](https://github.com/sunidhiashtekar/discoveries/blob/505635b329c749b26efc4059b6a68f9d83555796/manuscripts/prime-generators/Expansion.lean)
-- `number-theory`: [`manuscripts/prime-generators/Exponents.lean`](https://github.com/sunidhiashtekar/discoveries/blob/505635b329c749b26efc4059b6a68f9d83555796/manuscripts/prime-generators/Exponents.lean)
-- `number-theory`: [`solves/left-to-solve/inputs/ea30b9e89b0cb2da4048660d09c2bbef5061e257/PierpontPrime.infinitely_many_pierpont_primes.R2.lean`](https://github.com/sunidhiashtekar/discoveries/blob/505635b329c749b26efc4059b6a68f9d83555796/solves/left-to-solve/inputs/ea30b9e89b0cb2da4048660d09c2bbef5061e257/PierpontPrime.infinitely_many_pierpont_primes.R2.lean)
-- `tensors-ml-gpu`: [`solves/inversion-gap-count/Class110Kernel.lean`](https://github.com/sunidhiashtekar/discoveries/blob/505635b329c749b26efc4059b6a68f9d83555796/solves/inversion-gap-count/Class110Kernel.lean)
+- `combinatorics`: [`solves/planar-perfect-graphs/PlanarPerfect.lean`](https://github.com/sunidhiashtekar/discoveries/blob/ae67c87fb16202fe177419a8192c717dbd0ef819/solves/planar-perfect-graphs/PlanarPerfect.lean)
+- `geometry-topology`: [`solves/left-to-solve/packages/tangential-odd-spheres/CoincidenceHomotopy.lean`](https://github.com/sunidhiashtekar/discoveries/blob/ae67c87fb16202fe177419a8192c717dbd0ef819/solves/left-to-solve/packages/tangential-odd-spheres/CoincidenceHomotopy.lean)
+- `hardware-circuits-zk`: [`evidence/small-circuits/upstream/119964/L_meta_114500.lean`](https://github.com/sunidhiashtekar/discoveries/blob/ae67c87fb16202fe177419a8192c717dbd0ef819/evidence/small-circuits/upstream/119964/L_meta_114500.lean)
+- `hardware-circuits-zk`: [`evidence/small-circuits/upstream/119997/L_meta_115162.lean`](https://github.com/sunidhiashtekar/discoveries/blob/ae67c87fb16202fe177419a8192c717dbd0ef819/evidence/small-circuits/upstream/119997/L_meta_115162.lean)
+- `hardware-circuits-zk`: [`evidence/small-circuits/upstream/120037/L_meta_115430.lean`](https://github.com/sunidhiashtekar/discoveries/blob/ae67c87fb16202fe177419a8192c717dbd0ef819/evidence/small-circuits/upstream/120037/L_meta_115430.lean)
+- `linear-representation`: [`manuscripts/annulus-exit/CorrectedMaximum.lean`](https://github.com/sunidhiashtekar/discoveries/blob/ae67c87fb16202fe177419a8192c717dbd0ef819/manuscripts/annulus-exit/CorrectedMaximum.lean)
+- `linear-representation`: [`manuscripts/annulus-exit/OccupationGap.lean`](https://github.com/sunidhiashtekar/discoveries/blob/ae67c87fb16202fe177419a8192c717dbd0ef819/manuscripts/annulus-exit/OccupationGap.lean)
+- `linear-representation`: [`manuscripts/lcm-interval/Padding.lean`](https://github.com/sunidhiashtekar/discoveries/blob/ae67c87fb16202fe177419a8192c717dbd0ef819/manuscripts/lcm-interval/Padding.lean)
+- `number-theory`: [`manuscripts/prime-generators/Expansion.lean`](https://github.com/sunidhiashtekar/discoveries/blob/ae67c87fb16202fe177419a8192c717dbd0ef819/manuscripts/prime-generators/Expansion.lean)
+- `number-theory`: [`manuscripts/prime-generators/Exponents.lean`](https://github.com/sunidhiashtekar/discoveries/blob/ae67c87fb16202fe177419a8192c717dbd0ef819/manuscripts/prime-generators/Exponents.lean)
+- `number-theory`: [`solves/left-to-solve/inputs/ea30b9e89b0cb2da4048660d09c2bbef5061e257/PierpontPrime.infinitely_many_pierpont_primes.R2.lean`](https://github.com/sunidhiashtekar/discoveries/blob/ae67c87fb16202fe177419a8192c717dbd0ef819/solves/left-to-solve/inputs/ea30b9e89b0cb2da4048660d09c2bbef5061e257/PierpontPrime.infinitely_many_pierpont_primes.R2.lean)
+- `tensors-ml-gpu`: [`solves/inversion-gap-count/Class110Kernel.lean`](https://github.com/sunidhiashtekar/discoveries/blob/ae67c87fb16202fe177419a8192c717dbd0ef819/solves/inversion-gap-count/Class110Kernel.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lambdaclass/concrete
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1bb1aca1563114991c0984b6a337e640ec47faf4`
-- **Formal Proof Files:** `870` (out of `6,232` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d4b7adde95b1918bed5916798097439190f15ba3`
+- **Formal Proof Files:** `875` (out of `6,238` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lambdaclass__concrete.jsonl.gz` (11.2 KB)
-- **Upstream Git Size:** `90.23 MB` | **Stars:** `356` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T05:05:41Z`
+- **Upstream Git Size:** `91.35 MB` | **Stars:** `356` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T11:59:43Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch lambdaclass/concrete --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 788 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 793 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 50 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 13 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 5 |
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch lambdaclass/concrete --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `Concrete` | 239 |
-| `tensors-ml-gpu` | `ConcreteChecks` | 159 |
+| `tensors-ml-gpu` | `Concrete` | 243 |
+| `tensors-ml-gpu` | `ConcreteChecks` | 160 |
 | `tensors-ml-gpu` | `legacy` | 123 |
 | `tensors-ml-gpu` | `ConcreteSpec` | 107 |
 | `tensors-ml-gpu` | `vendor` | 99 |
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch lambdaclass/concrete --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Concrete/GroupTable.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/Concrete/GroupTable.lean)
-- `algebra`: [`ConcreteChecks/StageInterfaces/Memory/FieldRead.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/ConcreteChecks/StageInterfaces/Memory/FieldRead.lean)
-- `algebra`: [`ConcreteChecks/StageInterfaces/Memory/Fields.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/ConcreteChecks/StageInterfaces/Memory/Fields.lean)
-- `combinatorics`: [`ConcreteChecks/StageInterfaces/Backend/StackBound/CallGraph.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/ConcreteChecks/StageInterfaces/Backend/StackBound/CallGraph.lean)
-- `combinatorics`: [`nix/PolicyGraph.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/nix/PolicyGraph.lean)
-- `combinatorics`: [`scripts/checks/lib/module_graph.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/scripts/checks/lib/module_graph.lean)
-- `computer-science-verification`: [`ConcreteChecks/StageInterfaces/Frontend/Parser.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/ConcreteChecks/StageInterfaces/Frontend/Parser.lean)
-- `computer-science-verification`: [`ConcreteSpec/Proofs/StageParser.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/ConcreteSpec/Proofs/StageParser.lean)
-- `computer-science-verification`: [`legacy/Concrete/Frontend/Lexer.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/legacy/Concrete/Frontend/Lexer.lean)
-- `formalized-papers-general`: [`legacy/proofs/Examples/ConstantTimeTag/Proofs.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/legacy/proofs/Examples/ConstantTimeTag/Proofs.lean)
-- `formalized-papers-general`: [`legacy/proofs/Examples/CryptoVerify/Proofs.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/legacy/proofs/Examples/CryptoVerify/Proofs.lean)
-- `formalized-papers-general`: [`legacy/proofs/Examples/ElfHeader/Proofs.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/legacy/proofs/Examples/ElfHeader/Proofs.lean)
-- `hardware-circuits-zk`: [`Concrete/Interfaces/Pipeline.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/Concrete/Interfaces/Pipeline.lean)
-- `hardware-circuits-zk`: [`ConcreteChecks/StageInterfaces/LiteralPipeline.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/ConcreteChecks/StageInterfaces/LiteralPipeline.lean)
-- `hardware-circuits-zk`: [`ConcreteChecks/StageInterfaces/Memory/VirtualRootsLookup.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/ConcreteChecks/StageInterfaces/Memory/VirtualRootsLookup.lean)
-- `information-game-theory`: [`ConcreteChecks/Backend/LLVMTrapCapacity.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/ConcreteChecks/Backend/LLVMTrapCapacity.lean)
-- `tactics-meta-infrastructure`: [`ConcreteSpec/Tactics/BoolIte.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/ConcreteSpec/Tactics/BoolIte.lean)
-- `tactics-meta-infrastructure`: [`ConcreteSpec/Tactics/Frame.lean`](https://github.com/lambdaclass/concrete/blob/1bb1aca1563114991c0984b6a337e640ec47faf4/ConcreteSpec/Tactics/Frame.lean)
+- `algebra`: [`Concrete/GroupTable.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/Concrete/GroupTable.lean)
+- `algebra`: [`ConcreteChecks/StageInterfaces/Memory/FieldRead.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/ConcreteChecks/StageInterfaces/Memory/FieldRead.lean)
+- `algebra`: [`ConcreteChecks/StageInterfaces/Memory/Fields.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/ConcreteChecks/StageInterfaces/Memory/Fields.lean)
+- `combinatorics`: [`ConcreteChecks/StageInterfaces/Backend/StackBound/CallGraph.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/ConcreteChecks/StageInterfaces/Backend/StackBound/CallGraph.lean)
+- `combinatorics`: [`nix/PolicyGraph.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/nix/PolicyGraph.lean)
+- `combinatorics`: [`scripts/checks/lib/module_graph.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/scripts/checks/lib/module_graph.lean)
+- `computer-science-verification`: [`ConcreteChecks/StageInterfaces/Frontend/Parser.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/ConcreteChecks/StageInterfaces/Frontend/Parser.lean)
+- `computer-science-verification`: [`ConcreteSpec/Proofs/StageParser.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/ConcreteSpec/Proofs/StageParser.lean)
+- `computer-science-verification`: [`legacy/Concrete/Frontend/Lexer.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/legacy/Concrete/Frontend/Lexer.lean)
+- `formalized-papers-general`: [`legacy/proofs/Examples/ConstantTimeTag/Proofs.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/legacy/proofs/Examples/ConstantTimeTag/Proofs.lean)
+- `formalized-papers-general`: [`legacy/proofs/Examples/CryptoVerify/Proofs.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/legacy/proofs/Examples/CryptoVerify/Proofs.lean)
+- `formalized-papers-general`: [`legacy/proofs/Examples/ElfHeader/Proofs.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/legacy/proofs/Examples/ElfHeader/Proofs.lean)
+- `hardware-circuits-zk`: [`Concrete/Interfaces/Pipeline.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/Concrete/Interfaces/Pipeline.lean)
+- `hardware-circuits-zk`: [`ConcreteChecks/StageInterfaces/LiteralPipeline.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/ConcreteChecks/StageInterfaces/LiteralPipeline.lean)
+- `hardware-circuits-zk`: [`ConcreteChecks/StageInterfaces/Memory/VirtualRootsLookup.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/ConcreteChecks/StageInterfaces/Memory/VirtualRootsLookup.lean)
+- `information-game-theory`: [`ConcreteChecks/Backend/LLVMTrapCapacity.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/ConcreteChecks/Backend/LLVMTrapCapacity.lean)
+- `tactics-meta-infrastructure`: [`ConcreteSpec/Tactics/BoolIte.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/ConcreteSpec/Tactics/BoolIte.lean)
+- `tactics-meta-infrastructure`: [`ConcreteSpec/Tactics/Frame.lean`](https://github.com/lambdaclass/concrete/blob/d4b7adde95b1918bed5916798097439190f15ba3/ConcreteSpec/Tactics/Frame.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/AnandGokhale/ControlLib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8966c967553aa3290afda97cc2b8ecf3558d6061`
-- **Formal Proof Files:** `225` (out of `284` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/AnandGokhale__ControlLib.jsonl.gz` (3.4 KB)
-- **Upstream Git Size:** `15.02 MB` | **Stars:** `41` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T02:16:55Z`
+- **Pinned Commit (`main`):** `83d9769f24f7f413fbcc9a183aa9d21a1d553b76`
+- **Formal Proof Files:** `237` (out of `296` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/AnandGokhale__ControlLib.jsonl.gz` (3.6 KB)
+- **Upstream Git Size:** `15.21 MB` | **Stars:** `41` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T08:36:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -22,6 +22,7 @@ python3 scripts/gigalean.py fetch AnandGokhale/ControlLib --dest .cache/checkout
 | [`analysis`](../by-domain/analysis.md) | 36 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 19 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 14 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 12 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 8 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 6 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 3 |
@@ -38,6 +39,7 @@ python3 scripts/gigalean.py fetch AnandGokhale/ControlLib --dest .cache/checkout
 | `analysis` | `ControlLib` | 36 |
 | `linear-representation` | `ControlLib` | 19 |
 | `formalized-papers-general` | `ControlLib` | 14 |
+| `combinatorics` | `ControlLib` | 12 |
 | `tensors-ml-gpu` | `ControlLib` | 8 |
 | `optimization-numerical` | `ControlLib` | 6 |
 | `logic-foundations` | `ControlLib` | 3 |
@@ -52,21 +54,21 @@ python3 scripts/gigalean.py fetch AnandGokhale/ControlLib --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`ControlLib/Analysis/AbsolutelyContinuous.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/Analysis/AbsolutelyContinuous.lean)
-- `analysis`: [`ControlLib/Analysis/Brouwer.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/Analysis/Brouwer.lean)
-- `analysis`: [`ControlLib/Analysis/Continuity.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/Analysis/Continuity.lean)
-- `formalized-papers-general`: [`ControlLib/Examples/Analysis/LeastSquares.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/Examples/Analysis/LeastSquares.lean)
-- `formalized-papers-general`: [`ControlLib/Examples/FixedPoint.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/Examples/FixedPoint.lean)
-- `formalized-papers-general`: [`ControlLib/Examples/Gradient.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/Examples/Gradient.lean)
-- `geometry-topology`: [`ControlLib/Contraction/Nonexpansive/AffineAveraging.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/Contraction/Nonexpansive/AffineAveraging.lean)
-- `geometry-topology`: [`ControlLib/MatrixAlgebra/EuclideanCLM.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/MatrixAlgebra/EuclideanCLM.lean)
-- `information-game-theory`: [`ControlLib/Contraction/Properties/Equilibrium.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/Contraction/Properties/Equilibrium.lean)
-- `linear-representation`: [`ControlLib/LinearSystems/MatrixDecompositions.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/LinearSystems/MatrixDecompositions.lean)
-- `linear-representation`: [`ControlLib/LinearSystems/MatrixFunctions.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/LinearSystems/MatrixFunctions.lean)
-- `linear-representation`: [`ControlLib/MatrixAlgebra/BlockForms.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/MatrixAlgebra/BlockForms.lean)
-- `logic-foundations`: [`ControlLib/Contraction/Semicontraction/ModalDisagreement.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/Contraction/Semicontraction/ModalDisagreement.lean)
-- `logic-foundations`: [`ControlLib/ODEs/DefsPeanoBaker.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/ODEs/DefsPeanoBaker.lean)
-- `logic-foundations`: [`ControlLib/ODEs/PeanoBaker.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/ODEs/PeanoBaker.lean)
-- `measure-dynamics`: [`ControlLib.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib.lean)
-- `measure-dynamics`: [`ControlLib/Comparison/ClassK.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/Comparison/ClassK.lean)
-- `measure-dynamics`: [`ControlLib/Comparison/ClassKInfty.lean`](https://github.com/AnandGokhale/ControlLib/blob/8966c967553aa3290afda97cc2b8ecf3558d6061/ControlLib/Comparison/ClassKInfty.lean)
+- `analysis`: [`ControlLib/Analysis/AbsolutelyContinuous.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/Analysis/AbsolutelyContinuous.lean)
+- `analysis`: [`ControlLib/Analysis/Brouwer.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/Analysis/Brouwer.lean)
+- `analysis`: [`ControlLib/Analysis/Continuity.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/Analysis/Continuity.lean)
+- `combinatorics`: [`ControlLib/Stability/Planar/Crossing.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/Stability/Planar/Crossing.lean)
+- `combinatorics`: [`ControlLib/Stability/Planar/Defs.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/Stability/Planar/Defs.lean)
+- `combinatorics`: [`ControlLib/Stability/Planar/EnclosedRegion.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/Stability/Planar/EnclosedRegion.lean)
+- `formalized-papers-general`: [`ControlLib/Examples/Analysis/LeastSquares.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/Examples/Analysis/LeastSquares.lean)
+- `formalized-papers-general`: [`ControlLib/Examples/FixedPoint.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/Examples/FixedPoint.lean)
+- `formalized-papers-general`: [`ControlLib/Examples/Gradient.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/Examples/Gradient.lean)
+- `geometry-topology`: [`ControlLib/Contraction/Nonexpansive/AffineAveraging.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/Contraction/Nonexpansive/AffineAveraging.lean)
+- `geometry-topology`: [`ControlLib/MatrixAlgebra/EuclideanCLM.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/MatrixAlgebra/EuclideanCLM.lean)
+- `information-game-theory`: [`ControlLib/Contraction/Properties/Equilibrium.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/Contraction/Properties/Equilibrium.lean)
+- `linear-representation`: [`ControlLib/LinearSystems/MatrixDecompositions.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/LinearSystems/MatrixDecompositions.lean)
+- `linear-representation`: [`ControlLib/LinearSystems/MatrixFunctions.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/LinearSystems/MatrixFunctions.lean)
+- `linear-representation`: [`ControlLib/MatrixAlgebra/BlockForms.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/MatrixAlgebra/BlockForms.lean)
+- `logic-foundations`: [`ControlLib/Contraction/Semicontraction/ModalDisagreement.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/Contraction/Semicontraction/ModalDisagreement.lean)
+- `logic-foundations`: [`ControlLib/ODEs/DefsPeanoBaker.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/ODEs/DefsPeanoBaker.lean)
+- `logic-foundations`: [`ControlLib/ODEs/PeanoBaker.lean`](https://github.com/AnandGokhale/ControlLib/blob/83d9769f24f7f413fbcc9a183aa9d21a1d553b76/ControlLib/ODEs/PeanoBaker.lean)

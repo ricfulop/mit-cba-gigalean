@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e357962fa29648ac0dd1b6776805586a9da84d5c`
 - **Formal Proof Files:** `595` (out of `753` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nasa-jpl__PropertyKindCalculus.jsonl.gz` (7.7 KB)
-- **Upstream Git Size:** `51.70 MB` | **Stars:** `14` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T20:54:00Z`
+- **Upstream Git Size:** `51.84 MB` | **Stars:** `14` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T09:14:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `64bbbe7fdf98c3403dbfb1c2a84d519d4aeb08ee`
 - **Formal Proof Files:** `316` (out of `361` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TheHugoHypothesis__sabrina-reasoner.jsonl.gz` (4.5 KB)
-- **Upstream Git Size:** `8.17 MB` | **Stars:** `11` | **License:** `MIT`
+- **Upstream Git Size:** `8.17 MB` | **Stars:** `12` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T03:00:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
