@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8396b399e295b73231589f8fa126f898d7878b3a`
 - **Formal Proof Files:** `6` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hanwenzhu__premise-selection.jsonl.gz` (222 B)
-- **Upstream Git Size:** `156.0 KB` | **Stars:** `18` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `156.0 KB` | **Stars:** `19` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-05T03:56:27Z`
 - **Notes:** Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist.
 
