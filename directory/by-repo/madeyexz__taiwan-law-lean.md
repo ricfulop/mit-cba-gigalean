@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fe415df7a26dc00a8758922b7bf69773e7e612a9`
 - **Formal Proof Files:** `38` (out of `110` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/madeyexz__taiwan-law-lean.jsonl.gz` (567 B)
-- **Upstream Git Size:** `13.76 MB` | **Stars:** `77` | **License:** `Unlicense`
+- **Upstream Git Size:** `13.76 MB` | **Stars:** `78` | **License:** `Unlicense`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T10:04:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

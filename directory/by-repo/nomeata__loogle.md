@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `9f11169aaebf1ed1e7dcc4077f2aafe0fcf66fd0`
 - **Formal Proof Files:** `17` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nomeata__loogle.jsonl.gz` (353 B)
-- **Upstream Git Size:** `526.0 KB` | **Stars:** `164` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `526.0 KB` | **Stars:** `165` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-07-09T09:41:30Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

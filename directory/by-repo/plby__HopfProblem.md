@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `9ac8a456b526527837d7082ff775213ca8bc9809`
 - **Formal Proof Files:** `2` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/plby__HopfProblem.jsonl.gz` (162 B)
-- **Upstream Git Size:** `17.92 MB` | **Stars:** `86` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `17.92 MB` | **Stars:** `87` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-08-30T01:28:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

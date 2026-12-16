@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `21a53ca7ce04c7df3656516ae7b5fc8d7214f1a2`
 - **Formal Proof Files:** `3` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/robertylewis__lean4-autograder-main.jsonl.gz` (186 B)
-- **Upstream Git Size:** `257.0 KB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `257.0 KB` | **Stars:** `15` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-09-16T17:47:25Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0d4a9212d874226ad81ce5a926becddfa94e6a88`
 - **Formal Proof Files:** `2` (out of `7` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/deancureton__jacobian.jsonl.gz` (177 B)
-- **Upstream Git Size:** `4.0 KB` | **Stars:** `35` | **License:** `Unknown`
+- **Upstream Git Size:** `4.0 KB` | **Stars:** `36` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-07-20T05:06:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `284f1c8c19aca425052852d8720eb7baf0dbad0e`
 - **Formal Proof Files:** `3` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dionyziuz__erdos257-palomar.jsonl.gz` (199 B)
-- **Upstream Git Size:** `575.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `580.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-16T11:31:00Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Divergent-Reciprocal Multiplicative Supports, Binary Quadratic Norm Forms, Parity-Flip Criteria, and General-Base Smooth.
 

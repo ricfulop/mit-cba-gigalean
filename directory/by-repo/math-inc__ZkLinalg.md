@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ba8d295cd7f142957768e9364a6fb3536c97c69c`
 - **Formal Proof Files:** `2` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-inc__ZkLinalg.jsonl.gz` (174 B)
-- **Upstream Git Size:** `226.0 KB` | **Stars:** `95` | **License:** `Unknown`
+- **Upstream Git Size:** `226.0 KB` | **Stars:** `96` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2025-12-11T10:17:17Z`
 - **Notes:** Lean 4 verification of Reed-Solomon proximity and ZK linear algebra.
 

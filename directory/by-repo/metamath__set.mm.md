@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/metamath/set.mm
 - **Tier:** [`cross-assistant`](../by-tier/cross-assistant.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`metamath`](../by-assistant/metamath.md)
-- **Pinned Commit (`develop`):** `e2dd60be005e44d7f2cd549e22eaf711c4c32b04`
+- **Pinned Commit (`develop`):** `100e92b2bf0034885c3793b07db71c4b377187b0`
 - **Formal Proof Files:** `9` (out of `104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/metamath__set.mm.jsonl.gz` (215 B)
 - **Upstream Git Size:** `12.06 GB` | **Stars:** `342` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T18:15:30Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T17:21:01Z`
 - **Notes:** Metamath ZFC formal mathematics database.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch metamath/set.mm --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `logic-foundations`: [`peano.mm`](https://github.com/metamath/set.mm/blob/e2dd60be005e44d7f2cd549e22eaf711c4c32b04/peano.mm)
-- `metamath-foundations`: [`big-unifier.mm`](https://github.com/metamath/set.mm/blob/e2dd60be005e44d7f2cd549e22eaf711c4c32b04/big-unifier.mm)
-- `metamath-foundations`: [`demo0.mm`](https://github.com/metamath/set.mm/blob/e2dd60be005e44d7f2cd549e22eaf711c4c32b04/demo0.mm)
-- `metamath-foundations`: [`hol.mm`](https://github.com/metamath/set.mm/blob/e2dd60be005e44d7f2cd549e22eaf711c4c32b04/hol.mm)
+- `logic-foundations`: [`peano.mm`](https://github.com/metamath/set.mm/blob/100e92b2bf0034885c3793b07db71c4b377187b0/peano.mm)
+- `metamath-foundations`: [`big-unifier.mm`](https://github.com/metamath/set.mm/blob/100e92b2bf0034885c3793b07db71c4b377187b0/big-unifier.mm)
+- `metamath-foundations`: [`demo0.mm`](https://github.com/metamath/set.mm/blob/100e92b2bf0034885c3793b07db71c4b377187b0/demo0.mm)
+- `metamath-foundations`: [`hol.mm`](https://github.com/metamath/set.mm/blob/100e92b2bf0034885c3793b07db71c4b377187b0/hol.mm)

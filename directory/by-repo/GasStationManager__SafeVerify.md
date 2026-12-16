@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b291b588a53999a7e837dda61c7dbfe8c550c814`
 - **Formal Proof Files:** `28` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GasStationManager__SafeVerify.jsonl.gz` (511 B)
-- **Upstream Git Size:** `165.0 KB` | **Stars:** `53` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `165.0 KB` | **Stars:** `54` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-04-22T19:37:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

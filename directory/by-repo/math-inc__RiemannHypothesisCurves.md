@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c99880dff2a087d59147ab832074379ac28f7e68`
 - **Formal Proof Files:** `10` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-inc__RiemannHypothesisCurves.jsonl.gz` (292 B)
-- **Upstream Git Size:** `519.0 KB` | **Stars:** `63` | **License:** `Unknown`
+- **Upstream Git Size:** `519.0 KB` | **Stars:** `64` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `2026-02-06T22:24:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

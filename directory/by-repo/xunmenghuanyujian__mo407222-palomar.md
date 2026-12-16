@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ead8d86e61f50a5ba83aaffefb1aa72248c1339f`
 - **Formal Proof Files:** `5` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xunmenghuanyujian__mo407222-palomar.jsonl.gz` (220 B)
-- **Upstream Git Size:** `2.87 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `2.87 MB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-11T02:57:18Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Mean monochromatic cluster size in plane tilings (MO 407222).
 
