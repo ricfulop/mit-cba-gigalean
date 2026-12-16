@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `91b1740ecb1b5f430bf464d6482652e2a4908339`
 - **Formal Proof Files:** `27` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chasenorman__CanonicalLean.jsonl.gz` (437 B)
-- **Upstream Git Size:** `8.57 MB` | **Stars:** `146` | **License:** `MIT`
+- **Upstream Git Size:** `8.59 MB` | **Stars:** `146` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T06:01:10Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

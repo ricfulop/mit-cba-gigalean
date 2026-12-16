@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `23127703cddcab702fde1c7c3980a09b5a22e8c9`
 - **Formal Proof Files:** `22` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/medovina__natural_lean.jsonl.gz` (389 B)
-- **Upstream Git Size:** `1.08 MB` | **Stars:** `66` | **License:** `MIT`
+- **Upstream Git Size:** `1.08 MB` | **Stars:** `67` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-04T07:06:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

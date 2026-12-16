@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4e51e988f2a10575f7aa616ec55d5b398e8d37b5`
 - **Formal Proof Files:** `66` (out of `223` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lambdaclass__libssz.jsonl.gz` (923 B)
-- **Upstream Git Size:** `206.81 MB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T01:00:11Z`
+- **Upstream Git Size:** `207.17 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T10:49:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

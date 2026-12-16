@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ISTA-PLV/coinductive
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `80c6b7058c399ada4b27d97a97a04e30af1f76cd`
+- **Pinned Commit (`main`):** `bd2ff070f894d88e6287203dfb96bcb267c67ab9`
 - **Formal Proof Files:** `28` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ISTA-PLV__coinductive.jsonl.gz` (466 B)
 - **Upstream Git Size:** `110.0 KB` | **Stars:** `22` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T18:13:45Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T08:38:56Z`
 - **Notes:** Co-inductive datatypes for Lean
 
 ## Agent Commands
@@ -31,6 +31,6 @@ python3 scripts/gigalean.py fetch ISTA-PLV/coinductive --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Coinductive.lean`](https://github.com/ISTA-PLV/coinductive/blob/80c6b7058c399ada4b27d97a97a04e30af1f76cd/Coinductive.lean)
-- `formalized-papers-general`: [`Coinductive/CoInd.lean`](https://github.com/ISTA-PLV/coinductive/blob/80c6b7058c399ada4b27d97a97a04e30af1f76cd/Coinductive/CoInd.lean)
-- `formalized-papers-general`: [`HeapLang.lean`](https://github.com/ISTA-PLV/coinductive/blob/80c6b7058c399ada4b27d97a97a04e30af1f76cd/HeapLang.lean)
+- `formalized-papers-general`: [`Coinductive.lean`](https://github.com/ISTA-PLV/coinductive/blob/bd2ff070f894d88e6287203dfb96bcb267c67ab9/Coinductive.lean)
+- `formalized-papers-general`: [`Coinductive/CoInd.lean`](https://github.com/ISTA-PLV/coinductive/blob/bd2ff070f894d88e6287203dfb96bcb267c67ab9/Coinductive/CoInd.lean)
+- `formalized-papers-general`: [`HeapLang.lean`](https://github.com/ISTA-PLV/coinductive/blob/bd2ff070f894d88e6287203dfb96bcb267c67ab9/HeapLang.lean)

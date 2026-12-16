@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/scidonia/leanin
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ef6bf7739702691c3b282d567bca99e87253f897`
+- **Pinned Commit (`main`):** `18dabea52ece84884efd991654936c0d496574ea`
 - **Formal Proof Files:** `126` (out of `383` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scidonia__leanin.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `8.88 MB` | **Stars:** `42` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T02:12:42Z`
+- **Upstream Git Size:** `8.95 MB` | **Stars:** `42` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T11:59:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,11 +34,11 @@ python3 scripts/gigalean.py fetch scidonia/leanin --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`tests/async-diagnostics/unascribed-field.lean`](https://github.com/scidonia/leanin/blob/ef6bf7739702691c3b282d567bca99e87253f897/tests/async-diagnostics/unascribed-field.lean)
-- `algebra`: [`tests/group-serve-contract.lean`](https://github.com/scidonia/leanin/blob/ef6bf7739702691c3b282d567bca99e87253f897/tests/group-serve-contract.lean)
-- `formalized-papers-general`: [`LeanIn.lean`](https://github.com/scidonia/leanin/blob/ef6bf7739702691c3b282d567bca99e87253f897/LeanIn.lean)
-- `formalized-papers-general`: [`LeanIn/Async.lean`](https://github.com/scidonia/leanin/blob/ef6bf7739702691c3b282d567bca99e87253f897/LeanIn/Async.lean)
-- `formalized-papers-general`: [`LeanIn/Async/Attr.lean`](https://github.com/scidonia/leanin/blob/ef6bf7739702691c3b282d567bca99e87253f897/LeanIn/Async/Attr.lean)
-- `tactics-meta-infrastructure`: [`LeanIn/Data/Deque.lean`](https://github.com/scidonia/leanin/blob/ef6bf7739702691c3b282d567bca99e87253f897/LeanIn/Data/Deque.lean)
-- `tactics-meta-infrastructure`: [`LeanIn/Data/Ring.lean`](https://github.com/scidonia/leanin/blob/ef6bf7739702691c3b282d567bca99e87253f897/LeanIn/Data/Ring.lean)
-- `tactics-meta-infrastructure`: [`LeanIn/Data/Slots.lean`](https://github.com/scidonia/leanin/blob/ef6bf7739702691c3b282d567bca99e87253f897/LeanIn/Data/Slots.lean)
+- `algebra`: [`tests/async-diagnostics/unascribed-field.lean`](https://github.com/scidonia/leanin/blob/18dabea52ece84884efd991654936c0d496574ea/tests/async-diagnostics/unascribed-field.lean)
+- `algebra`: [`tests/group-serve-contract.lean`](https://github.com/scidonia/leanin/blob/18dabea52ece84884efd991654936c0d496574ea/tests/group-serve-contract.lean)
+- `formalized-papers-general`: [`LeanIn.lean`](https://github.com/scidonia/leanin/blob/18dabea52ece84884efd991654936c0d496574ea/LeanIn.lean)
+- `formalized-papers-general`: [`LeanIn/Async.lean`](https://github.com/scidonia/leanin/blob/18dabea52ece84884efd991654936c0d496574ea/LeanIn/Async.lean)
+- `formalized-papers-general`: [`LeanIn/Async/Attr.lean`](https://github.com/scidonia/leanin/blob/18dabea52ece84884efd991654936c0d496574ea/LeanIn/Async/Attr.lean)
+- `tactics-meta-infrastructure`: [`LeanIn/Data/Deque.lean`](https://github.com/scidonia/leanin/blob/18dabea52ece84884efd991654936c0d496574ea/LeanIn/Data/Deque.lean)
+- `tactics-meta-infrastructure`: [`LeanIn/Data/Ring.lean`](https://github.com/scidonia/leanin/blob/18dabea52ece84884efd991654936c0d496574ea/LeanIn/Data/Ring.lean)
+- `tactics-meta-infrastructure`: [`LeanIn/Data/Slots.lean`](https://github.com/scidonia/leanin/blob/18dabea52ece84884efd991654936c0d496574ea/LeanIn/Data/Slots.lean)

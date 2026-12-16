@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Sun16z/erdos789
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4acdb16d93fe4e053c6cc625204208a5bf529c23`
-- **Formal Proof Files:** `9` (out of `51` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `64ff0b12497f45493ef2011be4def2aa461243a2`
+- **Formal Proof Files:** `9` (out of `52` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sun16z__erdos789.jsonl.gz` (293 B)
-- **Upstream Git Size:** `172.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-14T20:54:28Z`
+- **Upstream Git Size:** `173.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-16T08:52:44Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Straus Upper Bound for Erdős Problem #789.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch Sun16z/erdos789 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`Erdos789/ChannelBarriers.lean`](https://github.com/Sun16z/erdos789/blob/4acdb16d93fe4e053c6cc625204208a5bf529c23/Erdos789/ChannelBarriers.lean)
-- `open-conjectures`: [`Challenge.lean`](https://github.com/Sun16z/erdos789/blob/4acdb16d93fe4e053c6cc625204208a5bf529c23/Challenge.lean)
-- `open-conjectures`: [`Erdos789.lean`](https://github.com/Sun16z/erdos789/blob/4acdb16d93fe4e053c6cc625204208a5bf529c23/Erdos789.lean)
-- `open-conjectures`: [`Erdos789/Audit.lean`](https://github.com/Sun16z/erdos789/blob/4acdb16d93fe4e053c6cc625204208a5bf529c23/Erdos789/Audit.lean)
+- `information-game-theory`: [`Erdos789/ChannelBarriers.lean`](https://github.com/Sun16z/erdos789/blob/64ff0b12497f45493ef2011be4def2aa461243a2/Erdos789/ChannelBarriers.lean)
+- `open-conjectures`: [`Challenge.lean`](https://github.com/Sun16z/erdos789/blob/64ff0b12497f45493ef2011be4def2aa461243a2/Challenge.lean)
+- `open-conjectures`: [`Erdos789.lean`](https://github.com/Sun16z/erdos789/blob/64ff0b12497f45493ef2011be4def2aa461243a2/Erdos789.lean)
+- `open-conjectures`: [`Erdos789/Audit.lean`](https://github.com/Sun16z/erdos789/blob/64ff0b12497f45493ef2011be4def2aa461243a2/Erdos789/Audit.lean)

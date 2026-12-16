@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `52a8a6d5650d569874a90a40a00d705b7cf11de2`
 - **Formal Proof Files:** `8` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/linh-math-proofs__doucha-melleray-tsankov-2507-05474-q718i.jsonl.gz` (275 B)
-- **Upstream Git Size:** `436.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `865.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T05:42:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A Non-Trivial Minimal Subshift of Finite Type on a Non-Finitely Generated Group.
 

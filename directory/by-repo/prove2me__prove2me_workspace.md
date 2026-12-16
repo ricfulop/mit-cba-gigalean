@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/prove2me/prove2me_workspace
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `902581921c97a047dbaf9d5ef50c9dffdce1be84`
+- **Pinned Commit (`main`):** `8f6bd0825d03f774c479ea15d0da951797d45038`
 - **Formal Proof Files:** `12` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/prove2me__prove2me_workspace.jsonl.gz` (425 B)
-- **Upstream Git Size:** `2.66 MB` | **Stars:** `125` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T14:50:54Z`
+- **Upstream Git Size:** `2.67 MB` | **Stars:** `125` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T07:36:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,7 +31,7 @@ python3 scripts/gigalean.py fetch prove2me/prove2me_workspace --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`scripts/extract_decl_graph.lean`](https://github.com/prove2me/prove2me_workspace/blob/902581921c97a047dbaf9d5ef50c9dffdce1be84/scripts/extract_decl_graph.lean)
-- `formalized-papers-general`: [`Solutions/SmokeTest.lean`](https://github.com/prove2me/prove2me_workspace/blob/902581921c97a047dbaf9d5ef50c9dffdce1be84/Solutions/SmokeTest.lean)
-- `formalized-papers-general`: [`examples/upload_full_project/SumSquares/SumSquares.lean`](https://github.com/prove2me/prove2me_workspace/blob/902581921c97a047dbaf9d5ef50c9dffdce1be84/examples/upload_full_project/SumSquares/SumSquares.lean)
-- `formalized-papers-general`: [`examples/upload_full_project/SumSquares/SumSquares/Defs.lean`](https://github.com/prove2me/prove2me_workspace/blob/902581921c97a047dbaf9d5ef50c9dffdce1be84/examples/upload_full_project/SumSquares/SumSquares/Defs.lean)
+- `combinatorics`: [`scripts/extract_decl_graph.lean`](https://github.com/prove2me/prove2me_workspace/blob/8f6bd0825d03f774c479ea15d0da951797d45038/scripts/extract_decl_graph.lean)
+- `formalized-papers-general`: [`Solutions/SmokeTest.lean`](https://github.com/prove2me/prove2me_workspace/blob/8f6bd0825d03f774c479ea15d0da951797d45038/Solutions/SmokeTest.lean)
+- `formalized-papers-general`: [`examples/upload_full_project/SumSquares/SumSquares.lean`](https://github.com/prove2me/prove2me_workspace/blob/8f6bd0825d03f774c479ea15d0da951797d45038/examples/upload_full_project/SumSquares/SumSquares.lean)
+- `formalized-papers-general`: [`examples/upload_full_project/SumSquares/SumSquares/Defs.lean`](https://github.com/prove2me/prove2me_workspace/blob/8f6bd0825d03f774c479ea15d0da951797d45038/examples/upload_full_project/SumSquares/SumSquares/Defs.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5923b141ab86659ee9645af9500ba6aa8dc23f28`
 - **Formal Proof Files:** `4` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tribrach-dev__specpack-http.jsonl.gz` (255 B)
-- **Upstream Git Size:** `15.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `16.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T06:14:24Z`
 - **Notes:** HTTP specification formalization and verification pack in Lean 4.
 

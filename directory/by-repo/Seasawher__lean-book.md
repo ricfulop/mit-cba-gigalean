@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bbbe2520fd0749d9544868a5f1d2c9c468b139a9`
 - **Formal Proof Files:** `4` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Seasawher__lean-book.jsonl.gz` (208 B)
-- **Upstream Git Size:** `266.0 KB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-08T08:48:56Z`
+- **Upstream Git Size:** `267.0 KB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-16T10:23:17Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

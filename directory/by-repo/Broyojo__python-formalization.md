@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Broyojo/python-formalization
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ca228c4184178c84daefaa93864f297c77381ace`
-- **Formal Proof Files:** `2,292` (out of `4,290` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Broyojo__python-formalization.jsonl.gz` (20.2 KB)
-- **Upstream Git Size:** `57.33 MB` | **Stars:** `71` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T05:58:03Z`
+- **Pinned Commit (`main`):** `0592fc3f4a30386664a9995f007f6031443b5b9a`
+- **Formal Proof Files:** `2,317` (out of `4,317` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Broyojo__python-formalization.jsonl.gz` (20.4 KB)
+- **Upstream Git Size:** `60.48 MB` | **Stars:** `71` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T11:41:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch Broyojo/python-formalization --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,292 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,317 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 2,292 |
+| `tactics-meta-infrastructure` | `lean` | 2,317 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/Broyojo/python-formalization/blob/ca228c4184178c84daefaa93864f297c77381ace/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/DiffMain.lean`](https://github.com/Broyojo/python-formalization/blob/ca228c4184178c84daefaa93864f297c77381ace/lean/DiffMain.lean)
-- `tactics-meta-infrastructure`: [`lean/PyLean.lean`](https://github.com/Broyojo/python-formalization/blob/ca228c4184178c84daefaa93864f297c77381ace/lean/PyLean.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/Broyojo/python-formalization/blob/0592fc3f4a30386664a9995f007f6031443b5b9a/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/DiffMain.lean`](https://github.com/Broyojo/python-formalization/blob/0592fc3f4a30386664a9995f007f6031443b5b9a/lean/DiffMain.lean)
+- `tactics-meta-infrastructure`: [`lean/PyLean.lean`](https://github.com/Broyojo/python-formalization/blob/0592fc3f4a30386664a9995f007f6031443b5b9a/lean/PyLean.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ImperialCollegeLondon/FLT
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d8c19373a2800e8c658e5a8aa59d87f565ef30c7`
-- **Formal Proof Files:** `271` (out of `384` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c507a322670425d83dfe50d92647a4a3a6e35812`
+- **Formal Proof Files:** `270` (out of `383` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ImperialCollegeLondon__FLT.jsonl.gz` (4.3 KB)
 - **Upstream Git Size:** `38.91 MB` | **Stars:** `1,071` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T07:54:13Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T11:05:50Z`
 - **Notes:** Kevin Buzzard's Fermat's Last Theorem collaborative Lean 4 blueprint formalization.
 
 ## Agent Commands
@@ -18,13 +18,13 @@ python3 scripts/gigalean.py fetch ImperialCollegeLondon/FLT --dest .cache/checko
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 267 |
+| [`number-theory`](../by-domain/number-theory.md) | 266 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 4 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `number-theory` | `FLT` | 256 |
+| `number-theory` | `FLT` | 255 |
 | `number-theory` | `blueprint-verso` | 6 |
 | `tactics-meta-infrastructure` | `FLT` | 4 |
 | `number-theory` | `Root` | 3 |
@@ -32,9 +32,9 @@ python3 scripts/gigalean.py fetch ImperialCollegeLondon/FLT --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`FLT.lean`](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/FLT.lean)
-- `number-theory`: [`FLT/Assumptions/KnownIn1980s.lean`](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/FLT/Assumptions/KnownIn1980s.lean)
-- `number-theory`: [`FLT/Assumptions/Mazur.lean`](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/FLT/Assumptions/Mazur.lean)
-- `tactics-meta-infrastructure`: [`FLT/Basic/Lemmas.lean`](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/FLT/Basic/Lemmas.lean)
-- `tactics-meta-infrastructure`: [`FLT/Data/Hurwitz.lean`](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/FLT/Data/Hurwitz.lean)
-- `tactics-meta-infrastructure`: [`FLT/Data/HurwitzRatHat.lean`](https://github.com/ImperialCollegeLondon/FLT/blob/d8c19373a2800e8c658e5a8aa59d87f565ef30c7/FLT/Data/HurwitzRatHat.lean)
+- `number-theory`: [`FLT.lean`](https://github.com/ImperialCollegeLondon/FLT/blob/c507a322670425d83dfe50d92647a4a3a6e35812/FLT.lean)
+- `number-theory`: [`FLT/Assumptions/KnownIn1980s.lean`](https://github.com/ImperialCollegeLondon/FLT/blob/c507a322670425d83dfe50d92647a4a3a6e35812/FLT/Assumptions/KnownIn1980s.lean)
+- `number-theory`: [`FLT/Assumptions/Mazur.lean`](https://github.com/ImperialCollegeLondon/FLT/blob/c507a322670425d83dfe50d92647a4a3a6e35812/FLT/Assumptions/Mazur.lean)
+- `tactics-meta-infrastructure`: [`FLT/Basic/Lemmas.lean`](https://github.com/ImperialCollegeLondon/FLT/blob/c507a322670425d83dfe50d92647a4a3a6e35812/FLT/Basic/Lemmas.lean)
+- `tactics-meta-infrastructure`: [`FLT/Data/Hurwitz.lean`](https://github.com/ImperialCollegeLondon/FLT/blob/c507a322670425d83dfe50d92647a4a3a6e35812/FLT/Data/Hurwitz.lean)
+- `tactics-meta-infrastructure`: [`FLT/Data/HurwitzRatHat.lean`](https://github.com/ImperialCollegeLondon/FLT/blob/c507a322670425d83dfe50d92647a4a3a6e35812/FLT/Data/HurwitzRatHat.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a41099a06e2b1784ea276223709814da94b0fb93`
 - **Formal Proof Files:** `72` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/madoka-wizard__fifth-dimension-subgroup.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `589.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Upstream Git Size:** `589.0 KB` | **Stars:** `4` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-08T01:15:15Z`
 - **Notes:** Lean 4 proof of the fifth dimension subgroup theorem for all groups.
 

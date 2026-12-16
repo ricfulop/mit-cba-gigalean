@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `604fd3c6c6ae5768836ee8748cfe9010f966040f`
 - **Formal Proof Files:** `17` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Seasawher__mdgen.jsonl.gz` (354 B)
-- **Upstream Git Size:** `287.0 KB` | **Stars:** `26` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T06:13:54Z`
+- **Upstream Git Size:** `294.0 KB` | **Stars:** `26` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T09:07:22Z`
 - **Notes:** Tool to generate markdown files from lean files.
 
 ## Agent Commands
