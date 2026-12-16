@@ -12,9 +12,9 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 | [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 84,152 | 84,152 | `07d1dc15` |
 | [`andrewkoumoudjian/lean-qc-law`](../by-repo/andrewkoumoudjian__lean-qc-law.md) | 12,275 | 12,275 | `5ae47a69` |
 | [`lukaskawerau/lean4germanlaw`](../by-repo/lukaskawerau__lean4germanlaw.md) | 2,466 | 2,466 | `fbbdd77d` |
-| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,284 | 2,284 | `81bcefa0` |
-| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 2,187 | 2,187 | `ec619f87` |
-| [`lean-cn-law/lean-cn-law`](../by-repo/lean-cn-law__lean-cn-law.md) | 2,187 | 2,187 | `ec619f87` |
+| [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,284 | 2,284 | `5a216dc0` |
+| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 2,187 | 2,187 | `1664528c` |
+| [`lean-cn-law/lean-cn-law`](../by-repo/lean-cn-law__lean-cn-law.md) | 2,187 | 2,187 | `1664528c` |
 | [`CoyStan/lean-mexican-law`](../by-repo/CoyStan__lean-mexican-law.md) | 865 | 865 | `d38b0447` |
 | [`cedar-policy/cedar-spec`](../by-repo/cedar-policy__cedar-spec.md) | 408 | 408 | `b182068f` |
 | [`richardsondx/lean-ontario-law`](../by-repo/richardsondx__lean-ontario-law.md) | 84 | 84 | `560dff10` |

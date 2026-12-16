@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `244` (out of `1,197` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/totomanov__sortforge.jsonl.gz` (2.6 KB)
 - **Upstream Git Size:** `13.17 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T13:04:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T00:12:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (9 entries) — Stride-Preserving Flip-Last-Layer map_b Networks and Decimated Even-4k Boolean Medians.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2439a846f93a7232195e543c45bb44dc5c7cbc68`
 - **Formal Proof Files:** `12` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RoaminS__qec-grassl-bounds-lean4.jsonl.gz` (299 B)
-- **Upstream Git Size:** `1.80 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.17 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T17:46:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Formal Lean 4 Upper Bounds for Binary Quantum Stabilizer Codes (1,355 Tightened Entries on Grassl's Table, n <= 256).
 

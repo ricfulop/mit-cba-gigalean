@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10,095` (out of `10,100` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/methuku-git-hub__erdos-nesetril-lean-blocks-346-350.jsonl.gz` (66.5 KB)
 - **Upstream Git Size:** `200.79 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T15:06:27Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T23:56:14Z`
 - **Notes:** Erdős–Nešetřil for large maximum degree. The root and its direct companion packages follow the project's Lake manifest.
 
 ## Agent Commands

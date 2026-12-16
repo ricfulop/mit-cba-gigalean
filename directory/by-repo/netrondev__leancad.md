@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `42f8d11248113cd6bf44bd78b4eddcdd65b828ee`
 - **Formal Proof Files:** `399` (out of `420` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/netrondev__leancad.jsonl.gz` (5.4 KB)
-- **Upstream Git Size:** `1.64 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.65 MB` | **Stars:** `4` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T17:45:37Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 

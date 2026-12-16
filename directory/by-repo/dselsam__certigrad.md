@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `c9a06e93f1ec58196d6d3b8563b29868d916727f`
 - **Formal Proof Files:** `41` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dselsam__certigrad.jsonl.gz` (588 B)
-- **Upstream Git Size:** `296.0 KB` | **Stars:** `406` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `296.0 KB` | **Stars:** `405` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2019-03-03T22:10:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

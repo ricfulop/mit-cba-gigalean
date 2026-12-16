@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `468b8d234ef08a71d329207fd210d16095928217`
 - **Formal Proof Files:** `682` (out of `700` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lpkralv__phase-cone.jsonl.gz` (9.0 KB)
-- **Upstream Git Size:** `1.72 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-05T05:22:16Z`
+- **Upstream Git Size:** `1.74 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T18:50:22Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Natural boundaries and real-point limits for class-one Goldbach series.
 
 ## Agent Commands

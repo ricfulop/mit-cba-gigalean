@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5f72bfa81db6e7b64c60b39397577722c660e150`
 - **Formal Proof Files:** `14,920` (out of `15,038` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/quantum-atlas-ai__qatlib.jsonl.gz` (228.2 KB)
-- **Upstream Git Size:** `57.17 MB` | **Stars:** `14` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T17:53:39Z`
+- **Upstream Git Size:** `79.84 MB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T18:42:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
