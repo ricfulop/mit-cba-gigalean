@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-15T18:24:15Z",
+  "checked_at_utc": "2026-12-16T00:37:10Z",
   "lookback_days": 14,
   "candidate_count": 31,
   "candidates": [
@@ -105,11 +105,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 6,
       "default_branch": "master",
-      "pushed_at": "2026-12-15T18:03:04Z",
+      "pushed_at": "2026-12-15T23:48:11Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "13b819346fc28cdfc23615a5d67bbe9280cc0529"
+      "head_sha": "2e37c65b30acb0bd190fe15eff76c11c8e6d1d74"
     },
     {
       "full_name": "0thernes/quantum-phasespace-rigidity",
@@ -189,17 +189,6 @@
       "head_sha": "6cc9e8e991d241703a347dd1e3368a8d17902fe9"
     },
     {
-      "full_name": "brandonrdug/holonics",
-      "html_url": "https://github.com/brandonrdug/holonics",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-15T15:47:52Z",
-      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "bb9c257b1668fe92d3e66bf7cc76af3ca8cab4bb"
-    },
-    {
       "full_name": "tytolabs/umst-formal",
       "html_url": "https://github.com/tytolabs/umst-formal",
       "stars": 3,
@@ -215,11 +204,22 @@
       "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-15T18:18:15Z",
+      "pushed_at": "2026-12-15T23:32:36Z",
       "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "120b5ce3b48c7a5862ba9b1e17d6512b48774eff"
+      "head_sha": "61103b1d75a74ac84174da71d2360e33beb8cf64"
+    },
+    {
+      "full_name": "brandonrdug/holonics",
+      "html_url": "https://github.com/brandonrdug/holonics",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-16T00:18:51Z",
+      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "929ee9c12af8804f053ad592a0b29ef459f38ebf"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -258,17 +258,6 @@
       "head_sha": "1e07bee2e765b237301ef8e69491dc4f3957f010"
     },
     {
-      "full_name": "mischa-thisness/physproof-system",
-      "html_url": "https://github.com/mischa-thisness/physproof-system",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-15T08:10:59Z",
-      "description": "Zero-Mathlib Lean 4 (v4.36.0) verified systems stack (322 theorems, 0 sorry): RV64IMW+Sv39 ISA, Stage-3 microkernel, Aeneas+rustc validation, CE-gated Vault RTL, 11/11 killed mutants & SKY130A GDSII",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "2ec749fdf9da4c666861b098fd8bd93e6a586877"
-    },
-    {
       "full_name": "Th0rgal/lean-infer",
       "html_url": "https://github.com/Th0rgal/lean-infer",
       "stars": 2,
@@ -284,11 +273,22 @@
       "html_url": "https://github.com/inSeas0n/lattice-quantizer-records",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-15T17:58:48Z",
+      "pushed_at": "2026-12-15T19:56:50Z",
       "description": "High-dimensional lattice (n=17..23) & periodic (n=7,9..20) quantizers: Steiner parametric Lambda_17*..19*, rigid Lambda_20*..23*, zero-MC Lean 4 + Arb Multi-Shell Deeb proofs, and zero-MC G(NR_16)<G(BW_16) & pure-Lean G(D_7^+)<G(E_7^*)",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "da8f241ded37172f55dd4f01614f6338f50b47f8"
+      "head_sha": "1470da8e2075b644d821439aa04825e9ae638f30"
+    },
+    {
+      "full_name": "mischa-thisness/physproof-system",
+      "html_url": "https://github.com/mischa-thisness/physproof-system",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-15T21:45:41Z",
+      "description": "Zero-Mathlib Lean 4 (v4.36.0) verified systems stack (322 theorems, 0 sorry): RV64IMW+Sv39 ISA, Stage-3 microkernel, Aeneas+rustc validation, CE-gated Vault RTL, 11/11 killed mutants & SKY130A GDSII",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "57cdd1ad5b1d5b2819cb38315af68eee5766c1a1"
     },
     {
       "full_name": "anotb/collatz-density-116",
