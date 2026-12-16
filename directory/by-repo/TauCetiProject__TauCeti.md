@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TauCetiProject/TauCeti
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70`
+- **Pinned Commit (`main`):** `8da081f38942c3b2b4930ac863f772106d6ef9d8`
 - **Formal Proof Files:** `71,797` (out of `71,910` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TauCetiProject__TauCeti__part01.jsonl.gz`, `index/repos/TauCetiProject__TauCeti__part02.jsonl.gz`, `index/repos/TauCetiProject__TauCeti__part03.jsonl.gz` (871.2 KB)
-- **Upstream Git Size:** `1.34 GB` | **Stars:** `401` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-16T12:15:33Z`
+- **Upstream Git Size:** `1.35 GB` | **Stars:** `401` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T18:12:54Z`
 - **Notes:** AI-authored and AI-reviewed Lean 4 mathematical library downstream of Mathlib.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch TauCetiProject/TauCeti --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`TauCeti/Algebra/AddCircle.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/Algebra/AddCircle.lean)
-- `algebra`: [`TauCeti/Algebra/AddCircle/FloorDiff.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/Algebra/AddCircle/FloorDiff.lean)
-- `algebra`: [`TauCeti/Algebra/AddCircle/Fract.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/Algebra/AddCircle/Fract.lean)
-- `algebraic-geometry`: [`TauCeti/AlgebraicGeometry/AbelianScheme/AbelianVariety.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/AlgebraicGeometry/AbelianScheme/AbelianVariety.lean)
-- `algebraic-geometry`: [`TauCeti/AlgebraicGeometry/AbelianScheme/BaseChange.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/AlgebraicGeometry/AbelianScheme/BaseChange.lean)
-- `algebraic-geometry`: [`TauCeti/AlgebraicGeometry/AbelianScheme/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/AlgebraicGeometry/AbelianScheme/Basic.lean)
-- `analysis`: [`TauCeti/Analysis/AbsoluteValue/Action.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/Analysis/AbsoluteValue/Action.lean)
-- `analysis`: [`TauCeti/Analysis/AbsoluteValue/Completion.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/Analysis/AbsoluteValue/Completion.lean)
-- `analysis`: [`TauCeti/Analysis/AbsoluteValue/Complex.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/Analysis/AbsoluteValue/Complex.lean)
-- `category-theory`: [`TauCeti/CategoryTheory/AInfinity/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/CategoryTheory/AInfinity/Basic.lean)
-- `category-theory`: [`TauCeti/CategoryTheory/AInfinity/Cohomology.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/CategoryTheory/AInfinity/Cohomology.lean)
-- `category-theory`: [`TauCeti/CategoryTheory/AInfinity/Curved/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/CategoryTheory/AInfinity/Curved/Basic.lean)
-- `combinatorics`: [`TauCeti/Combinatorics/Additive/AP/Three/Behrend.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/Combinatorics/Additive/AP/Three/Behrend.lean)
-- `combinatorics`: [`TauCeti/Combinatorics/Additive/AP/Three/DensityIncrement.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/Combinatorics/Additive/AP/Three/DensityIncrement.lean)
-- `combinatorics`: [`TauCeti/Combinatorics/Additive/AP/Three/Fourier.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/Combinatorics/Additive/AP/Three/Fourier.lean)
-- `computer-science-verification`: [`TauCeti/Computability/AlgebraicCircuit/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/Computability/AlgebraicCircuit/Basic.lean)
-- `computer-science-verification`: [`TauCeti/Computability/AlgebraicCircuit/MulComplexity.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/Computability/AlgebraicCircuit/MulComplexity.lean)
-- `computer-science-verification`: [`TauCeti/Computability/AlgebraicCircuit/Valiant.lean`](https://github.com/TauCetiProject/TauCeti/blob/b1f62893dc0edf54f08fcd82ee0a71ad9ed3fd70/TauCeti/Computability/AlgebraicCircuit/Valiant.lean)
+- `algebra`: [`TauCeti/Algebra/AddCircle.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Algebra/AddCircle.lean)
+- `algebra`: [`TauCeti/Algebra/AddCircle/FloorDiff.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Algebra/AddCircle/FloorDiff.lean)
+- `algebra`: [`TauCeti/Algebra/AddCircle/Fract.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Algebra/AddCircle/Fract.lean)
+- `algebraic-geometry`: [`TauCeti/AlgebraicGeometry/AbelianScheme/AbelianVariety.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/AlgebraicGeometry/AbelianScheme/AbelianVariety.lean)
+- `algebraic-geometry`: [`TauCeti/AlgebraicGeometry/AbelianScheme/BaseChange.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/AlgebraicGeometry/AbelianScheme/BaseChange.lean)
+- `algebraic-geometry`: [`TauCeti/AlgebraicGeometry/AbelianScheme/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/AlgebraicGeometry/AbelianScheme/Basic.lean)
+- `analysis`: [`TauCeti/Analysis/AbsoluteValue/Action.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/AbsoluteValue/Action.lean)
+- `analysis`: [`TauCeti/Analysis/AbsoluteValue/Completion.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/AbsoluteValue/Completion.lean)
+- `analysis`: [`TauCeti/Analysis/AbsoluteValue/Complex.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/AbsoluteValue/Complex.lean)
+- `category-theory`: [`TauCeti/CategoryTheory/AInfinity/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/CategoryTheory/AInfinity/Basic.lean)
+- `category-theory`: [`TauCeti/CategoryTheory/AInfinity/Cohomology.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/CategoryTheory/AInfinity/Cohomology.lean)
+- `category-theory`: [`TauCeti/CategoryTheory/AInfinity/Curved/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/CategoryTheory/AInfinity/Curved/Basic.lean)
+- `combinatorics`: [`TauCeti/Combinatorics/Additive/AP/Three/Behrend.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Combinatorics/Additive/AP/Three/Behrend.lean)
+- `combinatorics`: [`TauCeti/Combinatorics/Additive/AP/Three/DensityIncrement.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Combinatorics/Additive/AP/Three/DensityIncrement.lean)
+- `combinatorics`: [`TauCeti/Combinatorics/Additive/AP/Three/Fourier.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Combinatorics/Additive/AP/Three/Fourier.lean)
+- `computer-science-verification`: [`TauCeti/Computability/AlgebraicCircuit/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Computability/AlgebraicCircuit/Basic.lean)
+- `computer-science-verification`: [`TauCeti/Computability/AlgebraicCircuit/MulComplexity.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Computability/AlgebraicCircuit/MulComplexity.lean)
+- `computer-science-verification`: [`TauCeti/Computability/AlgebraicCircuit/Valiant.lean`](https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Computability/AlgebraicCircuit/Valiant.lean)

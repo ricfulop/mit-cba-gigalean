@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `5bf28bc915061805c7e19868863173a615331dc8`
 - **Formal Proof Files:** `148` (out of `562` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Robertboy18__TorchLean-Verified-Examples.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `13.01 MB` | **Stars:** `5` | **License:** `MIT`
+- **Upstream Git Size:** `11.70 MB` | **Stars:** `5` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T11:35:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

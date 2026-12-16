@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f9cf52b2958dcb45dd8a474dc8075c5947e855bd`
 - **Formal Proof Files:** `11,494` (out of `27,671` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vive-code-lang__vive.jsonl.gz` (128.1 KB)
-- **Upstream Git Size:** `351.43 MB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `351.45 MB` | **Stars:** `4` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T11:34:09Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/anadim/information-theory
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `58f8126baba668a02b5b0f0b219582420eab58aa`
+- **Pinned Commit (`main`):** `afdd40a1ec3bff310383716546e023a02926839b`
 - **Formal Proof Files:** `847` (out of `996` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anadim__information-theory.jsonl.gz` (8.5 KB)
-- **Upstream Git Size:** `123.91 MB` | **Stars:** `29` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T04:42:08Z`
+- **Upstream Git Size:** `127.80 MB` | **Stars:** `42` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T14:01:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch anadim/information-theory --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`mimo-ml-detection/lean4/MimoAllSNR/BitFirst/FirstField.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/mimo-ml-detection/lean4/MimoAllSNR/BitFirst/FirstField.lean)
-- `algebra`: [`multi-user-channels/lean4/ExtraChannels/SourceCoding3Group.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/multi-user-channels/lean4/ExtraChannels/SourceCoding3Group.lean)
-- `analysis`: [`mimo-ml-detection/lean4/MimoAllSNR/SpectralList.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/mimo-ml-detection/lean4/MimoAllSNR/SpectralList.lean)
-- `combinatorics`: [`multi-user-channels/lean4/IndexCoding/MatroidReduction.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/multi-user-channels/lean4/IndexCoding/MatroidReduction.lean)
-- `hardware-circuits-zk`: [`multi-user-channels/lean4/IndexCoding/CircuitGraph.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/multi-user-channels/lean4/IndexCoding/CircuitGraph.lean)
-- `information-game-theory`: [`deletion-channel/lean4/DeletionCapacity.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/deletion-channel/lean4/DeletionCapacity.lean)
-- `information-game-theory`: [`deletion-channel/lean4/DeletionCapacity/MasterAudit.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/deletion-channel/lean4/DeletionCapacity/MasterAudit.lean)
-- `information-game-theory`: [`deletion-channel/lean4/DeletionCapacity/Operational.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/deletion-channel/lean4/DeletionCapacity/Operational.lean)
-- `number-theory`: [`deletion-channel/lean4/vendor/bdcformal/BDCFormal/LogArithmetic.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/deletion-channel/lean4/vendor/bdcformal/BDCFormal/LogArithmetic.lean)
-- `number-theory`: [`mimo-ml-detection/lean4/MimoAllSNR/GaussianTails/QuadraticIntervals.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/mimo-ml-detection/lean4/MimoAllSNR/GaussianTails/QuadraticIntervals.lean)
-- `number-theory`: [`multi-user-channels/broadcast-channel/lean4/K2/PartitionSum.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/multi-user-channels/broadcast-channel/lean4/K2/PartitionSum.lean)
-- `optimization-numerical`: [`mimo-ml-detection/lean4/MimoAllSNR/ScaledNewton.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/mimo-ml-detection/lean4/MimoAllSNR/ScaledNewton.lean)
-- `probability-statistics`: [`deletion-channel/lean4/vendor/bdcformal/BDCFormal/FiniteProbability.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/deletion-channel/lean4/vendor/bdcformal/BDCFormal/FiniteProbability.lean)
-- `probability-statistics`: [`mimo-ml-detection/lean4/MimoAllSNR/BitFirst/Bayes.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/mimo-ml-detection/lean4/MimoAllSNR/BitFirst/Bayes.lean)
-- `probability-statistics`: [`mimo-ml-detection/lean4/MimoAllSNR/BitFirst/GaussianInformation.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/mimo-ml-detection/lean4/MimoAllSNR/BitFirst/GaussianInformation.lean)
-- `theoretical-physics-quantum-gravity`: [`multi-user-channels/lean4/NetworkCoding/DiamondBalance.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/multi-user-channels/lean4/NetworkCoding/DiamondBalance.lean)
-- `theoretical-physics-quantum-gravity`: [`multi-user-channels/lean4/NetworkCoding/DiamondCoupling.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/multi-user-channels/lean4/NetworkCoding/DiamondCoupling.lean)
-- `theoretical-physics-quantum-gravity`: [`multi-user-channels/lean4/NetworkCoding/DiamondDouble.lean`](https://github.com/anadim/information-theory/blob/58f8126baba668a02b5b0f0b219582420eab58aa/multi-user-channels/lean4/NetworkCoding/DiamondDouble.lean)
+- `algebra`: [`mimo-ml-detection/lean4/MimoAllSNR/BitFirst/FirstField.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/mimo-ml-detection/lean4/MimoAllSNR/BitFirst/FirstField.lean)
+- `algebra`: [`multi-user-channels/lean4/ExtraChannels/SourceCoding3Group.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/multi-user-channels/lean4/ExtraChannels/SourceCoding3Group.lean)
+- `analysis`: [`mimo-ml-detection/lean4/MimoAllSNR/SpectralList.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/mimo-ml-detection/lean4/MimoAllSNR/SpectralList.lean)
+- `combinatorics`: [`multi-user-channels/lean4/IndexCoding/MatroidReduction.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/multi-user-channels/lean4/IndexCoding/MatroidReduction.lean)
+- `hardware-circuits-zk`: [`multi-user-channels/lean4/IndexCoding/CircuitGraph.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/multi-user-channels/lean4/IndexCoding/CircuitGraph.lean)
+- `information-game-theory`: [`deletion-channel/lean4/DeletionCapacity.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/deletion-channel/lean4/DeletionCapacity.lean)
+- `information-game-theory`: [`deletion-channel/lean4/DeletionCapacity/MasterAudit.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/deletion-channel/lean4/DeletionCapacity/MasterAudit.lean)
+- `information-game-theory`: [`deletion-channel/lean4/DeletionCapacity/Operational.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/deletion-channel/lean4/DeletionCapacity/Operational.lean)
+- `number-theory`: [`deletion-channel/lean4/vendor/bdcformal/BDCFormal/LogArithmetic.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/deletion-channel/lean4/vendor/bdcformal/BDCFormal/LogArithmetic.lean)
+- `number-theory`: [`mimo-ml-detection/lean4/MimoAllSNR/GaussianTails/QuadraticIntervals.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/mimo-ml-detection/lean4/MimoAllSNR/GaussianTails/QuadraticIntervals.lean)
+- `number-theory`: [`multi-user-channels/broadcast-channel/lean4/K2/PartitionSum.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/multi-user-channels/broadcast-channel/lean4/K2/PartitionSum.lean)
+- `optimization-numerical`: [`mimo-ml-detection/lean4/MimoAllSNR/ScaledNewton.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/mimo-ml-detection/lean4/MimoAllSNR/ScaledNewton.lean)
+- `probability-statistics`: [`deletion-channel/lean4/vendor/bdcformal/BDCFormal/FiniteProbability.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/deletion-channel/lean4/vendor/bdcformal/BDCFormal/FiniteProbability.lean)
+- `probability-statistics`: [`mimo-ml-detection/lean4/MimoAllSNR/BitFirst/Bayes.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/mimo-ml-detection/lean4/MimoAllSNR/BitFirst/Bayes.lean)
+- `probability-statistics`: [`mimo-ml-detection/lean4/MimoAllSNR/BitFirst/GaussianInformation.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/mimo-ml-detection/lean4/MimoAllSNR/BitFirst/GaussianInformation.lean)
+- `theoretical-physics-quantum-gravity`: [`multi-user-channels/lean4/NetworkCoding/DiamondBalance.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/multi-user-channels/lean4/NetworkCoding/DiamondBalance.lean)
+- `theoretical-physics-quantum-gravity`: [`multi-user-channels/lean4/NetworkCoding/DiamondCoupling.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/multi-user-channels/lean4/NetworkCoding/DiamondCoupling.lean)
+- `theoretical-physics-quantum-gravity`: [`multi-user-channels/lean4/NetworkCoding/DiamondDouble.lean`](https://github.com/anadim/information-theory/blob/afdd40a1ec3bff310383716546e023a02926839b/multi-user-channels/lean4/NetworkCoding/DiamondDouble.lean)

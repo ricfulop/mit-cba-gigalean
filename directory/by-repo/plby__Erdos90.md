@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2062b0e6c9770c81e397bfe41148e90b92ca0567`
 - **Formal Proof Files:** `5,271` (out of `5,285` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/plby__Erdos90.jsonl.gz` (70.8 KB)
-- **Upstream Git Size:** `12.25 MB` | **Stars:** `20` | **License:** `Unknown`
+- **Upstream Git Size:** `12.25 MB` | **Stars:** `21` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-06-27T23:40:33Z`
 - **Notes:** Lean 4 formalizations targeting Erdos problem 90 (unit distance problem).
 

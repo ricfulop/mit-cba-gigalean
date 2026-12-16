@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Verified-zkEVM/CompPoly
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e35a676be792b9f99066cc9723e71101046cd826`
+- **Pinned Commit (`main`):** `565d0759ea4a8e6541f833fa170937f22390bf00`
 - **Formal Proof Files:** `685` (out of `768` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verified-zkEVM__CompPoly.jsonl.gz` (8.9 KB)
-- **Upstream Git Size:** `4.91 MB` | **Stars:** `51` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T22:50:07Z`
+- **Upstream Git Size:** `4.95 MB` | **Stars:** `51` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T13:38:38Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch Verified-zkEVM/CompPoly --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CompPoly/Bivariate/GuruswamiSudan/Polynomial.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Bivariate/GuruswamiSudan/Polynomial.lean)
-- `algebra`: [`CompPoly/Bivariate/GuruswamiSudan/PolynomialCorrectness.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Bivariate/GuruswamiSudan/PolynomialCorrectness.lean)
-- `algebra`: [`CompPoly/Bivariate/GuruswamiSudan/Root/FieldRoots.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Bivariate/GuruswamiSudan/Root/FieldRoots.lean)
-- `combinatorics`: [`CompPoly/Univariate/NTTFast/Permutation.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Univariate/NTTFast/Permutation.lean)
-- `computer-science-verification`: [`CompPoly/Fields/Binary/Aes/Basic.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Fields/Binary/Aes/Basic.lean)
-- `computer-science-verification`: [`CompPoly/Fields/Binary/Aes/Bytes.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Fields/Binary/Aes/Bytes.lean)
-- `computer-science-verification`: [`CompPoly/Fields/Binary/Aes/Certificate.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Fields/Binary/Aes/Certificate.lean)
-- `formalized-papers-general`: [`CompPoly.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly.lean)
-- `formalized-papers-general`: [`CompPoly/Bivariate/Basic.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Bivariate/Basic.lean)
-- `formalized-papers-general`: [`CompPoly/Bivariate/Bytes.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Bivariate/Bytes.lean)
-- `geometry-topology`: [`CompPoly/Univariate/EuclideanAlgorithm.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Univariate/EuclideanAlgorithm.lean)
-- `geometry-topology`: [`tests/CompPolyTests/Univariate/EuclideanAlgorithm.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/tests/CompPolyTests/Univariate/EuclideanAlgorithm.lean)
-- `hardware-circuits-zk`: [`CompPoly/Univariate/NTTFast/Correctness/Pipeline.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Univariate/NTTFast/Correctness/Pipeline.lean)
-- `information-game-theory`: [`CompPoly/Univariate/ReedSolomon.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Univariate/ReedSolomon.lean)
-- `information-game-theory`: [`CompPoly/Univariate/ReedSolomon/GaoCorrectness.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Univariate/ReedSolomon/GaoCorrectness.lean)
-- `information-game-theory`: [`CompPoly/Univariate/ReedSolomon/GaoDecoder.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Univariate/ReedSolomon/GaoDecoder.lean)
-- `linear-representation`: [`CompPoly/Fields/KoalaBear/Ext5/QuinticIrreducible.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Fields/KoalaBear/Ext5/QuinticIrreducible.lean)
-- `linear-representation`: [`CompPoly/Fields/KoalaBear/Ext6/SexticIrreducible.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/e35a676be792b9f99066cc9723e71101046cd826/CompPoly/Fields/KoalaBear/Ext6/SexticIrreducible.lean)
+- `algebra`: [`CompPoly/Bivariate/GuruswamiSudan/Polynomial.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Bivariate/GuruswamiSudan/Polynomial.lean)
+- `algebra`: [`CompPoly/Bivariate/GuruswamiSudan/PolynomialCorrectness.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Bivariate/GuruswamiSudan/PolynomialCorrectness.lean)
+- `algebra`: [`CompPoly/Bivariate/GuruswamiSudan/Root/FieldRoots.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Bivariate/GuruswamiSudan/Root/FieldRoots.lean)
+- `combinatorics`: [`CompPoly/Univariate/NTTFast/Permutation.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Permutation.lean)
+- `computer-science-verification`: [`CompPoly/Fields/Binary/Aes/Basic.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Aes/Basic.lean)
+- `computer-science-verification`: [`CompPoly/Fields/Binary/Aes/Bytes.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Aes/Bytes.lean)
+- `computer-science-verification`: [`CompPoly/Fields/Binary/Aes/Certificate.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/Binary/Aes/Certificate.lean)
+- `formalized-papers-general`: [`CompPoly.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly.lean)
+- `formalized-papers-general`: [`CompPoly/Bivariate/Basic.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Bivariate/Basic.lean)
+- `formalized-papers-general`: [`CompPoly/Bivariate/Bytes.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Bivariate/Bytes.lean)
+- `geometry-topology`: [`CompPoly/Univariate/EuclideanAlgorithm.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/EuclideanAlgorithm.lean)
+- `geometry-topology`: [`tests/CompPolyTests/Univariate/EuclideanAlgorithm.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/tests/CompPolyTests/Univariate/EuclideanAlgorithm.lean)
+- `hardware-circuits-zk`: [`CompPoly/Univariate/NTTFast/Correctness/Pipeline.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/NTTFast/Correctness/Pipeline.lean)
+- `information-game-theory`: [`CompPoly/Univariate/ReedSolomon.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/ReedSolomon.lean)
+- `information-game-theory`: [`CompPoly/Univariate/ReedSolomon/GaoCorrectness.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/ReedSolomon/GaoCorrectness.lean)
+- `information-game-theory`: [`CompPoly/Univariate/ReedSolomon/GaoDecoder.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Univariate/ReedSolomon/GaoDecoder.lean)
+- `linear-representation`: [`CompPoly/Fields/KoalaBear/Ext5/QuinticIrreducible.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/KoalaBear/Ext5/QuinticIrreducible.lean)
+- `linear-representation`: [`CompPoly/Fields/KoalaBear/Ext6/SexticIrreducible.lean`](https://github.com/Verified-zkEVM/CompPoly/blob/565d0759ea4a8e6541f833fa170937f22390bf00/CompPoly/Fields/KoalaBear/Ext6/SexticIrreducible.lean)

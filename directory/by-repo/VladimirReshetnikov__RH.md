@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/VladimirReshetnikov/RH
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `544bdd410ae15549818b12df40b3c7c12ee3e4ca`
-- **Formal Proof Files:** `21,942` (out of `49,235` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/VladimirReshetnikov__RH.jsonl.gz` (266.6 KB)
-- **Upstream Git Size:** `1.09 GB` | **Stars:** `1` | **License:** `MIT-0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-16T12:17:03Z`
+- **Pinned Commit (`main`):** `4d2eec57111ea3a1d581350c8ef7da744201fff5`
+- **Formal Proof Files:** `22,568` (out of `49,861` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/VladimirReshetnikov__RH.jsonl.gz` (272.6 KB)
+- **Upstream Git Size:** `1.10 GB` | **Stars:** `1` | **License:** `MIT-0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-16T18:13:55Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch VladimirReshetnikov/RH --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 20,925 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 21,551 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 574 |
 | [`number-theory`](../by-domain/number-theory.md) | 156 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 66 |
@@ -41,7 +41,7 @@ python3 scripts/gigalean.py fetch VladimirReshetnikov/RH --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `pra` | 19,530 |
+| `tactics-meta-infrastructure` | `pra` | 20,156 |
 | `tactics-meta-infrastructure` | `grh` | 1,395 |
 | `formalized-papers-general` | `pra` | 571 |
 | `number-theory` | `pra` | 156 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch VladimirReshetnikov/RH --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`pra/docs/archived/grh_ipra_translation/artifacts/part-2/native/sources/PolynomialCode.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/archived/grh_ipra_translation/artifacts/part-2/native/sources/PolynomialCode.lean)
-- `algebra`: [`pra/docs/archived/grh_ipra_translation/artifacts/part-3/formal_artifacts/upstream/sources/PolynomialCode.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/archived/grh_ipra_translation/artifacts/part-3/formal_artifacts/upstream/sources/PolynomialCode.lean)
-- `algebra`: [`pra/docs/archived/grh_ipra_translation/artifacts/part-4/native/upstream/sources/PolynomialCode.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/archived/grh_ipra_translation/artifacts/part-4/native/upstream/sources/PolynomialCode.lean)
-- `algebraic-geometry`: [`pra/docs/proofs/foundations/ipra_finite_presentations_2026-11-20/lean/SheafCase.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/proofs/foundations/ipra_finite_presentations_2026-11-20/lean/SheafCase.lean)
-- `analysis`: [`pra/docs/archived/grh_ipra_translation/artifacts/part-6/spectral_art/ObjectRows.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/archived/grh_ipra_translation/artifacts/part-6/spectral_art/ObjectRows.lean)
-- `analysis`: [`pra/docs/archived/grh_ipra_translation/artifacts/part-6/spectral_art/SaturatedRows.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/archived/grh_ipra_translation/artifacts/part-6/spectral_art/SaturatedRows.lean)
-- `analysis`: [`pra/docs/archived/grh_ipra_translation/artifacts/part-8/analytic/FiniteCauchy.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/archived/grh_ipra_translation/artifacts/part-8/analytic/FiniteCauchy.lean)
-- `category-theory`: [`pra/docs/proofs/foundations/category_theory_ipra_2026-11-20/lean/CategoryIPRA.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/proofs/foundations/category_theory_ipra_2026-11-20/lean/CategoryIPRA.lean)
-- `category-theory`: [`pra/docs/proofs/foundations/category_theory_ipra_2026-11-20/lean/CategoryIPRA/Audit.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/proofs/foundations/category_theory_ipra_2026-11-20/lean/CategoryIPRA/Audit.lean)
-- `category-theory`: [`pra/docs/proofs/foundations/category_theory_ipra_2026-11-20/lean/CategoryIPRA/Density.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/proofs/foundations/category_theory_ipra_2026-11-20/lean/CategoryIPRA/Density.lean)
-- `combinatorics`: [`pra/docs/proofs/analysis/stirling_ipra/lean/ObjectLanguageTarget.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/proofs/analysis/stirling_ipra/lean/ObjectLanguageTarget.lean)
-- `combinatorics`: [`pra/docs/proofs/combinatorics/Combinatorics-iPRA/lean/Bounded.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/proofs/combinatorics/Combinatorics-iPRA/lean/Bounded.lean)
-- `combinatorics`: [`pra/docs/proofs/combinatorics/Combinatorics-iPRA/lean/Handshaking.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/proofs/combinatorics/Combinatorics-iPRA/lean/Handshaking.lean)
-- `computer-science-verification`: [`pra/docs/archived/grh_ipra_translation/artifacts/part-4/upstream/CompilerSemantics.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/archived/grh_ipra_translation/artifacts/part-4/upstream/CompilerSemantics.lean)
-- `computer-science-verification`: [`pra/docs/proofs/foundations/FINER-iPRA-framework-2026-11-16/lean/FINER/CompilerBlueprint.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/proofs/foundations/FINER-iPRA-framework-2026-11-16/lean/FINER/CompilerBlueprint.lean)
-- `computer-science-verification`: [`pra/docs/proofs/foundations/cifer_ipra_framework_2026-11-15/lean/CIFER/ObjectCompiler.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/pra/docs/proofs/foundations/cifer_ipra_framework_2026-11-15/lean/CIFER/ObjectCompiler.lean)
-- `formalized-papers-general`: [`grh/docs/guide/notes/supplements/part-3/checks/ProfileRank.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/grh/docs/guide/notes/supplements/part-3/checks/ProfileRank.lean)
-- `formalized-papers-general`: [`grh/docs/guide/notes/supplements/part-6/checks/NumericalLemmas.lean`](https://github.com/VladimirReshetnikov/RH/blob/544bdd410ae15549818b12df40b3c7c12ee3e4ca/grh/docs/guide/notes/supplements/part-6/checks/NumericalLemmas.lean)
+- `algebra`: [`pra/docs/archived/grh_ipra_translation/artifacts/part-2/native/sources/PolynomialCode.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/archived/grh_ipra_translation/artifacts/part-2/native/sources/PolynomialCode.lean)
+- `algebra`: [`pra/docs/archived/grh_ipra_translation/artifacts/part-3/formal_artifacts/upstream/sources/PolynomialCode.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/archived/grh_ipra_translation/artifacts/part-3/formal_artifacts/upstream/sources/PolynomialCode.lean)
+- `algebra`: [`pra/docs/archived/grh_ipra_translation/artifacts/part-4/native/upstream/sources/PolynomialCode.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/archived/grh_ipra_translation/artifacts/part-4/native/upstream/sources/PolynomialCode.lean)
+- `algebraic-geometry`: [`pra/docs/proofs/foundations/ipra_finite_presentations_2026-11-20/lean/SheafCase.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/proofs/foundations/ipra_finite_presentations_2026-11-20/lean/SheafCase.lean)
+- `analysis`: [`pra/docs/archived/grh_ipra_translation/artifacts/part-6/spectral_art/ObjectRows.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/archived/grh_ipra_translation/artifacts/part-6/spectral_art/ObjectRows.lean)
+- `analysis`: [`pra/docs/archived/grh_ipra_translation/artifacts/part-6/spectral_art/SaturatedRows.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/archived/grh_ipra_translation/artifacts/part-6/spectral_art/SaturatedRows.lean)
+- `analysis`: [`pra/docs/archived/grh_ipra_translation/artifacts/part-8/analytic/FiniteCauchy.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/archived/grh_ipra_translation/artifacts/part-8/analytic/FiniteCauchy.lean)
+- `category-theory`: [`pra/docs/proofs/foundations/category_theory_ipra_2026-11-20/lean/CategoryIPRA.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/proofs/foundations/category_theory_ipra_2026-11-20/lean/CategoryIPRA.lean)
+- `category-theory`: [`pra/docs/proofs/foundations/category_theory_ipra_2026-11-20/lean/CategoryIPRA/Audit.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/proofs/foundations/category_theory_ipra_2026-11-20/lean/CategoryIPRA/Audit.lean)
+- `category-theory`: [`pra/docs/proofs/foundations/category_theory_ipra_2026-11-20/lean/CategoryIPRA/Density.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/proofs/foundations/category_theory_ipra_2026-11-20/lean/CategoryIPRA/Density.lean)
+- `combinatorics`: [`pra/docs/proofs/analysis/stirling_ipra/lean/ObjectLanguageTarget.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/proofs/analysis/stirling_ipra/lean/ObjectLanguageTarget.lean)
+- `combinatorics`: [`pra/docs/proofs/combinatorics/Combinatorics-iPRA/lean/Bounded.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/proofs/combinatorics/Combinatorics-iPRA/lean/Bounded.lean)
+- `combinatorics`: [`pra/docs/proofs/combinatorics/Combinatorics-iPRA/lean/Handshaking.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/proofs/combinatorics/Combinatorics-iPRA/lean/Handshaking.lean)
+- `computer-science-verification`: [`pra/docs/archived/grh_ipra_translation/artifacts/part-4/upstream/CompilerSemantics.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/archived/grh_ipra_translation/artifacts/part-4/upstream/CompilerSemantics.lean)
+- `computer-science-verification`: [`pra/docs/proofs/foundations/FINER-iPRA-framework-2026-11-16/lean/FINER/CompilerBlueprint.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/proofs/foundations/FINER-iPRA-framework-2026-11-16/lean/FINER/CompilerBlueprint.lean)
+- `computer-science-verification`: [`pra/docs/proofs/foundations/cifer_ipra_framework_2026-11-15/lean/CIFER/ObjectCompiler.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/pra/docs/proofs/foundations/cifer_ipra_framework_2026-11-15/lean/CIFER/ObjectCompiler.lean)
+- `formalized-papers-general`: [`grh/docs/guide/notes/supplements/part-3/checks/ProfileRank.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/grh/docs/guide/notes/supplements/part-3/checks/ProfileRank.lean)
+- `formalized-papers-general`: [`grh/docs/guide/notes/supplements/part-6/checks/NumericalLemmas.lean`](https://github.com/VladimirReshetnikov/RH/blob/4d2eec57111ea3a1d581350c8ef7da744201fff5/grh/docs/guide/notes/supplements/part-6/checks/NumericalLemmas.lean)
