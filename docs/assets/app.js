@@ -333,6 +333,7 @@
     statsMode: "linear",
     liveLean4Files: 5145729,
     liveDeclCount: 118148167,
+    liveResearcherCount: 0,
     session: { status: "guest" },
     get myHandle() { return this.session.profile?.handle || ""; },
     followingSet: new Set(),
@@ -633,6 +634,72 @@
     heroEl.textContent = `Agentic access to all +${fmt(state.liveLean4Files)} verified Lean 4 proofs and +${fmt(state.liveDeclCount)} Lean 4 declarations on the web`;
   }
 
+  function fmtCompactNum(n) {
+    const v = Number(n || 0);
+    if (v >= 1e9) return `${(v / 1e9).toFixed(2).replace(/\.00$/, "")}B`;
+    if (v >= 1e6) return `${(v / 1e6).toFixed(v >= 1e8 ? 1 : 2).replace(/\.00$/, "")}M`;
+    if (v >= 1e4) return `${(v / 1e3).toFixed(1).replace(/\.0$/, "")}k`;
+    return fmt(v);
+  }
+
+  function syncAllLiveStats() {
+    const setText = (id, val) => {
+      const el = document.getElementById(id);
+      if (el && val !== undefined && val !== null && val !== "") el.textContent = String(val);
+    };
+    const s = state.summary || {};
+    const d = state.growthData || {};
+    const sm = d.summary_metrics || {};
+    const ts = state.typeSearchManifest || {};
+    const lb = state.leaderboard?.summary || {};
+
+    const decls = Number(ts.decl_count || state.liveDeclCount || 0);
+    const lean4 = Number(s.lean4_total_files || d.total_lean4_files || state.liveLean4Files || 0);
+    const repos = Number(s.total_repositories || d.total_lean4_repos || 0);
+    const papers = Number(s.total_formalized_papers || 0);
+    const researchers = Number(state.liveResearcherCount || state.profilesList.length || 0);
+    const targets = Number(lb.total_entries || 0);
+
+    if (decls > 0) {
+      state.liveDeclCount = decls;
+      setText("kpi-decls", fmt(decls));
+      setText("badge-decls", fmtCompactNum(decls));
+      setText("stats-kpi-decls", fmtCompactNum(decls));
+    }
+    if (lean4 > 0) {
+      state.liveLean4Files = lean4;
+      setText("kpi-lean4", fmt(lean4));
+      setText("badge-files", fmtCompactNum(lean4));
+      setText("stats-kpi-files", fmtCompactNum(lean4));
+    }
+    if (repos > 0) {
+      setText("badge-repos", fmt(repos));
+      setText("stats-kpi-repos", fmt(repos));
+    }
+    if (papers > 0) {
+      setText("kpi-papers", fmt(papers));
+      setText("badge-papers", fmtCompactNum(papers));
+      setText("stats-kpi-papers", fmt(papers));
+    }
+    if (researchers > 0) {
+      setText("badge-researchers", fmt(researchers));
+      setText("stats-kpi-researchers", fmt(researchers));
+    }
+    if (sm.growth_2026_ytd_x) {
+      const ytd = `${sm.growth_2026_ytd_x}×`;
+      setText("badge-growth", ytd);
+      setText("stats-kpi-ytd", ytd);
+    }
+    if (sm.q4_2026_doubling_time_days) {
+      setText("stats-kpi-double", `${sm.q4_2026_doubling_time_days} d`);
+    }
+    if (targets > 0) {
+      setText("badge-leaderboard", fmt(targets));
+      setText("stats-kpi-targets", fmt(targets));
+    }
+    updateHeroTitle();
+  }
+
   /* Hydrate Header, KPIs, Domains, Repos, Right Rail */
   function hydrateOverview() {
     const s = state.summary || {};
@@ -644,19 +711,12 @@
     const compX = Math.round((upLeanKb * 1024) / Math.max(1, idxBytes));
 
     state.liveLean4Files = lean4;
-    updateHeroTitle();
+    syncAllLiveStats();
     const heroSubEl = document.getElementById("hero-sub");
     if (heroSubEl) {
-      heroSubEl.textContent = `MIT CBA GigaLean Directory · ${reposN} proof repositories · ${fmt(papers)}+ formalized papers`;
+      heroSubEl.textContent = `MIT CBA GigaLean Directory · ${fmt(reposN)} proof repositories · ${fmt(papers)}+ formalized papers`;
     }
 
-    const fmtShort = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(2).replace(/\.00$/, "")}M` : `${Math.round(n / 1000)}k`);
-    document.getElementById("badge-papers").textContent = fmtShort(papers);
-    document.getElementById("badge-files").textContent = fmtShort(lean4);
-    document.getElementById("badge-repos").textContent = String(reposN);
-
-    document.getElementById("kpi-lean4").textContent = fmt(lean4);
-    document.getElementById("kpi-papers").textContent = fmt(papers);
     const kpiCompEl = document.getElementById("kpi-comp");
     if (kpiCompEl) kpiCompEl.textContent = `${compX}×`;
     document.getElementById("live-sync-tag").textContent = `Synced ${s.checked_at_utc || "live"}`;
@@ -1377,16 +1437,7 @@
     state.typeSearchManifest = manifest;
     if (manifest.decl_count && fromLiveApi) {
       state.liveDeclCount = manifest.decl_count;
-      updateHeroTitle();
-    }
-    const kpiDecls = document.getElementById("kpi-decls");
-    if (kpiDecls && manifest.decl_count && fromLiveApi) {
-      kpiDecls.textContent = fmt(manifest.decl_count);
-    }
-    const badge = document.getElementById("badge-decls");
-    if (badge && manifest.decl_count && fromLiveApi) {
-      const n = manifest.decl_count;
-      badge.textContent = n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : `${Math.round(n / 1000)}k`;
+      syncAllLiveStats();
     }
     const sel = document.getElementById("typesearch-repo");
     if (sel && Array.isArray(manifest.repositories)) {
@@ -1550,10 +1601,7 @@
       const doc = await fetchJson("api/leaderboard.json");
       state.leaderboard = doc;
       state.leaderboardById = new Map((doc.entries || []).map((e) => [e.id, e]));
-      const badge = document.getElementById("badge-leaderboard");
-      if (badge && doc.summary?.total_entries) {
-        badge.textContent = fmt(doc.summary.total_entries);
-      }
+      syncAllLiveStats();
       if (state.activeView === "leaderboard") {
         populateLeaderboardFilters();
         renderLeaderboard();
@@ -1794,6 +1842,20 @@
   }
 
   /* Stats & Growth Telemetry View */
+  async function hydrateGrowthBadge() {
+    if (state.growthData) {
+      syncAllLiveStats();
+      return;
+    }
+    try {
+      state.growthData = await fetchJson("api/growth_timeline.json");
+      syncAllLiveStats();
+      if (state.activeView === "stats") renderStatsView();
+    } catch {
+      // stay with fallback until user visits #stats
+    }
+  }
+
   async function renderStatsView() {
     const subEl = document.getElementById("stats-subtitle");
     if (!state.growthData) {
@@ -1806,18 +1868,11 @@
     }
     const d = state.growthData;
     const sm = d.summary_metrics || {};
-    const fmtK = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(2).replace(/\.00$/, "")}M` : n >= 1e3 ? `${Math.round(n / 1e3)}k` : String(n));
-
-    const kFiles = document.getElementById("stats-kpi-files");
-    const kYtd = document.getElementById("stats-kpi-ytd");
-    const kDouble = document.getElementById("stats-kpi-double");
-    const kRepos = document.getElementById("stats-kpi-repos");
-    if (kFiles) kFiles.textContent = fmtK(d.total_lean4_files || 0);
-    if (kYtd) kYtd.textContent = `${sm.growth_2026_ytd_x || 0}×`;
-    if (kDouble) kDouble.textContent = `${sm.q4_2026_doubling_time_days || 0} d`;
-    if (kRepos) kRepos.textContent = fmt(d.total_lean4_repos || 0);
+    syncAllLiveStats();
+    const declNote = state.liveDeclCount ? ` · ${fmt(state.liveDeclCount)} declarations` : "";
+    const resNote = state.liveResearcherCount ? ` · ${fmt(state.liveResearcherCount)} researchers` : "";
     if (subEl) {
-      subEl.textContent = `Snapshot ${d.snapshot_date} · ${fmt(d.total_lean4_files)} Lean 4 files across ${d.total_lean4_repos} repos · +${fmt(sm.added_since_2026_09_01 || 0)} added in the last ${sm.days_since_2026_09_01 || 98} days (${sm.cagr_2022_to_2026_jan_pct || 0}%/yr pre-2026 CAGR → ${sm.q4_2026_doubling_time_days || 0}-day Q4 2026 doubling time).`;
+      subEl.textContent = `Snapshot ${d.snapshot_date} · ${fmt(state.summary?.lean4_total_files || d.total_lean4_files)} Lean 4 files across ${fmt(state.summary?.total_repositories || d.total_lean4_repos)} repos${declNote}${resNote} · +${fmt(sm.added_since_2026_09_01 || 0)} added in the last ${sm.days_since_2026_09_01 || 98} days (${sm.cagr_2022_to_2026_jan_pct || 0}%/yr pre-2026 CAGR → ${sm.q4_2026_doubling_time_days || 0}-day Q4 2026 doubling time).`;
     }
     const methEl = document.getElementById("stats-methodology");
     if (methEl) {
@@ -4133,8 +4188,11 @@
         state.profilesList = snap.profiles.map((p) => ({ ...p, stats: profileStatsFromSeed(p) }));
         state.profilesByHandle = new Map(state.profilesList.map((p) => [p.handle, p]));
         state.repoResearchers = snap.repo_researchers || {};
-        const badge = document.getElementById("badge-researchers");
-        if (badge) badge.textContent = String(snap.profile_count || state.profilesList.length);
+        state.liveResearcherCount = Math.max(
+          state.liveResearcherCount || 0,
+          Number(snap.profile_count || state.profilesList.length || 0)
+        );
+        syncAllLiveStats();
       }
     } catch {
       // ok if static snapshot missing
@@ -4144,10 +4202,21 @@
     const apiBase = PROFILE_API;
     if (apiBase) {
       try {
-        const idxResp = await fetch(`${apiBase}/api/v1/profiles/repo-index`);
-        if (idxResp.ok) {
+        const [idxResp, profResp] = await Promise.all([
+          fetch(`${apiBase}/api/v1/profiles/repo-index`),
+          fetch(`${apiBase}/api/v1/profiles?limit=1`).catch(() => null),
+        ]);
+        if (idxResp && idxResp.ok) {
           const d = await idxResp.json();
           if (d && d.repo_researchers) state.repoResearchers = { ...state.repoResearchers, ...d.repo_researchers };
+        }
+        if (profResp && profResp.ok) {
+          const pd = await profResp.json();
+          const liveTotal = Number(pd?.summary?.total_profiles || pd?.total || 0);
+          if (liveTotal > 0) {
+            state.liveResearcherCount = liveTotal;
+            syncAllLiveStats();
+          }
         }
       } catch {
         // stay with static snapshot
@@ -4244,8 +4313,11 @@
           items = data.profiles || [];
           total = data.total ?? items.length;
           loadedFromApi = true;
-          const badge = document.getElementById("badge-researchers");
-          if (badge && data.summary?.total_profiles) badge.textContent = String(data.summary.total_profiles);
+          const liveTotal = Number(data.summary?.total_profiles || total || 0);
+          if (liveTotal > 0) {
+            state.liveResearcherCount = liveTotal;
+            syncAllLiveStats();
+          }
           if (data.summary && typeof data.summary.claimed_profiles === "number") {
             updateClaimedProfilesTab(data.summary.claimed_profiles);
           }
@@ -5056,6 +5128,7 @@
     loadTrending();
     loadLiveStatusBadge();
     hydrateLeaderboardBadge();
+    hydrateGrowthBadge();
     hydrateTypeSearchMeta();
     probeApi();
   }
