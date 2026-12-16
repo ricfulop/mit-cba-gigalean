@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-16T12:22:05Z",
+  "checked_at_utc": "2026-12-16T18:18:21Z",
   "lookback_days": 14,
-  "candidate_count": 37,
+  "candidate_count": 38,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -90,6 +90,17 @@
       "head_sha": "ea169b34c4cc01b59cdbf1dd922a0a1cfa7f09b6"
     },
     {
+      "full_name": "BlockstreamResearch/calla",
+      "html_url": "https://github.com/BlockstreamResearch/calla",
+      "stars": 8,
+      "default_branch": "main",
+      "pushed_at": "2026-12-16T11:34:12Z",
+      "description": "A line of research making confidential assets quantum-resistant",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "b0a47bd82327ff69850a1be3604ef70163bf859c"
+    },
+    {
       "full_name": "emberian/qsag",
       "html_url": "https://github.com/emberian/qsag",
       "stars": 6,
@@ -105,22 +116,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 6,
       "default_branch": "master",
-      "pushed_at": "2026-12-16T11:54:26Z",
+      "pushed_at": "2026-12-16T17:02:07Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "7f1583943b23e83b1201ee2e88593c0486d0a18d"
-    },
-    {
-      "full_name": "BlockstreamResearch/calla",
-      "html_url": "https://github.com/BlockstreamResearch/calla",
-      "stars": 5,
-      "default_branch": "main",
-      "pushed_at": "2026-12-16T11:34:12Z",
-      "description": "A line of research making confidential assets quantum-resistant",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "b0a47bd82327ff69850a1be3604ef70163bf859c"
+      "head_sha": "2049a9328867e2c387ad51f3acf8a1671885520d"
     },
     {
       "full_name": "0thernes/quantum-phasespace-rigidity",
@@ -193,33 +193,33 @@
       "html_url": "https://github.com/tytolabs/umst-formal",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-15T16:15:56Z",
+      "pushed_at": "2026-12-16T13:06:20Z",
       "description": "Formal verification and categorical semantics for the Unified Material-State Tensor (UMST) — Agda, Coq, Lean 4, Haskell QuickCheck",
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "1c93620837d172b717da4b8134278a43ab6a8283"
+      "head_sha": "143a15c0553a989a477c7e687841c10e6895e648"
+    },
+    {
+      "full_name": "lfglabs-dev/lean-native",
+      "html_url": "https://github.com/lfglabs-dev/lean-native",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-16T15:17:18Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "6cc9e8e991d241703a347dd1e3368a8d17902fe9"
     },
     {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-16T12:18:08Z",
+      "pushed_at": "2026-12-16T17:20:02Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "3122aaab854e5742264cc6202c38c1b9116bf406"
-    },
-    {
-      "full_name": "Th0rgal/lean-native",
-      "html_url": "https://github.com/Th0rgal/lean-native",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-16T12:18:44Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "6cc9e8e991d241703a347dd1e3368a8d17902fe9"
+      "head_sha": "09338e2a36fdff6ccf5bb003b2a3056d84b8bb9b"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -313,8 +313,8 @@
       "head_sha": "1e07bee2e765b237301ef8e69491dc4f3957f010"
     },
     {
-      "full_name": "Th0rgal/lean-infer",
-      "html_url": "https://github.com/Th0rgal/lean-infer",
+      "full_name": "lfglabs-dev/lean-infer",
+      "html_url": "https://github.com/lfglabs-dev/lean-infer",
       "stars": 2,
       "default_branch": "main",
       "pushed_at": "2026-12-15T14:14:09Z",
@@ -322,17 +322,6 @@
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "781fd949ce0c70dddba87754bba44f225a9591f6"
-    },
-    {
-      "full_name": "mischa-thisness/physproof-system",
-      "html_url": "https://github.com/mischa-thisness/physproof-system",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-15T21:45:41Z",
-      "description": "Zero-Mathlib Lean 4 (v4.36.0) verified systems stack (322 theorems, 0 sorry): RV64IMW+Sv39 ISA, Stage-3 microkernel, Aeneas+rustc validation, CE-gated Vault RTL, 11/11 killed mutants & SKY130A GDSII",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "57cdd1ad5b1d5b2819cb38315af68eee5766c1a1"
     },
     {
       "full_name": "inSeas0n/lattice-quantizer-records",
@@ -350,11 +339,33 @@
       "html_url": "https://github.com/kim-em/lean-hardware-float",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-16T11:33:23Z",
+      "pushed_at": "2026-12-16T13:55:59Z",
       "description": "x86-64 scalar SSE floating point (IEEE 754 binary32/64) in Lean 4",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "43fdbdb1cc368f9bc358a112989c5c19542899a5"
+      "head_sha": "5ae1bb6b799179d33555ce62d8b451a324bc614b"
+    },
+    {
+      "full_name": "vitornegromonte/LeanJAX",
+      "html_url": "https://github.com/vitornegromonte/LeanJAX",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-16T16:20:40Z",
+      "description": "A functional, shape-aware, progressively verified tensor framework in Lean 4, inspired by JAX.",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "github_search",
+      "head_sha": "d3f0932e239d71abef2448f9a2e0467114d12671"
+    },
+    {
+      "full_name": "mischa-thisness/physproof-system",
+      "html_url": "https://github.com/mischa-thisness/physproof-system",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-16T17:55:53Z",
+      "description": "Zero-Mathlib Lean 4 (v4.36.0) verified systems stack (322 theorems, 0 sorry): RV64IMW+Sv39 ISA, Stage-3 microkernel, Aeneas+rustc validation, CE-gated Vault RTL, 11/11 killed mutants & SKY130A GDSII",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "ec806279f22f3a1ca8af56ef614684163ac6da43"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -539,7 +550,7 @@
       "html_url": "https://github.com/physlib-community/physlib-website",
       "stars": 0,
       "default_branch": "main",
-      "pushed_at": "2026-12-15T04:18:38Z",
+      "pushed_at": "2026-12-16T15:16:43Z",
       "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "lean_zulip",
