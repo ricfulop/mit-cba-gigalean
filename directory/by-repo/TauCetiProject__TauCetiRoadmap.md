@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TauCetiProject/TauCetiRoadmap
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5ef5b07df3725cb80006fb4f2568eb34142e85c8`
-- **Formal Proof Files:** `1,323` (out of `6,137` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz` (28.3 KB)
-- **Upstream Git Size:** `269.98 MB` | **Stars:** `67` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-16T06:16:23Z`
+- **Pinned Commit (`main`):** `2eed295abafae358322fa5f137da756caec47046`
+- **Formal Proof Files:** `1,330` (out of `6,176` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz` (28.4 KB)
+- **Upstream Git Size:** `271.07 MB` | **Stars:** `67` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-16T12:02:30Z`
 - **Notes:** Human-steered target theorem roadmaps for TauCeti.
 
 ## Agent Commands
@@ -18,14 +18,14 @@ python3 scripts/gigalean.py fetch TauCetiProject/TauCetiRoadmap --dest .cache/ch
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 554 |
-| [`number-theory`](../by-domain/number-theory.md) | 219 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 556 |
+| [`number-theory`](../by-domain/number-theory.md) | 220 |
 | [`analysis`](../by-domain/analysis.md) | 93 |
 | [`algebra`](../by-domain/algebra.md) | 73 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 67 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 69 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 56 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 54 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 51 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 53 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 47 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 33 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 29 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch TauCetiProject/TauCetiRoadmap --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Completed/GlobalNumberFields/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/Completed/GlobalNumberFields/Suggested.lean)
-- `algebra`: [`Completed/LocalFieldsRamification/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/Completed/LocalFieldsRamification/Suggested.lean)
-- `algebra`: [`Completed/LocalGaloisGroups/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/Completed/LocalGaloisGroups/Suggested.lean)
-- `algebraic-geometry`: [`TauCetiRoadmap/AbelianSchemesAndArithmeticModuli/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli/Suggested.lean)
-- `algebraic-geometry`: [`TauCetiRoadmap/AbelianSchemesAndArithmeticModuliPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/TauCetiRoadmap/AbelianSchemesAndArithmeticModuliPartII/Suggested.lean)
-- `algebraic-geometry`: [`TauCetiRoadmap/AbelianVarietiesOverFiniteFields/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/TauCetiRoadmap/AbelianVarietiesOverFiniteFields/Suggested.lean)
-- `analysis`: [`Completed/AnalyticToricGeometry/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/Completed/AnalyticToricGeometry/Suggested.lean)
-- `analysis`: [`TauCetiRoadmap/AbelianAndTauberianTheoremsForLaplaceIntegrals/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/TauCetiRoadmap/AbelianAndTauberianTheoremsForLaplaceIntegrals/Suggested.lean)
-- `analysis`: [`TauCetiRoadmap/AnalyticNumberTheoryPartI/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/TauCetiRoadmap/AnalyticNumberTheoryPartI/Suggested.lean)
-- `category-theory`: [`TauCetiRoadmap/AbelianSurfacesModularity/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/TauCetiRoadmap/AbelianSurfacesModularity/Suggested.lean)
-- `category-theory`: [`TauCetiRoadmap/ArakelovGeometryAndAbelianHeights/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/TauCetiRoadmap/ArakelovGeometryAndAbelianHeights/Suggested.lean)
-- `category-theory`: [`TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII/Suggested.lean)
-- `combinatorics`: [`Completed/DenseGraphLimits/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/Completed/DenseGraphLimits/Suggested.lean)
-- `combinatorics`: [`TauCetiRoadmap/AnalyticCombinatoricsSingularityAnalysis/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/TauCetiRoadmap/AnalyticCombinatoricsSingularityAnalysis/Suggested.lean)
-- `combinatorics`: [`TauCetiRoadmap/CombinatorialDiscrepancy/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/TauCetiRoadmap/CombinatorialDiscrepancy/Suggested.lean)
-- `computer-science-verification`: [`TauCetiRoadmap/ComparisonSortingAndSelection/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/TauCetiRoadmap/ComparisonSortingAndSelection/Suggested.lean)
-- `computer-science-verification`: [`TauCetiRoadmap/WilksLambdaAndMANOVA/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/TauCetiRoadmap/WilksLambdaAndMANOVA/Suggested.lean)
-- `formalized-papers-general`: [`Completed/AlgebraicCodingTheory/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/5ef5b07df3725cb80006fb4f2568eb34142e85c8/Completed/AlgebraicCodingTheory/Suggested.lean)
+- `algebra`: [`Completed/GlobalNumberFields/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/Completed/GlobalNumberFields/Suggested.lean)
+- `algebra`: [`Completed/LocalFieldsRamification/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/Completed/LocalFieldsRamification/Suggested.lean)
+- `algebra`: [`Completed/LocalGaloisGroups/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/Completed/LocalGaloisGroups/Suggested.lean)
+- `algebraic-geometry`: [`TauCetiRoadmap/AbelianSchemesAndArithmeticModuli/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/TauCetiRoadmap/AbelianSchemesAndArithmeticModuli/Suggested.lean)
+- `algebraic-geometry`: [`TauCetiRoadmap/AbelianSchemesAndArithmeticModuliPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/TauCetiRoadmap/AbelianSchemesAndArithmeticModuliPartII/Suggested.lean)
+- `algebraic-geometry`: [`TauCetiRoadmap/AbelianVarietiesOverFiniteFields/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/TauCetiRoadmap/AbelianVarietiesOverFiniteFields/Suggested.lean)
+- `analysis`: [`Completed/AnalyticToricGeometry/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/Completed/AnalyticToricGeometry/Suggested.lean)
+- `analysis`: [`TauCetiRoadmap/AbelianAndTauberianTheoremsForLaplaceIntegrals/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/TauCetiRoadmap/AbelianAndTauberianTheoremsForLaplaceIntegrals/Suggested.lean)
+- `analysis`: [`TauCetiRoadmap/AnalyticNumberTheoryPartI/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/TauCetiRoadmap/AnalyticNumberTheoryPartI/Suggested.lean)
+- `category-theory`: [`TauCetiRoadmap/AbelianSurfacesModularity/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/TauCetiRoadmap/AbelianSurfacesModularity/Suggested.lean)
+- `category-theory`: [`TauCetiRoadmap/ArakelovGeometryAndAbelianHeights/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/TauCetiRoadmap/ArakelovGeometryAndAbelianHeights/Suggested.lean)
+- `category-theory`: [`TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/TauCetiRoadmap/ArakelovGeometryAndAbelianHeightsPartII/Suggested.lean)
+- `combinatorics`: [`Completed/DenseGraphLimits/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/Completed/DenseGraphLimits/Suggested.lean)
+- `combinatorics`: [`TauCetiRoadmap/AnalyticCombinatoricsSingularityAnalysis/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/TauCetiRoadmap/AnalyticCombinatoricsSingularityAnalysis/Suggested.lean)
+- `combinatorics`: [`TauCetiRoadmap/CombinatorialDiscrepancy/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/TauCetiRoadmap/CombinatorialDiscrepancy/Suggested.lean)
+- `computer-science-verification`: [`TauCetiRoadmap/ComparisonSortingAndSelection/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/TauCetiRoadmap/ComparisonSortingAndSelection/Suggested.lean)
+- `computer-science-verification`: [`TauCetiRoadmap/WilksLambdaAndMANOVA/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/TauCetiRoadmap/WilksLambdaAndMANOVA/Suggested.lean)
+- `formalized-papers-general`: [`Completed/AlgebraicCodingTheory/Suggested.lean`](https://github.com/TauCetiProject/TauCetiRoadmap/blob/2eed295abafae358322fa5f137da756caec47046/Completed/AlgebraicCodingTheory/Suggested.lean)

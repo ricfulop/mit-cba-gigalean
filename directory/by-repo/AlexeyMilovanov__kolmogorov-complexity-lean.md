@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7962663909cad4bef85393bc5bc9db37cbcf77e4`
 - **Formal Proof Files:** `1,992` (out of `2,068` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AlexeyMilovanov__kolmogorov-complexity-lean.jsonl.gz` (26.4 KB)
-- **Upstream Git Size:** `12.54 MB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `15.26 MB` | **Stars:** `13` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T05:23:12Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
