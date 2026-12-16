@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/AeneasVerif/kraken
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `56c9f301884d8f268c6a6208c942820e2e70ca3f`
+- **Pinned Commit (`main`):** `1d6033323b15cdf3d822d5493a1f1292ce09817a`
 - **Formal Proof Files:** `87` (out of `313` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AeneasVerif__kraken.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `227.15 MB` | **Stars:** `109` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-15T18:07:08Z`
+- **Upstream Git Size:** `228.66 MB` | **Stars:** `111` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T00:28:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch AeneasVerif/kraken --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Kraken/AArch64/Parser.lean`](https://github.com/AeneasVerif/kraken/blob/56c9f301884d8f268c6a6208c942820e2e70ca3f/Kraken/AArch64/Parser.lean)
-- `computer-science-verification`: [`Kraken/AArch64/Parser/Delab.lean`](https://github.com/AeneasVerif/kraken/blob/56c9f301884d8f268c6a6208c942820e2e70ca3f/Kraken/AArch64/Parser/Delab.lean)
-- `computer-science-verification`: [`Kraken/AArch64/Parser/Elab.lean`](https://github.com/AeneasVerif/kraken/blob/56c9f301884d8f268c6a6208c942820e2e70ca3f/Kraken/AArch64/Parser/Elab.lean)
-- `formalized-papers-general`: [`Att2Intel.lean`](https://github.com/AeneasVerif/kraken/blob/56c9f301884d8f268c6a6208c942820e2e70ca3f/Att2Intel.lean)
-- `formalized-papers-general`: [`Kraken.lean`](https://github.com/AeneasVerif/kraken/blob/56c9f301884d8f268c6a6208c942820e2e70ca3f/Kraken.lean)
-- `formalized-papers-general`: [`Kraken/AArch64/AAPCS64.lean`](https://github.com/AeneasVerif/kraken/blob/56c9f301884d8f268c6a6208c942820e2e70ca3f/Kraken/AArch64/AAPCS64.lean)
+- `computer-science-verification`: [`Kraken/AArch64/Parser.lean`](https://github.com/AeneasVerif/kraken/blob/1d6033323b15cdf3d822d5493a1f1292ce09817a/Kraken/AArch64/Parser.lean)
+- `computer-science-verification`: [`Kraken/AArch64/Parser/Delab.lean`](https://github.com/AeneasVerif/kraken/blob/1d6033323b15cdf3d822d5493a1f1292ce09817a/Kraken/AArch64/Parser/Delab.lean)
+- `computer-science-verification`: [`Kraken/AArch64/Parser/Elab.lean`](https://github.com/AeneasVerif/kraken/blob/1d6033323b15cdf3d822d5493a1f1292ce09817a/Kraken/AArch64/Parser/Elab.lean)
+- `formalized-papers-general`: [`Att2Intel.lean`](https://github.com/AeneasVerif/kraken/blob/1d6033323b15cdf3d822d5493a1f1292ce09817a/Att2Intel.lean)
+- `formalized-papers-general`: [`Kraken.lean`](https://github.com/AeneasVerif/kraken/blob/1d6033323b15cdf3d822d5493a1f1292ce09817a/Kraken.lean)
+- `formalized-papers-general`: [`Kraken/AArch64/AAPCS64.lean`](https://github.com/AeneasVerif/kraken/blob/1d6033323b15cdf3d822d5493a1f1292ce09817a/Kraken/AArch64/AAPCS64.lean)
