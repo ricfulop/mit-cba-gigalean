@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3,232` (out of `3,248` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anotb__collatz-density-local.jsonl.gz` (29.6 KB)
 - **Upstream Git Size:** `126.67 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-14T06:51:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-15T19:51:32Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Collatz density by additive routing.
 
 ## Agent Commands

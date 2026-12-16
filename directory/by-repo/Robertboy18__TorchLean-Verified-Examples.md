@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Robertboy18/TorchLean-Verified-Examples
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `ef1260974e89766220d4f0c23fa917bda0c327a0`
+- **Pinned Commit (`master`):** `9dcd831e74ea551c894a6228a6e4c468a3b7eddb`
 - **Formal Proof Files:** `148` (out of `562` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Robertboy18__TorchLean-Verified-Examples.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `12.68 MB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-27T18:24:48Z`
+- **Upstream Git Size:** `13.01 MB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T20:26:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -49,18 +49,18 @@ python3 scripts/gigalean.py fetch Robertboy18/TorchLean-Verified-Examples --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`week-09-floatlib-benchmarks/compiled-vs-mpfr-softfloat-fpu/scripts/PublicIsOperator.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/week-09-floatlib-benchmarks/compiled-vs-mpfr-softfloat-fpu/scripts/PublicIsOperator.lean)
-- `combinatorics`: [`week-04-kimi-k3-specification/KimiK3/GraphSpec.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/week-04-kimi-k3-specification/KimiK3/GraphSpec.lean)
-- `combinatorics`: [`week-04-kimi-k3-specification/KimiK3/GraphSpec/AttnRes.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/week-04-kimi-k3-specification/KimiK3/GraphSpec/AttnRes.lean)
-- `combinatorics`: [`week-04-kimi-k3-specification/KimiK3/GraphSpec/Backbone.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/week-04-kimi-k3-specification/KimiK3/GraphSpec/Backbone.lean)
-- `hardware-circuits-zk`: [`week-02-verifiable-transformer-checkpoint/VerifiableTransformers/Certificate/Circuit.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/week-02-verifiable-transformer-checkpoint/VerifiableTransformers/Certificate/Circuit.lean)
-- `hardware-circuits-zk`: [`week-02-verifiable-transformer-checkpoint/VerifiableTransformers/Generated/UpstreamCircuitSummaries.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/week-02-verifiable-transformer-checkpoint/VerifiableTransformers/Generated/UpstreamCircuitSummaries.lean)
-- `information-game-theory`: [`week-07-program-equilibrium/ProgramEquilibrium/Agents.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/week-07-program-equilibrium/ProgramEquilibrium/Agents.lean)
-- `information-game-theory`: [`week-07-program-equilibrium/ProgramEquilibrium/Bots.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/week-07-program-equilibrium/ProgramEquilibrium/Bots.lean)
-- `information-game-theory`: [`week-07-program-equilibrium/ProgramEquilibrium/Bounded.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/week-07-program-equilibrium/ProgramEquilibrium/Bounded.lean)
-- `probability-statistics`: [`week-05-nemotron-specification/Nemotron/Cache/Stochastic.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/week-05-nemotron-specification/Nemotron/Cache/Stochastic.lean)
-- `probability-statistics`: [`week-06-heuristic-estimators/HeuristicEstimation/Gaussian.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/week-06-heuristic-estimators/HeuristicEstimation/Gaussian.lean)
-- `tensors-ml-gpu`: [`lakefile.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/lakefile.lean)
-- `tensors-ml-gpu`: [`site/Examples.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/site/Examples.lean)
-- `tensors-ml-gpu`: [`week-01-batch-invariant-inference/BatchInvariantInference/CUDA.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/week-01-batch-invariant-inference/BatchInvariantInference/CUDA.lean)
-- `theoretical-physics-quantum-gravity`: [`week-03-gpt-training/TorchLeanGPT/CausalTraining.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/ef1260974e89766220d4f0c23fa917bda0c327a0/week-03-gpt-training/TorchLeanGPT/CausalTraining.lean)
+- `analysis`: [`week-09-floatlib-benchmarks/compiled-vs-mpfr-softfloat-fpu/scripts/PublicIsOperator.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/week-09-floatlib-benchmarks/compiled-vs-mpfr-softfloat-fpu/scripts/PublicIsOperator.lean)
+- `combinatorics`: [`week-04-kimi-k3-specification/KimiK3/GraphSpec.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/week-04-kimi-k3-specification/KimiK3/GraphSpec.lean)
+- `combinatorics`: [`week-04-kimi-k3-specification/KimiK3/GraphSpec/AttnRes.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/week-04-kimi-k3-specification/KimiK3/GraphSpec/AttnRes.lean)
+- `combinatorics`: [`week-04-kimi-k3-specification/KimiK3/GraphSpec/Backbone.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/week-04-kimi-k3-specification/KimiK3/GraphSpec/Backbone.lean)
+- `hardware-circuits-zk`: [`week-02-verifiable-transformer-checkpoint/VerifiableTransformers/Certificate/Circuit.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/week-02-verifiable-transformer-checkpoint/VerifiableTransformers/Certificate/Circuit.lean)
+- `hardware-circuits-zk`: [`week-02-verifiable-transformer-checkpoint/VerifiableTransformers/Generated/UpstreamCircuitSummaries.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/week-02-verifiable-transformer-checkpoint/VerifiableTransformers/Generated/UpstreamCircuitSummaries.lean)
+- `information-game-theory`: [`week-07-program-equilibrium/ProgramEquilibrium/Agents.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/week-07-program-equilibrium/ProgramEquilibrium/Agents.lean)
+- `information-game-theory`: [`week-07-program-equilibrium/ProgramEquilibrium/Bots.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/week-07-program-equilibrium/ProgramEquilibrium/Bots.lean)
+- `information-game-theory`: [`week-07-program-equilibrium/ProgramEquilibrium/Bounded.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/week-07-program-equilibrium/ProgramEquilibrium/Bounded.lean)
+- `probability-statistics`: [`week-05-nemotron-specification/Nemotron/Cache/Stochastic.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/week-05-nemotron-specification/Nemotron/Cache/Stochastic.lean)
+- `probability-statistics`: [`week-06-heuristic-estimators/HeuristicEstimation/Gaussian.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/week-06-heuristic-estimators/HeuristicEstimation/Gaussian.lean)
+- `tensors-ml-gpu`: [`lakefile.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/lakefile.lean)
+- `tensors-ml-gpu`: [`site/Examples.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/site/Examples.lean)
+- `tensors-ml-gpu`: [`week-01-batch-invariant-inference/BatchInvariantInference/CUDA.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/week-01-batch-invariant-inference/BatchInvariantInference/CUDA.lean)
+- `theoretical-physics-quantum-gravity`: [`week-03-gpt-training/TorchLeanGPT/CausalTraining.lean`](https://github.com/Robertboy18/TorchLean-Verified-Examples/blob/9dcd831e74ea551c894a6228a6e4c468a3b7eddb/week-03-gpt-training/TorchLeanGPT/CausalTraining.lean)
