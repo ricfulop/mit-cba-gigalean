@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f196548710ce1ba8e7d4aa73b1cf846248ecfcb8`
 - **Formal Proof Files:** `28` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ctchou__AutomataTheory.jsonl.gz` (529 B)
-- **Upstream Git Size:** `195.0 KB` | **Stars:** `26` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `195.0 KB` | **Stars:** `27` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2026-03-25T17:48:57Z`
 - **Notes:** Formalization of automata theory in Lean 4.
 
