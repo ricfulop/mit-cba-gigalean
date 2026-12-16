@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-16T06:24:06Z",
+  "checked_at_utc": "2026-12-16T12:22:05Z",
   "lookback_days": 14,
   "candidate_count": 37,
   "candidates": [
@@ -94,7 +94,7 @@
       "html_url": "https://github.com/emberian/qsag",
       "stars": 6,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T18:06:24Z",
+      "pushed_at": "2026-12-16T08:57:26Z",
       "description": "Quorum-Switching AGgregation / Quantum Succinct AGgregation: The Pants Suite",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
@@ -105,11 +105,22 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 6,
       "default_branch": "master",
-      "pushed_at": "2026-12-16T05:16:22Z",
+      "pushed_at": "2026-12-16T11:54:26Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "e8a9b9f2017d69b025546782e3f187e8dcc6decc"
+      "head_sha": "7f1583943b23e83b1201ee2e88593c0486d0a18d"
+    },
+    {
+      "full_name": "BlockstreamResearch/calla",
+      "html_url": "https://github.com/BlockstreamResearch/calla",
+      "stars": 5,
+      "default_branch": "main",
+      "pushed_at": "2026-12-16T11:34:12Z",
+      "description": "A line of research making confidential assets quantum-resistant",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "b0a47bd82327ff69850a1be3604ef70163bf859c"
     },
     {
       "full_name": "0thernes/quantum-phasespace-rigidity",
@@ -178,17 +189,6 @@
       "head_sha": "586e7b1815132507004e6f8ed259e5b7dbd6122e"
     },
     {
-      "full_name": "Th0rgal/lean-native",
-      "html_url": "https://github.com/Th0rgal/lean-native",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-15T15:30:24Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "6cc9e8e991d241703a347dd1e3368a8d17902fe9"
-    },
-    {
       "full_name": "tytolabs/umst-formal",
       "html_url": "https://github.com/tytolabs/umst-formal",
       "stars": 3,
@@ -204,22 +204,22 @@
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-16T05:12:28Z",
+      "pushed_at": "2026-12-16T12:18:08Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "676c912046e9c0e617b83e3e328aca08b4c4ddc5"
+      "head_sha": "3122aaab854e5742264cc6202c38c1b9116bf406"
     },
     {
-      "full_name": "jeffgurd888/thet-logos",
-      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "full_name": "Th0rgal/lean-native",
+      "html_url": "https://github.com/Th0rgal/lean-native",
       "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-16T06:07:24Z",
-      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
-      "suggested_domain": "category-theory",
+      "default_branch": "main",
+      "pushed_at": "2026-12-16T12:18:44Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
+      "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "90f8338e94b6041210eba3a6791dbce7eb65d132"
+      "head_sha": "6cc9e8e991d241703a347dd1e3368a8d17902fe9"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -344,6 +344,17 @@
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "184495081738225d5bacc21d510c163c8485adf3"
+    },
+    {
+      "full_name": "kim-em/lean-hardware-float",
+      "html_url": "https://github.com/kim-em/lean-hardware-float",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-16T11:33:23Z",
+      "description": "x86-64 scalar SSE floating point (IEEE 754 binary32/64) in Lean 4",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "43fdbdb1cc368f9bc358a112989c5c19542899a5"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -471,54 +482,29 @@
       "head_sha": "e78c82a592812d0846bcea18b4701cffccd52a4c"
     },
     {
-      "full_name": "max-otc/crx-erdos-373",
-      "html_url": "https://github.com/max-otc/crx-erdos-373",
+      "full_name": "saasom/browkin-brzezinski-n4",
+      "html_url": "https://github.com/saasom/browkin-brzezinski-n4",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-13T09:06:45Z",
-      "description": "",
-      "suggested_domain": "combinatorics",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "max-otc/crx-erdos-373",
-        "head_sha": "4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-13T09:06:45Z",
-        "formal_files": 508,
-        "distinct_files": 508,
-        "source_files": 508,
-        "overlaps": "max-otc/crx-erdos-782",
-        "reference_sha": "cf3763956ca32972debf8275b24070c542a75d74",
-        "estimated_jaccard": 0.875
-      },
-      "head_sha": "4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557"
-    },
-    {
-      "full_name": "flamingoponderado/init-e",
-      "html_url": "https://github.com/flamingoponderado/init-e",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-12-15T20:01:23Z",
+      "pushed_at": "2026-12-13T15:28:53Z",
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
       "content_screen": {
-        "full_name": "flamingoponderado/init-e",
-        "head_sha": "6a33cd05291fad613086df258825496a3ba32660",
+        "full_name": "saasom/browkin-brzezinski-n4",
+        "head_sha": "5d8cf0c211f3430ee250f956b36c933056b75299",
         "status": "review_overlap",
         "default_branch": "main",
         "stars": 1,
-        "pushed_at": "2026-12-15T20:01:23Z",
-        "formal_files": 56419,
-        "distinct_files": 56419,
-        "source_files": 56419,
-        "overlaps": "Layr-Labs/evm.fast",
-        "reference_sha": "99e49d664391975b60e9dcadf4e52f1e54d452d7",
-        "estimated_jaccard": 0.96875
+        "pushed_at": "2026-12-13T15:28:53Z",
+        "formal_files": 861,
+        "distinct_files": 861,
+        "source_files": 861,
+        "overlaps": "max-otc/crx-erdos-324",
+        "reference_sha": "a148f3fc5e2266efb9165090f3c212a829d59a43",
+        "estimated_jaccard": 0.953125
       },
-      "head_sha": "6a33cd05291fad613086df258825496a3ba32660"
+      "head_sha": "5d8cf0c211f3430ee250f956b36c933056b75299"
     },
     {
       "full_name": "rbastiaanssen-tech/mathlib4-deduction-topology",
