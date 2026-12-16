@@ -331,8 +331,8 @@
     leaderboardById: new Map(),
     growthData: null,
     statsMode: "linear",
-    liveLean4Files: 2113370,
-    liveDeclCount: 74452934,
+    liveLean4Files: 5145729,
+    liveDeclCount: 118148167,
     session: { status: "guest" },
     get myHandle() { return this.session.profile?.handle || ""; },
     followingSet: new Set(),
@@ -391,11 +391,30 @@
   }
 
   async function fetchRel(rel) {
+    const cleanRel = String(rel || "").replace(/^\/+/, "");
+    // Prefer the live hosted API (updated every 6h on Fly.io) for dynamic JSON
+    // summaries/telemetry when serving from gigalean.org/pages.dev/workers.dev,
+    // with transparent fallback to the same-origin static CDN bundle.
+    const apiBase = getApiBase();
+    if (
+      apiBase &&
+      (cleanRel.startsWith("api/") || cleanRel === "index/decls_manifest.json")
+    ) {
+      try {
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), 3500);
+        const resp = await fetch(`${apiBase}/${cleanRel}`, { signal: ctrl.signal });
+        clearTimeout(timer);
+        if (resp.ok) return resp;
+      } catch {
+        // fall back to same-origin static CDN bundle
+      }
+    }
     const decPath = decodeURIComponent(window.location.pathname || "");
     const prefixes = decPath.startsWith("/@") ? ["/", "./", "../"] : ["./", "/", "../"];
     for (const prefix of prefixes) {
       try {
-        const resp = await fetch(prefix + rel);
+        const resp = await fetch(prefix + cleanRel);
         if (resp.ok) return resp;
       } catch {
         // try next prefix

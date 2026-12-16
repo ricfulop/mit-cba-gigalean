@@ -14,13 +14,29 @@ cp -r docs/. "$OUT_DIR/"
 cp llms.txt AGENTS.md "$OUT_DIR/"
 cp -r api index "$OUT_DIR/"
 
-# Automatically append content-hash cache-busters (?v=<sha8>) to app.js & styles.css in built index.html
+# Automatically sync fallback KPIs from api/summary.json and append content-hash cache-busters (?v=<sha10>)
 python3 - "$OUT_DIR" <<'PY'
-import hashlib, pathlib, sys
+import hashlib, json, pathlib, re, sys
 out = pathlib.Path(sys.argv[1])
 idx = out / "index.html"
+summary_path = out / "api" / "summary.json"
 if idx.is_file():
     html = idx.read_text(encoding="utf-8")
+    if summary_path.is_file():
+        try:
+            s = json.loads(summary_path.read_text(encoding="utf-8"))
+            lean4 = f"{int(s.get('lean4_total_files', 0)):,}"
+            repos = f"{int(s.get('total_repositories', 0)):,}"
+            papers = f"{int(s.get('total_formalized_papers', 0)):,}"
+            if int(s.get("lean4_total_files", 0)) > 0:
+                html = re.sub(r'id="kpi-lean4">[^<]+<', f'id="kpi-lean4">{lean4}<', html)
+                html = re.sub(r'\+[0-9,]+ verified Lean 4 proofs', f'+{lean4} verified Lean 4 proofs', html)
+            if int(s.get("total_repositories", 0)) > 0:
+                html = re.sub(r'declarations across [0-9,]+ repositories', f'declarations across {repos} repositories', html)
+            if int(s.get("total_formalized_papers", 0)) > 0:
+                html = re.sub(r'id="kpi-papers">[^<]+<', f'id="kpi-papers">{papers}<', html)
+        except Exception:
+            pass
     for rel in ("assets/styles.css", "assets/app.js"):
         f = out / rel
         if f.is_file():
