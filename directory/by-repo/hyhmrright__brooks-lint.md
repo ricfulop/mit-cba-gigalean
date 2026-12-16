@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ec95cc745a0c9540f8f50d372e466fc42b19a8a6`
 - **Formal Proof Files:** `52` (out of `1,355` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyhmrright__brooks-lint.jsonl.gz` (876 B)
-- **Upstream Git Size:** `394.12 MB` | **Stars:** `1,620` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T16:47:45Z`
+- **Upstream Git Size:** `394.21 MB` | **Stars:** `1,620` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T00:56:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tribrach-dev/specpack-http
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c522227a1a3e1ae88ac8d957e9e37dfb882ad25b`
+- **Pinned Commit (`main`):** `5923b141ab86659ee9645af9500ba6aa8dc23f28`
 - **Formal Proof Files:** `4` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tribrach-dev__specpack-http.jsonl.gz` (255 B)
 - **Upstream Git Size:** `15.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-09T20:30:47Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T06:14:24Z`
 - **Notes:** HTTP specification formalization and verification pack in Lean 4.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch tribrach-dev/specpack-http --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`SpecpackHttp.lean`](https://github.com/tribrach-dev/specpack-http/blob/c522227a1a3e1ae88ac8d957e9e37dfb882ad25b/SpecpackHttp.lean)
-- `computer-science-verification`: [`SpecpackHttpEdge.lean`](https://github.com/tribrach-dev/specpack-http/blob/c522227a1a3e1ae88ac8d957e9e37dfb882ad25b/SpecpackHttpEdge.lean)
-- `formalized-papers-general`: [`examples/retry-client/Main.lean`](https://github.com/tribrach-dev/specpack-http/blob/c522227a1a3e1ae88ac8d957e9e37dfb882ad25b/examples/retry-client/Main.lean)
-- `formalized-papers-general`: [`examples/retry-client/RetryClient.lean`](https://github.com/tribrach-dev/specpack-http/blob/c522227a1a3e1ae88ac8d957e9e37dfb882ad25b/examples/retry-client/RetryClient.lean)
+- `computer-science-verification`: [`SpecpackHttp.lean`](https://github.com/tribrach-dev/specpack-http/blob/5923b141ab86659ee9645af9500ba6aa8dc23f28/SpecpackHttp.lean)
+- `computer-science-verification`: [`SpecpackHttpEdge.lean`](https://github.com/tribrach-dev/specpack-http/blob/5923b141ab86659ee9645af9500ba6aa8dc23f28/SpecpackHttpEdge.lean)
+- `formalized-papers-general`: [`examples/retry-client/Main.lean`](https://github.com/tribrach-dev/specpack-http/blob/5923b141ab86659ee9645af9500ba6aa8dc23f28/examples/retry-client/Main.lean)
+- `formalized-papers-general`: [`examples/retry-client/RetryClient.lean`](https://github.com/tribrach-dev/specpack-http/blob/5923b141ab86659ee9645af9500ba6aa8dc23f28/examples/retry-client/RetryClient.lean)

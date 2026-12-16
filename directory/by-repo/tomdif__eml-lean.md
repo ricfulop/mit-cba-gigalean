@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `72bfdee3487e9705c58afef21bdfd384c22354e3`
 - **Formal Proof Files:** `33` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tomdif__eml-lean.jsonl.gz` (584 B)
-- **Upstream Git Size:** `138.0 KB` | **Stars:** `35` | **License:** `Unknown`
+- **Upstream Git Size:** `138.0 KB` | **Stars:** `36` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-05-13T00:11:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

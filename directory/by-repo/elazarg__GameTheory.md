@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ced86d853b0ad16595d4a800da94a7aecf399c4c`
 - **Formal Proof Files:** `1,247` (out of `1,393` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/elazarg__GameTheory.jsonl.gz` (14.8 KB)
-- **Upstream Git Size:** `29.23 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `29.24 MB` | **Stars:** `11` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T00:21:44Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a021a468a1dd89c7fbeb166000e466ec91443da2`
 - **Formal Proof Files:** `352` (out of `771` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/falkara__workspace.jsonl.gz` (4.3 KB)
-- **Upstream Git Size:** `15.82 MB` | **Stars:** `27` | **License:** `MIT`
+- **Upstream Git Size:** `15.82 MB` | **Stars:** `28` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T22:13:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

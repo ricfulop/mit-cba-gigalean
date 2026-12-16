@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `530` (out of `541` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/max-otc__crx-erdos-885.jsonl.gz` (6.5 KB)
 - **Upstream Git Size:** `1.55 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-14T19:39:44Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-16T05:49:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 885 (negative answer) from a uniform bound for points on curves of genus 5.
 
 ## Agent Commands

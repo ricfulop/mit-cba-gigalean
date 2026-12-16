@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dmoliveira/scikit-learn-in-rust
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ba7c852d2a7bf0b3796184b373c595bc5ed9c675`
-- **Formal Proof Files:** `6` (out of `1,147` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `48bc9407a0442f248264c749ab292a01f5e9a2d5`
+- **Formal Proof Files:** `6` (out of `1,222` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dmoliveira__scikit-learn-in-rust.jsonl.gz` (257 B)
-- **Upstream Git Size:** `32.10 MB` | **Stars:** `100` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T00:28:12Z`
+- **Upstream Git Size:** `33.92 MB` | **Stars:** `102` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T06:17:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch dmoliveira/scikit-learn-in-rust --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`proofs/Baselines.lean`](https://github.com/dmoliveira/scikit-learn-in-rust/blob/ba7c852d2a7bf0b3796184b373c595bc5ed9c675/proofs/Baselines.lean)
-- `computer-science-verification`: [`proofs/Coordinate.lean`](https://github.com/dmoliveira/scikit-learn-in-rust/blob/ba7c852d2a7bf0b3796184b373c595bc5ed9c675/proofs/Coordinate.lean)
-- `computer-science-verification`: [`proofs/Kernels.lean`](https://github.com/dmoliveira/scikit-learn-in-rust/blob/ba7c852d2a7bf0b3796184b373c595bc5ed9c675/proofs/Kernels.lean)
-- `probability-statistics`: [`proofs/NaiveBayes.lean`](https://github.com/dmoliveira/scikit-learn-in-rust/blob/ba7c852d2a7bf0b3796184b373c595bc5ed9c675/proofs/NaiveBayes.lean)
+- `computer-science-verification`: [`proofs/Baselines.lean`](https://github.com/dmoliveira/scikit-learn-in-rust/blob/48bc9407a0442f248264c749ab292a01f5e9a2d5/proofs/Baselines.lean)
+- `computer-science-verification`: [`proofs/Coordinate.lean`](https://github.com/dmoliveira/scikit-learn-in-rust/blob/48bc9407a0442f248264c749ab292a01f5e9a2d5/proofs/Coordinate.lean)
+- `computer-science-verification`: [`proofs/Kernels.lean`](https://github.com/dmoliveira/scikit-learn-in-rust/blob/48bc9407a0442f248264c749ab292a01f5e9a2d5/proofs/Kernels.lean)
+- `probability-statistics`: [`proofs/NaiveBayes.lean`](https://github.com/dmoliveira/scikit-learn-in-rust/blob/48bc9407a0442f248264c749ab292a01f5e9a2d5/proofs/NaiveBayes.lean)

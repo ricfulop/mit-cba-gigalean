@@ -10,7 +10,7 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`lamm-mit/multiscale-fracture-lean`](../by-repo/lamm-mit__multiscale-fracture-lean.md) | 1,074 | 1,074 | `6f32aaf1` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 547 | 57,117 | `753c9eb2` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 547 | 57,118 | `42bcbae4` |
 | [`lamm-mit/FormalGen`](../by-repo/lamm-mit__FormalGen.md) | 66 | 66 | `270a0992` |
 | [`openai/math`](../by-repo/openai__math.md) | 42 | 212,303 | `d8a83e95` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 16 | 1,845 | `9e41c325` |
@@ -37,15 +37,15 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 
 ## Sample Indexed Modules
 
-- [`facebookresearch/atlas-lean` `Domains/MaterialsScience/Quantities/Composition.lean`](https://github.com/facebookresearch/atlas-lean/blob/753c9eb2b4d7dbe15aebc999ba6148c8c4f42104/Domains/MaterialsScience/Quantities/Composition.lean)
-- [`facebookresearch/atlas-lean` `DomainsTest/MaterialsScience/Quantities/Composition.lean`](https://github.com/facebookresearch/atlas-lean/blob/753c9eb2b4d7dbe15aebc999ba6148c8c4f42104/DomainsTest/MaterialsScience/Quantities/Composition.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Bonding/PairPotentials.lean`](https://github.com/facebookresearch/atlas-lean/blob/753c9eb2b4d7dbe15aebc999ba6148c8c4f42104/PhyslibExt/CondensedMatter/Bonding/PairPotentials.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/CrystalPacking.lean`](https://github.com/facebookresearch/atlas-lean/blob/753c9eb2b4d7dbe15aebc999ba6148c8c4f42104/PhyslibExt/CondensedMatter/CrystalPacking.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/BravaisLattice.lean`](https://github.com/facebookresearch/atlas-lean/blob/753c9eb2b4d7dbe15aebc999ba6148c8c4f42104/PhyslibExt/CondensedMatter/Crystallography/BravaisLattice.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/CubicPlaneSpacing.lean`](https://github.com/facebookresearch/atlas-lean/blob/753c9eb2b4d7dbe15aebc999ba6148c8c4f42104/PhyslibExt/CondensedMatter/Crystallography/CubicPlaneSpacing.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/CubicSpacing.lean`](https://github.com/facebookresearch/atlas-lean/blob/753c9eb2b4d7dbe15aebc999ba6148c8c4f42104/PhyslibExt/CondensedMatter/Crystallography/CubicSpacing.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/MillerIndices.lean`](https://github.com/facebookresearch/atlas-lean/blob/753c9eb2b4d7dbe15aebc999ba6148c8c4f42104/PhyslibExt/CondensedMatter/Crystallography/MillerIndices.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/ReciprocalLattice.lean`](https://github.com/facebookresearch/atlas-lean/blob/753c9eb2b4d7dbe15aebc999ba6148c8c4f42104/PhyslibExt/CondensedMatter/Crystallography/ReciprocalLattice.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/StructureFactor.lean`](https://github.com/facebookresearch/atlas-lean/blob/753c9eb2b4d7dbe15aebc999ba6148c8c4f42104/PhyslibExt/CondensedMatter/Crystallography/StructureFactor.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/Symmetry.lean`](https://github.com/facebookresearch/atlas-lean/blob/753c9eb2b4d7dbe15aebc999ba6148c8c4f42104/PhyslibExt/CondensedMatter/Crystallography/Symmetry.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/UnitCells.lean`](https://github.com/facebookresearch/atlas-lean/blob/753c9eb2b4d7dbe15aebc999ba6148c8c4f42104/PhyslibExt/CondensedMatter/Crystallography/UnitCells.lean)
+- [`facebookresearch/atlas-lean` `Domains/MaterialsScience/Quantities/Composition.lean`](https://github.com/facebookresearch/atlas-lean/blob/42bcbae4f780c6d17b59e8d0525bceea17381abc/Domains/MaterialsScience/Quantities/Composition.lean)
+- [`facebookresearch/atlas-lean` `DomainsTest/MaterialsScience/Quantities/Composition.lean`](https://github.com/facebookresearch/atlas-lean/blob/42bcbae4f780c6d17b59e8d0525bceea17381abc/DomainsTest/MaterialsScience/Quantities/Composition.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Bonding/PairPotentials.lean`](https://github.com/facebookresearch/atlas-lean/blob/42bcbae4f780c6d17b59e8d0525bceea17381abc/PhyslibExt/CondensedMatter/Bonding/PairPotentials.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/CrystalPacking.lean`](https://github.com/facebookresearch/atlas-lean/blob/42bcbae4f780c6d17b59e8d0525bceea17381abc/PhyslibExt/CondensedMatter/CrystalPacking.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/BravaisLattice.lean`](https://github.com/facebookresearch/atlas-lean/blob/42bcbae4f780c6d17b59e8d0525bceea17381abc/PhyslibExt/CondensedMatter/Crystallography/BravaisLattice.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/CubicPlaneSpacing.lean`](https://github.com/facebookresearch/atlas-lean/blob/42bcbae4f780c6d17b59e8d0525bceea17381abc/PhyslibExt/CondensedMatter/Crystallography/CubicPlaneSpacing.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/CubicSpacing.lean`](https://github.com/facebookresearch/atlas-lean/blob/42bcbae4f780c6d17b59e8d0525bceea17381abc/PhyslibExt/CondensedMatter/Crystallography/CubicSpacing.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/MillerIndices.lean`](https://github.com/facebookresearch/atlas-lean/blob/42bcbae4f780c6d17b59e8d0525bceea17381abc/PhyslibExt/CondensedMatter/Crystallography/MillerIndices.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/ReciprocalLattice.lean`](https://github.com/facebookresearch/atlas-lean/blob/42bcbae4f780c6d17b59e8d0525bceea17381abc/PhyslibExt/CondensedMatter/Crystallography/ReciprocalLattice.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/StructureFactor.lean`](https://github.com/facebookresearch/atlas-lean/blob/42bcbae4f780c6d17b59e8d0525bceea17381abc/PhyslibExt/CondensedMatter/Crystallography/StructureFactor.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/Symmetry.lean`](https://github.com/facebookresearch/atlas-lean/blob/42bcbae4f780c6d17b59e8d0525bceea17381abc/PhyslibExt/CondensedMatter/Crystallography/Symmetry.lean)
+- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/UnitCells.lean`](https://github.com/facebookresearch/atlas-lean/blob/42bcbae4f780c6d17b59e8d0525bceea17381abc/PhyslibExt/CondensedMatter/Crystallography/UnitCells.lean)

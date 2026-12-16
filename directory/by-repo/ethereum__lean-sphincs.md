@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `813` (out of `839` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ethereum__lean-sphincs.jsonl.gz` (7.9 KB)
 - **Upstream Git Size:** `18.19 MB` | **Stars:** `70` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T19:33:33Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T06:08:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

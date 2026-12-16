@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/verse-lab/colean
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `db83de52688b24518d3097da3766f6a795c6097b`
+- **Pinned Commit (`main`):** `da03ea181f029cbdf83d56101bb94d86fa750271`
 - **Formal Proof Files:** `103` (out of `110` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verse-lab__colean.jsonl.gz` (1.2 KB)
 - **Upstream Git Size:** `3.78 MB` | **Stars:** `8` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-04T11:26:43Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-04T11:26:43Z`
 - **Notes:** Verse Lab coinductive types library and verification primitives for Lean 4.
 
 ## Agent Commands
@@ -34,10 +34,10 @@ python3 scripts/gigalean.py fetch verse-lab/colean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `category-theory`: [`Colean/Gen/Functor.lean`](https://github.com/verse-lab/colean/blob/db83de52688b24518d3097da3766f6a795c6097b/Colean/Gen/Functor.lean)
-- `computer-science-verification`: [`Colean.lean`](https://github.com/verse-lab/colean/blob/db83de52688b24518d3097da3766f6a795c6097b/Colean.lean)
-- `computer-science-verification`: [`Colean/CodataCmd.lean`](https://github.com/verse-lab/colean/blob/db83de52688b24518d3097da3766f6a795c6097b/Colean/CodataCmd.lean)
-- `computer-science-verification`: [`Colean/DataCmd.lean`](https://github.com/verse-lab/colean/blob/db83de52688b24518d3097da3766f6a795c6097b/Colean/DataCmd.lean)
-- `information-game-theory`: [`Colean/MutualCmd.lean`](https://github.com/verse-lab/colean/blob/db83de52688b24518d3097da3766f6a795c6097b/Colean/MutualCmd.lean)
-- `information-game-theory`: [`ColeanTest/MutualCorec.lean`](https://github.com/verse-lab/colean/blob/db83de52688b24518d3097da3766f6a795c6097b/ColeanTest/MutualCorec.lean)
-- `information-game-theory`: [`ColeanTest/MutualFold.lean`](https://github.com/verse-lab/colean/blob/db83de52688b24518d3097da3766f6a795c6097b/ColeanTest/MutualFold.lean)
+- `category-theory`: [`Colean/Gen/Functor.lean`](https://github.com/verse-lab/colean/blob/da03ea181f029cbdf83d56101bb94d86fa750271/Colean/Gen/Functor.lean)
+- `computer-science-verification`: [`Colean.lean`](https://github.com/verse-lab/colean/blob/da03ea181f029cbdf83d56101bb94d86fa750271/Colean.lean)
+- `computer-science-verification`: [`Colean/CodataCmd.lean`](https://github.com/verse-lab/colean/blob/da03ea181f029cbdf83d56101bb94d86fa750271/Colean/CodataCmd.lean)
+- `computer-science-verification`: [`Colean/DataCmd.lean`](https://github.com/verse-lab/colean/blob/da03ea181f029cbdf83d56101bb94d86fa750271/Colean/DataCmd.lean)
+- `information-game-theory`: [`Colean/MutualCmd.lean`](https://github.com/verse-lab/colean/blob/da03ea181f029cbdf83d56101bb94d86fa750271/Colean/MutualCmd.lean)
+- `information-game-theory`: [`ColeanTest/MutualCorec.lean`](https://github.com/verse-lab/colean/blob/da03ea181f029cbdf83d56101bb94d86fa750271/ColeanTest/MutualCorec.lean)
+- `information-game-theory`: [`ColeanTest/MutualFold.lean`](https://github.com/verse-lab/colean/blob/da03ea181f029cbdf83d56101bb94d86fa750271/ColeanTest/MutualFold.lean)

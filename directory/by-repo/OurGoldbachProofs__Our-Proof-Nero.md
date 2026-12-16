@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d88b84db3e8979b9251d8cd083f716fa94392fac`
 - **Formal Proof Files:** `5,877` (out of `8,043` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__Our-Proof-Nero.jsonl.gz` (76.3 KB)
-- **Upstream Git Size:** `34.77 MB` | **Stars:** `16` | **License:** `Unknown`
+- **Upstream Git Size:** `34.77 MB` | **Stars:** `17` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T19:36:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `66eb96d0dd3bf2e422f377af5650becf623e6152`
 - **Formal Proof Files:** `99` (out of `281` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VerifiedQC__Lean-QEC.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `15.10 MB` | **Stars:** `19` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `15.10 MB` | **Stars:** `20` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-13T22:15:27Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5c84f9816c5d5ad76bf3079a07ee6b8addbed16e`
 - **Formal Proof Files:** `70` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Svyable__erdos-514-ii-palomar.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `233.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T12:10:43Z`
+- **Upstream Git Size:** `258.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T05:43:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős 514(ii): total disk length of a superpolynomial escape path.
 
 ## Agent Commands

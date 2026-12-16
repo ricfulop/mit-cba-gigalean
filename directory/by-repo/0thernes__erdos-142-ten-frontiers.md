@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/0thernes/erdos-142-ten-frontiers
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f0c5ca6f2dbbc4b757a46b9703846c8321e270b8`
+- **Pinned Commit (`main`):** `d556327998c7f82f1630d8dd5a26f177445abb79`
 - **Formal Proof Files:** `31` (out of `57` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0thernes__erdos-142-ten-frontiers.jsonl.gz` (846 B)
-- **Upstream Git Size:** `449.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T15:59:43Z`
+- **Upstream Git Size:** `458.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T02:56:02Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Four 2026 Additive Combinatorics Theorems in Zero-Mathlib Lean 4: Sabatini Class-2 Baer Transfer, Csajbók–Nagy Cyclic 3-.
 
 ## Agent Commands
@@ -38,10 +38,10 @@ python3 scripts/gigalean.py fetch 0thernes/erdos-142-ten-frontiers --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`TenFrontiers/FourierFreeDensityIncrement.lean`](https://github.com/0thernes/erdos-142-ten-frontiers/blob/f0c5ca6f2dbbc4b757a46b9703846c8321e270b8/TenFrontiers/FourierFreeDensityIncrement.lean)
-- `analysis`: [`capacity32/Spectral.lean`](https://github.com/0thernes/erdos-142-ten-frontiers/blob/f0c5ca6f2dbbc4b757a46b9703846c8321e270b8/capacity32/Spectral.lean)
-- `combinatorics`: [`Falsify/F01_r3_8_le_3_false.lean`](https://github.com/0thernes/erdos-142-ten-frontiers/blob/f0c5ca6f2dbbc4b757a46b9703846c8321e270b8/Falsify/F01_r3_8_le_3_false.lean)
-- `combinatorics`: [`Falsify/F02_t3_cardinality_off_by_one.lean`](https://github.com/0thernes/erdos-142-ten-frontiers/blob/f0c5ca6f2dbbc4b757a46b9703846c8321e270b8/Falsify/F02_t3_cardinality_off_by_one.lean)
-- `combinatorics`: [`Falsify/F03_k4_slice_rank_drop_bound.lean`](https://github.com/0thernes/erdos-142-ten-frontiers/blob/f0c5ca6f2dbbc4b757a46b9703846c8321e270b8/Falsify/F03_k4_slice_rank_drop_bound.lean)
-- `information-game-theory`: [`Falsify/F10_biased_game_tight_threshold_false.lean`](https://github.com/0thernes/erdos-142-ten-frontiers/blob/f0c5ca6f2dbbc4b757a46b9703846c8321e270b8/Falsify/F10_biased_game_tight_threshold_false.lean)
-- `optimization-numerical`: [`Falsify/F05_lu_tail_dominates_J_false.lean`](https://github.com/0thernes/erdos-142-ten-frontiers/blob/f0c5ca6f2dbbc4b757a46b9703846c8321e270b8/Falsify/F05_lu_tail_dominates_J_false.lean)
+- `analysis`: [`TenFrontiers/FourierFreeDensityIncrement.lean`](https://github.com/0thernes/erdos-142-ten-frontiers/blob/d556327998c7f82f1630d8dd5a26f177445abb79/TenFrontiers/FourierFreeDensityIncrement.lean)
+- `analysis`: [`capacity32/Spectral.lean`](https://github.com/0thernes/erdos-142-ten-frontiers/blob/d556327998c7f82f1630d8dd5a26f177445abb79/capacity32/Spectral.lean)
+- `combinatorics`: [`Falsify/F01_r3_8_le_3_false.lean`](https://github.com/0thernes/erdos-142-ten-frontiers/blob/d556327998c7f82f1630d8dd5a26f177445abb79/Falsify/F01_r3_8_le_3_false.lean)
+- `combinatorics`: [`Falsify/F02_t3_cardinality_off_by_one.lean`](https://github.com/0thernes/erdos-142-ten-frontiers/blob/d556327998c7f82f1630d8dd5a26f177445abb79/Falsify/F02_t3_cardinality_off_by_one.lean)
+- `combinatorics`: [`Falsify/F03_k4_slice_rank_drop_bound.lean`](https://github.com/0thernes/erdos-142-ten-frontiers/blob/d556327998c7f82f1630d8dd5a26f177445abb79/Falsify/F03_k4_slice_rank_drop_bound.lean)
+- `information-game-theory`: [`Falsify/F10_biased_game_tight_threshold_false.lean`](https://github.com/0thernes/erdos-142-ten-frontiers/blob/d556327998c7f82f1630d8dd5a26f177445abb79/Falsify/F10_biased_game_tight_threshold_false.lean)
+- `optimization-numerical`: [`Falsify/F05_lu_tail_dominates_J_false.lean`](https://github.com/0thernes/erdos-142-ten-frontiers/blob/d556327998c7f82f1630d8dd5a26f177445abb79/Falsify/F05_lu_tail_dominates_J_false.lean)

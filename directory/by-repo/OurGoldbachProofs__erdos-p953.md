@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `55193b89e8e40d000c30ceb302d329c4d84727c2`
 - **Formal Proof Files:** `3` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__erdos-p953.jsonl.gz` (217 B)
-- **Upstream Git Size:** `40.0 KB` | **Stars:** `16` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `40.0 KB` | **Stars:** `17` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T09:17:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

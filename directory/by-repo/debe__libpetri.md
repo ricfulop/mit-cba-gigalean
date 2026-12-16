@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `694` (out of `3,051` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/debe__libpetri.jsonl.gz` (5.6 KB)
 - **Upstream Git Size:** `76.13 MB` | **Stars:** `31` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T05:16:05Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T05:15:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

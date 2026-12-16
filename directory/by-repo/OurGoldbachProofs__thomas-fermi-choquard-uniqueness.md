@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `428111cc29a5d096be5b74577acd60c6c0c2351c`
 - **Formal Proof Files:** `180` (out of `192` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__thomas-fermi-choquard-uniqueness.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `1.41 MB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.41 MB` | **Stars:** `15` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T04:42:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

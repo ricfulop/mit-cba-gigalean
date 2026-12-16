@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `51cd2fe87bdab28a6c1daec102545de9a1183900`
 - **Formal Proof Files:** `6` (out of `1,465` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tomahawkins__binding-templates.jsonl.gz` (225 B)
-- **Upstream Git Size:** `96.88 MB` | **Stars:** `39` | **License:** `Unknown`
+- **Upstream Git Size:** `96.88 MB` | **Stars:** `40` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `2026-11-26T20:02:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

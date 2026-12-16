@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/chasenorman/CanonicalLean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `21a889e2d39b5f163880755f3007fd8f6d4c989b`
+- **Pinned Commit (`master`):** `91b1740ecb1b5f430bf464d6482652e2a4908339`
 - **Formal Proof Files:** `27` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chasenorman__CanonicalLean.jsonl.gz` (437 B)
 - **Upstream Git Size:** `8.57 MB` | **Stars:** `146` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-08T08:22:01Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T06:01:10Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch chasenorman/CanonicalLean --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Canonical.lean`](https://github.com/chasenorman/CanonicalLean/blob/21a889e2d39b5f163880755f3007fd8f6d4c989b/Canonical.lean)
-- `tactics-meta-infrastructure`: [`Canonical/Basic.lean`](https://github.com/chasenorman/CanonicalLean/blob/21a889e2d39b5f163880755f3007fd8f6d4c989b/Canonical/Basic.lean)
-- `tactics-meta-infrastructure`: [`Canonical/Canonical2/Basic.lean`](https://github.com/chasenorman/CanonicalLean/blob/21a889e2d39b5f163880755f3007fd8f6d4c989b/Canonical/Canonical2/Basic.lean)
+- `tactics-meta-infrastructure`: [`Canonical.lean`](https://github.com/chasenorman/CanonicalLean/blob/91b1740ecb1b5f430bf464d6482652e2a4908339/Canonical.lean)
+- `tactics-meta-infrastructure`: [`Canonical/Basic.lean`](https://github.com/chasenorman/CanonicalLean/blob/91b1740ecb1b5f430bf464d6482652e2a4908339/Canonical/Basic.lean)
+- `tactics-meta-infrastructure`: [`Canonical/Canonical2/Basic.lean`](https://github.com/chasenorman/CanonicalLean/blob/91b1740ecb1b5f430bf464d6482652e2a4908339/Canonical/Canonical2/Basic.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/microchipgnu/portugalean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b04c67dff29101ce748dfb641aae52893efbcfb5`
-- **Formal Proof Files:** `12` (out of `841` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `484d2d12e10f11de0bce1e65145cd1d251f0cdc1`
+- **Formal Proof Files:** `12` (out of `881` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/microchipgnu__portugalean.jsonl.gz` (254 B)
-- **Upstream Git Size:** `36.58 MB` | **Stars:** `77` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T14:50:54Z`
+- **Upstream Git Size:** `36.70 MB` | **Stars:** `77` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T02:13:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch microchipgnu/portugalean --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/PtLaw.lean`](https://github.com/microchipgnu/portugalean/blob/b04c67dff29101ce748dfb641aae52893efbcfb5/verification/PtLaw.lean)
-- `computer-science-verification`: [`verification/PtLaw/Audit.lean`](https://github.com/microchipgnu/portugalean/blob/b04c67dff29101ce748dfb641aae52893efbcfb5/verification/PtLaw/Audit.lean)
-- `computer-science-verification`: [`verification/PtLaw/Basic.lean`](https://github.com/microchipgnu/portugalean/blob/b04c67dff29101ce748dfb641aae52893efbcfb5/verification/PtLaw/Basic.lean)
+- `computer-science-verification`: [`verification/PtLaw.lean`](https://github.com/microchipgnu/portugalean/blob/484d2d12e10f11de0bce1e65145cd1d251f0cdc1/verification/PtLaw.lean)
+- `computer-science-verification`: [`verification/PtLaw/Audit.lean`](https://github.com/microchipgnu/portugalean/blob/484d2d12e10f11de0bce1e65145cd1d251f0cdc1/verification/PtLaw/Audit.lean)
+- `computer-science-verification`: [`verification/PtLaw/Basic.lean`](https://github.com/microchipgnu/portugalean/blob/484d2d12e10f11de0bce1e65145cd1d251f0cdc1/verification/PtLaw/Basic.lean)
