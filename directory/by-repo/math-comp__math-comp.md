@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `c9ddb279ea2bc4f15f6dc968c0a2ae2a3dd65e38`
 - **Formal Proof Files:** `150` (out of `300` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-comp__math-comp.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `19.70 MB` | **Stars:** `713` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `19.71 MB` | **Stars:** `713` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T06:12:04Z`
 - **Notes:** Mathematical Components library for Rocq (Coq).
 
