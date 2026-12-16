@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/proximity-prize/proximity-prize
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189`
+- **Pinned Commit (`main`):** `b27f67bcb79bc73eb8877cb07941907b6781889c`
 - **Formal Proof Files:** `1,205` (out of `1,255` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/proximity-prize__proximity-prize.jsonl.gz` (13.1 KB)
-- **Upstream Git Size:** `274.66 MB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T23:50:51Z`
+- **Compressed Shard(s):** `index/repos/proximity-prize__proximity-prize.jsonl.gz` (13.2 KB)
+- **Upstream Git Size:** `257.83 MB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T06:06:21Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -48,21 +48,21 @@ python3 scripts/gigalean.py fetch proximity-prize/proximity-prize --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ProximityPrize/SubmissionBinaryLower/GroupOfAlphaCost39.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionBinaryLower/GroupOfAlphaCost39.lean)
-- `algebra`: [`ProximityPrize/SubmissionBinaryLower/GroupOfAlphaPriceH16D39.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionBinaryLower/GroupOfAlphaPriceH16D39.lean)
-- `algebra`: [`ProximityPrize/SubmissionBinaryLower/GroupOfAlphaTerminalLogArithmetic6430.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionBinaryLower/GroupOfAlphaTerminalLogArithmetic6430.lean)
-- `combinatorics`: [`ProximityPrize/SubmissionBinaryLower/GroupOfExteriorGraphCapture6411.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionBinaryLower/GroupOfExteriorGraphCapture6411.lean)
-- `combinatorics`: [`ProximityPrize/SubmissionBinaryLower/PrefixLatticeBudget6407.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionBinaryLower/PrefixLatticeBudget6407.lean)
-- `combinatorics`: [`ProximityPrize/SubmissionLower/Link24Graph.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionLower/Link24Graph.lean)
-- `computer-science-verification`: [`ProximityPrize/SubmissionBinaryLower/GroupOfProtocolComplete6410.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionBinaryLower/GroupOfProtocolComplete6410.lean)
-- `computer-science-verification`: [`ProximityPrize/SubmissionBinaryLower/ProtocolBridge6410.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionBinaryLower/ProtocolBridge6410.lean)
-- `computer-science-verification`: [`ProximityPrize/SubmissionLower/R6960MarkedProtocol.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionLower/R6960MarkedProtocol.lean)
-- `formalized-papers-general`: [`ProximityPrize.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize.lean)
-- `formalized-papers-general`: [`ProximityPrize/Benchmark/BinaryCodegen.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/Benchmark/BinaryCodegen.lean)
-- `formalized-papers-general`: [`ProximityPrize/Benchmark/BinaryIRSProfile.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/Benchmark/BinaryIRSProfile.lean)
-- `geometry-topology`: [`ProximityPrize/SubmissionBinaryLower/GroupOfFourthProjectiveGrid47.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionBinaryLower/GroupOfFourthProjectiveGrid47.lean)
-- `geometry-topology`: [`ProximityPrize/SubmissionBinaryLower/P64AffineSum.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionBinaryLower/P64AffineSum.lean)
-- `geometry-topology`: [`ProximityPrize/SubmissionLower/NativeAffineShave6978.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionLower/NativeAffineShave6978.lean)
-- `linear-representation`: [`ProximityPrize/SubmissionBinaryLower/GroupOfFourthMatrixJets47.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionBinaryLower/GroupOfFourthMatrixJets47.lean)
-- `measure-dynamics`: [`ProximityPrize/SubmissionLower/Link14Flow.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionLower/Link14Flow.lean)
-- `measure-dynamics`: [`ProximityPrize/SubmissionLower/Solve14Flow.lean`](https://github.com/proximity-prize/proximity-prize/blob/d81adedb1d926fe5bfaaa3b19cd0a7025c1c8189/ProximityPrize/SubmissionLower/Solve14Flow.lean)
+- `algebra`: [`ProximityPrize/SubmissionBinaryLower/GroupOfAlphaCost39.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionBinaryLower/GroupOfAlphaCost39.lean)
+- `algebra`: [`ProximityPrize/SubmissionBinaryLower/GroupOfAlphaPriceH16D39.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionBinaryLower/GroupOfAlphaPriceH16D39.lean)
+- `algebra`: [`ProximityPrize/SubmissionBinaryLower/GroupOfAlphaTerminalLogArithmetic6430.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionBinaryLower/GroupOfAlphaTerminalLogArithmetic6430.lean)
+- `combinatorics`: [`ProximityPrize/SubmissionBinaryLower/GroupOfExteriorGraphCapture6411.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionBinaryLower/GroupOfExteriorGraphCapture6411.lean)
+- `combinatorics`: [`ProximityPrize/SubmissionBinaryLower/PrefixLatticeBudget6407.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionBinaryLower/PrefixLatticeBudget6407.lean)
+- `combinatorics`: [`ProximityPrize/SubmissionLower/Link24Graph.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionLower/Link24Graph.lean)
+- `computer-science-verification`: [`ProximityPrize/SubmissionBinaryLower/GroupOfProtocolComplete6410.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionBinaryLower/GroupOfProtocolComplete6410.lean)
+- `computer-science-verification`: [`ProximityPrize/SubmissionBinaryLower/ProtocolBridge6410.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionBinaryLower/ProtocolBridge6410.lean)
+- `computer-science-verification`: [`ProximityPrize/SubmissionLower/R6960MarkedProtocol.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionLower/R6960MarkedProtocol.lean)
+- `formalized-papers-general`: [`ProximityPrize.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize.lean)
+- `formalized-papers-general`: [`ProximityPrize/Benchmark/BinaryCodegen.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/Benchmark/BinaryCodegen.lean)
+- `formalized-papers-general`: [`ProximityPrize/Benchmark/BinaryIRSProfile.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/Benchmark/BinaryIRSProfile.lean)
+- `geometry-topology`: [`ProximityPrize/SubmissionBinaryLower/GroupOfFourthProjectiveGrid47.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionBinaryLower/GroupOfFourthProjectiveGrid47.lean)
+- `geometry-topology`: [`ProximityPrize/SubmissionBinaryLower/P64AffineSum.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionBinaryLower/P64AffineSum.lean)
+- `geometry-topology`: [`ProximityPrize/SubmissionLower/NativeAffineShave6978.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionLower/NativeAffineShave6978.lean)
+- `linear-representation`: [`ProximityPrize/SubmissionBinaryLower/GroupOfFourthMatrixJets47.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionBinaryLower/GroupOfFourthMatrixJets47.lean)
+- `measure-dynamics`: [`ProximityPrize/SubmissionLower/Link14Flow.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionLower/Link14Flow.lean)
+- `measure-dynamics`: [`ProximityPrize/SubmissionLower/Solve14Flow.lean`](https://github.com/proximity-prize/proximity-prize/blob/b27f67bcb79bc73eb8877cb07941907b6781889c/ProximityPrize/SubmissionLower/Solve14Flow.lean)

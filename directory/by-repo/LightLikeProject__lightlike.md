@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6f58b85e0fb345b38f00d442ffea152eb4e24593`
 - **Formal Proof Files:** `3,827` (out of `4,385` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LightLikeProject__lightlike.jsonl.gz` (44.7 KB)
-- **Upstream Git Size:** `31.84 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `32.75 MB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T23:52:36Z`
 - **Notes:** Large-scale Lean 4 formalization of fundamental physics: general relativity, cosmology, and Lorentzian geometry.
 

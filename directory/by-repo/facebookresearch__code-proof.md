@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cfc4616452dbd273e2a14286441f40b89d174c9f`
 - **Formal Proof Files:** `877` (out of `3,198` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/facebookresearch__code-proof.jsonl.gz` (10.6 KB)
-- **Upstream Git Size:** `3.80 MB` | **Stars:** `209` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `3.80 MB` | **Stars:** `237` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T13:51:22Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

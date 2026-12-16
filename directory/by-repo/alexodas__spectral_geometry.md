@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/alexodas/spectral_geometry
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2efce4c76053051ce8f327038e7f5f22ee002eb7`
+- **Pinned Commit (`main`):** `a0ce938998214b10b33dc1eafa9944adb28b2347`
 - **Formal Proof Files:** `252` (out of `401` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alexodas__spectral_geometry.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `8.70 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-10T20:47:20Z`
+- **Upstream Git Size:** `8.79 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T00:47:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — Exact programmable all-to-all two-qubit entangling control in arbitrarily large finite quantum registers without leakage.
 
 ## Agent Commands
@@ -47,21 +47,21 @@ python3 scripts/gigalean.py fetch alexodas/spectral_geometry --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`SpectralGeometry.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry.lean)
-- `analysis`: [`SpectralGeometry/AmmannBeenkerBrightAmplitude.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry/AmmannBeenkerBrightAmplitude.lean)
-- `analysis`: [`SpectralGeometry/AmmannBeenkerBrightSpectralSplitting.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry/AmmannBeenkerBrightSpectralSplitting.lean)
-- `combinatorics`: [`SpectralGeometry/AmmannBeenkerGraph.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry/AmmannBeenkerGraph.lean)
-- `combinatorics`: [`SpectralGeometry/InfiniteLocalClosedGraph.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry/InfiniteLocalClosedGraph.lean)
-- `combinatorics`: [`SpectralGeometry/InfiniteLocalGraphNorm.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry/InfiniteLocalGraphNorm.lean)
-- `computer-science-verification`: [`SpectralGeometry/AmmannBeenkerTensorRegisterProtocol.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry/AmmannBeenkerTensorRegisterProtocol.lean)
-- `number-theory`: [`SpectralGeometry/AmmannBeenkerNaturalQuadraticStability.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry/AmmannBeenkerNaturalQuadraticStability.lean)
-- `optimization-numerical`: [`SpectralGeometry/InfiniteLocalEigenvalueBounds.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry/InfiniteLocalEigenvalueBounds.lean)
-- `optimization-numerical`: [`SpectralGeometry/InfiniteLocalFullEigenvalueEnumeration.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry/InfiniteLocalFullEigenvalueEnumeration.lean)
-- `optimization-numerical`: [`SpectralGeometry/InfiniteLocalFullEigenvalueIsolation.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry/InfiniteLocalFullEigenvalueIsolation.lean)
-- `quantum-computation-info`: [`SpectralGeometry/AmmannBeenkerQubitLeakage.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry/AmmannBeenkerQubitLeakage.lean)
-- `quantum-computation-info`: [`SpectralGeometry/QubitLeakagePulseBound.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry/QubitLeakagePulseBound.lean)
-- `quantum-computation-info`: [`palomar/natural-single-qubit-unitary-control/Palomar18Challenge.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/palomar/natural-single-qubit-unitary-control/Palomar18Challenge.lean)
-- `tensors-ml-gpu`: [`SpectralGeometry/AmmannBeenkerCentralKernel.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry/AmmannBeenkerCentralKernel.lean)
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/Solution.lean)
-- `theoretical-physics-quantum-gravity`: [`SpectralGeometry/AmmannBeenkerDarkSchrodinger.lean`](https://github.com/alexodas/spectral_geometry/blob/2efce4c76053051ce8f327038e7f5f22ee002eb7/SpectralGeometry/AmmannBeenkerDarkSchrodinger.lean)
+- `analysis`: [`SpectralGeometry.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry.lean)
+- `analysis`: [`SpectralGeometry/AmmannBeenkerBrightAmplitude.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry/AmmannBeenkerBrightAmplitude.lean)
+- `analysis`: [`SpectralGeometry/AmmannBeenkerBrightSpectralSplitting.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry/AmmannBeenkerBrightSpectralSplitting.lean)
+- `combinatorics`: [`SpectralGeometry/AmmannBeenkerGraph.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry/AmmannBeenkerGraph.lean)
+- `combinatorics`: [`SpectralGeometry/InfiniteLocalClosedGraph.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry/InfiniteLocalClosedGraph.lean)
+- `combinatorics`: [`SpectralGeometry/InfiniteLocalGraphNorm.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry/InfiniteLocalGraphNorm.lean)
+- `computer-science-verification`: [`SpectralGeometry/AmmannBeenkerTensorRegisterProtocol.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry/AmmannBeenkerTensorRegisterProtocol.lean)
+- `number-theory`: [`SpectralGeometry/AmmannBeenkerNaturalQuadraticStability.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry/AmmannBeenkerNaturalQuadraticStability.lean)
+- `optimization-numerical`: [`SpectralGeometry/InfiniteLocalEigenvalueBounds.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry/InfiniteLocalEigenvalueBounds.lean)
+- `optimization-numerical`: [`SpectralGeometry/InfiniteLocalFullEigenvalueEnumeration.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry/InfiniteLocalFullEigenvalueEnumeration.lean)
+- `optimization-numerical`: [`SpectralGeometry/InfiniteLocalFullEigenvalueIsolation.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry/InfiniteLocalFullEigenvalueIsolation.lean)
+- `quantum-computation-info`: [`SpectralGeometry/AmmannBeenkerQubitLeakage.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry/AmmannBeenkerQubitLeakage.lean)
+- `quantum-computation-info`: [`SpectralGeometry/QubitLeakagePulseBound.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry/QubitLeakagePulseBound.lean)
+- `quantum-computation-info`: [`palomar/natural-single-qubit-unitary-control/Palomar18Challenge.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/palomar/natural-single-qubit-unitary-control/Palomar18Challenge.lean)
+- `tensors-ml-gpu`: [`SpectralGeometry/AmmannBeenkerCentralKernel.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry/AmmannBeenkerCentralKernel.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/Solution.lean)
+- `theoretical-physics-quantum-gravity`: [`SpectralGeometry/AmmannBeenkerDarkSchrodinger.lean`](https://github.com/alexodas/spectral_geometry/blob/a0ce938998214b10b33dc1eafa9944adb28b2347/SpectralGeometry/AmmannBeenkerDarkSchrodinger.lean)

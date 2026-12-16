@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8f59c011a41faea66930d344d16a2cfbef50da58`
 - **Formal Proof Files:** `1,247` (out of `1,269` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MColbrook__cantor-spectrum-lean.jsonl.gz` (15.9 KB)
-- **Upstream Git Size:** `2.10 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.10 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-13T10:02:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Cantor Spectrum Near the Bottom and a Spectral Half-Line for Bohr Almost-Periodic Schrödinger Operators in Lean.
 

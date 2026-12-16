@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `621399ef0b5345a4d9bfe2eed049dadc9b2140be`
 - **Formal Proof Files:** `435` (out of `1,247` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Catenaris-Labs__deepseek-harness-proof.jsonl.gz` (4.8 KB)
-- **Upstream Git Size:** `7.18 MB` | **Stars:** `0` | **License:** `Unknown`
+- **Upstream Git Size:** `7.18 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T07:54:16Z`
 - **Notes:** Executable Lean 4 verification harness and proofs (435 .lean files; audited in Diffo benchmark).
 
