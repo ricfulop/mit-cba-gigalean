@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fe68dfa47d531ee1388c14238dd5495019d1b17f`
 - **Formal Proof Files:** `45` (out of `72` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kebekus__ProjectVD.jsonl.gz` (966 B)
-- **Upstream Git Size:** `2.94 MB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T05:42:56Z`
+- **Upstream Git Size:** `2.47 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T10:56:11Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
