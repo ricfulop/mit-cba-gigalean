@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d37bf26c1b970858184c6770753b1f941b2abe4b`
 - **Formal Proof Files:** `30` (out of `136` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sortforge__ttsort.jsonl.gz` (527 B)
-- **Upstream Git Size:** `566.0 KB` | **Stars:** `121` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T09:36:28Z`
+- **Upstream Git Size:** `601.0 KB` | **Stars:** `121` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T06:09:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
