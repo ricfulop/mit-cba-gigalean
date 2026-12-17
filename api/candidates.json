@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T06:25:14Z",
+  "checked_at_utc": "2026-12-17T12:20:58Z",
   "lookback_days": 14,
   "candidate_count": 39,
   "candidates": [
@@ -92,7 +92,7 @@
     {
       "full_name": "BlockstreamResearch/calla",
       "html_url": "https://github.com/BlockstreamResearch/calla",
-      "stars": 9,
+      "stars": 10,
       "default_branch": "main",
       "pushed_at": "2026-12-16T11:34:12Z",
       "description": "A line of research making confidential assets quantum-resistant",
@@ -105,11 +105,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-17T05:52:01Z",
+      "pushed_at": "2026-12-17T10:07:00Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "b755c06e2c76d6191b07c37e0d9fcb8b53509d38"
+      "head_sha": "cec1fe764caa33aece2c1a5078291fe7d57eb936"
     },
     {
       "full_name": "emberian/qsag",
@@ -178,28 +178,6 @@
       "head_sha": "ac82a70bc0df5d2fcebc24425586b32a580397c0"
     },
     {
-      "full_name": "troyjlee/quantum-query-complexity",
-      "html_url": "https://github.com/troyjlee/quantum-query-complexity",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-14T05:21:38Z",
-      "description": "A reusable Lean library for quantum query algorithms, adversary bounds, and the polynomial method",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "586e7b1815132507004e6f8ed259e5b7dbd6122e"
-    },
-    {
-      "full_name": "lfglabs-dev/lean-native",
-      "html_url": "https://github.com/lfglabs-dev/lean-native",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-16T23:24:35Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "6cc9e8e991d241703a347dd1e3368a8d17902fe9"
-    },
-    {
       "full_name": "LionSR/CertifiedGaps",
       "html_url": "https://github.com/LionSR/CertifiedGaps",
       "stars": 3,
@@ -211,26 +189,48 @@
       "head_sha": "65b771c9ced1c3776105a459d2915e5ffaa2c657"
     },
     {
-      "full_name": "brandonrdug/holonics",
-      "html_url": "https://github.com/brandonrdug/holonics",
+      "full_name": "troyjlee/quantum-query-complexity",
+      "html_url": "https://github.com/troyjlee/quantum-query-complexity",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-17T06:08:47Z",
-      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
+      "pushed_at": "2026-12-17T08:50:06Z",
+      "description": "A reusable Lean library for quantum query algorithms, adversary bounds, and the polynomial method",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "e9c3152fbc396fb256c6aec92f3e7c43bb36797f"
+    },
+    {
+      "full_name": "lfglabs-dev/lean-native",
+      "html_url": "https://github.com/lfglabs-dev/lean-native",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-17T09:26:12Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "61980b402b3bf590654ecd99ab2b10f8e279f21b"
+      "head_sha": "fbaf0e1bfd7b84af12dba6e1cbbe0b807f5af9b9"
     },
     {
       "full_name": "tytolabs/umst-formal",
       "html_url": "https://github.com/tytolabs/umst-formal",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-17T06:20:25Z",
+      "pushed_at": "2026-12-17T11:55:48Z",
       "description": "Formal verification and categorical semantics for the Unified Material-State Tensor (UMST) — Agda, Coq, Lean 4, Haskell QuickCheck",
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "f654f0ba8f95befeecfd50477c179e31bc7c4eaf"
+      "head_sha": "211921f0be2c65d586c612f1431a3ebcdae33715"
+    },
+    {
+      "full_name": "brandonrdug/holonics",
+      "html_url": "https://github.com/brandonrdug/holonics",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-17T12:14:47Z",
+      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "3d5478c8a7f1075cd6a6606468f28c44de317815"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -324,17 +324,6 @@
       "head_sha": "1e07bee2e765b237301ef8e69491dc4f3957f010"
     },
     {
-      "full_name": "lfglabs-dev/lean-infer",
-      "html_url": "https://github.com/lfglabs-dev/lean-infer",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-15T14:14:09Z",
-      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "781fd949ce0c70dddba87754bba44f225a9591f6"
-    },
-    {
       "full_name": "vitornegromonte/LeanJAX",
       "html_url": "https://github.com/vitornegromonte/LeanJAX",
       "stars": 2,
@@ -357,17 +346,6 @@
       "head_sha": "12df9c37b44bc184855619cfa6e576f1b86fc5d6"
     },
     {
-      "full_name": "kim-em/lean-hardware-float",
-      "html_url": "https://github.com/kim-em/lean-hardware-float",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-17T05:33:29Z",
-      "description": "x86-64 scalar SSE floating point (IEEE 754 binary32/64) in Lean 4",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "bc60edc9d5ba93dcc29f050f502c532373344a4e"
-    },
-    {
       "full_name": "inSeas0n/lattice-quantizer-records",
       "html_url": "https://github.com/inSeas0n/lattice-quantizer-records",
       "stars": 2,
@@ -377,6 +355,28 @@
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "c44c62514732dacc966940449cac05c9f58a6047"
+    },
+    {
+      "full_name": "kim-em/lean-hardware-float",
+      "html_url": "https://github.com/kim-em/lean-hardware-float",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-17T10:45:17Z",
+      "description": "x86-64 scalar SSE floating point (IEEE 754 binary32/64) in Lean 4",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "bc60edc9d5ba93dcc29f050f502c532373344a4e"
+    },
+    {
+      "full_name": "lfglabs-dev/lean-infer",
+      "html_url": "https://github.com/lfglabs-dev/lean-infer",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-17T11:17:58Z",
+      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "781fd949ce0c70dddba87754bba44f225a9591f6"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -529,6 +529,31 @@
       "head_sha": "5d8cf0c211f3430ee250f956b36c933056b75299"
     },
     {
+      "full_name": "aaddbda/collatz-explicit-density-e146",
+      "html_url": "https://github.com/aaddbda/collatz-explicit-density-e146",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-17T08:23:43Z",
+      "description": "",
+      "suggested_domain": "number-theory",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "aaddbda/collatz-explicit-density-e146",
+        "head_sha": "77a1a12367bec7a734fe3838f679c71ea6355711",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-17T08:23:43Z",
+        "formal_files": 1144,
+        "distinct_files": 1144,
+        "source_files": 1144,
+        "overlaps": "AxiomMath/CollatzPositiveDensity",
+        "reference_sha": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
+        "estimated_jaccard": 0.875
+      },
+      "head_sha": "77a1a12367bec7a734fe3838f679c71ea6355711"
+    },
+    {
       "full_name": "rbastiaanssen-tech/mathlib4-deduction-topology",
       "html_url": "https://github.com/rbastiaanssen-tech/mathlib4-deduction-topology",
       "stars": 0,
@@ -561,7 +586,7 @@
       "html_url": "https://github.com/physlib-community/physlib-website",
       "stars": 0,
       "default_branch": "main",
-      "pushed_at": "2026-12-16T15:16:43Z",
+      "pushed_at": "2026-12-17T10:54:01Z",
       "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "lean_zulip",
@@ -569,31 +594,6 @@
       "zulip_topic": "Physlib website update",
       "zulip_mentions": 1,
       "head_sha": "f6b9bbac006f72b6ad6ae76da65bb368941c70c6"
-    },
-    {
-      "full_name": "aaddbda/collatz-explicit-density-e146",
-      "html_url": "https://github.com/aaddbda/collatz-explicit-density-e146",
-      "default_branch": "main",
-      "stars": 0,
-      "pushed_at": "2026-12-14T13:39:22Z",
-      "description": "",
-      "suggested_domain": "number-theory",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "aaddbda/collatz-explicit-density-e146",
-        "head_sha": "60981ea32629f20645c2bbe2b3643cbc6e46c070",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 0,
-        "pushed_at": "2026-12-14T13:39:22Z",
-        "formal_files": 1130,
-        "distinct_files": 1130,
-        "source_files": 1130,
-        "overlaps": "AxiomMath/CollatzPositiveDensity",
-        "reference_sha": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
-        "estimated_jaccard": 0.875
-      },
-      "head_sha": "60981ea32629f20645c2bbe2b3643cbc6e46c070"
     }
   ]
 }

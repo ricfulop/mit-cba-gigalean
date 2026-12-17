@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-17T06:25:14Z",
+  "generated_at_utc": "2026-12-17T12:20:58Z",
   "snapshot_date": "2026-12-17",
-  "total_lean4_repos": 1917,
-  "total_lean4_files": 5338006,
+  "total_lean4_repos": 1924,
+  "total_lean4_files": 5579350,
   "exact_git_repos_count": 41,
   "exact_git_files_covered": 1596905,
-  "exact_git_coverage_pct": 29.9,
+  "exact_git_coverage_pct": 28.6,
   "summary_metrics": {
-    "growth_2022_to_now_x": 1195.0,
-    "growth_2026_ytd_x": 101.5,
+    "growth_2022_to_now_x": 1249.0,
+    "growth_2026_ytd_x": 106.1,
     "cagr_2022_to_2026_jan_pct": 85.2,
-    "added_since_2026_09_01": 5177330,
+    "added_since_2026_09_01": 5418674,
     "days_since_2026_09_01": 107,
-    "added_since_2026_11_01": 4563886,
-    "added_since_2026_12_01": 3846043,
-    "q4_2026_doubling_time_days": 21.2,
-    "repos_added_in_2026": 1702,
+    "added_since_2026_11_01": 4805230,
+    "added_since_2026_12_01": 4087387,
+    "q4_2026_doubling_time_days": 20.9,
+    "repos_added_in_2026": 1709,
     "cohort_shares_pct": {
-      "frontier": 31.8,
-      "papers": 4.8,
-      "community": 62.6,
+      "frontier": 30.5,
+      "papers": 4.6,
+      "community": 64.1,
       "core": 0.8
     }
   },
@@ -125,11 +125,11 @@
     },
     {
       "date": "2026-12-17",
-      "total_files": 5338006,
-      "repo_count": 1917,
-      "core": 42754,
-      "community": 3340386,
-      "frontier": 1698440,
+      "total_files": 5579350,
+      "repo_count": 1924,
+      "core": 42842,
+      "community": 3579146,
+      "frontier": 1700936,
       "papers": 256426
     }
   ],
@@ -158,8 +158,17 @@
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 21352,
+      "stars": 21370,
       "exact_git_history": true
+    },
+    {
+      "repo": "pj-mathematician/square-packing-proofs",
+      "formal_files": 205675,
+      "launch_date": "2026-12-17",
+      "cohort": "community",
+      "primary_domain": "tactics-meta-infrastructure",
+      "stars": 1,
+      "exact_git_history": false
     },
     {
       "repo": "CocoSgt/riemann-hypothesis-lean",
@@ -172,11 +181,11 @@
     },
     {
       "repo": "lefttosolve2/open-math-agents",
-      "formal_files": 157927,
+      "formal_files": 158214,
       "launch_date": "2026-11-25",
       "cohort": "frontier",
       "primary_domain": "open-conjectures",
-      "stars": 395,
+      "stars": 396,
       "exact_git_history": false
     },
     {
@@ -199,7 +208,7 @@
     },
     {
       "repo": "math-yiluo/Langlands-lib",
-      "formal_files": 108273,
+      "formal_files": 108744,
       "launch_date": "2026-12-12",
       "cohort": "community",
       "primary_domain": "number-theory",
@@ -212,12 +221,12 @@
       "launch_date": "2026-12-16",
       "cohort": "community",
       "primary_domain": "number-theory",
-      "stars": 16,
+      "stars": 21,
       "exact_git_history": false
     },
     {
       "repo": "LeanPool/lean-pool",
-      "formal_files": 100573,
+      "formal_files": 100620,
       "launch_date": "2026-05-09",
       "cohort": "frontier",
       "primary_domain": "formalized-papers-general",
@@ -231,15 +240,6 @@
       "cohort": "community",
       "primary_domain": "number-theory",
       "stars": 18,
-      "exact_git_history": false
-    },
-    {
-      "repo": "crowdsharp/slices",
-      "formal_files": 95637,
-      "launch_date": "2026-12-15",
-      "cohort": "community",
-      "primary_domain": "formalized-papers-general",
-      "stars": 1,
       "exact_git_history": false
     }
   ],
@@ -1119,11 +1119,11 @@
     },
     {
       "date": "2026-12-17",
-      "total_files": 5338006,
-      "repo_count": 1917,
-      "core": 42754,
-      "community": 3340386,
-      "frontier": 1698440,
+      "total_files": 5579350,
+      "repo_count": 1924,
+      "core": 42842,
+      "community": 3579146,
+      "frontier": 1700936,
       "papers": 256426
     }
   ]

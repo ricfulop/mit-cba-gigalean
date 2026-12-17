@@ -2,40 +2,40 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `110,413`
-- **Contributing Repositories:** `347`
+- **Total Formal Files:** `108,975`
+- **Contributing Repositories:** `348`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 30,704 | 72,322 | `3464331e` |
+| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 30,704 | 72,329 | `4090fba5` |
 | [`MettaMazza/SFT-v4-LEAN-VERIFIED`](../by-repo/MettaMazza__SFT-v4-LEAN-VERIFIED.md) | 7,918 | 25,897 | `bba788b8` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | 7,618 | 9,477 | `3456e5e7` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,196 | 37,454 | `13e7e1a7` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,196 | 37,540 | `295bd491` |
 | [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 5,026 | 6,635 | `cf971ab5` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 4,650 | 72,753 | `0c065479` |
-| [`yimeng2026/TOE-SYLVA`](../by-repo/yimeng2026__TOE-SYLVA.md) | 4,052 | 22,453 | `d0118d2d` |
+| [`yimeng2026/TOE-SYLVA`](../by-repo/yimeng2026__TOE-SYLVA.md) | 4,052 | 22,453 | `270b165b` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 3,397 | 288,404 | `c037b16b` |
 | [`nickgou-nuke/info-geometry-lean`](../by-repo/nickgou-nuke__info-geometry-lean.md) | 3,244 | 58,522 | `73513a3e` |
 | [`leobon12/lean-formalizations`](../by-repo/leobon12__lean-formalizations.md) | 3,011 | 25,876 | `7a6e17af` |
-| [`LightLikeProject/lightlike`](../by-repo/LightLikeProject__lightlike.md) | 2,570 | 3,882 | `7e5b2fb6` |
+| [`LightLikeProject/lightlike`](../by-repo/LightLikeProject__lightlike.md) | 2,586 | 3,898 | `6e5891e8` |
 | [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 2,252 | 4,027 | `b3a9582e` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,792 | 58,294 | `d1d8435f` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,792 | 58,294 | `5baef71b` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 1,775 | 100,752 | `91ea0fd9` |
-| [`FloatingPragma/observer-patch-holography`](../by-repo/FloatingPragma__observer-patch-holography.md) | 1,723 | 2,693 | `50b7b80f` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,611 | 175,187 | `7cbf7a0c` |
-| [`litlfred/qou`](../by-repo/litlfred__qou.md) | 1,220 | 11,238 | `93c1c602` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,194 | 100,573 | `3bd5a9a3` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,230 | 100,620 | `bc91a287` |
+| [`litlfred/qou`](../by-repo/litlfred__qou.md) | 1,220 | 11,254 | `c2cf25ba` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 1,179 | 95,637 | `9a9dc14e` |
 | [`bruc314/SFC-Lean`](../by-repo/bruc314__SFC-Lean.md) | 1,172 | 1,543 | `72fe5305` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 977 | 1,865 | `3a61c790` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Theorem` | 16,225 |
 | `Def` | 12,085 |
-| `model` | 9,526 |
+| `model` | 8,016 |
 | `YM` | 7,602 |
 | `formal` | 6,721 |
 | `D5` | 5,443 |
@@ -43,12 +43,12 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `CausalSmith` | 3,793 |
 | `QuantumZipper` | 2,784 |
 | `InfoGeometry` | 2,658 |
-| `Lightlike` | 2,490 |
+| `Lightlike` | 2,506 |
 | `projects` | 1,776 |
 | `Reg` | 1,753 |
 | `_ports` | 1,625 |
 | `Root` | 1,338 |
-| `LeanPool` | 1,194 |
+| `LeanPool` | 1,230 |
 | `.agent` | 1,096 |
 | `Causalean` | 1,084 |
 | `Development` | 999 |
