@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6f02ac5b143ebc17bb5e0fffb10bd9951c129d63`
 - **Formal Proof Files:** `1,341` (out of `1,424` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/input-output-hk__PlutusCoreBlaster.jsonl.gz` (14.3 KB)
-- **Upstream Git Size:** `2.54 MB` | **Stars:** `17` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `4.24.0` | **Last Pushed:** `2026-12-16T15:00:12Z`
+- **Upstream Git Size:** `2.59 MB` | **Stars:** `17` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `4.24.0` | **Last Pushed:** `2026-12-17T14:43:33Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

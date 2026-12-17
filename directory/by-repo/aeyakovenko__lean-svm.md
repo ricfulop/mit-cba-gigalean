@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/aeyakovenko/lean-svm
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7c8fa66205017e5e43b22a1ef617385b9d781f0b`
-- **Formal Proof Files:** `375` (out of `421` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/aeyakovenko__lean-svm.jsonl.gz` (4.3 KB)
-- **Upstream Git Size:** `6.74 MB` | **Stars:** `88` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T12:09:06Z`
+- **Pinned Commit (`main`):** `336147f22080370a71f01ebf0a42a41e1f903289`
+- **Formal Proof Files:** `377` (out of `423` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/aeyakovenko__lean-svm.jsonl.gz` (4.4 KB)
+- **Upstream Git Size:** `7.16 MB` | **Stars:** `88` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T17:35:20Z`
 - **Notes:** Native Lean 4 to Solana sBPF optimizing compiler toolchain.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch aeyakovenko/lean-svm --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 188 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 190 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 127 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 40 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 16 |
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch aeyakovenko/lean-svm --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `hardware-circuits-zk` | `LeanSVM` | 167 |
+| `hardware-circuits-zk` | `LeanSVM` | 169 |
 | `computer-science-verification` | `LeanSVM` | 125 |
 | `formalized-papers-general` | `Examples` | 40 |
 | `probability-statistics` | `LeanSVM` | 16 |
@@ -45,19 +45,19 @@ python3 scripts/gigalean.py fetch aeyakovenko/lean-svm --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanSVM/Verify/WaterfallAlgebra.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/LeanSVM/Verify/WaterfallAlgebra.lean)
-- `analysis`: [`LeanSVM/Verify/DispatchWaveAuto.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/LeanSVM/Verify/DispatchWaveAuto.lean)
-- `category-theory`: [`LeanSVM/Verify/MonadPres.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/LeanSVM/Verify/MonadPres.lean)
-- `computer-science-verification`: [`LeanSVM/Compiler/CertificateArtifact.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/LeanSVM/Compiler/CertificateArtifact.lean)
-- `computer-science-verification`: [`LeanSVM/Compiler/CertificateCanonical.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/LeanSVM/Compiler/CertificateCanonical.lean)
-- `computer-science-verification`: [`LeanSVM/Compiler/CertificateEncoding.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/LeanSVM/Compiler/CertificateEncoding.lean)
-- `formalized-papers-general`: [`Examples/Amm.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/Examples/Amm.lean)
-- `formalized-papers-general`: [`Examples/Blake3Secp256k1.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/Examples/Blake3Secp256k1.lean)
-- `formalized-papers-general`: [`Examples/BondingCurve.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/Examples/BondingCurve.lean)
-- `hardware-circuits-zk`: [`Examples.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/Examples.lean)
-- `hardware-circuits-zk`: [`LeanSVM.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/LeanSVM.lean)
-- `hardware-circuits-zk`: [`LeanSVM/Blake3.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/LeanSVM/Blake3.lean)
-- `number-theory`: [`LeanSVM/Compiler/LowerArithmetic.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/LeanSVM/Compiler/LowerArithmetic.lean)
-- `probability-statistics`: [`LeanSVM/Compiler/ExecutionContractRegression.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/LeanSVM/Compiler/ExecutionContractRegression.lean)
-- `probability-statistics`: [`LeanSVM/Compiler/LowerTraceCoreRegression.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/LeanSVM/Compiler/LowerTraceCoreRegression.lean)
-- `probability-statistics`: [`LeanSVM/Compiler/LowerTraceGovRegression.lean`](https://github.com/aeyakovenko/lean-svm/blob/7c8fa66205017e5e43b22a1ef617385b9d781f0b/LeanSVM/Compiler/LowerTraceGovRegression.lean)
+- `algebra`: [`LeanSVM/Verify/WaterfallAlgebra.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/LeanSVM/Verify/WaterfallAlgebra.lean)
+- `analysis`: [`LeanSVM/Verify/DispatchWaveAuto.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/LeanSVM/Verify/DispatchWaveAuto.lean)
+- `category-theory`: [`LeanSVM/Verify/MonadPres.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/LeanSVM/Verify/MonadPres.lean)
+- `computer-science-verification`: [`LeanSVM/Compiler/CertificateArtifact.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/LeanSVM/Compiler/CertificateArtifact.lean)
+- `computer-science-verification`: [`LeanSVM/Compiler/CertificateCanonical.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/LeanSVM/Compiler/CertificateCanonical.lean)
+- `computer-science-verification`: [`LeanSVM/Compiler/CertificateEncoding.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/LeanSVM/Compiler/CertificateEncoding.lean)
+- `formalized-papers-general`: [`Examples/Amm.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/Examples/Amm.lean)
+- `formalized-papers-general`: [`Examples/Blake3Secp256k1.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/Examples/Blake3Secp256k1.lean)
+- `formalized-papers-general`: [`Examples/BondingCurve.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/Examples/BondingCurve.lean)
+- `hardware-circuits-zk`: [`Examples.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/Examples.lean)
+- `hardware-circuits-zk`: [`LeanSVM.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/LeanSVM.lean)
+- `hardware-circuits-zk`: [`LeanSVM/Blake3.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/LeanSVM/Blake3.lean)
+- `number-theory`: [`LeanSVM/Compiler/LowerArithmetic.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/LeanSVM/Compiler/LowerArithmetic.lean)
+- `probability-statistics`: [`LeanSVM/Compiler/ExecutionContractRegression.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/LeanSVM/Compiler/ExecutionContractRegression.lean)
+- `probability-statistics`: [`LeanSVM/Compiler/LowerTraceCoreRegression.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/LeanSVM/Compiler/LowerTraceCoreRegression.lean)
+- `probability-statistics`: [`LeanSVM/Compiler/LowerTraceGovRegression.lean`](https://github.com/aeyakovenko/lean-svm/blob/336147f22080370a71f01ebf0a42a41e1f903289/LeanSVM/Compiler/LowerTraceGovRegression.lean)

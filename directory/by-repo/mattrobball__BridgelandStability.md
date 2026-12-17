@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `75` (out of `151` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mattrobball__BridgelandStability.jsonl.gz` (1.4 KB)
 - **Upstream Git Size:** `32.40 MB` | **Stars:** `8` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-11-03T22:39:10Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-17T15:26:31Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

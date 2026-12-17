@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b8ead21c28342cd7bcbfccac24f75f38c430789a`
 - **Formal Proof Files:** `122` (out of `189` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lambdaclass__vr1cs_lean.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `1.82 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Upstream Git Size:** `1.82 MB` | **Stars:** `4` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-03-17T19:56:53Z`
 - **Notes:** Formally verified R1CS constraint-system optimizer in Lean 4.
 

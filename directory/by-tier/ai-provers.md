@@ -8,7 +8,7 @@ Neural theorem provers, Lean REPL environments, corpora extractors, and cross-pr
 |---|---|---|---:|---|---|
 | [`Beneficial-AI-Foundation/vericoding`](../by-repo/Beneficial-AI-Foundation__vericoding.md) | `lean4` | `curated` | 8,686 | `tactics-meta-infrastructure` | `b265a3b2bc` |
 | [`Uncharted-Intelligence/leaner`](../by-repo/Uncharted-Intelligence__leaner.md) | `lean4` | `curated` | 7,441 | `tactics-meta-infrastructure` | `73098b0e16` |
-| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 3,264 | `tactics-meta-infrastructure` | `a871befcf0` |
+| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 3,264 | `tactics-meta-infrastructure` | `bde1efeb24` |
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | `lean4` | `curated` | 553 | `ai-provers-benchmarks` | `38c59cebaf` |
 | [`mortarsanjaya/IMOSLLean4`](../by-repo/mortarsanjaya__IMOSLLean4.md) | `lean4` | `curated` | 230 | `ai-provers-benchmarks` | `883b0326e5` |
 | [`sunblaze-ucb/verina`](../by-repo/sunblaze-ucb__verina.md) | `lean4` | `curated` | 192 | `ai-provers-benchmarks` | `66b3ce5014` |
@@ -22,7 +22,7 @@ Neural theorem provers, Lean REPL environments, corpora extractors, and cross-pr
 | [`LLM4Rocq/babel-formal`](../by-repo/LLM4Rocq__babel-formal.md) | `multi` | `curated` | 37 | `ai-provers-benchmarks` | `71c2aa9bc7` |
 | [`pae-labs/Diffo`](../by-repo/pae-labs__Diffo.md) | `lean4` | `curated` | 25 | `tactics-meta-infrastructure` | `4962a50d04` |
 | [`google/gemini-math`](../by-repo/google__gemini-math.md) | `lean4` | `curated` | 16 | `tactics-meta-infrastructure` | `9217eba523` |
-| [`hanwenzhu/LeanArchitect`](../by-repo/hanwenzhu__LeanArchitect.md) | `lean4` | `curated` | 15 | `tactics-meta-infrastructure` | `660d3b2845` |
+| [`hanwenzhu/LeanArchitect`](../by-repo/hanwenzhu__LeanArchitect.md) | `lean4` | `curated` | 15 | `tactics-meta-infrastructure` | `213af0ddcd` |
 | [`harmonic-ai/IMO2025`](../by-repo/harmonic-ai__IMO2025.md) | `lean4` | `curated` | 13 | `ai-provers-benchmarks` | `72b62405a1` |
 | [`rahul3613/ProofNet-lean4`](../by-repo/rahul3613__ProofNet-lean4.md) | `lean4` | `curated` | 13 | `ai-provers-benchmarks` | `6deae98b38` |
 | [`SAIRcompetition/equational-theories-lean-stage2`](../by-repo/SAIRcompetition__equational-theories-lean-stage2.md) | `lean4` | `curated` | 5 | `ai-provers-benchmarks` | `817a4653bf` |
