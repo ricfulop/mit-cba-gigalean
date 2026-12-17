@@ -2,7 +2,7 @@
 
 Lean 4 verification for GPU kernels (TensorLean, TorchLean, Hesper), digital/HDL/ZK circuits (Sparkle, Clean, ArkLib), quantum info/QEC, and scientific computing.
 
-- **Repositories:** `123` | **Total Formal Files:** `228,943`
+- **Repositories:** `123` | **Total Formal Files:** `229,108`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -18,12 +18,12 @@ Lean 4 verification for GPU kernels (TensorLean, TorchLean, Hesper), digital/HDL
 | [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | `lean4` | `curated` | 3,861 | `tensors-ml-gpu` | `e80912df16` |
 | [`mit-pdos/perennial`](../by-repo/mit-pdos__perennial.md) | `lean4` | `curated` | 3,683 | `computer-science-verification` | `24604b5c9a` |
 | [`leanEthereum/leanVM`](../by-repo/leanEthereum__leanVM.md) | `lean4` | `curated` | 3,314 | `hardware-circuits-zk` | `1dc254984e` |
-| [`PierreSenellart/descriptive-complexity`](../by-repo/PierreSenellart__descriptive-complexity.md) | `lean4` | `curated` | 3,202 | `computer-science-verification` | `7241dddb3a` |
-| [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | `lean4` | `curated` | 2,720 | `computer-science-verification` | `a98af540fd` |
-| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | `lean4` | `curated` | 2,584 | `law-policy-compliance` | `1542069269` |
-| [`lean-cn-law/lean-cn-law`](../by-repo/lean-cn-law__lean-cn-law.md) | `lean4` | `curated` | 2,584 | `law-policy-compliance` | `1542069269` |
+| [`PierreSenellart/descriptive-complexity`](../by-repo/PierreSenellart__descriptive-complexity.md) | `lean4` | `curated` | 3,205 | `computer-science-verification` | `c89adc901c` |
+| [`strata-org/Strata`](../by-repo/strata-org__Strata.md) | `lean4` | `curated` | 2,722 | `computer-science-verification` | `6f4b297d49` |
+| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | `lean4` | `curated` | 2,621 | `law-policy-compliance` | `e45de63c09` |
+| [`lean-cn-law/lean-cn-law`](../by-repo/lean-cn-law__lean-cn-law.md) | `lean4` | `curated` | 2,621 | `law-policy-compliance` | `e45de63c09` |
+| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | `lean4` | `curated` | 2,568 | `computer-science-verification` | `91902907ba` |
 | [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | `lean4` | `curated` | 2,527 | `computer-science-verification` | `17fee88aee` |
-| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | `lean4` | `curated` | 2,516 | `computer-science-verification` | `5ca0f10f2a` |
 | [`lukaskawerau/lean4germanlaw`](../by-repo/lukaskawerau__lean4germanlaw.md) | `lean4` | `curated` | 2,466 | `law-policy-compliance` | `fbbdd77d5e` |
 | [`vihren-dev/belay`](../by-repo/vihren-dev__belay.md) | `lean4` | `curated` | 2,310 | `computer-science-verification` | `6cc78de783` |
 | [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | `lean4` | `curated` | 2,284 | `law-policy-compliance` | `f57481d597` |
@@ -34,11 +34,11 @@ Lean 4 verification for GPU kernels (TensorLean, TorchLean, Hesper), digital/HDL
 | [`Verilean/sparkle`](../by-repo/Verilean__sparkle.md) | `lean4` | `curated` | 1,396 | `hardware-circuits-zk` | `b50e1bbdd6` |
 | [`longfellow-zk/longfellow-zk`](../by-repo/longfellow-zk__longfellow-zk.md) | `lean4` | `curated` | 1,214 | `hardware-circuits-zk` | `fde2947ad7` |
 | [`verse-lab/InVeil`](../by-repo/verse-lab__InVeil.md) | `lean4` | `curated` | 1,176 | `computer-science-verification` | `42ff1c9ead` |
-| [`nocompiler-dev/NoCompiler`](../by-repo/nocompiler-dev__NoCompiler.md) | `lean4` | `curated` | 1,148 | `tactics-meta-infrastructure` | `0ce10f459a` |
+| [`nocompiler-dev/NoCompiler`](../by-repo/nocompiler-dev__NoCompiler.md) | `lean4` | `curated` | 1,148 | `tactics-meta-infrastructure` | `ce88184252` |
 | [`openedges/elk-lean`](../by-repo/openedges__elk-lean.md) | `lean4` | `curated` | 877 | `computer-science-verification` | `c0ba033f72` |
 | [`CoyStan/lean-mexican-law`](../by-repo/CoyStan__lean-mexican-law.md) | `lean4` | `curated` | 865 | `law-policy-compliance` | `d38b04476f` |
 | [`lean-dojo/SymLean`](../by-repo/lean-dojo__SymLean.md) | `lean4` | `curated` | 800 | `analysis` | `a58375037a` |
-| [`FalkorDB/FalkorDB`](../by-repo/FalkorDB__FalkorDB.md) | `lean4` | `curated` | 723 | `computer-science-verification` | `fa4a565c61` |
+| [`FalkorDB/FalkorDB`](../by-repo/FalkorDB__FalkorDB.md) | `lean4` | `curated` | 724 | `computer-science-verification` | `d5e90b8148` |
 | [`tacitresearch/lanes`](../by-repo/tacitresearch__lanes.md) | `lean4` | `curated` | 669 | `computer-science-verification` | `aec9ab5743` |
 | [`OpenPremise/openpremise`](../by-repo/OpenPremise__openpremise.md) | `lean4` | `curated` | 622 | `computer-science-verification` | `8d028b67a5` |
 | [`lecopivo/SciLean`](../by-repo/lecopivo__SciLean.md) | `lean4` | `curated` | 571 | `optimization-numerical` | `587126a7fa` |
@@ -50,10 +50,10 @@ Lean 4 verification for GPU kernels (TensorLean, TorchLean, Hesper), digital/HDL
 | [`cedar-policy/cedar-spec`](../by-repo/cedar-policy__cedar-spec.md) | `lean4` | `curated` | 408 | `law-policy-compliance` | `b182068fb5` |
 | [`succinctlabs/sp1-lean`](../by-repo/succinctlabs__sp1-lean.md) | `lean4` | `curated` | 396 | `hardware-circuits-zk` | `512e944ab2` |
 | [`Verified-zkEVM/clean`](../by-repo/Verified-zkEVM__clean.md) | `lean4` | `curated` | 378 | `hardware-circuits-zk` | `d9efede6f4` |
-| [`aeyakovenko/lean-svm`](../by-repo/aeyakovenko__lean-svm.md) | `lean4` | `curated` | 375 | `hardware-circuits-zk` | `7c8fa66205` |
+| [`aeyakovenko/lean-svm`](../by-repo/aeyakovenko__lean-svm.md) | `lean4` | `curated` | 377 | `hardware-circuits-zk` | `336147f220` |
 | [`reilabs/lampe`](../by-repo/reilabs__lampe.md) | `lean4` | `curated` | 366 | `hardware-circuits-zk` | `3d7668f749` |
 | [`leanprover-community/iris-lean`](../by-repo/leanprover-community__iris-lean.md) | `lean4` | `curated` | 356 | `computer-science-verification` | `077ececcc1` |
-| [`the-matter-lab/fqchem`](../by-repo/the-matter-lab__fqchem.md) | `lean4` | `curated` | 292 | `quantum-computation-info` | `fb138c2ac5` |
+| [`the-matter-lab/fqchem`](../by-repo/the-matter-lab__fqchem.md) | `lean4` | `curated` | 292 | `quantum-computation-info` | `a4e0da36f7` |
 | [`starkware-libs/formal-proofs`](../by-repo/starkware-libs__formal-proofs.md) | `lean4` | `curated` | 278 | `computer-science-verification` | `d0dd827961` |
 | [`lecopivo/NumLean`](../by-repo/lecopivo__NumLean.md) | `lean4` | `curated` | 271 | `tactics-meta-infrastructure` | `2d54625a2a` |
 | [`qedia/quantum-formal-verification`](../by-repo/qedia__quantum-formal-verification.md) | `lean4` | `curated` | 256 | `quantum-computation-info` | `9dc43d53ba` |
@@ -61,7 +61,7 @@ Lean 4 verification for GPU kernels (TensorLean, TorchLean, Hesper), digital/HDL
 | [`kitproj/go2lean`](../by-repo/kitproj__go2lean.md) | `lean4` | `curated` | 215 | `formalized-papers-general` | `55b7424c34` |
 | [`leanprover/LNSym`](../by-repo/leanprover__LNSym.md) | `lean4` | `curated` | 214 | `formalized-papers-general` | `9dbef107d4` |
 | [`opencompl/fp-lean`](../by-repo/opencompl__fp-lean.md) | `lean4` | `curated` | 205 | `computer-science-verification` | `bf6fa4c4e9` |
-| [`josevalim/lynx`](../by-repo/josevalim__lynx.md) | `lean4` | `curated` | 198 | `tactics-meta-infrastructure` | `8003771a32` |
+| [`josevalim/lynx`](../by-repo/josevalim__lynx.md) | `lean4` | `curated` | 198 | `tactics-meta-infrastructure` | `1a12566b4b` |
 | [`nocompiler-dev/h5i`](../by-repo/nocompiler-dev__h5i.md) | `lean4` | `curated` | 189 | `formalized-papers-general` | `2b2e80cb14` |
 | [`PierreSenellart/provenance-lean`](../by-repo/PierreSenellart__provenance-lean.md) | `lean4` | `curated` | 182 | `computer-science-verification` | `e129074e76` |
 | [`TensorLean/TensorLean`](../by-repo/TensorLean__TensorLean.md) | `lean4` | `curated` | 176 | `tactics-meta-infrastructure` | `6d255d5dcb` |
@@ -75,6 +75,7 @@ Lean 4 verification for GPU kernels (TensorLean, TorchLean, Hesper), digital/HDL
 | [`Hayata-Yamasaki-Group/lean-quantum`](../by-repo/Hayata-Yamasaki-Group__lean-quantum.md) | `lean4` | `curated` | 109 | `quantum-computation-info` | `a1256b75b8` |
 | [`leanprover/SampCert`](../by-repo/leanprover__SampCert.md) | `lean4` | `curated` | 108 | `formalized-papers-general` | `a2c53bb5ff` |
 | [`verse-lab/colean`](../by-repo/verse-lab__colean.md) | `lean4` | `curated` | 103 | `computer-science-verification` | `da03ea181f` |
+| [`TristanSaucy/lean-foundation`](../by-repo/TristanSaucy__lean-foundation.md) | `lean4` | `curated` | 89 | `theoretical-physics-quantum-gravity` | `a414512338` |
 | [`Volland/hareL4`](../by-repo/Volland__hareL4.md) | `lean4` | `curated` | 88 | `computer-science-verification` | `1ad8e48c77` |
 | [`girving/interval`](../by-repo/girving__interval.md) | `lean4` | `curated` | 86 | `optimization-numerical` | `2562d37bb6` |
 | [`richardsondx/lean-ontario-law`](../by-repo/richardsondx__lean-ontario-law.md) | `lean4` | `curated` | 84 | `law-policy-compliance` | `560dff1028` |
@@ -86,7 +87,6 @@ Lean 4 verification for GPU kernels (TensorLean, TorchLean, Hesper), digital/HDL
 | [`renoirvieir4/lean-brazilian-criminal-code`](../by-repo/renoirvieir4__lean-brazilian-criminal-code.md) | `lean4` | `curated` | 65 | `law-policy-compliance` | `7546837ae4` |
 | [`NitheeshWorks/lean-jinja2`](../by-repo/NitheeshWorks__lean-jinja2.md) | `lean4` | `curated` | 63 | `computer-science-verification` | `2677a3ec37` |
 | [`BoltonBailey/formal-snarks-project`](../by-repo/BoltonBailey__formal-snarks-project.md) | `lean4` | `curated` | 60 | `hardware-circuits-zk` | `4661ae3bc2` |
-| [`TristanSaucy/lean-foundation`](../by-repo/TristanSaucy__lean-foundation.md) | `lean4` | `curated` | 58 | `theoretical-physics-quantum-gravity` | `6e9f5616b0` |
 | [`lambdaclass/supertensor_lean`](../by-repo/lambdaclass__supertensor_lean.md) | `lean4` | `curated` | 57 | `tensors-ml-gpu` | `0c90e58835` |
 | [`NitheeshWorks/lean-multipart`](../by-repo/NitheeshWorks__lean-multipart.md) | `lean4` | `curated` | 56 | `computer-science-verification` | `5041f40c82` |
 | [`fractastical/delphi`](../by-repo/fractastical__delphi.md) | `lean4` | `curated` | 50 | `formalized-papers-general` | `4fbf89149c` |

@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-17T12:20:58Z",
+  "checked_at_utc": "2026-12-17T18:16:58Z",
   "lookback_days": 14,
-  "candidate_count": 39,
+  "candidate_count": 38,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -105,11 +105,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-17T10:07:00Z",
+      "pushed_at": "2026-12-17T15:57:19Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "cec1fe764caa33aece2c1a5078291fe7d57eb936"
+      "head_sha": "4ac170806947e00d5523b6a6b4aa59e645ad84dc"
     },
     {
       "full_name": "emberian/qsag",
@@ -178,17 +178,6 @@
       "head_sha": "ac82a70bc0df5d2fcebc24425586b32a580397c0"
     },
     {
-      "full_name": "LionSR/CertifiedGaps",
-      "html_url": "https://github.com/LionSR/CertifiedGaps",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-17T03:07:25Z",
-      "description": "A diagrammatic proof of the Haldane gap via spacetime tensor networks, with certified computations and a Lean formalisation",
-      "suggested_domain": "linear-representation",
-      "discovery_source": "github_search",
-      "head_sha": "65b771c9ced1c3776105a459d2915e5ffaa2c657"
-    },
-    {
       "full_name": "troyjlee/quantum-query-complexity",
       "html_url": "https://github.com/troyjlee/quantum-query-complexity",
       "stars": 3,
@@ -200,37 +189,48 @@
       "head_sha": "e9c3152fbc396fb256c6aec92f3e7c43bb36797f"
     },
     {
-      "full_name": "lfglabs-dev/lean-native",
-      "html_url": "https://github.com/lfglabs-dev/lean-native",
+      "full_name": "LionSR/CertifiedGaps",
+      "html_url": "https://github.com/LionSR/CertifiedGaps",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-17T09:26:12Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
-      "suggested_domain": "tensors-ml-gpu",
+      "pushed_at": "2026-12-17T13:40:26Z",
+      "description": "A diagrammatic proof of the Haldane gap via spacetime tensor networks, with certified computations and a Lean formalisation",
+      "suggested_domain": "linear-representation",
       "discovery_source": "github_search",
-      "head_sha": "fbaf0e1bfd7b84af12dba6e1cbbe0b807f5af9b9"
+      "head_sha": "7ce3b5cc050ac37c08c20b923cbc7b10d40af136"
     },
     {
       "full_name": "tytolabs/umst-formal",
       "html_url": "https://github.com/tytolabs/umst-formal",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-17T11:55:48Z",
+      "pushed_at": "2026-12-17T17:02:59Z",
       "description": "Formal verification and categorical semantics for the Unified Material-State Tensor (UMST) — Agda, Coq, Lean 4, Haskell QuickCheck",
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "211921f0be2c65d586c612f1431a3ebcdae33715"
+      "head_sha": "8a81cbae23a22b1c95ec4c2d76bdcbc6ab49c75b"
     },
     {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-17T12:14:47Z",
+      "pushed_at": "2026-12-17T17:19:51Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "3d5478c8a7f1075cd6a6606468f28c44de317815"
+      "head_sha": "af592de5987e5ab2ad7d875ca66047efd1324ad5"
+    },
+    {
+      "full_name": "lfglabs-dev/lean-native",
+      "html_url": "https://github.com/lfglabs-dev/lean-native",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-17T18:14:58Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "b0d32bc8754f4982c6f6bda44d9a2096a4869e87"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -335,17 +335,6 @@
       "head_sha": "d3f0932e239d71abef2448f9a2e0467114d12671"
     },
     {
-      "full_name": "mischa-thisness/physproof-system",
-      "html_url": "https://github.com/mischa-thisness/physproof-system",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-16T20:06:40Z",
-      "description": "Zero-Mathlib Lean 4.37 diamond: RV64IMW ISA, verified Sv39 microkernel, pure-CIC0 Cmos0 + SKY130A SoC (17/17 mutants killed, 39 nanoda closures).",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "12df9c37b44bc184855619cfa6e576f1b86fc5d6"
-    },
-    {
       "full_name": "inSeas0n/lattice-quantizer-records",
       "html_url": "https://github.com/inSeas0n/lattice-quantizer-records",
       "stars": 2,
@@ -357,17 +346,6 @@
       "head_sha": "c44c62514732dacc966940449cac05c9f58a6047"
     },
     {
-      "full_name": "kim-em/lean-hardware-float",
-      "html_url": "https://github.com/kim-em/lean-hardware-float",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-17T10:45:17Z",
-      "description": "x86-64 scalar SSE floating point (IEEE 754 binary32/64) in Lean 4",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "bc60edc9d5ba93dcc29f050f502c532373344a4e"
-    },
-    {
       "full_name": "lfglabs-dev/lean-infer",
       "html_url": "https://github.com/lfglabs-dev/lean-infer",
       "stars": 2,
@@ -377,6 +355,28 @@
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "781fd949ce0c70dddba87754bba44f225a9591f6"
+    },
+    {
+      "full_name": "kim-em/lean-hardware-float",
+      "html_url": "https://github.com/kim-em/lean-hardware-float",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-17T16:06:08Z",
+      "description": "x86-64 scalar SSE floating point (IEEE 754 binary32/64) in Lean 4",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "7f0217350be38369f095c5faa76149eabd07f984"
+    },
+    {
+      "full_name": "mischa-thisness/physproof-system",
+      "html_url": "https://github.com/mischa-thisness/physproof-system",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-17T17:10:55Z",
+      "description": "Zero-Mathlib Lean 4.37 diamond: RV64IMW ISA, verified Sv39 microkernel, pure-CIC0 Cmos0 + SKY130A SoC (17/17 mutants killed, 39 nanoda closures).",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "c1c95f62079a3c468522dd84a5992a02efa293dc"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -552,20 +552,6 @@
         "estimated_jaccard": 0.875
       },
       "head_sha": "77a1a12367bec7a734fe3838f679c71ea6355711"
-    },
-    {
-      "full_name": "rbastiaanssen-tech/mathlib4-deduction-topology",
-      "html_url": "https://github.com/rbastiaanssen-tech/mathlib4-deduction-topology",
-      "stars": 0,
-      "default_branch": "main",
-      "pushed_at": "2026-11-08T22:02:00Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Machine Learning for Theorem Proving",
-      "zulip_topic": "Filtered Mathlib4 dependency graph for premise selection",
-      "zulip_mentions": 1,
-      "head_sha": "a98274d1c114e99d7c76cdd6633c94e958735c0d"
     },
     {
       "full_name": "schlafly1/mathsearch",

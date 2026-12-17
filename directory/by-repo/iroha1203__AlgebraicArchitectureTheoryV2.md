@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/iroha1203/AlgebraicArchitectureTheoryV2
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2ba388ba3e6221f79627ce33c47e44a0f52f40af`
-- **Formal Proof Files:** `8,768` (out of `10,996` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz` (100.1 KB)
-- **Upstream Git Size:** `324.45 MB` | **Stars:** `14` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-17T12:08:56Z`
+- **Pinned Commit (`main`):** `13dee2cbd9359c1b68d0d4c02bad32153342209f`
+- **Formal Proof Files:** `9,105` (out of `11,333` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz` (103.3 KB)
+- **Upstream Git Size:** `324.75 MB` | **Stars:** `14` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-17T18:08:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,18 +18,18 @@ python3 scripts/gigalean.py fetch iroha1203/AlgebraicArchitectureTheoryV2 --dest
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3,006 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,738 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2,702 |
-| [`algebra`](../by-domain/algebra.md) | 1,273 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 724 |
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 513 |
+| [`algebra`](../by-domain/algebra.md) | 1,289 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 726 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 514 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 274 |
 | [`number-theory`](../by-domain/number-theory.md) | 220 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 186 |
-| [`category-theory`](../by-domain/category-theory.md) | 36 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 28 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 187 |
+| [`category-theory`](../by-domain/category-theory.md) | 37 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 34 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 27 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 26 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 21 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 18 |
 | [`analysis`](../by-domain/analysis.md) | 3 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 2 |
@@ -40,19 +40,19 @@ python3 scripts/gigalean.py fetch iroha1203/AlgebraicArchitectureTheoryV2 --dest
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
+| `formalized-papers-general` | `Formal` | 2,977 |
 | `tactics-meta-infrastructure` | `research` | 2,736 |
-| `formalized-papers-general` | `Formal` | 2,673 |
-| `algebra` | `Formal` | 1,272 |
-| `optimization-numerical` | `Formal` | 724 |
-| `algebraic-geometry` | `Formal` | 513 |
+| `algebra` | `Formal` | 1,288 |
+| `optimization-numerical` | `Formal` | 726 |
+| `algebraic-geometry` | `Formal` | 514 |
 | `linear-representation` | `Formal` | 274 |
 | `number-theory` | `Formal` | 220 |
-| `geometry-topology` | `Formal` | 186 |
-| `category-theory` | `Formal` | 36 |
-| `tensors-ml-gpu` | `Formal` | 28 |
+| `geometry-topology` | `Formal` | 187 |
+| `category-theory` | `Formal` | 37 |
+| `tensors-ml-gpu` | `Formal` | 34 |
+| `combinatorics` | `Formal` | 27 |
 | `information-game-theory` | `Formal` | 26 |
 | `formalized-papers-general` | `.github` | 23 |
-| `combinatorics` | `Formal` | 21 |
 | `computer-science-verification` | `Formal` | 18 |
 | `formalized-papers-general` | `outreach` | 5 |
 | `analysis` | `Formal` | 3 |
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch iroha1203/AlgebraicArchitectureTheoryV2 --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Formal/AG/Atom/ObjectAlgebra.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/Atom/ObjectAlgebra.lean)
-- `algebra`: [`Formal/AG/LawAlgebra.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/LawAlgebra.lean)
-- `algebra`: [`Formal/AG/LawAlgebra/AmbientAlgebra.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/LawAlgebra/AmbientAlgebra.lean)
-- `algebraic-geometry`: [`Formal/AG/Cohomology/ObstructionSheaf.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/Cohomology/ObstructionSheaf.lean)
-- `algebraic-geometry`: [`Formal/AG/LawAlgebra/StandardScheme.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/LawAlgebra/StandardScheme.lean)
-- `algebraic-geometry`: [`Formal/AG/LawAlgebra/StandardSchemeFiniteExample.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/LawAlgebra/StandardSchemeFiniteExample.lean)
-- `analysis`: [`Formal/AG/Cohomology/PeriodStokes.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/Cohomology/PeriodStokes.lean)
-- `analysis`: [`Formal/AG/Derived/HilbertSeries.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/Derived/HilbertSeries.lean)
-- `analysis`: [`Formal/AG/RepresentationAnalysis/AnalyticContext.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/RepresentationAnalysis/AnalyticContext.lean)
-- `category-theory`: [`Formal/AG/Evolution/TraceCategory.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/Evolution/TraceCategory.lean)
-- `category-theory`: [`Formal/AG/SingularityMonodromyStack/OperationCategory.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/SingularityMonodromyStack/OperationCategory.lean)
-- `category-theory`: [`Formal/AG/Site/ContextCategory.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/Site/ContextCategory.lean)
-- `combinatorics`: [`Formal/AG/Cohomology/FinitePosetComparison.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/Cohomology/FinitePosetComparison.lean)
-- `combinatorics`: [`Formal/AG/Cohomology/FinitePosetStandardComplex.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/Cohomology/FinitePosetStandardComplex.lean)
-- `combinatorics`: [`Formal/AG/Site/FinitePoset.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/AG/Site/FinitePoset.lean)
-- `computer-science-verification`: [`Formal/SHIGURE/Part1/Protocol.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/SHIGURE/Part1/Protocol.lean)
-- `computer-science-verification`: [`Formal/SHIGURE/Part1/ProtocolExamples.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/SHIGURE/Part1/ProtocolExamples.lean)
-- `computer-science-verification`: [`Formal/SHIGURE/Part1/ProtocolGenerated.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/2ba388ba3e6221f79627ce33c47e44a0f52f40af/Formal/SHIGURE/Part1/ProtocolGenerated.lean)
+- `algebra`: [`Formal/AG/Atom/ObjectAlgebra.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/Atom/ObjectAlgebra.lean)
+- `algebra`: [`Formal/AG/LawAlgebra.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/LawAlgebra.lean)
+- `algebra`: [`Formal/AG/LawAlgebra/AmbientAlgebra.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/LawAlgebra/AmbientAlgebra.lean)
+- `algebraic-geometry`: [`Formal/AG/Cohomology/ObstructionSheaf.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/Cohomology/ObstructionSheaf.lean)
+- `algebraic-geometry`: [`Formal/AG/LawAlgebra/StandardScheme.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/LawAlgebra/StandardScheme.lean)
+- `algebraic-geometry`: [`Formal/AG/LawAlgebra/StandardSchemeFiniteExample.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/LawAlgebra/StandardSchemeFiniteExample.lean)
+- `analysis`: [`Formal/AG/Cohomology/PeriodStokes.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/Cohomology/PeriodStokes.lean)
+- `analysis`: [`Formal/AG/Derived/HilbertSeries.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/Derived/HilbertSeries.lean)
+- `analysis`: [`Formal/AG/RepresentationAnalysis/AnalyticContext.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/RepresentationAnalysis/AnalyticContext.lean)
+- `category-theory`: [`Formal/AG/Evolution/TraceCategory.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/Evolution/TraceCategory.lean)
+- `category-theory`: [`Formal/AG/SingularityMonodromyStack/OperationCategory.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/SingularityMonodromyStack/OperationCategory.lean)
+- `category-theory`: [`Formal/AG/Site/ContextCategory.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/Site/ContextCategory.lean)
+- `combinatorics`: [`Formal/AG/Cohomology/FinitePosetComparison.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/Cohomology/FinitePosetComparison.lean)
+- `combinatorics`: [`Formal/AG/Cohomology/FinitePosetStandardComplex.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/Cohomology/FinitePosetStandardComplex.lean)
+- `combinatorics`: [`Formal/AG/Site/FinitePoset.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/AG/Site/FinitePoset.lean)
+- `computer-science-verification`: [`Formal/SHIGURE/Part1/Protocol.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/SHIGURE/Part1/Protocol.lean)
+- `computer-science-verification`: [`Formal/SHIGURE/Part1/ProtocolExamples.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/SHIGURE/Part1/ProtocolExamples.lean)
+- `computer-science-verification`: [`Formal/SHIGURE/Part1/ProtocolGenerated.lean`](https://github.com/iroha1203/AlgebraicArchitectureTheoryV2/blob/13dee2cbd9359c1b68d0d4c02bad32153342209f/Formal/SHIGURE/Part1/ProtocolGenerated.lean)
