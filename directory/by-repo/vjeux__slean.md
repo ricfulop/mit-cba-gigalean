@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vjeux/slean
 - **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ca212a72655df822822b031a86c43fa183a3b8fe`
-- **Formal Proof Files:** `3,263` (out of `11,484` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `035ef9fae66078cb0f8a17f0e635c5576c4ec8f8`
+- **Formal Proof Files:** `3,263` (out of `10,707` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vjeux__slean.jsonl.gz` (35.4 KB)
-- **Upstream Git Size:** `120.86 MB` | **Stars:** `61` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T18:14:01Z`
+- **Upstream Git Size:** `135.58 MB` | **Stars:** `63` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T06:17:02Z`
 - **Notes:** Fast, experimental Lean 4-compatible implementation and test suite in Rust.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch vjeux/slean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`crates/slean-compiler/tests/diff/ConstantFoldTable.lean`](https://github.com/vjeux/slean/blob/ca212a72655df822822b031a86c43fa183a3b8fe/crates/slean-compiler/tests/diff/ConstantFoldTable.lean)
-- `tactics-meta-infrastructure`: [`crates/slean-compiler/tests/diff/InferBorrowLitJoinPoint.lean`](https://github.com/vjeux/slean/blob/ca212a72655df822822b031a86c43fa183a3b8fe/crates/slean-compiler/tests/diff/InferBorrowLitJoinPoint.lean)
-- `tactics-meta-infrastructure`: [`crates/slean-compiler/tests/diff/LambdaLiftingNameReset.lean`](https://github.com/vjeux/slean/blob/ca212a72655df822822b031a86c43fa183a3b8fe/crates/slean-compiler/tests/diff/LambdaLiftingNameReset.lean)
+- `tactics-meta-infrastructure`: [`crates/slean-db/tests/lean/DumpInstances.lean`](https://github.com/vjeux/slean/blob/035ef9fae66078cb0f8a17f0e635c5576c4ec8f8/crates/slean-db/tests/lean/DumpInstances.lean)
+- `tactics-meta-infrastructure`: [`crates/slean-db/tests/lean/DumpSimp.lean`](https://github.com/vjeux/slean/blob/035ef9fae66078cb0f8a17f0e635c5576c4ec8f8/crates/slean-db/tests/lean/DumpSimp.lean)
+- `tactics-meta-infrastructure`: [`crates/slean-ir/tests/compile/apply_m_overapp.lean`](https://github.com/vjeux/slean/blob/035ef9fae66078cb0f8a17f0e635c5576c4ec8f8/crates/slean-ir/tests/compile/apply_m_overapp.lean)

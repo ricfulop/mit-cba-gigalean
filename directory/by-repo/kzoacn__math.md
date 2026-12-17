@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2497f9b3a12b89fcedf0568245486fd770fc0ed3`
 - **Formal Proof Files:** `1,976` (out of `3,144` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kzoacn__math.jsonl.gz` (19.3 KB)
-- **Upstream Git Size:** `20.12 MB` | **Stars:** `93` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `20.12 MB` | **Stars:** `131` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T11:10:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

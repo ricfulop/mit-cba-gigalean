@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mtoohey31/lott
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4553e8fc8b1cf844c1ab25d8654e784efd32a5c6`
+- **Pinned Commit (`main`):** `006085c6844822c36a2f7f18b2a652470f852245`
 - **Formal Proof Files:** `55` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mtoohey31__lott.jsonl.gz` (805 B)
-- **Upstream Git Size:** `292.0 KB` | **Stars:** `24` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-10T16:21:51Z`
+- **Upstream Git Size:** `308.0 KB` | **Stars:** `24` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-17T02:20:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,9 +32,9 @@ python3 scripts/gigalean.py fetch mtoohey31/lott --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Lott/Parser.lean`](https://github.com/mtoohey31/lott/blob/4553e8fc8b1cf844c1ab25d8654e784efd32a5c6/Lott/Parser.lean)
-- `computer-science-verification`: [`Lott/Parser/AndJudgement.lean`](https://github.com/mtoohey31/lott/blob/4553e8fc8b1cf844c1ab25d8654e784efd32a5c6/Lott/Parser/AndJudgement.lean)
-- `computer-science-verification`: [`Lott/Parser/Filter.lean`](https://github.com/mtoohey31/lott/blob/4553e8fc8b1cf844c1ab25d8654e784efd32a5c6/Lott/Parser/Filter.lean)
-- `tactics-meta-infrastructure`: [`Lott.lean`](https://github.com/mtoohey31/lott/blob/4553e8fc8b1cf844c1ab25d8654e784efd32a5c6/Lott.lean)
-- `tactics-meta-infrastructure`: [`Lott/Data/Char.lean`](https://github.com/mtoohey31/lott/blob/4553e8fc8b1cf844c1ab25d8654e784efd32a5c6/Lott/Data/Char.lean)
-- `tactics-meta-infrastructure`: [`Lott/Data/List.lean`](https://github.com/mtoohey31/lott/blob/4553e8fc8b1cf844c1ab25d8654e784efd32a5c6/Lott/Data/List.lean)
+- `computer-science-verification`: [`Lott/Parser.lean`](https://github.com/mtoohey31/lott/blob/006085c6844822c36a2f7f18b2a652470f852245/Lott/Parser.lean)
+- `computer-science-verification`: [`Lott/Parser/AndJudgement.lean`](https://github.com/mtoohey31/lott/blob/006085c6844822c36a2f7f18b2a652470f852245/Lott/Parser/AndJudgement.lean)
+- `computer-science-verification`: [`Lott/Parser/Filter.lean`](https://github.com/mtoohey31/lott/blob/006085c6844822c36a2f7f18b2a652470f852245/Lott/Parser/Filter.lean)
+- `tactics-meta-infrastructure`: [`Lott.lean`](https://github.com/mtoohey31/lott/blob/006085c6844822c36a2f7f18b2a652470f852245/Lott.lean)
+- `tactics-meta-infrastructure`: [`Lott/Data/Char.lean`](https://github.com/mtoohey31/lott/blob/006085c6844822c36a2f7f18b2a652470f852245/Lott/Data/Char.lean)
+- `tactics-meta-infrastructure`: [`Lott/Data/List.lean`](https://github.com/mtoohey31/lott/blob/006085c6844822c36a2f7f18b2a652470f852245/Lott/Data/List.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kim-em/lean-zstd
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7177537ed60ef917cfce63249a64c7f25d4a2996`
+- **Pinned Commit (`main`):** `179319a10962cdca8b30827232a88549efa208b3`
 - **Formal Proof Files:** `63` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__lean-zstd.jsonl.gz` (919 B)
-- **Upstream Git Size:** `518.0 KB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T01:12:08Z`
+- **Upstream Git Size:** `519.0 KB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-17T02:29:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,9 +32,9 @@ python3 scripts/gigalean.py fetch kim-em/lean-zstd --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Zstd/Native/Huffman.lean`](https://github.com/kim-em/lean-zstd/blob/7177537ed60ef917cfce63249a64c7f25d4a2996/Zstd/Native/Huffman.lean)
-- `computer-science-verification`: [`Zstd/Native/XxHash.lean`](https://github.com/kim-em/lean-zstd/blob/7177537ed60ef917cfce63249a64c7f25d4a2996/Zstd/Native/XxHash.lean)
-- `computer-science-verification`: [`Zstd/Spec/Huffman.lean`](https://github.com/kim-em/lean-zstd/blob/7177537ed60ef917cfce63249a64c7f25d4a2996/Zstd/Spec/Huffman.lean)
-- `formalized-papers-general`: [`Zstd.lean`](https://github.com/kim-em/lean-zstd/blob/7177537ed60ef917cfce63249a64c7f25d4a2996/Zstd.lean)
-- `formalized-papers-general`: [`Zstd/FFI.lean`](https://github.com/kim-em/lean-zstd/blob/7177537ed60ef917cfce63249a64c7f25d4a2996/Zstd/FFI.lean)
-- `formalized-papers-general`: [`Zstd/Native/Frame.lean`](https://github.com/kim-em/lean-zstd/blob/7177537ed60ef917cfce63249a64c7f25d4a2996/Zstd/Native/Frame.lean)
+- `computer-science-verification`: [`Zstd/Native/Huffman.lean`](https://github.com/kim-em/lean-zstd/blob/179319a10962cdca8b30827232a88549efa208b3/Zstd/Native/Huffman.lean)
+- `computer-science-verification`: [`Zstd/Native/XxHash.lean`](https://github.com/kim-em/lean-zstd/blob/179319a10962cdca8b30827232a88549efa208b3/Zstd/Native/XxHash.lean)
+- `computer-science-verification`: [`Zstd/Spec/Huffman.lean`](https://github.com/kim-em/lean-zstd/blob/179319a10962cdca8b30827232a88549efa208b3/Zstd/Spec/Huffman.lean)
+- `formalized-papers-general`: [`Zstd.lean`](https://github.com/kim-em/lean-zstd/blob/179319a10962cdca8b30827232a88549efa208b3/Zstd.lean)
+- `formalized-papers-general`: [`Zstd/FFI.lean`](https://github.com/kim-em/lean-zstd/blob/179319a10962cdca8b30827232a88549efa208b3/Zstd/FFI.lean)
+- `formalized-papers-general`: [`Zstd/Native/Frame.lean`](https://github.com/kim-em/lean-zstd/blob/179319a10962cdca8b30827232a88549efa208b3/Zstd/Native/Frame.lean)

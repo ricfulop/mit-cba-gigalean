@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `17e4caa35884f07043b6e4f767c47334f754e091`
 - **Formal Proof Files:** `5` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/skyho0526__perfect-mondrian-partition.jsonl.gz` (216 B)
-- **Upstream Git Size:** `15.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `15.0 KB` | **Stars:** `8` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T07:46:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A perfect Mondrian partition.
 

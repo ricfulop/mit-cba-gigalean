@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9682bba8a6462606b1977fe342b2ed55d76374ed`
 - **Formal Proof Files:** `88` (out of `105` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kbuehler17__vdw-3-9-lean.jsonl.gz` (707 B)
-- **Upstream Git Size:** `243.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `243.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-08T03:23:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — W(3,9) = 77: a Lean proof of a van der Waerden number.
 

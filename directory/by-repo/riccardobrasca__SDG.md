@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e4cd622492aba9be421ec0abcf152f58a0ee98df`
 - **Formal Proof Files:** `17` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/riccardobrasca__SDG.jsonl.gz` (443 B)
-- **Upstream Git Size:** `353.0 KB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `353.0 KB` | **Stars:** `11` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `riccardobrasca/lean4:v4.35.0-less-choice` | **Last Pushed:** `2026-11-09T01:54:12Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

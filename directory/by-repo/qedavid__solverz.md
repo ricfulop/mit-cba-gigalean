@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `56efb8143025f4f28be7c38d002dcd515d074599`
 - **Formal Proof Files:** `3,756` (out of `8,970` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/qedavid__solverz.jsonl.gz` (31.5 KB)
-- **Upstream Git Size:** `36.62 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `36.62 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T02:27:00Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 

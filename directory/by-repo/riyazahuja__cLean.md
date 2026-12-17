@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `854caf29f8f2bf23c0eb821df80cac48ff6db37b`
 - **Formal Proof Files:** `60` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/riyazahuja__cLean.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `25.13 MB` | **Stars:** `13` | **License:** `Unknown`
+- **Upstream Git Size:** `25.13 MB` | **Stars:** `12` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.20.1` | **Last Pushed:** `2026-06-02T04:09:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

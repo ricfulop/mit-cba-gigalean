@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `30746ea4fda4bbf372a3aef2f1b65c39d620a81c`
 - **Formal Proof Files:** `5` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chasenorman__PremiseSelection.jsonl.gz` (208 B)
-- **Upstream Git Size:** `22.0 KB` | **Stars:** `7` | **License:** `MIT`
+- **Upstream Git Size:** `22.0 KB` | **Stars:** `8` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T05:49:16Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `41a059df945280752bc9578a394bfcdfa5e3d534`
 - **Formal Proof Files:** `39` (out of `151` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Roasbeef__finneycurves.jsonl.gz` (630 B)
-- **Upstream Git Size:** `2.03 MB` | **Stars:** `26` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-06T22:20:24Z`
+- **Upstream Git Size:** `2.05 MB` | **Stars:** `27` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T04:18:16Z`
 - **Notes:** 384-bit secp256k1 analogue elliptic curve search and Lean 4 proofs.
 
 ## Agent Commands

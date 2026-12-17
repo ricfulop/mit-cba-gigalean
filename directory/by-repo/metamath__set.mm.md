@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `9` (out of `104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/metamath__set.mm.jsonl.gz` (215 B)
 - **Upstream Git Size:** `12.06 GB` | **Stars:** `342` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T17:21:01Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T22:00:06Z`
 - **Notes:** Metamath ZFC formal mathematics database.
 
 ## Agent Commands

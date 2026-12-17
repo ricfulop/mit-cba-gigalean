@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `23` (out of `1,298` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aquariuslab__aquarius.jsonl.gz` (473 B)
 - **Upstream Git Size:** `117.92 MB` | **Stars:** `21` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T16:56:51Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T00:08:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

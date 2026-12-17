@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `38c59cebaf969ac259196eb091757518d5b54c67`
 - **Formal Proof Files:** `553` (out of `579` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ByteDance-Seed__Seed-Prover.jsonl.gz` (8.4 KB)
-- **Upstream Git Size:** `13.71 MB` | **Stars:** `444` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `13.71 MB` | **Stars:** `445` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-02-13T15:03:35Z`
 - **Notes:** Seed-Prover lemma-based formal theorem prover in Lean 4.
 

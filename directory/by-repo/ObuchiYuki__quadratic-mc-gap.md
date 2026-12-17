@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ec22ac162020a7700d32292a7115a87e0177fcd1`
 - **Formal Proof Files:** `13` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ObuchiYuki__quadratic-mc-gap.jsonl.gz` (282 B)
-- **Upstream Git Size:** `76.0 KB` | **Stars:** `8` | **License:** `MIT`
+- **Upstream Git Size:** `76.0 KB` | **Stars:** `9` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-26T13:38:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

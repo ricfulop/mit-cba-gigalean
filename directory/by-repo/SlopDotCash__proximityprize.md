@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/SlopDotCash/proximityprize
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cc75f85d117289e2fd690f41a43dc67c7656656e`
-- **Formal Proof Files:** `10,544` (out of `18,470` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/SlopDotCash__proximityprize.jsonl.gz` (146.3 KB)
-- **Upstream Git Size:** `230.56 MB` | **Stars:** `30` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T22:53:44Z`
+- **Pinned Commit (`main`):** `e104039bb8ed571fa3f6af07dc0d354c61c99d98`
+- **Formal Proof Files:** `10,682` (out of `18,901` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/SlopDotCash__proximityprize.jsonl.gz` (147.9 KB)
+- **Upstream Git Size:** `228.86 MB` | **Stars:** `30` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T06:17:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch SlopDotCash/proximityprize --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 7,789 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 7,927 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,700 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 48 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 6 |
@@ -27,7 +27,7 @@ python3 scripts/gigalean.py fetch SlopDotCash/proximityprize --dest .cache/check
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `hardware-circuits-zk` | `ArkLib` | 7,787 |
+| `hardware-circuits-zk` | `ArkLib` | 7,925 |
 | `tactics-meta-infrastructure` | `ArkLib` | 2,698 |
 | `information-game-theory` | `scripts` | 40 |
 | `probability-statistics` | `scripts` | 6 |
@@ -41,16 +41,16 @@ python3 scripts/gigalean.py fetch SlopDotCash/proximityprize --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `geometry-topology`: [`scripts/integration/lewko/AffineNamedEndpoints.lean`](https://github.com/SlopDotCash/proximityprize/blob/cc75f85d117289e2fd690f41a43dc67c7656656e/scripts/integration/lewko/AffineNamedEndpoints.lean)
-- `hardware-circuits-zk`: [`ArkLib/AGM/RepresentationLemmas.lean`](https://github.com/SlopDotCash/proximityprize/blob/cc75f85d117289e2fd690f41a43dc67c7656656e/ArkLib/AGM/RepresentationLemmas.lean)
-- `hardware-circuits-zk`: [`ArkLib/AxiomCheck62.lean`](https://github.com/SlopDotCash/proximityprize/blob/cc75f85d117289e2fd690f41a43dc67c7656656e/ArkLib/AxiomCheck62.lean)
-- `hardware-circuits-zk`: [`ArkLib/AxiomCheck62FrontD.lean`](https://github.com/SlopDotCash/proximityprize/blob/cc75f85d117289e2fd690f41a43dc67c7656656e/ArkLib/AxiomCheck62FrontD.lean)
-- `information-game-theory`: [`ArkLib.lean`](https://github.com/SlopDotCash/proximityprize/blob/cc75f85d117289e2fd690f41a43dc67c7656656e/ArkLib.lean)
-- `information-game-theory`: [`docbuild/BlueprintDecls.lean`](https://github.com/SlopDotCash/proximityprize/blob/cc75f85d117289e2fd690f41a43dc67c7656656e/docbuild/BlueprintDecls.lean)
-- `information-game-theory`: [`docs/design/interaction-layer/prototypes/UniversePolicy.lean`](https://github.com/SlopDotCash/proximityprize/blob/cc75f85d117289e2fd690f41a43dc67c7656656e/docs/design/interaction-layer/prototypes/UniversePolicy.lean)
-- `probability-statistics`: [`scripts/LintStyleFixtures/PluginProbabilityRejected.lean`](https://github.com/SlopDotCash/proximityprize/blob/cc75f85d117289e2fd690f41a43dc67c7656656e/scripts/LintStyleFixtures/PluginProbabilityRejected.lean)
-- `probability-statistics`: [`scripts/RetiredProbabilitySweep.lean`](https://github.com/SlopDotCash/proximityprize/blob/cc75f85d117289e2fd690f41a43dc67c7656656e/scripts/RetiredProbabilitySweep.lean)
-- `probability-statistics`: [`scripts/RetiredProbabilityTestFixtures/Clean.lean`](https://github.com/SlopDotCash/proximityprize/blob/cc75f85d117289e2fd690f41a43dc67c7656656e/scripts/RetiredProbabilityTestFixtures/Clean.lean)
-- `tactics-meta-infrastructure`: [`ArkLib/Data/Array/Lemmas.lean`](https://github.com/SlopDotCash/proximityprize/blob/cc75f85d117289e2fd690f41a43dc67c7656656e/ArkLib/Data/Array/Lemmas.lean)
-- `tactics-meta-infrastructure`: [`ArkLib/Data/Classes/CloseToUniform.lean`](https://github.com/SlopDotCash/proximityprize/blob/cc75f85d117289e2fd690f41a43dc67c7656656e/ArkLib/Data/Classes/CloseToUniform.lean)
-- `tactics-meta-infrastructure`: [`ArkLib/Data/Classes/FunEquiv.lean`](https://github.com/SlopDotCash/proximityprize/blob/cc75f85d117289e2fd690f41a43dc67c7656656e/ArkLib/Data/Classes/FunEquiv.lean)
+- `geometry-topology`: [`scripts/integration/lewko/AffineNamedEndpoints.lean`](https://github.com/SlopDotCash/proximityprize/blob/e104039bb8ed571fa3f6af07dc0d354c61c99d98/scripts/integration/lewko/AffineNamedEndpoints.lean)
+- `hardware-circuits-zk`: [`ArkLib/AGM/RepresentationLemmas.lean`](https://github.com/SlopDotCash/proximityprize/blob/e104039bb8ed571fa3f6af07dc0d354c61c99d98/ArkLib/AGM/RepresentationLemmas.lean)
+- `hardware-circuits-zk`: [`ArkLib/AxiomCheck62.lean`](https://github.com/SlopDotCash/proximityprize/blob/e104039bb8ed571fa3f6af07dc0d354c61c99d98/ArkLib/AxiomCheck62.lean)
+- `hardware-circuits-zk`: [`ArkLib/AxiomCheck62FrontD.lean`](https://github.com/SlopDotCash/proximityprize/blob/e104039bb8ed571fa3f6af07dc0d354c61c99d98/ArkLib/AxiomCheck62FrontD.lean)
+- `information-game-theory`: [`ArkLib.lean`](https://github.com/SlopDotCash/proximityprize/blob/e104039bb8ed571fa3f6af07dc0d354c61c99d98/ArkLib.lean)
+- `information-game-theory`: [`docbuild/BlueprintDecls.lean`](https://github.com/SlopDotCash/proximityprize/blob/e104039bb8ed571fa3f6af07dc0d354c61c99d98/docbuild/BlueprintDecls.lean)
+- `information-game-theory`: [`docs/design/interaction-layer/prototypes/UniversePolicy.lean`](https://github.com/SlopDotCash/proximityprize/blob/e104039bb8ed571fa3f6af07dc0d354c61c99d98/docs/design/interaction-layer/prototypes/UniversePolicy.lean)
+- `probability-statistics`: [`scripts/LintStyleFixtures/PluginProbabilityRejected.lean`](https://github.com/SlopDotCash/proximityprize/blob/e104039bb8ed571fa3f6af07dc0d354c61c99d98/scripts/LintStyleFixtures/PluginProbabilityRejected.lean)
+- `probability-statistics`: [`scripts/RetiredProbabilitySweep.lean`](https://github.com/SlopDotCash/proximityprize/blob/e104039bb8ed571fa3f6af07dc0d354c61c99d98/scripts/RetiredProbabilitySweep.lean)
+- `probability-statistics`: [`scripts/RetiredProbabilityTestFixtures/Clean.lean`](https://github.com/SlopDotCash/proximityprize/blob/e104039bb8ed571fa3f6af07dc0d354c61c99d98/scripts/RetiredProbabilityTestFixtures/Clean.lean)
+- `tactics-meta-infrastructure`: [`ArkLib/Data/Array/Lemmas.lean`](https://github.com/SlopDotCash/proximityprize/blob/e104039bb8ed571fa3f6af07dc0d354c61c99d98/ArkLib/Data/Array/Lemmas.lean)
+- `tactics-meta-infrastructure`: [`ArkLib/Data/Classes/CloseToUniform.lean`](https://github.com/SlopDotCash/proximityprize/blob/e104039bb8ed571fa3f6af07dc0d354c61c99d98/ArkLib/Data/Classes/CloseToUniform.lean)
+- `tactics-meta-infrastructure`: [`ArkLib/Data/Classes/FunEquiv.lean`](https://github.com/SlopDotCash/proximityprize/blob/e104039bb8ed571fa3f6af07dc0d354c61c99d98/ArkLib/Data/Classes/FunEquiv.lean)

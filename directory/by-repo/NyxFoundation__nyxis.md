@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `df5c9ac7ecc1c5fbc73ed40f5d23c3323e8717ad`
 - **Formal Proof Files:** `103` (out of `236` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NyxFoundation__nyxis.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `2.35 MB` | **Stars:** `325` | **License:** `MIT`
+- **Upstream Git Size:** `2.35 MB` | **Stars:** `326` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-11-11T16:30:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

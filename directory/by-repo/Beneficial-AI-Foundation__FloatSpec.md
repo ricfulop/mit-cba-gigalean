@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `158263e983ec3925e02b10f5b312498bf414e0f1`
 - **Formal Proof Files:** `80` (out of `166` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Beneficial-AI-Foundation__FloatSpec.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `79.20 MB` | **Stars:** `29` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `79.20 MB` | **Stars:** `30` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-12T23:22:06Z`
 - **Notes:** Formally Verified Float Implementation with lean4
 

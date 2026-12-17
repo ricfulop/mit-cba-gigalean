@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ffca97ec79534b2f75b50058cfb8655a24416920`
 - **Formal Proof Files:** `121` (out of `151` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hgoldstein95__basalt.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `2.70 MB` | **Stars:** `10` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T18:13:10Z`
+- **Upstream Git Size:** `2.89 MB` | **Stars:** `10` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T00:10:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
