@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d8a83e95f2784780115951f4e26343f0de305676`
 - **Formal Proof Files:** `212,303` (out of `226,409` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/openai__math__part01.jsonl.gz`, `index/repos/openai__math__part02.jsonl.gz`, `index/repos/openai__math__part03.jsonl.gz`, `index/repos/openai__math__part04.jsonl.gz`, `index/repos/openai__math__part05.jsonl.gz`, `index/repos/openai__math__part06.jsonl.gz`, `index/repos/openai__math__part07.jsonl.gz`, `index/repos/openai__math__part08.jsonl.gz`, `index/repos/openai__math__part09.jsonl.gz` (2.32 MB)
-- **Upstream Git Size:** `1.04 GB` | **Stars:** `21,370` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.04 GB` | **Stars:** `21,383` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T07:46:11Z`
 - **Notes:** OpenAI mathematical preprints and machine-checked Lean 4 certificates.
 
