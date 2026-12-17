@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0cb509cce46cf3c52b5514417d83a031936988ce`
 - **Formal Proof Files:** `100,481` (out of `100,547` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Deicyde__alpoge-dec14__part01.jsonl.gz`, `index/repos/Deicyde__alpoge-dec14__part02.jsonl.gz`, `index/repos/Deicyde__alpoge-dec14__part03.jsonl.gz`, `index/repos/Deicyde__alpoge-dec14__part04.jsonl.gz`, `index/repos/Deicyde__alpoge-dec14__part05.jsonl.gz` (630.4 KB)
-- **Upstream Git Size:** `97.13 MB` | **Stars:** `17` | **License:** `Unknown`
+- **Upstream Git Size:** `97.13 MB` | **Stars:** `18` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T20:42:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
