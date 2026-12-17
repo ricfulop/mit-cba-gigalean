@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sortforge/ttsort
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d37bf26c1b970858184c6770753b1f941b2abe4b`
-- **Formal Proof Files:** `30` (out of `136` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `cb06ddd34fba0552d8c466d2562dcfdbbe0e052d`
+- **Formal Proof Files:** `30` (out of `139` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sortforge__ttsort.jsonl.gz` (527 B)
-- **Upstream Git Size:** `601.0 KB` | **Stars:** `121` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T06:09:52Z`
+- **Upstream Git Size:** `632.0 KB` | **Stars:** `123` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T08:49:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,8 +31,8 @@ python3 scripts/gigalean.py fetch sortforge/ttsort --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/TopK/Algebra.lean`](https://github.com/sortforge/ttsort/blob/d37bf26c1b970858184c6770753b1f941b2abe4b/proofs/TopK/Algebra.lean)
-- `computer-science-verification`: [`proofs/ApiSymmetry.lean`](https://github.com/sortforge/ttsort/blob/d37bf26c1b970858184c6770753b1f941b2abe4b/proofs/ApiSymmetry.lean)
-- `computer-science-verification`: [`proofs/BinaryVerif.lean`](https://github.com/sortforge/ttsort/blob/d37bf26c1b970858184c6770753b1f941b2abe4b/proofs/BinaryVerif.lean)
-- `computer-science-verification`: [`proofs/BinaryVerif/Builder.lean`](https://github.com/sortforge/ttsort/blob/d37bf26c1b970858184c6770753b1f941b2abe4b/proofs/BinaryVerif/Builder.lean)
-- `hardware-circuits-zk`: [`proofs/BinaryVerif/Circuit.lean`](https://github.com/sortforge/ttsort/blob/d37bf26c1b970858184c6770753b1f941b2abe4b/proofs/BinaryVerif/Circuit.lean)
+- `algebra`: [`proofs/TopK/Algebra.lean`](https://github.com/sortforge/ttsort/blob/cb06ddd34fba0552d8c466d2562dcfdbbe0e052d/proofs/TopK/Algebra.lean)
+- `computer-science-verification`: [`proofs/ApiSymmetry.lean`](https://github.com/sortforge/ttsort/blob/cb06ddd34fba0552d8c466d2562dcfdbbe0e052d/proofs/ApiSymmetry.lean)
+- `computer-science-verification`: [`proofs/BinaryVerif.lean`](https://github.com/sortforge/ttsort/blob/cb06ddd34fba0552d8c466d2562dcfdbbe0e052d/proofs/BinaryVerif.lean)
+- `computer-science-verification`: [`proofs/BinaryVerif/Builder.lean`](https://github.com/sortforge/ttsort/blob/cb06ddd34fba0552d8c466d2562dcfdbbe0e052d/proofs/BinaryVerif/Builder.lean)
+- `hardware-circuits-zk`: [`proofs/BinaryVerif/Circuit.lean`](https://github.com/sortforge/ttsort/blob/cb06ddd34fba0552d8c466d2562dcfdbbe0e052d/proofs/BinaryVerif/Circuit.lean)

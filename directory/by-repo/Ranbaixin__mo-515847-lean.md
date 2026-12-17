@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dd776f869cee8a08d4c2be5f19201292b144317d`
 - **Formal Proof Files:** `3` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ranbaixin__mo-515847-lean.jsonl.gz` (180 B)
-- **Upstream Git Size:** `18.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-11T10:55:42Z`
+- **Upstream Git Size:** `37.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-17T10:49:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A strictly increasing counterexample to MathOverflow 515847.
 
 ## Agent Commands

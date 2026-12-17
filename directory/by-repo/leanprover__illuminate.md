@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/illuminate
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `81c656a1af8a0a50a7c40c8a196f599bf35cdd56`
+- **Pinned Commit (`main`):** `68a8590c933998c3db2da817142fa6e867799469`
 - **Formal Proof Files:** `75` (out of `174` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__illuminate.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `6.60 MB` | **Stars:** `16` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-15T12:21:37Z`
+- **Upstream Git Size:** `6.61 MB` | **Stars:** `16` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-17T11:13:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,11 +34,11 @@ python3 scripts/gigalean.py fetch leanprover/illuminate --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`lakefile.lean`](https://github.com/leanprover/illuminate/blob/81c656a1af8a0a50a7c40c8a196f599bf35cdd56/lakefile.lean)
-- `formalized-papers-general`: [`src/Illuminate.lean`](https://github.com/leanprover/illuminate/blob/81c656a1af8a0a50a7c40c8a196f599bf35cdd56/src/Illuminate.lean)
-- `formalized-papers-general`: [`src/Illuminate/Animation.lean`](https://github.com/leanprover/illuminate/blob/81c656a1af8a0a50a7c40c8a196f599bf35cdd56/src/Illuminate/Animation.lean)
-- `geometry-topology`: [`src/Illuminate/Geometry/Basic.lean`](https://github.com/leanprover/illuminate/blob/81c656a1af8a0a50a7c40c8a196f599bf35cdd56/src/Illuminate/Geometry/Basic.lean)
-- `geometry-topology`: [`src/Illuminate/Geometry/Envelope.lean`](https://github.com/leanprover/illuminate/blob/81c656a1af8a0a50a7c40c8a196f599bf35cdd56/src/Illuminate/Geometry/Envelope.lean)
-- `geometry-topology`: [`src/Illuminate/Geometry/Matrix.lean`](https://github.com/leanprover/illuminate/blob/81c656a1af8a0a50a7c40c8a196f599bf35cdd56/src/Illuminate/Geometry/Matrix.lean)
-- `information-game-theory`: [`src/Illuminate/Diagram/Arrow.lean`](https://github.com/leanprover/illuminate/blob/81c656a1af8a0a50a7c40c8a196f599bf35cdd56/src/Illuminate/Diagram/Arrow.lean)
-- `information-game-theory`: [`src/Illuminate/Style/Arrow.lean`](https://github.com/leanprover/illuminate/blob/81c656a1af8a0a50a7c40c8a196f599bf35cdd56/src/Illuminate/Style/Arrow.lean)
+- `formalized-papers-general`: [`lakefile.lean`](https://github.com/leanprover/illuminate/blob/68a8590c933998c3db2da817142fa6e867799469/lakefile.lean)
+- `formalized-papers-general`: [`src/Illuminate.lean`](https://github.com/leanprover/illuminate/blob/68a8590c933998c3db2da817142fa6e867799469/src/Illuminate.lean)
+- `formalized-papers-general`: [`src/Illuminate/Animation.lean`](https://github.com/leanprover/illuminate/blob/68a8590c933998c3db2da817142fa6e867799469/src/Illuminate/Animation.lean)
+- `geometry-topology`: [`src/Illuminate/Geometry/Basic.lean`](https://github.com/leanprover/illuminate/blob/68a8590c933998c3db2da817142fa6e867799469/src/Illuminate/Geometry/Basic.lean)
+- `geometry-topology`: [`src/Illuminate/Geometry/Envelope.lean`](https://github.com/leanprover/illuminate/blob/68a8590c933998c3db2da817142fa6e867799469/src/Illuminate/Geometry/Envelope.lean)
+- `geometry-topology`: [`src/Illuminate/Geometry/Matrix.lean`](https://github.com/leanprover/illuminate/blob/68a8590c933998c3db2da817142fa6e867799469/src/Illuminate/Geometry/Matrix.lean)
+- `information-game-theory`: [`src/Illuminate/Diagram/Arrow.lean`](https://github.com/leanprover/illuminate/blob/68a8590c933998c3db2da817142fa6e867799469/src/Illuminate/Diagram/Arrow.lean)
+- `information-game-theory`: [`src/Illuminate/Style/Arrow.lean`](https://github.com/leanprover/illuminate/blob/68a8590c933998c3db2da817142fa6e867799469/src/Illuminate/Style/Arrow.lean)

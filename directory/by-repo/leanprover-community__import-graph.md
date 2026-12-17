@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/import-graph
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4`
+- **Pinned Commit (`main`):** `5367cb7fd6fc27cccab7924403700b02f1b04304`
 - **Formal Proof Files:** `117` (out of `137` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__import-graph.jsonl.gz` (1.6 KB)
 - **Upstream Git Size:** `683.0 KB` | **Stars:** `34` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-15T14:46:11Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-17T11:17:14Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -33,9 +33,9 @@ python3 scripts/gigalean.py fetch leanprover-community/import-graph --dest .cach
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`ImportGraph.lean`](https://github.com/leanprover-community/import-graph/blob/f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4/ImportGraph.lean)
-- `combinatorics`: [`ImportGraph/Export/DotFile.lean`](https://github.com/leanprover-community/import-graph/blob/f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4/ImportGraph/Export/DotFile.lean)
-- `combinatorics`: [`ImportGraph/Export/Gexf.lean`](https://github.com/leanprover-community/import-graph/blob/f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4/ImportGraph/Export/Gexf.lean)
-- `tactics-meta-infrastructure`: [`ImportGraph/Lean/EnvExtension.lean`](https://github.com/leanprover-community/import-graph/blob/f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4/ImportGraph/Lean/EnvExtension.lean)
-- `tactics-meta-infrastructure`: [`ImportGraph/Lean/Environment.lean`](https://github.com/leanprover-community/import-graph/blob/f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4/ImportGraph/Lean/Environment.lean)
-- `tactics-meta-infrastructure`: [`ImportGraph/Lean/Json.lean`](https://github.com/leanprover-community/import-graph/blob/f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4/ImportGraph/Lean/Json.lean)
+- `combinatorics`: [`ImportGraph.lean`](https://github.com/leanprover-community/import-graph/blob/5367cb7fd6fc27cccab7924403700b02f1b04304/ImportGraph.lean)
+- `combinatorics`: [`ImportGraph/Export/DotFile.lean`](https://github.com/leanprover-community/import-graph/blob/5367cb7fd6fc27cccab7924403700b02f1b04304/ImportGraph/Export/DotFile.lean)
+- `combinatorics`: [`ImportGraph/Export/Gexf.lean`](https://github.com/leanprover-community/import-graph/blob/5367cb7fd6fc27cccab7924403700b02f1b04304/ImportGraph/Export/Gexf.lean)
+- `tactics-meta-infrastructure`: [`ImportGraph/Lean/EnvExtension.lean`](https://github.com/leanprover-community/import-graph/blob/5367cb7fd6fc27cccab7924403700b02f1b04304/ImportGraph/Lean/EnvExtension.lean)
+- `tactics-meta-infrastructure`: [`ImportGraph/Lean/Environment.lean`](https://github.com/leanprover-community/import-graph/blob/5367cb7fd6fc27cccab7924403700b02f1b04304/ImportGraph/Lean/Environment.lean)
+- `tactics-meta-infrastructure`: [`ImportGraph/Lean/Json.lean`](https://github.com/leanprover-community/import-graph/blob/5367cb7fd6fc27cccab7924403700b02f1b04304/ImportGraph/Lean/Json.lean)

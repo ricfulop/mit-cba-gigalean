@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `24,459` (out of `37,420` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rainwangphy__aftd-platform.jsonl.gz` (319.2 KB)
 - **Upstream Git Size:** `2.58 GB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T06:10:13Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T12:10:17Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

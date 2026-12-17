@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `39` (out of `392` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/provencraft__callcium.jsonl.gz` (605 B)
 - **Upstream Git Size:** `7.88 MB` | **Stars:** `8` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T14:05:07Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T10:05:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

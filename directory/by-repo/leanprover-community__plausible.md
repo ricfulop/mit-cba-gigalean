@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/plausible
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a8bf4891aaf66ddc65658bd750547a9bf92d24e9`
+- **Pinned Commit (`main`):** `b6d76426a778d5a133956ce483e1f182583dd974`
 - **Formal Proof Files:** `28` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__plausible.jsonl.gz` (578 B)
-- **Upstream Git Size:** `207.0 KB` | **Stars:** `133` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-15T12:19:40Z`
+- **Upstream Git Size:** `208.0 KB` | **Stars:** `133` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-17T11:11:26Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -33,8 +33,8 @@ python3 scripts/gigalean.py fetch leanprover-community/plausible --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Plausible.lean`](https://github.com/leanprover-community/plausible/blob/a8bf4891aaf66ddc65658bd750547a9bf92d24e9/Plausible.lean)
-- `formalized-papers-general`: [`Plausible/Arbitrary.lean`](https://github.com/leanprover-community/plausible/blob/a8bf4891aaf66ddc65658bd750547a9bf92d24e9/Plausible/Arbitrary.lean)
-- `formalized-papers-general`: [`Plausible/ArbitraryFueled.lean`](https://github.com/leanprover-community/plausible/blob/a8bf4891aaf66ddc65658bd750547a9bf92d24e9/Plausible/ArbitraryFueled.lean)
-- `information-game-theory`: [`PlausibleTest/DeriveShrinkable/DeriveShrinkableMutualTest.lean`](https://github.com/leanprover-community/plausible/blob/a8bf4891aaf66ddc65658bd750547a9bf92d24e9/PlausibleTest/DeriveShrinkable/DeriveShrinkableMutualTest.lean)
-- `probability-statistics`: [`Plausible/Random.lean`](https://github.com/leanprover-community/plausible/blob/a8bf4891aaf66ddc65658bd750547a9bf92d24e9/Plausible/Random.lean)
+- `formalized-papers-general`: [`Plausible.lean`](https://github.com/leanprover-community/plausible/blob/b6d76426a778d5a133956ce483e1f182583dd974/Plausible.lean)
+- `formalized-papers-general`: [`Plausible/Arbitrary.lean`](https://github.com/leanprover-community/plausible/blob/b6d76426a778d5a133956ce483e1f182583dd974/Plausible/Arbitrary.lean)
+- `formalized-papers-general`: [`Plausible/ArbitraryFueled.lean`](https://github.com/leanprover-community/plausible/blob/b6d76426a778d5a133956ce483e1f182583dd974/Plausible/ArbitraryFueled.lean)
+- `information-game-theory`: [`PlausibleTest/DeriveShrinkable/DeriveShrinkableMutualTest.lean`](https://github.com/leanprover-community/plausible/blob/b6d76426a778d5a133956ce483e1f182583dd974/PlausibleTest/DeriveShrinkable/DeriveShrinkableMutualTest.lean)
+- `probability-statistics`: [`Plausible/Random.lean`](https://github.com/leanprover-community/plausible/blob/b6d76426a778d5a133956ce483e1f182583dd974/Plausible/Random.lean)
