@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `66` (out of `321` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__lean4game.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `40.47 MB` | **Stars:** `631` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T22:06:26Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T15:43:14Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

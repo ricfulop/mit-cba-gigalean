@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c251284332ddbfd232e9f29f821f17d9e61a7875`
 - **Formal Proof Files:** `37` (out of `2,190` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/libdither__disp.jsonl.gz` (567 B)
-- **Upstream Git Size:** `194.83 MB` | **Stars:** `39` | **License:** `Unlicense`
+- **Upstream Git Size:** `194.83 MB` | **Stars:** `40` | **License:** `Unlicense`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T23:05:02Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

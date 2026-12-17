@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f7e04e7e954225cc91f7b3187e6b4b82d366ffc0`
 - **Formal Proof Files:** `5` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Seasawher__mathlib4-help.jsonl.gz` (222 B)
-- **Upstream Git Size:** `6.44 MB` | **Stars:** `26` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T00:27:29Z`
+- **Upstream Git Size:** `6.45 MB` | **Stars:** `26` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T14:45:58Z`
 - **Notes:** List of the output of #help command of mathlib4, including list of all tactics, commands...etc
 
 ## Agent Commands

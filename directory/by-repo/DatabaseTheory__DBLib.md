@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9a81bc1b8d7c6dc2a0caf19d551f620fd93d0a50`
 - **Formal Proof Files:** `59` (out of `78` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DatabaseTheory__DBLib.jsonl.gz` (835 B)
-- **Upstream Git Size:** `1.40 MB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-12-17T10:12:09Z`
+- **Upstream Git Size:** `855.0 KB` | **Stars:** `18` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-12-17T14:50:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

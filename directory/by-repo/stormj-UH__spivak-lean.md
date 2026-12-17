@@ -5,7 +5,7 @@
 - **Pinned Commit (`fourth-edition`):** `c24e9fcb7e96873ea9d4769c453be1b3ca48d211`
 - **Formal Proof Files:** `162` (out of `201` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stormj-UH__spivak-lean.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `3.81 MB` | **Stars:** `46` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.81 MB` | **Stars:** `47` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-26T17:34:36Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

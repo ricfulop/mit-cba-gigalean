@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e54e2b3fd69b2e589341c1750a662424e536644a`
 - **Formal Proof Files:** `5` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ranbaixin__mo-516332.jsonl.gz` (230 B)
-- **Upstream Git Size:** `57.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `68.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-17T11:17:14Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exceptional heights in a divisor identity.
 
