@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `cb7bae468344cf75178723e8fdf02c96ab4e3218`
 - **Formal Proof Files:** `1,422` (out of `4,168` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/siddhartha-gadgil__PastaLean.jsonl.gz` (18.8 KB)
-- **Upstream Git Size:** `11.29 MB` | **Stars:** `29` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `11.29 MB` | **Stars:** `30` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-12T13:12:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

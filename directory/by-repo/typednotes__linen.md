@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/typednotes/linen
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8caeb3cde0b26a5caf9c2f5802263417c9e95294`
+- **Pinned Commit (`main`):** `332b155aa7de9206ac6975098adff2d28aedac07`
 - **Formal Proof Files:** `1,677` (out of `1,845` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/typednotes__linen.jsonl.gz` (19.4 KB)
 - **Upstream Git Size:** `8.50 MB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T18:57:20Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T23:04:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -55,21 +55,21 @@ python3 scripts/gigalean.py fetch typednotes/linen --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Linen/Database/DuckDB/Simple/FromField.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/Linen/Database/DuckDB/Simple/FromField.lean)
-- `algebra`: [`Linen/Database/DuckDB/Simple/ToField.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/Linen/Database/DuckDB/Simple/ToField.lean)
-- `algebra`: [`Linen/Database/SQLite/Simple/FromField.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/Linen/Database/SQLite/Simple/FromField.lean)
-- `analysis`: [`Linen/Graphics/Image/Processing/Complex/Fourier.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/Linen/Graphics/Image/Processing/Complex/Fourier.lean)
-- `analysis`: [`LinenTest/Linen/Graphics/Image/Processing/Complex/FourierTest.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/LinenTest/Linen/Graphics/Image/Processing/Complex/FourierTest.lean)
-- `category-theory`: [`Linen/Text/Pandoc/Class/PandocMonad.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/Linen/Text/Pandoc/Class/PandocMonad.lean)
-- `category-theory`: [`LinenTest/Linen/Text/Pandoc/Class/PandocMonadTest.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/LinenTest/Linen/Text/Pandoc/Class/PandocMonadTest.lean)
-- `computer-science-verification`: [`Integration/Cell.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/Integration/Cell.lean)
-- `computer-science-verification`: [`Integration/CellContract.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/Integration/CellContract.lean)
-- `computer-science-verification`: [`Integration/CellNativeWorker.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/Integration/CellNativeWorker.lean)
-- `formalized-papers-general`: [`Examples/Bench.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/Examples/Bench.lean)
-- `formalized-papers-general`: [`Examples/Conduit.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/Examples/Conduit.lean)
-- `formalized-papers-general`: [`Examples/Echo.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/Examples/Echo.lean)
-- `measure-dynamics`: [`Linen/Network/HTTP2/FlowControl.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/Linen/Network/HTTP2/FlowControl.lean)
-- `measure-dynamics`: [`LinenTest/Linen/Network/HTTP2/FlowControlTest.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/LinenTest/Linen/Network/HTTP2/FlowControlTest.lean)
-- `number-theory`: [`Linen/PostgREST/Cache/Sieve.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/Linen/PostgREST/Cache/Sieve.lean)
-- `number-theory`: [`LinenTest/Linen/PostgREST/Cache/SieveTest.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/LinenTest/Linen/PostgREST/Cache/SieveTest.lean)
-- `optimization-numerical`: [`Linen/Graphics/Image/Processing/Interpolation.lean`](https://github.com/typednotes/linen/blob/8caeb3cde0b26a5caf9c2f5802263417c9e95294/Linen/Graphics/Image/Processing/Interpolation.lean)
+- `algebra`: [`Linen/Database/DuckDB/Simple/FromField.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/Linen/Database/DuckDB/Simple/FromField.lean)
+- `algebra`: [`Linen/Database/DuckDB/Simple/ToField.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/Linen/Database/DuckDB/Simple/ToField.lean)
+- `algebra`: [`Linen/Database/SQLite/Simple/FromField.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/Linen/Database/SQLite/Simple/FromField.lean)
+- `analysis`: [`Linen/Graphics/Image/Processing/Complex/Fourier.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/Linen/Graphics/Image/Processing/Complex/Fourier.lean)
+- `analysis`: [`LinenTest/Linen/Graphics/Image/Processing/Complex/FourierTest.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/LinenTest/Linen/Graphics/Image/Processing/Complex/FourierTest.lean)
+- `category-theory`: [`Linen/Text/Pandoc/Class/PandocMonad.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/Linen/Text/Pandoc/Class/PandocMonad.lean)
+- `category-theory`: [`LinenTest/Linen/Text/Pandoc/Class/PandocMonadTest.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/LinenTest/Linen/Text/Pandoc/Class/PandocMonadTest.lean)
+- `computer-science-verification`: [`Integration/Cell.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/Integration/Cell.lean)
+- `computer-science-verification`: [`Integration/CellContract.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/Integration/CellContract.lean)
+- `computer-science-verification`: [`Integration/CellNativeWorker.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/Integration/CellNativeWorker.lean)
+- `formalized-papers-general`: [`Examples/Bench.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/Examples/Bench.lean)
+- `formalized-papers-general`: [`Examples/Conduit.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/Examples/Conduit.lean)
+- `formalized-papers-general`: [`Examples/Echo.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/Examples/Echo.lean)
+- `measure-dynamics`: [`Linen/Network/HTTP2/FlowControl.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/Linen/Network/HTTP2/FlowControl.lean)
+- `measure-dynamics`: [`LinenTest/Linen/Network/HTTP2/FlowControlTest.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/LinenTest/Linen/Network/HTTP2/FlowControlTest.lean)
+- `number-theory`: [`Linen/PostgREST/Cache/Sieve.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/Linen/PostgREST/Cache/Sieve.lean)
+- `number-theory`: [`LinenTest/Linen/PostgREST/Cache/SieveTest.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/LinenTest/Linen/PostgREST/Cache/SieveTest.lean)
+- `optimization-numerical`: [`Linen/Graphics/Image/Processing/Interpolation.lean`](https://github.com/typednotes/linen/blob/332b155aa7de9206ac6975098adff2d28aedac07/Linen/Graphics/Image/Processing/Interpolation.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/swodig112/truncated-majorana
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `4e7044a4c858f9cbdd5d440fd7364964bfe94c0f`
-- **Formal Proof Files:** `1` (out of `2` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `fe83a0a13046c1bbabf177c90ee47d87ef367e03`
+- **Formal Proof Files:** `1` (out of `3` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/swodig112__truncated-majorana.jsonl.gz` (175 B)
-- **Upstream Git Size:** `7.0 KB` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T09:20:40Z`
+- **Upstream Git Size:** `9.0 KB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T19:20:21Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Physlib).
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch swodig112/truncated-majorana --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`TruncatedMajorana/Generators.lean`](https://github.com/swodig112/truncated-majorana/blob/4e7044a4c858f9cbdd5d440fd7364964bfe94c0f/TruncatedMajorana/Generators.lean)
+- `theoretical-physics-quantum-gravity`: [`TruncatedMajorana/Generators.lean`](https://github.com/swodig112/truncated-majorana/blob/fe83a0a13046c1bbabf177c90ee47d87ef367e03/TruncatedMajorana/Generators.lean)

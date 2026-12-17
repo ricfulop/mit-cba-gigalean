@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fde2947ad7d3b9a7ea603711da63739faf26ae21`
 - **Formal Proof Files:** `1,214` (out of `3,892` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/longfellow-zk__longfellow-zk.jsonl.gz` (14.3 KB)
-- **Upstream Git Size:** `63.17 MB` | **Stars:** `1,344` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `63.17 MB` | **Stars:** `1,343` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-29T13:59:31Z`
 - **Notes:** Google Longfellow Zero-Knowledge library for Identity Proofs with Lean 4 circuit and soundness verification.
 

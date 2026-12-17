@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/flamingoponderado/con-panqueque
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58`
-- **Formal Proof Files:** `928` (out of `963` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/flamingoponderado__con-panqueque.jsonl.gz` (8.7 KB)
-- **Upstream Git Size:** `12.67 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T00:24:52Z`
+- **Pinned Commit (`main`):** `4ae89630cf881ba09dbb9474d527904fd3dfb47a`
+- **Formal Proof Files:** `944` (out of `979` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/flamingoponderado__con-panqueque.jsonl.gz` (8.8 KB)
+- **Upstream Git Size:** `8.15 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T03:54:46Z`
 - **Notes:** Pancake / CakeML port of con-leche (verified external Lean 4 kernel checker).
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch flamingoponderado/con-panqueque --dest .cache/
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 879 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 895 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 21 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 11 |
 | [`algebra`](../by-domain/algebra.md) | 9 |
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch flamingoponderado/con-panqueque --dest .cache/
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `ConPanqueque` | 811 |
+| `tactics-meta-infrastructure` | `ConPanqueque` | 827 |
 | `tactics-meta-infrastructure` | `scratch` | 64 |
 | `hardware-circuits-zk` | `ConPanqueque` | 21 |
 | `logic-foundations` | `ConPanqueque` | 11 |
@@ -47,21 +47,21 @@ python3 scripts/gigalean.py fetch flamingoponderado/con-panqueque --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ConPanqueque/Scan/DeclFields.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/Scan/DeclFields.lean)
-- `algebra`: [`ConPanqueque/Scan/IndFields.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/Scan/IndFields.lean)
-- `algebra`: [`ConPanqueque/T/Core/UnitLikeFields.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/T/Core/UnitLikeFields.lean)
-- `analysis`: [`ConPanqueque/T/InstLP.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/T/InstLP.lean)
-- `computer-science-verification`: [`ConPanqueque/Hash.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/Hash.lean)
-- `computer-science-verification`: [`ConPanqueque/V/NatHash.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/V/NatHash.lean)
-- `computer-science-verification`: [`ConPanqueque/V/StrHash.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/V/StrHash.lean)
-- `formalized-papers-general`: [`ConPanqueque/Examples/ListLength.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/Examples/ListLength.lean)
-- `geometry-topology`: [`ConPanqueque/T/Comp/KnotC.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/T/Comp/KnotC.lean)
-- `geometry-topology`: [`ConPanqueque/T/Knot.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/T/Knot.lean)
-- `hardware-circuits-zk`: [`ConPanqueque/Pipeline/Ext.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/Pipeline/Ext.lean)
-- `hardware-circuits-zk`: [`ConPanqueque/Pipeline/Ext2.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/Pipeline/Ext2.lean)
-- `hardware-circuits-zk`: [`ConPanqueque/Pipeline/IndExt/Agree.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/Pipeline/IndExt/Agree.lean)
-- `logic-foundations`: [`ConPanqueque/Logic/Basic.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/Logic/Basic.lean)
-- `logic-foundations`: [`ConPanqueque/Logic/BasisNames.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/Logic/BasisNames.lean)
-- `logic-foundations`: [`ConPanqueque/Logic/Byte.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/Logic/Byte.lean)
-- `tactics-meta-infrastructure`: [`ConPanqueque.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque.lean)
-- `tactics-meta-infrastructure`: [`ConPanqueque/Abstract1.lean`](https://github.com/flamingoponderado/con-panqueque/blob/2e4e88bbe93dea5b69d5fb4ca07692f4b8f9fb58/ConPanqueque/Abstract1.lean)
+- `algebra`: [`ConPanqueque/Scan/DeclFields.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/Scan/DeclFields.lean)
+- `algebra`: [`ConPanqueque/Scan/IndFields.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/Scan/IndFields.lean)
+- `algebra`: [`ConPanqueque/T/Core/UnitLikeFields.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/T/Core/UnitLikeFields.lean)
+- `analysis`: [`ConPanqueque/T/InstLP.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/T/InstLP.lean)
+- `computer-science-verification`: [`ConPanqueque/Hash.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/Hash.lean)
+- `computer-science-verification`: [`ConPanqueque/V/NatHash.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/V/NatHash.lean)
+- `computer-science-verification`: [`ConPanqueque/V/StrHash.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/V/StrHash.lean)
+- `formalized-papers-general`: [`ConPanqueque/Examples/ListLength.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/Examples/ListLength.lean)
+- `geometry-topology`: [`ConPanqueque/T/Comp/KnotC.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/T/Comp/KnotC.lean)
+- `geometry-topology`: [`ConPanqueque/T/Knot.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/T/Knot.lean)
+- `hardware-circuits-zk`: [`ConPanqueque/Pipeline/Ext.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/Pipeline/Ext.lean)
+- `hardware-circuits-zk`: [`ConPanqueque/Pipeline/Ext2.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/Pipeline/Ext2.lean)
+- `hardware-circuits-zk`: [`ConPanqueque/Pipeline/IndExt/Agree.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/Pipeline/IndExt/Agree.lean)
+- `logic-foundations`: [`ConPanqueque/Logic/Basic.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/Logic/Basic.lean)
+- `logic-foundations`: [`ConPanqueque/Logic/BasisNames.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/Logic/BasisNames.lean)
+- `logic-foundations`: [`ConPanqueque/Logic/Byte.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/Logic/Byte.lean)
+- `tactics-meta-infrastructure`: [`ConPanqueque.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque.lean)
+- `tactics-meta-infrastructure`: [`ConPanqueque/Abstract1.lean`](https://github.com/flamingoponderado/con-panqueque/blob/4ae89630cf881ba09dbb9474d527904fd3dfb47a/ConPanqueque/Abstract1.lean)
