@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9b57b39d13ecfa1fb30716bf77434de97febf0bb`
 - **Formal Proof Files:** `50` (out of `174` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sdiehl__zero-to-qed.jsonl.gz` (949 B)
-- **Upstream Git Size:** `3.13 MB` | **Stars:** `139` | **License:** `MIT`
+- **Upstream Git Size:** `3.13 MB` | **Stars:** `140` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-13T06:48:12Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/lean-kernel-arena
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `3b789535de6532335a229e7825e2ee82f4d77fde`
-- **Formal Proof Files:** `101` (out of `380` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `5876d85e725c517b9878afe144c5dd94aa9ec12a`
+- **Formal Proof Files:** `101` (out of `383` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__lean-kernel-arena.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `4.04 MB` | **Stars:** `74` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T23:45:57Z`
+- **Upstream Git Size:** `3.88 MB` | **Stars:** `74` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T09:38:37Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -37,14 +37,14 @@ python3 scripts/gigalean.py fetch leanprover/lean-kernel-arena --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`tests/bugs/ctor-num-fields.lean`](https://github.com/leanprover/lean-kernel-arena/blob/3b789535de6532335a229e7825e2ee82f4d77fde/tests/bugs/ctor-num-fields.lean)
-- `algebra`: [`tests/init_module.lean`](https://github.com/leanprover/lean-kernel-arena/blob/3b789535de6532335a229e7825e2ee82f4d77fde/tests/init_module.lean)
-- `algebra`: [`tests/init_prelude_module.lean`](https://github.com/leanprover/lean-kernel-arena/blob/3b789535de6532335a229e7825e2ee82f4d77fde/tests/init_prelude_module.lean)
-- `computer-science-verification`: [`test-printer/TestPrinter/NdjsonParser.lean`](https://github.com/leanprover/lean-kernel-arena/blob/3b789535de6532335a229e7825e2ee82f4d77fde/test-printer/TestPrinter/NdjsonParser.lean)
-- `hardware-circuits-zk`: [`tests/perf/short-circuit-and-bad.lean`](https://github.com/leanprover/lean-kernel-arena/blob/3b789535de6532335a229e7825e2ee82f4d77fde/tests/perf/short-circuit-and-bad.lean)
-- `hardware-circuits-zk`: [`tests/perf/short-circuit-and.lean`](https://github.com/leanprover/lean-kernel-arena/blob/3b789535de6532335a229e7825e2ee82f4d77fde/tests/perf/short-circuit-and.lean)
-- `linear-representation`: [`tests/bugs/rec-k-lie.lean`](https://github.com/leanprover/lean-kernel-arena/blob/3b789535de6532335a229e7825e2ee82f4d77fde/tests/bugs/rec-k-lie.lean)
-- `linear-representation`: [`tests/perf/gf3-matrix-product.lean`](https://github.com/leanprover/lean-kernel-arena/blob/3b789535de6532335a229e7825e2ee82f4d77fde/tests/perf/gf3-matrix-product.lean)
-- `tensors-ml-gpu`: [`test-printer/Main.lean`](https://github.com/leanprover/lean-kernel-arena/blob/3b789535de6532335a229e7825e2ee82f4d77fde/test-printer/Main.lean)
-- `tensors-ml-gpu`: [`test-printer/TestPrinter/AddConstInfo.lean`](https://github.com/leanprover/lean-kernel-arena/blob/3b789535de6532335a229e7825e2ee82f4d77fde/test-printer/TestPrinter/AddConstInfo.lean)
-- `tensors-ml-gpu`: [`test-printer/TestPrinter/Merge.lean`](https://github.com/leanprover/lean-kernel-arena/blob/3b789535de6532335a229e7825e2ee82f4d77fde/test-printer/TestPrinter/Merge.lean)
+- `algebra`: [`tests/bugs/ctor-num-fields.lean`](https://github.com/leanprover/lean-kernel-arena/blob/5876d85e725c517b9878afe144c5dd94aa9ec12a/tests/bugs/ctor-num-fields.lean)
+- `algebra`: [`tests/init_module.lean`](https://github.com/leanprover/lean-kernel-arena/blob/5876d85e725c517b9878afe144c5dd94aa9ec12a/tests/init_module.lean)
+- `algebra`: [`tests/init_prelude_module.lean`](https://github.com/leanprover/lean-kernel-arena/blob/5876d85e725c517b9878afe144c5dd94aa9ec12a/tests/init_prelude_module.lean)
+- `computer-science-verification`: [`test-printer/TestPrinter/NdjsonParser.lean`](https://github.com/leanprover/lean-kernel-arena/blob/5876d85e725c517b9878afe144c5dd94aa9ec12a/test-printer/TestPrinter/NdjsonParser.lean)
+- `hardware-circuits-zk`: [`tests/perf/short-circuit-and-bad.lean`](https://github.com/leanprover/lean-kernel-arena/blob/5876d85e725c517b9878afe144c5dd94aa9ec12a/tests/perf/short-circuit-and-bad.lean)
+- `hardware-circuits-zk`: [`tests/perf/short-circuit-and.lean`](https://github.com/leanprover/lean-kernel-arena/blob/5876d85e725c517b9878afe144c5dd94aa9ec12a/tests/perf/short-circuit-and.lean)
+- `linear-representation`: [`tests/bugs/rec-k-lie.lean`](https://github.com/leanprover/lean-kernel-arena/blob/5876d85e725c517b9878afe144c5dd94aa9ec12a/tests/bugs/rec-k-lie.lean)
+- `linear-representation`: [`tests/perf/gf3-matrix-product.lean`](https://github.com/leanprover/lean-kernel-arena/blob/5876d85e725c517b9878afe144c5dd94aa9ec12a/tests/perf/gf3-matrix-product.lean)
+- `tensors-ml-gpu`: [`test-printer/Main.lean`](https://github.com/leanprover/lean-kernel-arena/blob/5876d85e725c517b9878afe144c5dd94aa9ec12a/test-printer/Main.lean)
+- `tensors-ml-gpu`: [`test-printer/TestPrinter/AddConstInfo.lean`](https://github.com/leanprover/lean-kernel-arena/blob/5876d85e725c517b9878afe144c5dd94aa9ec12a/test-printer/TestPrinter/AddConstInfo.lean)
+- `tensors-ml-gpu`: [`test-printer/TestPrinter/Merge.lean`](https://github.com/leanprover/lean-kernel-arena/blob/5876d85e725c517b9878afe144c5dd94aa9ec12a/test-printer/TestPrinter/Merge.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `980` (out of `987` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__Weil.jsonl.gz` (15.8 KB)
 - **Upstream Git Size:** `5.27 MB` | **Stars:** `25` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-16T23:29:06Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-17T06:53:53Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

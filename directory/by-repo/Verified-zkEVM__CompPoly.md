@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `685` (out of `768` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verified-zkEVM__CompPoly.jsonl.gz` (8.9 KB)
 - **Upstream Git Size:** `4.95 MB` | **Stars:** `51` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T13:38:38Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T10:19:53Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

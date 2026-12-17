@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2613132bf513dd4812d401ef9077f6c5b78ed781`
 - **Formal Proof Files:** `1,023` (out of `3,118` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/goldbach-proofs-resources__goldbach-grh-circle-toolkit.jsonl.gz` (15.1 KB)
-- **Upstream Git Size:** `11.78 MB` | **Stars:** `29` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T03:22:08Z`
+- **Upstream Git Size:** `11.79 MB` | **Stars:** `29` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T11:17:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

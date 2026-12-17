@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6825a87285a4e3f7504c68d78a5963a2c93ed67c`
 - **Formal Proof Files:** `827` (out of `1,086` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__riemann-hypothesis.jsonl.gz` (13.2 KB)
-- **Upstream Git Size:** `1.24 GB` | **Stars:** `1,790` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.24 GB` | **Stars:** `1,793` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T03:37:26Z`
 - **Notes:** Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/shalunov/math
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cd7d9a91b68d8ea65efe3fcd475d9df686164977`
+- **Pinned Commit (`main`):** `18c4c330efc21b53ab7cca7293b358293a36999d`
 - **Formal Proof Files:** `949` (out of `1,157` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shalunov__math.jsonl.gz` (11.8 KB)
 - **Upstream Git Size:** `9.63 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-16T17:39:18Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-17T11:13:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (4 entries) — No generic parametrized planar embedding of the pseudo-arc.
 
 ## Agent Commands
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch shalunov/math --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`boolean-algebra-cofinality/Challenge.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/boolean-algebra-cofinality/Challenge.lean)
-- `algebra`: [`boolean-algebra-cofinality/Solution.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/boolean-algebra-cofinality/Solution.lean)
-- `analysis`: [`hilbert-flat-disks/Challenge.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/hilbert-flat-disks/Challenge.lean)
-- `analysis`: [`hilbert-flat-disks/FlatDisks/Compact.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/hilbert-flat-disks/FlatDisks/Compact.lean)
-- `analysis`: [`hilbert-flat-disks/FlatDisks/Finite.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/hilbert-flat-disks/FlatDisks/Finite.lean)
-- `combinatorics`: [`binary-determinants-and-positive-discrepancy/BinaryDiscrepancy.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/binary-determinants-and-positive-discrepancy/BinaryDiscrepancy.lean)
-- `combinatorics`: [`binary-determinants-and-positive-discrepancy/Challenge.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/binary-determinants-and-positive-discrepancy/Challenge.lean)
-- `combinatorics`: [`binary-determinants-and-positive-discrepancy/DiscrepancyCore.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/binary-determinants-and-positive-discrepancy/DiscrepancyCore.lean)
-- `linear-representation`: [`binary-determinants-and-positive-discrepancy/DiscrepancyMatrix.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/binary-determinants-and-positive-discrepancy/DiscrepancyMatrix.lean)
-- `linear-representation`: [`carving-width/OAI/LinearAlgebra/MatrixExponent/AdjacentDuplicates.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/carving-width/OAI/LinearAlgebra/MatrixExponent/AdjacentDuplicates.lean)
-- `linear-representation`: [`carving-width/OAI/LinearAlgebra/MatrixExponent/Assembly/AppendAddress.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/carving-width/OAI/LinearAlgebra/MatrixExponent/Assembly/AppendAddress.lean)
-- `measure-dynamics`: [`borel-hyperfiniteness/BorelProof/Clusters.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/borel-hyperfiniteness/BorelProof/Clusters.lean)
-- `measure-dynamics`: [`borel-hyperfiniteness/BorelProof/Exhaustion.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/borel-hyperfiniteness/BorelProof/Exhaustion.lean)
-- `measure-dynamics`: [`borel-hyperfiniteness/BorelProof/Polynomial.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/borel-hyperfiniteness/BorelProof/Polynomial.lean)
-- `number-theory`: [`index-coding-near-two/Partition.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/index-coding-near-two/Partition.lean)
-- `number-theory`: [`quadratic-golod-shafarevich-threshold/Audit.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/quadratic-golod-shafarevich-threshold/Audit.lean)
-- `number-theory`: [`quadratic-golod-shafarevich-threshold/QuadraticChallenge.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/quadratic-golod-shafarevich-threshold/QuadraticChallenge.lean)
-- `optimization-numerical`: [`cut-polytope-inradius/Audit.lean`](https://github.com/shalunov/math/blob/cd7d9a91b68d8ea65efe3fcd475d9df686164977/cut-polytope-inradius/Audit.lean)
+- `algebra`: [`boolean-algebra-cofinality/Challenge.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/boolean-algebra-cofinality/Challenge.lean)
+- `algebra`: [`boolean-algebra-cofinality/Solution.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/boolean-algebra-cofinality/Solution.lean)
+- `analysis`: [`hilbert-flat-disks/Challenge.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/hilbert-flat-disks/Challenge.lean)
+- `analysis`: [`hilbert-flat-disks/FlatDisks/Compact.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/hilbert-flat-disks/FlatDisks/Compact.lean)
+- `analysis`: [`hilbert-flat-disks/FlatDisks/Finite.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/hilbert-flat-disks/FlatDisks/Finite.lean)
+- `combinatorics`: [`binary-determinants-and-positive-discrepancy/BinaryDiscrepancy.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/binary-determinants-and-positive-discrepancy/BinaryDiscrepancy.lean)
+- `combinatorics`: [`binary-determinants-and-positive-discrepancy/Challenge.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/binary-determinants-and-positive-discrepancy/Challenge.lean)
+- `combinatorics`: [`binary-determinants-and-positive-discrepancy/DiscrepancyCore.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/binary-determinants-and-positive-discrepancy/DiscrepancyCore.lean)
+- `linear-representation`: [`binary-determinants-and-positive-discrepancy/DiscrepancyMatrix.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/binary-determinants-and-positive-discrepancy/DiscrepancyMatrix.lean)
+- `linear-representation`: [`carving-width/OAI/LinearAlgebra/MatrixExponent/AdjacentDuplicates.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/carving-width/OAI/LinearAlgebra/MatrixExponent/AdjacentDuplicates.lean)
+- `linear-representation`: [`carving-width/OAI/LinearAlgebra/MatrixExponent/Assembly/AppendAddress.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/carving-width/OAI/LinearAlgebra/MatrixExponent/Assembly/AppendAddress.lean)
+- `measure-dynamics`: [`borel-hyperfiniteness/BorelProof/Clusters.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/borel-hyperfiniteness/BorelProof/Clusters.lean)
+- `measure-dynamics`: [`borel-hyperfiniteness/BorelProof/Exhaustion.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/borel-hyperfiniteness/BorelProof/Exhaustion.lean)
+- `measure-dynamics`: [`borel-hyperfiniteness/BorelProof/Polynomial.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/borel-hyperfiniteness/BorelProof/Polynomial.lean)
+- `number-theory`: [`index-coding-near-two/Partition.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/index-coding-near-two/Partition.lean)
+- `number-theory`: [`quadratic-golod-shafarevich-threshold/Audit.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/quadratic-golod-shafarevich-threshold/Audit.lean)
+- `number-theory`: [`quadratic-golod-shafarevich-threshold/QuadraticChallenge.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/quadratic-golod-shafarevich-threshold/QuadraticChallenge.lean)
+- `optimization-numerical`: [`cut-polytope-inradius/Audit.lean`](https://github.com/shalunov/math/blob/18c4c330efc21b53ab7cca7293b358293a36999d/cut-polytope-inradius/Audit.lean)

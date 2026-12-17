@@ -2,7 +2,7 @@
 
 Formal models of statutes, authorization policy languages, and compliance rules.
 
-- **Total Formal Files:** `107,428`
+- **Total Formal Files:** `107,868`
 - **Contributing Repositories:** `13`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain law-policy-compliance`
 
@@ -11,9 +11,9 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 |---|---:|---:|---|
 | [`lexifina/lean-us-law`](../by-repo/lexifina__lean-us-law.md) | 84,152 | 84,152 | `07d1dc15` |
 | [`andrewkoumoudjian/lean-qc-law`](../by-repo/andrewkoumoudjian__lean-qc-law.md) | 12,275 | 12,275 | `5ae47a69` |
+| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 2,584 | 2,584 | `15420692` |
+| [`lean-cn-law/lean-cn-law`](../by-repo/lean-cn-law__lean-cn-law.md) | 2,584 | 2,584 | `15420692` |
 | [`lukaskawerau/lean4germanlaw`](../by-repo/lukaskawerau__lean4germanlaw.md) | 2,466 | 2,466 | `fbbdd77d` |
-| [`YinkaiYu/lean-cn-law`](../by-repo/YinkaiYu__lean-cn-law.md) | 2,364 | 2,364 | `ed0447ae` |
-| [`lean-cn-law/lean-cn-law`](../by-repo/lean-cn-law__lean-cn-law.md) | 2,364 | 2,364 | `ed0447ae` |
 | [`michalasobczak/nomystria-polskie-prawo-lean`](../by-repo/michalasobczak__nomystria-polskie-prawo-lean.md) | 2,284 | 2,284 | `f57481d5` |
 | [`CoyStan/lean-mexican-law`](../by-repo/CoyStan__lean-mexican-law.md) | 865 | 865 | `d38b0447` |
 | [`cedar-policy/cedar-spec`](../by-repo/cedar-policy__cedar-spec.md) | 408 | 408 | `b182068f` |
@@ -29,7 +29,7 @@ Formal models of statutes, authorization policy languages, and compliance rules.
 | `States` | 77,436 |
 | `QcLaw` | 12,267 |
 | `UsLaw` | 6,599 |
-| `CnLaw` | 2,818 |
+| `CnLaw` | 3,258 |
 | `GermanLegalLean` | 2,448 |
 | `lean` | 2,283 |
 | `CnLawNational` | 1,836 |

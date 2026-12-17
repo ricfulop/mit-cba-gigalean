@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e673c499f49faed18eb5d0c5986d908cc811abfc`
 - **Formal Proof Files:** `870` (out of `1,420` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argotorg__EquiVM.jsonl.gz` (9.0 KB)
-- **Upstream Git Size:** `81.37 MB` | **Stars:** `36` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T02:26:58Z`
+- **Upstream Git Size:** `81.90 MB` | **Stars:** `36` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T09:49:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

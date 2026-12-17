@@ -2,8 +2,8 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `46,731`
-- **Contributing Repositories:** `360`
+- **Total Formal Files:** `46,959`
+- **Contributing Repositories:** `362`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
@@ -17,10 +17,10 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,418 | `35194a3e` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 175,187 | `7cbf7a0c` |
 | [`lean-dojo/FloatLib`](../by-repo/lean-dojo__FloatLib.md) | 1,718 | 2,341 | `1f57cff3` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,564 | 100,573 | `3bd5a9a3` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,564 | 100,620 | `bc91a287` |
 | [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 1,563 | 4,689 | `2e40ee39` |
-| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 723 | 8,502 | `2d051f3d` |
-| [`1337isnot1337/alpoge-lean-deobfuscated`](../by-repo/1337isnot1337__alpoge-lean-deobfuscated.md) | 671 | 45,455 | `54edabc3` |
+| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 724 | 8,768 | `2ba388ba` |
+| [`1337isnot1337/alpoge-lean-deobfuscated`](../by-repo/1337isnot1337__alpoge-lean-deobfuscated.md) | 671 | 45,455 | `ec7d4a30` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 669 | 100,752 | `91ea0fd9` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 641 | 41,833 | `704d409a` |
 | [`facebookresearch/leanified-hoare-logic`](../by-repo/facebookresearch__leanified-hoare-logic.md) | 603 | 1,384 | `1cd8c69c` |
@@ -42,11 +42,11 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `Development` | 1,536 |
 | `FloatLib` | 1,527 |
 | `Library` | 1,515 |
-| `NumericalAnalysis` | 1,427 |
+| `NumericalAnalysis` | 1,429 |
 | `openai` | 1,390 |
 | `lean-eval` | 1,013 |
 | `w1` | 860 |
-| `Formal` | 723 |
+| `Formal` | 724 |
 | `OAI` | 722 |
 | `projects` | 670 |
 | `Edition` | 648 |
@@ -56,15 +56,15 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/InnerProduct.lean`](https://github.com/TauCetiProject/TauCeti/blob/c30a3a6b07ddb65b179720eec14e38e17bef8f4a/TauCeti/NumericalAnalysis/BackwardError/InnerProduct.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/IterativeRefinement.lean`](https://github.com/TauCetiProject/TauCeti/blob/c30a3a6b07ddb65b179720eec14e38e17bef8f4a/TauCeti/NumericalAnalysis/BackwardError/IterativeRefinement.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/LU.lean`](https://github.com/TauCetiProject/TauCeti/blob/c30a3a6b07ddb65b179720eec14e38e17bef8f4a/TauCeti/NumericalAnalysis/BackwardError/LU.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/OneSidedSteps.lean`](https://github.com/TauCetiProject/TauCeti/blob/c30a3a6b07ddb65b179720eec14e38e17bef8f4a/TauCeti/NumericalAnalysis/BackwardError/OneSidedSteps.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/OrthogonalSimilarity.lean`](https://github.com/TauCetiProject/TauCeti/blob/c30a3a6b07ddb65b179720eec14e38e17bef8f4a/TauCeti/NumericalAnalysis/BackwardError/OrthogonalSimilarity.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/Residual.lean`](https://github.com/TauCetiProject/TauCeti/blob/c30a3a6b07ddb65b179720eec14e38e17bef8f4a/TauCeti/NumericalAnalysis/BackwardError/Residual.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/Triangular.lean`](https://github.com/TauCetiProject/TauCeti/blob/c30a3a6b07ddb65b179720eec14e38e17bef8f4a/TauCeti/NumericalAnalysis/BackwardError/Triangular.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BoundaryElement/BoundaryDensity.lean`](https://github.com/TauCetiProject/TauCeti/blob/c30a3a6b07ddb65b179720eec14e38e17bef8f4a/TauCeti/NumericalAnalysis/BoundaryElement/BoundaryDensity.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BoundaryElement/C2Boundary.lean`](https://github.com/TauCetiProject/TauCeti/blob/c30a3a6b07ddb65b179720eec14e38e17bef8f4a/TauCeti/NumericalAnalysis/BoundaryElement/C2Boundary.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BoundaryElement/LayerPotential.lean`](https://github.com/TauCetiProject/TauCeti/blob/c30a3a6b07ddb65b179720eec14e38e17bef8f4a/TauCeti/NumericalAnalysis/BoundaryElement/LayerPotential.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/CollocationMoment.lean`](https://github.com/TauCetiProject/TauCeti/blob/c30a3a6b07ddb65b179720eec14e38e17bef8f4a/TauCeti/NumericalAnalysis/CollocationMoment.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/ConservationLaws/ConservativeScheme.lean`](https://github.com/TauCetiProject/TauCeti/blob/c30a3a6b07ddb65b179720eec14e38e17bef8f4a/TauCeti/NumericalAnalysis/ConservationLaws/ConservativeScheme.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/InnerProduct.lean`](https://github.com/TauCetiProject/TauCeti/blob/8e0c5c98c373868ba8b1426b4bba29228d2af29d/TauCeti/NumericalAnalysis/BackwardError/InnerProduct.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/IterativeRefinement.lean`](https://github.com/TauCetiProject/TauCeti/blob/8e0c5c98c373868ba8b1426b4bba29228d2af29d/TauCeti/NumericalAnalysis/BackwardError/IterativeRefinement.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/LU.lean`](https://github.com/TauCetiProject/TauCeti/blob/8e0c5c98c373868ba8b1426b4bba29228d2af29d/TauCeti/NumericalAnalysis/BackwardError/LU.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/OneSidedSteps.lean`](https://github.com/TauCetiProject/TauCeti/blob/8e0c5c98c373868ba8b1426b4bba29228d2af29d/TauCeti/NumericalAnalysis/BackwardError/OneSidedSteps.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/OrthogonalSimilarity.lean`](https://github.com/TauCetiProject/TauCeti/blob/8e0c5c98c373868ba8b1426b4bba29228d2af29d/TauCeti/NumericalAnalysis/BackwardError/OrthogonalSimilarity.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/Residual.lean`](https://github.com/TauCetiProject/TauCeti/blob/8e0c5c98c373868ba8b1426b4bba29228d2af29d/TauCeti/NumericalAnalysis/BackwardError/Residual.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BackwardError/Triangular.lean`](https://github.com/TauCetiProject/TauCeti/blob/8e0c5c98c373868ba8b1426b4bba29228d2af29d/TauCeti/NumericalAnalysis/BackwardError/Triangular.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BoundaryElement/BoundaryDensity.lean`](https://github.com/TauCetiProject/TauCeti/blob/8e0c5c98c373868ba8b1426b4bba29228d2af29d/TauCeti/NumericalAnalysis/BoundaryElement/BoundaryDensity.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BoundaryElement/C2Boundary.lean`](https://github.com/TauCetiProject/TauCeti/blob/8e0c5c98c373868ba8b1426b4bba29228d2af29d/TauCeti/NumericalAnalysis/BoundaryElement/C2Boundary.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/BoundaryElement/LayerPotential.lean`](https://github.com/TauCetiProject/TauCeti/blob/8e0c5c98c373868ba8b1426b4bba29228d2af29d/TauCeti/NumericalAnalysis/BoundaryElement/LayerPotential.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/CollocationMoment.lean`](https://github.com/TauCetiProject/TauCeti/blob/8e0c5c98c373868ba8b1426b4bba29228d2af29d/TauCeti/NumericalAnalysis/CollocationMoment.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/NumericalAnalysis/ConservationLaws/ConservativeScheme.lean`](https://github.com/TauCetiProject/TauCeti/blob/8e0c5c98c373868ba8b1426b4bba29228d2af29d/TauCeti/NumericalAnalysis/ConservationLaws/ConservativeScheme.lean)

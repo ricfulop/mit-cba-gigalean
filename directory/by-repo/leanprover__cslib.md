@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/cslib
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875`
+- **Pinned Commit (`main`):** `0d3d94ae87f87a67257bd13d01f508a76efd3d66`
 - **Formal Proof Files:** `397` (out of `457` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__cslib.jsonl.gz` (5.6 KB)
 - **Upstream Git Size:** `16.01 MB` | **Stars:** `908` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T23:11:35Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T09:38:08Z`
 - **Notes:** Lean Computer Science Library covering automata, complexity, logic, and verification.
 
 ## Agent Commands
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch leanprover/cslib --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Cslib/Foundations/Order/AlgebraIntervals.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/Cslib/Foundations/Order/AlgebraIntervals.lean)
-- `algebra`: [`Cslib/Foundations/Order/FixedPoints.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/Cslib/Foundations/Order/FixedPoints.lean)
-- `algebra`: [`Cslib/Foundations/Order/Heyting.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/Cslib/Foundations/Order/Heyting.lean)
-- `category-theory`: [`CslibTests/FreeMonad.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/CslibTests/FreeMonad.lean)
-- `combinatorics`: [`Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean)
-- `combinatorics`: [`Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean)
-- `computer-science-verification`: [`Cslib.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/Cslib.lean)
-- `computer-science-verification`: [`Cslib/Algorithms/CCS/VendingMachine.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/Cslib/Algorithms/CCS/VendingMachine.lean)
-- `computer-science-verification`: [`Cslib/Algorithms/Lean/MergeSort/MergeSort.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/Cslib/Algorithms/Lean/MergeSort/MergeSort.lean)
-- `geometry-topology`: [`Cslib/Foundations/Relation/Euclidean.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/Cslib/Foundations/Relation/Euclidean.lean)
-- `hardware-circuits-zk`: [`CslibTests/BooleanCircuits.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/CslibTests/BooleanCircuits.lean)
-- `hardware-circuits-zk`: [`CslibTests/CircuitComplexity.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/CslibTests/CircuitComplexity.lean)
-- `hardware-circuits-zk`: [`CslibTests/CircuitComposition.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/CslibTests/CircuitComposition.lean)
-- `linear-representation`: [`Cslib/Foundations/RelationAlgebra/Representation.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/Cslib/Foundations/RelationAlgebra/Representation.lean)
-- `logic-foundations`: [`Cslib/Foundations/Logic/InferenceSystem/Basic.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/Cslib/Foundations/Logic/InferenceSystem/Basic.lean)
-- `logic-foundations`: [`Cslib/Foundations/Logic/InferenceSystem/Defs.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/Cslib/Foundations/Logic/InferenceSystem/Defs.lean)
-- `logic-foundations`: [`Cslib/Foundations/Logic/LogicalEquivalence.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/Cslib/Foundations/Logic/LogicalEquivalence.lean)
-- `measure-dynamics`: [`Cslib/Foundations/MeasureTheory/FiniteSupport.lean`](https://github.com/leanprover/cslib/blob/d44cd27acb1b9199a9c2fd9a1083a5ad7a0bb875/Cslib/Foundations/MeasureTheory/FiniteSupport.lean)
+- `algebra`: [`Cslib/Foundations/Order/AlgebraIntervals.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/Cslib/Foundations/Order/AlgebraIntervals.lean)
+- `algebra`: [`Cslib/Foundations/Order/FixedPoints.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/Cslib/Foundations/Order/FixedPoints.lean)
+- `algebra`: [`Cslib/Foundations/Order/Heyting.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/Cslib/Foundations/Order/Heyting.lean)
+- `category-theory`: [`CslibTests/FreeMonad.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/CslibTests/FreeMonad.lean)
+- `combinatorics`: [`Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/Cslib/Foundations/Combinatorics/InfiniteGraphRamsey.lean)
+- `combinatorics`: [`Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean)
+- `computer-science-verification`: [`Cslib.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/Cslib.lean)
+- `computer-science-verification`: [`Cslib/Algorithms/CCS/VendingMachine.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/Cslib/Algorithms/CCS/VendingMachine.lean)
+- `computer-science-verification`: [`Cslib/Algorithms/Lean/MergeSort/MergeSort.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/Cslib/Algorithms/Lean/MergeSort/MergeSort.lean)
+- `geometry-topology`: [`Cslib/Foundations/Relation/Euclidean.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/Cslib/Foundations/Relation/Euclidean.lean)
+- `hardware-circuits-zk`: [`CslibTests/BooleanCircuits.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/CslibTests/BooleanCircuits.lean)
+- `hardware-circuits-zk`: [`CslibTests/CircuitComplexity.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/CslibTests/CircuitComplexity.lean)
+- `hardware-circuits-zk`: [`CslibTests/CircuitComposition.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/CslibTests/CircuitComposition.lean)
+- `linear-representation`: [`Cslib/Foundations/RelationAlgebra/Representation.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/Cslib/Foundations/RelationAlgebra/Representation.lean)
+- `logic-foundations`: [`Cslib/Foundations/Logic/InferenceSystem/Basic.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/Cslib/Foundations/Logic/InferenceSystem/Basic.lean)
+- `logic-foundations`: [`Cslib/Foundations/Logic/InferenceSystem/Defs.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/Cslib/Foundations/Logic/InferenceSystem/Defs.lean)
+- `logic-foundations`: [`Cslib/Foundations/Logic/LogicalEquivalence.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/Cslib/Foundations/Logic/LogicalEquivalence.lean)
+- `measure-dynamics`: [`Cslib/Foundations/MeasureTheory/FiniteSupport.lean`](https://github.com/leanprover/cslib/blob/0d3d94ae87f87a67257bd13d01f508a76efd3d66/Cslib/Foundations/MeasureTheory/FiniteSupport.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lecopivo/SciLean
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `95f8119a2884e9c41f82136523bd5568ea7075c5`
-- **Formal Proof Files:** `568` (out of `605` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `587126a7fa3ae36eedf92b4e997bbd9046f99397`
+- **Formal Proof Files:** `571` (out of `608` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lecopivo__SciLean.jsonl.gz` (7.1 KB)
-- **Upstream Git Size:** `11.07 MB` | **Stars:** `560` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-02-18T09:43:37Z`
+- **Upstream Git Size:** `11.08 MB` | **Stars:** `560` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-12-17T09:47:19Z`
 - **Notes:** Scientific computing, automatic differentiation, and differential geometry in Lean 4.
 
 ## Agent Commands
@@ -20,7 +20,7 @@ python3 scripts/gigalean.py fetch lecopivo/SciLean --dest .cache/checkouts
 |---|---:|
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 227 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 156 |
-| [`analysis`](../by-domain/analysis.md) | 70 |
+| [`analysis`](../by-domain/analysis.md) | 73 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 43 |
 | [`algebra`](../by-domain/algebra.md) | 22 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 17 |
@@ -36,7 +36,7 @@ python3 scripts/gigalean.py fetch lecopivo/SciLean --dest .cache/checkouts
 |---|---|---:|
 | `optimization-numerical` | `SciLean` | 160 |
 | `tactics-meta-infrastructure` | `SciLean` | 156 |
-| `analysis` | `SciLean` | 69 |
+| `analysis` | `SciLean` | 72 |
 | `optimization-numerical` | `Test` | 60 |
 | `formalized-papers-general` | `examples` | 37 |
 | `algebra` | `SciLean` | 22 |
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch lecopivo/SciLean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`SciLean/Algebra/CanonicalBasis.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/SciLean/Algebra/CanonicalBasis.lean)
-- `algebra`: [`SciLean/Algebra/Determinant.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/SciLean/Algebra/Determinant.lean)
-- `algebra`: [`SciLean/Algebra/Dimension.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/SciLean/Algebra/Dimension.lean)
-- `analysis`: [`SciLean/Analysis/AdjointSpace/Adjoint.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/SciLean/Analysis/AdjointSpace/Adjoint.lean)
-- `analysis`: [`SciLean/Analysis/AdjointSpace/Basic.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/SciLean/Analysis/AdjointSpace/Basic.lean)
-- `analysis`: [`SciLean/Analysis/AdjointSpace/CanonicalBasis.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/SciLean/Analysis/AdjointSpace/CanonicalBasis.lean)
-- `category-theory`: [`Test/calculus/monad_test.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/Test/calculus/monad_test.lean)
-- `formalized-papers-general`: [`SciLean/Examples/GMM/Main.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/SciLean/Examples/GMM/Main.lean)
-- `formalized-papers-general`: [`SciLean/Examples/GMM/Objective.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/SciLean/Examples/GMM/Objective.lean)
-- `formalized-papers-general`: [`SciLean/Examples/GMM/ObjectiveDirect.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/SciLean/Examples/GMM/ObjectiveDirect.lean)
-- `geometry-topology`: [`SciLean/Geometry/Bezier.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/SciLean/Geometry/Bezier.lean)
-- `geometry-topology`: [`SciLean/Geometry/BoundingBall.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/SciLean/Geometry/BoundingBall.lean)
-- `geometry-topology`: [`SciLean/Geometry/FrontierSpeed.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/SciLean/Geometry/FrontierSpeed.lean)
-- `linear-representation`: [`Test/data_array_tensor_operations.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/Test/data_array_tensor_operations.lean)
-- `linear-representation`: [`Test/tensor_product.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/Test/tensor_product.lean)
-- `linear-representation`: [`Test/tensor_product_notation.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/Test/tensor_product_notation.lean)
-- `logic-foundations`: [`SciLean/Logic/Function/Basic.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/SciLean/Logic/Function/Basic.lean)
-- `logic-foundations`: [`SciLean/Logic/Function/Bijective.lean`](https://github.com/lecopivo/SciLean/blob/95f8119a2884e9c41f82136523bd5568ea7075c5/SciLean/Logic/Function/Bijective.lean)
+- `algebra`: [`SciLean/Algebra/CanonicalBasis.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/SciLean/Algebra/CanonicalBasis.lean)
+- `algebra`: [`SciLean/Algebra/Determinant.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/SciLean/Algebra/Determinant.lean)
+- `algebra`: [`SciLean/Algebra/Dimension.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/SciLean/Algebra/Dimension.lean)
+- `analysis`: [`SciLean/Analysis/AdjointSpace/Adjoint.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/SciLean/Analysis/AdjointSpace/Adjoint.lean)
+- `analysis`: [`SciLean/Analysis/AdjointSpace/Basic.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/SciLean/Analysis/AdjointSpace/Basic.lean)
+- `analysis`: [`SciLean/Analysis/AdjointSpace/CanonicalBasis.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/SciLean/Analysis/AdjointSpace/CanonicalBasis.lean)
+- `category-theory`: [`Test/calculus/monad_test.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/Test/calculus/monad_test.lean)
+- `formalized-papers-general`: [`SciLean/Examples/GMM/Main.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/SciLean/Examples/GMM/Main.lean)
+- `formalized-papers-general`: [`SciLean/Examples/GMM/Objective.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/SciLean/Examples/GMM/Objective.lean)
+- `formalized-papers-general`: [`SciLean/Examples/GMM/ObjectiveDirect.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/SciLean/Examples/GMM/ObjectiveDirect.lean)
+- `geometry-topology`: [`SciLean/Geometry/Bezier.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/SciLean/Geometry/Bezier.lean)
+- `geometry-topology`: [`SciLean/Geometry/BoundingBall.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/SciLean/Geometry/BoundingBall.lean)
+- `geometry-topology`: [`SciLean/Geometry/FrontierSpeed.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/SciLean/Geometry/FrontierSpeed.lean)
+- `linear-representation`: [`Test/data_array_tensor_operations.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/Test/data_array_tensor_operations.lean)
+- `linear-representation`: [`Test/tensor_product.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/Test/tensor_product.lean)
+- `linear-representation`: [`Test/tensor_product_notation.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/Test/tensor_product_notation.lean)
+- `logic-foundations`: [`SciLean/Logic/Function/Basic.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/SciLean/Logic/Function/Basic.lean)
+- `logic-foundations`: [`SciLean/Logic/Function/Bijective.lean`](https://github.com/lecopivo/SciLean/blob/587126a7fa3ae36eedf92b4e997bbd9046f99397/SciLean/Logic/Function/Bijective.lean)

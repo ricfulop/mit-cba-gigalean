@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/builtin-pb/Lachesis
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e1566d2dfb7419153baf9647b56429e7a95084e6`
-- **Formal Proof Files:** `1,099` (out of `7,480` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `52a52d7825e892590faa7e020fa6247598e65591`
+- **Formal Proof Files:** `1,100` (out of `7,481` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/builtin-pb__Lachesis.jsonl.gz` (11.9 KB)
-- **Upstream Git Size:** `20.83 MB` | **Stars:** `92` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T01:57:01Z`
+- **Upstream Git Size:** `20.84 MB` | **Stars:** `100` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T07:24:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch builtin-pb/Lachesis --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 887 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 888 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 74 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 61 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 44 |
@@ -34,7 +34,7 @@ python3 scripts/gigalean.py fetch builtin-pb/Lachesis --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `Lachesis` | 887 |
+| `tensors-ml-gpu` | `Lachesis` | 888 |
 | `linear-representation` | `Lachesis` | 74 |
 | `computer-science-verification` | `Lachesis` | 61 |
 | `measure-dynamics` | `Lachesis` | 44 |
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch builtin-pb/Lachesis --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Lachesis/Front/Module.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Front/Module.lean)
-- `algebra`: [`Lachesis/Proofs/Exist/Groups.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/Exist/Groups.lean)
-- `algebra`: [`Lachesis/Proofs/FA4/Output/Cubic/Polynomial.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/FA4/Output/Cubic/Polynomial.lean)
-- `analysis`: [`Lachesis/Proofs/Exist/Wave.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/Exist/Wave.lean)
-- `analysis`: [`Lachesis/Proofs/Exist/WaveEnd.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/Exist/WaveEnd.lean)
-- `combinatorics`: [`Lachesis/Proofs/FA4/Output/Correction/Graph.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/FA4/Output/Correction/Graph.lean)
-- `combinatorics`: [`Lachesis/Proofs/FA4/Output/Log/Graph.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/FA4/Output/Log/Graph.lean)
-- `combinatorics`: [`Lachesis/Proofs/FA4/Output/Normalize/Graph.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/FA4/Output/Normalize/Graph.lean)
-- `computer-science-verification`: [`Lachesis/Proofs/FA4/Matrix/Protocol.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/FA4/Matrix/Protocol.lean)
-- `computer-science-verification`: [`Lachesis/Proofs/FA4/Protocol/Access.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/FA4/Protocol/Access.lean)
-- `computer-science-verification`: [`Lachesis/Proofs/FA4/Protocol/Answer.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/FA4/Protocol/Answer.lean)
-- `hardware-circuits-zk`: [`Lachesis/Proofs/FA4/Output/Pipeline.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/FA4/Output/Pipeline.lean)
-- `hardware-circuits-zk`: [`Lachesis/Proofs/Kit/AluTotal.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/Kit/AluTotal.lean)
-- `hardware-circuits-zk`: [`Lachesis/Proofs/Kit/Realizable/Front/LayoutLookup.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/Kit/Realizable/Front/LayoutLookup.lean)
-- `information-game-theory`: [`Lachesis/Proofs/FA4/Output/Channel.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/FA4/Output/Channel.lean)
-- `information-game-theory`: [`Lachesis/Proofs/Kit/Barriers/Dispatch/Channel.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/Kit/Barriers/Dispatch/Channel.lean)
-- `linear-representation`: [`Lachesis/Proofs/AdamW/Tensors.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/AdamW/Tensors.lean)
-- `linear-representation`: [`Lachesis/Proofs/FA4/Matrix/Block.lean`](https://github.com/builtin-pb/Lachesis/blob/e1566d2dfb7419153baf9647b56429e7a95084e6/Lachesis/Proofs/FA4/Matrix/Block.lean)
+- `algebra`: [`Lachesis/Front/Module.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Front/Module.lean)
+- `algebra`: [`Lachesis/Proofs/Exist/Groups.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/Exist/Groups.lean)
+- `algebra`: [`Lachesis/Proofs/FA4/Output/Cubic/Polynomial.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/FA4/Output/Cubic/Polynomial.lean)
+- `analysis`: [`Lachesis/Proofs/Exist/Wave.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/Exist/Wave.lean)
+- `analysis`: [`Lachesis/Proofs/Exist/WaveEnd.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/Exist/WaveEnd.lean)
+- `combinatorics`: [`Lachesis/Proofs/FA4/Output/Correction/Graph.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/FA4/Output/Correction/Graph.lean)
+- `combinatorics`: [`Lachesis/Proofs/FA4/Output/Log/Graph.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/FA4/Output/Log/Graph.lean)
+- `combinatorics`: [`Lachesis/Proofs/FA4/Output/Normalize/Graph.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/FA4/Output/Normalize/Graph.lean)
+- `computer-science-verification`: [`Lachesis/Proofs/FA4/Matrix/Protocol.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/FA4/Matrix/Protocol.lean)
+- `computer-science-verification`: [`Lachesis/Proofs/FA4/Protocol/Access.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/FA4/Protocol/Access.lean)
+- `computer-science-verification`: [`Lachesis/Proofs/FA4/Protocol/Answer.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/FA4/Protocol/Answer.lean)
+- `hardware-circuits-zk`: [`Lachesis/Proofs/FA4/Output/Pipeline.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/FA4/Output/Pipeline.lean)
+- `hardware-circuits-zk`: [`Lachesis/Proofs/Kit/AluTotal.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/Kit/AluTotal.lean)
+- `hardware-circuits-zk`: [`Lachesis/Proofs/Kit/Realizable/Front/LayoutLookup.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/Kit/Realizable/Front/LayoutLookup.lean)
+- `information-game-theory`: [`Lachesis/Proofs/FA4/Output/Channel.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/FA4/Output/Channel.lean)
+- `information-game-theory`: [`Lachesis/Proofs/Kit/Barriers/Dispatch/Channel.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/Kit/Barriers/Dispatch/Channel.lean)
+- `linear-representation`: [`Lachesis/Proofs/AdamW/Tensors.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/AdamW/Tensors.lean)
+- `linear-representation`: [`Lachesis/Proofs/FA4/Matrix/Block.lean`](https://github.com/builtin-pb/Lachesis/blob/52a52d7825e892590faa7e020fa6247598e65591/Lachesis/Proofs/FA4/Matrix/Block.lean)

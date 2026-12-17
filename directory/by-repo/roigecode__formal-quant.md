@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cc48cd221200d2c78d920a56e638e5d73fe52c51`
 - **Formal Proof Files:** `62` (out of `227` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/roigecode__formal-quant.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `10.14 MB` | **Stars:** `9` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `10.14 MB` | **Stars:** `10` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-07-20T17:22:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

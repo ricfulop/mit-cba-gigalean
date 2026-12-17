@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `52cad87d054943c96c984d99d9ea9e5d043b0d65`
 - **Formal Proof Files:** `244` (out of `408` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Beneficial-AI-Foundation__curve25519-dalek-lean-verify.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `9.90 MB` | **Stars:** `14` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-11-05T10:23:35Z`
+- **Upstream Git Size:** `11.09 MB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-17T10:34:11Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
