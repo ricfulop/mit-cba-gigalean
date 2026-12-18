@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `06907e8513fbebdcd8422925e7203ef58ca17d78`
 - **Formal Proof Files:** `47` (out of `70` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/avigad__lamr.jsonl.gz` (966 B)
-- **Upstream Git Size:** `109.83 MB` | **Stars:** `125` | **License:** `Unknown`
+- **Upstream Git Size:** `109.83 MB` | **Stars:** `126` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-01-11T19:40:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

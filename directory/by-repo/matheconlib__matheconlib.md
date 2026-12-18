@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/matheconlib/matheconlib
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `65ebc7ae4acd5629794a14e98dc6f6c27514ed18`
-- **Formal Proof Files:** `451` (out of `561` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `87b88f624ee3e0d57fe9062c243f3006b3406e76`
+- **Formal Proof Files:** `453` (out of `582` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/matheconlib__matheconlib.jsonl.gz` (6.7 KB)
-- **Upstream Git Size:** `8.17 MB` | **Stars:** `68` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T23:55:20Z`
+- **Upstream Git Size:** `7.17 MB` | **Stars:** `69` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T06:07:02Z`
 - **Notes:** Lean 4 library for machine-checked mathematical economics (utility, equilibrium, welfare, game theory).
 
 ## Agent Commands
@@ -20,7 +20,7 @@ python3 scripts/gigalean.py fetch matheconlib/matheconlib --dest .cache/checkout
 |---|---:|
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 295 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 83 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 47 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 49 |
 | [`algebra`](../by-domain/algebra.md) | 11 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 6 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 4 |
@@ -35,9 +35,9 @@ python3 scripts/gigalean.py fetch matheconlib/matheconlib --dest .cache/checkout
 | `information-game-theory` | `MathEconLibTest` | 103 |
 | `combinatorics` | `MathEconLib` | 55 |
 | `information-game-theory` | `MathEconLibExamples` | 41 |
-| `probability-statistics` | `MathEconLib` | 23 |
+| `probability-statistics` | `MathEconLib` | 24 |
 | `combinatorics` | `MathEconLibTest` | 19 |
-| `probability-statistics` | `MathEconLibTest` | 18 |
+| `probability-statistics` | `MathEconLibTest` | 19 |
 | `combinatorics` | `MathEconLibExamples` | 9 |
 | `algebra` | `MathEconLib` | 7 |
 | `probability-statistics` | `MathEconLibExamples` | 6 |
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch matheconlib/matheconlib --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`MathEconLib/ForMathlib/Order/FixedPointLattice.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib/ForMathlib/Order/FixedPointLattice.lean)
-- `algebra`: [`MathEconLib/ForMathlib/Order/IterateFiniteSet.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib/ForMathlib/Order/IterateFiniteSet.lean)
-- `algebra`: [`MathEconLib/ForMathlib/Order/IterateFixedPoint.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib/ForMathlib/Order/IterateFixedPoint.lean)
-- `combinatorics`: [`MathEconLib/Choice/Matching/Completion.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib/Choice/Matching/Completion.lean)
-- `combinatorics`: [`MathEconLib/Choice/Matching/CompletionEvidence.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib/Choice/Matching/CompletionEvidence.lean)
-- `combinatorics`: [`MathEconLib/Choice/Matching/PathIndependentEnvelope.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib/Choice/Matching/PathIndependentEnvelope.lean)
-- `geometry-topology`: [`MathEconLib/ForMathlib/Topology/MetricSpace/CoverMax.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib/ForMathlib/Topology/MetricSpace/CoverMax.lean)
-- `geometry-topology`: [`MathEconLibTest/ForMathlib/Topology/MetricSpace/CoverMax.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLibTest/ForMathlib/Topology/MetricSpace/CoverMax.lean)
-- `information-game-theory`: [`ApiStability.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/ApiStability.lean)
-- `information-game-theory`: [`MathEconLib.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib.lean)
-- `information-game-theory`: [`MathEconLib/Auction.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib/Auction.lean)
-- `linear-representation`: [`MathEconLib/Preferences/Representation/Basic.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib/Preferences/Representation/Basic.lean)
-- `linear-representation`: [`MathEconLib/Preferences/Representation/Finite.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib/Preferences/Representation/Finite.lean)
-- `measure-dynamics`: [`MathEconLib/ForMathlib/MeasureTheory.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib/ForMathlib/MeasureTheory.lean)
-- `measure-dynamics`: [`MathEconLib/ForMathlib/MeasureTheory/AnalyticNullMeasurable.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib/ForMathlib/MeasureTheory/AnalyticNullMeasurable.lean)
-- `measure-dynamics`: [`MathEconLib/ForMathlib/MeasureTheory/AnalyticUniformization.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib/ForMathlib/MeasureTheory/AnalyticUniformization.lean)
-- `optimization-numerical`: [`MathEconLibTest/Mechanism/TruthfulNash.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLibTest/Mechanism/TruthfulNash.lean)
-- `probability-statistics`: [`MathEconLib/DynamicProgramming/StochasticBellman.lean`](https://github.com/matheconlib/matheconlib/blob/65ebc7ae4acd5629794a14e98dc6f6c27514ed18/MathEconLib/DynamicProgramming/StochasticBellman.lean)
+- `algebra`: [`MathEconLib/ForMathlib/Order/FixedPointLattice.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib/ForMathlib/Order/FixedPointLattice.lean)
+- `algebra`: [`MathEconLib/ForMathlib/Order/IterateFiniteSet.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib/ForMathlib/Order/IterateFiniteSet.lean)
+- `algebra`: [`MathEconLib/ForMathlib/Order/IterateFixedPoint.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib/ForMathlib/Order/IterateFixedPoint.lean)
+- `combinatorics`: [`MathEconLib/Choice/Matching/Completion.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib/Choice/Matching/Completion.lean)
+- `combinatorics`: [`MathEconLib/Choice/Matching/CompletionEvidence.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib/Choice/Matching/CompletionEvidence.lean)
+- `combinatorics`: [`MathEconLib/Choice/Matching/PathIndependentEnvelope.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib/Choice/Matching/PathIndependentEnvelope.lean)
+- `geometry-topology`: [`MathEconLib/ForMathlib/Topology/MetricSpace/CoverMax.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib/ForMathlib/Topology/MetricSpace/CoverMax.lean)
+- `geometry-topology`: [`MathEconLibTest/ForMathlib/Topology/MetricSpace/CoverMax.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLibTest/ForMathlib/Topology/MetricSpace/CoverMax.lean)
+- `information-game-theory`: [`ApiStability.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/ApiStability.lean)
+- `information-game-theory`: [`MathEconLib.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib.lean)
+- `information-game-theory`: [`MathEconLib/Auction.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib/Auction.lean)
+- `linear-representation`: [`MathEconLib/Preferences/Representation/Basic.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib/Preferences/Representation/Basic.lean)
+- `linear-representation`: [`MathEconLib/Preferences/Representation/Finite.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib/Preferences/Representation/Finite.lean)
+- `measure-dynamics`: [`MathEconLib/ForMathlib/MeasureTheory.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib/ForMathlib/MeasureTheory.lean)
+- `measure-dynamics`: [`MathEconLib/ForMathlib/MeasureTheory/AnalyticNullMeasurable.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib/ForMathlib/MeasureTheory/AnalyticNullMeasurable.lean)
+- `measure-dynamics`: [`MathEconLib/ForMathlib/MeasureTheory/AnalyticUniformization.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib/ForMathlib/MeasureTheory/AnalyticUniformization.lean)
+- `optimization-numerical`: [`MathEconLibTest/Mechanism/TruthfulNash.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLibTest/Mechanism/TruthfulNash.lean)
+- `probability-statistics`: [`MathEconLib/DynamicProgramming/StochasticBellman.lean`](https://github.com/matheconlib/matheconlib/blob/87b88f624ee3e0d57fe9062c243f3006b3406e76/MathEconLib/DynamicProgramming/StochasticBellman.lean)

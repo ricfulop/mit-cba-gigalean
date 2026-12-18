@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ca1c43acba4cd4ec1b10eb3fcaa8acd1d3468365`
 - **Formal Proof Files:** `1,459` (out of `4,614` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/awjreynolds__noctium.jsonl.gz` (16.5 KB)
-- **Upstream Git Size:** `35.50 MB` | **Stars:** `11` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T00:24:12Z`
+- **Upstream Git Size:** `34.88 MB` | **Stars:** `11` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T00:40:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,8 +2,8 @@
 
 Standalone paper modules classified by period/arXiv/journal identifier lacking narrower token cues.
 
-- **Total Formal Files:** `1,050,297`
-- **Contributing Repositories:** `766`
+- **Total Formal Files:** `1,054,106`
+- **Contributing Repositories:** `772`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain formalized-papers-general`
 
 ## Contributing Repositories
@@ -14,12 +14,12 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | [`Layr-Labs/evm.fast`](../by-repo/Layr-Labs__evm.fast.md) | 59,283 | 59,665 | `3a82e22a` |
 | [`reaganm99/China-Local-Law-in-Lean`](../by-repo/reaganm99__China-Local-Law-in-Lean.md) | 57,600 | 57,633 | `36895c3e` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 57,344 | 288,404 | `c037b16b` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 47,377 | 102,141 | `0113171e` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 48,621 | 104,031 | `9504d6ad` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | 34,071 | 41,833 | `704d409a` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | 30,032 | 36,963 | `c35046c6` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | 28,730 | 35,128 | `ddfd8d4f` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 26,356 | 100,752 | `91ea0fd9` |
-| [`mit-pdos/etcd-grove`](../by-repo/mit-pdos__etcd-grove.md) | 26,177 | 37,579 | `28b54efd` |
+| [`mit-pdos/etcd-grove`](../by-repo/mit-pdos__etcd-grove.md) | 26,177 | 37,579 | `43bd1ef0` |
 | [`epoch-research/LeanOpenProblems-results`](../by-repo/epoch-research__LeanOpenProblems-results.md) | 25,320 | 90,786 | `92d87bf2` |
 | [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | 25,206 | 30,783 | `07aeb630` |
 | [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | 21,706 | 26,485 | `a21e8204` |
@@ -36,7 +36,7 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `cfsg` | 75,157 |
 | `submission` | 58,809 |
 | `LocalLaw` | 57,598 |
-| `LeanPool` | 47,367 |
+| `LeanPool` | 48,611 |
 | `projects` | 26,386 |
 | `runs` | 25,332 |
 | `_ports` | 22,157 |
@@ -48,23 +48,23 @@ Standalone paper modules classified by period/arXiv/journal identifier lacking n
 | `Solution` | 11,871 |
 | `answers` | 11,627 |
 | `Proof` | 11,154 |
+| `LeanLab` | 10,988 |
 | `model` | 10,937 |
-| `LeanLab` | 10,920 |
 | `LocalTP2` | 10,893 |
 | `Lemma` | 10,640 |
 | `lemmas` | 10,628 |
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti.lean`](https://github.com/TauCetiProject/TauCeti/blob/3777c6a468d492b6097421881649945511866ae7/TauCeti.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AdditiveGroup/SchematicClosureNotHopf.lean`](https://github.com/TauCetiProject/TauCeti/blob/3777c6a468d492b6097421881649945511866ae7/TauCeti/Examples/Algebra/AlgebraicGroup/AdditiveGroup/SchematicClosureNotHopf.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/RootSubgroup.lean`](https://github.com/TauCetiProject/TauCeti/blob/3777c6a468d492b6097421881649945511866ae7/TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/RootSubgroup.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/ShortRootSubgroup.lean`](https://github.com/TauCetiProject/TauCeti/blob/3777c6a468d492b6097421881649945511866ae7/TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/ShortRootSubgroup.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/SplitForm.lean`](https://github.com/TauCetiProject/TauCeti/blob/3777c6a468d492b6097421881649945511866ae7/TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/SplitForm.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/RootProduct.lean`](https://github.com/TauCetiProject/TauCeti/blob/3777c6a468d492b6097421881649945511866ae7/TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/RootProduct.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/SimpleCoordinates.lean`](https://github.com/TauCetiProject/TauCeti/blob/3777c6a468d492b6097421881649945511866ae7/TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/SimpleCoordinates.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/DeligneTorus/MumfordTate/MixedTate.lean`](https://github.com/TauCetiProject/TauCeti/blob/3777c6a468d492b6097421881649945511866ae7/TauCeti/Examples/Algebra/AlgebraicGroup/DeligneTorus/MumfordTate/MixedTate.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/DeligneTorus/MumfordTate/TautologicalSquare.lean`](https://github.com/TauCetiProject/TauCeti/blob/3777c6a468d492b6097421881649945511866ae7/TauCeti/Examples/Algebra/AlgebraicGroup/DeligneTorus/MumfordTate/TautologicalSquare.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/DiagonalizableGroup/Formal.lean`](https://github.com/TauCetiProject/TauCeti/blob/3777c6a468d492b6097421881649945511866ae7/TauCeti/Examples/Algebra/AlgebraicGroup/DiagonalizableGroup/Formal.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/Dynamic/BigCell.lean`](https://github.com/TauCetiProject/TauCeti/blob/3777c6a468d492b6097421881649945511866ae7/TauCeti/Examples/Algebra/AlgebraicGroup/Dynamic/BigCell.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/GeneralLinear/Conjugation/GLTwo.lean`](https://github.com/TauCetiProject/TauCeti/blob/3777c6a468d492b6097421881649945511866ae7/TauCeti/Examples/Algebra/AlgebraicGroup/GeneralLinear/Conjugation/GLTwo.lean)
+- [`TauCetiProject/TauCeti` `TauCeti.lean`](https://github.com/TauCetiProject/TauCeti/blob/38eb8b2de5379f07b2aea8747ab644d8f6f3aef9/TauCeti.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AdditiveGroup/SchematicClosureNotHopf.lean`](https://github.com/TauCetiProject/TauCeti/blob/38eb8b2de5379f07b2aea8747ab644d8f6f3aef9/TauCeti/Examples/Algebra/AlgebraicGroup/AdditiveGroup/SchematicClosureNotHopf.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/RootSubgroup.lean`](https://github.com/TauCetiProject/TauCeti/blob/38eb8b2de5379f07b2aea8747ab644d8f6f3aef9/TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/RootSubgroup.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/ShortRootSubgroup.lean`](https://github.com/TauCetiProject/TauCeti/blob/38eb8b2de5379f07b2aea8747ab644d8f6f3aef9/TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/ShortRootSubgroup.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/SplitForm.lean`](https://github.com/TauCetiProject/TauCeti/blob/38eb8b2de5379f07b2aea8747ab644d8f6f3aef9/TauCeti/Examples/Algebra/AlgebraicGroup/AntidiagonalSpecialOrthogonal/SplitForm.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/RootProduct.lean`](https://github.com/TauCetiProject/TauCeti/blob/38eb8b2de5379f07b2aea8747ab644d8f6f3aef9/TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/RootProduct.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/SimpleCoordinates.lean`](https://github.com/TauCetiProject/TauCeti/blob/38eb8b2de5379f07b2aea8747ab644d8f6f3aef9/TauCeti/Examples/Algebra/AlgebraicGroup/Chevalley/SimpleCoordinates.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/DeligneTorus/MumfordTate/MixedTate.lean`](https://github.com/TauCetiProject/TauCeti/blob/38eb8b2de5379f07b2aea8747ab644d8f6f3aef9/TauCeti/Examples/Algebra/AlgebraicGroup/DeligneTorus/MumfordTate/MixedTate.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/DeligneTorus/MumfordTate/TautologicalSquare.lean`](https://github.com/TauCetiProject/TauCeti/blob/38eb8b2de5379f07b2aea8747ab644d8f6f3aef9/TauCeti/Examples/Algebra/AlgebraicGroup/DeligneTorus/MumfordTate/TautologicalSquare.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/DiagonalizableGroup/Formal.lean`](https://github.com/TauCetiProject/TauCeti/blob/38eb8b2de5379f07b2aea8747ab644d8f6f3aef9/TauCeti/Examples/Algebra/AlgebraicGroup/DiagonalizableGroup/Formal.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/Dynamic/BigCell.lean`](https://github.com/TauCetiProject/TauCeti/blob/38eb8b2de5379f07b2aea8747ab644d8f6f3aef9/TauCeti/Examples/Algebra/AlgebraicGroup/Dynamic/BigCell.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Examples/Algebra/AlgebraicGroup/GeneralLinear/Conjugation/GLTwo.lean`](https://github.com/TauCetiProject/TauCeti/blob/38eb8b2de5379f07b2aea8747ab644d8f6f3aef9/TauCeti/Examples/Algebra/AlgebraicGroup/GeneralLinear/Conjugation/GLTwo.lean)

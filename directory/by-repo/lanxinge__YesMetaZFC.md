@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cce4b9748698ad67a1250d1e823a7f2bcf89574d`
 - **Formal Proof Files:** `4,417` (out of `4,591` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lanxinge__YesMetaZFC.jsonl.gz` (48.2 KB)
-- **Upstream Git Size:** `34.19 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `34.19 MB` | **Stars:** `7` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T07:50:53Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

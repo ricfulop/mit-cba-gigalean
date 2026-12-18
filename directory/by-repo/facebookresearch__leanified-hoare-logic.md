@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1cd8c69c00f9295cbe2bd82861cafbd2684ea480`
 - **Formal Proof Files:** `1,384` (out of `1,483` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/facebookresearch__leanified-hoare-logic.jsonl.gz` (13.6 KB)
-- **Upstream Git Size:** `2.08 MB` | **Stars:** `55` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `2.08 MB` | **Stars:** `56` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T13:51:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

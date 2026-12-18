@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d759079eeb1f37f8ae49e7c725b6b6838ac64a9e`
 - **Formal Proof Files:** `64,216` (out of `64,227` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__Stacks__part01.jsonl.gz`, `index/repos/AxiomMath__Stacks__part02.jsonl.gz`, `index/repos/AxiomMath__Stacks__part03.jsonl.gz` (789.2 KB)
-- **Upstream Git Size:** `412.45 MB` | **Stars:** `166` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `412.45 MB` | **Stars:** `167` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T21:15:49Z`
 - **Notes:** AxiomMath Lean 4 formalization of the Stacks Project in algebraic geometry (64,000+ files).
 

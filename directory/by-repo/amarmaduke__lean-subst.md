@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `47` (out of `59` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/amarmaduke__lean-subst.jsonl.gz` (768 B)
 - **Upstream Git Size:** `248.0 KB` | **Stars:** `16` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T06:05:32Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T06:02:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
