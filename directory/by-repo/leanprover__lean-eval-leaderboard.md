@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/lean-eval-leaderboard
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a0c60656b1b06f279efb7031a50bcd1dd1442130`
+- **Pinned Commit (`main`):** `41b772411ffab49fd0672ac4ada8fc1557699b49`
 - **Formal Proof Files:** `372` (out of `437` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__lean-eval-leaderboard.jsonl.gz` (7.0 KB)
-- **Upstream Git Size:** `1.22 MB` | **Stars:** `32` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-18T02:54:44Z`
+- **Upstream Git Size:** `1.23 MB` | **Stars:** `32` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-18T10:58:24Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch leanprover/lean-eval-leaderboard --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`benchmark-snapshot/BenchmarkProblems/ProblemAnnalsEnumeratingNumberFields.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemAnnalsEnumeratingNumberFields.lean)
-- `algebra`: [`benchmark-snapshot/BenchmarkProblems/ProblemAnnalsOnCoherenceOfOneRelatorGroups.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemAnnalsOnCoherenceOfOneRelatorGroups.lean)
-- `algebra`: [`benchmark-snapshot/BenchmarkProblems/ProblemAnnalsSpreadOfAFiniteGroup.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemAnnalsSpreadOfAFiniteGroup.lean)
-- `analysis`: [`benchmark-snapshot/BenchmarkProblems/ProblemBanachAlaogluBourbaki.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemBanachAlaogluBourbaki.lean)
-- `analysis`: [`benchmark-snapshot/BenchmarkProblems/ProblemBrayRiemannianPenrose.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemBrayRiemannianPenrose.lean)
-- `analysis`: [`benchmark-snapshot/BenchmarkProblems/ProblemCauchyKovalevskaya.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemCauchyKovalevskaya.lean)
-- `combinatorics`: [`benchmark-snapshot/BenchmarkProblems/ProblemAnnalsErdosFaberLovaszConjecture.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemAnnalsErdosFaberLovaszConjecture.lean)
-- `combinatorics`: [`benchmark-snapshot/BenchmarkProblems/ProblemAnnalsPeriodicTilingConjecture.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemAnnalsPeriodicTilingConjecture.lean)
-- `combinatorics`: [`benchmark-snapshot/BenchmarkProblems/ProblemDvdCardConnectedComponentMarkoffGraph.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemDvdCardConnectedComponentMarkoffGraph.lean)
-- `computer-science-verification`: [`benchmark-snapshot/BenchmarkProblems/ProblemTuringRecursiveEquiv.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemTuringRecursiveEquiv.lean)
-- `formalized-papers-general`: [`LeaderboardSite.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/LeaderboardSite.lean)
-- `formalized-papers-general`: [`LeaderboardSite/AnchorRegistry.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/LeaderboardSite/AnchorRegistry.lean)
-- `formalized-papers-general`: [`LeaderboardSite/Copy.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/LeaderboardSite/Copy.lean)
-- `geometry-topology`: [`benchmark-snapshot/BenchmarkProblems/ProblemAffinePlaneCancellation.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemAffinePlaneCancellation.lean)
-- `geometry-topology`: [`benchmark-snapshot/BenchmarkProblems/ProblemAnnalsSymplecticMonodromy.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemAnnalsSymplecticMonodromy.lean)
-- `geometry-topology`: [`benchmark-snapshot/BenchmarkProblems/ProblemAsphericalIntegerHomologyFourSphere.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemAsphericalIntegerHomologyFourSphere.lean)
-- `information-game-theory`: [`benchmark-snapshot/BenchmarkProblems/ProblemEntropyDimensionLyapunov.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemEntropyDimensionLyapunov.lean)
-- `information-game-theory`: [`benchmark-snapshot/BenchmarkProblems/ProblemNyquistShannonSampling.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/a0c60656b1b06f279efb7031a50bcd1dd1442130/benchmark-snapshot/BenchmarkProblems/ProblemNyquistShannonSampling.lean)
+- `algebra`: [`benchmark-snapshot/BenchmarkProblems/ProblemAnnalsEnumeratingNumberFields.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemAnnalsEnumeratingNumberFields.lean)
+- `algebra`: [`benchmark-snapshot/BenchmarkProblems/ProblemAnnalsOnCoherenceOfOneRelatorGroups.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemAnnalsOnCoherenceOfOneRelatorGroups.lean)
+- `algebra`: [`benchmark-snapshot/BenchmarkProblems/ProblemAnnalsSpreadOfAFiniteGroup.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemAnnalsSpreadOfAFiniteGroup.lean)
+- `analysis`: [`benchmark-snapshot/BenchmarkProblems/ProblemBanachAlaogluBourbaki.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemBanachAlaogluBourbaki.lean)
+- `analysis`: [`benchmark-snapshot/BenchmarkProblems/ProblemBrayRiemannianPenrose.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemBrayRiemannianPenrose.lean)
+- `analysis`: [`benchmark-snapshot/BenchmarkProblems/ProblemCauchyKovalevskaya.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemCauchyKovalevskaya.lean)
+- `combinatorics`: [`benchmark-snapshot/BenchmarkProblems/ProblemAnnalsErdosFaberLovaszConjecture.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemAnnalsErdosFaberLovaszConjecture.lean)
+- `combinatorics`: [`benchmark-snapshot/BenchmarkProblems/ProblemAnnalsPeriodicTilingConjecture.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemAnnalsPeriodicTilingConjecture.lean)
+- `combinatorics`: [`benchmark-snapshot/BenchmarkProblems/ProblemDvdCardConnectedComponentMarkoffGraph.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemDvdCardConnectedComponentMarkoffGraph.lean)
+- `computer-science-verification`: [`benchmark-snapshot/BenchmarkProblems/ProblemTuringRecursiveEquiv.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemTuringRecursiveEquiv.lean)
+- `formalized-papers-general`: [`LeaderboardSite.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/LeaderboardSite.lean)
+- `formalized-papers-general`: [`LeaderboardSite/AnchorRegistry.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/LeaderboardSite/AnchorRegistry.lean)
+- `formalized-papers-general`: [`LeaderboardSite/Copy.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/LeaderboardSite/Copy.lean)
+- `geometry-topology`: [`benchmark-snapshot/BenchmarkProblems/ProblemAffinePlaneCancellation.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemAffinePlaneCancellation.lean)
+- `geometry-topology`: [`benchmark-snapshot/BenchmarkProblems/ProblemAnnalsSymplecticMonodromy.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemAnnalsSymplecticMonodromy.lean)
+- `geometry-topology`: [`benchmark-snapshot/BenchmarkProblems/ProblemAsphericalIntegerHomologyFourSphere.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemAsphericalIntegerHomologyFourSphere.lean)
+- `information-game-theory`: [`benchmark-snapshot/BenchmarkProblems/ProblemEntropyDimensionLyapunov.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemEntropyDimensionLyapunov.lean)
+- `information-game-theory`: [`benchmark-snapshot/BenchmarkProblems/ProblemNyquistShannonSampling.lean`](https://github.com/leanprover/lean-eval-leaderboard/blob/41b772411ffab49fd0672ac4ada8fc1557699b49/benchmark-snapshot/BenchmarkProblems/ProblemNyquistShannonSampling.lean)
