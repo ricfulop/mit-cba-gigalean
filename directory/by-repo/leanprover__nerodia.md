@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `2d8ed9f141a424055603b81673affef32a142eed`
 - **Formal Proof Files:** `134` (out of `182` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__nerodia.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `619.0 KB` | **Stars:** `27` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T22:41:52Z`
+- **Upstream Git Size:** `571.0 KB` | **Stars:** `27` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T09:38:21Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

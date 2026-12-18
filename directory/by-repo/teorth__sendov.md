@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `1ddea92d89f951a0a7cbbffa6c267cf7e6640b1d`
 - **Formal Proof Files:** `80` (out of `114` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teorth__sendov.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `748.0 KB` | **Stars:** `43` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `748.0 KB` | **Stars:** `44` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2026-08-19T22:51:22Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/manman4/OEIS_04
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8eb50b226de77163e7a462b9ac8267fe576b1372`
-- **Formal Proof Files:** `121` (out of `702` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/manman4__OEIS_04.jsonl.gz` (1.4 KB)
+- **Pinned Commit (`main`):** `28138cafd7a63ae24aec8a54b5574a8b93110b40`
+- **Formal Proof Files:** `193` (out of `788` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/manman4__OEIS_04.jsonl.gz` (2.3 KB)
 - **Upstream Git Size:** `5.13 MB` | **Stars:** `65` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T12:57:23Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T11:32:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,24 +18,28 @@ python3 scripts/gigalean.py fetch manman4/OEIS_04 --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 117 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 2 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 185 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 5 |
 | [`number-theory`](../by-domain/number-theory.md) | 2 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `403` | 106 |
+| `formalized-papers-general` | `403` | 174 |
 | `formalized-papers-general` | `401` | 11 |
+| `combinatorics` | `403` | 5 |
 | `number-theory` | `401` | 2 |
-| `combinatorics` | `403` | 2 |
+| `linear-representation` | `403` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`403/403114/A403114Lean/A403114Lean/GraphEightEncoding.lean`](https://github.com/manman4/OEIS_04/blob/8eb50b226de77163e7a462b9ac8267fe576b1372/403/403114/A403114Lean/A403114Lean/GraphEightEncoding.lean)
-- `combinatorics`: [`403/403114/A403114Lean/A403114Lean/Ramsey.lean`](https://github.com/manman4/OEIS_04/blob/8eb50b226de77163e7a462b9ac8267fe576b1372/403/403114/A403114Lean/A403114Lean/Ramsey.lean)
-- `formalized-papers-general`: [`401/401948/A401948Lean/A401948Lean.lean`](https://github.com/manman4/OEIS_04/blob/8eb50b226de77163e7a462b9ac8267fe576b1372/401/401948/A401948Lean/A401948Lean.lean)
-- `formalized-papers-general`: [`401/401948/A401948Lean/A401948Lean/AxiomAudit.lean`](https://github.com/manman4/OEIS_04/blob/8eb50b226de77163e7a462b9ac8267fe576b1372/401/401948/A401948Lean/A401948Lean/AxiomAudit.lean)
-- `formalized-papers-general`: [`401/401948/A401948Lean/A401948Lean/Classification.lean`](https://github.com/manman4/OEIS_04/blob/8eb50b226de77163e7a462b9ac8267fe576b1372/401/401948/A401948Lean/A401948Lean/Classification.lean)
-- `number-theory`: [`401/401948/A401948Lean/A401948Lean/PartitionCount.lean`](https://github.com/manman4/OEIS_04/blob/8eb50b226de77163e7a462b9ac8267fe576b1372/401/401948/A401948Lean/A401948Lean/PartitionCount.lean)
-- `number-theory`: [`401/401948/A401948Lean/A401948Lean/PartitionDP.lean`](https://github.com/manman4/OEIS_04/blob/8eb50b226de77163e7a462b9ac8267fe576b1372/401/401948/A401948Lean/A401948Lean/PartitionDP.lean)
+- `combinatorics`: [`403/403114/A403114Lean/A403114Lean/GraphEightEncoding.lean`](https://github.com/manman4/OEIS_04/blob/28138cafd7a63ae24aec8a54b5574a8b93110b40/403/403114/A403114Lean/A403114Lean/GraphEightEncoding.lean)
+- `combinatorics`: [`403/403114/A403114Lean/A403114Lean/Ramsey.lean`](https://github.com/manman4/OEIS_04/blob/28138cafd7a63ae24aec8a54b5574a8b93110b40/403/403114/A403114Lean/A403114Lean/Ramsey.lean)
+- `combinatorics`: [`403/403799/A403799Lean/A403799Lean/GraphRun.lean`](https://github.com/manman4/OEIS_04/blob/28138cafd7a63ae24aec8a54b5574a8b93110b40/403/403799/A403799Lean/A403799Lean/GraphRun.lean)
+- `formalized-papers-general`: [`401/401948/A401948Lean/A401948Lean.lean`](https://github.com/manman4/OEIS_04/blob/28138cafd7a63ae24aec8a54b5574a8b93110b40/401/401948/A401948Lean/A401948Lean.lean)
+- `formalized-papers-general`: [`401/401948/A401948Lean/A401948Lean/AxiomAudit.lean`](https://github.com/manman4/OEIS_04/blob/28138cafd7a63ae24aec8a54b5574a8b93110b40/401/401948/A401948Lean/A401948Lean/AxiomAudit.lean)
+- `formalized-papers-general`: [`401/401948/A401948Lean/A401948Lean/Classification.lean`](https://github.com/manman4/OEIS_04/blob/28138cafd7a63ae24aec8a54b5574a8b93110b40/401/401948/A401948Lean/A401948Lean/Classification.lean)
+- `linear-representation`: [`403/403799/A403799Lean/A403799Lean/MatrixSeeds.lean`](https://github.com/manman4/OEIS_04/blob/28138cafd7a63ae24aec8a54b5574a8b93110b40/403/403799/A403799Lean/A403799Lean/MatrixSeeds.lean)
+- `number-theory`: [`401/401948/A401948Lean/A401948Lean/PartitionCount.lean`](https://github.com/manman4/OEIS_04/blob/28138cafd7a63ae24aec8a54b5574a8b93110b40/401/401948/A401948Lean/A401948Lean/PartitionCount.lean)
+- `number-theory`: [`401/401948/A401948Lean/A401948Lean/PartitionDP.lean`](https://github.com/manman4/OEIS_04/blob/28138cafd7a63ae24aec8a54b5574a8b93110b40/401/401948/A401948Lean/A401948Lean/PartitionDP.lean)

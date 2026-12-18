@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `bb0f4cb486f47e15eb817373d9e38029c0683a47`
 - **Formal Proof Files:** `9` (out of `101` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-dojo__LeanDojo-v2.jsonl.gz` (298 B)
-- **Upstream Git Size:** `619.0 KB` | **Stars:** `174` | **License:** `MIT`
+- **Upstream Git Size:** `619.0 KB` | **Stars:** `175` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T07:07:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

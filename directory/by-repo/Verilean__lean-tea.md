@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `393bbae91fa556880e49cc5ee731bae8cfd81cfe`
 - **Formal Proof Files:** `219` (out of `333` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verilean__lean-tea.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `42.04 MB` | **Stars:** `20` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T05:59:13Z`
+- **Upstream Git Size:** `42.16 MB` | **Stars:** `20` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T06:35:14Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

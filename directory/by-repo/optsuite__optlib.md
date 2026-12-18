@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5da27c5f95aa6a8a45b8c14b968ade4c13ff18c3`
 - **Formal Proof Files:** `43` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/optsuite__optlib.jsonl.gz` (824 B)
-- **Upstream Git Size:** `6.81 MB` | **Stars:** `118` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.81 MB` | **Stars:** `119` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `2026-08-05T07:00:18Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

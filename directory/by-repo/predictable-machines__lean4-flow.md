@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `32` (out of `59` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/predictable-machines__lean4-flow.jsonl.gz` (519 B)
 - **Upstream Git Size:** `120.0 KB` | **Stars:** `11` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-07-16T11:23:21Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-18T10:54:47Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

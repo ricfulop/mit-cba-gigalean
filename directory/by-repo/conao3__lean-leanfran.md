@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `7c7a1edf5a25ca3d6351aa06617227215481e79a`
 - **Formal Proof Files:** `395` (out of `2,236` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__lean-leanfran.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `14.20 MB` | **Stars:** `68` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `14.20 MB` | **Stars:** `69` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-17T05:44:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f57481d5978f67f49877c9d75bd27b6f0713edb4`
 - **Formal Proof Files:** `2,284` (out of `5,238` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/michalasobczak__nomystria-polskie-prawo-lean.jsonl.gz` (15.5 KB)
-- **Upstream Git Size:** `50.16 MB` | **Stars:** `17` | **License:** `MIT`
+- **Upstream Git Size:** `50.16 MB` | **Stars:** `18` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T20:48:11Z`
 - **Notes:** Polish Constitution and 1,176 Polish statutes formalized in Lean 4.
 

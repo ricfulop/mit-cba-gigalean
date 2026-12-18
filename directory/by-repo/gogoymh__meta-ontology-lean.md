@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/gogoymh/meta-ontology-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4e36a8ae9861ce8dcce7348739f8b008ad6d6aa0`
-- **Formal Proof Files:** `112` (out of `804` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `bc57f0faae6c4c5bffa832edfca1219bc9a33a29`
+- **Formal Proof Files:** `112` (out of `808` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gogoymh__meta-ontology-lean.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `14.96 MB` | **Stars:** `16` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T06:02:35Z`
+- **Upstream Git Size:** `15.96 MB` | **Stars:** `23` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T10:29:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -35,12 +35,12 @@ python3 scripts/gigalean.py fetch gogoymh/meta-ontology-lean --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`CertVerify.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/4e36a8ae9861ce8dcce7348739f8b008ad6d6aa0/CertVerify.lean)
-- `combinatorics`: [`Main.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/4e36a8ae9861ce8dcce7348739f8b008ad6d6aa0/Main.lean)
-- `combinatorics`: [`MetaOntology.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/4e36a8ae9861ce8dcce7348739f8b008ad6d6aa0/MetaOntology.lean)
-- `logic-foundations`: [`MetaOntology/Logic/ClosedWorld.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/4e36a8ae9861ce8dcce7348739f8b008ad6d6aa0/MetaOntology/Logic/ClosedWorld.lean)
-- `logic-foundations`: [`MetaOntology/Logic/Context.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/4e36a8ae9861ce8dcce7348739f8b008ad6d6aa0/MetaOntology/Logic/Context.lean)
-- `logic-foundations`: [`MetaOntology/Logic/JsonCanon.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/4e36a8ae9861ce8dcce7348739f8b008ad6d6aa0/MetaOntology/Logic/JsonCanon.lean)
-- `tactics-meta-infrastructure`: [`experiments/2026-12-12-schema-loop/lean/Dump.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/4e36a8ae9861ce8dcce7348739f8b008ad6d6aa0/experiments/2026-12-12-schema-loop/lean/Dump.lean)
-- `tactics-meta-infrastructure`: [`experiments/2026-12-12-schema-loop/lean/JudgeFacts.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/4e36a8ae9861ce8dcce7348739f8b008ad6d6aa0/experiments/2026-12-12-schema-loop/lean/JudgeFacts.lean)
-- `tactics-meta-infrastructure`: [`experiments/2026-12-12-schema-loop/lean/Terms.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/4e36a8ae9861ce8dcce7348739f8b008ad6d6aa0/experiments/2026-12-12-schema-loop/lean/Terms.lean)
+- `combinatorics`: [`CertVerify.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/bc57f0faae6c4c5bffa832edfca1219bc9a33a29/CertVerify.lean)
+- `combinatorics`: [`Main.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/bc57f0faae6c4c5bffa832edfca1219bc9a33a29/Main.lean)
+- `combinatorics`: [`MetaOntology.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/bc57f0faae6c4c5bffa832edfca1219bc9a33a29/MetaOntology.lean)
+- `logic-foundations`: [`MetaOntology/Logic/ClosedWorld.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/bc57f0faae6c4c5bffa832edfca1219bc9a33a29/MetaOntology/Logic/ClosedWorld.lean)
+- `logic-foundations`: [`MetaOntology/Logic/Context.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/bc57f0faae6c4c5bffa832edfca1219bc9a33a29/MetaOntology/Logic/Context.lean)
+- `logic-foundations`: [`MetaOntology/Logic/JsonCanon.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/bc57f0faae6c4c5bffa832edfca1219bc9a33a29/MetaOntology/Logic/JsonCanon.lean)
+- `tactics-meta-infrastructure`: [`experiments/2026-12-12-schema-loop/lean/Dump.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/bc57f0faae6c4c5bffa832edfca1219bc9a33a29/experiments/2026-12-12-schema-loop/lean/Dump.lean)
+- `tactics-meta-infrastructure`: [`experiments/2026-12-12-schema-loop/lean/JudgeFacts.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/bc57f0faae6c4c5bffa832edfca1219bc9a33a29/experiments/2026-12-12-schema-loop/lean/JudgeFacts.lean)
+- `tactics-meta-infrastructure`: [`experiments/2026-12-12-schema-loop/lean/Terms.lean`](https://github.com/gogoymh/meta-ontology-lean/blob/bc57f0faae6c4c5bffa832edfca1219bc9a33a29/experiments/2026-12-12-schema-loop/lean/Terms.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2ca5a840035bcce14a5306ef3317ab310de44899`
 - **Formal Proof Files:** `20` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/frenzymath__reap.jsonl.gz` (406 B)
-- **Upstream Git Size:** `6.92 MB` | **Stars:** `49` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.92 MB` | **Stars:** `50` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-11-19T10:46:54Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

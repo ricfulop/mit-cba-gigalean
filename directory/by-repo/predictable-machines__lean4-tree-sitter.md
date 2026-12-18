@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6b8119edf74dbe3608a4efb7be4a06eb054c0b57`
 - **Formal Proof Files:** `40` (out of `54` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/predictable-machines__lean4-tree-sitter.jsonl.gz` (660 B)
-- **Upstream Git Size:** `355.0 KB` | **Stars:** `22` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-17T14:06:48Z`
+- **Upstream Git Size:** `546.0 KB` | **Stars:** `22` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-18T11:02:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

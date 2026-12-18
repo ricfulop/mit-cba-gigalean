@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/epfl-thl2/graph-tsp-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5385103b389a5e79e6c74344298b1dd7372956f5`
+- **Pinned Commit (`main`):** `2270b93a34c75f9a6dcf0765563e4db31f5b2558`
 - **Formal Proof Files:** `314` (out of `343` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/epfl-thl2__graph-tsp-lean.jsonl.gz` (3.3 KB)
 - **Upstream Git Size:** `4.69 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-13T22:14:10Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-18T12:02:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A (4/3 − ε)-approximation for graphic TSP.
 
 ## Agent Commands
@@ -33,10 +33,10 @@ python3 scripts/gigalean.py fetch epfl-thl2/graph-tsp-lean --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`GraphicTSP/Block/RoundPolyTimeGroups.lean`](https://github.com/epfl-thl2/graph-tsp-lean/blob/5385103b389a5e79e6c74344298b1dd7372956f5/GraphicTSP/Block/RoundPolyTimeGroups.lean)
-- `algebra`: [`GraphicTSP/Mass/FixedGroups.lean`](https://github.com/epfl-thl2/graph-tsp-lean/blob/5385103b389a5e79e6c74344298b1dd7372956f5/GraphicTSP/Mass/FixedGroups.lean)
-- `algebra`: [`GraphicTSP/Mass/RingUnit.lean`](https://github.com/epfl-thl2/graph-tsp-lean/blob/5385103b389a5e79e6c74344298b1dd7372956f5/GraphicTSP/Mass/RingUnit.lean)
-- `combinatorics`: [`Background/Encoding.lean`](https://github.com/epfl-thl2/graph-tsp-lean/blob/5385103b389a5e79e6c74344298b1dd7372956f5/Background/Encoding.lean)
-- `combinatorics`: [`GraphicTSP.lean`](https://github.com/epfl-thl2/graph-tsp-lean/blob/5385103b389a5e79e6c74344298b1dd7372956f5/GraphicTSP.lean)
-- `combinatorics`: [`GraphicTSP/Block/All.lean`](https://github.com/epfl-thl2/graph-tsp-lean/blob/5385103b389a5e79e6c74344298b1dd7372956f5/GraphicTSP/Block/All.lean)
-- `number-theory`: [`GraphicTSP/Six/Flight/Partition.lean`](https://github.com/epfl-thl2/graph-tsp-lean/blob/5385103b389a5e79e6c74344298b1dd7372956f5/GraphicTSP/Six/Flight/Partition.lean)
+- `algebra`: [`GraphicTSP/Block/RoundPolyTimeGroups.lean`](https://github.com/epfl-thl2/graph-tsp-lean/blob/2270b93a34c75f9a6dcf0765563e4db31f5b2558/GraphicTSP/Block/RoundPolyTimeGroups.lean)
+- `algebra`: [`GraphicTSP/Mass/FixedGroups.lean`](https://github.com/epfl-thl2/graph-tsp-lean/blob/2270b93a34c75f9a6dcf0765563e4db31f5b2558/GraphicTSP/Mass/FixedGroups.lean)
+- `algebra`: [`GraphicTSP/Mass/RingUnit.lean`](https://github.com/epfl-thl2/graph-tsp-lean/blob/2270b93a34c75f9a6dcf0765563e4db31f5b2558/GraphicTSP/Mass/RingUnit.lean)
+- `combinatorics`: [`Background/Encoding.lean`](https://github.com/epfl-thl2/graph-tsp-lean/blob/2270b93a34c75f9a6dcf0765563e4db31f5b2558/Background/Encoding.lean)
+- `combinatorics`: [`GraphicTSP.lean`](https://github.com/epfl-thl2/graph-tsp-lean/blob/2270b93a34c75f9a6dcf0765563e4db31f5b2558/GraphicTSP.lean)
+- `combinatorics`: [`GraphicTSP/Block/All.lean`](https://github.com/epfl-thl2/graph-tsp-lean/blob/2270b93a34c75f9a6dcf0765563e4db31f5b2558/GraphicTSP/Block/All.lean)
+- `number-theory`: [`GraphicTSP/Six/Flight/Partition.lean`](https://github.com/epfl-thl2/graph-tsp-lean/blob/2270b93a34c75f9a6dcf0765563e4db31f5b2558/GraphicTSP/Six/Flight/Partition.lean)
