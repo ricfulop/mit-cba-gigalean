@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d9efede6f4ea7aaba52806ee2f90d7b46a1f28d5`
 - **Formal Proof Files:** `378` (out of `447` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verified-zkEVM__clean.jsonl.gz` (4.4 KB)
-- **Upstream Git Size:** `55.90 MB` | **Stars:** `216` | **License:** `MIT`
+- **Upstream Git Size:** `55.90 MB` | **Stars:** `217` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-17T08:56:51Z`
 - **Notes:** Clean: Lean 4 embedded arithmetic and ZK circuit DSL with verified semantics.
 
