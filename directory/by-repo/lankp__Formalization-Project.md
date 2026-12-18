@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lankp/Formalization-Project
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9e115b71a48d99867657f1879ba475a90284114a`
-- **Formal Proof Files:** `64,765` (out of `64,873` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lankp__Formalization-Project__part01.jsonl.gz`, `index/repos/lankp__Formalization-Project__part02.jsonl.gz`, `index/repos/lankp__Formalization-Project__part03.jsonl.gz` (815.0 KB)
-- **Upstream Git Size:** `254.14 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T07:07:51Z`
+- **Pinned Commit (`main`):** `bdf9c7e287ead6036346d45c8dc9ede687a40cf5`
+- **Formal Proof Files:** `64,756` (out of `64,865` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lankp__Formalization-Project__part01.jsonl.gz`, `index/repos/lankp__Formalization-Project__part02.jsonl.gz`, `index/repos/lankp__Formalization-Project__part03.jsonl.gz` (814.9 KB)
+- **Upstream Git Size:** `255.33 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T13:53:17Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -23,7 +23,7 @@ python3 scripts/gigalean.py fetch lankp/Formalization-Project --dest .cache/chec
 | [`category-theory`](../by-domain/category-theory.md) | 6,009 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 3,226 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,480 |
-| [`analysis`](../by-domain/analysis.md) | 457 |
+| [`analysis`](../by-domain/analysis.md) | 448 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 232 |
 | [`number-theory`](../by-domain/number-theory.md) | 187 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 51 |
@@ -42,7 +42,7 @@ python3 scripts/gigalean.py fetch lankp/Formalization-Project --dest .cache/chec
 | `category-theory` | `StacksProject` | 6,004 |
 | `geometry-topology` | `StacksProject` | 3,226 |
 | `formalized-papers-general` | `StacksProject` | 1,422 |
-| `analysis` | `FourierMukai` | 426 |
+| `analysis` | `FourierMukai` | 417 |
 | `linear-representation` | `StacksProject` | 232 |
 | `number-theory` | `StacksProject` | 187 |
 | `formalized-papers-general` | `FourierMukai` | 52 |
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch lankp/Formalization-Project --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FourierMukai/ForMathlib/Algebra/Category/ModuleCat/LeftResolution.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/FourierMukai/ForMathlib/Algebra/Category/ModuleCat/LeftResolution.lean)
-- `algebra`: [`FourierMukai/ForMathlib/Algebra/Homology/DerivedCategory/KProjectiveCoproducts.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/FourierMukai/ForMathlib/Algebra/Homology/DerivedCategory/KProjectiveCoproducts.lean)
-- `algebra`: [`FourierMukai/ForMathlib/Algebra/Homology/Embedding/RestrictionHomology.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/FourierMukai/ForMathlib/Algebra/Homology/Embedding/RestrictionHomology.lean)
-- `algebraic-geometry`: [`FourierMukai/ForStacks/AlgebraicGeometry/Duality/DerivedPushforward/QuasicoherentWeakSerre.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/FourierMukai/ForStacks/AlgebraicGeometry/Duality/DerivedPushforward/QuasicoherentWeakSerre.lean)
-- `algebraic-geometry`: [`FourierMukai/ForStacks/AlgebraicGeometry/Spaces/Smooth.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/FourierMukai/ForStacks/AlgebraicGeometry/Spaces/Smooth.lean)
-- `algebraic-geometry`: [`StacksProject/StacksFrontier/AlgebraicGeometry/AbsoluteWeakNormalizationBaseChange/Basic.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/StacksProject/StacksFrontier/AlgebraicGeometry/AbsoluteWeakNormalizationBaseChange/Basic.lean)
-- `analysis`: [`FourierMukai.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/FourierMukai.lean)
-- `analysis`: [`FourierMukai/AlgebraicSpace/Affine/Basic.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/FourierMukai/AlgebraicSpace/Affine/Basic.lean)
-- `analysis`: [`FourierMukai/AlgebraicSpace/Affine/Support.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/FourierMukai/AlgebraicSpace/Affine/Support.lean)
-- `category-theory`: [`FourierMukai/ForMathlib/CategoryTheory/Adjunction/FullyFaithful.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/FourierMukai/ForMathlib/CategoryTheory/Adjunction/FullyFaithful.lean)
-- `category-theory`: [`FourierMukai/ForMathlib/CategoryTheory/Adjunction/Mates.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/FourierMukai/ForMathlib/CategoryTheory/Adjunction/Mates.lean)
-- `category-theory`: [`FourierMukai/ForMathlib/CategoryTheory/Adjunction/Opposites.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/FourierMukai/ForMathlib/CategoryTheory/Adjunction/Opposites.lean)
-- `combinatorics`: [`StacksProject/StacksFrontier/Deformation/Examples/Geometric/Smoothing/SingularIncidenceLocus.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/StacksProject/StacksFrontier/Deformation/Examples/Geometric/Smoothing/SingularIncidenceLocus.lean)
-- `combinatorics`: [`StacksProject/StacksFrontier/Homology/KunnethDegreeZeroSpanning.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/StacksProject/StacksFrontier/Homology/KunnethDegreeZeroSpanning.lean)
-- `formalized-papers-general`: [`FourierMukai/Examples/EllipticFibration/Autoequivalence.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/FourierMukai/Examples/EllipticFibration/Autoequivalence.lean)
-- `formalized-papers-general`: [`FourierMukai/Examples/EllipticFibration/AutoequivalenceDischarge.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/FourierMukai/Examples/EllipticFibration/AutoequivalenceDischarge.lean)
-- `formalized-papers-general`: [`FourierMukai/Examples/EllipticFibration/AutoequivalenceStatement.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/FourierMukai/Examples/EllipticFibration/AutoequivalenceStatement.lean)
-- `geometry-topology`: [`StacksProject/StacksCore/Topology/Bases.lean`](https://github.com/lankp/Formalization-Project/blob/9e115b71a48d99867657f1879ba475a90284114a/StacksProject/StacksCore/Topology/Bases.lean)
+- `algebra`: [`FourierMukai/ForMathlib/Algebra/Category/ModuleCat/LeftResolution.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/FourierMukai/ForMathlib/Algebra/Category/ModuleCat/LeftResolution.lean)
+- `algebra`: [`FourierMukai/ForMathlib/Algebra/Homology/DerivedCategory/KProjectiveCoproducts.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/FourierMukai/ForMathlib/Algebra/Homology/DerivedCategory/KProjectiveCoproducts.lean)
+- `algebra`: [`FourierMukai/ForMathlib/Algebra/Homology/Embedding/RestrictionHomology.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/FourierMukai/ForMathlib/Algebra/Homology/Embedding/RestrictionHomology.lean)
+- `algebraic-geometry`: [`FourierMukai/ForStacks/AlgebraicGeometry/Duality/DerivedPushforward/QuasicoherentWeakSerre.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/FourierMukai/ForStacks/AlgebraicGeometry/Duality/DerivedPushforward/QuasicoherentWeakSerre.lean)
+- `algebraic-geometry`: [`FourierMukai/ForStacks/AlgebraicGeometry/Spaces/Smooth.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/FourierMukai/ForStacks/AlgebraicGeometry/Spaces/Smooth.lean)
+- `algebraic-geometry`: [`StacksProject/StacksFrontier/AlgebraicGeometry/AbsoluteWeakNormalizationBaseChange/Basic.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/StacksProject/StacksFrontier/AlgebraicGeometry/AbsoluteWeakNormalizationBaseChange/Basic.lean)
+- `analysis`: [`FourierMukai.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/FourierMukai.lean)
+- `analysis`: [`FourierMukai/AlgebraicSpace/Affine/Basic.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/FourierMukai/AlgebraicSpace/Affine/Basic.lean)
+- `analysis`: [`FourierMukai/AlgebraicSpace/Affine/Support.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/FourierMukai/AlgebraicSpace/Affine/Support.lean)
+- `category-theory`: [`FourierMukai/ForMathlib/CategoryTheory/Adjunction/FullyFaithful.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/FourierMukai/ForMathlib/CategoryTheory/Adjunction/FullyFaithful.lean)
+- `category-theory`: [`FourierMukai/ForMathlib/CategoryTheory/Adjunction/Mates.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/FourierMukai/ForMathlib/CategoryTheory/Adjunction/Mates.lean)
+- `category-theory`: [`FourierMukai/ForMathlib/CategoryTheory/Adjunction/Opposites.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/FourierMukai/ForMathlib/CategoryTheory/Adjunction/Opposites.lean)
+- `combinatorics`: [`StacksProject/StacksFrontier/Deformation/Examples/Geometric/Smoothing/SingularIncidenceLocus.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/StacksProject/StacksFrontier/Deformation/Examples/Geometric/Smoothing/SingularIncidenceLocus.lean)
+- `combinatorics`: [`StacksProject/StacksFrontier/Homology/KunnethDegreeZeroSpanning.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/StacksProject/StacksFrontier/Homology/KunnethDegreeZeroSpanning.lean)
+- `formalized-papers-general`: [`FourierMukai/Examples/EllipticFibration/Autoequivalence.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/FourierMukai/Examples/EllipticFibration/Autoequivalence.lean)
+- `formalized-papers-general`: [`FourierMukai/Examples/EllipticFibration/AutoequivalenceDischarge.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/FourierMukai/Examples/EllipticFibration/AutoequivalenceDischarge.lean)
+- `formalized-papers-general`: [`FourierMukai/Examples/EllipticFibration/AutoequivalenceStatement.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/FourierMukai/Examples/EllipticFibration/AutoequivalenceStatement.lean)
+- `geometry-topology`: [`StacksProject/StacksCore/Topology/Bases.lean`](https://github.com/lankp/Formalization-Project/blob/bdf9c7e287ead6036346d45c8dc9ede687a40cf5/StacksProject/StacksCore/Topology/Bases.lean)

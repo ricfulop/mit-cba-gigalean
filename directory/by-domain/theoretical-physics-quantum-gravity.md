@@ -2,8 +2,8 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `115,182`
-- **Contributing Repositories:** `357`
+- **Total Formal Files:** `123,913`
+- **Contributing Repositories:** `372`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
@@ -11,23 +11,23 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 |---|---:|---:|---|
 | [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 30,704 | 72,329 | `798471a1` |
 | [`MettaMazza/SFT-v4-LEAN-VERIFIED`](../by-repo/MettaMazza__SFT-v4-LEAN-VERIFIED.md) | 7,918 | 25,897 | `a820d37a` |
+| [`xishan2024/lean-formalizations-5`](../by-repo/xishan2024__lean-formalizations-5.md) | 7,739 | 7,740 | `963d2a3d` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | 7,618 | 9,477 | `3456e5e7` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,206 | 37,718 | `48d7d8fa` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,210 | 37,778 | `8aad60f9` |
 | [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 5,026 | 6,635 | `cf971ab5` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 4,650 | 72,753 | `0c065479` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 4,273 | 191,777 | `5da4646b` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 4,328 | 272,954 | `bce50314` |
 | [`yimeng2026/TOE-SYLVA`](../by-repo/yimeng2026__TOE-SYLVA.md) | 4,052 | 22,453 | `270b165b` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 3,397 | 288,404 | `c037b16b` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 3,398 | 289,441 | `a78fe1ed` |
 | [`nickgou-nuke/info-geometry-lean`](../by-repo/nickgou-nuke__info-geometry-lean.md) | 3,244 | 58,522 | `73513a3e` |
 | [`leobon12/lean-formalizations`](../by-repo/leobon12__lean-formalizations.md) | 3,011 | 25,876 | `7a6e17af` |
 | [`LightLikeProject/lightlike`](../by-repo/LightLikeProject__lightlike.md) | 2,589 | 3,902 | `727158f2` |
 | [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 2,252 | 4,027 | `b3a9582e` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,795 | 61,103 | `3fcf4f18` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,795 | 61,446 | `8c12b0b2` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 1,775 | 100,752 | `91ea0fd9` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,611 | 175,187 | `7cbf7a0c` |
 | [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 1,251 | 44,295 | `2333c9f0` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,236 | 104,038 | `8288221d` |
-| [`litlfred/qou`](../by-repo/litlfred__qou.md) | 1,220 | 11,269 | `b045ae51` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,236 | 104,072 | `ecd5fd8b` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 1,179 | 95,637 | `9a9dc14e` |
 
 ## Top Auto-Classified Subareas
@@ -35,10 +35,11 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 |---|---:|
 | `Theorem` | 16,225 |
 | `Def` | 12,085 |
-| `model` | 8,025 |
+| `model` | 8,030 |
+| `QuantumFormalizations` | 7,736 |
 | `YM` | 7,602 |
 | `formal` | 7,050 |
-| `D5` | 5,449 |
+| `D5` | 5,451 |
 | `sylva_formalization` | 4,046 |
 | `CausalSmith` | 3,793 |
 | `openai-math` | 3,180 |
@@ -47,12 +48,11 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `Lightlike` | 2,509 |
 | `library` | 1,795 |
 | `projects` | 1,776 |
-| `Reg` | 1,757 |
+| `Reg` | 1,759 |
 | `_ports` | 1,625 |
-| `Root` | 1,340 |
+| `Root` | 1,362 |
 | `LeanPool` | 1,236 |
 | `.agent` | 1,096 |
-| `Causalean` | 1,084 |
 
 ## Sample Indexed Modules
 
