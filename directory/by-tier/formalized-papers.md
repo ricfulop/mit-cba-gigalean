@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `86` | **Total Formal Files:** `456,378`
+- **Repositories:** `86` | **Total Formal Files:** `456,383`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -16,14 +16,14 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | `lean4` | `curated` | 12,734 | `number-theory` | `5b7e1288f0` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | `lean4` | `curated` | 6,480 | `formalized-papers-general` | `6bb031d7ec` |
 | [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | `lean4` | `community` | 5,671 | `formalized-papers-general` | `fd59c33d2d` |
-| [`NousResearch/math-and-science`](../by-repo/NousResearch__math-and-science.md) | `lean4` | `curated` | 3,105 | `tactics-meta-infrastructure` | `dbdd2e5cf1` |
+| [`NousResearch/math-and-science`](../by-repo/NousResearch__math-and-science.md) | `lean4` | `curated` | 3,105 | `tactics-meta-infrastructure` | `02a6933f28` |
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | `lean4` | `community` | 2,569 | `formalized-papers-general` | `cf01160155` |
 | [`kanicoro0/triangle-square-dissection`](../by-repo/kanicoro0__triangle-square-dissection.md) | `lean4` | `curated` | 2,553 | `geometry-topology` | `561802fbc8` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | `lean4` | `community` | 1,797 | `formalized-papers-general` | `50bbdd6a66` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | `lean4` | `community` | 1,196 | `formalized-papers-general` | `292364b00a` |
 | [`djachoc/hansen-books-lean`](../by-repo/djachoc__hansen-books-lean.md) | `lean4` | `curated` | 1,165 | `tactics-meta-infrastructure` | `732989cb9d` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | `lean4` | `community` | 1,106 | `formalized-papers-general` | `eabf051523` |
-| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 1,081 | `tactics-meta-infrastructure` | `dcd5581c09` |
+| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 1,086 | `tactics-meta-infrastructure` | `1aae48de0d` |
 | [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | `lean4` | `community` | 1,005 | `formalized-papers-general` | `4459a6d58e` |
 | [`google-deepmind/formal-papers-2016`](../by-repo/google-deepmind__formal-papers-2016.md) | `lean4` | `community` | 964 | `formalized-papers-general` | `9ef2b120c0` |
 | [`google-deepmind/formal-papers-2012`](../by-repo/google-deepmind__formal-papers-2012.md) | `lean4` | `community` | 728 | `formalized-papers-general` | `0715c5785a` |
@@ -64,7 +64,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`ObuchiYuki/bilinear-mc-gap`](../by-repo/ObuchiYuki__bilinear-mc-gap.md) | `lean4` | `curated` | 9 | `tactics-meta-infrastructure` | `e0ae1a3437` |
 | [`google-deepmind/formal-papers-1990s`](../by-repo/google-deepmind__formal-papers-1990s.md) | `lean4` | `community` | 9 | `formalized-papers-general` | `d3dbe92ab3` |
 | [`google-deepmind/formal-papers-2002`](../by-repo/google-deepmind__formal-papers-2002.md) | `lean4` | `community` | 9 | `formalized-papers-general` | `ba054297fb` |
-| [`pCwOrM/fractal-neural-synthesis`](../by-repo/pCwOrM__fractal-neural-synthesis.md) | `lean4` | `curated` | 9 | `tensors-ml-gpu` | `da1f6f957e` |
+| [`pCwOrM/fractal-neural-synthesis`](../by-repo/pCwOrM__fractal-neural-synthesis.md) | `lean4` | `curated` | 9 | `tensors-ml-gpu` | `2497cb3971` |
 | [`google-deepmind/formal-papers-1980s`](../by-repo/google-deepmind__formal-papers-1980s.md) | `lean4` | `community` | 8 | `formalized-papers-general` | `31b568c55c` |
 | [`Apsiape/i3322-exact-wall`](../by-repo/Apsiape__i3322-exact-wall.md) | `lean4` | `curated` | 7 | `tactics-meta-infrastructure` | `d383a33771` |
 | [`Apsiape/price-of-keeping-time`](../by-repo/Apsiape__price-of-keeping-time.md) | `lean4` | `curated` | 7 | `tactics-meta-infrastructure` | `101acf87cd` |

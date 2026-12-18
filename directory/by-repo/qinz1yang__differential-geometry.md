@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `260d78bde1734eea2c25ed8b015c254d680f481f`
 - **Formal Proof Files:** `27,130` (out of `27,474` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/qinz1yang__differential-geometry__part01.jsonl.gz`, `index/repos/qinz1yang__differential-geometry__part02.jsonl.gz` (335.8 KB)
-- **Upstream Git Size:** `295.99 MB` | **Stars:** `92` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `295.99 MB` | **Stars:** `93` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T20:56:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

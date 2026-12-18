@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `88f8c84eb0026a2f991640a7cc45c337ee2251c0`
 - **Formal Proof Files:** `1,960` (out of `2,550` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/khanukov__p-np2.jsonl.gz` (24.3 KB)
-- **Upstream Git Size:** `22.50 MB` | **Stars:** `17` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `22.50 MB` | **Stars:** `18` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc2` | **Last Pushed:** `2026-11-09T05:54:26Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

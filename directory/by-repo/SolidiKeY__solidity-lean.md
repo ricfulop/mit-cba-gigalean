@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10,248` (out of `19,206` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SolidiKeY__solidity-lean.jsonl.gz` (110.3 KB)
 - **Upstream Git Size:** `231.74 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-17T16:51:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-17T19:38:23Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

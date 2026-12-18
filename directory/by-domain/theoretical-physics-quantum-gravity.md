@@ -2,33 +2,33 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `109,433`
-- **Contributing Repositories:** `351`
+- **Total Formal Files:** `114,972`
+- **Contributing Repositories:** `353`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 30,704 | 72,329 | `798471a1` |
-| [`MettaMazza/SFT-v4-LEAN-VERIFIED`](../by-repo/MettaMazza__SFT-v4-LEAN-VERIFIED.md) | 7,918 | 25,897 | `bba788b8` |
+| [`MettaMazza/SFT-v4-LEAN-VERIFIED`](../by-repo/MettaMazza__SFT-v4-LEAN-VERIFIED.md) | 7,918 | 25,897 | `c85666a8` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | 7,618 | 9,477 | `3456e5e7` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,196 | 37,583 | `f756fd7a` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,197 | 37,597 | `060fac08` |
 | [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 5,026 | 6,635 | `cf971ab5` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 4,650 | 72,753 | `0c065479` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 4,265 | 190,271 | `ba529113` |
 | [`yimeng2026/TOE-SYLVA`](../by-repo/yimeng2026__TOE-SYLVA.md) | 4,052 | 22,453 | `270b165b` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 3,397 | 288,404 | `c037b16b` |
 | [`nickgou-nuke/info-geometry-lean`](../by-repo/nickgou-nuke__info-geometry-lean.md) | 3,244 | 58,522 | `73513a3e` |
 | [`leobon12/lean-formalizations`](../by-repo/leobon12__lean-formalizations.md) | 3,011 | 25,876 | `7a6e17af` |
-| [`LightLikeProject/lightlike`](../by-repo/LightLikeProject__lightlike.md) | 2,586 | 3,898 | `6e5891e8` |
+| [`LightLikeProject/lightlike`](../by-repo/LightLikeProject__lightlike.md) | 2,589 | 3,902 | `727158f2` |
 | [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 2,252 | 4,027 | `b3a9582e` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,799 | 58,315 | `1f9e8561` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,792 | 58,667 | `581fcd17` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 1,775 | 100,752 | `91ea0fd9` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,611 | 175,187 | `7cbf7a0c` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,231 | 101,329 | `8e17d7e0` |
-| [`litlfred/qou`](../by-repo/litlfred__qou.md) | 1,220 | 11,260 | `93317963` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 1,251 | 44,295 | `2333c9f0` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,231 | 102,141 | `0113171e` |
+| [`litlfred/qou`](../by-repo/litlfred__qou.md) | 1,220 | 11,269 | `b045ae51` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 1,179 | 95,637 | `9a9dc14e` |
-| [`bruc314/SFC-Lean`](../by-repo/bruc314__SFC-Lean.md) | 1,172 | 1,543 | `72fe5305` |
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 990 | 1,878 | `c908233a` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -38,12 +38,13 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `model` | 8,016 |
 | `YM` | 7,602 |
 | `formal` | 7,050 |
-| `D5` | 5,443 |
+| `D5` | 5,444 |
 | `sylva_formalization` | 4,046 |
 | `CausalSmith` | 3,793 |
+| `openai-math` | 3,180 |
 | `QuantumZipper` | 2,784 |
 | `InfoGeometry` | 2,658 |
-| `Lightlike` | 2,506 |
+| `Lightlike` | 2,509 |
 | `projects` | 1,776 |
 | `Reg` | 1,753 |
 | `_ports` | 1,625 |
@@ -52,7 +53,6 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `.agent` | 1,096 |
 | `Causalean` | 1,084 |
 | `Development` | 999 |
-| `folio` | 987 |
 
 ## Sample Indexed Modules
 

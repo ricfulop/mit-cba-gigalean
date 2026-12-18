@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-17T18:16:58Z",
-  "snapshot_date": "2026-12-17",
-  "total_lean4_repos": 1932,
-  "total_lean4_files": 5589754,
+  "generated_at_utc": "2026-12-18T00:31:38Z",
+  "snapshot_date": "2026-12-18",
+  "total_lean4_repos": 1935,
+  "total_lean4_files": 5835858,
   "exact_git_repos_count": 41,
   "exact_git_files_covered": 1596905,
-  "exact_git_coverage_pct": 28.6,
+  "exact_git_coverage_pct": 27.4,
   "summary_metrics": {
-    "growth_2022_to_now_x": 1251.3,
-    "growth_2026_ytd_x": 106.3,
+    "growth_2022_to_now_x": 1306.4,
+    "growth_2026_ytd_x": 111.0,
     "cagr_2022_to_2026_jan_pct": 85.2,
-    "added_since_2026_09_01": 5429078,
-    "days_since_2026_09_01": 107,
-    "added_since_2026_11_01": 4815634,
-    "added_since_2026_12_01": 4097791,
-    "q4_2026_doubling_time_days": 20.9,
-    "repos_added_in_2026": 1717,
+    "added_since_2026_09_01": 5675182,
+    "days_since_2026_09_01": 108,
+    "added_since_2026_11_01": 5061738,
+    "added_since_2026_12_01": 4343895,
+    "q4_2026_doubling_time_days": 20.8,
+    "repos_added_in_2026": 1720,
     "cohort_shares_pct": {
-      "frontier": 30.5,
-      "papers": 4.6,
-      "community": 64.2,
-      "core": 0.8
+      "frontier": 29.2,
+      "papers": 4.4,
+      "community": 65.7,
+      "core": 0.7
     }
   },
   "milestones": [
@@ -124,12 +124,12 @@
       "papers": 0
     },
     {
-      "date": "2026-12-17",
-      "total_files": 5589754,
-      "repo_count": 1932,
-      "core": 42902,
-      "community": 3587152,
-      "frontier": 1703274,
+      "date": "2026-12-18",
+      "total_files": 5835858,
+      "repo_count": 1935,
+      "core": 43006,
+      "community": 3831522,
+      "frontier": 1704904,
       "papers": 256426
     }
   ],
@@ -145,7 +145,7 @@
     },
     {
       "repo": "AxiomMath/CFSG",
-      "formal_files": 229751,
+      "formal_files": 228491,
       "launch_date": "2026-10-27",
       "cohort": "frontier",
       "primary_domain": "algebra",
@@ -158,7 +158,7 @@
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 21383,
+      "stars": 21391,
       "exact_git_history": true
     },
     {
@@ -171,21 +171,30 @@
       "exact_git_history": false
     },
     {
+      "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+      "formal_files": 190271,
+      "launch_date": "2026-12-17",
+      "cohort": "community",
+      "primary_domain": "tactics-meta-infrastructure",
+      "stars": 0,
+      "exact_git_history": false
+    },
+    {
       "repo": "CocoSgt/riemann-hypothesis-lean",
       "formal_files": 175187,
       "launch_date": "2026-11-20",
       "cohort": "frontier",
       "primary_domain": "algebraic-geometry",
-      "stars": 628,
+      "stars": 629,
       "exact_git_history": true
     },
     {
       "repo": "lefttosolve2/open-math-agents",
-      "formal_files": 158846,
+      "formal_files": 159822,
       "launch_date": "2026-11-25",
       "cohort": "frontier",
       "primary_domain": "open-conjectures",
-      "stars": 396,
+      "stars": 397,
       "exact_git_history": false
     },
     {
@@ -194,7 +203,16 @@
       "launch_date": "2026-11-22",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 426,
+      "stars": 427,
+      "exact_git_history": false
+    },
+    {
+      "repo": "math-yiluo/Langlands-lib",
+      "formal_files": 109886,
+      "launch_date": "2026-12-12",
+      "cohort": "community",
+      "primary_domain": "number-theory",
+      "stars": 2,
       "exact_git_history": false
     },
     {
@@ -207,17 +225,8 @@
       "exact_git_history": false
     },
     {
-      "repo": "math-yiluo/Langlands-lib",
-      "formal_files": 109440,
-      "launch_date": "2026-12-12",
-      "cohort": "community",
-      "primary_domain": "number-theory",
-      "stars": 2,
-      "exact_git_history": false
-    },
-    {
       "repo": "LeanPool/lean-pool",
-      "formal_files": 101329,
+      "formal_files": 102141,
       "launch_date": "2026-05-09",
       "cohort": "frontier",
       "primary_domain": "formalized-papers-general",
@@ -231,15 +240,6 @@
       "cohort": "community",
       "primary_domain": "number-theory",
       "stars": 22,
-      "exact_git_history": false
-    },
-    {
-      "repo": "Deicyde/alpoge-dec14",
-      "formal_files": 100481,
-      "launch_date": "2026-12-14",
-      "cohort": "community",
-      "primary_domain": "number-theory",
-      "stars": 18,
       "exact_git_history": false
     }
   ],
@@ -1124,6 +1124,15 @@
       "core": 42902,
       "community": 3587152,
       "frontier": 1703274,
+      "papers": 256426
+    },
+    {
+      "date": "2026-12-18",
+      "total_files": 5835858,
+      "repo_count": 1935,
+      "core": 43006,
+      "community": 3831522,
+      "frontier": 1704904,
       "papers": 256426
     }
   ]
