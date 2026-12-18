@@ -2,18 +2,17 @@
 
 Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase transitions, thermodynamics, transport, and computational design of composites and multiscale materials.
 
-- **Total Formal Files:** `1,763`
-- **Contributing Repositories:** `7`
+- **Total Formal Files:** `1,216`
+- **Contributing Repositories:** `6`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain materials-science-mechanics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`lamm-mit/multiscale-fracture-lean`](../by-repo/lamm-mit__multiscale-fracture-lean.md) | 1,074 | 1,074 | `6f32aaf1` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 547 | 60,294 | `62c43393` |
 | [`lamm-mit/FormalGen`](../by-repo/lamm-mit__FormalGen.md) | 66 | 66 | `270a0992` |
 | [`openai/math`](../by-repo/openai__math.md) | 42 | 212,303 | `d8a83e95` |
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 16 | 1,880 | `241f1852` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 16 | 1,881 | `89a0d0ed` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 14 | 43,527 | `6fbdced1` |
 | [`lamm-mit/Principia`](../by-repo/lamm-mit__Principia.md) | 4 | 4 | `ab1cecc1` |
 
@@ -21,8 +20,6 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 | Subarea / Package | Files |
 |---|---:|
 | `LatticeFracture` | 1,063 |
-| `PhyslibExt` | 402 |
-| `PhyslibExtTest` | 143 |
 | `data` | 54 |
 | `lean` | 51 |
 | `CondensedMatter` | 16 |
@@ -30,22 +27,20 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 | `sim` | 9 |
 | `examples` | 4 |
 | `benchmark` | 3 |
-| `Domains` | 1 |
-| `DomainsTest` | 1 |
 | `Root` | 1 |
 | `scripts` | 1 |
 
 ## Sample Indexed Modules
 
-- [`facebookresearch/atlas-lean` `Domains/MaterialsScience/Quantities/Composition.lean`](https://github.com/facebookresearch/atlas-lean/blob/62c433932967a1334a93f952738ec97b564e8ed0/Domains/MaterialsScience/Quantities/Composition.lean)
-- [`facebookresearch/atlas-lean` `DomainsTest/MaterialsScience/Quantities/Composition.lean`](https://github.com/facebookresearch/atlas-lean/blob/62c433932967a1334a93f952738ec97b564e8ed0/DomainsTest/MaterialsScience/Quantities/Composition.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Bonding/PairPotentials.lean`](https://github.com/facebookresearch/atlas-lean/blob/62c433932967a1334a93f952738ec97b564e8ed0/PhyslibExt/CondensedMatter/Bonding/PairPotentials.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/CrystalPacking.lean`](https://github.com/facebookresearch/atlas-lean/blob/62c433932967a1334a93f952738ec97b564e8ed0/PhyslibExt/CondensedMatter/CrystalPacking.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/BravaisLattice.lean`](https://github.com/facebookresearch/atlas-lean/blob/62c433932967a1334a93f952738ec97b564e8ed0/PhyslibExt/CondensedMatter/Crystallography/BravaisLattice.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/CubicPlaneSpacing.lean`](https://github.com/facebookresearch/atlas-lean/blob/62c433932967a1334a93f952738ec97b564e8ed0/PhyslibExt/CondensedMatter/Crystallography/CubicPlaneSpacing.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/CubicSpacing.lean`](https://github.com/facebookresearch/atlas-lean/blob/62c433932967a1334a93f952738ec97b564e8ed0/PhyslibExt/CondensedMatter/Crystallography/CubicSpacing.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/MillerIndices.lean`](https://github.com/facebookresearch/atlas-lean/blob/62c433932967a1334a93f952738ec97b564e8ed0/PhyslibExt/CondensedMatter/Crystallography/MillerIndices.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/ReciprocalLattice.lean`](https://github.com/facebookresearch/atlas-lean/blob/62c433932967a1334a93f952738ec97b564e8ed0/PhyslibExt/CondensedMatter/Crystallography/ReciprocalLattice.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/StructureFactor.lean`](https://github.com/facebookresearch/atlas-lean/blob/62c433932967a1334a93f952738ec97b564e8ed0/PhyslibExt/CondensedMatter/Crystallography/StructureFactor.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/Symmetry.lean`](https://github.com/facebookresearch/atlas-lean/blob/62c433932967a1334a93f952738ec97b564e8ed0/PhyslibExt/CondensedMatter/Crystallography/Symmetry.lean)
-- [`facebookresearch/atlas-lean` `PhyslibExt/CondensedMatter/Crystallography/UnitCells.lean`](https://github.com/facebookresearch/atlas-lean/blob/62c433932967a1334a93f952738ec97b564e8ed0/PhyslibExt/CondensedMatter/Crystallography/UnitCells.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/BiotPoroelasticity.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/BiotPoroelasticity.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/GreenSymbol.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/GreenSymbol.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/HyperelasticPotential.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/HyperelasticPotential.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IncompressibleKinematics.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/IncompressibleKinematics.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IsotropicMonotonicity.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/IsotropicMonotonicity.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IsotropicStrongMonotonicity.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/IsotropicStrongMonotonicity.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IsotropicTensor.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/IsotropicTensor.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/J2Plasticity.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/J2Plasticity.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/Orthotropic.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/Orthotropic.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/PlanarPolar.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/PlanarPolar.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/PlaneVoigt.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/PlaneVoigt.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/Poromechanics.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/Poromechanics.lean)
