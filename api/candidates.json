@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-18T12:21:32Z",
+  "checked_at_utc": "2026-12-18T18:21:27Z",
   "lookback_days": 14,
-  "candidate_count": 38,
+  "candidate_count": 40,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -105,11 +105,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-18T11:10:35Z",
+      "pushed_at": "2026-12-18T17:54:12Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "f97c44d6ddeeac84abd439c8daabe770699b644d"
+      "head_sha": "4b755c4e4cdceb9fe6e209ae80b44fca088045db"
     },
     {
       "full_name": "emberian/qsag",
@@ -226,18 +226,18 @@
       "html_url": "https://github.com/lfglabs-dev/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-18T12:16:01Z",
+      "pushed_at": "2026-12-18T18:18:57Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "cc03c414cec0312346b60649b23f394e28ae5af3"
+      "head_sha": "f0d6a2fcc57b5f80e9d474860f8200c52e11d734"
     },
     {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-18T12:19:27Z",
+      "pushed_at": "2026-12-18T18:19:34Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
@@ -379,15 +379,26 @@
       "head_sha": "ae4dfe6a3e97e1d6f440b793175992365ef968d8"
     },
     {
+      "full_name": "nazeeh111/QForge",
+      "html_url": "https://github.com/nazeeh111/QForge",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-18T17:19:50Z",
+      "description": "Compile fixed-point nonlinear functions to reversible quantum circuits with checkable error bounds and resource reports.",
+      "suggested_domain": "quantum-computation-info",
+      "discovery_source": "github_search",
+      "head_sha": "e6ed169cb587def422ee3f7e2addd344456a8f53"
+    },
+    {
       "full_name": "kim-em/lean-hardware-float",
       "html_url": "https://github.com/kim-em/lean-hardware-float",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-18T12:09:11Z",
+      "pushed_at": "2026-12-18T18:02:53Z",
       "description": "x86-64 scalar SSE floating point (IEEE 754 binary32/64) in Lean 4",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "c5dc87b7a4896a28d38c61e08d3861671bafddd0"
+      "head_sha": "97679437f38cc7bf13ccc50ca9f5ff96e9ea8620"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -538,6 +549,31 @@
         "estimated_jaccard": 0.953125
       },
       "head_sha": "5d8cf0c211f3430ee250f956b36c933056b75299"
+    },
+    {
+      "full_name": "steven-khimba/palomar935",
+      "html_url": "https://github.com/steven-khimba/palomar935",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-14T09:36:16Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "steven-khimba/palomar935",
+        "head_sha": "8cfba7dcdb2d3a9d616c43e7e7aaf8e140fbfc25",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-14T09:36:16Z",
+        "formal_files": 509,
+        "distinct_files": 509,
+        "source_files": 509,
+        "overlaps": "max-otc/crx-erdos-373",
+        "reference_sha": "4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557",
+        "estimated_jaccard": 0.9375
+      },
+      "head_sha": "8cfba7dcdb2d3a9d616c43e7e7aaf8e140fbfc25"
     },
     {
       "full_name": "aaddbda/collatz-explicit-density-e146",
