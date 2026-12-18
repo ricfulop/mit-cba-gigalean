@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Th0rgal/orb
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `b31fc80427ee45b4d6fb3b456d2859c08e3a60f8`
-- **Formal Proof Files:** `336` (out of `2,658` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `186c0f13f0981ba2d09bc74d5216340f35ee7fda`
+- **Formal Proof Files:** `337` (out of `2,661` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Th0rgal__orb.jsonl.gz` (3.9 KB)
-- **Upstream Git Size:** `283.72 MB` | **Stars:** `738` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T17:59:53Z`
+- **Upstream Git Size:** `283.52 MB` | **Stars:** `738` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T20:41:30Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,20 +18,20 @@ python3 scripts/gigalean.py fetch Th0rgal/orb --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 325 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 326 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 11 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 325 |
+| `tactics-meta-infrastructure` | `lean` | 326 |
 | `formalized-papers-general` | `scripts` | 11 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`scripts/CompiledImports.lean`](https://github.com/Th0rgal/orb/blob/b31fc80427ee45b4d6fb3b456d2859c08e3a60f8/scripts/CompiledImports.lean)
-- `formalized-papers-general`: [`scripts/conformance_loop_alias_rc.lean`](https://github.com/Th0rgal/orb/blob/b31fc80427ee45b4d6fb3b456d2859c08e3a60f8/scripts/conformance_loop_alias_rc.lean)
-- `formalized-papers-general`: [`scripts/gen_client_core_fixtures.lean`](https://github.com/Th0rgal/orb/blob/b31fc80427ee45b4d6fb3b456d2859c08e3a60f8/scripts/gen_client_core_fixtures.lean)
-- `tactics-meta-infrastructure`: [`lean/LeanMesh/LeanMesh/Kernel.lean`](https://github.com/Th0rgal/orb/blob/b31fc80427ee45b4d6fb3b456d2859c08e3a60f8/lean/LeanMesh/LeanMesh/Kernel.lean)
-- `tactics-meta-infrastructure`: [`lean/LeanMesh/LeanMesh/Spec.lean`](https://github.com/Th0rgal/orb/blob/b31fc80427ee45b4d6fb3b456d2859c08e3a60f8/lean/LeanMesh/LeanMesh/Spec.lean)
-- `tactics-meta-infrastructure`: [`lean/LeanMesh/audit/AuditSpec.lean`](https://github.com/Th0rgal/orb/blob/b31fc80427ee45b4d6fb3b456d2859c08e3a60f8/lean/LeanMesh/audit/AuditSpec.lean)
+- `formalized-papers-general`: [`scripts/CompiledImports.lean`](https://github.com/Th0rgal/orb/blob/186c0f13f0981ba2d09bc74d5216340f35ee7fda/scripts/CompiledImports.lean)
+- `formalized-papers-general`: [`scripts/conformance_loop_alias_rc.lean`](https://github.com/Th0rgal/orb/blob/186c0f13f0981ba2d09bc74d5216340f35ee7fda/scripts/conformance_loop_alias_rc.lean)
+- `formalized-papers-general`: [`scripts/gen_client_core_fixtures.lean`](https://github.com/Th0rgal/orb/blob/186c0f13f0981ba2d09bc74d5216340f35ee7fda/scripts/gen_client_core_fixtures.lean)
+- `tactics-meta-infrastructure`: [`lean/LeanMesh/LeanMesh/Kernel.lean`](https://github.com/Th0rgal/orb/blob/186c0f13f0981ba2d09bc74d5216340f35ee7fda/lean/LeanMesh/LeanMesh/Kernel.lean)
+- `tactics-meta-infrastructure`: [`lean/LeanMesh/LeanMesh/Spec.lean`](https://github.com/Th0rgal/orb/blob/186c0f13f0981ba2d09bc74d5216340f35ee7fda/lean/LeanMesh/LeanMesh/Spec.lean)
+- `tactics-meta-infrastructure`: [`lean/LeanMesh/audit/AuditSpec.lean`](https://github.com/Th0rgal/orb/blob/186c0f13f0981ba2d09bc74d5216340f35ee7fda/lean/LeanMesh/audit/AuditSpec.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3d7668f749711083425e1905d4dd1850c0b39f52`
 - **Formal Proof Files:** `366` (out of `671` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/reilabs__lampe.jsonl.gz` (4.4 KB)
-- **Upstream Git Size:** `4.17 MB` | **Stars:** `45` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.17 MB` | **Stars:** `46` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-21T12:02:15Z`
 - **Notes:** End-to-end verification of Noir ZK circuits extracted to Lean 4.
 

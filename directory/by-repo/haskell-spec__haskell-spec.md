@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d941b26f830712cdc027e04400ad94d3095dab6b`
 - **Formal Proof Files:** `28` (out of `64` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/haskell-spec__haskell-spec.jsonl.gz` (534 B)
-- **Upstream Git Size:** `538.0 KB` | **Stars:** `36` | **License:** `MIT`
+- **Upstream Git Size:** `538.0 KB` | **Stars:** `37` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc4` | **Last Pushed:** `2026-03-02T15:50:03Z`
 - **Notes:** Formal specification of the Haskell Language Report
 

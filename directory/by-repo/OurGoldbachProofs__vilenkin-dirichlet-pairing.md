@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `edd0fb8fd599a0c7b614837b94a221da58121858`
+- **Pinned Commit (`main`):** `aa55e069941165a1d174bb32ba8772da427ff1d2`
 - **Formal Proof Files:** `6` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__vilenkin-dirichlet-pairing.jsonl.gz` (246 B)
-- **Upstream Git Size:** `791.0 KB` | **Stars:** `15` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T15:32:51Z`
+- **Upstream Git Size:** `864.0 KB` | **Stars:** `15` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T18:56:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch OurGoldbachProofs/vilenkin-dirichlet-pairing -
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/VilenkinDirichletPairing.lean`](https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing/blob/edd0fb8fd599a0c7b614837b94a221da58121858/lean/VilenkinDirichletPairing.lean)
-- `tactics-meta-infrastructure`: [`lean/VilenkinDirichletPairing/Assembly.lean`](https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing/blob/edd0fb8fd599a0c7b614837b94a221da58121858/lean/VilenkinDirichletPairing/Assembly.lean)
-- `tactics-meta-infrastructure`: [`lean/VilenkinDirichletPairing/Defs.lean`](https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing/blob/edd0fb8fd599a0c7b614837b94a221da58121858/lean/VilenkinDirichletPairing/Defs.lean)
+- `tactics-meta-infrastructure`: [`lean/VilenkinDirichletPairing.lean`](https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing/blob/aa55e069941165a1d174bb32ba8772da427ff1d2/lean/VilenkinDirichletPairing.lean)
+- `tactics-meta-infrastructure`: [`lean/VilenkinDirichletPairing/Assembly.lean`](https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing/blob/aa55e069941165a1d174bb32ba8772da427ff1d2/lean/VilenkinDirichletPairing/Assembly.lean)
+- `tactics-meta-infrastructure`: [`lean/VilenkinDirichletPairing/Defs.lean`](https://github.com/OurGoldbachProofs/vilenkin-dirichlet-pairing/blob/aa55e069941165a1d174bb32ba8772da427ff1d2/lean/VilenkinDirichletPairing/Defs.lean)
