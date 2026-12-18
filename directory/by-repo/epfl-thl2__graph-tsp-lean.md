@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2270b93a34c75f9a6dcf0765563e4db31f5b2558`
 - **Formal Proof Files:** `314` (out of `343` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/epfl-thl2__graph-tsp-lean.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `4.69 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `5.93 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-18T12:02:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A (4/3 − ε)-approximation for graphic TSP.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `21382f1a5df31de0b713e59fd2bd0f8318cd6bfa`
 - **Formal Proof Files:** `477` (out of `487` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__EnumerativeCombinatorics.jsonl.gz` (6.8 KB)
-- **Upstream Git Size:** `2.82 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.82 MB` | **Stars:** `12` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-04T00:24:59Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

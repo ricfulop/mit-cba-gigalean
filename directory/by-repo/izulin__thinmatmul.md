@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e922bf6c181bb0025560e58036aafc817cf1a327`
 - **Formal Proof Files:** `2,908` (out of `2,929` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/izulin__thinmatmul.jsonl.gz` (26.2 KB)
-- **Upstream Git Size:** `5.56 MB` | **Stars:** `27` | **License:** `Unknown`
+- **Upstream Git Size:** `5.56 MB` | **Stars:** `30` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T03:48:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

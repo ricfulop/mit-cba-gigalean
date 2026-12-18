@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/FalkorDB/FalkorDB
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d5e90b814846edd72a3d49c6d0dfd20841ecd4b6`
-- **Formal Proof Files:** `724` (out of `2,055` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a3d265a57d04dc10c5397c0c16c32da119aa0ae4`
+- **Formal Proof Files:** `727` (out of `2,059` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FalkorDB__FalkorDB.jsonl.gz` (8.4 KB)
-- **Upstream Git Size:** `682.16 MB` | **Stars:** `10,599` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T01:11:20Z`
+- **Upstream Git Size:** `682.05 MB` | **Stars:** `10,599` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T16:48:36Z`
 - **Notes:** Production Rust/GraphBLAS graph database with embedded Lean 4 formal verification models (718 .lean files; differentially audited by Diffo).
 
 ## Agent Commands
@@ -19,7 +19,7 @@ python3 scripts/gigalean.py fetch FalkorDB/FalkorDB --dest .cache/checkouts
 | Domain | Files |
 |---|---:|
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 649 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 49 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 52 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 19 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 3 |
 | [`algebra`](../by-domain/algebra.md) | 2 |
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch FalkorDB/FalkorDB --dest .cache/checkouts
 | Domain | Subarea | Files |
 |---|---|---:|
 | `computer-science-verification` | `proofs` | 649 |
-| `combinatorics` | `proofs` | 49 |
+| `combinatorics` | `proofs` | 52 |
 | `linear-representation` | `proofs` | 19 |
 | `hardware-circuits-zk` | `proofs` | 3 |
 | `algebra` | `proofs` | 2 |
@@ -39,19 +39,19 @@ python3 scripts/gigalean.py fetch FalkorDB/FalkorDB --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/ops_aggregate/FalkorAggOps/GroupId.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/ops_aggregate/FalkorAggOps/GroupId.lean)
-- `algebra`: [`proofs/redis_layer/RedisLayer/ModuleInit.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/redis_layer/RedisLayer/ModuleInit.lean)
-- `combinatorics`: [`proofs/algo_udf/AlgoUdf/Graph.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/algo_udf/AlgoUdf/Graph.lean)
-- `combinatorics`: [`proofs/endpoint_index/EndpointGraph.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/endpoint_index/EndpointGraph.lean)
-- `combinatorics`: [`proofs/graph_persist/GraphPersist.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/graph_persist/GraphPersist.lean)
-- `computer-science-verification`: [`proofs/algo_udf/AlgoUdf.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/algo_udf/AlgoUdf.lean)
-- `computer-science-verification`: [`proofs/algo_udf/AlgoUdf/AlgoBfsReg.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/algo_udf/AlgoUdf/AlgoBfsReg.lean)
-- `computer-science-verification`: [`proofs/algo_udf/AlgoUdf/AlgoGlue.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/algo_udf/AlgoUdf/AlgoGlue.lean)
-- `geometry-topology`: [`proofs/native_index/FalkorNativeIndex/CchMetric.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/native_index/FalkorNativeIndex/CchMetric.lean)
-- `hardware-circuits-zk`: [`proofs/cow_btree/FalkorCowBTree/Lookup.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/cow_btree/FalkorCowBTree/Lookup.lean)
-- `hardware-circuits-zk`: [`proofs/optimizer_scan/OptimizerScan/IndexPipeline.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/optimizer_scan/OptimizerScan/IndexPipeline.lean)
-- `hardware-circuits-zk`: [`proofs/redis_layer/RedisLayer/RelLookup.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/redis_layer/RedisLayer/RelLookup.lean)
-- `linear-representation`: [`proofs/versioned_matrix/VersionedMatrix.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/versioned_matrix/VersionedMatrix.lean)
-- `linear-representation`: [`proofs/versioned_matrix/VersionedMatrix/CountRows.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/versioned_matrix/VersionedMatrix/CountRows.lean)
-- `linear-representation`: [`proofs/versioned_matrix/VersionedMatrix/Cow.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/versioned_matrix/VersionedMatrix/Cow.lean)
-- `measure-dynamics`: [`proofs/algo_udf/AlgoUdf/MsfFlow.lean`](https://github.com/FalkorDB/FalkorDB/blob/d5e90b814846edd72a3d49c6d0dfd20841ecd4b6/proofs/algo_udf/AlgoUdf/MsfFlow.lean)
+- `algebra`: [`proofs/ops_aggregate/FalkorAggOps/GroupId.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/ops_aggregate/FalkorAggOps/GroupId.lean)
+- `algebra`: [`proofs/redis_layer/RedisLayer/ModuleInit.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/redis_layer/RedisLayer/ModuleInit.lean)
+- `combinatorics`: [`proofs/algo_udf/AlgoUdf/Graph.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/algo_udf/AlgoUdf/Graph.lean)
+- `combinatorics`: [`proofs/endpoint_index/EndpointGraph.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/endpoint_index/EndpointGraph.lean)
+- `combinatorics`: [`proofs/graph_persist/GraphPersist.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/graph_persist/GraphPersist.lean)
+- `computer-science-verification`: [`proofs/algo_udf/AlgoUdf.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/algo_udf/AlgoUdf.lean)
+- `computer-science-verification`: [`proofs/algo_udf/AlgoUdf/AlgoBfsReg.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/algo_udf/AlgoUdf/AlgoBfsReg.lean)
+- `computer-science-verification`: [`proofs/algo_udf/AlgoUdf/AlgoGlue.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/algo_udf/AlgoUdf/AlgoGlue.lean)
+- `geometry-topology`: [`proofs/native_index/FalkorNativeIndex/CchMetric.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/native_index/FalkorNativeIndex/CchMetric.lean)
+- `hardware-circuits-zk`: [`proofs/cow_btree/FalkorCowBTree/Lookup.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/cow_btree/FalkorCowBTree/Lookup.lean)
+- `hardware-circuits-zk`: [`proofs/optimizer_scan/OptimizerScan/IndexPipeline.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/optimizer_scan/OptimizerScan/IndexPipeline.lean)
+- `hardware-circuits-zk`: [`proofs/redis_layer/RedisLayer/RelLookup.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/redis_layer/RedisLayer/RelLookup.lean)
+- `linear-representation`: [`proofs/versioned_matrix/VersionedMatrix.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/versioned_matrix/VersionedMatrix.lean)
+- `linear-representation`: [`proofs/versioned_matrix/VersionedMatrix/CountRows.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/versioned_matrix/VersionedMatrix/CountRows.lean)
+- `linear-representation`: [`proofs/versioned_matrix/VersionedMatrix/Cow.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/versioned_matrix/VersionedMatrix/Cow.lean)
+- `measure-dynamics`: [`proofs/algo_udf/AlgoUdf/MsfFlow.lean`](https://github.com/FalkorDB/FalkorDB/blob/a3d265a57d04dc10c5397c0c16c32da119aa0ae4/proofs/algo_udf/AlgoUdf/MsfFlow.lean)

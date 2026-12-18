@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `587126a7fa3ae36eedf92b4e997bbd9046f99397`
 - **Formal Proof Files:** `571` (out of `608` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lecopivo__SciLean.jsonl.gz` (7.1 KB)
-- **Upstream Git Size:** `11.08 MB` | **Stars:** `560` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `11.08 MB` | **Stars:** `559` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-12-17T09:47:19Z`
 - **Notes:** Scientific computing, automatic differentiation, and differential geometry in Lean 4.
 

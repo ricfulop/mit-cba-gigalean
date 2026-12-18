@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/math-optimization-problems/c16a-brezis-gallouet-wainger-constant
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cde21f63aeb2e968a5485776b7534fbef2de0d7b`
-- **Formal Proof Files:** `23` (out of `33` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `232d7ee18e249e639447ba619acef27bd4560478`
+- **Formal Proof Files:** `23` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-optimization-problems__c16a-brezis-gallouet-wainger-constant.jsonl.gz` (462 B)
 - **Upstream Git Size:** `137.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T22:32:14Z`
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch math-optimization-problems/c16a-brezis-galloue
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`enclosure-lean/C16a/AnalyticCore.lean`](https://github.com/math-optimization-problems/c16a-brezis-gallouet-wainger-constant/blob/cde21f63aeb2e968a5485776b7534fbef2de0d7b/enclosure-lean/C16a/AnalyticCore.lean)
-- `tactics-meta-infrastructure`: [`enclosure-lean/AxiomAudit.lean`](https://github.com/math-optimization-problems/c16a-brezis-gallouet-wainger-constant/blob/cde21f63aeb2e968a5485776b7534fbef2de0d7b/enclosure-lean/AxiomAudit.lean)
-- `tactics-meta-infrastructure`: [`enclosure-lean/C16a/CertEval.lean`](https://github.com/math-optimization-problems/c16a-brezis-gallouet-wainger-constant/blob/cde21f63aeb2e968a5485776b7534fbef2de0d7b/enclosure-lean/C16a/CertEval.lean)
-- `tactics-meta-infrastructure`: [`enclosure-lean/C16a/CertEvalBase.lean`](https://github.com/math-optimization-problems/c16a-brezis-gallouet-wainger-constant/blob/cde21f63aeb2e968a5485776b7534fbef2de0d7b/enclosure-lean/C16a/CertEvalBase.lean)
+- `analysis`: [`enclosure-lean/C16a/AnalyticCore.lean`](https://github.com/math-optimization-problems/c16a-brezis-gallouet-wainger-constant/blob/232d7ee18e249e639447ba619acef27bd4560478/enclosure-lean/C16a/AnalyticCore.lean)
+- `tactics-meta-infrastructure`: [`enclosure-lean/AxiomAudit.lean`](https://github.com/math-optimization-problems/c16a-brezis-gallouet-wainger-constant/blob/232d7ee18e249e639447ba619acef27bd4560478/enclosure-lean/AxiomAudit.lean)
+- `tactics-meta-infrastructure`: [`enclosure-lean/C16a/CertEval.lean`](https://github.com/math-optimization-problems/c16a-brezis-gallouet-wainger-constant/blob/232d7ee18e249e639447ba619acef27bd4560478/enclosure-lean/C16a/CertEval.lean)
+- `tactics-meta-infrastructure`: [`enclosure-lean/C16a/CertEvalBase.lean`](https://github.com/math-optimization-problems/c16a-brezis-gallouet-wainger-constant/blob/232d7ee18e249e639447ba619acef27bd4560478/enclosure-lean/C16a/CertEvalBase.lean)

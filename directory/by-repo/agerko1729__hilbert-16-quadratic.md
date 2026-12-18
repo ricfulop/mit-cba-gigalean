@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/agerko1729/hilbert-16-quadratic
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6d37592575d94f88fe62dfdfc4c5bff25506a7fd`
-- **Formal Proof Files:** `970` (out of `1,004` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/agerko1729__hilbert-16-quadratic.jsonl.gz` (8.8 KB)
-- **Upstream Git Size:** `8.89 MB` | **Stars:** `3` | **License:** `0BSD`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T13:25:10Z`
+- **Pinned Commit (`main`):** `00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794`
+- **Formal Proof Files:** `2,401` (out of `2,451` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/agerko1729__hilbert-16-quadratic.jsonl.gz` (20.8 KB)
+- **Upstream Git Size:** `22.10 MB` | **Stars:** `3` | **License:** `0BSD`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T17:22:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — H(2) = 4 for the quadratic case of Hilbert's sixteenth problem.
 
 ## Agent Commands
@@ -18,6 +18,7 @@ python3 scripts/gigalean.py fetch agerko1729/hilbert-16-quadratic --dest .cache/
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1,431 |
 | [`algebra`](../by-domain/algebra.md) | 906 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 30 |
 | [`analysis`](../by-domain/analysis.md) | 15 |
@@ -33,6 +34,7 @@ python3 scripts/gigalean.py fetch agerko1729/hilbert-16-quadratic --dest .cache/
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
+| `tactics-meta-infrastructure` | `chambers` | 1,431 |
 | `algebra` | `FourCycles` | 902 |
 | `geometry-topology` | `FourCycles` | 30 |
 | `analysis` | `FourCycles` | 15 |
@@ -48,21 +50,21 @@ python3 scripts/gigalean.py fetch agerko1729/hilbert-16-quadratic --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Challenge.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/Challenge.lean)
-- `algebra`: [`Coefficients.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/Coefficients.lean)
-- `algebra`: [`FourCycles.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles.lean)
-- `analysis`: [`FourCycles/AnalyticCurve.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/AnalyticCurve.lean)
-- `analysis`: [`FourCycles/AnalyticRay.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/AnalyticRay.lean)
-- `analysis`: [`FourCycles/AnalyticSquare.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/AnalyticSquare.lean)
-- `combinatorics`: [`FourCycles/CubicGraph.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/CubicGraph.lean)
-- `combinatorics`: [`FourCycles/DoubleGraph.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/DoubleGraph.lean)
-- `combinatorics`: [`FourCycles/PlanarFamily.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/PlanarFamily.lean)
-- `geometry-topology`: [`FourCycles/AffineBasin.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/AffineBasin.lean)
-- `geometry-topology`: [`FourCycles/AffineClock.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/AffineClock.lean)
-- `geometry-topology`: [`FourCycles/AffineDivided.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/AffineDivided.lean)
-- `information-game-theory`: [`FourCycles/LimitEquilibrium.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/LimitEquilibrium.lean)
-- `measure-dynamics`: [`FourCycles/CompactFlow.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/CompactFlow.lean)
-- `measure-dynamics`: [`FourCycles/CubicModelFlow.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/CubicModelFlow.lean)
-- `measure-dynamics`: [`FourCycles/Flow.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/Flow.lean)
-- `number-theory`: [`FourCycles/CubicQuadratic.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/CubicQuadratic.lean)
-- `optimization-numerical`: [`FourCycles/MidSimplex.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/6d37592575d94f88fe62dfdfc4c5bff25506a7fd/FourCycles/MidSimplex.lean)
+- `algebra`: [`Challenge.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/Challenge.lean)
+- `algebra`: [`Coefficients.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/Coefficients.lean)
+- `algebra`: [`FourCycles.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles.lean)
+- `analysis`: [`FourCycles/AnalyticCurve.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/AnalyticCurve.lean)
+- `analysis`: [`FourCycles/AnalyticRay.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/AnalyticRay.lean)
+- `analysis`: [`FourCycles/AnalyticSquare.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/AnalyticSquare.lean)
+- `combinatorics`: [`FourCycles/CubicGraph.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/CubicGraph.lean)
+- `combinatorics`: [`FourCycles/DoubleGraph.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/DoubleGraph.lean)
+- `combinatorics`: [`FourCycles/PlanarFamily.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/PlanarFamily.lean)
+- `geometry-topology`: [`FourCycles/AffineBasin.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/AffineBasin.lean)
+- `geometry-topology`: [`FourCycles/AffineClock.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/AffineClock.lean)
+- `geometry-topology`: [`FourCycles/AffineDivided.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/AffineDivided.lean)
+- `information-game-theory`: [`FourCycles/LimitEquilibrium.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/LimitEquilibrium.lean)
+- `measure-dynamics`: [`FourCycles/CompactFlow.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/CompactFlow.lean)
+- `measure-dynamics`: [`FourCycles/CubicModelFlow.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/CubicModelFlow.lean)
+- `measure-dynamics`: [`FourCycles/Flow.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/Flow.lean)
+- `number-theory`: [`FourCycles/CubicQuadratic.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/CubicQuadratic.lean)
+- `optimization-numerical`: [`FourCycles/MidSimplex.lean`](https://github.com/agerko1729/hilbert-16-quadratic/blob/00c3cd3b03f71cd6ddf0bb6e1039d8bb945c3794/FourCycles/MidSimplex.lean)

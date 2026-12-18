@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/YaelDillies/toric
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `328ab4965e0af3caebc2eac2f89ae81149b157a3`
-- **Formal Proof Files:** `19` (out of `70` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `816ef1d782e112c571fedc96812435a92f2bf77d`
+- **Formal Proof Files:** `19` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YaelDillies__toric.jsonl.gz` (562 B)
-- **Upstream Git Size:** `1.05 MB` | **Stars:** `16` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-11-30T10:47:06Z`
+- **Upstream Git Size:** `1.06 MB` | **Stars:** `16` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-18T16:16:14Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -34,12 +34,12 @@ python3 scripts/gigalean.py fetch YaelDillies/toric --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Toric/GroupScheme/MonoidAlgebra.lean`](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/Toric/GroupScheme/MonoidAlgebra.lean)
-- `algebra`: [`Toric/Mathlib/Algebra/Category/Ring/Under/Basic.lean`](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/Toric/Mathlib/Algebra/Category/Ring/Under/Basic.lean)
-- `algebra`: [`Toric/Mathlib/Algebra/Polynomial/Bivariate.lean`](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/Toric/Mathlib/Algebra/Polynomial/Bivariate.lean)
-- `algebraic-geometry`: [`Toric.lean`](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/Toric.lean)
-- `algebraic-geometry`: [`Toric/GroupScheme/Character.lean`](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/Toric/GroupScheme/Character.lean)
-- `algebraic-geometry`: [`Toric/GroupScheme/Diagonalizable.lean`](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/Toric/GroupScheme/Diagonalizable.lean)
-- `formalized-papers-general`: [`Toric/Examples/CharCocharPairing.lean`](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/Toric/Examples/CharCocharPairing.lean)
-- `formalized-papers-general`: [`Toric/Examples/SO2.lean`](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/Toric/Examples/SO2.lean)
-- `linear-representation`: [`Toric/Mathlib/LinearAlgebra/Finsupp/LinearCombination.lean`](https://github.com/YaelDillies/toric/blob/328ab4965e0af3caebc2eac2f89ae81149b157a3/Toric/Mathlib/LinearAlgebra/Finsupp/LinearCombination.lean)
+- `algebra`: [`Toric/GroupScheme/MonoidAlgebra.lean`](https://github.com/YaelDillies/toric/blob/816ef1d782e112c571fedc96812435a92f2bf77d/Toric/GroupScheme/MonoidAlgebra.lean)
+- `algebra`: [`Toric/Mathlib/Algebra/Category/Ring/Under/Basic.lean`](https://github.com/YaelDillies/toric/blob/816ef1d782e112c571fedc96812435a92f2bf77d/Toric/Mathlib/Algebra/Category/Ring/Under/Basic.lean)
+- `algebra`: [`Toric/Mathlib/Algebra/Polynomial/Bivariate.lean`](https://github.com/YaelDillies/toric/blob/816ef1d782e112c571fedc96812435a92f2bf77d/Toric/Mathlib/Algebra/Polynomial/Bivariate.lean)
+- `algebraic-geometry`: [`Toric.lean`](https://github.com/YaelDillies/toric/blob/816ef1d782e112c571fedc96812435a92f2bf77d/Toric.lean)
+- `algebraic-geometry`: [`Toric/GroupScheme/Character.lean`](https://github.com/YaelDillies/toric/blob/816ef1d782e112c571fedc96812435a92f2bf77d/Toric/GroupScheme/Character.lean)
+- `algebraic-geometry`: [`Toric/GroupScheme/Diagonalizable.lean`](https://github.com/YaelDillies/toric/blob/816ef1d782e112c571fedc96812435a92f2bf77d/Toric/GroupScheme/Diagonalizable.lean)
+- `formalized-papers-general`: [`Toric/Examples/CharCocharPairing.lean`](https://github.com/YaelDillies/toric/blob/816ef1d782e112c571fedc96812435a92f2bf77d/Toric/Examples/CharCocharPairing.lean)
+- `formalized-papers-general`: [`Toric/Examples/SO2.lean`](https://github.com/YaelDillies/toric/blob/816ef1d782e112c571fedc96812435a92f2bf77d/Toric/Examples/SO2.lean)
+- `linear-representation`: [`Toric/Mathlib/LinearAlgebra/Finsupp/LinearCombination.lean`](https://github.com/YaelDillies/toric/blob/816ef1d782e112c571fedc96812435a92f2bf77d/Toric/Mathlib/LinearAlgebra/Finsupp/LinearCombination.lean)

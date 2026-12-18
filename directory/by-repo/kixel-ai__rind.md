@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kixel-ai/rind
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `739a9a892404a88fe3a1313d5f37de98fab5ce0b`
-- **Formal Proof Files:** `6,273` (out of `11,460` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `751b88401f928ab1e8f9754657bd92300033f796`
+- **Formal Proof Files:** `6,273` (out of `11,459` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kixel-ai__rind.jsonl.gz` (64.4 KB)
-- **Upstream Git Size:** `253.78 MB` | **Stars:** `11` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T11:41:25Z`
+- **Upstream Git Size:** `254.60 MB` | **Stars:** `11` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T17:49:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -55,21 +55,21 @@ python3 scripts/gigalean.py fetch kixel-ai/rind --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`admin/olean-audit-fixtures/OleanAuditFixture/Module.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/admin/olean-audit-fixtures/OleanAuditFixture/Module.lean)
-- `algebra`: [`proofs/Rind/Armv7/Nist/Field.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/proofs/Rind/Armv7/Nist/Field.lean)
-- `algebra`: [`proofs/Rind/Armv7/Nist/Group.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/proofs/Rind/Armv7/Nist/Group.lean)
-- `algebraic-geometry`: [`proofs/verified-garbage/VerifiedGarbage/Proof/Weierstrass/AArch64/MontModuli.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/proofs/verified-garbage/VerifiedGarbage/Proof/Weierstrass/AArch64/MontModuli.lean)
-- `combinatorics`: [`proofs/Rind/Argon2/Permutation.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/proofs/Rind/Argon2/Permutation.lean)
-- `combinatorics`: [`proofs/Rind/Argon2Avx2/Permutation.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/proofs/Rind/Argon2Avx2/Permutation.lean)
-- `computer-science-verification`: [`admin/aes-gcm-x86/header-avx2.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/admin/aes-gcm-x86/header-avx2.lean)
-- `computer-science-verification`: [`admin/aes-gcm-x86/header-avx512.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/admin/aes-gcm-x86/header-avx512.lean)
-- `computer-science-verification`: [`admin/olean-audit-fixtures/OleanAuditFixture/TrustCompiler.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/admin/olean-audit-fixtures/OleanAuditFixture/TrustCompiler.lean)
-- `formalized-papers-general`: [`admin/chacha20poly1305-x86/header.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/admin/chacha20poly1305-x86/header.lean)
-- `formalized-papers-general`: [`admin/chacha20poly1305-x86/helpers.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/admin/chacha20poly1305-x86/helpers.lean)
-- `formalized-papers-general`: [`admin/check-bv-lrat.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/admin/check-bv-lrat.lean)
-- `geometry-topology`: [`proofs/Rind/X86_64/AffineBinding.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/proofs/Rind/X86_64/AffineBinding.lean)
-- `geometry-topology`: [`proofs/Rind/X86_64/AffineBody.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/proofs/Rind/X86_64/AffineBody.lean)
-- `geometry-topology`: [`proofs/Rind/X86_64/AffineCalls.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/proofs/Rind/X86_64/AffineCalls.lean)
-- `hardware-circuits-zk`: [`proofs/Rind/Aarch64/BignumMuxCt.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/proofs/Rind/Aarch64/BignumMuxCt.lean)
-- `hardware-circuits-zk`: [`proofs/Rind/Armv7/Nist/Lookup.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/proofs/Rind/Armv7/Nist/Lookup.lean)
-- `hardware-circuits-zk`: [`proofs/Rind/Armv7/Nist/Mux.lean`](https://github.com/kixel-ai/rind/blob/739a9a892404a88fe3a1313d5f37de98fab5ce0b/proofs/Rind/Armv7/Nist/Mux.lean)
+- `algebra`: [`admin/olean-audit-fixtures/OleanAuditFixture/Module.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/admin/olean-audit-fixtures/OleanAuditFixture/Module.lean)
+- `algebra`: [`proofs/Rind/Armv7/Nist/Field.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/proofs/Rind/Armv7/Nist/Field.lean)
+- `algebra`: [`proofs/Rind/Armv7/Nist/Group.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/proofs/Rind/Armv7/Nist/Group.lean)
+- `algebraic-geometry`: [`proofs/verified-garbage/VerifiedGarbage/Proof/Weierstrass/AArch64/MontModuli.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/proofs/verified-garbage/VerifiedGarbage/Proof/Weierstrass/AArch64/MontModuli.lean)
+- `combinatorics`: [`proofs/Rind/Argon2/Permutation.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/proofs/Rind/Argon2/Permutation.lean)
+- `combinatorics`: [`proofs/Rind/Argon2Avx2/Permutation.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/proofs/Rind/Argon2Avx2/Permutation.lean)
+- `computer-science-verification`: [`admin/aes-gcm-x86/header-avx2.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/admin/aes-gcm-x86/header-avx2.lean)
+- `computer-science-verification`: [`admin/aes-gcm-x86/header-avx512.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/admin/aes-gcm-x86/header-avx512.lean)
+- `computer-science-verification`: [`admin/olean-audit-fixtures/OleanAuditFixture/TrustCompiler.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/admin/olean-audit-fixtures/OleanAuditFixture/TrustCompiler.lean)
+- `formalized-papers-general`: [`admin/chacha20poly1305-x86/header.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/admin/chacha20poly1305-x86/header.lean)
+- `formalized-papers-general`: [`admin/chacha20poly1305-x86/helpers.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/admin/chacha20poly1305-x86/helpers.lean)
+- `formalized-papers-general`: [`admin/check-bv-lrat.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/admin/check-bv-lrat.lean)
+- `geometry-topology`: [`proofs/Rind/X86_64/AffineBinding.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/proofs/Rind/X86_64/AffineBinding.lean)
+- `geometry-topology`: [`proofs/Rind/X86_64/AffineBody.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/proofs/Rind/X86_64/AffineBody.lean)
+- `geometry-topology`: [`proofs/Rind/X86_64/AffineCalls.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/proofs/Rind/X86_64/AffineCalls.lean)
+- `hardware-circuits-zk`: [`proofs/Rind/Aarch64/BignumMuxCt.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/proofs/Rind/Aarch64/BignumMuxCt.lean)
+- `hardware-circuits-zk`: [`proofs/Rind/Armv7/Nist/Lookup.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/proofs/Rind/Armv7/Nist/Lookup.lean)
+- `hardware-circuits-zk`: [`proofs/Rind/Armv7/Nist/Mux.lean`](https://github.com/kixel-ai/rind/blob/751b88401f928ab1e8f9754657bd92300033f796/proofs/Rind/Armv7/Nist/Mux.lean)

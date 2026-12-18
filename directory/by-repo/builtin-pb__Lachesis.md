@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9751484e9e0a70a28ea8b20d3a0b4c610b31ef1f`
 - **Formal Proof Files:** `1,159` (out of `7,679` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/builtin-pb__Lachesis.jsonl.gz` (12.5 KB)
-- **Upstream Git Size:** `22.20 MB` | **Stars:** `128` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `22.20 MB` | **Stars:** `130` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T04:19:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

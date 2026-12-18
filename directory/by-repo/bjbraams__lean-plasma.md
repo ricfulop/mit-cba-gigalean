@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bjbraams/lean-plasma
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `bae73c78f0b0376f167720dcdedbd9b3681f77a2`
-- **Formal Proof Files:** `344` (out of `354` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/bjbraams__lean-plasma.jsonl.gz` (5.5 KB)
-- **Upstream Git Size:** `3.77 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T12:28:20Z`
+- **Pinned Commit (`main`):** `8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd`
+- **Formal Proof Files:** `351` (out of `361` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/bjbraams__lean-plasma.jsonl.gz` (5.6 KB)
+- **Upstream Git Size:** `4.10 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T15:14:28Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Physlib).
 
 ## Agent Commands
@@ -18,8 +18,8 @@ python3 scripts/gigalean.py fetch bjbraams/lean-plasma --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 239 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 45 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 243 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 48 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 18 |
 | [`analysis`](../by-domain/analysis.md) | 11 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 9 |
@@ -35,8 +35,8 @@ python3 scripts/gigalean.py fetch bjbraams/lean-plasma --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Plasma` | 196 |
-| `theoretical-physics-quantum-gravity` | `Plasma` | 45 |
+| `formalized-papers-general` | `Plasma` | 200 |
+| `theoretical-physics-quantum-gravity` | `Plasma` | 48 |
 | `formalized-papers-general` | `ForMathlib` | 41 |
 | `information-game-theory` | `Plasma` | 18 |
 | `probability-statistics` | `Plasma` | 8 |
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch bjbraams/lean-plasma --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ForMathlib/SoninePolynomial.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/ForMathlib/SoninePolynomial.lean)
-- `algebra`: [`Plasma/Collisions/DreicerField.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/Plasma/Collisions/DreicerField.lean)
-- `algebra`: [`Plasma/MagneticSurface/StraightFieldLine.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/Plasma/MagneticSurface/StraightFieldLine.lean)
-- `algebraic-geometry`: [`ForMathlib/TorusSmallDivisor.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/ForMathlib/TorusSmallDivisor.lean)
-- `analysis`: [`ForMathlib/AnalyticMaximum.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/ForMathlib/AnalyticMaximum.lean)
-- `analysis`: [`ForMathlib/CauchyIntegralFourier.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/ForMathlib/CauchyIntegralFourier.lean)
-- `analysis`: [`ForMathlib/HalfLineFourier.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/ForMathlib/HalfLineFourier.lean)
-- `formalized-papers-general`: [`ForMathlib.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/ForMathlib.lean)
-- `formalized-papers-general`: [`ForMathlib/AbelSublevel.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/ForMathlib/AbelSublevel.lean)
-- `formalized-papers-general`: [`ForMathlib/AbelTransform.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/ForMathlib/AbelTransform.lean)
-- `geometry-topology`: [`Plasma/SpaceAndTime/Space/FieldLineCurvature.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/Plasma/SpaceAndTime/Space/FieldLineCurvature.lean)
-- `information-game-theory`: [`Plasma/Collisions/EntropyProduction.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/Plasma/Collisions/EntropyProduction.lean)
-- `information-game-theory`: [`Plasma/Equilibrium/BennettPinch.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/Plasma/Equilibrium/BennettPinch.lean)
-- `information-game-theory`: [`Plasma/Equilibrium/BoundaryProblem.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/Plasma/Equilibrium/BoundaryProblem.lean)
-- `linear-representation`: [`Plasma/Collisions/LandauTensor.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/Plasma/Collisions/LandauTensor.lean)
-- `linear-representation`: [`Plasma/Collisions/SonineMatrix.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/Plasma/Collisions/SonineMatrix.lean)
-- `measure-dynamics`: [`ForMathlib/FlowCarriedField.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/ForMathlib/FlowCarriedField.lean)
-- `measure-dynamics`: [`ForMathlib/VolumePreservingFlow.lean`](https://github.com/bjbraams/lean-plasma/blob/bae73c78f0b0376f167720dcdedbd9b3681f77a2/ForMathlib/VolumePreservingFlow.lean)
+- `algebra`: [`ForMathlib/SoninePolynomial.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/ForMathlib/SoninePolynomial.lean)
+- `algebra`: [`Plasma/Collisions/DreicerField.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/Plasma/Collisions/DreicerField.lean)
+- `algebra`: [`Plasma/MagneticSurface/StraightFieldLine.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/Plasma/MagneticSurface/StraightFieldLine.lean)
+- `algebraic-geometry`: [`ForMathlib/TorusSmallDivisor.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/ForMathlib/TorusSmallDivisor.lean)
+- `analysis`: [`ForMathlib/AnalyticMaximum.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/ForMathlib/AnalyticMaximum.lean)
+- `analysis`: [`ForMathlib/CauchyIntegralFourier.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/ForMathlib/CauchyIntegralFourier.lean)
+- `analysis`: [`ForMathlib/HalfLineFourier.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/ForMathlib/HalfLineFourier.lean)
+- `formalized-papers-general`: [`ForMathlib.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/ForMathlib.lean)
+- `formalized-papers-general`: [`ForMathlib/AbelSublevel.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/ForMathlib/AbelSublevel.lean)
+- `formalized-papers-general`: [`ForMathlib/AbelTransform.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/ForMathlib/AbelTransform.lean)
+- `geometry-topology`: [`Plasma/SpaceAndTime/Space/FieldLineCurvature.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/Plasma/SpaceAndTime/Space/FieldLineCurvature.lean)
+- `information-game-theory`: [`Plasma/Collisions/EntropyProduction.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/Plasma/Collisions/EntropyProduction.lean)
+- `information-game-theory`: [`Plasma/Equilibrium/BennettPinch.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/Plasma/Equilibrium/BennettPinch.lean)
+- `information-game-theory`: [`Plasma/Equilibrium/BoundaryProblem.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/Plasma/Equilibrium/BoundaryProblem.lean)
+- `linear-representation`: [`Plasma/Collisions/LandauTensor.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/Plasma/Collisions/LandauTensor.lean)
+- `linear-representation`: [`Plasma/Collisions/SonineMatrix.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/Plasma/Collisions/SonineMatrix.lean)
+- `measure-dynamics`: [`ForMathlib/FlowCarriedField.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/ForMathlib/FlowCarriedField.lean)
+- `measure-dynamics`: [`ForMathlib/VolumePreservingFlow.lean`](https://github.com/bjbraams/lean-plasma/blob/8997d8fc2aedc21ccf65dcf8a0e3d55cc9e603bd/ForMathlib/VolumePreservingFlow.lean)
