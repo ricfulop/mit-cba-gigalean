@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/subverso
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f3715b22c254f574771974fc73abbb83b4939a76`
-- **Formal Proof Files:** `51` (out of `85` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `105f74f01594a79f852970de2385df88baff1236`
+- **Formal Proof Files:** `51` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__subverso.jsonl.gz` (822 B)
-- **Upstream Git Size:** `731.0 KB` | **Stars:** `9` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-17T17:00:24Z`
+- **Upstream Git Size:** `741.0 KB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-17T23:40:13Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -36,9 +36,9 @@ python3 scripts/gigalean.py fetch leanprover/subverso --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ExtractModule.lean`](https://github.com/leanprover/subverso/blob/f3715b22c254f574771974fc73abbb83b4939a76/ExtractModule.lean)
-- `algebra`: [`NormalizeModule.lean`](https://github.com/leanprover/subverso/blob/f3715b22c254f574771974fc73abbb83b4939a76/NormalizeModule.lean)
-- `algebra`: [`small-tests/Small/InFileCodeModule.lean`](https://github.com/leanprover/subverso/blob/f3715b22c254f574771974fc73abbb83b4939a76/small-tests/Small/InFileCodeModule.lean)
-- `formalized-papers-general`: [`Helper.lean`](https://github.com/leanprover/subverso/blob/f3715b22c254f574771974fc73abbb83b4939a76/Helper.lean)
-- `formalized-papers-general`: [`InternalTests.lean`](https://github.com/leanprover/subverso/blob/f3715b22c254f574771974fc73abbb83b4939a76/InternalTests.lean)
-- `formalized-papers-general`: [`Tests.lean`](https://github.com/leanprover/subverso/blob/f3715b22c254f574771974fc73abbb83b4939a76/Tests.lean)
+- `algebra`: [`ExtractModule.lean`](https://github.com/leanprover/subverso/blob/105f74f01594a79f852970de2385df88baff1236/ExtractModule.lean)
+- `algebra`: [`NormalizeModule.lean`](https://github.com/leanprover/subverso/blob/105f74f01594a79f852970de2385df88baff1236/NormalizeModule.lean)
+- `algebra`: [`small-tests/Small/InFileCodeModule.lean`](https://github.com/leanprover/subverso/blob/105f74f01594a79f852970de2385df88baff1236/small-tests/Small/InFileCodeModule.lean)
+- `formalized-papers-general`: [`Helper.lean`](https://github.com/leanprover/subverso/blob/105f74f01594a79f852970de2385df88baff1236/Helper.lean)
+- `formalized-papers-general`: [`InternalTests.lean`](https://github.com/leanprover/subverso/blob/105f74f01594a79f852970de2385df88baff1236/InternalTests.lean)
+- `formalized-papers-general`: [`Tests.lean`](https://github.com/leanprover/subverso/blob/105f74f01594a79f852970de2385df88baff1236/Tests.lean)
