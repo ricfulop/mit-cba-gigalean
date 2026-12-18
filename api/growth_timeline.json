@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-18T06:23:46Z",
+  "generated_at_utc": "2026-12-18T12:21:33Z",
   "snapshot_date": "2026-12-18",
-  "total_lean4_repos": 1946,
-  "total_lean4_files": 5909305,
+  "total_lean4_repos": 1970,
+  "total_lean4_files": 6154720,
   "exact_git_repos_count": 41,
   "exact_git_files_covered": 1596905,
-  "exact_git_coverage_pct": 27.0,
+  "exact_git_coverage_pct": 25.9,
   "summary_metrics": {
-    "growth_2022_to_now_x": 1322.9,
-    "growth_2026_ytd_x": 112.4,
+    "growth_2022_to_now_x": 1377.8,
+    "growth_2026_ytd_x": 117.1,
     "cagr_2022_to_2026_jan_pct": 85.2,
-    "added_since_2026_09_01": 5748629,
+    "added_since_2026_09_01": 5994044,
     "days_since_2026_09_01": 108,
-    "added_since_2026_11_01": 5135185,
-    "added_since_2026_12_01": 4417342,
-    "q4_2026_doubling_time_days": 20.8,
-    "repos_added_in_2026": 1731,
+    "added_since_2026_11_01": 5380600,
+    "added_since_2026_12_01": 4662757,
+    "q4_2026_doubling_time_days": 20.5,
+    "repos_added_in_2026": 1755,
     "cohort_shares_pct": {
-      "frontier": 28.9,
-      "papers": 4.3,
-      "community": 66.0,
+      "frontier": 27.8,
+      "papers": 4.2,
+      "community": 67.3,
       "core": 0.7
     }
   },
@@ -125,15 +125,24 @@
     },
     {
       "date": "2026-12-18",
-      "total_files": 5909305,
-      "repo_count": 1946,
-      "core": 43062,
-      "community": 3899705,
-      "frontier": 1710112,
+      "total_files": 6154720,
+      "repo_count": 1970,
+      "core": 43075,
+      "community": 4143469,
+      "frontier": 1711750,
       "papers": 256426
     }
   ],
   "top_surge_repos": [
+    {
+      "repo": "pj-mathematician/square-packing-proofs",
+      "formal_files": 437562,
+      "launch_date": "2026-12-17",
+      "cohort": "community",
+      "primary_domain": "tactics-meta-infrastructure",
+      "stars": 1,
+      "exact_git_history": false
+    },
     {
       "repo": "humanfia/math",
       "formal_files": 288404,
@@ -149,7 +158,7 @@
       "launch_date": "2026-10-27",
       "cohort": "frontier",
       "primary_domain": "algebra",
-      "stars": 184,
+      "stars": 185,
       "exact_git_history": true
     },
     {
@@ -158,21 +167,12 @@
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 21404,
+      "stars": 21419,
       "exact_git_history": true
     },
     {
-      "repo": "pj-mathematician/square-packing-proofs",
-      "formal_files": 205675,
-      "launch_date": "2026-12-17",
-      "cohort": "community",
-      "primary_domain": "tactics-meta-infrastructure",
-      "stars": 1,
-      "exact_git_history": false
-    },
-    {
       "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-      "formal_files": 190271,
+      "formal_files": 191777,
       "launch_date": "2026-12-17",
       "cohort": "community",
       "primary_domain": "tactics-meta-infrastructure",
@@ -190,11 +190,11 @@
     },
     {
       "repo": "lefttosolve2/open-math-agents",
-      "formal_files": 160799,
+      "formal_files": 161325,
       "launch_date": "2026-11-25",
       "cohort": "frontier",
       "primary_domain": "open-conjectures",
-      "stars": 399,
+      "stars": 400,
       "exact_git_history": false
     },
     {
@@ -226,7 +226,7 @@
     },
     {
       "repo": "LeanPool/lean-pool",
-      "formal_files": 104031,
+      "formal_files": 104038,
       "launch_date": "2026-05-09",
       "cohort": "frontier",
       "primary_domain": "formalized-papers-general",
@@ -239,7 +239,7 @@
       "launch_date": "2026-12-16",
       "cohort": "community",
       "primary_domain": "number-theory",
-      "stars": 22,
+      "stars": 23,
       "exact_git_history": false
     }
   ],
@@ -1128,11 +1128,11 @@
     },
     {
       "date": "2026-12-18",
-      "total_files": 5909305,
-      "repo_count": 1946,
-      "core": 43062,
-      "community": 3899705,
-      "frontier": 1710112,
+      "total_files": 6154720,
+      "repo_count": 1970,
+      "core": 43075,
+      "community": 4143469,
+      "frontier": 1711750,
       "papers": 256426
     }
   ]
