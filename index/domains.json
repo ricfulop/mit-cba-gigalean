@@ -1,7 +1,7 @@
 {
   "analysis": {
     "label": "Analysis & PDEs",
-    "formal_files": 178999,
+    "formal_files": 198468,
     "repos": [
       {
         "repo": "humanfia/math",
@@ -29,8 +29,22 @@
         ]
       },
       {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 17518,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
+        ]
+      },
+      {
         "repo": "TauCetiProject/TauCeti",
-        "count": 11993,
+        "count": 12035,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz",
@@ -47,7 +61,7 @@
       },
       {
         "repo": "LeanPool/lean-pool",
-        "count": 8945,
+        "count": 8949,
         "shards": [
           "index/repos/LeanPool__lean-pool__part01.jsonl.gz",
           "index/repos/LeanPool__lean-pool__part02.jsonl.gz",
@@ -94,7 +108,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 3928,
+        "count": 3960,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -113,7 +127,7 @@
       },
       {
         "repo": "math-yiluo/Langlands-lib",
-        "count": 3436,
+        "count": 3438,
         "shards": [
           "index/repos/math-yiluo__Langlands-lib__part01.jsonl.gz",
           "index/repos/math-yiluo__Langlands-lib__part02.jsonl.gz",
@@ -180,6 +194,14 @@
         ]
       },
       {
+        "repo": "latticedefect/rh-lean",
+        "count": 1791,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
+        ]
+      },
+      {
         "repo": "VladimirReshetnikov/ProveIt",
         "count": 1228,
         "shards": [
@@ -217,6 +239,13 @@
         ]
       },
       {
+        "repo": "SauersML/group-approximation",
+        "count": 1038,
+        "shards": [
+          "index/repos/SauersML__group-approximation.jsonl.gz"
+        ]
+      },
+      {
         "repo": "google-deepmind/formal-papers-2025",
         "count": 1015,
         "shards": [
@@ -241,13 +270,6 @@
         ]
       },
       {
-        "repo": "SauersML/group-approximation",
-        "count": 978,
-        "shards": [
-          "index/repos/SauersML__group-approximation.jsonl.gz"
-        ]
-      },
-      {
         "repo": "yang-mills-group/OpenAI-YM-20261028",
         "count": 901,
         "shards": [
@@ -266,7 +288,7 @@
       },
       {
         "repo": "leanprover-community/mathlib4",
-        "count": 835,
+        "count": 836,
         "shards": [
           "index/repos/leanprover-community__mathlib4.jsonl.gz"
         ]
@@ -347,7 +369,7 @@
       },
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 546,
+        "count": 547,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -384,7 +406,7 @@
       },
       {
         "repo": "LightLikeProject/lightlike",
-        "count": 441,
+        "count": 442,
         "shards": [
           "index/repos/LightLikeProject__lightlike.jsonl.gz"
         ]
@@ -441,7 +463,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 301,
+        "count": 303,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -478,7 +500,7 @@
       },
       {
         "repo": "tomato414941/truth-mines",
-        "count": 261,
+        "count": 263,
         "shards": [
           "index/repos/tomato414941__truth-mines.jsonl.gz"
         ]
@@ -535,7 +557,7 @@
       },
       {
         "repo": "sthubbar/lean-lab-ci",
-        "count": 198,
+        "count": 199,
         "shards": [
           "index/repos/sthubbar__lean-lab-ci.jsonl.gz"
         ]
@@ -702,18 +724,8 @@
         ]
       },
       {
-        "repo": "AxiomMath/LeanEval-solutions",
-        "count": 102,
-        "shards": [
-          "index/repos/AxiomMath__LeanEval-solutions__part01.jsonl.gz",
-          "index/repos/AxiomMath__LeanEval-solutions__part02.jsonl.gz",
-          "index/repos/AxiomMath__LeanEval-solutions__part03.jsonl.gz",
-          "index/repos/AxiomMath__LeanEval-solutions__part04.jsonl.gz"
-        ]
-      },
-      {
         "repo": "AxiomMath/CFSG",
-        "count": 99,
+        "count": 107,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -725,6 +737,16 @@
           "index/repos/AxiomMath__CFSG__part08.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part09.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part10.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AxiomMath/LeanEval-solutions",
+        "count": 102,
+        "shards": [
+          "index/repos/AxiomMath__LeanEval-solutions__part01.jsonl.gz",
+          "index/repos/AxiomMath__LeanEval-solutions__part02.jsonl.gz",
+          "index/repos/AxiomMath__LeanEval-solutions__part03.jsonl.gz",
+          "index/repos/AxiomMath__LeanEval-solutions__part04.jsonl.gz"
         ]
       },
       {
@@ -1988,6 +2010,13 @@
         ]
       },
       {
+        "repo": "benblackthorn/formalizations",
+        "count": 6,
+        "shards": [
+          "index/repos/benblackthorn__formalizations.jsonl.gz"
+        ]
+      },
+      {
         "repo": "eureka-aii/eureka",
         "count": 6,
         "shards": [
@@ -2113,13 +2142,6 @@
         "count": 5,
         "shards": [
           "index/repos/anotb__collatz-density-local.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "benblackthorn/formalizations",
-        "count": 5,
-        "shards": [
-          "index/repos/benblackthorn__formalizations.jsonl.gz"
         ]
       },
       {
@@ -2421,6 +2443,13 @@
         "count": 3,
         "shards": [
           "index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "izulin/thinmatmul",
+        "count": 3,
+        "shards": [
+          "index/repos/izulin__thinmatmul.jsonl.gz"
         ]
       },
       {
@@ -3191,11 +3220,11 @@
   },
   "algebra": {
     "label": "Algebra, Rings, Groups & Fields",
-    "formal_files": 445242,
+    "formal_files": 469388,
     "repos": [
       {
         "repo": "AxiomMath/CFSG",
-        "count": 177374,
+        "count": 175771,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -3220,6 +3249,20 @@
         ]
       },
       {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 21527,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
+        ]
+      },
+      {
         "repo": "AndrewVSutherland/alpoge-anon-claude",
         "count": 18919,
         "shards": [
@@ -3232,7 +3275,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 15825,
+        "count": 15881,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz",
@@ -3241,7 +3284,7 @@
       },
       {
         "repo": "SauersML/group-approximation",
-        "count": 11684,
+        "count": 14047,
         "shards": [
           "index/repos/SauersML__group-approximation.jsonl.gz"
         ]
@@ -3292,7 +3335,7 @@
       },
       {
         "repo": "math-yiluo/Langlands-lib",
-        "count": 7867,
+        "count": 7868,
         "shards": [
           "index/repos/math-yiluo__Langlands-lib__part01.jsonl.gz",
           "index/repos/math-yiluo__Langlands-lib__part02.jsonl.gz",
@@ -3350,7 +3393,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 4633,
+        "count": 4679,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -3369,7 +3412,7 @@
       },
       {
         "repo": "kim-em/hex-dev",
-        "count": 4412,
+        "count": 4413,
         "shards": [
           "index/repos/kim-em__hex-dev.jsonl.gz"
         ]
@@ -3408,7 +3451,7 @@
       },
       {
         "repo": "LeanPool/lean-pool",
-        "count": 3133,
+        "count": 3138,
         "shards": [
           "index/repos/LeanPool__lean-pool__part01.jsonl.gz",
           "index/repos/LeanPool__lean-pool__part02.jsonl.gz",
@@ -3479,6 +3522,14 @@
         ]
       },
       {
+        "repo": "latticedefect/rh-lean",
+        "count": 1406,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
+        ]
+      },
+      {
         "repo": "teorth/equational_theories",
         "count": 1348,
         "shards": [
@@ -3487,7 +3538,7 @@
       },
       {
         "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
-        "count": 1289,
+        "count": 1296,
         "shards": [
           "index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz"
         ]
@@ -3529,7 +3580,7 @@
       },
       {
         "repo": "shencebebetterme/CatLib",
-        "count": 787,
+        "count": 851,
         "shards": [
           "index/repos/shencebebetterme__CatLib.jsonl.gz"
         ]
@@ -3553,7 +3604,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 649,
+        "count": 652,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -3741,7 +3792,7 @@
       },
       {
         "repo": "tomato414941/truth-mines",
-        "count": 212,
+        "count": 214,
         "shards": [
           "index/repos/tomato414941__truth-mines.jsonl.gz"
         ]
@@ -3772,6 +3823,13 @@
         "count": 186,
         "shards": [
           "index/repos/yang-mills-group__OpenAI-YM-20261028.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "benblackthorn/formalizations",
+        "count": 177,
+        "shards": [
+          "index/repos/benblackthorn__formalizations.jsonl.gz"
         ]
       },
       {
@@ -3939,15 +3997,8 @@
         ]
       },
       {
-        "repo": "AItoBit/mathematics",
-        "count": 97,
-        "shards": [
-          "index/repos/AItoBit__mathematics.jsonl.gz"
-        ]
-      },
-      {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 97,
+        "count": 99,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -3956,6 +4007,13 @@
           "index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part06.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part07.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "AItoBit/mathematics",
+        "count": 97,
+        "shards": [
+          "index/repos/AItoBit__mathematics.jsonl.gz"
         ]
       },
       {
@@ -3984,6 +4042,13 @@
         "count": 89,
         "shards": [
           "index/repos/Verified-zkEVM__evm-asm.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "izulin/thinmatmul",
+        "count": 88,
+        "shards": [
+          "index/repos/izulin__thinmatmul.jsonl.gz"
         ]
       },
       {
@@ -4037,7 +4102,7 @@
       },
       {
         "repo": "linglib-community/linglib",
-        "count": 80,
+        "count": 81,
         "shards": [
           "index/repos/linglib-community__linglib.jsonl.gz"
         ]
@@ -4172,17 +4237,17 @@
         ]
       },
       {
+        "repo": "google-deepmind/formal-conjectures",
+        "count": 60,
+        "shards": [
+          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
         "repo": "facebookresearch/autoformbench",
         "count": 59,
         "shards": [
           "index/repos/facebookresearch__autoformbench.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "google-deepmind/formal-conjectures",
-        "count": 59,
-        "shards": [
-          "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
         ]
       },
       {
@@ -4684,6 +4749,13 @@
         ]
       },
       {
+        "repo": "leanprover/con-leche",
+        "count": 25,
+        "shards": [
+          "index/repos/leanprover__con-leche.jsonl.gz"
+        ]
+      },
+      {
         "repo": "litlfred/qou",
         "count": 25,
         "shards": [
@@ -4786,13 +4858,6 @@
         "count": 20,
         "shards": [
           "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "leanprover/con-leche",
-        "count": 20,
-        "shards": [
-          "index/repos/leanprover__con-leche.jsonl.gz"
         ]
       },
       {
@@ -5634,13 +5699,6 @@
         "count": 6,
         "shards": [
           "index/repos/avigad__mathematics_in_lean_source.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "benblackthorn/formalizations",
-        "count": 6,
-        "shards": [
-          "index/repos/benblackthorn__formalizations.jsonl.gz"
         ]
       },
       {
@@ -7810,7 +7868,7 @@
   },
   "number-theory": {
     "label": "Number Theory",
-    "formal_files": 590242,
+    "formal_files": 614360,
     "repos": [
       {
         "repo": "Deicyde/alpoge-dec14",
@@ -7825,7 +7883,7 @@
       },
       {
         "repo": "math-yiluo/Langlands-lib",
-        "count": 63124,
+        "count": 63534,
         "shards": [
           "index/repos/math-yiluo__Langlands-lib__part01.jsonl.gz",
           "index/repos/math-yiluo__Langlands-lib__part02.jsonl.gz",
@@ -7906,8 +7964,22 @@
         ]
       },
       {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 16826,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
+        ]
+      },
+      {
         "repo": "LeanPool/lean-pool",
-        "count": 15237,
+        "count": 15242,
         "shards": [
           "index/repos/LeanPool__lean-pool__part01.jsonl.gz",
           "index/repos/LeanPool__lean-pool__part02.jsonl.gz",
@@ -7940,7 +8012,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 7732,
+        "count": 7761,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -7955,6 +8027,14 @@
         ]
       },
       {
+        "repo": "latticedefect/rh-lean",
+        "count": 6774,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
+        ]
+      },
+      {
         "repo": "crowdsharp/slices",
         "count": 6157,
         "shards": [
@@ -7966,7 +8046,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 6016,
+        "count": 6027,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz",
@@ -8062,7 +8142,7 @@
       },
       {
         "repo": "tomato414941/truth-mines",
-        "count": 2794,
+        "count": 2795,
         "shards": [
           "index/repos/tomato414941__truth-mines.jsonl.gz"
         ]
@@ -8115,21 +8195,8 @@
         ]
       },
       {
-        "repo": "lefttosolve2/open-math-agents",
-        "count": 1616,
-        "shards": [
-          "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
-          "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
-          "index/repos/lefttosolve2__open-math-agents__part03.jsonl.gz",
-          "index/repos/lefttosolve2__open-math-agents__part04.jsonl.gz",
-          "index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz",
-          "index/repos/lefttosolve2__open-math-agents__part06.jsonl.gz",
-          "index/repos/lefttosolve2__open-math-agents__part07.jsonl.gz"
-        ]
-      },
-      {
         "repo": "AxiomMath/CFSG",
-        "count": 1607,
+        "count": 1628,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -8144,15 +8211,28 @@
         ]
       },
       {
+        "repo": "lefttosolve2/open-math-agents",
+        "count": 1627,
+        "shards": [
+          "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
+          "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
+          "index/repos/lefttosolve2__open-math-agents__part03.jsonl.gz",
+          "index/repos/lefttosolve2__open-math-agents__part04.jsonl.gz",
+          "index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz",
+          "index/repos/lefttosolve2__open-math-agents__part06.jsonl.gz",
+          "index/repos/lefttosolve2__open-math-agents__part07.jsonl.gz"
+        ]
+      },
+      {
         "repo": "sthubbar/lean-lab-ci",
-        "count": 1534,
+        "count": 1539,
         "shards": [
           "index/repos/sthubbar__lean-lab-ci.jsonl.gz"
         ]
       },
       {
         "repo": "shencebebetterme/CatLib",
-        "count": 1430,
+        "count": 1431,
         "shards": [
           "index/repos/shencebebetterme__CatLib.jsonl.gz"
         ]
@@ -8166,7 +8246,7 @@
       },
       {
         "repo": "FlareZ123/sniper",
-        "count": 1159,
+        "count": 1162,
         "shards": [
           "index/repos/FlareZ123__sniper.jsonl.gz"
         ]
@@ -8610,7 +8690,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 189,
+        "count": 199,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -8772,17 +8852,17 @@
         ]
       },
       {
+        "repo": "SauersML/group-approximation",
+        "count": 121,
+        "shards": [
+          "index/repos/SauersML__group-approximation.jsonl.gz"
+        ]
+      },
+      {
         "repo": "kim-em/hex-dev",
         "count": 119,
         "shards": [
           "index/repos/kim-em__hex-dev.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "SauersML/group-approximation",
-        "count": 118,
-        "shards": [
-          "index/repos/SauersML__group-approximation.jsonl.gz"
         ]
       },
       {
@@ -9040,6 +9120,13 @@
         ]
       },
       {
+        "repo": "isitsolved/journal",
+        "count": 60,
+        "shards": [
+          "index/repos/isitsolved__journal.jsonl.gz"
+        ]
+      },
+      {
         "repo": "platypii/integer-mult-bounds-lean",
         "count": 58,
         "shards": [
@@ -9058,13 +9145,6 @@
         "count": 57,
         "shards": [
           "index/repos/georgeturcasubb__twist-nonvanishing-q.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "isitsolved/journal",
-        "count": 57,
-        "shards": [
-          "index/repos/isitsolved__journal.jsonl.gz"
         ]
       },
       {
@@ -9802,6 +9882,13 @@
         ]
       },
       {
+        "repo": "benblackthorn/formalizations",
+        "count": 12,
+        "shards": [
+          "index/repos/benblackthorn__formalizations.jsonl.gz"
+        ]
+      },
+      {
         "repo": "google-deepmind/formal-papers-2014",
         "count": 12,
         "shards": [
@@ -9876,13 +9963,6 @@
         "count": 10,
         "shards": [
           "index/repos/ajt60gaibb__OpenProblemsInNLA.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "benblackthorn/formalizations",
-        "count": 10,
-        "shards": [
-          "index/repos/benblackthorn__formalizations.jsonl.gz"
         ]
       },
       {
@@ -10801,6 +10881,13 @@
         "count": 3,
         "shards": [
           "index/repos/google-deepmind__cryptids.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "izulin/thinmatmul",
+        "count": 3,
+        "shards": [
+          "index/repos/izulin__thinmatmul.jsonl.gz"
         ]
       },
       {
@@ -12253,7 +12340,7 @@
   },
   "probability-statistics": {
     "label": "Probability & Statistics",
-    "formal_files": 85599,
+    "formal_files": 104055,
     "repos": [
       {
         "repo": "leobon12/lean-formalizations",
@@ -12261,6 +12348,20 @@
         "shards": [
           "index/repos/leobon12__lean-formalizations__part01.jsonl.gz",
           "index/repos/leobon12__lean-formalizations__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 17422,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
         ]
       },
       {
@@ -12276,7 +12377,7 @@
       },
       {
         "repo": "LeanPool/lean-pool",
-        "count": 5873,
+        "count": 5879,
         "shards": [
           "index/repos/LeanPool__lean-pool__part01.jsonl.gz",
           "index/repos/LeanPool__lean-pool__part02.jsonl.gz",
@@ -12302,7 +12403,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 3800,
+        "count": 3828,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -12318,7 +12419,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 2926,
+        "count": 2956,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz",
@@ -12405,7 +12506,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 880,
+        "count": 882,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -12423,6 +12524,14 @@
         "shards": [
           "index/repos/google-deepmind__formal-papers-2024__part01.jsonl.gz",
           "index/repos/google-deepmind__formal-papers-2024__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "latticedefect/rh-lean",
+        "count": 797,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
         ]
       },
       {
@@ -12619,6 +12728,13 @@
           "index/repos/epoch-research__LeanOpenProblems-results__part02.jsonl.gz",
           "index/repos/epoch-research__LeanOpenProblems-results__part03.jsonl.gz",
           "index/repos/epoch-research__LeanOpenProblems-results__part04.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "SauersML/group-approximation",
+        "count": 230,
+        "shards": [
+          "index/repos/SauersML__group-approximation.jsonl.gz"
         ]
       },
       {
@@ -12827,13 +12943,6 @@
           "index/repos/michael-haufschild-gib__hgt__part01.jsonl.gz",
           "index/repos/michael-haufschild-gib__hgt__part02.jsonl.gz",
           "index/repos/michael-haufschild-gib__hgt__part03.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "SauersML/group-approximation",
-        "count": 70,
-        "shards": [
-          "index/repos/SauersML__group-approximation.jsonl.gz"
         ]
       },
       {
@@ -13118,18 +13227,18 @@
         ]
       },
       {
+        "repo": "benblackthorn/formalizations",
+        "count": 33,
+        "shards": [
+          "index/repos/benblackthorn__formalizations.jsonl.gz"
+        ]
+      },
+      {
         "repo": "mit-pdos/etcd-grove",
         "count": 33,
         "shards": [
           "index/repos/mit-pdos__etcd-grove__part01.jsonl.gz",
           "index/repos/mit-pdos__etcd-grove__part02.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "benblackthorn/formalizations",
-        "count": 32,
-        "shards": [
-          "index/repos/benblackthorn__formalizations.jsonl.gz"
         ]
       },
       {
@@ -13343,15 +13452,8 @@
         ]
       },
       {
-        "repo": "vltanh/lean4-random-triangle",
-        "count": 17,
-        "shards": [
-          "index/repos/vltanh__lean4-random-triangle.jsonl.gz"
-        ]
-      },
-      {
         "repo": "AxiomMath/CFSG",
-        "count": 16,
+        "count": 17,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -13363,6 +13465,13 @@
           "index/repos/AxiomMath__CFSG__part08.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part09.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part10.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "vltanh/lean4-random-triangle",
+        "count": 17,
+        "shards": [
+          "index/repos/vltanh__lean4-random-triangle.jsonl.gz"
         ]
       },
       {
@@ -13756,6 +13865,13 @@
         ]
       },
       {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 7,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
         "repo": "carlok/LeanFrontier",
         "count": 7,
         "shards": [
@@ -13854,6 +13970,13 @@
         "count": 6,
         "shards": [
           "index/repos/ethereum__lean-sphincs.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "izulin/thinmatmul",
+        "count": 6,
+        "shards": [
+          "index/repos/izulin__thinmatmul.jsonl.gz"
         ]
       },
       {
@@ -14001,13 +14124,6 @@
         "count": 4,
         "shards": [
           "index/repos/RSI-Labs__The-Last-Math-Competition.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "TauCetiProject/TauCetiRoadmapJobs",
-        "count": 4,
-        "shards": [
-          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
         ]
       },
       {
@@ -15153,7 +15269,7 @@
   },
   "combinatorics": {
     "label": "Combinatorics & Graph Theory",
-    "formal_files": 328940,
+    "formal_files": 353616,
     "repos": [
       {
         "repo": "epoch-research/LeanOpenProblems-results",
@@ -15167,7 +15283,7 @@
       },
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 39373,
+        "count": 39482,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -15176,6 +15292,20 @@
           "index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part06.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part07.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 23166,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
         ]
       },
       {
@@ -15228,7 +15358,7 @@
       },
       {
         "repo": "the-omega-institute/trureturing",
-        "count": 10327,
+        "count": 10340,
         "shards": [
           "index/repos/the-omega-institute__trureturing__part01.jsonl.gz",
           "index/repos/the-omega-institute__trureturing__part02.jsonl.gz"
@@ -15295,7 +15425,7 @@
       },
       {
         "repo": "LeanPool/lean-pool",
-        "count": 6117,
+        "count": 6127,
         "shards": [
           "index/repos/LeanPool__lean-pool__part01.jsonl.gz",
           "index/repos/LeanPool__lean-pool__part02.jsonl.gz",
@@ -15306,7 +15436,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 5995,
+        "count": 6039,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -15357,7 +15487,7 @@
       },
       {
         "repo": "AxiomMath/CFSG",
-        "count": 2909,
+        "count": 2917,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -15419,7 +15549,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 1632,
+        "count": 1638,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz",
@@ -15452,9 +15582,17 @@
       },
       {
         "repo": "google-deepmind/formal-conjectures",
-        "count": 1340,
+        "count": 1350,
         "shards": [
           "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "latticedefect/rh-lean",
+        "count": 1203,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
         ]
       },
       {
@@ -15521,7 +15659,7 @@
       },
       {
         "repo": "tomato414941/truth-mines",
-        "count": 765,
+        "count": 767,
         "shards": [
           "index/repos/tomato414941__truth-mines.jsonl.gz"
         ]
@@ -15625,6 +15763,13 @@
         ]
       },
       {
+        "repo": "SauersML/group-approximation",
+        "count": 423,
+        "shards": [
+          "index/repos/SauersML__group-approximation.jsonl.gz"
+        ]
+      },
+      {
         "repo": "xliu2022/turan-universality-lean",
         "count": 420,
         "shards": [
@@ -15670,7 +15815,7 @@
       },
       {
         "repo": "isitsolved/journal",
-        "count": 358,
+        "count": 372,
         "shards": [
           "index/repos/isitsolved__journal.jsonl.gz"
         ]
@@ -15687,13 +15832,6 @@
         "count": 344,
         "shards": [
           "index/repos/jtraverso__lovasz-theta.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "SauersML/group-approximation",
-        "count": 339,
-        "shards": [
-          "index/repos/SauersML__group-approximation.jsonl.gz"
         ]
       },
       {
@@ -16072,7 +16210,7 @@
       },
       {
         "repo": "gogoymh/meta-ontology-lean",
-        "count": 88,
+        "count": 92,
         "shards": [
           "index/repos/gogoymh__meta-ontology-lean.jsonl.gz"
         ]
@@ -16292,17 +16430,17 @@
         ]
       },
       {
+        "repo": "TauCetiProject/TauCetiRoadmap",
+        "count": 53,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
+        ]
+      },
+      {
         "repo": "yawara/odd-order",
         "count": 53,
         "shards": [
           "index/repos/yawara__odd-order.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "TauCetiProject/TauCetiRoadmap",
-        "count": 52,
-        "shards": [
-          "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
         ]
       },
       {
@@ -17204,6 +17342,13 @@
         ]
       },
       {
+        "repo": "linglib-community/linglib",
+        "count": 11,
+        "shards": [
+          "index/repos/linglib-community__linglib.jsonl.gz"
+        ]
+      },
+      {
         "repo": "seanm27lol/erdos-1131-lean",
         "count": 11,
         "shards": [
@@ -17271,13 +17416,6 @@
         "count": 10,
         "shards": [
           "index/repos/kanicoro0__triangle-square-dissection.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "linglib-community/linglib",
-        "count": 10,
-        "shards": [
-          "index/repos/linglib-community__linglib.jsonl.gz"
         ]
       },
       {
@@ -18080,13 +18218,6 @@
         ]
       },
       {
-        "repo": "leanprover/con-leche",
-        "count": 3,
-        "shards": [
-          "index/repos/leanprover__con-leche.jsonl.gz"
-        ]
-      },
-      {
         "repo": "lowrank/shallow-sobolev-lean",
         "count": 3,
         "shards": [
@@ -18392,6 +18523,13 @@
         ]
       },
       {
+        "repo": "izulin/thinmatmul",
+        "count": 2,
+        "shards": [
+          "index/repos/izulin__thinmatmul.jsonl.gz"
+        ]
+      },
+      {
         "repo": "jquesnelle/msrd-full-blocks-dim4-m2-lean",
         "count": 2,
         "shards": [
@@ -18459,6 +18597,13 @@
         "count": 2,
         "shards": [
           "index/repos/leanprover-cookbook__lean-metaprogramming-recipes.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover/con-leche",
+        "count": 2,
+        "shards": [
+          "index/repos/leanprover__con-leche.jsonl.gz"
         ]
       },
       {
@@ -19392,7 +19537,7 @@
   },
   "geometry-topology": {
     "label": "Geometry & Topology",
-    "formal_files": 142067,
+    "formal_files": 153260,
     "repos": [
       {
         "repo": "qinz1yang/differential-geometry",
@@ -19422,7 +19567,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 15207,
+        "count": 15236,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz",
@@ -19430,8 +19575,22 @@
         ]
       },
       {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 10717,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
+        ]
+      },
+      {
         "repo": "math-yiluo/Langlands-lib",
-        "count": 9130,
+        "count": 9142,
         "shards": [
           "index/repos/math-yiluo__Langlands-lib__part01.jsonl.gz",
           "index/repos/math-yiluo__Langlands-lib__part02.jsonl.gz",
@@ -19529,7 +19688,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 2350,
+        "count": 2364,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -19594,7 +19753,7 @@
       },
       {
         "repo": "AxiomMath/CFSG",
-        "count": 1388,
+        "count": 1402,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -19645,7 +19804,7 @@
       },
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 871,
+        "count": 875,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -19708,19 +19867,19 @@
         ]
       },
       {
+        "repo": "SauersML/group-approximation",
+        "count": 577,
+        "shards": [
+          "index/repos/SauersML__group-approximation.jsonl.gz"
+        ]
+      },
+      {
         "repo": "michael-haufschild-gib/hgt",
         "count": 570,
         "shards": [
           "index/repos/michael-haufschild-gib__hgt__part01.jsonl.gz",
           "index/repos/michael-haufschild-gib__hgt__part02.jsonl.gz",
           "index/repos/michael-haufschild-gib__hgt__part03.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "SauersML/group-approximation",
-        "count": 527,
-        "shards": [
-          "index/repos/SauersML__group-approximation.jsonl.gz"
         ]
       },
       {
@@ -19784,6 +19943,14 @@
         "shards": [
           "index/repos/google-deepmind__formal-papers-2024__part01.jsonl.gz",
           "index/repos/google-deepmind__formal-papers-2024__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "latticedefect/rh-lean",
+        "count": 348,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
         ]
       },
       {
@@ -19982,17 +20149,17 @@
         ]
       },
       {
+        "repo": "shencebebetterme/CatLib",
+        "count": 114,
+        "shards": [
+          "index/repos/shencebebetterme__CatLib.jsonl.gz"
+        ]
+      },
+      {
         "repo": "mvp593/math",
         "count": 112,
         "shards": [
           "index/repos/mvp593__math.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "shencebebetterme/CatLib",
-        "count": 109,
-        "shards": [
-          "index/repos/shencebebetterme__CatLib.jsonl.gz"
         ]
       },
       {
@@ -22121,7 +22288,7 @@
   },
   "algebraic-geometry": {
     "label": "Algebraic Geometry & Commutative Algebra",
-    "formal_files": 305092,
+    "formal_files": 310092,
     "repos": [
       {
         "repo": "humanfia/math",
@@ -22174,7 +22341,7 @@
       },
       {
         "repo": "formal-arithmetic-geometry/weil-conjectures",
-        "count": 16346,
+        "count": 16356,
         "shards": [
           "index/repos/formal-arithmetic-geometry__weil-conjectures__part01.jsonl.gz",
           "index/repos/formal-arithmetic-geometry__weil-conjectures__part02.jsonl.gz"
@@ -22182,7 +22349,7 @@
       },
       {
         "repo": "math-yiluo/Langlands-lib",
-        "count": 14646,
+        "count": 14655,
         "shards": [
           "index/repos/math-yiluo__Langlands-lib__part01.jsonl.gz",
           "index/repos/math-yiluo__Langlands-lib__part02.jsonl.gz",
@@ -22213,11 +22380,25 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 3856,
+        "count": 3887,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part03.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 3735,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
         ]
       },
       {
@@ -22232,7 +22413,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 2948,
+        "count": 2962,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -22278,6 +22459,14 @@
         ]
       },
       {
+        "repo": "latticedefect/rh-lean",
+        "count": 1197,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
+        ]
+      },
+      {
         "repo": "AxiomMath/Weil",
         "count": 632,
         "shards": [
@@ -22304,7 +22493,7 @@
       },
       {
         "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
-        "count": 514,
+        "count": 516,
         "shards": [
           "index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz"
         ]
@@ -22561,15 +22750,8 @@
         ]
       },
       {
-        "repo": "manolesc/ExoticFourSphere",
-        "count": 40,
-        "shards": [
-          "index/repos/manolesc__ExoticFourSphere.jsonl.gz"
-        ]
-      },
-      {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 39,
+        "count": 40,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -22578,6 +22760,13 @@
           "index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part06.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part07.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "manolesc/ExoticFourSphere",
+        "count": 40,
+        "shards": [
+          "index/repos/manolesc__ExoticFourSphere.jsonl.gz"
         ]
       },
       {
@@ -22627,17 +22816,17 @@
         ]
       },
       {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 30,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
         "repo": "facebookresearch/autoformbench",
         "count": 30,
         "shards": [
           "index/repos/facebookresearch__autoformbench.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "cslib-community/cslib-frontier",
-        "count": 29,
-        "shards": [
-          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
       },
       {
@@ -23598,7 +23787,7 @@
   },
   "linear-representation": {
     "label": "Linear Algebra & Representation Theory",
-    "formal_files": 103437,
+    "formal_files": 111164,
     "repos": [
       {
         "repo": "Qiuzhen-CFSG/CFSG",
@@ -23612,7 +23801,7 @@
       },
       {
         "repo": "AxiomMath/CFSG",
-        "count": 10325,
+        "count": 10460,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -23628,7 +23817,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 7550,
+        "count": 7572,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz",
@@ -23675,6 +23864,20 @@
         ]
       },
       {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 4681,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
+        ]
+      },
+      {
         "repo": "CocoSgt/riemann-hypothesis-lean",
         "count": 4540,
         "shards": [
@@ -23690,7 +23893,7 @@
       },
       {
         "repo": "math-yiluo/Langlands-lib",
-        "count": 4403,
+        "count": 4405,
         "shards": [
           "index/repos/math-yiluo__Langlands-lib__part01.jsonl.gz",
           "index/repos/math-yiluo__Langlands-lib__part02.jsonl.gz",
@@ -23720,7 +23923,7 @@
       },
       {
         "repo": "shencebebetterme/CatLib",
-        "count": 2980,
+        "count": 3003,
         "shards": [
           "index/repos/shencebebetterme__CatLib.jsonl.gz"
         ]
@@ -23744,6 +23947,13 @@
         ]
       },
       {
+        "repo": "izulin/thinmatmul",
+        "count": 2080,
+        "shards": [
+          "index/repos/izulin__thinmatmul.jsonl.gz"
+        ]
+      },
+      {
         "repo": "1337isnot1337/alpoge-lean-deobfuscated",
         "count": 1892,
         "shards": [
@@ -23763,7 +23973,7 @@
       },
       {
         "repo": "LeanPool/lean-pool",
-        "count": 1669,
+        "count": 1674,
         "shards": [
           "index/repos/LeanPool__lean-pool__part01.jsonl.gz",
           "index/repos/LeanPool__lean-pool__part02.jsonl.gz",
@@ -23782,7 +23992,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 1429,
+        "count": 1441,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -23838,6 +24048,14 @@
         "shards": [
           "index/repos/formal-arithmetic-geometry__weil-conjectures__part01.jsonl.gz",
           "index/repos/formal-arithmetic-geometry__weil-conjectures__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "latticedefect/rh-lean",
+        "count": 669,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
         ]
       },
       {
@@ -23933,6 +24151,13 @@
         ]
       },
       {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 397,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
         "repo": "isitsolved/lean-receipts",
         "count": 389,
         "shards": [
@@ -23940,10 +24165,10 @@
         ]
       },
       {
-        "repo": "cslib-community/cslib-frontier",
-        "count": 388,
+        "repo": "benblackthorn/formalizations",
+        "count": 353,
         "shards": [
-          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+          "index/repos/benblackthorn__formalizations.jsonl.gz"
         ]
       },
       {
@@ -23963,7 +24188,7 @@
       },
       {
         "repo": "SauersML/group-approximation",
-        "count": 325,
+        "count": 326,
         "shards": [
           "index/repos/SauersML__group-approximation.jsonl.gz"
         ]
@@ -23983,24 +24208,17 @@
         ]
       },
       {
+        "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
+        "count": 282,
+        "shards": [
+          "index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz"
+        ]
+      },
+      {
         "repo": "methuku-git-hub/erdos-nesetril-lean-blocks-338-345",
         "count": 280,
         "shards": [
           "index/repos/methuku-git-hub__erdos-nesetril-lean-blocks-338-345.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "benblackthorn/formalizations",
-        "count": 274,
-        "shards": [
-          "index/repos/benblackthorn__formalizations.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
-        "count": 274,
-        "shards": [
-          "index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz"
         ]
       },
       {
@@ -24184,17 +24402,17 @@
         ]
       },
       {
+        "repo": "sthubbar/lean-lab-ci",
+        "count": 88,
+        "shards": [
+          "index/repos/sthubbar__lean-lab-ci.jsonl.gz"
+        ]
+      },
+      {
         "repo": "AxiomMath/CFSGCorollary",
         "count": 87,
         "shards": [
           "index/repos/AxiomMath__CFSGCorollary.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "sthubbar/lean-lab-ci",
-        "count": 87,
-        "shards": [
-          "index/repos/sthubbar__lean-lab-ci.jsonl.gz"
         ]
       },
       {
@@ -26634,7 +26852,7 @@
   },
   "category-theory": {
     "label": "Category Theory & Homological Algebra",
-    "formal_files": 47181,
+    "formal_files": 48048,
     "repos": [
       {
         "repo": "nickgou-nuke/info-geometry-lean",
@@ -26666,7 +26884,7 @@
       },
       {
         "repo": "math-yiluo/Langlands-lib",
-        "count": 4435,
+        "count": 4438,
         "shards": [
           "index/repos/math-yiluo__Langlands-lib__part01.jsonl.gz",
           "index/repos/math-yiluo__Langlands-lib__part02.jsonl.gz",
@@ -26677,7 +26895,7 @@
       },
       {
         "repo": "formal-arithmetic-geometry/weil-conjectures",
-        "count": 4076,
+        "count": 4077,
         "shards": [
           "index/repos/formal-arithmetic-geometry__weil-conjectures__part01.jsonl.gz",
           "index/repos/formal-arithmetic-geometry__weil-conjectures__part02.jsonl.gz"
@@ -26685,14 +26903,14 @@
       },
       {
         "repo": "shencebebetterme/CatLib",
-        "count": 2327,
+        "count": 2432,
         "shards": [
           "index/repos/shencebebetterme__CatLib.jsonl.gz"
         ]
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 2292,
+        "count": 2295,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz",
@@ -26709,7 +26927,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 1545,
+        "count": 1580,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -26718,7 +26936,7 @@
       },
       {
         "repo": "AxiomMath/CFSG",
-        "count": 1195,
+        "count": 1193,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -26741,7 +26959,7 @@
       },
       {
         "repo": "Toolbloxindex/solved-problems",
-        "count": 1097,
+        "count": 1108,
         "shards": [
           "index/repos/Toolbloxindex__solved-problems.jsonl.gz"
         ]
@@ -26761,6 +26979,20 @@
         "count": 682,
         "shards": [
           "index/repos/Verified-zkEVM__PolyFun.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 595,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
         ]
       },
       {
@@ -26862,6 +27094,14 @@
         "shards": [
           "index/repos/derekblair__math-proofs__part01.jsonl.gz",
           "index/repos/derekblair__math-proofs__part02.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "latticedefect/rh-lean",
+        "count": 116,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
         ]
       },
       {
@@ -28135,7 +28375,7 @@
   },
   "logic-foundations": {
     "label": "Logic, Set Theory & Model Theory",
-    "formal_files": 30830,
+    "formal_files": 31882,
     "repos": [
       {
         "repo": "hiloopai/silmaril-lean",
@@ -28190,6 +28430,20 @@
         ]
       },
       {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 1020,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
+        ]
+      },
+      {
         "repo": "google-deepmind/formal-papers",
         "count": 982,
         "shards": [
@@ -28217,7 +28471,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 520,
+        "count": 523,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -28254,7 +28508,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 443,
+        "count": 444,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz",
@@ -28552,6 +28806,22 @@
         ]
       },
       {
+        "repo": "AxiomMath/CFSG",
+        "count": 22,
+        "shards": [
+          "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
+          "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
+          "index/repos/AxiomMath__CFSG__part03.jsonl.gz",
+          "index/repos/AxiomMath__CFSG__part04.jsonl.gz",
+          "index/repos/AxiomMath__CFSG__part05.jsonl.gz",
+          "index/repos/AxiomMath__CFSG__part06.jsonl.gz",
+          "index/repos/AxiomMath__CFSG__part07.jsonl.gz",
+          "index/repos/AxiomMath__CFSG__part08.jsonl.gz",
+          "index/repos/AxiomMath__CFSG__part09.jsonl.gz",
+          "index/repos/AxiomMath__CFSG__part10.jsonl.gz"
+        ]
+      },
+      {
         "repo": "argumentcomputer/ix",
         "count": 22,
         "shards": [
@@ -28691,6 +28961,13 @@
         ]
       },
       {
+        "repo": "gogoymh/meta-ontology-lean",
+        "count": 16,
+        "shards": [
+          "index/repos/gogoymh__meta-ontology-lean.jsonl.gz"
+        ]
+      },
+      {
         "repo": "strata-org/Strata",
         "count": 16,
         "shards": [
@@ -28763,13 +29040,6 @@
           "index/repos/lluiseriksson__frontier-knowledge-hub__part03.jsonl.gz",
           "index/repos/lluiseriksson__frontier-knowledge-hub__part04.jsonl.gz",
           "index/repos/lluiseriksson__frontier-knowledge-hub__part05.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "gogoymh/meta-ontology-lean",
-        "count": 13,
-        "shards": [
-          "index/repos/gogoymh__meta-ontology-lean.jsonl.gz"
         ]
       },
       {
@@ -28971,6 +29241,14 @@
         ]
       },
       {
+        "repo": "latticedefect/rh-lean",
+        "count": 7,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
+        ]
+      },
+      {
         "repo": "mlc-ai/tx-verify",
         "count": 7,
         "shards": [
@@ -29062,22 +29340,6 @@
         "count": 5,
         "shards": [
           "index/repos/google-deepmind__formal-papers-2018.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "AxiomMath/CFSG",
-        "count": 4,
-        "shards": [
-          "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
-          "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
-          "index/repos/AxiomMath__CFSG__part03.jsonl.gz",
-          "index/repos/AxiomMath__CFSG__part04.jsonl.gz",
-          "index/repos/AxiomMath__CFSG__part05.jsonl.gz",
-          "index/repos/AxiomMath__CFSG__part06.jsonl.gz",
-          "index/repos/AxiomMath__CFSG__part07.jsonl.gz",
-          "index/repos/AxiomMath__CFSG__part08.jsonl.gz",
-          "index/repos/AxiomMath__CFSG__part09.jsonl.gz",
-          "index/repos/AxiomMath__CFSG__part10.jsonl.gz"
         ]
       },
       {
@@ -29923,7 +30185,7 @@
   },
   "law-policy-compliance": {
     "label": "Law, Policy & Compliance",
-    "formal_files": 107942,
+    "formal_files": 108050,
     "repos": [
       {
         "repo": "lexifina/lean-us-law",
@@ -29944,14 +30206,14 @@
       },
       {
         "repo": "YinkaiYu/lean-cn-law",
-        "count": 2621,
+        "count": 2675,
         "shards": [
           "index/repos/YinkaiYu__lean-cn-law.jsonl.gz"
         ]
       },
       {
         "repo": "lean-cn-law/lean-cn-law",
-        "count": 2621,
+        "count": 2675,
         "shards": [
           "index/repos/lean-cn-law__lean-cn-law.jsonl.gz"
         ]
@@ -30089,7 +30351,7 @@
   },
   "measure-dynamics": {
     "label": "Measure Theory & Dynamical Systems",
-    "formal_files": 47038,
+    "formal_files": 51438,
     "repos": [
       {
         "repo": "gexahedron/unit-vector-flows-lean",
@@ -30134,8 +30396,22 @@
         ]
       },
       {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 4180,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
+        ]
+      },
+      {
         "repo": "TauCetiProject/TauCeti",
-        "count": 2383,
+        "count": 2393,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz",
@@ -30163,7 +30439,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 1072,
+        "count": 1082,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -30268,7 +30544,7 @@
       },
       {
         "repo": "AxiomMath/CFSG",
-        "count": 364,
+        "count": 371,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -30364,6 +30640,13 @@
         ]
       },
       {
+        "repo": "SauersML/group-approximation",
+        "count": 190,
+        "shards": [
+          "index/repos/SauersML__group-approximation.jsonl.gz"
+        ]
+      },
+      {
         "repo": "google-deepmind/formal-papers-2021",
         "count": 173,
         "shards": [
@@ -30393,10 +30676,11 @@
         ]
       },
       {
-        "repo": "SauersML/group-approximation",
-        "count": 124,
+        "repo": "latticedefect/rh-lean",
+        "count": 120,
         "shards": [
-          "index/repos/SauersML__group-approximation.jsonl.gz"
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
         ]
       },
       {
@@ -31202,6 +31486,13 @@
         "count": 7,
         "shards": [
           "index/repos/athanor-ai__pythia.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "izulin/thinmatmul",
+        "count": 7,
+        "shards": [
+          "index/repos/izulin__thinmatmul.jsonl.gz"
         ]
       },
       {
@@ -32435,8 +32726,22 @@
   },
   "optimization-numerical": {
     "label": "Optimization & Numerical Analysis",
-    "formal_files": 47007,
+    "formal_files": 54899,
     "repos": [
+      {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 7216,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
+        ]
+      },
       {
         "repo": "humanfia/math",
         "count": 4630,
@@ -32518,7 +32823,7 @@
       },
       {
         "repo": "LeanPool/lean-pool",
-        "count": 1566,
+        "count": 1572,
         "shards": [
           "index/repos/LeanPool__lean-pool__part01.jsonl.gz",
           "index/repos/LeanPool__lean-pool__part02.jsonl.gz",
@@ -32576,6 +32881,14 @@
         ]
       },
       {
+        "repo": "latticedefect/rh-lean",
+        "count": 603,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
+        ]
+      },
+      {
         "repo": "akhtyamovpavel/c1a-lower-bound-lean4",
         "count": 592,
         "shards": [
@@ -32592,7 +32905,7 @@
       },
       {
         "repo": "AxiomMath/CFSG",
-        "count": 561,
+        "count": 562,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -32851,6 +33164,13 @@
         ]
       },
       {
+        "repo": "SauersML/group-approximation",
+        "count": 143,
+        "shards": [
+          "index/repos/SauersML__group-approximation.jsonl.gz"
+        ]
+      },
+      {
         "repo": "MColbrook/lean-spectral-regularisation",
         "count": 139,
         "shards": [
@@ -32866,7 +33186,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 129,
+        "count": 131,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz",
@@ -32912,24 +33232,17 @@
         ]
       },
       {
-        "repo": "lean-dojo/BlowupZoo",
-        "count": 88,
-        "shards": [
-          "index/repos/lean-dojo__BlowupZoo.jsonl.gz"
-        ]
-      },
-      {
         "repo": "shencebebetterme/CatLib",
-        "count": 88,
+        "count": 89,
         "shards": [
           "index/repos/shencebebetterme__CatLib.jsonl.gz"
         ]
       },
       {
-        "repo": "SauersML/group-approximation",
-        "count": 84,
+        "repo": "lean-dojo/BlowupZoo",
+        "count": 88,
         "shards": [
-          "index/repos/SauersML__group-approximation.jsonl.gz"
+          "index/repos/lean-dojo__BlowupZoo.jsonl.gz"
         ]
       },
       {
@@ -33863,6 +34176,13 @@
         ]
       },
       {
+        "repo": "benblackthorn/formalizations",
+        "count": 6,
+        "shards": [
+          "index/repos/benblackthorn__formalizations.jsonl.gz"
+        ]
+      },
+      {
         "repo": "kanicoro0/triangle-square-dissection",
         "count": 6,
         "shards": [
@@ -33996,13 +34316,6 @@
         "count": 4,
         "shards": [
           "index/repos/aliuyar1234__herzog-schonheim-five-primes-lean4.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "benblackthorn/formalizations",
-        "count": 4,
-        "shards": [
-          "index/repos/benblackthorn__formalizations.jsonl.gz"
         ]
       },
       {
@@ -34334,6 +34647,13 @@
         "count": 2,
         "shards": [
           "index/repos/isitsolved__journal.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "izulin/thinmatmul",
+        "count": 2,
+        "shards": [
+          "index/repos/izulin__thinmatmul.jsonl.gz"
         ]
       },
       {
@@ -35085,7 +35405,7 @@
   },
   "information-game-theory": {
     "label": "Information Theory & Game Theory",
-    "formal_files": 24733,
+    "formal_files": 27078,
     "repos": [
       {
         "repo": "crowdsharp/slices",
@@ -35099,7 +35419,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 2886,
+        "count": 2919,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -35108,7 +35428,7 @@
       },
       {
         "repo": "AxiomMath/CFSG",
-        "count": 2300,
+        "count": 2318,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -35120,6 +35440,20 @@
           "index/repos/AxiomMath__CFSG__part08.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part09.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part10.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 2202,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
         ]
       },
       {
@@ -35173,6 +35507,13 @@
         ]
       },
       {
+        "repo": "tomato414941/truth-mines",
+        "count": 520,
+        "shards": [
+          "index/repos/tomato414941__truth-mines.jsonl.gz"
+        ]
+      },
+      {
         "repo": "LeanPool/lean-pool",
         "count": 519,
         "shards": [
@@ -35188,13 +35529,6 @@
         "count": 515,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "tomato414941/truth-mines",
-        "count": 515,
-        "shards": [
-          "index/repos/tomato414941__truth-mines.jsonl.gz"
         ]
       },
       {
@@ -35252,7 +35586,7 @@
       },
       {
         "repo": "matheconlib/matheconlib",
-        "count": 293,
+        "count": 295,
         "shards": [
           "index/repos/matheconlib__matheconlib.jsonl.gz"
         ]
@@ -35461,6 +35795,13 @@
         ]
       },
       {
+        "repo": "SauersML/group-approximation",
+        "count": 98,
+        "shards": [
+          "index/repos/SauersML__group-approximation.jsonl.gz"
+        ]
+      },
+      {
         "repo": "vltanh/phylogenetics-open-questions",
         "count": 94,
         "shards": [
@@ -35472,13 +35813,6 @@
         "count": 92,
         "shards": [
           "index/repos/BennyAvelin__kinetic-geometric-EK-lean.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "SauersML/group-approximation",
-        "count": 92,
-        "shards": [
-          "index/repos/SauersML__group-approximation.jsonl.gz"
         ]
       },
       {
@@ -35526,6 +35860,14 @@
         "count": 73,
         "shards": [
           "index/repos/MColbrook__harmonic-measure-gap-lean.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "latticedefect/rh-lean",
+        "count": 72,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
         ]
       },
       {
@@ -35838,6 +36180,13 @@
         ]
       },
       {
+        "repo": "ValentinStrach/eu-law-lean",
+        "count": 17,
+        "shards": [
+          "index/repos/ValentinStrach__eu-law-lean.jsonl.gz"
+        ]
+      },
+      {
         "repo": "ionathanch/MutualInduction",
         "count": 17,
         "shards": [
@@ -35864,13 +36213,6 @@
         "count": 15,
         "shards": [
           "index/repos/Lixiaoyiao__learning-theory-lean.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "ValentinStrach/eu-law-lean",
-        "count": 15,
-        "shards": [
-          "index/repos/ValentinStrach__eu-law-lean.jsonl.gz"
         ]
       },
       {
@@ -36301,6 +36643,13 @@
         "count": 5,
         "shards": [
           "index/repos/google-deepmind__formal-papers-2015.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "izulin/thinmatmul",
+        "count": 5,
+        "shards": [
+          "index/repos/izulin__thinmatmul.jsonl.gz"
         ]
       },
       {
@@ -37343,7 +37692,7 @@
   },
   "computer-science-verification": {
     "label": "Computer Science, Complexity & Verification",
-    "formal_files": 303166,
+    "formal_files": 309678,
     "repos": [
       {
         "repo": "VladimirReshetnikov/ProveIt",
@@ -37368,7 +37717,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 16326,
+        "count": 16395,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -37397,7 +37746,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 9765,
+        "count": 9782,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -37416,6 +37765,20 @@
         "count": 7178,
         "shards": [
           "index/repos/flamingoponderado__flapjack.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 6227,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
         ]
       },
       {
@@ -37463,14 +37826,14 @@
       },
       {
         "repo": "PierreSenellart/descriptive-complexity",
-        "count": 2773,
+        "count": 2777,
         "shards": [
           "index/repos/PierreSenellart__descriptive-complexity.jsonl.gz"
         ]
       },
       {
         "repo": "strata-org/Strata",
-        "count": 2538,
+        "count": 2550,
         "shards": [
           "index/repos/strata-org__Strata.jsonl.gz"
         ]
@@ -37525,17 +37888,17 @@
         ]
       },
       {
+        "repo": "ethereum/EthLib",
+        "count": 1382,
+        "shards": [
+          "index/repos/ethereum__EthLib.jsonl.gz"
+        ]
+      },
+      {
         "repo": "google/anneal",
         "count": 1381,
         "shards": [
           "index/repos/google__anneal.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "ethereum/EthLib",
-        "count": 1378,
-        "shards": [
-          "index/repos/ethereum__EthLib.jsonl.gz"
         ]
       },
       {
@@ -37719,7 +38082,7 @@
       },
       {
         "repo": "tacitresearch/lanes",
-        "count": 538,
+        "count": 539,
         "shards": [
           "index/repos/tacitresearch__lanes.jsonl.gz"
         ]
@@ -38164,17 +38527,17 @@
         ]
       },
       {
+        "repo": "tomato414941/truth-mines",
+        "count": 118,
+        "shards": [
+          "index/repos/tomato414941__truth-mines.jsonl.gz"
+        ]
+      },
+      {
         "repo": "benbrastmckie/BimodalLogic",
         "count": 116,
         "shards": [
           "index/repos/benbrastmckie__BimodalLogic.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "tomato414941/truth-mines",
-        "count": 116,
-        "shards": [
-          "index/repos/tomato414941__truth-mines.jsonl.gz"
         ]
       },
       {
@@ -38208,6 +38571,13 @@
         ]
       },
       {
+        "repo": "richardsondx/lean-canadian-law",
+        "count": 106,
+        "shards": [
+          "index/repos/richardsondx__lean-canadian-law.jsonl.gz"
+        ]
+      },
+      {
         "repo": "Layr-Labs/evm.fast",
         "count": 102,
         "shards": [
@@ -38238,6 +38608,13 @@
         ]
       },
       {
+        "repo": "rwilliamspbg-ops/Sovereign-Mohawk-Proto",
+        "count": 94,
+        "shards": [
+          "index/repos/rwilliamspbg-ops__Sovereign-Mohawk-Proto.jsonl.gz"
+        ]
+      },
+      {
         "repo": "xliu2022/singleton-transfer-lean",
         "count": 93,
         "shards": [
@@ -38256,13 +38633,6 @@
         "count": 91,
         "shards": [
           "index/repos/NyxFoundation__nyxis.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "rwilliamspbg-ops/Sovereign-Mohawk-Proto",
-        "count": 91,
-        "shards": [
-          "index/repos/rwilliamspbg-ops__Sovereign-Mohawk-Proto.jsonl.gz"
         ]
       },
       {
@@ -38313,6 +38683,14 @@
         "count": 81,
         "shards": [
           "index/repos/ajt60gaibb__OpenProblemsInNLA.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "latticedefect/rh-lean",
+        "count": 81,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
         ]
       },
       {
@@ -38606,15 +38984,8 @@
         ]
       },
       {
-        "repo": "Verified-zkEVM/ArkLib",
-        "count": 35,
-        "shards": [
-          "index/repos/Verified-zkEVM__ArkLib.jsonl.gz"
-        ]
-      },
-      {
         "repo": "AxiomMath/CFSG",
-        "count": 34,
+        "count": 35,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -38626,6 +38997,13 @@
           "index/repos/AxiomMath__CFSG__part08.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part09.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part10.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Verified-zkEVM/ArkLib",
+        "count": 35,
+        "shards": [
+          "index/repos/Verified-zkEVM__ArkLib.jsonl.gz"
         ]
       },
       {
@@ -38684,13 +39062,6 @@
         "count": 31,
         "shards": [
           "index/repos/leanprover-community__mathlib4.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "leanprover/con-leche",
-        "count": 31,
-        "shards": [
-          "index/repos/leanprover__con-leche.jsonl.gz"
         ]
       },
       {
@@ -38810,6 +39181,13 @@
         "count": 27,
         "shards": [
           "index/repos/ctchou__AutomataTheory.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover/con-leche",
+        "count": 27,
+        "shards": [
+          "index/repos/leanprover__con-leche.jsonl.gz"
         ]
       },
       {
@@ -39039,13 +39417,6 @@
         ]
       },
       {
-        "repo": "richardsondx/lean-canadian-law",
-        "count": 16,
-        "shards": [
-          "index/repos/richardsondx__lean-canadian-law.jsonl.gz"
-        ]
-      },
-      {
         "repo": "riyazahuja/cLean",
         "count": 16,
         "shards": [
@@ -39071,6 +39442,13 @@
         "count": 15,
         "shards": [
           "index/repos/Jiyuan-Tan__CausalSmith.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "graydon/millipede",
+        "count": 15,
+        "shards": [
+          "index/repos/graydon__millipede.jsonl.gz"
         ]
       },
       {
@@ -39298,13 +39676,6 @@
         ]
       },
       {
-        "repo": "graydon/millipede",
-        "count": 11,
-        "shards": [
-          "index/repos/graydon__millipede.jsonl.gz"
-        ]
-      },
-      {
         "repo": "kim-em/lean-zstd",
         "count": 11,
         "shards": [
@@ -39525,6 +39896,13 @@
         ]
       },
       {
+        "repo": "proximity-prize/proximity-prize",
+        "count": 8,
+        "shards": [
+          "index/repos/proximity-prize__proximity-prize.jsonl.gz"
+        ]
+      },
+      {
         "repo": "tristanbuckmaster/fluid_lean",
         "count": 8,
         "shards": [
@@ -39592,13 +39970,6 @@
         "count": 7,
         "shards": [
           "index/repos/leanprover__nerodia.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "proximity-prize/proximity-prize",
-        "count": 7,
-        "shards": [
-          "index/repos/proximity-prize__proximity-prize.jsonl.gz"
         ]
       },
       {
@@ -40880,6 +41251,13 @@
         ]
       },
       {
+        "repo": "izulin/thinmatmul",
+        "count": 1,
+        "shards": [
+          "index/repos/izulin__thinmatmul.jsonl.gz"
+        ]
+      },
+      {
         "repo": "jdan/compiler.lean",
         "count": 1,
         "shards": [
@@ -40975,13 +41353,6 @@
         "count": 1,
         "shards": [
           "index/repos/leanprover__lean-kernel-arena.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "leanprover/reservoir-index",
-        "count": 1,
-        "shards": [
-          "index/repos/leanprover__reservoir-index.jsonl.gz"
         ]
       },
       {
@@ -41265,7 +41636,7 @@
   },
   "theoretical-physics-quantum-gravity": {
     "label": "Theoretical Physics & Quantum Gravity",
-    "formal_files": 109433,
+    "formal_files": 114972,
     "repos": [
       {
         "repo": "math-proof/lemma",
@@ -41293,7 +41664,7 @@
       },
       {
         "repo": "the-omega-institute/trureturing",
-        "count": 7196,
+        "count": 7197,
         "shards": [
           "index/repos/the-omega-institute__trureturing__part01.jsonl.gz",
           "index/repos/the-omega-institute__trureturing__part02.jsonl.gz"
@@ -41313,6 +41684,20 @@
           "index/repos/michael-haufschild-gib__hgt__part01.jsonl.gz",
           "index/repos/michael-haufschild-gib__hgt__part02.jsonl.gz",
           "index/repos/michael-haufschild-gib__hgt__part03.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 4265,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
         ]
       },
       {
@@ -41359,7 +41744,7 @@
       },
       {
         "repo": "LightLikeProject/lightlike",
-        "count": 2586,
+        "count": 2589,
         "shards": [
           "index/repos/LightLikeProject__lightlike.jsonl.gz"
         ]
@@ -41373,7 +41758,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 1799,
+        "count": 1792,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -41403,6 +41788,14 @@
           "index/repos/CocoSgt__riemann-hypothesis-lean__part06.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part07.jsonl.gz",
           "index/repos/CocoSgt__riemann-hypothesis-lean__part08.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "latticedefect/rh-lean",
+        "count": 1251,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
         ]
       },
       {
@@ -41449,7 +41842,7 @@
       },
       {
         "repo": "zblore/csd-lean4",
-        "count": 836,
+        "count": 837,
         "shards": [
           "index/repos/zblore__csd-lean4.jsonl.gz"
         ]
@@ -41509,7 +41902,7 @@
       },
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 427,
+        "count": 429,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -41536,6 +41929,13 @@
         ]
       },
       {
+        "repo": "cslib-community/cslib-frontier",
+        "count": 375,
+        "shards": [
+          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+        ]
+      },
+      {
         "repo": "google-deepmind/formal-papers-2025",
         "count": 374,
         "shards": [
@@ -41552,10 +41952,10 @@
         ]
       },
       {
-        "repo": "cslib-community/cslib-frontier",
-        "count": 372,
+        "repo": "shencebebetterme/CatLib",
+        "count": 359,
         "shards": [
-          "index/repos/cslib-community__cslib-frontier.jsonl.gz"
+          "index/repos/shencebebetterme__CatLib.jsonl.gz"
         ]
       },
       {
@@ -41563,13 +41963,6 @@
         "count": 358,
         "shards": [
           "index/repos/xishan2024__lean-formalizations.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "shencebebetterme/CatLib",
-        "count": 357,
-        "shards": [
-          "index/repos/shencebebetterme__CatLib.jsonl.gz"
         ]
       },
       {
@@ -42115,6 +42508,13 @@
         ]
       },
       {
+        "repo": "tomato414941/truth-mines",
+        "count": 24,
+        "shards": [
+          "index/repos/tomato414941__truth-mines.jsonl.gz"
+        ]
+      },
+      {
         "repo": "derekblair/math-proofs",
         "count": 23,
         "shards": [
@@ -42214,6 +42614,13 @@
         ]
       },
       {
+        "repo": "SauersML/group-approximation",
+        "count": 17,
+        "shards": [
+          "index/repos/SauersML__group-approximation.jsonl.gz"
+        ]
+      },
+      {
         "repo": "macgregor-sudo/finite-quantum-memory",
         "count": 17,
         "shards": [
@@ -42239,13 +42646,6 @@
         "count": 16,
         "shards": [
           "index/repos/nikhgarg__AppliedModelingLib.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "tomato414941/truth-mines",
-        "count": 16,
-        "shards": [
-          "index/repos/tomato414941__truth-mines.jsonl.gz"
         ]
       },
       {
@@ -42358,13 +42758,6 @@
         "count": 11,
         "shards": [
           "index/repos/LionSR__MIPStarRE.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "SauersML/group-approximation",
-        "count": 11,
-        "shards": [
-          "index/repos/SauersML__group-approximation.jsonl.gz"
         ]
       },
       {
@@ -42722,6 +43115,13 @@
         "count": 5,
         "shards": [
           "index/repos/google-deepmind__formal-papers-2010.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
+        "count": 5,
+        "shards": [
+          "index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz"
         ]
       },
       {
@@ -43535,13 +43935,6 @@
         ]
       },
       {
-        "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
-        "count": 1,
-        "shards": [
-          "index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz"
-        ]
-      },
-      {
         "repo": "jagg-ix/zil-lean",
         "count": 1,
         "shards": [
@@ -43825,11 +44218,11 @@
   },
   "open-conjectures": {
     "label": "Open Mathematical Conjectures",
-    "formal_files": 191613,
+    "formal_files": 192461,
     "repos": [
       {
         "repo": "lefttosolve2/open-math-agents",
-        "count": 115342,
+        "count": 116188,
         "shards": [
           "index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz",
           "index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz",
@@ -43859,14 +44252,14 @@
       },
       {
         "repo": "isitsolved/lean-receipts",
-        "count": 9191,
+        "count": 9192,
         "shards": [
           "index/repos/isitsolved__lean-receipts.jsonl.gz"
         ]
       },
       {
         "repo": "google-deepmind/formal-conjectures",
-        "count": 932,
+        "count": 933,
         "shards": [
           "index/repos/google-deepmind__formal-conjectures.jsonl.gz"
         ]
@@ -44372,7 +44765,7 @@
   },
   "formalized-papers-general": {
     "label": "Formalized Research Papers (General / Multi-Domain)",
-    "formal_files": 1048862,
+    "formal_files": 1050297,
     "repos": [
       {
         "repo": "AxiomMath/LeanEval-solutions",
@@ -44396,7 +44789,7 @@
       },
       {
         "repo": "Layr-Labs/evm.fast",
-        "count": 59271,
+        "count": 59283,
         "shards": [
           "index/repos/Layr-Labs__evm.fast__part01.jsonl.gz",
           "index/repos/Layr-Labs__evm.fast__part02.jsonl.gz",
@@ -44432,7 +44825,7 @@
       },
       {
         "repo": "LeanPool/lean-pool",
-        "count": 46608,
+        "count": 47377,
         "shards": [
           "index/repos/LeanPool__lean-pool__part01.jsonl.gz",
           "index/repos/LeanPool__lean-pool__part02.jsonl.gz",
@@ -44478,7 +44871,7 @@
       },
       {
         "repo": "mit-pdos/etcd-grove",
-        "count": 26161,
+        "count": 26177,
         "shards": [
           "index/repos/mit-pdos__etcd-grove__part01.jsonl.gz",
           "index/repos/mit-pdos__etcd-grove__part02.jsonl.gz"
@@ -44577,17 +44970,17 @@
         ]
       },
       {
+        "repo": "sthubbar/lean-lab-ci",
+        "count": 10920,
+        "shards": [
+          "index/repos/sthubbar__lean-lab-ci.jsonl.gz"
+        ]
+      },
+      {
         "repo": "51mns/Local-TP2",
         "count": 10893,
         "shards": [
           "index/repos/51mns__Local-TP2.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "sthubbar/lean-lab-ci",
-        "count": 10864,
-        "shards": [
-          "index/repos/sthubbar__lean-lab-ci.jsonl.gz"
         ]
       },
       {
@@ -44676,15 +45069,8 @@
         ]
       },
       {
-        "repo": "Visio-Vanitas/buchstab-switching",
-        "count": 6836,
-        "shards": [
-          "index/repos/Visio-Vanitas__buchstab-switching.jsonl.gz"
-        ]
-      },
-      {
         "repo": "facebookresearch/atlas-lean",
-        "count": 6806,
+        "count": 6845,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -44692,17 +45078,24 @@
         ]
       },
       {
-        "repo": "rdlnmrn/purelib",
-        "count": 6364,
+        "repo": "Visio-Vanitas/buchstab-switching",
+        "count": 6836,
         "shards": [
-          "index/repos/rdlnmrn__purelib.jsonl.gz"
+          "index/repos/Visio-Vanitas__buchstab-switching.jsonl.gz"
         ]
       },
       {
         "repo": "tomato414941/truth-mines",
-        "count": 6354,
+        "count": 6384,
         "shards": [
           "index/repos/tomato414941__truth-mines.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "rdlnmrn/purelib",
+        "count": 6364,
+        "shards": [
+          "index/repos/rdlnmrn__purelib.jsonl.gz"
         ]
       },
       {
@@ -44763,9 +45156,16 @@
       },
       {
         "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
-        "count": 3006,
+        "count": 3383,
         "shards": [
           "index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "ValentinStrach/eu-law-lean",
+        "count": 3035,
+        "shards": [
+          "index/repos/ValentinStrach__eu-law-lean.jsonl.gz"
         ]
       },
       {
@@ -44773,13 +45173,6 @@
         "count": 2999,
         "shards": [
           "index/repos/mit-pdos__xv6iris.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "ValentinStrach/eu-law-lean",
-        "count": 2997,
-        "shards": [
-          "index/repos/ValentinStrach__eu-law-lean.jsonl.gz"
         ]
       },
       {
@@ -44833,7 +45226,7 @@
       },
       {
         "repo": "TauCetiProject/TauCeti",
-        "count": 2405,
+        "count": 2407,
         "shards": [
           "index/repos/TauCetiProject__TauCeti__part01.jsonl.gz",
           "index/repos/TauCetiProject__TauCeti__part02.jsonl.gz",
@@ -44871,7 +45264,7 @@
       },
       {
         "repo": "shencebebetterme/CatLib",
-        "count": 1632,
+        "count": 1657,
         "shards": [
           "index/repos/shencebebetterme__CatLib.jsonl.gz"
         ]
@@ -44885,7 +45278,7 @@
       },
       {
         "repo": "thomasnormal/proglib",
-        "count": 1600,
+        "count": 1602,
         "shards": [
           "index/repos/thomasnormal__proglib.jsonl.gz"
         ]
@@ -44948,6 +45341,13 @@
         ]
       },
       {
+        "repo": "proximity-prize/proximity-prize",
+        "count": 1363,
+        "shards": [
+          "index/repos/proximity-prize__proximity-prize.jsonl.gz"
+        ]
+      },
+      {
         "repo": "siddhartha-gadgil/PastaLean",
         "count": 1329,
         "shards": [
@@ -44959,13 +45359,6 @@
         "count": 1320,
         "shards": [
           "index/repos/AlexeyMilovanov__kolmogorov-complexity-lean.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "proximity-prize/proximity-prize",
-        "count": 1309,
-        "shards": [
-          "index/repos/proximity-prize__proximity-prize.jsonl.gz"
         ]
       },
       {
@@ -45186,7 +45579,7 @@
       },
       {
         "repo": "TauCetiProject/TauCetiRoadmap",
-        "count": 566,
+        "count": 567,
         "shards": [
           "index/repos/TauCetiProject__TauCetiRoadmap.jsonl.gz"
         ]
@@ -45206,17 +45599,17 @@
         ]
       },
       {
+        "repo": "graydon/millipede",
+        "count": 508,
+        "shards": [
+          "index/repos/graydon__millipede.jsonl.gz"
+        ]
+      },
+      {
         "repo": "nasa-jpl/PropertyKindCalculus",
         "count": 506,
         "shards": [
           "index/repos/nasa-jpl__PropertyKindCalculus.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "graydon/millipede",
-        "count": 498,
-        "shards": [
-          "index/repos/graydon__millipede.jsonl.gz"
         ]
       },
       {
@@ -45451,17 +45844,17 @@
         ]
       },
       {
-        "repo": "falkara/workspace",
-        "count": 255,
-        "shards": [
-          "index/repos/falkara__workspace.jsonl.gz"
-        ]
-      },
-      {
         "repo": "isabelle-prover/mirror-afp-devel",
         "count": 255,
         "shards": [
           "index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "falkara/workspace",
+        "count": 254,
+        "shards": [
+          "index/repos/falkara__workspace.jsonl.gz"
         ]
       },
       {
@@ -45564,9 +45957,16 @@
       },
       {
         "repo": "leanprover/reference-manual",
-        "count": 224,
+        "count": 225,
         "shards": [
           "index/repos/leanprover__reference-manual.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "strata-org/specimen",
+        "count": 225,
+        "shards": [
+          "index/repos/strata-org__specimen.jsonl.gz"
         ]
       },
       {
@@ -45603,13 +46003,6 @@
         "count": 217,
         "shards": [
           "index/repos/project-numina__LeanGeo.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "strata-org/specimen",
-        "count": 217,
-        "shards": [
-          "index/repos/strata-org__specimen.jsonl.gz"
         ]
       },
       {
@@ -45725,24 +46118,17 @@
         ]
       },
       {
-        "repo": "emad-ii/tfp",
-        "count": 179,
-        "shards": [
-          "index/repos/emad-ii__tfp.jsonl.gz"
-        ]
-      },
-      {
         "repo": "z-tech/z-lean",
-        "count": 178,
+        "count": 180,
         "shards": [
           "index/repos/z-tech__z-lean.jsonl.gz"
         ]
       },
       {
-        "repo": "intgrah/metalean",
-        "count": 177,
+        "repo": "emad-ii/tfp",
+        "count": 179,
         "shards": [
-          "index/repos/intgrah__metalean.jsonl.gz"
+          "index/repos/emad-ii__tfp.jsonl.gz"
         ]
       },
       {
@@ -45778,6 +46164,13 @@
         "count": 172,
         "shards": [
           "index/repos/jaalonso__Calculemus2.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "intgrah/metalean",
+        "count": 170,
+        "shards": [
+          "index/repos/intgrah__metalean.jsonl.gz"
         ]
       },
       {
@@ -46013,6 +46406,13 @@
         ]
       },
       {
+        "repo": "TauCetiProject/TauCetiRoadmapJobs",
+        "count": 106,
+        "shards": [
+          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
+        ]
+      },
+      {
         "repo": "VanGogh7777/c179-lean",
         "count": 106,
         "shards": [
@@ -46038,13 +46438,6 @@
         "count": 105,
         "shards": [
           "index/repos/leanprover-community__lean-auto.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "TauCetiProject/TauCetiRoadmapJobs",
-        "count": 104,
-        "shards": [
-          "index/repos/TauCetiProject__TauCetiRoadmapJobs.jsonl.gz"
         ]
       },
       {
@@ -46405,6 +46798,13 @@
         ]
       },
       {
+        "repo": "DatabaseTheory/DBLib",
+        "count": 60,
+        "shards": [
+          "index/repos/DatabaseTheory__DBLib.jsonl.gz"
+        ]
+      },
+      {
         "repo": "ImperialCollegeLondon/M1F-explained",
         "count": 60,
         "shards": [
@@ -46423,13 +46823,6 @@
         "count": 60,
         "shards": [
           "index/repos/rzrn__ground_zero.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "DatabaseTheory/DBLib",
-        "count": 59,
-        "shards": [
-          "index/repos/DatabaseTheory__DBLib.jsonl.gz"
         ]
       },
       {
@@ -47238,13 +47631,6 @@
         ]
       },
       {
-        "repo": "leanprover/reservoir-index",
-        "count": 25,
-        "shards": [
-          "index/repos/leanprover__reservoir-index.jsonl.gz"
-        ]
-      },
-      {
         "repo": "mistralai/LeanstralSafeVerify",
         "count": 25,
         "shards": [
@@ -47861,6 +48247,13 @@
         ]
       },
       {
+        "repo": "ityonemo/vsr",
+        "count": 14,
+        "shards": [
+          "index/repos/ityonemo__vsr.jsonl.gz"
+        ]
+      },
+      {
         "repo": "josevalim/lynx",
         "count": 14,
         "shards": [
@@ -48320,6 +48713,14 @@
         "count": 9,
         "shards": [
           "index/repos/jeswr__RDF.lean.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "latticedefect/rh-lean",
+        "count": 9,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
         ]
       },
       {
@@ -49918,7 +50319,7 @@
   },
   "tactics-meta-infrastructure": {
     "label": "Tactics, Meta-Programming & Core Infrastructure",
-    "formal_files": 1253316,
+    "formal_files": 1303315,
     "repos": [
       {
         "repo": "openai/math",
@@ -49964,7 +50365,7 @@
       },
       {
         "repo": "lluiseriksson/frontier-knowledge-hub",
-        "count": 53854,
+        "count": 54744,
         "shards": [
           "index/repos/lluiseriksson__frontier-knowledge-hub__part01.jsonl.gz",
           "index/repos/lluiseriksson__frontier-knowledge-hub__part02.jsonl.gz",
@@ -49980,6 +50381,20 @@
           "index/repos/study8677__obscure-conjectures__part01.jsonl.gz",
           "index/repos/study8677__obscure-conjectures__part02.jsonl.gz",
           "index/repos/study8677__obscure-conjectures__part03.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 47559,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
         ]
       },
       {
@@ -50033,9 +50448,16 @@
       },
       {
         "repo": "rainwangphy/aftd-platform",
-        "count": 24678,
+        "count": 24812,
         "shards": [
           "index/repos/rainwangphy__aftd-platform.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "VladimirReshetnikov/RH",
+        "count": 23245,
+        "shards": [
+          "index/repos/VladimirReshetnikov__RH.jsonl.gz"
         ]
       },
       {
@@ -50046,13 +50468,6 @@
           "index/repos/grwtsk__math__part02.jsonl.gz",
           "index/repos/grwtsk__math__part03.jsonl.gz",
           "index/repos/grwtsk__math__part04.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "VladimirReshetnikov/RH",
-        "count": 22741,
-        "shards": [
-          "index/repos/VladimirReshetnikov__RH.jsonl.gz"
         ]
       },
       {
@@ -50120,7 +50535,7 @@
       },
       {
         "repo": "litlfred/qou",
-        "count": 9915,
+        "count": 9924,
         "shards": [
           "index/repos/litlfred__qou.jsonl.gz"
         ]
@@ -50184,7 +50599,7 @@
       },
       {
         "repo": "MathePhysics/4D_Wilson_Loop_RG",
-        "count": 5173,
+        "count": 5200,
         "shards": [
           "index/repos/MathePhysics__4D_Wilson_Loop_RG.jsonl.gz"
         ]
@@ -50198,7 +50613,7 @@
       },
       {
         "repo": "AxiomMath/CFSG",
-        "count": 4374,
+        "count": 4488,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -50253,7 +50668,7 @@
       },
       {
         "repo": "vjeux/slean",
-        "count": 3264,
+        "count": 3267,
         "shards": [
           "index/repos/vjeux__slean.jsonl.gz"
         ]
@@ -50274,7 +50689,7 @@
       },
       {
         "repo": "SlopDotCash/proximityprize",
-        "count": 2700,
+        "count": 2704,
         "shards": [
           "index/repos/SlopDotCash__proximityprize.jsonl.gz"
         ]
@@ -50309,14 +50724,14 @@
       },
       {
         "repo": "lukstafi/invargent",
-        "count": 2122,
+        "count": 2123,
         "shards": [
           "index/repos/lukstafi__invargent.jsonl.gz"
         ]
       },
       {
         "repo": "kzoacn/math",
-        "count": 1973,
+        "count": 2058,
         "shards": [
           "index/repos/kzoacn__math.jsonl.gz"
         ]
@@ -50357,13 +50772,6 @@
         ]
       },
       {
-        "repo": "leanprover/con-leche",
-        "count": 1207,
-        "shards": [
-          "index/repos/leanprover__con-leche.jsonl.gz"
-        ]
-      },
-      {
         "repo": "djachoc/hansen-books-lean",
         "count": 1165,
         "shards": [
@@ -50372,9 +50780,16 @@
       },
       {
         "repo": "linglib-community/linglib",
-        "count": 1119,
+        "count": 1129,
         "shards": [
           "index/repos/linglib-community__linglib.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "leanprover/con-leche",
+        "count": 1108,
+        "shards": [
+          "index/repos/leanprover__con-leche.jsonl.gz"
         ]
       },
       {
@@ -50393,7 +50808,7 @@
       },
       {
         "repo": "todd866/nine-fourths",
-        "count": 1077,
+        "count": 1082,
         "shards": [
           "index/repos/todd866__nine-fourths.jsonl.gz"
         ]
@@ -50428,14 +50843,14 @@
       },
       {
         "repo": "flamingoponderado/con-panqueque",
-        "count": 895,
+        "count": 897,
         "shards": [
           "index/repos/flamingoponderado__con-panqueque.jsonl.gz"
         ]
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 849,
+        "count": 852,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -50509,6 +50924,13 @@
         "count": 694,
         "shards": [
           "index/repos/debe__libpetri.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "izulin/thinmatmul",
+        "count": 686,
+        "shards": [
+          "index/repos/izulin__thinmatmul.jsonl.gz"
         ]
       },
       {
@@ -50683,7 +51105,7 @@
       },
       {
         "repo": "Th0rgal/orb",
-        "count": 325,
+        "count": 326,
         "shards": [
           "index/repos/Th0rgal__orb.jsonl.gz"
         ]
@@ -50731,6 +51153,13 @@
         ]
       },
       {
+        "repo": "epfl-lara/inox",
+        "count": 285,
+        "shards": [
+          "index/repos/epfl-lara__inox.jsonl.gz"
+        ]
+      },
+      {
         "repo": "sugish/gross-lattice-crossings",
         "count": 283,
         "shards": [
@@ -50753,23 +51182,9 @@
       },
       {
         "repo": "TheHugoHypothesis/sabrina-reasoner",
-        "count": 268,
+        "count": 270,
         "shards": [
           "index/repos/TheHugoHypothesis__sabrina-reasoner.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "epfl-lara/inox",
-        "count": 258,
-        "shards": [
-          "index/repos/epfl-lara__inox.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "momonpya/eggshell",
-        "count": 249,
-        "shards": [
-          "index/repos/momonpya__eggshell.jsonl.gz"
         ]
       },
       {
@@ -50777,6 +51192,13 @@
         "count": 248,
         "shards": [
           "index/repos/leanprover-community__aesop.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "momonpya/eggshell",
+        "count": 248,
+        "shards": [
+          "index/repos/momonpya__eggshell.jsonl.gz"
         ]
       },
       {
@@ -51479,7 +51901,7 @@
       },
       {
         "repo": "leanprover/reference-manual",
-        "count": 57,
+        "count": 58,
         "shards": [
           "index/repos/leanprover__reference-manual.jsonl.gz"
         ]
@@ -52168,6 +52590,13 @@
         ]
       },
       {
+        "repo": "ityonemo/vsr",
+        "count": 20,
+        "shards": [
+          "index/repos/ityonemo__vsr.jsonl.gz"
+        ]
+      },
+      {
         "repo": "math-yiluo/Langlands-lib",
         "count": 20,
         "shards": [
@@ -52489,6 +52918,13 @@
         ]
       },
       {
+        "repo": "intgrah/metalean",
+        "count": 13,
+        "shards": [
+          "index/repos/intgrah__metalean.jsonl.gz"
+        ]
+      },
+      {
         "repo": "leanprover-community/NNG4",
         "count": 13,
         "shards": [
@@ -52601,6 +53037,13 @@
         ]
       },
       {
+        "repo": "sulmone/ai-research",
+        "count": 12,
+        "shards": [
+          "index/repos/sulmone__ai-research.jsonl.gz"
+        ]
+      },
+      {
         "repo": "Apsiape/answering-in-real-time",
         "count": 11,
         "shards": [
@@ -52689,13 +53132,6 @@
         "count": 10,
         "shards": [
           "index/repos/bergmannjg__regex.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "intgrah/metalean",
-        "count": 10,
-        "shards": [
-          "index/repos/intgrah__metalean.jsonl.gz"
         ]
       },
       {
@@ -53693,13 +54129,6 @@
         ]
       },
       {
-        "repo": "sulmone/ai-research",
-        "count": 3,
-        "shards": [
-          "index/repos/sulmone__ai-research.jsonl.gz"
-        ]
-      },
-      {
         "repo": "0xAttrition/banks-kelly-strategyproof",
         "count": 2,
         "shards": [
@@ -54281,11 +54710,19 @@
   },
   "tensors-ml-gpu": {
     "label": "Tensors, GPU Kernels & Verified ML",
-    "formal_files": 136298,
+    "formal_files": 165570,
     "repos": [
       {
+        "repo": "latticedefect/rh-lean",
+        "count": 27750,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
+        ]
+      },
+      {
         "repo": "AxiomMath/CFSG",
-        "count": 26862,
+        "count": 26860,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -54301,7 +54738,7 @@
       },
       {
         "repo": "hiloopai/silmaril-lean",
-        "count": 24628,
+        "count": 25100,
         "shards": [
           "index/repos/hiloopai__silmaril-lean__part01.jsonl.gz",
           "index/repos/hiloopai__silmaril-lean__part02.jsonl.gz",
@@ -54420,7 +54857,7 @@
       },
       {
         "repo": "math-yiluo/Langlands-lib",
-        "count": 1112,
+        "count": 1118,
         "shards": [
           "index/repos/math-yiluo__Langlands-lib__part01.jsonl.gz",
           "index/repos/math-yiluo__Langlands-lib__part02.jsonl.gz",
@@ -54434,6 +54871,20 @@
         "count": 1026,
         "shards": [
           "index/repos/deancureton__MovingSofa.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 982,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
         ]
       },
       {
@@ -54452,14 +54903,14 @@
       },
       {
         "repo": "lambdaclass/concrete",
-        "count": 839,
+        "count": 844,
         "shards": [
           "index/repos/lambdaclass__concrete.jsonl.gz"
         ]
       },
       {
         "repo": "hatter6822/seLe4n",
-        "count": 829,
+        "count": 837,
         "shards": [
           "index/repos/hatter6822__seLe4n.jsonl.gz"
         ]
@@ -54550,7 +55001,7 @@
       },
       {
         "repo": "richardsondx/lean-canadian-law",
-        "count": 401,
+        "count": 421,
         "shards": [
           "index/repos/richardsondx__lean-canadian-law.jsonl.gz"
         ]
@@ -54833,7 +55284,7 @@
       },
       {
         "repo": "SauersML/group-approximation",
-        "count": 92,
+        "count": 94,
         "shards": [
           "index/repos/SauersML__group-approximation.jsonl.gz"
         ]
@@ -54896,7 +55347,7 @@
       },
       {
         "repo": "tomato414941/truth-mines",
-        "count": 71,
+        "count": 72,
         "shards": [
           "index/repos/tomato414941__truth-mines.jsonl.gz"
         ]
@@ -54930,18 +55381,18 @@
         ]
       },
       {
+        "repo": "sthubbar/lean-lab-ci",
+        "count": 63,
+        "shards": [
+          "index/repos/sthubbar__lean-lab-ci.jsonl.gz"
+        ]
+      },
+      {
         "repo": "formal-arithmetic-geometry/weil-conjectures",
         "count": 62,
         "shards": [
           "index/repos/formal-arithmetic-geometry__weil-conjectures__part01.jsonl.gz",
           "index/repos/formal-arithmetic-geometry__weil-conjectures__part02.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "sthubbar/lean-lab-ci",
-        "count": 62,
-        "shards": [
-          "index/repos/sthubbar__lean-lab-ci.jsonl.gz"
         ]
       },
       {
@@ -55127,6 +55578,13 @@
         ]
       },
       {
+        "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
+        "count": 37,
+        "shards": [
+          "index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz"
+        ]
+      },
+      {
         "repo": "MColbrook/cantor-spectrum-lean",
         "count": 36,
         "shards": [
@@ -55159,13 +55617,6 @@
         "count": 34,
         "shards": [
           "index/repos/MColbrook__lean-spectral-regularisation.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
-        "count": 34,
-        "shards": [
-          "index/repos/iroha1203__AlgebraicArchitectureTheoryV2.jsonl.gz"
         ]
       },
       {
@@ -55237,6 +55688,13 @@
         "count": 25,
         "shards": [
           "index/repos/lsernau__grh-lean.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "shencebebetterme/CatLib",
+        "count": 25,
+        "shards": [
+          "index/repos/shencebebetterme__CatLib.jsonl.gz"
         ]
       },
       {
@@ -55319,13 +55777,6 @@
         ]
       },
       {
-        "repo": "shencebebetterme/CatLib",
-        "count": 21,
-        "shards": [
-          "index/repos/shencebebetterme__CatLib.jsonl.gz"
-        ]
-      },
-      {
         "repo": "sthubbar/goldbach-lean",
         "count": 21,
         "shards": [
@@ -55372,6 +55823,13 @@
         "count": 19,
         "shards": [
           "index/repos/flamingoponderado__flapjack.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "izulin/thinmatmul",
+        "count": 19,
+        "shards": [
+          "index/repos/izulin__thinmatmul.jsonl.gz"
         ]
       },
       {
@@ -56055,6 +56513,13 @@
         ]
       },
       {
+        "repo": "Toolbloxindex/solved-problems",
+        "count": 4,
+        "shards": [
+          "index/repos/Toolbloxindex__solved-problems.jsonl.gz"
+        ]
+      },
+      {
         "repo": "UOR-Foundation/f1",
         "count": 4,
         "shards": [
@@ -56196,13 +56661,6 @@
         "count": 3,
         "shards": [
           "index/repos/QECLean__bb-distance-lean.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "Toolbloxindex/solved-problems",
-        "count": 3,
-        "shards": [
-          "index/repos/Toolbloxindex__solved-problems.jsonl.gz"
         ]
       },
       {
@@ -57247,11 +57705,11 @@
   },
   "hardware-circuits-zk": {
     "label": "Hardware, Circuit Design & ZK Systems",
-    "formal_files": 32046,
+    "formal_files": 32961,
     "repos": [
       {
         "repo": "SlopDotCash/proximityprize",
-        "count": 8563,
+        "count": 9009,
         "shards": [
           "index/repos/SlopDotCash__proximityprize.jsonl.gz"
         ]
@@ -57265,7 +57723,7 @@
       },
       {
         "repo": "leanEthereum/leanVM",
-        "count": 2880,
+        "count": 2881,
         "shards": [
           "index/repos/leanEthereum__leanVM.jsonl.gz"
         ]
@@ -57279,7 +57737,7 @@
       },
       {
         "repo": "ethereum/EthLib",
-        "count": 1100,
+        "count": 1110,
         "shards": [
           "index/repos/ethereum__EthLib.jsonl.gz"
         ]
@@ -57369,6 +57827,20 @@
         ]
       },
       {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 329,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
+        ]
+      },
+      {
         "repo": "hiloopai/silmaril-lean",
         "count": 324,
         "shards": [
@@ -57394,7 +57866,7 @@
       },
       {
         "repo": "LeanPool/lean-pool",
-        "count": 204,
+        "count": 206,
         "shards": [
           "index/repos/LeanPool__lean-pool__part01.jsonl.gz",
           "index/repos/LeanPool__lean-pool__part02.jsonl.gz",
@@ -57504,7 +57976,7 @@
       },
       {
         "repo": "cslib-community/cslib-frontier",
-        "count": 129,
+        "count": 130,
         "shards": [
           "index/repos/cslib-community__cslib-frontier.jsonl.gz"
         ]
@@ -57548,8 +58020,15 @@
         ]
       },
       {
+        "repo": "mr-zwets/zk-verifier-bench",
+        "count": 105,
+        "shards": [
+          "index/repos/mr-zwets__zk-verifier-bench.jsonl.gz"
+        ]
+      },
+      {
         "repo": "facebookresearch/atlas-lean",
-        "count": 97,
+        "count": 98,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -57602,6 +58081,14 @@
         ]
       },
       {
+        "repo": "latticedefect/rh-lean",
+        "count": 77,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
+        ]
+      },
+      {
         "repo": "google-deepmind/formal-papers-2026",
         "count": 72,
         "shards": [
@@ -57644,13 +58131,6 @@
         "count": 63,
         "shards": [
           "index/repos/NethermindEth__EVMYulLean.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "mr-zwets/zk-verifier-bench",
-        "count": 63,
-        "shards": [
-          "index/repos/mr-zwets__zk-verifier-bench.jsonl.gz"
         ]
       },
       {
@@ -57944,17 +58424,17 @@
         ]
       },
       {
+        "repo": "graydon/millipede",
+        "count": 19,
+        "shards": [
+          "index/repos/graydon__millipede.jsonl.gz"
+        ]
+      },
+      {
         "repo": "Verified-zkEVM/rust-lean",
         "count": 18,
         "shards": [
           "index/repos/Verified-zkEVM__rust-lean.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "graydon/millipede",
-        "count": 18,
-        "shards": [
-          "index/repos/graydon__millipede.jsonl.gz"
         ]
       },
       {
@@ -58346,6 +58826,13 @@
           "index/repos/elinalise-dragonroad__open-math-agents__part01.jsonl.gz",
           "index/repos/elinalise-dragonroad__open-math-agents__part02.jsonl.gz",
           "index/repos/elinalise-dragonroad__open-math-agents__part03.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "izulin/thinmatmul",
+        "count": 6,
+        "shards": [
+          "index/repos/izulin__thinmatmul.jsonl.gz"
         ]
       },
       {
@@ -59084,13 +59571,6 @@
         ]
       },
       {
-        "repo": "leanprover/reservoir-index",
-        "count": 1,
-        "shards": [
-          "index/repos/leanprover__reservoir-index.jsonl.gz"
-        ]
-      },
-      {
         "repo": "lifthrasiir/mathri",
         "count": 1,
         "shards": [
@@ -59213,7 +59693,7 @@
   },
   "quantum-computation-info": {
     "label": "Quantum Computing, Information & Error Correction",
-    "formal_files": 31705,
+    "formal_files": 31840,
     "repos": [
       {
         "repo": "quantum-atlas-ai/qatlib",
@@ -59355,7 +59835,7 @@
       },
       {
         "repo": "AxiomMath/CFSG",
-        "count": 177,
+        "count": 178,
         "shards": [
           "index/repos/AxiomMath__CFSG__part01.jsonl.gz",
           "index/repos/AxiomMath__CFSG__part02.jsonl.gz",
@@ -59392,7 +59872,7 @@
       },
       {
         "repo": "math-yiluo/Langlands-lib",
-        "count": 153,
+        "count": 154,
         "shards": [
           "index/repos/math-yiluo__Langlands-lib__part01.jsonl.gz",
           "index/repos/math-yiluo__Langlands-lib__part02.jsonl.gz",
@@ -59415,6 +59895,20 @@
           "index/repos/nickgou-nuke__info-geometry-lean__part01.jsonl.gz",
           "index/repos/nickgou-nuke__info-geometry-lean__part02.jsonl.gz",
           "index/repos/nickgou-nuke__info-geometry-lean__part03.jsonl.gz"
+        ]
+      },
+      {
+        "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+        "count": 104,
+        "shards": [
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz",
+          "index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz"
         ]
       },
       {
@@ -59504,7 +59998,7 @@
       },
       {
         "repo": "facebookresearch/atlas-lean",
-        "count": 40,
+        "count": 42,
         "shards": [
           "index/repos/facebookresearch__atlas-lean__part01.jsonl.gz",
           "index/repos/facebookresearch__atlas-lean__part02.jsonl.gz",
@@ -59578,6 +60072,14 @@
         ]
       },
       {
+        "repo": "latticedefect/rh-lean",
+        "count": 24,
+        "shards": [
+          "index/repos/latticedefect__rh-lean__part01.jsonl.gz",
+          "index/repos/latticedefect__rh-lean__part02.jsonl.gz"
+        ]
+      },
+      {
         "repo": "lefttosolve2/open-math-agents",
         "count": 24,
         "shards": [
@@ -59605,6 +60107,13 @@
         ]
       },
       {
+        "repo": "shencebebetterme/CatLib",
+        "count": 19,
+        "shards": [
+          "index/repos/shencebebetterme__CatLib.jsonl.gz"
+        ]
+      },
+      {
         "repo": "rleshner/graph-state-false-approvals",
         "count": 18,
         "shards": [
@@ -59623,13 +60132,6 @@
         "count": 16,
         "shards": [
           "index/repos/anthropics__formal-math.jsonl.gz"
-        ]
-      },
-      {
-        "repo": "shencebebetterme/CatLib",
-        "count": 16,
-        "shards": [
-          "index/repos/shencebebetterme__CatLib.jsonl.gz"
         ]
       },
       {
