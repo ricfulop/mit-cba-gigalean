@@ -1,13 +1,13 @@
 {
-  "checked_at_utc": "2026-12-17T18:16:58Z",
+  "checked_at_utc": "2026-12-18T00:31:38Z",
   "lookback_days": 14,
-  "candidate_count": 38,
+  "candidate_count": 39,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
       "html_url": "https://github.com/yang-mills-group/YM",
       "default_branch": "main",
-      "stars": 94,
+      "stars": 93,
       "pushed_at": "2026-11-25T14:44:12Z",
       "description": "",
       "suggested_domain": "formalized-papers-general",
@@ -17,7 +17,7 @@
         "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6",
         "status": "review_overlap",
         "default_branch": "main",
-        "stars": 94,
+        "stars": 93,
         "pushed_at": "2026-11-25T14:44:12Z",
         "formal_files": 9564,
         "distinct_files": 9556,
@@ -105,11 +105,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-17T15:57:19Z",
+      "pushed_at": "2026-12-17T23:23:00Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "4ac170806947e00d5523b6a6b4aa59e645ad84dc"
+      "head_sha": "779ebe8a5633bcfbd78200eb49dca02dcb8121ad"
     },
     {
       "full_name": "emberian/qsag",
@@ -200,17 +200,6 @@
       "head_sha": "7ce3b5cc050ac37c08c20b923cbc7b10d40af136"
     },
     {
-      "full_name": "tytolabs/umst-formal",
-      "html_url": "https://github.com/tytolabs/umst-formal",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-17T17:02:59Z",
-      "description": "Formal verification and categorical semantics for the Unified Material-State Tensor (UMST) — Agda, Coq, Lean 4, Haskell QuickCheck",
-      "suggested_domain": "category-theory",
-      "discovery_source": "github_search",
-      "head_sha": "8a81cbae23a22b1c95ec4c2d76bdcbc6ab49c75b"
-    },
-    {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
@@ -222,15 +211,37 @@
       "head_sha": "af592de5987e5ab2ad7d875ca66047efd1324ad5"
     },
     {
+      "full_name": "tytolabs/umst-formal",
+      "html_url": "https://github.com/tytolabs/umst-formal",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-17T22:34:43Z",
+      "description": "Formal verification and categorical semantics for the Unified Material-State Tensor (UMST) — Agda, Coq, Lean 4, Haskell QuickCheck",
+      "suggested_domain": "category-theory",
+      "discovery_source": "github_search",
+      "head_sha": "22fee5f1faddff5ec51ff9a211ca06c1bd900f83"
+    },
+    {
+      "full_name": "jeffgurd888/thet-logos",
+      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "stars": 3,
+      "default_branch": "master",
+      "pushed_at": "2026-12-17T23:50:26Z",
+      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
+      "suggested_domain": "category-theory",
+      "discovery_source": "github_search",
+      "head_sha": "ba0c5bdd2cf554b2536dded49b2e4751e24ddf6d"
+    },
+    {
       "full_name": "lfglabs-dev/lean-native",
       "html_url": "https://github.com/lfglabs-dev/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-17T18:14:58Z",
+      "pushed_at": "2026-12-18T00:23:06Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "b0d32bc8754f4982c6f6bda44d9a2096a4869e87"
+      "head_sha": "baca9c1b38f9e2a103454fdb9f6e6bd5de00049d"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -313,17 +324,6 @@
       "head_sha": "b4f13fb5773eef57d9d4f98de1f6d2850a8ec2ce"
     },
     {
-      "full_name": "lilalittle/asymmetric-tensor",
-      "html_url": "https://github.com/lilalittle/asymmetric-tensor",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-14T15:46:50Z",
-      "description": "Lean 4 formalization of the asymmetric metric-tensor and the thermodynamic equation of state, by Binyamin Tsadik Bair-Mosheh",
-      "suggested_domain": "geometry-topology",
-      "discovery_source": "github_search",
-      "head_sha": "1e07bee2e765b237301ef8e69491dc4f3957f010"
-    },
-    {
       "full_name": "vitornegromonte/LeanJAX",
       "html_url": "https://github.com/vitornegromonte/LeanJAX",
       "stars": 2,
@@ -372,11 +372,22 @@
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-17T17:10:55Z",
+      "pushed_at": "2026-12-17T22:30:45Z",
       "description": "Zero-Mathlib Lean 4.37 diamond: RV64IMW ISA, verified Sv39 microkernel, pure-CIC0 Cmos0 + SKY130A SoC (17/17 mutants killed, 39 nanoda closures).",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "c1c95f62079a3c468522dd84a5992a02efa293dc"
+      "head_sha": "e687e89e43660ac355836434780189e4704f03b9"
+    },
+    {
+      "full_name": "lilalittle/asymmetric-tensor",
+      "html_url": "https://github.com/lilalittle/asymmetric-tensor",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-17T23:21:53Z",
+      "description": "Lean 4 formalization of the asymmetric metric-tensor and the thermodynamic equation of state, by Binyamin Tsadik Bair-Mosheh",
+      "suggested_domain": "geometry-topology",
+      "discovery_source": "github_search",
+      "head_sha": "1e07bee2e765b237301ef8e69491dc4f3957f010"
     },
     {
       "full_name": "anotb/collatz-density-116",
