@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `68ccba226f2feb7650426d19b363358700c0ed0d`
 - **Formal Proof Files:** `129` (out of `185` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fpvandoorn__carleson.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `7.83 MB` | **Stars:** `119` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `7.83 MB` | **Stars:** `120` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2026-12-17T19:17:01Z`
 - **Notes:** Lean 4 formalization of generalized Carleson's theorem in harmonic analysis.
 

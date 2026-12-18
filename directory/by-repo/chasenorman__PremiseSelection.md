@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/chasenorman/PremiseSelection
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `30746ea4fda4bbf372a3aef2f1b65c39d620a81c`
+- **Pinned Commit (`master`):** `4bcdf8864c65e8cce647f6d663566365712cad42`
 - **Formal Proof Files:** `5` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chasenorman__PremiseSelection.jsonl.gz` (208 B)
-- **Upstream Git Size:** `22.0 KB` | **Stars:** `8` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T05:49:16Z`
+- **Upstream Git Size:** `23.0 KB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-18T02:49:06Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch chasenorman/PremiseSelection --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`PremiseSelection.lean`](https://github.com/chasenorman/PremiseSelection/blob/30746ea4fda4bbf372a3aef2f1b65c39d620a81c/PremiseSelection.lean)
-- `formalized-papers-general`: [`PremiseSelection/Basic.lean`](https://github.com/chasenorman/PremiseSelection/blob/30746ea4fda4bbf372a3aef2f1b65c39d620a81c/PremiseSelection/Basic.lean)
-- `formalized-papers-general`: [`PremiseSelection/Llama.lean`](https://github.com/chasenorman/PremiseSelection/blob/30746ea4fda4bbf372a3aef2f1b65c39d620a81c/PremiseSelection/Llama.lean)
+- `formalized-papers-general`: [`PremiseSelection.lean`](https://github.com/chasenorman/PremiseSelection/blob/4bcdf8864c65e8cce647f6d663566365712cad42/PremiseSelection.lean)
+- `formalized-papers-general`: [`PremiseSelection/Basic.lean`](https://github.com/chasenorman/PremiseSelection/blob/4bcdf8864c65e8cce647f6d663566365712cad42/PremiseSelection/Basic.lean)
+- `formalized-papers-general`: [`PremiseSelection/Llama.lean`](https://github.com/chasenorman/PremiseSelection/blob/4bcdf8864c65e8cce647f6d663566365712cad42/PremiseSelection/Llama.lean)

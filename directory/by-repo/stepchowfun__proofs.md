@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/stepchowfun/proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d61d3506af0485a8cc48eeb357b216e426eae3b8`
-- **Formal Proof Files:** `6` (out of `96` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `dd93853d421d92011b3d0e04721a1635c96b114b`
+- **Formal Proof Files:** `6` (out of `95` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stepchowfun__proofs.jsonl.gz` (285 B)
 - **Upstream Git Size:** `1.79 MB` | **Stars:** `316` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-07T06:19:38Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T04:49:06Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch stepchowfun/proofs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`proofs_lean/pi_calculus.lean`](https://github.com/stepchowfun/proofs/blob/d61d3506af0485a8cc48eeb357b216e426eae3b8/proofs_lean/pi_calculus.lean)
-- `formalized-papers-general`: [`proofs_lean/tutorial/lesson1_functional_programming.lean`](https://github.com/stepchowfun/proofs/blob/d61d3506af0485a8cc48eeb357b216e426eae3b8/proofs_lean/tutorial/lesson1_functional_programming.lean)
-- `formalized-papers-general`: [`proofs_lean/tutorial/lesson2_dependent_types.lean`](https://github.com/stepchowfun/proofs/blob/d61d3506af0485a8cc48eeb357b216e426eae3b8/proofs_lean/tutorial/lesson2_dependent_types.lean)
-- `logic-foundations`: [`proofs_lean/tutorial/lesson3_logic.lean`](https://github.com/stepchowfun/proofs/blob/d61d3506af0485a8cc48eeb357b216e426eae3b8/proofs_lean/tutorial/lesson3_logic.lean)
+- `formalized-papers-general`: [`proofs_lean/pi_calculus.lean`](https://github.com/stepchowfun/proofs/blob/dd93853d421d92011b3d0e04721a1635c96b114b/proofs_lean/pi_calculus.lean)
+- `formalized-papers-general`: [`proofs_lean/tutorial/lesson1_functional_programming.lean`](https://github.com/stepchowfun/proofs/blob/dd93853d421d92011b3d0e04721a1635c96b114b/proofs_lean/tutorial/lesson1_functional_programming.lean)
+- `formalized-papers-general`: [`proofs_lean/tutorial/lesson2_dependent_types.lean`](https://github.com/stepchowfun/proofs/blob/dd93853d421d92011b3d0e04721a1635c96b114b/proofs_lean/tutorial/lesson2_dependent_types.lean)
+- `logic-foundations`: [`proofs_lean/tutorial/lesson3_logic.lean`](https://github.com/stepchowfun/proofs/blob/dd93853d421d92011b3d0e04721a1635c96b114b/proofs_lean/tutorial/lesson3_logic.lean)

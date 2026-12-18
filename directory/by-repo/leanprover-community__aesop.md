@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `81b3292c3757f0e7ba906c9ddfd36aa22f6bccd6`
 - **Formal Proof Files:** `250` (out of `258` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__aesop.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `4.67 MB` | **Stars:** `428` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.67 MB` | **Stars:** `429` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-17T11:16:48Z`
 - **Notes:** Canonical white-box best-first proof search tactic automation for Lean 4.
 

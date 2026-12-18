@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `105f74f01594a79f852970de2385df88baff1236`
 - **Formal Proof Files:** `51` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__subverso.jsonl.gz` (822 B)
-- **Upstream Git Size:** `741.0 KB` | **Stars:** `9` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-17T23:40:13Z`
+- **Upstream Git Size:** `743.0 KB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-18T00:32:04Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

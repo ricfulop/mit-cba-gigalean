@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/b-mehta/PrimeCert
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `4ea925fb4fb292dc74072231fd81c35569111dcf`
+- **Pinned Commit (`master`):** `347146fc4086cc40987abbcb0f286d6d036154ca`
 - **Formal Proof Files:** `32` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/b-mehta__PrimeCert.jsonl.gz` (530 B)
 - **Upstream Git Size:** `4.10 MB` | **Stars:** `14` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-15T21:08:49Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T00:34:17Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -32,9 +32,9 @@ python3 scripts/gigalean.py fetch b-mehta/PrimeCert --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`MillerRabin.lean`](https://github.com/b-mehta/PrimeCert/blob/4ea925fb4fb292dc74072231fd81c35569111dcf/MillerRabin.lean)
-- `number-theory`: [`MillerRabin/Bound.lean`](https://github.com/b-mehta/PrimeCert/blob/4ea925fb4fb292dc74072231fd81c35569111dcf/MillerRabin/Bound.lean)
-- `number-theory`: [`MillerRabin/Defs.lean`](https://github.com/b-mehta/PrimeCert/blob/4ea925fb4fb292dc74072231fd81c35569111dcf/MillerRabin/Defs.lean)
-- `tactics-meta-infrastructure`: [`PrimeCert/Meta/Pocklington.lean`](https://github.com/b-mehta/PrimeCert/blob/4ea925fb4fb292dc74072231fd81c35569111dcf/PrimeCert/Meta/Pocklington.lean)
-- `tactics-meta-infrastructure`: [`PrimeCert/Meta/Pocklington3.lean`](https://github.com/b-mehta/PrimeCert/blob/4ea925fb4fb292dc74072231fd81c35569111dcf/PrimeCert/Meta/Pocklington3.lean)
-- `tactics-meta-infrastructure`: [`PrimeCert/Meta/PowMod.lean`](https://github.com/b-mehta/PrimeCert/blob/4ea925fb4fb292dc74072231fd81c35569111dcf/PrimeCert/Meta/PowMod.lean)
+- `number-theory`: [`MillerRabin.lean`](https://github.com/b-mehta/PrimeCert/blob/347146fc4086cc40987abbcb0f286d6d036154ca/MillerRabin.lean)
+- `number-theory`: [`MillerRabin/Bound.lean`](https://github.com/b-mehta/PrimeCert/blob/347146fc4086cc40987abbcb0f286d6d036154ca/MillerRabin/Bound.lean)
+- `number-theory`: [`MillerRabin/Defs.lean`](https://github.com/b-mehta/PrimeCert/blob/347146fc4086cc40987abbcb0f286d6d036154ca/MillerRabin/Defs.lean)
+- `tactics-meta-infrastructure`: [`PrimeCert/Meta/Pocklington.lean`](https://github.com/b-mehta/PrimeCert/blob/347146fc4086cc40987abbcb0f286d6d036154ca/PrimeCert/Meta/Pocklington.lean)
+- `tactics-meta-infrastructure`: [`PrimeCert/Meta/Pocklington3.lean`](https://github.com/b-mehta/PrimeCert/blob/347146fc4086cc40987abbcb0f286d6d036154ca/PrimeCert/Meta/Pocklington3.lean)
+- `tactics-meta-infrastructure`: [`PrimeCert/Meta/PowMod.lean`](https://github.com/b-mehta/PrimeCert/blob/347146fc4086cc40987abbcb0f286d6d036154ca/PrimeCert/Meta/PowMod.lean)
