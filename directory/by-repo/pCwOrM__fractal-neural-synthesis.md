@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pCwOrM/fractal-neural-synthesis
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `da1f6f957eda1b86175c81b51c3a81a685e0e566`
+- **Pinned Commit (`master`):** `2497cb3971a8db0af8442094df747a24f35b6b96`
 - **Formal Proof Files:** `9` (out of `486` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pCwOrM__fractal-neural-synthesis.jsonl.gz` (445 B)
 - **Upstream Git Size:** `98.91 MB` | **Stars:** `26` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T12:00:49Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T18:14:33Z`
 - **Notes:** arXiv:2612.10752 (alphaXiv): Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4.
 
 ## Agent Commands
@@ -34,10 +34,10 @@ python3 scripts/gigalean.py fetch pCwOrM/fractal-neural-synthesis --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`docs/general_divisor_theorem/GeneralDivisorTheorem.lean`](https://github.com/pCwOrM/fractal-neural-synthesis/blob/da1f6f957eda1b86175c81b51c3a81a685e0e566/docs/general_divisor_theorem/GeneralDivisorTheorem.lean)
-- `algebraic-geometry`: [`docs/general_divisor_theorem/VolkanBridge.lean`](https://github.com/pCwOrM/fractal-neural-synthesis/blob/da1f6f957eda1b86175c81b51c3a81a685e0e566/docs/general_divisor_theorem/VolkanBridge.lean)
-- `tactics-meta-infrastructure`: [`lean/WerracleProofV3.lean`](https://github.com/pCwOrM/fractal-neural-synthesis/blob/da1f6f957eda1b86175c81b51c3a81a685e0e566/lean/WerracleProofV3.lean)
-- `tactics-meta-infrastructure`: [`lean/XorBoundaryProof.lean`](https://github.com/pCwOrM/fractal-neural-synthesis/blob/da1f6f957eda1b86175c81b51c3a81a685e0e566/lean/XorBoundaryProof.lean)
-- `tensors-ml-gpu`: [`docs/principia_wrpm_formalization/Relations.lean`](https://github.com/pCwOrM/fractal-neural-synthesis/blob/da1f6f957eda1b86175c81b51c3a81a685e0e566/docs/principia_wrpm_formalization/Relations.lean)
-- `tensors-ml-gpu`: [`formal_bridge/WerrScienceBridge.lean`](https://github.com/pCwOrM/fractal-neural-synthesis/blob/da1f6f957eda1b86175c81b51c3a81a685e0e566/formal_bridge/WerrScienceBridge.lean)
-- `tensors-ml-gpu`: [`k3_umbral_niemeier/NiemeierA8UmbralMoonshine.lean`](https://github.com/pCwOrM/fractal-neural-synthesis/blob/da1f6f957eda1b86175c81b51c3a81a685e0e566/k3_umbral_niemeier/NiemeierA8UmbralMoonshine.lean)
+- `algebraic-geometry`: [`docs/general_divisor_theorem/GeneralDivisorTheorem.lean`](https://github.com/pCwOrM/fractal-neural-synthesis/blob/2497cb3971a8db0af8442094df747a24f35b6b96/docs/general_divisor_theorem/GeneralDivisorTheorem.lean)
+- `algebraic-geometry`: [`docs/general_divisor_theorem/VolkanBridge.lean`](https://github.com/pCwOrM/fractal-neural-synthesis/blob/2497cb3971a8db0af8442094df747a24f35b6b96/docs/general_divisor_theorem/VolkanBridge.lean)
+- `tactics-meta-infrastructure`: [`lean/WerracleProofV3.lean`](https://github.com/pCwOrM/fractal-neural-synthesis/blob/2497cb3971a8db0af8442094df747a24f35b6b96/lean/WerracleProofV3.lean)
+- `tactics-meta-infrastructure`: [`lean/XorBoundaryProof.lean`](https://github.com/pCwOrM/fractal-neural-synthesis/blob/2497cb3971a8db0af8442094df747a24f35b6b96/lean/XorBoundaryProof.lean)
+- `tensors-ml-gpu`: [`docs/principia_wrpm_formalization/Relations.lean`](https://github.com/pCwOrM/fractal-neural-synthesis/blob/2497cb3971a8db0af8442094df747a24f35b6b96/docs/principia_wrpm_formalization/Relations.lean)
+- `tensors-ml-gpu`: [`formal_bridge/WerrScienceBridge.lean`](https://github.com/pCwOrM/fractal-neural-synthesis/blob/2497cb3971a8db0af8442094df747a24f35b6b96/formal_bridge/WerrScienceBridge.lean)
+- `tensors-ml-gpu`: [`k3_umbral_niemeier/NiemeierA8UmbralMoonshine.lean`](https://github.com/pCwOrM/fractal-neural-synthesis/blob/2497cb3971a8db0af8442094df747a24f35b6b96/k3_umbral_niemeier/NiemeierA8UmbralMoonshine.lean)

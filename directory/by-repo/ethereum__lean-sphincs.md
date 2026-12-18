@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ethereum/lean-sphincs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f`
-- **Formal Proof Files:** `1,753` (out of `1,784` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `aa96d6bfe46a9eecdb9c34a983fd683049c750b3`
+- **Formal Proof Files:** `1,753` (out of `1,783` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ethereum__lean-sphincs.jsonl.gz` (17.8 KB)
-- **Upstream Git Size:** `17.33 MB` | **Stars:** `74` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T14:15:42Z`
+- **Upstream Git Size:** `17.90 MB` | **Stars:** `75` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T00:23:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch ethereum/lean-sphincs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/Proof/CoverPotential/Groups.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Proof/CoverPotential/Groups.lean)
-- `algebra`: [`formal/Proof/Qrpm/Multi/GroupBound.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Proof/Qrpm/Multi/GroupBound.lean)
-- `algebra`: [`formal/Proof/Qrpm/Multi/Groups.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Proof/Qrpm/Multi/Groups.lean)
-- `algebraic-geometry`: [`formal/Model/SignatureScheme.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Model/SignatureScheme.lean)
-- `algebraic-geometry`: [`formal/Proof/MultiUser/Soundness/Scheme.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Proof/MultiUser/Soundness/Scheme.lean)
-- `algebraic-geometry`: [`formal/Proof/Scheme/Basic.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Proof/Scheme/Basic.lean)
-- `combinatorics`: [`formal/Proof/Generic/OverPermutation.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Proof/Generic/OverPermutation.lean)
-- `combinatorics`: [`formal/Proof/GraphView/Cache.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Proof/GraphView/Cache.lean)
-- `combinatorics`: [`formal/Proof/GraphView/Correctness.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Proof/GraphView/Correctness.lean)
-- `computer-science-verification`: [`formal/Proof/MultiUser/Reduction/LazyHash.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Proof/MultiUser/Reduction/LazyHash.lean)
-- `computer-science-verification`: [`formal/Proof/Qrom/Assembly/JudgeMerkle.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Proof/Qrom/Assembly/JudgeMerkle.lean)
-- `computer-science-verification`: [`formal/Proof/Qrpm/Multi/Security.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Proof/Qrpm/Multi/Security.lean)
-- `formalized-papers-general`: [`formal/AxiomsCheck.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/AxiomsCheck.lean)
-- `formalized-papers-general`: [`formal/Model/Correctness.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Model/Correctness.lean)
-- `formalized-papers-general`: [`formal/Model/Costs.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Model/Costs.lean)
-- `hardware-circuits-zk`: [`formal/Proof/Qrom/Multi/Hardware.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Proof/Qrom/Multi/Hardware.lean)
-- `hardware-circuits-zk`: [`formal/Proof/Qrpm/Multi/Hardware.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Proof/Qrpm/Multi/Hardware.lean)
-- `hardware-circuits-zk`: [`formal/Proof/Qrpm/Multi/PreparedHardware.lean`](https://github.com/ethereum/lean-sphincs/blob/d06a1ad1e1173ff2a8fcdcfd7233e633ab85423f/formal/Proof/Qrpm/Multi/PreparedHardware.lean)
+- `algebra`: [`formal/Proof/CoverPotential/Groups.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Proof/CoverPotential/Groups.lean)
+- `algebra`: [`formal/Proof/Qrpm/Multi/GroupBound.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Proof/Qrpm/Multi/GroupBound.lean)
+- `algebra`: [`formal/Proof/Qrpm/Multi/Groups.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Proof/Qrpm/Multi/Groups.lean)
+- `algebraic-geometry`: [`formal/Model/SignatureScheme.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Model/SignatureScheme.lean)
+- `algebraic-geometry`: [`formal/Proof/MultiUser/Soundness/Scheme.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Proof/MultiUser/Soundness/Scheme.lean)
+- `algebraic-geometry`: [`formal/Proof/Scheme/Basic.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Proof/Scheme/Basic.lean)
+- `combinatorics`: [`formal/Proof/Generic/OverPermutation.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Proof/Generic/OverPermutation.lean)
+- `combinatorics`: [`formal/Proof/GraphView/Cache.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Proof/GraphView/Cache.lean)
+- `combinatorics`: [`formal/Proof/GraphView/Correctness.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Proof/GraphView/Correctness.lean)
+- `computer-science-verification`: [`formal/Proof/MultiUser/Reduction/LazyHash.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Proof/MultiUser/Reduction/LazyHash.lean)
+- `computer-science-verification`: [`formal/Proof/Qrom/Assembly/JudgeMerkle.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Proof/Qrom/Assembly/JudgeMerkle.lean)
+- `computer-science-verification`: [`formal/Proof/Qrpm/Multi/Security.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Proof/Qrpm/Multi/Security.lean)
+- `formalized-papers-general`: [`formal/AxiomsCheck.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/AxiomsCheck.lean)
+- `formalized-papers-general`: [`formal/Model/Correctness.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Model/Correctness.lean)
+- `formalized-papers-general`: [`formal/Model/Costs.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Model/Costs.lean)
+- `hardware-circuits-zk`: [`formal/Proof/Qrom/Multi/Hardware.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Proof/Qrom/Multi/Hardware.lean)
+- `hardware-circuits-zk`: [`formal/Proof/Qrpm/Multi/Hardware.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Proof/Qrpm/Multi/Hardware.lean)
+- `hardware-circuits-zk`: [`formal/Proof/Qrpm/Multi/PreparedHardware.lean`](https://github.com/ethereum/lean-sphincs/blob/aa96d6bfe46a9eecdb9c34a983fd683049c750b3/formal/Proof/Qrpm/Multi/PreparedHardware.lean)

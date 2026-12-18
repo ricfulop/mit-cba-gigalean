@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `36895c3ec58d9169519848df3db76aa68fc1533c`
 - **Formal Proof Files:** `57,633` (out of `129,115` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/reaganm99__China-Local-Law-in-Lean__part01.jsonl.gz`, `index/repos/reaganm99__China-Local-Law-in-Lean__part02.jsonl.gz`, `index/repos/reaganm99__China-Local-Law-in-Lean__part03.jsonl.gz` (511.9 KB)
-- **Upstream Git Size:** `512.54 MB` | **Stars:** `0` | **License:** `MIT`
+- **Upstream Git Size:** `525.35 MB` | **Stars:** `0` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-17T17:52:45Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

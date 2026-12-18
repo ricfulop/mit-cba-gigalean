@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e660f42b13ddcb6d12b52ba036d6bd071a0cfb9b`
 - **Formal Proof Files:** `87` (out of `207` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hrmacbeth__math2001.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `5.45 MB` | **Stars:** `400` | **License:** `Unknown`
+- **Upstream Git Size:** `5.45 MB` | **Stars:** `401` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.3.0` | **Last Pushed:** `2024-12-09T19:21:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

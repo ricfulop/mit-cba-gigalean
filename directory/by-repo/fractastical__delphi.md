@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4fbf89149c3b28b653477de2e44f41b87d211ee7`
 - **Formal Proof Files:** `50` (out of `942` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fractastical__delphi.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `6.14 MB` | **Stars:** `12` | **License:** `Unknown`
+- **Upstream Git Size:** `6.14 MB` | **Stars:** `13` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T20:21:13Z`
 - **Notes:** LeanBio / Delphi: formal verification and knowledge graphs for biology in Lean 4.
 

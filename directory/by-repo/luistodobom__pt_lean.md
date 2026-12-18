@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/luistodobom/pt_lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7540246e172823ab17d0ec55665f6b63418b32f0`
-- **Formal Proof Files:** `2,680` (out of `10,763` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `2c6f1ab09f791b04162e70d0607b16ac27bbdf22`
+- **Formal Proof Files:** `2,680` (out of `10,764` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/luistodobom__pt_lean.jsonl.gz` (22.7 KB)
-- **Upstream Git Size:** `51.19 MB` | **Stars:** `18` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-17T18:03:57Z`
+- **Upstream Git Size:** `53.03 MB` | **Stars:** `19` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-17T18:47:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,9 +32,9 @@ python3 scripts/gigalean.py fetch luistodobom/pt_lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Gen/Acts/S000.lean`](https://github.com/luistodobom/pt_lean/blob/7540246e172823ab17d0ec55665f6b63418b32f0/Gen/Acts/S000.lean)
-- `formalized-papers-general`: [`Gen/Acts/S001.lean`](https://github.com/luistodobom/pt_lean/blob/7540246e172823ab17d0ec55665f6b63418b32f0/Gen/Acts/S001.lean)
-- `formalized-papers-general`: [`Gen/Acts/S002.lean`](https://github.com/luistodobom/pt_lean/blob/7540246e172823ab17d0ec55665f6b63418b32f0/Gen/Acts/S002.lean)
-- `theoretical-physics-quantum-gravity`: [`Law/Acts/Decreto_de_aprovação_da_Constituição_Diário_da_República_86_1976/P002.lean`](https://github.com/luistodobom/pt_lean/blob/7540246e172823ab17d0ec55665f6b63418b32f0/Law/Acts/Decreto_de_aprovação_da_Constituição_Diário_da_República_86_1976/P002.lean)
-- `theoretical-physics-quantum-gravity`: [`Law/Acts/Decreto_de_aprovação_da_Constituição_Diário_da_República_86_1976/P013.lean`](https://github.com/luistodobom/pt_lean/blob/7540246e172823ab17d0ec55665f6b63418b32f0/Law/Acts/Decreto_de_aprovação_da_Constituição_Diário_da_República_86_1976/P013.lean)
-- `theoretical-physics-quantum-gravity`: [`Law/Acts/Decreto_de_aprovação_da_Constituição_Diário_da_República_86_1976/P014.lean`](https://github.com/luistodobom/pt_lean/blob/7540246e172823ab17d0ec55665f6b63418b32f0/Law/Acts/Decreto_de_aprovação_da_Constituição_Diário_da_República_86_1976/P014.lean)
+- `formalized-papers-general`: [`Gen/Acts/S000.lean`](https://github.com/luistodobom/pt_lean/blob/2c6f1ab09f791b04162e70d0607b16ac27bbdf22/Gen/Acts/S000.lean)
+- `formalized-papers-general`: [`Gen/Acts/S001.lean`](https://github.com/luistodobom/pt_lean/blob/2c6f1ab09f791b04162e70d0607b16ac27bbdf22/Gen/Acts/S001.lean)
+- `formalized-papers-general`: [`Gen/Acts/S002.lean`](https://github.com/luistodobom/pt_lean/blob/2c6f1ab09f791b04162e70d0607b16ac27bbdf22/Gen/Acts/S002.lean)
+- `theoretical-physics-quantum-gravity`: [`Law/Acts/Decreto_de_aprovação_da_Constituição_Diário_da_República_86_1976/P002.lean`](https://github.com/luistodobom/pt_lean/blob/2c6f1ab09f791b04162e70d0607b16ac27bbdf22/Law/Acts/Decreto_de_aprovação_da_Constituição_Diário_da_República_86_1976/P002.lean)
+- `theoretical-physics-quantum-gravity`: [`Law/Acts/Decreto_de_aprovação_da_Constituição_Diário_da_República_86_1976/P013.lean`](https://github.com/luistodobom/pt_lean/blob/2c6f1ab09f791b04162e70d0607b16ac27bbdf22/Law/Acts/Decreto_de_aprovação_da_Constituição_Diário_da_República_86_1976/P013.lean)
+- `theoretical-physics-quantum-gravity`: [`Law/Acts/Decreto_de_aprovação_da_Constituição_Diário_da_República_86_1976/P014.lean`](https://github.com/luistodobom/pt_lean/blob/2c6f1ab09f791b04162e70d0607b16ac27bbdf22/Law/Acts/Decreto_de_aprovação_da_Constituição_Diário_da_República_86_1976/P014.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/z-tech/z-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9a3b678842b359ad00c875cb9472db87aa11a143`
-- **Formal Proof Files:** `284` (out of `317` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `534328c84f8f71588cfc640dfb897747f661a3d2`
+- **Formal Proof Files:** `286` (out of `319` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/z-tech__z-lean.jsonl.gz` (3.9 KB)
 - **Upstream Git Size:** `1.81 MB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-17T17:01:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-17T19:18:06Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch z-tech/z-lean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 178 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 180 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 91 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 5 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 3 |
@@ -33,7 +33,7 @@ python3 scripts/gigalean.py fetch z-tech/z-lean --dest .cache/checkouts
 | Domain | Subarea | Files |
 |---|---|---:|
 | `computer-science-verification` | `SumcheckProtocol` | 80 |
-| `formalized-papers-general` | `IOPKnowledge` | 60 |
+| `formalized-papers-general` | `IOPKnowledge` | 62 |
 | `formalized-papers-general` | `VectorCommitment` | 51 |
 | `formalized-papers-general` | `LinearCodes` | 45 |
 | `formalized-papers-general` | `Root` | 9 |
@@ -55,21 +55,21 @@ python3 scripts/gigalean.py fetch z-tech/z-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`IOPKnowledge/PolynomialTest.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/IOPKnowledge/PolynomialTest.lean)
-- `combinatorics`: [`Upstream/Combinatorics/Corradi.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/Upstream/Combinatorics/Corradi.lean)
-- `computer-science-verification`: [`Hasher/HashValue.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/Hasher/HashValue.lean)
-- `computer-science-verification`: [`Hasher/VarArityHash.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/Hasher/VarArityHash.lean)
-- `computer-science-verification`: [`IOPKnowledge/Security.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/IOPKnowledge/Security.lean)
-- `formalized-papers-general`: [`Hasher.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/Hasher.lean)
-- `formalized-papers-general`: [`Hasher/Compress.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/Hasher/Compress.lean)
-- `formalized-papers-general`: [`Hasher/DomainEncoded.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/Hasher/DomainEncoded.lean)
-- `geometry-topology`: [`IOPKnowledge/AffineOpening.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/IOPKnowledge/AffineOpening.lean)
-- `information-game-theory`: [`LinearCodes/ReedSolomon.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/LinearCodes/ReedSolomon.lean)
-- `information-game-theory`: [`LinearCodes/ReedSolomonProperties.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/LinearCodes/ReedSolomonProperties.lean)
-- `information-game-theory`: [`LinearCodes/ReedSolomonSoundness.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/LinearCodes/ReedSolomonSoundness.lean)
-- `optimization-numerical`: [`IOPKnowledge/CodecInterpolation.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/IOPKnowledge/CodecInterpolation.lean)
-- `optimization-numerical`: [`VectorCommitment/Instances/ArkMc/Rom/ExtractDescent.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/VectorCommitment/Instances/ArkMc/Rom/ExtractDescent.lean)
-- `probability-statistics`: [`PCP/Probability.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/PCP/Probability.lean)
-- `probability-statistics`: [`SumcheckProtocol/Properties/Probability/Challenges.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/SumcheckProtocol/Properties/Probability/Challenges.lean)
-- `probability-statistics`: [`SumcheckProtocol/Properties/Probability/Fields.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/SumcheckProtocol/Properties/Probability/Fields.lean)
-- `tensors-ml-gpu`: [`LinearCodes/MCA/Tensor.lean`](https://github.com/z-tech/z-lean/blob/9a3b678842b359ad00c875cb9472db87aa11a143/LinearCodes/MCA/Tensor.lean)
+- `algebra`: [`IOPKnowledge/PolynomialTest.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/IOPKnowledge/PolynomialTest.lean)
+- `combinatorics`: [`Upstream/Combinatorics/Corradi.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/Upstream/Combinatorics/Corradi.lean)
+- `computer-science-verification`: [`Hasher/HashValue.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/Hasher/HashValue.lean)
+- `computer-science-verification`: [`Hasher/VarArityHash.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/Hasher/VarArityHash.lean)
+- `computer-science-verification`: [`IOPKnowledge/Security.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/IOPKnowledge/Security.lean)
+- `formalized-papers-general`: [`Hasher.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/Hasher.lean)
+- `formalized-papers-general`: [`Hasher/Compress.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/Hasher/Compress.lean)
+- `formalized-papers-general`: [`Hasher/DomainEncoded.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/Hasher/DomainEncoded.lean)
+- `geometry-topology`: [`IOPKnowledge/AffineOpening.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/IOPKnowledge/AffineOpening.lean)
+- `information-game-theory`: [`LinearCodes/ReedSolomon.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/LinearCodes/ReedSolomon.lean)
+- `information-game-theory`: [`LinearCodes/ReedSolomonProperties.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/LinearCodes/ReedSolomonProperties.lean)
+- `information-game-theory`: [`LinearCodes/ReedSolomonSoundness.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/LinearCodes/ReedSolomonSoundness.lean)
+- `optimization-numerical`: [`IOPKnowledge/CodecInterpolation.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/IOPKnowledge/CodecInterpolation.lean)
+- `optimization-numerical`: [`VectorCommitment/Instances/ArkMc/Rom/ExtractDescent.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/VectorCommitment/Instances/ArkMc/Rom/ExtractDescent.lean)
+- `probability-statistics`: [`PCP/Probability.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/PCP/Probability.lean)
+- `probability-statistics`: [`SumcheckProtocol/Properties/Probability/Challenges.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/SumcheckProtocol/Properties/Probability/Challenges.lean)
+- `probability-statistics`: [`SumcheckProtocol/Properties/Probability/Fields.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/SumcheckProtocol/Properties/Probability/Fields.lean)
+- `tensors-ml-gpu`: [`LinearCodes/MCA/Tensor.lean`](https://github.com/z-tech/z-lean/blob/534328c84f8f71588cfc640dfb897747f661a3d2/LinearCodes/MCA/Tensor.lean)

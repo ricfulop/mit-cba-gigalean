@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/FloatingPragma/observer-patch-holography
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a1a52ba13bf8f11591bf7c0858f716743a62f8c6`
+- **Pinned Commit (`main`):** `90dcccbbccd44d4d1406e77dc38cbe24450e0a52`
 - **Formal Proof Files:** `440` (out of `5,762` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FloatingPragma__observer-patch-holography.jsonl.gz` (7.6 KB)
-- **Upstream Git Size:** `4.60 GB` | **Stars:** `773` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T17:10:10Z`
+- **Upstream Git Size:** `4.61 GB` | **Stars:** `777` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T00:24:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,16 +38,16 @@ python3 scripts/gigalean.py fetch FloatingPragma/observer-patch-holography --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`model/candidate_laws/reciprocal_seam_v5/Consensus.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/a1a52ba13bf8f11591bf7c0858f716743a62f8c6/model/candidate_laws/reciprocal_seam_v5/Consensus.lean)
-- `geometry-topology`: [`Lean/Geometry/CanonicalLorentzModule.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/a1a52ba13bf8f11591bf7c0858f716743a62f8c6/Lean/Geometry/CanonicalLorentzModule.lean)
-- `geometry-topology`: [`Lean/Geometry/CarrierDynamicsCompatibility.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/a1a52ba13bf8f11591bf7c0858f716743a62f8c6/Lean/Geometry/CarrierDynamicsCompatibility.lean)
-- `geometry-topology`: [`Lean/Geometry/CausalOrderComposition.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/a1a52ba13bf8f11591bf7c0858f716743a62f8c6/Lean/Geometry/CausalOrderComposition.lean)
-- `measure-dynamics`: [`Lean/Dynamics/ChoiCPTP.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/a1a52ba13bf8f11591bf7c0858f716743a62f8c6/Lean/Dynamics/ChoiCPTP.lean)
-- `measure-dynamics`: [`Lean/Dynamics/ConditionalExpectationGenerator.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/a1a52ba13bf8f11591bf7c0858f716743a62f8c6/Lean/Dynamics/ConditionalExpectationGenerator.lean)
-- `measure-dynamics`: [`Lean/Dynamics/PublicAutomorphism.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/a1a52ba13bf8f11591bf7c0858f716743a62f8c6/Lean/Dynamics/PublicAutomorphism.lean)
-- `tactics-meta-infrastructure`: [`Lean/Computation/FixedFederationComplexity.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/a1a52ba13bf8f11591bf7c0858f716743a62f8c6/Lean/Computation/FixedFederationComplexity.lean)
-- `tactics-meta-infrastructure`: [`Lean/Computation/FixedFederationCounterexamples.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/a1a52ba13bf8f11591bf7c0858f716743a62f8c6/Lean/Computation/FixedFederationCounterexamples.lean)
-- `tactics-meta-infrastructure`: [`Lean/Computation/FixedFederationExecution.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/a1a52ba13bf8f11591bf7c0858f716743a62f8c6/Lean/Computation/FixedFederationExecution.lean)
-- `theoretical-physics-quantum-gravity`: [`Lean/QFT/CPRestrictionNet.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/a1a52ba13bf8f11591bf7c0858f716743a62f8c6/Lean/QFT/CPRestrictionNet.lean)
-- `theoretical-physics-quantum-gravity`: [`Lean/QFT/CarrierJoinTransport.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/a1a52ba13bf8f11591bf7c0858f716743a62f8c6/Lean/QFT/CarrierJoinTransport.lean)
-- `theoretical-physics-quantum-gravity`: [`Lean/QFT/CoverageReceipt.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/a1a52ba13bf8f11591bf7c0858f716743a62f8c6/Lean/QFT/CoverageReceipt.lean)
+- `computer-science-verification`: [`model/candidate_laws/reciprocal_seam_v5/Consensus.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/90dcccbbccd44d4d1406e77dc38cbe24450e0a52/model/candidate_laws/reciprocal_seam_v5/Consensus.lean)
+- `geometry-topology`: [`Lean/Geometry/CanonicalLorentzModule.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/90dcccbbccd44d4d1406e77dc38cbe24450e0a52/Lean/Geometry/CanonicalLorentzModule.lean)
+- `geometry-topology`: [`Lean/Geometry/CarrierDynamicsCompatibility.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/90dcccbbccd44d4d1406e77dc38cbe24450e0a52/Lean/Geometry/CarrierDynamicsCompatibility.lean)
+- `geometry-topology`: [`Lean/Geometry/CausalOrderComposition.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/90dcccbbccd44d4d1406e77dc38cbe24450e0a52/Lean/Geometry/CausalOrderComposition.lean)
+- `measure-dynamics`: [`Lean/Dynamics/ChoiCPTP.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/90dcccbbccd44d4d1406e77dc38cbe24450e0a52/Lean/Dynamics/ChoiCPTP.lean)
+- `measure-dynamics`: [`Lean/Dynamics/ConditionalExpectationGenerator.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/90dcccbbccd44d4d1406e77dc38cbe24450e0a52/Lean/Dynamics/ConditionalExpectationGenerator.lean)
+- `measure-dynamics`: [`Lean/Dynamics/PublicAutomorphism.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/90dcccbbccd44d4d1406e77dc38cbe24450e0a52/Lean/Dynamics/PublicAutomorphism.lean)
+- `tactics-meta-infrastructure`: [`Lean/Computation/FixedFederationComplexity.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/90dcccbbccd44d4d1406e77dc38cbe24450e0a52/Lean/Computation/FixedFederationComplexity.lean)
+- `tactics-meta-infrastructure`: [`Lean/Computation/FixedFederationCounterexamples.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/90dcccbbccd44d4d1406e77dc38cbe24450e0a52/Lean/Computation/FixedFederationCounterexamples.lean)
+- `tactics-meta-infrastructure`: [`Lean/Computation/FixedFederationExecution.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/90dcccbbccd44d4d1406e77dc38cbe24450e0a52/Lean/Computation/FixedFederationExecution.lean)
+- `theoretical-physics-quantum-gravity`: [`Lean/QFT/CPRestrictionNet.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/90dcccbbccd44d4d1406e77dc38cbe24450e0a52/Lean/QFT/CPRestrictionNet.lean)
+- `theoretical-physics-quantum-gravity`: [`Lean/QFT/CarrierJoinTransport.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/90dcccbbccd44d4d1406e77dc38cbe24450e0a52/Lean/QFT/CarrierJoinTransport.lean)
+- `theoretical-physics-quantum-gravity`: [`Lean/QFT/CoverageReceipt.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/90dcccbbccd44d4d1406e77dc38cbe24450e0a52/Lean/QFT/CoverageReceipt.lean)
