@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `560ed0c0d5d4fec9bb6fff5f5cc97f380af2e253`
 - **Formal Proof Files:** `435` (out of `4,166` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/2youg1__sprawling-agents.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `63.45 MB` | **Stars:** `113` | **License:** `MPL-2.0`
+- **Upstream Git Size:** `63.46 MB` | **Stars:** `113` | **License:** `MPL-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-18T11:34:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
