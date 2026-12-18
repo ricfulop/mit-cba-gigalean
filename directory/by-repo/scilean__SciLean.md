@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ed6cc845fc5fcc94f4c592868ea86fea4f94b2c3`
 - **Formal Proof Files:** `308` (out of `374` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scilean__SciLean.jsonl.gz` (3.7 KB)
-- **Upstream Git Size:** `9.21 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `9.21 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-17T07:48:42Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 

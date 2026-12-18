@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `291` (out of `438` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__asm_extern.jsonl.gz` (3.6 KB)
 - **Upstream Git Size:** `2.29 MB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T00:39:05Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T11:53:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

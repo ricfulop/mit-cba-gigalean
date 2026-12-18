@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `88` (out of `110` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/m4lvin__lean4-pdl.jsonl.gz` (1.3 KB)
 - **Upstream Git Size:** `2.61 MB` | **Stars:** `17` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-19T17:44:25Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T09:57:20Z`
 - **Notes:** Propositional Dynamic Logic and Craig Interpolation formalized in Lean 4.
 
 ## Agent Commands

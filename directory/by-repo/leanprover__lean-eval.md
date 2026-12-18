@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/lean-eval
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a90fe254b304fa63ebf7987f306e5df6311195bf`
+- **Pinned Commit (`main`):** `ce328bef0e1a591340e97374b06ac78f2c78d94c`
 - **Formal Proof Files:** `2,463` (out of `4,742` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__lean-eval.jsonl.gz` (30.4 KB)
-- **Upstream Git Size:** `5.32 MB` | **Stars:** `59` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T05:22:15Z`
+- **Upstream Git Size:** `5.33 MB` | **Stars:** `59` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T10:58:30Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch leanprover/lean-eval --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`EvalTools/ModuleCoverage.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/EvalTools/ModuleCoverage.lean)
-- `algebra`: [`LeanEval/Algebra/AbelRuffini.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/LeanEval/Algebra/AbelRuffini.lean)
-- `algebra`: [`LeanEval/Algebra/SolvableByRadicals.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/LeanEval/Algebra/SolvableByRadicals.lean)
-- `algebraic-geometry`: [`LeanEval/AlgebraicGeometry/AffinePlaneCancellation.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/LeanEval/AlgebraicGeometry/AffinePlaneCancellation.lean)
-- `algebraic-geometry`: [`LeanEval/AlgebraicGeometry/Bezout.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/LeanEval/AlgebraicGeometry/Bezout.lean)
-- `algebraic-geometry`: [`LeanEval/AlgebraicGeometry/CoherentCohomologyFinite.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/LeanEval/AlgebraicGeometry/CoherentCohomologyFinite.lean)
-- `analysis`: [`LeanEval/Analysis/AnnalsProbabilityNotation.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/LeanEval/Analysis/AnnalsProbabilityNotation.lean)
-- `analysis`: [`LeanEval/Analysis/BanachAlaoglu.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/LeanEval/Analysis/BanachAlaoglu.lean)
-- `analysis`: [`LeanEval/Analysis/CKMRVInterpolation.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/LeanEval/Analysis/CKMRVInterpolation.lean)
-- `category-theory`: [`LeanEval/CategoryTheory/FundamentalTopos.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/LeanEval/CategoryTheory/FundamentalTopos.lean)
-- `combinatorics`: [`EvalTools/CIImportGraph.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/EvalTools/CIImportGraph.lean)
-- `combinatorics`: [`LeanEval/Combinatorics/AlternatingSignMatrix.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/LeanEval/Combinatorics/AlternatingSignMatrix.lean)
-- `combinatorics`: [`LeanEval/Combinatorics/BalanceableBoundedPartitions.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/LeanEval/Combinatorics/BalanceableBoundedPartitions.lean)
-- `computer-science-verification`: [`generated/turing_recursive_equiv/Challenge.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/generated/turing_recursive_equiv/Challenge.lean)
-- `computer-science-verification`: [`generated/turing_recursive_equiv/Solution.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/generated/turing_recursive_equiv/Solution.lean)
-- `computer-science-verification`: [`generated/turing_recursive_equiv/Submission.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/generated/turing_recursive_equiv/Submission.lean)
-- `formalized-papers-general`: [`EvalTools.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/EvalTools.lean)
-- `formalized-papers-general`: [`EvalTools/CheckComparatorInstallation.lean`](https://github.com/leanprover/lean-eval/blob/a90fe254b304fa63ebf7987f306e5df6311195bf/EvalTools/CheckComparatorInstallation.lean)
+- `algebra`: [`EvalTools/ModuleCoverage.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/EvalTools/ModuleCoverage.lean)
+- `algebra`: [`LeanEval/Algebra/AbelRuffini.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/LeanEval/Algebra/AbelRuffini.lean)
+- `algebra`: [`LeanEval/Algebra/SolvableByRadicals.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/LeanEval/Algebra/SolvableByRadicals.lean)
+- `algebraic-geometry`: [`LeanEval/AlgebraicGeometry/AffinePlaneCancellation.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/LeanEval/AlgebraicGeometry/AffinePlaneCancellation.lean)
+- `algebraic-geometry`: [`LeanEval/AlgebraicGeometry/Bezout.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/LeanEval/AlgebraicGeometry/Bezout.lean)
+- `algebraic-geometry`: [`LeanEval/AlgebraicGeometry/CoherentCohomologyFinite.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/LeanEval/AlgebraicGeometry/CoherentCohomologyFinite.lean)
+- `analysis`: [`LeanEval/Analysis/AnnalsProbabilityNotation.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/LeanEval/Analysis/AnnalsProbabilityNotation.lean)
+- `analysis`: [`LeanEval/Analysis/BanachAlaoglu.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/LeanEval/Analysis/BanachAlaoglu.lean)
+- `analysis`: [`LeanEval/Analysis/CKMRVInterpolation.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/LeanEval/Analysis/CKMRVInterpolation.lean)
+- `category-theory`: [`LeanEval/CategoryTheory/FundamentalTopos.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/LeanEval/CategoryTheory/FundamentalTopos.lean)
+- `combinatorics`: [`EvalTools/CIImportGraph.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/EvalTools/CIImportGraph.lean)
+- `combinatorics`: [`LeanEval/Combinatorics/AlternatingSignMatrix.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/LeanEval/Combinatorics/AlternatingSignMatrix.lean)
+- `combinatorics`: [`LeanEval/Combinatorics/BalanceableBoundedPartitions.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/LeanEval/Combinatorics/BalanceableBoundedPartitions.lean)
+- `computer-science-verification`: [`generated/turing_recursive_equiv/Challenge.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/generated/turing_recursive_equiv/Challenge.lean)
+- `computer-science-verification`: [`generated/turing_recursive_equiv/Solution.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/generated/turing_recursive_equiv/Solution.lean)
+- `computer-science-verification`: [`generated/turing_recursive_equiv/Submission.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/generated/turing_recursive_equiv/Submission.lean)
+- `formalized-papers-general`: [`EvalTools.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/EvalTools.lean)
+- `formalized-papers-general`: [`EvalTools/CheckComparatorInstallation.lean`](https://github.com/leanprover/lean-eval/blob/ce328bef0e1a591340e97374b06ac78f2c78d94c/EvalTools/CheckComparatorInstallation.lean)

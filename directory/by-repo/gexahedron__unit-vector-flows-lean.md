@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `13,359` (out of `33,700` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gexahedron__unit-vector-flows-lean.jsonl.gz` (160.5 KB)
 - **Upstream Git Size:** `1.54 GB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T06:16:16Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T11:17:42Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/falkara/workspace
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f`
-- **Formal Proof Files:** `361` (out of `781` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c`
+- **Formal Proof Files:** `361` (out of `782` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/falkara__workspace.jsonl.gz` (4.6 KB)
-- **Upstream Git Size:** `16.61 MB` | **Stars:** `32` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T22:21:44Z`
+- **Upstream Git Size:** `16.61 MB` | **Stars:** `33` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T11:57:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -41,21 +41,21 @@ python3 scripts/gigalean.py fetch falkara/workspace --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`.agents/skills/copyedit/assets/ModuleComment.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/.agents/skills/copyedit/assets/ModuleComment.lean)
-- `algebra`: [`theory/Catalog/Order/Compare.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Catalog/Order/Compare.lean)
-- `algebra`: [`theory/Catalog/Order/Maximum.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Catalog/Order/Maximum.lean)
-- `category-theory`: [`theory/Binding/Simulation/Functor.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Binding/Simulation/Functor.lean)
-- `category-theory`: [`theory/Binding/Simulation/Functor/BinaryCoproductFunctor.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Binding/Simulation/Functor/BinaryCoproductFunctor.lean)
-- `category-theory`: [`theory/Binding/Simulation/Functor/BinaryProductFunctor.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Binding/Simulation/Functor/BinaryProductFunctor.lean)
-- `computer-science-verification`: [`theory/Binding/Simulation/Coalgebra/DeterministicAutomaton.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Binding/Simulation/Coalgebra/DeterministicAutomaton.lean)
-- `computer-science-verification`: [`theory/Falkara/Simulation/Coalgebra/DeterministicAutomaton.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Falkara/Simulation/Coalgebra/DeterministicAutomaton.lean)
-- `computer-science-verification`: [`theory/Translation/Vectors/Simulation/Coalgebra/DeterministicAutomaton.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Translation/Vectors/Simulation/Coalgebra/DeterministicAutomaton.lean)
-- `formalized-papers-general`: [`.agents/skills/formalize/assets/Header.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/.agents/skills/formalize/assets/Header.lean)
-- `formalized-papers-general`: [`theory/Audit.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Audit.lean)
-- `formalized-papers-general`: [`theory/Audit/Axioms.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Audit/Axioms.lean)
-- `logic-foundations`: [`theory/Catalog/Logic/And.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Catalog/Logic/And.lean)
-- `logic-foundations`: [`theory/Catalog/Logic/Difference.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Catalog/Logic/Difference.lean)
-- `logic-foundations`: [`theory/Catalog/Logic/Equivalent.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Catalog/Logic/Equivalent.lean)
-- `number-theory`: [`theory/Catalog/Arithmetic/Add.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Catalog/Arithmetic/Add.lean)
-- `number-theory`: [`theory/Catalog/Arithmetic/Divide.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Catalog/Arithmetic/Divide.lean)
-- `number-theory`: [`theory/Catalog/Arithmetic/Logarithm.lean`](https://github.com/falkara/workspace/blob/9cc6f94c07e58c3417d7a7d351dfbd3b778e2d5f/theory/Catalog/Arithmetic/Logarithm.lean)
+- `algebra`: [`.agents/skills/copyedit/assets/ModuleComment.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/.agents/skills/copyedit/assets/ModuleComment.lean)
+- `algebra`: [`theory/Catalog/Order/Compare.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Catalog/Order/Compare.lean)
+- `algebra`: [`theory/Catalog/Order/Maximum.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Catalog/Order/Maximum.lean)
+- `category-theory`: [`theory/Binding/Simulation/Functor.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Binding/Simulation/Functor.lean)
+- `category-theory`: [`theory/Binding/Simulation/Functor/BinaryCoproductFunctor.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Binding/Simulation/Functor/BinaryCoproductFunctor.lean)
+- `category-theory`: [`theory/Binding/Simulation/Functor/BinaryProductFunctor.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Binding/Simulation/Functor/BinaryProductFunctor.lean)
+- `computer-science-verification`: [`theory/Binding/Simulation/Coalgebra/DeterministicAutomaton.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Binding/Simulation/Coalgebra/DeterministicAutomaton.lean)
+- `computer-science-verification`: [`theory/Falkara/Simulation/Coalgebra/DeterministicAutomaton.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Falkara/Simulation/Coalgebra/DeterministicAutomaton.lean)
+- `computer-science-verification`: [`theory/Translation/Vectors/Simulation/Coalgebra/DeterministicAutomaton.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Translation/Vectors/Simulation/Coalgebra/DeterministicAutomaton.lean)
+- `formalized-papers-general`: [`.agents/skills/formalize/assets/Header.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/.agents/skills/formalize/assets/Header.lean)
+- `formalized-papers-general`: [`theory/Audit.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Audit.lean)
+- `formalized-papers-general`: [`theory/Audit/Axioms.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Audit/Axioms.lean)
+- `logic-foundations`: [`theory/Catalog/Logic/And.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Catalog/Logic/And.lean)
+- `logic-foundations`: [`theory/Catalog/Logic/Difference.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Catalog/Logic/Difference.lean)
+- `logic-foundations`: [`theory/Catalog/Logic/Equivalent.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Catalog/Logic/Equivalent.lean)
+- `number-theory`: [`theory/Catalog/Arithmetic/Add.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Catalog/Arithmetic/Add.lean)
+- `number-theory`: [`theory/Catalog/Arithmetic/Divide.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Catalog/Arithmetic/Divide.lean)
+- `number-theory`: [`theory/Catalog/Arithmetic/Logarithm.lean`](https://github.com/falkara/workspace/blob/5d66ac4165e5d0f9b7bfaf597fc032f2c5e6a44c/theory/Catalog/Arithmetic/Logarithm.lean)
