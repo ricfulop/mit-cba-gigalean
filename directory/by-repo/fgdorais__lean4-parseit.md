@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `bdb9c8e25e0fab83ddd6eb2f53bf3402adf8b67b`
 - **Formal Proof Files:** `29` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__lean4-parseit.jsonl.gz` (468 B)
-- **Upstream Git Size:** `8.00 MB` | **Stars:** `18` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `8.05 MB` | **Stars:** `18` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T17:51:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
