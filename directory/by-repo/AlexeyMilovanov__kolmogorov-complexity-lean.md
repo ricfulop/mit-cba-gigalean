@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7962663909cad4bef85393bc5bc9db37cbcf77e4`
+- **Pinned Commit (`main`):** `c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3`
 - **Formal Proof Files:** `1,992` (out of `2,068` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AlexeyMilovanov__kolmogorov-complexity-lean.jsonl.gz` (26.4 KB)
-- **Upstream Git Size:** `15.26 MB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T05:23:12Z`
+- **Upstream Git Size:** `15.28 MB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T00:39:30Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch AlexeyMilovanov/kolmogorov-complexity-lean --d
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`KolmogorovMathlib/CommonInformation/ConcreteField.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/CommonInformation/ConcreteField.lean)
-- `algebra`: [`KolmogorovMathlib/InformationInequalities/Groups.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/InformationInequalities/Groups.lean)
-- `algebra`: [`KolmogorovMathlib/MonotoneComplexity/GacsDayLadderTailFields.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/MonotoneComplexity/GacsDayLadderTailFields.lean)
-- `algebraic-geometry`: [`KolmogorovMathlib/MonotoneComplexity/GacsDayV2CanonicalScheme.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/MonotoneComplexity/GacsDayV2CanonicalScheme.lean)
-- `algebraic-geometry`: [`KolmogorovMathlib/PointToSet/Conformal/Distortion/DistortionModuli.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/PointToSet/Conformal/Distortion/DistortionModuli.lean)
-- `analysis`: [`KolmogorovMathlib/MDLPrediction/Analysis/LogGap.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/MDLPrediction/Analysis/LogGap.lean)
-- `analysis`: [`KolmogorovMathlib/MDLPrediction/Analysis/Products.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/MDLPrediction/Analysis/Products.lean)
-- `analysis`: [`KolmogorovMathlib/MDLPrediction/Analysis/Series.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/MDLPrediction/Analysis/Series.lean)
-- `combinatorics`: [`KolmogorovMathlib/AlgorithmicStatistics/StrongModels/TotalGraphConservation.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/AlgorithmicStatistics/StrongModels/TotalGraphConservation.lean)
-- `combinatorics`: [`KolmogorovMathlib/AlgorithmicStatistics/StrongModels/TotalProgramGraph.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/AlgorithmicStatistics/StrongModels/TotalProgramGraph.lean)
-- `combinatorics`: [`KolmogorovMathlib/Combinatorics/Bipartite.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/Combinatorics/Bipartite.lean)
-- `computer-science-verification`: [`KolmogorovMathlib/Complexity/AlphabetComplexity.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/Complexity/AlphabetComplexity.lean)
-- `computer-science-verification`: [`KolmogorovMathlib/Complexity/AlphabetComplexity/AlphabetChangeBound.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/Complexity/AlphabetComplexity/AlphabetChangeBound.lean)
-- `computer-science-verification`: [`KolmogorovMathlib/Complexity/AlphabetComplexity/QAryDecompressors.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/Complexity/AlphabetComplexity/QAryDecompressors.lean)
-- `formalized-papers-general`: [`KolmogorovCounterexamples.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovCounterexamples.lean)
-- `formalized-papers-general`: [`KolmogorovCounterexamples/AdmissibleCurve.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovCounterexamples/AdmissibleCurve.lean)
-- `formalized-papers-general`: [`KolmogorovCounterexamples/Deprecated/Problem59CnOnlyExponent.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovCounterexamples/Deprecated/Problem59CnOnlyExponent.lean)
-- `geometry-topology`: [`KolmogorovMathlib/PointToSet/ComputableMetric.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/7962663909cad4bef85393bc5bc9db37cbcf77e4/KolmogorovMathlib/PointToSet/ComputableMetric.lean)
+- `algebra`: [`KolmogorovMathlib/CommonInformation/ConcreteField.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/CommonInformation/ConcreteField.lean)
+- `algebra`: [`KolmogorovMathlib/InformationInequalities/Groups.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/InformationInequalities/Groups.lean)
+- `algebra`: [`KolmogorovMathlib/MonotoneComplexity/GacsDayLadderTailFields.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/MonotoneComplexity/GacsDayLadderTailFields.lean)
+- `algebraic-geometry`: [`KolmogorovMathlib/MonotoneComplexity/GacsDayV2CanonicalScheme.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/MonotoneComplexity/GacsDayV2CanonicalScheme.lean)
+- `algebraic-geometry`: [`KolmogorovMathlib/PointToSet/Conformal/Distortion/DistortionModuli.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/PointToSet/Conformal/Distortion/DistortionModuli.lean)
+- `analysis`: [`KolmogorovMathlib/MDLPrediction/Analysis/LogGap.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/MDLPrediction/Analysis/LogGap.lean)
+- `analysis`: [`KolmogorovMathlib/MDLPrediction/Analysis/Products.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/MDLPrediction/Analysis/Products.lean)
+- `analysis`: [`KolmogorovMathlib/MDLPrediction/Analysis/Series.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/MDLPrediction/Analysis/Series.lean)
+- `combinatorics`: [`KolmogorovMathlib/AlgorithmicStatistics/StrongModels/TotalGraphConservation.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/AlgorithmicStatistics/StrongModels/TotalGraphConservation.lean)
+- `combinatorics`: [`KolmogorovMathlib/AlgorithmicStatistics/StrongModels/TotalProgramGraph.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/AlgorithmicStatistics/StrongModels/TotalProgramGraph.lean)
+- `combinatorics`: [`KolmogorovMathlib/Combinatorics/Bipartite.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/Combinatorics/Bipartite.lean)
+- `computer-science-verification`: [`KolmogorovMathlib/Complexity/AlphabetComplexity.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/Complexity/AlphabetComplexity.lean)
+- `computer-science-verification`: [`KolmogorovMathlib/Complexity/AlphabetComplexity/AlphabetChangeBound.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/Complexity/AlphabetComplexity/AlphabetChangeBound.lean)
+- `computer-science-verification`: [`KolmogorovMathlib/Complexity/AlphabetComplexity/QAryDecompressors.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/Complexity/AlphabetComplexity/QAryDecompressors.lean)
+- `formalized-papers-general`: [`KolmogorovCounterexamples.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovCounterexamples.lean)
+- `formalized-papers-general`: [`KolmogorovCounterexamples/AdmissibleCurve.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovCounterexamples/AdmissibleCurve.lean)
+- `formalized-papers-general`: [`KolmogorovCounterexamples/Deprecated/Problem59CnOnlyExponent.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovCounterexamples/Deprecated/Problem59CnOnlyExponent.lean)
+- `geometry-topology`: [`KolmogorovMathlib/PointToSet/ComputableMetric.lean`](https://github.com/AlexeyMilovanov/kolmogorov-complexity-lean/blob/c141aed861b98a5d50e96a2b2d2bbc2b55b28ee3/KolmogorovMathlib/PointToSet/ComputableMetric.lean)

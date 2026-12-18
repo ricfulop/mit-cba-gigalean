@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `53,247` (out of `53,615` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/elinalise-dragonroad__open-math-agents__part01.jsonl.gz`, `index/repos/elinalise-dragonroad__open-math-agents__part02.jsonl.gz`, `index/repos/elinalise-dragonroad__open-math-agents__part03.jsonl.gz` (406.0 KB)
 - **Upstream Git Size:** `512.86 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T00:26:38Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T06:19:07Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

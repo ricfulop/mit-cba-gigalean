@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Toolbloxindex/solved-problems
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d91f03d3549a0da9a7ca063afc935e127c16caad`
-- **Formal Proof Files:** `1,425` (out of `13,043` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Toolbloxindex__solved-problems.jsonl.gz` (19.7 KB)
-- **Upstream Git Size:** `392.19 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-18T00:02:03Z`
+- **Pinned Commit (`main`):** `a8ab7fe4827d4ef31359f721c2a02c53e4bce25c`
+- **Formal Proof Files:** `1,439` (out of `13,071` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Toolbloxindex__solved-problems.jsonl.gz` (20.0 KB)
+- **Upstream Git Size:** `393.92 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-18T01:51:04Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Every Tannakian category embeds in a hereditary Tannakian category.
 
 ## Agent Commands
@@ -23,11 +23,11 @@ python3 scripts/gigalean.py fetch Toolbloxindex/solved-problems --dest .cache/ch
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 83 |
 | [`analysis`](../by-domain/analysis.md) | 27 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 25 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 23 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 19 |
 | [`number-theory`](../by-domain/number-theory.md) | 15 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 10 |
 | [`algebra`](../by-domain/algebra.md) | 9 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 9 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 7 |
 | [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 7 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 4 |
@@ -46,10 +46,10 @@ python3 scripts/gigalean.py fetch Toolbloxindex/solved-problems --dest .cache/ch
 | `category-theory` | `proofs` | 36 |
 | `analysis` | `research` | 26 |
 | `linear-representation` | `research` | 25 |
+| `theoretical-physics-quantum-gravity` | `research` | 23 |
 | `probability-statistics` | `research` | 17 |
 | `number-theory` | `research` | 13 |
 | `optimization-numerical` | `research` | 10 |
-| `theoretical-physics-quantum-gravity` | `research` | 9 |
 | `quantum-computation-info` | `research` | 7 |
 | `algebraic-geometry` | `results` | 7 |
 | `algebra` | `research` | 6 |
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch Toolbloxindex/solved-problems --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`research/behrend-fischer-gangl-gog-magog-pentagons/verify/lean4/BehrendGogMagog/PolynomialCore.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/research/behrend-fischer-gangl-gog-magog-pentagons/verify/lean4/BehrendGogMagog/PolynomialCore.lean)
-- `algebra`: [`research/crampe-frappat-vinet-bannai-ito-osp12-centralizer/verify/lean4/CrampeFrappatVinet/AlgebraCore.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/research/crampe-frappat-vinet-bannai-ito-osp12-centralizer/verify/lean4/CrampeFrappatVinet/AlgebraCore.lean)
-- `algebra`: [`research/crampe-vinet-zaimi-askey-wilson-centralizer/verify/lean4/CrampeVinetZaimi/AlgebraCore.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/research/crampe-vinet-zaimi-askey-wilson-centralizer/verify/lean4/CrampeVinetZaimi/AlgebraCore.lean)
-- `algebraic-geometry`: [`results/a377654-central-divisor-sum/DivisorSumSource.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/results/a377654-central-divisor-sum/DivisorSumSource.lean)
-- `algebraic-geometry`: [`results/a377654-central-divisor-sum/MathlibCompatCount.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/results/a377654-central-divisor-sum/MathlibCompatCount.lean)
-- `algebraic-geometry`: [`results/a377654-central-divisor-sum/MathlibCompatGetD.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/results/a377654-central-divisor-sum/MathlibCompatGetD.lean)
-- `analysis`: [`research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT.lean)
-- `analysis`: [`research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT/HalmosGap.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT/HalmosGap.lean)
-- `analysis`: [`research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT/MaximalProjector.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT/MaximalProjector.lean)
-- `category-theory`: [`formalizations/arxiv-2310.09857/statement.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/formalizations/arxiv-2310.09857/statement.lean)
-- `category-theory`: [`formalizations/arxiv-2504.05930/statement.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/formalizations/arxiv-2504.05930/statement.lean)
-- `category-theory`: [`formalizations/mo-101044/statement.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/formalizations/mo-101044/statement.lean)
-- `combinatorics`: [`research/binary-upcycle-powers-two/v2/lean/UpcycleMatching.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/research/binary-upcycle-powers-two/v2/lean/UpcycleMatching.lean)
-- `combinatorics`: [`research/bunkbed-exact-counterexamples-54v/verify/lean4/Bunkbed54v/Graphs.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/research/bunkbed-exact-counterexamples-54v/verify/lean4/Bunkbed54v/Graphs.lean)
-- `combinatorics`: [`research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT/Combinatorics.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT/Combinatorics.lean)
-- `geometry-topology`: [`research/matsui-multistate-asep-positivity-tasep/verify/lean4/MatsuiMultistateASEP/BraidFusion.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/research/matsui-multistate-asep-positivity-tasep/verify/lean4/MatsuiMultistateASEP/BraidFusion.lean)
-- `information-game-theory`: [`research/drumond-terra-cunha-finite-time-disentanglement/verify/lean4/DrumondTerraCunha/Channel.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/research/drumond-terra-cunha-finite-time-disentanglement/verify/lean4/DrumondTerraCunha/Channel.lean)
-- `information-game-theory`: [`research/evo-moran-sharp-asymptotics/verify/lean4/EvoMoranAsymptotics/Capacity.lean`](https://github.com/Toolbloxindex/solved-problems/blob/d91f03d3549a0da9a7ca063afc935e127c16caad/research/evo-moran-sharp-asymptotics/verify/lean4/EvoMoranAsymptotics/Capacity.lean)
+- `algebra`: [`research/behrend-fischer-gangl-gog-magog-pentagons/verify/lean4/BehrendGogMagog/PolynomialCore.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/research/behrend-fischer-gangl-gog-magog-pentagons/verify/lean4/BehrendGogMagog/PolynomialCore.lean)
+- `algebra`: [`research/crampe-frappat-vinet-bannai-ito-osp12-centralizer/verify/lean4/CrampeFrappatVinet/AlgebraCore.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/research/crampe-frappat-vinet-bannai-ito-osp12-centralizer/verify/lean4/CrampeFrappatVinet/AlgebraCore.lean)
+- `algebra`: [`research/crampe-vinet-zaimi-askey-wilson-centralizer/verify/lean4/CrampeVinetZaimi/AlgebraCore.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/research/crampe-vinet-zaimi-askey-wilson-centralizer/verify/lean4/CrampeVinetZaimi/AlgebraCore.lean)
+- `algebraic-geometry`: [`results/a377654-central-divisor-sum/DivisorSumSource.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/results/a377654-central-divisor-sum/DivisorSumSource.lean)
+- `algebraic-geometry`: [`results/a377654-central-divisor-sum/MathlibCompatCount.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/results/a377654-central-divisor-sum/MathlibCompatCount.lean)
+- `algebraic-geometry`: [`results/a377654-central-divisor-sum/MathlibCompatGetD.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/results/a377654-central-divisor-sum/MathlibCompatGetD.lean)
+- `analysis`: [`research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT.lean)
+- `analysis`: [`research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT/HalmosGap.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT/HalmosGap.lean)
+- `analysis`: [`research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT/MaximalProjector.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT/MaximalProjector.lean)
+- `category-theory`: [`formalizations/arxiv-2310.09857/statement.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/formalizations/arxiv-2310.09857/statement.lean)
+- `category-theory`: [`formalizations/arxiv-2504.05930/statement.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/formalizations/arxiv-2504.05930/statement.lean)
+- `category-theory`: [`formalizations/mo-101044/statement.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/formalizations/mo-101044/statement.lean)
+- `combinatorics`: [`research/binary-upcycle-powers-two/v2/lean/UpcycleMatching.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/research/binary-upcycle-powers-two/v2/lean/UpcycleMatching.lean)
+- `combinatorics`: [`research/bunkbed-exact-counterexamples-54v/verify/lean4/Bunkbed54v/Graphs.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/research/bunkbed-exact-counterexamples-54v/verify/lean4/Bunkbed54v/Graphs.lean)
+- `combinatorics`: [`research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT/Combinatorics.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/research/chen-li-zhu-aklt-projector-spectral-bound/verify/lean4/AKLT/Combinatorics.lean)
+- `geometry-topology`: [`research/matsui-multistate-asep-positivity-tasep/verify/lean4/MatsuiMultistateASEP/BraidFusion.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/research/matsui-multistate-asep-positivity-tasep/verify/lean4/MatsuiMultistateASEP/BraidFusion.lean)
+- `information-game-theory`: [`research/drumond-terra-cunha-finite-time-disentanglement/verify/lean4/DrumondTerraCunha/Channel.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/research/drumond-terra-cunha-finite-time-disentanglement/verify/lean4/DrumondTerraCunha/Channel.lean)
+- `information-game-theory`: [`research/evo-moran-sharp-asymptotics/verify/lean4/EvoMoranAsymptotics/Capacity.lean`](https://github.com/Toolbloxindex/solved-problems/blob/a8ab7fe4827d4ef31359f721c2a02c53e4bce25c/research/evo-moran-sharp-asymptotics/verify/lean4/EvoMoranAsymptotics/Capacity.lean)

@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `86` | **Total Formal Files:** `456,383`
+- **Repositories:** `86` | **Total Formal Files:** `456,663`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -20,10 +20,10 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | `lean4` | `community` | 2,569 | `formalized-papers-general` | `cf01160155` |
 | [`kanicoro0/triangle-square-dissection`](../by-repo/kanicoro0__triangle-square-dissection.md) | `lean4` | `curated` | 2,553 | `geometry-topology` | `561802fbc8` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | `lean4` | `community` | 1,797 | `formalized-papers-general` | `50bbdd6a66` |
+| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 1,366 | `tactics-meta-infrastructure` | `cb198f35ca` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | `lean4` | `community` | 1,196 | `formalized-papers-general` | `292364b00a` |
 | [`djachoc/hansen-books-lean`](../by-repo/djachoc__hansen-books-lean.md) | `lean4` | `curated` | 1,165 | `tactics-meta-infrastructure` | `732989cb9d` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | `lean4` | `community` | 1,106 | `formalized-papers-general` | `eabf051523` |
-| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 1,086 | `tactics-meta-infrastructure` | `1aae48de0d` |
 | [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | `lean4` | `community` | 1,005 | `formalized-papers-general` | `4459a6d58e` |
 | [`google-deepmind/formal-papers-2016`](../by-repo/google-deepmind__formal-papers-2016.md) | `lean4` | `community` | 964 | `formalized-papers-general` | `9ef2b120c0` |
 | [`google-deepmind/formal-papers-2012`](../by-repo/google-deepmind__formal-papers-2012.md) | `lean4` | `community` | 728 | `formalized-papers-general` | `0715c5785a` |

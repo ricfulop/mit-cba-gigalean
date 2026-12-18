@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-18T04:10:44Z",
+  "checked_at_utc": "2026-12-18T06:23:46Z",
   "lookback_days": 14,
-  "candidate_count": 39,
+  "candidate_count": 38,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -90,17 +90,6 @@
       "head_sha": "ea169b34c4cc01b59cdbf1dd922a0a1cfa7f09b6"
     },
     {
-      "full_name": "valargroup/bonsai",
-      "html_url": "https://github.com/valargroup/bonsai",
-      "stars": 12,
-      "default_branch": "main",
-      "pushed_at": "2026-12-18T02:48:59Z",
-      "description": "Bonsai, a post-quantum signature scheme for Zcash transparent outputs",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec"
-    },
-    {
       "full_name": "BlockstreamResearch/calla",
       "html_url": "https://github.com/BlockstreamResearch/calla",
       "stars": 10,
@@ -116,11 +105,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-18T03:19:15Z",
+      "pushed_at": "2026-12-18T06:10:35Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "748e207bb13e22663802e6e583800b40a7e5a08c"
+      "head_sha": "6ed81738fd69fc8d76f3ab9af19d7da7c7550290"
     },
     {
       "full_name": "emberian/qsag",
@@ -237,11 +226,11 @@
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-18T03:12:25Z",
+      "pushed_at": "2026-12-18T05:00:25Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "fd678b3d5ca1a88b322e047e5686eacbef3e1141"
+      "head_sha": "44d6299ce6cc18fb5361384f2e94405f853d0321"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -383,11 +372,11 @@
       "html_url": "https://github.com/kim-em/lean-hardware-float",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-18T03:49:55Z",
+      "pushed_at": "2026-12-18T05:19:30Z",
       "description": "x86-64 scalar SSE floating point (IEEE 754 binary32/64) in Lean 4",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "adaafecc162e4d5c037b992b338572dc352ebdf9"
+      "head_sha": "b80bcddc945ec3f39753c3d26192e3e56040650d"
     },
     {
       "full_name": "anotb/collatz-density-116",

@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `5833581e9cd6ad9c9cbfa30f918baccce80f3e07`
 - **Formal Proof Files:** `30,366` (out of `48,580` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/derekblair__math-proofs__part01.jsonl.gz`, `index/repos/derekblair__math-proofs__part02.jsonl.gz` (215.0 KB)
-- **Upstream Git Size:** `1.27 GB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T00:05:13Z`
+- **Upstream Git Size:** `1.28 GB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T05:55:49Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

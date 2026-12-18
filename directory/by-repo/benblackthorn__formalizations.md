@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `906` (out of `954` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/benblackthorn__formalizations.jsonl.gz` (13.5 KB)
 - **Upstream Git Size:** `2.77 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T23:01:32Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T03:59:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — Integral complements of cyclic ternary Legendre words.
 
 ## Agent Commands

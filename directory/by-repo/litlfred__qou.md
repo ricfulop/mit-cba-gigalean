@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b045ae518b6f8f60ee2ac280d90e61716938fd43`
 - **Formal Proof Files:** `11,269` (out of `163,382` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/litlfred__qou.jsonl.gz` (173.0 KB)
-- **Upstream Git Size:** `32.16 GB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-17T23:56:42Z`
+- **Upstream Git Size:** `32.04 GB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-18T01:42:04Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
