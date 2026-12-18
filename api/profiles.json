@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-18T00:31:08Z",
-  "profile_count": 1045,
-  "attribution_count": 1967,
+  "generated_at_utc": "2026-12-18T06:23:12Z",
+  "profile_count": 1051,
+  "attribution_count": 1978,
   "profiles": [
     {
       "handle": "ricfulop",
@@ -608,7 +608,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 2596,
-          "decl_count": 17538,
+          "decl_count": 17624,
           "verified": true,
           "evidence": "GitHub repository owner (@google-deepmind)"
         },
@@ -1271,7 +1271,7 @@
           "repo": "lefttosolve2/open-math-agents",
           "path": "",
           "paper_id": "",
-          "file_count": 159822,
+          "file_count": 160799,
           "decl_count": 5650731,
           "verified": true,
           "evidence": "GitHub repository owner (@lefttosolve2)"
@@ -1363,7 +1363,7 @@
           "repo": "VladimirReshetnikov/RH",
           "path": "",
           "paper_id": "",
-          "file_count": 24262,
+          "file_count": 25163,
           "decl_count": 235625,
           "verified": true,
           "evidence": "GitHub repository owner (@VladimirReshetnikov)"
@@ -1431,7 +1431,7 @@
           "repo": "LeanPool/lean-pool",
           "path": "",
           "paper_id": "",
-          "file_count": 102141,
+          "file_count": 104031,
           "decl_count": 1795869,
           "verified": true,
           "evidence": "GitHub repository owner (@LeanPool)"
@@ -1809,7 +1809,7 @@
           "repo": "hiloopai/silmaril-lean",
           "path": "",
           "paper_id": "",
-          "file_count": 81559,
+          "file_count": 82207,
           "decl_count": 1158796,
           "verified": true,
           "evidence": "GitHub repository owner (@hiloopai)"
@@ -1891,7 +1891,7 @@
           "repo": "TauCetiProject/TauCeti",
           "path": "",
           "paper_id": "",
-          "file_count": 73799,
+          "file_count": 73801,
           "decl_count": 955882,
           "verified": true,
           "evidence": "GitHub repository owner (@TauCetiProject)"
@@ -1901,8 +1901,8 @@
           "repo": "TauCetiProject/TauCetiRoadmap",
           "path": "",
           "paper_id": "",
-          "file_count": 1356,
-          "decl_count": 38442,
+          "file_count": 1357,
+          "decl_count": 38537,
           "verified": true,
           "evidence": "GitHub repository owner (@TauCetiProject)"
         },
@@ -1911,8 +1911,8 @@
           "repo": "TauCetiProject/TauCetiRoadmapJobs",
           "path": "",
           "paper_id": "",
-          "file_count": 280,
-          "decl_count": 3771,
+          "file_count": 281,
+          "decl_count": 3922,
           "verified": true,
           "evidence": "GitHub repository owner (@TauCetiProject)"
         }
@@ -2121,7 +2121,7 @@
           "repo": "facebookresearch/atlas-lean",
           "path": "",
           "paper_id": "",
-          "file_count": 58667,
+          "file_count": 60294,
           "decl_count": 570162,
           "verified": true,
           "evidence": "GitHub repository owner (@facebookresearch)"
@@ -2185,6 +2185,47 @@
           "decl_count": 1460,
           "verified": true,
           "evidence": "GitHub repository owner (@facebookresearch)"
+        }
+      ]
+    },
+    {
+      "handle": "lankp",
+      "display_name": "Pat Lank",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/89416183?v=4",
+      "website_url": "https://lankp.github.io",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "lankp",
+          "external_handle": "lankp",
+          "external_url": "https://github.com/lankp",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://lankp.github.io",
+          "external_handle": "lankp.github.io",
+          "external_url": "https://lankp.github.io",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "lankp/Formalization-Project",
+          "path": "",
+          "paper_id": "",
+          "file_count": 64761,
+          "decl_count": 0,
+          "verified": true,
+          "evidence": "GitHub repository owner (@lankp)"
         }
       ]
     },
@@ -2645,6 +2686,40 @@
       ]
     },
     {
+      "handle": "the-omega-institute",
+      "display_name": "The Omega Institute",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/247526503?v=4",
+      "website_url": "",
+      "entity_type": "org",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "the-omega-institute",
+          "external_handle": "the-omega-institute",
+          "external_url": "https://github.com/the-omega-institute",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "the-omega-institute/trureturing",
+          "path": "",
+          "paper_id": "",
+          "file_count": 37659,
+          "decl_count": 736660,
+          "verified": true,
+          "evidence": "GitHub repository owner (@the-omega-institute)"
+        }
+      ]
+    },
+    {
       "handle": "zariuq",
       "display_name": "Zar Goertzel",
       "bio": "",
@@ -2675,40 +2750,6 @@
           "decl_count": 895752,
           "verified": true,
           "evidence": "GitHub repository owner (@zariuq)"
-        }
-      ]
-    },
-    {
-      "handle": "the-omega-institute",
-      "display_name": "The Omega Institute",
-      "bio": "",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/247526503?v=4",
-      "website_url": "",
-      "entity_type": "org",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "the-omega-institute",
-          "external_handle": "the-omega-institute",
-          "external_url": "https://github.com/the-omega-institute",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "the-omega-institute/trureturing",
-          "path": "",
-          "paper_id": "",
-          "file_count": 37597,
-          "decl_count": 736660,
-          "verified": true,
-          "evidence": "GitHub repository owner (@the-omega-institute)"
         }
       ]
     },
@@ -3194,7 +3235,7 @@
           "repo": "cslib-community/cslib-frontier",
           "path": "",
           "paper_id": "",
-          "file_count": 22303,
+          "file_count": 22357,
           "decl_count": 459750,
           "verified": true,
           "evidence": "GitHub repository owner (@cslib-community)"
@@ -3292,7 +3333,7 @@
           "repo": "Edward388/totality-chain",
           "path": "",
           "paper_id": "",
-          "file_count": 21711,
+          "file_count": 22404,
           "decl_count": 587475,
           "verified": true,
           "evidence": "GitHub repository owner (@Edward388)"
@@ -3518,7 +3559,7 @@
           "repo": "kim-em/hex-dev",
           "path": "",
           "paper_id": "",
-          "file_count": 5867,
+          "file_count": 5874,
           "decl_count": 106249,
           "verified": true,
           "evidence": "GitHub repository owner (@kim-em)"
@@ -3530,6 +3571,16 @@
           "paper_id": "",
           "file_count": 3713,
           "decl_count": 81205,
+          "verified": true,
+          "evidence": "GitHub repository owner (@kim-em)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "kim-em/asm_extern",
+          "path": "",
+          "paper_id": "",
+          "file_count": 291,
+          "decl_count": 0,
           "verified": true,
           "evidence": "GitHub repository owner (@kim-em)"
         },
@@ -3657,7 +3708,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 8706,
-          "decl_count": 139437,
+          "decl_count": 139440,
           "verified": true,
           "evidence": "GitHub repository owner (@leanprover)"
         },
@@ -3687,7 +3738,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 1297,
-          "decl_count": 19819,
+          "decl_count": 17917,
           "verified": true,
           "evidence": "GitHub repository owner (@leanprover)"
         },
@@ -3697,7 +3748,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 525,
-          "decl_count": 19329,
+          "decl_count": 19331,
           "verified": true,
           "evidence": "GitHub repository owner (@leanprover)"
         },
@@ -3767,7 +3818,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 285,
-          "decl_count": 2430,
+          "decl_count": 2468,
           "verified": true,
           "evidence": "GitHub repository owner (@leanprover)"
         },
@@ -3997,7 +4048,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 11,
-          "decl_count": 110,
+          "decl_count": 119,
           "verified": true,
           "evidence": "GitHub repository owner (@leanprover)"
         },
@@ -4131,7 +4182,7 @@
           "repo": "sthubbar/lean-lab-ci",
           "path": "",
           "paper_id": "",
-          "file_count": 13001,
+          "file_count": 13078,
           "decl_count": 176701,
           "verified": true,
           "evidence": "GitHub repository owner (@sthubbar)"
@@ -4213,40 +4264,6 @@
           "decl_count": 397187,
           "verified": true,
           "evidence": "GitHub repository owner (@pyca)"
-        }
-      ]
-    },
-    {
-      "handle": "sauersml",
-      "display_name": "SauersML",
-      "bio": "",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123714540?v=4",
-      "website_url": "",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "sauersml",
-          "external_handle": "SauersML",
-          "external_url": "https://github.com/SauersML",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "SauersML/group-approximation",
-          "path": "",
-          "paper_id": "",
-          "file_count": 17674,
-          "decl_count": 183929,
-          "verified": true,
-          "evidence": "GitHub repository owner (@SauersML)"
         }
       ]
     },
@@ -4663,6 +4680,40 @@
       ]
     },
     {
+      "handle": "sauersml",
+      "display_name": "SauersML",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123714540?v=4",
+      "website_url": "",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "sauersml",
+          "external_handle": "SauersML",
+          "external_url": "https://github.com/SauersML",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "SauersML/group-approximation",
+          "path": "",
+          "paper_id": "",
+          "file_count": 16027,
+          "decl_count": 183929,
+          "verified": true,
+          "evidence": "GitHub repository owner (@SauersML)"
+        }
+      ]
+    },
+    {
       "handle": "rdlnmrn",
       "display_name": "Rich Lawrence",
       "bio": "",
@@ -4846,7 +4897,7 @@
           "repo": "FlareZ123/sniper",
           "path": "",
           "paper_id": "",
-          "file_count": 15014,
+          "file_count": 15015,
           "decl_count": 307385,
           "verified": true,
           "evidence": "GitHub repository owner (@FlareZ123)"
@@ -4897,7 +4948,7 @@
           "repo": "leanprover-community/physlib",
           "path": "",
           "paper_id": "",
-          "file_count": 1878,
+          "file_count": 1880,
           "decl_count": 30599,
           "verified": true,
           "evidence": "GitHub repository owner (@leanprover-community)"
@@ -4908,7 +4959,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 827,
-          "decl_count": 25013,
+          "decl_count": 24959,
           "verified": true,
           "evidence": "GitHub repository owner (@leanprover-community)"
         },
@@ -5283,7 +5334,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 541,
-          "decl_count": 3347,
+          "decl_count": 3668,
           "verified": true,
           "evidence": "GitHub repository owner (@isitsolved)"
         }
@@ -5646,7 +5697,7 @@
           "repo": "tomato414941/truth-mines",
           "path": "",
           "paper_id": "",
-          "file_count": 12109,
+          "file_count": 12122,
           "decl_count": 254507,
           "verified": true,
           "evidence": "GitHub repository owner (@tomato414941)"
@@ -6316,6 +6367,40 @@
       ]
     },
     {
+      "handle": "shencebebetterme",
+      "display_name": "Ce Shen",
+      "bio": "",
+      "affiliation": "Fudan University",
+      "location": "Shanghai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24238984?v=4",
+      "website_url": "",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "shencebebetterme",
+          "external_handle": "shencebebetterme",
+          "external_url": "https://github.com/shencebebetterme",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "shencebebetterme/CatLib",
+          "path": "",
+          "paper_id": "",
+          "file_count": 10417,
+          "decl_count": 67522,
+          "verified": true,
+          "evidence": "GitHub repository owner (@shencebebetterme)"
+        }
+      ]
+    },
+    {
       "handle": "tomzorz",
       "display_name": "Tamás Deme",
       "bio": "🌌 Working on a future I'd like to live in and not one I'd like to read about. 🌌 dev & ms ecosystem 🌌 WinDev Microsoft",
@@ -6408,7 +6493,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 476,
-          "decl_count": 11975,
+          "decl_count": 11973,
           "verified": true,
           "evidence": "GitHub repository owner (@opencompl)"
         },
@@ -6431,40 +6516,6 @@
           "decl_count": 5056,
           "verified": true,
           "evidence": "GitHub repository owner (@opencompl)"
-        }
-      ]
-    },
-    {
-      "handle": "shencebebetterme",
-      "display_name": "Ce Shen",
-      "bio": "",
-      "affiliation": "Fudan University",
-      "location": "Shanghai",
-      "avatar_url": "https://avatars.githubusercontent.com/u/24238984?v=4",
-      "website_url": "",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "shencebebetterme",
-          "external_handle": "shencebebetterme",
-          "external_url": "https://github.com/shencebebetterme",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "shencebebetterme/CatLib",
-          "path": "",
-          "paper_id": "",
-          "file_count": 10251,
-          "decl_count": 67522,
-          "verified": true,
-          "evidence": "GitHub repository owner (@shencebebetterme)"
         }
       ]
     },
@@ -6701,7 +6752,7 @@
           "repo": "iroha1203/AlgebraicArchitectureTheoryV2",
           "path": "",
           "paper_id": "",
-          "file_count": 9506,
+          "file_count": 9859,
           "decl_count": 108604,
           "verified": true,
           "evidence": "GitHub repository owner (@iroha1203)"
@@ -6941,7 +6992,7 @@
           "repo": "flamingoponderado/flapjack",
           "path": "",
           "paper_id": "",
-          "file_count": 7395,
+          "file_count": 7565,
           "decl_count": 57307,
           "verified": true,
           "evidence": "GitHub repository owner (@flamingoponderado)"
@@ -6951,8 +7002,8 @@
           "repo": "flamingoponderado/con-panqueque",
           "path": "",
           "paper_id": "",
-          "file_count": 948,
-          "decl_count": 93877,
+          "file_count": 949,
+          "decl_count": 93908,
           "verified": true,
           "evidence": "GitHub repository owner (@flamingoponderado)"
         }
@@ -8292,6 +8343,47 @@
       ]
     },
     {
+      "handle": "lifthrasiir",
+      "display_name": "Kang Seonghoon",
+      "bio": "Yet another procrastinating programmer",
+      "affiliation": "",
+      "location": "Republic of Korea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/323836?v=4",
+      "website_url": "https://mearie.org/",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "lifthrasiir",
+          "external_handle": "lifthrasiir",
+          "external_url": "https://github.com/lifthrasiir",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://mearie.org/",
+          "external_handle": "mearie.org",
+          "external_url": "https://mearie.org/",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "lifthrasiir/mathri",
+          "path": "",
+          "paper_id": "",
+          "file_count": 4477,
+          "decl_count": 144267,
+          "verified": true,
+          "evidence": "GitHub repository owner (@lifthrasiir)"
+        }
+      ]
+    },
+    {
       "handle": "chainreactors",
       "display_name": "chainreactors",
       "bio": "for offensive infrastructure! for AI ! for future!",
@@ -8329,47 +8421,6 @@
           "decl_count": 35832,
           "verified": true,
           "evidence": "GitHub repository owner (@chainreactors)"
-        }
-      ]
-    },
-    {
-      "handle": "lifthrasiir",
-      "display_name": "Kang Seonghoon",
-      "bio": "Yet another procrastinating programmer",
-      "affiliation": "",
-      "location": "Republic of Korea",
-      "avatar_url": "https://avatars.githubusercontent.com/u/323836?v=4",
-      "website_url": "https://mearie.org/",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "lifthrasiir",
-          "external_handle": "lifthrasiir",
-          "external_url": "https://github.com/lifthrasiir",
-          "verified": false
-        },
-        {
-          "provider": "website",
-          "external_id": "https://mearie.org/",
-          "external_handle": "mearie.org",
-          "external_url": "https://mearie.org/",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "lifthrasiir/mathri",
-          "path": "",
-          "paper_id": "",
-          "file_count": 4459,
-          "decl_count": 144267,
-          "verified": true,
-          "evidence": "GitHub repository owner (@lifthrasiir)"
         }
       ]
     },
@@ -8442,7 +8493,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 3315,
-          "decl_count": 58044,
+          "decl_count": 58087,
           "verified": true,
           "evidence": "GitHub repository owner (@leanEthereum)"
         },
@@ -8660,7 +8711,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 3902,
-          "decl_count": 51123,
+          "decl_count": 51202,
           "verified": true,
           "evidence": "GitHub repository owner (@LightLikeProject)"
         }
@@ -8892,6 +8943,40 @@
       ]
     },
     {
+      "handle": "wispiant",
+      "display_name": "wispiANt",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/146128725?v=4",
+      "website_url": "",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "wispiant",
+          "external_handle": "wispiANt",
+          "external_url": "https://github.com/wispiANt",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "wispiANt/lean-proofs",
+          "path": "",
+          "paper_id": "",
+          "file_count": 3763,
+          "decl_count": 52150,
+          "verified": true,
+          "evidence": "GitHub repository owner (@wispiANt)"
+        }
+      ]
+    },
+    {
       "handle": "qedavid",
       "display_name": "David",
       "bio": "Building Things",
@@ -8929,40 +9014,6 @@
           "decl_count": 88255,
           "verified": true,
           "evidence": "GitHub repository owner (@qedavid)"
-        }
-      ]
-    },
-    {
-      "handle": "wispiant",
-      "display_name": "wispiANt",
-      "bio": "",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/146128725?v=4",
-      "website_url": "",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "wispiant",
-          "external_handle": "wispiANt",
-          "external_url": "https://github.com/wispiANt",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "wispiANt/lean-proofs",
-          "path": "",
-          "paper_id": "",
-          "file_count": 3558,
-          "decl_count": 52150,
-          "verified": true,
-          "evidence": "GitHub repository owner (@wispiANt)"
         }
       ]
     },
@@ -9042,7 +9093,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 3267,
-          "decl_count": 80978,
+          "decl_count": 80985,
           "verified": true,
           "evidence": "GitHub repository owner (@vjeux)"
         },
@@ -9100,7 +9151,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 3209,
-          "decl_count": 58033,
+          "decl_count": 58310,
           "verified": true,
           "evidence": "GitHub repository owner (@PierreSenellart)"
         },
@@ -9560,7 +9611,7 @@
     {
       "handle": "apsiape",
       "display_name": "Seth Douglas",
-      "bio": "AI-enabled mathematical research: undecidability, noise and memory in physical systems, and group theory.",
+      "bio": "AI-enabled mathematical research across many fields. Iterating on the architecture and method",
       "affiliation": "",
       "location": "",
       "avatar_url": "https://avatars.githubusercontent.com/u/118485354?v=4",
@@ -10044,7 +10095,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 248,
-          "decl_count": 3112,
+          "decl_count": 3242,
           "verified": true,
           "evidence": "GitHub repository owner (@strata-org)"
         }
@@ -10270,7 +10321,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 2908,
-          "decl_count": 0,
+          "decl_count": 23917,
           "verified": true,
           "evidence": "GitHub repository owner (@izulin)"
         }
@@ -10407,47 +10458,6 @@
       ]
     },
     {
-      "handle": "luistodobom",
-      "display_name": "Luis Todo-Bom",
-      "bio": "",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/15076914?v=4",
-      "website_url": "https://luistodobom.com",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "luistodobom",
-          "external_handle": "luistodobom",
-          "external_url": "https://github.com/luistodobom",
-          "verified": false
-        },
-        {
-          "provider": "website",
-          "external_id": "https://luistodobom.com",
-          "external_handle": "luistodobom.com",
-          "external_url": "https://luistodobom.com",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "luistodobom/pt_lean",
-          "path": "",
-          "paper_id": "",
-          "file_count": 2680,
-          "decl_count": 188368,
-          "verified": true,
-          "evidence": "GitHub repository owner (@luistodobom)"
-        }
-      ]
-    },
-    {
       "handle": "lean-cn-law",
       "display_name": "Lean CN Law 中国法律形式化开源社区",
       "bio": "社区共建，用 Lean 4 形式化验证中国成文法。 | An open community using Lean 4 to formalize and verify Chinese statutory law.",
@@ -10481,7 +10491,7 @@
           "repo": "lean-cn-law/lean-cn-law",
           "path": "",
           "paper_id": "",
-          "file_count": 2675,
+          "file_count": 2689,
           "decl_count": 125473,
           "verified": true,
           "evidence": "GitHub repository owner (@lean-cn-law)"
@@ -10522,10 +10532,51 @@
           "repo": "YinkaiYu/lean-cn-law",
           "path": "",
           "paper_id": "",
-          "file_count": 2675,
+          "file_count": 2689,
           "decl_count": 125473,
           "verified": true,
           "evidence": "GitHub repository owner (@YinkaiYu)"
+        }
+      ]
+    },
+    {
+      "handle": "luistodobom",
+      "display_name": "Luis Todo-Bom",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15076914?v=4",
+      "website_url": "https://luistodobom.com",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "luistodobom",
+          "external_handle": "luistodobom",
+          "external_url": "https://github.com/luistodobom",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://luistodobom.com",
+          "external_handle": "luistodobom.com",
+          "external_url": "https://luistodobom.com",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "luistodobom/pt_lean",
+          "path": "",
+          "paper_id": "",
+          "file_count": 2680,
+          "decl_count": 188368,
+          "verified": true,
+          "evidence": "GitHub repository owner (@luistodobom)"
         }
       ]
     },
@@ -11069,9 +11120,43 @@
           "path": "",
           "paper_id": "",
           "file_count": 2267,
-          "decl_count": 25925,
+          "decl_count": 26056,
           "verified": true,
           "evidence": "GitHub repository owner (@icekylinx)"
+        }
+      ]
+    },
+    {
+      "handle": "hypatiaa",
+      "display_name": "hypatiaa",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7414980?v=4",
+      "website_url": "",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "hypatiaa",
+          "external_handle": "hypatiaa",
+          "external_url": "https://github.com/hypatiaa",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "hypatiaa/FVLT",
+          "path": "",
+          "paper_id": "",
+          "file_count": 2246,
+          "decl_count": 31013,
+          "verified": true,
+          "evidence": "GitHub repository owner (@hypatiaa)"
         }
       ]
     },
@@ -11315,40 +11400,6 @@
       ]
     },
     {
-      "handle": "hypatiaa",
-      "display_name": "hypatiaa",
-      "bio": "",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/7414980?v=4",
-      "website_url": "",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "hypatiaa",
-          "external_handle": "hypatiaa",
-          "external_url": "https://github.com/hypatiaa",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "hypatiaa/FVLT",
-          "path": "",
-          "paper_id": "",
-          "file_count": 2231,
-          "decl_count": 31013,
-          "verified": true,
-          "evidence": "GitHub repository owner (@hypatiaa)"
-        }
-      ]
-    },
-    {
       "handle": "kavanaghpatrick",
       "display_name": "Patrick Kavanagh",
       "bio": "Vibe coding - trust no code I produce",
@@ -11379,6 +11430,54 @@
           "decl_count": 5934,
           "verified": true,
           "evidence": "GitHub repository owner (@kavanaghpatrick)"
+        }
+      ]
+    },
+    {
+      "handle": "lukstafi",
+      "display_name": "Lukasz Stafiniak",
+      "bio": "",
+      "affiliation": "",
+      "location": "Zurich",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3090721?v=4",
+      "website_url": "https://lukstafi.github.io/",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "lukstafi",
+          "external_handle": "lukstafi",
+          "external_url": "https://github.com/lukstafi",
+          "verified": false
+        },
+        {
+          "provider": "x",
+          "external_id": "lukstafi",
+          "external_handle": "@lukstafi",
+          "external_url": "https://x.com/lukstafi",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://lukstafi.github.io/",
+          "external_handle": "lukstafi.github.io",
+          "external_url": "https://lukstafi.github.io/",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "lukstafi/invargent",
+          "path": "",
+          "paper_id": "",
+          "file_count": 2219,
+          "decl_count": 23059,
+          "verified": true,
+          "evidence": "GitHub repository owner (@lukstafi)"
         }
       ]
     },
@@ -11454,54 +11553,6 @@
       ]
     },
     {
-      "handle": "lukstafi",
-      "display_name": "Lukasz Stafiniak",
-      "bio": "",
-      "affiliation": "",
-      "location": "Zurich",
-      "avatar_url": "https://avatars.githubusercontent.com/u/3090721?v=4",
-      "website_url": "https://lukstafi.github.io/",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "lukstafi",
-          "external_handle": "lukstafi",
-          "external_url": "https://github.com/lukstafi",
-          "verified": false
-        },
-        {
-          "provider": "x",
-          "external_id": "lukstafi",
-          "external_handle": "@lukstafi",
-          "external_url": "https://x.com/lukstafi",
-          "verified": false
-        },
-        {
-          "provider": "website",
-          "external_id": "https://lukstafi.github.io/",
-          "external_handle": "lukstafi.github.io",
-          "external_url": "https://lukstafi.github.io/",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "lukstafi/invargent",
-          "path": "",
-          "paper_id": "",
-          "file_count": 2205,
-          "decl_count": 23032,
-          "verified": true,
-          "evidence": "GitHub repository owner (@lukstafi)"
-        }
-      ]
-    },
-    {
       "handle": "thomasnormal",
       "display_name": "Thomas Dybdahl Ahle",
       "bio": "",
@@ -11528,8 +11579,8 @@
           "repo": "thomasnormal/proglib",
           "path": "",
           "paper_id": "",
-          "file_count": 2184,
-          "decl_count": 31214,
+          "file_count": 2187,
+          "decl_count": 31216,
           "verified": true,
           "evidence": "GitHub repository owner (@thomasnormal)"
         }
@@ -11563,7 +11614,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 2178,
-          "decl_count": 59650,
+          "decl_count": 60115,
           "verified": true,
           "evidence": "GitHub repository owner (@linglib-community)"
         }
@@ -11693,7 +11744,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 2061,
-          "decl_count": 35968,
+          "decl_count": 41355,
           "verified": true,
           "evidence": "GitHub repository owner (@kzoacn)"
         }
@@ -12647,40 +12698,6 @@
       ]
     },
     {
-      "handle": "proximity-prize",
-      "display_name": "proximity-prize",
-      "bio": "",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/315102041?v=4",
-      "website_url": "",
-      "entity_type": "org",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "proximity-prize",
-          "external_handle": "proximity-prize",
-          "external_url": "https://github.com/proximity-prize",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "proximity-prize/proximity-prize",
-          "path": "",
-          "paper_id": "",
-          "file_count": 1561,
-          "decl_count": 55245,
-          "verified": true,
-          "evidence": "GitHub repository owner (@proximity-prize)"
-        }
-      ]
-    },
-    {
       "handle": "aeyakovenko",
       "display_name": "anatoly yakovenko",
       "bio": "Do not trust me, formally verify all code",
@@ -12725,7 +12742,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 377,
-          "decl_count": 21629,
+          "decl_count": 21821,
           "verified": true,
           "evidence": "GitHub repository owner (@aeyakovenko)"
         },
@@ -12735,9 +12752,43 @@
           "path": "",
           "paper_id": "",
           "file_count": 113,
-          "decl_count": 3849,
+          "decl_count": 3976,
           "verified": true,
           "evidence": "GitHub repository owner (@aeyakovenko)"
+        }
+      ]
+    },
+    {
+      "handle": "proximity-prize",
+      "display_name": "proximity-prize",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/315102041?v=4",
+      "website_url": "",
+      "entity_type": "org",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "proximity-prize",
+          "external_handle": "proximity-prize",
+          "external_url": "https://github.com/proximity-prize",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "proximity-prize/proximity-prize",
+          "path": "",
+          "paper_id": "",
+          "file_count": 1544,
+          "decl_count": 63451,
+          "verified": true,
+          "evidence": "GitHub repository owner (@proximity-prize)"
         }
       ]
     },
@@ -12851,6 +12902,240 @@
       ]
     },
     {
+      "handle": "mathdiscoveries",
+      "display_name": "Math Discoveries",
+      "bio": "A search for truth",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+      "website_url": "",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "mathdiscoveries",
+          "external_handle": "mathdiscoveries",
+          "external_url": "https://github.com/mathdiscoveries",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/run-game-on-the-integers",
+          "path": "",
+          "paper_id": "",
+          "file_count": 735,
+          "decl_count": 0,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/the-ouroboros-conjecture",
+          "path": "",
+          "paper_id": "",
+          "file_count": 130,
+          "decl_count": 9036,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/disjoint-golomb-rulers-refutation",
+          "path": "",
+          "paper_id": "",
+          "file_count": 95,
+          "decl_count": 324,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/carmichael-totient",
+          "path": "",
+          "paper_id": "",
+          "file_count": 83,
+          "decl_count": 1270,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/curling-number-conjecture-partial",
+          "path": "",
+          "paper_id": "",
+          "file_count": 69,
+          "decl_count": 449,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/four-moment-martingale-option-pricing",
+          "path": "",
+          "paper_id": "",
+          "file_count": 51,
+          "decl_count": 3083,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/ouroboros-natural-density",
+          "path": "",
+          "paper_id": "",
+          "file_count": 42,
+          "decl_count": 931,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/brocard-ramanujan-factorial",
+          "path": "",
+          "paper_id": "",
+          "file_count": 39,
+          "decl_count": 6469,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/tuza-triangle-cover",
+          "path": "",
+          "paper_id": "",
+          "file_count": 39,
+          "decl_count": 1236,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/hadwiger-nelson-fractional",
+          "path": "",
+          "paper_id": "",
+          "file_count": 31,
+          "decl_count": 2188,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/gcd-omega-graph-chromatic-number",
+          "path": "",
+          "paper_id": "",
+          "file_count": 21,
+          "decl_count": 623,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/exact-one-carry-pascal-cliques",
+          "path": "",
+          "paper_id": "",
+          "file_count": 18,
+          "decl_count": 116,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/cayley-graphs-second-eigenvalue",
+          "path": "",
+          "paper_id": "",
+          "file_count": 14,
+          "decl_count": 616,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/lovasz-vt-hamiltonian",
+          "path": "",
+          "paper_id": "",
+          "file_count": 13,
+          "decl_count": 666,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/subword-order-homology-sundaram",
+          "path": "",
+          "paper_id": "",
+          "file_count": 12,
+          "decl_count": 696,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/lychrel-base10-4run",
+          "path": "",
+          "paper_id": "",
+          "file_count": 11,
+          "decl_count": 889,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk",
+          "path": "",
+          "paper_id": "",
+          "file_count": 11,
+          "decl_count": 227,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/optimal-frustration-free-gap-thresholds",
+          "path": "",
+          "paper_id": "",
+          "file_count": 11,
+          "decl_count": 333,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/lehmer-mahler-measure",
+          "path": "",
+          "paper_id": "",
+          "file_count": 10,
+          "decl_count": 495,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/integral-box-uniqueness-refutation",
+          "path": "",
+          "paper_id": "",
+          "file_count": 9,
+          "decl_count": 117,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "mathdiscoveries/three-vector-rademacher-complexity-bound",
+          "path": "",
+          "paper_id": "",
+          "file_count": 7,
+          "decl_count": 101,
+          "verified": true,
+          "evidence": "GitHub repository owner (@mathdiscoveries)"
+        }
+      ]
+    },
+    {
       "handle": "lfglabs-dev",
       "display_name": "Verity",
       "bio": "We are formally verifying critical software",
@@ -12899,6 +13184,47 @@
       ]
     },
     {
+      "handle": "toolbloxindex",
+      "display_name": "Tomás Correia",
+      "bio": "Hello World! 🌍\r\nI'm a passionate learner who loves diving into new projects, always have a project up sleeve! Feel free to connect with me.",
+      "affiliation": "",
+      "location": "Delft",
+      "avatar_url": "https://avatars.githubusercontent.com/u/130717248?v=4",
+      "website_url": "https://tomdco.com",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "toolbloxindex",
+          "external_handle": "Toolbloxindex",
+          "external_url": "https://github.com/Toolbloxindex",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://tomdco.com",
+          "external_handle": "tomdco.com",
+          "external_url": "https://tomdco.com",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "Toolbloxindex/solved-problems",
+          "path": "",
+          "paper_id": "",
+          "file_count": 1439,
+          "decl_count": 34542,
+          "verified": true,
+          "evidence": "GitHub repository owner (@Toolbloxindex)"
+        }
+      ]
+    },
+    {
       "handle": "zblore",
       "display_name": "Zayn Blore",
       "bio": "I'm an independent researcher, working on a Lean formalisation of geometric quantum mechanics.",
@@ -12933,7 +13259,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 1386,
-          "decl_count": 25295,
+          "decl_count": 25299,
           "verified": true,
           "evidence": "GitHub repository owner (@zblore)"
         },
@@ -12997,47 +13323,6 @@
           "decl_count": 45359,
           "verified": true,
           "evidence": "GitHub repository owner (@Millillion)"
-        }
-      ]
-    },
-    {
-      "handle": "toolbloxindex",
-      "display_name": "Tomás Correia",
-      "bio": "Hello World! 🌍\r\nI'm a passionate learner who loves diving into new projects, always have a project up sleeve! Feel free to connect with me.",
-      "affiliation": "",
-      "location": "Delft",
-      "avatar_url": "https://avatars.githubusercontent.com/u/130717248?v=4",
-      "website_url": "https://tomdco.com",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "toolbloxindex",
-          "external_handle": "Toolbloxindex",
-          "external_url": "https://github.com/Toolbloxindex",
-          "verified": false
-        },
-        {
-          "provider": "website",
-          "external_id": "https://tomdco.com",
-          "external_handle": "tomdco.com",
-          "external_url": "https://tomdco.com",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "Toolbloxindex/solved-problems",
-          "path": "",
-          "paper_id": "",
-          "file_count": 1425,
-          "decl_count": 34114,
-          "verified": true,
-          "evidence": "GitHub repository owner (@Toolbloxindex)"
         }
       ]
     },
@@ -13140,6 +13425,98 @@
       ]
     },
     {
+      "handle": "nocompiler-dev",
+      "display_name": "NoCompiler",
+      "bio": "Not Only Compiler. Let AI agents directly optimize compiled binaries, with correctness proved in Lean 4.",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/272305047?v=4",
+      "website_url": "https://nocompiler.dev/",
+      "entity_type": "org",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "nocompiler-dev",
+          "external_handle": "nocompiler-dev",
+          "external_url": "https://github.com/nocompiler-dev",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://nocompiler.dev/",
+          "external_handle": "nocompiler.dev",
+          "external_url": "https://nocompiler.dev/",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "nocompiler-dev/NoCompiler",
+          "path": "",
+          "paper_id": "",
+          "file_count": 1195,
+          "decl_count": 23042,
+          "verified": true,
+          "evidence": "GitHub repository owner (@nocompiler-dev)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "nocompiler-dev/h5i",
+          "path": "",
+          "paper_id": "",
+          "file_count": 189,
+          "decl_count": 5081,
+          "verified": true,
+          "evidence": "GitHub repository owner (@nocompiler-dev)"
+        }
+      ]
+    },
+    {
+      "handle": "todd866",
+      "display_name": "Ian",
+      "bio": "",
+      "affiliation": "",
+      "location": "Sydney, Australia",
+      "avatar_url": "https://avatars.githubusercontent.com/u/128569955?v=4",
+      "website_url": "https://coherencedynamics.com",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "todd866",
+          "external_handle": "todd866",
+          "external_url": "https://github.com/todd866",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://coherencedynamics.com",
+          "external_handle": "coherencedynamics.com",
+          "external_url": "https://coherencedynamics.com",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "todd866/nine-fourths",
+          "path": "",
+          "paper_id": "",
+          "file_count": 1366,
+          "decl_count": 57902,
+          "verified": true,
+          "evidence": "GitHub repository owner (@todd866)"
+        }
+      ]
+    },
+    {
       "handle": "agerko1729",
       "display_name": "agerko1729",
       "bio": "",
@@ -13221,57 +13598,6 @@
           "decl_count": 27609,
           "verified": true,
           "evidence": "GitHub repository owner (@nllerpark)"
-        }
-      ]
-    },
-    {
-      "handle": "nocompiler-dev",
-      "display_name": "NoCompiler",
-      "bio": "Not Only Compiler. Let AI agents directly optimize compiled binaries, with correctness proved in Lean 4.",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/272305047?v=4",
-      "website_url": "https://nocompiler.dev/",
-      "entity_type": "org",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "nocompiler-dev",
-          "external_handle": "nocompiler-dev",
-          "external_url": "https://github.com/nocompiler-dev",
-          "verified": false
-        },
-        {
-          "provider": "website",
-          "external_id": "https://nocompiler.dev/",
-          "external_handle": "nocompiler.dev",
-          "external_url": "https://nocompiler.dev/",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "nocompiler-dev/NoCompiler",
-          "path": "",
-          "paper_id": "",
-          "file_count": 1148,
-          "decl_count": 23042,
-          "verified": true,
-          "evidence": "GitHub repository owner (@nocompiler-dev)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "nocompiler-dev/h5i",
-          "path": "",
-          "paper_id": "",
-          "file_count": 189,
-          "decl_count": 5081,
-          "verified": true,
-          "evidence": "GitHub repository owner (@nocompiler-dev)"
         }
       ]
     },
@@ -13450,7 +13776,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 1256,
-          "decl_count": 14728,
+          "decl_count": 14736,
           "verified": true,
           "evidence": "GitHub repository owner (@VeriInfra-Lab)"
         }
@@ -13525,7 +13851,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 928,
-          "decl_count": 32397,
+          "decl_count": 32520,
           "verified": true,
           "evidence": "GitHub repository owner (@lambdaclass)"
         },
@@ -13894,6 +14220,47 @@
       ]
     },
     {
+      "handle": "builtin-pb",
+      "display_name": "Bo Peng",
+      "bio": "CS PhD @ Princeton",
+      "affiliation": "Princeton University",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/239264913?v=4",
+      "website_url": "https://p-b-p-b.github.io/",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "builtin-pb",
+          "external_handle": "builtin-pb",
+          "external_url": "https://github.com/builtin-pb",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://p-b-p-b.github.io/",
+          "external_handle": "p-b-p-b.github.io",
+          "external_url": "https://p-b-p-b.github.io/",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "builtin-pb/Lachesis",
+          "path": "",
+          "paper_id": "",
+          "file_count": 1159,
+          "decl_count": 15626,
+          "verified": true,
+          "evidence": "GitHub repository owner (@builtin-pb)"
+        }
+      ]
+    },
+    {
       "handle": "basisresearch",
       "display_name": "Basis Research Institute",
       "bio": "Basis builds reasoning engines that advance society's ability to solve intractable problems",
@@ -14122,47 +14489,6 @@
       ]
     },
     {
-      "handle": "builtin-pb",
-      "display_name": "Bo Peng",
-      "bio": "CS PhD @ Princeton",
-      "affiliation": "Princeton University",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/239264913?v=4",
-      "website_url": "https://p-b-p-b.github.io/",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "builtin-pb",
-          "external_handle": "builtin-pb",
-          "external_url": "https://github.com/builtin-pb",
-          "verified": false
-        },
-        {
-          "provider": "website",
-          "external_id": "https://p-b-p-b.github.io/",
-          "external_handle": "p-b-p-b.github.io",
-          "external_url": "https://p-b-p-b.github.io/",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "builtin-pb/Lachesis",
-          "path": "",
-          "paper_id": "",
-          "file_count": 1100,
-          "decl_count": 15626,
-          "verified": true,
-          "evidence": "GitHub repository owner (@builtin-pb)"
-        }
-      ]
-    },
-    {
       "handle": "purewhite2019",
       "display_name": "SII - Qi Liu",
       "bio": "CS PhD Student @ ReThinklab, SJTU and SII (an institution dedicated to innovation in education and research in the field of AI)",
@@ -14200,47 +14526,6 @@
           "decl_count": 1097,
           "verified": true,
           "evidence": "GitHub repository owner (@Purewhite2019)"
-        }
-      ]
-    },
-    {
-      "handle": "todd866",
-      "display_name": "Ian",
-      "bio": "",
-      "affiliation": "",
-      "location": "Sydney, Australia",
-      "avatar_url": "https://avatars.githubusercontent.com/u/128569955?v=4",
-      "website_url": "https://coherencedynamics.com",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "todd866",
-          "external_handle": "todd866",
-          "external_url": "https://github.com/todd866",
-          "verified": false
-        },
-        {
-          "provider": "website",
-          "external_id": "https://coherencedynamics.com",
-          "external_handle": "coherencedynamics.com",
-          "external_url": "https://coherencedynamics.com",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "todd866/nine-fourths",
-          "path": "",
-          "paper_id": "",
-          "file_count": 1086,
-          "decl_count": 57827,
-          "verified": true,
-          "evidence": "GitHub repository owner (@todd866)"
         }
       ]
     },
@@ -14794,7 +15079,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 906,
-          "decl_count": 6797,
+          "decl_count": 12306,
           "verified": true,
           "evidence": "GitHub repository owner (@benblackthorn)"
         }
@@ -14909,8 +15194,8 @@
           "repo": "hatter6822/seLe4n",
           "path": "",
           "paper_id": "",
-          "file_count": 877,
-          "decl_count": 41721,
+          "file_count": 879,
+          "decl_count": 41803,
           "verified": true,
           "evidence": "GitHub repository owner (@hatter6822)"
         }
@@ -15901,230 +16186,6 @@
       ]
     },
     {
-      "handle": "mathdiscoveries",
-      "display_name": "Math Discoveries",
-      "bio": "A search for truth",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-      "website_url": "",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "mathdiscoveries",
-          "external_handle": "mathdiscoveries",
-          "external_url": "https://github.com/mathdiscoveries",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/the-ouroboros-conjecture",
-          "path": "",
-          "paper_id": "",
-          "file_count": 130,
-          "decl_count": 9036,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/disjoint-golomb-rulers-refutation",
-          "path": "",
-          "paper_id": "",
-          "file_count": 95,
-          "decl_count": 324,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/carmichael-totient",
-          "path": "",
-          "paper_id": "",
-          "file_count": 83,
-          "decl_count": 1270,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/curling-number-conjecture-partial",
-          "path": "",
-          "paper_id": "",
-          "file_count": 69,
-          "decl_count": 449,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/four-moment-martingale-option-pricing",
-          "path": "",
-          "paper_id": "",
-          "file_count": 51,
-          "decl_count": 3083,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/ouroboros-natural-density",
-          "path": "",
-          "paper_id": "",
-          "file_count": 42,
-          "decl_count": 931,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/brocard-ramanujan-factorial",
-          "path": "",
-          "paper_id": "",
-          "file_count": 39,
-          "decl_count": 6469,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/tuza-triangle-cover",
-          "path": "",
-          "paper_id": "",
-          "file_count": 39,
-          "decl_count": 1236,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/hadwiger-nelson-fractional",
-          "path": "",
-          "paper_id": "",
-          "file_count": 31,
-          "decl_count": 2188,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/gcd-omega-graph-chromatic-number",
-          "path": "",
-          "paper_id": "",
-          "file_count": 21,
-          "decl_count": 623,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/exact-one-carry-pascal-cliques",
-          "path": "",
-          "paper_id": "",
-          "file_count": 18,
-          "decl_count": 116,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/cayley-graphs-second-eigenvalue",
-          "path": "",
-          "paper_id": "",
-          "file_count": 14,
-          "decl_count": 616,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/lovasz-vt-hamiltonian",
-          "path": "",
-          "paper_id": "",
-          "file_count": 13,
-          "decl_count": 666,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/subword-order-homology-sundaram",
-          "path": "",
-          "paper_id": "",
-          "file_count": 12,
-          "decl_count": 696,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/lychrel-base10-4run",
-          "path": "",
-          "paper_id": "",
-          "file_count": 11,
-          "decl_count": 889,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk",
-          "path": "",
-          "paper_id": "",
-          "file_count": 11,
-          "decl_count": 227,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/optimal-frustration-free-gap-thresholds",
-          "path": "",
-          "paper_id": "",
-          "file_count": 11,
-          "decl_count": 333,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/lehmer-mahler-measure",
-          "path": "",
-          "paper_id": "",
-          "file_count": 10,
-          "decl_count": 495,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/integral-box-uniqueness-refutation",
-          "path": "",
-          "paper_id": "",
-          "file_count": 9,
-          "decl_count": 117,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "mathdiscoveries/three-vector-rademacher-complexity-bound",
-          "path": "",
-          "paper_id": "",
-          "file_count": 7,
-          "decl_count": 101,
-          "verified": true,
-          "evidence": "GitHub repository owner (@mathdiscoveries)"
-        }
-      ]
-    },
-    {
       "handle": "fireflysentinel",
       "display_name": "Alex Gu",
       "bio": "CS @ UChicago",
@@ -16547,7 +16608,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 670,
-          "decl_count": 16410,
+          "decl_count": 16414,
           "verified": true,
           "evidence": "GitHub repository owner (@tacitresearch)"
         }
@@ -16764,40 +16825,6 @@
       ]
     },
     {
-      "handle": "dxogrp",
-      "display_name": "Disciplined Optimization Group",
-      "bio": "",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/252214232?v=4",
-      "website_url": "",
-      "entity_type": "org",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "dxogrp",
-          "external_handle": "dxogrp",
-          "external_url": "https://github.com/dxogrp",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "dxogrp/morew",
-          "path": "",
-          "paper_id": "",
-          "file_count": 642,
-          "decl_count": 4804,
-          "verified": true,
-          "evidence": "GitHub repository owner (@dxogrp)"
-        }
-      ]
-    },
-    {
       "handle": "richardsondx",
       "display_name": "Richardson Dackam",
       "bio": "AI Shipper |\r\nCaptain at Nshipyard.com |\r\nSenior AI Engineer",
@@ -16838,8 +16865,8 @@
           "repo": "richardsondx/lean-canadian-law",
           "path": "",
           "paper_id": "",
-          "file_count": 527,
-          "decl_count": 79466,
+          "file_count": 530,
+          "decl_count": 92301,
           "verified": true,
           "evidence": "GitHub repository owner (@richardsondx)"
         },
@@ -16862,6 +16889,40 @@
           "decl_count": 5583,
           "verified": true,
           "evidence": "GitHub repository owner (@richardsondx)"
+        }
+      ]
+    },
+    {
+      "handle": "dxogrp",
+      "display_name": "Disciplined Optimization Group",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/252214232?v=4",
+      "website_url": "",
+      "entity_type": "org",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "dxogrp",
+          "external_handle": "dxogrp",
+          "external_url": "https://github.com/dxogrp",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "dxogrp/morew",
+          "path": "",
+          "paper_id": "",
+          "file_count": 642,
+          "decl_count": 4804,
+          "verified": true,
+          "evidence": "GitHub repository owner (@dxogrp)"
         }
       ]
     },
@@ -17214,8 +17275,8 @@
           "repo": "graydon/millipede",
           "path": "",
           "paper_id": "",
-          "file_count": 594,
-          "decl_count": 13030,
+          "file_count": 596,
+          "decl_count": 14103,
           "verified": true,
           "evidence": "GitHub repository owner (@graydon)"
         }
@@ -18046,7 +18107,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 500,
-          "decl_count": 18039,
+          "decl_count": 18072,
           "verified": true,
           "evidence": "GitHub repository owner (@Sounio-lang)"
         }
@@ -18684,6 +18745,47 @@
       ]
     },
     {
+      "handle": "matheconlib",
+      "display_name": "MathEconLib",
+      "bio": "Shared Lean 4 foundations for research and applications in economics.",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/337486565?v=4",
+      "website_url": "https://mathecon.dev/",
+      "entity_type": "org",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "matheconlib",
+          "external_handle": "matheconlib",
+          "external_url": "https://github.com/matheconlib",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://mathecon.dev/",
+          "external_handle": "mathecon.dev",
+          "external_url": "https://mathecon.dev/",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "matheconlib/matheconlib",
+          "path": "",
+          "paper_id": "",
+          "file_count": 453,
+          "decl_count": 5121,
+          "verified": true,
+          "evidence": "GitHub repository owner (@matheconlib)"
+        }
+      ]
+    },
+    {
       "handle": "hhu-adam",
       "display_name": "HHU Adam Project",
       "bio": "ADAM is a project group at Heinrich-Heine-University Düsseldorf focusing on learning resources around the proof assistant Lean.",
@@ -18731,47 +18833,6 @@
           "decl_count": 72,
           "verified": true,
           "evidence": "GitHub repository owner (@hhu-adam)"
-        }
-      ]
-    },
-    {
-      "handle": "matheconlib",
-      "display_name": "MathEconLib",
-      "bio": "Shared Lean 4 foundations for research and applications in economics.",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/337486565?v=4",
-      "website_url": "https://mathecon.dev/",
-      "entity_type": "org",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "matheconlib",
-          "external_handle": "matheconlib",
-          "external_url": "https://github.com/matheconlib",
-          "verified": false
-        },
-        {
-          "provider": "website",
-          "external_id": "https://mathecon.dev/",
-          "external_handle": "mathecon.dev",
-          "external_url": "https://mathecon.dev/",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "matheconlib/matheconlib",
-          "path": "",
-          "paper_id": "",
-          "file_count": 451,
-          "decl_count": 5084,
-          "verified": true,
-          "evidence": "GitHub repository owner (@matheconlib)"
         }
       ]
     },
@@ -19436,7 +19497,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 337,
-          "decl_count": 10403,
+          "decl_count": 10494,
           "verified": true,
           "evidence": "GitHub repository owner (@Th0rgal)"
         },
@@ -20252,7 +20313,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 387,
-          "decl_count": 28037,
+          "decl_count": 28538,
           "verified": true,
           "evidence": "GitHub repository owner (@sulmone)"
         }
@@ -20685,7 +20746,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 361,
-          "decl_count": 1946,
+          "decl_count": 1950,
           "verified": true,
           "evidence": "GitHub repository owner (@falkara)"
         }
@@ -21001,7 +21062,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 210,
-          "decl_count": 3378,
+          "decl_count": 3376,
           "verified": true,
           "evidence": "GitHub repository owner (@intgrah)"
         },
@@ -21684,8 +21745,8 @@
           "repo": "TheHugoHypothesis/sabrina-reasoner",
           "path": "",
           "paper_id": "",
-          "file_count": 318,
-          "decl_count": 11531,
+          "file_count": 320,
+          "decl_count": 11723,
           "verified": true,
           "evidence": "GitHub repository owner (@TheHugoHypothesis)"
         }
@@ -21770,6 +21831,40 @@
           "decl_count": 5341,
           "verified": true,
           "evidence": "GitHub repository owner (@roed-math)"
+        }
+      ]
+    },
+    {
+      "handle": "epfl-thl2",
+      "display_name": "epfl-thl2",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/324845015?v=4",
+      "website_url": "",
+      "entity_type": "org",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "epfl-thl2",
+          "external_handle": "epfl-thl2",
+          "external_url": "https://github.com/epfl-thl2",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "epfl-thl2/graph-tsp-lean",
+          "path": "",
+          "paper_id": "",
+          "file_count": 314,
+          "decl_count": 0,
+          "verified": true,
+          "evidence": "GitHub repository owner (@epfl-thl2)"
         }
       ]
     },
@@ -22291,6 +22386,40 @@
       ]
     },
     {
+      "handle": "valargroup",
+      "display_name": "Valar Group",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/254678133?v=4",
+      "website_url": "",
+      "entity_type": "org",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "valargroup",
+          "external_handle": "valargroup",
+          "external_url": "https://github.com/valargroup",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "valargroup/bonsai",
+          "path": "",
+          "paper_id": "",
+          "file_count": 289,
+          "decl_count": 0,
+          "verified": true,
+          "evidence": "GitHub repository owner (@valargroup)"
+        }
+      ]
+    },
+    {
       "handle": "shreyas4991",
       "display_name": "Shrys",
       "bio": "",
@@ -22369,7 +22498,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 286,
-          "decl_count": 11007,
+          "decl_count": 11898,
           "verified": true,
           "evidence": "GitHub repository owner (@epfl-lara)"
         }
@@ -22410,7 +22539,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 286,
-          "decl_count": 2854,
+          "decl_count": 2994,
           "verified": true,
           "evidence": "GitHub repository owner (@z-tech)"
         }
@@ -22725,7 +22854,7 @@
       "display_name": "Momo",
       "bio": "",
       "affiliation": "",
-      "location": "",
+      "location": "Tokyo",
       "avatar_url": "https://avatars.githubusercontent.com/u/324688676?v=4",
       "website_url": "",
       "entity_type": "researcher",
@@ -22755,7 +22884,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 280,
-          "decl_count": 7327,
+          "decl_count": 7467,
           "verified": true,
           "evidence": "GitHub repository owner (@momonpya)"
         }
@@ -23648,6 +23777,47 @@
       ]
     },
     {
+      "handle": "aurora-silicon",
+      "display_name": "Aurora Silicon",
+      "bio": "New light for Apple Silicon.",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/311409036?v=4",
+      "website_url": "https://aurorasilicon.org",
+      "entity_type": "org",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "aurora-silicon",
+          "external_handle": "aurora-silicon",
+          "external_url": "https://github.com/aurora-silicon",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://aurorasilicon.org",
+          "external_handle": "aurorasilicon.org",
+          "external_url": "https://aurorasilicon.org",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "aurora-silicon/vane",
+          "path": "",
+          "paper_id": "",
+          "file_count": 224,
+          "decl_count": 8014,
+          "verified": true,
+          "evidence": "GitHub repository owner (@aurora-silicon)"
+        }
+      ]
+    },
+    {
       "handle": "shenniger",
       "display_name": "shenniger",
       "bio": "“When was the last time you spent a pleasant evening in a comfortable chair, reading a good program?” — Jon Bentley",
@@ -23933,47 +24103,6 @@
           "decl_count": 1558,
           "verified": true,
           "evidence": "GitHub repository owner (@replikativ)"
-        }
-      ]
-    },
-    {
-      "handle": "aurora-silicon",
-      "display_name": "Aurora Silicon",
-      "bio": "New light for Apple Silicon.",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/311409036?v=4",
-      "website_url": "https://aurorasilicon.org",
-      "entity_type": "org",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "aurora-silicon",
-          "external_handle": "aurora-silicon",
-          "external_url": "https://github.com/aurora-silicon",
-          "verified": false
-        },
-        {
-          "provider": "website",
-          "external_id": "https://aurorasilicon.org",
-          "external_handle": "aurorasilicon.org",
-          "external_url": "https://aurorasilicon.org",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "aurora-silicon/vane",
-          "path": "",
-          "paper_id": "",
-          "file_count": 215,
-          "decl_count": 8014,
-          "verified": true,
-          "evidence": "GitHub repository owner (@aurora-silicon)"
         }
       ]
     },
@@ -24472,7 +24601,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 198,
-          "decl_count": 7182,
+          "decl_count": 7185,
           "verified": true,
           "evidence": "GitHub repository owner (@josevalim)"
         }
@@ -24550,6 +24679,40 @@
           "decl_count": 7160,
           "verified": true,
           "evidence": "GitHub repository owner (@sneed-and-feed)"
+        }
+      ]
+    },
+    {
+      "handle": "abc1203",
+      "display_name": "Jason Chen",
+      "bio": "",
+      "affiliation": "University of Waterloo",
+      "location": "ON, Canada",
+      "avatar_url": "https://avatars.githubusercontent.com/u/71620462?v=4",
+      "website_url": "",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "abc1203",
+          "external_handle": "abc1203",
+          "external_url": "https://github.com/abc1203",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "abc1203/lean-math-results",
+          "path": "",
+          "paper_id": "",
+          "file_count": 191,
+          "decl_count": 796,
+          "verified": true,
+          "evidence": "GitHub repository owner (@abc1203)"
         }
       ]
     },
@@ -24898,6 +25061,54 @@
       ]
     },
     {
+      "handle": "scidonia",
+      "display_name": "Scidonia Limited",
+      "bio": "Scidonia Limited: Artificial Intelligence System Design",
+      "affiliation": "",
+      "location": "Ireland",
+      "avatar_url": "https://avatars.githubusercontent.com/u/201957647?v=4",
+      "website_url": "https://scidonia.ai",
+      "entity_type": "org",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "scidonia",
+          "external_handle": "scidonia",
+          "external_url": "https://github.com/scidonia",
+          "verified": false
+        },
+        {
+          "provider": "x",
+          "external_id": "scidonia_ai",
+          "external_handle": "@scidonia_ai",
+          "external_url": "https://x.com/scidonia_ai",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://scidonia.ai",
+          "external_handle": "scidonia.ai",
+          "external_url": "https://scidonia.ai",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "scidonia/leanin",
+          "path": "",
+          "paper_id": "",
+          "file_count": 182,
+          "decl_count": 6307,
+          "verified": true,
+          "evidence": "GitHub repository owner (@scidonia)"
+        }
+      ]
+    },
+    {
       "handle": "sahibzada-allahyar",
       "display_name": "Sahibzada Allahyar",
       "bio": "Distinguished Research Scientist @ Fastino Labs · Trained multiple SOTA frontier models · Theoretical Physics @ Cambridge · RSI & formal verification",
@@ -24939,50 +25150,50 @@
       ]
     },
     {
-      "handle": "scidonia",
-      "display_name": "Scidonia Limited",
-      "bio": "Scidonia Limited: Artificial Intelligence System Design",
-      "affiliation": "",
-      "location": "Ireland",
-      "avatar_url": "https://avatars.githubusercontent.com/u/201957647?v=4",
-      "website_url": "https://scidonia.ai",
-      "entity_type": "org",
+      "handle": "pmocz",
+      "display_name": "Philip Mocz",
+      "bio": "Research Software Engineer - Computational Physics & AI",
+      "affiliation": "Flatiron Institute",
+      "location": "New York, NY",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7489877?v=4",
+      "website_url": "https://pmocz.github.io/",
+      "entity_type": "researcher",
       "claimed": false,
       "verified_level": "unclaimed",
       "metrics": {},
       "connected_accounts": [
         {
           "provider": "github",
-          "external_id": "scidonia",
-          "external_handle": "scidonia",
-          "external_url": "https://github.com/scidonia",
+          "external_id": "pmocz",
+          "external_handle": "pmocz",
+          "external_url": "https://github.com/pmocz",
           "verified": false
         },
         {
           "provider": "x",
-          "external_id": "scidonia_ai",
-          "external_handle": "@scidonia_ai",
-          "external_url": "https://x.com/scidonia_ai",
+          "external_id": "pmocz",
+          "external_handle": "@PMocz",
+          "external_url": "https://x.com/PMocz",
           "verified": false
         },
         {
           "provider": "website",
-          "external_id": "https://scidonia.ai",
-          "external_handle": "scidonia.ai",
-          "external_url": "https://scidonia.ai",
+          "external_id": "https://pmocz.github.io/",
+          "external_handle": "pmocz.github.io",
+          "external_url": "https://pmocz.github.io/",
           "verified": false
         }
       ],
       "attributions": [
         {
           "role": "repo_owner",
-          "repo": "scidonia/leanin",
+          "repo": "pmocz/noether",
           "path": "",
           "paper_id": "",
           "file_count": 179,
-          "decl_count": 6307,
+          "decl_count": 0,
           "verified": true,
-          "evidence": "GitHub repository owner (@scidonia)"
+          "evidence": "GitHub repository owner (@pmocz)"
         }
       ]
     },
@@ -25904,40 +26115,6 @@
       ]
     },
     {
-      "handle": "abc1203",
-      "display_name": "Jason Chen",
-      "bio": "",
-      "affiliation": "University of Waterloo",
-      "location": "ON, Canada",
-      "avatar_url": "https://avatars.githubusercontent.com/u/71620462?v=4",
-      "website_url": "",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "abc1203",
-          "external_handle": "abc1203",
-          "external_url": "https://github.com/abc1203",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "abc1203/lean-math-results",
-          "path": "",
-          "paper_id": "",
-          "file_count": 157,
-          "decl_count": 796,
-          "verified": true,
-          "evidence": "GitHub repository owner (@abc1203)"
-        }
-      ]
-    },
-    {
       "handle": "robertboy18",
       "display_name": "Robert Joseph",
       "bio": "Ph.D. Math & CS @Caltech | Learning to become a better programmer",
@@ -25979,7 +26156,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 157,
-          "decl_count": 2715,
+          "decl_count": 2739,
           "verified": true,
           "evidence": "GitHub repository owner (@Robertboy18)"
         }
@@ -27565,6 +27742,54 @@
       ]
     },
     {
+      "handle": "rwilliamspbg-ops",
+      "display_name": "Ryan",
+      "bio": "Systems architect building formally verified federated learning (Sovereign-Mohawk-Proto) & local distributed LLM inference (Ghostlink) in Rust, Go, & Lean 4.",
+      "affiliation": "Sovereign Mohawk Proto LLC",
+      "location": "Seattle, WA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/221235059?v=4",
+      "website_url": "https://rwilliamspbg-ops.github.io/Sovereign-Mohawk-Proto/",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "rwilliamspbg-ops",
+          "external_handle": "rwilliamspbg-ops",
+          "external_url": "https://github.com/rwilliamspbg-ops",
+          "verified": false
+        },
+        {
+          "provider": "x",
+          "external_id": "ryanwill98382",
+          "external_handle": "@RyanWill98382",
+          "external_url": "https://x.com/RyanWill98382",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://rwilliamspbg-ops.github.io/Sovereign-Mohawk-Proto/",
+          "external_handle": "rwilliamspbg-ops.github.io",
+          "external_url": "https://rwilliamspbg-ops.github.io/Sovereign-Mohawk-Proto/",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "rwilliamspbg-ops/Sovereign-Mohawk-Proto",
+          "path": "",
+          "paper_id": "",
+          "file_count": 127,
+          "decl_count": 1668,
+          "verified": true,
+          "evidence": "GitHub repository owner (@rwilliamspbg-ops)"
+        }
+      ]
+    },
+    {
       "handle": "bergmannjg",
       "display_name": "Jürgen Bergmann",
       "bio": "",
@@ -27840,6 +28065,40 @@
       ]
     },
     {
+      "handle": "icellan",
+      "display_name": "Siggi",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4411176?v=4",
+      "website_url": "",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "icellan",
+          "external_handle": "icellan",
+          "external_url": "https://github.com/icellan",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "icellan/runar",
+          "path": "",
+          "paper_id": "",
+          "file_count": 122,
+          "decl_count": 7318,
+          "verified": true,
+          "evidence": "GitHub repository owner (@icellan)"
+        }
+      ]
+    },
+    {
       "handle": "manman4",
       "display_name": "manman4",
       "bio": "Editor-in-Chief, On-Line Encyclopedia of Integer Sequences (OEIS).",
@@ -27945,40 +28204,6 @@
           "decl_count": 2149,
           "verified": true,
           "evidence": "GitHub repository owner (@FormalSAT)"
-        }
-      ]
-    },
-    {
-      "handle": "icellan",
-      "display_name": "Siggi",
-      "bio": "",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/4411176?v=4",
-      "website_url": "",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "icellan",
-          "external_handle": "icellan",
-          "external_url": "https://github.com/icellan",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "icellan/runar",
-          "path": "",
-          "paper_id": "",
-          "file_count": 120,
-          "decl_count": 7318,
-          "verified": true,
-          "evidence": "GitHub repository owner (@icellan)"
         }
       ]
     },
@@ -28244,54 +28469,6 @@
       ]
     },
     {
-      "handle": "rwilliamspbg-ops",
-      "display_name": "Ryan",
-      "bio": "Systems architect building formally verified federated learning (Sovereign-Mohawk-Proto) & local distributed LLM inference (Ghostlink) in Rust, Go, & Lean 4.",
-      "affiliation": "Sovereign Mohawk Proto LLC",
-      "location": "Seattle, WA",
-      "avatar_url": "https://avatars.githubusercontent.com/u/221235059?v=4",
-      "website_url": "https://rwilliamspbg-ops.github.io/Sovereign-Mohawk-Proto/",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "rwilliamspbg-ops",
-          "external_handle": "rwilliamspbg-ops",
-          "external_url": "https://github.com/rwilliamspbg-ops",
-          "verified": false
-        },
-        {
-          "provider": "x",
-          "external_id": "ryanwill98382",
-          "external_handle": "@RyanWill98382",
-          "external_url": "https://x.com/RyanWill98382",
-          "verified": false
-        },
-        {
-          "provider": "website",
-          "external_id": "https://rwilliamspbg-ops.github.io/Sovereign-Mohawk-Proto/",
-          "external_handle": "rwilliamspbg-ops.github.io",
-          "external_url": "https://rwilliamspbg-ops.github.io/Sovereign-Mohawk-Proto/",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "rwilliamspbg-ops/Sovereign-Mohawk-Proto",
-          "path": "",
-          "paper_id": "",
-          "file_count": 116,
-          "decl_count": 1630,
-          "verified": true,
-          "evidence": "GitHub repository owner (@rwilliamspbg-ops)"
-        }
-      ]
-    },
-    {
       "handle": "math-optimization-problems",
       "display_name": "math-optimization-problems",
       "bio": "",
@@ -28420,6 +28597,47 @@
       ]
     },
     {
+      "handle": "gogoymh",
+      "display_name": "Minhyeong Yu",
+      "bio": "AI Researcher",
+      "affiliation": "Goyo Drive",
+      "location": "Seoul, Korea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/42461677?v=4",
+      "website_url": "https://goyodrive.com/",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "gogoymh",
+          "external_handle": "gogoymh",
+          "external_url": "https://github.com/gogoymh",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://goyodrive.com/",
+          "external_handle": "goyodrive.com",
+          "external_url": "https://goyodrive.com/",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "gogoymh/meta-ontology-lean",
+          "path": "",
+          "paper_id": "",
+          "file_count": 112,
+          "decl_count": 2161,
+          "verified": true,
+          "evidence": "GitHub repository owner (@gogoymh)"
+        }
+      ]
+    },
+    {
       "handle": "mit-zardini-lab",
       "display_name": "MIT Zardini Lab",
       "bio": "",
@@ -28498,47 +28716,6 @@
           "decl_count": 1971,
           "verified": true,
           "evidence": "GitHub repository owner (@pannous)"
-        }
-      ]
-    },
-    {
-      "handle": "gogoymh",
-      "display_name": "Minhyeong Yu",
-      "bio": "AI Researcher",
-      "affiliation": "Goyo Drive",
-      "location": "Seoul, Korea",
-      "avatar_url": "https://avatars.githubusercontent.com/u/42461677?v=4",
-      "website_url": "https://goyodrive.com/",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "gogoymh",
-          "external_handle": "gogoymh",
-          "external_url": "https://github.com/gogoymh",
-          "verified": false
-        },
-        {
-          "provider": "website",
-          "external_id": "https://goyodrive.com/",
-          "external_handle": "goyodrive.com",
-          "external_url": "https://goyodrive.com/",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "gogoymh/meta-ontology-lean",
-          "path": "",
-          "paper_id": "",
-          "file_count": 111,
-          "decl_count": 2026,
-          "verified": true,
-          "evidence": "GitHub repository owner (@gogoymh)"
         }
       ]
     },
@@ -28822,7 +28999,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 105,
-          "decl_count": 5939,
+          "decl_count": 12953,
           "verified": true,
           "evidence": "GitHub repository owner (@mr-zwets)"
         }
@@ -29238,6 +29415,54 @@
       ]
     },
     {
+      "handle": "zellic",
+      "display_name": "Zellic",
+      "bio": "Security reviews and research that keep winners winning. We apply unmatched hacking talent to secure critical software for the most innovative teams.",
+      "affiliation": "",
+      "location": "United States of America",
+      "avatar_url": "https://avatars.githubusercontent.com/u/69036607?v=4",
+      "website_url": "https://zellic.io",
+      "entity_type": "org",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "zellic",
+          "external_handle": "Zellic",
+          "external_url": "https://github.com/Zellic",
+          "verified": false
+        },
+        {
+          "provider": "x",
+          "external_id": "zellic_io",
+          "external_handle": "@zellic_io",
+          "external_url": "https://x.com/zellic_io",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://zellic.io",
+          "external_handle": "zellic.io",
+          "external_url": "https://zellic.io",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "Zellic/x86-formal-verification-research",
+          "path": "",
+          "paper_id": "",
+          "file_count": 97,
+          "decl_count": 0,
+          "verified": true,
+          "evidence": "GitHub repository owner (@Zellic)"
+        }
+      ]
+    },
+    {
       "handle": "8xp4jtb47i5h",
       "display_name": "8xp4jtb47i5h",
       "bio": "",
@@ -29326,7 +29551,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 91,
-          "decl_count": 1790,
+          "decl_count": 1675,
           "verified": true,
           "evidence": "GitHub repository owner (@AeneasVerif)"
         },
@@ -31029,6 +31254,80 @@
       ]
     },
     {
+      "handle": "kpcpark",
+      "display_name": "Yoon-Jong Lee",
+      "bio": "Independent researcher in TCS & combinatorics. Formally verified proofs in Lean 4 + Mathlib4 (zero sorry, standard axioms) & exact Python verifiers.",
+      "affiliation": "Independent Researcher",
+      "location": "South Korea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362097895?v=4",
+      "website_url": "",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "kpcpark",
+          "external_handle": "kpcpark",
+          "external_url": "https://github.com/kpcpark",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "kpcpark/big-descents-real-rooted",
+          "path": "",
+          "paper_id": "",
+          "file_count": 17,
+          "decl_count": 845,
+          "verified": true,
+          "evidence": "GitHub repository owner (@kpcpark)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "kpcpark/multislope-ski-rental",
+          "path": "",
+          "paper_id": "arXiv:2612.13287",
+          "file_count": 16,
+          "decl_count": 504,
+          "verified": true,
+          "evidence": "GitHub repository owner (@kpcpark)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "kpcpark/audited-multitask-contracts",
+          "path": "",
+          "paper_id": "",
+          "file_count": 15,
+          "decl_count": 379,
+          "verified": true,
+          "evidence": "GitHub repository owner (@kpcpark)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "kpcpark/putinar-degree-bounds",
+          "path": "",
+          "paper_id": "arXiv:2612.07255",
+          "file_count": 15,
+          "decl_count": 0,
+          "verified": true,
+          "evidence": "GitHub repository owner (@kpcpark)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "kpcpark/fault-tolerant-oversight",
+          "path": "",
+          "paper_id": "",
+          "file_count": 14,
+          "decl_count": 408,
+          "verified": true,
+          "evidence": "GitHub repository owner (@kpcpark)"
+        }
+      ]
+    },
+    {
       "handle": "phillipkerger",
       "display_name": "Phillip Kerger",
       "bio": "Teaching Professor at UC Berkeley IEOR. \r\nEx-NASA, PhD in applied math from Hopkins.",
@@ -32055,6 +32354,47 @@
       ]
     },
     {
+      "handle": "jcreedcmu",
+      "display_name": "Jason",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1500822?v=4",
+      "website_url": "https://mastodon.social/@jcreed",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "jcreedcmu",
+          "external_handle": "jcreedcmu",
+          "external_url": "https://github.com/jcreedcmu",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://mastodon.social/@jcreed",
+          "external_handle": "mastodon.social",
+          "external_url": "https://mastodon.social/@jcreed",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "jcreedcmu/Noperthedron",
+          "path": "",
+          "paper_id": "",
+          "file_count": 71,
+          "decl_count": 511,
+          "verified": true,
+          "evidence": "GitHub repository owner (@jcreedcmu)"
+        }
+      ]
+    },
+    {
       "handle": "physlib-community",
       "display_name": "physlib-community",
       "bio": "",
@@ -32126,47 +32466,6 @@
           "decl_count": 1465,
           "verified": true,
           "evidence": "GitHub repository owner (@SohaibAli9)"
-        }
-      ]
-    },
-    {
-      "handle": "jcreedcmu",
-      "display_name": "Jason",
-      "bio": "",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1500822?v=4",
-      "website_url": "https://mastodon.social/@jcreed",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "jcreedcmu",
-          "external_handle": "jcreedcmu",
-          "external_url": "https://github.com/jcreedcmu",
-          "verified": false
-        },
-        {
-          "provider": "website",
-          "external_id": "https://mastodon.social/@jcreed",
-          "external_handle": "mastodon.social",
-          "external_url": "https://mastodon.social/@jcreed",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "jcreedcmu/Noperthedron",
-          "path": "",
-          "paper_id": "",
-          "file_count": 70,
-          "decl_count": 513,
-          "verified": true,
-          "evidence": "GitHub repository owner (@jcreedcmu)"
         }
       ]
     },
@@ -32978,70 +33277,6 @@
       ]
     },
     {
-      "handle": "kpcpark",
-      "display_name": "Yoon-Jong Lee",
-      "bio": "Independent researcher in TCS & combinatorics. Formally verified proofs in Lean 4 + Mathlib4 (zero sorry, standard axioms) & exact Python verifiers.",
-      "affiliation": "Independent Researcher",
-      "location": "South Korea",
-      "avatar_url": "https://avatars.githubusercontent.com/u/362097895?v=4",
-      "website_url": "",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "kpcpark",
-          "external_handle": "kpcpark",
-          "external_url": "https://github.com/kpcpark",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "kpcpark/big-descents-real-rooted",
-          "path": "",
-          "paper_id": "",
-          "file_count": 17,
-          "decl_count": 845,
-          "verified": true,
-          "evidence": "GitHub repository owner (@kpcpark)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "kpcpark/multislope-ski-rental",
-          "path": "",
-          "paper_id": "arXiv:2612.13287",
-          "file_count": 16,
-          "decl_count": 504,
-          "verified": true,
-          "evidence": "GitHub repository owner (@kpcpark)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "kpcpark/audited-multitask-contracts",
-          "path": "",
-          "paper_id": "",
-          "file_count": 15,
-          "decl_count": 379,
-          "verified": true,
-          "evidence": "GitHub repository owner (@kpcpark)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "kpcpark/fault-tolerant-oversight",
-          "path": "",
-          "paper_id": "",
-          "file_count": 14,
-          "decl_count": 408,
-          "verified": true,
-          "evidence": "GitHub repository owner (@kpcpark)"
-        }
-      ]
-    },
-    {
       "handle": "roigecode",
       "display_name": "mevquant",
       "bio": "quant. maths & cs. accelerate.",
@@ -33229,7 +33464,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 60,
-          "decl_count": 944,
+          "decl_count": 957,
           "verified": true,
           "evidence": "GitHub repository owner (@DatabaseTheory)"
         }
@@ -37328,6 +37563,40 @@
       ]
     },
     {
+      "handle": "timbrigham",
+      "display_name": "Tim Brigham",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6403583?v=4",
+      "website_url": "",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "timbrigham",
+          "external_handle": "timbrigham",
+          "external_url": "https://github.com/timbrigham",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "timbrigham/lean-mind-map",
+          "path": "",
+          "paper_id": "",
+          "file_count": 37,
+          "decl_count": 241,
+          "verified": true,
+          "evidence": "GitHub repository owner (@timbrigham)"
+        }
+      ]
+    },
+    {
       "handle": "anurudhp",
       "display_name": "Anurudh Peduri",
       "bio": "Software Engineer",
@@ -37808,7 +38077,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 34,
-          "decl_count": 0,
+          "decl_count": 739,
           "verified": true,
           "evidence": "GitHub repository owner (@ityonemo)"
         }
@@ -38084,6 +38353,87 @@
           "decl_count": 214,
           "verified": true,
           "evidence": "GitHub repository owner (@Koukyosyumei)"
+        }
+      ]
+    },
+    {
+      "handle": "lflowers01",
+      "display_name": "Lucas Flowers",
+      "bio": "ai & ece @ purdue",
+      "affiliation": "",
+      "location": "Indiana",
+      "avatar_url": "https://avatars.githubusercontent.com/u/92184256?v=4",
+      "website_url": "https://lucasflowers.com",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "lflowers01",
+          "external_handle": "lflowers01",
+          "external_url": "https://github.com/lflowers01",
+          "verified": false
+        },
+        {
+          "provider": "website",
+          "external_id": "https://lucasflowers.com",
+          "external_handle": "lucasflowers.com",
+          "external_url": "https://lucasflowers.com",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "lflowers01/non-nested-matching",
+          "path": "",
+          "paper_id": "arXiv:2511.02892",
+          "file_count": 12,
+          "decl_count": 0,
+          "verified": true,
+          "evidence": "GitHub repository owner (@lflowers01)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "lflowers01/oeis-a355350",
+          "path": "",
+          "paper_id": "",
+          "file_count": 11,
+          "decl_count": 415,
+          "verified": true,
+          "evidence": "GitHub repository owner (@lflowers01)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "lflowers01/oeis-a278847",
+          "path": "",
+          "paper_id": "",
+          "file_count": 6,
+          "decl_count": 73,
+          "verified": true,
+          "evidence": "GitHub repository owner (@lflowers01)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "lflowers01/karpov-karabekyan-scoring-range",
+          "path": "",
+          "paper_id": "arXiv:2612.15764",
+          "file_count": 2,
+          "decl_count": 0,
+          "verified": true,
+          "evidence": "GitHub repository owner (@lflowers01)"
+        },
+        {
+          "role": "repo_owner",
+          "repo": "lflowers01/wowii-399c",
+          "path": "",
+          "paper_id": "",
+          "file_count": 2,
+          "decl_count": 53,
+          "verified": true,
+          "evidence": "GitHub repository owner (@lflowers01)"
         }
       ]
     },
@@ -40118,40 +40468,6 @@
       ]
     },
     {
-      "handle": "timbrigham",
-      "display_name": "Tim Brigham",
-      "bio": "",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6403583?v=4",
-      "website_url": "",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "timbrigham",
-          "external_handle": "timbrigham",
-          "external_url": "https://github.com/timbrigham",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "timbrigham/lean-mind-map",
-          "path": "",
-          "paper_id": "",
-          "file_count": 24,
-          "decl_count": 241,
-          "verified": true,
-          "evidence": "GitHub repository owner (@timbrigham)"
-        }
-      ]
-    },
-    {
       "handle": "eshelyaron",
       "display_name": "Eshel Yaron",
       "bio": "",
@@ -41522,60 +41838,6 @@
           "decl_count": 159,
           "verified": true,
           "evidence": "GitHub repository owner (@FWuermse)"
-        }
-      ]
-    },
-    {
-      "handle": "lflowers01",
-      "display_name": "lflowers01",
-      "bio": "",
-      "affiliation": "",
-      "location": "",
-      "avatar_url": "https://github.com/lflowers01.png?size=160",
-      "website_url": "",
-      "entity_type": "researcher",
-      "claimed": false,
-      "verified_level": "unclaimed",
-      "metrics": {},
-      "connected_accounts": [
-        {
-          "provider": "github",
-          "external_id": "lflowers01",
-          "external_handle": "lflowers01",
-          "external_url": "https://github.com/lflowers01",
-          "verified": false
-        }
-      ],
-      "attributions": [
-        {
-          "role": "repo_owner",
-          "repo": "lflowers01/oeis-a355350",
-          "path": "",
-          "paper_id": "",
-          "file_count": 11,
-          "decl_count": 415,
-          "verified": true,
-          "evidence": "GitHub repository owner (@lflowers01)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "lflowers01/oeis-a278847",
-          "path": "",
-          "paper_id": "",
-          "file_count": 6,
-          "decl_count": 73,
-          "verified": true,
-          "evidence": "GitHub repository owner (@lflowers01)"
-        },
-        {
-          "role": "repo_owner",
-          "repo": "lflowers01/wowii-399c",
-          "path": "",
-          "paper_id": "",
-          "file_count": 2,
-          "decl_count": 53,
-          "verified": true,
-          "evidence": "GitHub repository owner (@lflowers01)"
         }
       ]
     },
@@ -46891,7 +47153,7 @@
           "path": "",
           "paper_id": "",
           "file_count": 6,
-          "decl_count": 378,
+          "decl_count": 383,
           "verified": true,
           "evidence": "GitHub repository owner (@dmoliveira)"
         }
@@ -48850,6 +49112,40 @@
           "decl_count": 3,
           "verified": true,
           "evidence": "GitHub repository owner (@jldodds)"
+        }
+      ]
+    },
+    {
+      "handle": "kahlio76",
+      "display_name": "kahlio76",
+      "bio": "",
+      "affiliation": "",
+      "location": "",
+      "avatar_url": "https://github.com/kahlio76.png?size=160",
+      "website_url": "",
+      "entity_type": "researcher",
+      "claimed": false,
+      "verified_level": "unclaimed",
+      "metrics": {},
+      "connected_accounts": [
+        {
+          "provider": "github",
+          "external_id": "kahlio76",
+          "external_handle": "kahlio76",
+          "external_url": "https://github.com/kahlio76",
+          "verified": false
+        }
+      ],
+      "attributions": [
+        {
+          "role": "repo_owner",
+          "repo": "kahlio76/a402155-lean",
+          "path": "",
+          "paper_id": "",
+          "file_count": 2,
+          "decl_count": 0,
+          "verified": true,
+          "evidence": "GitHub repository owner (@kahlio76)"
         }
       ]
     },
@@ -50856,6 +51152,15 @@
         "verified": true
       }
     ],
+    "lankp/Formalization-Project": [
+      {
+        "handle": "lankp",
+        "display_name": "Pat Lank",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89416183?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "Layr-Labs/evm.fast": [
       {
         "handle": "layr-labs",
@@ -51000,20 +51305,20 @@
         "verified": true
       }
     ],
-    "zariuq/MeTTapedia": [
-      {
-        "handle": "zariuq",
-        "display_name": "Zar Goertzel",
-        "avatar_url": "https://avatars.githubusercontent.com/u/9502994?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
     "the-omega-institute/trureturing": [
       {
         "handle": "the-omega-institute",
         "display_name": "The Omega Institute",
         "avatar_url": "https://avatars.githubusercontent.com/u/247526503?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "zariuq/MeTTapedia": [
+      {
+        "handle": "zariuq",
+        "display_name": "Zar Goertzel",
+        "avatar_url": "https://avatars.githubusercontent.com/u/9502994?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -51361,6 +51666,15 @@
       }
     ],
     "kim-em/exotic-s4": [
+      {
+        "handle": "kim-em",
+        "display_name": "Kim Morrison",
+        "avatar_url": "https://avatars.githubusercontent.com/u/477956?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "kim-em/asm_extern": [
       {
         "handle": "kim-em",
         "display_name": "Kim Morrison",
@@ -51883,15 +52197,6 @@
         "verified": true
       }
     ],
-    "SauersML/group-approximation": [
-      {
-        "handle": "sauersml",
-        "display_name": "SauersML",
-        "avatar_url": "https://avatars.githubusercontent.com/u/123714540?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
     "dzhang314/RKResearch": [
       {
         "handle": "dzhang314",
@@ -52104,6 +52409,15 @@
         "handle": "centauria",
         "display_name": "Centauria",
         "avatar_url": "https://avatars.githubusercontent.com/u/20443216?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "SauersML/group-approximation": [
+      {
+        "handle": "sauersml",
+        "display_name": "SauersML",
+        "avatar_url": "https://avatars.githubusercontent.com/u/123714540?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -52801,6 +53115,15 @@
         "verified": true
       }
     ],
+    "shencebebetterme/CatLib": [
+      {
+        "handle": "shencebebetterme",
+        "display_name": "Ce Shen",
+        "avatar_url": "https://avatars.githubusercontent.com/u/24238984?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "tomzorz/lean-hu-law": [
       {
         "handle": "tomzorz",
@@ -52842,15 +53165,6 @@
         "handle": "opencompl",
         "display_name": "opencompl",
         "avatar_url": "https://avatars.githubusercontent.com/u/76971994?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "shencebebetterme/CatLib": [
-      {
-        "handle": "shencebebetterme",
-        "display_name": "Ce Shen",
-        "avatar_url": "https://avatars.githubusercontent.com/u/24238984?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -53510,20 +53824,20 @@
         "verified": true
       }
     ],
-    "chainreactors/vulnology": [
-      {
-        "handle": "chainreactors",
-        "display_name": "chainreactors",
-        "avatar_url": "https://avatars.githubusercontent.com/u/102843259?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
     "lifthrasiir/mathri": [
       {
         "handle": "lifthrasiir",
         "display_name": "Kang Seonghoon",
         "avatar_url": "https://avatars.githubusercontent.com/u/323836?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "chainreactors/vulnology": [
+      {
+        "handle": "chainreactors",
+        "display_name": "chainreactors",
+        "avatar_url": "https://avatars.githubusercontent.com/u/102843259?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -53762,20 +54076,20 @@
         "verified": true
       }
     ],
-    "qedavid/solverz": [
-      {
-        "handle": "qedavid",
-        "display_name": "David",
-        "avatar_url": "https://avatars.githubusercontent.com/u/91130013?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
     "wispiANt/lean-proofs": [
       {
         "handle": "wispiant",
         "display_name": "wispiANt",
         "avatar_url": "https://avatars.githubusercontent.com/u/146128725?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "qedavid/solverz": [
+      {
+        "handle": "qedavid",
+        "display_name": "David",
+        "avatar_url": "https://avatars.githubusercontent.com/u/91130013?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -54588,15 +54902,6 @@
         "verified": true
       }
     ],
-    "luistodobom/pt_lean": [
-      {
-        "handle": "luistodobom",
-        "display_name": "Luis Todo-Bom",
-        "avatar_url": "https://avatars.githubusercontent.com/u/15076914?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
     "lean-cn-law/lean-cn-law": [
       {
         "handle": "lean-cn-law",
@@ -54611,6 +54916,15 @@
         "handle": "yinkaiyu",
         "display_name": "Yin-Kai Yu (余荫铠)",
         "avatar_url": "https://avatars.githubusercontent.com/u/104674783?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "luistodobom/pt_lean": [
+      {
+        "handle": "luistodobom",
+        "display_name": "Luis Todo-Bom",
+        "avatar_url": "https://avatars.githubusercontent.com/u/15076914?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -54831,6 +55145,15 @@
         "verified": true
       }
     ],
+    "hypatiaa/FVLT": [
+      {
+        "handle": "hypatiaa",
+        "display_name": "hypatiaa",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7414980?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "hyllios/lean_dft": [
       {
         "handle": "hyllios",
@@ -54975,20 +55298,20 @@
         "verified": true
       }
     ],
-    "hypatiaa/FVLT": [
-      {
-        "handle": "hypatiaa",
-        "display_name": "hypatiaa",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7414980?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
     "kavanaghpatrick/us-tax-code-lean": [
       {
         "handle": "kavanaghpatrick",
         "display_name": "Patrick Kavanagh",
         "avatar_url": "https://avatars.githubusercontent.com/u/11300761?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "lukstafi/invargent": [
+      {
+        "handle": "lukstafi",
+        "display_name": "Lukasz Stafiniak",
+        "avatar_url": "https://avatars.githubusercontent.com/u/3090721?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -55025,15 +55348,6 @@
         "handle": "typednotes",
         "display_name": "TypedNotes",
         "avatar_url": "https://avatars.githubusercontent.com/u/192230886?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "lukstafi/invargent": [
-      {
-        "handle": "lukstafi",
-        "display_name": "Lukasz Stafiniak",
-        "avatar_url": "https://avatars.githubusercontent.com/u/3090721?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -55452,15 +55766,6 @@
         "verified": true
       }
     ],
-    "proximity-prize/proximity-prize": [
-      {
-        "handle": "proximity-prize",
-        "display_name": "proximity-prize",
-        "avatar_url": "https://avatars.githubusercontent.com/u/315102041?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
     "aeyakovenko/3sat": [
       {
         "handle": "aeyakovenko",
@@ -55484,6 +55789,15 @@
         "handle": "aeyakovenko",
         "display_name": "anatoly yakovenko",
         "avatar_url": "https://avatars.githubusercontent.com/u/1029046?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "proximity-prize/proximity-prize": [
+      {
+        "handle": "proximity-prize",
+        "display_name": "proximity-prize",
+        "avatar_url": "https://avatars.githubusercontent.com/u/315102041?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -55515,11 +55829,209 @@
         "verified": true
       }
     ],
+    "mathdiscoveries/run-game-on-the-integers": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/the-ouroboros-conjecture": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/disjoint-golomb-rulers-refutation": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/carmichael-totient": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/curling-number-conjecture-partial": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/four-moment-martingale-option-pricing": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/ouroboros-natural-density": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/brocard-ramanujan-factorial": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/tuza-triangle-cover": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/hadwiger-nelson-fractional": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/gcd-omega-graph-chromatic-number": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/exact-one-carry-pascal-cliques": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/cayley-graphs-second-eigenvalue": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/lovasz-vt-hamiltonian": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/subword-order-homology-sundaram": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/lychrel-base10-4run": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/optimal-frustration-free-gap-thresholds": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/lehmer-mahler-measure": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/integral-box-uniqueness-refutation": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "mathdiscoveries/three-vector-rademacher-complexity-bound": [
+      {
+        "handle": "mathdiscoveries",
+        "display_name": "Math Discoveries",
+        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "lfglabs-dev/verity": [
       {
         "handle": "lfglabs-dev",
         "display_name": "Verity",
         "avatar_url": "https://avatars.githubusercontent.com/u/108661731?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "Toolbloxindex/solved-problems": [
+      {
+        "handle": "toolbloxindex",
+        "display_name": "Tomás Correia",
+        "avatar_url": "https://avatars.githubusercontent.com/u/130717248?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -55556,15 +56068,6 @@
         "handle": "millillion",
         "display_name": "Millillion",
         "avatar_url": "https://avatars.githubusercontent.com/u/284523834?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "Toolbloxindex/solved-problems": [
-      {
-        "handle": "toolbloxindex",
-        "display_name": "Tomás Correia",
-        "avatar_url": "https://avatars.githubusercontent.com/u/130717248?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -55614,6 +56117,33 @@
         "verified": true
       }
     ],
+    "nocompiler-dev/NoCompiler": [
+      {
+        "handle": "nocompiler-dev",
+        "display_name": "NoCompiler",
+        "avatar_url": "https://avatars.githubusercontent.com/u/272305047?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "nocompiler-dev/h5i": [
+      {
+        "handle": "nocompiler-dev",
+        "display_name": "NoCompiler",
+        "avatar_url": "https://avatars.githubusercontent.com/u/272305047?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "todd866/nine-fourths": [
+      {
+        "handle": "todd866",
+        "display_name": "Ian",
+        "avatar_url": "https://avatars.githubusercontent.com/u/128569955?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "agerko1729/hilbert-16-quadratic": [
       {
         "handle": "agerko1729",
@@ -55637,24 +56167,6 @@
         "handle": "nllerpark",
         "display_name": "P. Junhu",
         "avatar_url": "https://avatars.githubusercontent.com/u/156045940?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "nocompiler-dev/NoCompiler": [
-      {
-        "handle": "nocompiler-dev",
-        "display_name": "NoCompiler",
-        "avatar_url": "https://avatars.githubusercontent.com/u/272305047?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "nocompiler-dev/h5i": [
-      {
-        "handle": "nocompiler-dev",
-        "display_name": "NoCompiler",
-        "avatar_url": "https://avatars.githubusercontent.com/u/272305047?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -55893,6 +56405,15 @@
         "verified": true
       }
     ],
+    "builtin-pb/Lachesis": [
+      {
+        "handle": "builtin-pb",
+        "display_name": "Bo Peng",
+        "avatar_url": "https://avatars.githubusercontent.com/u/239264913?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "BasisResearch/ship-your-interpreter": [
       {
         "handle": "basisresearch",
@@ -55988,29 +56509,11 @@
         "verified": true
       }
     ],
-    "builtin-pb/Lachesis": [
-      {
-        "handle": "builtin-pb",
-        "display_name": "Bo Peng",
-        "avatar_url": "https://avatars.githubusercontent.com/u/239264913?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
     "Purewhite2019/formal_problem_solving_main": [
       {
         "handle": "purewhite2019",
         "display_name": "SII - Qi Liu",
         "avatar_url": "https://avatars.githubusercontent.com/u/57066199?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "todd866/nine-fourths": [
-      {
-        "handle": "todd866",
-        "display_name": "Ian",
-        "avatar_url": "https://avatars.githubusercontent.com/u/128569955?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -56564,186 +57067,6 @@
         "verified": true
       }
     ],
-    "mathdiscoveries/the-ouroboros-conjecture": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/disjoint-golomb-rulers-refutation": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/carmichael-totient": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/curling-number-conjecture-partial": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/four-moment-martingale-option-pricing": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/ouroboros-natural-density": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/brocard-ramanujan-factorial": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/tuza-triangle-cover": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/hadwiger-nelson-fractional": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/gcd-omega-graph-chromatic-number": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/exact-one-carry-pascal-cliques": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/cayley-graphs-second-eigenvalue": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/lovasz-vt-hamiltonian": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/subword-order-homology-sundaram": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/lychrel-base10-4run": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/optimal-frustration-free-gap-thresholds": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/lehmer-mahler-measure": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/integral-box-uniqueness-refutation": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "mathdiscoveries/three-vector-rademacher-complexity-bound": [
-      {
-        "handle": "mathdiscoveries",
-        "display_name": "Math Discoveries",
-        "avatar_url": "https://avatars.githubusercontent.com/u/359783330?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
     "FireflySentinel/wp-open-math-problem-llm-experiment": [
       {
         "handle": "fireflysentinel",
@@ -56969,15 +57292,6 @@
         "verified": true
       }
     ],
-    "dxogrp/morew": [
-      {
-        "handle": "dxogrp",
-        "display_name": "Disciplined Optimization Group",
-        "avatar_url": "https://avatars.githubusercontent.com/u/252214232?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
     "richardsondx/lean-canadian-law": [
       {
         "handle": "richardsondx",
@@ -57001,6 +57315,15 @@
         "handle": "richardsondx",
         "display_name": "Richardson Dackam",
         "avatar_url": "https://avatars.githubusercontent.com/u/812376?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "dxogrp/morew": [
+      {
+        "handle": "dxogrp",
+        "display_name": "Disciplined Optimization Group",
+        "avatar_url": "https://avatars.githubusercontent.com/u/252214232?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -57644,6 +57967,15 @@
         "verified": true
       }
     ],
+    "matheconlib/matheconlib": [
+      {
+        "handle": "matheconlib",
+        "display_name": "MathEconLib",
+        "avatar_url": "https://avatars.githubusercontent.com/u/337486565?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "hhu-adam/Robo": [
       {
         "handle": "hhu-adam",
@@ -57658,15 +57990,6 @@
         "handle": "hhu-adam",
         "display_name": "HHU Adam Project",
         "avatar_url": "https://avatars.githubusercontent.com/u/115260163?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "matheconlib/matheconlib": [
-      {
-        "handle": "matheconlib",
-        "display_name": "MathEconLib",
-        "avatar_url": "https://avatars.githubusercontent.com/u/337486565?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -58823,6 +59146,15 @@
         "verified": true
       }
     ],
+    "epfl-thl2/graph-tsp-lean": [
+      {
+        "handle": "epfl-thl2",
+        "display_name": "epfl-thl2",
+        "avatar_url": "https://avatars.githubusercontent.com/u/324845015?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "totomanov/sortforge": [
       {
         "handle": "totomanov",
@@ -58981,6 +59313,15 @@
         "handle": "colinbundschu",
         "display_name": "Colin Bundschu",
         "avatar_url": "https://avatars.githubusercontent.com/u/7157190?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "valargroup/bonsai": [
+      {
+        "handle": "valargroup",
+        "display_name": "Valar Group",
+        "avatar_url": "https://avatars.githubusercontent.com/u/254678133?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -59516,6 +59857,15 @@
         "verified": true
       }
     ],
+    "aurora-silicon/vane": [
+      {
+        "handle": "aurora-silicon",
+        "display_name": "Aurora Silicon",
+        "avatar_url": "https://avatars.githubusercontent.com/u/311409036?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "shenniger/rust-djinn": [
       {
         "handle": "shenniger",
@@ -59602,15 +59952,6 @@
         "handle": "replikativ",
         "display_name": "replikativ",
         "avatar_url": "https://avatars.githubusercontent.com/u/14041196?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "aurora-silicon/vane": [
-      {
-        "handle": "aurora-silicon",
-        "display_name": "Aurora Silicon",
-        "avatar_url": "https://avatars.githubusercontent.com/u/311409036?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -59768,6 +60109,15 @@
         "verified": true
       }
     ],
+    "abc1203/lean-math-results": [
+      {
+        "handle": "abc1203",
+        "display_name": "Jason Chen",
+        "avatar_url": "https://avatars.githubusercontent.com/u/71620462?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "DominikPeters/HardnessReductionsLean": [
       {
         "handle": "dominikpeters",
@@ -59867,6 +60217,15 @@
         "verified": true
       }
     ],
+    "scidonia/leanin": [
+      {
+        "handle": "scidonia",
+        "display_name": "Scidonia Limited",
+        "avatar_url": "https://avatars.githubusercontent.com/u/201957647?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "sahibzada-allahyar/Formal-Verification-RSI": [
       {
         "handle": "sahibzada-allahyar",
@@ -59876,11 +60235,11 @@
         "verified": true
       }
     ],
-    "scidonia/leanin": [
+    "pmocz/noether": [
       {
-        "handle": "scidonia",
-        "display_name": "Scidonia Limited",
-        "avatar_url": "https://avatars.githubusercontent.com/u/201957647?v=4",
+        "handle": "pmocz",
+        "display_name": "Philip Mocz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7489877?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -60205,15 +60564,6 @@
         "handle": "vca-epfl",
         "display_name": "VCA-EPFL",
         "avatar_url": "https://avatars.githubusercontent.com/u/148757516?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "abc1203/lean-math-results": [
-      {
-        "handle": "abc1203",
-        "display_name": "Jason Chen",
-        "avatar_url": "https://avatars.githubusercontent.com/u/71620462?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -60731,6 +61081,15 @@
         "verified": true
       }
     ],
+    "rwilliamspbg-ops/Sovereign-Mohawk-Proto": [
+      {
+        "handle": "rwilliamspbg-ops",
+        "display_name": "Ryan",
+        "avatar_url": "https://avatars.githubusercontent.com/u/221235059?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "bergmannjg/regex": [
       {
         "handle": "bergmannjg",
@@ -60830,6 +61189,15 @@
         "verified": true
       }
     ],
+    "icellan/runar": [
+      {
+        "handle": "icellan",
+        "display_name": "Siggi",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4411176?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "manman4/OEIS_04": [
       {
         "handle": "manman4",
@@ -60853,15 +61221,6 @@
         "handle": "formalsat",
         "display_name": "FormalSAT",
         "avatar_url": "https://avatars.githubusercontent.com/u/178588198?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "icellan/runar": [
-      {
-        "handle": "icellan",
-        "display_name": "Siggi",
-        "avatar_url": "https://avatars.githubusercontent.com/u/4411176?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -60974,15 +61333,6 @@
         "verified": true
       }
     ],
-    "rwilliamspbg-ops/Sovereign-Mohawk-Proto": [
-      {
-        "handle": "rwilliamspbg-ops",
-        "display_name": "Ryan",
-        "avatar_url": "https://avatars.githubusercontent.com/u/221235059?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
     "math-optimization-problems/c10c-spencer-discrepancy-constant": [
       {
         "handle": "math-optimization-problems",
@@ -61055,6 +61405,15 @@
         "verified": true
       }
     ],
+    "gogoymh/meta-ontology-lean": [
+      {
+        "handle": "gogoymh",
+        "display_name": "Minhyeong Yu",
+        "avatar_url": "https://avatars.githubusercontent.com/u/42461677?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "mit-zardini-lab/leanncd": [
       {
         "handle": "mit-zardini-lab",
@@ -61069,15 +61428,6 @@
         "handle": "pannous",
         "display_name": "pannous",
         "avatar_url": "https://avatars.githubusercontent.com/u/516118?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "gogoymh/meta-ontology-lean": [
-      {
-        "handle": "gogoymh",
-        "display_name": "Minhyeong Yu",
-        "avatar_url": "https://avatars.githubusercontent.com/u/42461677?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -61267,6 +61617,15 @@
         "handle": "rzrn",
         "display_name": "rzrn",
         "avatar_url": "https://avatars.githubusercontent.com/u/31402514?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "Zellic/x86-formal-verification-research": [
+      {
+        "handle": "zellic",
+        "display_name": "Zellic",
+        "avatar_url": "https://avatars.githubusercontent.com/u/69036607?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -61874,6 +62233,51 @@
         "verified": true
       }
     ],
+    "kpcpark/big-descents-real-rooted": [
+      {
+        "handle": "kpcpark",
+        "display_name": "Yoon-Jong Lee",
+        "avatar_url": "https://avatars.githubusercontent.com/u/362097895?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "kpcpark/multislope-ski-rental": [
+      {
+        "handle": "kpcpark",
+        "display_name": "Yoon-Jong Lee",
+        "avatar_url": "https://avatars.githubusercontent.com/u/362097895?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "kpcpark/audited-multitask-contracts": [
+      {
+        "handle": "kpcpark",
+        "display_name": "Yoon-Jong Lee",
+        "avatar_url": "https://avatars.githubusercontent.com/u/362097895?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "kpcpark/putinar-degree-bounds": [
+      {
+        "handle": "kpcpark",
+        "display_name": "Yoon-Jong Lee",
+        "avatar_url": "https://avatars.githubusercontent.com/u/362097895?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "kpcpark/fault-tolerant-oversight": [
+      {
+        "handle": "kpcpark",
+        "display_name": "Yoon-Jong Lee",
+        "avatar_url": "https://avatars.githubusercontent.com/u/362097895?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "PhillipKerger/zero-order-bounds-lean-verification": [
       {
         "handle": "phillipkerger",
@@ -62228,6 +62632,15 @@
         "verified": true
       }
     ],
+    "jcreedcmu/Noperthedron": [
+      {
+        "handle": "jcreedcmu",
+        "display_name": "Jason",
+        "avatar_url": "https://avatars.githubusercontent.com/u/1500822?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "physlib-community/PhyslibFrontier_mirror": [
       {
         "handle": "physlib-community",
@@ -62242,15 +62655,6 @@
         "handle": "sohaibali9",
         "display_name": "Sohaib Ali",
         "avatar_url": "https://avatars.githubusercontent.com/u/43256484?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "jcreedcmu/Noperthedron": [
-      {
-        "handle": "jcreedcmu",
-        "display_name": "Jason",
-        "avatar_url": "https://avatars.githubusercontent.com/u/1500822?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -62494,42 +62898,6 @@
         "handle": "0thernes",
         "display_name": "0thernes",
         "avatar_url": "https://avatars.githubusercontent.com/u/233141628?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "kpcpark/big-descents-real-rooted": [
-      {
-        "handle": "kpcpark",
-        "display_name": "Yoon-Jong Lee",
-        "avatar_url": "https://avatars.githubusercontent.com/u/362097895?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "kpcpark/multislope-ski-rental": [
-      {
-        "handle": "kpcpark",
-        "display_name": "Yoon-Jong Lee",
-        "avatar_url": "https://avatars.githubusercontent.com/u/362097895?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "kpcpark/audited-multitask-contracts": [
-      {
-        "handle": "kpcpark",
-        "display_name": "Yoon-Jong Lee",
-        "avatar_url": "https://avatars.githubusercontent.com/u/362097895?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "kpcpark/fault-tolerant-oversight": [
-      {
-        "handle": "kpcpark",
-        "display_name": "Yoon-Jong Lee",
-        "avatar_url": "https://avatars.githubusercontent.com/u/362097895?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -63965,6 +64333,15 @@
         "verified": true
       }
     ],
+    "timbrigham/lean-mind-map": [
+      {
+        "handle": "timbrigham",
+        "display_name": "Tim Brigham",
+        "avatar_url": "https://avatars.githubusercontent.com/u/6403583?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
     "anurudhp/aoc2022": [
       {
         "handle": "anurudhp",
@@ -64159,6 +64536,51 @@
         "handle": "koukyosyumei",
         "display_name": "Hideaki Takahashi",
         "avatar_url": "https://avatars.githubusercontent.com/u/54299088?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "lflowers01/non-nested-matching": [
+      {
+        "handle": "lflowers01",
+        "display_name": "Lucas Flowers",
+        "avatar_url": "https://avatars.githubusercontent.com/u/92184256?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "lflowers01/oeis-a355350": [
+      {
+        "handle": "lflowers01",
+        "display_name": "Lucas Flowers",
+        "avatar_url": "https://avatars.githubusercontent.com/u/92184256?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "lflowers01/oeis-a278847": [
+      {
+        "handle": "lflowers01",
+        "display_name": "Lucas Flowers",
+        "avatar_url": "https://avatars.githubusercontent.com/u/92184256?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "lflowers01/karpov-karabekyan-scoring-range": [
+      {
+        "handle": "lflowers01",
+        "display_name": "Lucas Flowers",
+        "avatar_url": "https://avatars.githubusercontent.com/u/92184256?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "lflowers01/wowii-399c": [
+      {
+        "handle": "lflowers01",
+        "display_name": "Lucas Flowers",
+        "avatar_url": "https://avatars.githubusercontent.com/u/92184256?v=4",
         "role": "repo_owner",
         "verified": true
       }
@@ -64730,15 +65152,6 @@
         "verified": true
       }
     ],
-    "timbrigham/lean-mind-map": [
-      {
-        "handle": "timbrigham",
-        "display_name": "Tim Brigham",
-        "avatar_url": "https://avatars.githubusercontent.com/u/6403583?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
     "eshelyaron/lean4-bdd": [
       {
         "handle": "eshelyaron",
@@ -65104,33 +65517,6 @@
         "handle": "fwuermse",
         "display_name": "Florian Würmseer",
         "avatar_url": "https://avatars.githubusercontent.com/u/29069412?v=4",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "lflowers01/oeis-a355350": [
-      {
-        "handle": "lflowers01",
-        "display_name": "lflowers01",
-        "avatar_url": "https://github.com/lflowers01.png?size=160",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "lflowers01/oeis-a278847": [
-      {
-        "handle": "lflowers01",
-        "display_name": "lflowers01",
-        "avatar_url": "https://github.com/lflowers01.png?size=160",
-        "role": "repo_owner",
-        "verified": true
-      }
-    ],
-    "lflowers01/wowii-399c": [
-      {
-        "handle": "lflowers01",
-        "display_name": "lflowers01",
-        "avatar_url": "https://github.com/lflowers01.png?size=160",
         "role": "repo_owner",
         "verified": true
       }
@@ -67048,6 +67434,15 @@
         "handle": "jldodds",
         "display_name": "Joey Dodds",
         "avatar_url": "https://avatars.githubusercontent.com/u/667803?v=4",
+        "role": "repo_owner",
+        "verified": true
+      }
+    ],
+    "kahlio76/a402155-lean": [
+      {
+        "handle": "kahlio76",
+        "display_name": "kahlio76",
+        "avatar_url": "https://github.com/kahlio76.png?size=160",
         "role": "repo_owner",
         "verified": true
       }
