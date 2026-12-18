@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__LeanSearchClient.jsonl.gz` (258 B)
 - **Upstream Git Size:** `101.0 KB` | **Stars:** `42` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-17T11:13:02Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-18T14:09:59Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

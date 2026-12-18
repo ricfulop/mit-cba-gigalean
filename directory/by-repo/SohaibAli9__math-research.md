@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4248178e1562259d51e4dae3dca36de25ed90f07`
 - **Formal Proof Files:** `71` (out of `269` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SohaibAli9__math-research.jsonl.gz` (969 B)
-- **Upstream Git Size:** `6.43 MB` | **Stars:** `0` | **License:** `MIT`
+- **Upstream Git Size:** `6.43 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T19:59:55Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6fde142e1ded3b7ff214f1ecaa816b140e4ecb9a`
 - **Formal Proof Files:** `150` (out of `243` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VCA-EPFL__graphiti.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `3.72 MB` | **Stars:** `31` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-17T09:58:21Z`
+- **Upstream Git Size:** `3.74 MB` | **Stars:** `31` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-18T14:25:17Z`
 - **Notes:** Verified graph rewriting for asynchronous dataflow hardware circuits in Lean 4.
 
 ## Agent Commands

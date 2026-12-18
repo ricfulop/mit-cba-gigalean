@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `21c07cc5d3c740d08621ad08a326d10c36ce0ae1`
 - **Formal Proof Files:** `28,207` (out of `28,228` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Fernadoo__econcs-lab__part01.jsonl.gz`, `index/repos/Fernadoo__econcs-lab__part02.jsonl.gz` (196.4 KB)
-- **Upstream Git Size:** `1.36 GB` | **Stars:** `0` | **License:** `Unknown`
+- **Upstream Git Size:** `1.36 GB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T07:24:44Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

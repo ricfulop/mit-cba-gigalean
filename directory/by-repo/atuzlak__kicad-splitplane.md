@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/atuzlak/kicad-splitplane
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6f84255273479d3af89f9e65a64538b908c0dec9`
+- **Pinned Commit (`main`):** `b0dd8ad91d3e0660b64608740614c9559dc8f8e4`
 - **Formal Proof Files:** `19` (out of `123` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/atuzlak__kicad-splitplane.jsonl.gz` (348 B)
-- **Upstream Git Size:** `2.87 MB` | **Stars:** `6` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T03:22:48Z`
+- **Upstream Git Size:** `2.90 MB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T13:30:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch atuzlak/kicad-splitplane --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`proof/lean/Splitplane.lean`](https://github.com/atuzlak/kicad-splitplane/blob/6f84255273479d3af89f9e65a64538b908c0dec9/proof/lean/Splitplane.lean)
-- `tactics-meta-infrastructure`: [`proof/lean/Splitplane/Discs.lean`](https://github.com/atuzlak/kicad-splitplane/blob/6f84255273479d3af89f9e65a64538b908c0dec9/proof/lean/Splitplane/Discs.lean)
-- `tactics-meta-infrastructure`: [`proof/lean/Splitplane/DiscsInstance.lean`](https://github.com/atuzlak/kicad-splitplane/blob/6f84255273479d3af89f9e65a64538b908c0dec9/proof/lean/Splitplane/DiscsInstance.lean)
+- `tactics-meta-infrastructure`: [`proof/lean/Splitplane.lean`](https://github.com/atuzlak/kicad-splitplane/blob/b0dd8ad91d3e0660b64608740614c9559dc8f8e4/proof/lean/Splitplane.lean)
+- `tactics-meta-infrastructure`: [`proof/lean/Splitplane/Discs.lean`](https://github.com/atuzlak/kicad-splitplane/blob/b0dd8ad91d3e0660b64608740614c9559dc8f8e4/proof/lean/Splitplane/Discs.lean)
+- `tactics-meta-infrastructure`: [`proof/lean/Splitplane/DiscsInstance.lean`](https://github.com/atuzlak/kicad-splitplane/blob/b0dd8ad91d3e0660b64608740614c9559dc8f8e4/proof/lean/Splitplane/DiscsInstance.lean)

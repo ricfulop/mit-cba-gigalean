@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/predictable-machines/lean4-tree-sitter
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6b8119edf74dbe3608a4efb7be4a06eb054c0b57`
+- **Pinned Commit (`main`):** `afb9db9d69bea0cf348573d7fe5a9c91bb4dfb7d`
 - **Formal Proof Files:** `40` (out of `54` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/predictable-machines__lean4-tree-sitter.jsonl.gz` (660 B)
 - **Upstream Git Size:** `546.0 KB` | **Stars:** `22` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-18T11:02:34Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-18T17:27:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch predictable-machines/lean4-tree-sitter --dest 
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`TreeSitter.lean`](https://github.com/predictable-machines/lean4-tree-sitter/blob/6b8119edf74dbe3608a4efb7be4a06eb054c0b57/TreeSitter.lean)
-- `theoretical-physics-quantum-gravity`: [`TreeSitter/Extract/Extract.lean`](https://github.com/predictable-machines/lean4-tree-sitter/blob/6b8119edf74dbe3608a4efb7be4a06eb054c0b57/TreeSitter/Extract/Extract.lean)
-- `theoretical-physics-quantum-gravity`: [`TreeSitter/Extract/Index.lean`](https://github.com/predictable-machines/lean4-tree-sitter/blob/6b8119edf74dbe3608a4efb7be4a06eb054c0b57/TreeSitter/Extract/Index.lean)
+- `theoretical-physics-quantum-gravity`: [`TreeSitter.lean`](https://github.com/predictable-machines/lean4-tree-sitter/blob/afb9db9d69bea0cf348573d7fe5a9c91bb4dfb7d/TreeSitter.lean)
+- `theoretical-physics-quantum-gravity`: [`TreeSitter/Extract/Extract.lean`](https://github.com/predictable-machines/lean4-tree-sitter/blob/afb9db9d69bea0cf348573d7fe5a9c91bb4dfb7d/TreeSitter/Extract/Extract.lean)
+- `theoretical-physics-quantum-gravity`: [`TreeSitter/Extract/Index.lean`](https://github.com/predictable-machines/lean4-tree-sitter/blob/afb9db9d69bea0cf348573d7fe5a9c91bb4dfb7d/TreeSitter/Extract/Index.lean)
