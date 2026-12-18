@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-18T12:21:33Z",
+  "generated_at_utc": "2026-12-18T18:21:27Z",
   "snapshot_date": "2026-12-18",
-  "total_lean4_repos": 1970,
-  "total_lean4_files": 6154720,
+  "total_lean4_repos": 2056,
+  "total_lean4_files": 6265127,
   "exact_git_repos_count": 41,
   "exact_git_files_covered": 1596905,
-  "exact_git_coverage_pct": 25.9,
+  "exact_git_coverage_pct": 25.5,
   "summary_metrics": {
-    "growth_2022_to_now_x": 1377.8,
-    "growth_2026_ytd_x": 117.1,
+    "growth_2022_to_now_x": 1402.5,
+    "growth_2026_ytd_x": 119.2,
     "cagr_2022_to_2026_jan_pct": 85.2,
-    "added_since_2026_09_01": 5994044,
+    "added_since_2026_09_01": 6104451,
     "days_since_2026_09_01": 108,
-    "added_since_2026_11_01": 5380600,
-    "added_since_2026_12_01": 4662757,
-    "q4_2026_doubling_time_days": 20.5,
-    "repos_added_in_2026": 1755,
+    "added_since_2026_11_01": 5491007,
+    "added_since_2026_12_01": 4773164,
+    "q4_2026_doubling_time_days": 20.4,
+    "repos_added_in_2026": 1841,
     "cohort_shares_pct": {
-      "frontier": 27.8,
-      "papers": 4.2,
-      "community": 67.3,
+      "frontier": 27.0,
+      "papers": 4.1,
+      "community": 68.2,
       "core": 0.7
     }
   },
@@ -125,11 +125,11 @@
     },
     {
       "date": "2026-12-18",
-      "total_files": 6154720,
-      "repo_count": 1970,
-      "core": 43075,
-      "community": 4143469,
-      "frontier": 1711750,
+      "total_files": 6265127,
+      "repo_count": 2056,
+      "core": 43123,
+      "community": 4273608,
+      "frontier": 1691970,
       "papers": 256426
     }
   ],
@@ -145,11 +145,20 @@
     },
     {
       "repo": "humanfia/math",
-      "formal_files": 288404,
+      "formal_files": 289441,
       "launch_date": "2026-12-15",
       "cohort": "community",
       "primary_domain": "algebraic-geometry",
       "stars": 1,
+      "exact_git_history": false
+    },
+    {
+      "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+      "formal_files": 272954,
+      "launch_date": "2026-12-17",
+      "cohort": "community",
+      "primary_domain": "tactics-meta-infrastructure",
+      "stars": 0,
       "exact_git_history": false
     },
     {
@@ -167,17 +176,8 @@
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 21419,
+      "stars": 21433,
       "exact_git_history": true
-    },
-    {
-      "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-      "formal_files": 191777,
-      "launch_date": "2026-12-17",
-      "cohort": "community",
-      "primary_domain": "tactics-meta-infrastructure",
-      "stars": 0,
-      "exact_git_history": false
     },
     {
       "repo": "CocoSgt/riemann-hypothesis-lean",
@@ -190,11 +190,11 @@
     },
     {
       "repo": "lefttosolve2/open-math-agents",
-      "formal_files": 161325,
+      "formal_files": 161727,
       "launch_date": "2026-11-25",
       "cohort": "frontier",
       "primary_domain": "open-conjectures",
-      "stars": 400,
+      "stars": 401,
       "exact_git_history": false
     },
     {
@@ -226,7 +226,7 @@
     },
     {
       "repo": "LeanPool/lean-pool",
-      "formal_files": 104038,
+      "formal_files": 104072,
       "launch_date": "2026-05-09",
       "cohort": "frontier",
       "primary_domain": "formalized-papers-general",
@@ -239,7 +239,7 @@
       "launch_date": "2026-12-16",
       "cohort": "community",
       "primary_domain": "number-theory",
-      "stars": 23,
+      "stars": 25,
       "exact_git_history": false
     }
   ],
@@ -1128,11 +1128,11 @@
     },
     {
       "date": "2026-12-18",
-      "total_files": 6154720,
-      "repo_count": 1970,
-      "core": 43075,
-      "community": 4143469,
-      "frontier": 1711750,
+      "total_files": 6265127,
+      "repo_count": 2056,
+      "core": 43123,
+      "community": 4273608,
+      "frontier": 1691970,
       "papers": 256426
     }
   ]
