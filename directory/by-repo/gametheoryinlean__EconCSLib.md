@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e4b6302a8b6743c9ba57597be67d85814fccc619`
 - **Formal Proof Files:** `270` (out of `910` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gametheoryinlean__EconCSLib.jsonl.gz` (4.2 KB)
-- **Upstream Git Size:** `3.47 MB` | **Stars:** `53` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.86 MB` | **Stars:** `53` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T17:26:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

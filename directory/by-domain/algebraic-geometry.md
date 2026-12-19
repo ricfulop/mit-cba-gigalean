@@ -2,8 +2,8 @@
 
 Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.
 
-- **Total Formal Files:** `361,795`
-- **Contributing Repositories:** `232`
+- **Total Formal Files:** `361,776`
+- **Contributing Repositories:** `230`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebraic-geometry`
 
 ## Contributing Repositories
@@ -18,7 +18,7 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 14,659 | 110,677 | `c86abfcc` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 8,274 | 287,698 | `dc2cb6b4` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 7,397 | 100,752 | `91ea0fd9` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 4,009 | 75,758 | `414f5dd1` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 4,021 | 75,994 | `0e9d92a3` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 3,919 | 60,478 | `6e837e75` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 3,197 | 78,648 | `6c564e59` |
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 2,763 | 12,734 | `5b7e1288` |
@@ -42,7 +42,7 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | `projects` | 7,420 |
 | `external` | 5,753 |
 | `Langlands` | 5,495 |
-| `AlgebraicGeometry` | 4,947 |
+| `AlgebraicGeometry` | 4,958 |
 | `TauCeti` | 3,894 |
 | `GRWTSK` | 3,197 |
 | `MordellLang` | 2,759 |
@@ -56,15 +56,15 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/AbelianVariety.lean`](https://github.com/TauCetiProject/TauCeti/blob/414f5dd11b2b211ceb58bee2c7ee1d37957de700/TauCeti/AlgebraicGeometry/AbelianScheme/AbelianVariety.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/BaseChange.lean`](https://github.com/TauCetiProject/TauCeti/blob/414f5dd11b2b211ceb58bee2c7ee1d37957de700/TauCeti/AlgebraicGeometry/AbelianScheme/BaseChange.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/414f5dd11b2b211ceb58bee2c7ee1d37957de700/TauCeti/AlgebraicGeometry/AbelianScheme/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Divisibility.lean`](https://github.com/TauCetiProject/TauCeti/blob/414f5dd11b2b211ceb58bee2c7ee1d37957de700/TauCeti/AlgebraicGeometry/AbelianScheme/Divisibility.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Etale.lean`](https://github.com/TauCetiProject/TauCeti/blob/414f5dd11b2b211ceb58bee2c7ee1d37957de700/TauCeti/AlgebraicGeometry/AbelianScheme/Etale.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Frobenius.lean`](https://github.com/TauCetiProject/TauCeti/blob/414f5dd11b2b211ceb58bee2c7ee1d37957de700/TauCeti/AlgebraicGeometry/AbelianScheme/Frobenius.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/InfinitesimalRigidity.lean`](https://github.com/TauCetiProject/TauCeti/blob/414f5dd11b2b211ceb58bee2c7ee1d37957de700/TauCeti/AlgebraicGeometry/AbelianScheme/InfinitesimalRigidity.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/414f5dd11b2b211ceb58bee2c7ee1d37957de700/TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Degree.lean`](https://github.com/TauCetiProject/TauCeti/blob/414f5dd11b2b211ceb58bee2c7ee1d37957de700/TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Degree.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Fiber.lean`](https://github.com/TauCetiProject/TauCeti/blob/414f5dd11b2b211ceb58bee2c7ee1d37957de700/TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Fiber.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Quotient.lean`](https://github.com/TauCetiProject/TauCeti/blob/414f5dd11b2b211ceb58bee2c7ee1d37957de700/TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Quotient.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Torsor.lean`](https://github.com/TauCetiProject/TauCeti/blob/414f5dd11b2b211ceb58bee2c7ee1d37957de700/TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Torsor.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/AbelianVariety.lean`](https://github.com/TauCetiProject/TauCeti/blob/0e9d92a3853f25ee45d1b1d8c857c001e078f638/TauCeti/AlgebraicGeometry/AbelianScheme/AbelianVariety.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/BaseChange.lean`](https://github.com/TauCetiProject/TauCeti/blob/0e9d92a3853f25ee45d1b1d8c857c001e078f638/TauCeti/AlgebraicGeometry/AbelianScheme/BaseChange.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/0e9d92a3853f25ee45d1b1d8c857c001e078f638/TauCeti/AlgebraicGeometry/AbelianScheme/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Divisibility.lean`](https://github.com/TauCetiProject/TauCeti/blob/0e9d92a3853f25ee45d1b1d8c857c001e078f638/TauCeti/AlgebraicGeometry/AbelianScheme/Divisibility.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Etale.lean`](https://github.com/TauCetiProject/TauCeti/blob/0e9d92a3853f25ee45d1b1d8c857c001e078f638/TauCeti/AlgebraicGeometry/AbelianScheme/Etale.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Frobenius.lean`](https://github.com/TauCetiProject/TauCeti/blob/0e9d92a3853f25ee45d1b1d8c857c001e078f638/TauCeti/AlgebraicGeometry/AbelianScheme/Frobenius.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/InfinitesimalRigidity.lean`](https://github.com/TauCetiProject/TauCeti/blob/0e9d92a3853f25ee45d1b1d8c857c001e078f638/TauCeti/AlgebraicGeometry/AbelianScheme/InfinitesimalRigidity.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/0e9d92a3853f25ee45d1b1d8c857c001e078f638/TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Degree.lean`](https://github.com/TauCetiProject/TauCeti/blob/0e9d92a3853f25ee45d1b1d8c857c001e078f638/TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Degree.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Fiber.lean`](https://github.com/TauCetiProject/TauCeti/blob/0e9d92a3853f25ee45d1b1d8c857c001e078f638/TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Fiber.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Quotient.lean`](https://github.com/TauCetiProject/TauCeti/blob/0e9d92a3853f25ee45d1b1d8c857c001e078f638/TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Quotient.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Torsor.lean`](https://github.com/TauCetiProject/TauCeti/blob/0e9d92a3853f25ee45d1b1d8c857c001e078f638/TauCeti/AlgebraicGeometry/AbelianScheme/Isogeny/Torsor.lean)

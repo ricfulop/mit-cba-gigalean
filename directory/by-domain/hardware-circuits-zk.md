@@ -2,8 +2,8 @@
 
 Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.
 
-- **Total Formal Files:** `37,780`
-- **Contributing Repositories:** `308`
+- **Total Formal Files:** `37,773`
+- **Contributing Repositories:** `307`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain hardware-circuits-zk`
 
 ## Contributing Repositories
@@ -13,7 +13,7 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | [`anthropics/FlashProve`](../by-repo/anthropics__FlashProve.md) | 3,904 | 7,736 | `c0b90132` |
 | [`emberian/dregg`](../by-repo/emberian__dregg.md) | 2,998 | 3,656 | `83908efd` |
 | [`leanEthereum/leanVM`](../by-repo/leanEthereum__leanVM.md) | 2,881 | 3,315 | `ce9d18fe` |
-| [`SolidiKeY/solidity-lean`](../by-repo/SolidiKeY__solidity-lean.md) | 2,219 | 10,320 | `6e21b947` |
+| [`SolidiKeY/solidity-lean`](../by-repo/SolidiKeY__solidity-lean.md) | 2,219 | 10,320 | `d6d58867` |
 | [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,126 | 2,602 | `f99025ec` |
 | [`Verilean/sparkle`](../by-repo/Verilean__sparkle.md) | 1,105 | 1,485 | `5818b146` |
 | [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | 1,061 | 1,997 | `08dd9464` |

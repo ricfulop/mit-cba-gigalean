@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6,278` (out of `11,480` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kixel-ai__rind.jsonl.gz` (64.4 KB)
 - **Upstream Git Size:** `253.33 MB` | **Stars:** `11` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T18:09:54Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T18:31:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
