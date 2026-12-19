@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `45,455` (out of `46,212` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/1337isnot1337__alpoge-lean-deobfuscated__part01.jsonl.gz`, `index/repos/1337isnot1337__alpoge-lean-deobfuscated__part02.jsonl.gz` (718.6 KB)
 - **Upstream Git Size:** `273.41 MB` | **Stars:** `20` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-18T23:42:55Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-19T04:54:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

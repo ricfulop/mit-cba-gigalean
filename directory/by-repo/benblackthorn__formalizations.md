@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/benblackthorn/formalizations
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `18bf05d67bf53618e6c2edfc1be082572a51fade`
-- **Formal Proof Files:** `5,694` (out of `5,780` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `899872da72703e2a5189f6db22123efae3c3bd42`
+- **Formal Proof Files:** `5,695` (out of `5,780` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/benblackthorn__formalizations.jsonl.gz` (58.8 KB)
-- **Upstream Git Size:** `2.77 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T00:18:02Z`
+- **Upstream Git Size:** `8.43 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T05:27:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — Integral complements of cyclic ternary Legendre words.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch benblackthorn/formalizations --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 4,604 |
+| [`number-theory`](../by-domain/number-theory.md) | 4,605 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 353 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 284 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 218 |
@@ -36,7 +36,7 @@ python3 scripts/gigalean.py fetch benblackthorn/formalizations --dest .cache/che
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `number-theory` | `prime-cycle-conductor-descent` | 4,592 |
+| `number-theory` | `prime-cycle-conductor-descent` | 4,593 |
 | `theoretical-physics-quantum-gravity` | `hadamard-counting` | 283 |
 | `linear-representation` | `hadamard-counting` | 231 |
 | `probability-statistics` | `inner-product-probabilistic-rank` | 185 |
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch benblackthorn/formalizations --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`cyclic-ternary-census/formal/BooleanParity.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/cyclic-ternary-census/formal/BooleanParity.lean)
-- `algebra`: [`hadamard-counting/HadamardCount/Listing/Meter/SizePolynomial.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/hadamard-counting/HadamardCount/Listing/Meter/SizePolynomial.lean)
-- `algebra`: [`hadamard-counting/vendor/annals_reverse_minkowski/Submission/Commons/Lattice/Module/basis_extension_pure.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/hadamard-counting/vendor/annals_reverse_minkowski/Submission/Commons/Lattice/Module/basis_extension_pure.lean)
-- `analysis`: [`cyclic-ternary-census/formal/SpectralBoundary.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/cyclic-ternary-census/formal/SpectralBoundary.lean)
-- `analysis`: [`hadamard-counting/HadamardCount/PartialHadamard/Extension/FourierDetection.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/hadamard-counting/HadamardCount/PartialHadamard/Extension/FourierDetection.lean)
-- `analysis`: [`hadamard-counting/HadamardCount/PartialHadamard/Extension/FourierFold.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/hadamard-counting/HadamardCount/PartialHadamard/Extension/FourierFold.lean)
-- `combinatorics`: [`hadamard-counting/HadamardCount/Counting/Applications/DesignIncidence.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/hadamard-counting/HadamardCount/Counting/Applications/DesignIncidence.lean)
-- `combinatorics`: [`hadamard-counting/HadamardCount/Counting/Applications/DesignIncidenceBound.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/hadamard-counting/HadamardCount/Counting/Applications/DesignIncidenceBound.lean)
-- `combinatorics`: [`hadamard-counting/HadamardCount/Counting/Multiscale/StableLatticeDeterminants.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/hadamard-counting/HadamardCount/Counting/Multiscale/StableLatticeDeterminants.lean)
-- `computer-science-verification`: [`hadamard-counting/HadamardCount/Listing/Program/RankCompression.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/hadamard-counting/HadamardCount/Listing/Program/RankCompression.lean)
-- `geometry-topology`: [`hadamard-counting/HadamardCount/PartialHadamard/Survival/NearEuclidean.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/hadamard-counting/HadamardCount/PartialHadamard/Survival/NearEuclidean.lean)
-- `hardware-circuits-zk`: [`prime-cycle-conductor-descent/formal/ConductorDescent/Applications/EighthLookup.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/prime-cycle-conductor-descent/formal/ConductorDescent/Applications/EighthLookup.lean)
-- `hardware-circuits-zk`: [`prime-cycle-conductor-descent/formal/ConductorDescent/Applications/FourCircuit.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/prime-cycle-conductor-descent/formal/ConductorDescent/Applications/FourCircuit.lean)
-- `hardware-circuits-zk`: [`prime-cycle-conductor-descent/formal/ConductorDescent/Applications/UnequalLookup.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/prime-cycle-conductor-descent/formal/ConductorDescent/Applications/UnequalLookup.lean)
-- `information-game-theory`: [`hadamard-counting/HadamardCount/PartialHadamard/Entropy.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/hadamard-counting/HadamardCount/PartialHadamard/Entropy.lean)
-- `linear-representation`: [`approximate-duality/ADAccuracy.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/approximate-duality/ADAccuracy.lean)
-- `linear-representation`: [`approximate-duality/ADBinary.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/approximate-duality/ADBinary.lean)
-- `linear-representation`: [`approximate-duality/ADBit.lean`](https://github.com/benblackthorn/formalizations/blob/18bf05d67bf53618e6c2edfc1be082572a51fade/approximate-duality/ADBit.lean)
+- `algebra`: [`cyclic-ternary-census/formal/BooleanParity.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/cyclic-ternary-census/formal/BooleanParity.lean)
+- `algebra`: [`hadamard-counting/HadamardCount/Listing/Meter/SizePolynomial.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/hadamard-counting/HadamardCount/Listing/Meter/SizePolynomial.lean)
+- `algebra`: [`hadamard-counting/vendor/annals_reverse_minkowski/Submission/Commons/Lattice/Module/basis_extension_pure.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/hadamard-counting/vendor/annals_reverse_minkowski/Submission/Commons/Lattice/Module/basis_extension_pure.lean)
+- `analysis`: [`cyclic-ternary-census/formal/SpectralBoundary.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/cyclic-ternary-census/formal/SpectralBoundary.lean)
+- `analysis`: [`hadamard-counting/HadamardCount/PartialHadamard/Extension/FourierDetection.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/hadamard-counting/HadamardCount/PartialHadamard/Extension/FourierDetection.lean)
+- `analysis`: [`hadamard-counting/HadamardCount/PartialHadamard/Extension/FourierFold.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/hadamard-counting/HadamardCount/PartialHadamard/Extension/FourierFold.lean)
+- `combinatorics`: [`hadamard-counting/HadamardCount/Counting/Applications/DesignIncidence.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/hadamard-counting/HadamardCount/Counting/Applications/DesignIncidence.lean)
+- `combinatorics`: [`hadamard-counting/HadamardCount/Counting/Applications/DesignIncidenceBound.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/hadamard-counting/HadamardCount/Counting/Applications/DesignIncidenceBound.lean)
+- `combinatorics`: [`hadamard-counting/HadamardCount/Counting/Multiscale/StableLatticeDeterminants.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/hadamard-counting/HadamardCount/Counting/Multiscale/StableLatticeDeterminants.lean)
+- `computer-science-verification`: [`hadamard-counting/HadamardCount/Listing/Program/RankCompression.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/hadamard-counting/HadamardCount/Listing/Program/RankCompression.lean)
+- `geometry-topology`: [`hadamard-counting/HadamardCount/PartialHadamard/Survival/NearEuclidean.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/hadamard-counting/HadamardCount/PartialHadamard/Survival/NearEuclidean.lean)
+- `hardware-circuits-zk`: [`prime-cycle-conductor-descent/formal/ConductorDescent/Applications/EighthLookup.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/prime-cycle-conductor-descent/formal/ConductorDescent/Applications/EighthLookup.lean)
+- `hardware-circuits-zk`: [`prime-cycle-conductor-descent/formal/ConductorDescent/Applications/FourCircuit.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/prime-cycle-conductor-descent/formal/ConductorDescent/Applications/FourCircuit.lean)
+- `hardware-circuits-zk`: [`prime-cycle-conductor-descent/formal/ConductorDescent/Applications/UnequalLookup.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/prime-cycle-conductor-descent/formal/ConductorDescent/Applications/UnequalLookup.lean)
+- `information-game-theory`: [`hadamard-counting/HadamardCount/PartialHadamard/Entropy.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/hadamard-counting/HadamardCount/PartialHadamard/Entropy.lean)
+- `linear-representation`: [`approximate-duality/ADAccuracy.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/approximate-duality/ADAccuracy.lean)
+- `linear-representation`: [`approximate-duality/ADBinary.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/approximate-duality/ADBinary.lean)
+- `linear-representation`: [`approximate-duality/ADBit.lean`](https://github.com/benblackthorn/formalizations/blob/899872da72703e2a5189f6db22123efae3c3bd42/approximate-duality/ADBit.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vexpaer/justsomepaper
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3f8f8018aaa97e0cd0a1d20c05693a309d38859d`
-- **Formal Proof Files:** `793` (out of `4,320` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0067d9b2bf0be61f64784a428e02947945341bab`
+- **Formal Proof Files:** `793` (out of `4,321` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vexpaer__justsomepaper.jsonl.gz` (14.1 KB)
-- **Upstream Git Size:** `225.81 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T23:22:50Z`
+- **Upstream Git Size:** `226.65 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T01:19:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Square-index parity for an integer power series (OEIS A326602).
 
 ## Agent Commands
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch vexpaer/justsomepaper --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`papers/cichacz-froncek-dihedral-magic-squares/DihedralMagic/Group.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/papers/cichacz-froncek-dihedral-magic-squares/DihedralMagic/Group.lean)
-- `algebra`: [`papers/cotter-holm-street-moist-thermal-sw/MoistThermalSW/OrdField.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/papers/cotter-holm-street-moist-thermal-sw/MoistThermalSW/OrdField.lean)
-- `algebra`: [`papers/f19/F19/Algebra.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/papers/f19/F19/Algebra.lean)
-- `analysis`: [`papers/a37-carleman-siegel-convergence/A37Carleman/SpectralLeibniz.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/papers/a37-carleman-siegel-convergence/A37Carleman/SpectralLeibniz.lean)
-- `analysis`: [`papers/barry-kevrekidis-collinear-vortices/real-lean/CauchyCoefficients.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/papers/barry-kevrekidis-collinear-vortices/real-lean/CauchyCoefficients.lean)
-- `analysis`: [`papers/barry-kevrekidis-collinear-vortices/real-lean/CauchyDifference.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/papers/barry-kevrekidis-collinear-vortices/real-lean/CauchyDifference.lean)
-- `combinatorics`: [`formalizations/mizzi-unstable-asymmetric-graph-cycles/Audit.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/formalizations/mizzi-unstable-asymmetric-graph-cycles/Audit.lean)
-- `combinatorics`: [`formalizations/mizzi-unstable-asymmetric-graph-cycles/UnstableAsymmetricCycles.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/formalizations/mizzi-unstable-asymmetric-graph-cycles/UnstableAsymmetricCycles.lean)
-- `combinatorics`: [`formalizations/vetrik-circulant-metric-dimension/CirculantMetricDim.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/formalizations/vetrik-circulant-metric-dimension/CirculantMetricDim.lean)
-- `formalized-papers-general`: [`formalizations/akbari-well-indumatched-girth11/WellIndumatchedGirth11.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/formalizations/akbari-well-indumatched-girth11/WellIndumatchedGirth11.lean)
-- `formalized-papers-general`: [`formalizations/akbari-well-indumatched-girth11/WellIndumatchedGirth11/Basic.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/formalizations/akbari-well-indumatched-girth11/WellIndumatchedGirth11/Basic.lean)
-- `formalized-papers-general`: [`formalizations/akbari-well-indumatched-girth11/WellIndumatchedGirth11/C11.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/formalizations/akbari-well-indumatched-girth11/WellIndumatchedGirth11/C11.lean)
-- `geometry-topology`: [`papers/rfcs-projective-systems/RFCSProjectiveSystems.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/papers/rfcs-projective-systems/RFCSProjectiveSystems.lean)
-- `information-game-theory`: [`papers/bridge-torch-capacity/BridgeTorchCapacity.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/papers/bridge-torch-capacity/BridgeTorchCapacity.lean)
-- `information-game-theory`: [`papers/e27-nonlocal-magic-constant/E27NonlocalMagic/ShellChannelBound.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/papers/e27-nonlocal-magic-constant/E27NonlocalMagic/ShellChannelBound.lean)
-- `information-game-theory`: [`papers/flatten-ppositions/FlattenGame.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/papers/flatten-ppositions/FlattenGame.lean)
-- `linear-representation`: [`formalizations/mo464808-tao-lie-algebra/Audit.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/formalizations/mo464808-tao-lie-algebra/Audit.lean)
-- `linear-representation`: [`papers/a37-carleman-siegel-convergence/A37Carleman/TensorComposition.lean`](https://github.com/vexpaer/justsomepaper/blob/3f8f8018aaa97e0cd0a1d20c05693a309d38859d/papers/a37-carleman-siegel-convergence/A37Carleman/TensorComposition.lean)
+- `algebra`: [`papers/cichacz-froncek-dihedral-magic-squares/DihedralMagic/Group.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/papers/cichacz-froncek-dihedral-magic-squares/DihedralMagic/Group.lean)
+- `algebra`: [`papers/cotter-holm-street-moist-thermal-sw/MoistThermalSW/OrdField.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/papers/cotter-holm-street-moist-thermal-sw/MoistThermalSW/OrdField.lean)
+- `algebra`: [`papers/f19/F19/Algebra.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/papers/f19/F19/Algebra.lean)
+- `analysis`: [`papers/a37-carleman-siegel-convergence/A37Carleman/SpectralLeibniz.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/papers/a37-carleman-siegel-convergence/A37Carleman/SpectralLeibniz.lean)
+- `analysis`: [`papers/barry-kevrekidis-collinear-vortices/real-lean/CauchyCoefficients.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/papers/barry-kevrekidis-collinear-vortices/real-lean/CauchyCoefficients.lean)
+- `analysis`: [`papers/barry-kevrekidis-collinear-vortices/real-lean/CauchyDifference.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/papers/barry-kevrekidis-collinear-vortices/real-lean/CauchyDifference.lean)
+- `combinatorics`: [`formalizations/mizzi-unstable-asymmetric-graph-cycles/Audit.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/formalizations/mizzi-unstable-asymmetric-graph-cycles/Audit.lean)
+- `combinatorics`: [`formalizations/mizzi-unstable-asymmetric-graph-cycles/UnstableAsymmetricCycles.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/formalizations/mizzi-unstable-asymmetric-graph-cycles/UnstableAsymmetricCycles.lean)
+- `combinatorics`: [`formalizations/vetrik-circulant-metric-dimension/CirculantMetricDim.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/formalizations/vetrik-circulant-metric-dimension/CirculantMetricDim.lean)
+- `formalized-papers-general`: [`formalizations/akbari-well-indumatched-girth11/WellIndumatchedGirth11.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/formalizations/akbari-well-indumatched-girth11/WellIndumatchedGirth11.lean)
+- `formalized-papers-general`: [`formalizations/akbari-well-indumatched-girth11/WellIndumatchedGirth11/Basic.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/formalizations/akbari-well-indumatched-girth11/WellIndumatchedGirth11/Basic.lean)
+- `formalized-papers-general`: [`formalizations/akbari-well-indumatched-girth11/WellIndumatchedGirth11/C11.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/formalizations/akbari-well-indumatched-girth11/WellIndumatchedGirth11/C11.lean)
+- `geometry-topology`: [`papers/rfcs-projective-systems/RFCSProjectiveSystems.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/papers/rfcs-projective-systems/RFCSProjectiveSystems.lean)
+- `information-game-theory`: [`papers/bridge-torch-capacity/BridgeTorchCapacity.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/papers/bridge-torch-capacity/BridgeTorchCapacity.lean)
+- `information-game-theory`: [`papers/e27-nonlocal-magic-constant/E27NonlocalMagic/ShellChannelBound.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/papers/e27-nonlocal-magic-constant/E27NonlocalMagic/ShellChannelBound.lean)
+- `information-game-theory`: [`papers/flatten-ppositions/FlattenGame.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/papers/flatten-ppositions/FlattenGame.lean)
+- `linear-representation`: [`formalizations/mo464808-tao-lie-algebra/Audit.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/formalizations/mo464808-tao-lie-algebra/Audit.lean)
+- `linear-representation`: [`papers/a37-carleman-siegel-convergence/A37Carleman/TensorComposition.lean`](https://github.com/vexpaer/justsomepaper/blob/0067d9b2bf0be61f64784a428e02947945341bab/papers/a37-carleman-siegel-convergence/A37Carleman/TensorComposition.lean)

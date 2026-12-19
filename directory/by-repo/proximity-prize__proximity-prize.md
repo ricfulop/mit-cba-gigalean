@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a4a9bde5cda808e261b1c38af0cb2de2e63c0aa7`
 - **Formal Proof Files:** `1,580` (out of `1,630` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/proximity-prize__proximity-prize.jsonl.gz` (16.8 KB)
-- **Upstream Git Size:** `302.58 MB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T22:28:18Z`
+- **Upstream Git Size:** `303.62 MB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T04:58:07Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

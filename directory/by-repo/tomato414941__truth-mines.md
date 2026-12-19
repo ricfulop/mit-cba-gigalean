@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tomato414941/truth-mines
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cb35aea8a2a25887671714e399bb1ad3704d13ca`
-- **Formal Proof Files:** `12,081` (out of `13,212` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/tomato414941__truth-mines.jsonl.gz` (149.6 KB)
-- **Upstream Git Size:** `381.59 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T00:12:17Z`
+- **Pinned Commit (`main`):** `0826bb0da8aa77b16f1cbbec411e8cd89195c8b8`
+- **Formal Proof Files:** `12,114` (out of `13,251` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/tomato414941__truth-mines.jsonl.gz` (150.1 KB)
+- **Upstream Git Size:** `381.79 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T06:12:24Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,14 +18,14 @@ python3 scripts/gigalean.py fetch tomato414941/truth-mines --dest .cache/checkou
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 6,311 |
-| [`number-theory`](../by-domain/number-theory.md) | 2,797 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 6,341 |
+| [`number-theory`](../by-domain/number-theory.md) | 2,799 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 779 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 528 |
 | [`analysis`](../by-domain/analysis.md) | 270 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 226 |
 | [`algebra`](../by-domain/algebra.md) | 198 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 181 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 182 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 180 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 141 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 116 |
@@ -41,14 +41,14 @@ python3 scripts/gigalean.py fetch tomato414941/truth-mines --dest .cache/checkou
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `TruthMines` | 6,310 |
-| `number-theory` | `TruthMines` | 2,797 |
+| `formalized-papers-general` | `TruthMines` | 6,340 |
+| `number-theory` | `TruthMines` | 2,799 |
 | `combinatorics` | `TruthMines` | 779 |
 | `information-game-theory` | `TruthMines` | 528 |
 | `analysis` | `TruthMines` | 270 |
 | `geometry-topology` | `TruthMines` | 226 |
 | `algebra` | `TruthMines` | 198 |
-| `optimization-numerical` | `TruthMines` | 181 |
+| `optimization-numerical` | `TruthMines` | 182 |
 | `linear-representation` | `TruthMines` | 180 |
 | `computer-science-verification` | `TruthMines` | 141 |
 | `probability-statistics` | `TruthMines` | 116 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch tomato414941/truth-mines --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`TruthMines/BooleanMinors/Algebraic.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/BooleanMinors/Algebraic.lean)
-- `algebra`: [`TruthMines/BooleanMinors/Alphabet.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/BooleanMinors/Alphabet.lean)
-- `algebra`: [`TruthMines/BooleanMinors/Degree.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/BooleanMinors/Degree.lean)
-- `algebraic-geometry`: [`TruthMines/AbcCounting/DivisorSum.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/AbcCounting/DivisorSum.lean)
-- `algebraic-geometry`: [`TruthMines/IndependentBases/CommonDivisor.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/IndependentBases/CommonDivisor.lean)
-- `algebraic-geometry`: [`TruthMines/RadoBoundedness/SharedDivisor.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/RadoBoundedness/SharedDivisor.lean)
-- `analysis`: [`TruthMines/AlmostHadamardAmplification/FourierAndRealFactors.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/AlmostHadamardAmplification/FourierAndRealFactors.lean)
-- `analysis`: [`TruthMines/AlternatingRank/Operator.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/AlternatingRank/Operator.lean)
-- `analysis`: [`TruthMines/AnalyticSpread/Compact.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/AnalyticSpread/Compact.lean)
-- `category-theory`: [`TruthMines/CyclicAbelianPowers.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/CyclicAbelianPowers.lean)
-- `category-theory`: [`TruthMines/CyclicAbelianPowers/CertEngine.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/CyclicAbelianPowers/CertEngine.lean)
-- `category-theory`: [`TruthMines/CyclicAbelianPowers/Construction.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/CyclicAbelianPowers/Construction.lean)
-- `combinatorics`: [`TruthMines/AbcCounting/Lattice.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/AbcCounting/Lattice.lean)
-- `combinatorics`: [`TruthMines/BetaDistance/Matching.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/BetaDistance/Matching.lean)
-- `combinatorics`: [`TruthMines/BinaryQFanoAlphaBounds/NonSpanningAndMainBounds.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/BinaryQFanoAlphaBounds/NonSpanningAndMainBounds.lean)
-- `computer-science-verification`: [`TruthMines/AgreementExtraction/Protocol.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/AgreementExtraction/Protocol.lean)
-- `computer-science-verification`: [`TruthMines/BetaExpansions/Compression.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/BetaExpansions/Compression.lean)
-- `computer-science-verification`: [`TruthMines/BinaryMultiplyingChannel/Protocol.lean`](https://github.com/tomato414941/truth-mines/blob/cb35aea8a2a25887671714e399bb1ad3704d13ca/TruthMines/BinaryMultiplyingChannel/Protocol.lean)
+- `algebra`: [`TruthMines/BooleanMinors/Algebraic.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/BooleanMinors/Algebraic.lean)
+- `algebra`: [`TruthMines/BooleanMinors/Alphabet.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/BooleanMinors/Alphabet.lean)
+- `algebra`: [`TruthMines/BooleanMinors/Degree.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/BooleanMinors/Degree.lean)
+- `algebraic-geometry`: [`TruthMines/AbcCounting/DivisorSum.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/AbcCounting/DivisorSum.lean)
+- `algebraic-geometry`: [`TruthMines/IndependentBases/CommonDivisor.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/IndependentBases/CommonDivisor.lean)
+- `algebraic-geometry`: [`TruthMines/RadoBoundedness/SharedDivisor.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/RadoBoundedness/SharedDivisor.lean)
+- `analysis`: [`TruthMines/AlmostHadamardAmplification/FourierAndRealFactors.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/AlmostHadamardAmplification/FourierAndRealFactors.lean)
+- `analysis`: [`TruthMines/AlternatingRank/Operator.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/AlternatingRank/Operator.lean)
+- `analysis`: [`TruthMines/AnalyticSpread/Compact.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/AnalyticSpread/Compact.lean)
+- `category-theory`: [`TruthMines/CyclicAbelianPowers.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/CyclicAbelianPowers.lean)
+- `category-theory`: [`TruthMines/CyclicAbelianPowers/CertEngine.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/CyclicAbelianPowers/CertEngine.lean)
+- `category-theory`: [`TruthMines/CyclicAbelianPowers/Construction.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/CyclicAbelianPowers/Construction.lean)
+- `combinatorics`: [`TruthMines/AbcCounting/Lattice.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/AbcCounting/Lattice.lean)
+- `combinatorics`: [`TruthMines/BetaDistance/Matching.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/BetaDistance/Matching.lean)
+- `combinatorics`: [`TruthMines/BinaryQFanoAlphaBounds/NonSpanningAndMainBounds.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/BinaryQFanoAlphaBounds/NonSpanningAndMainBounds.lean)
+- `computer-science-verification`: [`TruthMines/AgreementExtraction/Protocol.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/AgreementExtraction/Protocol.lean)
+- `computer-science-verification`: [`TruthMines/BetaExpansions/Compression.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/BetaExpansions/Compression.lean)
+- `computer-science-verification`: [`TruthMines/BinaryMultiplyingChannel/Protocol.lean`](https://github.com/tomato414941/truth-mines/blob/0826bb0da8aa77b16f1cbbec411e8cd89195c8b8/TruthMines/BinaryMultiplyingChannel/Protocol.lean)

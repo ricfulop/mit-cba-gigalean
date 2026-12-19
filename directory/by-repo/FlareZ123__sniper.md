@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/FlareZ123/sniper
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `64d73287fcac7d2bba5794de17291ef5d4988981`
+- **Pinned Commit (`main`):** `e18a5487a724ee826d16d4462852ff4aecf769fb`
 - **Formal Proof Files:** `15,015` (out of `115,332` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FlareZ123__sniper.jsonl.gz` (244.0 KB)
-- **Upstream Git Size:** `994.19 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T00:27:03Z`
+- **Upstream Git Size:** `994.24 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T03:06:26Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -65,21 +65,21 @@ python3 scripts/gigalean.py fetch FlareZ123/sniper --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`problems/alexandersson-nabawanda-set-valued-p-partitions/sims/IdealSupport32.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/alexandersson-nabawanda-set-valued-p-partitions/sims/IdealSupport32.lean)
-- `algebra`: [`problems/associative-brachymorphism-free-algebra/sims/scalar-successor-additivity-agent132.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/associative-brachymorphism-free-algebra/sims/scalar-successor-additivity-agent132.lean)
-- `algebra`: [`problems/balandraud-aperiodic-subset-sums/sims/GroupBridge94.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/balandraud-aperiodic-subset-sums/sims/GroupBridge94.lean)
-- `algebraic-geometry`: [`problems/binomial-divisor-maximum-million/im-results/agent43/CarryBounds43.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/binomial-divisor-maximum-million/im-results/agent43/CarryBounds43.lean)
-- `algebraic-geometry`: [`problems/binomial-divisor-maximum-million/im-results/agent49/CenterCarry49.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/binomial-divisor-maximum-million/im-results/agent49/CenterCarry49.lean)
-- `algebraic-geometry`: [`problems/bourin-zhang-power-mean-moduli/sims/LargePowerQubit142.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/bourin-zhang-power-mean-moduli/sims/LargePowerQubit142.lean)
-- `analysis`: [`problems/analytic-wiener-polygon-image/sims/PolygonWiener49.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/analytic-wiener-polygon-image/sims/PolygonWiener49.lean)
-- `analysis`: [`problems/analytic-wiener-polygon-image/sims/WeightedWiener49.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/analytic-wiener-polygon-image/sims/WeightedWiener49.lean)
-- `analysis`: [`problems/analytic-wiener-polygon-image/sims/WienerSmooth111.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/analytic-wiener-polygon-image/sims/WienerSmooth111.lean)
-- `category-theory`: [`problems/abelian-element-order-sum/sims/AbelianOrderSumReview-agent11.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/abelian-element-order-sum/sims/AbelianOrderSumReview-agent11.lean)
-- `category-theory`: [`problems/abelian-unbordered-noncontextfree/formal/Abelian120.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/abelian-unbordered-noncontextfree/formal/Abelian120.lean)
-- `category-theory`: [`problems/automorphic-subgroup-orbit-posets/sims/AbelianOrbitCounterexample8.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/automorphic-subgroup-orbit-posets/sims/AbelianOrbitCounterexample8.lean)
-- `combinatorics`: [`problems/achievement-cardinal-functions-graph-fibers/sims/CompactFiber12.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/achievement-cardinal-functions-graph-fibers/sims/CompactFiber12.lean)
-- `combinatorics`: [`problems/achievement-cardinal-functions-graph-fibers/sims/CompactFiberCopies12.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/achievement-cardinal-functions-graph-fibers/sims/CompactFiberCopies12.lean)
-- `combinatorics`: [`problems/achievement-cardinal-functions-graph-fibers/sims/GraphDensity64.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/achievement-cardinal-functions-graph-fibers/sims/GraphDensity64.lean)
-- `computer-science-verification`: [`problems/c6-saturation/sims/C6SatN9Review12.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/c6-saturation/sims/C6SatN9Review12.lean)
-- `computer-science-verification`: [`problems/circular-consensus-rational-arcs/sims/Circle28.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/circular-consensus-rational-arcs/sims/Circle28.lean)
-- `computer-science-verification`: [`problems/circular-consensus-rational-arcs/sims/CircleCells28.lean`](https://github.com/FlareZ123/sniper/blob/64d73287fcac7d2bba5794de17291ef5d4988981/problems/circular-consensus-rational-arcs/sims/CircleCells28.lean)
+- `algebra`: [`problems/alexandersson-nabawanda-set-valued-p-partitions/sims/IdealSupport32.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/alexandersson-nabawanda-set-valued-p-partitions/sims/IdealSupport32.lean)
+- `algebra`: [`problems/associative-brachymorphism-free-algebra/sims/scalar-successor-additivity-agent132.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/associative-brachymorphism-free-algebra/sims/scalar-successor-additivity-agent132.lean)
+- `algebra`: [`problems/balandraud-aperiodic-subset-sums/sims/GroupBridge94.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/balandraud-aperiodic-subset-sums/sims/GroupBridge94.lean)
+- `algebraic-geometry`: [`problems/binomial-divisor-maximum-million/im-results/agent43/CarryBounds43.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/binomial-divisor-maximum-million/im-results/agent43/CarryBounds43.lean)
+- `algebraic-geometry`: [`problems/binomial-divisor-maximum-million/im-results/agent49/CenterCarry49.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/binomial-divisor-maximum-million/im-results/agent49/CenterCarry49.lean)
+- `algebraic-geometry`: [`problems/bourin-zhang-power-mean-moduli/sims/LargePowerQubit142.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/bourin-zhang-power-mean-moduli/sims/LargePowerQubit142.lean)
+- `analysis`: [`problems/analytic-wiener-polygon-image/sims/PolygonWiener49.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/analytic-wiener-polygon-image/sims/PolygonWiener49.lean)
+- `analysis`: [`problems/analytic-wiener-polygon-image/sims/WeightedWiener49.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/analytic-wiener-polygon-image/sims/WeightedWiener49.lean)
+- `analysis`: [`problems/analytic-wiener-polygon-image/sims/WienerSmooth111.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/analytic-wiener-polygon-image/sims/WienerSmooth111.lean)
+- `category-theory`: [`problems/abelian-element-order-sum/sims/AbelianOrderSumReview-agent11.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/abelian-element-order-sum/sims/AbelianOrderSumReview-agent11.lean)
+- `category-theory`: [`problems/abelian-unbordered-noncontextfree/formal/Abelian120.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/abelian-unbordered-noncontextfree/formal/Abelian120.lean)
+- `category-theory`: [`problems/automorphic-subgroup-orbit-posets/sims/AbelianOrbitCounterexample8.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/automorphic-subgroup-orbit-posets/sims/AbelianOrbitCounterexample8.lean)
+- `combinatorics`: [`problems/achievement-cardinal-functions-graph-fibers/sims/CompactFiber12.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/achievement-cardinal-functions-graph-fibers/sims/CompactFiber12.lean)
+- `combinatorics`: [`problems/achievement-cardinal-functions-graph-fibers/sims/CompactFiberCopies12.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/achievement-cardinal-functions-graph-fibers/sims/CompactFiberCopies12.lean)
+- `combinatorics`: [`problems/achievement-cardinal-functions-graph-fibers/sims/GraphDensity64.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/achievement-cardinal-functions-graph-fibers/sims/GraphDensity64.lean)
+- `computer-science-verification`: [`problems/c6-saturation/sims/C6SatN9Review12.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/c6-saturation/sims/C6SatN9Review12.lean)
+- `computer-science-verification`: [`problems/circular-consensus-rational-arcs/sims/Circle28.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/circular-consensus-rational-arcs/sims/Circle28.lean)
+- `computer-science-verification`: [`problems/circular-consensus-rational-arcs/sims/CircleCells28.lean`](https://github.com/FlareZ123/sniper/blob/e18a5487a724ee826d16d4462852ff4aecf769fb/problems/circular-consensus-rational-arcs/sims/CircleCells28.lean)
