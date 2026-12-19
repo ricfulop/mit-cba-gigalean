@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rhovision-org/quantum-logical-framework
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f09cb647fb4a4f2667039003df0be873c41f202c`
-- **Formal Proof Files:** `432` (out of `1,373` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d237640a6788a98221409a71e752284eb18c2c13`
+- **Formal Proof Files:** `433` (out of `1,375` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rhovision-org__quantum-logical-framework.jsonl.gz` (5.0 KB)
-- **Upstream Git Size:** `27.55 MB` | **Stars:** `15` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2026-12-19T17:16:39Z`
+- **Upstream Git Size:** `27.56 MB` | **Stars:** `15` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2026-12-19T18:21:15Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,18 +18,18 @@ python3 scripts/gigalean.py fetch rhovision-org/quantum-logical-framework --dest
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 431 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 432 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 431 |
+| `tactics-meta-infrastructure` | `lean` | 432 |
 | `theoretical-physics-quantum-gravity` | `Root` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/AgeOfUniverse.lean`](https://github.com/rhovision-org/quantum-logical-framework/blob/f09cb647fb4a4f2667039003df0be873c41f202c/lean/AgeOfUniverse.lean)
-- `tactics-meta-infrastructure`: [`lean/BraKetRhoQuCalc.lean`](https://github.com/rhovision-org/quantum-logical-framework/blob/f09cb647fb4a4f2667039003df0be873c41f202c/lean/BraKetRhoQuCalc.lean)
-- `tactics-meta-infrastructure`: [`lean/ER_EPR_QLF.lean`](https://github.com/rhovision-org/quantum-logical-framework/blob/f09cb647fb4a4f2667039003df0be873c41f202c/lean/ER_EPR_QLF.lean)
-- `theoretical-physics-quantum-gravity`: [`lakefile.lean`](https://github.com/rhovision-org/quantum-logical-framework/blob/f09cb647fb4a4f2667039003df0be873c41f202c/lakefile.lean)
+- `tactics-meta-infrastructure`: [`lean/AgeOfUniverse.lean`](https://github.com/rhovision-org/quantum-logical-framework/blob/d237640a6788a98221409a71e752284eb18c2c13/lean/AgeOfUniverse.lean)
+- `tactics-meta-infrastructure`: [`lean/BraKetRhoQuCalc.lean`](https://github.com/rhovision-org/quantum-logical-framework/blob/d237640a6788a98221409a71e752284eb18c2c13/lean/BraKetRhoQuCalc.lean)
+- `tactics-meta-infrastructure`: [`lean/ER_EPR_QLF.lean`](https://github.com/rhovision-org/quantum-logical-framework/blob/d237640a6788a98221409a71e752284eb18c2c13/lean/ER_EPR_QLF.lean)
+- `theoretical-physics-quantum-gravity`: [`lakefile.lean`](https://github.com/rhovision-org/quantum-logical-framework/blob/d237640a6788a98221409a71e752284eb18c2c13/lakefile.lean)
