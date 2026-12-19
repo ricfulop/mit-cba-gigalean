@@ -1,13 +1,13 @@
 {
-  "checked_at_utc": "2026-12-19T04:10:17Z",
+  "checked_at_utc": "2026-12-19T06:23:19Z",
   "lookback_days": 14,
-  "candidate_count": 41,
+  "candidate_count": 45,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
       "html_url": "https://github.com/yang-mills-group/YM",
       "default_branch": "main",
-      "stars": 93,
+      "stars": 92,
       "pushed_at": "2026-11-25T14:44:12Z",
       "description": "",
       "suggested_domain": "formalized-papers-general",
@@ -17,7 +17,7 @@
         "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6",
         "status": "review_overlap",
         "default_branch": "main",
-        "stars": 93,
+        "stars": 92,
         "pushed_at": "2026-11-25T14:44:12Z",
         "formal_files": 9564,
         "distinct_files": 9556,
@@ -130,11 +130,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-19T03:43:23Z",
+      "pushed_at": "2026-12-19T06:05:05Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "1c698d9970eafb8548abdf430b09f8dfabaece01"
+      "head_sha": "5782a24fb44e6d004e0c7b1b5c59577d13897f9f"
     },
     {
       "full_name": "emberian/qsag",
@@ -601,21 +601,121 @@
       "head_sha": "8cfba7dcdb2d3a9d616c43e7e7aaf8e140fbfc25"
     },
     {
+      "full_name": "max-otc/crx-erdos-137",
+      "html_url": "https://github.com/max-otc/crx-erdos-137",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-16T05:19:06Z",
+      "description": "",
+      "suggested_domain": "combinatorics",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "max-otc/crx-erdos-137",
+        "head_sha": "9faf4399a4c82a4d0d836aebaa75509e82864fbe",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-16T05:19:06Z",
+        "formal_files": 653,
+        "distinct_files": 653,
+        "source_files": 653,
+        "overlaps": "max-otc/crx-erdos-212",
+        "reference_sha": "730fd86d540a676e68fb07e9af8e95a85a53518d",
+        "estimated_jaccard": 1.0
+      },
+      "head_sha": "9faf4399a4c82a4d0d836aebaa75509e82864fbe"
+    },
+    {
+      "full_name": "max-otc/crx-erdos-208",
+      "html_url": "https://github.com/max-otc/crx-erdos-208",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-16T05:30:11Z",
+      "description": "",
+      "suggested_domain": "combinatorics",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "max-otc/crx-erdos-208",
+        "head_sha": "87931bb4580e5e9846def9cd66d1cf8e6760aadc",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-16T05:30:11Z",
+        "formal_files": 648,
+        "distinct_files": 648,
+        "source_files": 648,
+        "overlaps": "max-otc/crx-erdos-212",
+        "reference_sha": "730fd86d540a676e68fb07e9af8e95a85a53518d",
+        "estimated_jaccard": 1.0
+      },
+      "head_sha": "87931bb4580e5e9846def9cd66d1cf8e6760aadc"
+    },
+    {
+      "full_name": "evnsnclr/buchi-palomar",
+      "html_url": "https://github.com/evnsnclr/buchi-palomar",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-18T19:45:46Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "evnsnclr/buchi-palomar",
+        "head_sha": "32287af3914d1b86cea20df814524c116d8d915a",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-18T19:45:46Z",
+        "formal_files": 648,
+        "distinct_files": 648,
+        "source_files": 648,
+        "overlaps": "max-otc/crx-erdos-212",
+        "reference_sha": "730fd86d540a676e68fb07e9af8e95a85a53518d",
+        "estimated_jaccard": 0.96875
+      },
+      "head_sha": "32287af3914d1b86cea20df814524c116d8d915a"
+    },
+    {
+      "full_name": "evnsnclr/erdos-364-strong-palomar",
+      "html_url": "https://github.com/evnsnclr/erdos-364-strong-palomar",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-18T19:45:49Z",
+      "description": "",
+      "suggested_domain": "combinatorics",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "evnsnclr/erdos-364-strong-palomar",
+        "head_sha": "22546afc0fa970dec142281f95996ceddbf97451",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-18T19:45:49Z",
+        "formal_files": 648,
+        "distinct_files": 648,
+        "source_files": 648,
+        "overlaps": "max-otc/crx-erdos-212",
+        "reference_sha": "730fd86d540a676e68fb07e9af8e95a85a53518d",
+        "estimated_jaccard": 0.96875
+      },
+      "head_sha": "22546afc0fa970dec142281f95996ceddbf97451"
+    },
+    {
       "full_name": "aaddbda/collatz-explicit-density-e146",
       "html_url": "https://github.com/aaddbda/collatz-explicit-density-e146",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-18T07:20:59Z",
+      "pushed_at": "2026-12-19T06:13:43Z",
       "description": "",
       "suggested_domain": "number-theory",
       "discovery_source": "active_lean",
       "content_screen": {
         "full_name": "aaddbda/collatz-explicit-density-e146",
-        "head_sha": "f8ff5ff1d48640ad72229ee9d24d6073ddaf720a",
+        "head_sha": "757df0300bf99fa063ddab13fb3b2ba3653b537e",
         "status": "review_overlap",
         "default_branch": "main",
         "stars": 1,
-        "pushed_at": "2026-12-18T07:20:59Z",
+        "pushed_at": "2026-12-19T06:13:43Z",
         "formal_files": 1144,
         "distinct_files": 1144,
         "source_files": 1144,
@@ -623,7 +723,7 @@
         "reference_sha": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
         "estimated_jaccard": 0.875
       },
-      "head_sha": "f8ff5ff1d48640ad72229ee9d24d6073ddaf720a"
+      "head_sha": "757df0300bf99fa063ddab13fb3b2ba3653b537e"
     },
     {
       "full_name": "schlafly1/mathsearch",
