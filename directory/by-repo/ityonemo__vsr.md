@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9601615d60a9fb27e888da449176be1421938218`
 - **Formal Proof Files:** `28` (out of `153` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ityonemo__vsr.jsonl.gz` (506 B)
-- **Upstream Git Size:** `1.30 MB` | **Stars:** `22` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T00:23:48Z`
+- **Upstream Git Size:** `1.35 MB` | **Stars:** `22` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T00:26:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e9b744b32ad57b7775902597181ae6d42d471bc0`
 - **Formal Proof Files:** `283` (out of `378` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/goedelcodeprover__Goedel-Code-Prover.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `2.29 MB` | **Stars:** `135` | **License:** `MIT`
+- **Upstream Git Size:** `2.29 MB` | **Stars:** `134` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-04-12T19:53:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

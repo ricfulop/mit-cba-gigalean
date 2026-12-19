@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kim-em/lean-zip
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `11c1557c86fb449ddd2f1963e888327f8115393b`
+- **Pinned Commit (`master`):** `0ec87527f685364142e677fd0f1793ee2d92cbfc`
 - **Formal Proof Files:** `114` (out of `138` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__lean-zip.jsonl.gz` (1.4 KB)
 - **Upstream Git Size:** `50.95 MB` | **Stars:** `169` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-17T02:39:58Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T02:19:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,9 +32,9 @@ python3 scripts/gigalean.py fetch kim-em/lean-zip --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Zip/Native/HuffmanEncode.lean`](https://github.com/kim-em/lean-zip/blob/11c1557c86fb449ddd2f1963e888327f8115393b/Zip/Native/HuffmanEncode.lean)
-- `computer-science-verification`: [`Zip/Spec/Huffman.lean`](https://github.com/kim-em/lean-zip/blob/11c1557c86fb449ddd2f1963e888327f8115393b/Zip/Spec/Huffman.lean)
-- `computer-science-verification`: [`Zip/Spec/HuffmanCorrect.lean`](https://github.com/kim-em/lean-zip/blob/11c1557c86fb449ddd2f1963e888327f8115393b/Zip/Spec/HuffmanCorrect.lean)
-- `formalized-papers-general`: [`Zip.lean`](https://github.com/kim-em/lean-zip/blob/11c1557c86fb449ddd2f1963e888327f8115393b/Zip.lean)
-- `formalized-papers-general`: [`Zip/Native/Adler32.lean`](https://github.com/kim-em/lean-zip/blob/11c1557c86fb449ddd2f1963e888327f8115393b/Zip/Native/Adler32.lean)
-- `formalized-papers-general`: [`Zip/Native/BitWriter.lean`](https://github.com/kim-em/lean-zip/blob/11c1557c86fb449ddd2f1963e888327f8115393b/Zip/Native/BitWriter.lean)
+- `computer-science-verification`: [`Zip/Native/HuffmanEncode.lean`](https://github.com/kim-em/lean-zip/blob/0ec87527f685364142e677fd0f1793ee2d92cbfc/Zip/Native/HuffmanEncode.lean)
+- `computer-science-verification`: [`Zip/Spec/Huffman.lean`](https://github.com/kim-em/lean-zip/blob/0ec87527f685364142e677fd0f1793ee2d92cbfc/Zip/Spec/Huffman.lean)
+- `computer-science-verification`: [`Zip/Spec/HuffmanCorrect.lean`](https://github.com/kim-em/lean-zip/blob/0ec87527f685364142e677fd0f1793ee2d92cbfc/Zip/Spec/HuffmanCorrect.lean)
+- `formalized-papers-general`: [`Zip.lean`](https://github.com/kim-em/lean-zip/blob/0ec87527f685364142e677fd0f1793ee2d92cbfc/Zip.lean)
+- `formalized-papers-general`: [`Zip/Native/Adler32.lean`](https://github.com/kim-em/lean-zip/blob/0ec87527f685364142e677fd0f1793ee2d92cbfc/Zip/Native/Adler32.lean)
+- `formalized-papers-general`: [`Zip/Native/BitWriter.lean`](https://github.com/kim-em/lean-zip/blob/0ec87527f685364142e677fd0f1793ee2d92cbfc/Zip/Native/BitWriter.lean)

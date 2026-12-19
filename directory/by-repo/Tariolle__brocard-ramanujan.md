@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `493a3215a71f73d1a13bb0dd2c1534dffb37acdf`
 - **Formal Proof Files:** `13` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Tariolle__brocard-ramanujan.jsonl.gz` (323 B)
-- **Upstream Git Size:** `11.04 MB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T00:27:19Z`
+- **Upstream Git Size:** `11.05 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T00:30:03Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A Lean Proof of the Brocard–Ramanujan Conjecture (Erdős #398).
 
 ## Agent Commands

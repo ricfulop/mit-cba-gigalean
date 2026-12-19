@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `728125ccb0e56748f4403d603aee770ee076ae41`
 - **Formal Proof Files:** `70` (out of `170` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/miolini__tlean.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `1.00 MB` | **Stars:** `11` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `1.00 MB` | **Stars:** `17` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T22:15:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e3c606f7337b81b8b8a4213e1e51288db24fc347`
 - **Formal Proof Files:** `149` (out of `749` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/huawei-csl__optilean.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `4.52 MB` | **Stars:** `11` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `4.52 MB` | **Stars:** `13` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T17:12:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

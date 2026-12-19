@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b2064d14d9cbde80b6406c311108ebe90cc466c4`
 - **Formal Proof Files:** `2,695` (out of `3,582` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scottnarmstrong__FPP-fluctuations.jsonl.gz` (29.4 KB)
-- **Upstream Git Size:** `138.53 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `138.53 MB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T17:18:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Fluctuations of order n^(1/3) and curvature of the limit shape in planar first-passage percolation.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ukniusanqian-alt/erdos1033-k3-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `342e35ca5ffd6d5c2a92985eca8f077caa6f3c1b`
+- **Pinned Commit (`main`):** `2a5e6a1a4bb3d09f0391d69136b8e338067bea62`
 - **Formal Proof Files:** `44` (out of `67` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ukniusanqian-alt__erdos1033-k3-lean.jsonl.gz` (525 B)
 - **Upstream Git Size:** `1.01 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-12T09:32:38Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T03:57:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 1033: a triangle of degree sum more than 99n/68 in every graph with more than n²/4 edges, for every n.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch ukniusanqian-alt/erdos1033-k3-lean --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/ukniusanqian-alt/erdos1033-k3-lean/blob/342e35ca5ffd6d5c2a92985eca8f077caa6f3c1b/Challenge.lean)
-- `combinatorics`: [`Erdos1033Lower.lean`](https://github.com/ukniusanqian-alt/erdos1033-k3-lean/blob/342e35ca5ffd6d5c2a92985eca8f077caa6f3c1b/Erdos1033Lower.lean)
-- `combinatorics`: [`Erdos1033Lower/Basic.lean`](https://github.com/ukniusanqian-alt/erdos1033-k3-lean/blob/342e35ca5ffd6d5c2a92985eca8f077caa6f3c1b/Erdos1033Lower/Basic.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/ukniusanqian-alt/erdos1033-k3-lean/blob/2a5e6a1a4bb3d09f0391d69136b8e338067bea62/Challenge.lean)
+- `combinatorics`: [`Erdos1033Lower.lean`](https://github.com/ukniusanqian-alt/erdos1033-k3-lean/blob/2a5e6a1a4bb3d09f0391d69136b8e338067bea62/Erdos1033Lower.lean)
+- `combinatorics`: [`Erdos1033Lower/Basic.lean`](https://github.com/ukniusanqian-alt/erdos1033-k3-lean/blob/2a5e6a1a4bb3d09f0391d69136b8e338067bea62/Erdos1033Lower/Basic.lean)

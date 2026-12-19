@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `57293619a0d508fb8d46a40aadcf8954b53bdd3e`
 - **Formal Proof Files:** `32` (out of `100` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mrdouglasny__seiberg-witten.jsonl.gz` (668 B)
-- **Upstream Git Size:** `6.33 MB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.33 MB` | **Stars:** `8` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-10-30T13:24:27Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

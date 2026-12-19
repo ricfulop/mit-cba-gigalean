@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f1d0b3c03640aff1f3ad8e71e380b6eb9484091f`
 - **Formal Proof Files:** `8` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kongtou20070406__proofline.jsonl.gz` (363 B)
-- **Upstream Git Size:** `3.59 MB` | **Stars:** `31` | **License:** `MIT`
+- **Upstream Git Size:** `3.59 MB` | **Stars:** `32` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T05:11:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
