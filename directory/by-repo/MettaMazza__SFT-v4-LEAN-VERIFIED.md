@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a820d37ad189015e88f43f6ab1deecbba5b18b8b`
-- **Formal Proof Files:** `25,897` (out of `123,124` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `6d812ec55780af0005b09f1a90ba948fcde6415e`
+- **Formal Proof Files:** `25,897` (out of `123,127` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MettaMazza__SFT-v4-LEAN-VERIFIED__part01.jsonl.gz`, `index/repos/MettaMazza__SFT-v4-LEAN-VERIFIED__part02.jsonl.gz` (232.4 KB)
-- **Upstream Git Size:** `818.17 MB` | **Stars:** `4` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T10:48:11Z`
+- **Upstream Git Size:** `819.02 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T16:07:17Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -65,21 +65,21 @@ python3 scripts/gigalean.py fetch MettaMazza/SFT-v4-LEAN-VERIFIED --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`model/SFT/Chemistry/GroupPeriodCoordinates.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/SFT/Chemistry/GroupPeriodCoordinates.lean)
-- `algebra`: [`model/SFT/Chemistry/GroupPeriodEvidence.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/SFT/Chemistry/GroupPeriodEvidence.lean)
-- `algebra`: [`model/SFT/Chemistry/GroupPeriodExperiment.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/SFT/Chemistry/GroupPeriodExperiment.lean)
-- `algebraic-geometry`: [`model/SFT/CrossBranchSynthesis/VacuumDivisorPrediction.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/SFT/CrossBranchSynthesis/VacuumDivisorPrediction.lean)
-- `algebraic-geometry`: [`model/SFT/CrossBranchSynthesis/VacuumDivisorPredictionEntryControls.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/SFT/CrossBranchSynthesis/VacuumDivisorPredictionEntryControls.lean)
-- `algebraic-geometry`: [`model/SFT/CrossBranchSynthesis/VacuumDivisorPredictionEntryEvidence.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/SFT/CrossBranchSynthesis/VacuumDivisorPredictionEntryEvidence.lean)
-- `analysis`: [`model/SFT/Chemistry/HeatWorkTransferAnalysis.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/SFT/Chemistry/HeatWorkTransferAnalysis.lean)
-- `analysis`: [`model/SFT/Chemistry/MassSpectral.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/SFT/Chemistry/MassSpectral.lean)
-- `analysis`: [`model/SFT/Chemistry/MassSpectralEvidence.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/SFT/Chemistry/MassSpectralEvidence.lean)
-- `category-theory`: [`model/SFT/MathematicsTranslation/CategoryCommon.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/SFT/MathematicsTranslation/CategoryCommon.lean)
-- `category-theory`: [`model/SFT/MathematicsTranslation/CategoryExecution.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/SFT/MathematicsTranslation/CategoryExecution.lean)
-- `category-theory`: [`model/SFT/MathematicsTranslation/CategoryExternal.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/SFT/MathematicsTranslation/CategoryExternal.lean)
-- `combinatorics`: [`model/MolecularGraphAnalysisProgram2052.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/MolecularGraphAnalysisProgram2052.lean)
-- `combinatorics`: [`model/MolecularGraphCanonicalProgram2051.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/MolecularGraphCanonicalProgram2051.lean)
-- `combinatorics`: [`model/MolecularGraphCustodyProgram2054.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/MolecularGraphCustodyProgram2054.lean)
-- `computer-science-verification`: [`model/BeatProtocolEntryProgram2144.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/BeatProtocolEntryProgram2144.lean)
-- `computer-science-verification`: [`model/ConsensusEntryProgram2139.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/ConsensusEntryProgram2139.lean)
-- `computer-science-verification`: [`model/CrossProtocolEntryProgram2148.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/a820d37ad189015e88f43f6ab1deecbba5b18b8b/model/CrossProtocolEntryProgram2148.lean)
+- `algebra`: [`model/SFT/Chemistry/GroupPeriodCoordinates.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/SFT/Chemistry/GroupPeriodCoordinates.lean)
+- `algebra`: [`model/SFT/Chemistry/GroupPeriodEvidence.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/SFT/Chemistry/GroupPeriodEvidence.lean)
+- `algebra`: [`model/SFT/Chemistry/GroupPeriodExperiment.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/SFT/Chemistry/GroupPeriodExperiment.lean)
+- `algebraic-geometry`: [`model/SFT/CrossBranchSynthesis/VacuumDivisorPrediction.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/SFT/CrossBranchSynthesis/VacuumDivisorPrediction.lean)
+- `algebraic-geometry`: [`model/SFT/CrossBranchSynthesis/VacuumDivisorPredictionEntryControls.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/SFT/CrossBranchSynthesis/VacuumDivisorPredictionEntryControls.lean)
+- `algebraic-geometry`: [`model/SFT/CrossBranchSynthesis/VacuumDivisorPredictionEntryEvidence.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/SFT/CrossBranchSynthesis/VacuumDivisorPredictionEntryEvidence.lean)
+- `analysis`: [`model/SFT/Chemistry/HeatWorkTransferAnalysis.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/SFT/Chemistry/HeatWorkTransferAnalysis.lean)
+- `analysis`: [`model/SFT/Chemistry/MassSpectral.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/SFT/Chemistry/MassSpectral.lean)
+- `analysis`: [`model/SFT/Chemistry/MassSpectralEvidence.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/SFT/Chemistry/MassSpectralEvidence.lean)
+- `category-theory`: [`model/SFT/MathematicsTranslation/CategoryCommon.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/SFT/MathematicsTranslation/CategoryCommon.lean)
+- `category-theory`: [`model/SFT/MathematicsTranslation/CategoryExecution.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/SFT/MathematicsTranslation/CategoryExecution.lean)
+- `category-theory`: [`model/SFT/MathematicsTranslation/CategoryExternal.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/SFT/MathematicsTranslation/CategoryExternal.lean)
+- `combinatorics`: [`model/MolecularGraphAnalysisProgram2052.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/MolecularGraphAnalysisProgram2052.lean)
+- `combinatorics`: [`model/MolecularGraphCanonicalProgram2051.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/MolecularGraphCanonicalProgram2051.lean)
+- `combinatorics`: [`model/MolecularGraphCustodyProgram2054.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/MolecularGraphCustodyProgram2054.lean)
+- `computer-science-verification`: [`model/BeatProtocolEntryProgram2144.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/BeatProtocolEntryProgram2144.lean)
+- `computer-science-verification`: [`model/ConsensusEntryProgram2139.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/ConsensusEntryProgram2139.lean)
+- `computer-science-verification`: [`model/CrossProtocolEntryProgram2148.lean`](https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/6d812ec55780af0005b09f1a90ba948fcde6415e/model/CrossProtocolEntryProgram2148.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/code-verification
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979`
-- **Formal Proof Files:** `8,182` (out of `9,206` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/google-deepmind__code-verification.jsonl.gz` (89.5 KB)
+- **Pinned Commit (`main`):** `af5086ea93b3b41e989462d01991333ff78d5553`
+- **Formal Proof Files:** `8,184` (out of `9,209` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/google-deepmind__code-verification.jsonl.gz` (89.6 KB)
 - **Upstream Git Size:** `235.27 MB` | **Stars:** `365` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T23:21:05Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T18:10:44Z`
 - **Notes:** Google DeepMind machine-code level formal verification of Signal security properties in Lean 4.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch google-deepmind/code-verification --dest .cach
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 7,866 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 7,868 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 143 |
 | [`algebra`](../by-domain/algebra.md) | 67 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 21 |
@@ -38,7 +38,7 @@ python3 scripts/gigalean.py fetch google-deepmind/code-verification --dest .cach
 |---|---|---:|
 | `computer-science-verification` | `Computational` | 2,582 |
 | `computer-science-verification` | `LibsignalBinary` | 1,670 |
-| `computer-science-verification` | `arm64-semantics` | 1,588 |
+| `computer-science-verification` | `arm64-semantics` | 1,590 |
 | `computer-science-verification` | `BugInjection` | 1,402 |
 | `computer-science-verification` | `Symbolic` | 532 |
 | `information-game-theory` | `Computational` | 140 |
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch google-deepmind/code-verification --dest .cach
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Computational/Proofs/Kyber1024Delta/KpkeIdealBound.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/Computational/Proofs/Kyber1024Delta/KpkeIdealBound.lean)
-- `algebra`: [`Computational/Proofs/Kyber1024Delta/NttAlgebra.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/Computational/Proofs/Kyber1024Delta/NttAlgebra.lean)
-- `algebra`: [`Computational/Proofs/LibsignalCli/ConcreteX25519Group.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/Computational/Proofs/LibsignalCli/ConcreteX25519Group.lean)
-- `algebraic-geometry`: [`Computational/Proofs/Fig8SchemeBridge.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/Computational/Proofs/Fig8SchemeBridge.lean)
-- `algebraic-geometry`: [`LibsignalBinary/Proofs/SignalSession/SmScheme.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/LibsignalBinary/Proofs/SignalSession/SmScheme.lean)
-- `algebraic-geometry`: [`LibsignalBinary/Specifications/LibsignalE2E/SchemeModel.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/LibsignalBinary/Specifications/LibsignalE2E/SchemeModel.lean)
-- `category-theory`: [`BugInjection/Proofs/Spec/SyntheticEvictedChainSkippedKey/PtTrunc8Monad.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/BugInjection/Proofs/Spec/SyntheticEvictedChainSkippedKey/PtTrunc8Monad.lean)
-- `category-theory`: [`DyLeanLemmas/DY/Trace/Monad.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/DyLeanLemmas/DY/Trace/Monad.lean)
-- `category-theory`: [`third_party/iris-lean-675fa39d/Iris/Algebra/Enriched.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/third_party/iris-lean-675fa39d/Iris/Algebra/Enriched.lean)
-- `combinatorics`: [`Symbolic/Specifications/Refinement/Statement/Matching.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/Symbolic/Specifications/Refinement/Statement/Matching.lean)
-- `computer-science-verification`: [`BugInjection/Framework/CliSatisfiable.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/BugInjection/Framework/CliSatisfiable.lean)
-- `computer-science-verification`: [`BugInjection/Framework/CliShape.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/BugInjection/Framework/CliShape.lean)
-- `computer-science-verification`: [`BugInjection/Framework/CliShapePlaced.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/BugInjection/Framework/CliShapePlaced.lean)
-- `geometry-topology`: [`Computational/Proofs/WordRAM/Compile/Auto/AstMetric.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/Computational/Proofs/WordRAM/Compile/Auto/AstMetric.lean)
-- `geometry-topology`: [`LibsignalBinary/Proofs/Spqr/ChunkedRecvCtBraid.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/LibsignalBinary/Proofs/Spqr/ChunkedRecvCtBraid.lean)
-- `geometry-topology`: [`LibsignalBinary/Proofs/Spqr/ChunkedRecvCtBraidAck.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/LibsignalBinary/Proofs/Spqr/ChunkedRecvCtBraidAck.lean)
-- `hardware-circuits-zk`: [`Computational/Proofs/WordRAM/Form1/AutoV3/PipelineTransport.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/Computational/Proofs/WordRAM/Form1/AutoV3/PipelineTransport.lean)
-- `hardware-circuits-zk`: [`LibsignalBinary/Proofs/Crypto/Curve25519/EdwardsTablesFromLookup.lean`](https://github.com/google-deepmind/code-verification/blob/d0650dd3a2ec5f02e3fb75f21ecaca0e26ebc979/LibsignalBinary/Proofs/Crypto/Curve25519/EdwardsTablesFromLookup.lean)
+- `algebra`: [`Computational/Proofs/Kyber1024Delta/KpkeIdealBound.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/Computational/Proofs/Kyber1024Delta/KpkeIdealBound.lean)
+- `algebra`: [`Computational/Proofs/Kyber1024Delta/NttAlgebra.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/Computational/Proofs/Kyber1024Delta/NttAlgebra.lean)
+- `algebra`: [`Computational/Proofs/LibsignalCli/ConcreteX25519Group.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/Computational/Proofs/LibsignalCli/ConcreteX25519Group.lean)
+- `algebraic-geometry`: [`Computational/Proofs/Fig8SchemeBridge.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/Computational/Proofs/Fig8SchemeBridge.lean)
+- `algebraic-geometry`: [`LibsignalBinary/Proofs/SignalSession/SmScheme.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/LibsignalBinary/Proofs/SignalSession/SmScheme.lean)
+- `algebraic-geometry`: [`LibsignalBinary/Specifications/LibsignalE2E/SchemeModel.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/LibsignalBinary/Specifications/LibsignalE2E/SchemeModel.lean)
+- `category-theory`: [`BugInjection/Proofs/Spec/SyntheticEvictedChainSkippedKey/PtTrunc8Monad.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/BugInjection/Proofs/Spec/SyntheticEvictedChainSkippedKey/PtTrunc8Monad.lean)
+- `category-theory`: [`DyLeanLemmas/DY/Trace/Monad.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/DyLeanLemmas/DY/Trace/Monad.lean)
+- `category-theory`: [`third_party/iris-lean-675fa39d/Iris/Algebra/Enriched.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/third_party/iris-lean-675fa39d/Iris/Algebra/Enriched.lean)
+- `combinatorics`: [`Symbolic/Specifications/Refinement/Statement/Matching.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/Symbolic/Specifications/Refinement/Statement/Matching.lean)
+- `computer-science-verification`: [`BugInjection/Framework/CliSatisfiable.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/BugInjection/Framework/CliSatisfiable.lean)
+- `computer-science-verification`: [`BugInjection/Framework/CliShape.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/BugInjection/Framework/CliShape.lean)
+- `computer-science-verification`: [`BugInjection/Framework/CliShapePlaced.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/BugInjection/Framework/CliShapePlaced.lean)
+- `geometry-topology`: [`Computational/Proofs/WordRAM/Compile/Auto/AstMetric.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/Computational/Proofs/WordRAM/Compile/Auto/AstMetric.lean)
+- `geometry-topology`: [`LibsignalBinary/Proofs/Spqr/ChunkedRecvCtBraid.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/LibsignalBinary/Proofs/Spqr/ChunkedRecvCtBraid.lean)
+- `geometry-topology`: [`LibsignalBinary/Proofs/Spqr/ChunkedRecvCtBraidAck.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/LibsignalBinary/Proofs/Spqr/ChunkedRecvCtBraidAck.lean)
+- `hardware-circuits-zk`: [`Computational/Proofs/WordRAM/Form1/AutoV3/PipelineTransport.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/Computational/Proofs/WordRAM/Form1/AutoV3/PipelineTransport.lean)
+- `hardware-circuits-zk`: [`LibsignalBinary/Proofs/Crypto/Curve25519/EdwardsTablesFromLookup.lean`](https://github.com/google-deepmind/code-verification/blob/af5086ea93b3b41e989462d01991333ff78d5553/LibsignalBinary/Proofs/Crypto/Curve25519/EdwardsTablesFromLookup.lean)

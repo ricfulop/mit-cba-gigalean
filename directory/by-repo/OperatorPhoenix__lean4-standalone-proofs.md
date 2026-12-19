@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `3944cb26d6d87a98c1b641cadef7be2a25a7f59f`
 - **Formal Proof Files:** `95` (out of `217` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OperatorPhoenix__lean4-standalone-proofs.jsonl.gz` (3.7 KB)
-- **Upstream Git Size:** `3.55 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.55 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-12-09T23:16:42Z`
 - **Notes:** 88 self-contained Lean 4 proofs for mechanistic interpretability, model editing & safety, floating-point verification, training/RL dynamics, discrete Hodge theory, sheaf descent, and number theory.
 

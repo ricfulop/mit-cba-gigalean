@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `195fc16eadb74e761e53da5f2416132d8f44bbd5`
 - **Formal Proof Files:** `10,422` (out of `13,075` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sairmath__boltzmann-derivation.jsonl.gz` (129.6 KB)
-- **Upstream Git Size:** `508.27 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `508.27 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T21:53:28Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

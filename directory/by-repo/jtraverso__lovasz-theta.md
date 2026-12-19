@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3846ddd608f678043bc18e2069bc933f5cc66d09`
 - **Formal Proof Files:** `1,142` (out of `4,066` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jtraverso__lovasz-theta.jsonl.gz` (14.8 KB)
-- **Upstream Git Size:** `118.10 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `117.80 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T11:46:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Robust positive semidefinite completion: compatible reserves and attained duality.
 

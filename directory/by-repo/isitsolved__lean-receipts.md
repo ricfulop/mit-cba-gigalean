@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/isitsolved/lean-receipts
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2ac3ac4594773b3138c3ed2459c38007b43b919a`
-- **Formal Proof Files:** `14,262` (out of `18,807` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/isitsolved__lean-receipts.jsonl.gz` (192.6 KB)
-- **Upstream Git Size:** `34.34 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T10:44:04Z`
+- **Pinned Commit (`main`):** `24b346b4fc0f9b287b010f4c8100eccfa3bbaabe`
+- **Formal Proof Files:** `14,364` (out of `18,922` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/isitsolved__lean-receipts.jsonl.gz` (193.5 KB)
+- **Upstream Git Size:** `34.42 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T15:53:32Z`
 - **Notes:** Machine-checked Lean 4 proof receipts built from source on isitsolved.com.
 
 ## Agent Commands
@@ -18,13 +18,13 @@ python3 scripts/gigalean.py fetch isitsolved/lean-receipts --dest .cache/checkou
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`open-conjectures`](../by-domain/open-conjectures.md) | 9,427 |
+| [`open-conjectures`](../by-domain/open-conjectures.md) | 9,528 |
 | [`number-theory`](../by-domain/number-theory.md) | 2,266 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 940 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 390 |
 | [`analysis`](../by-domain/analysis.md) | 361 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 343 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 215 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 216 |
 | [`algebra`](../by-domain/algebra.md) | 163 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 43 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 36 |
@@ -39,13 +39,13 @@ python3 scripts/gigalean.py fetch isitsolved/lean-receipts --dest .cache/checkou
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `open-conjectures` | `receipts` | 9,404 |
+| `open-conjectures` | `receipts` | 9,505 |
 | `number-theory` | `receipts` | 2,266 |
 | `combinatorics` | `receipts` | 939 |
 | `linear-representation` | `receipts` | 390 |
 | `analysis` | `receipts` | 361 |
 | `tensors-ml-gpu` | `receipts` | 343 |
-| `probability-statistics` | `receipts` | 215 |
+| `probability-statistics` | `receipts` | 216 |
 | `algebra` | `receipts` | 163 |
 | `geometry-topology` | `receipts` | 43 |
 | `optimization-numerical` | `receipts` | 30 |
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch isitsolved/lean-receipts --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`receipts/160ac354dd83-truth-mines-number-field-subexponential-abc-number-field-abc/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/160ac354dd83-truth-mines-number-field-subexponential-abc-number-field-abc/palomar/Challenge.lean)
-- `algebra`: [`receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/FieldPairMoment.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/FieldPairMoment.lean)
-- `algebra`: [`receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/IntegerPolynomialBounds.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/IntegerPolynomialBounds.lean)
-- `algebraic-geometry`: [`receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/TreeAncestorScheme.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/TreeAncestorScheme.lean)
-- `algebraic-geometry`: [`receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Construction/ScheduledSourceScheme.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Construction/ScheduledSourceScheme.lean)
-- `algebraic-geometry`: [`receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Preliminaries/DivisorPowerBound.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Preliminaries/DivisorPowerBound.lean)
-- `analysis`: [`receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop/palomar/Challenge.lean)
-- `analysis`: [`receipts/138d145427ac-posed5837-lean-r8-source-manuscript-finite/project/FourierData.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/138d145427ac-posed5837-lean-r8-source-manuscript-finite/project/FourierData.lean)
-- `analysis`: [`receipts/138d145427ac-posed5837-lean-r8-source-manuscript-finite/project/FourierInverse8.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/138d145427ac-posed5837-lean-r8-source-manuscript-finite/project/FourierInverse8.lean)
-- `combinatorics`: [`receipts/0313b88d5993-beetree-math-erdos-1112-erdos-1112/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/0313b88d5993-beetree-math-erdos-1112-erdos-1112/palomar/Challenge.lean)
-- `combinatorics`: [`receipts/0a2f7b16a80c-e520check-not-erdos-520/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/0a2f7b16a80c-e520check-not-erdos-520/palomar/Challenge.lean)
-- `combinatorics`: [`receipts/0a2f7b16a80c-e520check-not-erdos-520/project/ErdosProblems/Erdos49/PNT/Auxiliary.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/0a2f7b16a80c-e520check-not-erdos-520/project/ErdosProblems/Erdos49/PNT/Auxiliary.lean)
-- `geometry-topology`: [`receipts/0f8be1979e5f-erdos160-affine-symmetries-paircriterion/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/0f8be1979e5f-erdos160-affine-symmetries-paircriterion/palomar/Challenge.lean)
-- `geometry-topology`: [`receipts/0f8be1979e5f-erdos160-affine-symmetries-paircriterion/project/AffineColours.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/0f8be1979e5f-erdos160-affine-symmetries-paircriterion/project/AffineColours.lean)
-- `geometry-topology`: [`receipts/0f8be1979e5f-erdos160-affine-symmetries-paircriterion/project/audit.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/0f8be1979e5f-erdos160-affine-symmetries-paircriterion/project/audit.lean)
-- `hardware-circuits-zk`: [`receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/BondCircuit.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/BondCircuit.lean)
-- `hardware-circuits-zk`: [`receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/Branch600PrimalCircuit.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/Branch600PrimalCircuit.lean)
-- `hardware-circuits-zk`: [`receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/Branch600SquareCircuit.lean`](https://github.com/isitsolved/lean-receipts/blob/2ac3ac4594773b3138c3ed2459c38007b43b919a/receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/Branch600SquareCircuit.lean)
+- `algebra`: [`receipts/160ac354dd83-truth-mines-number-field-subexponential-abc-number-field-abc/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/160ac354dd83-truth-mines-number-field-subexponential-abc-number-field-abc/palomar/Challenge.lean)
+- `algebra`: [`receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/FieldPairMoment.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/FieldPairMoment.lean)
+- `algebra`: [`receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/IntegerPolynomialBounds.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/IntegerPolynomialBounds.lean)
+- `algebraic-geometry`: [`receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/TreeAncestorScheme.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Characters/TreeAncestorScheme.lean)
+- `algebraic-geometry`: [`receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Construction/ScheduledSourceScheme.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Construction/ScheduledSourceScheme.lean)
+- `algebraic-geometry`: [`receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Preliminaries/DivisorPowerBound.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible/project/OAI/NumberTheory/Ostmann/Preliminaries/DivisorPowerBound.lean)
+- `analysis`: [`receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop/palomar/Challenge.lean)
+- `analysis`: [`receipts/138d145427ac-posed5837-lean-r8-source-manuscript-finite/project/FourierData.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/138d145427ac-posed5837-lean-r8-source-manuscript-finite/project/FourierData.lean)
+- `analysis`: [`receipts/138d145427ac-posed5837-lean-r8-source-manuscript-finite/project/FourierInverse8.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/138d145427ac-posed5837-lean-r8-source-manuscript-finite/project/FourierInverse8.lean)
+- `combinatorics`: [`receipts/0313b88d5993-beetree-math-erdos-1112-erdos-1112/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/0313b88d5993-beetree-math-erdos-1112-erdos-1112/palomar/Challenge.lean)
+- `combinatorics`: [`receipts/0a2f7b16a80c-e520check-not-erdos-520/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/0a2f7b16a80c-e520check-not-erdos-520/palomar/Challenge.lean)
+- `combinatorics`: [`receipts/0a2f7b16a80c-e520check-not-erdos-520/project/ErdosProblems/Erdos49/PNT/Auxiliary.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/0a2f7b16a80c-e520check-not-erdos-520/project/ErdosProblems/Erdos49/PNT/Auxiliary.lean)
+- `geometry-topology`: [`receipts/0f8be1979e5f-erdos160-affine-symmetries-paircriterion/palomar/Challenge.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/0f8be1979e5f-erdos160-affine-symmetries-paircriterion/palomar/Challenge.lean)
+- `geometry-topology`: [`receipts/0f8be1979e5f-erdos160-affine-symmetries-paircriterion/project/AffineColours.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/0f8be1979e5f-erdos160-affine-symmetries-paircriterion/project/AffineColours.lean)
+- `geometry-topology`: [`receipts/0f8be1979e5f-erdos160-affine-symmetries-paircriterion/project/audit.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/0f8be1979e5f-erdos160-affine-symmetries-paircriterion/project/audit.lean)
+- `hardware-circuits-zk`: [`receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/BondCircuit.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/BondCircuit.lean)
+- `hardware-circuits-zk`: [`receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/Branch600PrimalCircuit.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/Branch600PrimalCircuit.lean)
+- `hardware-circuits-zk`: [`receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/Branch600SquareCircuit.lean`](https://github.com/isitsolved/lean-receipts/blob/24b346b4fc0f9b287b010f4c8100eccfa3bbaabe/receipts/d37c684d6d56-he-zhang-v2-he-zhang-original/project/HeZhangSphere/Branch600SquareCircuit.lean)
