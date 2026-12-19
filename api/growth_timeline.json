@@ -1,29 +1,29 @@
 {
-  "generated_at_utc": "2026-12-19T12:19:00Z",
+  "generated_at_utc": "2026-12-19T18:18:39Z",
   "snapshot_date": "2026-12-19",
-  "total_lean4_repos": 2242,
-  "total_lean4_files": 6696600,
+  "total_lean4_repos": 2320,
+  "total_lean4_files": 6981216,
   "exact_git_repos_count": 42,
   "exact_git_files_covered": 3792157,
-  "exact_git_coverage_pct": 56.6,
+  "exact_git_coverage_pct": 54.3,
   "summary_metrics": {
-    "growth_2022_to_now_x": 599.1,
-    "growth_2026_ytd_x": 61.4,
+    "growth_2022_to_now_x": 624.5,
+    "growth_2026_ytd_x": 64.0,
     "cagr_2022_to_2026_jan_pct": 76.8,
-    "added_since_2026_09_01": 6180079,
+    "added_since_2026_09_01": 6464695,
     "days_since_2026_09_01": 109,
-    "added_since_2026_11_01": 4979158,
-    "added_since_2026_12_01": 3763334,
-    "doubling_time_30d_days": 18.4,
-    "doubling_time_14d_days": 16.0,
-    "q4_2026_doubling_time_days": 25.8,
-    "sep_2026_doubling_time_days": 29.5,
-    "repos_added_in_2026": 1624,
+    "added_since_2026_11_01": 5263774,
+    "added_since_2026_12_01": 4047950,
+    "doubling_time_30d_days": 17.8,
+    "doubling_time_14d_days": 14.9,
+    "q4_2026_doubling_time_days": 25.3,
+    "sep_2026_doubling_time_days": 29.0,
+    "repos_added_in_2026": 1702,
     "cohort_shares_pct": {
-      "frontier": 25.4,
-      "papers": 3.8,
-      "community": 70.2,
-      "core": 0.7
+      "frontier": 24.4,
+      "papers": 3.7,
+      "community": 71.3,
+      "core": 0.6
     }
   },
   "milestones": [
@@ -128,11 +128,11 @@
     },
     {
       "date": "2026-12-19",
-      "total_files": 6696600,
-      "repo_count": 2242,
-      "core": 43580,
-      "community": 4697779,
-      "frontier": 1698815,
+      "total_files": 6981216,
+      "repo_count": 2320,
+      "core": 44296,
+      "community": 4980221,
+      "frontier": 1700273,
       "papers": 256426
     }
   ],
@@ -165,6 +165,15 @@
       "exact_git_history": true
     },
     {
+      "repo": "dbccpage/omega_codex",
+      "formal_files": 228711,
+      "launch_date": "2026-12-19",
+      "cohort": "community",
+      "primary_domain": "tactics-meta-infrastructure",
+      "stars": 0,
+      "exact_git_history": false
+    },
+    {
       "repo": "AxiomMath/CFSG",
       "formal_files": 228491,
       "launch_date": "2026-10-27",
@@ -179,7 +188,7 @@
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 21459,
+      "stars": 21464,
       "exact_git_history": true
     },
     {
@@ -193,11 +202,11 @@
     },
     {
       "repo": "lefttosolve2/open-math-agents",
-      "formal_files": 163502,
+      "formal_files": 163856,
       "launch_date": "2026-11-25",
       "cohort": "frontier",
       "primary_domain": "open-conjectures",
-      "stars": 403,
+      "stars": 405,
       "exact_git_history": false
     },
     {
@@ -211,7 +220,7 @@
     },
     {
       "repo": "math-yiluo/Langlands-lib",
-      "formal_files": 110431,
+      "formal_files": 110677,
       "launch_date": "2026-10-22",
       "cohort": "community",
       "primary_domain": "number-theory",
@@ -229,20 +238,11 @@
     },
     {
       "repo": "LeanPool/lean-pool",
-      "formal_files": 105794,
+      "formal_files": 105904,
       "launch_date": "2026-05-09",
       "cohort": "frontier",
       "primary_domain": "formalized-papers-general",
       "stars": 164,
-      "exact_git_history": true
-    },
-    {
-      "repo": "AndrewVSutherland/alpoge-anon-claude",
-      "formal_files": 100752,
-      "launch_date": "2026-12-16",
-      "cohort": "community",
-      "primary_domain": "number-theory",
-      "stars": 30,
       "exact_git_history": true
     }
   ],
@@ -1104,11 +1104,11 @@
     },
     {
       "date": "2026-12-19",
-      "total_files": 6696600,
-      "repo_count": 2242,
-      "core": 43580,
-      "community": 4697779,
-      "frontier": 1698815,
+      "total_files": 6981216,
+      "repo_count": 2320,
+      "core": 44296,
+      "community": 4980221,
+      "frontier": 1700273,
       "papers": 256426
     }
   ]
