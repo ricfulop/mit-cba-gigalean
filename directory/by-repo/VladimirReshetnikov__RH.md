@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `26,394` (out of `53,691` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VladimirReshetnikov__RH__part01.jsonl.gz`, `index/repos/VladimirReshetnikov__RH__part02.jsonl.gz` (311.6 KB)
 - **Upstream Git Size:** `1.19 GB` | **Stars:** `1` | **License:** `MIT-0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T18:37:52Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T18:14:15Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
