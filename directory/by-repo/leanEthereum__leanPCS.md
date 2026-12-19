@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c990b3eedbc565e41acf22f0c0ac08148c8ca1ed`
 - **Formal Proof Files:** `1,068` (out of `1,359` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanEthereum__leanPCS.jsonl.gz` (11.7 KB)
-- **Upstream Git Size:** `18.24 MB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T00:20:00Z`
+- **Upstream Git Size:** `17.52 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T03:48:46Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

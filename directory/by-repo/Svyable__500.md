@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Svyable/500
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8fa24478500f9936b36ca43b3c7367d686afd3d0`
-- **Formal Proof Files:** `534` (out of `1,194` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `7f76171be1de3524e6f803e62747667a4daf4d72`
+- **Formal Proof Files:** `534` (out of `1,200` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Svyable__500.jsonl.gz` (6.9 KB)
 - **Upstream Git Size:** `16.81 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T02:19:19Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T06:05:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Explicit finite bounds for ternary trifferent codes.
 
 ## Agent Commands
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch Svyable/500 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`novel/426-spectral-complements/AtlasSpectral.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/426-spectral-complements/AtlasSpectral.lean)
-- `analysis`: [`novel/426-spectral-complements/AtlasSpectralIndicator.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/426-spectral-complements/AtlasSpectralIndicator.lean)
-- `analysis`: [`novel/426-spectral-complements/AtlasSpectralPeriod.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/426-spectral-complements/AtlasSpectralPeriod.lean)
-- `combinatorics`: [`novel/339-matching-clique/Matching.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/339-matching-clique/Matching.lean)
-- `combinatorics`: [`novel/339-matching-r8-pattern/Pattern.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/339-matching-r8-pattern/Pattern.lean)
-- `combinatorics`: [`novel/339-matching-r8-tail/Tail.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/339-matching-r8-tail/Tail.lean)
-- `computer-science-verification`: [`research/kleitman13/Compression.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/research/kleitman13/Compression.lean)
-- `formalized-papers-general`: [`novel/007-abc-wronskian/WronskianFlip.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/007-abc-wronskian/WronskianFlip.lean)
-- `formalized-papers-general`: [`novel/007-abc-wronskian/WronskianSqueeze.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/007-abc-wronskian/WronskianSqueeze.lean)
-- `formalized-papers-general`: [`novel/273-covering-p-minus-1/Erdos273Covering.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/273-covering-p-minus-1/Erdos273Covering.lean)
-- `geometry-topology`: [`novel/399-affine-pair/AffinePair.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/399-affine-pair/AffinePair.lean)
-- `hardware-circuits-zk`: [`novel/476-three-marks/Lookup.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/476-three-marks/Lookup.lean)
-- `information-game-theory`: [`novel/426-period-spectrum/Capacity.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/426-period-spectrum/Capacity.lean)
-- `number-theory`: [`novel/015-prime-patterns/Atlas.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/015-prime-patterns/Atlas.lean)
-- `number-theory`: [`novel/015-prime-patterns/Audit.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/015-prime-patterns/Audit.lean)
-- `number-theory`: [`novel/015-prime-patterns/Bitmap.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/015-prime-patterns/Bitmap.lean)
-- `optimization-numerical`: [`novel/399-four-sqrt-two/Simplex.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/novel/399-four-sqrt-two/Simplex.lean)
-- `tactics-meta-infrastructure`: [`problems/lean/ElementaryStatements.lean`](https://github.com/Svyable/500/blob/8fa24478500f9936b36ca43b3c7367d686afd3d0/problems/lean/ElementaryStatements.lean)
+- `analysis`: [`novel/426-spectral-complements/AtlasSpectral.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/426-spectral-complements/AtlasSpectral.lean)
+- `analysis`: [`novel/426-spectral-complements/AtlasSpectralIndicator.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/426-spectral-complements/AtlasSpectralIndicator.lean)
+- `analysis`: [`novel/426-spectral-complements/AtlasSpectralPeriod.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/426-spectral-complements/AtlasSpectralPeriod.lean)
+- `combinatorics`: [`novel/339-matching-clique/Matching.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/339-matching-clique/Matching.lean)
+- `combinatorics`: [`novel/339-matching-r8-pattern/Pattern.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/339-matching-r8-pattern/Pattern.lean)
+- `combinatorics`: [`novel/339-matching-r8-tail/Tail.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/339-matching-r8-tail/Tail.lean)
+- `computer-science-verification`: [`research/kleitman13/Compression.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/research/kleitman13/Compression.lean)
+- `formalized-papers-general`: [`novel/007-abc-wronskian/WronskianFlip.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/007-abc-wronskian/WronskianFlip.lean)
+- `formalized-papers-general`: [`novel/007-abc-wronskian/WronskianSqueeze.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/007-abc-wronskian/WronskianSqueeze.lean)
+- `formalized-papers-general`: [`novel/273-covering-p-minus-1/Erdos273Covering.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/273-covering-p-minus-1/Erdos273Covering.lean)
+- `geometry-topology`: [`novel/399-affine-pair/AffinePair.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/399-affine-pair/AffinePair.lean)
+- `hardware-circuits-zk`: [`novel/476-three-marks/Lookup.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/476-three-marks/Lookup.lean)
+- `information-game-theory`: [`novel/426-period-spectrum/Capacity.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/426-period-spectrum/Capacity.lean)
+- `number-theory`: [`novel/015-prime-patterns/Atlas.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/015-prime-patterns/Atlas.lean)
+- `number-theory`: [`novel/015-prime-patterns/Audit.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/015-prime-patterns/Audit.lean)
+- `number-theory`: [`novel/015-prime-patterns/Bitmap.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/015-prime-patterns/Bitmap.lean)
+- `optimization-numerical`: [`novel/399-four-sqrt-two/Simplex.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/novel/399-four-sqrt-two/Simplex.lean)
+- `tactics-meta-infrastructure`: [`problems/lean/ElementaryStatements.lean`](https://github.com/Svyable/500/blob/7f76171be1de3524e6f803e62747667a4daf4d72/problems/lean/ElementaryStatements.lean)

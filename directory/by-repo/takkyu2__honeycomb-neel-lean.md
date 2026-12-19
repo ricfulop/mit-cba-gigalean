@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `753d51bbc9cd4463c24786129af1c615815f9567`
 - **Formal Proof Files:** `26,754` (out of `26,870` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/takkyu2__honeycomb-neel-lean__part01.jsonl.gz`, `index/repos/takkyu2__honeycomb-neel-lean__part02.jsonl.gz` (179.8 KB)
-- **Upstream Git Size:** `275.25 MB` | **Stars:** `0` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `275.25 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T18:33:34Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

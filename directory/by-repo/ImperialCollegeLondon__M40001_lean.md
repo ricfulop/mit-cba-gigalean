@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `8cc4a60897dabdd5bc0d116144776f3286fde70c`
 - **Formal Proof Files:** `82` (out of `101` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ImperialCollegeLondon__M40001_lean.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `607.0 KB` | **Stars:** `166` | **License:** `Unknown`
+- **Upstream Git Size:** `607.0 KB` | **Stars:** `165` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2024-03-09T10:15:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

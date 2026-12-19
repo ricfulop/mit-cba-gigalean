@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/cheolminkimresearch86/half-lattice-rigidity
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f24abd8ef3d1b674b869ef7713b277d2ffa408cc`
+- **Pinned Commit (`main`):** `aea22aded8f459ec61282fc4bb8f400da47a17bd`
 - **Formal Proof Files:** `575` (out of `787` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cheolminkimresearch86__half-lattice-rigidity.jsonl.gz` (6.6 KB)
 - **Upstream Git Size:** `26.27 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T07:54:48Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T01:47:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Half-Lattice Rigidity and a Stability Criterion for the Zeros of the Riemann Zeta Function.
 
 ## Agent Commands
@@ -47,21 +47,21 @@ python3 scripts/gigalean.py fetch cheolminkimresearch86/half-lattice-rigidity --
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`source-kit/port/Work2/W8NyquistField.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/port/Work2/W8NyquistField.lean)
-- `algebra`: [`source-kit/port/Work2/W8PolynomialL1.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/port/Work2/W8PolynomialL1.lean)
-- `algebra`: [`source-kit/port/Work2/W8PolynomialWeak.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/port/Work2/W8PolynomialWeak.lean)
-- `analysis`: [`source-kit/external-checks/W15Fourier.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/external-checks/W15Fourier.lean)
-- `analysis`: [`source-kit/external-checks/W15FourierMoment.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/external-checks/W15FourierMoment.lean)
-- `analysis`: [`source-kit/external-checks/W15FourierWeil.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/external-checks/W15FourierWeil.lean)
-- `combinatorics`: [`source-kit/port/Work2/FirstMatching.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/port/Work2/FirstMatching.lean)
-- `combinatorics`: [`source-kit/port/Work2/PlanarCubature.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/port/Work2/PlanarCubature.lean)
-- `combinatorics`: [`source-kit/port/Work2/SinePermutationIntegral.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/port/Work2/SinePermutationIntegral.lean)
-- `linear-representation`: [`source-kit/external-checks/W14TensorThreshold.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/external-checks/W14TensorThreshold.lean)
-- `linear-representation`: [`source-kit/port/Work2/ConditionalGram.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/port/Work2/ConditionalGram.lean)
-- `linear-representation`: [`source-kit/port/Work2/TensorApproximation.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/port/Work2/TensorApproximation.lean)
-- `logic-foundations`: [`source-kit/port/Work2/Cardinal.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/port/Work2/Cardinal.lean)
-- `logic-foundations`: [`source-kit/port/Work2/CardinalDecay.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/port/Work2/CardinalDecay.lean)
-- `logic-foundations`: [`source-kit/port/Work2/CardinalLimit.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/port/Work2/CardinalLimit.lean)
-- `measure-dynamics`: [`source-kit/port/Work2/ErgodicConclusion.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/port/Work2/ErgodicConclusion.lean)
-- `measure-dynamics`: [`source-kit/port/Work2/PhysicalPairMeasure.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/port/Work2/PhysicalPairMeasure.lean)
-- `measure-dynamics`: [`source-kit/port/Work2/PrintedPairMeasure.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/f24abd8ef3d1b674b869ef7713b277d2ffa408cc/source-kit/port/Work2/PrintedPairMeasure.lean)
+- `algebra`: [`source-kit/port/Work2/W8NyquistField.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/port/Work2/W8NyquistField.lean)
+- `algebra`: [`source-kit/port/Work2/W8PolynomialL1.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/port/Work2/W8PolynomialL1.lean)
+- `algebra`: [`source-kit/port/Work2/W8PolynomialWeak.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/port/Work2/W8PolynomialWeak.lean)
+- `analysis`: [`source-kit/external-checks/W15Fourier.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/external-checks/W15Fourier.lean)
+- `analysis`: [`source-kit/external-checks/W15FourierMoment.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/external-checks/W15FourierMoment.lean)
+- `analysis`: [`source-kit/external-checks/W15FourierWeil.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/external-checks/W15FourierWeil.lean)
+- `combinatorics`: [`source-kit/port/Work2/FirstMatching.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/port/Work2/FirstMatching.lean)
+- `combinatorics`: [`source-kit/port/Work2/PlanarCubature.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/port/Work2/PlanarCubature.lean)
+- `combinatorics`: [`source-kit/port/Work2/SinePermutationIntegral.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/port/Work2/SinePermutationIntegral.lean)
+- `linear-representation`: [`source-kit/external-checks/W14TensorThreshold.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/external-checks/W14TensorThreshold.lean)
+- `linear-representation`: [`source-kit/port/Work2/ConditionalGram.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/port/Work2/ConditionalGram.lean)
+- `linear-representation`: [`source-kit/port/Work2/TensorApproximation.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/port/Work2/TensorApproximation.lean)
+- `logic-foundations`: [`source-kit/port/Work2/Cardinal.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/port/Work2/Cardinal.lean)
+- `logic-foundations`: [`source-kit/port/Work2/CardinalDecay.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/port/Work2/CardinalDecay.lean)
+- `logic-foundations`: [`source-kit/port/Work2/CardinalLimit.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/port/Work2/CardinalLimit.lean)
+- `measure-dynamics`: [`source-kit/port/Work2/ErgodicConclusion.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/port/Work2/ErgodicConclusion.lean)
+- `measure-dynamics`: [`source-kit/port/Work2/PhysicalPairMeasure.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/port/Work2/PhysicalPairMeasure.lean)
+- `measure-dynamics`: [`source-kit/port/Work2/PrintedPairMeasure.lean`](https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/aea22aded8f459ec61282fc4bb8f400da47a17bd/source-kit/port/Work2/PrintedPairMeasure.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `69a4f41ec94741f0a7170bdbdb058f876b592400`
 - **Formal Proof Files:** `525` (out of `4,629` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Justus42__matmul-rank-n2m.jsonl.gz` (6.1 KB)
-- **Upstream Git Size:** `42.45 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `42.46 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T00:07:06Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Two lower bounds for the tensor rank of 3x2xm matrix multiplication over every field: Yang's bound plus one for m >= 12,.
 

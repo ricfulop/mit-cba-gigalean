@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/FormalizedFormalLogic/Foundation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `1ecd410afc4400103e777577ede19486902f74e4`
+- **Pinned Commit (`master`):** `1281c92e36b125a5b1a9950acd4764030577449e`
 - **Formal Proof Files:** `332` (out of `374` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FormalizedFormalLogic__Foundation.jsonl.gz` (4.3 KB)
-- **Upstream Git Size:** `11.57 MB` | **Stars:** `308` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T19:53:11Z`
+- **Upstream Git Size:** `11.66 MB` | **Stars:** `308` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-19T05:08:52Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -44,21 +44,21 @@ python3 scripts/gigalean.py fetch FormalizedFormalLogic/Foundation --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Foundation/Vorspiel/Order/BooleanAlgebra/Basic.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/Vorspiel/Order/BooleanAlgebra/Basic.lean)
-- `algebra`: [`Foundation/Vorspiel/Order/BooleanAlgebra/Extension.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/Vorspiel/Order/BooleanAlgebra/Extension.lean)
-- `algebra`: [`Foundation/Vorspiel/Order/BooleanAlgebra/Iso.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/Vorspiel/Order/BooleanAlgebra/Iso.lean)
-- `analysis`: [`Foundation/FirstOrder/Syntax/Classical/Operator.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/FirstOrder/Syntax/Classical/Operator.lean)
-- `analysis`: [`Foundation/FirstOrder/Tarski/Operator.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/FirstOrder/Tarski/Operator.lean)
-- `analysis`: [`Foundation/Propositional/Hilbert/Basic.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/Propositional/Hilbert/Basic.lean)
-- `combinatorics`: [`Foundation/Vorspiel/Graph.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/Vorspiel/Graph.lean)
-- `computer-science-verification`: [`Foundation/ProvabilityLogic/Kripke/Bisimulation.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/ProvabilityLogic/Kripke/Bisimulation.lean)
-- `computer-science-verification`: [`Foundation/Vorspiel/Computability/Primrec.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/Vorspiel/Computability/Primrec.lean)
-- `linear-representation`: [`Foundation/Vorspiel/Fin/Matrix.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/Vorspiel/Fin/Matrix.lean)
-- `linear-representation`: [`Foundation/Vorspiel/Matrix.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/Vorspiel/Matrix.lean)
-- `linear-representation`: [`Foundation/Vorspiel/Nat/Matrix.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/Vorspiel/Nat/Matrix.lean)
-- `logic-foundations`: [`Foundation.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation.lean)
-- `logic-foundations`: [`Foundation/FirstOrder/Incompleteness/Church.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/FirstOrder/Incompleteness/Church.lean)
-- `logic-foundations`: [`Foundation/FirstOrder/Incompleteness/Consistency.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/FirstOrder/Incompleteness/Consistency.lean)
-- `number-theory`: [`Foundation/FirstOrder/Arithmetic/Basic.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/FirstOrder/Arithmetic/Basic.lean)
-- `number-theory`: [`Foundation/FirstOrder/Arithmetic/Basic/Hierarchy.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/FirstOrder/Arithmetic/Basic/Hierarchy.lean)
-- `number-theory`: [`Foundation/FirstOrder/Arithmetic/Basic/Misc.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1ecd410afc4400103e777577ede19486902f74e4/Foundation/FirstOrder/Arithmetic/Basic/Misc.lean)
+- `algebra`: [`Foundation/Vorspiel/Order/BooleanAlgebra/Basic.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/Vorspiel/Order/BooleanAlgebra/Basic.lean)
+- `algebra`: [`Foundation/Vorspiel/Order/BooleanAlgebra/Extension.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/Vorspiel/Order/BooleanAlgebra/Extension.lean)
+- `algebra`: [`Foundation/Vorspiel/Order/BooleanAlgebra/Iso.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/Vorspiel/Order/BooleanAlgebra/Iso.lean)
+- `analysis`: [`Foundation/FirstOrder/Syntax/Classical/Operator.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/FirstOrder/Syntax/Classical/Operator.lean)
+- `analysis`: [`Foundation/FirstOrder/Tarski/Operator.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/FirstOrder/Tarski/Operator.lean)
+- `analysis`: [`Foundation/Propositional/Hilbert/Basic.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/Propositional/Hilbert/Basic.lean)
+- `combinatorics`: [`Foundation/Vorspiel/Graph.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/Vorspiel/Graph.lean)
+- `computer-science-verification`: [`Foundation/ProvabilityLogic/Kripke/Bisimulation.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/ProvabilityLogic/Kripke/Bisimulation.lean)
+- `computer-science-verification`: [`Foundation/Vorspiel/Computability/Primrec.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/Vorspiel/Computability/Primrec.lean)
+- `linear-representation`: [`Foundation/Vorspiel/Fin/Matrix.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/Vorspiel/Fin/Matrix.lean)
+- `linear-representation`: [`Foundation/Vorspiel/Matrix.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/Vorspiel/Matrix.lean)
+- `linear-representation`: [`Foundation/Vorspiel/Nat/Matrix.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/Vorspiel/Nat/Matrix.lean)
+- `logic-foundations`: [`Foundation.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation.lean)
+- `logic-foundations`: [`Foundation/FirstOrder/Incompleteness/Church.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/FirstOrder/Incompleteness/Church.lean)
+- `logic-foundations`: [`Foundation/FirstOrder/Incompleteness/Consistency.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/FirstOrder/Incompleteness/Consistency.lean)
+- `number-theory`: [`Foundation/FirstOrder/Arithmetic/Basic.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/FirstOrder/Arithmetic/Basic.lean)
+- `number-theory`: [`Foundation/FirstOrder/Arithmetic/Basic/Hierarchy.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/FirstOrder/Arithmetic/Basic/Hierarchy.lean)
+- `number-theory`: [`Foundation/FirstOrder/Arithmetic/Basic/Misc.lean`](https://github.com/FormalizedFormalLogic/Foundation/blob/1281c92e36b125a5b1a9950acd4764030577449e/Foundation/FirstOrder/Arithmetic/Basic/Misc.lean)

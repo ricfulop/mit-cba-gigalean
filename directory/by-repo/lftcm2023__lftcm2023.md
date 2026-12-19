@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `287b489a6613ff252792289626d975cfd1044aef`
 - **Formal Proof Files:** `95` (out of `106` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lftcm2023__lftcm2023.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `222.0 KB` | **Stars:** `35` | **License:** `Unknown`
+- **Upstream Git Size:** `222.0 KB` | **Stars:** `36` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.0.0-rc4` | **Last Pushed:** `2023-09-08T12:18:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

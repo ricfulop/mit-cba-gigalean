@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/djsaunde/tilecert
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e91ca6d6dc88112bc9bc8d595e36081fa72a1467`
-- **Formal Proof Files:** `53` (out of `132` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/djsaunde__tilecert.jsonl.gz` (900 B)
-- **Upstream Git Size:** `2.17 MB` | **Stars:** `7` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T00:03:25Z`
+- **Pinned Commit (`main`):** `7c7f3607790ee4027ec63c31407a4484cf9a3fce`
+- **Formal Proof Files:** `57` (out of `138` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/djsaunde__tilecert.jsonl.gz` (944 B)
+- **Upstream Git Size:** `2.39 MB` | **Stars:** `7` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T03:21:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,8 +18,8 @@ python3 scripts/gigalean.py fetch djsaunde/tilecert --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 34 |
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 11 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 37 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 12 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 4 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
@@ -28,8 +28,8 @@ python3 scripts/gigalean.py fetch djsaunde/tilecert --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `TileCert` | 31 |
-| `hardware-circuits-zk` | `TileCert` | 11 |
+| `tensors-ml-gpu` | `TileCert` | 34 |
+| `hardware-circuits-zk` | `TileCert` | 12 |
 | `formalized-papers-general` | `TileCert` | 4 |
 | `tensors-ml-gpu` | `Root` | 3 |
 | `tactics-meta-infrastructure` | `TileCert` | 2 |
@@ -38,16 +38,16 @@ python3 scripts/gigalean.py fetch djsaunde/tilecert --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`TileCert/F2Algebra.lean`](https://github.com/djsaunde/tilecert/blob/e91ca6d6dc88112bc9bc8d595e36081fa72a1467/TileCert/F2Algebra.lean)
-- `computer-science-verification`: [`TileCert/Bridge/Parser.lean`](https://github.com/djsaunde/tilecert/blob/e91ca6d6dc88112bc9bc8d595e36081fa72a1467/TileCert/Bridge/Parser.lean)
-- `formalized-papers-general`: [`TileCert/Examples/BankConflictExamples.lean`](https://github.com/djsaunde/tilecert/blob/e91ca6d6dc88112bc9bc8d595e36081fa72a1467/TileCert/Examples/BankConflictExamples.lean)
-- `formalized-papers-general`: [`TileCert/Examples/HardwareSuiteExamples.lean`](https://github.com/djsaunde/tilecert/blob/e91ca6d6dc88112bc9bc8d595e36081fa72a1467/TileCert/Examples/HardwareSuiteExamples.lean)
-- `formalized-papers-general`: [`TileCert/Examples/PtxCertificates.lean`](https://github.com/djsaunde/tilecert/blob/e91ca6d6dc88112bc9bc8d595e36081fa72a1467/TileCert/Examples/PtxCertificates.lean)
-- `hardware-circuits-zk`: [`TileCert/Hardware/AmdLdsModel.lean`](https://github.com/djsaunde/tilecert/blob/e91ca6d6dc88112bc9bc8d595e36081fa72a1467/TileCert/Hardware/AmdLdsModel.lean)
-- `hardware-circuits-zk`: [`TileCert/Hardware/BankModel.lean`](https://github.com/djsaunde/tilecert/blob/e91ca6d6dc88112bc9bc8d595e36081fa72a1467/TileCert/Hardware/BankModel.lean)
-- `hardware-circuits-zk`: [`TileCert/Hardware/BlockScaledModel.lean`](https://github.com/djsaunde/tilecert/blob/e91ca6d6dc88112bc9bc8d595e36081fa72a1467/TileCert/Hardware/BlockScaledModel.lean)
-- `tactics-meta-infrastructure`: [`TileCert/Tactics/BankConflict.lean`](https://github.com/djsaunde/tilecert/blob/e91ca6d6dc88112bc9bc8d595e36081fa72a1467/TileCert/Tactics/BankConflict.lean)
-- `tactics-meta-infrastructure`: [`TileCert/Tactics/HardwareTactics.lean`](https://github.com/djsaunde/tilecert/blob/e91ca6d6dc88112bc9bc8d595e36081fa72a1467/TileCert/Tactics/HardwareTactics.lean)
-- `tensors-ml-gpu`: [`Main.lean`](https://github.com/djsaunde/tilecert/blob/e91ca6d6dc88112bc9bc8d595e36081fa72a1467/Main.lean)
-- `tensors-ml-gpu`: [`TileCert.lean`](https://github.com/djsaunde/tilecert/blob/e91ca6d6dc88112bc9bc8d595e36081fa72a1467/TileCert.lean)
-- `tensors-ml-gpu`: [`TileCert/Bridge/Ast.lean`](https://github.com/djsaunde/tilecert/blob/e91ca6d6dc88112bc9bc8d595e36081fa72a1467/TileCert/Bridge/Ast.lean)
+- `algebra`: [`TileCert/F2Algebra.lean`](https://github.com/djsaunde/tilecert/blob/7c7f3607790ee4027ec63c31407a4484cf9a3fce/TileCert/F2Algebra.lean)
+- `computer-science-verification`: [`TileCert/Bridge/Parser.lean`](https://github.com/djsaunde/tilecert/blob/7c7f3607790ee4027ec63c31407a4484cf9a3fce/TileCert/Bridge/Parser.lean)
+- `formalized-papers-general`: [`TileCert/Examples/BankConflictExamples.lean`](https://github.com/djsaunde/tilecert/blob/7c7f3607790ee4027ec63c31407a4484cf9a3fce/TileCert/Examples/BankConflictExamples.lean)
+- `formalized-papers-general`: [`TileCert/Examples/HardwareSuiteExamples.lean`](https://github.com/djsaunde/tilecert/blob/7c7f3607790ee4027ec63c31407a4484cf9a3fce/TileCert/Examples/HardwareSuiteExamples.lean)
+- `formalized-papers-general`: [`TileCert/Examples/PtxCertificates.lean`](https://github.com/djsaunde/tilecert/blob/7c7f3607790ee4027ec63c31407a4484cf9a3fce/TileCert/Examples/PtxCertificates.lean)
+- `hardware-circuits-zk`: [`TileCert/Hardware/AmdLdsModel.lean`](https://github.com/djsaunde/tilecert/blob/7c7f3607790ee4027ec63c31407a4484cf9a3fce/TileCert/Hardware/AmdLdsModel.lean)
+- `hardware-circuits-zk`: [`TileCert/Hardware/BankModel.lean`](https://github.com/djsaunde/tilecert/blob/7c7f3607790ee4027ec63c31407a4484cf9a3fce/TileCert/Hardware/BankModel.lean)
+- `hardware-circuits-zk`: [`TileCert/Hardware/BlockScaledModel.lean`](https://github.com/djsaunde/tilecert/blob/7c7f3607790ee4027ec63c31407a4484cf9a3fce/TileCert/Hardware/BlockScaledModel.lean)
+- `tactics-meta-infrastructure`: [`TileCert/Tactics/BankConflict.lean`](https://github.com/djsaunde/tilecert/blob/7c7f3607790ee4027ec63c31407a4484cf9a3fce/TileCert/Tactics/BankConflict.lean)
+- `tactics-meta-infrastructure`: [`TileCert/Tactics/HardwareTactics.lean`](https://github.com/djsaunde/tilecert/blob/7c7f3607790ee4027ec63c31407a4484cf9a3fce/TileCert/Tactics/HardwareTactics.lean)
+- `tensors-ml-gpu`: [`Main.lean`](https://github.com/djsaunde/tilecert/blob/7c7f3607790ee4027ec63c31407a4484cf9a3fce/Main.lean)
+- `tensors-ml-gpu`: [`TileCert.lean`](https://github.com/djsaunde/tilecert/blob/7c7f3607790ee4027ec63c31407a4484cf9a3fce/TileCert.lean)
+- `tensors-ml-gpu`: [`TileCert/Bridge/Ast.lean`](https://github.com/djsaunde/tilecert/blob/7c7f3607790ee4027ec63c31407a4484cf9a3fce/TileCert/Bridge/Ast.lean)

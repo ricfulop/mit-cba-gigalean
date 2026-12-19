@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/swva-technologies/seLe4n
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6fef6dc43fbbbcecada8ae84dfb7ea15e9d4aa58`
+- **Pinned Commit (`main`):** `d3ba58f349532cabe50011cd20f3f5e70e4fe80e`
 - **Formal Proof Files:** `878` (out of `1,516` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hatter6822__seLe4n.jsonl.gz` (10.3 KB)
-- **Upstream Git Size:** `250.84 MB` | **Stars:** `24` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-19T00:18:02Z`
+- **Upstream Git Size:** `249.34 MB` | **Stars:** `24` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-19T06:08:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -37,13 +37,13 @@ python3 scripts/gigalean.py fetch hatter6822/seLe4n --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`SeLe4n/Kernel/Architecture/TlbShootdownProtocol.lean`](https://github.com/hatter6822/seLe4n/blob/6fef6dc43fbbbcecada8ae84dfb7ea15e9d4aa58/SeLe4n/Kernel/Architecture/TlbShootdownProtocol.lean)
-- `computer-science-verification`: [`SeLe4n/Kernel/Concurrency/Anchors.lean`](https://github.com/hatter6822/seLe4n/blob/6fef6dc43fbbbcecada8ae84dfb7ea15e9d4aa58/SeLe4n/Kernel/Concurrency/Anchors.lean)
-- `computer-science-verification`: [`SeLe4n/Kernel/Concurrency/Assumptions.lean`](https://github.com/hatter6822/seLe4n/blob/6fef6dc43fbbbcecada8ae84dfb7ea15e9d4aa58/SeLe4n/Kernel/Concurrency/Assumptions.lean)
-- `hardware-circuits-zk`: [`SeLe4n/Platform/Boot/BootPipelineTables.lean`](https://github.com/hatter6822/seLe4n/blob/6fef6dc43fbbbcecada8ae84dfb7ea15e9d4aa58/SeLe4n/Platform/Boot/BootPipelineTables.lean)
-- `hardware-circuits-zk`: [`tests/An9HardwareBindingSuite.lean`](https://github.com/hatter6822/seLe4n/blob/6fef6dc43fbbbcecada8ae84dfb7ea15e9d4aa58/tests/An9HardwareBindingSuite.lean)
-- `measure-dynamics`: [`tests/InformationFlowSuite.lean`](https://github.com/hatter6822/seLe4n/blob/6fef6dc43fbbbcecada8ae84dfb7ea15e9d4aa58/tests/InformationFlowSuite.lean)
-- `measure-dynamics`: [`tests/SmpInformationFlowSuite.lean`](https://github.com/hatter6822/seLe4n/blob/6fef6dc43fbbbcecada8ae84dfb7ea15e9d4aa58/tests/SmpInformationFlowSuite.lean)
-- `tensors-ml-gpu`: [`Main.lean`](https://github.com/hatter6822/seLe4n/blob/6fef6dc43fbbbcecada8ae84dfb7ea15e9d4aa58/Main.lean)
-- `tensors-ml-gpu`: [`SeLe4n.lean`](https://github.com/hatter6822/seLe4n/blob/6fef6dc43fbbbcecada8ae84dfb7ea15e9d4aa58/SeLe4n.lean)
-- `tensors-ml-gpu`: [`SeLe4n/Kernel/API.lean`](https://github.com/hatter6822/seLe4n/blob/6fef6dc43fbbbcecada8ae84dfb7ea15e9d4aa58/SeLe4n/Kernel/API.lean)
+- `computer-science-verification`: [`SeLe4n/Kernel/Architecture/TlbShootdownProtocol.lean`](https://github.com/hatter6822/seLe4n/blob/d3ba58f349532cabe50011cd20f3f5e70e4fe80e/SeLe4n/Kernel/Architecture/TlbShootdownProtocol.lean)
+- `computer-science-verification`: [`SeLe4n/Kernel/Concurrency/Anchors.lean`](https://github.com/hatter6822/seLe4n/blob/d3ba58f349532cabe50011cd20f3f5e70e4fe80e/SeLe4n/Kernel/Concurrency/Anchors.lean)
+- `computer-science-verification`: [`SeLe4n/Kernel/Concurrency/Assumptions.lean`](https://github.com/hatter6822/seLe4n/blob/d3ba58f349532cabe50011cd20f3f5e70e4fe80e/SeLe4n/Kernel/Concurrency/Assumptions.lean)
+- `hardware-circuits-zk`: [`SeLe4n/Platform/Boot/BootPipelineTables.lean`](https://github.com/hatter6822/seLe4n/blob/d3ba58f349532cabe50011cd20f3f5e70e4fe80e/SeLe4n/Platform/Boot/BootPipelineTables.lean)
+- `hardware-circuits-zk`: [`tests/An9HardwareBindingSuite.lean`](https://github.com/hatter6822/seLe4n/blob/d3ba58f349532cabe50011cd20f3f5e70e4fe80e/tests/An9HardwareBindingSuite.lean)
+- `measure-dynamics`: [`tests/InformationFlowSuite.lean`](https://github.com/hatter6822/seLe4n/blob/d3ba58f349532cabe50011cd20f3f5e70e4fe80e/tests/InformationFlowSuite.lean)
+- `measure-dynamics`: [`tests/SmpInformationFlowSuite.lean`](https://github.com/hatter6822/seLe4n/blob/d3ba58f349532cabe50011cd20f3f5e70e4fe80e/tests/SmpInformationFlowSuite.lean)
+- `tensors-ml-gpu`: [`Main.lean`](https://github.com/hatter6822/seLe4n/blob/d3ba58f349532cabe50011cd20f3f5e70e4fe80e/Main.lean)
+- `tensors-ml-gpu`: [`SeLe4n.lean`](https://github.com/hatter6822/seLe4n/blob/d3ba58f349532cabe50011cd20f3f5e70e4fe80e/SeLe4n.lean)
+- `tensors-ml-gpu`: [`SeLe4n/Kernel/API.lean`](https://github.com/hatter6822/seLe4n/blob/d3ba58f349532cabe50011cd20f3f5e70e4fe80e/SeLe4n/Kernel/API.lean)

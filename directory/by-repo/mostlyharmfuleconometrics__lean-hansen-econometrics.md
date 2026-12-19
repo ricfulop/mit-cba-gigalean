@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4d4f883d5cb2f21f1803cf961d7867d2f4369f76`
 - **Formal Proof Files:** `85` (out of `335` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mostlyharmfuleconometrics__lean-hansen-econometrics.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `11.02 MB` | **Stars:** `66` | **License:** `Unknown`
+- **Upstream Git Size:** `11.02 MB` | **Stars:** `67` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-09-08T04:23:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
