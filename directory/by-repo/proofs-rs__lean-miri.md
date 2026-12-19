@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/proofs-rs/lean-miri
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `dfb4ee6dc73190eb2e9f228e69327d1da77af9bd`
-- **Formal Proof Files:** `1,813` (out of `5,870` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `70c2a1fe71d0dde38386ad966716a7ab0a8a95fb`
+- **Formal Proof Files:** `1,815` (out of `5,879` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/proofs-rs__lean-miri.jsonl.gz` (21.6 KB)
-- **Upstream Git Size:** `68.46 MB` | **Stars:** `41` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T00:05:51Z`
+- **Upstream Git Size:** `68.61 MB` | **Stars:** `41` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T01:39:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -19,7 +19,7 @@ python3 scripts/gigalean.py fetch proofs-rs/lean-miri --dest .cache/checkouts
 | Domain | Files |
 |---|---:|
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 777 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 771 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 773 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 227 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 21 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 7 |
@@ -32,7 +32,7 @@ python3 scripts/gigalean.py fetch proofs-rs/lean-miri --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `examples` | 771 |
+| `formalized-papers-general` | `examples` | 773 |
 | `tactics-meta-infrastructure` | `Miri` | 523 |
 | `computer-science-verification` | `Miri` | 175 |
 | `tactics-meta-infrastructure` | `tests` | 150 |
@@ -55,21 +55,21 @@ python3 scripts/gigalean.py fetch proofs-rs/lean-miri --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Miri/Input/ConcreteFieldShuffle.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/Miri/Input/ConcreteFieldShuffle.lean)
-- `algebra`: [`tests/runtime_metadata/StrFieldProjection.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/tests/runtime_metadata/StrFieldProjection.lean)
-- `computer-science-verification`: [`Miri/Concurrency/AtomicAccess.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/Miri/Concurrency/AtomicAccess.lean)
-- `computer-science-verification`: [`Miri/Concurrency/AtomicDispatch.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/Miri/Concurrency/AtomicDispatch.lean)
-- `computer-science-verification`: [`Miri/Concurrency/AtomicScalarMemory.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/Miri/Concurrency/AtomicScalarMemory.lean)
-- `formalized-papers-general`: [`examples/body_vcgen/CheckGeneratedRows.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/examples/body_vcgen/CheckGeneratedRows.lean)
-- `formalized-papers-general`: [`examples/body_vcgen/ProveReplayGenerated.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/examples/body_vcgen/ProveReplayGenerated.lean)
-- `formalized-papers-general`: [`examples/body_vcgen/Replay.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/examples/body_vcgen/Replay.lean)
-- `hardware-circuits-zk`: [`Miri/Input/CompilerCallPipeline.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/Miri/Input/CompilerCallPipeline.lean)
-- `hardware-circuits-zk`: [`Miri/Input/CompilerLifecyclePipeline.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/Miri/Input/CompilerLifecyclePipeline.lean)
-- `hardware-circuits-zk`: [`Miri/Interpreter/Native/Pipeline.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/Miri/Interpreter/Native/Pipeline.lean)
-- `linear-representation`: [`MiriTests/Input/JsonNumberRepresentation.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/MiriTests/Input/JsonNumberRepresentation.lean)
-- `measure-dynamics`: [`Miri/Interpreter/ControlFlow.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/Miri/Interpreter/ControlFlow.lean)
-- `measure-dynamics`: [`MiriTests/ControlFlow/Transitions.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/MiriTests/ControlFlow/Transitions.lean)
-- `measure-dynamics`: [`tests/eval_core/ActualControlFlowPrefix.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/tests/eval_core/ActualControlFlowPrefix.lean)
-- `number-theory`: [`tests/execution/ImportedArithmetic.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/tests/execution/ImportedArithmetic.lean)
-- `probability-statistics`: [`Miri/Input/CompilerCovariance.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/Miri/Input/CompilerCovariance.lean)
-- `probability-statistics`: [`Miri/Input/CompilerRandomDispatch.lean`](https://github.com/proofs-rs/lean-miri/blob/dfb4ee6dc73190eb2e9f228e69327d1da77af9bd/Miri/Input/CompilerRandomDispatch.lean)
+- `algebra`: [`Miri/Input/ConcreteFieldShuffle.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/Miri/Input/ConcreteFieldShuffle.lean)
+- `algebra`: [`tests/runtime_metadata/StrFieldProjection.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/tests/runtime_metadata/StrFieldProjection.lean)
+- `computer-science-verification`: [`Miri/Concurrency/AtomicAccess.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/Miri/Concurrency/AtomicAccess.lean)
+- `computer-science-verification`: [`Miri/Concurrency/AtomicDispatch.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/Miri/Concurrency/AtomicDispatch.lean)
+- `computer-science-verification`: [`Miri/Concurrency/AtomicScalarMemory.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/Miri/Concurrency/AtomicScalarMemory.lean)
+- `formalized-papers-general`: [`examples/body_vcgen/CheckGeneratedRows.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/examples/body_vcgen/CheckGeneratedRows.lean)
+- `formalized-papers-general`: [`examples/body_vcgen/ProveReplayGenerated.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/examples/body_vcgen/ProveReplayGenerated.lean)
+- `formalized-papers-general`: [`examples/body_vcgen/Replay.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/examples/body_vcgen/Replay.lean)
+- `hardware-circuits-zk`: [`Miri/Input/CompilerCallPipeline.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/Miri/Input/CompilerCallPipeline.lean)
+- `hardware-circuits-zk`: [`Miri/Input/CompilerLifecyclePipeline.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/Miri/Input/CompilerLifecyclePipeline.lean)
+- `hardware-circuits-zk`: [`Miri/Interpreter/Native/Pipeline.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/Miri/Interpreter/Native/Pipeline.lean)
+- `linear-representation`: [`MiriTests/Input/JsonNumberRepresentation.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/MiriTests/Input/JsonNumberRepresentation.lean)
+- `measure-dynamics`: [`Miri/Interpreter/ControlFlow.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/Miri/Interpreter/ControlFlow.lean)
+- `measure-dynamics`: [`MiriTests/ControlFlow/Transitions.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/MiriTests/ControlFlow/Transitions.lean)
+- `measure-dynamics`: [`tests/eval_core/ActualControlFlowPrefix.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/tests/eval_core/ActualControlFlowPrefix.lean)
+- `number-theory`: [`tests/execution/ImportedArithmetic.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/tests/execution/ImportedArithmetic.lean)
+- `probability-statistics`: [`Miri/Input/CompilerCovariance.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/Miri/Input/CompilerCovariance.lean)
+- `probability-statistics`: [`Miri/Input/CompilerRandomDispatch.lean`](https://github.com/proofs-rs/lean-miri/blob/70c2a1fe71d0dde38386ad966716a7ab0a8a95fb/Miri/Input/CompilerRandomDispatch.lean)
