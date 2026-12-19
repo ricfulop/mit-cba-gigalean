@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2e40ee3926e3398f14e257e7bb950ce5708b1278`
 - **Formal Proof Files:** `4,689` (out of `6,479` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/exaspec__leanexe.jsonl.gz` (46.0 KB)
-- **Upstream Git Size:** `162.12 MB` | **Stars:** `34` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T05:17:47Z`
+- **Upstream Git Size:** `164.46 MB` | **Stars:** `34` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T18:08:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

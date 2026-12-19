@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `182` (out of `214` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/atodorov284__carlitz-independence.jsonl.gz` (2.3 KB)
 - **Upstream Git Size:** `1.22 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T10:29:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T17:42:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Algebraic Independence of Carlitz Factorial Series and the Carlitz Period.
 
 ## Agent Commands

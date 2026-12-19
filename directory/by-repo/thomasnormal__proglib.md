@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `fe5fb7d6327f42a2b0b34e538fd0c48327f483df`
 - **Formal Proof Files:** `2,188` (out of `11,801` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thomasnormal__proglib.jsonl.gz` (25.1 KB)
-- **Upstream Git Size:** `44.88 MB` | **Stars:** `19` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `45.36 MB` | **Stars:** `19` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T11:14:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

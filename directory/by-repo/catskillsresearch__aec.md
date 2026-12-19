@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/catskillsresearch/aec
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `08d67128459d707043be5746c969c61cee90a3e9`
+- **Pinned Commit (`main`):** `8ebcef6b25c7b320807281208720b1c7ecd0ce32`
 - **Formal Proof Files:** `1,392` (out of `1,769` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catskillsresearch__aec.jsonl.gz` (15.2 KB)
-- **Upstream Git Size:** `89.75 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-17T20:23:21Z`
+- **Upstream Git Size:** `97.05 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-19T15:52:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Eventual categoricity for abstract elementary classes in Lean 4.
 
 ## Agent Commands
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch catskillsresearch/aec --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`AEC/Section10/NamedRootScheme.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section10/NamedRootScheme.lean)
-- `algebraic-geometry`: [`AEC/Section10/infra_10_6_scheme.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section10/infra_10_6_scheme.lean)
-- `algebraic-geometry`: [`AEC/Section11/GLPreScheme.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section11/GLPreScheme.lean)
-- `category-theory`: [`AEC/Section8/infra_83_colMap_functor.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section8/infra_83_colMap_functor.lean)
-- `combinatorics`: [`AEC/Section10/PointMatroid.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section10/PointMatroid.lean)
-- `combinatorics`: [`AEC/Section4/PairColoringGlue.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section4/PairColoringGlue.lean)
-- `combinatorics`: [`AEC/Section8/Lemma85Spanning.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section8/Lemma85Spanning.lean)
-- `computer-science-verification`: [`AEC/Section8/Lemma83StripSat.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section8/Lemma83StripSat.lean)
-- `hardware-circuits-zk`: [`AEC/Section11/infra_11_10_zk_fresh_indep.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section11/infra_11_10_zk_fresh_indep.lean)
-- `hardware-circuits-zk`: [`AEC/Section11/infra_11_10_zk_glue.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section11/infra_11_10_zk_glue.lean)
-- `information-game-theory`: [`AEC/Section12/infra_12_3_sep_node_arrow.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section12/infra_12_3_sep_node_arrow.lean)
-- `information-game-theory`: [`AEC/Section3/OrbitArrow.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section3/OrbitArrow.lean)
-- `information-game-theory`: [`AEC/Section5/SystemArrow.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section5/SystemArrow.lean)
-- `linear-representation`: [`AEC/Section3/OrderCharacter.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section3/OrderCharacter.lean)
-- `linear-representation`: [`AEC/Section6/LocalCharacter.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section6/LocalCharacter.lean)
-- `linear-representation`: [`AEC/Section6/LocalCharacterTied.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section6/LocalCharacterTied.lean)
-- `logic-foundations`: [`AEC/Section1/OrdinalChain.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section1/OrdinalChain.lean)
-- `logic-foundations`: [`AEC/Section14/CardinalAssignment.lean`](https://github.com/catskillsresearch/aec/blob/08d67128459d707043be5746c969c61cee90a3e9/AEC/Section14/CardinalAssignment.lean)
+- `algebraic-geometry`: [`AEC/Section10/NamedRootScheme.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section10/NamedRootScheme.lean)
+- `algebraic-geometry`: [`AEC/Section10/infra_10_6_scheme.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section10/infra_10_6_scheme.lean)
+- `algebraic-geometry`: [`AEC/Section11/GLPreScheme.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section11/GLPreScheme.lean)
+- `category-theory`: [`AEC/Section8/infra_83_colMap_functor.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section8/infra_83_colMap_functor.lean)
+- `combinatorics`: [`AEC/Section10/PointMatroid.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section10/PointMatroid.lean)
+- `combinatorics`: [`AEC/Section4/PairColoringGlue.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section4/PairColoringGlue.lean)
+- `combinatorics`: [`AEC/Section8/Lemma85Spanning.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section8/Lemma85Spanning.lean)
+- `computer-science-verification`: [`AEC/Section8/Lemma83StripSat.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section8/Lemma83StripSat.lean)
+- `hardware-circuits-zk`: [`AEC/Section11/infra_11_10_zk_fresh_indep.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section11/infra_11_10_zk_fresh_indep.lean)
+- `hardware-circuits-zk`: [`AEC/Section11/infra_11_10_zk_glue.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section11/infra_11_10_zk_glue.lean)
+- `information-game-theory`: [`AEC/Section12/infra_12_3_sep_node_arrow.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section12/infra_12_3_sep_node_arrow.lean)
+- `information-game-theory`: [`AEC/Section3/OrbitArrow.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section3/OrbitArrow.lean)
+- `information-game-theory`: [`AEC/Section5/SystemArrow.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section5/SystemArrow.lean)
+- `linear-representation`: [`AEC/Section3/OrderCharacter.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section3/OrderCharacter.lean)
+- `linear-representation`: [`AEC/Section6/LocalCharacter.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section6/LocalCharacter.lean)
+- `linear-representation`: [`AEC/Section6/LocalCharacterTied.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section6/LocalCharacterTied.lean)
+- `logic-foundations`: [`AEC/Section1/OrdinalChain.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section1/OrdinalChain.lean)
+- `logic-foundations`: [`AEC/Section14/CardinalAssignment.lean`](https://github.com/catskillsresearch/aec/blob/8ebcef6b25c7b320807281208720b1c7ecd0ce32/AEC/Section14/CardinalAssignment.lean)

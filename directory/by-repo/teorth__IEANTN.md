@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/teorth/IEANTN
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4563935db55f7193adc59793fb1e29430e635130`
-- **Formal Proof Files:** `1,199` (out of `2,155` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/teorth__IEANTN.jsonl.gz` (14.3 KB)
-- **Upstream Git Size:** `9.13 MB` | **Stars:** `37` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-06T04:48:28Z`
+- **Pinned Commit (`main`):** `32ef6233b5ff22c202efd7d8098bbfe2217a4a29`
+- **Formal Proof Files:** `1,229` (out of `2,203` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/teorth__IEANTN.jsonl.gz` (14.6 KB)
+- **Upstream Git Size:** `10.79 MB` | **Stars:** `37` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-19T18:05:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,8 +18,8 @@ python3 scripts/gigalean.py fetch teorth/IEANTN --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 908 |
-| [`number-theory`](../by-domain/number-theory.md) | 185 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 936 |
+| [`number-theory`](../by-domain/number-theory.md) | 187 |
 | [`analysis`](../by-domain/analysis.md) | 55 |
 | [`algebra`](../by-domain/algebra.md) | 32 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 10 |
@@ -31,11 +31,11 @@ python3 scripts/gigalean.py fetch teorth/IEANTN --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Solutions` | 677 |
-| `formalized-papers-general` | `IEANTN` | 229 |
+| `formalized-papers-general` | `Solutions` | 679 |
+| `formalized-papers-general` | `IEANTN` | 255 |
 | `number-theory` | `Solutions` | 131 |
+| `number-theory` | `IEANTN` | 56 |
 | `analysis` | `Solutions` | 55 |
-| `number-theory` | `IEANTN` | 54 |
 | `algebra` | `Solutions` | 32 |
 | `tensors-ml-gpu` | `Solutions` | 10 |
 | `combinatorics` | `Solutions` | 6 |
@@ -47,21 +47,21 @@ python3 scripts/gigalean.py fetch teorth/IEANTN --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Solutions/RosserSchoenfeld.v2/Proof/RSBounds/PolynomialAveragedFormula.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/Solutions/RosserSchoenfeld.v2/Proof/RSBounds/PolynomialAveragedFormula.lean)
-- `algebra`: [`Solutions/RosserSchoenfeld.v2/Proof/RSBounds/PolynomialExplicitFormula.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/Solutions/RosserSchoenfeld.v2/Proof/RSBounds/PolynomialExplicitFormula.lean)
-- `algebra`: [`Solutions/RosserSchoenfeld.v2/Proof/RSBounds/PolynomialLeftRemainder.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/Solutions/RosserSchoenfeld.v2/Proof/RSBounds/PolynomialLeftRemainder.lean)
-- `analysis`: [`Solutions/CH2.v1/GammaAnalytic.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/Solutions/CH2.v1/GammaAnalytic.lean)
-- `analysis`: [`Solutions/CH2.v1/GammaRealAsymptotic.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/Solutions/CH2.v1/GammaRealAsymptotic.lean)
-- `analysis`: [`Solutions/CH2.v1/Part1Fourier.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/Solutions/CH2.v1/Part1Fourier.lean)
-- `combinatorics`: [`Solutions/RosserSchoenfeld.v2/Proof/RSBounds/BacklundDigammaStirling.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/Solutions/RosserSchoenfeld.v2/Proof/RSBounds/BacklundDigammaStirling.lean)
-- `combinatorics`: [`Solutions/RosserSchoenfeld.v2/Proof/Zeta23/Analytic/Stirling.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/Solutions/RosserSchoenfeld.v2/Proof/Zeta23/Analytic/Stirling.lean)
-- `combinatorics`: [`Solutions/RosserSchoenfeld.v2/Proof/Zeta23/GammaFacts/StirlingVert.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/Solutions/RosserSchoenfeld.v2/Proof/Zeta23/GammaFacts/StirlingVert.lean)
-- `computer-science-verification`: [`Tools/Hash.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/Tools/Hash.lean)
-- `formalized-papers-general`: [`IEANTN.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/IEANTN.lean)
-- `formalized-papers-general`: [`IEANTN/Bridges.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/IEANTN/Bridges.lean)
-- `formalized-papers-general`: [`IEANTN/Bridges/Buthe/Theorem2LiGtPi.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/IEANTN/Bridges/Buthe/Theorem2LiGtPi.lean)
-- `linear-representation`: [`Solutions/Patel2020.v1/Patel/WeylA.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/Solutions/Patel2020.v1/Patel/WeylA.lean)
-- `number-theory`: [`IEANTN/Bridges/ZetaZeroLocations/ToLowZeroes.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/IEANTN/Bridges/ZetaZeroLocations/ToLowZeroes.lean)
-- `number-theory`: [`IEANTN/Nodes/Goldbach/v1/Challenge.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/IEANTN/Nodes/Goldbach/v1/Challenge.lean)
-- `number-theory`: [`IEANTN/Nodes/Goldbach/v1/Conclusions.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/IEANTN/Nodes/Goldbach/v1/Conclusions.lean)
-- `optimization-numerical`: [`Solutions/FKS2PiFloor.v1/Quadrature.lean`](https://github.com/teorth/IEANTN/blob/4563935db55f7193adc59793fb1e29430e635130/Solutions/FKS2PiFloor.v1/Quadrature.lean)
+- `algebra`: [`Solutions/RosserSchoenfeld.v2/Proof/RSBounds/PolynomialAveragedFormula.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/Solutions/RosserSchoenfeld.v2/Proof/RSBounds/PolynomialAveragedFormula.lean)
+- `algebra`: [`Solutions/RosserSchoenfeld.v2/Proof/RSBounds/PolynomialExplicitFormula.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/Solutions/RosserSchoenfeld.v2/Proof/RSBounds/PolynomialExplicitFormula.lean)
+- `algebra`: [`Solutions/RosserSchoenfeld.v2/Proof/RSBounds/PolynomialLeftRemainder.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/Solutions/RosserSchoenfeld.v2/Proof/RSBounds/PolynomialLeftRemainder.lean)
+- `analysis`: [`Solutions/CH2.v1/GammaAnalytic.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/Solutions/CH2.v1/GammaAnalytic.lean)
+- `analysis`: [`Solutions/CH2.v1/GammaRealAsymptotic.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/Solutions/CH2.v1/GammaRealAsymptotic.lean)
+- `analysis`: [`Solutions/CH2.v1/Part1Fourier.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/Solutions/CH2.v1/Part1Fourier.lean)
+- `combinatorics`: [`Solutions/RosserSchoenfeld.v2/Proof/RSBounds/BacklundDigammaStirling.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/Solutions/RosserSchoenfeld.v2/Proof/RSBounds/BacklundDigammaStirling.lean)
+- `combinatorics`: [`Solutions/RosserSchoenfeld.v2/Proof/Zeta23/Analytic/Stirling.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/Solutions/RosserSchoenfeld.v2/Proof/Zeta23/Analytic/Stirling.lean)
+- `combinatorics`: [`Solutions/RosserSchoenfeld.v2/Proof/Zeta23/GammaFacts/StirlingVert.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/Solutions/RosserSchoenfeld.v2/Proof/Zeta23/GammaFacts/StirlingVert.lean)
+- `computer-science-verification`: [`Tools/Hash.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/Tools/Hash.lean)
+- `formalized-papers-general`: [`IEANTN.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/IEANTN.lean)
+- `formalized-papers-general`: [`IEANTN/Bridges.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/IEANTN/Bridges.lean)
+- `formalized-papers-general`: [`IEANTN/Bridges/BKLNW/ThetaErrorLeOne.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/IEANTN/Bridges/BKLNW/ThetaErrorLeOne.lean)
+- `linear-representation`: [`Solutions/Patel2020.v1/Patel/WeylA.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/Solutions/Patel2020.v1/Patel/WeylA.lean)
+- `number-theory`: [`IEANTN/Bridges/Goldbach/OliveiraESilvaToRichstein.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/IEANTN/Bridges/Goldbach/OliveiraESilvaToRichstein.lean)
+- `number-theory`: [`IEANTN/Bridges/ZetaZeroLocations/ToLowZeroes.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/IEANTN/Bridges/ZetaZeroLocations/ToLowZeroes.lean)
+- `number-theory`: [`IEANTN/Nodes/Goldbach/v1/Challenge.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/IEANTN/Nodes/Goldbach/v1/Challenge.lean)
+- `optimization-numerical`: [`Solutions/FKS2PiFloor.v1/Quadrature.lean`](https://github.com/teorth/IEANTN/blob/32ef6233b5ff22c202efd7d8098bbfe2217a4a29/Solutions/FKS2PiFloor.v1/Quadrature.lean)

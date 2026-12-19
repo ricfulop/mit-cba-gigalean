@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanEthereum/leanPCS
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c990b3eedbc565e41acf22f0c0ac08148c8ca1ed`
+- **Pinned Commit (`main`):** `70a65657d7ebdefc9cc6daec47b60ef9d54b3ece`
 - **Formal Proof Files:** `1,068` (out of `1,359` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanEthereum__leanPCS.jsonl.gz` (11.7 KB)
-- **Upstream Git Size:** `17.52 MB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T03:48:46Z`
+- **Upstream Git Size:** `18.91 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T17:04:23Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -41,21 +41,21 @@ python3 scripts/gigalean.py fetch leanEthereum/leanPCS --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/Field.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/Field.lean)
-- `algebra`: [`formal/Field/F192.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/Field/F192.lean)
-- `algebra`: [`formal/Field/Sampleable.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/Field/Sampleable.lean)
-- `combinatorics`: [`formal/Implementation/Graph.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/Implementation/Graph.lean)
-- `combinatorics`: [`formal/RecGraph/RecGraph.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/RecGraph/RecGraph.lean)
-- `combinatorics`: [`formal/RecGraph/RecGraph/Commute.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/RecGraph/RecGraph/Commute.lean)
-- `computer-science-verification`: [`formal/Compose/Compose/Merkle.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/Compose/Compose/Merkle.lean)
-- `computer-science-verification`: [`formal/EndToEnd/Completeness/E2ECompleteness/HashLen.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/EndToEnd/Completeness/E2ECompleteness/HashLen.lean)
-- `computer-science-verification`: [`formal/EndToEnd/Completeness/E2ECompleteness/PcsHashLen.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/EndToEnd/Completeness/E2ECompleteness/PcsHashLen.lean)
-- `formalized-papers-general`: [`formal/Completeness/Completeness.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/Completeness/Completeness.lean)
-- `formalized-papers-general`: [`formal/Completeness/Completeness/HiddenFill.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/Completeness/Completeness/HiddenFill.lean)
-- `formalized-papers-general`: [`formal/Completeness/Completeness/Honest.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/Completeness/Completeness/Honest.lean)
-- `hardware-circuits-zk`: [`formal/Circuit/Circuit.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/Circuit/Circuit.lean)
-- `hardware-circuits-zk`: [`formal/Circuit/Circuit/Bytes.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/Circuit/Circuit/Bytes.lean)
-- `hardware-circuits-zk`: [`formal/Circuit/Circuit/Defs.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/Circuit/Circuit/Defs.lean)
-- `information-game-theory`: [`formal/EndToEnd/Soundness/PcsGame.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/EndToEnd/Soundness/PcsGame.lean)
-- `information-game-theory`: [`formal/KeccakArith/KeccakArith/SBcChannel.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/KeccakArith/KeccakArith/SBcChannel.lean)
-- `information-game-theory`: [`formal/KeccakArith/KeccakArith/SMemChannel.lean`](https://github.com/leanEthereum/leanPCS/blob/c990b3eedbc565e41acf22f0c0ac08148c8ca1ed/formal/KeccakArith/KeccakArith/SMemChannel.lean)
+- `algebra`: [`formal/Field.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/Field.lean)
+- `algebra`: [`formal/Field/F192.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/Field/F192.lean)
+- `algebra`: [`formal/Field/Sampleable.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/Field/Sampleable.lean)
+- `combinatorics`: [`formal/Implementation/Graph.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/Implementation/Graph.lean)
+- `combinatorics`: [`formal/RecGraph/RecGraph.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/RecGraph/RecGraph.lean)
+- `combinatorics`: [`formal/RecGraph/RecGraph/Commute.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/RecGraph/RecGraph/Commute.lean)
+- `computer-science-verification`: [`formal/Compose/Compose/Merkle.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/Compose/Compose/Merkle.lean)
+- `computer-science-verification`: [`formal/EndToEnd/Completeness/E2ECompleteness/HashLen.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/EndToEnd/Completeness/E2ECompleteness/HashLen.lean)
+- `computer-science-verification`: [`formal/EndToEnd/Completeness/E2ECompleteness/PcsHashLen.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/EndToEnd/Completeness/E2ECompleteness/PcsHashLen.lean)
+- `formalized-papers-general`: [`formal/Completeness/Completeness.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/Completeness/Completeness.lean)
+- `formalized-papers-general`: [`formal/Completeness/Completeness/HiddenFill.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/Completeness/Completeness/HiddenFill.lean)
+- `formalized-papers-general`: [`formal/Completeness/Completeness/Honest.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/Completeness/Completeness/Honest.lean)
+- `hardware-circuits-zk`: [`formal/Circuit/Circuit.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/Circuit/Circuit.lean)
+- `hardware-circuits-zk`: [`formal/Circuit/Circuit/Bytes.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/Circuit/Circuit/Bytes.lean)
+- `hardware-circuits-zk`: [`formal/Circuit/Circuit/Defs.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/Circuit/Circuit/Defs.lean)
+- `information-game-theory`: [`formal/EndToEnd/Soundness/PcsGame.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/EndToEnd/Soundness/PcsGame.lean)
+- `information-game-theory`: [`formal/KeccakArith/KeccakArith/SBcChannel.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/KeccakArith/KeccakArith/SBcChannel.lean)
+- `information-game-theory`: [`formal/KeccakArith/KeccakArith/SMemChannel.lean`](https://github.com/leanEthereum/leanPCS/blob/70a65657d7ebdefc9cc6daec47b60ef9d54b3ece/formal/KeccakArith/KeccakArith/SMemChannel.lean)

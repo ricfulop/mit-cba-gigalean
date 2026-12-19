@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/netrondev/leancad
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b4b773f920bdbb10eaf5c23a1d0b4df3f5230248`
+- **Pinned Commit (`main`):** `3c0eb98183535f92e6cff3ca70c579f930d7f39e`
 - **Formal Proof Files:** `640` (out of `668` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/netrondev__leancad.jsonl.gz` (8.4 KB)
 - **Upstream Git Size:** `3.05 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T07:49:21Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T12:37:45Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 
 ## Agent Commands
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch netrondev/leancad --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`BrepBench/boolean/boss_on_a_lobe_of_the_same_radius.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/BrepBench/boolean/boss_on_a_lobe_of_the_same_radius.lean)
-- `algebra`: [`BrepBench/boolean/box_minus_through_cylinder.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/BrepBench/boolean/box_minus_through_cylinder.lean)
-- `algebra`: [`BrepBench/boolean/boxes_common.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/BrepBench/boolean/boxes_common.lean)
-- `analysis`: [`BrepBench/boolean/pin_fin_heat_sink.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/BrepBench/boolean/pin_fin_heat_sink.lean)
-- `formalized-papers-general`: [`Examples/Sponge.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/Examples/Sponge.lean)
-- `geometry-topology`: [`BrepBench/geometry/ellipsoid.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/BrepBench/geometry/ellipsoid.lean)
-- `geometry-topology`: [`BrepBench/geometry/ellipsoid_half.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/BrepBench/geometry/ellipsoid_half.lean)
-- `geometry-topology`: [`BrepBench/geometry/elliptic_cylinder.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/BrepBench/geometry/elliptic_cylinder.lean)
-- `linear-representation`: [`proofs/Proofs/Jordan/JordanCurve.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/proofs/Proofs/Jordan/JordanCurve.lean)
-- `linear-representation`: [`proofs/Proofs/Jordan/JordanCurve/Arcs.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/proofs/Proofs/Jordan/JordanCurve/Arcs.lean)
-- `linear-representation`: [`proofs/Proofs/Jordan/JordanCurve/Brouwer.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/proofs/Proofs/Jordan/JordanCurve/Brouwer.lean)
-- `number-theory`: [`BrepBench/chamfer/elliptic_cylinder_rim.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/BrepBench/chamfer/elliptic_cylinder_rim.lean)
-- `number-theory`: [`BrepBench/chamfer/elliptic_hole_rim.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/BrepBench/chamfer/elliptic_hole_rim.lean)
-- `number-theory`: [`BrepBench/fillet/elliptic_boss_root.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/BrepBench/fillet/elliptic_boss_root.lean)
-- `optimization-numerical`: [`BrepBench/fillet/l_prism_convex_edges.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/BrepBench/fillet/l_prism_convex_edges.lean)
-- `optimization-numerical`: [`BrepBench/spline/rational_cap.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/BrepBench/spline/rational_cap.lean)
-- `optimization-numerical`: [`BrepBench/spline/rational_spheroid.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/BrepBench/spline/rational_spheroid.lean)
-- `tensors-ml-gpu`: [`BrepBench.lean`](https://github.com/netrondev/leancad/blob/b4b773f920bdbb10eaf5c23a1d0b4df3f5230248/BrepBench.lean)
+- `algebra`: [`BrepBench/boolean/boss_on_a_lobe_of_the_same_radius.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/BrepBench/boolean/boss_on_a_lobe_of_the_same_radius.lean)
+- `algebra`: [`BrepBench/boolean/box_minus_through_cylinder.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/BrepBench/boolean/box_minus_through_cylinder.lean)
+- `algebra`: [`BrepBench/boolean/boxes_common.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/BrepBench/boolean/boxes_common.lean)
+- `analysis`: [`BrepBench/boolean/pin_fin_heat_sink.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/BrepBench/boolean/pin_fin_heat_sink.lean)
+- `formalized-papers-general`: [`Examples/Sponge.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/Examples/Sponge.lean)
+- `geometry-topology`: [`BrepBench/geometry/ellipsoid.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/BrepBench/geometry/ellipsoid.lean)
+- `geometry-topology`: [`BrepBench/geometry/ellipsoid_half.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/BrepBench/geometry/ellipsoid_half.lean)
+- `geometry-topology`: [`BrepBench/geometry/elliptic_cylinder.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/BrepBench/geometry/elliptic_cylinder.lean)
+- `linear-representation`: [`proofs/Proofs/Jordan/JordanCurve.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/proofs/Proofs/Jordan/JordanCurve.lean)
+- `linear-representation`: [`proofs/Proofs/Jordan/JordanCurve/Arcs.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/proofs/Proofs/Jordan/JordanCurve/Arcs.lean)
+- `linear-representation`: [`proofs/Proofs/Jordan/JordanCurve/Brouwer.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/proofs/Proofs/Jordan/JordanCurve/Brouwer.lean)
+- `number-theory`: [`BrepBench/chamfer/elliptic_cylinder_rim.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/BrepBench/chamfer/elliptic_cylinder_rim.lean)
+- `number-theory`: [`BrepBench/chamfer/elliptic_hole_rim.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/BrepBench/chamfer/elliptic_hole_rim.lean)
+- `number-theory`: [`BrepBench/fillet/elliptic_boss_root.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/BrepBench/fillet/elliptic_boss_root.lean)
+- `optimization-numerical`: [`BrepBench/fillet/l_prism_convex_edges.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/BrepBench/fillet/l_prism_convex_edges.lean)
+- `optimization-numerical`: [`BrepBench/spline/rational_cap.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/BrepBench/spline/rational_cap.lean)
+- `optimization-numerical`: [`BrepBench/spline/rational_spheroid.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/BrepBench/spline/rational_spheroid.lean)
+- `tensors-ml-gpu`: [`BrepBench.lean`](https://github.com/netrondev/leancad/blob/3c0eb98183535f92e6cff3ca70c579f930d7f39e/BrepBench.lean)
