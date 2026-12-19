@@ -67,7 +67,7 @@ def render_growth_svg(repo_root: Path, growth: dict[str, Any]) -> Path | None:
     tot_files = int(growth.get("total_lean4_files") or series[-1].get("total_files") or 0)
     tot_repos = int(growth.get("total_lean4_repos") or series[-1].get("repo_count") or 0)
     ytd_x = sm.get("growth_2026_ytd_x", 0)
-    double_d = sm.get("q4_2026_doubling_time_days", 0)
+    double_d = sm.get("doubling_time_30d_days") or sm.get("q4_2026_doubling_time_days", 0)
 
     # Dimensions: 960 x 350 with light rounded surface card so GitHub dark & light themes both look crisp
     W, H = 960, 350
@@ -156,7 +156,7 @@ def render_growth_svg(repo_root: Path, growth: dict[str, Any]) -> Path | None:
         "  </style>",
         f'  <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" fill="#ffffff" stroke="#d8dee9" />',
         '  <text x="24" y="30" font-size="16" font-weight="700" fill="#0e1a2b">Lean 4 Ecosystem Growth &amp; Telemetry (gigalean.org/#stats)</text>',
-        f'  <text x="24" y="48" font-size="12" fill="#4a5668">Snapshot {_xml_escape(snap)} · {tot_files:,} .lean files ({ytd_x}× 2026 YTD) · {double_d}-day Q4 doubling time · {tot_repos:,} Lean 4 repos</text>',
+        f'  <text x="24" y="48" font-size="12" fill="#4a5668">Snapshot {_xml_escape(snap)} · {tot_files:,} .lean files ({ytd_x}× 2026 YTD) · {double_d}-day 30d doubling time · {tot_repos:,} Lean 4 repos</text>',
         # Legend on top right
         '  <g transform="translate(515, 18)">',
         '    <rect x="0" y="0" width="10" height="10" rx="2" fill="#b31b1b" /><text x="14" y="9" font-size="11" fill="#334155">Frontier &amp; Agents</text>',
@@ -462,11 +462,14 @@ def _render_readme(
                     "",
                 ]
             )
+        dbl_30 = sm.get("doubling_time_30d_days") or sm.get("q4_2026_doubling_time_days", 0)
+        dbl_14 = sm.get("doubling_time_14d_days")
+        dbl_note = f"`{dbl_14}d` 14-day pace" if dbl_14 else f"vs `{sm.get('cagr_2022_to_2026_jan_pct', 0)}%/yr` pre-2026 CAGR"
         lines.extend(
             [
-                "| Lean 4 `.lean` Files | 2026 YTD Growth | Q4 2026 Doubling Time | Tracked Lean 4 Repos |",
+                "| Lean 4 `.lean` Files | 2026 YTD Growth | 30-Day Doubling Time | Tracked Lean 4 Repos |",
                 "|---:|---:|---:|---:|",
-                f"| **{g_files:,}** (`{sm.get('growth_2022_to_now_x', 0)}×` since Jan 2022) | **{sm.get('growth_2026_ytd_x', 0)}×** (`+{int(sm.get('added_since_2026_09_01', 0)):,}` since Sep 1) | **{sm.get('q4_2026_doubling_time_days', 0)} days** (vs `{sm.get('cagr_2022_to_2026_jan_pct', 0)}%/yr` pre-2026 CAGR) | **{g_repos:,}** (`+{int(sm.get('repos_added_in_2026', 0)):,}` in 2026) |",
+                f"| **{g_files:,}** (`{sm.get('growth_2022_to_now_x', 0)}×` since Jan 2022) | **{sm.get('growth_2026_ytd_x', 0)}×** (`+{int(sm.get('added_since_2026_09_01', 0)):,}` since Sep 1) | **{dbl_30} days** ({dbl_note}) | **{g_repos:,}** (`+{int(sm.get('repos_added_in_2026', 0)):,}` in 2026) |",
                 "",
                 f"**Cohort shares ({snap_date}):** Community & Research `{shares.get('community', 0)}%` · Frontier Lab & Agent Corpora `{shares.get('frontier', 0)}%` · DeepMind Formal Papers `{shares.get('papers', 0)}%` · Core Foundations `{shares.get('core', 0)}%`",
                 "",

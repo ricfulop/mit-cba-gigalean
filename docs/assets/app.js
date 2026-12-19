@@ -125,6 +125,9 @@
       description: "Machine-checked statutory codes, legislative Acts, and legal cross-reference verification.",
       sampleRepo: "lexifina/lean-us-law",
       samplePath: "Godel.lean",
+      primaryDomains: ["law-policy-compliance"],
+      matchPattern: /(?:^|[/_-])(law|statute|statutes|legal|civil[-_]?code|prawo|krlaw|legislation|constitutional|gdpr|copyright)(?:$|[/_.-])|law[-_]?lean|lean[-_]?law|germanlaw/i,
+      excludePattern: /(cedar|policy|premise|area[-_]?law|power[-_]?law|moore|conservation|newton|coulomb|ampere|faraday|gauss|ohms|hooke|scaling[-_]?law|benford|zipf|zero[-_]?one|strong[-_]?law|weak[-_]?law|large[-_]?numbers|iterated[-_]?log|tax[-_]?model)/i,
       repos: [
         "lexifina/lean-us-law",
         "richardsondx/lean-canadian-law",
@@ -137,6 +140,8 @@
       description: "Authorization policy engines, security invariants, and formal compliance claims.",
       sampleRepo: "cedar-policy/cedar-spec",
       samplePath: "cedar-lean/Cedar/Thm/Authorization/Authorizer.lean",
+      matchPattern: /(?:^|[/_-])(cedar|rbac|abac|access[-_]?control|compliance|audit[-_]?policy|governance|policy[-_]?(?:engine|spec|lang|verify))(?:$|[/_.-])/i,
+      excludePattern: /(law[-_]|civil[-_]?code)/i,
       repos: [
         "cedar-policy/cedar-spec",
         "OpenPremise/openpremise",
@@ -148,6 +153,7 @@
       description: "Mathematical economics, welfare and game theory, derivatives pricing, and applied decision models.",
       sampleRepo: "matheconlib/matheconlib",
       samplePath: "ApiStability.lean",
+      matchPattern: /(?:^|[/_-])(econ|econcs|econcslib|mathfin|finance|financial|auction|mechanism[-_]?design|social[-_]?choice|gametheory|game[-_]?theory|nash|voting|welfare|pricing|portfolio|microecon|macroecon|tax[-_]?models?|actuarial)(?:$|[/_.-])/i,
       repos: [
         "matheconlib/matheconlib",
         "formal-applied-math/formal-mathfin",
@@ -160,6 +166,9 @@
       description: "Quantum algorithms, quantum information theory, stabilizer codes, and fault-tolerant error correction.",
       sampleRepo: "Timeroot/Lean-QuantumInfo",
       samplePath: "QuantumLib.lean",
+      primaryDomains: ["quantum-computation-info"],
+      matchPattern: /(?:^|[/_-])(quantum|qubit|qubits|qec|qeclean|qic|qiclean|qatlib|qiskit|zx[-_]?calc|stabilizer|forshor|grover|fqchem)(?:$|[/_.-])|quantum/i,
+      excludePattern: /(gravity|qft|quantum[-_]?gravity|yang[-_]?mills|quantum[-_]?field|quantum[-_]?group|quantum[-_]?ergod|pauli[-_]?group)/i,
       repos: [
         "quantum-atlas-ai/qatlib",
         "qedia/quantum-formal-verification",
@@ -179,6 +188,8 @@
       description: "Type-safe hardware description languages, RTL synthesis, dataflow circuits, and CPU/ISA verification.",
       sampleRepo: "Verilean/sparkle",
       samplePath: "Examples/Sparkle16/ISA.lean",
+      matchPattern: /(?:^|[/_-])(hdl|hdlean|verilog|verillean|rtl|riscv|risc[-_]?v|fpga|asic|circuitlib|cpu|sparkle|graphiti|chisel|hardware|silicon|netlist|rewire)(?:$|[/_.-])/i,
+      excludePattern: /(quantum|zk|evm|solana|isabelle|circuit[-_]?lower|boolean[-_]?circuit)/i,
       repos: [
         "Verilean/sparkle",
         "Easyoakland/HDLean",
@@ -194,6 +205,8 @@
       label: "Materials Science & Mechanics",
       description: "Markus Buehler’s MIT LAMM work on fracture and computational materials design, plus elasticity, atomistic and molecular mechanics, crystallography, phase transitions, thermodynamics, transport, composites and multiscale modeling.",
       domain: "materials-science-mechanics",
+      matchPattern: /(?:^|[/_-])(fracture|crystal|crystallograph|elasticit|materials?|formalchem|chemistry|molecular|atomistic|polymer|metallurg|continuum[-_]?mech|thermodynam)(?:$|[/_.-])/i,
+      excludePattern: /(lattice[-_]?crypto|lattice[-_]?qcd|lattice[-_]?point|lean4[-_]?alloy)/i,
       sampleRepo: "lamm-mit/multiscale-fracture-lean",
       samplePath: "LatticeFracture/Main.lean",
     },
@@ -203,6 +216,8 @@
       description: "Numerical solvers for advection, diffusion, plasma flow and electromagnetism, plus scientific computing and control design.",
       sampleRepo: "lanyonai/AdvectionDiffusion",
       samplePath: "proofs/advection_diffusion_full_1d.lean",
+      matchPattern: /(?:^|[/_-])(scilean|numlean|control|lyapunov|robotics|kalman|cfd|mhd|vlasov|navier|burgers|advection|maxwell|pde[-_]?solver|spectral[-_]?reg|fluid|plasma|optimal[-_]?control)(?:$|[/_.-])/i,
+      excludePattern: /(access[-_]?control|version[-_]?control)/i,
       repos: [
         "lanyonai/AdvectionDiffusion",
         "lanyonai/MaxwellEquations",
@@ -224,6 +239,7 @@
       description: "High-energy physics, null-cone quantum gravity, 2D entanglement area laws, and renormalization group flows.",
       sampleRepo: "ricfulop/fuzzy-null-cone-gravity",
       samplePath: "exploratory/bmn_3mat_kms_bootstrap/bmn3_su2_su3_theorems.lean",
+      matchPattern: /(?:^|[/_-])(physlib|physics|hep|qft|gravity|relativity|yang[-_]?mills|wilson[-_]?loop|string[-_]?theory|cosmology|black[-_]?hole|lorentz|minkowski|spinor|gauge[-_]?theory|ising|heisenberg|neel|hubbard|condensed[-_]?matter|stat[-_]?mech|renormalization|conformal[-_]?field|causalsmith|lightlike)(?:$|[/_.-])/i,
       repos: [
         "leanprover-community/physlib",
         "ricfulop/fuzzy-null-cone-gravity",
@@ -238,6 +254,8 @@
       description: "SNARK/STARK/IOP soundness, AI inference ZK proofs, identity proofs, and elliptic-curve primitives.",
       sampleRepo: "Verified-zkEVM/ArkLib",
       samplePath: "ArkLib/Commitments/Functional/Basic.lean",
+      matchPattern: /(?:^|[/_-])(zk|zkevm|zksecurity|snark|stark|starkware|plonk|halo2|arklib|groth16|jolt|sp1|cairo|noir|circom|crypto|cryptography|curve25519|ed25519|bls12|secp256|poseidon|sha256|keccak|cipher|merkle|zcash|ironwood|xark|proximityprize|vcvio|flashprove|lampe|sphincs)(?:$|[/_.-])/i,
+      excludePattern: /(evm[-_]?asm|leanvm|ethlib|solana|svm)/i,
       repos: [
         "anthropics/FlashProve",
         "Verified-zkEVM/VCVio",
@@ -256,6 +274,8 @@
       description: "Ethereum and Solana VM semantics, EVM assembly, smart-contract compilers, and consensus primitives.",
       sampleRepo: "leanEthereum/leanVM",
       samplePath: "formal/Statement/Corollaries.lean",
+      matchPattern: /(?:^|[/_-])(evm|ethereum|ethlib|leanethereum|leanvm|solidity|vyper|solana|solanalib|svm|smart[-_]?contract|blockchain|consensus|bft|raft|paxos|tendermint|defi|erc20|rollup|verity|leancil)(?:$|[/_.-])/i,
+      excludePattern: /(sphincs)/i,
       repos: [
         "Verified-zkEVM/evm-asm",
         "leanEthereum/leanVM",
@@ -272,6 +292,8 @@
       description: "MLIR tensor compilers, CUDA/GPU kernel proofs, tensor networks, autograd, and statistical learning theory.",
       sampleRepo: "opencompl/lean-mlir",
       samplePath: "LeanMLIR/LeanMLIR/Dialects/LLVM/Basic.lean",
+      matchPattern: /(?:^|[/_-])(tensor|tensorlean|mlir|cuda|gpu|triton|torch|torchlean|autograd|matmul|thinmatmul|neural|transformer|diffusion[-_]?model|machine[-_]?learn|deep[-_]?learn|statsmllib|formalslt|klr|hesper|tnlean|tx[-_]?verify|backprop|gradient[-_]?descent)(?:$|[/_.-])/i,
+      excludePattern: /(bridge[-_]?and[-_]?torch)/i,
       repos: [
         "opencompl/lean-mlir",
         "mlc-ai/tx-verify",
@@ -291,6 +313,8 @@
       description: "Rust/MIR refinement, Signal/SQLite machine-code proofs, microkernels, eBPF, storage, and vulnerability semantics.",
       sampleRepo: "google/anneal",
       samplePath: "trusted/correspondence/Trusted/Correspondence/Simulation.lean",
+      matchPattern: /(?:^|[/_-])(anneal|rust|miri|ebpf|bpf|se[lL]e4n|sel4|microkernel|os[-_]?kernel|compiler|llvm|wasm|webassembly|sqlite|etcd|perennial|distributed|security|vuln|vulnology|exploit|sandbox|memory[-_]?model|compcert|strata|belay|filesystem|database|tcp|tls|protocol[-_]?verify)(?:$|[/_.-])/i,
+      excludePattern: /(mlir|evm|solana|zksecurity|heat[-_]?kernel)/i,
       repos: [
         "google-deepmind/code-verification",
         "chainreactors/vulnology",
@@ -316,6 +340,7 @@
     activeView: "explore",
     exploreSort: "size",
     verticalsSort: "size",
+    expandedVerticals: new Set(),
     tierFilter: "",
     searchQuery: "",
     apiBase: localStorage.getItem("gigalean_api_base") || "",
@@ -690,12 +715,21 @@
       setText("badge-growth", ytd);
       setText("stats-kpi-ytd", ytd);
     }
-    if (sm.q4_2026_doubling_time_days) {
-      setText("stats-kpi-double", `${sm.q4_2026_doubling_time_days} d`);
+    const dblDays = sm.doubling_time_30d_days || sm.q4_2026_doubling_time_days;
+    if (dblDays) {
+      setText("stats-kpi-double", `${dblDays} d`);
     }
     if (targets > 0) {
       setText("badge-leaderboard", fmt(targets));
       setText("stats-kpi-targets", fmt(targets));
+    }
+    if (state.repos.length > 0) {
+      const vStats = computeAppliedVerticals();
+      const badgeVert = document.getElementById("badge-verticals");
+      if (badgeVert && vStats.uniqueRepos > 0) {
+        badgeVert.textContent = fmt(vStats.uniqueRepos);
+        badgeVert.title = `${fmt(vStats.uniqueRepos)} applied-vertical repositories across ${vStats.items.length} verticals (${fmtCompactNum(vStats.totalFiles)} Lean files)`;
+      }
     }
     updateHeroTitle();
   }
@@ -784,6 +818,64 @@
     renderExplore();
   }
 
+  function computeAppliedVerticals() {
+    const items = APPLIED_VERTICALS.map((v) => {
+      const byRepo = new Map();
+      const curatedSet = new Set(v.repos || []);
+      const primaryDomains = new Set(v.primaryDomains || []);
+
+      for (const name of curatedSet) {
+        const r = state.reposByName.get(name);
+        if (r?.shard_files?.length) {
+          byRepo.set(r.full_name, { ...r, _isWhole: true });
+        }
+      }
+
+      for (const r of state.repos) {
+        if (!r?.shard_files?.length) continue;
+        const fn = r.full_name;
+        const excluded = Boolean(v.excludePattern && v.excludePattern.test(fn));
+        if (v.domain && r.domain_counts?.[v.domain] > 0) {
+          if (!byRepo.has(fn)) {
+            byRepo.set(fn, { ...r, formal_files: r.domain_counts[v.domain], _isWhole: false });
+          }
+        }
+        if (excluded || byRepo.has(fn)) continue;
+        if (
+          (primaryDomains.size && primaryDomains.has(r.primary_domain)) ||
+          (v.matchPattern && v.matchPattern.test(fn))
+        ) {
+          byRepo.set(fn, { ...r, _isWhole: true });
+        }
+      }
+
+      const featured = [...byRepo.values()];
+      const files = featured.reduce((total, r) => total + (r.formal_files || 0), 0);
+      return { ...v, featured, files, repoCount: featured.length };
+    }).filter((v) => v.repoCount > 0);
+
+    const wholeRepos = new Set();
+    const allRepoNames = new Set();
+    for (const v of items) {
+      for (const r of v.featured) {
+        allRepoNames.add(r.full_name);
+        if (r._isWhole) wholeRepos.add(r.full_name);
+      }
+    }
+    let totalFiles = 0;
+    for (const name of wholeRepos) {
+      totalFiles += state.reposByName.get(name)?.formal_files || 0;
+    }
+    for (const v of items) {
+      for (const r of v.featured) {
+        if (!r._isWhole && !wholeRepos.has(r.full_name)) {
+          totalFiles += r.formal_files || 0;
+        }
+      }
+    }
+    return { items, uniqueRepos: allRepoNames.size, totalFiles };
+  }
+
   function renderAppliedVerticals() {
     const cardsEl = document.getElementById("applied-vertical-cards");
     const statusEl = document.getElementById("verticals-status");
@@ -793,18 +885,12 @@
     const filterQ = (document.getElementById("verticals-q")?.value || "").trim().toLowerCase();
     const sortMode = state.verticalsSort === "repos" ? "repos" : "size";
 
-    const items = APPLIED_VERTICALS.map((v) => {
-      // A subject inside a mixed library contributes only its own files.
-      const featured = v.domain
-        ? state.repos
-            .filter((r) => r.shard_files?.length && r.domain_counts?.[v.domain] > 0)
-            .map((r) => ({ ...r, formal_files: r.domain_counts[v.domain] }))
-        : v.repos.map((name) => state.reposByName.get(name)).filter((r) => r?.shard_files?.length);
-      const files = featured.reduce((total, r) => total + (r.formal_files || 0), 0);
-      return { ...v, featured, files, repoCount: featured.length };
-    }).filter((v) => v.repoCount > 0);
+    const { items, uniqueRepos: allUniqueRepos, totalFiles: allTotalFiles } = computeAppliedVerticals();
 
-    if (badgeEl) badgeEl.textContent = String(items.length);
+    if (badgeEl && allUniqueRepos > 0) {
+      badgeEl.textContent = fmt(allUniqueRepos);
+      badgeEl.title = `${fmt(allUniqueRepos)} applied-vertical repositories across ${items.length} verticals (${fmtCompactNum(allTotalFiles)} Lean files)`;
+    }
 
     const filtered = filterQ
       ? items.filter(
@@ -821,15 +907,30 @@
         : b.files - a.files || b.repoCount - a.repoCount || a.label.localeCompare(b.label)
     );
 
-    const wholeRepos = new Set(filtered.filter((v) => !v.domain).flatMap((v) => v.featured.map((r) => r.full_name)));
-    const uniqueRepos = new Set(filtered.flatMap((v) => v.featured.map((r) => r.full_name))).size;
-    const totalFiles = [...wholeRepos].reduce((n, name) => n + state.reposByName.get(name).formal_files, 0)
-      + filtered.filter((v) => v.domain).flatMap((v) => v.featured)
-          .reduce((n, r) => n + (wholeRepos.has(r.full_name) ? 0 : r.formal_files), 0);
+    const wholeRepos = new Set();
+    const uniqueRepoSet = new Set();
+    for (const v of filtered) {
+      for (const r of v.featured) {
+        uniqueRepoSet.add(r.full_name);
+        if (r._isWhole) wholeRepos.add(r.full_name);
+      }
+    }
+    const uniqueRepos = uniqueRepoSet.size;
+    let totalFiles = 0;
+    for (const name of wholeRepos) {
+      totalFiles += state.reposByName.get(name)?.formal_files || 0;
+    }
+    for (const v of filtered) {
+      for (const r of v.featured) {
+        if (!r._isWhole && !wholeRepos.has(r.full_name)) {
+          totalFiles += r.formal_files || 0;
+        }
+      }
+    }
     const maxMetric = Math.max(1, ...filtered.map((v) => (sortMode === "repos" ? v.repoCount : v.files)));
 
     if (statusEl) {
-      statusEl.textContent = `Showing ${filtered.length} applied & commercial vertical subcategories · ${fmt(totalFiles)} Lean files across ${uniqueRepos} featured repositories · sorted by ${sortMode === "repos" ? "repository count" : "size"}`;
+      statusEl.textContent = `Showing ${filtered.length} applied & commercial verticals · ${fmt(totalFiles)} Lean files across ${fmt(uniqueRepos)} tracked repositories · sorted by ${sortMode === "repos" ? "repository count" : "size"}`;
     }
 
     if (!filtered.length) {
@@ -838,12 +939,15 @@
     }
 
     cardsEl.innerHTML = filtered
-      .map(({ label, description, domain, featured, files, repoCount, sampleRepo, samplePath }) => {
+      .map(({ id, label, description, domain, featured, files, repoCount, sampleRepo, samplePath }) => {
         const hasSampleRepo = featured.some((r) => r.full_name === sampleRepo);
         const metricVal = sortMode === "repos" ? repoCount : files;
         const barW = Math.max(3, (100 * metricVal) / maxMetric).toFixed(1);
         const badgeText = sortMode === "repos" ? `${fmt(repoCount)} repos` : `${fmt(files)}`;
         const sortedRepos = [...featured].sort((a, b) => (b.formal_files || 0) - (a.formal_files || 0));
+        const isExpanded = state.expandedVerticals.has(id) || Boolean(filterQ);
+        const visibleRepos = isExpanded ? sortedRepos : sortedRepos.slice(0, 10);
+        const hiddenCount = sortedRepos.length - visibleRepos.length;
         return `
         <article class="domain-card">
           <div>
@@ -858,18 +962,25 @@
             <div class="domain-meta-row" style="margin-bottom:8px;">
               <span>${fmt(files)} Lean files</span>
               <span>·</span>
-              <span>${fmt(repoCount)} featured ${repoCount === 1 ? "repo" : "repos"}</span>
+              <span>${fmt(repoCount)} tracked ${repoCount === 1 ? "repo" : "repos"}</span>
             </div>
             <div class="domain-card-actions">
-              ${sortedRepos
+              ${visibleRepos
                 .map(
                   (r) => `
-                <button class="act-pill" type="button" data-open-shard="${esc(r.full_name)}" data-shard-q="${esc(domain || "")}"
+                <button class="act-pill" type="button" data-open-shard="${esc(r.full_name)}" data-shard-q="${esc(r._isWhole ? "" : (domain || ""))}"
                   title="${esc(r.full_name)} (${fmt(r.formal_files)} files)"
                   aria-label="Browse module shards for ${esc(r.full_name)}">${esc(r.full_name.split("/")[1])}</button>
               `
                 )
                 .join("")}
+              ${
+                hiddenCount > 0
+                  ? `<button class="act-pill" type="button" data-toggle-vertical="${esc(id)}">+${fmt(hiddenCount)} more</button>`
+                  : sortedRepos.length > 10 && !filterQ
+                  ? `<button class="act-pill" type="button" data-toggle-vertical="${esc(id)}">Show fewer</button>`
+                  : ""
+              }
               ${
                 hasSampleRepo
                   ? `<button class="act-pill" type="button" data-slice-repo="${esc(sampleRepo)}"
@@ -1873,7 +1984,10 @@
     const declNote = state.liveDeclCount ? ` · ${fmt(state.liveDeclCount)} declarations` : "";
     const resNote = state.liveResearcherCount ? ` · ${fmt(state.liveResearcherCount)} researchers` : "";
     if (subEl) {
-      subEl.textContent = `Snapshot ${d.snapshot_date} · ${fmt(state.summary?.lean4_total_files || d.total_lean4_files)} Lean 4 files across ${fmt(state.summary?.total_repositories || d.total_lean4_repos)} repos${declNote}${resNote} · +${fmt(sm.added_since_2026_09_01 || 0)} added in the last ${sm.days_since_2026_09_01 || 98} days (${sm.cagr_2022_to_2026_jan_pct || 0}%/yr pre-2026 CAGR → ${sm.q4_2026_doubling_time_days || 0}-day Q4 2026 doubling time).`;
+      const d30 = sm.doubling_time_30d_days || sm.q4_2026_doubling_time_days || 0;
+      const d14 = sm.doubling_time_14d_days;
+      const paceNote = d14 ? `${d30}-day 30d doubling time · ${d14}-day 14d pace` : `${d30}-day doubling time`;
+      subEl.textContent = `Snapshot ${d.snapshot_date} · ${fmt(state.summary?.lean4_total_files || d.total_lean4_files)} Lean 4 files across ${fmt(state.summary?.total_repositories || d.total_lean4_repos)} repos${declNote}${resNote} · +${fmt(sm.added_since_2026_09_01 || 0)} added in the last ${sm.days_since_2026_09_01 || 98} days (${sm.cagr_2022_to_2026_jan_pct || 0}%/yr pre-2026 CAGR → ${paceNote}).`;
     }
     const methEl = document.getElementById("stats-methodology");
     if (methEl) {
@@ -3555,6 +3669,14 @@
       if (openTransBtn) {
         document.getElementById("drawer-backdrop")?.classList.remove("open");
         switchView("translator", { source: openTransBtn.dataset.openTranslator || "" });
+        return;
+      }
+      const toggleVertBtn = e.target.closest("[data-toggle-vertical]");
+      if (toggleVertBtn) {
+        const vid = toggleVertBtn.dataset.toggleVertical;
+        if (state.expandedVerticals.has(vid)) state.expandedVerticals.delete(vid);
+        else state.expandedVerticals.add(vid);
+        renderAppliedVerticals();
         return;
       }
       const sliceBtn = e.target.closest("[data-slice-repo]");

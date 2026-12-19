@@ -82,8 +82,11 @@ def fetch_graphql_meta(repos: list[dict[str, Any]]) -> dict[str, dict[str, Any]]
             text=True,
             timeout=45,
         )
-        if proc.returncode == 0:
-            data = json.loads(proc.stdout).get("data") or {}
+        if proc.stdout.strip():
+            try:
+                data = json.loads(proc.stdout).get("data") or {}
+            except json.JSONDecodeError:
+                data = {}
             for v in data.values():
                 if v and v.get("nameWithOwner"):
                     meta[v["nameWithOwner"].lower()] = {
@@ -250,7 +253,7 @@ def compile_timeline(raw: dict[str, Any], today_str: str) -> dict[str, Any]:
     m_by_date = {m["date"]: m for m in milestones}
     now_pt = m_by_date[today_str]
     now_tot = now_pt["total_files"]
-    summary_metrics = _compute_summary_metrics(m_by_date, now_pt, today_str)
+    summary_metrics = _compute_summary_metrics(m_by_date, now_pt, today_str, series=series)
 
     top_sorted = sorted(meta.items(), key=lambda kv: -(hists[kv[0]][-1][1] if kv[0] in hists else kv[1]["formal_files"]))
     top_surge_repos = []
@@ -301,22 +304,52 @@ FIXED_MILESTONE_DATES = {
 }
 
 
+def _rolling_doubling_days(
+    series: list[dict[str, Any]],
+    now_tot: int,
+    today_dt: datetime,
+    window_days: int,
+) -> float | None:
+    if not series or now_tot <= 0:
+        return None
+    target_str = (today_dt - timedelta(days=window_days)).strftime("%Y-%m-%d")
+    base_pt = None
+    for pt in series:
+        dt = str(pt.get("date") or "")
+        if dt and dt <= target_str:
+            base_pt = pt
+    if not base_pt:
+        return None
+    base_tot = int(base_pt.get("total_files") or 0)
+    if base_tot <= 0 or now_tot <= base_tot:
+        return None
+    actual_days = max(1, (today_dt - datetime.strptime(base_pt["date"], "%Y-%m-%d")).days)
+    return round(actual_days / math.log2(now_tot / base_tot), 1)
+
+
 def _compute_summary_metrics(
     m_by_date: dict[str, dict[str, Any]],
     now_pt: dict[str, Any],
     today_str: str,
+    series: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     now_tot = int(now_pt["total_files"])
+    today_dt = datetime.strptime(today_str, "%Y-%m-%d")
     base_2022 = max(1, int((m_by_date.get("2022-01-01") or {}).get("total_files") or 1))
     jan_2026_row = m_by_date.get("2026-01-01") or {}
     jan_2026 = max(1, int(jan_2026_row.get("total_files") or 1))
     jan_2026_repos = int(jan_2026_row.get("repo_count") or 0)
     sep_2026 = max(1, int((m_by_date.get("2026-09-01") or {}).get("total_files") or 1))
+    oct_2026 = max(1, int((m_by_date.get("2026-10-01") or {}).get("total_files") or sep_2026))
     nov_2026 = max(1, int((m_by_date.get("2026-11-01") or {}).get("total_files") or 1))
     dec_1 = max(1, int((m_by_date.get("2026-12-01") or {}).get("total_files") or 1))
 
-    days_sep_now = max(1, (datetime.strptime(today_str, "%Y-%m-%d") - datetime(2026, 9, 1)).days)
-    doubling_q4_days = round(days_sep_now / math.log2(max(1.01, now_tot / sep_2026)), 1)
+    days_sep_now = max(1, (today_dt - datetime(2026, 9, 1)).days)
+    days_oct_now = max(1, (today_dt - datetime(2026, 10, 1)).days)
+    doubling_sep_days = round(days_sep_now / math.log2(max(1.01, now_tot / sep_2026)), 1)
+    doubling_q4_days = round(days_oct_now / math.log2(max(1.01, now_tot / oct_2026)), 1)
+    doubling_30d_days = _rolling_doubling_days(series or [], now_tot, today_dt, 30) or doubling_q4_days
+    doubling_14d_days = _rolling_doubling_days(series or [], now_tot, today_dt, 14) or doubling_30d_days
     cagr_2022_2025 = round(((jan_2026 / base_2022) ** (1 / 4) - 1) * 100, 1)
 
     return {
@@ -327,7 +360,10 @@ def _compute_summary_metrics(
         "days_since_2026_09_01": days_sep_now,
         "added_since_2026_11_01": now_tot - nov_2026,
         "added_since_2026_12_01": now_tot - dec_1,
+        "doubling_time_30d_days": doubling_30d_days,
+        "doubling_time_14d_days": doubling_14d_days,
         "q4_2026_doubling_time_days": doubling_q4_days,
+        "sep_2026_doubling_time_days": doubling_sep_days,
         "repos_added_in_2026": int(now_pt["repo_count"]) - jan_2026_repos,
         "cohort_shares_pct": {
             "frontier": round(int(now_pt["frontier"]) / max(1, now_tot) * 100, 1),
@@ -418,7 +454,7 @@ def main() -> None:
         m_by_date = {m["date"]: m for m in kept_milestones}
 
         # Recompute summary metrics so KPI cards, subtitle, doubling time, and cohort shares stay fresh
-        doc["summary_metrics"] = _compute_summary_metrics(m_by_date, pt, today_str)
+        doc["summary_metrics"] = _compute_summary_metrics(m_by_date, pt, today_str, series=series)
 
         # Refresh top 12 largest Lean 4 repos while preserving exact launch dates where known
         prev_top = {t["repo"]: t for t in (doc.get("top_surge_repos") or []) if isinstance(t, dict) and t.get("repo")}

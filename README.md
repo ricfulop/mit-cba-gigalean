@@ -134,9 +134,9 @@ Live commit-tree telemetry from [**gigalean.org/#stats**](https://www.gigalean.o
 
 [![Lean 4 Ecosystem Growth & Telemetry](docs/assets/figs/growth_readme.svg)](https://www.gigalean.org/#stats)
 
-| Lean 4 `.lean` Files | 2026 YTD Growth | Q4 2026 Doubling Time | Tracked Lean 4 Repos |
+| Lean 4 `.lean` Files | 2026 YTD Growth | 30-Day Doubling Time | Tracked Lean 4 Repos |
 |---:|---:|---:|---:|
-| **6,334,427** (`1418.0×` since Jan 2022) | **120.5×** (`+6,173,751` since Sep 1) | **20.6 days** (vs `85.2%/yr` pre-2026 CAGR) | **2,100** (`+1,885` in 2026) |
+| **6,334,427** (`566.7×` since Jan 2022) | **58.1×** (`+5,817,906` since Sep 1) | **19.4 days** (`17.6d` 14-day pace) | **2,100** (`+1,482` in 2026) |
 
 **Cohort shares (2026-12-19):** Community & Research `68.5%` · Frontier Lab & Agent Corpora `26.8%` · DeepMind Formal Papers `4.0%` · Core Foundations `0.7%`
 
@@ -145,33 +145,33 @@ Live commit-tree telemetry from [**gigalean.org/#stats**](https://www.gigalean.o
 
 | Date | Total `.lean` Files | Repos | Frontier &amp; Agents | DM Papers | Community | Core |
 |---|---:|---:|---:|---:|---:|---:|
-| `2022-01-01` | **4,467** | 41 | 0 | 0 | 2,162 | 2,305 |
-| `2023-01-01` | **6,794** | 63 | 0 | 0 | 3,486 | 3,308 |
-| `2024-01-01` | **12,786** | 106 | 2 | 0 | 5,857 | 6,927 |
-| `2025-01-01` | **23,385** | 153 | 19 | 0 | 12,864 | 10,502 |
-| `2026-01-01` | **52,577** | 215 | 1,137 | 0 | 36,149 | 15,291 |
-| `2026-06-01` | **75,170** | 273 | 4,506 | 0 | 53,400 | 17,264 |
-| `2026-09-01` | **160,676** | 305 | 50,079 | 0 | 92,261 | 18,336 |
-| `2026-10-01` | **267,449** | 320 | 141,930 | 0 | 106,642 | 18,877 |
-| `2026-11-01` | **774,120** | 336 | 621,497 | 0 | 127,995 | 24,628 |
-| `2026-11-15` | **907,317** | 353 | 733,350 | 0 | 144,074 | 29,893 |
-| `2026-12-01` | **1,491,963** | 398 | 1,265,673 | 0 | 189,717 | 36,573 |
+| `2022-01-01` | **11,178** | 99 | 0 | 0 | 6,361 | 4,817 |
+| `2023-01-01` | **16,668** | 145 | 0 | 0 | 9,146 | 7,522 |
+| `2024-01-01` | **29,060** | 268 | 2 | 0 | 18,786 | 10,272 |
+| `2025-01-01` | **49,724** | 412 | 19 | 0 | 36,173 | 13,532 |
+| `2026-01-01` | **109,104** | 618 | 2,515 | 0 | 89,457 | 17,132 |
+| `2026-06-01` | **188,239** | 799 | 7,321 | 0 | 162,246 | 18,672 |
+| `2026-09-01` | **516,521** | 938 | 89,304 | 0 | 407,606 | 19,611 |
+| `2026-10-01` | **801,904** | 1,003 | 190,708 | 0 | 591,280 | 19,916 |
+| `2026-11-01` | **1,717,442** | 1,103 | 642,018 | 0 | 1,049,324 | 26,100 |
+| `2026-11-15` | **2,081,391** | 1,154 | 745,654 | 0 | 1,304,660 | 31,077 |
+| `2026-12-01` | **2,933,266** | 1,337 | 1,256,069 | 0 | 1,640,434 | 36,763 |
 | `2026-12-19` | **6,334,427** | 2,100 | 1,696,079 | 256,426 | 4,338,763 | 43,159 |
 
 **Top Repositories Driving the 2026 Surge:**
 
 | Repository | `.lean` Files | Launch Date | Cohort |
 |---|---:|---|---|
-| [`pj-mathematician/square-packing-proofs`](https://github.com/pj-mathematician/square-packing-proofs) | **437,562** | `2026-12-17` | `community` |
-| [`humanfia/math`](https://github.com/humanfia/math) | **289,441** | `2026-12-15` | `community` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed) | **272,954** | `2026-12-17` | `community` |
+| [`pj-mathematician/square-packing-proofs`](https://github.com/pj-mathematician/square-packing-proofs) | **437,562** | `2026-12-15` | `community` |
+| [`humanfia/math`](https://github.com/humanfia/math) | **289,441** | `2026-12-03` | `community` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](https://github.com/Stratum-Research-Group/0.LeanMathlibs_proofed) | **272,954** | `2026-12-04` | `community` |
 | [`AxiomMath/CFSG`](https://github.com/AxiomMath/CFSG) | **228,491** | `2026-10-27` | `frontier` |
 | [`openai/math`](https://github.com/openai/math) | **212,303** | `2026-10-06` | `frontier` |
 | [`CocoSgt/riemann-hypothesis-lean`](https://github.com/CocoSgt/riemann-hypothesis-lean) | **175,187** | `2026-11-20` | `frontier` |
 | [`lefttosolve2/open-math-agents`](https://github.com/lefttosolve2/open-math-agents) | **162,458** | `2026-11-25` | `frontier` |
 | [`open-goat/pequalnp-proofs`](https://github.com/open-goat/pequalnp-proofs) | **148,626** | `2026-11-22` | `frontier` |
-| [`math-yiluo/Langlands-lib`](https://github.com/math-yiluo/Langlands-lib) | **109,886** | `2026-12-12` | `community` |
-| [`VladimirReshetnikov/ProveIt`](https://github.com/VladimirReshetnikov/ProveIt) | **109,487** | `2026-12-10` | `community` |
+| [`math-yiluo/Langlands-lib`](https://github.com/math-yiluo/Langlands-lib) | **109,886** | `2026-10-22` | `community` |
+| [`VladimirReshetnikov/ProveIt`](https://github.com/VladimirReshetnikov/ProveIt) | **109,487** | `2026-05-20` | `community` |
 
 </details>
 
