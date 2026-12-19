@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-19T18:18:39Z",
+  "checked_at_utc": "2026-12-19T18:39:35Z",
   "lookback_days": 14,
-  "candidate_count": 46,
+  "candidate_count": 45,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -130,11 +130,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-19T18:15:30Z",
+      "pushed_at": "2026-12-19T18:22:23Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "5df309d477c98bb6dd2caae5b052c5dcaeb26ab7"
+      "head_sha": "1bf5d1eb21ba4345df25a8fef4e4ab9aa5a25105"
     },
     {
       "full_name": "emberian/qsag",
@@ -225,17 +225,6 @@
       "head_sha": "22fee5f1faddff5ec51ff9a211ca06c1bd900f83"
     },
     {
-      "full_name": "jeffgurd888/thet-logos",
-      "html_url": "https://github.com/jeffgurd888/thet-logos",
-      "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-19T10:46:10Z",
-      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
-      "suggested_domain": "category-theory",
-      "discovery_source": "github_search",
-      "head_sha": "ceffbc14f07d90156cb48a65751fc03ad59d1741"
-    },
-    {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
@@ -256,6 +245,17 @@
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "66fc976497400c8a371dba2a479ac5a71b586e0f"
+    },
+    {
+      "full_name": "jeffgurd888/thet-logos",
+      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "stars": 3,
+      "default_branch": "master",
+      "pushed_at": "2026-12-19T18:19:16Z",
+      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
+      "suggested_domain": "category-theory",
+      "discovery_source": "github_search",
+      "head_sha": "089e933c3d927067b33c054e5d1a83f96f89dc16"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -749,20 +749,6 @@
         "estimated_jaccard": 0.875
       },
       "head_sha": "64a3b0deef7e63b6a687706bec1fda594447f7e4"
-    },
-    {
-      "full_name": "schlafly1/mathsearch",
-      "html_url": "https://github.com/schlafly1/mathsearch",
-      "stars": 0,
-      "default_branch": "master",
-      "pushed_at": "2026-12-12T07:23:39Z",
-      "description": "verdict: is this theorem proved in Lean? Searches PaperLib, Mathlib and formal-papers; reports PROVED / CONDITIONAL / FALSE / UNKNOWN with axiom checks",
-      "suggested_domain": "tactics-meta-infrastructure",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Machine Learning for Theorem Proving",
-      "zulip_topic": "tool for searching lean theorems",
-      "zulip_mentions": 1,
-      "head_sha": "436279cad03bbe999408beae88e777c136195779"
     }
   ]
 }
