@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `06f9e500a973055139810516bd23f39697799794`
 - **Formal Proof Files:** `1,280` (out of `2,645` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/solana-foundation__leanprover-solanalib.jsonl.gz` (14.5 KB)
-- **Upstream Git Size:** `12.83 MB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `12.83 MB` | **Stars:** `11` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-04T19:12:43Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

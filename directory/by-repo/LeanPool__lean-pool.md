@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `27074af0d88e92e3b516080ae28117298f7d9b9e`
 - **Formal Proof Files:** `105,794` (out of `107,758` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LeanPool__lean-pool__part01.jsonl.gz`, `index/repos/LeanPool__lean-pool__part02.jsonl.gz`, `index/repos/LeanPool__lean-pool__part03.jsonl.gz`, `index/repos/LeanPool__lean-pool__part04.jsonl.gz`, `index/repos/LeanPool__lean-pool__part05.jsonl.gz` (1.22 MB)
-- **Upstream Git Size:** `886.38 MB` | **Stars:** `163` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T05:55:22Z`
+- **Upstream Git Size:** `887.44 MB` | **Stars:** `164` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T11:18:34Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

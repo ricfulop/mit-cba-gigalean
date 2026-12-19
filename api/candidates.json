@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-19T06:23:19Z",
+  "checked_at_utc": "2026-12-19T12:18:59Z",
   "lookback_days": 14,
-  "candidate_count": 45,
+  "candidate_count": 46,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -130,7 +130,7 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-19T06:05:05Z",
+      "pushed_at": "2026-12-19T09:51:37Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
@@ -225,17 +225,6 @@
       "head_sha": "22fee5f1faddff5ec51ff9a211ca06c1bd900f83"
     },
     {
-      "full_name": "brandonrdug/holonics",
-      "html_url": "https://github.com/brandonrdug/holonics",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-18T18:36:43Z",
-      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "44d6299ce6cc18fb5361384f2e94405f853d0321"
-    },
-    {
       "full_name": "lfglabs-dev/lean-native",
       "html_url": "https://github.com/lfglabs-dev/lean-native",
       "stars": 3,
@@ -251,11 +240,22 @@
       "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-19T03:36:20Z",
+      "pushed_at": "2026-12-19T10:46:10Z",
       "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "bffbbaee66332e7420e384bcda7bf6fccd83f7ad"
+      "head_sha": "ceffbc14f07d90156cb48a65751fc03ad59d1741"
+    },
+    {
+      "full_name": "brandonrdug/holonics",
+      "html_url": "https://github.com/brandonrdug/holonics",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-19T11:50:24Z",
+      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "44d6299ce6cc18fb5361384f2e94405f853d0321"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -419,11 +419,11 @@
       "html_url": "https://github.com/kim-em/lean-hardware-float",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-19T02:10:47Z",
+      "pushed_at": "2026-12-19T09:52:14Z",
       "description": "x86-64 scalar SSE floating point (IEEE 754 binary32/64) in Lean 4",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "34fec4cb8e1d39fec270f63a5239b075bfa15207"
+      "head_sha": "a7703f64b20f88b4ad34a0b533854fbcd9cc8731"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -651,6 +651,31 @@
       "head_sha": "87931bb4580e5e9846def9cd66d1cf8e6760aadc"
     },
     {
+      "full_name": "Siddhartha-Mahajan/suranyi-lean",
+      "html_url": "https://github.com/Siddhartha-Mahajan/suranyi-lean",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-16T22:27:52Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "Siddhartha-Mahajan/suranyi-lean",
+        "head_sha": "4bed305bd6c6483ccb9302893305b21e50e759c0",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-16T22:27:52Z",
+        "formal_files": 840,
+        "distinct_files": 840,
+        "source_files": 840,
+        "overlaps": "alex-berish/maths",
+        "reference_sha": "0e0f23c6a772f68363a1fffc1942779c53d31ef4",
+        "estimated_jaccard": 0.90625
+      },
+      "head_sha": "4bed305bd6c6483ccb9302893305b21e50e759c0"
+    },
+    {
       "full_name": "evnsnclr/buchi-palomar",
       "html_url": "https://github.com/evnsnclr/buchi-palomar",
       "default_branch": "main",
@@ -705,17 +730,17 @@
       "html_url": "https://github.com/aaddbda/collatz-explicit-density-e146",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-19T06:13:43Z",
+      "pushed_at": "2026-12-19T09:39:35Z",
       "description": "",
       "suggested_domain": "number-theory",
       "discovery_source": "active_lean",
       "content_screen": {
         "full_name": "aaddbda/collatz-explicit-density-e146",
-        "head_sha": "757df0300bf99fa063ddab13fb3b2ba3653b537e",
+        "head_sha": "64a3b0deef7e63b6a687706bec1fda594447f7e4",
         "status": "review_overlap",
         "default_branch": "main",
         "stars": 1,
-        "pushed_at": "2026-12-19T06:13:43Z",
+        "pushed_at": "2026-12-19T09:39:35Z",
         "formal_files": 1144,
         "distinct_files": 1144,
         "source_files": 1144,
@@ -723,7 +748,7 @@
         "reference_sha": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
         "estimated_jaccard": 0.875
       },
-      "head_sha": "757df0300bf99fa063ddab13fb3b2ba3653b537e"
+      "head_sha": "64a3b0deef7e63b6a687706bec1fda594447f7e4"
     },
     {
       "full_name": "schlafly1/mathsearch",

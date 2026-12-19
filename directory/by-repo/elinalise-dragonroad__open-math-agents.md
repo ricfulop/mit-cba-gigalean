@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/elinalise-dragonroad/open-math-agents
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c1beeacdd5d2350c1afe85212e453aeba20a4551`
+- **Pinned Commit (`main`):** `55ccf282addaca8c88499cb6a9b73928fd3f5520`
 - **Formal Proof Files:** `53,247` (out of `53,615` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/elinalise-dragonroad__open-math-agents__part01.jsonl.gz`, `index/repos/elinalise-dragonroad__open-math-agents__part02.jsonl.gz`, `index/repos/elinalise-dragonroad__open-math-agents__part03.jsonl.gz` (406.0 KB)
-- **Upstream Git Size:** `513.55 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T06:16:42Z`
+- **Upstream Git Size:** `514.23 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T12:13:19Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch elinalise-dragonroad/open-math-agents --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField.lean)
-- `algebra`: [`proofs/Arxiv.2604.08040.cyc_alternatingGroup_five.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/Arxiv.2604.08040.cyc_alternatingGroup_five.lean)
-- `algebra`: [`proofs/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field.lean)
-- `algebraic-geometry`: [`proofs/AlgebraicGeometry.Scheme.hasFiniteCoproductsVectorBundles.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/AlgebraicGeometry.Scheme.hasFiniteCoproductsVectorBundles.lean)
-- `algebraic-geometry`: [`proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_one.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_one.lean)
-- `algebraic-geometry`: [`proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_two.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_two.lean)
-- `analysis`: [`proofs/Arxiv.2607.03582.volume_lpSum_eq_of_isParallelogramAtOrigin.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/Arxiv.2607.03582.volume_lpSum_eq_of_isParallelogramAtOrigin.lean)
-- `analysis`: [`proofs/Arxiv.2607.03582.volume_lpSum_le.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/Arxiv.2607.03582.volume_lpSum_le.lean)
-- `analysis`: [`proofs/Erdos1092.f_asymptotic_2.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/Erdos1092.f_asymptotic_2.lean)
-- `category-theory`: [`proofs/Green31.green_31.variants.abelian.R1.H1.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/Green31.green_31.variants.abelian.R1.H1.lean)
-- `category-theory`: [`proofs/LeinsterGroup.abelian_is_leinster_iff_cyclic_perfect.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/LeinsterGroup.abelian_is_leinster_iff_cyclic_perfect.lean)
-- `category-theory`: [`reductions/Green31.green_31.variants.abelian.R1.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/reductions/Green31.green_31.variants.abelian.R1.lean)
-- `combinatorics`: [`proofs/ChebyshevBias.knapowski_turan_natural_density_false.R1.H3.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/ChebyshevBias.knapowski_turan_natural_density_false.R1.H3.lean)
-- `combinatorics`: [`proofs/ChebyshevBias.knapowski_turan_natural_density_false.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/ChebyshevBias.knapowski_turan_natural_density_false.lean)
-- `combinatorics`: [`proofs/Erdos1.erdos_1.variants.lb.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/Erdos1.erdos_1.variants.lb.lean)
-- `computer-science-verification`: [`proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H1.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H1.lean)
-- `computer-science-verification`: [`proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H2.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H2.lean)
-- `computer-science-verification`: [`proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/c1beeacdd5d2350c1afe85212e453aeba20a4551/proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.lean)
+- `algebra`: [`proofs/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField.lean)
+- `algebra`: [`proofs/Arxiv.2604.08040.cyc_alternatingGroup_five.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/Arxiv.2604.08040.cyc_alternatingGroup_five.lean)
+- `algebra`: [`proofs/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field.lean)
+- `algebraic-geometry`: [`proofs/AlgebraicGeometry.Scheme.hasFiniteCoproductsVectorBundles.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/AlgebraicGeometry.Scheme.hasFiniteCoproductsVectorBundles.lean)
+- `algebraic-geometry`: [`proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_one.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_one.lean)
+- `algebraic-geometry`: [`proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_two.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_two.lean)
+- `analysis`: [`proofs/Arxiv.2607.03582.volume_lpSum_eq_of_isParallelogramAtOrigin.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/Arxiv.2607.03582.volume_lpSum_eq_of_isParallelogramAtOrigin.lean)
+- `analysis`: [`proofs/Arxiv.2607.03582.volume_lpSum_le.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/Arxiv.2607.03582.volume_lpSum_le.lean)
+- `analysis`: [`proofs/Erdos1092.f_asymptotic_2.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/Erdos1092.f_asymptotic_2.lean)
+- `category-theory`: [`proofs/Green31.green_31.variants.abelian.R1.H1.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/Green31.green_31.variants.abelian.R1.H1.lean)
+- `category-theory`: [`proofs/LeinsterGroup.abelian_is_leinster_iff_cyclic_perfect.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/LeinsterGroup.abelian_is_leinster_iff_cyclic_perfect.lean)
+- `category-theory`: [`reductions/Green31.green_31.variants.abelian.R1.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/reductions/Green31.green_31.variants.abelian.R1.lean)
+- `combinatorics`: [`proofs/ChebyshevBias.knapowski_turan_natural_density_false.R1.H3.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/ChebyshevBias.knapowski_turan_natural_density_false.R1.H3.lean)
+- `combinatorics`: [`proofs/ChebyshevBias.knapowski_turan_natural_density_false.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/ChebyshevBias.knapowski_turan_natural_density_false.lean)
+- `combinatorics`: [`proofs/Erdos1.erdos_1.variants.lb.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/Erdos1.erdos_1.variants.lb.lean)
+- `computer-science-verification`: [`proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H1.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H1.lean)
+- `computer-science-verification`: [`proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H2.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H2.lean)
+- `computer-science-verification`: [`proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.lean`](https://github.com/elinalise-dragonroad/open-math-agents/blob/55ccf282addaca8c88499cb6a9b73928fd3f5520/proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.lean)

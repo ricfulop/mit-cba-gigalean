@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dc2cb6b4bc39755aa986c0a3239ad1b1db79de28`
 - **Formal Proof Files:** `287,698` (out of `302,423` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part01.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part02.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part03.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part04.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part05.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part06.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part07.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part08.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part09.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part10.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part11.jsonl.gz`, `index/repos/Stratum-Research-Group__0.LeanMathlibs_proofed__part12.jsonl.gz` (3.88 MB)
-- **Upstream Git Size:** `1.28 GB` | **Stars:** `0` | **License:** `Unknown`
+- **Upstream Git Size:** `1.30 GB` | **Stars:** `0` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T06:10:55Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
