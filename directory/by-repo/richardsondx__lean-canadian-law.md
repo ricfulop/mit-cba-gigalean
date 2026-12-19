@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/richardsondx/lean-canadian-law
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4380eb5c81784560084b31f923c8ef461707fa17`
-- **Formal Proof Files:** `547` (out of `7,947` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fb5b3cdea8a48a4484bc7929ba04fb729fbacd57`
+- **Formal Proof Files:** `550` (out of `7,996` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/richardsondx__lean-canadian-law.jsonl.gz` (6.7 KB)
-- **Upstream Git Size:** `75.75 MB` | **Stars:** `289` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-19T12:07:32Z`
+- **Upstream Git Size:** `78.59 MB` | **Stars:** `289` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-19T18:11:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,13 +18,13 @@ python3 scripts/gigalean.py fetch richardsondx/lean-canadian-law --dest .cache/c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 440 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 443 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 107 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `CaLaw` | 248 |
+| `tensors-ml-gpu` | `CaLaw` | 251 |
 | `tensors-ml-gpu` | `Gen` | 125 |
 | `computer-science-verification` | `CaLaw` | 107 |
 | `tensors-ml-gpu` | `tests` | 57 |
@@ -36,9 +36,9 @@ python3 scripts/gigalean.py fetch richardsondx/lean-canadian-law --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`CaLaw/Semantics/Adapters.lean`](https://github.com/richardsondx/lean-canadian-law/blob/4380eb5c81784560084b31f923c8ef461707fa17/CaLaw/Semantics/Adapters.lean)
-- `computer-science-verification`: [`CaLaw/Semantics/AlternativeMeasuresAMeaning.lean`](https://github.com/richardsondx/lean-canadian-law/blob/4380eb5c81784560084b31f923c8ef461707fa17/CaLaw/Semantics/AlternativeMeasuresAMeaning.lean)
-- `computer-science-verification`: [`CaLaw/Semantics/AlternativeMeasuresBMeaning.lean`](https://github.com/richardsondx/lean-canadian-law/blob/4380eb5c81784560084b31f923c8ef461707fa17/CaLaw/Semantics/AlternativeMeasuresBMeaning.lean)
-- `tensors-ml-gpu`: [`Bills/C43.lean`](https://github.com/richardsondx/lean-canadian-law/blob/4380eb5c81784560084b31f923c8ef461707fa17/Bills/C43.lean)
-- `tensors-ml-gpu`: [`CaLaw.lean`](https://github.com/richardsondx/lean-canadian-law/blob/4380eb5c81784560084b31f923c8ef461707fa17/CaLaw.lean)
-- `tensors-ml-gpu`: [`CaLaw/Basic.lean`](https://github.com/richardsondx/lean-canadian-law/blob/4380eb5c81784560084b31f923c8ef461707fa17/CaLaw/Basic.lean)
+- `computer-science-verification`: [`CaLaw/Semantics/Adapters.lean`](https://github.com/richardsondx/lean-canadian-law/blob/fb5b3cdea8a48a4484bc7929ba04fb729fbacd57/CaLaw/Semantics/Adapters.lean)
+- `computer-science-verification`: [`CaLaw/Semantics/AlternativeMeasuresAMeaning.lean`](https://github.com/richardsondx/lean-canadian-law/blob/fb5b3cdea8a48a4484bc7929ba04fb729fbacd57/CaLaw/Semantics/AlternativeMeasuresAMeaning.lean)
+- `computer-science-verification`: [`CaLaw/Semantics/AlternativeMeasuresBMeaning.lean`](https://github.com/richardsondx/lean-canadian-law/blob/fb5b3cdea8a48a4484bc7929ba04fb729fbacd57/CaLaw/Semantics/AlternativeMeasuresBMeaning.lean)
+- `tensors-ml-gpu`: [`Bills/C43.lean`](https://github.com/richardsondx/lean-canadian-law/blob/fb5b3cdea8a48a4484bc7929ba04fb729fbacd57/Bills/C43.lean)
+- `tensors-ml-gpu`: [`CaLaw.lean`](https://github.com/richardsondx/lean-canadian-law/blob/fb5b3cdea8a48a4484bc7929ba04fb729fbacd57/CaLaw.lean)
+- `tensors-ml-gpu`: [`CaLaw/Basic.lean`](https://github.com/richardsondx/lean-canadian-law/blob/fb5b3cdea8a48a4484bc7929ba04fb729fbacd57/CaLaw/Basic.lean)

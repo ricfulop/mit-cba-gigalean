@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ionathanch/MutualInduction
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a4a2f5e938f8e22f4dde83f3bc93e7c3be2d51d0`
+- **Pinned Commit (`main`):** `7553b62a5cf56e526a4993d507dcd4991fc2b5e1`
 - **Formal Proof Files:** `17` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ionathanch__MutualInduction.jsonl.gz` (360 B)
-- **Upstream Git Size:** `286.0 KB` | **Stars:** `33` | **License:** `Zlib`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-17T20:49:54Z`
+- **Upstream Git Size:** `287.0 KB` | **Stars:** `33` | **License:** `Zlib`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-19T14:22:50Z`
 - **Notes:** A mutual induction tactic for Lean 4.
 
 ## Agent Commands
@@ -31,6 +31,6 @@ python3 scripts/gigalean.py fetch ionathanch/MutualInduction --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`AllTest/All.lean`](https://github.com/ionathanch/MutualInduction/blob/a4a2f5e938f8e22f4dde83f3bc93e7c3be2d51d0/AllTest/All.lean)
-- `information-game-theory`: [`Joint.lean`](https://github.com/ionathanch/MutualInduction/blob/a4a2f5e938f8e22f4dde83f3bc93e7c3be2d51d0/Joint.lean)
-- `information-game-theory`: [`JointTest/EvenOdd.lean`](https://github.com/ionathanch/MutualInduction/blob/a4a2f5e938f8e22f4dde83f3bc93e7c3be2d51d0/JointTest/EvenOdd.lean)
+- `information-game-theory`: [`AllTest/All.lean`](https://github.com/ionathanch/MutualInduction/blob/7553b62a5cf56e526a4993d507dcd4991fc2b5e1/AllTest/All.lean)
+- `information-game-theory`: [`Joint.lean`](https://github.com/ionathanch/MutualInduction/blob/7553b62a5cf56e526a4993d507dcd4991fc2b5e1/Joint.lean)
+- `information-game-theory`: [`JointTest/EvenOdd.lean`](https://github.com/ionathanch/MutualInduction/blob/7553b62a5cf56e526a4993d507dcd4991fc2b5e1/JointTest/EvenOdd.lean)

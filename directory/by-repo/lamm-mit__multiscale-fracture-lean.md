@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6f32aaf17294dfb8ec21b880b705d37b4b0c9917`
 - **Formal Proof Files:** `1,074` (out of `1,582` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lamm-mit__multiscale-fracture-lean.jsonl.gz` (8.8 KB)
-- **Upstream Git Size:** `45.24 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `45.24 MB` | **Stars:** `4` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T19:52:59Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

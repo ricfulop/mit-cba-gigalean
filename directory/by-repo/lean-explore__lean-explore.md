@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6cfbc6303a1992169003c53323d5adfa514c1e0a`
 - **Formal Proof Files:** `14` (out of `331` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-explore__lean-explore.jsonl.gz` (414 B)
-- **Upstream Git Size:** `4.42 MB` | **Stars:** `85` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.42 MB` | **Stars:** `86` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T21:14:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

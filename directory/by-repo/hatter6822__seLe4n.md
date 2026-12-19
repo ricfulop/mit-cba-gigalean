@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d3ba58f349532cabe50011cd20f3f5e70e4fe80e`
 - **Formal Proof Files:** `878` (out of `1,516` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hatter6822__seLe4n.jsonl.gz` (10.3 KB)
-- **Upstream Git Size:** `249.34 MB` | **Stars:** `24` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-19T06:08:41Z`
+- **Upstream Git Size:** `249.62 MB` | **Stars:** `24` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-19T13:06:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/libdither/disp
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1899265c48740ad6e2c00a3cf6786d0444f26fca`
-- **Formal Proof Files:** `37` (out of `2,191` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `7552160cb821da31c7e5d95877ee769fc02ea8d1`
+- **Formal Proof Files:** `37` (out of `2,209` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/libdither__disp.jsonl.gz` (567 B)
-- **Upstream Git Size:** `218.25 MB` | **Stars:** `40` | **License:** `Unlicense`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T08:55:04Z`
+- **Upstream Git Size:** `218.27 MB` | **Stars:** `40` | **License:** `Unlicense`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T17:08:37Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch libdither/disp --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`research/linear-ic-net/ideal/dump_old.lean`](https://github.com/libdither/disp/blob/1899265c48740ad6e2c00a3cf6786d0444f26fca/research/linear-ic-net/ideal/dump_old.lean)
-- `tactics-meta-infrastructure`: [`core/lean/ExtLift.lean`](https://github.com/libdither/disp/blob/1899265c48740ad6e2c00a3cf6786d0444f26fca/core/lean/ExtLift.lean)
-- `tactics-meta-infrastructure`: [`core/lean/ExtProofs.lean`](https://github.com/libdither/disp/blob/1899265c48740ad6e2c00a3cf6786d0444f26fca/core/lean/ExtProofs.lean)
-- `tactics-meta-infrastructure`: [`core/lean/ExtSpec.lean`](https://github.com/libdither/disp/blob/1899265c48740ad6e2c00a3cf6786d0444f26fca/core/lean/ExtSpec.lean)
+- `algebra`: [`research/linear-ic-net/ideal/dump_old.lean`](https://github.com/libdither/disp/blob/7552160cb821da31c7e5d95877ee769fc02ea8d1/research/linear-ic-net/ideal/dump_old.lean)
+- `tactics-meta-infrastructure`: [`core/lean/ExtLift.lean`](https://github.com/libdither/disp/blob/7552160cb821da31c7e5d95877ee769fc02ea8d1/core/lean/ExtLift.lean)
+- `tactics-meta-infrastructure`: [`core/lean/ExtProofs.lean`](https://github.com/libdither/disp/blob/7552160cb821da31c7e5d95877ee769fc02ea8d1/core/lean/ExtProofs.lean)
+- `tactics-meta-infrastructure`: [`core/lean/ExtSpec.lean`](https://github.com/libdither/disp/blob/7552160cb821da31c7e5d95877ee769fc02ea8d1/core/lean/ExtSpec.lean)

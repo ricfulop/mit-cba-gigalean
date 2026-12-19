@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/josevalim/lynx
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9d9f37cc8c5bfaab0f25f0f7ab0c9ad8d10ae5cc`
+- **Pinned Commit (`main`):** `2a3bad3a83977dd1bb1caff3a511319b527b5c01`
 - **Formal Proof Files:** `200` (out of `310` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/josevalim__lynx.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `9.57 MB` | **Stars:** `468` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T10:32:33Z`
+- **Upstream Git Size:** `9.60 MB` | **Stars:** `469` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T16:59:14Z`
 - **Notes:** Formally verify Erlang and Elixir programs through embedded Lean 4 proofs.
 
 ## Agent Commands
@@ -35,14 +35,14 @@ python3 scripts/gigalean.py fetch josevalim/lynx --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`test/fixtures/translations/bitstring_matching.Erlang.bitstring_matching.lean`](https://github.com/josevalim/lynx/blob/9d9f37cc8c5bfaab0f25f0f7ab0c9ad8d10ae5cc/test/fixtures/translations/bitstring_matching.Erlang.bitstring_matching.lean)
-- `computer-science-verification`: [`test/fixtures/translations/binary_construction.Erlang.binary_construction.lean`](https://github.com/josevalim/lynx/blob/9d9f37cc8c5bfaab0f25f0f7ab0c9ad8d10ae5cc/test/fixtures/translations/binary_construction.Erlang.binary_construction.lean)
-- `computer-science-verification`: [`test/fixtures/translations/cutoff_termination.Erlang.cutoff_termination._cutoffs.lean`](https://github.com/josevalim/lynx/blob/9d9f37cc8c5bfaab0f25f0f7ab0c9ad8d10ae5cc/test/fixtures/translations/cutoff_termination.Erlang.cutoff_termination._cutoffs.lean)
-- `computer-science-verification`: [`test/fixtures/translations/cutoff_termination.Erlang.cutoff_termination._laws.lean`](https://github.com/josevalim/lynx/blob/9d9f37cc8c5bfaab0f25f0f7ab0c9ad8d10ae5cc/test/fixtures/translations/cutoff_termination.Erlang.cutoff_termination._laws.lean)
-- `formalized-papers-general`: [`examples/bloom_filter/postlude/BloomLemmas.lean`](https://github.com/josevalim/lynx/blob/9d9f37cc8c5bfaab0f25f0f7ab0c9ad8d10ae5cc/examples/bloom_filter/postlude/BloomLemmas.lean)
-- `formalized-papers-general`: [`examples/bloom_filter/prelude/BloomProof.lean`](https://github.com/josevalim/lynx/blob/9d9f37cc8c5bfaab0f25f0f7ab0c9ad8d10ae5cc/examples/bloom_filter/prelude/BloomProof.lean)
-- `formalized-papers-general`: [`examples/elixir/task/prelude/TaskProof.lean`](https://github.com/josevalim/lynx/blob/9d9f37cc8c5bfaab0f25f0f7ab0c9ad8d10ae5cc/examples/elixir/task/prelude/TaskProof.lean)
-- `information-game-theory`: [`test/fixtures/translations/mutual.Erlang.mutual.lean`](https://github.com/josevalim/lynx/blob/9d9f37cc8c5bfaab0f25f0f7ab0c9ad8d10ae5cc/test/fixtures/translations/mutual.Erlang.mutual.lean)
-- `tactics-meta-infrastructure`: [`Lean/ExportModules.lean`](https://github.com/josevalim/lynx/blob/9d9f37cc8c5bfaab0f25f0f7ab0c9ad8d10ae5cc/Lean/ExportModules.lean)
-- `tactics-meta-infrastructure`: [`Lean/Lynx.lean`](https://github.com/josevalim/lynx/blob/9d9f37cc8c5bfaab0f25f0f7ab0c9ad8d10ae5cc/Lean/Lynx.lean)
-- `tactics-meta-infrastructure`: [`Lean/Lynx/Concurrent.lean`](https://github.com/josevalim/lynx/blob/9d9f37cc8c5bfaab0f25f0f7ab0c9ad8d10ae5cc/Lean/Lynx/Concurrent.lean)
+- `combinatorics`: [`test/fixtures/translations/bitstring_matching.Erlang.bitstring_matching.lean`](https://github.com/josevalim/lynx/blob/2a3bad3a83977dd1bb1caff3a511319b527b5c01/test/fixtures/translations/bitstring_matching.Erlang.bitstring_matching.lean)
+- `computer-science-verification`: [`test/fixtures/translations/binary_construction.Erlang.binary_construction.lean`](https://github.com/josevalim/lynx/blob/2a3bad3a83977dd1bb1caff3a511319b527b5c01/test/fixtures/translations/binary_construction.Erlang.binary_construction.lean)
+- `computer-science-verification`: [`test/fixtures/translations/cutoff_termination.Erlang.cutoff_termination._cutoffs.lean`](https://github.com/josevalim/lynx/blob/2a3bad3a83977dd1bb1caff3a511319b527b5c01/test/fixtures/translations/cutoff_termination.Erlang.cutoff_termination._cutoffs.lean)
+- `computer-science-verification`: [`test/fixtures/translations/cutoff_termination.Erlang.cutoff_termination._laws.lean`](https://github.com/josevalim/lynx/blob/2a3bad3a83977dd1bb1caff3a511319b527b5c01/test/fixtures/translations/cutoff_termination.Erlang.cutoff_termination._laws.lean)
+- `formalized-papers-general`: [`examples/bloom_filter/postlude/BloomLemmas.lean`](https://github.com/josevalim/lynx/blob/2a3bad3a83977dd1bb1caff3a511319b527b5c01/examples/bloom_filter/postlude/BloomLemmas.lean)
+- `formalized-papers-general`: [`examples/bloom_filter/prelude/BloomProof.lean`](https://github.com/josevalim/lynx/blob/2a3bad3a83977dd1bb1caff3a511319b527b5c01/examples/bloom_filter/prelude/BloomProof.lean)
+- `formalized-papers-general`: [`examples/elixir/task/prelude/TaskProof.lean`](https://github.com/josevalim/lynx/blob/2a3bad3a83977dd1bb1caff3a511319b527b5c01/examples/elixir/task/prelude/TaskProof.lean)
+- `information-game-theory`: [`test/fixtures/translations/mutual.Erlang.mutual.lean`](https://github.com/josevalim/lynx/blob/2a3bad3a83977dd1bb1caff3a511319b527b5c01/test/fixtures/translations/mutual.Erlang.mutual.lean)
+- `tactics-meta-infrastructure`: [`Lean/ExportModules.lean`](https://github.com/josevalim/lynx/blob/2a3bad3a83977dd1bb1caff3a511319b527b5c01/Lean/ExportModules.lean)
+- `tactics-meta-infrastructure`: [`Lean/Lynx.lean`](https://github.com/josevalim/lynx/blob/2a3bad3a83977dd1bb1caff3a511319b527b5c01/Lean/Lynx.lean)
+- `tactics-meta-infrastructure`: [`Lean/Lynx/Concurrent.lean`](https://github.com/josevalim/lynx/blob/2a3bad3a83977dd1bb1caff3a511319b527b5c01/Lean/Lynx/Concurrent.lean)

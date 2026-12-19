@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `22a6cf97b18b10c04cff1d1f48c777c12f26cd98`
 - **Formal Proof Files:** `57` (out of `324` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Julian__lean.nvim.jsonl.gz` (945 B)
-- **Upstream Git Size:** `3.37 MB` | **Stars:** `656` | **License:** `MIT`
+- **Upstream Git Size:** `3.37 MB` | **Stars:** `658` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T19:20:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`dev`):** `6479c9bb8ce67e94b24ffba57f59633b3da9b344`
 - **Formal Proof Files:** `41` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__Pantograph.jsonl.gz` (635 B)
-- **Upstream Git Size:** `1.37 MB` | **Stars:** `90` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.37 MB` | **Stars:** `91` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-15T06:32:46Z`
 - **Notes:** Machine-to-machine proof interaction system for Lean 4.
 

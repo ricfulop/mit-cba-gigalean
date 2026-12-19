@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c4b69de0c532a03eef1ca6e44cb087f695b9699c`
+- **Pinned Commit (`main`):** `acc24f3cb02c61835bb4ff360f753b8d665d3e8a`
 - **Formal Proof Files:** `13` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/linh-math-proofs__kawarabayashi-kreutzer-2007-12257-q15d342fb.jsonl.gz` (383 B)
-- **Upstream Git Size:** `1.37 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T19:27:59Z`
+- **Upstream Git Size:** `1.41 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T17:03:44Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A Polynomial Half-Integral Erdős–Pósa Theorem for Directed Odd Cycles.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch linh-math-proofs/kawarabayashi-kreutzer-2007-1
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/c4b69de0c532a03eef1ca6e44cb087f695b9699c/Challenge.lean)
-- `combinatorics`: [`Defs.lean`](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/c4b69de0c532a03eef1ca6e44cb087f695b9699c/Defs.lean)
-- `combinatorics`: [`DigraphBasics.lean`](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/c4b69de0c532a03eef1ca6e44cb087f695b9699c/DigraphBasics.lean)
-- `number-theory`: [`BipartitePartition.lean`](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/c4b69de0c532a03eef1ca6e44cb087f695b9699c/BipartitePartition.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/acc24f3cb02c61835bb4ff360f753b8d665d3e8a/Challenge.lean)
+- `combinatorics`: [`Defs.lean`](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/acc24f3cb02c61835bb4ff360f753b8d665d3e8a/Defs.lean)
+- `combinatorics`: [`DigraphBasics.lean`](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/acc24f3cb02c61835bb4ff360f753b8d665d3e8a/DigraphBasics.lean)
+- `number-theory`: [`BipartitePartition.lean`](https://github.com/linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb/blob/acc24f3cb02c61835bb4ff360f753b8d665d3e8a/BipartitePartition.lean)

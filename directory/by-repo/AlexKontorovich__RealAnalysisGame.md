@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `930c38333b2edcc3ad27c5f68b9f09210cfaaf62`
 - **Formal Proof Files:** `210` (out of `256` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AlexKontorovich__RealAnalysisGame.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `23.30 MB` | **Stars:** `78` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `23.30 MB` | **Stars:** `79` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-05-22T20:28:12Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

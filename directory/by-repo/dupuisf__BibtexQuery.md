@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `b065468f26a7619fab01ccbb3b0b7d8bdfb68869`
 - **Formal Proof Files:** `11` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dupuisf__BibtexQuery.jsonl.gz` (296 B)
-- **Upstream Git Size:** `156.0 KB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T12:10:22Z`
+- **Upstream Git Size:** `157.0 KB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T12:15:36Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `176e4337311004b244d9b1ff6574406153a40960`
 - **Formal Proof Files:** `5` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__lean4-cli.jsonl.gz` (213 B)
-- **Upstream Git Size:** `156.0 KB` | **Stars:** `133` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T12:09:47Z`
+- **Upstream Git Size:** `158.0 KB` | **Stars:** `133` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T12:52:23Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

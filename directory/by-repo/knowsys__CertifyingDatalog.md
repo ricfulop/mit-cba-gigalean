@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b82a6c0d7f7a62a65f74cc46bd43141acb8af8df`
 - **Formal Proof Files:** `26` (out of `132` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/knowsys__CertifyingDatalog.jsonl.gz` (511 B)
-- **Upstream Git Size:** `86.16 MB` | **Stars:** `16` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `86.16 MB` | **Stars:** `17` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T08:16:26Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

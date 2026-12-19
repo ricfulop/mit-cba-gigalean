@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0f343749a859a448217eeea470b697e2f50e4f95`
 - **Formal Proof Files:** `103` (out of `110` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verse-lab__colean.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `3.78 MB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.80 MB` | **Stars:** `8` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-19T11:16:58Z`
 - **Notes:** Verse Lab coinductive types library and verification primitives for Lean 4.
 

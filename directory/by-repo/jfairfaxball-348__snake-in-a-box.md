@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jfairfaxball-348/snake-in-a-box
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c82539f1b4ab08151f05191d321646c2e4a8e94e`
-- **Formal Proof Files:** `21` (out of `87` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `9401c6066c2c377671087c42445b204e98b1bf68`
+- **Formal Proof Files:** `21` (out of `181` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jfairfaxball-348__snake-in-a-box.jsonl.gz` (486 B)
-- **Upstream Git Size:** `2.81 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T07:55:57Z`
+- **Upstream Git Size:** `2.94 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T15:22:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A 240-edge upper bound for snakes in the nine-dimensional hypercube.
 
 ## Agent Commands
@@ -31,8 +31,8 @@ python3 scripts/gigalean.py fetch jfairfaxball-348/snake-in-a-box --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`research/verification/s014_batches/Snake240AllDegrees.lean`](https://github.com/jfairfaxball-348/snake-in-a-box/blob/c82539f1b4ab08151f05191d321646c2e4a8e94e/research/verification/s014_batches/Snake240AllDegrees.lean)
-- `information-game-theory`: [`formal/Challenge.lean`](https://github.com/jfairfaxball-348/snake-in-a-box/blob/c82539f1b4ab08151f05191d321646c2e4a8e94e/formal/Challenge.lean)
-- `information-game-theory`: [`formal/LeapsInBounds/Proofs/HypercubeF1Cuts.lean`](https://github.com/jfairfaxball-348/snake-in-a-box/blob/c82539f1b4ab08151f05191d321646c2e4a8e94e/formal/LeapsInBounds/Proofs/HypercubeF1Cuts.lean)
-- `information-game-theory`: [`formal/LeapsInBounds/Proofs/HypercubeShell.lean`](https://github.com/jfairfaxball-348/snake-in-a-box/blob/c82539f1b4ab08151f05191d321646c2e4a8e94e/formal/LeapsInBounds/Proofs/HypercubeShell.lean)
-- `number-theory`: [`formal/Snake240Arithmetic.lean`](https://github.com/jfairfaxball-348/snake-in-a-box/blob/c82539f1b4ab08151f05191d321646c2e4a8e94e/formal/Snake240Arithmetic.lean)
+- `computer-science-verification`: [`research/verification/s014_batches/Snake240AllDegrees.lean`](https://github.com/jfairfaxball-348/snake-in-a-box/blob/9401c6066c2c377671087c42445b204e98b1bf68/research/verification/s014_batches/Snake240AllDegrees.lean)
+- `information-game-theory`: [`formal/Challenge.lean`](https://github.com/jfairfaxball-348/snake-in-a-box/blob/9401c6066c2c377671087c42445b204e98b1bf68/formal/Challenge.lean)
+- `information-game-theory`: [`formal/LeapsInBounds/Proofs/HypercubeF1Cuts.lean`](https://github.com/jfairfaxball-348/snake-in-a-box/blob/9401c6066c2c377671087c42445b204e98b1bf68/formal/LeapsInBounds/Proofs/HypercubeF1Cuts.lean)
+- `information-game-theory`: [`formal/LeapsInBounds/Proofs/HypercubeShell.lean`](https://github.com/jfairfaxball-348/snake-in-a-box/blob/9401c6066c2c377671087c42445b204e98b1bf68/formal/LeapsInBounds/Proofs/HypercubeShell.lean)
+- `number-theory`: [`formal/Snake240Arithmetic.lean`](https://github.com/jfairfaxball-348/snake-in-a-box/blob/9401c6066c2c377671087c42445b204e98b1bf68/formal/Snake240Arithmetic.lean)
