@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b8c4a771319a044854a4bbb49b8821381ef86ff8`
 - **Formal Proof Files:** `9,449` (out of `12,684` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/opencompl__lean-mlir.jsonl.gz` (84.0 KB)
-- **Upstream Git Size:** `106.18 MB` | **Stars:** `296` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `106.18 MB` | **Stars:** `297` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:nightly-2025-12-01` | **Last Pushed:** `2026-07-28T08:16:28Z`
 - **Notes:** MLIR and SSA compiler verification theory in Lean 4.
 

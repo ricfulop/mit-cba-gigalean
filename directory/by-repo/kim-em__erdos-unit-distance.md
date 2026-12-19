@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__erdos-unit-distance.jsonl.gz` (299 B)
 - **Upstream Git Size:** `351.0 KB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-12-16T01:38:53Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-12-19T12:11:53Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/aesop
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `81b3292c3757f0e7ba906c9ddfd36aa22f6bccd6`
+- **Pinned Commit (`master`):** `f87ccd51e281863b9c2122609584fed4e6146ead`
 - **Formal Proof Files:** `250` (out of `258` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__aesop.jsonl.gz` (2.9 KB)
 - **Upstream Git Size:** `4.67 MB` | **Stars:** `429` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-18T14:15:29Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T12:11:57Z`
 - **Notes:** Canonical white-box best-first proof search tactic automation for Lean 4.
 
 ## Agent Commands
@@ -33,8 +33,8 @@ python3 scripts/gigalean.py fetch leanprover-community/aesop --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `logic-foundations`: [`AesopTest/Logic.lean`](https://github.com/leanprover-community/aesop/blob/81b3292c3757f0e7ba906c9ddfd36aa22f6bccd6/AesopTest/Logic.lean)
-- `optimization-numerical`: [`Aesop/Script/OptimizeSyntax.lean`](https://github.com/leanprover-community/aesop/blob/81b3292c3757f0e7ba906c9ddfd36aa22f6bccd6/Aesop/Script/OptimizeSyntax.lean)
-- `tactics-meta-infrastructure`: [`Aesop.lean`](https://github.com/leanprover-community/aesop/blob/81b3292c3757f0e7ba906c9ddfd36aa22f6bccd6/Aesop.lean)
-- `tactics-meta-infrastructure`: [`Aesop/BaseM.lean`](https://github.com/leanprover-community/aesop/blob/81b3292c3757f0e7ba906c9ddfd36aa22f6bccd6/Aesop/BaseM.lean)
-- `tactics-meta-infrastructure`: [`Aesop/Builder.lean`](https://github.com/leanprover-community/aesop/blob/81b3292c3757f0e7ba906c9ddfd36aa22f6bccd6/Aesop/Builder.lean)
+- `logic-foundations`: [`AesopTest/Logic.lean`](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/AesopTest/Logic.lean)
+- `optimization-numerical`: [`Aesop/Script/OptimizeSyntax.lean`](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Script/OptimizeSyntax.lean)
+- `tactics-meta-infrastructure`: [`Aesop.lean`](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop.lean)
+- `tactics-meta-infrastructure`: [`Aesop/BaseM.lean`](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/BaseM.lean)
+- `tactics-meta-infrastructure`: [`Aesop/Builder.lean`](https://github.com/leanprover-community/aesop/blob/f87ccd51e281863b9c2122609584fed4e6146ead/Aesop/Builder.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fgdorais/lean4-scalar-arrays
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fefc3d59718c955e85119d801bdfdeb34774d220`
+- **Pinned Commit (`main`):** `26fe320ea0a833672e74dad040e4febb918678b0`
 - **Formal Proof Files:** `246` (out of `274` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__lean4-scalar-arrays.jsonl.gz` (2.1 KB)
 - **Upstream Git Size:** `23.17 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-19T03:06:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T10:24:56Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
@@ -31,6 +31,6 @@ python3 scripts/gigalean.py fetch fgdorais/lean4-scalar-arrays --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`ScalarArray.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/fefc3d59718c955e85119d801bdfdeb34774d220/ScalarArray.lean)
-- `formalized-papers-general`: [`ScalarArray/Bytes.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/fefc3d59718c955e85119d801bdfdeb34774d220/ScalarArray/Bytes.lean)
-- `formalized-papers-general`: [`ScalarArray/Conversions.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/fefc3d59718c955e85119d801bdfdeb34774d220/ScalarArray/Conversions.lean)
+- `formalized-papers-general`: [`ScalarArray.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/26fe320ea0a833672e74dad040e4febb918678b0/ScalarArray.lean)
+- `formalized-papers-general`: [`ScalarArray/Bytes.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/26fe320ea0a833672e74dad040e4febb918678b0/ScalarArray/Bytes.lean)
+- `formalized-papers-general`: [`ScalarArray/Conversions.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/26fe320ea0a833672e74dad040e4febb918678b0/ScalarArray/Conversions.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `02b33d6766765b79dd8a4f9eb4f299afc699cb5d`
 - **Formal Proof Files:** `69` (out of `79` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/insammael__ward-subtraction-lean.jsonl.gz` (862 B)
-- **Upstream Git Size:** `162.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `166.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T05:47:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact periods and preperiods in a family of three-move subtraction games.
 

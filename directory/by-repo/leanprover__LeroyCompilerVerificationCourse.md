@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/LeroyCompilerVerificationCourse
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a2730e7f9228b9d7ecf4510f1f8652f2cae7ba01`
+- **Pinned Commit (`main`):** `ddfc7bf683cb1744b703e4d2355be94513f52d2e`
 - **Formal Proof Files:** `7` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__LeroyCompilerVerificationCourse.jsonl.gz` (239 B)
-- **Upstream Git Size:** `181.0 KB` | **Stars:** `12` | **License:** `LGPL-2.1`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `2025-09-22T19:37:20Z`
+- **Upstream Git Size:** `204.0 KB` | **Stars:** `12` | **License:** `LGPL-2.1`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T10:50:22Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch leanprover/LeroyCompilerVerificationCourse --d
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`LeroyCompilerVerificationCourse.lean`](https://github.com/leanprover/LeroyCompilerVerificationCourse/blob/a2730e7f9228b9d7ecf4510f1f8652f2cae7ba01/LeroyCompilerVerificationCourse.lean)
-- `computer-science-verification`: [`LeroyCompilerVerificationCourse/Compil.lean`](https://github.com/leanprover/LeroyCompilerVerificationCourse/blob/a2730e7f9228b9d7ecf4510f1f8652f2cae7ba01/LeroyCompilerVerificationCourse/Compil.lean)
-- `computer-science-verification`: [`LeroyCompilerVerificationCourse/Constprop.lean`](https://github.com/leanprover/LeroyCompilerVerificationCourse/blob/a2730e7f9228b9d7ecf4510f1f8652f2cae7ba01/LeroyCompilerVerificationCourse/Constprop.lean)
+- `computer-science-verification`: [`LeroyCompilerVerificationCourse.lean`](https://github.com/leanprover/LeroyCompilerVerificationCourse/blob/ddfc7bf683cb1744b703e4d2355be94513f52d2e/LeroyCompilerVerificationCourse.lean)
+- `computer-science-verification`: [`LeroyCompilerVerificationCourse/Compil.lean`](https://github.com/leanprover/LeroyCompilerVerificationCourse/blob/ddfc7bf683cb1744b703e4d2355be94513f52d2e/LeroyCompilerVerificationCourse/Compil.lean)
+- `computer-science-verification`: [`LeroyCompilerVerificationCourse/Constprop.lean`](https://github.com/leanprover/LeroyCompilerVerificationCourse/blob/ddfc7bf683cb1744b703e4d2355be94513f52d2e/LeroyCompilerVerificationCourse/Constprop.lean)

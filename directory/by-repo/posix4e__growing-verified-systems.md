@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ca79e29f7946168a71edea4d654fb9c75c4744cc`
 - **Formal Proof Files:** `27` (out of `63` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/posix4e__growing-verified-systems.jsonl.gz` (459 B)
-- **Upstream Git Size:** `1.19 MB` | **Stars:** `9` | **License:** `Unknown`
+- **Upstream Git Size:** `1.19 MB` | **Stars:** `10` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T13:12:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

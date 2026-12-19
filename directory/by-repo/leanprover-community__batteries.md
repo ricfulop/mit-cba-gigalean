@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/batteries
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8002ef06ee5effdaac88429206cffe6a99bd5bfc`
+- **Pinned Commit (`main`):** `208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4`
 - **Formal Proof Files:** `297` (out of `321` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__batteries.jsonl.gz` (3.6 KB)
 - **Upstream Git Size:** `29.72 MB` | **Stars:** `449` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-18T13:36:05Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T12:10:09Z`
 - **Notes:** Lean 4 standard library extensions and foundational data structures.
 
 ## Agent Commands
@@ -47,11 +47,11 @@ python3 scripts/gigalean.py fetch leanprover-community/batteries --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`BatteriesTest/alias_module.lean`](https://github.com/leanprover-community/batteries/blob/8002ef06ee5effdaac88429206cffe6a99bd5bfc/BatteriesTest/alias_module.lean)
-- `algebra`: [`BatteriesTest/lint_privateEqnLemmasModule.lean`](https://github.com/leanprover-community/batteries/blob/8002ef06ee5effdaac88429206cffe6a99bd5bfc/BatteriesTest/lint_privateEqnLemmasModule.lean)
-- `category-theory`: [`Batteries/Recycling/MonadSatisfying.lean`](https://github.com/leanprover-community/batteries/blob/8002ef06ee5effdaac88429206cffe6a99bd5bfc/Batteries/Recycling/MonadSatisfying.lean)
-- `logic-foundations`: [`Batteries/Logic.lean`](https://github.com/leanprover-community/batteries/blob/8002ef06ee5effdaac88429206cffe6a99bd5bfc/Batteries/Logic.lean)
-- `logic-foundations`: [`Batteries/Logic/Equiv.lean`](https://github.com/leanprover-community/batteries/blob/8002ef06ee5effdaac88429206cffe6a99bd5bfc/Batteries/Logic/Equiv.lean)
-- `tactics-meta-infrastructure`: [`Batteries.lean`](https://github.com/leanprover-community/batteries/blob/8002ef06ee5effdaac88429206cffe6a99bd5bfc/Batteries.lean)
-- `tactics-meta-infrastructure`: [`Batteries/Classes/Cast.lean`](https://github.com/leanprover-community/batteries/blob/8002ef06ee5effdaac88429206cffe6a99bd5bfc/Batteries/Classes/Cast.lean)
-- `tactics-meta-infrastructure`: [`Batteries/Classes/Order.lean`](https://github.com/leanprover-community/batteries/blob/8002ef06ee5effdaac88429206cffe6a99bd5bfc/Batteries/Classes/Order.lean)
+- `algebra`: [`BatteriesTest/alias_module.lean`](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/BatteriesTest/alias_module.lean)
+- `algebra`: [`BatteriesTest/lint_privateEqnLemmasModule.lean`](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/BatteriesTest/lint_privateEqnLemmasModule.lean)
+- `category-theory`: [`Batteries/Recycling/MonadSatisfying.lean`](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Recycling/MonadSatisfying.lean)
+- `logic-foundations`: [`Batteries/Logic.lean`](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Logic.lean)
+- `logic-foundations`: [`Batteries/Logic/Equiv.lean`](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Logic/Equiv.lean)
+- `tactics-meta-infrastructure`: [`Batteries.lean`](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries.lean)
+- `tactics-meta-infrastructure`: [`Batteries/Classes/Cast.lean`](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Classes/Cast.lean)
+- `tactics-meta-infrastructure`: [`Batteries/Classes/Order.lean`](https://github.com/leanprover-community/batteries/blob/208461cbfb241b1a1c2bcb0b3f8e5d8f26a0d5a4/Batteries/Classes/Order.lean)

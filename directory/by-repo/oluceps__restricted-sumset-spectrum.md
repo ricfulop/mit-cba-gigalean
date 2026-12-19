@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/oluceps/restricted-sumset-spectrum
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e80880d13891ab6eb46916634598c731e95d796f`
+- **Pinned Commit (`main`):** `596e8748a6021ed6608164a616167d8da95e2ebe`
 - **Formal Proof Files:** `100` (out of `164` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/oluceps__restricted-sumset-spectrum.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `1.65 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T18:35:49Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T06:43:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Complete Spectrum of Restricted Sumset Sizes.
 
 ## Agent Commands
@@ -33,8 +33,8 @@ python3 scripts/gigalean.py fetch oluceps/restricted-sumset-spectrum --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`RestrictedSums/GroupTransfer.lean`](https://github.com/oluceps/restricted-sumset-spectrum/blob/e80880d13891ab6eb46916634598c731e95d796f/RestrictedSums/GroupTransfer.lean)
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/oluceps/restricted-sumset-spectrum/blob/e80880d13891ab6eb46916634598c731e95d796f/Challenge.lean)
-- `formalized-papers-general`: [`RestrictedSums.lean`](https://github.com/oluceps/restricted-sumset-spectrum/blob/e80880d13891ab6eb46916634598c731e95d796f/RestrictedSums.lean)
-- `formalized-papers-general`: [`RestrictedSums/Basic.lean`](https://github.com/oluceps/restricted-sumset-spectrum/blob/e80880d13891ab6eb46916634598c731e95d796f/RestrictedSums/Basic.lean)
-- `information-game-theory`: [`RestrictedSums/BinaryCapacity.lean`](https://github.com/oluceps/restricted-sumset-spectrum/blob/e80880d13891ab6eb46916634598c731e95d796f/RestrictedSums/BinaryCapacity.lean)
+- `algebra`: [`RestrictedSums/GroupTransfer.lean`](https://github.com/oluceps/restricted-sumset-spectrum/blob/596e8748a6021ed6608164a616167d8da95e2ebe/RestrictedSums/GroupTransfer.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/oluceps/restricted-sumset-spectrum/blob/596e8748a6021ed6608164a616167d8da95e2ebe/Challenge.lean)
+- `formalized-papers-general`: [`RestrictedSums.lean`](https://github.com/oluceps/restricted-sumset-spectrum/blob/596e8748a6021ed6608164a616167d8da95e2ebe/RestrictedSums.lean)
+- `formalized-papers-general`: [`RestrictedSums/Basic.lean`](https://github.com/oluceps/restricted-sumset-spectrum/blob/596e8748a6021ed6608164a616167d8da95e2ebe/RestrictedSums/Basic.lean)
+- `information-game-theory`: [`RestrictedSums/BinaryCapacity.lean`](https://github.com/oluceps/restricted-sumset-spectrum/blob/596e8748a6021ed6608164a616167d8da95e2ebe/RestrictedSums/BinaryCapacity.lean)

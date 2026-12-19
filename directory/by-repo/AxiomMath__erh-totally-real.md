@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c578e9b1b80b7d649bde82eb8f0ff02d176ae301`
 - **Formal Proof Files:** `2,613` (out of `2,622` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__erh-totally-real.jsonl.gz` (34.1 KB)
-- **Upstream Git Size:** `20.06 MB` | **Stars:** `97` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `20.06 MB` | **Stars:** `98` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-29T18:43:50Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

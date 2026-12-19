@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `baea23e8c0e076bf40f709b1842ee8a7b9819177`
 - **Formal Proof Files:** `14` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lanyonai__CompressibleEuler.jsonl.gz` (272 B)
-- **Upstream Git Size:** `323.0 KB` | **Stars:** `16` | **License:** `MIT`
+- **Upstream Git Size:** `490.0 KB` | **Stars:** `16` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T05:27:25Z`
 - **Notes:** Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1D/2D/3D isothermal and full compressible Euler fluid equations.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `69ad5987ec59ee7c9806855b2bb9de73c096c617`
 - **Formal Proof Files:** `2` (out of `4` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jldodds__coq-lean-cheatsheet.jsonl.gz` (177 B)
-- **Upstream Git Size:** `19.0 KB` | **Stars:** `73` | **License:** `Unknown`
+- **Upstream Git Size:** `19.0 KB` | **Stars:** `74` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2021-04-23T20:40:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

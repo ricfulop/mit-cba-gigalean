@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dfe5ab6144c0227355957f5c717056dd6e28ca64`
 - **Formal Proof Files:** `7` (out of `146` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Guilhermefds__second-moment.jsonl.gz` (256 B)
-- **Upstream Git Size:** `18.96 MB` | **Stars:** `0` | **License:** `MIT`
+- **Upstream Git Size:** `18.96 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T14:29:13Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 

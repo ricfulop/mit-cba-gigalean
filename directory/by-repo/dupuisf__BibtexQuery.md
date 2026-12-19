@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dupuisf/BibtexQuery
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `e9e4ffa5bdca81af50369eb8ecf18382eb4c6f0b`
+- **Pinned Commit (`master`):** `b065468f26a7619fab01ccbb3b0b7d8bdfb68869`
 - **Formal Proof Files:** `11` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dupuisf__BibtexQuery.jsonl.gz` (296 B)
 - **Upstream Git Size:** `156.0 KB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-17T11:25:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T12:10:22Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch dupuisf/BibtexQuery --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`BibtexQuery/Parser.lean`](https://github.com/dupuisf/BibtexQuery/blob/e9e4ffa5bdca81af50369eb8ecf18382eb4c6f0b/BibtexQuery/Parser.lean)
-- `formalized-papers-general`: [`BibtexQuery.lean`](https://github.com/dupuisf/BibtexQuery/blob/e9e4ffa5bdca81af50369eb8ecf18382eb4c6f0b/BibtexQuery.lean)
-- `formalized-papers-general`: [`BibtexQuery/Entry.lean`](https://github.com/dupuisf/BibtexQuery/blob/e9e4ffa5bdca81af50369eb8ecf18382eb4c6f0b/BibtexQuery/Entry.lean)
-- `formalized-papers-general`: [`BibtexQuery/Format.lean`](https://github.com/dupuisf/BibtexQuery/blob/e9e4ffa5bdca81af50369eb8ecf18382eb4c6f0b/BibtexQuery/Format.lean)
+- `computer-science-verification`: [`BibtexQuery/Parser.lean`](https://github.com/dupuisf/BibtexQuery/blob/b065468f26a7619fab01ccbb3b0b7d8bdfb68869/BibtexQuery/Parser.lean)
+- `formalized-papers-general`: [`BibtexQuery.lean`](https://github.com/dupuisf/BibtexQuery/blob/b065468f26a7619fab01ccbb3b0b7d8bdfb68869/BibtexQuery.lean)
+- `formalized-papers-general`: [`BibtexQuery/Entry.lean`](https://github.com/dupuisf/BibtexQuery/blob/b065468f26a7619fab01ccbb3b0b7d8bdfb68869/BibtexQuery/Entry.lean)
+- `formalized-papers-general`: [`BibtexQuery/Format.lean`](https://github.com/dupuisf/BibtexQuery/blob/b065468f26a7619fab01ccbb3b0b7d8bdfb68869/BibtexQuery/Format.lean)

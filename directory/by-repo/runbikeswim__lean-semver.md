@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/runbikeswim/lean-semver
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b818b68404b788acc8521ebc5d1db7913d543337`
+- **Pinned Commit (`main`):** `c9dbedad33cd2f9579bea2ebc8876c3ed1f0a88a`
 - **Formal Proof Files:** `5` (out of `2,225` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/runbikeswim__lean-semver.jsonl.gz` (207 B)
 - **Upstream Git Size:** `19.29 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-06-09T06:34:47Z`
+- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `2026-12-19T09:36:56Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch runbikeswim/lean-semver --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Main.lean`](https://github.com/runbikeswim/lean-semver/blob/b818b68404b788acc8521ebc5d1db7913d543337/Main.lean)
-- `formalized-papers-general`: [`SemVer.lean`](https://github.com/runbikeswim/lean-semver/blob/b818b68404b788acc8521ebc5d1db7913d543337/SemVer.lean)
-- `formalized-papers-general`: [`SemVer/Basic.lean`](https://github.com/runbikeswim/lean-semver/blob/b818b68404b788acc8521ebc5d1db7913d543337/SemVer/Basic.lean)
+- `formalized-papers-general`: [`Main.lean`](https://github.com/runbikeswim/lean-semver/blob/c9dbedad33cd2f9579bea2ebc8876c3ed1f0a88a/Main.lean)
+- `formalized-papers-general`: [`SemVer.lean`](https://github.com/runbikeswim/lean-semver/blob/c9dbedad33cd2f9579bea2ebc8876c3ed1f0a88a/SemVer.lean)
+- `formalized-papers-general`: [`SemVer/Basic.lean`](https://github.com/runbikeswim/lean-semver/blob/c9dbedad33cd2f9579bea2ebc8876c3ed1f0a88a/SemVer/Basic.lean)

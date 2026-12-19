@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `286` (out of `694` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__reference-manual.jsonl.gz` (3.3 KB)
 - **Upstream Git Size:** `540.13 MB` | **Stars:** `148` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-18T23:37:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-19T09:39:57Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

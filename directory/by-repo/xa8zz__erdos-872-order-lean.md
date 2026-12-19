@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c8094cab44ec236f48ec3b2fc3f4efc7da2c9307`
 - **Formal Proof Files:** `19` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xa8zz__erdos-872-order-lean.jsonl.gz` (388 B)
-- **Upstream Git Size:** `83.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `84.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-19T05:58:04Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 872: Quantitative Bounds for Both Move Orders.
 

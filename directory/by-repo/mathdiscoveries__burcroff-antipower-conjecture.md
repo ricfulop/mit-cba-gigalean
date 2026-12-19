@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/burcroff-antipower-conjecture
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `297ac9b174c7bc7f87f064fd3225c54559c7ac70`
+- **Pinned Commit (`main`):** `47b987b85c72112634be74edff2adf800d6845c8`
 - **Formal Proof Files:** `10` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__burcroff-antipower-conjecture.jsonl.gz` (294 B)
-- **Upstream Git Size:** `166.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T03:41:21Z`
+- **Upstream Git Size:** `184.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T08:14:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Burcroff (2018) Antipower Conjecture at k = 5, Off-Diagonal Alphabet Separations, and k = 6 Lower Bound.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/burcroff-antipower-conjecture 
 
 ## Sample Module Links (Pinned SHA)
 
-- `logic-foundations`: [`BurcroffAntipower.lean`](https://github.com/mathdiscoveries/burcroff-antipower-conjecture/blob/297ac9b174c7bc7f87f064fd3225c54559c7ac70/BurcroffAntipower.lean)
-- `logic-foundations`: [`BurcroffAntipower/Defs.lean`](https://github.com/mathdiscoveries/burcroff-antipower-conjecture/blob/297ac9b174c7bc7f87f064fd3225c54559c7ac70/BurcroffAntipower/Defs.lean)
-- `logic-foundations`: [`BurcroffAntipower/ExactSmall.lean`](https://github.com/mathdiscoveries/burcroff-antipower-conjecture/blob/297ac9b174c7bc7f87f064fd3225c54559c7ac70/BurcroffAntipower/ExactSmall.lean)
+- `logic-foundations`: [`BurcroffAntipower.lean`](https://github.com/mathdiscoveries/burcroff-antipower-conjecture/blob/47b987b85c72112634be74edff2adf800d6845c8/BurcroffAntipower.lean)
+- `logic-foundations`: [`BurcroffAntipower/Defs.lean`](https://github.com/mathdiscoveries/burcroff-antipower-conjecture/blob/47b987b85c72112634be74edff2adf800d6845c8/BurcroffAntipower/Defs.lean)
+- `logic-foundations`: [`BurcroffAntipower/ExactSmall.lean`](https://github.com/mathdiscoveries/burcroff-antipower-conjecture/blob/47b987b85c72112634be74edff2adf800d6845c8/BurcroffAntipower/ExactSmall.lean)

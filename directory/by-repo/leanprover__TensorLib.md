@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/TensorLib
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `aa21e3472474d4fce3439a4d38be728d520eaddf`
+- **Pinned Commit (`main`):** `424f8fd8f4851e0d97f05e4d45c196cc70b6d30d`
 - **Formal Proof Files:** `21` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__TensorLib.jsonl.gz` (389 B)
-- **Upstream Git Size:** `315.0 KB` | **Stars:** `52` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T21:21:28Z`
+- **Upstream Git Size:** `317.0 KB` | **Stars:** `52` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-19T06:30:09Z`
 - **Notes:** Verified tensor computation library in Lean 4.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch leanprover/TensorLib --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `linear-representation`: [`TensorLib.lean`](https://github.com/leanprover/TensorLib/blob/aa21e3472474d4fce3439a4d38be728d520eaddf/TensorLib.lean)
-- `tensors-ml-gpu`: [`Main.lean`](https://github.com/leanprover/TensorLib/blob/aa21e3472474d4fce3439a4d38be728d520eaddf/Main.lean)
-- `tensors-ml-gpu`: [`TensorLib/Basic.lean`](https://github.com/leanprover/TensorLib/blob/aa21e3472474d4fce3439a4d38be728d520eaddf/TensorLib/Basic.lean)
-- `tensors-ml-gpu`: [`TensorLib/Broadcast.lean`](https://github.com/leanprover/TensorLib/blob/aa21e3472474d4fce3439a4d38be728d520eaddf/TensorLib/Broadcast.lean)
+- `linear-representation`: [`TensorLib.lean`](https://github.com/leanprover/TensorLib/blob/424f8fd8f4851e0d97f05e4d45c196cc70b6d30d/TensorLib.lean)
+- `tensors-ml-gpu`: [`Main.lean`](https://github.com/leanprover/TensorLib/blob/424f8fd8f4851e0d97f05e4d45c196cc70b6d30d/Main.lean)
+- `tensors-ml-gpu`: [`TensorLib/Basic.lean`](https://github.com/leanprover/TensorLib/blob/424f8fd8f4851e0d97f05e4d45c196cc70b6d30d/TensorLib/Basic.lean)
+- `tensors-ml-gpu`: [`TensorLib/Broadcast.lean`](https://github.com/leanprover/TensorLib/blob/424f8fd8f4851e0d97f05e4d45c196cc70b6d30d/TensorLib/Broadcast.lean)

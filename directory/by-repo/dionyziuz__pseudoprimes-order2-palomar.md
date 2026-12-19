@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9d1c2a0c59480aabae30e3e1205a7885e0f0982f`
 - **Formal Proof Files:** `3` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dionyziuz__pseudoprimes-order2-palomar.jsonl.gz` (207 B)
-- **Upstream Git Size:** `1.23 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `1.23 MB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-16T13:01:40Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Reciprocal Orders of 2, Base-2 Pseudoprimes, and Carmichael Numbers: Transfer Laws, Relativization Barriers, and Conditi.
 

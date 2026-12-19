@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/lean4-cli
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9fa0fa47ad078749f0fb4d8de1ba707bf5bdda01`
+- **Pinned Commit (`main`):** `176e4337311004b244d9b1ff6574406153a40960`
 - **Formal Proof Files:** `5` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__lean4-cli.jsonl.gz` (213 B)
 - **Upstream Git Size:** `156.0 KB` | **Stars:** `133` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-18T14:09:59Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T12:09:47Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch leanprover/lean4-cli --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Cli.lean`](https://github.com/leanprover/lean4-cli/blob/9fa0fa47ad078749f0fb4d8de1ba707bf5bdda01/Cli.lean)
-- `formalized-papers-general`: [`Cli/Basic.lean`](https://github.com/leanprover/lean4-cli/blob/9fa0fa47ad078749f0fb4d8de1ba707bf5bdda01/Cli/Basic.lean)
-- `formalized-papers-general`: [`Cli/Extensions.lean`](https://github.com/leanprover/lean4-cli/blob/9fa0fa47ad078749f0fb4d8de1ba707bf5bdda01/Cli/Extensions.lean)
+- `formalized-papers-general`: [`Cli.lean`](https://github.com/leanprover/lean4-cli/blob/176e4337311004b244d9b1ff6574406153a40960/Cli.lean)
+- `formalized-papers-general`: [`Cli/Basic.lean`](https://github.com/leanprover/lean4-cli/blob/176e4337311004b244d9b1ff6574406153a40960/Cli/Basic.lean)
+- `formalized-papers-general`: [`Cli/Extensions.lean`](https://github.com/leanprover/lean4-cli/blob/176e4337311004b244d9b1ff6574406153a40960/Cli/Extensions.lean)

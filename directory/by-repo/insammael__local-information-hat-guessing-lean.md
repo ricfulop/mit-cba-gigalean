@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `121e23c13809bce09a60994f0c7586e9f4a4acdd`
 - **Formal Proof Files:** `95` (out of `104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/insammael__local-information-hat-guessing-lean.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `157.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `158.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T05:45:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Local information in bipartite hat guessing.
 

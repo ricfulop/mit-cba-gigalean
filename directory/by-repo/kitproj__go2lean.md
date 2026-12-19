@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kitproj/go2lean
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a5d68a09dc145b6cc05a65fb66f22c5fd6e69a47`
-- **Formal Proof Files:** `215` (out of `718` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `dbab89f53679250129a231e10135dbd0cac5d282`
+- **Formal Proof Files:** `215` (out of `724` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kitproj__go2lean.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `2.46 MB` | **Stars:** `19` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T05:58:15Z`
+- **Upstream Git Size:** `2.70 MB` | **Stars:** `19` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T12:08:30Z`
 - **Notes:** Translate Go programs to Lean 4 for formal verification.
 
 ## Agent Commands
@@ -34,12 +34,12 @@ python3 scripts/gigalean.py fetch kitproj/go2lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`cmd/go2lean/assets/CheckAxioms.lean`](https://github.com/kitproj/go2lean/blob/a5d68a09dc145b6cc05a65fb66f22c5fd6e69a47/cmd/go2lean/assets/CheckAxioms.lean)
-- `computer-science-verification`: [`examples/semantics/semantics_gen.lean`](https://github.com/kitproj/go2lean/blob/a5d68a09dc145b6cc05a65fb66f22c5fd6e69a47/examples/semantics/semantics_gen.lean)
-- `computer-science-verification`: [`examples/semantics/semantics_proofs.lean`](https://github.com/kitproj/go2lean/blob/a5d68a09dc145b6cc05a65fb66f22c5fd6e69a47/examples/semantics/semantics_proofs.lean)
-- `formalized-papers-general`: [`examples/abs/abs_gen.lean`](https://github.com/kitproj/go2lean/blob/a5d68a09dc145b6cc05a65fb66f22c5fd6e69a47/examples/abs/abs_gen.lean)
-- `formalized-papers-general`: [`examples/abs/abs_proofs.lean`](https://github.com/kitproj/go2lean/blob/a5d68a09dc145b6cc05a65fb66f22c5fd6e69a47/examples/abs/abs_proofs.lean)
-- `formalized-papers-general`: [`examples/aliases/aliases_gen.lean`](https://github.com/kitproj/go2lean/blob/a5d68a09dc145b6cc05a65fb66f22c5fd6e69a47/examples/aliases/aliases_gen.lean)
-- `tactics-meta-infrastructure`: [`lean/Go2Lean.lean`](https://github.com/kitproj/go2lean/blob/a5d68a09dc145b6cc05a65fb66f22c5fd6e69a47/lean/Go2Lean.lean)
-- `tactics-meta-infrastructure`: [`lean/Go2Lean/Bytes.lean`](https://github.com/kitproj/go2lean/blob/a5d68a09dc145b6cc05a65fb66f22c5fd6e69a47/lean/Go2Lean/Bytes.lean)
-- `tactics-meta-infrastructure`: [`lean/Go2Lean/Conc.lean`](https://github.com/kitproj/go2lean/blob/a5d68a09dc145b6cc05a65fb66f22c5fd6e69a47/lean/Go2Lean/Conc.lean)
+- `computer-science-verification`: [`cmd/go2lean/assets/CheckAxioms.lean`](https://github.com/kitproj/go2lean/blob/dbab89f53679250129a231e10135dbd0cac5d282/cmd/go2lean/assets/CheckAxioms.lean)
+- `computer-science-verification`: [`examples/semantics/semantics_gen.lean`](https://github.com/kitproj/go2lean/blob/dbab89f53679250129a231e10135dbd0cac5d282/examples/semantics/semantics_gen.lean)
+- `computer-science-verification`: [`examples/semantics/semantics_proofs.lean`](https://github.com/kitproj/go2lean/blob/dbab89f53679250129a231e10135dbd0cac5d282/examples/semantics/semantics_proofs.lean)
+- `formalized-papers-general`: [`examples/abs/abs_gen.lean`](https://github.com/kitproj/go2lean/blob/dbab89f53679250129a231e10135dbd0cac5d282/examples/abs/abs_gen.lean)
+- `formalized-papers-general`: [`examples/abs/abs_proofs.lean`](https://github.com/kitproj/go2lean/blob/dbab89f53679250129a231e10135dbd0cac5d282/examples/abs/abs_proofs.lean)
+- `formalized-papers-general`: [`examples/aliases/aliases_gen.lean`](https://github.com/kitproj/go2lean/blob/dbab89f53679250129a231e10135dbd0cac5d282/examples/aliases/aliases_gen.lean)
+- `tactics-meta-infrastructure`: [`lean/Go2Lean.lean`](https://github.com/kitproj/go2lean/blob/dbab89f53679250129a231e10135dbd0cac5d282/lean/Go2Lean.lean)
+- `tactics-meta-infrastructure`: [`lean/Go2Lean/Bytes.lean`](https://github.com/kitproj/go2lean/blob/dbab89f53679250129a231e10135dbd0cac5d282/lean/Go2Lean/Bytes.lean)
+- `tactics-meta-infrastructure`: [`lean/Go2Lean/Conc.lean`](https://github.com/kitproj/go2lean/blob/dbab89f53679250129a231e10135dbd0cac5d282/lean/Go2Lean/Conc.lean)

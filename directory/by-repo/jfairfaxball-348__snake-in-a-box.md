@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c82539f1b4ab08151f05191d321646c2e4a8e94e`
 - **Formal Proof Files:** `21` (out of `87` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jfairfaxball-348__snake-in-a-box.jsonl.gz` (486 B)
-- **Upstream Git Size:** `2.28 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T21:36:02Z`
+- **Upstream Git Size:** `2.81 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T07:55:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A 240-edge upper bound for snakes in the nine-dimensional hypercube.
 
 ## Agent Commands

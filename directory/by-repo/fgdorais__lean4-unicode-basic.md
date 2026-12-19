@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fgdorais/lean4-unicode-basic
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d1e8e4f041c28bd0bc5b881c42558e938943c0c9`
+- **Pinned Commit (`main`):** `2ab6be9ac3d64ef594852c5d12ea8a211ecd2035`
 - **Formal Proof Files:** `22` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__lean4-unicode-basic.jsonl.gz` (526 B)
 - **Upstream Git Size:** `22.02 MB` | **Stars:** `16` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-18T22:03:51Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T11:13:42Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -35,12 +35,12 @@ python3 scripts/gigalean.py fetch fgdorais/lean4-unicode-basic --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`UnicodeBasic.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/d1e8e4f041c28bd0bc5b881c42558e938943c0c9/UnicodeBasic.lean)
-- `formalized-papers-general`: [`UnicodeBasic/Hangul.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/d1e8e4f041c28bd0bc5b881c42558e938943c0c9/UnicodeBasic/Hangul.lean)
-- `formalized-papers-general`: [`UnicodeBasic/Internal/BTree.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/d1e8e4f041c28bd0bc5b881c42558e938943c0c9/UnicodeBasic/Internal/BTree.lean)
-- `hardware-circuits-zk`: [`UnicodeBasic/TableLookup.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/d1e8e4f041c28bd0bc5b881c42558e938943c0c9/UnicodeBasic/TableLookup.lean)
-- `hardware-circuits-zk`: [`lookup.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/d1e8e4f041c28bd0bc5b881c42558e938943c0c9/lookup.lean)
-- `linear-representation`: [`UnicodeBasic/CharacterDatabase.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/d1e8e4f041c28bd0bc5b881c42558e938943c0c9/UnicodeBasic/CharacterDatabase.lean)
-- `tactics-meta-infrastructure`: [`util/Builders.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/d1e8e4f041c28bd0bc5b881c42558e938943c0c9/util/Builders.lean)
-- `tactics-meta-infrastructure`: [`util/MakeCLib.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/d1e8e4f041c28bd0bc5b881c42558e938943c0c9/util/MakeCLib.lean)
-- `tactics-meta-infrastructure`: [`util/MakeTables.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/d1e8e4f041c28bd0bc5b881c42558e938943c0c9/util/MakeTables.lean)
+- `formalized-papers-general`: [`UnicodeBasic.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/2ab6be9ac3d64ef594852c5d12ea8a211ecd2035/UnicodeBasic.lean)
+- `formalized-papers-general`: [`UnicodeBasic/Hangul.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/2ab6be9ac3d64ef594852c5d12ea8a211ecd2035/UnicodeBasic/Hangul.lean)
+- `formalized-papers-general`: [`UnicodeBasic/Internal/BTree.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/2ab6be9ac3d64ef594852c5d12ea8a211ecd2035/UnicodeBasic/Internal/BTree.lean)
+- `hardware-circuits-zk`: [`UnicodeBasic/TableLookup.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/2ab6be9ac3d64ef594852c5d12ea8a211ecd2035/UnicodeBasic/TableLookup.lean)
+- `hardware-circuits-zk`: [`lookup.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/2ab6be9ac3d64ef594852c5d12ea8a211ecd2035/lookup.lean)
+- `linear-representation`: [`UnicodeBasic/CharacterDatabase.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/2ab6be9ac3d64ef594852c5d12ea8a211ecd2035/UnicodeBasic/CharacterDatabase.lean)
+- `tactics-meta-infrastructure`: [`util/Builders.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/2ab6be9ac3d64ef594852c5d12ea8a211ecd2035/util/Builders.lean)
+- `tactics-meta-infrastructure`: [`util/MakeCLib.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/2ab6be9ac3d64ef594852c5d12ea8a211ecd2035/util/MakeCLib.lean)
+- `tactics-meta-infrastructure`: [`util/MakeTables.lean`](https://github.com/fgdorais/lean4-unicode-basic/blob/2ab6be9ac3d64ef594852c5d12ea8a211ecd2035/util/MakeTables.lean)
