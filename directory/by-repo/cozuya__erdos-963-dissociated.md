@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/cozuya/erdos-963-dissociated
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `008501885acae25b3cad14a35a13ad80fba2820b`
+- **Pinned Commit (`main`):** `4923e223540a4ec386074d3cae4d6358477c321e`
 - **Formal Proof Files:** `66` (out of `94` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cozuya__erdos-963-dissociated.jsonl.gz` (903 B)
-- **Upstream Git Size:** `228.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T05:12:09Z`
+- **Upstream Git Size:** `239.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T18:42:06Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Dissociated subsets of arbitrary real sets: a second-order estimate for Erdős problem 963.
 
 ## Agent Commands
@@ -38,12 +38,12 @@ python3 scripts/gigalean.py fetch cozuya/erdos-963-dissociated --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`Astra963/Moduli.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/008501885acae25b3cad14a35a13ad80fba2820b/Astra963/Moduli.lean)
-- `combinatorics`: [`Astra963/Averages.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/008501885acae25b3cad14a35a13ad80fba2820b/Astra963/Averages.lean)
-- `combinatorics`: [`Astra963/Base.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/008501885acae25b3cad14a35a13ad80fba2820b/Astra963/Base.lean)
-- `combinatorics`: [`Astra963/Binary.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/008501885acae25b3cad14a35a13ad80fba2820b/Astra963/Binary.lean)
-- `geometry-topology`: [`Astra963/NearAffine.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/008501885acae25b3cad14a35a13ad80fba2820b/Astra963/NearAffine.lean)
-- `number-theory`: [`Astra963/NearPrimes.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/008501885acae25b3cad14a35a13ad80fba2820b/Astra963/NearPrimes.lean)
-- `number-theory`: [`Astra963/NearSieve.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/008501885acae25b3cad14a35a13ad80fba2820b/Astra963/NearSieve.lean)
-- `probability-statistics`: [`Astra963/ListVariance.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/008501885acae25b3cad14a35a13ad80fba2820b/Astra963/ListVariance.lean)
-- `probability-statistics`: [`Astra963/NearVariance.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/008501885acae25b3cad14a35a13ad80fba2820b/Astra963/NearVariance.lean)
+- `algebraic-geometry`: [`Astra963/Moduli.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/4923e223540a4ec386074d3cae4d6358477c321e/Astra963/Moduli.lean)
+- `combinatorics`: [`Astra963/Averages.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/4923e223540a4ec386074d3cae4d6358477c321e/Astra963/Averages.lean)
+- `combinatorics`: [`Astra963/Base.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/4923e223540a4ec386074d3cae4d6358477c321e/Astra963/Base.lean)
+- `combinatorics`: [`Astra963/Binary.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/4923e223540a4ec386074d3cae4d6358477c321e/Astra963/Binary.lean)
+- `geometry-topology`: [`Astra963/NearAffine.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/4923e223540a4ec386074d3cae4d6358477c321e/Astra963/NearAffine.lean)
+- `number-theory`: [`Astra963/NearPrimes.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/4923e223540a4ec386074d3cae4d6358477c321e/Astra963/NearPrimes.lean)
+- `number-theory`: [`Astra963/NearSieve.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/4923e223540a4ec386074d3cae4d6358477c321e/Astra963/NearSieve.lean)
+- `probability-statistics`: [`Astra963/ListVariance.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/4923e223540a4ec386074d3cae4d6358477c321e/Astra963/ListVariance.lean)
+- `probability-statistics`: [`Astra963/NearVariance.lean`](https://github.com/cozuya/erdos-963-dissociated/blob/4923e223540a4ec386074d3cae4d6358477c321e/Astra963/NearVariance.lean)
