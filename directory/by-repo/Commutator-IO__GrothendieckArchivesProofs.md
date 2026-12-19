@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `472` (out of `493` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Commutator-IO__GrothendieckArchivesProofs.jsonl.gz` (5.9 KB)
 - **Upstream Git Size:** `3.50 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T20:20:27Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T23:13:48Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands

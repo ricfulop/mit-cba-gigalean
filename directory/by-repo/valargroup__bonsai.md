@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec`
 - **Formal Proof Files:** `289` (out of `362` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/valargroup__bonsai.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `8.41 MB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T02:48:59Z`
+- **Upstream Git Size:** `8.42 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T23:25:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

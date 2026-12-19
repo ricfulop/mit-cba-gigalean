@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/aurora-silicon/vane
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8d98408b53a7e38e9c9e9803b2f93d34e4845d4e`
-- **Formal Proof Files:** `232` (out of `325` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/aurora-silicon__vane.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `12.99 MB` | **Stars:** `11` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T15:37:50Z`
+- **Pinned Commit (`main`):** `e38f9432909c027edeafb4a20854f69da6d85dbd`
+- **Formal Proof Files:** `238` (out of `336` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/aurora-silicon__vane.jsonl.gz` (2.8 KB)
+- **Upstream Git Size:** `13.73 MB` | **Stars:** `13` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T00:20:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch aurora-silicon/vane --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 214 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 220 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 5 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 5 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 3 |
@@ -29,8 +29,8 @@ python3 scripts/gigalean.py fetch aurora-silicon/vane --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `Vane` | 155 |
-| `tensors-ml-gpu` | `Test` | 57 |
+| `tensors-ml-gpu` | `Vane` | 160 |
+| `tensors-ml-gpu` | `Test` | 58 |
 | `combinatorics` | `Vane` | 5 |
 | `linear-representation` | `Test` | 3 |
 | `computer-science-verification` | `Vane` | 3 |
@@ -43,20 +43,20 @@ python3 scripts/gigalean.py fetch aurora-silicon/vane --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Vane/Graph.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Vane/Graph.lean)
-- `combinatorics`: [`Vane/IR/Graph.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Vane/IR/Graph.lean)
-- `combinatorics`: [`Vane/Proofs/TilingBridge.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Vane/Proofs/TilingBridge.lean)
-- `computer-science-verification`: [`Vane/Proofs/ConcurrentSync/Core.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Vane/Proofs/ConcurrentSync/Core.lean)
-- `computer-science-verification`: [`Vane/Proofs/DonatedConcurrent.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Vane/Proofs/DonatedConcurrent.lean)
-- `computer-science-verification`: [`Vane/Spec/ConcurrentMachine.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Vane/Spec/ConcurrentMachine.lean)
-- `hardware-circuits-zk`: [`Vane/IR/Pipeline.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Vane/IR/Pipeline.lean)
-- `information-game-theory`: [`Vane/Backend/ChannelSplit.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Vane/Backend/ChannelSplit.lean)
-- `information-game-theory`: [`Vane/Proofs/MachineFootprint/VerifyNeChannelReduce.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Vane/Proofs/MachineFootprint/VerifyNeChannelReduce.lean)
-- `linear-representation`: [`Test/Matrix.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Test/Matrix.lean)
-- `linear-representation`: [`Test/OnnxTensorOps.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Test/OnnxTensorOps.lean)
-- `linear-representation`: [`Test/TensorIR.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Test/TensorIR.lean)
-- `number-theory`: [`Test/Partition.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Test/Partition.lean)
-- `number-theory`: [`Vane/Backend/Partition.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Vane/Backend/Partition.lean)
-- `tensors-ml-gpu`: [`Main.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Main.lean)
-- `tensors-ml-gpu`: [`Test/AllocReach.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Test/AllocReach.lean)
-- `tensors-ml-gpu`: [`Test/AneBackend.lean`](https://github.com/aurora-silicon/vane/blob/8d98408b53a7e38e9c9e9803b2f93d34e4845d4e/Test/AneBackend.lean)
+- `combinatorics`: [`Vane/Graph.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Vane/Graph.lean)
+- `combinatorics`: [`Vane/IR/Graph.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Vane/IR/Graph.lean)
+- `combinatorics`: [`Vane/Proofs/TilingBridge.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Vane/Proofs/TilingBridge.lean)
+- `computer-science-verification`: [`Vane/Proofs/ConcurrentSync/Core.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Vane/Proofs/ConcurrentSync/Core.lean)
+- `computer-science-verification`: [`Vane/Proofs/DonatedConcurrent.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Vane/Proofs/DonatedConcurrent.lean)
+- `computer-science-verification`: [`Vane/Spec/ConcurrentMachine.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Vane/Spec/ConcurrentMachine.lean)
+- `hardware-circuits-zk`: [`Vane/IR/Pipeline.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Vane/IR/Pipeline.lean)
+- `information-game-theory`: [`Vane/Backend/ChannelSplit.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Vane/Backend/ChannelSplit.lean)
+- `information-game-theory`: [`Vane/Proofs/MachineFootprint/VerifyNeChannelReduce.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Vane/Proofs/MachineFootprint/VerifyNeChannelReduce.lean)
+- `linear-representation`: [`Test/Matrix.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Test/Matrix.lean)
+- `linear-representation`: [`Test/OnnxTensorOps.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Test/OnnxTensorOps.lean)
+- `linear-representation`: [`Test/TensorIR.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Test/TensorIR.lean)
+- `number-theory`: [`Test/Partition.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Test/Partition.lean)
+- `number-theory`: [`Vane/Backend/Partition.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Vane/Backend/Partition.lean)
+- `tensors-ml-gpu`: [`Main.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Main.lean)
+- `tensors-ml-gpu`: [`Test/AllocReach.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Test/AllocReach.lean)
+- `tensors-ml-gpu`: [`Test/AneBackend.lean`](https://github.com/aurora-silicon/vane/blob/e38f9432909c027edeafb4a20854f69da6d85dbd/Test/AneBackend.lean)

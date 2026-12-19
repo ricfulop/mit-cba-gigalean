@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/duper
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0958200fe25740c5a171bb2bf67559d631165d59`
+- **Pinned Commit (`main`):** `abc6eddb881d0bf3d5616a9908c26462923a495b`
 - **Formal Proof Files:** `134` (out of `155` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__duper.jsonl.gz` (2.0 KB)
 - **Upstream Git Size:** `1.76 MB` | **Stars:** `123` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-24T19:27:16Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T20:56:10Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -44,20 +44,20 @@ python3 scripts/gigalean.py fetch leanprover-community/duper --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Duper/Tests/fail_group.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/Duper/Tests/fail_group.lean)
-- `algebra`: [`Duper/Tests/group.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/Duper/Tests/group.lean)
-- `combinatorics`: [`Duper/Tests/fail_lattice.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/Duper/Tests/fail_lattice.lean)
-- `computer-science-verification`: [`Duper/TPTPParser/PrattParser.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/Duper/TPTPParser/PrattParser.lean)
-- `formalized-papers-general`: [`Duper.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/Duper.lean)
-- `formalized-papers-general`: [`Duper/BackwardSimplification.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/Duper/BackwardSimplification.lean)
-- `formalized-papers-general`: [`Duper/Clause.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/Duper/Clause.lean)
-- `logic-foundations`: [`DuperOnMathlib/DuperOnMathlib/MIL/C03_Logic/S01_Implication_and_the_Universal_Quantifier.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/DuperOnMathlib/DuperOnMathlib/MIL/C03_Logic/S01_Implication_and_the_Universal_Quantifier.lean)
-- `logic-foundations`: [`DuperOnMathlib/DuperOnMathlib/MIL/C03_Logic/S02_The_Existential_Quantifier.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/DuperOnMathlib/DuperOnMathlib/MIL/C03_Logic/S02_The_Existential_Quantifier.lean)
-- `logic-foundations`: [`DuperOnMathlib/DuperOnMathlib/MIL/C03_Logic/S03_Negation.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/DuperOnMathlib/DuperOnMathlib/MIL/C03_Logic/S03_Negation.lean)
-- `number-theory`: [`Duper/Rules/ArgumentCongruence.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/Duper/Rules/ArgumentCongruence.lean)
-- `number-theory`: [`DuperOnMathlib/DuperOnMathlib/Prime.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/DuperOnMathlib/DuperOnMathlib/Prime.lean)
-- `number-theory`: [`DuperOnMathlib/DuperOnMathlib/PrimesModFour.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/DuperOnMathlib/DuperOnMathlib/PrimesModFour.lean)
-- `probability-statistics`: [`Duper/Tests/test_regression.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/Duper/Tests/test_regression.lean)
-- `tactics-meta-infrastructure`: [`Duper/Util/AbstractMVars.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/Duper/Util/AbstractMVars.lean)
-- `tactics-meta-infrastructure`: [`Duper/Util/ClauseSubsumptionCheck.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/Duper/Util/ClauseSubsumptionCheck.lean)
-- `tactics-meta-infrastructure`: [`Duper/Util/Debugging.lean`](https://github.com/leanprover-community/duper/blob/0958200fe25740c5a171bb2bf67559d631165d59/Duper/Util/Debugging.lean)
+- `algebra`: [`Duper/Tests/fail_group.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/Duper/Tests/fail_group.lean)
+- `algebra`: [`Duper/Tests/group.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/Duper/Tests/group.lean)
+- `combinatorics`: [`Duper/Tests/fail_lattice.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/Duper/Tests/fail_lattice.lean)
+- `computer-science-verification`: [`Duper/TPTPParser/PrattParser.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/Duper/TPTPParser/PrattParser.lean)
+- `formalized-papers-general`: [`Duper.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/Duper.lean)
+- `formalized-papers-general`: [`Duper/BackwardSimplification.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/Duper/BackwardSimplification.lean)
+- `formalized-papers-general`: [`Duper/Clause.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/Duper/Clause.lean)
+- `logic-foundations`: [`DuperOnMathlib/DuperOnMathlib/MIL/C03_Logic/S01_Implication_and_the_Universal_Quantifier.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/DuperOnMathlib/DuperOnMathlib/MIL/C03_Logic/S01_Implication_and_the_Universal_Quantifier.lean)
+- `logic-foundations`: [`DuperOnMathlib/DuperOnMathlib/MIL/C03_Logic/S02_The_Existential_Quantifier.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/DuperOnMathlib/DuperOnMathlib/MIL/C03_Logic/S02_The_Existential_Quantifier.lean)
+- `logic-foundations`: [`DuperOnMathlib/DuperOnMathlib/MIL/C03_Logic/S03_Negation.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/DuperOnMathlib/DuperOnMathlib/MIL/C03_Logic/S03_Negation.lean)
+- `number-theory`: [`Duper/Rules/ArgumentCongruence.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/Duper/Rules/ArgumentCongruence.lean)
+- `number-theory`: [`DuperOnMathlib/DuperOnMathlib/Prime.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/DuperOnMathlib/DuperOnMathlib/Prime.lean)
+- `number-theory`: [`DuperOnMathlib/DuperOnMathlib/PrimesModFour.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/DuperOnMathlib/DuperOnMathlib/PrimesModFour.lean)
+- `probability-statistics`: [`Duper/Tests/test_regression.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/Duper/Tests/test_regression.lean)
+- `tactics-meta-infrastructure`: [`Duper/Util/AbstractMVars.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/Duper/Util/AbstractMVars.lean)
+- `tactics-meta-infrastructure`: [`Duper/Util/ClauseSubsumptionCheck.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/Duper/Util/ClauseSubsumptionCheck.lean)
+- `tactics-meta-infrastructure`: [`Duper/Util/Debugging.lean`](https://github.com/leanprover-community/duper/blob/abc6eddb881d0bf3d5616a9908c26462923a495b/Duper/Util/Debugging.lean)

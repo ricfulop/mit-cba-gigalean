@@ -13,7 +13,7 @@ Automated theorem provers, Lean REPL harnesses, evaluation suites, and cross-pro
 | [`mortarsanjaya/IMOSLLean4`](../by-repo/mortarsanjaya__IMOSLLean4.md) | 230 | 230 | `883b0326` |
 | [`sunblaze-ucb/verina`](../by-repo/sunblaze-ucb__verina.md) | 192 | 192 | `66b3ce50` |
 | [`google-deepmind/superhuman`](../by-repo/google-deepmind__superhuman.md) | 82 | 82 | `40c1a885` |
-| [`jsm28/IMOLean`](../by-repo/jsm28__IMOLean.md) | 39 | 39 | `e65931e4` |
+| [`jsm28/IMOLean`](../by-repo/jsm28__IMOLean.md) | 39 | 39 | `67916e61` |
 | [`leanprover/Pantograph`](../by-repo/leanprover__Pantograph.md) | 35 | 41 | `6479c9bb` |
 | [`LLM4Rocq/babel-formal`](../by-repo/LLM4Rocq__babel-formal.md) | 19 | 37 | `71c2aa9b` |
 | [`harmonic-ai/IMO2025`](../by-repo/harmonic-ai__IMO2025.md) | 13 | 13 | `72b62405` |

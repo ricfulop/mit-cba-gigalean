@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5c4f38e89e91b2da34db61cf3875c7b08977e52f`
 - **Formal Proof Files:** `102` (out of `109` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BobDyLean__dylean.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `710.0 KB` | **Stars:** `45` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T18:04:34Z`
+- **Upstream Git Size:** `722.0 KB` | **Stars:** `45` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T18:48:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Thormatt/generalized-fermat-twenty-one
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `db9ffb8734a70b92355f7e39feee28455b948c7c`
+- **Pinned Commit (`main`):** `b3c495b83effe91039af0caa86ec8e031840651d`
 - **Formal Proof Files:** `1,312` (out of `1,326` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Thormatt__generalized-fermat-twenty-one.jsonl.gz` (12.8 KB)
 - **Upstream Git Size:** `2.69 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T03:51:11Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T18:22:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Twenty-one cases of the generalized Fermat equation a^p + b^p = c^q.
 
 ## Agent Commands
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch Thormatt/generalized-fermat-twenty-one --dest 
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Proofs/Beal/CircularIndexPolynomial.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/CircularIndexPolynomial.lean)
-- `algebra`: [`Proofs/Beal/ElevenSelmerField.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/ElevenSelmerField.lean)
-- `algebra`: [`Proofs/Beal/ElevenTraceField.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/ElevenTraceField.lean)
-- `analysis`: [`Proofs/Beal/FortyOneHilbert.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/FortyOneHilbert.lean)
-- `analysis`: [`Proofs/Beal/VariableOrbitHilbert.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/VariableOrbitHilbert.lean)
-- `analysis`: [`Proofs/Beal/VariableSplitHilbert.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/VariableSplitHilbert.lean)
-- `combinatorics`: [`Proofs/Beal/FortyOneGraph.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/FortyOneGraph.lean)
-- `combinatorics`: [`Proofs/Beal/VariableGraph.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/VariableGraph.lean)
-- `combinatorics`: [`Proofs/Beal/VariableSplitGoodGraph.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/VariableSplitGoodGraph.lean)
-- `computer-science-verification`: [`Proofs/Beal/VariableSplitLambdaCover.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/VariableSplitLambdaCover.lean)
-- `computer-science-verification`: [`Proofs/Beal/VariableSplitLambdaPolynomial.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/VariableSplitLambdaPolynomial.lean)
-- `computer-science-verification`: [`Proofs/Beal/VariableSplitLambdaPower.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/VariableSplitLambdaPower.lean)
-- `geometry-topology`: [`Proofs/Beal/ElevenAffineDedekind.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/ElevenAffineDedekind.lean)
-- `geometry-topology`: [`Proofs/Beal/ElevenAffineNorm.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/ElevenAffineNorm.lean)
-- `geometry-topology`: [`Proofs/Beal/ElevenAffinePoints.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/ElevenAffinePoints.lean)
-- `hardware-circuits-zk`: [`Proofs/Beal/VariableR301PlaceLookup.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/VariableR301PlaceLookup.lean)
-- `hardware-circuits-zk`: [`Proofs/Beal/VariableSplitPlaceLookup.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/VariableSplitPlaceLookup.lean)
-- `linear-representation`: [`Proofs/Beal/ElevenFrobenius.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/db9ffb8734a70b92355f7e39feee28455b948c7c/Proofs/Beal/ElevenFrobenius.lean)
+- `algebra`: [`Proofs/Beal/CircularIndexPolynomial.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/CircularIndexPolynomial.lean)
+- `algebra`: [`Proofs/Beal/ElevenSelmerField.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/ElevenSelmerField.lean)
+- `algebra`: [`Proofs/Beal/ElevenTraceField.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/ElevenTraceField.lean)
+- `analysis`: [`Proofs/Beal/FortyOneHilbert.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/FortyOneHilbert.lean)
+- `analysis`: [`Proofs/Beal/VariableOrbitHilbert.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/VariableOrbitHilbert.lean)
+- `analysis`: [`Proofs/Beal/VariableSplitHilbert.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/VariableSplitHilbert.lean)
+- `combinatorics`: [`Proofs/Beal/FortyOneGraph.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/FortyOneGraph.lean)
+- `combinatorics`: [`Proofs/Beal/VariableGraph.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/VariableGraph.lean)
+- `combinatorics`: [`Proofs/Beal/VariableSplitGoodGraph.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/VariableSplitGoodGraph.lean)
+- `computer-science-verification`: [`Proofs/Beal/VariableSplitLambdaCover.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/VariableSplitLambdaCover.lean)
+- `computer-science-verification`: [`Proofs/Beal/VariableSplitLambdaPolynomial.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/VariableSplitLambdaPolynomial.lean)
+- `computer-science-verification`: [`Proofs/Beal/VariableSplitLambdaPower.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/VariableSplitLambdaPower.lean)
+- `geometry-topology`: [`Proofs/Beal/ElevenAffineDedekind.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/ElevenAffineDedekind.lean)
+- `geometry-topology`: [`Proofs/Beal/ElevenAffineNorm.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/ElevenAffineNorm.lean)
+- `geometry-topology`: [`Proofs/Beal/ElevenAffinePoints.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/ElevenAffinePoints.lean)
+- `hardware-circuits-zk`: [`Proofs/Beal/VariableR301PlaceLookup.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/VariableR301PlaceLookup.lean)
+- `hardware-circuits-zk`: [`Proofs/Beal/VariableSplitPlaceLookup.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/VariableSplitPlaceLookup.lean)
+- `linear-representation`: [`Proofs/Beal/ElevenFrobenius.lean`](https://github.com/Thormatt/generalized-fermat-twenty-one/blob/b3c495b83effe91039af0caa86ec8e031840651d/Proofs/Beal/ElevenFrobenius.lean)

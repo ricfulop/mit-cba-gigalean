@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/lean-auto
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1b07c5c089785e5811165f2c67d11ec3ffb3e58c`
+- **Pinned Commit (`main`):** `5243d4b87ca694e93b5d9732abc00df0c6d8fe62`
 - **Formal Proof Files:** `123` (out of `146` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__lean-auto.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `4.20 MB` | **Stars:** `202` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-24T02:54:47Z`
+- **Upstream Git Size:** `2.92 MB` | **Stars:** `202` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T20:50:23Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -39,12 +39,12 @@ python3 scripts/gigalean.py fetch leanprover-community/lean-auto --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `category-theory`: [`Auto/Lib/MonadUtils.lean`](https://github.com/leanprover-community/lean-auto/blob/1b07c5c089785e5811165f2c67d11ec3ffb3e58c/Auto/Lib/MonadUtils.lean)
-- `computer-science-verification`: [`Auto/IR/SMT.lean`](https://github.com/leanprover-community/lean-auto/blob/1b07c5c089785e5811165f2c67d11ec3ffb3e58c/Auto/IR/SMT.lean)
-- `computer-science-verification`: [`Auto/Parser/LeanLex.lean`](https://github.com/leanprover-community/lean-auto/blob/1b07c5c089785e5811165f2c67d11ec3ffb3e58c/Auto/Parser/LeanLex.lean)
-- `computer-science-verification`: [`Auto/Parser/LexInit.lean`](https://github.com/leanprover-community/lean-auto/blob/1b07c5c089785e5811165f2c67d11ec3ffb3e58c/Auto/Parser/LexInit.lean)
-- `formalized-papers-general`: [`Auto.lean`](https://github.com/leanprover-community/lean-auto/blob/1b07c5c089785e5811165f2c67d11ec3ffb3e58c/Auto.lean)
-- `formalized-papers-general`: [`Auto/Debugger/Interactive.lean`](https://github.com/leanprover-community/lean-auto/blob/1b07c5c089785e5811165f2c67d11ec3ffb3e58c/Auto/Debugger/Interactive.lean)
-- `formalized-papers-general`: [`Auto/Debugger/RTrace.lean`](https://github.com/leanprover-community/lean-auto/blob/1b07c5c089785e5811165f2c67d11ec3ffb3e58c/Auto/Debugger/RTrace.lean)
-- `probability-statistics`: [`Test/Test_Regression.lean`](https://github.com/leanprover-community/lean-auto/blob/1b07c5c089785e5811165f2c67d11ec3ffb3e58c/Test/Test_Regression.lean)
-- `theoretical-physics-quantum-gravity`: [`Auto/Lib/DeCompile.lean`](https://github.com/leanprover-community/lean-auto/blob/1b07c5c089785e5811165f2c67d11ec3ffb3e58c/Auto/Lib/DeCompile.lean)
+- `category-theory`: [`Auto/Lib/MonadUtils.lean`](https://github.com/leanprover-community/lean-auto/blob/5243d4b87ca694e93b5d9732abc00df0c6d8fe62/Auto/Lib/MonadUtils.lean)
+- `computer-science-verification`: [`Auto/IR/SMT.lean`](https://github.com/leanprover-community/lean-auto/blob/5243d4b87ca694e93b5d9732abc00df0c6d8fe62/Auto/IR/SMT.lean)
+- `computer-science-verification`: [`Auto/Parser/LeanLex.lean`](https://github.com/leanprover-community/lean-auto/blob/5243d4b87ca694e93b5d9732abc00df0c6d8fe62/Auto/Parser/LeanLex.lean)
+- `computer-science-verification`: [`Auto/Parser/LexInit.lean`](https://github.com/leanprover-community/lean-auto/blob/5243d4b87ca694e93b5d9732abc00df0c6d8fe62/Auto/Parser/LexInit.lean)
+- `formalized-papers-general`: [`Auto.lean`](https://github.com/leanprover-community/lean-auto/blob/5243d4b87ca694e93b5d9732abc00df0c6d8fe62/Auto.lean)
+- `formalized-papers-general`: [`Auto/Debugger/Interactive.lean`](https://github.com/leanprover-community/lean-auto/blob/5243d4b87ca694e93b5d9732abc00df0c6d8fe62/Auto/Debugger/Interactive.lean)
+- `formalized-papers-general`: [`Auto/Debugger/RTrace.lean`](https://github.com/leanprover-community/lean-auto/blob/5243d4b87ca694e93b5d9732abc00df0c6d8fe62/Auto/Debugger/RTrace.lean)
+- `probability-statistics`: [`Test/Test_Regression.lean`](https://github.com/leanprover-community/lean-auto/blob/5243d4b87ca694e93b5d9732abc00df0c6d8fe62/Test/Test_Regression.lean)
+- `theoretical-physics-quantum-gravity`: [`Auto/Lib/DeCompile.lean`](https://github.com/leanprover-community/lean-auto/blob/5243d4b87ca694e93b5d9732abc00df0c6d8fe62/Auto/Lib/DeCompile.lean)

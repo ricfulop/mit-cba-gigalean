@@ -2,27 +2,27 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `28,983`
-- **Contributing Repositories:** `327`
+- **Total Formal Files:** `29,031`
+- **Contributing Repositories:** `331`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 3,155 | 95,637 | `9a9dc14e` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,837 | 61,446 | `8c12b0b2` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,842 | 61,770 | `c8a668f8` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 2,496 | 272,954 | `bce50314` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 2,318 | 228,491 | `a41915e0` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 1,080 | 82,317 | `1580b8bf` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 1,080 | 83,174 | `fa2e865a` |
 | [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 985 | 43,527 | `6fbdced1` |
 | [`deletfsi/c94-online-bin-packing`](../by-repo/deletfsi__c94-online-bin-packing.md) | 842 | 842 | `9f1db7bd` |
 | [`elazarg/GameTheory`](../by-repo/elazarg__GameTheory.md) | 807 | 1,247 | `ced86d85` |
 | [`anadim/information-theory`](../by-repo/anadim__information-theory.md) | 791 | 847 | `afdd40a1` |
 | [`mathdiscoveries/run-game-on-the-integers`](../by-repo/mathdiscoveries__run-game-on-the-integers.md) | 730 | 735 | `1e766cff` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 666 | 289,441 | `a78fe1ed` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 545 | 104,072 | `ecd5fd8b` |
-| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 528 | 12,076 | `e4bc0efb` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 515 | 22,402 | `0531ebb7` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 552 | 105,794 | `fe9e3ca6` |
+| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 528 | 12,081 | `cb35aea8` |
+| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 516 | 22,438 | `2b4788a7` |
 | [`google-research/symmetric-q-stability-lean`](../by-repo/google-research__symmetric-q-stability-lean.md) | 507 | 546 | `d891d0d7` |
 | [`LeanEconomics/LeanMicroeconomics`](../by-repo/LeanEconomics__LeanMicroeconomics.md) | 504 | 2,167 | `aa8964c5` |
 | [`VanGogh7777/c200-lean`](../by-repo/VanGogh7777__c200-lean.md) | 416 | 460 | `d472ac32` |
@@ -33,10 +33,10 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `library` | 2,837 |
+| `library` | 2,842 |
 | `CFSG` | 2,329 |
 | `ha` | 1,418 |
-| `GameTheory` | 1,406 |
+| `GameTheory` | 1,407 |
 | `openai-math` | 1,205 |
 | `InformationTheory` | 1,191 |
 | `Game` | 1,152 |
@@ -44,7 +44,7 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 | `formal-papers` | 985 |
 | `RunGameZ` | 729 |
 | `deletion-channel` | 626 |
-| `LeanPool` | 545 |
+| `LeanPool` | 552 |
 | `TruthMines` | 528 |
 | `browse` | 477 |
 | `lean-eval` | 448 |
@@ -56,15 +56,15 @@ Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer 
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Budget.lean`](https://github.com/TauCetiProject/TauCeti/blob/1d6a8ac64b727b6ae196f7180bc4dad2759c9ebc/TauCeti/ConsumerTheoryDuality/Budget.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Duality.lean`](https://github.com/TauCetiProject/TauCeti/blob/1d6a8ac64b727b6ae196f7180bc4dad2759c9ebc/TauCeti/ConsumerTheoryDuality/Duality.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Expenditure.lean`](https://github.com/TauCetiProject/TauCeti/blob/1d6a8ac64b727b6ae196f7180bc4dad2759c9ebc/TauCeti/ConsumerTheoryDuality/Expenditure.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/IndirectUtility.lean`](https://github.com/TauCetiProject/TauCeti/blob/1d6a8ac64b727b6ae196f7180bc4dad2759c9ebc/TauCeti/ConsumerTheoryDuality/IndirectUtility.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Marshallian.lean`](https://github.com/TauCetiProject/TauCeti/blob/1d6a8ac64b727b6ae196f7180bc4dad2759c9ebc/TauCeti/ConsumerTheoryDuality/Marshallian.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Roy.lean`](https://github.com/TauCetiProject/TauCeti/blob/1d6a8ac64b727b6ae196f7180bc4dad2759c9ebc/TauCeti/ConsumerTheoryDuality/Roy.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Shephard.lean`](https://github.com/TauCetiProject/TauCeti/blob/1d6a8ac64b727b6ae196f7180bc4dad2759c9ebc/TauCeti/ConsumerTheoryDuality/Shephard.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Slutsky.lean`](https://github.com/TauCetiProject/TauCeti/blob/1d6a8ac64b727b6ae196f7180bc4dad2759c9ebc/TauCeti/ConsumerTheoryDuality/Slutsky.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Bimatrix/Approximate.lean`](https://github.com/TauCetiProject/TauCeti/blob/1d6a8ac64b727b6ae196f7180bc4dad2759c9ebc/TauCeti/GameTheory/Bimatrix/Approximate.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Congestion.lean`](https://github.com/TauCetiProject/TauCeti/blob/1d6a8ac64b727b6ae196f7180bc4dad2759c9ebc/TauCeti/GameTheory/Congestion.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Cooperative/Balanced.lean`](https://github.com/TauCetiProject/TauCeti/blob/1d6a8ac64b727b6ae196f7180bc4dad2759c9ebc/TauCeti/GameTheory/Cooperative/Balanced.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Cooperative/Banzhaf.lean`](https://github.com/TauCetiProject/TauCeti/blob/1d6a8ac64b727b6ae196f7180bc4dad2759c9ebc/TauCeti/GameTheory/Cooperative/Banzhaf.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Budget.lean`](https://github.com/TauCetiProject/TauCeti/blob/7208676d70a651028f2dd627af69aa5186ebbeeb/TauCeti/ConsumerTheoryDuality/Budget.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Duality.lean`](https://github.com/TauCetiProject/TauCeti/blob/7208676d70a651028f2dd627af69aa5186ebbeeb/TauCeti/ConsumerTheoryDuality/Duality.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Expenditure.lean`](https://github.com/TauCetiProject/TauCeti/blob/7208676d70a651028f2dd627af69aa5186ebbeeb/TauCeti/ConsumerTheoryDuality/Expenditure.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/IndirectUtility.lean`](https://github.com/TauCetiProject/TauCeti/blob/7208676d70a651028f2dd627af69aa5186ebbeeb/TauCeti/ConsumerTheoryDuality/IndirectUtility.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Marshallian.lean`](https://github.com/TauCetiProject/TauCeti/blob/7208676d70a651028f2dd627af69aa5186ebbeeb/TauCeti/ConsumerTheoryDuality/Marshallian.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Roy.lean`](https://github.com/TauCetiProject/TauCeti/blob/7208676d70a651028f2dd627af69aa5186ebbeeb/TauCeti/ConsumerTheoryDuality/Roy.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Shephard.lean`](https://github.com/TauCetiProject/TauCeti/blob/7208676d70a651028f2dd627af69aa5186ebbeeb/TauCeti/ConsumerTheoryDuality/Shephard.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Slutsky.lean`](https://github.com/TauCetiProject/TauCeti/blob/7208676d70a651028f2dd627af69aa5186ebbeeb/TauCeti/ConsumerTheoryDuality/Slutsky.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Bimatrix/Approximate.lean`](https://github.com/TauCetiProject/TauCeti/blob/7208676d70a651028f2dd627af69aa5186ebbeeb/TauCeti/GameTheory/Bimatrix/Approximate.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Congestion.lean`](https://github.com/TauCetiProject/TauCeti/blob/7208676d70a651028f2dd627af69aa5186ebbeeb/TauCeti/GameTheory/Congestion.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Cooperative/Balanced.lean`](https://github.com/TauCetiProject/TauCeti/blob/7208676d70a651028f2dd627af69aa5186ebbeeb/TauCeti/GameTheory/Cooperative/Balanced.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Cooperative/Banzhaf.lean`](https://github.com/TauCetiProject/TauCeti/blob/7208676d70a651028f2dd627af69aa5186ebbeeb/TauCeti/GameTheory/Cooperative/Banzhaf.lean)

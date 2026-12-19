@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d59a6142db0d78d90f15dba705b2917fe89d1651`
 - **Formal Proof Files:** `1,390` (out of `1,731` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zblore__csd-lean4.jsonl.gz` (18.0 KB)
-- **Upstream Git Size:** `38.72 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `40.11 MB` | **Stars:** `12` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-18T17:35:32Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
