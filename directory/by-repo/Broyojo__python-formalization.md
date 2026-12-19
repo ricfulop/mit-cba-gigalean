@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `aeb5f5a26eeb5b2d8dc5462a17fcb337dede5271`
 - **Formal Proof Files:** `2,363` (out of `4,380` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Broyojo__python-formalization.jsonl.gz` (20.8 KB)
-- **Upstream Git Size:** `55.62 MB` | **Stars:** `71` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `55.62 MB` | **Stars:** `72` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T22:08:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
