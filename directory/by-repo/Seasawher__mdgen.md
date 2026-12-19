@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Seasawher/mdgen
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `604fd3c6c6ae5768836ee8748cfe9010f966040f`
+- **Pinned Commit (`main`):** `49be26c90d8971816a7127593f801edc954bbd9b`
 - **Formal Proof Files:** `17` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Seasawher__mdgen.jsonl.gz` (354 B)
-- **Upstream Git Size:** `294.0 KB` | **Stars:** `26` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T09:07:22Z`
+- **Upstream Git Size:** `297.0 KB` | **Stars:** `26` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T14:57:35Z`
 - **Notes:** Tool to generate markdown files from lean files.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch Seasawher/mdgen --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Mdgen.lean`](https://github.com/Seasawher/mdgen/blob/604fd3c6c6ae5768836ee8748cfe9010f966040f/Mdgen.lean)
-- `formalized-papers-general`: [`Mdgen/Analyze.lean`](https://github.com/Seasawher/mdgen/blob/604fd3c6c6ae5768836ee8748cfe9010f966040f/Mdgen/Analyze.lean)
-- `formalized-papers-general`: [`Mdgen/Array.lean`](https://github.com/Seasawher/mdgen/blob/604fd3c6c6ae5768836ee8748cfe9010f966040f/Mdgen/Array.lean)
+- `formalized-papers-general`: [`Mdgen.lean`](https://github.com/Seasawher/mdgen/blob/49be26c90d8971816a7127593f801edc954bbd9b/Mdgen.lean)
+- `formalized-papers-general`: [`Mdgen/Analyze.lean`](https://github.com/Seasawher/mdgen/blob/49be26c90d8971816a7127593f801edc954bbd9b/Mdgen/Analyze.lean)
+- `formalized-papers-general`: [`Mdgen/Array.lean`](https://github.com/Seasawher/mdgen/blob/49be26c90d8971816a7127593f801edc954bbd9b/Mdgen/Array.lean)
