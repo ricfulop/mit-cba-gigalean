@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9380b66258e2d20a991e3c4fa8f19c6510f5c9b8`
 - **Formal Proof Files:** `73` (out of `90` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kbuehler17__erdos934-h33-lean.jsonl.gz` (696 B)
-- **Upstream Git Size:** `132.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `132.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-12T18:10:38Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős 934: h_3(3) = 23 (Cambie, Cames van Batenburg, de Joannis de Verclos, Kang).
 

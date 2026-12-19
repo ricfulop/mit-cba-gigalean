@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `361` (out of `782` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/falkara__workspace.jsonl.gz` (4.6 KB)
 - **Upstream Git Size:** `19.33 MB` | **Stars:** `34` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T18:09:12Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T18:31:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

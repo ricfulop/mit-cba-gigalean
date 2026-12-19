@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `444` (out of `493` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aeyakovenko__lean-svm.jsonl.gz` (5.0 KB)
 - **Upstream Git Size:** `8.04 MB` | **Stars:** `88` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T17:21:49Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T18:13:41Z`
 - **Notes:** Native Lean 4 to Solana sBPF optimizing compiler toolchain.
 
 ## Agent Commands

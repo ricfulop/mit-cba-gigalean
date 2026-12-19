@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `232f7721953b0946b372c8ce50a3da6f4dfea0da`
 - **Formal Proof Files:** `214` (out of `287` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dsanchezp18__leyes-ecuador-lean.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `3.03 MB` | **Stars:** `9` | **License:** `MIT`
+- **Upstream Git Size:** `3.03 MB` | **Stars:** `10` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T17:14:59Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
