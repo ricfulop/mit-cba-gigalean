@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lean-cn-law/lean-cn-law
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b7ad9a24f71c27aa0c40a69c923836ced30a63fb`
+- **Pinned Commit (`main`):** `3681b8a287d297da6a3b6e1584d9f66679bc0edd`
 - **Formal Proof Files:** `2,690` (out of `6,067` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YinkaiYu__lean-cn-law.jsonl.gz` (33.6 KB)
-- **Upstream Git Size:** `191.85 MB` | **Stars:** `286` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T17:53:09Z`
+- **Upstream Git Size:** `200.99 MB` | **Stars:** `286` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T23:34:24Z`
 - **Notes:** Open-source Lean 4 formalization and machine-checked statutory models of Chinese law.
 
 ## Agent Commands
@@ -35,6 +35,6 @@ python3 scripts/gigalean.py fetch YinkaiYu/lean-cn-law --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `law-policy-compliance`: [`CnLaw.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/b7ad9a24f71c27aa0c40a69c923836ced30a63fb/CnLaw.lean)
-- `law-policy-compliance`: [`CnLaw/AxiomAudit.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/b7ad9a24f71c27aa0c40a69c923836ced30a63fb/CnLaw/AxiomAudit.lean)
-- `law-policy-compliance`: [`CnLaw/Examples/ExceptionCases.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/b7ad9a24f71c27aa0c40a69c923836ced30a63fb/CnLaw/Examples/ExceptionCases.lean)
+- `law-policy-compliance`: [`CnLaw.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/3681b8a287d297da6a3b6e1584d9f66679bc0edd/CnLaw.lean)
+- `law-policy-compliance`: [`CnLaw/AxiomAudit.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/3681b8a287d297da6a3b6e1584d9f66679bc0edd/CnLaw/AxiomAudit.lean)
+- `law-policy-compliance`: [`CnLaw/Examples/ExceptionCases.lean`](https://github.com/YinkaiYu/lean-cn-law/blob/3681b8a287d297da6a3b6e1584d9f66679bc0edd/CnLaw/Examples/ExceptionCases.lean)

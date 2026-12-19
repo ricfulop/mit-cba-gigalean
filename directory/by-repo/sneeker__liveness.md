@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9c472d38d3967f36961f9ffb17463eed8b892fd6`
 - **Formal Proof Files:** `25` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sneeker__liveness.jsonl.gz` (513 B)
-- **Upstream Git Size:** `513.0 KB` | **Stars:** `12` | **License:** `Unknown`
+- **Upstream Git Size:** `513.0 KB` | **Stars:** `27` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-07T03:32:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

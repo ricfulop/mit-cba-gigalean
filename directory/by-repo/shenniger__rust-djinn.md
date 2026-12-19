@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/shenniger/rust-djinn
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `1555dbf0f454928d9aa21ddec718f5136cbe11f5`
-- **Formal Proof Files:** `222` (out of `448` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `305cddf1383d8e7b5dfd065dbb446c75ccf269d4`
+- **Formal Proof Files:** `222` (out of `458` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shenniger__rust-djinn.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `4.29 MB` | **Stars:** `42` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T03:47:43Z`
+- **Upstream Git Size:** `4.69 MB` | **Stars:** `42` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T21:42:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch shenniger/rust-djinn --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`example/gzip/djinn/proofs/Gzip/Proofs/Decode/Huffman.lean`](https://github.com/shenniger/rust-djinn/blob/1555dbf0f454928d9aa21ddec718f5136cbe11f5/example/gzip/djinn/proofs/Gzip/Proofs/Decode/Huffman.lean)
-- `computer-science-verification`: [`example/gzip/djinn/proofs/Gzip/Proofs/Huffman.lean`](https://github.com/shenniger/rust-djinn/blob/1555dbf0f454928d9aa21ddec718f5136cbe11f5/example/gzip/djinn/proofs/Gzip/Proofs/Huffman.lean)
-- `formalized-papers-general`: [`example/broken/djinn/proofs/Broken.lean`](https://github.com/shenniger/rust-djinn/blob/1555dbf0f454928d9aa21ddec718f5136cbe11f5/example/broken/djinn/proofs/Broken.lean)
-- `formalized-papers-general`: [`example/broken/djinn/proofs/Broken/Audit.lean`](https://github.com/shenniger/rust-djinn/blob/1555dbf0f454928d9aa21ddec718f5136cbe11f5/example/broken/djinn/proofs/Broken/Audit.lean)
-- `formalized-papers-general`: [`example/broken/djinn/proofs/Broken/Obligations.lean`](https://github.com/shenniger/rust-djinn/blob/1555dbf0f454928d9aa21ddec718f5136cbe11f5/example/broken/djinn/proofs/Broken/Obligations.lean)
-- `theoretical-physics-quantum-gravity`: [`example/gzip/djinn/proofs/Gzip/Proofs/DeBruijn.lean`](https://github.com/shenniger/rust-djinn/blob/1555dbf0f454928d9aa21ddec718f5136cbe11f5/example/gzip/djinn/proofs/Gzip/Proofs/DeBruijn.lean)
+- `computer-science-verification`: [`example/gzip/djinn/proofs/Gzip/Proofs/Decode/Huffman.lean`](https://github.com/shenniger/rust-djinn/blob/305cddf1383d8e7b5dfd065dbb446c75ccf269d4/example/gzip/djinn/proofs/Gzip/Proofs/Decode/Huffman.lean)
+- `computer-science-verification`: [`example/gzip/djinn/proofs/Gzip/Proofs/Huffman.lean`](https://github.com/shenniger/rust-djinn/blob/305cddf1383d8e7b5dfd065dbb446c75ccf269d4/example/gzip/djinn/proofs/Gzip/Proofs/Huffman.lean)
+- `formalized-papers-general`: [`example/broken/djinn/proofs/Broken.lean`](https://github.com/shenniger/rust-djinn/blob/305cddf1383d8e7b5dfd065dbb446c75ccf269d4/example/broken/djinn/proofs/Broken.lean)
+- `formalized-papers-general`: [`example/broken/djinn/proofs/Broken/Audit.lean`](https://github.com/shenniger/rust-djinn/blob/305cddf1383d8e7b5dfd065dbb446c75ccf269d4/example/broken/djinn/proofs/Broken/Audit.lean)
+- `formalized-papers-general`: [`example/broken/djinn/proofs/Broken/Obligations.lean`](https://github.com/shenniger/rust-djinn/blob/305cddf1383d8e7b5dfd065dbb446c75ccf269d4/example/broken/djinn/proofs/Broken/Obligations.lean)
+- `theoretical-physics-quantum-gravity`: [`example/gzip/djinn/proofs/Gzip/Proofs/DeBruijn.lean`](https://github.com/shenniger/rust-djinn/blob/305cddf1383d8e7b5dfd065dbb446c75ccf269d4/example/gzip/djinn/proofs/Gzip/Proofs/DeBruijn.lean)

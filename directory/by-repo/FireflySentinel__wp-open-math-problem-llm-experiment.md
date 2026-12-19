@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f12e980c1fd85628549db6f8c2ff60e0f7a36424`
 - **Formal Proof Files:** `708` (out of `781` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FireflySentinel__wp-open-math-problem-llm-experiment.jsonl.gz` (6.6 KB)
-- **Upstream Git Size:** `31.54 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `31.54 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T03:26:12Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Four-connected toroidal graphs are Hamiltonian.
 

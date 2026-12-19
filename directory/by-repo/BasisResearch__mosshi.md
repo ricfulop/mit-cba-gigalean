@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/BasisResearch/mosshi
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ca10d242f69786c7c159c1f34bd7d79352ecfbba`
+- **Pinned Commit (`main`):** `c3c3213f3c51c8fceee38959eb9f70dc68aef361`
 - **Formal Proof Files:** `23` (out of `103` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BasisResearch__mosshi.jsonl.gz` (411 B)
-- **Upstream Git Size:** `327.0 KB` | **Stars:** `50` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T06:56:53Z`
+- **Upstream Git Size:** `332.0 KB` | **Stars:** `50` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T20:13:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch BasisResearch/mosshi --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`spec/Mochi/Link/Ring.lean`](https://github.com/BasisResearch/mosshi/blob/ca10d242f69786c7c159c1f34bd7d79352ecfbba/spec/Mochi/Link/Ring.lean)
-- `formalized-papers-general`: [`spec/AxiomsCheck.lean`](https://github.com/BasisResearch/mosshi/blob/ca10d242f69786c7c159c1f34bd7d79352ecfbba/spec/AxiomsCheck.lean)
-- `formalized-papers-general`: [`spec/CoveLink.lean`](https://github.com/BasisResearch/mosshi/blob/ca10d242f69786c7c159c1f34bd7d79352ecfbba/spec/CoveLink.lean)
-- `formalized-papers-general`: [`spec/CoveLink/Hold.lean`](https://github.com/BasisResearch/mosshi/blob/ca10d242f69786c7c159c1f34bd7d79352ecfbba/spec/CoveLink/Hold.lean)
+- `algebra`: [`spec/Mochi/Link/Ring.lean`](https://github.com/BasisResearch/mosshi/blob/c3c3213f3c51c8fceee38959eb9f70dc68aef361/spec/Mochi/Link/Ring.lean)
+- `formalized-papers-general`: [`spec/AxiomsCheck.lean`](https://github.com/BasisResearch/mosshi/blob/c3c3213f3c51c8fceee38959eb9f70dc68aef361/spec/AxiomsCheck.lean)
+- `formalized-papers-general`: [`spec/CoveLink.lean`](https://github.com/BasisResearch/mosshi/blob/c3c3213f3c51c8fceee38959eb9f70dc68aef361/spec/CoveLink.lean)
+- `formalized-papers-general`: [`spec/CoveLink/Hold.lean`](https://github.com/BasisResearch/mosshi/blob/c3c3213f3c51c8fceee38959eb9f70dc68aef361/spec/CoveLink/Hold.lean)

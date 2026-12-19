@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `232d7ee18e249e639447ba619acef27bd4560478`
 - **Formal Proof Files:** `23` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-optimization-problems__c16a-brezis-gallouet-wainger-constant.jsonl.gz` (462 B)
-- **Upstream Git Size:** `137.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T22:32:14Z`
+- **Upstream Git Size:** `148.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T18:16:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Two-Sided 50-Digit Bounds on the Brezis-Gallouet-Wainger Constant C_16a.
 
 ## Agent Commands

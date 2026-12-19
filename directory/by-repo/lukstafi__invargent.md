@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `7a13f6839ab026ee05dc8a848145aeb13647bf05`
 - **Formal Proof Files:** `2,219` (out of `3,758` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lukstafi__invargent.jsonl.gz` (21.2 KB)
-- **Upstream Git Size:** `51.34 MB` | **Stars:** `18` | **License:** `GPL-2.0`
+- **Upstream Git Size:** `51.99 MB` | **Stars:** `18` | **License:** `GPL-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T18:12:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

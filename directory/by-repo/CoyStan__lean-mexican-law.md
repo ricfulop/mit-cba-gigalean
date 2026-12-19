@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/CoyStan/lean-mexican-law
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d38b04476f7d153be372779725eae284b0394060`
-- **Formal Proof Files:** `865` (out of `953` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/CoyStan__lean-mexican-law.jsonl.gz` (12.9 KB)
-- **Upstream Git Size:** `22.39 MB` | **Stars:** `96` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T16:03:14Z`
+- **Pinned Commit (`main`):** `c18348d08ea32c18397c69a091869add0484ed72`
+- **Formal Proof Files:** `866` (out of `956` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/CoyStan__lean-mexican-law.jsonl.gz` (13.0 KB)
+- **Upstream Git Size:** `22.41 MB` | **Stars:** `97` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T23:20:42Z`
 - **Notes:** Mexican statutory law structure and extracted citations in Lean 4.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch CoyStan/lean-mexican-law --dest .cache/checkou
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`law-policy-compliance`](../by-domain/law-policy-compliance.md) | 865 |
+| [`law-policy-compliance`](../by-domain/law-policy-compliance.md) | 866 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
@@ -27,11 +27,11 @@ python3 scripts/gigalean.py fetch CoyStan/lean-mexican-law --dest .cache/checkou
 | `law-policy-compliance` | `comparative` | 5 |
 | `law-policy-compliance` | `Root` | 4 |
 | `law-policy-compliance` | `Iniciativas` | 3 |
-| `law-policy-compliance` | `Cases` | 1 |
+| `law-policy-compliance` | `Cases` | 2 |
 | `law-policy-compliance` | `tools` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `law-policy-compliance`: [`Audit.lean`](https://github.com/CoyStan/lean-mexican-law/blob/d38b04476f7d153be372779725eae284b0394060/Audit.lean)
-- `law-policy-compliance`: [`AuditCases.lean`](https://github.com/CoyStan/lean-mexican-law/blob/d38b04476f7d153be372779725eae284b0394060/AuditCases.lean)
-- `law-policy-compliance`: [`AuditIniciativas.lean`](https://github.com/CoyStan/lean-mexican-law/blob/d38b04476f7d153be372779725eae284b0394060/AuditIniciativas.lean)
+- `law-policy-compliance`: [`Audit.lean`](https://github.com/CoyStan/lean-mexican-law/blob/c18348d08ea32c18397c69a091869add0484ed72/Audit.lean)
+- `law-policy-compliance`: [`AuditCases.lean`](https://github.com/CoyStan/lean-mexican-law/blob/c18348d08ea32c18397c69a091869add0484ed72/AuditCases.lean)
+- `law-policy-compliance`: [`AuditIniciativas.lean`](https://github.com/CoyStan/lean-mexican-law/blob/c18348d08ea32c18397c69a091869add0484ed72/AuditIniciativas.lean)

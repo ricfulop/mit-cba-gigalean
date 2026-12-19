@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a09bd5796ce59e889f79d4306a8bf98c6f6fa3e0`
 - **Formal Proof Files:** `67` (out of `74` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__symmetric-platypus-capacity.jsonl.gz` (999 B)
-- **Upstream Git Size:** `204.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `208.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T17:30:38Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Quantum capacity of the symmetric platypus channel.
 

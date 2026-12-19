@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jsm28/AperiodicMonotilesLean
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `19f004bf8fbcbfc2df810875010038f86594104e`
-- **Formal Proof Files:** `12` (out of `18` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/jsm28__AperiodicMonotilesLean.jsonl.gz` (369 B)
-- **Upstream Git Size:** `451.0 KB` | **Stars:** `17` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-12T23:00:55Z`
+- **Pinned Commit (`main`):** `6b357182441ff5a985e43e0b9b6eab3829b86f14`
+- **Formal Proof Files:** `11` (out of `17` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/jsm28__AperiodicMonotilesLean.jsonl.gz` (373 B)
+- **Upstream Git Size:** `472.0 KB` | **Stars:** `17` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-18T22:59:05Z`
 - **Notes:** Lean 4 formalization of aperiodic monotiles papers.
 
 ## Agent Commands
@@ -18,21 +18,21 @@ python3 scripts/gigalean.py fetch jsm28/AperiodicMonotilesLean --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`combinatorics`](../by-domain/combinatorics.md) | 10 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 9 |
+| [`algebra`](../by-domain/algebra.md) | 1 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 1 |
-| [`logic-foundations`](../by-domain/logic-foundations.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `combinatorics` | `AM` | 10 |
+| `combinatorics` | `AM` | 9 |
 | `geometry-topology` | `Root` | 1 |
-| `logic-foundations` | `AM` | 1 |
+| `algebra` | `AM` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`AM/Mathlib/Combinatorics/Tiling/Disjoint.lean`](https://github.com/jsm28/AperiodicMonotilesLean/blob/19f004bf8fbcbfc2df810875010038f86594104e/AM/Mathlib/Combinatorics/Tiling/Disjoint.lean)
-- `combinatorics`: [`AM/Mathlib/Combinatorics/Tiling/FiniteLocalComplexity.lean`](https://github.com/jsm28/AperiodicMonotilesLean/blob/19f004bf8fbcbfc2df810875010038f86594104e/AM/Mathlib/Combinatorics/Tiling/FiniteLocalComplexity.lean)
-- `combinatorics`: [`AM/Mathlib/Combinatorics/Tiling/Function.lean`](https://github.com/jsm28/AperiodicMonotilesLean/blob/19f004bf8fbcbfc2df810875010038f86594104e/AM/Mathlib/Combinatorics/Tiling/Function.lean)
-- `geometry-topology`: [`AM.lean`](https://github.com/jsm28/AperiodicMonotilesLean/blob/19f004bf8fbcbfc2df810875010038f86594104e/AM.lean)
-- `logic-foundations`: [`AM/Mathlib/Logic/Equiv/Set.lean`](https://github.com/jsm28/AperiodicMonotilesLean/blob/19f004bf8fbcbfc2df810875010038f86594104e/AM/Mathlib/Logic/Equiv/Set.lean)
+- `algebra`: [`AM/Mathlib/GroupTheory/GroupAction/IndexedFamily/SymmetryGroup.lean`](https://github.com/jsm28/AperiodicMonotilesLean/blob/6b357182441ff5a985e43e0b9b6eab3829b86f14/AM/Mathlib/GroupTheory/GroupAction/IndexedFamily/SymmetryGroup.lean)
+- `combinatorics`: [`AM/Mathlib/Combinatorics/Tiling/Disjoint.lean`](https://github.com/jsm28/AperiodicMonotilesLean/blob/6b357182441ff5a985e43e0b9b6eab3829b86f14/AM/Mathlib/Combinatorics/Tiling/Disjoint.lean)
+- `combinatorics`: [`AM/Mathlib/Combinatorics/Tiling/FiniteLocalComplexity.lean`](https://github.com/jsm28/AperiodicMonotilesLean/blob/6b357182441ff5a985e43e0b9b6eab3829b86f14/AM/Mathlib/Combinatorics/Tiling/FiniteLocalComplexity.lean)
+- `combinatorics`: [`AM/Mathlib/Combinatorics/Tiling/Function.lean`](https://github.com/jsm28/AperiodicMonotilesLean/blob/6b357182441ff5a985e43e0b9b6eab3829b86f14/AM/Mathlib/Combinatorics/Tiling/Function.lean)
+- `geometry-topology`: [`AM.lean`](https://github.com/jsm28/AperiodicMonotilesLean/blob/6b357182441ff5a985e43e0b9b6eab3829b86f14/AM.lean)

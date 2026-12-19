@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/teorth/equational_theories
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6f6814bdea928079dafad061ee84ca65c7746791`
+- **Pinned Commit (`main`):** `c680a76783d26778c910823416cc40a48df7518d`
 - **Formal Proof Files:** `1,348` (out of `2,535` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teorth__equational_theories.jsonl.gz` (10.2 KB)
 - **Upstream Git Size:** `162.13 MB` | **Stars:** `576` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-13T02:14:52Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-18T22:56:44Z`
 - **Notes:** Terence Tao's collaborative Lean 4 implication graph across 4,694 magma equations.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch teorth/equational_theories --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`equational_theories.lean`](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/equational_theories.lean)
-- `algebra`: [`equational_theories/AdjoinFresh.lean`](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/equational_theories/AdjoinFresh.lean)
-- `algebra`: [`equational_theories/Asterix.lean`](https://github.com/teorth/equational_theories/blob/6f6814bdea928079dafad061ee84ca65c7746791/equational_theories/Asterix.lean)
+- `algebra`: [`equational_theories.lean`](https://github.com/teorth/equational_theories/blob/c680a76783d26778c910823416cc40a48df7518d/equational_theories.lean)
+- `algebra`: [`equational_theories/AdjoinFresh.lean`](https://github.com/teorth/equational_theories/blob/c680a76783d26778c910823416cc40a48df7518d/equational_theories/AdjoinFresh.lean)
+- `algebra`: [`equational_theories/Asterix.lean`](https://github.com/teorth/equational_theories/blob/c680a76783d26778c910823416cc40a48df7518d/equational_theories/Asterix.lean)

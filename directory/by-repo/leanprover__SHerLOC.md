@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1d5ed5e91a4357f5e3718ff1edf02a9ee5fd4ce8`
 - **Formal Proof Files:** `19` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__SHerLOC.jsonl.gz` (410 B)
-- **Upstream Git Size:** `151.0 KB` | **Stars:** `26` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `151.0 KB` | **Stars:** `27` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-10-08T22:18:38Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

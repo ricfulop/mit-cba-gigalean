@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ce44f0266495ef4758b6528cb5d979b9b20ce23f`
 - **Formal Proof Files:** `7` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/model-checking__rust-lean-models.jsonl.gz` (253 B)
-- **Upstream Git Size:** `45.0 KB` | **Stars:** `40` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `45.0 KB` | **Stars:** `41` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.11.0` | **Last Pushed:** `2024-09-04T01:57:08Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

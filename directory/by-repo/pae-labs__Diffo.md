@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pae-labs/Diffo
 - **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4962a50d0453e51f5c3aa8318a234be4e86c50ec`
+- **Pinned Commit (`main`):** `4dcbcbe86367ace8f575f39401f8c4570bd5d693`
 - **Formal Proof Files:** `25` (out of `249` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pae-labs__Diffo.jsonl.gz` (598 B)
-- **Upstream Git Size:** `815.0 KB` | **Stars:** `27` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T22:16:11Z`
+- **Upstream Git Size:** `834.0 KB` | **Stars:** `28` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T21:01:45Z`
 - **Notes:** Diffo (UC Davis PAE Lab, arXiv:2612.15219, MIT): differential testing & LibAFL fuzzing of executable Lean 4 models against real C/Rust/Python/Go/JS/Julia programs.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch pae-labs/Diffo --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`targets/go-kraken-uvarint/Worker.lean`](https://github.com/pae-labs/Diffo/blob/4962a50d0453e51f5c3aa8318a234be4e86c50ec/targets/go-kraken-uvarint/Worker.lean)
-- `computer-science-verification`: [`targets/heapsort/SortWorker.lean`](https://github.com/pae-labs/Diffo/blob/4962a50d0453e51f5c3aa8318a234be4e86c50ec/targets/heapsort/SortWorker.lean)
-- `computer-science-verification`: [`targets/lean-zip/Main.lean`](https://github.com/pae-labs/Diffo/blob/4962a50d0453e51f5c3aa8318a234be4e86c50ec/targets/lean-zip/Main.lean)
-- `tactics-meta-infrastructure`: [`lean/Diffo.lean`](https://github.com/pae-labs/Diffo/blob/4962a50d0453e51f5c3aa8318a234be4e86c50ec/lean/Diffo.lean)
-- `tactics-meta-infrastructure`: [`lean/Diffo/Message.lean`](https://github.com/pae-labs/Diffo/blob/4962a50d0453e51f5c3aa8318a234be4e86c50ec/lean/Diffo/Message.lean)
-- `tactics-meta-infrastructure`: [`lean/Diffo/Reply.lean`](https://github.com/pae-labs/Diffo/blob/4962a50d0453e51f5c3aa8318a234be4e86c50ec/lean/Diffo/Reply.lean)
+- `computer-science-verification`: [`targets/go-kraken-uvarint/Worker.lean`](https://github.com/pae-labs/Diffo/blob/4dcbcbe86367ace8f575f39401f8c4570bd5d693/targets/go-kraken-uvarint/Worker.lean)
+- `computer-science-verification`: [`targets/heapsort/SortWorker.lean`](https://github.com/pae-labs/Diffo/blob/4dcbcbe86367ace8f575f39401f8c4570bd5d693/targets/heapsort/SortWorker.lean)
+- `computer-science-verification`: [`targets/lean-zip/Main.lean`](https://github.com/pae-labs/Diffo/blob/4dcbcbe86367ace8f575f39401f8c4570bd5d693/targets/lean-zip/Main.lean)
+- `tactics-meta-infrastructure`: [`lean/Diffo.lean`](https://github.com/pae-labs/Diffo/blob/4dcbcbe86367ace8f575f39401f8c4570bd5d693/lean/Diffo.lean)
+- `tactics-meta-infrastructure`: [`lean/Diffo/Message.lean`](https://github.com/pae-labs/Diffo/blob/4dcbcbe86367ace8f575f39401f8c4570bd5d693/lean/Diffo/Message.lean)
+- `tactics-meta-infrastructure`: [`lean/Diffo/Reply.lean`](https://github.com/pae-labs/Diffo/blob/4dcbcbe86367ace8f575f39401f8c4570bd5d693/lean/Diffo/Reply.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Verified-zkEVM/clean
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d9efede6f4ea7aaba52806ee2f90d7b46a1f28d5`
+- **Pinned Commit (`main`):** `3859ca0010487f06c433e97fc78ca1b55e47c622`
 - **Formal Proof Files:** `378` (out of `447` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verified-zkEVM__clean.jsonl.gz` (4.4 KB)
 - **Upstream Git Size:** `55.90 MB` | **Stars:** `218` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-17T08:56:51Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T18:50:33Z`
 - **Notes:** Clean: Lean 4 embedded arithmetic and ZK circuit DSL with verified semantics.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch Verified-zkEVM/clean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Clean/Examples/Add32Explicit.lean`](https://github.com/Verified-zkEVM/clean/blob/d9efede6f4ea7aaba52806ee2f90d7b46a1f28d5/Clean/Examples/Add32Explicit.lean)
-- `formalized-papers-general`: [`Clean/Examples/AddOperations.lean`](https://github.com/Verified-zkEVM/clean/blob/d9efede6f4ea7aaba52806ee2f90d7b46a1f28d5/Clean/Examples/AddOperations.lean)
-- `formalized-papers-general`: [`Clean/Examples/BinaryFibonacci/Ensemble.lean`](https://github.com/Verified-zkEVM/clean/blob/d9efede6f4ea7aaba52806ee2f90d7b46a1f28d5/Clean/Examples/BinaryFibonacci/Ensemble.lean)
-- `hardware-circuits-zk`: [`Clean.lean`](https://github.com/Verified-zkEVM/clean/blob/d9efede6f4ea7aaba52806ee2f90d7b46a1f28d5/Clean.lean)
-- `hardware-circuits-zk`: [`Clean/Air.lean`](https://github.com/Verified-zkEVM/clean/blob/d9efede6f4ea7aaba52806ee2f90d7b46a1f28d5/Clean/Air.lean)
-- `hardware-circuits-zk`: [`Clean/Air/Balance.lean`](https://github.com/Verified-zkEVM/clean/blob/d9efede6f4ea7aaba52806ee2f90d7b46a1f28d5/Clean/Air/Balance.lean)
+- `formalized-papers-general`: [`Clean/Examples/Add32Explicit.lean`](https://github.com/Verified-zkEVM/clean/blob/3859ca0010487f06c433e97fc78ca1b55e47c622/Clean/Examples/Add32Explicit.lean)
+- `formalized-papers-general`: [`Clean/Examples/AddOperations.lean`](https://github.com/Verified-zkEVM/clean/blob/3859ca0010487f06c433e97fc78ca1b55e47c622/Clean/Examples/AddOperations.lean)
+- `formalized-papers-general`: [`Clean/Examples/BinaryFibonacci/Ensemble.lean`](https://github.com/Verified-zkEVM/clean/blob/3859ca0010487f06c433e97fc78ca1b55e47c622/Clean/Examples/BinaryFibonacci/Ensemble.lean)
+- `hardware-circuits-zk`: [`Clean.lean`](https://github.com/Verified-zkEVM/clean/blob/3859ca0010487f06c433e97fc78ca1b55e47c622/Clean.lean)
+- `hardware-circuits-zk`: [`Clean/Air.lean`](https://github.com/Verified-zkEVM/clean/blob/3859ca0010487f06c433e97fc78ca1b55e47c622/Clean/Air.lean)
+- `hardware-circuits-zk`: [`Clean/Air/Balance.lean`](https://github.com/Verified-zkEVM/clean/blob/3859ca0010487f06c433e97fc78ca1b55e47c622/Clean/Air/Balance.lean)

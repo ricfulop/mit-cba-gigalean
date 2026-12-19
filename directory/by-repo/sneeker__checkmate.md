@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6ac04ca88035f28d42f8fb5da3b84ddda369531b`
 - **Formal Proof Files:** `14` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sneeker__checkmate.jsonl.gz` (287 B)
-- **Upstream Git Size:** `446.0 KB` | **Stars:** `14` | **License:** `Unknown`
+- **Upstream Git Size:** `446.0 KB` | **Stars:** `20` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-07T05:02:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

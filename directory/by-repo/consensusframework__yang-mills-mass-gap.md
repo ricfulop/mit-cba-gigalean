@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `eb0a3d86b65997e0971ceb4255003e9e7c29ba49`
 - **Formal Proof Files:** `140` (out of `353` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/consensusframework__yang-mills-mass-gap.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `6.98 MB` | **Stars:** `33` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T17:33:48Z`
+- **Upstream Git Size:** `7.10 MB` | **Stars:** `33` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T20:26:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

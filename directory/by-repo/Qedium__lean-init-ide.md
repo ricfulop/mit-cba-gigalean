@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5afbe8c22a4016133cd8d030386cb6655e9b4468`
 - **Formal Proof Files:** `1` (out of `430` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Qedium__lean-init-ide.jsonl.gz` (152 B)
-- **Upstream Git Size:** `4.71 MB` | **Stars:** `41` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T17:53:38Z`
+- **Upstream Git Size:** `5.32 MB` | **Stars:** `41` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T21:54:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

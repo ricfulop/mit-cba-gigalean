@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5465542fe2ad6454d98fd2598380cd9fef1a8755`
 - **Formal Proof Files:** `47` (out of `283` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__verso-slides.jsonl.gz` (787 B)
-- **Upstream Git Size:** `2.50 MB` | **Stars:** `22` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-17T16:22:41Z`
+- **Upstream Git Size:** `2.53 MB` | **Stars:** `22` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-18T19:34:51Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

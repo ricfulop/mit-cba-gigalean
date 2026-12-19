@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/abdoo8080/lean-cvc5
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8744fd2b77e226858177cd41de600b7ff6041fa9`
+- **Pinned Commit (`main`):** `25ee3a853ba38bfdcac65c146331fe8320a380ab`
 - **Formal Proof Files:** `31` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abdoo8080__lean-cvc5.jsonl.gz` (574 B)
-- **Upstream Git Size:** `474.0 KB` | **Stars:** `29` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-24T19:31:05Z`
+- **Upstream Git Size:** `475.0 KB` | **Stars:** `29` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T22:53:04Z`
 - **Notes:** A Foreign Function Interface (FFI) to cvc5 solver in Lean.
 
 ## Agent Commands
@@ -33,8 +33,8 @@ python3 scripts/gigalean.py fetch abdoo8080/lean-cvc5 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`cvc5Test/Unit/ApiInputParser.lean`](https://github.com/abdoo8080/lean-cvc5/blob/8744fd2b77e226858177cd41de600b7ff6041fa9/cvc5Test/Unit/ApiInputParser.lean)
-- `probability-statistics`: [`cvc5Test/Regression/Issue33.lean`](https://github.com/abdoo8080/lean-cvc5/blob/8744fd2b77e226858177cd41de600b7ff6041fa9/cvc5Test/Regression/Issue33.lean)
-- `tactics-meta-infrastructure`: [`PreBuild.lean`](https://github.com/abdoo8080/lean-cvc5/blob/8744fd2b77e226858177cd41de600b7ff6041fa9/PreBuild.lean)
-- `tactics-meta-infrastructure`: [`cvc5.lean`](https://github.com/abdoo8080/lean-cvc5/blob/8744fd2b77e226858177cd41de600b7ff6041fa9/cvc5.lean)
-- `tactics-meta-infrastructure`: [`cvc5/Init.lean`](https://github.com/abdoo8080/lean-cvc5/blob/8744fd2b77e226858177cd41de600b7ff6041fa9/cvc5/Init.lean)
+- `computer-science-verification`: [`cvc5Test/Unit/ApiInputParser.lean`](https://github.com/abdoo8080/lean-cvc5/blob/25ee3a853ba38bfdcac65c146331fe8320a380ab/cvc5Test/Unit/ApiInputParser.lean)
+- `probability-statistics`: [`cvc5Test/Regression/Issue33.lean`](https://github.com/abdoo8080/lean-cvc5/blob/25ee3a853ba38bfdcac65c146331fe8320a380ab/cvc5Test/Regression/Issue33.lean)
+- `tactics-meta-infrastructure`: [`PreBuild.lean`](https://github.com/abdoo8080/lean-cvc5/blob/25ee3a853ba38bfdcac65c146331fe8320a380ab/PreBuild.lean)
+- `tactics-meta-infrastructure`: [`cvc5.lean`](https://github.com/abdoo8080/lean-cvc5/blob/25ee3a853ba38bfdcac65c146331fe8320a380ab/cvc5.lean)
+- `tactics-meta-infrastructure`: [`cvc5/Init.lean`](https://github.com/abdoo8080/lean-cvc5/blob/25ee3a853ba38bfdcac65c146331fe8320a380ab/cvc5/Init.lean)

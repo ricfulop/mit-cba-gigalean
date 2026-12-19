@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ahaytoumi97__erdos-943-seven-eighteenths.jsonl.gz` (309 B)
 - **Upstream Git Size:** `161.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T10:47:05Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T21:46:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sums of two powerful numbers: r(n) << n^(7/18 + epsilon) (towards Erdős Problem 943).
 
 ## Agent Commands
