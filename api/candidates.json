@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-18T18:21:27Z",
+  "checked_at_utc": "2026-12-19T00:32:59Z",
   "lookback_days": 14,
-  "candidate_count": 40,
+  "candidate_count": 41,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -56,9 +56,9 @@
     {
       "full_name": "AxiomMath/PrimeGapsLib",
       "html_url": "https://github.com/AxiomMath/PrimeGapsLib",
-      "stars": 50,
+      "stars": 51,
       "default_branch": "main",
-      "pushed_at": "2026-11-24T14:04:30Z",
+      "pushed_at": "2026-12-18T11:35:17Z",
       "description": "Lean formalization of bounded gaps between primes",
       "suggested_domain": "number-theory",
       "discovery_source": "reservoir_index",
@@ -77,6 +77,31 @@
         "estimated_jaccard": 0.890625
       },
       "head_sha": "1faa7b14e82ddebc2772dfb9153922f01b106477"
+    },
+    {
+      "full_name": "UOR-Foundation/uor-framework",
+      "html_url": "https://github.com/UOR-Foundation/uor-framework",
+      "default_branch": "main",
+      "stars": 28,
+      "pushed_at": "2026-12-18T18:46:56Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "UOR-Foundation/uor-framework",
+        "head_sha": "0bad4dee5e2dac5f4860423ae9c440aaf8805fab",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 28,
+        "pushed_at": "2026-12-18T18:46:56Z",
+        "formal_files": 801,
+        "distinct_files": 801,
+        "source_files": 774,
+        "overlaps": "UOR-Foundation/f1",
+        "reference_sha": "bd2937c4a38327e112b6f167dce92a2c6fa0ddab",
+        "estimated_jaccard": 0.96875
+      },
+      "head_sha": "0bad4dee5e2dac5f4860423ae9c440aaf8805fab"
     },
     {
       "full_name": "ixaxaar/monoid.space",
@@ -105,11 +130,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-18T17:54:12Z",
+      "pushed_at": "2026-12-19T00:00:30Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "4b755c4e4cdceb9fe6e209ae80b44fca088045db"
+      "head_sha": "aaf8af9155a782d13e121a00ca9fedce16b45d23"
     },
     {
       "full_name": "emberian/qsag",
@@ -121,28 +146,6 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "98878d53cfdddbbe171fc13a63c0d8e0059ce82b"
-    },
-    {
-      "full_name": "0thernes/quantum-phasespace-rigidity",
-      "html_url": "https://github.com/0thernes/quantum-phasespace-rigidity",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-04T07:31:53Z",
-      "description": "Discrete Symplectic Phase-Space Rigidity (0TH-2026-020): Complete Cyclic Z_{2l} AME Dichotomy, Maximal-Cardinality t-RQLS, and ASTAB/AWP Magic Geometry — Pure Lean 4.35.0 (6-Kernel) + 7 Polyglot Engines",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "c12d112bce9e049ae0ddebcb70cd364241a62f61"
-    },
-    {
-      "full_name": "0thernes/quantum-latin-spectrum-frontier",
-      "html_url": "https://github.com/0thernes/quantum-latin-spectrum-frontier",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-04T10:05:03Z",
-      "description": "Zero-Mathlib Lean 4.35.0 six-kernel formalization and 11-engine polyglot verification closing the QLS cardinality spectrum for all v >= 8 (87/87) and resolving MCISQLS(n) across all residues mod 4.",
-      "suggested_domain": "quantum-computation-info",
-      "discovery_source": "github_search",
-      "head_sha": "c8379972e0e1cda72f60d7c0d57fc2ce2a01609e"
     },
     {
       "full_name": "0thernes/quantum-latin-design-frontier",
@@ -222,26 +225,37 @@
       "head_sha": "22fee5f1faddff5ec51ff9a211ca06c1bd900f83"
     },
     {
-      "full_name": "lfglabs-dev/lean-native",
-      "html_url": "https://github.com/lfglabs-dev/lean-native",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-18T18:18:57Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "f0d6a2fcc57b5f80e9d474860f8200c52e11d734"
-    },
-    {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-18T18:19:34Z",
+      "pushed_at": "2026-12-18T18:36:43Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "44d6299ce6cc18fb5361384f2e94405f853d0321"
+    },
+    {
+      "full_name": "jeffgurd888/thet-logos",
+      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "stars": 3,
+      "default_branch": "master",
+      "pushed_at": "2026-12-18T20:20:22Z",
+      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
+      "suggested_domain": "category-theory",
+      "discovery_source": "github_search",
+      "head_sha": "5f2253293dc9a2c5fa999b39877642b403a71223"
+    },
+    {
+      "full_name": "lfglabs-dev/lean-native",
+      "html_url": "https://github.com/lfglabs-dev/lean-native",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-18T22:07:25Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "66fc976497400c8a371dba2a479ac5a71b586e0f"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -297,6 +311,17 @@
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
       "head_sha": "4e3b9a6a502d51ad38a9a7f5856fe743c21164e0"
+    },
+    {
+      "full_name": "lean-crypto-foundations/QuantumFoundations",
+      "html_url": "https://github.com/lean-crypto-foundations/QuantumFoundations",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-10T14:30:30Z",
+      "description": "Finite-dimensional quantum information for cryptographic proofs in Lean 4, on Mathlib only (shared by CatCrypt and VCVio). Dual MIT OR Apache-2.0.",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "810b7a7f8c2d1942af3ff079f36d026349789f69"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -394,11 +419,11 @@
       "html_url": "https://github.com/kim-em/lean-hardware-float",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-18T18:02:53Z",
+      "pushed_at": "2026-12-18T23:09:41Z",
       "description": "x86-64 scalar SSE floating point (IEEE 754 binary32/64) in Lean 4",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "97679437f38cc7bf13ccc50ca9f5ff96e9ea8620"
+      "head_sha": "cc7213acfc97b9856cadf2565183914a0026baf9"
     },
     {
       "full_name": "anotb/collatz-density-116",
