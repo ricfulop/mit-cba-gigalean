@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import concurrent.futures
+import gzip
 import json
 import os
 import re
@@ -611,12 +612,13 @@ def load_sticky_discovered_repos(
 ) -> list[dict[str, Any]]:
     """Retain previously auto-discovered repos with indexed proofs across rolling windows."""
     repos_doc = read_json(repo_root / "api" / "repos.json", {}) or {}
+    exclude_lower = {x.lower() for x in exclude}
     out: list[dict[str, Any]] = []
     for row in repos_doc.get("repositories", []):
         if not isinstance(row, dict) or not row.get("auto_discovered"):
             continue
         fn = str(row.get("full_name") or "").strip()
-        if not fn or "/" not in fn or fn in exclude:
+        if not fn or "/" not in fn or fn.lower() in exclude_lower:
             continue
         if int(row.get("formal_files") or 0) <= 0:
             continue
@@ -1412,6 +1414,103 @@ def parse_git_tree(raw: bytes) -> tuple[list[str], dict[str, str]]:
     return paths, lean_blobs
 
 
+def _sample_repo_paths(repo_root: Path, rec: dict[str, Any], limit: int = 8) -> set[str]:
+    """Return a small sample of indexed file paths for exact-tree confirmation on head_sha collisions."""
+    pending = rec.get("_pending")
+    if pending and len(pending) >= 2 and isinstance(pending[1], list):
+        out: set[str] = set()
+        for item in pending[1][:limit]:
+            if isinstance(item, str) and item:
+                out.add(item)
+            elif isinstance(item, dict):
+                p = item.get("p") or item.get("path")
+                if p:
+                    out.add(str(p))
+        if out:
+            return out
+    for rel in rec.get("shard_files") or []:
+        sp = repo_root / rel
+        if not sp.is_file():
+            continue
+        out = set()
+        try:
+            with gzip.open(sp, "rt", encoding="utf-8", errors="ignore") as fh:
+                for line in fh:
+                    if not line.strip():
+                        continue
+                    obj = json.loads(line)
+                    p = obj.get("p") or obj.get("path")
+                    if p:
+                        out.add(str(p))
+                        if len(out) >= limit:
+                            break
+        except Exception:
+            continue
+        if out:
+            return out
+    return set()
+
+
+def _dedupe_by_head_sha(
+    repo_root: Path,
+    records: list[dict[str, Any]],
+    status_counts: dict[str, int],
+) -> list[dict[str, Any]]:
+    """Collapse exact head_sha duplicates (e.g. GitHub org transfers/renames), keeping one canonical repo."""
+    groups: dict[tuple[str, int], list[dict[str, Any]]] = {}
+    passthrough: list[dict[str, Any]] = []
+    for rec in records:
+        sha = str(rec.get("head_sha") or "").strip().lower()
+        files = int(rec.get("formal_files", 0))
+        if not sha or files <= 0:
+            passthrough.append(rec)
+            continue
+        groups.setdefault((sha, files), []).append(rec)
+
+    has_collisions = any(len(b) > 1 for b in groups.values())
+    fingerprints = ContentIndex.load(repo_root) if has_collisions else {}
+
+    kept: list[dict[str, Any]] = list(passthrough)
+    for (_sha, _files), bucket in groups.items():
+        if len(bucket) == 1:
+            kept.append(bucket[0])
+            continue
+        # Prefer curated over auto-discovered, then higher stars, then stable name.
+        bucket.sort(
+            key=lambda r: (
+                0 if not r.get("auto_discovered") else 1,
+                -int(r.get("stars") or 0),
+                str(r.get("full_name") or "").lower(),
+            )
+        )
+        accepted: list[tuple[dict[str, Any], set[str], str | None]] = []
+        for cand in bucket:
+            cand_paths = _sample_repo_paths(repo_root, cand)
+            cand_fp = fingerprints.get(cand["full_name"])
+            cand_digest = cand_fp.digest if cand_fp and cand_fp.digest else None
+            dup_of = None
+            for win, win_paths, win_digest in accepted:
+                if cand_digest is not None and win_digest is not None:
+                    if cand_digest == win_digest:
+                        dup_of = win
+                        break
+                elif (not cand_paths and not win_paths) or (cand_paths and win_paths and cand_paths & win_paths):
+                    dup_of = win
+                    break
+            if dup_of is None:
+                accepted.append((cand, cand_paths, cand_digest))
+                kept.append(cand)
+            else:
+                winner_shards = set(dup_of.get("shard_files") or [])
+                for rel in cand.get("shard_files") or []:
+                    if rel not in winner_shards:
+                        sp = repo_root / rel
+                        if sp.exists():
+                            sp.unlink()
+                status_counts["filtered_duplicate_sha"] = status_counts.get("filtered_duplicate_sha", 0) + 1
+    return kept
+
+
 def _screen_incoming(root: Path, registry: dict, records: list[dict], previous: set[str],
                      counts: dict, screen_history: list[dict]) -> list[dict]:
     rule = next((r for r in registry.get("auto_discover", []) if r["type"] == "active_lean"), {})
@@ -1517,6 +1616,8 @@ def sync_all(
     if not only and not skip_discovery:
         all_records = _screen_incoming(repo_root, registry, all_records, set(prev_repo_map),
                                        status_counts, screen_history)
+    if not only:
+        all_records = _dedupe_by_head_sha(repo_root, all_records, status_counts)
     for rec in all_records:
         rec.pop("_fingerprint", None)
         pending = rec.pop("_pending", None)

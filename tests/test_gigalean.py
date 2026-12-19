@@ -718,6 +718,57 @@ def test_generalized_paper_id_extraction() -> None:
     assert pid6 == "paper:fpvandoorn/carleson"
 
 
+def test_dedupe_by_head_sha(tmp_path: Path) -> None:
+    import gzip
+    from gigalean.crawler import _dedupe_by_head_sha
+
+    dup_shard = tmp_path / "index" / "repos" / "old__repo.jsonl.gz"
+    dup_shard.parent.mkdir(parents=True, exist_ok=True)
+    with gzip.open(dup_shard, "wt", encoding="utf-8") as fh:
+        fh.write('{"p":"Main.lean"}\n')
+    keep_shard = tmp_path / "index" / "repos" / "new__repo.jsonl.gz"
+    with gzip.open(keep_shard, "wt", encoding="utf-8") as fh:
+        fh.write('{"p":"Main.lean"}\n')
+    disjoint_shard = tmp_path / "index" / "repos" / "other__disjoint.jsonl.gz"
+    with gzip.open(disjoint_shard, "wt", encoding="utf-8") as fh:
+        fh.write('{"p":"CompletelyDifferent.lean"}\n')
+
+    records = [
+        {
+            "full_name": "old/repo",
+            "head_sha": "fa651dc100000000000000000000000000000000",
+            "formal_files": 2817,
+            "stars": 100,
+            "auto_discovered": True,
+            "shard_files": ["index/repos/old__repo.jsonl.gz"],
+        },
+        {
+            "full_name": "new/repo",
+            "head_sha": "fa651dc100000000000000000000000000000000",
+            "formal_files": 2817,
+            "stars": 100,
+            "auto_discovered": False,
+            "shard_files": ["index/repos/new__repo.jsonl.gz"],
+        },
+        {
+            "full_name": "other/disjoint",
+            "head_sha": "fa651dc100000000000000000000000000000000",
+            "formal_files": 2817,
+            "stars": 5,
+            "auto_discovered": True,
+            "shard_files": ["index/repos/other__disjoint.jsonl.gz"],
+        },
+    ]
+    counts: dict[str, int] = {}
+    kept = _dedupe_by_head_sha(tmp_path, records, counts)
+    assert [r["full_name"] for r in kept] == ["new/repo", "other/disjoint"]
+    assert counts["filtered_duplicate_sha"] == 1
+    assert keep_shard.exists()
+    assert disjoint_shard.exists()
+    assert not dup_shard.exists()
+
+
+
 
 
 

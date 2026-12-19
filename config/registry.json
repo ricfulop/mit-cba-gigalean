@@ -798,7 +798,7 @@
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "geometry-topology",
-      "notes": "Alp\u00f6ge/Claude Lean 4 formalization of the disproof of the smooth 4D Poincar\u00e9 conjecture."
+      "notes": "Alpöge/Claude Lean 4 formalization of the disproof of the smooth 4D Poincaré conjecture."
     },
     {
       "full_name": "subfish-zhou/goldbach-lean",
@@ -812,7 +812,7 @@
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "number-theory",
-      "notes": "Lean 4 formalized proof of the binary Corradi-K\u00e1tai conjecture for positive integer targets."
+      "notes": "Lean 4 formalized proof of the binary Corradi-Kátai conjecture for positive integer targets."
     },
     {
       "full_name": "project-numina/kakeya-3d",
@@ -875,7 +875,7 @@
       "tier": "formalized-papers",
       "proof_assistant": "lean4",
       "default_domain": "optimization-numerical",
-      "notes": "Machine-checked Lean 4 theory of measurement, matrix multiplication (\u03c9 = 9/4), clocks, and turbulence."
+      "notes": "Machine-checked Lean 4 theory of measurement, matrix multiplication (ω = 9/4), clocks, and turbulence."
     },
     {
       "full_name": "apgoucher/z2_eq_bm4",
@@ -889,7 +889,7 @@
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "algebraic-geometry",
-      "notes": "Pro\u00e9tale cohomology formalization in Lean 4."
+      "notes": "Proétale cohomology formalization in Lean 4."
     },
     {
       "full_name": "kbuzzard/ClassFieldTheory",
@@ -932,7 +932,7 @@
       "proof_assistant": "lean4",
       "default_domain": "theoretical-physics-quantum-gravity",
       "paper_id": "arXiv:2611.41809",
-      "notes": "MIT LAMM (Lee Marom & Markus J. Buehler, arXiv:2611.41809): FormalGen \u2014 agentic Lean 4 formalization and verification of physical mechanisms for compositional design."
+      "notes": "MIT LAMM (Lee Marom & Markus J. Buehler, arXiv:2611.41809): FormalGen — agentic Lean 4 formalization and verification of physical mechanisms for compositional design."
     },
     {
       "full_name": "google/anneal",
@@ -1163,7 +1163,7 @@
       "tier": "core-foundation",
       "proof_assistant": "lean4",
       "default_domain": "tactics-meta-infrastructure",
-      "notes": "Gr\u00f6bner basis polynomial decision tactics for Lean 4."
+      "notes": "Gröbner basis polynomial decision tactics for Lean 4."
     },
     {
       "full_name": "verse-lab/colean",
@@ -1219,7 +1219,7 @@
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "open-conjectures",
-      "notes": "Papers, Lean 4 proofs, and persistent research records for eight Erd\u0151s problems."
+      "notes": "Papers, Lean 4 proofs, and persistent research records for eight Erdős problems."
     },
     {
       "full_name": "sciencraft/LeanCat",
@@ -1338,14 +1338,14 @@
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "number-theory",
-      "notes": "Lean formalization of the Riemann Hypothesis (Alp\u00f6ge, 2026-11-20) being cleaned up by members of the Lean community."
+      "notes": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community."
     },
     {
       "full_name": "gmntl/soma",
       "tier": "systems-hardware-physics",
       "proof_assistant": "lean4",
       "default_domain": "computer-science-verification",
-      "notes": "\u2697\ufe0f | Soma is a general-purpose dependently-typed functional programming language powered by Interaction Nets."
+      "notes": "⚗️ | Soma is a general-purpose dependently-typed functional programming language powered by Interaction Nets."
     },
     {
       "full_name": "haskell-spec/haskell-spec",
@@ -1359,7 +1359,7 @@
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "default_domain": "formalized-papers-general",
-      "notes": "\ud83d\udcda (WIP) Rewriting Software Foundations in Lean 4"
+      "notes": "📚 (WIP) Rewriting Software Foundations in Lean 4"
     },
     {
       "full_name": "Beneficial-AI-Foundation/vericoding",
@@ -1422,7 +1422,7 @@
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "default_domain": "formalized-papers-general",
-      "notes": "Lean 4 JSON Schema library \u2014 types, validation, correctness proofs, and deriving handlers"
+      "notes": "Lean 4 JSON Schema library — types, validation, correctness proofs, and deriving handlers"
     },
     {
       "full_name": "rahul3613/ProofNet-lean4",
@@ -1450,7 +1450,7 @@
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "default_domain": "formalized-papers-general",
-      "notes": "Type-safe, deeply-embedded SQL query DSL for Lean 4 \u2014 LINQ-style pipelines and query! comprehensions compiling to parameterized SQL for SQLite, PostgreSQL, and SQL Server"
+      "notes": "Type-safe, deeply-embedded SQL query DSL for Lean 4 — LINQ-style pipelines and query! comprehensions compiling to parameterized SQL for SQLite, PostgreSQL, and SQL Server"
     },
     {
       "full_name": "girving/ray",
@@ -1611,7 +1611,7 @@
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "default_domain": "formalized-papers-general",
-      "notes": "Repository hosting the resources for the conference \"ItaLean 2025\", held in Bologna, Italy, December 9\u201312, 2025."
+      "notes": "Repository hosting the resources for the conference \"ItaLean 2025\", held in Bologna, Italy, December 9–12, 2025."
     },
     {
       "full_name": "FormalSAT/trestle",
@@ -1716,14 +1716,14 @@
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "formalized-papers-general",
-      "notes": "A Lean 4 formalization of P\u00f3lya enumeration theorem."
+      "notes": "A Lean 4 formalization of Pólya enumeration theorem."
     },
     {
       "full_name": "davidturturean/erdos-870",
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "open-conjectures",
-      "notes": "Erd\u0151s Problem #870: paper and sorry-free, axiom-clean Lean 4 formalization."
+      "notes": "Erdős Problem #870: paper and sorry-free, axiom-clean Lean 4 formalization."
     },
     {
       "full_name": "VCA-EPFL/leanses",
@@ -2073,7 +2073,7 @@
       "tier": "formalized-papers",
       "proof_assistant": "lean4",
       "default_domain": "algebra",
-      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Kaplansky\u2019s conjectures fail for torsion-free hyperbolic groups in positive characteristic (Nidhal Mghirbi and Seth Douglas): paper, sources, verification scripts and Lean formalization."
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Kaplansky’s conjectures fail for torsion-free hyperbolic groups in positive characteristic (Nidhal Mghirbi and Seth Douglas): paper, sources, verification scripts and Lean formalization."
     },
     {
       "full_name": "Apsiape/configuration-lamps",
@@ -2094,7 +2094,7 @@
       "tier": "formalized-papers",
       "proof_assistant": "lean4",
       "default_domain": "algebra",
-      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Houghton\u2019s group H3 has superpolynomial sofic profile (Seth Douglas and Nidhal Mghirbi): preprint and verification artifacts."
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Houghton’s group H3 has superpolynomial sofic profile (Seth Douglas and Nidhal Mghirbi): preprint and verification artifacts."
     },
     {
       "full_name": "Apsiape/undecidable-phase-diagram",
@@ -2108,7 +2108,7 @@
       "tier": "formalized-papers",
       "proof_assistant": "lean4",
       "default_domain": "algebra",
-      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Non-soficity of OpenAI\u2019s torsion-free hyperbolic group (Seth Douglas and Nidhal Mghirbi): note and Lean formalization."
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Non-soficity of OpenAI’s torsion-free hyperbolic group (Seth Douglas and Nidhal Mghirbi): note and Lean formalization."
     },
     {
       "full_name": "Apsiape/undecidable-quantum-storage",
@@ -2199,7 +2199,7 @@
       "tier": "formalized-papers",
       "proof_assistant": "lean4",
       "default_domain": "quantum-computation-info",
-      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Closed mixed-apparatus compression of Schur channels: exact\u2013approximate separation and scheduled delivery (Seth Douglas): manuscript, TeX, reproducibility scripts and partial Lean coverage."
+      "notes": "finite.works (Seth Douglas & Nidhal Mghirbi, https://finite.works): Closed mixed-apparatus compression of Schur channels: exact–approximate separation and scheduled delivery (Seth Douglas): manuscript, TeX, reproducibility scripts and partial Lean coverage."
     },
     {
       "full_name": "Apsiape/causal-quantum-memory",
@@ -2287,13 +2287,6 @@
       "notes": "Ontario law formalized in Lean 4: consolidated statutes in force."
     },
     {
-      "full_name": "YinkaiYu/lean-cn-law",
-      "tier": "systems-hardware-physics",
-      "proof_assistant": "lean4",
-      "default_domain": "law-policy-compliance",
-      "notes": "Open-source Lean 4 formalization and machine-checked statutory models of Chinese law."
-    },
-    {
       "full_name": "andrewkoumoudjian/lean-qc-law",
       "tier": "systems-hardware-physics",
       "proof_assistant": "lean4",
@@ -2319,7 +2312,7 @@
       "tier": "systems-hardware-physics",
       "proof_assistant": "lean4",
       "default_domain": "law-policy-compliance",
-      "notes": "Montr\u00e9al municipal law formalized and audited in Lean 4."
+      "notes": "Montréal municipal law formalized and audited in Lean 4."
     },
     {
       "full_name": "lukaskawerau/lean4germanlaw",
@@ -2347,7 +2340,7 @@
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
       "default_domain": "combinatorics",
-      "notes": "Unconditional Lean 4 + Mathlib proofs for the Erd\u0151s Matching Conjecture (three disjoint edges)."
+      "notes": "Unconditional Lean 4 + Mathlib proofs for the Erdős Matching Conjecture (three disjoint edges)."
     },
     {
       "full_name": "madoka-wizard/fifth-dimension-subgroup",
@@ -2396,7 +2389,7 @@
       "tier": "systems-hardware-physics",
       "proof_assistant": "lean4",
       "default_domain": "theoretical-physics-quantum-gravity",
-      "notes": "Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1x1v\u20133x3v (2D\u20136D phase space) electrostatic Vlasov plasma equations."
+      "notes": "Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1x1v–3x3v (2D–6D phase space) electrostatic Vlasov plasma equations."
     },
     {
       "full_name": "lanyonai/CompressibleEuler",
@@ -2600,14 +2593,24 @@
       "min_stars": 3,
       "max_repos": 600,
       "exclude": [
-        "TomasOrtega/RH",
-        "Tomodovodoo/Riemann",
+        "aquariuslab/aquarius",
+        "artie2000/real_closed_field",
+        "CongressionalInsights/open-math-agents",
+        "elinalise-dragonroad/open-math-agents",
         "h5i-dev/NoCompiler",
         "homeowmorphism/riemann-hypothesis-original",
         "jsmorph/rh",
         "leanprover-community/leanprover-community.github.io",
         "rohanarun/alpoge-rh-replay",
-        "tamnd/riemann-lean"
+        "sneeker/checkmate",
+        "sneeker/continuance",
+        "sneeker/heresy",
+        "sneeker/liveness",
+        "SrGaabriel/lapis",
+        "tamnd/riemann-lean",
+        "TomasOrtega/RH",
+        "Tomodovodoo/Riemann",
+        "YinkaiYu/lean-cn-law"
       ],
       "tier": "community-discovered",
       "proof_assistant": "lean4",
@@ -2626,8 +2629,10 @@
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "exclude": [
-        "TomasOrtega/RH",
-        "Tomodovodoo/Riemann",
+        "aquariuslab/aquarius",
+        "artie2000/real_closed_field",
+        "CongressionalInsights/open-math-agents",
+        "elinalise-dragonroad/open-math-agents",
         "h5i-dev/NoCompiler",
         "homeowmorphism/riemann-hypothesis-original",
         "jsmorph/rh",
@@ -2635,7 +2640,15 @@
         "ricfulop/mit-cba-gigalean",
         "ricfulop/mit-cba-gigalean-corpus",
         "rohanarun/alpoge-rh-replay",
-        "tamnd/riemann-lean"
+        "sneeker/checkmate",
+        "sneeker/continuance",
+        "sneeker/heresy",
+        "sneeker/liveness",
+        "SrGaabriel/lapis",
+        "tamnd/riemann-lean",
+        "TomasOrtega/RH",
+        "Tomodovodoo/Riemann",
+        "YinkaiYu/lean-cn-law"
       ],
       "notes": "Auto-discovered Lean 4 formalization verified on Palomar Registry (multi-kernel checked at a pinned commit)."
     },
@@ -2803,8 +2816,10 @@
         }
       ],
       "exclude": [
-        "TomasOrtega/RH",
-        "Tomodovodoo/Riemann",
+        "aquariuslab/aquarius",
+        "artie2000/real_closed_field",
+        "CongressionalInsights/open-math-agents",
+        "elinalise-dragonroad/open-math-agents",
         "h5i-dev/NoCompiler",
         "homeowmorphism/riemann-hypothesis-original",
         "jsmorph/rh",
@@ -2813,7 +2828,15 @@
         "leanprover/reservoir",
         "leanprover/reservoir-index",
         "rohanarun/alpoge-rh-replay",
-        "tamnd/riemann-lean"
+        "sneeker/checkmate",
+        "sneeker/continuance",
+        "sneeker/heresy",
+        "sneeker/liveness",
+        "SrGaabriel/lapis",
+        "tamnd/riemann-lean",
+        "TomasOrtega/RH",
+        "Tomodovodoo/Riemann",
+        "YinkaiYu/lean-cn-law"
       ],
       "tier": "community-discovered",
       "proof_assistant": "lean4",
@@ -2920,8 +2943,10 @@
       "proof_assistant": "lean4",
       "notes": "Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.",
       "exclude": [
-        "TomasOrtega/RH",
-        "Tomodovodoo/Riemann",
+        "aquariuslab/aquarius",
+        "artie2000/real_closed_field",
+        "CongressionalInsights/open-math-agents",
+        "elinalise-dragonroad/open-math-agents",
         "h5i-dev/NoCompiler",
         "homeowmorphism/riemann-hypothesis-original",
         "jsmorph/rh",
@@ -2929,7 +2954,15 @@
         "ricfulop/mit-cba-gigalean",
         "ricfulop/mit-cba-gigalean-corpus",
         "rohanarun/alpoge-rh-replay",
-        "tamnd/riemann-lean"
+        "sneeker/checkmate",
+        "sneeker/continuance",
+        "sneeker/heresy",
+        "sneeker/liveness",
+        "SrGaabriel/lapis",
+        "tamnd/riemann-lean",
+        "TomasOrtega/RH",
+        "Tomodovodoo/Riemann",
+        "YinkaiYu/lean-cn-law"
       ]
     },
     {
@@ -2944,8 +2977,10 @@
       "tier": "community-discovered",
       "proof_assistant": "lean4",
       "exclude": [
-        "TomasOrtega/RH",
-        "Tomodovodoo/Riemann",
+        "aquariuslab/aquarius",
+        "artie2000/real_closed_field",
+        "CongressionalInsights/open-math-agents",
+        "elinalise-dragonroad/open-math-agents",
         "h5i-dev/NoCompiler",
         "homeowmorphism/riemann-hypothesis-original",
         "jsmorph/rh",
@@ -2953,7 +2988,15 @@
         "ricfulop/mit-cba-gigalean",
         "ricfulop/mit-cba-gigalean-corpus",
         "rohanarun/alpoge-rh-replay",
-        "tamnd/riemann-lean"
+        "sneeker/checkmate",
+        "sneeker/continuance",
+        "sneeker/heresy",
+        "sneeker/liveness",
+        "SrGaabriel/lapis",
+        "tamnd/riemann-lean",
+        "TomasOrtega/RH",
+        "Tomodovodoo/Riemann",
+        "YinkaiYu/lean-cn-law"
       ],
       "notes": "Auto-discovered Lean 4 repository from Lean Zulip channels or Hacker News."
     },
@@ -2965,7 +3008,19 @@
       "max_inspect": 24,
       "min_sources": 10000,
       "max_repos": 4,
-      "notes": "Active Lean repository discovered by source volume and screened for duplicate content."
+      "notes": "Active Lean repository discovered by source volume and screened for duplicate content.",
+      "exclude": [
+        "aquariuslab/aquarius",
+        "artie2000/real_closed_field",
+        "CongressionalInsights/open-math-agents",
+        "elinalise-dragonroad/open-math-agents",
+        "sneeker/checkmate",
+        "sneeker/continuance",
+        "sneeker/heresy",
+        "sneeker/liveness",
+        "SrGaabriel/lapis",
+        "YinkaiYu/lean-cn-law"
+      ]
     }
   ]
 }
