@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lifthrasiir/mathri
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `195ea028ba1985988584a852501932640130516d`
-- **Formal Proof Files:** `4,722` (out of `5,766` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lifthrasiir__mathri.jsonl.gz` (37.6 KB)
-- **Upstream Git Size:** `27.87 MB` | **Stars:** `11` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T06:14:20Z`
+- **Pinned Commit (`main`):** `61ddc1088669dd2c1a15935f035b9efb38c5cb5e`
+- **Formal Proof Files:** `4,770` (out of `5,831` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lifthrasiir__mathri.jsonl.gz` (37.9 KB)
+- **Upstream Git Size:** `29.41 MB` | **Stars:** `11` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T11:59:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,8 +18,8 @@ python3 scripts/gigalean.py fetch lifthrasiir/mathri --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 4,596 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 105 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 4,642 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 107 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 10 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 7 |
 | [`analysis`](../by-domain/analysis.md) | 2 |
@@ -29,8 +29,8 @@ python3 scripts/gigalean.py fetch lifthrasiir/mathri --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `Mathri` | 4,587 |
-| `tensors-ml-gpu` | `Mathri` | 105 |
+| `tactics-meta-infrastructure` | `Mathri` | 4,633 |
+| `tensors-ml-gpu` | `Mathri` | 107 |
 | `geometry-topology` | `Mathri` | 10 |
 | `computer-science-verification` | `Mathri` | 7 |
 | `tactics-meta-infrastructure` | `Root` | 4 |
@@ -42,19 +42,19 @@ python3 scripts/gigalean.py fetch lifthrasiir/mathri --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Mathri/Asinh/F32/AnyMode/Lp.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/Asinh/F32/AnyMode/Lp.lean)
-- `analysis`: [`Mathri/Asinh/F32/P0/Lp.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/Asinh/F32/P0/Lp.lean)
-- `computer-science-verification`: [`Mathri/IR/ExHash.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/IR/ExHash.lean)
-- `computer-science-verification`: [`Mathri/IR/ExHashNodup.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/IR/ExHashNodup.lean)
-- `computer-science-verification`: [`Mathri/Log2p1/F32/CR/CertHash.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/Log2p1/F32/CR/CertHash.lean)
-- `geometry-topology`: [`Mathri/Cos/F32/CW.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/Cos/F32/CW.lean)
-- `geometry-topology`: [`Mathri/Cos/F32/P0/CW.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/Cos/F32/P0/CW.lean)
-- `geometry-topology`: [`Mathri/Cos/F64/NoFma/FnCW.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/Cos/F64/NoFma/FnCW.lean)
-- `hardware-circuits-zk`: [`Mathri/Emit/C.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/Emit/C.lean)
-- `optimization-numerical`: [`Mathri/Atan/F64/CR/AccSqrtNewton.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/Atan/F64/CR/AccSqrtNewton.lean)
-- `tactics-meta-infrastructure`: [`Mathri.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri.lean)
-- `tactics-meta-infrastructure`: [`Mathri/Asinh/F32/AnyMode/Arg.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/Asinh/F32/AnyMode/Arg.lean)
-- `tactics-meta-infrastructure`: [`Mathri/Asinh/F32/AnyMode/ArgCosh.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/Asinh/F32/AnyMode/ArgCosh.lean)
-- `tensors-ml-gpu`: [`Mathri/Asinh/F32/AnyMode/Kernel.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/Asinh/F32/AnyMode/Kernel.lean)
-- `tensors-ml-gpu`: [`Mathri/Asinh/F32/Kernel.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/Asinh/F32/Kernel.lean)
-- `tensors-ml-gpu`: [`Mathri/Asinh/F32/P0/Kernel.lean`](https://github.com/lifthrasiir/mathri/blob/195ea028ba1985988584a852501932640130516d/Mathri/Asinh/F32/P0/Kernel.lean)
+- `analysis`: [`Mathri/Asinh/F32/AnyMode/Lp.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/Asinh/F32/AnyMode/Lp.lean)
+- `analysis`: [`Mathri/Asinh/F32/P0/Lp.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/Asinh/F32/P0/Lp.lean)
+- `computer-science-verification`: [`Mathri/IR/ExHash.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/IR/ExHash.lean)
+- `computer-science-verification`: [`Mathri/IR/ExHashNodup.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/IR/ExHashNodup.lean)
+- `computer-science-verification`: [`Mathri/Log2p1/F32/CR/CertHash.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/Log2p1/F32/CR/CertHash.lean)
+- `geometry-topology`: [`Mathri/Cos/F32/CW.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/Cos/F32/CW.lean)
+- `geometry-topology`: [`Mathri/Cos/F32/P0/CW.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/Cos/F32/P0/CW.lean)
+- `geometry-topology`: [`Mathri/Cos/F64/NoFma/FnCW.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/Cos/F64/NoFma/FnCW.lean)
+- `hardware-circuits-zk`: [`Mathri/Emit/C.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/Emit/C.lean)
+- `optimization-numerical`: [`Mathri/Atan/F64/CR/AccSqrtNewton.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/Atan/F64/CR/AccSqrtNewton.lean)
+- `tactics-meta-infrastructure`: [`Mathri.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri.lean)
+- `tactics-meta-infrastructure`: [`Mathri/Asinh/F32/AnyMode/Arg.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/Asinh/F32/AnyMode/Arg.lean)
+- `tactics-meta-infrastructure`: [`Mathri/Asinh/F32/AnyMode/ArgCosh.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/Asinh/F32/AnyMode/ArgCosh.lean)
+- `tensors-ml-gpu`: [`Mathri/Asinh/F32/AnyMode/Kernel.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/Asinh/F32/AnyMode/Kernel.lean)
+- `tensors-ml-gpu`: [`Mathri/Asinh/F32/Kernel.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/Asinh/F32/Kernel.lean)
+- `tensors-ml-gpu`: [`Mathri/Asinh/F32/P0/Kernel.lean`](https://github.com/lifthrasiir/mathri/blob/61ddc1088669dd2c1a15935f035b9efb38c5cb5e/Mathri/Asinh/F32/P0/Kernel.lean)

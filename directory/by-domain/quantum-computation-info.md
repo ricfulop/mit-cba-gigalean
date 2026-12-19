@@ -2,14 +2,14 @@
 
 Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.
 
-- **Total Formal Files:** `34,043`
-- **Contributing Repositories:** `146`
+- **Total Formal Files:** `34,117`
+- **Contributing Repositories:** `149`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain quantum-computation-info`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 10,961 | 10,961 | `579a30df` |
+| [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 10,969 | 10,969 | `3ddfa827` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 9,026 | 9,026 | `0ba5afae` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 2,333 | 2,333 | `126599d8` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 1,580 | 289,441 | `a78fe1ed` |
@@ -26,14 +26,14 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 243 | 60,478 | `6e837e75` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 236 | 95,637 | `9a9dc14e` |
 | [`LucaBlanchi/lean-formalizations`](../by-repo/LucaBlanchi__lean-formalizations.md) | 200 | 3,201 | `c48eacad` |
-| [`1337isnot1337/alpoge-lean-deobfuscated`](../by-repo/1337isnot1337__alpoge-lean-deobfuscated.md) | 178 | 45,455 | `f2003120` |
+| [`1337isnot1337/alpoge-lean-deobfuscated`](../by-repo/1337isnot1337__alpoge-lean-deobfuscated.md) | 178 | 45,455 | `8e2ccc59` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 178 | 228,491 | `a41915e0` |
-| [`zblore/csd-lean4`](../by-repo/zblore__csd-lean4.md) | 174 | 1,390 | `d59a6142` |
+| [`zblore/csd-lean4`](../by-repo/zblore__csd-lean4.md) | 174 | 1,392 | `6d0b180f` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `Qatlib` | 10,955 |
+| `Qatlib` | 10,963 |
 | `QuantumAlg` | 9,025 |
 | `QICLean` | 2,331 |
 | `_ports` | 1,565 |
@@ -56,15 +56,15 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 
 ## Sample Indexed Modules
 
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/PauliGroup.lean`](https://github.com/facebookresearch/atlas-lean/blob/2c163d1726640a0c4d5b9d63562abacdad0382d8/library/CSLibExt/Coding/PauliGroup.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/ShorCode.lean`](https://github.com/facebookresearch/atlas-lean/blob/2c163d1726640a0c4d5b9d63562abacdad0382d8/library/CSLibExt/Coding/ShorCode.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/ShorCodeDistance.lean`](https://github.com/facebookresearch/atlas-lean/blob/2c163d1726640a0c4d5b9d63562abacdad0382d8/library/CSLibExt/Coding/ShorCodeDistance.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/StabilizerCode.lean`](https://github.com/facebookresearch/atlas-lean/blob/2c163d1726640a0c4d5b9d63562abacdad0382d8/library/CSLibExt/Coding/StabilizerCode.lean)
-- [`facebookresearch/atlas-lean` `library/CSLibExt/TheoryOfComputation/StabilizerGroup.lean`](https://github.com/facebookresearch/atlas-lean/blob/2c163d1726640a0c4d5b9d63562abacdad0382d8/library/CSLibExt/TheoryOfComputation/StabilizerGroup.lean)
-- [`facebookresearch/atlas-lean` `library/PhyslibExt/QuantumInfo/AbsolutelyMaximallyEntangled.lean`](https://github.com/facebookresearch/atlas-lean/blob/2c163d1726640a0c4d5b9d63562abacdad0382d8/library/PhyslibExt/QuantumInfo/AbsolutelyMaximallyEntangled.lean)
-- [`facebookresearch/atlas-lean` `library/PhyslibExt/QuantumInfo/AntisymmetricQutritEntropy.lean`](https://github.com/facebookresearch/atlas-lean/blob/2c163d1726640a0c4d5b9d63562abacdad0382d8/library/PhyslibExt/QuantumInfo/AntisymmetricQutritEntropy.lean)
-- [`facebookresearch/atlas-lean` `library/PhyslibExt/QuantumInfo/ChannelRepresentations.lean`](https://github.com/facebookresearch/atlas-lean/blob/2c163d1726640a0c4d5b9d63562abacdad0382d8/library/PhyslibExt/QuantumInfo/ChannelRepresentations.lean)
-- [`facebookresearch/atlas-lean` `library/PhyslibExt/QuantumInfo/ChannelTopology.lean`](https://github.com/facebookresearch/atlas-lean/blob/2c163d1726640a0c4d5b9d63562abacdad0382d8/library/PhyslibExt/QuantumInfo/ChannelTopology.lean)
-- [`facebookresearch/atlas-lean` `library/PhyslibExt/QuantumInfo/Channels.lean`](https://github.com/facebookresearch/atlas-lean/blob/2c163d1726640a0c4d5b9d63562abacdad0382d8/library/PhyslibExt/QuantumInfo/Channels.lean)
-- [`facebookresearch/atlas-lean` `library/PhyslibExt/QuantumInfo/CircuitBridge.lean`](https://github.com/facebookresearch/atlas-lean/blob/2c163d1726640a0c4d5b9d63562abacdad0382d8/library/PhyslibExt/QuantumInfo/CircuitBridge.lean)
-- [`facebookresearch/atlas-lean` `library/PhyslibExt/QuantumInfo/GeneralizedAmplitudeDamping.lean`](https://github.com/facebookresearch/atlas-lean/blob/2c163d1726640a0c4d5b9d63562abacdad0382d8/library/PhyslibExt/QuantumInfo/GeneralizedAmplitudeDamping.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/PauliGroup.lean`](https://github.com/facebookresearch/atlas-lean/blob/f4d551b9402e1adac66bfe948a25ec42c55878f5/library/CSLibExt/Coding/PauliGroup.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/ShorCode.lean`](https://github.com/facebookresearch/atlas-lean/blob/f4d551b9402e1adac66bfe948a25ec42c55878f5/library/CSLibExt/Coding/ShorCode.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/ShorCodeDistance.lean`](https://github.com/facebookresearch/atlas-lean/blob/f4d551b9402e1adac66bfe948a25ec42c55878f5/library/CSLibExt/Coding/ShorCodeDistance.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/StabilizerCode.lean`](https://github.com/facebookresearch/atlas-lean/blob/f4d551b9402e1adac66bfe948a25ec42c55878f5/library/CSLibExt/Coding/StabilizerCode.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/TheoryOfComputation/StabilizerGroup.lean`](https://github.com/facebookresearch/atlas-lean/blob/f4d551b9402e1adac66bfe948a25ec42c55878f5/library/CSLibExt/TheoryOfComputation/StabilizerGroup.lean)
+- [`facebookresearch/atlas-lean` `library/PhyslibExt/QuantumInfo/AbsolutelyMaximallyEntangled.lean`](https://github.com/facebookresearch/atlas-lean/blob/f4d551b9402e1adac66bfe948a25ec42c55878f5/library/PhyslibExt/QuantumInfo/AbsolutelyMaximallyEntangled.lean)
+- [`facebookresearch/atlas-lean` `library/PhyslibExt/QuantumInfo/AntisymmetricQutritEntropy.lean`](https://github.com/facebookresearch/atlas-lean/blob/f4d551b9402e1adac66bfe948a25ec42c55878f5/library/PhyslibExt/QuantumInfo/AntisymmetricQutritEntropy.lean)
+- [`facebookresearch/atlas-lean` `library/PhyslibExt/QuantumInfo/ChannelRepresentations.lean`](https://github.com/facebookresearch/atlas-lean/blob/f4d551b9402e1adac66bfe948a25ec42c55878f5/library/PhyslibExt/QuantumInfo/ChannelRepresentations.lean)
+- [`facebookresearch/atlas-lean` `library/PhyslibExt/QuantumInfo/ChannelTopology.lean`](https://github.com/facebookresearch/atlas-lean/blob/f4d551b9402e1adac66bfe948a25ec42c55878f5/library/PhyslibExt/QuantumInfo/ChannelTopology.lean)
+- [`facebookresearch/atlas-lean` `library/PhyslibExt/QuantumInfo/Channels.lean`](https://github.com/facebookresearch/atlas-lean/blob/f4d551b9402e1adac66bfe948a25ec42c55878f5/library/PhyslibExt/QuantumInfo/Channels.lean)
+- [`facebookresearch/atlas-lean` `library/PhyslibExt/QuantumInfo/CircuitBridge.lean`](https://github.com/facebookresearch/atlas-lean/blob/f4d551b9402e1adac66bfe948a25ec42c55878f5/library/PhyslibExt/QuantumInfo/CircuitBridge.lean)
+- [`facebookresearch/atlas-lean` `library/PhyslibExt/QuantumInfo/GeneralizedAmplitudeDamping.lean`](https://github.com/facebookresearch/atlas-lean/blob/f4d551b9402e1adac66bfe948a25ec42c55878f5/library/PhyslibExt/QuantumInfo/GeneralizedAmplitudeDamping.lean)

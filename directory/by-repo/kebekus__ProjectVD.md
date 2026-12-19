@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kebekus/ProjectVD
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5`
+- **Pinned Commit (`main`):** `b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c`
 - **Formal Proof Files:** `41` (out of `68` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kebekus__ProjectVD.jsonl.gz` (929 B)
 - **Upstream Git Size:** `2.49 MB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T13:01:02Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-19T09:15:53Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -40,20 +40,20 @@ python3 scripts/gigalean.py fetch kebekus/ProjectVD --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`VD/AlgebraicDependence/FunctionRingCharacteristic.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/AlgebraicDependence/FunctionRingCharacteristic.lean)
-- `algebra`: [`VD/AlgebraicDependence/GrowthField.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/AlgebraicDependence/GrowthField.lean)
-- `algebra`: [`VD/AlgebraicDependence/PolynomialCharacteristic.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/AlgebraicDependence/PolynomialCharacteristic.lean)
-- `algebraic-geometry`: [`VD/MathlibSubmitted/DivisorDeriv.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/MathlibSubmitted/DivisorDeriv.lean)
-- `algebraic-geometry`: [`VD/MathlibSubmitted/DivisorEstimates.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/MathlibSubmitted/DivisorEstimates.lean)
-- `analysis`: [`VD/MathlibSubmitted/MeromorphicGermZero.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/MathlibSubmitted/MeromorphicGermZero.lean)
-- `computer-science-verification`: [`VD/SMT/Deficiency.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/SMT/Deficiency.lean)
-- `computer-science-verification`: [`VD/SMT/Picard.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/SMT/Picard.lean)
-- `computer-science-verification`: [`VD/SMT/ProximityEstimates.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/SMT/ProximityEstimates.lean)
-- `formalized-papers-general`: [`VD.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD.lean)
-- `formalized-papers-general`: [`VD/AlgebraicDependence/BezoutEstimate.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/AlgebraicDependence/BezoutEstimate.lean)
-- `formalized-papers-general`: [`VD/AlgebraicDependence/ClunieMohonko.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/AlgebraicDependence/ClunieMohonko.lean)
-- `number-theory`: [`VD/GammaZeta/CircleAverageHalfPlane.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/GammaZeta/CircleAverageHalfPlane.lean)
-- `number-theory`: [`VD/GammaZeta/GammaBounds.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/GammaZeta/GammaBounds.lean)
-- `number-theory`: [`VD/GammaZeta/GammaCharacteristic.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/GammaZeta/GammaCharacteristic.lean)
-- `probability-statistics`: [`VD/LLD/PoissonJensenDeriv.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/LLD/PoissonJensenDeriv.lean)
-- `probability-statistics`: [`VD/MathlibSubmitted/PoissonSchwarzDeriv.lean`](https://github.com/kebekus/ProjectVD/blob/9bd03e493341eb8b18bfaf2bf7c8c249940b5bd5/VD/MathlibSubmitted/PoissonSchwarzDeriv.lean)
+- `algebra`: [`VD/AlgebraicDependence/FunctionRingCharacteristic.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/AlgebraicDependence/FunctionRingCharacteristic.lean)
+- `algebra`: [`VD/AlgebraicDependence/GrowthField.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/AlgebraicDependence/GrowthField.lean)
+- `algebra`: [`VD/AlgebraicDependence/PolynomialCharacteristic.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/AlgebraicDependence/PolynomialCharacteristic.lean)
+- `algebraic-geometry`: [`VD/MathlibSubmitted/DivisorDeriv.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/MathlibSubmitted/DivisorDeriv.lean)
+- `algebraic-geometry`: [`VD/MathlibSubmitted/DivisorEstimates.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/MathlibSubmitted/DivisorEstimates.lean)
+- `analysis`: [`VD/MathlibSubmitted/MeromorphicGermZero.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/MathlibSubmitted/MeromorphicGermZero.lean)
+- `computer-science-verification`: [`VD/SMT/Deficiency.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/SMT/Deficiency.lean)
+- `computer-science-verification`: [`VD/SMT/Picard.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/SMT/Picard.lean)
+- `computer-science-verification`: [`VD/SMT/ProximityEstimates.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/SMT/ProximityEstimates.lean)
+- `formalized-papers-general`: [`VD.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD.lean)
+- `formalized-papers-general`: [`VD/AlgebraicDependence/BezoutEstimate.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/AlgebraicDependence/BezoutEstimate.lean)
+- `formalized-papers-general`: [`VD/AlgebraicDependence/ClunieMohonko.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/AlgebraicDependence/ClunieMohonko.lean)
+- `number-theory`: [`VD/GammaZeta/CircleAverageHalfPlane.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/GammaZeta/CircleAverageHalfPlane.lean)
+- `number-theory`: [`VD/GammaZeta/GammaBounds.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/GammaZeta/GammaBounds.lean)
+- `number-theory`: [`VD/GammaZeta/GammaCharacteristic.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/GammaZeta/GammaCharacteristic.lean)
+- `probability-statistics`: [`VD/LLD/PoissonJensenDeriv.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/LLD/PoissonJensenDeriv.lean)
+- `probability-statistics`: [`VD/MathlibSubmitted/PoissonSchwarzDeriv.lean`](https://github.com/kebekus/ProjectVD/blob/b7e25b1c3845c03a60d30b0c1c17b16fa5e95c9c/VD/MathlibSubmitted/PoissonSchwarzDeriv.lean)

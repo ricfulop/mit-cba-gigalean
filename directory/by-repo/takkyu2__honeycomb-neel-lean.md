@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/takkyu2/honeycomb-neel-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `753d51bbc9cd4463c24786129af1c615815f9567`
+- **Pinned Commit (`main`):** `d649059d7d13df4dbef803b361a31be7d864ce89`
 - **Formal Proof Files:** `26,754` (out of `26,870` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/takkyu2__honeycomb-neel-lean__part01.jsonl.gz`, `index/repos/takkyu2__honeycomb-neel-lean__part02.jsonl.gz` (179.8 KB)
-- **Upstream Git Size:** `275.25 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T18:33:34Z`
+- **Upstream Git Size:** `275.24 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T07:15:47Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch takkyu2/honeycomb-neel-lean --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`HoneycombLean/Local/Algebra.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/Local/Algebra.lean)
-- `algebra`: [`HoneycombLean/Pencil/FieldPack.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/Pencil/FieldPack.lean)
-- `algebra`: [`HoneycombLean/Pencil/Fields.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/Pencil/Fields.lean)
-- `analysis`: [`HoneycombLean/BulkRP/Analytic.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/BulkRP/Analytic.lean)
-- `analysis`: [`HoneycombLean/Marks/BinOperator.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/Marks/BinOperator.lean)
-- `analysis`: [`HoneycombLean/Marks/DerivativeOperator.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/Marks/DerivativeOperator.lean)
-- `combinatorics`: [`HoneycombLean/AxisRP/Matching.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/AxisRP/Matching.lean)
-- `combinatorics`: [`HoneycombLean/BulkRP/Matching.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/BulkRP/Matching.lean)
-- `combinatorics`: [`HoneycombLean/Pencil/Matching.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/Pencil/Matching.lean)
-- `geometry-topology`: [`HoneycombLean/Low/ControlSmallAffine.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/Low/ControlSmallAffine.lean)
-- `geometry-topology`: [`HoneycombLean/Pencil/Affine.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/Pencil/Affine.lean)
-- `hardware-circuits-zk`: [`HoneycombLean/Low/Circuit.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/Low/Circuit.lean)
-- `hardware-circuits-zk`: [`HoneycombLean/Low/CircuitEnergy.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/Low/CircuitEnergy.lean)
-- `hardware-circuits-zk`: [`HoneycombLean/Low/CircuitGate.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/Low/CircuitGate.lean)
-- `information-game-theory`: [`HoneycombLean/Equilibrium.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/Equilibrium.lean)
-- `information-game-theory`: [`HoneycombLean/Temporal/ChannelOrbit.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/HoneycombLean/Temporal/ChannelOrbit.lean)
-- `linear-representation`: [`Axioms.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/Axioms.lean)
-- `linear-representation`: [`Challenge.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/753d51bbc9cd4463c24786129af1c615815f9567/Challenge.lean)
+- `algebra`: [`HoneycombLean/Local/Algebra.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/Local/Algebra.lean)
+- `algebra`: [`HoneycombLean/Pencil/FieldPack.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/Pencil/FieldPack.lean)
+- `algebra`: [`HoneycombLean/Pencil/Fields.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/Pencil/Fields.lean)
+- `analysis`: [`HoneycombLean/BulkRP/Analytic.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/BulkRP/Analytic.lean)
+- `analysis`: [`HoneycombLean/Marks/BinOperator.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/Marks/BinOperator.lean)
+- `analysis`: [`HoneycombLean/Marks/DerivativeOperator.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/Marks/DerivativeOperator.lean)
+- `combinatorics`: [`HoneycombLean/AxisRP/Matching.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/AxisRP/Matching.lean)
+- `combinatorics`: [`HoneycombLean/BulkRP/Matching.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/BulkRP/Matching.lean)
+- `combinatorics`: [`HoneycombLean/Pencil/Matching.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/Pencil/Matching.lean)
+- `geometry-topology`: [`HoneycombLean/Low/ControlSmallAffine.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/Low/ControlSmallAffine.lean)
+- `geometry-topology`: [`HoneycombLean/Pencil/Affine.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/Pencil/Affine.lean)
+- `hardware-circuits-zk`: [`HoneycombLean/Low/Circuit.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/Low/Circuit.lean)
+- `hardware-circuits-zk`: [`HoneycombLean/Low/CircuitEnergy.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/Low/CircuitEnergy.lean)
+- `hardware-circuits-zk`: [`HoneycombLean/Low/CircuitGate.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/Low/CircuitGate.lean)
+- `information-game-theory`: [`HoneycombLean/Equilibrium.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/Equilibrium.lean)
+- `information-game-theory`: [`HoneycombLean/Temporal/ChannelOrbit.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/HoneycombLean/Temporal/ChannelOrbit.lean)
+- `linear-representation`: [`Axioms.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/Axioms.lean)
+- `linear-representation`: [`Challenge.lean`](https://github.com/takkyu2/honeycomb-neel-lean/blob/d649059d7d13df4dbef803b361a31be7d864ce89/Challenge.lean)

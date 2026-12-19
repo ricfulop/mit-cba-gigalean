@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8e21e1903df6dc5adf116ce279e6e4710c5d45b0`
 - **Formal Proof Files:** `280` (out of `347` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/momonpya__eggshell.jsonl.gz` (3.8 KB)
-- **Upstream Git Size:** `76.63 MB` | **Stars:** `32` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `76.63 MB` | **Stars:** `33` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-17T23:03:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

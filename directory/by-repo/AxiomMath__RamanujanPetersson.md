@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a539234407dd4fe77ed22fa54c9d6981c00fe5ec`
 - **Formal Proof Files:** `1,260` (out of `1,271` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__RamanujanPetersson.jsonl.gz` (16.2 KB)
-- **Upstream Git Size:** `3.83 MB` | **Stars:** `34` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.83 MB` | **Stars:** `35` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T09:15:13Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e2b837391eb71b518f9d1014d5f74c817f27d4ef`
 - **Formal Proof Files:** `428` (out of `678` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ccc-lean__leanai.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `15.52 MB` | **Stars:** `8` | **License:** `MIT`
+- **Upstream Git Size:** `15.57 MB` | **Stars:** `8` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T05:52:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
