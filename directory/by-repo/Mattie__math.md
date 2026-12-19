@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Mattie/math
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3e98059730ca5b245521ea3eba9287e3058be9b7`
+- **Pinned Commit (`main`):** `2f70682e3e93ac1afeac36232379f8bc40b2f05d`
 - **Formal Proof Files:** `7,156` (out of `8,060` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Mattie__math.jsonl.gz` (98.4 KB)
 - **Upstream Git Size:** `37.84 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T16:04:34Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T20:03:10Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The irrationality exponent of π² is less than 4.589897.
 
 ## Agent Commands
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch Mattie/math --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/LocalAlgebra/AffineIdealSections.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/LocalAlgebra/AffineIdealSections.lean)
-- `algebra`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/LocalAlgebra/GlobalInvertibleIdeal.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/LocalAlgebra/GlobalInvertibleIdeal.lean)
-- `algebra`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/LocalAlgebra/IdealFiniteGenerators.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/LocalAlgebra/IdealFiniteGenerators.lean)
-- `algebraic-geometry`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Ampleness/AmpleDivisorDimension.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Ampleness/AmpleDivisorDimension.lean)
-- `algebraic-geometry`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Ampleness/AmpleDivisorDimensionBase.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Ampleness/AmpleDivisorDimensionBase.lean)
-- `algebraic-geometry`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Ampleness/BlowupSchemeExt.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Ampleness/BlowupSchemeExt.lean)
-- `analysis`: [`formalizations/AffineLogarithms/AlgebraicLog/AnalyticAggregate.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineLogarithms/AlgebraicLog/AnalyticAggregate.lean)
-- `analysis`: [`formalizations/AffineLogarithms/AlgebraicLog/AnalyticData.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineLogarithms/AlgebraicLog/AnalyticData.lean)
-- `analysis`: [`formalizations/AffineLogarithms/AlgebraicLog/LiteralAnalyticSummand.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineLogarithms/AlgebraicLog/LiteralAnalyticSummand.lean)
-- `combinatorics`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Analysis/CollisionCombinatorics.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Analysis/CollisionCombinatorics.lean)
-- `combinatorics`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Geometry/CurveComponentIncidence.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Geometry/CurveComponentIncidence.lean)
-- `combinatorics`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Polynomials/WeightedMonomialFamilyLattice.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Polynomials/WeightedMonomialFamilyLattice.lean)
-- `computer-science-verification`: [`verification/irrationality-exponents/AuditNative.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/verification/irrationality-exponents/AuditNative.lean)
-- `computer-science-verification`: [`verification/irrationality-exponents/challenges/arctan.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/verification/irrationality-exponents/challenges/arctan.lean)
-- `computer-science-verification`: [`verification/irrationality-exponents/challenges/imaginary.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/verification/irrationality-exponents/challenges/imaginary.lean)
-- `geometry-topology`: [`formalizations/AffineCubic/AffineCubic/Audit.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineCubic/AffineCubic/Audit.lean)
-- `geometry-topology`: [`formalizations/AffineCubic/AffineCubic/Concrete.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineCubic/AffineCubic/Concrete.lean)
-- `geometry-topology`: [`formalizations/AffineCubic/AffineCubic/Consequence.lean`](https://github.com/Mattie/math/blob/3e98059730ca5b245521ea3eba9287e3058be9b7/formalizations/AffineCubic/AffineCubic/Consequence.lean)
+- `algebra`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/LocalAlgebra/AffineIdealSections.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/LocalAlgebra/AffineIdealSections.lean)
+- `algebra`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/LocalAlgebra/GlobalInvertibleIdeal.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/LocalAlgebra/GlobalInvertibleIdeal.lean)
+- `algebra`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/LocalAlgebra/IdealFiniteGenerators.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/LocalAlgebra/IdealFiniteGenerators.lean)
+- `algebraic-geometry`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Ampleness/AmpleDivisorDimension.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Ampleness/AmpleDivisorDimension.lean)
+- `algebraic-geometry`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Ampleness/AmpleDivisorDimensionBase.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Ampleness/AmpleDivisorDimensionBase.lean)
+- `algebraic-geometry`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Ampleness/BlowupSchemeExt.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Ampleness/BlowupSchemeExt.lean)
+- `analysis`: [`formalizations/AffineLogarithms/AlgebraicLog/AnalyticAggregate.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineLogarithms/AlgebraicLog/AnalyticAggregate.lean)
+- `analysis`: [`formalizations/AffineLogarithms/AlgebraicLog/AnalyticData.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineLogarithms/AlgebraicLog/AnalyticData.lean)
+- `analysis`: [`formalizations/AffineLogarithms/AlgebraicLog/LiteralAnalyticSummand.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineLogarithms/AlgebraicLog/LiteralAnalyticSummand.lean)
+- `combinatorics`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Analysis/CollisionCombinatorics.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Analysis/CollisionCombinatorics.lean)
+- `combinatorics`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Geometry/CurveComponentIncidence.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Geometry/CurveComponentIncidence.lean)
+- `combinatorics`: [`formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Polynomials/WeightedMonomialFamilyLattice.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineLogarithms/OAI/NumberTheory/PiExponent/Polynomials/WeightedMonomialFamilyLattice.lean)
+- `computer-science-verification`: [`verification/irrationality-exponents/AuditNative.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/verification/irrationality-exponents/AuditNative.lean)
+- `computer-science-verification`: [`verification/irrationality-exponents/challenges/arctan.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/verification/irrationality-exponents/challenges/arctan.lean)
+- `computer-science-verification`: [`verification/irrationality-exponents/challenges/imaginary.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/verification/irrationality-exponents/challenges/imaginary.lean)
+- `geometry-topology`: [`formalizations/AffineCubic/AffineCubic/Audit.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineCubic/AffineCubic/Audit.lean)
+- `geometry-topology`: [`formalizations/AffineCubic/AffineCubic/Concrete.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineCubic/AffineCubic/Concrete.lean)
+- `geometry-topology`: [`formalizations/AffineCubic/AffineCubic/Consequence.lean`](https://github.com/Mattie/math/blob/2f70682e3e93ac1afeac36232379f8bc40b2f05d/formalizations/AffineCubic/AffineCubic/Consequence.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/SolidiKeY/solidity-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `172ec7f33aa5c172932806934664e9ecb340f547`
-- **Formal Proof Files:** `10,268` (out of `19,242` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/SolidiKeY__solidity-lean.jsonl.gz` (110.6 KB)
-- **Upstream Git Size:** `233.26 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-18T18:10:50Z`
+- **Pinned Commit (`master`):** `76bba55f1f4324862f1e2f0cb5e082a604760455`
+- **Formal Proof Files:** `10,281` (out of `19,258` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/SolidiKeY__solidity-lean.jsonl.gz` (110.7 KB)
+- **Upstream Git Size:** `232.96 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-19T00:20:56Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch SolidiKeY/solidity-lean --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 6,941 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 6,954 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 2,217 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 450 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 326 |
@@ -37,7 +37,7 @@ python3 scripts/gigalean.py fetch SolidiKeY/solidity-lean --dest .cache/checkout
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Solidity` | 5,808 |
+| `formalized-papers-general` | `Solidity` | 5,821 |
 | `hardware-circuits-zk` | `Solidity` | 1,985 |
 | `formalized-papers-general` | `tests` | 681 |
 | `formalized-papers-general` | `Bridge` | 381 |
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch SolidiKeY/solidity-lean --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Bridge/SolidityBridge/RoadmapV15/P10/BooleanNotConsumer.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Bridge/SolidityBridge/RoadmapV15/P10/BooleanNotConsumer.lean)
-- `algebra`: [`Bridge/SolidityBridge/RoadmapV15/P10/BooleanNotControls.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Bridge/SolidityBridge/RoadmapV15/P10/BooleanNotControls.lean)
-- `algebra`: [`Bridge/SolidityBridge/RoadmapV15/P10/BooleanNotFixtures.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Bridge/SolidityBridge/RoadmapV15/P10/BooleanNotFixtures.lean)
-- `category-theory`: [`Bridge/vendor/Loom/MonadAlgebras/Defs.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Bridge/vendor/Loom/MonadAlgebras/Defs.lean)
-- `category-theory`: [`Bridge/vendor/Loom/MonadAlgebras/Instances/Basic.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Bridge/vendor/Loom/MonadAlgebras/Instances/Basic.lean)
-- `category-theory`: [`Bridge/vendor/Loom/MonadAlgebras/Instances/ExceptT.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Bridge/vendor/Loom/MonadAlgebras/Instances/ExceptT.lean)
-- `combinatorics`: [`Solidity/Backend/Aggregates/G18Graph.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Solidity/Backend/Aggregates/G18Graph.lean)
-- `combinatorics`: [`Solidity/Backend/Aggregates/G18GraphRootControls.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Solidity/Backend/Aggregates/G18GraphRootControls.lean)
-- `combinatorics`: [`Solidity/Backend/StorageOps/GraphRetainedCycle.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Solidity/Backend/StorageOps/GraphRetainedCycle.lean)
-- `computer-science-verification`: [`Bridge/SolidityBridge/CompilerSimulation.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Bridge/SolidityBridge/CompilerSimulation.lean)
-- `computer-science-verification`: [`Bridge/SolidityBridge/HashBridge/CallControls.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Bridge/SolidityBridge/HashBridge/CallControls.lean)
-- `computer-science-verification`: [`Bridge/SolidityBridge/HashBridge/CallQueries.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Bridge/SolidityBridge/HashBridge/CallQueries.lean)
-- `formalized-papers-general`: [`Bridge/MergeAxioms.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Bridge/MergeAxioms.lean)
-- `formalized-papers-general`: [`Bridge/RuleCheck.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Bridge/RuleCheck.lean)
-- `formalized-papers-general`: [`Bridge/SolidityBridge.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Bridge/SolidityBridge.lean)
-- `geometry-topology`: [`Solidity/Calculus/CallFunctionAffine.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Solidity/Calculus/CallFunctionAffine.lean)
-- `geometry-topology`: [`Solidity/Correctness/Elab/KnotEdges.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Solidity/Correctness/Elab/KnotEdges.lean)
-- `geometry-topology`: [`Solidity/Correctness/Elab/KnotLaws/Fix.lean`](https://github.com/SolidiKeY/solidity-lean/blob/172ec7f33aa5c172932806934664e9ecb340f547/Solidity/Correctness/Elab/KnotLaws/Fix.lean)
+- `algebra`: [`Bridge/SolidityBridge/RoadmapV15/P10/BooleanNotConsumer.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Bridge/SolidityBridge/RoadmapV15/P10/BooleanNotConsumer.lean)
+- `algebra`: [`Bridge/SolidityBridge/RoadmapV15/P10/BooleanNotControls.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Bridge/SolidityBridge/RoadmapV15/P10/BooleanNotControls.lean)
+- `algebra`: [`Bridge/SolidityBridge/RoadmapV15/P10/BooleanNotFixtures.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Bridge/SolidityBridge/RoadmapV15/P10/BooleanNotFixtures.lean)
+- `category-theory`: [`Bridge/vendor/Loom/MonadAlgebras/Defs.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Bridge/vendor/Loom/MonadAlgebras/Defs.lean)
+- `category-theory`: [`Bridge/vendor/Loom/MonadAlgebras/Instances/Basic.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Bridge/vendor/Loom/MonadAlgebras/Instances/Basic.lean)
+- `category-theory`: [`Bridge/vendor/Loom/MonadAlgebras/Instances/ExceptT.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Bridge/vendor/Loom/MonadAlgebras/Instances/ExceptT.lean)
+- `combinatorics`: [`Solidity/Backend/Aggregates/G18Graph.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Solidity/Backend/Aggregates/G18Graph.lean)
+- `combinatorics`: [`Solidity/Backend/Aggregates/G18GraphRootControls.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Solidity/Backend/Aggregates/G18GraphRootControls.lean)
+- `combinatorics`: [`Solidity/Backend/StorageOps/GraphRetainedCycle.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Solidity/Backend/StorageOps/GraphRetainedCycle.lean)
+- `computer-science-verification`: [`Bridge/SolidityBridge/CompilerSimulation.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Bridge/SolidityBridge/CompilerSimulation.lean)
+- `computer-science-verification`: [`Bridge/SolidityBridge/HashBridge/CallControls.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Bridge/SolidityBridge/HashBridge/CallControls.lean)
+- `computer-science-verification`: [`Bridge/SolidityBridge/HashBridge/CallQueries.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Bridge/SolidityBridge/HashBridge/CallQueries.lean)
+- `formalized-papers-general`: [`Bridge/MergeAxioms.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Bridge/MergeAxioms.lean)
+- `formalized-papers-general`: [`Bridge/RuleCheck.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Bridge/RuleCheck.lean)
+- `formalized-papers-general`: [`Bridge/SolidityBridge.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Bridge/SolidityBridge.lean)
+- `geometry-topology`: [`Solidity/Calculus/CallFunctionAffine.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Solidity/Calculus/CallFunctionAffine.lean)
+- `geometry-topology`: [`Solidity/Correctness/Elab/KnotEdges.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Solidity/Correctness/Elab/KnotEdges.lean)
+- `geometry-topology`: [`Solidity/Correctness/Elab/KnotLaws/Fix.lean`](https://github.com/SolidiKeY/solidity-lean/blob/76bba55f1f4324862f1e2f0cb5e082a604760455/Solidity/Correctness/Elab/KnotLaws/Fix.lean)
