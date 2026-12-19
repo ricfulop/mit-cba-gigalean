@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9b41729d2b9c5b335d243261970424e87e1ce11f`
 - **Formal Proof Files:** `3,439` (out of `76,456` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NON-OS__microkernel.jsonl.gz` (35.5 KB)
-- **Upstream Git Size:** `1.14 GB` | **Stars:** `221` | **License:** `AGPL-3.0`
+- **Upstream Git Size:** `1.14 GB` | **Stars:** `220` | **License:** `AGPL-3.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T14:59:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
