@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `154` (out of `180` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VanGogh7777__c153-lean.jsonl.gz` (2.2 KB)
 - **Upstream Git Size:** `1.40 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-06T22:00:26Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T08:19:07Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Quantitative memory bounds for the autonomous noisy shift.
 
 ## Agent Commands

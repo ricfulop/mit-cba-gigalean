@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `02313102208ff1fd49123fad71a5898e58019b7b`
 - **Formal Proof Files:** `569` (out of `1,276` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Svyable__500.jsonl.gz` (7.4 KB)
-- **Upstream Git Size:** `17.16 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T06:14:29Z`
+- **Upstream Git Size:** `17.29 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T12:10:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Explicit finite bounds for ternary trifferent codes.
 
 ## Agent Commands

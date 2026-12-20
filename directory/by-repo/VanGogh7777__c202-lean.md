@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `238` (out of `248` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VanGogh7777__c202-lean.jsonl.gz` (3.1 KB)
 - **Upstream Git Size:** `871.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T20:59:13Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T08:09:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Predicting a central spin from a noisy cubic shell.
 
 ## Agent Commands

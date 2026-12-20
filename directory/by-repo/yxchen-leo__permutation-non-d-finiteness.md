@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `12` (out of `67` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__permutation-non-d-finiteness.jsonl.gz` (346 B)
 - **Upstream Git Size:** `474.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T10:05:12Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T12:05:15Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Non-D-finiteness for permutations avoiding 1234 and 1324.
 
 ## Agent Commands

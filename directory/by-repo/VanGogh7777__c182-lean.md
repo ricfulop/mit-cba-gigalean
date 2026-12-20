@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `222` (out of `232` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VanGogh7777__c182-lean.jsonl.gz` (3.5 KB)
 - **Upstream Git Size:** `978.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-06T06:38:44Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T08:19:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Directional rank and phase-sensitive joint voids.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7768a5593a5c064a317668bbb0d23a323ef15c20`
 - **Formal Proof Files:** `11` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TWildberger__erdos-320-egyptian-subsums.jsonl.gz` (337 B)
-- **Upstream Git Size:** `176.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `179.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T05:58:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem #320: Distinct Egyptian Fraction Subsums.
 

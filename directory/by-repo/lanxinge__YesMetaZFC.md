@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lanxinge/YesMetaZFC
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0da8ecb42c57eca99f1469b81f901e62f0d1881a`
-- **Formal Proof Files:** `4,433` (out of `4,705` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lanxinge__YesMetaZFC.jsonl.gz` (48.3 KB)
-- **Upstream Git Size:** `29.23 MB` | **Stars:** `9` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T06:14:37Z`
+- **Pinned Commit (`main`):** `fdf328e5e071457225cbe981b98f7091b7e341b5`
+- **Formal Proof Files:** `4,647` (out of `4,921` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lanxinge__YesMetaZFC.jsonl.gz` (50.2 KB)
+- **Upstream Git Size:** `29.81 MB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T09:01:37Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch lanxinge/YesMetaZFC --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`logic-foundations`](../by-domain/logic-foundations.md) | 4,220 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 4,434 |
 | [`number-theory`](../by-domain/number-theory.md) | 144 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 53 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 8 |
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch lanxinge/YesMetaZFC --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `logic-foundations` | `YesMetaZFC` | 4,215 |
+| `logic-foundations` | `YesMetaZFC` | 4,429 |
 | `number-theory` | `YesMetaZFC` | 144 |
 | `tactics-meta-infrastructure` | `YesMetaZFC` | 53 |
 | `combinatorics` | `YesMetaZFC` | 8 |
@@ -41,21 +41,21 @@ python3 scripts/gigalean.py fetch lanxinge/YesMetaZFC --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`YesMetaZFC/Model/Boolean/Algebra.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Model/Boolean/Algebra.lean)
-- `analysis`: [`YesMetaZFC/Model/ZFC/Pure/PureRelatedSyntaxOperator.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Model/ZFC/Pure/PureRelatedSyntaxOperator.lean)
-- `analysis`: [`YesMetaZFC/Model/ZFC/Pure/PureSyntaxOperator.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Model/ZFC/Pure/PureSyntaxOperator.lean)
-- `analysis`: [`YesMetaZFC/Model/ZFC/Pure/PureValueOperator.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Model/ZFC/Pure/PureValueOperator.lean)
-- `combinatorics`: [`YesMetaZFC/Model/Interpretation/TotalizedGraph.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Model/Interpretation/TotalizedGraph.lean)
-- `combinatorics`: [`YesMetaZFC/Model/SmallGraph.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Model/SmallGraph.lean)
-- `combinatorics`: [`YesMetaZFC/Model/SmallGraph/Choice.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Model/SmallGraph/Choice.lean)
-- `computer-science-verification`: [`YesMetaZFC/Model/Semantics/Background.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Model/Semantics/Background.lean)
-- `computer-science-verification`: [`YesMetaZFC/Model/Semantics/Instances.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Model/Semantics/Instances.lean)
-- `computer-science-verification`: [`YesMetaZFC/Model/Semantics/Predicates.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Model/Semantics/Predicates.lean)
-- `logic-foundations`: [`YesMetaZFC.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC.lean)
-- `logic-foundations`: [`YesMetaZFC/Basic.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Basic.lean)
-- `logic-foundations`: [`YesMetaZFC/LargeCardinals.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/LargeCardinals.lean)
-- `number-theory`: [`YesMetaZFC/Model/Arithmetic.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Model/Arithmetic.lean)
-- `number-theory`: [`YesMetaZFC/Model/Arithmetic/ACA0/Conservativity.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Model/Arithmetic/ACA0/Conservativity.lean)
-- `number-theory`: [`YesMetaZFC/Model/Arithmetic/ACA0/Elimination.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Model/Arithmetic/ACA0/Elimination.lean)
-- `tactics-meta-infrastructure`: [`YesMetaZFC/Tactic/Balance.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Tactic/Balance.lean)
-- `tactics-meta-infrastructure`: [`YesMetaZFC/Tactic/Core.lean`](https://github.com/lanxinge/YesMetaZFC/blob/0da8ecb42c57eca99f1469b81f901e62f0d1881a/YesMetaZFC/Tactic/Core.lean)
+- `algebra`: [`YesMetaZFC/Model/Boolean/Algebra.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Model/Boolean/Algebra.lean)
+- `analysis`: [`YesMetaZFC/Model/ZFC/Pure/PureRelatedSyntaxOperator.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Model/ZFC/Pure/PureRelatedSyntaxOperator.lean)
+- `analysis`: [`YesMetaZFC/Model/ZFC/Pure/PureSyntaxOperator.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Model/ZFC/Pure/PureSyntaxOperator.lean)
+- `analysis`: [`YesMetaZFC/Model/ZFC/Pure/PureValueOperator.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Model/ZFC/Pure/PureValueOperator.lean)
+- `combinatorics`: [`YesMetaZFC/Model/Interpretation/TotalizedGraph.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Model/Interpretation/TotalizedGraph.lean)
+- `combinatorics`: [`YesMetaZFC/Model/SmallGraph.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Model/SmallGraph.lean)
+- `combinatorics`: [`YesMetaZFC/Model/SmallGraph/Choice.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Model/SmallGraph/Choice.lean)
+- `computer-science-verification`: [`YesMetaZFC/Model/Semantics/Background.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Model/Semantics/Background.lean)
+- `computer-science-verification`: [`YesMetaZFC/Model/Semantics/Instances.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Model/Semantics/Instances.lean)
+- `computer-science-verification`: [`YesMetaZFC/Model/Semantics/Predicates.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Model/Semantics/Predicates.lean)
+- `logic-foundations`: [`YesMetaZFC.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC.lean)
+- `logic-foundations`: [`YesMetaZFC/Basic.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Basic.lean)
+- `logic-foundations`: [`YesMetaZFC/LargeCardinals.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/LargeCardinals.lean)
+- `number-theory`: [`YesMetaZFC/Model/Arithmetic.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Model/Arithmetic.lean)
+- `number-theory`: [`YesMetaZFC/Model/Arithmetic/ACA0/Conservativity.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Model/Arithmetic/ACA0/Conservativity.lean)
+- `number-theory`: [`YesMetaZFC/Model/Arithmetic/ACA0/Elimination.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Model/Arithmetic/ACA0/Elimination.lean)
+- `tactics-meta-infrastructure`: [`YesMetaZFC/Tactic/Balance.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Tactic/Balance.lean)
+- `tactics-meta-infrastructure`: [`YesMetaZFC/Tactic/Core.lean`](https://github.com/lanxinge/YesMetaZFC/blob/fdf328e5e071457225cbe981b98f7091b7e341b5/YesMetaZFC/Tactic/Core.lean)

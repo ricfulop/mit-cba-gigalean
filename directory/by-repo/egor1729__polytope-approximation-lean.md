@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/egor1729/polytope-approximation-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `72b86b43e5bda9729ba04347beb50e895588f7c5`
+- **Pinned Commit (`main`):** `aa606f2ebba66e2f67a3a2b0ab9665d1a3814b54`
 - **Formal Proof Files:** `41` (out of `51` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/egor1729__polytope-approximation-lean.jsonl.gz` (712 B)
 - **Upstream Git Size:** `359.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T16:27:04Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T11:23:00Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Approximating the Euclidean Ball by Polytopes: Surprising Rates in High Dimensions.
 
 ## Agent Commands
@@ -34,11 +34,11 @@ python3 scripts/gigalean.py fetch egor1729/polytope-approximation-lean --dest .c
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`PolytopeApprox/Stirling.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/72b86b43e5bda9729ba04347beb50e895588f7c5/PolytopeApprox/Stirling.lean)
-- `number-theory`: [`PolytopeApprox/RadialPartition.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/72b86b43e5bda9729ba04347beb50e895588f7c5/PolytopeApprox/RadialPartition.lean)
-- `optimization-numerical`: [`PolytopeApprox.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/72b86b43e5bda9729ba04347beb50e895588f7c5/PolytopeApprox.lean)
-- `optimization-numerical`: [`PolytopeApprox/Angular.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/72b86b43e5bda9729ba04347beb50e895588f7c5/PolytopeApprox/Angular.lean)
-- `optimization-numerical`: [`PolytopeApprox/AngularCLT.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/72b86b43e5bda9729ba04347beb50e895588f7c5/PolytopeApprox/AngularCLT.lean)
-- `probability-statistics`: [`PolytopeApprox/AngularGaussian.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/72b86b43e5bda9729ba04347beb50e895588f7c5/PolytopeApprox/AngularGaussian.lean)
-- `probability-statistics`: [`PolytopeApprox/GaussianApprox.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/72b86b43e5bda9729ba04347beb50e895588f7c5/PolytopeApprox/GaussianApprox.lean)
-- `probability-statistics`: [`PolytopeApprox/HeightConcentration.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/72b86b43e5bda9729ba04347beb50e895588f7c5/PolytopeApprox/HeightConcentration.lean)
+- `combinatorics`: [`PolytopeApprox/Stirling.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/aa606f2ebba66e2f67a3a2b0ab9665d1a3814b54/PolytopeApprox/Stirling.lean)
+- `number-theory`: [`PolytopeApprox/RadialPartition.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/aa606f2ebba66e2f67a3a2b0ab9665d1a3814b54/PolytopeApprox/RadialPartition.lean)
+- `optimization-numerical`: [`PolytopeApprox.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/aa606f2ebba66e2f67a3a2b0ab9665d1a3814b54/PolytopeApprox.lean)
+- `optimization-numerical`: [`PolytopeApprox/Angular.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/aa606f2ebba66e2f67a3a2b0ab9665d1a3814b54/PolytopeApprox/Angular.lean)
+- `optimization-numerical`: [`PolytopeApprox/AngularCLT.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/aa606f2ebba66e2f67a3a2b0ab9665d1a3814b54/PolytopeApprox/AngularCLT.lean)
+- `probability-statistics`: [`PolytopeApprox/AngularGaussian.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/aa606f2ebba66e2f67a3a2b0ab9665d1a3814b54/PolytopeApprox/AngularGaussian.lean)
+- `probability-statistics`: [`PolytopeApprox/GaussianApprox.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/aa606f2ebba66e2f67a3a2b0ab9665d1a3814b54/PolytopeApprox/GaussianApprox.lean)
+- `probability-statistics`: [`PolytopeApprox/HeightConcentration.lean`](https://github.com/egor1729/polytope-approximation-lean/blob/aa606f2ebba66e2f67a3a2b0ab9665d1a3814b54/PolytopeApprox/HeightConcentration.lean)

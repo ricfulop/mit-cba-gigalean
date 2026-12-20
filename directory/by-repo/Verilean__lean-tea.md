@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Verilean/lean-tea
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cd67b6e712791c8b1f86bbb138d09d165b25f101`
+- **Pinned Commit (`main`):** `5c0645bf4cce10208a4ea2452c6e1411c6270392`
 - **Formal Proof Files:** `220` (out of `335` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verilean__lean-tea.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `42.16 MB` | **Stars:** `20` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T06:09:59Z`
+- **Upstream Git Size:** `41.31 MB` | **Stars:** `20` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-20T10:32:09Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -36,11 +36,11 @@ python3 scripts/gigalean.py fetch Verilean/lean-tea --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`LeanJs/JsParser.lean`](https://github.com/Verilean/lean-tea/blob/cd67b6e712791c8b1f86bbb138d09d165b25f101/LeanJs/JsParser.lean)
-- `computer-science-verification`: [`LeanJs/Parser.lean`](https://github.com/Verilean/lean-tea/blob/cd67b6e712791c8b1f86bbb138d09d165b25f101/LeanJs/Parser.lean)
-- `computer-science-verification`: [`LeanTea/Auth/Security.lean`](https://github.com/Verilean/lean-tea/blob/cd67b6e712791c8b1f86bbb138d09d165b25f101/LeanTea/Auth/Security.lean)
-- `formalized-papers-general`: [`LeanJs/Ast.lean`](https://github.com/Verilean/lean-tea/blob/cd67b6e712791c8b1f86bbb138d09d165b25f101/LeanJs/Ast.lean)
-- `formalized-papers-general`: [`LeanJs/Check.lean`](https://github.com/Verilean/lean-tea/blob/cd67b6e712791c8b1f86bbb138d09d165b25f101/LeanJs/Check.lean)
-- `formalized-papers-general`: [`LeanJs/Codegen.lean`](https://github.com/Verilean/lean-tea/blob/cd67b6e712791c8b1f86bbb138d09d165b25f101/LeanJs/Codegen.lean)
-- `tensors-ml-gpu`: [`LeanTea/WebGpu.lean`](https://github.com/Verilean/lean-tea/blob/cd67b6e712791c8b1f86bbb138d09d165b25f101/LeanTea/WebGpu.lean)
-- `tensors-ml-gpu`: [`examples/Gpu/Serve.lean`](https://github.com/Verilean/lean-tea/blob/cd67b6e712791c8b1f86bbb138d09d165b25f101/examples/Gpu/Serve.lean)
+- `computer-science-verification`: [`LeanJs/JsParser.lean`](https://github.com/Verilean/lean-tea/blob/5c0645bf4cce10208a4ea2452c6e1411c6270392/LeanJs/JsParser.lean)
+- `computer-science-verification`: [`LeanJs/Parser.lean`](https://github.com/Verilean/lean-tea/blob/5c0645bf4cce10208a4ea2452c6e1411c6270392/LeanJs/Parser.lean)
+- `computer-science-verification`: [`LeanTea/Auth/Security.lean`](https://github.com/Verilean/lean-tea/blob/5c0645bf4cce10208a4ea2452c6e1411c6270392/LeanTea/Auth/Security.lean)
+- `formalized-papers-general`: [`LeanJs/Ast.lean`](https://github.com/Verilean/lean-tea/blob/5c0645bf4cce10208a4ea2452c6e1411c6270392/LeanJs/Ast.lean)
+- `formalized-papers-general`: [`LeanJs/Check.lean`](https://github.com/Verilean/lean-tea/blob/5c0645bf4cce10208a4ea2452c6e1411c6270392/LeanJs/Check.lean)
+- `formalized-papers-general`: [`LeanJs/Codegen.lean`](https://github.com/Verilean/lean-tea/blob/5c0645bf4cce10208a4ea2452c6e1411c6270392/LeanJs/Codegen.lean)
+- `tensors-ml-gpu`: [`LeanTea/WebGpu.lean`](https://github.com/Verilean/lean-tea/blob/5c0645bf4cce10208a4ea2452c6e1411c6270392/LeanTea/WebGpu.lean)
+- `tensors-ml-gpu`: [`examples/Gpu/Serve.lean`](https://github.com/Verilean/lean-tea/blob/5c0645bf4cce10208a4ea2452c6e1411c6270392/examples/Gpu/Serve.lean)

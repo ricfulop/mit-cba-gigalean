@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/HarperZ9/buildlang
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5c14b44e2278a7f364fd72a97bfe43f2d389d711`
+- **Pinned Commit (`main`):** `a6cff4d85a0522ce7acb2b4b89611bbff77aaef2`
 - **Formal Proof Files:** `11` (out of `7,143` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HarperZ9__buildlang.jsonl.gz` (519 B)
-- **Upstream Git Size:** `46.85 MB` | **Stars:** `7` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T02:13:43Z`
+- **Upstream Git Size:** `47.75 MB` | **Stars:** `7` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T09:58:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch HarperZ9/buildlang --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`proofs/lean4/AI/SealKVPocketRLSoundness.lean`](https://github.com/HarperZ9/buildlang/blob/5c14b44e2278a7f364fd72a97bfe43f2d389d711/proofs/lean4/AI/SealKVPocketRLSoundness.lean)
-- `computer-science-verification`: [`proofs/lean4/BuildLang/SuperoptSoundness.lean`](https://github.com/HarperZ9/buildlang/blob/5c14b44e2278a7f364fd72a97bfe43f2d389d711/proofs/lean4/BuildLang/SuperoptSoundness.lean)
-- `computer-science-verification`: [`proofs/lean4/BuildOS/MicrokernelRefinement.lean`](https://github.com/HarperZ9/buildlang/blob/5c14b44e2278a7f364fd72a97bfe43f2d389d711/proofs/lean4/BuildOS/MicrokernelRefinement.lean)
-- `theoretical-physics-quantum-gravity`: [`proofs/lean4/Sciences/MathPhysicsSuite.lean`](https://github.com/HarperZ9/buildlang/blob/5c14b44e2278a7f364fd72a97bfe43f2d389d711/proofs/lean4/Sciences/MathPhysicsSuite.lean)
-- `theoretical-physics-quantum-gravity`: [`proofs/lean4/Security/PostQuantumHotShield.lean`](https://github.com/HarperZ9/buildlang/blob/5c14b44e2278a7f364fd72a97bfe43f2d389d711/proofs/lean4/Security/PostQuantumHotShield.lean)
+- `computer-science-verification`: [`proofs/lean4/AI/SealKVPocketRLSoundness.lean`](https://github.com/HarperZ9/buildlang/blob/a6cff4d85a0522ce7acb2b4b89611bbff77aaef2/proofs/lean4/AI/SealKVPocketRLSoundness.lean)
+- `computer-science-verification`: [`proofs/lean4/BuildLang/SuperoptSoundness.lean`](https://github.com/HarperZ9/buildlang/blob/a6cff4d85a0522ce7acb2b4b89611bbff77aaef2/proofs/lean4/BuildLang/SuperoptSoundness.lean)
+- `computer-science-verification`: [`proofs/lean4/BuildOS/MicrokernelRefinement.lean`](https://github.com/HarperZ9/buildlang/blob/a6cff4d85a0522ce7acb2b4b89611bbff77aaef2/proofs/lean4/BuildOS/MicrokernelRefinement.lean)
+- `theoretical-physics-quantum-gravity`: [`proofs/lean4/Sciences/MathPhysicsSuite.lean`](https://github.com/HarperZ9/buildlang/blob/a6cff4d85a0522ce7acb2b4b89611bbff77aaef2/proofs/lean4/Sciences/MathPhysicsSuite.lean)
+- `theoretical-physics-quantum-gravity`: [`proofs/lean4/Security/PostQuantumHotShield.lean`](https://github.com/HarperZ9/buildlang/blob/a6cff4d85a0522ce7acb2b4b89611bbff77aaef2/proofs/lean4/Security/PostQuantumHotShield.lean)

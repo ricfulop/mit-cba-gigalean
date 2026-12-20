@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `199` (out of `278` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__A279609-RH.jsonl.gz` (3.1 KB)
 - **Upstream Git Size:** `2.46 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T22:26:15Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T12:05:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Riemann hypothesis and the Lagarias difference on colossally abundant numbers.
 
 ## Agent Commands

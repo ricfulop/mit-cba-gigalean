@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `460` (out of `482` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VanGogh7777__c200-lean.jsonl.gz` (5.5 KB)
 - **Upstream Git Size:** `1.20 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T11:26:36Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T08:19:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Off-half Gaussian capacity of a conserved thermal register.
 
 ## Agent Commands

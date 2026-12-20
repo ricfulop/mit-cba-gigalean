@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fec0b5d1a03e90479945286532f89e4f22cfcd1e`
 - **Formal Proof Files:** `36` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ShangtongZhang__rl-theory-in-lean.jsonl.gz` (850 B)
-- **Upstream Git Size:** `175.0 KB` | **Stars:** `62` | **License:** `MIT`
+- **Upstream Git Size:** `175.0 KB` | **Stars:** `63` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc3` | **Last Pushed:** `2026-08-21T12:51:45Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

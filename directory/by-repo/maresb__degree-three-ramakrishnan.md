@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3,314` (out of `3,327` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/maresb__degree-three-ramakrishnan.jsonl.gz` (34.3 KB)
 - **Upstream Git Size:** `10.56 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-19T17:09:41Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-20T11:15:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Ramakrishnan's conjecture in degree three, for the Bloch group.
 
 ## Agent Commands
