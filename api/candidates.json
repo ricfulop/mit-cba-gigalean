@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T00:34:34Z",
+  "checked_at_utc": "2026-12-20T04:10:14Z",
   "lookback_days": 14,
   "candidate_count": 53,
   "candidates": [
@@ -130,11 +130,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-19T18:22:23Z",
+      "pushed_at": "2026-12-20T01:57:07Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "1bf5d1eb21ba4345df25a8fef4e4ab9aa5a25105"
+      "head_sha": "21b6e26bc611af85e619fc6bf1cff71dd4a85d5f"
     },
     {
       "full_name": "emberian/qsag",
@@ -225,17 +225,6 @@
       "head_sha": "f6d331cd512a287ba55403540193a2810d0ebbcc"
     },
     {
-      "full_name": "brandonrdug/holonics",
-      "html_url": "https://github.com/brandonrdug/holonics",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-19T21:16:15Z",
-      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "44d6299ce6cc18fb5361384f2e94405f853d0321"
-    },
-    {
       "full_name": "lfglabs-dev/lean-native",
       "html_url": "https://github.com/lfglabs-dev/lean-native",
       "stars": 3,
@@ -245,6 +234,17 @@
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "66fc976497400c8a371dba2a479ac5a71b586e0f"
+    },
+    {
+      "full_name": "brandonrdug/holonics",
+      "html_url": "https://github.com/brandonrdug/holonics",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T00:54:24Z",
+      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "44d6299ce6cc18fb5361384f2e94405f853d0321"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -396,17 +396,6 @@
       "head_sha": "1e07bee2e765b237301ef8e69491dc4f3957f010"
     },
     {
-      "full_name": "mischa-thisness/physproof-system",
-      "html_url": "https://github.com/mischa-thisness/physproof-system",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-18T03:30:31Z",
-      "description": "Zero-Mathlib Lean 4.37 diamond: RV64IMW ISA, verified Sv39 microkernel, pure-CIC0 Cmos0 + SKY130A SoC (17/17 mutants killed, 39 nanoda closures).",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "ae4dfe6a3e97e1d6f440b793175992365ef968d8"
-    },
-    {
       "full_name": "nazeeh111/QForge",
       "html_url": "https://github.com/nazeeh111/QForge",
       "stars": 2,
@@ -449,6 +438,17 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "8431e567b999b648bade8b81a6c516653a56dfa8"
+    },
+    {
+      "full_name": "mischa-thisness/physproof-system",
+      "html_url": "https://github.com/mischa-thisness/physproof-system",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T03:08:32Z",
+      "description": "Zero-Mathlib Lean 4.37 diamond: RV64IMW ISA, verified Sv39 microkernel, pure-CIC0 Cmos0 + SKY130A SoC (17/17 mutants killed, 39 nanoda closures).",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "eaaaf324ae14b5b133c4633ef8e0d5688f1fb282"
     },
     {
       "full_name": "bocowgill/stable-matchings-lower-tail",
