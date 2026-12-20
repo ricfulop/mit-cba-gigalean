@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ef3c3a753f46c1ace1ca831ab9e7934a30716681`
 - **Formal Proof Files:** `23` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Wangzhonghan311__mds-tensors.jsonl.gz` (380 B)
-- **Upstream Git Size:** `172.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `460.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T06:02:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Cancellation across the three balanced cuts of four-party code tensors.
 
