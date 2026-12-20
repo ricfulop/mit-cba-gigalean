@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cc47dbbee7e9662a6ebe6da98ffce2292dd403a4`
 - **Formal Proof Files:** `1` (out of `2` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/startigerjln__GRH-Alpoge-Shortest.jsonl.gz` (160 B)
-- **Upstream Git Size:** `28.0 KB` | **Stars:** `9` | **License:** `Unknown`
+- **Upstream Git Size:** `28.0 KB` | **Stars:** `10` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-06T17:34:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

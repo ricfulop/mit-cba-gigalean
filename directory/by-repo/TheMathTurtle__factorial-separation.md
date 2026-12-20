@@ -1,12 +1,12 @@
 # TheMathTurtle/factorial-separation
 
-- **Upstream URL:** https://github.com/TheMathTurtle/factorial-separation
+- **Upstream URL:** https://github.com/CTTerrapin/factorial-separation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3e74c47896697703b45a59450eec0c47f79096b6`
-- **Formal Proof Files:** `929` (out of `961` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `194e02b9db758dde2275cef58c2c867ed8660943`
+- **Formal Proof Files:** `929` (out of `962` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TheMathTurtle__factorial-separation.jsonl.gz` (10.3 KB)
-- **Upstream Git Size:** `2.33 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T21:23:26Z`
+- **Upstream Git Size:** `2.69 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T01:53:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Factorial separation from perfect powers in Lean 4.
 
 ## Agent Commands
@@ -35,8 +35,8 @@ python3 scripts/gigalean.py fetch TheMathTurtle/factorial-separation --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`OAI/Combinatorics/WeakComposition.lean`](https://github.com/TheMathTurtle/factorial-separation/blob/3e74c47896697703b45a59450eec0c47f79096b6/OAI/Combinatorics/WeakComposition.lean)
-- `logic-foundations`: [`OAI/SetTheory/CountableIncompleteness.lean`](https://github.com/TheMathTurtle/factorial-separation/blob/3e74c47896697703b45a59450eec0c47f79096b6/OAI/SetTheory/CountableIncompleteness.lean)
-- `number-theory`: [`Assembly.lean`](https://github.com/TheMathTurtle/factorial-separation/blob/3e74c47896697703b45a59450eec0c47f79096b6/Assembly.lean)
-- `number-theory`: [`Audit.lean`](https://github.com/TheMathTurtle/factorial-separation/blob/3e74c47896697703b45a59450eec0c47f79096b6/Audit.lean)
-- `number-theory`: [`Brocard/FiberGlobal.lean`](https://github.com/TheMathTurtle/factorial-separation/blob/3e74c47896697703b45a59450eec0c47f79096b6/Brocard/FiberGlobal.lean)
+- `combinatorics`: [`OAI/Combinatorics/WeakComposition.lean`](https://github.com/TheMathTurtle/factorial-separation/blob/194e02b9db758dde2275cef58c2c867ed8660943/OAI/Combinatorics/WeakComposition.lean)
+- `logic-foundations`: [`OAI/SetTheory/CountableIncompleteness.lean`](https://github.com/TheMathTurtle/factorial-separation/blob/194e02b9db758dde2275cef58c2c867ed8660943/OAI/SetTheory/CountableIncompleteness.lean)
+- `number-theory`: [`Assembly.lean`](https://github.com/TheMathTurtle/factorial-separation/blob/194e02b9db758dde2275cef58c2c867ed8660943/Assembly.lean)
+- `number-theory`: [`Audit.lean`](https://github.com/TheMathTurtle/factorial-separation/blob/194e02b9db758dde2275cef58c2c867ed8660943/Audit.lean)
+- `number-theory`: [`Brocard/FiberGlobal.lean`](https://github.com/TheMathTurtle/factorial-separation/blob/194e02b9db758dde2275cef58c2c867ed8660943/Brocard/FiberGlobal.lean)

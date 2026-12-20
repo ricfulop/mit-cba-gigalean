@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ahmedmalaa/cmgp-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0db3a87f10c4a05e1987299f1040cb01b9bbdb22`
+- **Pinned Commit (`main`):** `e6dfc0c93b27febfe27f28089a91bcccaa500b6e`
 - **Formal Proof Files:** `18` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ahmedmalaa__cmgp-lean.jsonl.gz` (392 B)
 - **Upstream Git Size:** `237.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-15T00:59:55Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-20T06:02:56Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Risk-based empirical Bayes for multi-task Gaussian process causal inference: risk identity, regularization, balancing, P.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch ahmedmalaa/cmgp-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `probability-statistics`: [`CMGP.lean`](https://github.com/ahmedmalaa/cmgp-lean/blob/0db3a87f10c4a05e1987299f1040cb01b9bbdb22/CMGP.lean)
-- `probability-statistics`: [`CMGP/Defs.lean`](https://github.com/ahmedmalaa/cmgp-lean/blob/0db3a87f10c4a05e1987299f1040cb01b9bbdb22/CMGP/Defs.lean)
-- `probability-statistics`: [`CMGP/Existence.lean`](https://github.com/ahmedmalaa/cmgp-lean/blob/0db3a87f10c4a05e1987299f1040cb01b9bbdb22/CMGP/Existence.lean)
-- `tensors-ml-gpu`: [`CMGP/KernelMeanMatching.lean`](https://github.com/ahmedmalaa/cmgp-lean/blob/0db3a87f10c4a05e1987299f1040cb01b9bbdb22/CMGP/KernelMeanMatching.lean)
+- `probability-statistics`: [`CMGP.lean`](https://github.com/ahmedmalaa/cmgp-lean/blob/e6dfc0c93b27febfe27f28089a91bcccaa500b6e/CMGP.lean)
+- `probability-statistics`: [`CMGP/Defs.lean`](https://github.com/ahmedmalaa/cmgp-lean/blob/e6dfc0c93b27febfe27f28089a91bcccaa500b6e/CMGP/Defs.lean)
+- `probability-statistics`: [`CMGP/Existence.lean`](https://github.com/ahmedmalaa/cmgp-lean/blob/e6dfc0c93b27febfe27f28089a91bcccaa500b6e/CMGP/Existence.lean)
+- `tensors-ml-gpu`: [`CMGP/KernelMeanMatching.lean`](https://github.com/ahmedmalaa/cmgp-lean/blob/e6dfc0c93b27febfe27f28089a91bcccaa500b6e/CMGP/KernelMeanMatching.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0c90e588354bde7e6dd95ba236082a1e9b383289`
 - **Formal Proof Files:** `57` (out of `83` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lambdaclass__supertensor_lean.jsonl.gz` (877 B)
-- **Upstream Git Size:** `488.0 KB` | **Stars:** `10` | **License:** `MIT`
+- **Upstream Git Size:** `488.0 KB` | **Stars:** `11` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-03-07T21:27:42Z`
 - **Notes:** Verified tensor graph optimizer via equality saturation in Lean 4.
 

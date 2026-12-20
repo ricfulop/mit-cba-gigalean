@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `23b1d07a9cd711a4a6f90e971d9ef19cdd4f9dd4`
 - **Formal Proof Files:** `336` (out of `463` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/asymmetric-research__lean-svm.jsonl.gz` (3.9 KB)
-- **Upstream Git Size:** `3.37 MB` | **Stars:** `18` | **License:** `AGPL-3.0`
+- **Upstream Git Size:** `3.37 MB` | **Stars:** `19` | **License:** `AGPL-3.0`
 - **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2026-11-17` | **Last Pushed:** `2026-12-09T12:27:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4fde18b4799c34ba44a54421700fbc6dc33172d4`
 - **Formal Proof Files:** `29,628` (out of `31,234` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kmrasmussen__kv-prove__part01.jsonl.gz`, `index/repos/kmrasmussen__kv-prove__part02.jsonl.gz` (273.8 KB)
-- **Upstream Git Size:** `192.34 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T00:17:26Z`
+- **Upstream Git Size:** `192.47 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T00:56:09Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

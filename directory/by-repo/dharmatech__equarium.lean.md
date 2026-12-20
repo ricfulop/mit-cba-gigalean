@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dharmatech/equarium.lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `97d300c34f15a0fc2a6f4620fb4ae61b5ca6329e`
-- **Formal Proof Files:** `52` (out of `93` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e32f4c57d38396ad63dc92561824ca9d3578ed3a`
+- **Formal Proof Files:** `52` (out of `112` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dharmatech__equarium.lean.jsonl.gz` (784 B)
-- **Upstream Git Size:** `598.0 KB` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-04T06:28:37Z`
+- **Upstream Git Size:** `2.67 MB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-20T03:33:27Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
@@ -33,9 +33,9 @@ python3 scripts/gigalean.py fetch dharmatech/equarium.lean --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Equarium.lean`](https://github.com/dharmatech/equarium.lean/blob/97d300c34f15a0fc2a6f4620fb4ae61b5ca6329e/Equarium.lean)
-- `formalized-papers-general`: [`Equarium/Analysis.lean`](https://github.com/dharmatech/equarium.lean/blob/97d300c34f15a0fc2a6f4620fb4ae61b5ca6329e/Equarium/Analysis.lean)
-- `formalized-papers-general`: [`Equarium/Answers.lean`](https://github.com/dharmatech/equarium.lean/blob/97d300c34f15a0fc2a6f4620fb4ae61b5ca6329e/Equarium/Answers.lean)
-- `theoretical-physics-quantum-gravity`: [`Equarium/Physics.lean`](https://github.com/dharmatech/equarium.lean/blob/97d300c34f15a0fc2a6f4620fb4ae61b5ca6329e/Equarium/Physics.lean)
-- `theoretical-physics-quantum-gravity`: [`Equarium/Physics/Axes.lean`](https://github.com/dharmatech/equarium.lean/blob/97d300c34f15a0fc2a6f4620fb4ae61b5ca6329e/Equarium/Physics/Axes.lean)
-- `theoretical-physics-quantum-gravity`: [`Equarium/Physics/Events.lean`](https://github.com/dharmatech/equarium.lean/blob/97d300c34f15a0fc2a6f4620fb4ae61b5ca6329e/Equarium/Physics/Events.lean)
+- `formalized-papers-general`: [`Equarium.lean`](https://github.com/dharmatech/equarium.lean/blob/e32f4c57d38396ad63dc92561824ca9d3578ed3a/Equarium.lean)
+- `formalized-papers-general`: [`Equarium/Analysis.lean`](https://github.com/dharmatech/equarium.lean/blob/e32f4c57d38396ad63dc92561824ca9d3578ed3a/Equarium/Analysis.lean)
+- `formalized-papers-general`: [`Equarium/Answers.lean`](https://github.com/dharmatech/equarium.lean/blob/e32f4c57d38396ad63dc92561824ca9d3578ed3a/Equarium/Answers.lean)
+- `theoretical-physics-quantum-gravity`: [`Equarium/Physics.lean`](https://github.com/dharmatech/equarium.lean/blob/e32f4c57d38396ad63dc92561824ca9d3578ed3a/Equarium/Physics.lean)
+- `theoretical-physics-quantum-gravity`: [`Equarium/Physics/Axes.lean`](https://github.com/dharmatech/equarium.lean/blob/e32f4c57d38396ad63dc92561824ca9d3578ed3a/Equarium/Physics/Axes.lean)
+- `theoretical-physics-quantum-gravity`: [`Equarium/Physics/Events.lean`](https://github.com/dharmatech/equarium.lean/blob/e32f4c57d38396ad63dc92561824ca9d3578ed3a/Equarium/Physics/Events.lean)

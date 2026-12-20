@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `577e9d9ea326d520f80672ee69b830bf1d513df5`
 - **Formal Proof Files:** `16` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/openai__cdc-lean.jsonl.gz` (402 B)
-- **Upstream Git Size:** `80.0 KB` | **Stars:** `137` | **License:** `Unknown`
+- **Upstream Git Size:** `80.0 KB` | **Stars:** `138` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-09T20:20:10Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

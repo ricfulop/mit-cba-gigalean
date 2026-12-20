@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/thriller1982/holroyd-talbot-strict-general-spiders
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f68e3b163b25fbb1ad50b896eb7113090d089dbf`
+- **Pinned Commit (`main`):** `379cb342916109de24b3778e1b41fd2ac77e4c0e`
 - **Formal Proof Files:** `142` (out of `170` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thriller1982__holroyd-talbot-strict-general-spiders.jsonl.gz` (1.7 KB)
 - **Upstream Git Size:** `770.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T08:31:06Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T05:26:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Strict Holroyd–Talbot Theorem for Spiders.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch thriller1982/holroyd-talbot-strict-general-spi
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Lean/Challenge.lean`](https://github.com/thriller1982/holroyd-talbot-strict-general-spiders/blob/f68e3b163b25fbb1ad50b896eb7113090d089dbf/Lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`Lean/General/ArmMoves.lean`](https://github.com/thriller1982/holroyd-talbot-strict-general-spiders/blob/f68e3b163b25fbb1ad50b896eb7113090d089dbf/Lean/General/ArmMoves.lean)
-- `tactics-meta-infrastructure`: [`Lean/General/Binomial.lean`](https://github.com/thriller1982/holroyd-talbot-strict-general-spiders/blob/f68e3b163b25fbb1ad50b896eb7113090d089dbf/Lean/General/Binomial.lean)
+- `tactics-meta-infrastructure`: [`Lean/Challenge.lean`](https://github.com/thriller1982/holroyd-talbot-strict-general-spiders/blob/379cb342916109de24b3778e1b41fd2ac77e4c0e/Lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`Lean/General/ArmMoves.lean`](https://github.com/thriller1982/holroyd-talbot-strict-general-spiders/blob/379cb342916109de24b3778e1b41fd2ac77e4c0e/Lean/General/ArmMoves.lean)
+- `tactics-meta-infrastructure`: [`Lean/General/Binomial.lean`](https://github.com/thriller1982/holroyd-talbot-strict-general-spiders/blob/379cb342916109de24b3778e1b41fd2ac77e4c0e/Lean/General/Binomial.lean)

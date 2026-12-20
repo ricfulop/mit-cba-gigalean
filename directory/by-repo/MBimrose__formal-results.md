@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `91e06aac3cf8a9a2e32c3172513b205650099298`
 - **Formal Proof Files:** `4` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MBimrose__formal-results.jsonl.gz` (239 B)
-- **Upstream Git Size:** `117.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `792.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T23:39:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A spherical 8-design with 95 points on the 3-sphere.
 

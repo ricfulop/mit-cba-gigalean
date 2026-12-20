@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_brocard-factorial-powers
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `646778369c2e33caba3d2d46bd16cac010273f0d`
+- **Pinned Commit (`main`):** `d523a57cbc0c93e8a412d0e88fbbb021b1539141`
 - **Formal Proof Files:** `28` (out of `48` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_brocard-factorial-powers.jsonl.gz` (622 B)
-- **Upstream Git Size:** `826.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T09:25:28Z`
+- **Upstream Git Size:** `1.44 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T01:01:11Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Brocard's problem, generalized factorial powers n! +/- 1 = m^k, quantitative simple prime factors of n! +/- 1 and a^n +/.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch david44hello/paper_brocard-factorial-powers --
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_brocard-factorial-powers/blob/646778369c2e33caba3d2d46bd16cac010273f0d/comparator/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/BrocardFactorial.lean`](https://github.com/david44hello/paper_brocard-factorial-powers/blob/646778369c2e33caba3d2d46bd16cac010273f0d/lean/BrocardFactorial.lean)
-- `tactics-meta-infrastructure`: [`lean/BrocardFactorial/ActiveContact.lean`](https://github.com/david44hello/paper_brocard-factorial-powers/blob/646778369c2e33caba3d2d46bd16cac010273f0d/lean/BrocardFactorial/ActiveContact.lean)
-- `tactics-meta-infrastructure`: [`lean/BrocardFactorial/BrocardAssembly.lean`](https://github.com/david44hello/paper_brocard-factorial-powers/blob/646778369c2e33caba3d2d46bd16cac010273f0d/lean/BrocardFactorial/BrocardAssembly.lean)
+- `number-theory`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_brocard-factorial-powers/blob/d523a57cbc0c93e8a412d0e88fbbb021b1539141/comparator/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/BrocardFactorial.lean`](https://github.com/david44hello/paper_brocard-factorial-powers/blob/d523a57cbc0c93e8a412d0e88fbbb021b1539141/lean/BrocardFactorial.lean)
+- `tactics-meta-infrastructure`: [`lean/BrocardFactorial/ActiveContact.lean`](https://github.com/david44hello/paper_brocard-factorial-powers/blob/d523a57cbc0c93e8a412d0e88fbbb021b1539141/lean/BrocardFactorial/ActiveContact.lean)
+- `tactics-meta-infrastructure`: [`lean/BrocardFactorial/BrocardAssembly.lean`](https://github.com/david44hello/paper_brocard-factorial-powers/blob/d523a57cbc0c93e8a412d0e88fbbb021b1539141/lean/BrocardFactorial/BrocardAssembly.lean)

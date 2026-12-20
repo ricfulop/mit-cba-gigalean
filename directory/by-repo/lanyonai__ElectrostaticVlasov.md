@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e19cbec65ea8ff4545a80bd27687323fc5ca3449`
 - **Formal Proof Files:** `8` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lanyonai__ElectrostaticVlasov.jsonl.gz` (239 B)
-- **Upstream Git Size:** `341.0 KB` | **Stars:** `17` | **License:** `MIT`
+- **Upstream Git Size:** `425.0 KB` | **Stars:** `17` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T23:35:16Z`
 - **Notes:** Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1x1v–3x3v (2D–6D phase space) electrostatic Vlasov plasma equations.
 

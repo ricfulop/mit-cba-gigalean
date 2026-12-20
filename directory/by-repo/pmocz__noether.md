@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pmocz/noether
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c46607fcd5ac7cccb01c4e817cfc7f334a2c3191`
-- **Formal Proof Files:** `185` (out of `304` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/pmocz__noether.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `1.86 MB` | **Stars:** `106` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T21:52:02Z`
+- **Pinned Commit (`main`):** `2b460d0bb9f4959cd38274360f1a5db60292f074`
+- **Formal Proof Files:** `209` (out of `344` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/pmocz__noether.jsonl.gz` (2.3 KB)
+- **Upstream Git Size:** `3.96 MB` | **Stars:** `106` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T04:38:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch pmocz/noether --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 185 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 209 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 185 |
+| `tactics-meta-infrastructure` | `lean` | 209 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Noether.lean`](https://github.com/pmocz/noether/blob/c46607fcd5ac7cccb01c4e817cfc7f334a2c3191/lean/Noether.lean)
-- `tactics-meta-infrastructure`: [`lean/Noether/Axis.lean`](https://github.com/pmocz/noether/blob/c46607fcd5ac7cccb01c4e817cfc7f334a2c3191/lean/Noether/Axis.lean)
-- `tactics-meta-infrastructure`: [`lean/Noether/Eval.lean`](https://github.com/pmocz/noether/blob/c46607fcd5ac7cccb01c4e817cfc7f334a2c3191/lean/Noether/Eval.lean)
+- `tactics-meta-infrastructure`: [`lean/Noether.lean`](https://github.com/pmocz/noether/blob/2b460d0bb9f4959cd38274360f1a5db60292f074/lean/Noether.lean)
+- `tactics-meta-infrastructure`: [`lean/Noether/Axis.lean`](https://github.com/pmocz/noether/blob/2b460d0bb9f4959cd38274360f1a5db60292f074/lean/Noether/Axis.lean)
+- `tactics-meta-infrastructure`: [`lean/Noether/Eval.lean`](https://github.com/pmocz/noether/blob/2b460d0bb9f4959cd38274360f1a5db60292f074/lean/Noether/Eval.lean)

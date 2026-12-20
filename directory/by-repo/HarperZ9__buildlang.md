@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `7,143` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HarperZ9__buildlang.jsonl.gz` (519 B)
 - **Upstream Git Size:** `46.85 MB` | **Stars:** `7` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T21:31:57Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T02:13:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

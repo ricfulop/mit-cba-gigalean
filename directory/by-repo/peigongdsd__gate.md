@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8f27bf7475d9fc2108fbb1c28d38e645311607a4`
 - **Formal Proof Files:** `210` (out of `513` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/peigongdsd__gate.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `4.19 MB` | **Stars:** `19` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T00:20:06Z`
+- **Upstream Git Size:** `4.40 MB` | **Stars:** `19` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T02:00:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

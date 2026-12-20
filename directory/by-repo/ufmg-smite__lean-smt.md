@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ufmg-smite/lean-smt
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6750ec1ec0a85716cb5a8c921e09d2ef9d756eb3`
+- **Pinned Commit (`main`):** `412049cbdcb2c2c099462254dcecb7b7ae20d55e`
 - **Formal Proof Files:** `300` (out of `444` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ufmg-smite__lean-smt.jsonl.gz` (3.4 KB)
 - **Upstream Git Size:** `35.52 MB` | **Stars:** `330` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T15:51:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-20T06:14:33Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -35,11 +35,11 @@ python3 scripts/gigalean.py fetch ufmg-smite/lean-smt --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Smt.lean`](https://github.com/ufmg-smite/lean-smt/blob/6750ec1ec0a85716cb5a8c921e09d2ef9d756eb3/Smt.lean)
-- `computer-science-verification`: [`Smt/Arith.lean`](https://github.com/ufmg-smite/lean-smt/blob/6750ec1ec0a85716cb5a8c921e09d2ef9d756eb3/Smt/Arith.lean)
-- `computer-science-verification`: [`Smt/Attribute.lean`](https://github.com/ufmg-smite/lean-smt/blob/6750ec1ec0a85716cb5a8c921e09d2ef9d756eb3/Smt/Attribute.lean)
-- `formalized-papers-general`: [`Test/Examples/Demo.lean`](https://github.com/ufmg-smite/lean-smt/blob/6750ec1ec0a85716cb5a8c921e09d2ef9d756eb3/Test/Examples/Demo.lean)
-- `number-theory`: [`Smt/Reconstruct/UF/Congruence.lean`](https://github.com/ufmg-smite/lean-smt/blob/6750ec1ec0a85716cb5a8c921e09d2ef9d756eb3/Smt/Reconstruct/UF/Congruence.lean)
-- `tactics-meta-infrastructure`: [`Smt/Data/Graph.lean`](https://github.com/ufmg-smite/lean-smt/blob/6750ec1ec0a85716cb5a8c921e09d2ef9d756eb3/Smt/Data/Graph.lean)
-- `tactics-meta-infrastructure`: [`Smt/Data/Sexp.lean`](https://github.com/ufmg-smite/lean-smt/blob/6750ec1ec0a85716cb5a8c921e09d2ef9d756eb3/Smt/Data/Sexp.lean)
-- `tactics-meta-infrastructure`: [`Smt/Tactic/Concretize.lean`](https://github.com/ufmg-smite/lean-smt/blob/6750ec1ec0a85716cb5a8c921e09d2ef9d756eb3/Smt/Tactic/Concretize.lean)
+- `computer-science-verification`: [`Smt.lean`](https://github.com/ufmg-smite/lean-smt/blob/412049cbdcb2c2c099462254dcecb7b7ae20d55e/Smt.lean)
+- `computer-science-verification`: [`Smt/Arith.lean`](https://github.com/ufmg-smite/lean-smt/blob/412049cbdcb2c2c099462254dcecb7b7ae20d55e/Smt/Arith.lean)
+- `computer-science-verification`: [`Smt/Attribute.lean`](https://github.com/ufmg-smite/lean-smt/blob/412049cbdcb2c2c099462254dcecb7b7ae20d55e/Smt/Attribute.lean)
+- `formalized-papers-general`: [`Test/Examples/Demo.lean`](https://github.com/ufmg-smite/lean-smt/blob/412049cbdcb2c2c099462254dcecb7b7ae20d55e/Test/Examples/Demo.lean)
+- `number-theory`: [`Smt/Reconstruct/UF/Congruence.lean`](https://github.com/ufmg-smite/lean-smt/blob/412049cbdcb2c2c099462254dcecb7b7ae20d55e/Smt/Reconstruct/UF/Congruence.lean)
+- `tactics-meta-infrastructure`: [`Smt/Data/Graph.lean`](https://github.com/ufmg-smite/lean-smt/blob/412049cbdcb2c2c099462254dcecb7b7ae20d55e/Smt/Data/Graph.lean)
+- `tactics-meta-infrastructure`: [`Smt/Data/Sexp.lean`](https://github.com/ufmg-smite/lean-smt/blob/412049cbdcb2c2c099462254dcecb7b7ae20d55e/Smt/Data/Sexp.lean)
+- `tactics-meta-infrastructure`: [`Smt/Tactic/Concretize.lean`](https://github.com/ufmg-smite/lean-smt/blob/412049cbdcb2c2c099462254dcecb7b7ae20d55e/Smt/Tactic/Concretize.lean)

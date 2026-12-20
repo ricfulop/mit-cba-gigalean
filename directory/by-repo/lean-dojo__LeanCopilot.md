@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lean-dojo/LeanCopilot
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ee9eb62cf3357d0991ce942f718ce0dafc75dc73`
+- **Pinned Commit (`main`):** `4e12e03b20a97a65a595c8a68770ec7f1c308665`
 - **Formal Proof Files:** `25` (out of `54` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-dojo__LeanCopilot.jsonl.gz` (485 B)
-- **Upstream Git Size:** `1.41 MB` | **Stars:** `1,361` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-16T22:56:48Z`
+- **Upstream Git Size:** `1.42 MB` | **Stars:** `1,361` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-20T05:40:56Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch lean-dojo/LeanCopilot --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`LeanCopilot.lean`](https://github.com/lean-dojo/LeanCopilot/blob/ee9eb62cf3357d0991ce942f718ce0dafc75dc73/LeanCopilot.lean)
-- `formalized-papers-general`: [`LeanCopilot/Frontend.lean`](https://github.com/lean-dojo/LeanCopilot/blob/ee9eb62cf3357d0991ce942f718ce0dafc75dc73/LeanCopilot/Frontend.lean)
-- `formalized-papers-general`: [`LeanCopilot/LlmAesop.lean`](https://github.com/lean-dojo/LeanCopilot/blob/ee9eb62cf3357d0991ce942f718ce0dafc75dc73/LeanCopilot/LlmAesop.lean)
+- `formalized-papers-general`: [`LeanCopilot.lean`](https://github.com/lean-dojo/LeanCopilot/blob/4e12e03b20a97a65a595c8a68770ec7f1c308665/LeanCopilot.lean)
+- `formalized-papers-general`: [`LeanCopilot/Frontend.lean`](https://github.com/lean-dojo/LeanCopilot/blob/4e12e03b20a97a65a595c8a68770ec7f1c308665/LeanCopilot/Frontend.lean)
+- `formalized-papers-general`: [`LeanCopilot/LlmAesop.lean`](https://github.com/lean-dojo/LeanCopilot/blob/4e12e03b20a97a65a595c8a68770ec7f1c308665/LeanCopilot/LlmAesop.lean)

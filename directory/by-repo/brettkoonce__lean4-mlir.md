@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/brettkoonce/lean4-mlir
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `95284fa8ef9b0dfb108c659686b53194072ede62`
-- **Formal Proof Files:** `660` (out of `7,654` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `7682a12cf8d77e055b2e96ce359b406a1838bbf2`
+- **Formal Proof Files:** `661` (out of `7,655` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/brettkoonce__lean4-mlir.jsonl.gz` (7.6 KB)
-- **Upstream Git Size:** `300.03 MB` | **Stars:** `52` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T00:28:11Z`
+- **Upstream Git Size:** `300.72 MB` | **Stars:** `52` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-20T02:09:54Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch brettkoonce/lean4-mlir --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 651 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 652 |
 | [`analysis`](../by-domain/analysis.md) | 4 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 4 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 1 |
@@ -26,7 +26,7 @@ python3 scripts/gigalean.py fetch brettkoonce/lean4-mlir --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `LeanMlir` | 344 |
+| `tensors-ml-gpu` | `LeanMlir` | 345 |
 | `tensors-ml-gpu` | `tests` | 108 |
 | `tensors-ml-gpu` | `apps` | 50 |
 | `tensors-ml-gpu` | `jax` | 47 |
@@ -45,13 +45,13 @@ python3 scripts/gigalean.py fetch brettkoonce/lean4-mlir --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Bestiary/WaveNet.lean`](https://github.com/brettkoonce/lean4-mlir/blob/95284fa8ef9b0dfb108c659686b53194072ede62/Bestiary/WaveNet.lean)
-- `analysis`: [`apps/cifar/MainCifarSpectral.lean`](https://github.com/brettkoonce/lean4-mlir/blob/95284fa8ef9b0dfb108c659686b53194072ede62/apps/cifar/MainCifarSpectral.lean)
-- `analysis`: [`apps/mnist/MainMnistCnnSpectral.lean`](https://github.com/brettkoonce/lean4-mlir/blob/95284fa8ef9b0dfb108c659686b53194072ede62/apps/mnist/MainMnistCnnSpectral.lean)
-- `information-game-theory`: [`tests/TestChannelLN.lean`](https://github.com/brettkoonce/lean4-mlir/blob/95284fa8ef9b0dfb108c659686b53194072ede62/tests/TestChannelLN.lean)
-- `probability-statistics`: [`Bestiary/Diffusion.lean`](https://github.com/brettkoonce/lean4-mlir/blob/95284fa8ef9b0dfb108c659686b53194072ede62/Bestiary/Diffusion.lean)
-- `probability-statistics`: [`Bestiary/StableDiffusion.lean`](https://github.com/brettkoonce/lean4-mlir/blob/95284fa8ef9b0dfb108c659686b53194072ede62/Bestiary/StableDiffusion.lean)
-- `probability-statistics`: [`planning/mathlib_upstream_drafts/PR2_GaussianReal.lean`](https://github.com/brettkoonce/lean4-mlir/blob/95284fa8ef9b0dfb108c659686b53194072ede62/planning/mathlib_upstream_drafts/PR2_GaussianReal.lean)
-- `tensors-ml-gpu`: [`Bestiary/AlexNet.lean`](https://github.com/brettkoonce/lean4-mlir/blob/95284fa8ef9b0dfb108c659686b53194072ede62/Bestiary/AlexNet.lean)
-- `tensors-ml-gpu`: [`Bestiary/AlphaGo.lean`](https://github.com/brettkoonce/lean4-mlir/blob/95284fa8ef9b0dfb108c659686b53194072ede62/Bestiary/AlphaGo.lean)
-- `tensors-ml-gpu`: [`Bestiary/AlphaZero.lean`](https://github.com/brettkoonce/lean4-mlir/blob/95284fa8ef9b0dfb108c659686b53194072ede62/Bestiary/AlphaZero.lean)
+- `analysis`: [`Bestiary/WaveNet.lean`](https://github.com/brettkoonce/lean4-mlir/blob/7682a12cf8d77e055b2e96ce359b406a1838bbf2/Bestiary/WaveNet.lean)
+- `analysis`: [`apps/cifar/MainCifarSpectral.lean`](https://github.com/brettkoonce/lean4-mlir/blob/7682a12cf8d77e055b2e96ce359b406a1838bbf2/apps/cifar/MainCifarSpectral.lean)
+- `analysis`: [`apps/mnist/MainMnistCnnSpectral.lean`](https://github.com/brettkoonce/lean4-mlir/blob/7682a12cf8d77e055b2e96ce359b406a1838bbf2/apps/mnist/MainMnistCnnSpectral.lean)
+- `information-game-theory`: [`tests/TestChannelLN.lean`](https://github.com/brettkoonce/lean4-mlir/blob/7682a12cf8d77e055b2e96ce359b406a1838bbf2/tests/TestChannelLN.lean)
+- `probability-statistics`: [`Bestiary/Diffusion.lean`](https://github.com/brettkoonce/lean4-mlir/blob/7682a12cf8d77e055b2e96ce359b406a1838bbf2/Bestiary/Diffusion.lean)
+- `probability-statistics`: [`Bestiary/StableDiffusion.lean`](https://github.com/brettkoonce/lean4-mlir/blob/7682a12cf8d77e055b2e96ce359b406a1838bbf2/Bestiary/StableDiffusion.lean)
+- `probability-statistics`: [`planning/mathlib_upstream_drafts/PR2_GaussianReal.lean`](https://github.com/brettkoonce/lean4-mlir/blob/7682a12cf8d77e055b2e96ce359b406a1838bbf2/planning/mathlib_upstream_drafts/PR2_GaussianReal.lean)
+- `tensors-ml-gpu`: [`Bestiary/AlexNet.lean`](https://github.com/brettkoonce/lean4-mlir/blob/7682a12cf8d77e055b2e96ce359b406a1838bbf2/Bestiary/AlexNet.lean)
+- `tensors-ml-gpu`: [`Bestiary/AlphaGo.lean`](https://github.com/brettkoonce/lean4-mlir/blob/7682a12cf8d77e055b2e96ce359b406a1838bbf2/Bestiary/AlphaGo.lean)
+- `tensors-ml-gpu`: [`Bestiary/AlphaZero.lean`](https://github.com/brettkoonce/lean4-mlir/blob/7682a12cf8d77e055b2e96ce359b406a1838bbf2/Bestiary/AlphaZero.lean)
