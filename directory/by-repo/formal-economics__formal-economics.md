@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0747db1a64949b3b1d744fa76eb46898fca7d518`
 - **Formal Proof Files:** `190` (out of `271` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/formal-economics__formal-economics.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `2.36 MB` | **Stars:** `21` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.36 MB` | **Stars:** `22` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-14T04:03:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

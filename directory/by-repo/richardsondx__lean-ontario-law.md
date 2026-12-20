@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `691a99f98085aec315f9a587b594d2715f24e9e5`
 - **Formal Proof Files:** `85` (out of `164` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/richardsondx__lean-ontario-law.jsonl.gz` (785 B)
-- **Upstream Git Size:** `4.97 MB` | **Stars:** `18` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-18T19:38:40Z`
+- **Upstream Git Size:** `4.99 MB` | **Stars:** `18` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-20T08:26:17Z`
 - **Notes:** Ontario law formalized in Lean 4: consolidated statutes in force.
 
 ## Agent Commands

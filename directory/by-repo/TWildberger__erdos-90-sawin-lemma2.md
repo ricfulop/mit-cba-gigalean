@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6372c16ab91237428e91d413c7be51478a69ca95`
 - **Formal Proof Files:** `4` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TWildberger__erdos-90-sawin-lemma2.jsonl.gz` (217 B)
-- **Upstream Git Size:** `26.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `29.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T05:58:22Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sawin Lemma 2 Lattice Geometry of Unit Distances (Erdos Problem 90).
 

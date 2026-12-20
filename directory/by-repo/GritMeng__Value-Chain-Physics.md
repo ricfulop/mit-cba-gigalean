@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `15` (out of `115` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GritMeng__Value-Chain-Physics.jsonl.gz` (486 B)
 - **Upstream Git Size:** `352.97 MB` | **Stars:** `8` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T11:37:55Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T06:39:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

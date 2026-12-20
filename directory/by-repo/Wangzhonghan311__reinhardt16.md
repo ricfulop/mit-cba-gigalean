@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1ab0003cbe3e6677705ae141ccf8a834784c0fe0`
 - **Formal Proof Files:** `23` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Wangzhonghan311__reinhardt16.jsonl.gz` (382 B)
-- **Upstream Git Size:** `30.47 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `30.72 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T06:02:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Maximum perimeter and uniqueness for convex equilateral 16-gons of diameter at most one.
 

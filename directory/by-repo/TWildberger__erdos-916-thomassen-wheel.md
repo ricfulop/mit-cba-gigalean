@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0bf36956baad59e2189572dd5b360e2c151076f6`
 - **Formal Proof Files:** `12` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TWildberger__erdos-916-thomassen-wheel.jsonl.gz` (314 B)
-- **Upstream Git Size:** `220.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `223.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T05:58:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem #916: Thomassen's Special K₄-Subdivision Theorem.
 

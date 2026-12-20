@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/gdroguski/gundersen-8
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `04050d6d2bbb5652d1d73e05e3e7c231be809117`
+- **Pinned Commit (`master`):** `2f9d0abddca527e49b6d9e230d00f8f465508db4`
 - **Formal Proof Files:** `8` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gdroguski__gundersen-8.jsonl.gz` (250 B)
-- **Upstream Git Size:** `582.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T19:26:40Z`
+- **Upstream Git Size:** `809.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T10:45:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Affirmative solution to Gundersen's meromorphic Fermat problem at exponent eight.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch gdroguski/gundersen-8 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`lean-standalone/Challenge.lean`](https://github.com/gdroguski/gundersen-8/blob/04050d6d2bbb5652d1d73e05e3e7c231be809117/lean-standalone/Challenge.lean)
-- `number-theory`: [`lean-standalone/Continuation.lean`](https://github.com/gdroguski/gundersen-8/blob/04050d6d2bbb5652d1d73e05e3e7c231be809117/lean-standalone/Continuation.lean)
-- `number-theory`: [`lean-standalone/CurveFunctions.lean`](https://github.com/gdroguski/gundersen-8/blob/04050d6d2bbb5652d1d73e05e3e7c231be809117/lean-standalone/CurveFunctions.lean)
+- `number-theory`: [`lean-standalone/Challenge.lean`](https://github.com/gdroguski/gundersen-8/blob/2f9d0abddca527e49b6d9e230d00f8f465508db4/lean-standalone/Challenge.lean)
+- `number-theory`: [`lean-standalone/Continuation.lean`](https://github.com/gdroguski/gundersen-8/blob/2f9d0abddca527e49b6d9e230d00f8f465508db4/lean-standalone/Continuation.lean)
+- `number-theory`: [`lean-standalone/CurveFunctions.lean`](https://github.com/gdroguski/gundersen-8/blob/2f9d0abddca527e49b6d9e230d00f8f465508db4/lean-standalone/CurveFunctions.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c205fee035b164a3dae6a6aaeedb23492ebc6c73`
 - **Formal Proof Files:** `41` (out of `63` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Wangzhonghan311__12n846.jsonl.gz` (584 B)
-- **Upstream Git Size:** `296.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `539.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T06:02:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A twisted order obstruction for the five-layer presentation of 12n846.
 

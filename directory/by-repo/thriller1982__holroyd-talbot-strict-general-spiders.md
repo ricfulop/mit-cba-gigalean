@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `379cb342916109de24b3778e1b41fd2ac77e4c0e`
 - **Formal Proof Files:** `142` (out of `170` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thriller1982__holroyd-talbot-strict-general-spiders.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `770.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `771.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T05:26:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Strict Holroyd–Talbot Theorem for Spiders.
 

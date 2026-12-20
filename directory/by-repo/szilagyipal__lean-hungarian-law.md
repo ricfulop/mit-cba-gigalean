@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `08edc692c35ac964e27a153c24e0dee0bc69ace9`
 - **Formal Proof Files:** `2,105` (out of `2,123` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/szilagyipal__lean-hungarian-law.jsonl.gz` (12.6 KB)
-- **Upstream Git Size:** `12.14 MB` | **Stars:** `8` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-19T20:38:23Z`
+- **Upstream Git Size:** `14.52 MB` | **Stars:** `8` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-20T09:14:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
