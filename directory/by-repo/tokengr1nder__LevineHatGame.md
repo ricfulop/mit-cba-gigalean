@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5e6725264ec83c5ee765383b955a082784442932`
 - **Formal Proof Files:** `628` (out of `662` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tokengr1nder__LevineHatGame.jsonl.gz` (5.5 KB)
-- **Upstream Git Size:** `24.99 MB` | **Stars:** `1` | **License:** `CC-BY-4.0`
+- **Upstream Git Size:** `25.12 MB` | **Stars:** `1` | **License:** `CC-BY-4.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-20T11:22:02Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The value of Levine's two-player hat game.
 
