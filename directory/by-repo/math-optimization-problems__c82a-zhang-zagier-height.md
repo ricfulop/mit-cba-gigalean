@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ea8e124551a8c78358fc406346a0388b8d3905ff`
 - **Formal Proof Files:** `153` (out of `174` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-optimization-problems__c82a-zhang-zagier-height.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `1.96 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `1.97 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T00:00:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Lower Bound C_82a >= 124916313 / 500000000 on the Zhang-Zagier Height Essential Minimum.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5818b1460bd0221a798fe880a1e02a950503eb4d`
 - **Formal Proof Files:** `1,485` (out of `2,214` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verilean__sparkle.jsonl.gz` (16.4 KB)
-- **Upstream Git Size:** `37.66 MB` | **Stars:** `216` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T21:37:46Z`
+- **Upstream Git Size:** `38.06 MB` | **Stars:** `216` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T05:52:40Z`
 - **Notes:** Type-safe, formally verifiable hardware description language (HDL) compiler in Lean 4.
 
 ## Agent Commands

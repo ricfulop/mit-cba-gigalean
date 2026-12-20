@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `560` (out of `820` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tom7__noperts.jsonl.gz` (6.1 KB)
 - **Upstream Git Size:** `55.58 MB` | **Stars:** `22` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T20:01:44Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T05:51:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

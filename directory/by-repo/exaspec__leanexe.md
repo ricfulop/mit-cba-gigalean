@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/exaspec/leanexe
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2e40ee3926e3398f14e257e7bb950ce5708b1278`
-- **Formal Proof Files:** `4,689` (out of `6,479` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/exaspec__leanexe.jsonl.gz` (46.0 KB)
-- **Upstream Git Size:** `165.68 MB` | **Stars:** `34` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T22:55:03Z`
+- **Pinned Commit (`main`):** `8e917b97806a3e429d916bda2705e1c3b6497251`
+- **Formal Proof Files:** `4,696` (out of `6,492` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/exaspec__leanexe.jsonl.gz` (46.1 KB)
+- **Upstream Git Size:** `169.25 MB` | **Stars:** `34` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T06:15:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -19,7 +19,7 @@ python3 scripts/gigalean.py fetch exaspec/leanexe --dest .cache/checkouts
 | Domain | Files |
 |---|---:|
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2,764 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1,563 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1,570 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 86 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 77 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 57 |
@@ -36,7 +36,7 @@ python3 scripts/gigalean.py fetch exaspec/leanexe --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `optimization-numerical` | `Library` | 1,515 |
+| `optimization-numerical` | `Library` | 1,522 |
 | `formalized-papers-general` | `Verified` | 689 |
 | `formalized-papers-general` | `LeanExe` | 637 |
 | `formalized-papers-general` | `Demos` | 559 |
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch exaspec/leanexe --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Demos/Energy/Fields.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/Demos/Energy/Fields.lean)
-- `algebra`: [`Demos/LineRating/Module.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/Demos/LineRating/Module.lean)
-- `algebra`: [`Demos/OrderBook/ProcessModule.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/Demos/OrderBook/ProcessModule.lean)
-- `analysis`: [`Demos/Rcv/Holder.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/Demos/Rcv/Holder.lean)
-- `analysis`: [`Demos/Rcv/Maine/Holder.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/Demos/Rcv/Maine/Holder.lean)
-- `analysis`: [`tests/TestSupport/FourierCoeff/CasesMain.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/tests/TestSupport/FourierCoeff/CasesMain.lean)
-- `combinatorics`: [`LeanExe/CallGraph.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/LeanExe/CallGraph.lean)
-- `combinatorics`: [`LeanExe/ProofKit/GammaStirling.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/LeanExe/ProofKit/GammaStirling.lean)
-- `combinatorics`: [`Library/Combinatorics/DancingLinks/Build.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/Library/Combinatorics/DancingLinks/Build.lean)
-- `computer-science-verification`: [`LeanExe/ProofKit/F32TruncSat.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/LeanExe/ProofKit/F32TruncSat.lean)
-- `computer-science-verification`: [`LeanExe/ProofKit/Signed64Wasm.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/LeanExe/ProofKit/Signed64Wasm.lean)
-- `computer-science-verification`: [`Library/HashTables/LinearProbing/Compiled.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/Library/HashTables/LinearProbing/Compiled.lean)
-- `formalized-papers-general`: [`Demos.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/Demos.lean)
-- `formalized-papers-general`: [`Demos/Attitude/Bound.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/Demos/Attitude/Bound.lean)
-- `formalized-papers-general`: [`Demos/Attitude/Box.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/Demos/Attitude/Box.lean)
-- `geometry-topology`: [`LeanExe/ProofKit/F64AffineUpdate.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/LeanExe/ProofKit/F64AffineUpdate.lean)
-- `geometry-topology`: [`LeanExe/ProofKit/RealAffineError.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/LeanExe/ProofKit/RealAffineError.lean)
-- `geometry-topology`: [`tests/TestSupport/LinalgAffine/CasesMain.lean`](https://github.com/exaspec/leanexe/blob/2e40ee3926e3398f14e257e7bb950ce5708b1278/tests/TestSupport/LinalgAffine/CasesMain.lean)
+- `algebra`: [`Demos/Energy/Fields.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/Demos/Energy/Fields.lean)
+- `algebra`: [`Demos/LineRating/Module.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/Demos/LineRating/Module.lean)
+- `algebra`: [`Demos/OrderBook/ProcessModule.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/Demos/OrderBook/ProcessModule.lean)
+- `analysis`: [`Demos/Rcv/Holder.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/Demos/Rcv/Holder.lean)
+- `analysis`: [`Demos/Rcv/Maine/Holder.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/Demos/Rcv/Maine/Holder.lean)
+- `analysis`: [`tests/TestSupport/FourierCoeff/CasesMain.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/tests/TestSupport/FourierCoeff/CasesMain.lean)
+- `combinatorics`: [`LeanExe/CallGraph.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/LeanExe/CallGraph.lean)
+- `combinatorics`: [`LeanExe/ProofKit/GammaStirling.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/LeanExe/ProofKit/GammaStirling.lean)
+- `combinatorics`: [`Library/Combinatorics/DancingLinks/Build.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/Library/Combinatorics/DancingLinks/Build.lean)
+- `computer-science-verification`: [`LeanExe/ProofKit/F32TruncSat.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/LeanExe/ProofKit/F32TruncSat.lean)
+- `computer-science-verification`: [`LeanExe/ProofKit/Signed64Wasm.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/LeanExe/ProofKit/Signed64Wasm.lean)
+- `computer-science-verification`: [`Library/HashTables/LinearProbing/Compiled.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/Library/HashTables/LinearProbing/Compiled.lean)
+- `formalized-papers-general`: [`Demos.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/Demos.lean)
+- `formalized-papers-general`: [`Demos/Attitude/Bound.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/Demos/Attitude/Bound.lean)
+- `formalized-papers-general`: [`Demos/Attitude/Box.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/Demos/Attitude/Box.lean)
+- `geometry-topology`: [`LeanExe/ProofKit/F64AffineUpdate.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/LeanExe/ProofKit/F64AffineUpdate.lean)
+- `geometry-topology`: [`LeanExe/ProofKit/RealAffineError.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/LeanExe/ProofKit/RealAffineError.lean)
+- `geometry-topology`: [`tests/TestSupport/LinalgAffine/CasesMain.lean`](https://github.com/exaspec/leanexe/blob/8e917b97806a3e429d916bda2705e1c3b6497251/tests/TestSupport/LinalgAffine/CasesMain.lean)

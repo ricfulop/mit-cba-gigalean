@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `26586e1af473c2814e13d28b334fd6acfbdcd917`
 - **Formal Proof Files:** `801` (out of `843` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lana-agents__iut.jsonl.gz` (9.3 KB)
-- **Upstream Git Size:** `7.52 MB` | **Stars:** `22` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-19T23:51:20Z`
+- **Upstream Git Size:** `7.56 MB` | **Stars:** `22` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-20T05:40:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

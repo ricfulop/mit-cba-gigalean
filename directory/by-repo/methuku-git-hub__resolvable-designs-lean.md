@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/methuku-git-hub/resolvable-designs-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `901aab272cb41ab019e9f0eea3f5fe09c5f66dca`
+- **Pinned Commit (`main`):** `dfd862649132ec249b1d55884ee65c086c00c852`
 - **Formal Proof Files:** `468` (out of `479` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/methuku-git-hub__resolvable-designs-lean.jsonl.gz` (4.8 KB)
-- **Upstream Git Size:** `900.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T16:28:09Z`
+- **Upstream Git Size:** `909.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-20T01:47:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Hitting times for resolvable designs in random hypergraphs.
 
 ## Agent Commands
@@ -40,21 +40,21 @@ python3 scripts/gigalean.py fetch methuku-git-hub/resolvable-designs-lean --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ResolvableDesigns/GroupBound.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/GroupBound.lean)
-- `algebra`: [`ResolvableDesigns/GroupFrame.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/GroupFrame.lean)
-- `algebra`: [`ResolvableDesigns/GroupLaw.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/GroupLaw.lean)
-- `combinatorics`: [`ResolvableDesigns/ExpandGraph.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/ExpandGraph.lean)
-- `combinatorics`: [`ResolvableDesigns/ExtraMatching.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/ExtraMatching.lean)
-- `combinatorics`: [`ResolvableDesigns/Incidence.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/Incidence.lean)
-- `information-game-theory`: [`ResolvableDesigns/CrossEntropy.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/CrossEntropy.lean)
-- `information-game-theory`: [`ResolvableDesigns/EntropyRange.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/EntropyRange.lean)
-- `information-game-theory`: [`ResolvableDesigns/RequestCapacity.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/RequestCapacity.lean)
-- `linear-representation`: [`ResolvableDesigns/MatrixRoutes.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/MatrixRoutes.lean)
-- `linear-representation`: [`ResolvableDesigns/MatrixSplitting.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/MatrixSplitting.lean)
-- `linear-representation`: [`ResolvableDesigns/PushMatrix.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/PushMatrix.lean)
-- `measure-dynamics`: [`ResolvableDesigns/AmbientFlow.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/AmbientFlow.lean)
-- `measure-dynamics`: [`ResolvableDesigns/ExpandFlow.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/ExpandFlow.lean)
-- `measure-dynamics`: [`ResolvableDesigns/FlowMoves.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableDesigns/FlowMoves.lean)
-- `number-theory`: [`Audit.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/Audit.lean)
-- `number-theory`: [`AuditBoth.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/AuditBoth.lean)
-- `number-theory`: [`ResolvableChallenge.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/901aab272cb41ab019e9f0eea3f5fe09c5f66dca/ResolvableChallenge.lean)
+- `algebra`: [`ResolvableDesigns/GroupBound.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/GroupBound.lean)
+- `algebra`: [`ResolvableDesigns/GroupFrame.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/GroupFrame.lean)
+- `algebra`: [`ResolvableDesigns/GroupLaw.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/GroupLaw.lean)
+- `combinatorics`: [`ResolvableDesigns/ExpandGraph.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/ExpandGraph.lean)
+- `combinatorics`: [`ResolvableDesigns/ExtraMatching.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/ExtraMatching.lean)
+- `combinatorics`: [`ResolvableDesigns/Incidence.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/Incidence.lean)
+- `information-game-theory`: [`ResolvableDesigns/CrossEntropy.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/CrossEntropy.lean)
+- `information-game-theory`: [`ResolvableDesigns/EntropyRange.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/EntropyRange.lean)
+- `information-game-theory`: [`ResolvableDesigns/RequestCapacity.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/RequestCapacity.lean)
+- `linear-representation`: [`ResolvableDesigns/MatrixRoutes.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/MatrixRoutes.lean)
+- `linear-representation`: [`ResolvableDesigns/MatrixSplitting.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/MatrixSplitting.lean)
+- `linear-representation`: [`ResolvableDesigns/PushMatrix.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/PushMatrix.lean)
+- `measure-dynamics`: [`ResolvableDesigns/AmbientFlow.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/AmbientFlow.lean)
+- `measure-dynamics`: [`ResolvableDesigns/ExpandFlow.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/ExpandFlow.lean)
+- `measure-dynamics`: [`ResolvableDesigns/FlowMoves.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableDesigns/FlowMoves.lean)
+- `number-theory`: [`Audit.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/Audit.lean)
+- `number-theory`: [`AuditBoth.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/AuditBoth.lean)
+- `number-theory`: [`ResolvableChallenge.lean`](https://github.com/methuku-git-hub/resolvable-designs-lean/blob/dfd862649132ec249b1d55884ee65c086c00c852/ResolvableChallenge.lean)

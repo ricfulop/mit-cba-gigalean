@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a539d749c64cc7b23d894fa443c4c766e073c321`
 - **Formal Proof Files:** `313` (out of `368` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__lean-openssl.jsonl.gz` (3.9 KB)
-- **Upstream Git Size:** `850.0 KB` | **Stars:** `37` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `850.0 KB` | **Stars:** `38` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T16:05:19Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/miraleung/formal-conjectures-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `65c92878f0be81f2dfb859addf1aea3edc5174ed`
-- **Formal Proof Files:** `719` (out of `1,603` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/miraleung__formal-conjectures-proofs.jsonl.gz` (7.6 KB)
+- **Pinned Commit (`main`):** `11e3a4538aab9c19f0102da373ae1a6153d2a709`
+- **Formal Proof Files:** `723` (out of `1,613` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/miraleung__formal-conjectures-proofs.jsonl.gz` (7.7 KB)
 - **Upstream Git Size:** `17.25 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T19:14:41Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T05:37:51Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (33 entries) — Proof of Erdős Problem 1183 Part (iii) (Monochromatic Union-Closed Families).
 
 ## Agent Commands
@@ -19,7 +19,7 @@ python3 scripts/gigalean.py fetch miraleung/formal-conjectures-proofs --dest .ca
 | Domain | Files |
 |---|---:|
 | [`combinatorics`](../by-domain/combinatorics.md) | 585 |
-| [`open-conjectures`](../by-domain/open-conjectures.md) | 119 |
+| [`open-conjectures`](../by-domain/open-conjectures.md) | 123 |
 | [`number-theory`](../by-domain/number-theory.md) | 9 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 5 |
 | [`analysis`](../by-domain/analysis.md) | 1 |
@@ -50,16 +50,16 @@ python3 scripts/gigalean.py fetch miraleung/formal-conjectures-proofs --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`green-55/Green55/Sec4Spectral.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/65c92878f0be81f2dfb859addf1aea3edc5174ed/green-55/Green55/Sec4Spectral.lean)
-- `combinatorics`: [`erdos-1062/Challenge.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/65c92878f0be81f2dfb859addf1aea3edc5174ed/erdos-1062/Challenge.lean)
-- `combinatorics`: [`erdos-1062/Erdos1062.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/65c92878f0be81f2dfb859addf1aea3edc5174ed/erdos-1062/Erdos1062.lean)
-- `combinatorics`: [`erdos-1062/Erdos1062/Defs.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/65c92878f0be81f2dfb859addf1aea3edc5174ed/erdos-1062/Erdos1062/Defs.lean)
-- `information-game-theory`: [`reed-omega-delta-chi-6-2/Challenge.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/65c92878f0be81f2dfb859addf1aea3edc5174ed/reed-omega-delta-chi-6-2/Challenge.lean)
-- `information-game-theory`: [`reed-omega-delta-chi-6-2/ReedOmegaDeltaChi62.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/65c92878f0be81f2dfb859addf1aea3edc5174ed/reed-omega-delta-chi-6-2/ReedOmegaDeltaChi62.lean)
-- `information-game-theory`: [`reed-omega-delta-chi-6-2/ReedOmegaDeltaChi62/Defs.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/65c92878f0be81f2dfb859addf1aea3edc5174ed/reed-omega-delta-chi-6-2/ReedOmegaDeltaChi62/Defs.lean)
-- `number-theory`: [`elliptic-curve-rank-32/Challenge.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/65c92878f0be81f2dfb859addf1aea3edc5174ed/elliptic-curve-rank-32/Challenge.lean)
-- `number-theory`: [`elliptic-curve-rank-32/EllipticCurveRank32.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/65c92878f0be81f2dfb859addf1aea3edc5174ed/elliptic-curve-rank-32/EllipticCurveRank32.lean)
-- `number-theory`: [`elliptic-curve-rank-32/EllipticCurveRank32/Curve.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/65c92878f0be81f2dfb859addf1aea3edc5174ed/elliptic-curve-rank-32/EllipticCurveRank32/Curve.lean)
-- `open-conjectures`: [`arxiv-1701-08900-second-moment/Arxiv170108900SecondMoment.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/65c92878f0be81f2dfb859addf1aea3edc5174ed/arxiv-1701-08900-second-moment/Arxiv170108900SecondMoment.lean)
-- `open-conjectures`: [`arxiv-1701-08900-second-moment/Arxiv170108900SecondMoment/Defs.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/65c92878f0be81f2dfb859addf1aea3edc5174ed/arxiv-1701-08900-second-moment/Arxiv170108900SecondMoment/Defs.lean)
-- `open-conjectures`: [`arxiv-1701-08900-second-moment/Arxiv170108900SecondMoment/Proof.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/65c92878f0be81f2dfb859addf1aea3edc5174ed/arxiv-1701-08900-second-moment/Arxiv170108900SecondMoment/Proof.lean)
+- `analysis`: [`green-55/Green55/Sec4Spectral.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/11e3a4538aab9c19f0102da373ae1a6153d2a709/green-55/Green55/Sec4Spectral.lean)
+- `combinatorics`: [`erdos-1062/Challenge.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/11e3a4538aab9c19f0102da373ae1a6153d2a709/erdos-1062/Challenge.lean)
+- `combinatorics`: [`erdos-1062/Erdos1062.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/11e3a4538aab9c19f0102da373ae1a6153d2a709/erdos-1062/Erdos1062.lean)
+- `combinatorics`: [`erdos-1062/Erdos1062/Defs.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/11e3a4538aab9c19f0102da373ae1a6153d2a709/erdos-1062/Erdos1062/Defs.lean)
+- `information-game-theory`: [`reed-omega-delta-chi-6-2/Challenge.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/11e3a4538aab9c19f0102da373ae1a6153d2a709/reed-omega-delta-chi-6-2/Challenge.lean)
+- `information-game-theory`: [`reed-omega-delta-chi-6-2/ReedOmegaDeltaChi62.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/11e3a4538aab9c19f0102da373ae1a6153d2a709/reed-omega-delta-chi-6-2/ReedOmegaDeltaChi62.lean)
+- `information-game-theory`: [`reed-omega-delta-chi-6-2/ReedOmegaDeltaChi62/Defs.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/11e3a4538aab9c19f0102da373ae1a6153d2a709/reed-omega-delta-chi-6-2/ReedOmegaDeltaChi62/Defs.lean)
+- `number-theory`: [`elliptic-curve-rank-32/Challenge.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/11e3a4538aab9c19f0102da373ae1a6153d2a709/elliptic-curve-rank-32/Challenge.lean)
+- `number-theory`: [`elliptic-curve-rank-32/EllipticCurveRank32.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/11e3a4538aab9c19f0102da373ae1a6153d2a709/elliptic-curve-rank-32/EllipticCurveRank32.lean)
+- `number-theory`: [`elliptic-curve-rank-32/EllipticCurveRank32/Curve.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/11e3a4538aab9c19f0102da373ae1a6153d2a709/elliptic-curve-rank-32/EllipticCurveRank32/Curve.lean)
+- `open-conjectures`: [`arxiv-1701-08900-second-moment/Arxiv170108900SecondMoment.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/11e3a4538aab9c19f0102da373ae1a6153d2a709/arxiv-1701-08900-second-moment/Arxiv170108900SecondMoment.lean)
+- `open-conjectures`: [`arxiv-1701-08900-second-moment/Arxiv170108900SecondMoment/Defs.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/11e3a4538aab9c19f0102da373ae1a6153d2a709/arxiv-1701-08900-second-moment/Arxiv170108900SecondMoment/Defs.lean)
+- `open-conjectures`: [`arxiv-1701-08900-second-moment/Arxiv170108900SecondMoment/Proof.lean`](https://github.com/miraleung/formal-conjectures-proofs/blob/11e3a4538aab9c19f0102da373ae1a6153d2a709/arxiv-1701-08900-second-moment/Arxiv170108900SecondMoment/Proof.lean)

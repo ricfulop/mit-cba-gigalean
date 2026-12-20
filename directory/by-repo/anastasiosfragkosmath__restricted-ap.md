@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `96ad8c68ae1e3666859289e97b3ca4cf373663b0`
 - **Formal Proof Files:** `543` (out of `556` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anastasiosfragkosmath__restricted-ap.jsonl.gz` (6.3 KB)
-- **Upstream Git Size:** `1.75 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-08T02:47:57Z`
+- **Upstream Git Size:** `3.18 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-20T04:13:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Quantitative Bounds for Restricted k-Term Progressions.
 
 ## Agent Commands

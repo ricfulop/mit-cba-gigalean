@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3f64333b89b684544f574144e7d41503013deb8b`
 - **Formal Proof Files:** `1,792` (out of `2,057` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nuodeng33__open-math-lean-studies.jsonl.gz` (20.2 KB)
-- **Upstream Git Size:** `40.16 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T22:40:48Z`
+- **Upstream Git Size:** `41.11 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T06:09:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Clipped projections in bottleneck ReLU reconstruction.
 
 ## Agent Commands

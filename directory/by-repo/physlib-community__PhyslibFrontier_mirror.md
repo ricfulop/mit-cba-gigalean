@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `796c4375e6a6174280b0359817236a51ef8778f3`
 - **Formal Proof Files:** `78` (out of `100` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/physlib-community__PhyslibFrontier_mirror.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `694.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `694.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T07:17:09Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Physlib).
 
