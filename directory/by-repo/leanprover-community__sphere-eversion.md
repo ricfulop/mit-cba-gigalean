@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `33ab3d626854a0f0f04ed5772e3102d652e96475`
 - **Formal Proof Files:** `65` (out of `101` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__sphere-eversion.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `10.84 MB` | **Stars:** `53` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-21T10:40:37Z`
+- **Upstream Git Size:** `10.87 MB` | **Stars:** `53` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T22:25:21Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/1337isnot1337/alpoge-lean-deobfuscated
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fe0ec88355439d49051f6498392733298da1cf28`
+- **Pinned Commit (`main`):** `b94ced414a1893f51b2353db4d3609de3b637ff7`
 - **Formal Proof Files:** `45,455` (out of `46,214` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/1337isnot1337__alpoge-lean-deobfuscated__part01.jsonl.gz`, `index/repos/1337isnot1337__alpoge-lean-deobfuscated__part02.jsonl.gz` (718.6 KB)
-- **Upstream Git Size:** `275.17 MB` | **Stars:** `20` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-19T16:50:10Z`
+- **Upstream Git Size:** `275.45 MB` | **Stars:** `20` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-19T21:36:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch 1337isnot1337/alpoge-lean-deobfuscated --dest 
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ClassGroupsAndFields.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/ClassGroupsAndFields.lean)
-- `algebra`: [`ClassGroupsAndFields/Basic.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/ClassGroupsAndFields/Basic.lean)
-- `algebra`: [`ClassGroupsAndFields/FixedDiscriminant.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/ClassGroupsAndFields/FixedDiscriminant.lean)
-- `algebraic-geometry`: [`Edition/P/AbelianHeights/A/AbelianVarietyBaseChange.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/AbelianHeights/A/AbelianVarietyBaseChange.lean)
-- `algebraic-geometry`: [`Edition/P/AbelianHeights/A/AbelianVarietyPeriodsAndTorsion.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/AbelianHeights/A/AbelianVarietyPeriodsAndTorsion.lean)
-- `algebraic-geometry`: [`Edition/P/AbelianHeights/A/AbelianVarietyProducts.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/AbelianHeights/A/AbelianVarietyProducts.lean)
-- `analysis`: [`Edition/P/AbelianHeights/A/AdmissibleThetaFourierExpansions.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/AbelianHeights/A/AdmissibleThetaFourierExpansions.lean)
-- `analysis`: [`Edition/P/AbelianHeights/A/AnalyticIntegralityCriteria.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/AbelianHeights/A/AnalyticIntegralityCriteria.lean)
-- `analysis`: [`Edition/P/AbelianHeights/A/AnalyticPartnerCompatibility.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/AbelianHeights/A/AnalyticPartnerCompatibility.lean)
-- `category-theory`: [`Edition/P/AbelianHeights/A/AbelianFunctionFieldTranscendenceDegree.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/AbelianHeights/A/AbelianFunctionFieldTranscendenceDegree.lean)
-- `category-theory`: [`Edition/P/AbelianHeights/A/AbelianFunctionLocalHolomorphy.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/AbelianHeights/A/AbelianFunctionLocalHolomorphy.lean)
-- `category-theory`: [`Edition/P/AbelianHeights/A/AbelianFunctionsAsThetaRatios.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/AbelianHeights/A/AbelianFunctionsAsThetaRatios.lean)
-- `combinatorics`: [`Edition/P/AbelianHeights/A/AckermannPeriodLatticeBound.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/AbelianHeights/A/AckermannPeriodLatticeBound.lean)
-- `combinatorics`: [`Edition/P/AbelianHeights/A/AckermannPeriodLatticeBoundPart2.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/AbelianHeights/A/AckermannPeriodLatticeBoundPart2.lean)
-- `combinatorics`: [`Edition/P/AbelianHeights/A/AffineThetaLatticeCompatibility.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/AbelianHeights/A/AffineThetaLatticeCompatibility.lean)
-- `computer-science-verification`: [`Edition/P/AdditionalResults/L/LocalEstimatesForLambdaRadicals.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/AdditionalResults/L/LocalEstimatesForLambdaRadicals.lean)
-- `computer-science-verification`: [`Edition/P/Auxiliary/B/BinaryComparisonsAndDistributedPowers.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/Auxiliary/B/BinaryComparisonsAndDistributedPowers.lean)
-- `computer-science-verification`: [`Edition/P/Auxiliary/B/BlockSortingPreservesKeyConsistency.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/fe0ec88355439d49051f6498392733298da1cf28/Edition/P/Auxiliary/B/BlockSortingPreservesKeyConsistency.lean)
+- `algebra`: [`ClassGroupsAndFields.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/ClassGroupsAndFields.lean)
+- `algebra`: [`ClassGroupsAndFields/Basic.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/ClassGroupsAndFields/Basic.lean)
+- `algebra`: [`ClassGroupsAndFields/FixedDiscriminant.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/ClassGroupsAndFields/FixedDiscriminant.lean)
+- `algebraic-geometry`: [`Edition/P/AbelianHeights/A/AbelianVarietyBaseChange.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/AbelianHeights/A/AbelianVarietyBaseChange.lean)
+- `algebraic-geometry`: [`Edition/P/AbelianHeights/A/AbelianVarietyPeriodsAndTorsion.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/AbelianHeights/A/AbelianVarietyPeriodsAndTorsion.lean)
+- `algebraic-geometry`: [`Edition/P/AbelianHeights/A/AbelianVarietyProducts.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/AbelianHeights/A/AbelianVarietyProducts.lean)
+- `analysis`: [`Edition/P/AbelianHeights/A/AdmissibleThetaFourierExpansions.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/AbelianHeights/A/AdmissibleThetaFourierExpansions.lean)
+- `analysis`: [`Edition/P/AbelianHeights/A/AnalyticIntegralityCriteria.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/AbelianHeights/A/AnalyticIntegralityCriteria.lean)
+- `analysis`: [`Edition/P/AbelianHeights/A/AnalyticPartnerCompatibility.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/AbelianHeights/A/AnalyticPartnerCompatibility.lean)
+- `category-theory`: [`Edition/P/AbelianHeights/A/AbelianFunctionFieldTranscendenceDegree.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/AbelianHeights/A/AbelianFunctionFieldTranscendenceDegree.lean)
+- `category-theory`: [`Edition/P/AbelianHeights/A/AbelianFunctionLocalHolomorphy.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/AbelianHeights/A/AbelianFunctionLocalHolomorphy.lean)
+- `category-theory`: [`Edition/P/AbelianHeights/A/AbelianFunctionsAsThetaRatios.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/AbelianHeights/A/AbelianFunctionsAsThetaRatios.lean)
+- `combinatorics`: [`Edition/P/AbelianHeights/A/AckermannPeriodLatticeBound.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/AbelianHeights/A/AckermannPeriodLatticeBound.lean)
+- `combinatorics`: [`Edition/P/AbelianHeights/A/AckermannPeriodLatticeBoundPart2.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/AbelianHeights/A/AckermannPeriodLatticeBoundPart2.lean)
+- `combinatorics`: [`Edition/P/AbelianHeights/A/AffineThetaLatticeCompatibility.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/AbelianHeights/A/AffineThetaLatticeCompatibility.lean)
+- `computer-science-verification`: [`Edition/P/AdditionalResults/L/LocalEstimatesForLambdaRadicals.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/AdditionalResults/L/LocalEstimatesForLambdaRadicals.lean)
+- `computer-science-verification`: [`Edition/P/Auxiliary/B/BinaryComparisonsAndDistributedPowers.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/Auxiliary/B/BinaryComparisonsAndDistributedPowers.lean)
+- `computer-science-verification`: [`Edition/P/Auxiliary/B/BlockSortingPreservesKeyConsistency.lean`](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/b94ced414a1893f51b2353db4d3609de3b637ff7/Edition/P/Auxiliary/B/BlockSortingPreservesKeyConsistency.lean)

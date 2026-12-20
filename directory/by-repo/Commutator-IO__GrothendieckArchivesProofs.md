@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Commutator-IO/GrothendieckArchivesProofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `bde8fea8c116e021e9baea8fc74a0aa97b276094`
-- **Formal Proof Files:** `483` (out of `504` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `037ab94a435f6a4e1cdaeca28545dae64249bb99`
+- **Formal Proof Files:** `488` (out of `509` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Commutator-IO__GrothendieckArchivesProofs.jsonl.gz` (6.1 KB)
-- **Upstream Git Size:** `3.58 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T18:04:30Z`
+- **Upstream Git Size:** `3.65 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T00:24:27Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
@@ -18,12 +18,12 @@ python3 scripts/gigalean.py fetch Commutator-IO/GrothendieckArchivesProofs --des
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 249 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 253 |
 | [`category-theory`](../by-domain/category-theory.md) | 77 |
 | [`algebra`](../by-domain/algebra.md) | 46 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 46 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 31 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 21 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 22 |
 | [`number-theory`](../by-domain/number-theory.md) | 7 |
 | [`analysis`](../by-domain/analysis.md) | 5 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1 |
@@ -32,16 +32,16 @@ python3 scripts/gigalean.py fetch Commutator-IO/GrothendieckArchivesProofs --des
 | Domain | Subarea | Files |
 |---|---|---:|
 | `algebraic-geometry` | `Buffalo` | 81 |
-| `algebraic-geometry` | `Grothendieck` | 78 |
+| `algebraic-geometry` | `Grothendieck` | 81 |
 | `category-theory` | `Buffalo` | 47 |
 | `algebra` | `Grothendieck` | 42 |
+| `algebraic-geometry` | `OpenProblems` | 32 |
 | `algebraic-geometry` | `Solution` | 32 |
-| `algebraic-geometry` | `OpenProblems` | 31 |
 | `category-theory` | `Grothendieck` | 28 |
 | `combinatorics` | `Grothendieck` | 24 |
 | `geometry-topology` | `Grothendieck` | 16 |
 | `geometry-topology` | `Literature` | 15 |
-| `linear-representation` | `Grothendieck` | 13 |
+| `linear-representation` | `Grothendieck` | 14 |
 | `combinatorics` | `Vendored` | 13 |
 | `combinatorics` | `Literature` | 9 |
 | `algebraic-geometry` | `Vendored` | 9 |
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch Commutator-IO/GrothendieckArchivesProofs --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Grothendieck/GroupTheory/Folder133.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Grothendieck/GroupTheory/Folder133.lean)
-- `algebra`: [`Grothendieck/Order/Folder156_1.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Grothendieck/Order/Folder156_1.lean)
-- `algebra`: [`Grothendieck/Order/Folder156_2.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Grothendieck/Order/Folder156_2.lean)
-- `algebraic-geometry`: [`Buffalo.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Buffalo.lean)
-- `algebraic-geometry`: [`Buffalo/AlgebraicGeometry/AGPart01.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Buffalo/AlgebraicGeometry/AGPart01.lean)
-- `algebraic-geometry`: [`Buffalo/AlgebraicGeometry/AGPart01a.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Buffalo/AlgebraicGeometry/AGPart01a.lean)
-- `analysis`: [`Vendored/StableAdams/Analysis/Complex/Polynomial/AnalyticRootBranch.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Vendored/StableAdams/Analysis/Complex/Polynomial/AnalyticRootBranch.lean)
-- `analysis`: [`Vendored/StableAdams/Analysis/Complex/Polynomial/GrowthBound.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Vendored/StableAdams/Analysis/Complex/Polynomial/GrowthBound.lean)
-- `analysis`: [`Vendored/StableAdams/Analysis/Complex/Polynomial/GrowthBoundOffHypersurface.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Vendored/StableAdams/Analysis/Complex/Polynomial/GrowthBoundOffHypersurface.lean)
-- `category-theory`: [`Buffalo/CategoryTheory/ClassifyingSpaceNerve.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Buffalo/CategoryTheory/ClassifyingSpaceNerve.lean)
-- `category-theory`: [`Buffalo/CategoryTheory/ClassifyingTopoi.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Buffalo/CategoryTheory/ClassifyingTopoi.lean)
-- `category-theory`: [`Buffalo/CategoryTheory/ExactnessSequents.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Buffalo/CategoryTheory/ExactnessSequents.lean)
-- `combinatorics`: [`Grothendieck/Combinatorics/Folder138.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Grothendieck/Combinatorics/Folder138.lean)
-- `combinatorics`: [`Grothendieck/Combinatorics/Folder148.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Grothendieck/Combinatorics/Folder148.lean)
-- `combinatorics`: [`Grothendieck/Combinatorics/Folder148Chart.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Grothendieck/Combinatorics/Folder148Chart.lean)
-- `geometry-topology`: [`Grothendieck/AlgebraicTopology/Folder68.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Grothendieck/AlgebraicTopology/Folder68.lean)
-- `geometry-topology`: [`Grothendieck/Geometry/Folder161_6.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Grothendieck/Geometry/Folder161_6.lean)
-- `geometry-topology`: [`Grothendieck/Geometry/Folder69.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/bde8fea8c116e021e9baea8fc74a0aa97b276094/Grothendieck/Geometry/Folder69.lean)
+- `algebra`: [`Grothendieck/GroupTheory/Folder133.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Grothendieck/GroupTheory/Folder133.lean)
+- `algebra`: [`Grothendieck/Order/Folder156_1.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Grothendieck/Order/Folder156_1.lean)
+- `algebra`: [`Grothendieck/Order/Folder156_2.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Grothendieck/Order/Folder156_2.lean)
+- `algebraic-geometry`: [`Buffalo.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Buffalo.lean)
+- `algebraic-geometry`: [`Buffalo/AlgebraicGeometry/AGPart01.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Buffalo/AlgebraicGeometry/AGPart01.lean)
+- `algebraic-geometry`: [`Buffalo/AlgebraicGeometry/AGPart01a.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Buffalo/AlgebraicGeometry/AGPart01a.lean)
+- `analysis`: [`Vendored/StableAdams/Analysis/Complex/Polynomial/AnalyticRootBranch.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Vendored/StableAdams/Analysis/Complex/Polynomial/AnalyticRootBranch.lean)
+- `analysis`: [`Vendored/StableAdams/Analysis/Complex/Polynomial/GrowthBound.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Vendored/StableAdams/Analysis/Complex/Polynomial/GrowthBound.lean)
+- `analysis`: [`Vendored/StableAdams/Analysis/Complex/Polynomial/GrowthBoundOffHypersurface.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Vendored/StableAdams/Analysis/Complex/Polynomial/GrowthBoundOffHypersurface.lean)
+- `category-theory`: [`Buffalo/CategoryTheory/ClassifyingSpaceNerve.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Buffalo/CategoryTheory/ClassifyingSpaceNerve.lean)
+- `category-theory`: [`Buffalo/CategoryTheory/ClassifyingTopoi.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Buffalo/CategoryTheory/ClassifyingTopoi.lean)
+- `category-theory`: [`Buffalo/CategoryTheory/ExactnessSequents.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Buffalo/CategoryTheory/ExactnessSequents.lean)
+- `combinatorics`: [`Grothendieck/Combinatorics/Folder138.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Grothendieck/Combinatorics/Folder138.lean)
+- `combinatorics`: [`Grothendieck/Combinatorics/Folder148.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Grothendieck/Combinatorics/Folder148.lean)
+- `combinatorics`: [`Grothendieck/Combinatorics/Folder148Chart.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Grothendieck/Combinatorics/Folder148Chart.lean)
+- `geometry-topology`: [`Grothendieck/AlgebraicTopology/Folder68.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Grothendieck/AlgebraicTopology/Folder68.lean)
+- `geometry-topology`: [`Grothendieck/Geometry/Folder161_6.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Grothendieck/Geometry/Folder161_6.lean)
+- `geometry-topology`: [`Grothendieck/Geometry/Folder69.lean`](https://github.com/Commutator-IO/GrothendieckArchivesProofs/blob/037ab94a435f6a4e1cdaeca28545dae64249bb99/Grothendieck/Geometry/Folder69.lean)

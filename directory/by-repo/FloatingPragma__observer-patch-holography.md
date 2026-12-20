@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7237ef4df40df61f2ab1848cfffe928639f18871`
 - **Formal Proof Files:** `521` (out of `6,709` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FloatingPragma__observer-patch-holography.jsonl.gz` (8.6 KB)
-- **Upstream Git Size:** `5.01 GB` | **Stars:** `789` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T18:06:00Z`
+- **Upstream Git Size:** `5.01 GB` | **Stars:** `791` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T23:30:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `631b851bb1f56e4a00c457f55e4ba6ba0c321606`
 - **Formal Proof Files:** `1,642` (out of `13,703` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Toolbloxindex__solved-problems.jsonl.gz` (22.6 KB)
-- **Upstream Git Size:** `471.22 MB` | **Stars:** `3` | **License:** `MIT`
+- **Upstream Git Size:** `475.53 MB` | **Stars:** `3` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-19T18:30:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Every Tannakian category embeds in a hereditary Tannakian category.
 

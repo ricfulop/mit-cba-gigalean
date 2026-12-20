@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/formal-arithmetic-geometry/weil-conjectures
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `d276b4f7300816a04059cb6090c96b269f411c66`
-- **Formal Proof Files:** `28,012` (out of `28,054` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `1abc1d48d2fd72c8c5e31ede551ecfbf654c5091`
+- **Formal Proof Files:** `28,013` (out of `28,055` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/formal-arithmetic-geometry__weil-conjectures__part01.jsonl.gz`, `index/repos/formal-arithmetic-geometry__weil-conjectures__part02.jsonl.gz` (376.1 KB)
 - **Upstream Git Size:** `1.12 GB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-19T18:28:07Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-20T00:15:41Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -19,7 +19,7 @@ python3 scripts/gigalean.py fetch formal-arithmetic-geometry/weil-conjectures --
 | Domain | Files |
 |---|---:|
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 16,456 |
-| [`category-theory`](../by-domain/category-theory.md) | 4,097 |
+| [`category-theory`](../by-domain/category-theory.md) | 4,098 |
 | [`algebra`](../by-domain/algebra.md) | 3,523 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,509 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 687 |
@@ -40,7 +40,7 @@ python3 scripts/gigalean.py fetch formal-arithmetic-geometry/weil-conjectures --
 | Domain | Subarea | Files |
 |---|---|---:|
 | `algebraic-geometry` | `WeilConjectures` | 16,456 |
-| `category-theory` | `WeilConjectures` | 4,097 |
+| `category-theory` | `WeilConjectures` | 4,098 |
 | `algebra` | `WeilConjectures` | 3,523 |
 | `formalized-papers-general` | `WeilConjectures` | 1,503 |
 | `linear-representation` | `WeilConjectures` | 687 |
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch formal-arithmetic-geometry/weil-conjectures --
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`WeilConjectures/Algebra/AddConjugate.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/Algebra/AddConjugate.lean)
-- `algebra`: [`WeilConjectures/Algebra/Category/CommAlgCat/FilteredColimitModule.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/Algebra/Category/CommAlgCat/FilteredColimitModule.lean)
-- `algebra`: [`WeilConjectures/Algebra/Category/ModuleCat/AdicTowerCompletedFreeSurjection.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/Algebra/Category/ModuleCat/AdicTowerCompletedFreeSurjection.lean)
-- `algebraic-geometry`: [`WeilConjectures/AlgebraicGeometry/Abelian/AbelianDerivedExchangePlusCompatibility.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/AlgebraicGeometry/Abelian/AbelianDerivedExchangePlusCompatibility.lean)
-- `algebraic-geometry`: [`WeilConjectures/AlgebraicGeometry/Abelian/AbelianEtaleProEtaleCohomologyComparison.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/AlgebraicGeometry/Abelian/AbelianEtaleProEtaleCohomologyComparison.lean)
-- `algebraic-geometry`: [`WeilConjectures/AlgebraicGeometry/Abelian/AbelianSheavesGModules.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/AlgebraicGeometry/Abelian/AbelianSheavesGModules.lean)
-- `analysis`: [`WeilConjectures/Analysis/Normed/Ring/ContinuousMapSubMulShift.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/Analysis/Normed/Ring/ContinuousMapSubMulShift.lean)
-- `analysis`: [`WeilConjectures/AnalyticAux.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/AnalyticAux.lean)
-- `analysis`: [`WeilConjectures/DeligneLaumon/AffineLine/FourierAmplitude.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/DeligneLaumon/AffineLine/FourierAmplitude.lean)
-- `category-theory`: [`WeilConjectures/CategoryTheory/Abelian/AdicImageTower.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/CategoryTheory/Abelian/AdicImageTower.lean)
-- `category-theory`: [`WeilConjectures/CategoryTheory/Abelian/AdicTowerStructure.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/CategoryTheory/Abelian/AdicTowerStructure.lean)
-- `category-theory`: [`WeilConjectures/CategoryTheory/Abelian/AnnihilatorDevissage.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/CategoryTheory/Abelian/AnnihilatorDevissage.lean)
-- `combinatorics`: [`WeilConjectures/Blowup/EliminationOfIndeterminacy/GraphClosedness.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/Blowup/EliminationOfIndeterminacy/GraphClosedness.lean)
-- `combinatorics`: [`WeilConjectures/Blowup/GraphQuasiFinite.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/Blowup/GraphQuasiFinite.lean)
-- `combinatorics`: [`WeilConjectures/Combinatorics/SignedFacePermutation.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/Combinatorics/SignedFacePermutation.lean)
-- `computer-science-verification`: [`WeilConjectures/SixFunctors/IntegralSystemRealization/IntegralSystemIntrinsicLambdaExpansion.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/SixFunctors/IntegralSystemRealization/IntegralSystemIntrinsicLambdaExpansion.lean)
-- `computer-science-verification`: [`WeilConjectures/SixFunctors/IntegralSystemRealization/Proper/IntegralSystemProperOpenLambdaBridge.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/WeilConjectures/SixFunctors/IntegralSystemRealization/Proper/IntegralSystemProperOpenLambdaBridge.lean)
-- `formalized-papers-general`: [`Comparator/LeanEvalWeil/Challenge.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/d276b4f7300816a04059cb6090c96b269f411c66/Comparator/LeanEvalWeil/Challenge.lean)
+- `algebra`: [`WeilConjectures/Algebra/AddConjugate.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/Algebra/AddConjugate.lean)
+- `algebra`: [`WeilConjectures/Algebra/Category/CommAlgCat/FilteredColimitModule.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/Algebra/Category/CommAlgCat/FilteredColimitModule.lean)
+- `algebra`: [`WeilConjectures/Algebra/Category/ModuleCat/AdicTowerCompletedFreeSurjection.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/Algebra/Category/ModuleCat/AdicTowerCompletedFreeSurjection.lean)
+- `algebraic-geometry`: [`WeilConjectures/AlgebraicGeometry/Abelian/AbelianDerivedExchangePlusCompatibility.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/AlgebraicGeometry/Abelian/AbelianDerivedExchangePlusCompatibility.lean)
+- `algebraic-geometry`: [`WeilConjectures/AlgebraicGeometry/Abelian/AbelianEtaleProEtaleCohomologyComparison.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/AlgebraicGeometry/Abelian/AbelianEtaleProEtaleCohomologyComparison.lean)
+- `algebraic-geometry`: [`WeilConjectures/AlgebraicGeometry/Abelian/AbelianSheavesGModules.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/AlgebraicGeometry/Abelian/AbelianSheavesGModules.lean)
+- `analysis`: [`WeilConjectures/Analysis/Normed/Ring/ContinuousMapSubMulShift.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/Analysis/Normed/Ring/ContinuousMapSubMulShift.lean)
+- `analysis`: [`WeilConjectures/AnalyticAux.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/AnalyticAux.lean)
+- `analysis`: [`WeilConjectures/DeligneLaumon/AffineLine/FourierAmplitude.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/DeligneLaumon/AffineLine/FourierAmplitude.lean)
+- `category-theory`: [`WeilConjectures/CategoryTheory/Abelian/AdicImageTower.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/CategoryTheory/Abelian/AdicImageTower.lean)
+- `category-theory`: [`WeilConjectures/CategoryTheory/Abelian/AdicTowerStructure.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/CategoryTheory/Abelian/AdicTowerStructure.lean)
+- `category-theory`: [`WeilConjectures/CategoryTheory/Abelian/AnnihilatorDevissage.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/CategoryTheory/Abelian/AnnihilatorDevissage.lean)
+- `combinatorics`: [`WeilConjectures/Blowup/EliminationOfIndeterminacy/GraphClosedness.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/Blowup/EliminationOfIndeterminacy/GraphClosedness.lean)
+- `combinatorics`: [`WeilConjectures/Blowup/GraphQuasiFinite.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/Blowup/GraphQuasiFinite.lean)
+- `combinatorics`: [`WeilConjectures/Combinatorics/SignedFacePermutation.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/Combinatorics/SignedFacePermutation.lean)
+- `computer-science-verification`: [`WeilConjectures/SixFunctors/IntegralSystemRealization/IntegralSystemIntrinsicLambdaExpansion.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/SixFunctors/IntegralSystemRealization/IntegralSystemIntrinsicLambdaExpansion.lean)
+- `computer-science-verification`: [`WeilConjectures/SixFunctors/IntegralSystemRealization/Proper/IntegralSystemProperOpenLambdaBridge.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/WeilConjectures/SixFunctors/IntegralSystemRealization/Proper/IntegralSystemProperOpenLambdaBridge.lean)
+- `formalized-papers-general`: [`Comparator/LeanEvalWeil/Challenge.lean`](https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/1abc1d48d2fd72c8c5e31ede551ecfbf654c5091/Comparator/LeanEvalWeil/Challenge.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/plasma-ai/erdos-535
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f71f5b894d008b4ddafe13754b350b7fb3417692`
+- **Pinned Commit (`main`):** `158731942dd7ea842949a7f91abc42bf0b12efc3`
 - **Formal Proof Files:** `7,342` (out of `7,365` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/plasma-ai__erdos-535.jsonl.gz` (80.3 KB)
-- **Upstream Git Size:** `15.74 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-05T05:02:38Z`
+- **Upstream Git Size:** `15.75 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T23:41:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 535: sets without r equal pairwise gcds.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch plasma-ai/erdos-535 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`vendor/OAI/OAI/Computability/BinPacking/Information/SourceFieldArray.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Computability/BinPacking/Information/SourceFieldArray.lean)
-- `algebra`: [`vendor/OAI/OAI/Computability/BorderVNP/BranchCurveComponentField.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Computability/BorderVNP/BranchCurveComponentField.lean)
-- `algebra`: [`vendor/OAI/OAI/Computability/BorderVNP/BranchFieldEmbedding.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Computability/BorderVNP/BranchFieldEmbedding.lean)
-- `analysis`: [`Erdos535/UpperAsymptotic.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/Erdos535/UpperAsymptotic.lean)
-- `analysis`: [`vendor/OAI/OAI/Computability/BinPacking/Expanders/PreprocessingTableSpectral.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Computability/BinPacking/Expanders/PreprocessingTableSpectral.lean)
-- `analysis`: [`vendor/OAI/OAI/Computability/BinPacking/Expanders/SpectralCut.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Computability/BinPacking/Expanders/SpectralCut.lean)
-- `category-theory`: [`vendor/OAI/OAI/Computability/BorderVNP/DiagonalEnrichedAssignedBounds.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Computability/BorderVNP/DiagonalEnrichedAssignedBounds.lean)
-- `category-theory`: [`vendor/OAI/OAI/Computability/BorderVNP/DiagonalEnrichedCompilationRow.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Computability/BorderVNP/DiagonalEnrichedCompilationRow.lean)
-- `category-theory`: [`vendor/OAI/OAI/Computability/BorderVNP/DiagonalEnrichedDenseSiteReplay.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Computability/BorderVNP/DiagonalEnrichedDenseSiteReplay.lean)
-- `combinatorics`: [`vendor/OAI/OAI/Combinatorics/Sunflower/Alphabet.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Combinatorics/Sunflower/Alphabet.lean)
-- `combinatorics`: [`vendor/OAI/OAI/Combinatorics/Sunflower/Basic.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Combinatorics/Sunflower/Basic.lean)
-- `combinatorics`: [`vendor/OAI/OAI/Combinatorics/Sunflower/Binary.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Combinatorics/Sunflower/Binary.lean)
-- `computer-science-verification`: [`vendor/OAI/OAI/Computability/BorderVNP/CellBooleanBytecode.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Computability/BorderVNP/CellBooleanBytecode.lean)
-- `computer-science-verification`: [`vendor/OAI/OAI/Computability/BorderVNP/CellBytecode.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Computability/BorderVNP/CellBytecode.lean)
-- `computer-science-verification`: [`vendor/OAI/OAI/Computability/BorderVNP/PackedCompilerFields.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Computability/BorderVNP/PackedCompilerFields.lean)
-- `geometry-topology`: [`vendor/OAI/OAI/Analysis/AffineBernstein/SphereIsometry.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Analysis/AffineBernstein/SphereIsometry.lean)
-- `geometry-topology`: [`vendor/OAI/OAI/Computability/BorderVNP/BranchAffineJacobian.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Computability/BorderVNP/BranchAffineJacobian.lean)
-- `geometry-topology`: [`vendor/OAI/OAI/Computability/BorderVNP/BranchAffineRows.lean`](https://github.com/plasma-ai/erdos-535/blob/f71f5b894d008b4ddafe13754b350b7fb3417692/vendor/OAI/OAI/Computability/BorderVNP/BranchAffineRows.lean)
+- `algebra`: [`vendor/OAI/OAI/Computability/BinPacking/Information/SourceFieldArray.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Computability/BinPacking/Information/SourceFieldArray.lean)
+- `algebra`: [`vendor/OAI/OAI/Computability/BorderVNP/BranchCurveComponentField.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Computability/BorderVNP/BranchCurveComponentField.lean)
+- `algebra`: [`vendor/OAI/OAI/Computability/BorderVNP/BranchFieldEmbedding.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Computability/BorderVNP/BranchFieldEmbedding.lean)
+- `analysis`: [`Erdos535/UpperAsymptotic.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/Erdos535/UpperAsymptotic.lean)
+- `analysis`: [`vendor/OAI/OAI/Computability/BinPacking/Expanders/PreprocessingTableSpectral.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Computability/BinPacking/Expanders/PreprocessingTableSpectral.lean)
+- `analysis`: [`vendor/OAI/OAI/Computability/BinPacking/Expanders/SpectralCut.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Computability/BinPacking/Expanders/SpectralCut.lean)
+- `category-theory`: [`vendor/OAI/OAI/Computability/BorderVNP/DiagonalEnrichedAssignedBounds.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Computability/BorderVNP/DiagonalEnrichedAssignedBounds.lean)
+- `category-theory`: [`vendor/OAI/OAI/Computability/BorderVNP/DiagonalEnrichedCompilationRow.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Computability/BorderVNP/DiagonalEnrichedCompilationRow.lean)
+- `category-theory`: [`vendor/OAI/OAI/Computability/BorderVNP/DiagonalEnrichedDenseSiteReplay.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Computability/BorderVNP/DiagonalEnrichedDenseSiteReplay.lean)
+- `combinatorics`: [`vendor/OAI/OAI/Combinatorics/Sunflower/Alphabet.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Combinatorics/Sunflower/Alphabet.lean)
+- `combinatorics`: [`vendor/OAI/OAI/Combinatorics/Sunflower/Basic.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Combinatorics/Sunflower/Basic.lean)
+- `combinatorics`: [`vendor/OAI/OAI/Combinatorics/Sunflower/Binary.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Combinatorics/Sunflower/Binary.lean)
+- `computer-science-verification`: [`vendor/OAI/OAI/Computability/BorderVNP/CellBooleanBytecode.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Computability/BorderVNP/CellBooleanBytecode.lean)
+- `computer-science-verification`: [`vendor/OAI/OAI/Computability/BorderVNP/CellBytecode.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Computability/BorderVNP/CellBytecode.lean)
+- `computer-science-verification`: [`vendor/OAI/OAI/Computability/BorderVNP/PackedCompilerFields.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Computability/BorderVNP/PackedCompilerFields.lean)
+- `geometry-topology`: [`vendor/OAI/OAI/Analysis/AffineBernstein/SphereIsometry.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Analysis/AffineBernstein/SphereIsometry.lean)
+- `geometry-topology`: [`vendor/OAI/OAI/Computability/BorderVNP/BranchAffineJacobian.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Computability/BorderVNP/BranchAffineJacobian.lean)
+- `geometry-topology`: [`vendor/OAI/OAI/Computability/BorderVNP/BranchAffineRows.lean`](https://github.com/plasma-ai/erdos-535/blob/158731942dd7ea842949a7f91abc42bf0b12efc3/vendor/OAI/OAI/Computability/BorderVNP/BranchAffineRows.lean)

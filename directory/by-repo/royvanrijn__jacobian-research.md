@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `393f7365b72866efe876253fcc061cbb1b111678`
 - **Formal Proof Files:** `314` (out of `10,348` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/royvanrijn__jacobian-research.jsonl.gz` (4.7 KB)
-- **Upstream Git Size:** `5.98 GB` | **Stars:** `7` | **License:** `Unknown`
+- **Upstream Git Size:** `5.99 GB` | **Stars:** `7` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T18:30:20Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 943 on sums of two powerful numbers.
 
