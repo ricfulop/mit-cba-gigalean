@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-19T18:39:35Z",
+  "checked_at_utc": "2026-12-20T00:34:34Z",
   "lookback_days": 14,
-  "candidate_count": 45,
+  "candidate_count": 53,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -148,17 +148,6 @@
       "head_sha": "98878d53cfdddbbe171fc13a63c0d8e0059ce82b"
     },
     {
-      "full_name": "0thernes/quantum-latin-design-frontier",
-      "html_url": "https://github.com/0thernes/quantum-latin-design-frontier",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-05T05:37:44Z",
-      "description": "Machine-verified closure of 101 QLS cardinality cases (arXiv:2607.19969v2), parity-free MCISQLS crystals & genus-0 Fubini-Study manifold (arXiv:2609.24653v1), and exact MCOQLS obstructions & witnesses (arXiv:2609.29070v1) — 6-kernel Lean 4.35.0, Safe Rust DRAT, 9 polyglot/Tsotchke engines.",
-      "suggested_domain": "combinatorics",
-      "discovery_source": "github_search",
-      "head_sha": "1a18d49c881894e3db5fa68ab3cf286294c3f089"
-    },
-    {
       "full_name": "QuantuLabs/basalt",
       "html_url": "https://github.com/QuantuLabs/basalt",
       "stars": 3,
@@ -225,11 +214,22 @@
       "head_sha": "22fee5f1faddff5ec51ff9a211ca06c1bd900f83"
     },
     {
+      "full_name": "jeffgurd888/thet-logos",
+      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "stars": 3,
+      "default_branch": "master",
+      "pushed_at": "2026-12-19T20:24:56Z",
+      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
+      "suggested_domain": "category-theory",
+      "discovery_source": "github_search",
+      "head_sha": "f6d331cd512a287ba55403540193a2810d0ebbcc"
+    },
+    {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-19T11:50:24Z",
+      "pushed_at": "2026-12-19T21:16:15Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
@@ -240,22 +240,11 @@
       "html_url": "https://github.com/lfglabs-dev/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-19T17:55:33Z",
+      "pushed_at": "2026-12-19T21:17:12Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "66fc976497400c8a371dba2a479ac5a71b586e0f"
-    },
-    {
-      "full_name": "jeffgurd888/thet-logos",
-      "html_url": "https://github.com/jeffgurd888/thet-logos",
-      "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-19T18:19:16Z",
-      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
-      "suggested_domain": "category-theory",
-      "discovery_source": "github_search",
-      "head_sha": "089e933c3d927067b33c054e5d1a83f96f89dc16"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -360,6 +349,31 @@
       "head_sha": "d3f0932e239d71abef2448f9a2e0467114d12671"
     },
     {
+      "full_name": "Siddhartha-Mahajan/suranyi-lean",
+      "html_url": "https://github.com/Siddhartha-Mahajan/suranyi-lean",
+      "default_branch": "main",
+      "stars": 2,
+      "pushed_at": "2026-12-16T22:27:52Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "Siddhartha-Mahajan/suranyi-lean",
+        "head_sha": "4bed305bd6c6483ccb9302893305b21e50e759c0",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 2,
+        "pushed_at": "2026-12-16T22:27:52Z",
+        "formal_files": 840,
+        "distinct_files": 840,
+        "source_files": 840,
+        "overlaps": "alex-berish/maths",
+        "reference_sha": "0e0f23c6a772f68363a1fffc1942779c53d31ef4",
+        "estimated_jaccard": 0.90625
+      },
+      "head_sha": "4bed305bd6c6483ccb9302893305b21e50e759c0"
+    },
+    {
       "full_name": "inSeas0n/lattice-quantizer-records",
       "html_url": "https://github.com/inSeas0n/lattice-quantizer-records",
       "stars": 2,
@@ -424,6 +438,67 @@
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "6702267df98f15e67c7feeb635e6d04019d750a0"
+    },
+    {
+      "full_name": "Jorge-Alda/leanhep",
+      "html_url": "https://github.com/Jorge-Alda/leanhep",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-19T22:22:33Z",
+      "description": "Citizen science project to formalize High Energy Physics (HEP) in Lean",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "8431e567b999b648bade8b81a6c516653a56dfa8"
+    },
+    {
+      "full_name": "bocowgill/stable-matchings-lower-tail",
+      "html_url": "https://github.com/bocowgill/stable-matchings-lower-tail",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-11-27T15:59:15Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "bocowgill/stable-matchings-lower-tail",
+        "head_sha": "33bec25295378a860948f7755db268f8b9197cca",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-11-27T15:59:15Z",
+        "formal_files": 217,
+        "distinct_files": 217,
+        "source_files": 217,
+        "overlaps": "bocowgill/lennon-pittel",
+        "reference_sha": "cf950d0596591bba912b1568aa394f99986f8191",
+        "estimated_jaccard": 0.953125
+      },
+      "head_sha": "33bec25295378a860948f7755db268f8b9197cca"
+    },
+    {
+      "full_name": "bocowgill/deterministic-game-reduction",
+      "html_url": "https://github.com/bocowgill/deterministic-game-reduction",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-01T01:24:15Z",
+      "description": "",
+      "suggested_domain": "information-game-theory",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "bocowgill/deterministic-game-reduction",
+        "head_sha": "e9a0f5e69cf0c16140c53b5ef0776ae6935b7f11",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-01T01:24:15Z",
+        "formal_files": 173,
+        "distinct_files": 173,
+        "source_files": 171,
+        "overlaps": "bocowgill/uniform-nash-spline-certificates",
+        "reference_sha": "654741d3430bf1044062580646ffe92602513111",
+        "estimated_jaccard": 0.859375
+      },
+      "head_sha": "e9a0f5e69cf0c16140c53b5ef0776ae6935b7f11"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -601,6 +676,131 @@
       "head_sha": "8cfba7dcdb2d3a9d616c43e7e7aaf8e140fbfc25"
     },
     {
+      "full_name": "steven-khimba/palomar936",
+      "html_url": "https://github.com/steven-khimba/palomar936",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-14T10:02:07Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "steven-khimba/palomar936",
+        "head_sha": "54135e8a65b7e07f5342c5704538535021c88e47",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-14T10:02:07Z",
+        "formal_files": 509,
+        "distinct_files": 509,
+        "source_files": 509,
+        "overlaps": "max-otc/crx-erdos-373",
+        "reference_sha": "4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557",
+        "estimated_jaccard": 0.953125
+      },
+      "head_sha": "54135e8a65b7e07f5342c5704538535021c88e47"
+    },
+    {
+      "full_name": "steven-khimba/palomar393",
+      "html_url": "https://github.com/steven-khimba/palomar393",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-14T10:12:03Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "steven-khimba/palomar393",
+        "head_sha": "7082638a72023db7f8d315755b1fb1ab09503436",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-14T10:12:03Z",
+        "formal_files": 509,
+        "distinct_files": 509,
+        "source_files": 509,
+        "overlaps": "max-otc/crx-erdos-373",
+        "reference_sha": "4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557",
+        "estimated_jaccard": 0.9375
+      },
+      "head_sha": "7082638a72023db7f8d315755b1fb1ab09503436"
+    },
+    {
+      "full_name": "steven-khimba/palomar367",
+      "html_url": "https://github.com/steven-khimba/palomar367",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-14T10:59:27Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "steven-khimba/palomar367",
+        "head_sha": "fc7eca507e6365f073981286848dac09f1215be1",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-14T10:59:27Z",
+        "formal_files": 512,
+        "distinct_files": 512,
+        "source_files": 512,
+        "overlaps": "max-otc/crx-erdos-373",
+        "reference_sha": "4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557",
+        "estimated_jaccard": 0.953125
+      },
+      "head_sha": "fc7eca507e6365f073981286848dac09f1215be1"
+    },
+    {
+      "full_name": "steven-khimba/palomarhall",
+      "html_url": "https://github.com/steven-khimba/palomarhall",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-14T11:18:54Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "steven-khimba/palomarhall",
+        "head_sha": "c6d06e4b743b0fd749d9f983d638c9e78c305331",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-14T11:18:54Z",
+        "formal_files": 509,
+        "distinct_files": 509,
+        "source_files": 509,
+        "overlaps": "max-otc/crx-erdos-373",
+        "reference_sha": "4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557",
+        "estimated_jaccard": 0.953125
+      },
+      "head_sha": "c6d06e4b743b0fd749d9f983d638c9e78c305331"
+    },
+    {
+      "full_name": "steven-khimba/palomar137",
+      "html_url": "https://github.com/steven-khimba/palomar137",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-15T16:20:55Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "steven-khimba/palomar137",
+        "head_sha": "60110e1ac1320ac240488b3ea7ffed41cd544f03",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-15T16:20:55Z",
+        "formal_files": 518,
+        "distinct_files": 518,
+        "source_files": 518,
+        "overlaps": "max-otc/crx-erdos-373",
+        "reference_sha": "4209d300d3e0ff208e8e2a7c9e65d7fb13dcd557",
+        "estimated_jaccard": 0.9375
+      },
+      "head_sha": "60110e1ac1320ac240488b3ea7ffed41cd544f03"
+    },
+    {
       "full_name": "max-otc/crx-erdos-137",
       "html_url": "https://github.com/max-otc/crx-erdos-137",
       "default_branch": "main",
@@ -649,31 +849,6 @@
         "estimated_jaccard": 1.0
       },
       "head_sha": "87931bb4580e5e9846def9cd66d1cf8e6760aadc"
-    },
-    {
-      "full_name": "Siddhartha-Mahajan/suranyi-lean",
-      "html_url": "https://github.com/Siddhartha-Mahajan/suranyi-lean",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-12-16T22:27:52Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "Siddhartha-Mahajan/suranyi-lean",
-        "head_sha": "4bed305bd6c6483ccb9302893305b21e50e759c0",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-16T22:27:52Z",
-        "formal_files": 840,
-        "distinct_files": 840,
-        "source_files": 840,
-        "overlaps": "alex-berish/maths",
-        "reference_sha": "0e0f23c6a772f68363a1fffc1942779c53d31ef4",
-        "estimated_jaccard": 0.90625
-      },
-      "head_sha": "4bed305bd6c6483ccb9302893305b21e50e759c0"
     },
     {
       "full_name": "evnsnclr/buchi-palomar",
@@ -749,6 +924,20 @@
         "estimated_jaccard": 0.875
       },
       "head_sha": "64a3b0deef7e63b6a687706bec1fda594447f7e4"
+    },
+    {
+      "full_name": "schlafly1/mathsearch",
+      "html_url": "https://github.com/schlafly1/mathsearch",
+      "stars": 0,
+      "default_branch": "master",
+      "pushed_at": "2026-12-12T07:23:39Z",
+      "description": "verdict: is this theorem proved in Lean? Searches PaperLib, Mathlib and formal-papers; reports PROVED / CONDITIONAL / FALSE / UNKNOWN with axiom checks",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Machine Learning for Theorem Proving",
+      "zulip_topic": "tool for searching lean theorems",
+      "zulip_mentions": 1,
+      "head_sha": "436279cad03bbe999408beae88e777c136195779"
     }
   ]
 }
