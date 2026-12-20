@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dwrensha/compfiles
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d76ce5285a238a482d000973fe0991ca2a16e8a5`
-- **Formal Proof Files:** `577` (out of `595` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `8a2b62dfb3c201ebbb06eb00da509b09d1dea76c`
+- **Formal Proof Files:** `579` (out of `597` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dwrensha__compfiles.jsonl.gz` (4.2 KB)
 - **Upstream Git Size:** `8.45 MB` | **Stars:** `261` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-19T18:18:36Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-20T00:23:30Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -18,12 +18,12 @@ python3 scripts/gigalean.py fetch dwrensha/compfiles --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 577 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 579 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Compfiles` | 549 |
+| `formalized-papers-general` | `Compfiles` | 551 |
 | `formalized-papers-general` | `Dashboard` | 15 |
 | `formalized-papers-general` | `SSG` | 5 |
 | `formalized-papers-general` | `Root` | 4 |
@@ -32,6 +32,6 @@ python3 scripts/gigalean.py fetch dwrensha/compfiles --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Compfiles.lean`](https://github.com/dwrensha/compfiles/blob/d76ce5285a238a482d000973fe0991ca2a16e8a5/Compfiles.lean)
-- `formalized-papers-general`: [`Compfiles/Bulgaria1998P1.lean`](https://github.com/dwrensha/compfiles/blob/d76ce5285a238a482d000973fe0991ca2a16e8a5/Compfiles/Bulgaria1998P1.lean)
-- `formalized-papers-general`: [`Compfiles/Bulgaria1998P11.lean`](https://github.com/dwrensha/compfiles/blob/d76ce5285a238a482d000973fe0991ca2a16e8a5/Compfiles/Bulgaria1998P11.lean)
+- `formalized-papers-general`: [`Compfiles.lean`](https://github.com/dwrensha/compfiles/blob/8a2b62dfb3c201ebbb06eb00da509b09d1dea76c/Compfiles.lean)
+- `formalized-papers-general`: [`Compfiles/Bulgaria1998P1.lean`](https://github.com/dwrensha/compfiles/blob/8a2b62dfb3c201ebbb06eb00da509b09d1dea76c/Compfiles/Bulgaria1998P1.lean)
+- `formalized-papers-general`: [`Compfiles/Bulgaria1998P11.lean`](https://github.com/dwrensha/compfiles/blob/8a2b62dfb3c201ebbb06eb00da509b09d1dea76c/Compfiles/Bulgaria1998P11.lean)

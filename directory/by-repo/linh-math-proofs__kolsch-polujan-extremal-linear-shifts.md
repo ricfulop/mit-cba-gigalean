@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9fe5b6b2049b11de8da4429650f6265de3127742`
 - **Formal Proof Files:** `4` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/linh-math-proofs__kolsch-polujan-extremal-linear-shifts.jsonl.gz` (224 B)
-- **Upstream Git Size:** `190.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `659.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T18:20:03Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Linear shifts of vectorial bent functions cannot always reach the extremal value distribution of type (-).
 

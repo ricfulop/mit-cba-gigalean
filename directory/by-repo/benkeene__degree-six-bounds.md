@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `25` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/benkeene__degree-six-bounds.jsonl.gz` (424 B)
 - **Upstream Git Size:** `154.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-18T13:41:24Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-19T23:43:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Boolean functions of real degree at most six have block sensitivity at most 19.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `2387313208dcf8ec2d40a05f9376e50eb018fb1a`
 - **Formal Proof Files:** `75` (out of `216` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dharmatech__lean-machine.jsonl.gz` (923 B)
-- **Upstream Git Size:** `946.0 KB` | **Stars:** `25` | **License:** `Unknown`
+- **Upstream Git Size:** `946.0 KB` | **Stars:** `28` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-30T13:55:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

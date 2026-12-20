@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `25` (out of `232` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nakanoasaservice__uuid58.jsonl.gz` (416 B)
 - **Upstream Git Size:** `2.05 MB` | **Stars:** `48` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T04:34:03Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T00:05:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

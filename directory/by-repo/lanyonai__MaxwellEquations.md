@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `37061ddff1b29c86d9d87bd2c04fb6f7697c1091`
 - **Formal Proof Files:** `14` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lanyonai__MaxwellEquations.jsonl.gz` (275 B)
-- **Upstream Git Size:** `229.0 KB` | **Stars:** `60` | **License:** `MIT`
+- **Upstream Git Size:** `376.0 KB` | **Stars:** `60` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T18:17:11Z`
 - **Notes:** Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1D/2D/3D Maxwell and perfectly hyperbolic Maxwell equations.
 

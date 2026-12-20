@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `231221baa0fd49b8f006a157492a4e1b499bf015`
 - **Formal Proof Files:** `3` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/josh150__four-move-rankings.jsonl.gz` (225 B)
-- **Upstream Git Size:** `32.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `42.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-19T17:34:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Four moves and the price of separating control from memory.
 
