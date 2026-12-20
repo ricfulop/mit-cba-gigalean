@@ -2,11 +2,11 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `86` | **Total Formal Files:** `456,862`
+- **Repositories:** `86` | **Total Formal Files:** `480,466`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
-| [`openai/math`](../by-repo/openai__math.md) | `lean4` | `curated` | 212,303 | `tactics-meta-infrastructure` | `d8a83e95f2` |
+| [`openai/math`](../by-repo/openai__math.md) | `lean4` | `curated` | 235,903 | `tactics-meta-infrastructure` | `25d68c071b` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | `lean4` | `community` | 41,833 | `formalized-papers-general` | `704d409a16` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | `lean4` | `community` | 36,963 | `formalized-papers-general` | `c35046c6f5` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | `lean4` | `community` | 35,128 | `formalized-papers-general` | `ddfd8d4fc6` |
@@ -20,7 +20,7 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | `lean4` | `community` | 2,569 | `formalized-papers-general` | `cf01160155` |
 | [`kanicoro0/triangle-square-dissection`](../by-repo/kanicoro0__triangle-square-dissection.md) | `lean4` | `curated` | 2,553 | `geometry-topology` | `561802fbc8` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | `lean4` | `community` | 1,797 | `formalized-papers-general` | `50bbdd6a66` |
-| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 1,551 | `tactics-meta-infrastructure` | `5dad963e54` |
+| [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 1,555 | `tactics-meta-infrastructure` | `a82a4cff24` |
 | [`google-deepmind/formal-papers-2017`](../by-repo/google-deepmind__formal-papers-2017.md) | `lean4` | `community` | 1,196 | `formalized-papers-general` | `292364b00a` |
 | [`djachoc/hansen-books-lean`](../by-repo/djachoc__hansen-books-lean.md) | `lean4` | `curated` | 1,165 | `tactics-meta-infrastructure` | `732989cb9d` |
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | `lean4` | `community` | 1,106 | `formalized-papers-general` | `eabf051523` |
