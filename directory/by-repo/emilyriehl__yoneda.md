@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `82ee92d614d15a2a3b3d2d27300b86913b52908d`
 - **Formal Proof Files:** `1` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/emilyriehl__yoneda.jsonl.gz` (139 B)
-- **Upstream Git Size:** `14.72 MB` | **Stars:** `83` | **License:** `Unknown`
+- **Upstream Git Size:** `14.72 MB` | **Stars:** `84` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-08-20T19:33:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
