@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `978` (out of `1,085` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gaato__math.jsonl.gz` (12.4 KB)
 - **Upstream Git Size:** `2.40 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T05:07:47Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T12:07:14Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — Finite or dense rational solution sets for equations in arithmetic partial derivatives.
 
 ## Agent Commands
