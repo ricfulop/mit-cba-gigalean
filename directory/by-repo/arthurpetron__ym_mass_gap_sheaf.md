@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f4ba6cb0445d17c7acefbad6c819c1f47b662193`
 - **Formal Proof Files:** `12,914` (out of `17,942` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/arthurpetron__ym_mass_gap_sheaf.jsonl.gz` (143.3 KB)
-- **Upstream Git Size:** `125.17 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `125.87 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T17:54:05Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

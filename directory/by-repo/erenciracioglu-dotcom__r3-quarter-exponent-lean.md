@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/erenciracioglu-dotcom/r3-quarter-exponent-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e7d475bf19b9e104f01e3bed2ec3d5b202236d6b`
+- **Pinned Commit (`main`):** `7b646eb8d49a60f7dbe418acc41ea847fc85ac26`
 - **Formal Proof Files:** `153` (out of `170` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/erenciracioglu-dotcom__r3-quarter-exponent-lean.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `227.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T17:58:02Z`
+- **Upstream Git Size:** `228.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T20:12:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Three-term progression-free sets of integers: an upper bound with exponent 1/4.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch erenciracioglu-dotcom/r3-quarter-exponent-lean
 
 ## Sample Module Links (Pinned SHA)
 
-- `geometry-topology`: [`RothQuarter/AFFine.lean`](https://github.com/erenciracioglu-dotcom/r3-quarter-exponent-lean/blob/e7d475bf19b9e104f01e3bed2ec3d5b202236d6b/RothQuarter/AFFine.lean)
-- `number-theory`: [`Challenge.lean`](https://github.com/erenciracioglu-dotcom/r3-quarter-exponent-lean/blob/e7d475bf19b9e104f01e3bed2ec3d5b202236d6b/Challenge.lean)
-- `number-theory`: [`RothQuarter/AEAmplify.lean`](https://github.com/erenciracioglu-dotcom/r3-quarter-exponent-lean/blob/e7d475bf19b9e104f01e3bed2ec3d5b202236d6b/RothQuarter/AEAmplify.lean)
-- `number-theory`: [`RothQuarter/AEBall.lean`](https://github.com/erenciracioglu-dotcom/r3-quarter-exponent-lean/blob/e7d475bf19b9e104f01e3bed2ec3d5b202236d6b/RothQuarter/AEBall.lean)
+- `geometry-topology`: [`RothQuarter/AFFine.lean`](https://github.com/erenciracioglu-dotcom/r3-quarter-exponent-lean/blob/7b646eb8d49a60f7dbe418acc41ea847fc85ac26/RothQuarter/AFFine.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/erenciracioglu-dotcom/r3-quarter-exponent-lean/blob/7b646eb8d49a60f7dbe418acc41ea847fc85ac26/Challenge.lean)
+- `number-theory`: [`RothQuarter/AEAmplify.lean`](https://github.com/erenciracioglu-dotcom/r3-quarter-exponent-lean/blob/7b646eb8d49a60f7dbe418acc41ea847fc85ac26/RothQuarter/AEAmplify.lean)
+- `number-theory`: [`RothQuarter/AEBall.lean`](https://github.com/erenciracioglu-dotcom/r3-quarter-exponent-lean/blob/7b646eb8d49a60f7dbe418acc41ea847fc85ac26/RothQuarter/AEBall.lean)

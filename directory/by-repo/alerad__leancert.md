@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fe6aa4903b16e9b27209deac8a64302abd62e030`
 - **Formal Proof Files:** `498` (out of `641` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alerad__leancert.jsonl.gz` (6.3 KB)
-- **Upstream Git Size:** `5.16 MB` | **Stars:** `55` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-04T23:43:59Z`
+- **Upstream Git Size:** `5.20 MB` | **Stars:** `55` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T21:36:48Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

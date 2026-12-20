@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6b8fea17ca1c63b96e17a105efd4df9a1488aba4`
 - **Formal Proof Files:** `46` (out of `68` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/josh150__langton-separated-clocks.jsonl.gz` (718 B)
-- **Upstream Git Size:** `447.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `462.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-19T17:34:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Optimal separated clocks for cyclic Langton ants.
 

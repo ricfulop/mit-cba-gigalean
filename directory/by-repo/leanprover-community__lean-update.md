@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `48` (out of `97` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__lean-update.jsonl.gz` (756 B)
 - **Upstream Git Size:** `420.0 KB` | **Stars:** `9` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-18T14:17:51Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-20T00:03:36Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

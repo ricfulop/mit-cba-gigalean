@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8b73c26e8647dc9347a6f5165e4deb59e7c8128d`
 - **Formal Proof Files:** `171` (out of `194` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/methuku-git-hub__locally-ramsey-lean.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `491.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T15:40:20Z`
+- **Upstream Git Size:** `495.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T22:16:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Upper and lower bounds for locally Ramsey graphs.
 
 ## Agent Commands

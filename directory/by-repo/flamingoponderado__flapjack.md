@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/flamingoponderado/flapjack
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7b61be29c8f7dfb063f9b922e885ef263fc757c6`
-- **Formal Proof Files:** `7,565` (out of `13,825` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/flamingoponderado__flapjack.jsonl.gz` (83.1 KB)
-- **Upstream Git Size:** `222.56 MB` | **Stars:** `7` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-19T18:31:25Z`
+- **Pinned Commit (`main`):** `b7c8affdd5dcd56d82ca680a52a77be3326e8441`
+- **Formal Proof Files:** `7,583` (out of `13,851` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/flamingoponderado__flapjack.jsonl.gz` (83.3 KB)
+- **Upstream Git Size:** `215.22 MB` | **Stars:** `7` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-20T00:21:52Z`
 - **Notes:** Flapjack: porting CakeML's Pancake verified low-level systems language to Lean 4.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch flamingoponderado/flapjack --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 7,345 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 7,363 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 86 |
 | [`number-theory`](../by-domain/number-theory.md) | 52 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 25 |
@@ -32,7 +32,7 @@ python3 scripts/gigalean.py fetch flamingoponderado/flapjack --dest .cache/check
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `Flapjack` | 7,333 |
+| `computer-science-verification` | `Flapjack` | 7,351 |
 | `hardware-circuits-zk` | `Flapjack` | 86 |
 | `number-theory` | `Flapjack` | 52 |
 | `combinatorics` | `Flapjack` | 25 |
@@ -47,21 +47,21 @@ python3 scripts/gigalean.py fetch flamingoponderado/flapjack --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Flapjack/Basis/Pure/MlString/Fields.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Basis/Pure/MlString/Fields.lean)
-- `algebra`: [`Flapjack/Basis/Pure/MlString/FieldsString.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Basis/Pure/MlString/FieldsString.lean)
-- `algebra`: [`Flapjack/Misc/Sptree/SetAlgebra.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Misc/Sptree/SetAlgebra.lean)
-- `category-theory`: [`Flapjack/Misc/ErrorLogMonad.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Misc/ErrorLogMonad.lean)
-- `category-theory`: [`Flapjack/Test/LinearScanMonadParity.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Test/LinearScanMonadParity.lean)
-- `category-theory`: [`Flapjack/Test/MonadArrayLengthParity.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Test/MonadArrayLengthParity.lean)
-- `combinatorics`: [`Flapjack/Compiler/Backend/ClosToBvl/Proofs/SortPermutation.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Compiler/Backend/ClosToBvl/Proofs/SortPermutation.lean)
-- `combinatorics`: [`Flapjack/Compiler/Backend/Parmove/Permutation.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Compiler/Backend/Parmove/Permutation.lean)
-- `combinatorics`: [`Flapjack/Compiler/Backend/RegAlloc/GraphConstruction.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Compiler/Backend/RegAlloc/GraphConstruction.lean)
-- `computer-science-verification`: [`Flapjack.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack.lean)
-- `computer-science-verification`: [`Flapjack/Arm8/NativeCLIAdapter.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Arm8/NativeCLIAdapter.lean)
-- `computer-science-verification`: [`Flapjack/Arm8/NativeSource.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Arm8/NativeSource.lean)
-- `hardware-circuits-zk`: [`Flapjack/Compiler/Backend/Backend/SourcePipeline.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Compiler/Backend/Backend/SourcePipeline.lean)
-- `hardware-circuits-zk`: [`Flapjack/Compiler/Backend/Backend/SourcePipelineExecution.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Compiler/Backend/Backend/SourcePipelineExecution.lean)
-- `hardware-circuits-zk`: [`Flapjack/Compiler/Backend/BviInline/Proofs/Pipeline.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Compiler/Backend/BviInline/Proofs/Pipeline.lean)
-- `linear-representation`: [`Flapjack/Test/DataToWordMemoryRepresentation.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Test/DataToWordMemoryRepresentation.lean)
-- `measure-dynamics`: [`Flapjack/EvaluateHOL/Measure.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/EvaluateHOL/Measure.lean)
-- `measure-dynamics`: [`Flapjack/Test/CakeMLControlFlowParity.lean`](https://github.com/flamingoponderado/flapjack/blob/7b61be29c8f7dfb063f9b922e885ef263fc757c6/Flapjack/Test/CakeMLControlFlowParity.lean)
+- `algebra`: [`Flapjack/Basis/Pure/MlString/Fields.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/Basis/Pure/MlString/Fields.lean)
+- `algebra`: [`Flapjack/Basis/Pure/MlString/FieldsString.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/Basis/Pure/MlString/FieldsString.lean)
+- `algebra`: [`Flapjack/Misc/Sptree/SetAlgebra.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/Misc/Sptree/SetAlgebra.lean)
+- `category-theory`: [`Flapjack/Misc/ErrorLogMonad.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/Misc/ErrorLogMonad.lean)
+- `category-theory`: [`Flapjack/Test/LinearScanMonadParity.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/Test/LinearScanMonadParity.lean)
+- `category-theory`: [`Flapjack/Test/MonadArrayLengthParity.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/Test/MonadArrayLengthParity.lean)
+- `combinatorics`: [`Flapjack/Compiler/Backend/ClosToBvl/Proofs/SortPermutation.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/Compiler/Backend/ClosToBvl/Proofs/SortPermutation.lean)
+- `combinatorics`: [`Flapjack/Compiler/Backend/Parmove/Permutation.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/Compiler/Backend/Parmove/Permutation.lean)
+- `combinatorics`: [`Flapjack/Compiler/Backend/RegAlloc/GraphConstruction.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/Compiler/Backend/RegAlloc/GraphConstruction.lean)
+- `computer-science-verification`: [`Flapjack.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack.lean)
+- `computer-science-verification`: [`Flapjack/AltSemantics/ItreeSemantics.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/AltSemantics/ItreeSemantics.lean)
+- `computer-science-verification`: [`Flapjack/AltSemantics/ItreeSemanticsEquiv.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/AltSemantics/ItreeSemanticsEquiv.lean)
+- `hardware-circuits-zk`: [`Flapjack/Compiler/Backend/Backend/SourcePipeline.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/Compiler/Backend/Backend/SourcePipeline.lean)
+- `hardware-circuits-zk`: [`Flapjack/Compiler/Backend/Backend/SourcePipelineExecution.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/Compiler/Backend/Backend/SourcePipelineExecution.lean)
+- `hardware-circuits-zk`: [`Flapjack/Compiler/Backend/BviInline/Proofs/Pipeline.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/Compiler/Backend/BviInline/Proofs/Pipeline.lean)
+- `linear-representation`: [`Flapjack/Test/DataToWordMemoryRepresentation.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/Test/DataToWordMemoryRepresentation.lean)
+- `measure-dynamics`: [`Flapjack/EvaluateHOL/Measure.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/EvaluateHOL/Measure.lean)
+- `measure-dynamics`: [`Flapjack/Test/CakeMLControlFlowParity.lean`](https://github.com/flamingoponderado/flapjack/blob/b7c8affdd5dcd56d82ca680a52a77be3326e8441/Flapjack/Test/CakeMLControlFlowParity.lean)

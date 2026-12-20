@@ -1,12 +1,12 @@
 # FireflySentinel/wp-open-math-problem-llm-experiment
 
-- **Upstream URL:** https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment
+- **Upstream URL:** https://github.com/fireflySentinel-experiments/wp-open-math-problem-llm-experiment
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f12e980c1fd85628549db6f8c2ff60e0f7a36424`
+- **Pinned Commit (`main`):** `2273d1cd1ffff8ccd9230c350328d8c99f511945`
 - **Formal Proof Files:** `708` (out of `781` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FireflySentinel__wp-open-math-problem-llm-experiment.jsonl.gz` (6.6 KB)
-- **Upstream Git Size:** `31.54 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T03:26:12Z`
+- **Upstream Git Size:** `30.09 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T20:17:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Four-connected toroidal graphs are Hamiltonian.
 
 ## Agent Commands
@@ -33,6 +33,6 @@ python3 scripts/gigalean.py fetch FireflySentinel/wp-open-math-problem-llm-exper
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`cfree-universality/lean/CFree.lean`](https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment/blob/f12e980c1fd85628549db6f8c2ff60e0f7a36424/cfree-universality/lean/CFree.lean)
-- `tactics-meta-infrastructure`: [`cfree-universality/lean/CFree/Defs.lean`](https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment/blob/f12e980c1fd85628549db6f8c2ff60e0f7a36424/cfree-universality/lean/CFree/Defs.lean)
-- `tactics-meta-infrastructure`: [`cfree-universality/lean/CFree/Section7.lean`](https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment/blob/f12e980c1fd85628549db6f8c2ff60e0f7a36424/cfree-universality/lean/CFree/Section7.lean)
+- `tactics-meta-infrastructure`: [`cfree-universality/lean/CFree.lean`](https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment/blob/2273d1cd1ffff8ccd9230c350328d8c99f511945/cfree-universality/lean/CFree.lean)
+- `tactics-meta-infrastructure`: [`cfree-universality/lean/CFree/Defs.lean`](https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment/blob/2273d1cd1ffff8ccd9230c350328d8c99f511945/cfree-universality/lean/CFree/Defs.lean)
+- `tactics-meta-infrastructure`: [`cfree-universality/lean/CFree/Section7.lean`](https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment/blob/2273d1cd1ffff8ccd9230c350328d8c99f511945/cfree-universality/lean/CFree/Section7.lean)

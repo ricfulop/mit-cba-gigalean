@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/nerodia
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `c0af5bcd81fca00fdb7bfdd29c83f456dcdb50db`
+- **Pinned Commit (`master`):** `2814e92ea7b3f04539ab7a84b9b3062da6bfdece`
 - **Formal Proof Files:** `159` (out of `207` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__nerodia.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `587.0 KB` | **Stars:** `27` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-19T03:47:30Z`
+- **Upstream Git Size:** `589.0 KB` | **Stars:** `27` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-19T21:35:07Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -37,13 +37,13 @@ python3 scripts/gigalean.py fetch leanprover/nerodia --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`manual/NerodiaManual/PyTypes/PyModule.lean`](https://github.com/leanprover/nerodia/blob/c0af5bcd81fca00fdb7bfdd29c83f456dcdb50db/manual/NerodiaManual/PyTypes/PyModule.lean)
-- `computer-science-verification`: [`Nerodia/Compiler.lean`](https://github.com/leanprover/nerodia/blob/c0af5bcd81fca00fdb7bfdd29c83f456dcdb50db/Nerodia/Compiler.lean)
-- `computer-science-verification`: [`Nerodia/Compiler/Data.lean`](https://github.com/leanprover/nerodia/blob/c0af5bcd81fca00fdb7bfdd29c83f456dcdb50db/Nerodia/Compiler/Data.lean)
-- `computer-science-verification`: [`Nerodia/Compiler/Emit.lean`](https://github.com/leanprover/nerodia/blob/c0af5bcd81fca00fdb7bfdd29c83f456dcdb50db/Nerodia/Compiler/Emit.lean)
-- `formalized-papers-general`: [`Nerodia.lean`](https://github.com/leanprover/nerodia/blob/c0af5bcd81fca00fdb7bfdd29c83f456dcdb50db/Nerodia.lean)
-- `formalized-papers-general`: [`Nerodia/Control.lean`](https://github.com/leanprover/nerodia/blob/c0af5bcd81fca00fdb7bfdd29c83f456dcdb50db/Nerodia/Control.lean)
-- `formalized-papers-general`: [`Nerodia/Data.lean`](https://github.com/leanprover/nerodia/blob/c0af5bcd81fca00fdb7bfdd29c83f456dcdb50db/Nerodia/Data.lean)
-- `tactics-meta-infrastructure`: [`Nerodia/Compiler/Data/ModuleConfig.lean`](https://github.com/leanprover/nerodia/blob/c0af5bcd81fca00fdb7bfdd29c83f456dcdb50db/Nerodia/Compiler/Data/ModuleConfig.lean)
-- `tactics-meta-infrastructure`: [`Nerodia/Compiler/Data/ModuleConfig/Basic.lean`](https://github.com/leanprover/nerodia/blob/c0af5bcd81fca00fdb7bfdd29c83f456dcdb50db/Nerodia/Compiler/Data/ModuleConfig/Basic.lean)
-- `tactics-meta-infrastructure`: [`Nerodia/Compiler/Meta/Attributes.lean`](https://github.com/leanprover/nerodia/blob/c0af5bcd81fca00fdb7bfdd29c83f456dcdb50db/Nerodia/Compiler/Meta/Attributes.lean)
+- `algebra`: [`manual/NerodiaManual/PyTypes/PyModule.lean`](https://github.com/leanprover/nerodia/blob/2814e92ea7b3f04539ab7a84b9b3062da6bfdece/manual/NerodiaManual/PyTypes/PyModule.lean)
+- `computer-science-verification`: [`Nerodia/Compiler.lean`](https://github.com/leanprover/nerodia/blob/2814e92ea7b3f04539ab7a84b9b3062da6bfdece/Nerodia/Compiler.lean)
+- `computer-science-verification`: [`Nerodia/Compiler/Data.lean`](https://github.com/leanprover/nerodia/blob/2814e92ea7b3f04539ab7a84b9b3062da6bfdece/Nerodia/Compiler/Data.lean)
+- `computer-science-verification`: [`Nerodia/Compiler/Emit.lean`](https://github.com/leanprover/nerodia/blob/2814e92ea7b3f04539ab7a84b9b3062da6bfdece/Nerodia/Compiler/Emit.lean)
+- `formalized-papers-general`: [`Nerodia.lean`](https://github.com/leanprover/nerodia/blob/2814e92ea7b3f04539ab7a84b9b3062da6bfdece/Nerodia.lean)
+- `formalized-papers-general`: [`Nerodia/Control.lean`](https://github.com/leanprover/nerodia/blob/2814e92ea7b3f04539ab7a84b9b3062da6bfdece/Nerodia/Control.lean)
+- `formalized-papers-general`: [`Nerodia/Data.lean`](https://github.com/leanprover/nerodia/blob/2814e92ea7b3f04539ab7a84b9b3062da6bfdece/Nerodia/Data.lean)
+- `tactics-meta-infrastructure`: [`Nerodia/Compiler/Data/ModuleConfig.lean`](https://github.com/leanprover/nerodia/blob/2814e92ea7b3f04539ab7a84b9b3062da6bfdece/Nerodia/Compiler/Data/ModuleConfig.lean)
+- `tactics-meta-infrastructure`: [`Nerodia/Compiler/Data/ModuleConfig/Basic.lean`](https://github.com/leanprover/nerodia/blob/2814e92ea7b3f04539ab7a84b9b3062da6bfdece/Nerodia/Compiler/Data/ModuleConfig/Basic.lean)
+- `tactics-meta-infrastructure`: [`Nerodia/Compiler/Meta/Attributes.lean`](https://github.com/leanprover/nerodia/blob/2814e92ea7b3f04539ab7a84b9b3062da6bfdece/Nerodia/Compiler/Meta/Attributes.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/catid/serval
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a774633cfc8649f26326013bda60d2a7d7f0df97`
-- **Formal Proof Files:** `6` (out of `371` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b1f857710eea0ffa8084c59398c610ad38960eeb`
+- **Formal Proof Files:** `6` (out of `377` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catid__serval.jsonl.gz` (280 B)
-- **Upstream Git Size:** `32.77 MB` | **Stars:** `2` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T04:11:31Z`
+- **Upstream Git Size:** `33.04 MB` | **Stars:** `2` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T21:40:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — ServalV2Bounds.
 
 ## Agent Commands
@@ -31,8 +31,8 @@ python3 scripts/gigalean.py fetch catid/serval --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`proofs/serval_v2_bounds/ServalV2Bounds/ShiftedCauchy.lean`](https://github.com/catid/serval/blob/a774633cfc8649f26326013bda60d2a7d7f0df97/proofs/serval_v2_bounds/ServalV2Bounds/ShiftedCauchy.lean)
-- `combinatorics`: [`proofs/serval_v2_bounds/Challenge.lean`](https://github.com/catid/serval/blob/a774633cfc8649f26326013bda60d2a7d7f0df97/proofs/serval_v2_bounds/Challenge.lean)
-- `combinatorics`: [`proofs/serval_v2_bounds/ServalV2Bounds.lean`](https://github.com/catid/serval/blob/a774633cfc8649f26326013bda60d2a7d7f0df97/proofs/serval_v2_bounds/ServalV2Bounds.lean)
-- `combinatorics`: [`proofs/serval_v2_bounds/ServalV2Bounds/RatelessMdsBound.lean`](https://github.com/catid/serval/blob/a774633cfc8649f26326013bda60d2a7d7f0df97/proofs/serval_v2_bounds/ServalV2Bounds/RatelessMdsBound.lean)
-- `linear-representation`: [`proofs/serval_v2_bounds/ServalV2Bounds/MatrixPencil.lean`](https://github.com/catid/serval/blob/a774633cfc8649f26326013bda60d2a7d7f0df97/proofs/serval_v2_bounds/ServalV2Bounds/MatrixPencil.lean)
+- `analysis`: [`proofs/serval_v2_bounds/ServalV2Bounds/ShiftedCauchy.lean`](https://github.com/catid/serval/blob/b1f857710eea0ffa8084c59398c610ad38960eeb/proofs/serval_v2_bounds/ServalV2Bounds/ShiftedCauchy.lean)
+- `combinatorics`: [`proofs/serval_v2_bounds/Challenge.lean`](https://github.com/catid/serval/blob/b1f857710eea0ffa8084c59398c610ad38960eeb/proofs/serval_v2_bounds/Challenge.lean)
+- `combinatorics`: [`proofs/serval_v2_bounds/ServalV2Bounds.lean`](https://github.com/catid/serval/blob/b1f857710eea0ffa8084c59398c610ad38960eeb/proofs/serval_v2_bounds/ServalV2Bounds.lean)
+- `combinatorics`: [`proofs/serval_v2_bounds/ServalV2Bounds/RatelessMdsBound.lean`](https://github.com/catid/serval/blob/b1f857710eea0ffa8084c59398c610ad38960eeb/proofs/serval_v2_bounds/ServalV2Bounds/RatelessMdsBound.lean)
+- `linear-representation`: [`proofs/serval_v2_bounds/ServalV2Bounds/MatrixPencil.lean`](https://github.com/catid/serval/blob/b1f857710eea0ffa8084c59398c610ad38960eeb/proofs/serval_v2_bounds/ServalV2Bounds/MatrixPencil.lean)
