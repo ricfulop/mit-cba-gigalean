@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `579` (out of `598` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VanGogh7777__c173-lean.jsonl.gz` (7.8 KB)
 - **Upstream Git Size:** `1.87 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T07:08:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T08:19:10Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Fixed-window weak-nonlinearity limits of a thermal network coordinate.
 
 ## Agent Commands

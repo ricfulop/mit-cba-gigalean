@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `298` (out of `308` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VanGogh7777__c201-lean.jsonl.gz` (5.1 KB)
 - **Upstream Git Size:** `1012.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T08:44:40Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T11:24:20Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The sharp entropy price of two prescribed harmonics.
 
 ## Agent Commands

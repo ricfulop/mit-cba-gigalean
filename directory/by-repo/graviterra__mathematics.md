@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/graviterra/mathematics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f`
-- **Formal Proof Files:** `7,655` (out of `10,761` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/graviterra__mathematics.jsonl.gz` (77.7 KB)
-- **Upstream Git Size:** `272.81 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T23:44:32Z`
+- **Pinned Commit (`main`):** `1dcb8ca4f724509239e85449fd0753b362dc36c8`
+- **Formal Proof Files:** `7,660` (out of `10,777` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/graviterra__mathematics.jsonl.gz` (77.8 KB)
+- **Upstream Git Size:** `273.33 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T07:23:18Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Universal reconstruction of finite systems of reversible moves.
 
 ## Agent Commands
@@ -20,7 +20,7 @@ python3 scripts/gigalean.py fetch graviterra/mathematics --dest .cache/checkouts
 |---|---:|
 | [`combinatorics`](../by-domain/combinatorics.md) | 6,460 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 420 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 304 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 309 |
 | [`algebra`](../by-domain/algebra.md) | 195 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 112 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 62 |
@@ -37,7 +37,7 @@ python3 scripts/gigalean.py fetch graviterra/mathematics --dest .cache/checkouts
 | Domain | Subarea | Files |
 |---|---|---:|
 | `combinatorics` | `preprints` | 6,460 |
-| `probability-statistics` | `preprints` | 304 |
+| `probability-statistics` | `preprints` | 309 |
 | `tactics-meta-infrastructure` | `formalizations` | 218 |
 | `tactics-meta-infrastructure` | `preprints` | 202 |
 | `algebra` | `preprints` | 195 |
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch graviterra/mathematics --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`preprints/ring-branching/2026-12-19-counts/lakefile.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/ring-branching/2026-12-19-counts/lakefile.lean)
-- `algebra`: [`preprints/ring-branching/2026-12-19/TetraStereo/Combinatorics/UniversalMolIdealCatalogue.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/ring-branching/2026-12-19/TetraStereo/Combinatorics/UniversalMolIdealCatalogue.lean)
-- `algebra`: [`preprints/ring-branching/2026-12-19/TetraStereo/Combinatorics/UniversalMolIdealChain.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/ring-branching/2026-12-19/TetraStereo/Combinatorics/UniversalMolIdealChain.lean)
-- `algebraic-geometry`: [`preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkDivisor.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkDivisor.lean)
-- `combinatorics`: [`preprints/clar-readout/2026-12-17/lean/TetraStereo/Combinatorics/UniversalMolClarBudget.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/clar-readout/2026-12-17/lean/TetraStereo/Combinatorics/UniversalMolClarBudget.lean)
-- `combinatorics`: [`preprints/clar-readout/2026-12-17/lean/TetraStereo/Combinatorics/UniversalMolClarCircle.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/clar-readout/2026-12-17/lean/TetraStereo/Combinatorics/UniversalMolClarCircle.lean)
-- `combinatorics`: [`preprints/clar-readout/2026-12-17/lean/TetraStereo/Combinatorics/UniversalMolClarCube.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/clar-readout/2026-12-17/lean/TetraStereo/Combinatorics/UniversalMolClarCube.lean)
-- `computer-science-verification`: [`preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarHiddenProtocol.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarHiddenProtocol.lean)
-- `computer-science-verification`: [`preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarHiddenRouteProtocol.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarHiddenRouteProtocol.lean)
-- `computer-science-verification`: [`preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarHiddenStoredProtocol.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarHiddenStoredProtocol.lean)
-- `geometry-topology`: [`preprints/resonance/2026-12-17/lean/TetraStereo/OneCenter/Affine.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/resonance/2026-12-17/lean/TetraStereo/OneCenter/Affine.lean)
-- `geometry-topology`: [`preprints/resonance/2026-12-17/lean/TetraStereo/OneCenter/Euclidean.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/resonance/2026-12-17/lean/TetraStereo/OneCenter/Euclidean.lean)
-- `geometry-topology`: [`preprints/ring-branching/2026-12-19/TetraStereo/OneCenter/Affine.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/ring-branching/2026-12-19/TetraStereo/OneCenter/Affine.lean)
-- `hardware-circuits-zk`: [`preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarCircuit.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarCircuit.lean)
-- `hardware-circuits-zk`: [`preprints/projector-collisions/2026-12-15/lean/TetraStereo/Combinatorics/UniversalFiberCircuitBasic.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/projector-collisions/2026-12-15/lean/TetraStereo/Combinatorics/UniversalFiberCircuitBasic.lean)
-- `hardware-circuits-zk`: [`preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/UniversalFiberCircuitBasic.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/UniversalFiberCircuitBasic.lean)
-- `linear-representation`: [`preprints/ring-branching/2026-12-19/TetraStereo/Combinatorics/UniversalSpinCharacter.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/ring-branching/2026-12-19/TetraStereo/Combinatorics/UniversalSpinCharacter.lean)
-- `linear-representation`: [`preprints/spin-return/2026-12-18-v2/TetraStereo/Combinatorics/UniversalSpinCharacter.lean`](https://github.com/graviterra/mathematics/blob/4557970e88b4f5f58f44fe0108e5a5c9b6c58a6f/preprints/spin-return/2026-12-18-v2/TetraStereo/Combinatorics/UniversalSpinCharacter.lean)
+- `algebra`: [`preprints/ring-branching/2026-12-19-counts/lakefile.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/ring-branching/2026-12-19-counts/lakefile.lean)
+- `algebra`: [`preprints/ring-branching/2026-12-19/TetraStereo/Combinatorics/UniversalMolIdealCatalogue.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/ring-branching/2026-12-19/TetraStereo/Combinatorics/UniversalMolIdealCatalogue.lean)
+- `algebra`: [`preprints/ring-branching/2026-12-19/TetraStereo/Combinatorics/UniversalMolIdealChain.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/ring-branching/2026-12-19/TetraStereo/Combinatorics/UniversalMolIdealChain.lean)
+- `algebraic-geometry`: [`preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkDivisor.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/zakharov/moduli-2026-12-15/lean/TetraStereo/Combinatorics/ShortLinkDivisor.lean)
+- `combinatorics`: [`preprints/clar-readout/2026-12-17/lean/TetraStereo/Combinatorics/UniversalMolClarBudget.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/clar-readout/2026-12-17/lean/TetraStereo/Combinatorics/UniversalMolClarBudget.lean)
+- `combinatorics`: [`preprints/clar-readout/2026-12-17/lean/TetraStereo/Combinatorics/UniversalMolClarCircle.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/clar-readout/2026-12-17/lean/TetraStereo/Combinatorics/UniversalMolClarCircle.lean)
+- `combinatorics`: [`preprints/clar-readout/2026-12-17/lean/TetraStereo/Combinatorics/UniversalMolClarCube.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/clar-readout/2026-12-17/lean/TetraStereo/Combinatorics/UniversalMolClarCube.lean)
+- `computer-science-verification`: [`preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarHiddenProtocol.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarHiddenProtocol.lean)
+- `computer-science-verification`: [`preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarHiddenRouteProtocol.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarHiddenRouteProtocol.lean)
+- `computer-science-verification`: [`preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarHiddenStoredProtocol.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarHiddenStoredProtocol.lean)
+- `geometry-topology`: [`preprints/resonance/2026-12-17/lean/TetraStereo/OneCenter/Affine.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/resonance/2026-12-17/lean/TetraStereo/OneCenter/Affine.lean)
+- `geometry-topology`: [`preprints/resonance/2026-12-17/lean/TetraStereo/OneCenter/Euclidean.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/resonance/2026-12-17/lean/TetraStereo/OneCenter/Euclidean.lean)
+- `geometry-topology`: [`preprints/ring-branching/2026-12-19/TetraStereo/OneCenter/Affine.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/ring-branching/2026-12-19/TetraStereo/OneCenter/Affine.lean)
+- `hardware-circuits-zk`: [`preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarCircuit.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/clar-readout/2026-12-18/lean/TetraStereo/Combinatorics/UniversalMolClarCircuit.lean)
+- `hardware-circuits-zk`: [`preprints/projector-collisions/2026-12-15/lean/TetraStereo/Combinatorics/UniversalFiberCircuitBasic.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/projector-collisions/2026-12-15/lean/TetraStereo/Combinatorics/UniversalFiberCircuitBasic.lean)
+- `hardware-circuits-zk`: [`preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/UniversalFiberCircuitBasic.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/radical-chain/2026-12-15/lean/TetraStereo/Combinatorics/UniversalFiberCircuitBasic.lean)
+- `linear-representation`: [`preprints/ring-branching/2026-12-19/TetraStereo/Combinatorics/UniversalSpinCharacter.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/ring-branching/2026-12-19/TetraStereo/Combinatorics/UniversalSpinCharacter.lean)
+- `linear-representation`: [`preprints/spin-return/2026-12-18-v2/TetraStereo/Combinatorics/UniversalSpinCharacter.lean`](https://github.com/graviterra/mathematics/blob/1dcb8ca4f724509239e85449fd0753b362dc36c8/preprints/spin-return/2026-12-18-v2/TetraStereo/Combinatorics/UniversalSpinCharacter.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `326` (out of `335` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VanGogh7777__c181-lean.jsonl.gz` (5.1 KB)
 - **Upstream Git Size:** `1.04 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-10T07:14:05Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T08:19:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Convex geometry of empty and underfilled windows in an ideal Fermi gas.
 
 ## Agent Commands

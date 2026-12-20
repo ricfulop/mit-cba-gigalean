@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `161` (out of `193` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VanGogh7777__c113-lean.jsonl.gz` (2.5 KB)
 - **Upstream Git Size:** `646.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T01:23:15Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T08:18:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Scalar strict-KMS kernel and positive gap for a conditional two-sector bridge.
 
 ## Agent Commands

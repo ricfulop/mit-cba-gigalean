@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `330` (out of `352` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VanGogh7777__c126-lean.jsonl.gz` (5.4 KB)
 - **Upstream Git Size:** `2.03 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-07T00:19:06Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T08:18:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Exact physical compression equalities for a correlated catalyst.
 
 ## Agent Commands

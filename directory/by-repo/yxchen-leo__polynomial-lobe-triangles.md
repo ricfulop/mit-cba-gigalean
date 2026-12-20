@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `18` (out of `76` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__polynomial-lobe-triangles.jsonl.gz` (405 B)
 - **Upstream Git Size:** `600.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T10:35:58Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T12:05:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp triangle area ratios in lobes of real-rooted polynomials.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9d98ee548052d88ac5e0c2679171e67e47be1f1a`
 - **Formal Proof Files:** `465` (out of `595` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/matheconlib__matheconlib.jsonl.gz` (6.9 KB)
-- **Upstream Git Size:** `7.42 MB` | **Stars:** `72` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `7.45 MB` | **Stars:** `72` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T05:59:58Z`
 - **Notes:** Lean 4 library for machine-checked mathematical economics (utility, equilibrium, welfare, game theory).
 
