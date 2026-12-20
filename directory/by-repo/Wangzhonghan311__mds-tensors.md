@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Wangzhonghan311/mds-tensors
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `56ea69ba8eb1ec5f01000b9b997203e6f0dbb34e`
-- **Formal Proof Files:** `23` (out of `37` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ef3c3a753f46c1ace1ca831ab9e7934a30716681`
+- **Formal Proof Files:** `23` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Wangzhonghan311__mds-tensors.jsonl.gz` (380 B)
 - **Upstream Git Size:** `172.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T02:45:07Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T06:02:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Cancellation across the three balanced cuts of four-party code tensors.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch Wangzhonghan311/mds-tensors --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/Wangzhonghan311/mds-tensors/blob/56ea69ba8eb1ec5f01000b9b997203e6f0dbb34e/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/MDS.lean`](https://github.com/Wangzhonghan311/mds-tensors/blob/56ea69ba8eb1ec5f01000b9b997203e6f0dbb34e/lean/MDS.lean)
-- `tactics-meta-infrastructure`: [`lean/MDS/Average.lean`](https://github.com/Wangzhonghan311/mds-tensors/blob/56ea69ba8eb1ec5f01000b9b997203e6f0dbb34e/lean/MDS/Average.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/Wangzhonghan311/mds-tensors/blob/ef3c3a753f46c1ace1ca831ab9e7934a30716681/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/MDS.lean`](https://github.com/Wangzhonghan311/mds-tensors/blob/ef3c3a753f46c1ace1ca831ab9e7934a30716681/lean/MDS.lean)
+- `tactics-meta-infrastructure`: [`lean/MDS/Average.lean`](https://github.com/Wangzhonghan311/mds-tensors/blob/ef3c3a753f46c1ace1ca831ab9e7934a30716681/lean/MDS/Average.lean)
