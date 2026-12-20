@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-conjectures
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ecc6eb8fff91580c0a16ad135adae1d1323b2c35`
+- **Pinned Commit (`main`):** `eba4bb653e77d345ced35adab1a25d20ca460701`
 - **Formal Proof Files:** `2,648` (out of `2,744` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-conjectures.jsonl.gz` (29.4 KB)
-- **Upstream Git Size:** `18.58 MB` | **Stars:** `1,560` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-20T11:27:51Z`
+- **Upstream Git Size:** `18.60 MB` | **Stars:** `1,561` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-20T17:59:18Z`
 - **Notes:** Open mathematical conjectures (Erdos, OEIS, arXiv, Millennium problems) formalized in Lean 4.
 
 ## Agent Commands
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-conjectures --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean)
-- `algebra`: [`FormalConjectures/Arxiv/2604.22375/VisiblyPushdownGroups.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/Arxiv/2604.22375/VisiblyPushdownGroups.lean)
-- `algebra`: [`FormalConjectures/Arxiv/2610.41843/GaloisGroupsAndLargeFields.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/Arxiv/2610.41843/GaloisGroupsAndLargeFields.lean)
-- `algebraic-geometry`: [`FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean)
-- `algebraic-geometry`: [`FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean)
-- `algebraic-geometry`: [`FormalConjecturesForMathlib/AlgebraicGeometry/EllipticCurve/GlobalPeriod.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjecturesForMathlib/AlgebraicGeometry/EllipticCurve/GlobalPeriod.lean)
-- `analysis`: [`FormalConjectures/Arxiv/2303.02832/IteratedHarmonic.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/Arxiv/2303.02832/IteratedHarmonic.lean)
-- `analysis`: [`FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean)
-- `analysis`: [`FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean)
-- `category-theory`: [`FormalConjecturesUtil/Linters/CategoryDocstringLinter.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjecturesUtil/Linters/CategoryDocstringLinter.lean)
-- `category-theory`: [`FormalConjecturesUtil/Linters/CategoryDocstringLinterTest.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjecturesUtil/Linters/CategoryDocstringLinterTest.lean)
-- `category-theory`: [`FormalConjecturesUtil/Linters/CategoryLinter.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjecturesUtil/Linters/CategoryLinter.lean)
-- `combinatorics`: [`FormalConjectures/Arxiv/1903.07334/CirculantButson.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/Arxiv/1903.07334/CirculantButson.lean)
-- `combinatorics`: [`FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean)
-- `combinatorics`: [`FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean)
-- `computer-science-verification`: [`FormalConjecturesForMathlib/Computability/AutomaticSequence.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjecturesForMathlib/Computability/AutomaticSequence.lean)
-- `computer-science-verification`: [`FormalConjecturesForMathlib/Computability/BitstringEncoding.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjecturesForMathlib/Computability/BitstringEncoding.lean)
-- `computer-science-verification`: [`FormalConjecturesForMathlib/Computability/Complexity.lean`](https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjecturesForMathlib/Computability/Complexity.lean)
+- `algebra`: [`FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjectures/Arxiv/2408.12441/MinimalRamificationAutomorphismGroups.lean)
+- `algebra`: [`FormalConjectures/Arxiv/2604.22375/VisiblyPushdownGroups.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjectures/Arxiv/2604.22375/VisiblyPushdownGroups.lean)
+- `algebra`: [`FormalConjectures/Arxiv/2610.41843/GaloisGroupsAndLargeFields.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjectures/Arxiv/2610.41843/GaloisGroupsAndLargeFields.lean)
+- `algebraic-geometry`: [`FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean)
+- `algebraic-geometry`: [`FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean)
+- `algebraic-geometry`: [`FormalConjecturesForMathlib/AlgebraicGeometry/EllipticCurve/GlobalPeriod.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjecturesForMathlib/AlgebraicGeometry/EllipticCurve/GlobalPeriod.lean)
+- `analysis`: [`FormalConjectures/Arxiv/2303.02832/IteratedHarmonic.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjectures/Arxiv/2303.02832/IteratedHarmonic.lean)
+- `analysis`: [`FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean)
+- `analysis`: [`FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean)
+- `category-theory`: [`FormalConjecturesUtil/Linters/CategoryDocstringLinter.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjecturesUtil/Linters/CategoryDocstringLinter.lean)
+- `category-theory`: [`FormalConjecturesUtil/Linters/CategoryDocstringLinterTest.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjecturesUtil/Linters/CategoryDocstringLinterTest.lean)
+- `category-theory`: [`FormalConjecturesUtil/Linters/CategoryLinter.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjecturesUtil/Linters/CategoryLinter.lean)
+- `combinatorics`: [`FormalConjectures/Arxiv/1903.07334/CirculantButson.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjectures/Arxiv/1903.07334/CirculantButson.lean)
+- `combinatorics`: [`FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean)
+- `combinatorics`: [`FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean)
+- `computer-science-verification`: [`FormalConjecturesForMathlib/Computability/AutomaticSequence.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjecturesForMathlib/Computability/AutomaticSequence.lean)
+- `computer-science-verification`: [`FormalConjecturesForMathlib/Computability/BitstringEncoding.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjecturesForMathlib/Computability/BitstringEncoding.lean)
+- `computer-science-verification`: [`FormalConjecturesForMathlib/Computability/Complexity.lean`](https://github.com/google-deepmind/formal-conjectures/blob/eba4bb653e77d345ced35adab1a25d20ca460701/FormalConjecturesForMathlib/Computability/Complexity.lean)

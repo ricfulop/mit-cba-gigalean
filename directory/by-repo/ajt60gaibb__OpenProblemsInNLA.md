@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ajt60gaibb/OpenProblemsInNLA
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `87bbfdef36b61e861e09e0b193b2d49cac9352ea`
-- **Formal Proof Files:** `8,304` (out of `59,425` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `682a9088485f7c080d1d9de70e72f5644421ea94`
+- **Formal Proof Files:** `8,304` (out of `59,439` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ajt60gaibb__OpenProblemsInNLA.jsonl.gz` (109.5 KB)
 - **Upstream Git Size:** `447.41 MB` | **Stars:** `92` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T16:57:45Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T17:41:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch ajt60gaibb/OpenProblemsInNLA --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`lean-statements/IdentityChallenge.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/IdentityChallenge.lean)
-- `algebra`: [`lean-statements/IdentitySolution.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/IdentitySolution.lean)
-- `algebra`: [`lean-statements/NLA.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA.lean)
-- `analysis`: [`lean-statements/NLA/Proofs/MF03/FiniteMinorCauchyBinet.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/Proofs/MF03/FiniteMinorCauchyBinet.lean)
-- `analysis`: [`lean-statements/NLA/Proofs/MF03/WaveAtThree.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/Proofs/MF03/WaveAtThree.lean)
-- `analysis`: [`lean-statements/NLA/Proofs/PF05/InfinitesimalOperator.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/Proofs/PF05/InfinitesimalOperator.lean)
-- `combinatorics`: [`lean-statements/NLA/Proofs/RA06/Graph.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/Proofs/RA06/Graph.lean)
-- `combinatorics`: [`lean-statements/NLA/Proofs/RA06/GraphCounting.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/Proofs/RA06/GraphCounting.lean)
-- `combinatorics`: [`lean-statements/NLA/Proofs/RA06/GraphFinite.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/Proofs/RA06/GraphFinite.lean)
-- `computer-science-verification`: [`lean-statements/NLA/Proofs/RA10/OperatorMonotoneCompression.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/Proofs/RA10/OperatorMonotoneCompression.lean)
-- `computer-science-verification`: [`lean-statements/NLA/Proofs/RA10/RidgeCompression.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/Proofs/RA10/RidgeCompression.lean)
-- `computer-science-verification`: [`lean-statements/NLA/Proofs/RA10/RidgeCompressionDefectSupport.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/Proofs/RA10/RidgeCompressionDefectSupport.lean)
-- `geometry-topology`: [`lean-statements/NLA/Proofs/TR14/GL2AffineChartPolynomial.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/Proofs/TR14/GL2AffineChartPolynomial.lean)
-- `geometry-topology`: [`lean-statements/NLA/TR06/MetricSlope.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/TR06/MetricSlope.lean)
-- `linear-representation`: [`lean-statements/NLA/Computation/NonadaptiveMatrixQuery.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/Computation/NonadaptiveMatrixQuery.lean)
-- `linear-representation`: [`lean-statements/NLA/Computation/TensorTrainApproximation.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/Computation/TensorTrainApproximation.lean)
-- `linear-representation`: [`lean-statements/NLA/Proofs/RA10/MatrixDividedDifference.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/Proofs/RA10/MatrixDividedDifference.lean)
-- `measure-dynamics`: [`lean-statements/NLA/Proofs/RA10/LoewnerMeasureConstruction.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/87bbfdef36b61e861e09e0b193b2d49cac9352ea/lean-statements/NLA/Proofs/RA10/LoewnerMeasureConstruction.lean)
+- `algebra`: [`lean-statements/IdentityChallenge.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/IdentityChallenge.lean)
+- `algebra`: [`lean-statements/IdentitySolution.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/IdentitySolution.lean)
+- `algebra`: [`lean-statements/NLA.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA.lean)
+- `analysis`: [`lean-statements/NLA/Proofs/MF03/FiniteMinorCauchyBinet.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/Proofs/MF03/FiniteMinorCauchyBinet.lean)
+- `analysis`: [`lean-statements/NLA/Proofs/MF03/WaveAtThree.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/Proofs/MF03/WaveAtThree.lean)
+- `analysis`: [`lean-statements/NLA/Proofs/PF05/InfinitesimalOperator.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/Proofs/PF05/InfinitesimalOperator.lean)
+- `combinatorics`: [`lean-statements/NLA/Proofs/RA06/Graph.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/Proofs/RA06/Graph.lean)
+- `combinatorics`: [`lean-statements/NLA/Proofs/RA06/GraphCounting.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/Proofs/RA06/GraphCounting.lean)
+- `combinatorics`: [`lean-statements/NLA/Proofs/RA06/GraphFinite.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/Proofs/RA06/GraphFinite.lean)
+- `computer-science-verification`: [`lean-statements/NLA/Proofs/RA10/OperatorMonotoneCompression.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/Proofs/RA10/OperatorMonotoneCompression.lean)
+- `computer-science-verification`: [`lean-statements/NLA/Proofs/RA10/RidgeCompression.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/Proofs/RA10/RidgeCompression.lean)
+- `computer-science-verification`: [`lean-statements/NLA/Proofs/RA10/RidgeCompressionDefectSupport.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/Proofs/RA10/RidgeCompressionDefectSupport.lean)
+- `geometry-topology`: [`lean-statements/NLA/Proofs/TR14/GL2AffineChartPolynomial.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/Proofs/TR14/GL2AffineChartPolynomial.lean)
+- `geometry-topology`: [`lean-statements/NLA/TR06/MetricSlope.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/TR06/MetricSlope.lean)
+- `linear-representation`: [`lean-statements/NLA/Computation/NonadaptiveMatrixQuery.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/Computation/NonadaptiveMatrixQuery.lean)
+- `linear-representation`: [`lean-statements/NLA/Computation/TensorTrainApproximation.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/Computation/TensorTrainApproximation.lean)
+- `linear-representation`: [`lean-statements/NLA/Proofs/RA10/MatrixDividedDifference.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/Proofs/RA10/MatrixDividedDifference.lean)
+- `measure-dynamics`: [`lean-statements/NLA/Proofs/RA10/LoewnerMeasureConstruction.lean`](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/682a9088485f7c080d1d9de70e72f5644421ea94/lean-statements/NLA/Proofs/RA10/LoewnerMeasureConstruction.lean)

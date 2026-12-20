@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fcc65ae968f10a4a6309eeb2197d2f566f4d41c4`
 - **Formal Proof Files:** `2,371` (out of `2,467` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/realyoumingliu__formal-conjectures.jsonl.gz` (25.2 KB)
-- **Upstream Git Size:** `21.10 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-20T08:24:26Z`
+- **Upstream Git Size:** `21.11 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-20T16:41:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Written on the Wall II (WOWII) Conjecture #190.
 
 ## Agent Commands
