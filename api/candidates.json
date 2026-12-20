@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-20T12:20:16Z",
+  "checked_at_utc": "2026-12-20T18:18:24Z",
   "lookback_days": 14,
-  "candidate_count": 55,
+  "candidate_count": 56,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -130,11 +130,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-20T12:05:45Z",
+      "pushed_at": "2026-12-20T17:59:56Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "618291d5f76f7b0aebe91bbf3fa8cfc56ea14a97"
+      "head_sha": "d0bf3b8ea41a400a400b7d5ef3b4da99f00a78d0"
     },
     {
       "full_name": "emberian/qsag",
@@ -146,6 +146,17 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "98878d53cfdddbbe171fc13a63c0d8e0059ce82b"
+    },
+    {
+      "full_name": "futurepaul/bitcoinmath",
+      "html_url": "https://github.com/futurepaul/bitcoinmath",
+      "stars": 4,
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T18:04:17Z",
+      "description": "Open-source Lean 4 research monorepo: Bitcoin/elliptic-curve cryptography (secp256k1, NIST P-521, ECPP, Weil bounds), finite-field & multiplicative complexity, and Boolean/algebraic circuit lower bounds",
+      "suggested_domain": "algebra",
+      "discovery_source": "github_search",
+      "head_sha": "a7bd6500f38b4055b14dc4c4ebdef465dfc6d038"
     },
     {
       "full_name": "QuantuLabs/basalt",
@@ -214,17 +225,6 @@
       "head_sha": "22fee5f1faddff5ec51ff9a211ca06c1bd900f83"
     },
     {
-      "full_name": "jeffgurd888/thet-logos",
-      "html_url": "https://github.com/jeffgurd888/thet-logos",
-      "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-20T10:05:39Z",
-      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
-      "suggested_domain": "category-theory",
-      "discovery_source": "github_search",
-      "head_sha": "120cf4edc13a4cf50e1f07184a31d53952bd4e63"
-    },
-    {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
@@ -236,26 +236,26 @@
       "head_sha": "44d6299ce6cc18fb5361384f2e94405f853d0321"
     },
     {
-      "full_name": "futurepaul/bitcoinmath",
-      "html_url": "https://github.com/futurepaul/bitcoinmath",
+      "full_name": "jeffgurd888/thet-logos",
+      "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-20T11:55:53Z",
-      "description": "Open-source Lean 4 research monorepo: Bitcoin/elliptic-curve cryptography (secp256k1, NIST P-521, ECPP, Weil bounds), finite-field & multiplicative complexity, and Boolean/algebraic circuit lower bounds",
-      "suggested_domain": "algebra",
+      "default_branch": "master",
+      "pushed_at": "2026-12-20T15:43:13Z",
+      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
+      "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "864b8e95e055e5e7879e879dfd20050f18a6f3a8"
+      "head_sha": "9384dd6f8319fedcb4b9b1f3c381a35adaf2a85d"
     },
     {
       "full_name": "lfglabs-dev/lean-native",
       "html_url": "https://github.com/lfglabs-dev/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-20T12:17:43Z",
+      "pushed_at": "2026-12-20T17:51:09Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "66fc976497400c8a371dba2a479ac5a71b586e0f"
+      "head_sha": "1f024f68aeb1856d11f9ee731058c57289ca568a"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -440,28 +440,6 @@
       "head_sha": "efbe2ab9b1c786a3a2f7f5a42ca8e6d37cbe2103"
     },
     {
-      "full_name": "Jorge-Alda/leanhep",
-      "html_url": "https://github.com/Jorge-Alda/leanhep",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-20T11:48:58Z",
-      "description": "Citizen science project to formalize High Energy Physics (HEP) in Lean",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "91f2b82429f18763a4d4359828eb5ddc7d212a9d"
-    },
-    {
-      "full_name": "mischa-thisness/physproof-system",
-      "html_url": "https://github.com/mischa-thisness/physproof-system",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-20T12:17:02Z",
-      "description": "M-Gemini · Zero-Mathlib Lean 4.37 diamond + 12 bare-metal Rust crates (metal/): RV64IMW+Sv39 ISA/OS, pure-CIC0 Cmos0 + SKY130A SoC (17/17 HW mutants, 6 PR-0b VCG checks).",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "471b247ae3ea7519cceb2dc7d3627a3e435797df"
-    },
-    {
       "full_name": "kim-em/lean-hardware-float",
       "html_url": "https://github.com/kim-em/lean-hardware-float",
       "stars": 2,
@@ -471,6 +449,28 @@
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
       "head_sha": "c992de6c0d284a4b2f92db44bb7b18af6cf3260b"
+    },
+    {
+      "full_name": "mischa-thisness/physproof-system",
+      "html_url": "https://github.com/mischa-thisness/physproof-system",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T12:23:52Z",
+      "description": "M-Gemini · Zero-Mathlib Lean 4.37 diamond + 12 bare-metal Rust crates (metal/): RV64IMW+Sv39 ISA/OS, pure-CIC0 Cmos0 + SKY130A SoC (17/17 HW mutants, 6 PR-0b VCG checks).",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "ef6942a9260e53488e5f1aab65393e4a225d8890"
+    },
+    {
+      "full_name": "Jorge-Alda/leanhep",
+      "html_url": "https://github.com/Jorge-Alda/leanhep",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T17:48:54Z",
+      "description": "Citizen science project to formalize High Energy Physics (HEP) in Lean",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "4eac1657d1b5729583357df4769958e692f2ed5a"
     },
     {
       "full_name": "bocowgill/stable-matchings-lower-tail",
@@ -946,6 +946,31 @@
         "estimated_jaccard": 0.875
       },
       "head_sha": "64a3b0deef7e63b6a687706bec1fda594447f7e4"
+    },
+    {
+      "full_name": "alexgrowing/whalestudio",
+      "html_url": "https://github.com/alexgrowing/whalestudio",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-20T06:21:20Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "alexgrowing/whalestudio",
+        "head_sha": "329597d0bf40b7f0e317cf7435c1429cc174fe07",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-20T06:21:20Z",
+        "formal_files": 176013,
+        "distinct_files": 175998,
+        "source_files": 175998,
+        "overlaps": "CocoSgt/riemann-hypothesis-lean",
+        "reference_sha": "7cbf7a0c32fca1badf05931879a37c3f8a2b03b4",
+        "estimated_jaccard": 1.0
+      },
+      "head_sha": "329597d0bf40b7f0e317cf7435c1429cc174fe07"
     },
     {
       "full_name": "schlafly1/mathsearch",
