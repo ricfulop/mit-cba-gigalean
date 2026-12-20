@@ -1,13 +1,13 @@
 {
-  "checked_at_utc": "2026-12-20T06:24:16Z",
+  "checked_at_utc": "2026-12-20T12:20:16Z",
   "lookback_days": 14,
-  "candidate_count": 54,
+  "candidate_count": 55,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
       "html_url": "https://github.com/yang-mills-group/YM",
       "default_branch": "main",
-      "stars": 93,
+      "stars": 92,
       "pushed_at": "2026-11-25T14:44:12Z",
       "description": "",
       "suggested_domain": "formalized-papers-general",
@@ -17,7 +17,7 @@
         "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6",
         "status": "review_overlap",
         "default_branch": "main",
-        "stars": 93,
+        "stars": 92,
         "pushed_at": "2026-11-25T14:44:12Z",
         "formal_files": 9564,
         "distinct_files": 9556,
@@ -130,11 +130,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-20T06:22:33Z",
+      "pushed_at": "2026-12-20T12:05:45Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "21b6e26bc611af85e619fc6bf1cff71dd4a85d5f"
+      "head_sha": "618291d5f76f7b0aebe91bbf3fa8cfc56ea14a97"
     },
     {
       "full_name": "emberian/qsag",
@@ -214,48 +214,48 @@
       "head_sha": "22fee5f1faddff5ec51ff9a211ca06c1bd900f83"
     },
     {
-      "full_name": "lfglabs-dev/lean-native",
-      "html_url": "https://github.com/lfglabs-dev/lean-native",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-19T21:17:12Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "66fc976497400c8a371dba2a479ac5a71b586e0f"
-    },
-    {
-      "full_name": "futurepaul/bitcoinmath",
-      "html_url": "https://github.com/futurepaul/bitcoinmath",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-20T04:29:46Z",
-      "description": "Open-source Lean 4 research monorepo: Bitcoin/elliptic-curve cryptography (secp256k1, NIST P-521, ECPP, Weil bounds), finite-field & multiplicative complexity, and Boolean/algebraic circuit lower bounds",
-      "suggested_domain": "algebra",
-      "discovery_source": "github_search",
-      "head_sha": "f5401914b797b9a356fba33b9ece15a761d41d07"
-    },
-    {
       "full_name": "jeffgurd888/thet-logos",
       "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-20T04:40:28Z",
+      "pushed_at": "2026-12-20T10:05:39Z",
       "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "550bd400397506070bac5887a44f15aabd2e95af"
+      "head_sha": "120cf4edc13a4cf50e1f07184a31d53952bd4e63"
     },
     {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-20T06:02:46Z",
+      "pushed_at": "2026-12-20T10:24:23Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "44d6299ce6cc18fb5361384f2e94405f853d0321"
+    },
+    {
+      "full_name": "futurepaul/bitcoinmath",
+      "html_url": "https://github.com/futurepaul/bitcoinmath",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T11:55:53Z",
+      "description": "Open-source Lean 4 research monorepo: Bitcoin/elliptic-curve cryptography (secp256k1, NIST P-521, ECPP, Weil bounds), finite-field & multiplicative complexity, and Boolean/algebraic circuit lower bounds",
+      "suggested_domain": "algebra",
+      "discovery_source": "github_search",
+      "head_sha": "864b8e95e055e5e7879e879dfd20050f18a6f3a8"
+    },
+    {
+      "full_name": "lfglabs-dev/lean-native",
+      "html_url": "https://github.com/lfglabs-dev/lean-native",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T12:17:43Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "66fc976497400c8a371dba2a479ac5a71b586e0f"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -418,48 +418,59 @@
       "head_sha": "e6ed169cb587def422ee3f7e2addd344456a8f53"
     },
     {
-      "full_name": "kim-em/lean-hardware-float",
-      "html_url": "https://github.com/kim-em/lean-hardware-float",
+      "full_name": "suquark/understanding-rh",
+      "html_url": "https://github.com/suquark/understanding-rh",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-19T09:52:14Z",
-      "description": "x86-64 scalar SSE floating point (IEEE 754 binary32/64) in Lean 4",
-      "suggested_domain": "hardware-circuits-zk",
+      "pushed_at": "2026-12-19T22:37:49Z",
+      "description": "An elementary, constructive bound for weighted prime sums and a Lean 4 proof of the Riemann hypothesis via arithmetic tensor geometry.",
+      "suggested_domain": "number-theory",
       "discovery_source": "github_search",
-      "head_sha": "a7703f64b20f88b4ad34a0b533854fbcd9cc8731"
+      "head_sha": "7f42ed0b3d2dfd03417ce842e3ffb2e2dd00dafa"
     },
     {
       "full_name": "lfglabs-dev/lean-infer",
       "html_url": "https://github.com/lfglabs-dev/lean-infer",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-19T15:22:40Z",
+      "pushed_at": "2026-12-20T08:40:08Z",
       "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "6702267df98f15e67c7feeb635e6d04019d750a0"
+      "head_sha": "efbe2ab9b1c786a3a2f7f5a42ca8e6d37cbe2103"
     },
     {
       "full_name": "Jorge-Alda/leanhep",
       "html_url": "https://github.com/Jorge-Alda/leanhep",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-19T22:22:33Z",
+      "pushed_at": "2026-12-20T11:48:58Z",
       "description": "Citizen science project to formalize High Energy Physics (HEP) in Lean",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "8431e567b999b648bade8b81a6c516653a56dfa8"
+      "head_sha": "91f2b82429f18763a4d4359828eb5ddc7d212a9d"
     },
     {
       "full_name": "mischa-thisness/physproof-system",
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-20T04:18:22Z",
+      "pushed_at": "2026-12-20T12:17:02Z",
       "description": "M-Gemini · Zero-Mathlib Lean 4.37 diamond + 12 bare-metal Rust crates (metal/): RV64IMW+Sv39 ISA/OS, pure-CIC0 Cmos0 + SKY130A SoC (17/17 HW mutants, 6 PR-0b VCG checks).",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "82b989fd55fcf3886e779cb842330741a38a6449"
+      "head_sha": "471b247ae3ea7519cceb2dc7d3627a3e435797df"
+    },
+    {
+      "full_name": "kim-em/lean-hardware-float",
+      "html_url": "https://github.com/kim-em/lean-hardware-float",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T12:19:31Z",
+      "description": "x86-64 scalar SSE floating point (IEEE 754 binary32/64) in Lean 4",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "c992de6c0d284a4b2f92db44bb7b18af6cf3260b"
     },
     {
       "full_name": "bocowgill/stable-matchings-lower-tail",
