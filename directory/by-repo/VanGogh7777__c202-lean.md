@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/VanGogh7777/c202-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c2e815f3429d40d5737dc614f6ca45284005a123`
-- **Formal Proof Files:** `238` (out of `248` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fbb7344d4d5e4045def80f00892e11901c0881cf`
+- **Formal Proof Files:** `238` (out of `249` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VanGogh7777__c202-lean.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `871.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T08:09:26Z`
+- **Upstream Git Size:** `1.23 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T15:54:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Predicting a central spin from a noisy cubic shell.
 
 ## Agent Commands
@@ -53,20 +53,20 @@ python3 scripts/gigalean.py fetch VanGogh7777/c202-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`src/U1/CubicGroundFiniteField.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/U1/CubicGroundFiniteField.lean)
-- `algebra`: [`src/U1/CubicOppositePanelLowDigitPolynomial.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/U1/CubicOppositePanelLowDigitPolynomial.lean)
-- `algebra`: [`src/U1/CubicOppositePanelPolynomial.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/U1/CubicOppositePanelPolynomial.lean)
-- `analysis`: [`src/U1/CubicHaarFourierCoordinates.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/U1/CubicHaarFourierCoordinates.lean)
-- `combinatorics`: [`src/C202CommonModel.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/C202CommonModel.lean)
-- `combinatorics`: [`src/C202InverseRadius.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/C202InverseRadius.lean)
-- `combinatorics`: [`src/C202OpenFace.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/C202OpenFace.lean)
-- `number-theory`: [`src/U1/CubicOppositePanelTwoAdicMinimum.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/U1/CubicOppositePanelTwoAdicMinimum.lean)
-- `number-theory`: [`src/U1/CubicPeriodicComponentPartition.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/U1/CubicPeriodicComponentPartition.lean)
-- `number-theory`: [`src/U1/CubicPrimeValuations.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/U1/CubicPrimeValuations.lean)
-- `optimization-numerical`: [`src/U1/CubicBasisDescent.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/U1/CubicBasisDescent.lean)
-- `optimization-numerical`: [`src/U1/CubicMinimalDescent.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/U1/CubicMinimalDescent.lean)
-- `probability-statistics`: [`src/U1/CubicNativeThermalCovariance.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/U1/CubicNativeThermalCovariance.lean)
-- `probability-statistics`: [`src/U1/CubicOppositeLowerBayes.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/U1/CubicOppositeLowerBayes.lean)
-- `probability-statistics`: [`src/U1/CubicPunctureBayes.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/U1/CubicPunctureBayes.lean)
-- `tensors-ml-gpu`: [`src/U1/ChiKernel.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/U1/ChiKernel.lean)
-- `theoretical-physics-quantum-gravity`: [`src/U1/CubicTorusHamiltonian.lean`](https://github.com/VanGogh7777/c202-lean/blob/c2e815f3429d40d5737dc614f6ca45284005a123/src/U1/CubicTorusHamiltonian.lean)
+- `algebra`: [`src/U1/CubicGroundFiniteField.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/U1/CubicGroundFiniteField.lean)
+- `algebra`: [`src/U1/CubicOppositePanelLowDigitPolynomial.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/U1/CubicOppositePanelLowDigitPolynomial.lean)
+- `algebra`: [`src/U1/CubicOppositePanelPolynomial.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/U1/CubicOppositePanelPolynomial.lean)
+- `analysis`: [`src/U1/CubicHaarFourierCoordinates.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/U1/CubicHaarFourierCoordinates.lean)
+- `combinatorics`: [`src/C202CommonModel.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/C202CommonModel.lean)
+- `combinatorics`: [`src/C202InverseRadius.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/C202InverseRadius.lean)
+- `combinatorics`: [`src/C202OpenFace.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/C202OpenFace.lean)
+- `number-theory`: [`src/U1/CubicOppositePanelTwoAdicMinimum.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/U1/CubicOppositePanelTwoAdicMinimum.lean)
+- `number-theory`: [`src/U1/CubicPeriodicComponentPartition.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/U1/CubicPeriodicComponentPartition.lean)
+- `number-theory`: [`src/U1/CubicPrimeValuations.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/U1/CubicPrimeValuations.lean)
+- `optimization-numerical`: [`src/U1/CubicBasisDescent.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/U1/CubicBasisDescent.lean)
+- `optimization-numerical`: [`src/U1/CubicMinimalDescent.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/U1/CubicMinimalDescent.lean)
+- `probability-statistics`: [`src/U1/CubicNativeThermalCovariance.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/U1/CubicNativeThermalCovariance.lean)
+- `probability-statistics`: [`src/U1/CubicOppositeLowerBayes.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/U1/CubicOppositeLowerBayes.lean)
+- `probability-statistics`: [`src/U1/CubicPunctureBayes.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/U1/CubicPunctureBayes.lean)
+- `tensors-ml-gpu`: [`src/U1/ChiKernel.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/U1/ChiKernel.lean)
+- `theoretical-physics-quantum-gravity`: [`src/U1/CubicTorusHamiltonian.lean`](https://github.com/VanGogh7777/c202-lean/blob/fbb7344d4d5e4045def80f00892e11901c0881cf/src/U1/CubicTorusHamiltonian.lean)

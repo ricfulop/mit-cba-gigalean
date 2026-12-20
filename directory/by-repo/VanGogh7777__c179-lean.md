@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/VanGogh7777/c179-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4782a527a7870b789730e6e1db36f4e881aa634d`
-- **Formal Proof Files:** `436` (out of `452` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `694ab5262606dfb2f0dd3961b6b937da0c00adcc`
+- **Formal Proof Files:** `436` (out of `453` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VanGogh7777__c179-lean.jsonl.gz` (6.6 KB)
-- **Upstream Git Size:** `1.88 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T08:19:22Z`
+- **Upstream Git Size:** `2.09 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T15:54:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Clock synchronization and pointed geometry from finite hyperbolic arrival windows.
 
 ## Agent Commands
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch VanGogh7777/c179-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`src/C179Ax/CoordinateField.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Ax/CoordinateField.lean)
-- `algebra`: [`src/C179Winding/ActualHeightField.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Winding/ActualHeightField.lean)
-- `algebra`: [`src/C179Winding/ClockField.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Winding/ClockField.lean)
-- `algebraic-geometry`: [`src/C179Recovered/PrivateDivisor.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Recovered/PrivateDivisor.lean)
-- `analysis`: [`src/C179Analytic/ComplexLogAnalyticCore.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Analytic/ComplexLogAnalyticCore.lean)
-- `analysis`: [`src/C179Analytic/CriticalSliceFubini.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Analytic/CriticalSliceFubini.lean)
-- `analysis`: [`src/C179Analytic/FiveTermClock.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Analytic/FiveTermClock.lean)
-- `combinatorics`: [`src/C179Ax/WeightLattice.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Ax/WeightLattice.lean)
-- `formalized-papers-general`: [`src/C179Ax/AdaptiveSlots.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Ax/AdaptiveSlots.lean)
-- `formalized-papers-general`: [`src/C179Ax/BasisChoice.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Ax/BasisChoice.lean)
-- `formalized-papers-general`: [`src/C179Ax/BasisExpansion.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Ax/BasisExpansion.lean)
-- `geometry-topology`: [`geometry/src/C179Geometry/Bridge.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/geometry/src/C179Geometry/Bridge.lean)
-- `geometry-topology`: [`geometry/src/C179Geometry/Model.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/geometry/src/C179Geometry/Model.lean)
-- `geometry-topology`: [`geometry/src/Challenge.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/geometry/src/Challenge.lean)
-- `information-game-theory`: [`src/C179Ax/AmbientCapacity.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Ax/AmbientCapacity.lean)
-- `information-game-theory`: [`src/C179Ax/FiniteCapacity.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Ax/FiniteCapacity.lean)
-- `linear-representation`: [`src/C179Fold/SplitMatrixJoin.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Fold/SplitMatrixJoin.lean)
-- `measure-dynamics`: [`src/C179Recovered/C179F/MeasurableField.lean`](https://github.com/VanGogh7777/c179-lean/blob/4782a527a7870b789730e6e1db36f4e881aa634d/src/C179Recovered/C179F/MeasurableField.lean)
+- `algebra`: [`src/C179Ax/CoordinateField.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Ax/CoordinateField.lean)
+- `algebra`: [`src/C179Winding/ActualHeightField.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Winding/ActualHeightField.lean)
+- `algebra`: [`src/C179Winding/ClockField.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Winding/ClockField.lean)
+- `algebraic-geometry`: [`src/C179Recovered/PrivateDivisor.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Recovered/PrivateDivisor.lean)
+- `analysis`: [`src/C179Analytic/ComplexLogAnalyticCore.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Analytic/ComplexLogAnalyticCore.lean)
+- `analysis`: [`src/C179Analytic/CriticalSliceFubini.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Analytic/CriticalSliceFubini.lean)
+- `analysis`: [`src/C179Analytic/FiveTermClock.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Analytic/FiveTermClock.lean)
+- `combinatorics`: [`src/C179Ax/WeightLattice.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Ax/WeightLattice.lean)
+- `formalized-papers-general`: [`src/C179Ax/AdaptiveSlots.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Ax/AdaptiveSlots.lean)
+- `formalized-papers-general`: [`src/C179Ax/BasisChoice.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Ax/BasisChoice.lean)
+- `formalized-papers-general`: [`src/C179Ax/BasisExpansion.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Ax/BasisExpansion.lean)
+- `geometry-topology`: [`geometry/src/C179Geometry/Bridge.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/geometry/src/C179Geometry/Bridge.lean)
+- `geometry-topology`: [`geometry/src/C179Geometry/Model.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/geometry/src/C179Geometry/Model.lean)
+- `geometry-topology`: [`geometry/src/Challenge.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/geometry/src/Challenge.lean)
+- `information-game-theory`: [`src/C179Ax/AmbientCapacity.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Ax/AmbientCapacity.lean)
+- `information-game-theory`: [`src/C179Ax/FiniteCapacity.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Ax/FiniteCapacity.lean)
+- `linear-representation`: [`src/C179Fold/SplitMatrixJoin.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Fold/SplitMatrixJoin.lean)
+- `measure-dynamics`: [`src/C179Recovered/C179F/MeasurableField.lean`](https://github.com/VanGogh7777/c179-lean/blob/694ab5262606dfb2f0dd3961b6b937da0c00adcc/src/C179Recovered/C179F/MeasurableField.lean)

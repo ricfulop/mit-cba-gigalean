@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `694bbfacf0d2e21181de4801a125525951070bff`
 - **Formal Proof Files:** `1,471` (out of `3,477` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google__anneal.jsonl.gz` (17.1 KB)
-- **Upstream Git Size:** `317.24 MB` | **Stars:** `4,766` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `317.24 MB` | **Stars:** `4,774` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T08:18:35Z`
 - **Notes:** Google Anneal (https://anneal.rs): formal verification for Rust programs (including unsafe Rust) in Lean 4 via mechanized rustc MIR semantics, lean-miri/MiniRust refinement proofs, and auditable receipts.
 

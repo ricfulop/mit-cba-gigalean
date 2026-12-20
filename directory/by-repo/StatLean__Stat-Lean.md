@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9d93ce137e52679fd3fd715460ab189514825ac2`
 - **Formal Proof Files:** `1,194` (out of `2,320` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/StatLean__Stat-Lean.jsonl.gz` (17.5 KB)
-- **Upstream Git Size:** `31.75 MB` | **Stars:** `20` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `31.75 MB` | **Stars:** `21` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T18:59:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
