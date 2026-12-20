@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4840b1f52bd6365b693fb06ed07a91af27670761`
 - **Formal Proof Files:** `12` (out of `2,949` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/microchipgnu__portugalean.jsonl.gz` (254 B)
-- **Upstream Git Size:** `51.39 MB` | **Stars:** `103` | **License:** `MIT`
+- **Upstream Git Size:** `53.53 MB` | **Stars:** `103` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T11:24:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

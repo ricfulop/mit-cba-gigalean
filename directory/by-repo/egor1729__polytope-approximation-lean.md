@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `aa606f2ebba66e2f67a3a2b0ab9665d1a3814b54`
 - **Formal Proof Files:** `41` (out of `51` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/egor1729__polytope-approximation-lean.jsonl.gz` (712 B)
-- **Upstream Git Size:** `359.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `367.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T11:23:00Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Approximating the Euclidean Ball by Polytopes: Surprising Rates in High Dimensions.
 

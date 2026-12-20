@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/1-13rm0d/sublemma
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d05bd57e7fd7c148bed16375d77f81151e4ac61d`
+- **Pinned Commit (`main`):** `2b3552625773dac068afc367c7814a970c5e95c4`
 - **Formal Proof Files:** `21` (out of `294` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/1-13rm0d__sublemma.jsonl.gz` (637 B)
-- **Upstream Git Size:** `930.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-20T03:04:31Z`
+- **Upstream Git Size:** `942.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-20T14:51:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A counterexample to the predicted codimension of a unicuspidal stratum.
 
 ## Agent Commands
@@ -41,14 +41,14 @@ python3 scripts/gigalean.py fetch 1-13rm0d/sublemma --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`lemmas/Sublemma/Algebra/FlatBaseChange.lean`](https://github.com/1-13rm0d/sublemma/blob/d05bd57e7fd7c148bed16375d77f81151e4ac61d/lemmas/Sublemma/Algebra/FlatBaseChange.lean)
-- `analysis`: [`lemmas/Sublemma/Analysis/LinearProjection.lean`](https://github.com/1-13rm0d/sublemma/blob/d05bd57e7fd7c148bed16375d77f81151e4ac61d/lemmas/Sublemma/Analysis/LinearProjection.lean)
-- `combinatorics`: [`lemmas/Sublemma/Combinatorics/GraphCounting.lean`](https://github.com/1-13rm0d/sublemma/blob/d05bd57e7fd7c148bed16375d77f81151e4ac61d/lemmas/Sublemma/Combinatorics/GraphCounting.lean)
-- `combinatorics`: [`lemmas/Sublemma/Combinatorics/GraphDecomposition.lean`](https://github.com/1-13rm0d/sublemma/blob/d05bd57e7fd7c148bed16375d77f81151e4ac61d/lemmas/Sublemma/Combinatorics/GraphDecomposition.lean)
-- `combinatorics`: [`lemmas/Sublemma/Combinatorics/Peeling.lean`](https://github.com/1-13rm0d/sublemma/blob/d05bd57e7fd7c148bed16375d77f81151e4ac61d/lemmas/Sublemma/Combinatorics/Peeling.lean)
-- `hardware-circuits-zk`: [`lemmas/Sublemma.lean`](https://github.com/1-13rm0d/sublemma/blob/d05bd57e7fd7c148bed16375d77f81151e4ac61d/lemmas/Sublemma.lean)
-- `hardware-circuits-zk`: [`proofs/arxiv-1810-05317/Challenge.lean`](https://github.com/1-13rm0d/sublemma/blob/d05bd57e7fd7c148bed16375d77f81151e4ac61d/proofs/arxiv-1810-05317/Challenge.lean)
-- `hardware-circuits-zk`: [`proofs/arxiv-1810-05317/Solution.lean`](https://github.com/1-13rm0d/sublemma/blob/d05bd57e7fd7c148bed16375d77f81151e4ac61d/proofs/arxiv-1810-05317/Solution.lean)
-- `number-theory`: [`lemmas/Sublemma/NumberTheory/Arithmetic.lean`](https://github.com/1-13rm0d/sublemma/blob/d05bd57e7fd7c148bed16375d77f81151e4ac61d/lemmas/Sublemma/NumberTheory/Arithmetic.lean)
-- `number-theory`: [`lemmas/Sublemma/NumberTheory/CoveringSystems.lean`](https://github.com/1-13rm0d/sublemma/blob/d05bd57e7fd7c148bed16375d77f81151e4ac61d/lemmas/Sublemma/NumberTheory/CoveringSystems.lean)
-- `number-theory`: [`lemmas/Sublemma/NumberTheory/SmoothNumbers.lean`](https://github.com/1-13rm0d/sublemma/blob/d05bd57e7fd7c148bed16375d77f81151e4ac61d/lemmas/Sublemma/NumberTheory/SmoothNumbers.lean)
+- `algebra`: [`lemmas/Sublemma/Algebra/FlatBaseChange.lean`](https://github.com/1-13rm0d/sublemma/blob/2b3552625773dac068afc367c7814a970c5e95c4/lemmas/Sublemma/Algebra/FlatBaseChange.lean)
+- `analysis`: [`lemmas/Sublemma/Analysis/LinearProjection.lean`](https://github.com/1-13rm0d/sublemma/blob/2b3552625773dac068afc367c7814a970c5e95c4/lemmas/Sublemma/Analysis/LinearProjection.lean)
+- `combinatorics`: [`lemmas/Sublemma/Combinatorics/GraphCounting.lean`](https://github.com/1-13rm0d/sublemma/blob/2b3552625773dac068afc367c7814a970c5e95c4/lemmas/Sublemma/Combinatorics/GraphCounting.lean)
+- `combinatorics`: [`lemmas/Sublemma/Combinatorics/GraphDecomposition.lean`](https://github.com/1-13rm0d/sublemma/blob/2b3552625773dac068afc367c7814a970c5e95c4/lemmas/Sublemma/Combinatorics/GraphDecomposition.lean)
+- `combinatorics`: [`lemmas/Sublemma/Combinatorics/Peeling.lean`](https://github.com/1-13rm0d/sublemma/blob/2b3552625773dac068afc367c7814a970c5e95c4/lemmas/Sublemma/Combinatorics/Peeling.lean)
+- `hardware-circuits-zk`: [`lemmas/Sublemma.lean`](https://github.com/1-13rm0d/sublemma/blob/2b3552625773dac068afc367c7814a970c5e95c4/lemmas/Sublemma.lean)
+- `hardware-circuits-zk`: [`proofs/arxiv-1810-05317/Challenge.lean`](https://github.com/1-13rm0d/sublemma/blob/2b3552625773dac068afc367c7814a970c5e95c4/proofs/arxiv-1810-05317/Challenge.lean)
+- `hardware-circuits-zk`: [`proofs/arxiv-1810-05317/Solution.lean`](https://github.com/1-13rm0d/sublemma/blob/2b3552625773dac068afc367c7814a970c5e95c4/proofs/arxiv-1810-05317/Solution.lean)
+- `number-theory`: [`lemmas/Sublemma/NumberTheory/Arithmetic.lean`](https://github.com/1-13rm0d/sublemma/blob/2b3552625773dac068afc367c7814a970c5e95c4/lemmas/Sublemma/NumberTheory/Arithmetic.lean)
+- `number-theory`: [`lemmas/Sublemma/NumberTheory/CoveringSystems.lean`](https://github.com/1-13rm0d/sublemma/blob/2b3552625773dac068afc367c7814a970c5e95c4/lemmas/Sublemma/NumberTheory/CoveringSystems.lean)
+- `number-theory`: [`lemmas/Sublemma/NumberTheory/SmoothNumbers.lean`](https://github.com/1-13rm0d/sublemma/blob/2b3552625773dac068afc367c7814a970c5e95c4/lemmas/Sublemma/NumberTheory/SmoothNumbers.lean)

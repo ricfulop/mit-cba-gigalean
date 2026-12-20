@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/posix4e/growing-verified-systems
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ca79e29f7946168a71edea4d654fb9c75c4744cc`
-- **Formal Proof Files:** `27` (out of `63` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b24027d92cd0016784d2e4f5bf6faf157ed91e29`
+- **Formal Proof Files:** `27` (out of `64` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/posix4e__growing-verified-systems.jsonl.gz` (459 B)
-- **Upstream Git Size:** `1.19 MB` | **Stars:** `10` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-13T13:12:03Z`
+- **Upstream Git Size:** `1.20 MB` | **Stars:** `10` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T16:46:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch posix4e/growing-verified-systems --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`code/vouch/Vouch.lean`](https://github.com/posix4e/growing-verified-systems/blob/ca79e29f7946168a71edea4d654fb9c75c4744cc/code/vouch/Vouch.lean)
-- `formalized-papers-general`: [`code/vouch/Vouch/Fuzz.lean`](https://github.com/posix4e/growing-verified-systems/blob/ca79e29f7946168a71edea4d654fb9c75c4744cc/code/vouch/Vouch/Fuzz.lean)
-- `formalized-papers-general`: [`code/vouch/Vouch/Gate.lean`](https://github.com/posix4e/growing-verified-systems/blob/ca79e29f7946168a71edea4d654fb9c75c4744cc/code/vouch/Vouch/Gate.lean)
+- `formalized-papers-general`: [`code/vouch/Vouch.lean`](https://github.com/posix4e/growing-verified-systems/blob/b24027d92cd0016784d2e4f5bf6faf157ed91e29/code/vouch/Vouch.lean)
+- `formalized-papers-general`: [`code/vouch/Vouch/Fuzz.lean`](https://github.com/posix4e/growing-verified-systems/blob/b24027d92cd0016784d2e4f5bf6faf157ed91e29/code/vouch/Vouch/Fuzz.lean)
+- `formalized-papers-general`: [`code/vouch/Vouch/Gate.lean`](https://github.com/posix4e/growing-verified-systems/blob/b24027d92cd0016784d2e4f5bf6faf157ed91e29/code/vouch/Vouch/Gate.lean)

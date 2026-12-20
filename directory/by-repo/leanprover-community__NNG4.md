@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/NNG4
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f9213c4b397ebaa884dfb5b6472a6c8a1ade84f1`
+- **Pinned Commit (`main`):** `7d84b801ceb2e768adedd185b3bda8d0130f0cb6`
 - **Formal Proof Files:** `176` (out of `220` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__NNG4.jsonl.gz` (2.1 KB)
 - **Upstream Git Size:** `3.25 MB` | **Stars:** `430` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T16:08:01Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-20T16:45:18Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch leanprover-community/NNG4 --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`Game.lean`](https://github.com/leanprover-community/NNG4/blob/f9213c4b397ebaa884dfb5b6472a6c8a1ade84f1/Game.lean)
-- `information-game-theory`: [`Game/Doc/Definitions.lean`](https://github.com/leanprover-community/NNG4/blob/f9213c4b397ebaa884dfb5b6472a6c8a1ade84f1/Game/Doc/Definitions.lean)
-- `information-game-theory`: [`Game/Doc/Tactics.lean`](https://github.com/leanprover-community/NNG4/blob/f9213c4b397ebaa884dfb5b6472a6c8a1ade84f1/Game/Doc/Tactics.lean)
-- `tactics-meta-infrastructure`: [`Game/Tactic/Cases.lean`](https://github.com/leanprover-community/NNG4/blob/f9213c4b397ebaa884dfb5b6472a6c8a1ade84f1/Game/Tactic/Cases.lean)
-- `tactics-meta-infrastructure`: [`Game/Tactic/Decide.lean`](https://github.com/leanprover-community/NNG4/blob/f9213c4b397ebaa884dfb5b6472a6c8a1ade84f1/Game/Tactic/Decide.lean)
-- `tactics-meta-infrastructure`: [`Game/Tactic/FromMathlib.lean`](https://github.com/leanprover-community/NNG4/blob/f9213c4b397ebaa884dfb5b6472a6c8a1ade84f1/Game/Tactic/FromMathlib.lean)
+- `information-game-theory`: [`Game.lean`](https://github.com/leanprover-community/NNG4/blob/7d84b801ceb2e768adedd185b3bda8d0130f0cb6/Game.lean)
+- `information-game-theory`: [`Game/Doc/Definitions.lean`](https://github.com/leanprover-community/NNG4/blob/7d84b801ceb2e768adedd185b3bda8d0130f0cb6/Game/Doc/Definitions.lean)
+- `information-game-theory`: [`Game/Doc/Tactics.lean`](https://github.com/leanprover-community/NNG4/blob/7d84b801ceb2e768adedd185b3bda8d0130f0cb6/Game/Doc/Tactics.lean)
+- `tactics-meta-infrastructure`: [`Game/Tactic/Cases.lean`](https://github.com/leanprover-community/NNG4/blob/7d84b801ceb2e768adedd185b3bda8d0130f0cb6/Game/Tactic/Cases.lean)
+- `tactics-meta-infrastructure`: [`Game/Tactic/Decide.lean`](https://github.com/leanprover-community/NNG4/blob/7d84b801ceb2e768adedd185b3bda8d0130f0cb6/Game/Tactic/Decide.lean)
+- `tactics-meta-infrastructure`: [`Game/Tactic/FromMathlib.lean`](https://github.com/leanprover-community/NNG4/blob/7d84b801ceb2e768adedd185b3bda8d0130f0cb6/Game/Tactic/FromMathlib.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pmocz/noether
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8f06adc078ec327c0d1f0e809fd449c7f72b6d50`
-- **Formal Proof Files:** `209` (out of `344` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c6bc52c89749f5107ae57e8a95e802e6f0af290f`
+- **Formal Proof Files:** `209` (out of `352` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pmocz__noether.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `3.96 MB` | **Stars:** `107` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T11:57:55Z`
+- **Upstream Git Size:** `10.70 MB` | **Stars:** `110` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T17:46:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch pmocz/noether --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Noether.lean`](https://github.com/pmocz/noether/blob/8f06adc078ec327c0d1f0e809fd449c7f72b6d50/lean/Noether.lean)
-- `tactics-meta-infrastructure`: [`lean/Noether/Axis.lean`](https://github.com/pmocz/noether/blob/8f06adc078ec327c0d1f0e809fd449c7f72b6d50/lean/Noether/Axis.lean)
-- `tactics-meta-infrastructure`: [`lean/Noether/Eval.lean`](https://github.com/pmocz/noether/blob/8f06adc078ec327c0d1f0e809fd449c7f72b6d50/lean/Noether/Eval.lean)
+- `tactics-meta-infrastructure`: [`lean/Noether.lean`](https://github.com/pmocz/noether/blob/c6bc52c89749f5107ae57e8a95e802e6f0af290f/lean/Noether.lean)
+- `tactics-meta-infrastructure`: [`lean/Noether/Axis.lean`](https://github.com/pmocz/noether/blob/c6bc52c89749f5107ae57e8a95e802e6f0af290f/lean/Noether/Axis.lean)
+- `tactics-meta-infrastructure`: [`lean/Noether/Eval.lean`](https://github.com/pmocz/noether/blob/c6bc52c89749f5107ae57e8a95e802e6f0af290f/lean/Noether/Eval.lean)

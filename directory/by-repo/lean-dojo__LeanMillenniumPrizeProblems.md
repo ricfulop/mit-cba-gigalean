@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `603053dc267cf3efe422f438eb78098c0ececd6f`
 - **Formal Proof Files:** `31` (out of `56` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-dojo__LeanMillenniumPrizeProblems.jsonl.gz` (756 B)
-- **Upstream Git Size:** `30.19 MB` | **Stars:** `73` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `30.19 MB` | **Stars:** `74` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-09-14T22:20:36Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

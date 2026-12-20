@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f21a76a3b54c86f4b974b55879e18e5a7d554180`
 - **Formal Proof Files:** `53` (out of `73` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/math-optimization-problems__c45a-romanoff-constant.jsonl.gz` (673 B)
-- **Upstream Git Size:** `653.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `646.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T11:22:22Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A Lean Certificate for the Refutation of Pintz's R_0 Bound.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LionSR/TNLean
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e489e675b2520700d3a10f6e9da2a002393590f0`
+- **Pinned Commit (`main`):** `a1ecc6aa03577cc0e4d122f1fbf01c05a309c157`
 - **Formal Proof Files:** `3,861` (out of `6,559` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LionSR__TNLean.jsonl.gz` (50.8 KB)
 - **Upstream Git Size:** `167.66 MB` | **Stars:** `52` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-19T21:58:14Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-20T13:25:31Z`
 - **Notes:** Tensor-network theory formalized in Lean 4.
 
 ## Agent Commands
@@ -35,14 +35,14 @@ python3 scripts/gigalean.py fetch LionSR/TNLean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`TNLean/Algebra/ComplexOfInt.lean`](https://github.com/LionSR/TNLean/blob/e489e675b2520700d3a10f6e9da2a002393590f0/TNLean/Algebra/ComplexOfInt.lean)
-- `algebra`: [`TNLean/Algebra/FiniteHankelRank.lean`](https://github.com/LionSR/TNLean/blob/e489e675b2520700d3a10f6e9da2a002393590f0/TNLean/Algebra/FiniteHankelRank.lean)
-- `algebra`: [`TNLean/Algebra/GInjective.lean`](https://github.com/LionSR/TNLean/blob/e489e675b2520700d3a10f6e9da2a002393590f0/TNLean/Algebra/GInjective.lean)
-- `computer-science-verification`: [`verification/area-law-2d/Challenge.lean`](https://github.com/LionSR/TNLean/blob/e489e675b2520700d3a10f6e9da2a002393590f0/verification/area-law-2d/Challenge.lean)
-- `computer-science-verification`: [`verification/area-law/Challenge.lean`](https://github.com/LionSR/TNLean/blob/e489e675b2520700d3a10f6e9da2a002393590f0/verification/area-law/Challenge.lean)
-- `computer-science-verification`: [`verification/area-law/Solution.lean`](https://github.com/LionSR/TNLean/blob/e489e675b2520700d3a10f6e9da2a002393590f0/verification/area-law/Solution.lean)
-- `tactics-meta-infrastructure`: [`TNLean/Tactic/Attr.lean`](https://github.com/LionSR/TNLean/blob/e489e675b2520700d3a10f6e9da2a002393590f0/TNLean/Tactic/Attr.lean)
-- `tactics-meta-infrastructure`: [`TNLean/Tactic/MatrixReciprocalSmul.lean`](https://github.com/LionSR/TNLean/blob/e489e675b2520700d3a10f6e9da2a002393590f0/TNLean/Tactic/MatrixReciprocalSmul.lean)
-- `tensors-ml-gpu`: [`TNLean.lean`](https://github.com/LionSR/TNLean/blob/e489e675b2520700d3a10f6e9da2a002393590f0/TNLean.lean)
-- `tensors-ml-gpu`: [`TNLean/Algebra.lean`](https://github.com/LionSR/TNLean/blob/e489e675b2520700d3a10f6e9da2a002393590f0/TNLean/Algebra.lean)
-- `tensors-ml-gpu`: [`TNLean/Archive/BlockSepCounterexample.lean`](https://github.com/LionSR/TNLean/blob/e489e675b2520700d3a10f6e9da2a002393590f0/TNLean/Archive/BlockSepCounterexample.lean)
+- `algebra`: [`TNLean/Algebra/ComplexOfInt.lean`](https://github.com/LionSR/TNLean/blob/a1ecc6aa03577cc0e4d122f1fbf01c05a309c157/TNLean/Algebra/ComplexOfInt.lean)
+- `algebra`: [`TNLean/Algebra/FiniteHankelRank.lean`](https://github.com/LionSR/TNLean/blob/a1ecc6aa03577cc0e4d122f1fbf01c05a309c157/TNLean/Algebra/FiniteHankelRank.lean)
+- `algebra`: [`TNLean/Algebra/GInjective.lean`](https://github.com/LionSR/TNLean/blob/a1ecc6aa03577cc0e4d122f1fbf01c05a309c157/TNLean/Algebra/GInjective.lean)
+- `computer-science-verification`: [`verification/area-law-2d/Challenge.lean`](https://github.com/LionSR/TNLean/blob/a1ecc6aa03577cc0e4d122f1fbf01c05a309c157/verification/area-law-2d/Challenge.lean)
+- `computer-science-verification`: [`verification/area-law/Challenge.lean`](https://github.com/LionSR/TNLean/blob/a1ecc6aa03577cc0e4d122f1fbf01c05a309c157/verification/area-law/Challenge.lean)
+- `computer-science-verification`: [`verification/area-law/Solution.lean`](https://github.com/LionSR/TNLean/blob/a1ecc6aa03577cc0e4d122f1fbf01c05a309c157/verification/area-law/Solution.lean)
+- `tactics-meta-infrastructure`: [`TNLean/Tactic/Attr.lean`](https://github.com/LionSR/TNLean/blob/a1ecc6aa03577cc0e4d122f1fbf01c05a309c157/TNLean/Tactic/Attr.lean)
+- `tactics-meta-infrastructure`: [`TNLean/Tactic/MatrixReciprocalSmul.lean`](https://github.com/LionSR/TNLean/blob/a1ecc6aa03577cc0e4d122f1fbf01c05a309c157/TNLean/Tactic/MatrixReciprocalSmul.lean)
+- `tensors-ml-gpu`: [`TNLean.lean`](https://github.com/LionSR/TNLean/blob/a1ecc6aa03577cc0e4d122f1fbf01c05a309c157/TNLean.lean)
+- `tensors-ml-gpu`: [`TNLean/Algebra.lean`](https://github.com/LionSR/TNLean/blob/a1ecc6aa03577cc0e4d122f1fbf01c05a309c157/TNLean/Algebra.lean)
+- `tensors-ml-gpu`: [`TNLean/Archive/BlockSepCounterexample.lean`](https://github.com/LionSR/TNLean/blob/a1ecc6aa03577cc0e4d122f1fbf01c05a309c157/TNLean/Archive/BlockSepCounterexample.lean)

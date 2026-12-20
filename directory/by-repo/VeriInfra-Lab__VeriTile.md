@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/VeriInfra-Lab/VeriTile
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `53e5a07a8d6cfd315810af7cbc27540e384e10bb`
+- **Pinned Commit (`main`):** `b7e5c488a8617d499670baf99c9aa9477e0211f6`
 - **Formal Proof Files:** `1,266` (out of `1,718` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VeriInfra-Lab__VeriTile.jsonl.gz` (14.5 KB)
-- **Upstream Git Size:** `36.08 MB` | **Stars:** `36` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-12-20T09:48:51Z`
+- **Upstream Git Size:** `36.23 MB` | **Stars:** `36` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-12-20T16:26:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,15 +38,15 @@ python3 scripts/gigalean.py fetch VeriInfra-Lab/VeriTile --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`VeriTile/Triton/Concurrency/Atomic.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/53e5a07a8d6cfd315810af7cbc27540e384e10bb/VeriTile/Triton/Concurrency/Atomic.lean)
-- `computer-science-verification`: [`VeriTile/Triton/Concurrency/Discipline.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/53e5a07a8d6cfd315810af7cbc27540e384e10bb/VeriTile/Triton/Concurrency/Discipline.lean)
-- `computer-science-verification`: [`VeriTile/Triton/Concurrency/ProducerConsumer.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/53e5a07a8d6cfd315810af7cbc27540e384e10bb/VeriTile/Triton/Concurrency/ProducerConsumer.lean)
-- `formalized-papers-general`: [`VeriTile/Examples/ApproxGeLU.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/53e5a07a8d6cfd315810af7cbc27540e384e10bb/VeriTile/Examples/ApproxGeLU.lean)
-- `formalized-papers-general`: [`VeriTile/Examples/ApproxGeLU/Certified.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/53e5a07a8d6cfd315810af7cbc27540e384e10bb/VeriTile/Examples/ApproxGeLU/Certified.lean)
-- `formalized-papers-general`: [`VeriTile/Examples/ApproxGeLU/Elementary.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/53e5a07a8d6cfd315810af7cbc27540e384e10bb/VeriTile/Examples/ApproxGeLU/Elementary.lean)
-- `tactics-meta-infrastructure`: [`VeriTile/Meta/Disprove.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/53e5a07a8d6cfd315810af7cbc27540e384e10bb/VeriTile/Meta/Disprove.lean)
-- `tactics-meta-infrastructure`: [`VeriTile/Meta/EquivDecompose.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/53e5a07a8d6cfd315810af7cbc27540e384e10bb/VeriTile/Meta/EquivDecompose.lean)
-- `tactics-meta-infrastructure`: [`VeriTile/Meta/FPProve.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/53e5a07a8d6cfd315810af7cbc27540e384e10bb/VeriTile/Meta/FPProve.lean)
-- `tensors-ml-gpu`: [`VeriTile/Math/GeluTaylor20Cert.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/53e5a07a8d6cfd315810af7cbc27540e384e10bb/VeriTile/Math/GeluTaylor20Cert.lean)
-- `tensors-ml-gpu`: [`VeriTile/Math/GeluTaylor20PolyBound.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/53e5a07a8d6cfd315810af7cbc27540e384e10bb/VeriTile/Math/GeluTaylor20PolyBound.lean)
-- `tensors-ml-gpu`: [`VeriTile/Math/GeluTaylor20PolyDef.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/53e5a07a8d6cfd315810af7cbc27540e384e10bb/VeriTile/Math/GeluTaylor20PolyDef.lean)
+- `computer-science-verification`: [`VeriTile/Triton/Concurrency/Atomic.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/b7e5c488a8617d499670baf99c9aa9477e0211f6/VeriTile/Triton/Concurrency/Atomic.lean)
+- `computer-science-verification`: [`VeriTile/Triton/Concurrency/Discipline.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/b7e5c488a8617d499670baf99c9aa9477e0211f6/VeriTile/Triton/Concurrency/Discipline.lean)
+- `computer-science-verification`: [`VeriTile/Triton/Concurrency/ProducerConsumer.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/b7e5c488a8617d499670baf99c9aa9477e0211f6/VeriTile/Triton/Concurrency/ProducerConsumer.lean)
+- `formalized-papers-general`: [`VeriTile/Examples/ApproxGeLU.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/b7e5c488a8617d499670baf99c9aa9477e0211f6/VeriTile/Examples/ApproxGeLU.lean)
+- `formalized-papers-general`: [`VeriTile/Examples/ApproxGeLU/Certified.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/b7e5c488a8617d499670baf99c9aa9477e0211f6/VeriTile/Examples/ApproxGeLU/Certified.lean)
+- `formalized-papers-general`: [`VeriTile/Examples/ApproxGeLU/Elementary.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/b7e5c488a8617d499670baf99c9aa9477e0211f6/VeriTile/Examples/ApproxGeLU/Elementary.lean)
+- `tactics-meta-infrastructure`: [`VeriTile/Meta/Disprove.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/b7e5c488a8617d499670baf99c9aa9477e0211f6/VeriTile/Meta/Disprove.lean)
+- `tactics-meta-infrastructure`: [`VeriTile/Meta/EquivDecompose.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/b7e5c488a8617d499670baf99c9aa9477e0211f6/VeriTile/Meta/EquivDecompose.lean)
+- `tactics-meta-infrastructure`: [`VeriTile/Meta/FPProve.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/b7e5c488a8617d499670baf99c9aa9477e0211f6/VeriTile/Meta/FPProve.lean)
+- `tensors-ml-gpu`: [`VeriTile/Math/GeluTaylor20Cert.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/b7e5c488a8617d499670baf99c9aa9477e0211f6/VeriTile/Math/GeluTaylor20Cert.lean)
+- `tensors-ml-gpu`: [`VeriTile/Math/GeluTaylor20PolyBound.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/b7e5c488a8617d499670baf99c9aa9477e0211f6/VeriTile/Math/GeluTaylor20PolyBound.lean)
+- `tensors-ml-gpu`: [`VeriTile/Math/GeluTaylor20PolyDef.lean`](https://github.com/VeriInfra-Lab/VeriTile/blob/b7e5c488a8617d499670baf99c9aa9477e0211f6/VeriTile/Math/GeluTaylor20PolyDef.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3494e983502d18acc05238255a731ef655ac2d3b`
 - **Formal Proof Files:** `4` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MelQiao__lean-proofs.jsonl.gz` (203 B)
-- **Upstream Git Size:** `16.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `16.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-12T18:50:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A colouring ruling out W(3, 29) = 868.
 

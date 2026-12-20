@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `19` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RoaminS__prh-jepa-extended-lean4.jsonl.gz` (427 B)
 - **Upstream Git Size:** `144.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T16:14:44Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T13:34:18Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Formalizing and Extending the Platonic Representation Theorem for JEPAs in Lean 4.
 
 ## Agent Commands

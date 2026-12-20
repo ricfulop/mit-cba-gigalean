@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `894591c153dc506f7e852836cac6acc8af13c9c7`
 - **Formal Proof Files:** `14` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lanyonai__IdealMHD.jsonl.gz` (275 B)
-- **Upstream Git Size:** `1.82 MB` | **Stars:** `13` | **License:** `MIT`
+- **Upstream Git Size:** `1.82 MB` | **Stars:** `18` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T08:28:00Z`
 - **Notes:** Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1D/2D/3D ideal magnetohydrodynamics (with hyperbolic divergence cleaning).
 

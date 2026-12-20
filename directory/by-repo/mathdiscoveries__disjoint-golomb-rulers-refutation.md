@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `95` (out of `109` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__disjoint-golomb-rulers-refutation.jsonl.gz` (969 B)
 - **Upstream Git Size:** `243.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T04:58:44Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-20T13:31:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Refutation of the Disjoint Golomb Rulers Conjecture.
 
 ## Agent Commands

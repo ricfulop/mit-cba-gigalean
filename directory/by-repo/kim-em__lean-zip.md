@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `0ec87527f685364142e677fd0f1793ee2d92cbfc`
 - **Formal Proof Files:** `114` (out of `138` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__lean-zip.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `50.95 MB` | **Stars:** `170` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `50.95 MB` | **Stars:** `171` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T02:19:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
