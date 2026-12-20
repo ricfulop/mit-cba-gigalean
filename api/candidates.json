@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-20T04:10:14Z",
+  "checked_at_utc": "2026-12-20T06:24:16Z",
   "lookback_days": 14,
-  "candidate_count": 53,
+  "candidate_count": 54,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -130,7 +130,7 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-20T01:57:07Z",
+      "pushed_at": "2026-12-20T06:22:33Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
@@ -214,17 +214,6 @@
       "head_sha": "22fee5f1faddff5ec51ff9a211ca06c1bd900f83"
     },
     {
-      "full_name": "jeffgurd888/thet-logos",
-      "html_url": "https://github.com/jeffgurd888/thet-logos",
-      "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-19T20:24:56Z",
-      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
-      "suggested_domain": "category-theory",
-      "discovery_source": "github_search",
-      "head_sha": "f6d331cd512a287ba55403540193a2810d0ebbcc"
-    },
-    {
       "full_name": "lfglabs-dev/lean-native",
       "html_url": "https://github.com/lfglabs-dev/lean-native",
       "stars": 3,
@@ -236,11 +225,33 @@
       "head_sha": "66fc976497400c8a371dba2a479ac5a71b586e0f"
     },
     {
+      "full_name": "futurepaul/bitcoinmath",
+      "html_url": "https://github.com/futurepaul/bitcoinmath",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T04:29:46Z",
+      "description": "Open-source Lean 4 research monorepo: Bitcoin/elliptic-curve cryptography (secp256k1, NIST P-521, ECPP, Weil bounds), finite-field & multiplicative complexity, and Boolean/algebraic circuit lower bounds",
+      "suggested_domain": "algebra",
+      "discovery_source": "github_search",
+      "head_sha": "f5401914b797b9a356fba33b9ece15a761d41d07"
+    },
+    {
+      "full_name": "jeffgurd888/thet-logos",
+      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "stars": 3,
+      "default_branch": "master",
+      "pushed_at": "2026-12-20T04:40:28Z",
+      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
+      "suggested_domain": "category-theory",
+      "discovery_source": "github_search",
+      "head_sha": "550bd400397506070bac5887a44f15aabd2e95af"
+    },
+    {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-20T00:54:24Z",
+      "pushed_at": "2026-12-20T06:02:46Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
@@ -444,11 +455,11 @@
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-20T03:08:32Z",
-      "description": "Zero-Mathlib Lean 4.37 diamond: RV64IMW ISA, verified Sv39 microkernel, pure-CIC0 Cmos0 + SKY130A SoC (17/17 mutants killed, 39 nanoda closures).",
+      "pushed_at": "2026-12-20T04:18:22Z",
+      "description": "M-Gemini · Zero-Mathlib Lean 4.37 diamond + 12 bare-metal Rust crates (metal/): RV64IMW+Sv39 ISA/OS, pure-CIC0 Cmos0 + SKY130A SoC (17/17 HW mutants, 6 PR-0b VCG checks).",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "eaaaf324ae14b5b133c4633ef8e0d5688f1fb282"
+      "head_sha": "82b989fd55fcf3886e779cb842330741a38a6449"
     },
     {
       "full_name": "bocowgill/stable-matchings-lower-tail",
