@@ -346,3 +346,124 @@ def test_oauth_redirects_and_duplicate_claim_do_not_issue_sessions(api, monkeypa
     with pytest.raises(profiles.ProfileAuthError):
         store.complete_oauth_callback("github", "test", state)
     assert not store.complete_oauth_callback("github", "test", state)[0]
+
+
+def test_submissions_and_vbm_writes_accept_researcher_session_and_login_key(api, tmp_path, monkeypatch):
+    app, store = api
+    monkeypatch.setenv("GIGALEAN_WRITE_API_KEYS", "glk_write_server_secret_0123456789")
+    monkeypatch.setenv("GIGALEAN_SUBMISSIONS_DIR", str(tmp_path / "submissions"))
+    monkeypatch.setenv("GIGALEAN_VBM_DB", str(tmp_path / "vbm.db"))
+
+    sub_payload = {
+        "kind": "proof_snippet",
+        "title": "Researcher Auth Proof Submission",
+        "author": "Ada Lovelace",
+        "affiliation": "MIT CBA",
+        "domain": "algebra",
+        "lean_code": "theorem zero_le_demo (n : Nat) : 0 ≤ n := Nat.zero_le n",
+    }
+    vbm_payload = {
+        "statement_title": "Zero less than or equal to n",
+        "lean_statement": "theorem zero_le_demo (n : Nat) : 0 ≤ n := Nat.zero_le n",
+        "dependencies": [],
+    }
+
+    # Unauthenticated and bogus keys are rejected with 401
+    call(app, "submissions", sub_payload, status=401)
+    call(app, "submissions", sub_payload, extra=[(b"x-gigalean-key", b"glk_wrong_key")], status=401)
+    call(app, "vbm/blocks", vbm_payload, status=401)
+
+    # Server write key still works
+    srv_res = call(
+        app,
+        "submissions",
+        sub_payload,
+        extra=[(b"x-gigalean-key", b"glk_write_server_secret_0123456789")],
+        status=201,
+    )
+    assert srv_res["ok"] and srv_res["submission"]["submission_id"].startswith("sub-")
+    assert "submitted_by_handle" not in srv_res["submission"]
+
+    # Claimed researcher session token works without X-GigaLean-Key (and even if stale X-GigaLean-Key is sent)
+    owner_token = claim(app, "ada")
+    sess_res = call(app, "submissions", sub_payload, token=owner_token, status=201)
+    assert sess_res["ok"] and sess_res["submission"]["submitted_by_handle"] == "ada"
+
+    stale_plus_sess = call(
+        app,
+        "submissions",
+        sub_payload,
+        token=owner_token,
+        extra=[(b"x-gigalean-key", b"glk_stale_wrong_key")],
+        status=201,
+    )
+    assert stale_plus_sess["ok"] and stale_plus_sess["submission"]["submitted_by_handle"] == "ada"
+
+    # Researcher glk_ profile login key works directly in X-GigaLean-Key (without Bearer session)
+    login_key = call(app, "auth/key", token=owner_token)["login_key"]
+    assert login_key.startswith("glk_")
+    key_res = call(
+        app,
+        "submissions",
+        sub_payload,
+        extra=[(b"x-gigalean-key", login_key.encode())],
+        status=201,
+    )
+    assert key_res["ok"] and key_res["submission"]["submitted_by_handle"] == "ada"
+
+    # Both researcher session and login key work on /api/v1/vbm/blocks
+    vbm_sess = call(app, "vbm/blocks", {**vbm_payload, "block_id": "vbm:sess1"}, token=owner_token, status=201)
+    assert vbm_sess.get("block_id") == "vbm:sess1"
+    vbm_key = call(
+        app,
+        "vbm/blocks",
+        {**vbm_payload, "block_id": "vbm:key1"},
+        extra=[(b"x-gigalean-key", login_key.encode())],
+        status=201,
+    )
+    assert vbm_key.get("block_id") == "vbm:key1"
+
+    # MCP gigalean_submit_proof accepts researcher login key / session, while retract=True still needs server key
+    mcp_submit = call(
+        app,
+        "/mcp/v1",
+        {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "tools/call",
+            "params": {"name": "gigalean_submit_proof", "arguments": sub_payload},
+        },
+        extra=[(b"x-gigalean-key", login_key.encode())],
+        status=200,
+    )
+    assert mcp_submit["result"]["isError"] is False
+    assert mcp_submit["result"]["structuredContent"]["submission"]["submitted_by_handle"] == "ada"
+
+    mcp_retract = call(
+        app,
+        "/mcp/v1",
+        {
+            "jsonrpc": "2.0",
+            "id": 2,
+            "method": "tools/call",
+            "params": {"name": "gigalean_vbm_audit", "arguments": {"retract": True}},
+        },
+        token=owner_token,
+        extra=[(b"x-gigalean-key", login_key.encode())],
+        status=200,
+    )
+    assert mcp_retract["result"]["isError"] is True
+    assert "Unauthorized" in mcp_retract["result"]["structuredContent"]["error"]
+
+    # Legacy unverified session is rejected
+    add_legacy_session(store, "legacy-user", "legacy-tok-123", provider="web")
+    call(app, "submissions", sub_payload, token="legacy-tok-123", status=401)
+
+    # Rotating login key immediately invalidates old login key
+    new_key = call(app, "auth/key", token=owner_token)["login_key"]
+    call(app, "submissions", sub_payload, extra=[(b"x-gigalean-key", login_key.encode())], status=401)
+    call(app, "submissions", sub_payload, extra=[(b"x-gigalean-key", new_key.encode())], status=201)
+
+    # Logging out immediately invalidates session token
+    call(app, "auth/logout", token=owner_token)
+    call(app, "submissions", sub_payload, token=owner_token, status=401)

@@ -857,6 +857,7 @@ class GigaLeanProfileStore:
                     profile_handle TEXT PRIMARY KEY REFERENCES profiles(handle) ON DELETE CASCADE,
                     key_hash TEXT NOT NULL
                 );
+                CREATE INDEX IF NOT EXISTS idx_login_keys_hash ON login_keys(key_hash);
                 CREATE TABLE IF NOT EXISTS backup_emails (
                     id TEXT PRIMARY KEY,
                     profile_handle TEXT NOT NULL REFERENCES profiles(handle) ON DELETE CASCADE,
@@ -2695,6 +2696,28 @@ class GigaLeanProfileStore:
                 raise ProfileAuthError("Invalid handle or sign-in key.")
             token = self._new_session(conn, handle, "login_key")
         return {"profile": self.get_profile(handle), "session_token": token}
+
+    def authenticate_credential(self, credential: str | None) -> str | None:
+        """Return the claimed profile handle for an active owner session token or `glk_` login key."""
+        token = (credential or "").strip()
+        if not token:
+            return None
+        with self._connect() as conn:
+            row = self._session(conn, token)
+            if row and row["provider"] in _OWNER_SESSIONS:
+                return str(row["profile_handle"])
+            if token.startswith("glk_"):
+                key_hash = _hash_token(token)
+                key_row = conn.execute(
+                    "SELECT lk.profile_handle, lk.key_hash "
+                    "FROM login_keys lk "
+                    "JOIN profiles p ON p.handle = lk.profile_handle "
+                    "WHERE lk.key_hash = ? AND p.claimed = 1",
+                    (key_hash,),
+                ).fetchone()
+                if key_row and secrets.compare_digest(key_row["key_hash"], key_hash):
+                    return str(key_row["profile_handle"])
+        return None
 
     def build_oauth_authorize_url(
         self,

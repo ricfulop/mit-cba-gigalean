@@ -189,11 +189,19 @@ def _display_saved_path(path: Path, repo_root: Path) -> str:
         return str(path)
 
 
-def save_submission(repo_root: Path, payload: dict[str, Any]) -> tuple[bool, list[str], dict[str, Any]]:
+def save_submission(
+    repo_root: Path,
+    payload: dict[str, Any],
+    *,
+    submitted_by_handle: str | None = None,
+) -> tuple[bool, list[str], dict[str, Any]]:
     """Validate and persist a submission into submissions/pending/ (or GIGALEAN_SUBMISSIONS_DIR)."""
     ok, errors, record = validate_submission(payload)
     if not ok:
         return False, errors, record
+
+    if submitted_by_handle:
+        record["submitted_by_handle"] = submitted_by_handle
 
     out_dir = resolve_submissions_dir(repo_root)
     out_dir.mkdir(parents=True, exist_ok=True)

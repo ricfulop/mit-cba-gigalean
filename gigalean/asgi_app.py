@@ -39,7 +39,6 @@ from .mcp_server import (
     READ_ROUTES,
     SERVER_INFO,
     read_request,
-    verify_write_key,
 )
 from .profiles import ProfileAuthError
 from .snapshot import lean_version_matches
@@ -968,7 +967,9 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
 
         # Tiered per-IP / API-key rate limiting (exempts /health & /api/v1/health; generous for OpenResearch)
         client_ip = _extract_client_ip(scope, header_val)
-        req_api_key = header_val(b"x-gigalean-key") or bearer_token()
+        header_api_key = header_val(b"x-gigalean-key")
+        req_bearer = bearer_token()
+        req_api_key = header_api_key or req_bearer
         rl_ok, rl_meta = runtime.rate_limiter.check(
             client_ip=client_ip,
             method=method,
@@ -1069,7 +1070,11 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     for item in payload:
                         item_timing: dict[str, float] = {"db_ms": 0.0}
                         response = await asyncio.to_thread(
-                            runtime.core.handle_jsonrpc, item, api_key=req_api_key, timing_out=item_timing
+                            runtime.core.handle_jsonrpc,
+                            item,
+                            api_key=header_api_key,
+                            auth_token=req_bearer,
+                            timing_out=item_timing,
                         )
                         req_timing["db_ms"] = round(req_timing["db_ms"] + item_timing["db_ms"], 2)
                         if response is not None:
@@ -1077,7 +1082,11 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     await _send_bytes(send, 200, runtime._encode_json(responses))
                     return
                 resp = await asyncio.to_thread(
-                    runtime.core.handle_jsonrpc, payload, api_key=req_api_key, timing_out=req_timing
+                    runtime.core.handle_jsonrpc,
+                    payload,
+                    api_key=header_api_key,
+                    auth_token=req_bearer,
+                    timing_out=req_timing,
                 )
                 if resp is None:
                     await _send_bytes(send, 202, b"", b"application/json", b"no-store", head_only=True)
@@ -1128,11 +1137,19 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 return
 
             if norm_path in {"/api/v1/vbm/blocks", "/api/v1/vbm/register"}:
-                if not verify_write_key(req_api_key):
+                auth_ok, _auth_handle = await asyncio.to_thread(
+                    runtime.core.authorize_researcher_write, header_api_key, req_bearer
+                )
+                if not auth_ok:
                     await _send_bytes(
                         send,
                         401,
-                        runtime._encode_json({"ok": False, "error": "Unauthorized: valid X-GigaLean-Key header required."}),
+                        runtime._encode_json(
+                            {
+                                "ok": False,
+                                "error": "Unauthorized: valid X-GigaLean-Key or signed-in GigaLean researcher session required.",
+                            }
+                        ),
                     )
                     return
                 if not isinstance(payload, dict):
@@ -1162,14 +1179,24 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 return
 
             if norm_path == "/api/v1/submissions":
-                if not verify_write_key(req_api_key):
+                auth_ok, auth_handle = await asyncio.to_thread(
+                    runtime.core.authorize_researcher_write, header_api_key, req_bearer
+                )
+                if not auth_ok:
                     await _send_bytes(
                         send,
                         401,
-                        runtime._encode_json({"ok": False, "error": "Unauthorized: valid X-GigaLean-Key header required."}),
+                        runtime._encode_json(
+                            {
+                                "ok": False,
+                                "error": "Unauthorized: valid X-GigaLean-Key or signed-in GigaLean researcher session required.",
+                            }
+                        ),
                     )
                     return
-                ok, errors, record = await asyncio.to_thread(save_submission, runtime.repo_root, payload)
+                ok, errors, record = await asyncio.to_thread(
+                    save_submission, runtime.repo_root, payload, submitted_by_handle=auth_handle
+                )
                 if not ok:
                     await _send_bytes(send, 422, runtime._encode_json({"ok": False, "errors": errors, "submission": record}))
                     return

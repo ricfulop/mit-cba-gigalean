@@ -415,12 +415,42 @@ class GigaLeanMCPCore:
             resolve_dep=_resolve_dep,
         )
 
+    def authorize_researcher_write(
+        self,
+        api_key: str | None = None,
+        auth_token: str | None = None,
+    ) -> tuple[bool, str | None]:
+        """Authorize proof submission or VBM block registration.
+
+        Accepts either a configured server write key (`GIGALEAN_WRITE_API_KEYS`)
+        or a claimed GigaLean researcher credential (active owner session token
+        via `Authorization: Bearer` or researcher `glk_` login key via `X-GigaLean-Key`).
+        Returns `(authorized, authenticated_handle)`.
+        """
+        if not write_auth_enforced():
+            handle = self.profiles.authenticate_credential(auth_token) or self.profiles.authenticate_credential(api_key)
+            return True, handle
+        for cred in (api_key, auth_token):
+            if verify_write_key(cred):
+                handle = (
+                    self.profiles.authenticate_credential(auth_token)
+                    if auth_token and auth_token != cred
+                    else None
+                )
+                return True, handle
+        for cred in (auth_token, api_key):
+            handle = self.profiles.authenticate_credential(cred)
+            if handle:
+                return True, handle
+        return False, None
+
     def call_tool(
         self,
         name: str,
         args: dict[str, Any] | None = None,
         *,
         api_key: str = "",
+        auth_token: str = "",
         timing_out: dict[str, float] | None = None,
     ) -> Any:
         args = args or {}
@@ -510,8 +540,12 @@ class GigaLeanMCPCore:
                 timing_out=timing_out,
             )
         if name in ("gigalean_vbm_register", "gigalean_clm_register"):
-            if not verify_write_key(api_key):
-                return {"ok": False, "error": "Unauthorized: valid X-GigaLean-Key header required for VBM writes."}
+            auth_ok, _auth_handle = self.authorize_researcher_write(api_key, auth_token)
+            if not auth_ok:
+                return {
+                    "ok": False,
+                    "error": "Unauthorized: valid X-GigaLean-Key or signed-in GigaLean researcher session required for VBM writes.",
+                }
             title = str(args["statement_title"])
             lean_stmt = str(args["lean_statement"])
             block_id = str(args.get("block_id") or f"vbm:{abs(hash((title, lean_stmt))) % 10**10:010d}")
@@ -522,7 +556,7 @@ class GigaLeanMCPCore:
                 deps=list(args["dependencies"]),
             )
         if name in ("gigalean_vbm_audit", "gigalean_clm_audit"):
-            if args.get("retract") and not verify_write_key(api_key):
+            if args.get("retract") and not (verify_write_key(api_key) or verify_write_key(auth_token)):
                 return {"ok": False, "error": "Unauthorized: valid X-GigaLean-Key header required for VBM retraction."}
             changes_path = self.repo_root / "api" / "changes.json"
             affected = self.clm.audit_upstream_changes(changes_path)
@@ -550,9 +584,13 @@ class GigaLeanMCPCore:
                 offset=int(args.get("offset", 0)),
             )
         if name == "gigalean_submit_proof":
-            if not verify_write_key(api_key):
-                return {"ok": False, "error": "Unauthorized: valid X-GigaLean-Key header required for proof submissions."}
-            ok, errors, record = save_submission(self.repo_root, args)
+            auth_ok, auth_handle = self.authorize_researcher_write(api_key, auth_token)
+            if not auth_ok:
+                return {
+                    "ok": False,
+                    "error": "Unauthorized: valid X-GigaLean-Key or signed-in GigaLean researcher session required for proof submissions.",
+                }
+            ok, errors, record = save_submission(self.repo_root, args, submitted_by_handle=auth_handle)
             if not ok:
                 return {"ok": False, "errors": errors, "submission": record}
             return {
@@ -619,6 +657,7 @@ class GigaLeanMCPCore:
         req: dict[str, Any],
         *,
         api_key: str = "",
+        auth_token: str = "",
         timing_out: dict[str, float] | None = None,
     ) -> dict[str, Any] | None:
         req_id = req.get("id")
@@ -649,7 +688,7 @@ class GigaLeanMCPCore:
             elif method == "tools/call":
                 tool_name = params.get("name")
                 tool_args = params.get("arguments") or {}
-                out = self.call_tool(tool_name, tool_args, api_key=api_key, timing_out=timing_out)
+                out = self.call_tool(tool_name, tool_args, api_key=api_key, auth_token=auth_token, timing_out=timing_out)
                 result = {
                     "content": [{"type": "text", "text": json.dumps(out, indent=2, ensure_ascii=False)}],
                     "structuredContent": out if isinstance(out, dict) else {"items": out},
@@ -809,9 +848,19 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 self.do_GET()
                 return
             if path == "/api/v1/submissions":
+                header_key = (self.headers.get("X-GigaLean-Key") or "").strip()
+                auth_hdr = (self.headers.get("Authorization") or "").strip()
+                bearer = auth_hdr[7:].strip() if auth_hdr.lower().startswith("bearer ") else ""
+                auth_ok, auth_handle = core.authorize_researcher_write(header_key, bearer)
+                if not auth_ok:
+                    self._send_json(
+                        401,
+                        {"ok": False, "error": "Unauthorized: valid X-GigaLean-Key or signed-in GigaLean researcher session required."},
+                    )
+                    return
                 try:
                     payload = self._read_json_body()
-                    ok, errors, record = save_submission(core.repo_root, payload)
+                    ok, errors, record = save_submission(core.repo_root, payload, submitted_by_handle=auth_handle)
                 except Exception as exc:
                     self._send_json(400, {"ok": False, "errors": [str(exc)]})
                     return
