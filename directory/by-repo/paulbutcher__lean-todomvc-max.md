@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `44` (out of `77` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/paulbutcher__lean-todomvc-max.jsonl.gz` (619 B)
 - **Upstream Git Size:** `970.0 KB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T23:37:26Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T13:38:25Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
