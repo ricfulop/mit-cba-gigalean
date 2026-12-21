@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2b2e80cb14f5464f45bd417587c446a156b3e5d7`
 - **Formal Proof Files:** `189` (out of `823` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nocompiler-dev__h5i.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `89.88 MB` | **Stars:** `1,069` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `89.88 MB` | **Stars:** `1,070` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-15T16:49:48Z`
 - **Notes:** Rust framework for building and formally verifying applications with Lean 4.
 

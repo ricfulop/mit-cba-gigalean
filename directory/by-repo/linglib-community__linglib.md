@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3086a46a1b02cf6ca9797752500e694e1957db1b`
 - **Formal Proof Files:** `2,186` (out of `3,105` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/linglib-community__linglib.jsonl.gz` (27.8 KB)
-- **Upstream Git Size:** `185.68 MB` | **Stars:** `43` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-21T00:24:43Z`
+- **Upstream Git Size:** `185.80 MB` | **Stars:** `43` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-21T01:58:43Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5e84026d44c1a8c6aaf2d7ee4372e5a737c939b5`
 - **Formal Proof Files:** `2` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ranbaixin__three-square-orbits.jsonl.gz` (167 B)
-- **Upstream Git Size:** `33.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `36.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T00:24:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Short prime paths on integral three-square spheres.
 

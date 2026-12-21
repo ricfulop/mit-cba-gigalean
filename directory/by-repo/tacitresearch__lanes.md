@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tacitresearch/lanes
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `75b9186d9cabe522229ad1f71ba6ad89bc9a5390`
+- **Pinned Commit (`main`):** `dc3b62b025f89f29c60eafa1d2743a8bd1b506d7`
 - **Formal Proof Files:** `693` (out of `1,343` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tacitresearch__lanes.jsonl.gz` (7.2 KB)
 - **Upstream Git Size:** `32.20 MB` | **Stars:** `55` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-21T00:06:16Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-21T01:23:45Z`
 - **Notes:** Lean on Lanes: verified web framework, typed database layer, and runtime for Lean 4.
 
 ## Agent Commands
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch tacitresearch/lanes --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Lanes/Lib/Encoding/Fields.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/Lanes/Lib/Encoding/Fields.lean)
-- `algebra`: [`Lanes/Web/IO/Cores/LogRing.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/Lanes/Web/IO/Cores/LogRing.lean)
-- `algebraic-geometry`: [`Lanes/Web/Auth/Scheme.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/Lanes/Web/Auth/Scheme.lean)
-- `combinatorics`: [`LanesReach/Graph.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/LanesReach/Graph.lean)
-- `computer-science-verification`: [`Lanes.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/Lanes.lean)
-- `computer-science-verification`: [`Lanes/Check.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/Lanes/Check.lean)
-- `computer-science-verification`: [`Lanes/Check/Dst.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/Lanes/Check/Dst.lean)
-- `formalized-papers-general`: [`examples/chat/Chat/Config.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/examples/chat/Chat/Config.lean)
-- `formalized-papers-general`: [`examples/chat/Chat/Domain.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/examples/chat/Chat/Domain.lean)
-- `formalized-papers-general`: [`examples/chat/Chat/Migrations.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/examples/chat/Chat/Migrations.lean)
-- `information-game-theory`: [`Lanes/Lib/Net/Channel.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/Lanes/Lib/Net/Channel.lean)
-- `information-game-theory`: [`Lanes/Lib/Net/ChannelSound.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/Lanes/Lib/Net/ChannelSound.lean)
-- `information-game-theory`: [`Lanes/Lib/Net/IO/Channel.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/Lanes/Lib/Net/IO/Channel.lean)
-- `measure-dynamics`: [`Lanes/Db/CallFlow.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/Lanes/Db/CallFlow.lean)
-- `probability-statistics`: [`Lanes/Lib/Crypto/Random.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/Lanes/Lib/Crypto/Random.lean)
-- `tactics-meta-infrastructure`: [`Lanes/Data/Declare.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/Lanes/Data/Declare.lean)
-- `tactics-meta-infrastructure`: [`Lanes/Data/Enum.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/Lanes/Data/Enum.lean)
-- `tactics-meta-infrastructure`: [`Lanes/Data/Int64.lean`](https://github.com/tacitresearch/lanes/blob/75b9186d9cabe522229ad1f71ba6ad89bc9a5390/Lanes/Data/Int64.lean)
+- `algebra`: [`Lanes/Lib/Encoding/Fields.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/Lanes/Lib/Encoding/Fields.lean)
+- `algebra`: [`Lanes/Web/IO/Cores/LogRing.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/Lanes/Web/IO/Cores/LogRing.lean)
+- `algebraic-geometry`: [`Lanes/Web/Auth/Scheme.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/Lanes/Web/Auth/Scheme.lean)
+- `combinatorics`: [`LanesReach/Graph.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/LanesReach/Graph.lean)
+- `computer-science-verification`: [`Lanes.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/Lanes.lean)
+- `computer-science-verification`: [`Lanes/Check.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/Lanes/Check.lean)
+- `computer-science-verification`: [`Lanes/Check/Dst.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/Lanes/Check/Dst.lean)
+- `formalized-papers-general`: [`examples/chat/Chat/Config.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/examples/chat/Chat/Config.lean)
+- `formalized-papers-general`: [`examples/chat/Chat/Domain.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/examples/chat/Chat/Domain.lean)
+- `formalized-papers-general`: [`examples/chat/Chat/Migrations.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/examples/chat/Chat/Migrations.lean)
+- `information-game-theory`: [`Lanes/Lib/Net/Channel.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/Lanes/Lib/Net/Channel.lean)
+- `information-game-theory`: [`Lanes/Lib/Net/ChannelSound.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/Lanes/Lib/Net/ChannelSound.lean)
+- `information-game-theory`: [`Lanes/Lib/Net/IO/Channel.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/Lanes/Lib/Net/IO/Channel.lean)
+- `measure-dynamics`: [`Lanes/Db/CallFlow.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/Lanes/Db/CallFlow.lean)
+- `probability-statistics`: [`Lanes/Lib/Crypto/Random.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/Lanes/Lib/Crypto/Random.lean)
+- `tactics-meta-infrastructure`: [`Lanes/Data/Declare.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/Lanes/Data/Declare.lean)
+- `tactics-meta-infrastructure`: [`Lanes/Data/Enum.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/Lanes/Data/Enum.lean)
+- `tactics-meta-infrastructure`: [`Lanes/Data/Int64.lean`](https://github.com/tacitresearch/lanes/blob/dc3b62b025f89f29c60eafa1d2743a8bd1b506d7/Lanes/Data/Int64.lean)

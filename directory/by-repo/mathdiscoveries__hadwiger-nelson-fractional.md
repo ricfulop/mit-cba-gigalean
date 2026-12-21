@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `31` (out of `48` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__hadwiger-nelson-fractional.jsonl.gz` (550 B)
 - **Upstream Git Size:** `1.22 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T03:41:47Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T01:17:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Fractional Chromatic Numbers of Planar and Algebraic Unit-Distance Graphs: Valuation-Coset Ceilings, Small-Order Obstruc.
 
 ## Agent Commands

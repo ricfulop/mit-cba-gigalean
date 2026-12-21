@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c8e20464581bbff13a1d90b60e3c8cd81d0434d4`
 - **Formal Proof Files:** `532` (out of `540` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/EvSorensen__stationary-horizon.jsonl.gz` (5.5 KB)
-- **Upstream Git Size:** `2.87 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.87 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-20T17:21:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Joint invariance of the stationary horizon under the KPZ fixed point.
 

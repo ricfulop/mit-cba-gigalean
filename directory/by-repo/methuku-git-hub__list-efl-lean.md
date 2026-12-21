@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/methuku-git-hub/list-efl-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b14be5d12ecd3ae13dfa59ad005748d08dfce0f1`
+- **Pinned Commit (`main`):** `4d3c26d6779add044b111d0eb8d97fbf1c3ab39f`
 - **Formal Proof Files:** `83` (out of `133` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/methuku-git-hub__list-efl-lean.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `914.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T15:57:13Z`
+- **Upstream Git Size:** `918.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T02:00:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — List Erdős–Faber–Lovász conjecture and its generalizations for bounded codegree.
 
 ## Agent Commands
@@ -36,14 +36,14 @@ python3 scripts/gigalean.py fetch methuku-git-hub/list-efl-lean --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`ListEFL/BipartiteExtension.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/ListEFL/BipartiteExtension.lean)
-- `combinatorics`: [`ListEFL/Matching.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/ListEFL/Matching.lean)
-- `combinatorics`: [`ListEFL/WeightedMatching.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/ListEFL/WeightedMatching.lean)
-- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/verification/Audit.lean)
-- `computer-science-verification`: [`verification/Exact.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/verification/Exact.lean)
-- `computer-science-verification`: [`verification/Inventory.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/verification/Inventory.lean)
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/Challenge.lean)
-- `formalized-papers-general`: [`ListEFL.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/ListEFL.lean)
-- `formalized-papers-general`: [`ListEFL/BalancedDesign.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/ListEFL/BalancedDesign.lean)
-- `measure-dynamics`: [`ListEFL/FlowAlternative.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/ListEFL/FlowAlternative.lean)
-- `probability-statistics`: [`ListEFL/RandomTransfers.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/b14be5d12ecd3ae13dfa59ad005748d08dfce0f1/ListEFL/RandomTransfers.lean)
+- `combinatorics`: [`ListEFL/BipartiteExtension.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/4d3c26d6779add044b111d0eb8d97fbf1c3ab39f/ListEFL/BipartiteExtension.lean)
+- `combinatorics`: [`ListEFL/Matching.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/4d3c26d6779add044b111d0eb8d97fbf1c3ab39f/ListEFL/Matching.lean)
+- `combinatorics`: [`ListEFL/WeightedMatching.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/4d3c26d6779add044b111d0eb8d97fbf1c3ab39f/ListEFL/WeightedMatching.lean)
+- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/4d3c26d6779add044b111d0eb8d97fbf1c3ab39f/verification/Audit.lean)
+- `computer-science-verification`: [`verification/Exact.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/4d3c26d6779add044b111d0eb8d97fbf1c3ab39f/verification/Exact.lean)
+- `computer-science-verification`: [`verification/Inventory.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/4d3c26d6779add044b111d0eb8d97fbf1c3ab39f/verification/Inventory.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/4d3c26d6779add044b111d0eb8d97fbf1c3ab39f/Challenge.lean)
+- `formalized-papers-general`: [`ListEFL.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/4d3c26d6779add044b111d0eb8d97fbf1c3ab39f/ListEFL.lean)
+- `formalized-papers-general`: [`ListEFL/BalancedDesign.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/4d3c26d6779add044b111d0eb8d97fbf1c3ab39f/ListEFL/BalancedDesign.lean)
+- `measure-dynamics`: [`ListEFL/FlowAlternative.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/4d3c26d6779add044b111d0eb8d97fbf1c3ab39f/ListEFL/FlowAlternative.lean)
+- `probability-statistics`: [`ListEFL/RandomTransfers.lean`](https://github.com/methuku-git-hub/list-efl-lean/blob/4d3c26d6779add044b111d0eb8d97fbf1c3ab39f/ListEFL/RandomTransfers.lean)

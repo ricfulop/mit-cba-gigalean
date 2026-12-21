@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `917` (out of `982` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gdroguski__strong-fermat.jsonl.gz` (10.6 KB)
 - **Upstream Git Size:** `3.89 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T23:22:38Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T01:59:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Strong Fermat from a height inequality, with a finite exclusion at eleven and thirteen.
 
 ## Agent Commands

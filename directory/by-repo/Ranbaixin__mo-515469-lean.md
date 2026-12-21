@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Ranbaixin/mo-515469-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6648e39b2d4e7470d87f8f48231ef5f9c648366e`
+- **Pinned Commit (`main`):** `eef1a290886e2b81e26a0e099d00f17648e79f95`
 - **Formal Proof Files:** `4` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ranbaixin__mo-515469-lean.jsonl.gz` (195 B)
-- **Upstream Git Size:** `105.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-17T13:14:36Z`
+- **Upstream Git Size:** `107.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T01:15:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Two competing prefixes in TREE(3).
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch Ranbaixin/mo-515469-lean --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/Ranbaixin/mo-515469-lean/blob/6648e39b2d4e7470d87f8f48231ef5f9c648366e/Challenge.lean)
-- `formalized-papers-general`: [`Expansion.lean`](https://github.com/Ranbaixin/mo-515469-lean/blob/6648e39b2d4e7470d87f8f48231ef5f9c648366e/Expansion.lean)
-- `formalized-papers-general`: [`Solution.lean`](https://github.com/Ranbaixin/mo-515469-lean/blob/6648e39b2d4e7470d87f8f48231ef5f9c648366e/Solution.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/Ranbaixin/mo-515469-lean/blob/eef1a290886e2b81e26a0e099d00f17648e79f95/Challenge.lean)
+- `formalized-papers-general`: [`Expansion.lean`](https://github.com/Ranbaixin/mo-515469-lean/blob/eef1a290886e2b81e26a0e099d00f17648e79f95/Expansion.lean)
+- `formalized-papers-general`: [`Solution.lean`](https://github.com/Ranbaixin/mo-515469-lean/blob/eef1a290886e2b81e26a0e099d00f17648e79f95/Solution.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Ranbaixin/palomar-a377157
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `32f0993a6f09fa083d3feef768b36ce02262ea8b`
+- **Pinned Commit (`main`):** `54604c4448596ecea6a48372a91603b6c419639c`
 - **Formal Proof Files:** `2` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ranbaixin__palomar-a377157.jsonl.gz` (174 B)
-- **Upstream Git Size:** `26.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-12T17:46:27Z`
+- **Upstream Git Size:** `29.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T01:15:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Permutations and the number of admissible sequences under multiplicative relaxation of OEIS A377157.
 
 ## Agent Commands
@@ -27,5 +27,5 @@ python3 scripts/gigalean.py fetch Ranbaixin/palomar-a377157 --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/Ranbaixin/palomar-a377157/blob/32f0993a6f09fa083d3feef768b36ce02262ea8b/Challenge.lean)
-- `formalized-papers-general`: [`Solution.lean`](https://github.com/Ranbaixin/palomar-a377157/blob/32f0993a6f09fa083d3feef768b36ce02262ea8b/Solution.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/Ranbaixin/palomar-a377157/blob/54604c4448596ecea6a48372a91603b6c419639c/Challenge.lean)
+- `formalized-papers-general`: [`Solution.lean`](https://github.com/Ranbaixin/palomar-a377157/blob/54604c4448596ecea6a48372a91603b6c419639c/Solution.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `587735b4d3b589dc63779182bf6d1b07946564d6`
 - **Formal Proof Files:** `16` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dwrensha__animate-lean-proofs.jsonl.gz` (390 B)
-- **Upstream Git Size:** `1.90 MB` | **Stars:** `104` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.90 MB` | **Stars:** `105` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2025-12-28T18:09:16Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

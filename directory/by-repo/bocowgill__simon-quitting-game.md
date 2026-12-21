@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bocowgill/simon-quitting-game
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `126bfc2f6c53cf906203e157f8fad2a6648de79a`
+- **Pinned Commit (`main`):** `ae3e352160dc4c3d9140c4dad1cbed4767d3227d`
 - **Formal Proof Files:** `68` (out of `78` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bocowgill__simon-quitting-game.jsonl.gz` (960 B)
-- **Upstream Git Size:** `115.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-20T22:22:01Z`
+- **Upstream Git Size:** `118.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T02:16:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Periodic equilibrium in Simon’s four-player quitting game.
 
 ## Agent Commands
@@ -34,10 +34,10 @@ python3 scripts/gigalean.py fetch bocowgill/simon-quitting-game --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`BaseMatching.lean`](https://github.com/bocowgill/simon-quitting-game/blob/126bfc2f6c53cf906203e157f8fad2a6648de79a/BaseMatching.lean)
-- `combinatorics`: [`SimonPairMatching.lean`](https://github.com/bocowgill/simon-quitting-game/blob/126bfc2f6c53cf906203e157f8fad2a6648de79a/SimonPairMatching.lean)
-- `geometry-topology`: [`Affine.lean`](https://github.com/bocowgill/simon-quitting-game/blob/126bfc2f6c53cf906203e157f8fad2a6648de79a/Affine.lean)
-- `information-game-theory`: [`ActiveRuns.lean`](https://github.com/bocowgill/simon-quitting-game/blob/126bfc2f6c53cf906203e157f8fad2a6648de79a/ActiveRuns.lean)
-- `information-game-theory`: [`CertifiedTable.lean`](https://github.com/bocowgill/simon-quitting-game/blob/126bfc2f6c53cf906203e157f8fad2a6648de79a/CertifiedTable.lean)
-- `information-game-theory`: [`Challenge.lean`](https://github.com/bocowgill/simon-quitting-game/blob/126bfc2f6c53cf906203e157f8fad2a6648de79a/Challenge.lean)
-- `probability-statistics`: [`FormalConjecturesForMathlib/Probability/BoundedPayoffs.lean`](https://github.com/bocowgill/simon-quitting-game/blob/126bfc2f6c53cf906203e157f8fad2a6648de79a/FormalConjecturesForMathlib/Probability/BoundedPayoffs.lean)
+- `combinatorics`: [`BaseMatching.lean`](https://github.com/bocowgill/simon-quitting-game/blob/ae3e352160dc4c3d9140c4dad1cbed4767d3227d/BaseMatching.lean)
+- `combinatorics`: [`SimonPairMatching.lean`](https://github.com/bocowgill/simon-quitting-game/blob/ae3e352160dc4c3d9140c4dad1cbed4767d3227d/SimonPairMatching.lean)
+- `geometry-topology`: [`Affine.lean`](https://github.com/bocowgill/simon-quitting-game/blob/ae3e352160dc4c3d9140c4dad1cbed4767d3227d/Affine.lean)
+- `information-game-theory`: [`ActiveRuns.lean`](https://github.com/bocowgill/simon-quitting-game/blob/ae3e352160dc4c3d9140c4dad1cbed4767d3227d/ActiveRuns.lean)
+- `information-game-theory`: [`CertifiedTable.lean`](https://github.com/bocowgill/simon-quitting-game/blob/ae3e352160dc4c3d9140c4dad1cbed4767d3227d/CertifiedTable.lean)
+- `information-game-theory`: [`Challenge.lean`](https://github.com/bocowgill/simon-quitting-game/blob/ae3e352160dc4c3d9140c4dad1cbed4767d3227d/Challenge.lean)
+- `probability-statistics`: [`FormalConjecturesForMathlib/Probability/BoundedPayoffs.lean`](https://github.com/bocowgill/simon-quitting-game/blob/ae3e352160dc4c3d9140c4dad1cbed4767d3227d/FormalConjecturesForMathlib/Probability/BoundedPayoffs.lean)

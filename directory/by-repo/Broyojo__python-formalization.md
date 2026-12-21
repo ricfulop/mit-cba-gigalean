@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Broyojo/python-formalization
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `aeb5f5a26eeb5b2d8dc5462a17fcb337dede5271`
+- **Pinned Commit (`main`):** `addbf1f47626d641418a3ae51d9a0a0fc5484c64`
 - **Formal Proof Files:** `2,363` (out of `4,380` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Broyojo__python-formalization.jsonl.gz` (20.8 KB)
 - **Upstream Git Size:** `55.62 MB` | **Stars:** `73` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T22:08:03Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T03:20:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch Broyojo/python-formalization --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/Broyojo/python-formalization/blob/aeb5f5a26eeb5b2d8dc5462a17fcb337dede5271/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/DiffMain.lean`](https://github.com/Broyojo/python-formalization/blob/aeb5f5a26eeb5b2d8dc5462a17fcb337dede5271/lean/DiffMain.lean)
-- `tactics-meta-infrastructure`: [`lean/PyLean.lean`](https://github.com/Broyojo/python-formalization/blob/aeb5f5a26eeb5b2d8dc5462a17fcb337dede5271/lean/PyLean.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/Broyojo/python-formalization/blob/addbf1f47626d641418a3ae51d9a0a0fc5484c64/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/DiffMain.lean`](https://github.com/Broyojo/python-formalization/blob/addbf1f47626d641418a3ae51d9a0a0fc5484c64/lean/DiffMain.lean)
+- `tactics-meta-infrastructure`: [`lean/PyLean.lean`](https://github.com/Broyojo/python-formalization/blob/addbf1f47626d641418a3ae51d9a0a0fc5484c64/lean/PyLean.lean)

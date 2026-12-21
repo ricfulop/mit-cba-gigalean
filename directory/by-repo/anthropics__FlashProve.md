@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c0b901329435f3060a9b98720529ef1d5575ae69`
 - **Formal Proof Files:** `7,736` (out of `9,619` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anthropics__FlashProve.jsonl.gz` (69.0 KB)
-- **Upstream Git Size:** `216.29 MB` | **Stars:** `1,320` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `216.29 MB` | **Stars:** `1,322` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T16:02:56Z`
 - **Notes:** Anthropic research prototype for zero-knowledge proofs of AI inference formalized in Lean 4.
 

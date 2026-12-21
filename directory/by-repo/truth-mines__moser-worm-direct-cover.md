@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/truth-mines/moser-worm-direct-cover
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8c9f6fe9a80e06eeeb2981d685cf5ade3fc1513c`
+- **Pinned Commit (`main`):** `eab1c8c395f6706a8bd91d52d6252dbdad0bd23a`
 - **Formal Proof Files:** `18` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/truth-mines__moser-worm-direct-cover.jsonl.gz` (411 B)
 - **Upstream Git Size:** `416.0 KB` | **Stars:** `1` | **License:** `MIT`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch truth-mines/moser-worm-direct-cover --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `open-conjectures`: [`Challenge.lean`](https://github.com/truth-mines/moser-worm-direct-cover/blob/8c9f6fe9a80e06eeeb2981d685cf5ade3fc1513c/Challenge.lean)
-- `open-conjectures`: [`MoserWormDirectCover.lean`](https://github.com/truth-mines/moser-worm-direct-cover/blob/8c9f6fe9a80e06eeeb2981d685cf5ade3fc1513c/MoserWormDirectCover.lean)
-- `open-conjectures`: [`MoserWormDirectCover/ChallengeDefs.lean`](https://github.com/truth-mines/moser-worm-direct-cover/blob/8c9f6fe9a80e06eeeb2981d685cf5ade3fc1513c/MoserWormDirectCover/ChallengeDefs.lean)
+- `open-conjectures`: [`Challenge.lean`](https://github.com/truth-mines/moser-worm-direct-cover/blob/eab1c8c395f6706a8bd91d52d6252dbdad0bd23a/Challenge.lean)
+- `open-conjectures`: [`MoserWormDirectCover.lean`](https://github.com/truth-mines/moser-worm-direct-cover/blob/eab1c8c395f6706a8bd91d52d6252dbdad0bd23a/MoserWormDirectCover.lean)
+- `open-conjectures`: [`MoserWormDirectCover/ChallengeDefs.lean`](https://github.com/truth-mines/moser-worm-direct-cover/blob/eab1c8c395f6706a8bd91d52d6252dbdad0bd23a/MoserWormDirectCover/ChallengeDefs.lean)

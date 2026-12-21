@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e380dd26b4af4de3a5dfdea5a7a774d248761f9b`
 - **Formal Proof Files:** `15` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hanwenzhu__LeanArchitect.jsonl.gz` (366 B)
-- **Upstream Git Size:** `273.0 KB` | **Stars:** `99` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `273.0 KB` | **Stars:** `100` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T13:04:28Z`
 - **Notes:** LeanArchitect extracts formal dependency blueprints directly from Lean 4 source.
 

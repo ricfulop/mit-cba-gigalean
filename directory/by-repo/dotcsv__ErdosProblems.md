@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7c4e85c38393b267f9b0a892f6c61ab1aef2df59`
 - **Formal Proof Files:** `137` (out of `317` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dotcsv__ErdosProblems.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `1.67 MB` | **Stars:** `11` | **License:** `Unknown`
+- **Upstream Git Size:** `1.83 MB` | **Stars:** `11` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T23:36:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
