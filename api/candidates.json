@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-20T18:18:24Z",
+  "checked_at_utc": "2026-12-21T00:40:12Z",
   "lookback_days": 14,
-  "candidate_count": 56,
+  "candidate_count": 60,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -115,6 +115,31 @@
       "head_sha": "ea169b34c4cc01b59cdbf1dd922a0a1cfa7f09b6"
     },
     {
+      "full_name": "OurGoldbachProofs/kellner-bernoulli-denominators",
+      "html_url": "https://github.com/OurGoldbachProofs/kellner-bernoulli-denominators",
+      "default_branch": "main",
+      "stars": 15,
+      "pushed_at": "2026-12-14T07:51:48Z",
+      "description": "",
+      "suggested_domain": "probability-statistics",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "OurGoldbachProofs/kellner-bernoulli-denominators",
+        "head_sha": "77f33c76d9acd8169c3033f65edb323342866af5",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 15,
+        "pushed_at": "2026-12-14T07:51:48Z",
+        "formal_files": 807,
+        "distinct_files": 807,
+        "source_files": 807,
+        "overlaps": "OurGoldbachProofs/liouville-uniform-shifts",
+        "reference_sha": "bee5222beefc5baeb491a3094b83259740a0348f",
+        "estimated_jaccard": 0.875
+      },
+      "head_sha": "77f33c76d9acd8169c3033f65edb323342866af5"
+    },
+    {
       "full_name": "BlockstreamResearch/calla",
       "html_url": "https://github.com/BlockstreamResearch/calla",
       "stars": 10,
@@ -130,11 +155,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-20T17:59:56Z",
+      "pushed_at": "2026-12-21T00:24:04Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "d0bf3b8ea41a400a400b7d5ef3b4da99f00a78d0"
+      "head_sha": "8bef118b6ea462263568ffc75732b8ef632d84be"
     },
     {
       "full_name": "emberian/qsag",
@@ -148,15 +173,26 @@
       "head_sha": "98878d53cfdddbbe171fc13a63c0d8e0059ce82b"
     },
     {
+      "full_name": "LionSR/LDT-comparator",
+      "html_url": "https://github.com/LionSR/LDT-comparator",
+      "stars": 4,
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T20:35:19Z",
+      "description": "Comparator challenge: audit-ready statement of the quantum low individual degree test main theorem, verified against the MIPStarRE library",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "2c339e7461f29ccecb96d0ecb1255d3bc1a7e50e"
+    },
+    {
       "full_name": "futurepaul/bitcoinmath",
       "html_url": "https://github.com/futurepaul/bitcoinmath",
       "stars": 4,
       "default_branch": "main",
-      "pushed_at": "2026-12-20T18:04:17Z",
+      "pushed_at": "2026-12-20T23:56:50Z",
       "description": "Open-source Lean 4 research monorepo: Bitcoin/elliptic-curve cryptography (secp256k1, NIST P-521, ECPP, Weil bounds), finite-field & multiplicative complexity, and Boolean/algebraic circuit lower bounds",
       "suggested_domain": "algebra",
       "discovery_source": "github_search",
-      "head_sha": "a7bd6500f38b4055b14dc4c4ebdef465dfc6d038"
+      "head_sha": "a23f3cb7c1bd05d002fdf4c10cb4db39a47ebf53"
     },
     {
       "full_name": "QuantuLabs/basalt",
@@ -181,6 +217,17 @@
       "head_sha": "ac82a70bc0df5d2fcebc24425586b32a580397c0"
     },
     {
+      "full_name": "LionSR/RigorousNN",
+      "html_url": "https://github.com/LionSR/RigorousNN",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-16T23:53:32Z",
+      "description": "Lean 4 formalization of neural-network universal approximation and exact quantum many-body state representations over Mathlib, QICLean, and TNLean.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "030ae91bdeeb24172c8db61e3a151d73361ac961"
+    },
+    {
       "full_name": "troyjlee/quantum-query-complexity",
       "html_url": "https://github.com/troyjlee/quantum-query-complexity",
       "stars": 3,
@@ -190,17 +237,6 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "e9c3152fbc396fb256c6aec92f3e7c43bb36797f"
-    },
-    {
-      "full_name": "LionSR/CertifiedGaps",
-      "html_url": "https://github.com/LionSR/CertifiedGaps",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-17T13:40:26Z",
-      "description": "A diagrammatic proof of the Haldane gap via spacetime tensor networks, with certified computations and a Lean formalisation",
-      "suggested_domain": "linear-representation",
-      "discovery_source": "github_search",
-      "head_sha": "7ce3b5cc050ac37c08c20b923cbc7b10d40af136"
     },
     {
       "full_name": "leaf-qlang/Alef",
@@ -225,17 +261,6 @@
       "head_sha": "22fee5f1faddff5ec51ff9a211ca06c1bd900f83"
     },
     {
-      "full_name": "brandonrdug/holonics",
-      "html_url": "https://github.com/brandonrdug/holonics",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-20T10:24:23Z",
-      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "44d6299ce6cc18fb5361384f2e94405f853d0321"
-    },
-    {
       "full_name": "jeffgurd888/thet-logos",
       "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
@@ -251,11 +276,33 @@
       "html_url": "https://github.com/lfglabs-dev/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-20T17:51:09Z",
+      "pushed_at": "2026-12-20T22:06:32Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "1f024f68aeb1856d11f9ee731058c57289ca568a"
+      "head_sha": "73525220062a52156e82df7ef80f20c0e73047b5"
+    },
+    {
+      "full_name": "brandonrdug/holonics",
+      "html_url": "https://github.com/brandonrdug/holonics",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T22:26:19Z",
+      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "63ad60cfc6eb6add8cd41ceb38f6e90138cec9fb"
+    },
+    {
+      "full_name": "LionSR/FTQCLean",
+      "html_url": "https://github.com/LionSR/FTQCLean",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T00:07:16Z",
+      "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
+      "suggested_domain": "quantum-computation-info",
+      "discovery_source": "github_search",
+      "head_sha": "d7b3aba54fccb6e627ec7d9616ffc1065139eace"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -311,17 +358,6 @@
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
       "head_sha": "4e3b9a6a502d51ad38a9a7f5856fe743c21164e0"
-    },
-    {
-      "full_name": "lean-crypto-foundations/QuantumFoundations",
-      "html_url": "https://github.com/lean-crypto-foundations/QuantumFoundations",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-10T14:30:30Z",
-      "description": "Finite-dimensional quantum information for cryptographic proofs in Lean 4, on Mathlib only (shared by CatCrypt and VCVio). Dual MIT OR Apache-2.0.",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "810b7a7f8c2d1942af3ff079f36d026349789f69"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -455,22 +491,33 @@
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-20T12:23:52Z",
+      "pushed_at": "2026-12-20T19:17:10Z",
       "description": "M-Gemini · Zero-Mathlib Lean 4.37 diamond + 12 bare-metal Rust crates (metal/): RV64IMW+Sv39 ISA/OS, pure-CIC0 Cmos0 + SKY130A SoC (17/17 HW mutants, 6 PR-0b VCG checks).",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "ef6942a9260e53488e5f1aab65393e4a225d8890"
+      "head_sha": "73a50f6bc0c8ac04e6cd62308df87954cef8e1c2"
     },
     {
-      "full_name": "Jorge-Alda/leanhep",
-      "html_url": "https://github.com/Jorge-Alda/leanhep",
+      "full_name": "LionSR/LGTLean",
+      "html_url": "https://github.com/LionSR/LGTLean",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-20T17:48:54Z",
-      "description": "Citizen science project to formalize High Energy Physics (HEP) in Lean",
+      "pushed_at": "2026-12-20T20:35:15Z",
+      "description": "Hamiltonian lattice gauge theory and gauge-invariant tensor-network states, formalized in Lean 4 on top of TNLean and QICLean.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "4eac1657d1b5729583357df4769958e692f2ed5a"
+      "head_sha": "a2210bf660ae12d111ce5e699b236bf871e76f65"
+    },
+    {
+      "full_name": "stave-lang/stave",
+      "html_url": "https://github.com/stave-lang/stave",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T23:09:47Z",
+      "description": "Stave: SIMD-first systems language with C/Rust-like syntax. Static ELF for x86-64 and AArch64 Linux; GPU target in design.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "3392bb2cb4ebbd1a7594f66dd4a2463f0848d24e"
     },
     {
       "full_name": "bocowgill/stable-matchings-lower-tail",
@@ -985,6 +1032,20 @@
       "zulip_topic": "tool for searching lean theorems",
       "zulip_mentions": 1,
       "head_sha": "436279cad03bbe999408beae88e777c136195779"
+    },
+    {
+      "full_name": "Shreyas4991/LeanVHDL",
+      "html_url": "https://github.com/Shreyas4991/LeanVHDL",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T00:35:28Z",
+      "description": "A complete replacement for GHDL  within Lean (only for VHDL 2008)",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "AI authored projects",
+      "zulip_topic": "VHDL in Lean",
+      "zulip_mentions": 1,
+      "head_sha": "f9e9cab40e9ed26a22005387d5f8668551e0113a"
     }
   ]
 }
