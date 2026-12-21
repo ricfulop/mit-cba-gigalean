@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-21T06:31:58Z",
+  "checked_at_utc": "2026-12-21T12:25:31Z",
   "lookback_days": 14,
-  "candidate_count": 58,
+  "candidate_count": 59,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -155,11 +155,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-21T04:58:47Z",
+      "pushed_at": "2026-12-21T09:32:18Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "ded58e228e6d6bf488aef4e276e53d1596886b45"
+      "head_sha": "3dea3924d9fab312a31e6b9bd8ed5964f8acdf2f"
     },
     {
       "full_name": "emberian/qsag",
@@ -272,37 +272,37 @@
       "head_sha": "63ad60cfc6eb6add8cd41ceb38f6e90138cec9fb"
     },
     {
-      "full_name": "lfglabs-dev/lean-native",
-      "html_url": "https://github.com/lfglabs-dev/lean-native",
+      "full_name": "jeffgurd888/thet-logos",
+      "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-21T06:20:44Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
-      "suggested_domain": "tensors-ml-gpu",
+      "default_branch": "master",
+      "pushed_at": "2026-12-21T11:13:08Z",
+      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
+      "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "8a8f5390179a1af5f76a25a456855c9f35a88000"
+      "head_sha": "dbb3a6e176577cf99a3be000d489be8077cdda68"
     },
     {
       "full_name": "LionSR/FTQCLean",
       "html_url": "https://github.com/LionSR/FTQCLean",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-21T06:30:26Z",
+      "pushed_at": "2026-12-21T12:04:46Z",
       "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
       "suggested_domain": "quantum-computation-info",
       "discovery_source": "github_search",
       "head_sha": "d7b3aba54fccb6e627ec7d9616ffc1065139eace"
     },
     {
-      "full_name": "jeffgurd888/thet-logos",
-      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "full_name": "lfglabs-dev/lean-native",
+      "html_url": "https://github.com/lfglabs-dev/lean-native",
       "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-21T06:30:37Z",
-      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
-      "suggested_domain": "category-theory",
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T12:12:51Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
+      "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "104bb4d5bceae817d6a1ea907bfd2a904a4c7aed"
+      "head_sha": "aaf522f82e3ad77c6f503162016bec3676a10577"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -454,17 +454,6 @@
       "head_sha": "e6ed169cb587def422ee3f7e2addd344456a8f53"
     },
     {
-      "full_name": "lfglabs-dev/lean-infer",
-      "html_url": "https://github.com/lfglabs-dev/lean-infer",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-20T08:40:08Z",
-      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "efbe2ab9b1c786a3a2f7f5a42ca8e6d37cbe2103"
-    },
-    {
       "full_name": "kim-em/lean-hardware-float",
       "html_url": "https://github.com/kim-em/lean-hardware-float",
       "stars": 2,
@@ -474,6 +463,17 @@
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
       "head_sha": "c992de6c0d284a4b2f92db44bb7b18af6cf3260b"
+    },
+    {
+      "full_name": "asterinas/vostd-machcsl",
+      "html_url": "https://github.com/asterinas/vostd-machcsl",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T13:04:07Z",
+      "description": "Hardware-level verification for Asterinas OSTD with concurrent separation logic",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "42da3058219a8d01a2b1f3ff4541386452864708"
     },
     {
       "full_name": "LionSR/LGTLean",
@@ -487,17 +487,6 @@
       "head_sha": "a2210bf660ae12d111ce5e699b236bf871e76f65"
     },
     {
-      "full_name": "stave-lang/stave",
-      "html_url": "https://github.com/stave-lang/stave",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-20T23:09:47Z",
-      "description": "Stave: SIMD-first systems language with C/Rust-like syntax. Static ELF for x86-64 and AArch64 Linux; GPU target in design.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "3392bb2cb4ebbd1a7594f66dd4a2463f0848d24e"
-    },
-    {
       "full_name": "mischa-thisness/physproof-system",
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
@@ -509,29 +498,37 @@
       "head_sha": "0b4037b9ce5190f5ae76482fdb2ea4a7ed61494f"
     },
     {
-      "full_name": "bocowgill/stable-matchings-lower-tail",
-      "html_url": "https://github.com/bocowgill/stable-matchings-lower-tail",
+      "full_name": "stave-lang/stave",
+      "html_url": "https://github.com/stave-lang/stave",
+      "stars": 2,
       "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-11-27T15:59:15Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "bocowgill/stable-matchings-lower-tail",
-        "head_sha": "33bec25295378a860948f7755db268f8b9197cca",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-11-27T15:59:15Z",
-        "formal_files": 217,
-        "distinct_files": 217,
-        "source_files": 217,
-        "overlaps": "bocowgill/lennon-pittel",
-        "reference_sha": "cf950d0596591bba912b1568aa394f99986f8191",
-        "estimated_jaccard": 0.953125
-      },
-      "head_sha": "33bec25295378a860948f7755db268f8b9197cca"
+      "pushed_at": "2026-12-21T09:45:45Z",
+      "description": "Stave: SIMD-first systems language with C/Rust-like syntax. Static ELF for x86-64 and AArch64 Linux; GPU target in design.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "9a7a6ec32e10b5a1e7fb7f114a8b95b567605941"
+    },
+    {
+      "full_name": "formalized-si/redstone-verify",
+      "html_url": "https://github.com/formalized-si/redstone-verify",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T11:20:44Z",
+      "description": "Formal verification of Minecraft redstone circuits: SAT + LRAT certificates, Lean 4 proofs, Verilog equivalence checking, vanilla-game oracle",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "90e50b7c03f7d9626ea5253879aa46c1f223c681"
+    },
+    {
+      "full_name": "lfglabs-dev/lean-infer",
+      "html_url": "https://github.com/lfglabs-dev/lean-infer",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T12:14:04Z",
+      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "ad1947e92f18e5d8d4d9fea3c388b51aaad22682"
     },
     {
       "full_name": "anotb/collatz-density-116",
