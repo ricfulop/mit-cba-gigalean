@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers-2020
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`org_prefix`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fd59c33d2d81bbcb52241791c1cda550048191c8`
-- **Formal Proof Files:** `5,671` (out of `9,907` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2020.jsonl.gz` (100.1 KB)
-- **Upstream Git Size:** `27.19 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-11T16:31:15Z`
+- **Pinned Commit (`main`):** `de9e00702beb677229bd1134aabfdf49be910caf`
+- **Formal Proof Files:** `5,686` (out of `9,936` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers-2020.jsonl.gz` (100.4 KB)
+- **Upstream Git Size:** `27.30 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T21:29:20Z`
 - **Notes:** Auto-discovered period archive from google-deepmind/formal-papers-*.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2020 --dest .cac
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 4,636 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 4,650 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 141 |
 | [`analysis`](../by-domain/analysis.md) | 137 |
 | [`number-theory`](../by-domain/number-theory.md) | 113 |
@@ -27,7 +27,7 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2020 --dest .cac
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 82 |
 | [`algebra`](../by-domain/algebra.md) | 69 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 55 |
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 40 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 41 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 40 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 39 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 33 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers-2020 --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`arxiv/2001.02138/Papers/arxiv_2001_02138/SteenrodAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2001.02138/Papers/arxiv_2001_02138/SteenrodAlgebra.lean)
-- `algebra`: [`arxiv/2002.02745/Papers/arxiv_2002_02745/PolynomialRealization.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2002.02745/Papers/arxiv_2002_02745/PolynomialRealization.lean)
-- `algebra`: [`arxiv/2002.12813/Papers/arxiv_2002_12813/GroupGlossaryAndExact.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2002.12813/Papers/arxiv_2002_12813/GroupGlossaryAndExact.lean)
-- `algebraic-geometry`: [`arxiv/2001.00370/Papers/arxiv_2001_00370/DiscreteScheme.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2001.00370/Papers/arxiv_2001_00370/DiscreteScheme.lean)
-- `algebraic-geometry`: [`arxiv/2003.06264/Papers/arxiv_2003_06264/NumericalScheme.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2003.06264/Papers/arxiv_2003_06264/NumericalScheme.lean)
-- `algebraic-geometry`: [`arxiv/2004.00948/Papers/arxiv_2004_00948/NumerationScheme.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2004.00948/Papers/arxiv_2004_00948/NumerationScheme.lean)
-- `analysis`: [`arxiv/2001.01098/Papers/arxiv_2001_01098/BakerSpectralAndCoeffs.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2001.01098/Papers/arxiv_2001_01098/BakerSpectralAndCoeffs.lean)
-- `analysis`: [`arxiv/2001.01098/Papers/arxiv_2001_01098/BallSobolev.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2001.01098/Papers/arxiv_2001_01098/BallSobolev.lean)
-- `analysis`: [`arxiv/2001.01098/Papers/arxiv_2001_01098/MatrixLogarithmAnalytic.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2001.01098/Papers/arxiv_2001_01098/MatrixLogarithmAnalytic.lean)
-- `category-theory`: [`arxiv/2002.02745/Papers/arxiv_2002_02745/AbelianBound.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2002.02745/Papers/arxiv_2002_02745/AbelianBound.lean)
-- `category-theory`: [`arxiv/2003.04827/Papers/arxiv_2003_04827/MonoidalClosed.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2003.04827/Papers/arxiv_2003_04827/MonoidalClosed.lean)
-- `category-theory`: [`arxiv/2003.11950/Papers/arxiv_2003_11950/PhiModuleCategories.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2003.11950/Papers/arxiv_2003_11950/PhiModuleCategories.lean)
-- `combinatorics`: [`arxiv/2001.00232/Papers/arxiv_2001_00232/LatticeExpansions.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2001.00232/Papers/arxiv_2001_00232/LatticeExpansions.lean)
-- `combinatorics`: [`arxiv/2001.06936/Papers/arxiv_2001_06936/GraphGeometry.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2001.06936/Papers/arxiv_2001_06936/GraphGeometry.lean)
-- `combinatorics`: [`arxiv/2001.07397/Papers/arxiv_2001_07397/JohnstonePoset.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2001.07397/Papers/arxiv_2001_07397/JohnstonePoset.lean)
-- `computer-science-verification`: [`arxiv/2001.00232/Papers/arxiv_2001_00232/Bisimulation.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2001.00232/Papers/arxiv_2001_00232/Bisimulation.lean)
-- `computer-science-verification`: [`arxiv/2001.04249/Papers/arxiv_2001_04249/DistributedSystems.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2001.04249/Papers/arxiv_2001_04249/DistributedSystems.lean)
-- `computer-science-verification`: [`arxiv/2002.07562/Papers/arxiv_2002_07562/Automata.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/fd59c33d2d81bbcb52241791c1cda550048191c8/arxiv/2002.07562/Papers/arxiv_2002_07562/Automata.lean)
+- `algebra`: [`arxiv/2001.02138/Papers/arxiv_2001_02138/SteenrodAlgebra.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2001.02138/Papers/arxiv_2001_02138/SteenrodAlgebra.lean)
+- `algebra`: [`arxiv/2002.02745/Papers/arxiv_2002_02745/PolynomialRealization.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2002.02745/Papers/arxiv_2002_02745/PolynomialRealization.lean)
+- `algebra`: [`arxiv/2002.12813/Papers/arxiv_2002_12813/GroupGlossaryAndExact.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2002.12813/Papers/arxiv_2002_12813/GroupGlossaryAndExact.lean)
+- `algebraic-geometry`: [`arxiv/2001.00370/Papers/arxiv_2001_00370/DiscreteScheme.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2001.00370/Papers/arxiv_2001_00370/DiscreteScheme.lean)
+- `algebraic-geometry`: [`arxiv/2003.06264/Papers/arxiv_2003_06264/NumericalScheme.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2003.06264/Papers/arxiv_2003_06264/NumericalScheme.lean)
+- `algebraic-geometry`: [`arxiv/2004.00948/Papers/arxiv_2004_00948/NumerationScheme.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2004.00948/Papers/arxiv_2004_00948/NumerationScheme.lean)
+- `analysis`: [`arxiv/2001.01098/Papers/arxiv_2001_01098/BakerSpectralAndCoeffs.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2001.01098/Papers/arxiv_2001_01098/BakerSpectralAndCoeffs.lean)
+- `analysis`: [`arxiv/2001.01098/Papers/arxiv_2001_01098/BallSobolev.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2001.01098/Papers/arxiv_2001_01098/BallSobolev.lean)
+- `analysis`: [`arxiv/2001.01098/Papers/arxiv_2001_01098/MatrixLogarithmAnalytic.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2001.01098/Papers/arxiv_2001_01098/MatrixLogarithmAnalytic.lean)
+- `category-theory`: [`arxiv/2002.02745/Papers/arxiv_2002_02745/AbelianBound.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2002.02745/Papers/arxiv_2002_02745/AbelianBound.lean)
+- `category-theory`: [`arxiv/2003.04827/Papers/arxiv_2003_04827/MonoidalClosed.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2003.04827/Papers/arxiv_2003_04827/MonoidalClosed.lean)
+- `category-theory`: [`arxiv/2003.11950/Papers/arxiv_2003_11950/PhiModuleCategories.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2003.11950/Papers/arxiv_2003_11950/PhiModuleCategories.lean)
+- `combinatorics`: [`arxiv/2001.00232/Papers/arxiv_2001_00232/LatticeExpansions.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2001.00232/Papers/arxiv_2001_00232/LatticeExpansions.lean)
+- `combinatorics`: [`arxiv/2001.06936/Papers/arxiv_2001_06936/GraphGeometry.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2001.06936/Papers/arxiv_2001_06936/GraphGeometry.lean)
+- `combinatorics`: [`arxiv/2001.07397/Papers/arxiv_2001_07397/JohnstonePoset.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2001.07397/Papers/arxiv_2001_07397/JohnstonePoset.lean)
+- `computer-science-verification`: [`arxiv/2001.00232/Papers/arxiv_2001_00232/Bisimulation.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2001.00232/Papers/arxiv_2001_00232/Bisimulation.lean)
+- `computer-science-verification`: [`arxiv/2001.04249/Papers/arxiv_2001_04249/DistributedSystems.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2001.04249/Papers/arxiv_2001_04249/DistributedSystems.lean)
+- `computer-science-verification`: [`arxiv/2002.07562/Papers/arxiv_2002_07562/Automata.lean`](https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2002.07562/Papers/arxiv_2002_07562/Automata.lean)

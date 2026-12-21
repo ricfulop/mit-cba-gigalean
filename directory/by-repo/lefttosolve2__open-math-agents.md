@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lefttosolve2/open-math-agents
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1`
-- **Formal Proof Files:** `166,853` (out of `168,096` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part03.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part04.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part06.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part07.jsonl.gz` (1.15 MB)
-- **Upstream Git Size:** `6.98 GB` | **Stars:** `423` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T18:12:31Z`
+- **Pinned Commit (`main`):** `7039f87e5b931bd94ecde9adc76d84df1b5731dc`
+- **Formal Proof Files:** `167,803` (out of `169,056` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lefttosolve2__open-math-agents__part01.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part02.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part03.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part04.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part05.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part06.jsonl.gz`, `index/repos/lefttosolve2__open-math-agents__part07.jsonl.gz` (1.16 MB)
+- **Upstream Git Size:** `7.38 GB` | **Stars:** `430` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T00:31:47Z`
 - **Notes:** Crowdsourced Lean 4 open-problem registry and verified agent submissions powering lefttosolve.com.
 
 ## Agent Commands
@@ -18,19 +18,19 @@ python3 scripts/gigalean.py fetch lefttosolve2/open-math-agents --dest .cache/ch
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`open-conjectures`](../by-domain/open-conjectures.md) | 121,164 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 41,363 |
-| [`number-theory`](../by-domain/number-theory.md) | 1,716 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 912 |
-| [`analysis`](../by-domain/analysis.md) | 573 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 440 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 144 |
+| [`open-conjectures`](../by-domain/open-conjectures.md) | 121,895 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 41,564 |
+| [`number-theory`](../by-domain/number-theory.md) | 1,726 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 915 |
+| [`analysis`](../by-domain/analysis.md) | 574 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 441 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 146 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 114 |
 | [`algebra`](../by-domain/algebra.md) | 103 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 102 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 54 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 44 |
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 41 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 42 |
 | [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 24 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 22 |
 | [`category-theory`](../by-domain/category-theory.md) | 16 |
@@ -40,44 +40,44 @@ python3 scripts/gigalean.py fetch lefttosolve2/open-math-agents --dest .cache/ch
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `open-conjectures` | `proofs` | 50,502 |
-| `open-conjectures` | `statements` | 47,489 |
-| `combinatorics` | `proofs` | 21,012 |
-| `combinatorics` | `reductions` | 20,122 |
-| `open-conjectures` | `reductions` | 15,582 |
-| `number-theory` | `reductions` | 858 |
-| `number-theory` | `proofs` | 795 |
+| `open-conjectures` | `proofs` | 50,902 |
+| `open-conjectures` | `statements` | 47,559 |
+| `combinatorics` | `proofs` | 21,172 |
+| `combinatorics` | `reductions` | 20,163 |
+| `open-conjectures` | `reductions` | 15,810 |
+| `number-theory` | `reductions` | 862 |
+| `number-theory` | `proofs` | 801 |
 | `geometry-topology` | `reductions` | 510 |
-| `geometry-topology` | `proofs` | 391 |
-| `analysis` | `proofs` | 283 |
+| `geometry-topology` | `proofs` | 394 |
+| `analysis` | `proofs` | 284 |
 | `analysis` | `reductions` | 272 |
 | `combinatorics` | `statements` | 229 |
 | `theoretical-physics-quantum-gravity` | `proofs` | 177 |
 | `theoretical-physics-quantum-gravity` | `reductions` | 140 |
 | `open-conjectures` | `arXiv:0805.3777` | 115 |
-| `theoretical-physics-quantum-gravity` | `arXiv:2607.27197` | 103 |
+| `theoretical-physics-quantum-gravity` | `arXiv:2607.27197` | 104 |
 | `open-conjectures` | `arXiv:2608.04760` | 87 |
 | `open-conjectures` | `arXiv:2402.01471` | 85 |
+| `open-conjectures` | `arXiv:2607.06396` | 62 |
 | `algebra` | `proofs` | 60 |
-| `open-conjectures` | `arXiv:2607.06396` | 55 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField.lean)
-- `algebra`: [`proofs/Arxiv.2604.08040.cyc_alternatingGroup_five.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/Arxiv.2604.08040.cyc_alternatingGroup_five.lean)
-- `algebra`: [`proofs/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field.lean)
-- `algebraic-geometry`: [`proofs/AlgebraicGeometry.Scheme.hasFiniteCoproductsVectorBundles.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/AlgebraicGeometry.Scheme.hasFiniteCoproductsVectorBundles.lean)
-- `algebraic-geometry`: [`proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_one.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_one.lean)
-- `algebraic-geometry`: [`proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_two.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_two.R1.H1.lean)
-- `analysis`: [`proofs/Arxiv.2607.03582.volume_lpSum_eq_of_isParallelogramAtOrigin.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/Arxiv.2607.03582.volume_lpSum_eq_of_isParallelogramAtOrigin.lean)
-- `analysis`: [`proofs/Arxiv.2607.03582.volume_lpSum_le.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/Arxiv.2607.03582.volume_lpSum_le.lean)
-- `analysis`: [`proofs/Erdos1092.f_asymptotic_2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/Erdos1092.f_asymptotic_2.lean)
-- `category-theory`: [`proofs/Green31.green_31.variants.abelian.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/Green31.green_31.variants.abelian.R1.H1.lean)
-- `category-theory`: [`proofs/Green31.green_31.variants.abelian.R2.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/Green31.green_31.variants.abelian.R2.H1.lean)
-- `category-theory`: [`proofs/Green31.green_31.variants.abelian.R3.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/Green31.green_31.variants.abelian.R3.H1.lean)
-- `combinatorics`: [`proofs/Catalan.pillais_conjecture.R1.H1.R1.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/Catalan.pillais_conjecture.R1.H1.R1.H2.lean)
-- `combinatorics`: [`proofs/Catalan.pillais_conjecture.R1.H2.R1.H1.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/Catalan.pillais_conjecture.R1.H2.R1.H1.R1.H1.lean)
-- `combinatorics`: [`proofs/Catalan.pillais_conjecture.R2.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/Catalan.pillais_conjecture.R2.H2.lean)
-- `computer-science-verification`: [`proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.R1.H1.lean)
-- `computer-science-verification`: [`proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H1.lean)
-- `computer-science-verification`: [`proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/38d1b335fda8b96e37c7ac2ecb7b0e30669c6db1/proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H2.lean)
+- `algebra`: [`proofs/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/AlgebraicGeometry.exists_not_hasResolution_of_not_perfectField.lean)
+- `algebra`: [`proofs/Arxiv.2604.08040.cyc_alternatingGroup_five.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/Arxiv.2604.08040.cyc_alternatingGroup_five.lean)
+- `algebra`: [`proofs/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/FiniteLocallyFreeGroupSchemeExponent.killed_by_rank.variants.field.lean)
+- `algebraic-geometry`: [`proofs/AlgebraicGeometry.Scheme.hasFiniteCoproductsVectorBundles.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/AlgebraicGeometry.Scheme.hasFiniteCoproductsVectorBundles.lean)
+- `algebraic-geometry`: [`proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_one.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_one.lean)
+- `algebraic-geometry`: [`proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_two.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/Arxiv.2208.14736.zariski_cancellation_problem.variants.dim_two.R1.H1.lean)
+- `analysis`: [`proofs/Arxiv.2607.03582.volume_lpSum_eq_of_isParallelogramAtOrigin.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/Arxiv.2607.03582.volume_lpSum_eq_of_isParallelogramAtOrigin.lean)
+- `analysis`: [`proofs/Arxiv.2607.03582.volume_lpSum_le.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/Arxiv.2607.03582.volume_lpSum_le.lean)
+- `analysis`: [`proofs/Erdos1092.f_asymptotic_2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/Erdos1092.f_asymptotic_2.lean)
+- `category-theory`: [`proofs/Green31.green_31.variants.abelian.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/Green31.green_31.variants.abelian.R1.H1.lean)
+- `category-theory`: [`proofs/Green31.green_31.variants.abelian.R2.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/Green31.green_31.variants.abelian.R2.H1.lean)
+- `category-theory`: [`proofs/Green31.green_31.variants.abelian.R3.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/Green31.green_31.variants.abelian.R3.H1.lean)
+- `combinatorics`: [`proofs/Catalan.pillais_conjecture.R1.H1.R1.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/Catalan.pillais_conjecture.R1.H1.R1.H2.lean)
+- `combinatorics`: [`proofs/Catalan.pillais_conjecture.R1.H2.R1.H1.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/Catalan.pillais_conjecture.R1.H2.R1.H1.R1.H1.lean)
+- `combinatorics`: [`proofs/Catalan.pillais_conjecture.R2.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/Catalan.pillais_conjecture.R2.H2.lean)
+- `computer-science-verification`: [`proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.R1.H1.lean)
+- `computer-science-verification`: [`proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H1.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H1.lean)
+- `computer-science-verification`: [`proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H2.lean`](https://github.com/lefttosolve2/open-math-agents/blob/7039f87e5b931bd94ecde9adc76d84df1b5731dc/proofs/PudlakFiniteDomain.sat_no_p_optimal_proof_system.variants.exists_of_P_eq_NP.R1.H2.lean)

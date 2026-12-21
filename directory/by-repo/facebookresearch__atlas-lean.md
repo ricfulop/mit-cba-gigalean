@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/facebookresearch/atlas-lean
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `752a224cc55daeddb66c167848234ef07451401f`
+- **Pinned Commit (`main`):** `696b1189bef69016b9ea711fa068979f635f58c8`
 - **Formal Proof Files:** `63,799` (out of `637,826` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/facebookresearch__atlas-lean__part01.jsonl.gz`, `index/repos/facebookresearch__atlas-lean__part02.jsonl.gz`, `index/repos/facebookresearch__atlas-lean__part03.jsonl.gz` (981.2 KB)
-- **Upstream Git Size:** `16.97 GB` | **Stars:** `403` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T18:11:01Z`
+- **Upstream Git Size:** `16.98 GB` | **Stars:** `404` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T00:30:36Z`
 - **Notes:** Meta FAIR large-scale formalized mathematics corpus in Lean 4.
 
 ## Agent Commands
@@ -65,21 +65,21 @@ python3 scripts/gigalean.py fetch facebookresearch/atlas-lean --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`autoform/tests/fixtures/skeleton-project/Skel/VendorModule.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/autoform/tests/fixtures/skeleton-project/Skel/VendorModule.lean)
-- `algebra`: [`library/CSLibExt/AutomatedReasoning/WordEquationAlgorithms/UnimodularFreeMonoid.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/AutomatedReasoning/WordEquationAlgorithms/UnimodularFreeMonoid.lean)
-- `algebra`: [`library/CSLibExt/Bioinformatics/InteractionNetworks/DenseModuleEnumeration.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/Bioinformatics/InteractionNetworks/DenseModuleEnumeration.lean)
-- `algebraic-geometry`: [`library/CSLibExt/Bioinformatics/Indexing/SearchSchemes.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/Bioinformatics/Indexing/SearchSchemes.lean)
-- `algebraic-geometry`: [`library/CSLibExt/Bioinformatics/SearchSchemesPigeonhole.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/Bioinformatics/SearchSchemesPigeonhole.lean)
-- `algebraic-geometry`: [`library/CSLibExt/Coding/ToricCode.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/Coding/ToricCode.lean)
-- `analysis`: [`library/CSLibExt/Analysis/RandomReshuffling.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/Analysis/RandomReshuffling.lean)
-- `analysis`: [`library/CSLibExt/ComputerScience/LayerwiseSpectralNorm.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/ComputerScience/LayerwiseSpectralNorm.lean)
-- `analysis`: [`library/CSLibExt/Logics/Modal/Hilbert.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/Logics/Modal/Hilbert.lean)
-- `category-theory`: [`library/CSLibExt/Bioinformatics/Assembly/AbelianFactorComplexity.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/Bioinformatics/Assembly/AbelianFactorComplexity.lean)
-- `category-theory`: [`library/CSLibExt/Foundations/Control/Monad/Free/Handlers.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/Foundations/Control/Monad/Free/Handlers.lean)
-- `category-theory`: [`library/CSLibExt/TheoryOfComputation/AbelianSandpile.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/TheoryOfComputation/AbelianSandpile.lean)
-- `combinatorics`: [`library/CSLibExt/Bioinformatics/Alignment/MaximallySpanningSeeds.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/Bioinformatics/Alignment/MaximallySpanningSeeds.lean)
-- `combinatorics`: [`library/CSLibExt/Bioinformatics/Alignment/ScoreSignificance/TwoSequenceLattice.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/Bioinformatics/Alignment/ScoreSignificance/TwoSequenceLattice.lean)
-- `combinatorics`: [`library/CSLibExt/Bioinformatics/Assembly/FMIndexStringGraph.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/Bioinformatics/Assembly/FMIndexStringGraph.lean)
-- `computer-science-verification`: [`library/CSLibExt/Algorithms/BinaryTrialDivision.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/Algorithms/BinaryTrialDivision.lean)
-- `computer-science-verification`: [`library/CSLibExt/Algorithms/CCS/AlternatingBit.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/Algorithms/CCS/AlternatingBit.lean)
-- `computer-science-verification`: [`library/CSLibExt/Algorithms/CCS/AlternatingBitData.lean`](https://github.com/facebookresearch/atlas-lean/blob/752a224cc55daeddb66c167848234ef07451401f/library/CSLibExt/Algorithms/CCS/AlternatingBitData.lean)
+- `algebra`: [`autoform/tests/fixtures/skeleton-project/Skel/VendorModule.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/autoform/tests/fixtures/skeleton-project/Skel/VendorModule.lean)
+- `algebra`: [`library/CSLibExt/AutomatedReasoning/WordEquationAlgorithms/UnimodularFreeMonoid.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/AutomatedReasoning/WordEquationAlgorithms/UnimodularFreeMonoid.lean)
+- `algebra`: [`library/CSLibExt/Bioinformatics/InteractionNetworks/DenseModuleEnumeration.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/Bioinformatics/InteractionNetworks/DenseModuleEnumeration.lean)
+- `algebraic-geometry`: [`library/CSLibExt/Bioinformatics/Indexing/SearchSchemes.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/Bioinformatics/Indexing/SearchSchemes.lean)
+- `algebraic-geometry`: [`library/CSLibExt/Bioinformatics/SearchSchemesPigeonhole.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/Bioinformatics/SearchSchemesPigeonhole.lean)
+- `algebraic-geometry`: [`library/CSLibExt/Coding/ToricCode.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/Coding/ToricCode.lean)
+- `analysis`: [`library/CSLibExt/Analysis/RandomReshuffling.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/Analysis/RandomReshuffling.lean)
+- `analysis`: [`library/CSLibExt/ComputerScience/LayerwiseSpectralNorm.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/ComputerScience/LayerwiseSpectralNorm.lean)
+- `analysis`: [`library/CSLibExt/Logics/Modal/Hilbert.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/Logics/Modal/Hilbert.lean)
+- `category-theory`: [`library/CSLibExt/Bioinformatics/Assembly/AbelianFactorComplexity.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/Bioinformatics/Assembly/AbelianFactorComplexity.lean)
+- `category-theory`: [`library/CSLibExt/Foundations/Control/Monad/Free/Handlers.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/Foundations/Control/Monad/Free/Handlers.lean)
+- `category-theory`: [`library/CSLibExt/TheoryOfComputation/AbelianSandpile.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/TheoryOfComputation/AbelianSandpile.lean)
+- `combinatorics`: [`library/CSLibExt/Bioinformatics/Alignment/MaximallySpanningSeeds.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/Bioinformatics/Alignment/MaximallySpanningSeeds.lean)
+- `combinatorics`: [`library/CSLibExt/Bioinformatics/Alignment/ScoreSignificance/TwoSequenceLattice.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/Bioinformatics/Alignment/ScoreSignificance/TwoSequenceLattice.lean)
+- `combinatorics`: [`library/CSLibExt/Bioinformatics/Assembly/FMIndexStringGraph.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/Bioinformatics/Assembly/FMIndexStringGraph.lean)
+- `computer-science-verification`: [`library/CSLibExt/Algorithms/BinaryTrialDivision.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/Algorithms/BinaryTrialDivision.lean)
+- `computer-science-verification`: [`library/CSLibExt/Algorithms/CCS/AlternatingBit.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/Algorithms/CCS/AlternatingBit.lean)
+- `computer-science-verification`: [`library/CSLibExt/Algorithms/CCS/AlternatingBitData.lean`](https://github.com/facebookresearch/atlas-lean/blob/696b1189bef69016b9ea711fa068979f635f58c8/library/CSLibExt/Algorithms/CCS/AlternatingBitData.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `648` (out of `6,186` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/foundation-0__math0.jsonl.gz` (10.7 KB)
 - **Upstream Git Size:** `79.06 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T11:23:33Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T23:54:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — All-r Fuss-Catalan Quasimodular Master Formula, Lagrange-Burgers Spectral-Gap Threshold, and k = 13 Ramanujan Delta Onse.
 
 ## Agent Commands

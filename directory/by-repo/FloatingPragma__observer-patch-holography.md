@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `644` (out of `11,921` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FloatingPragma__observer-patch-holography.jsonl.gz` (10.6 KB)
 - **Upstream Git Size:** `5.63 GB` | **Stars:** `795` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T17:52:30Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T00:24:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

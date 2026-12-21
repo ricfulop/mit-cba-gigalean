@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `87edaeaa965fab04617c16abe6f71e57e72af834`
 - **Formal Proof Files:** `732` (out of `1,189` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mbrcic__ai-safety-formalization-atlas.jsonl.gz` (10.3 KB)
-- **Upstream Git Size:** `7.79 MB` | **Stars:** `15` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `7.79 MB` | **Stars:** `16` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-16T22:10:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

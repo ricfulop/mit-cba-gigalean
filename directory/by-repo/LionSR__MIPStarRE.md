@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `65d8ac80c08f3f87361bac45b1e9f4ea2871b7bf`
 - **Formal Proof Files:** `341` (out of `705` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LionSR__MIPStarRE.jsonl.gz` (5.4 KB)
-- **Upstream Git Size:** `17.93 MB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `17.93 MB` | **Stars:** `12` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-16T23:43:25Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
