@@ -2,22 +2,22 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `86` | **Total Formal Files:** `480,466`
+- **Repositories:** `86` | **Total Formal Files:** `482,595`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`openai/math`](../by-repo/openai__math.md) | `lean4` | `curated` | 235,903 | `tactics-meta-infrastructure` | `25d68c071b` |
-| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | `lean4` | `community` | 41,833 | `formalized-papers-general` | `704d409a16` |
-| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | `lean4` | `community` | 36,963 | `formalized-papers-general` | `c35046c6f5` |
-| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | `lean4` | `community` | 35,128 | `formalized-papers-general` | `ddfd8d4fc6` |
-| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | `lean4` | `community` | 30,783 | `formalized-papers-general` | `07aeb63067` |
-| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | `lean4` | `community` | 26,485 | `formalized-papers-general` | `a21e82040a` |
+| [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | `lean4` | `community` | 43,827 | `formalized-papers-general` | `323bbda9bf` |
+| [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | `lean4` | `community` | 37,000 | `formalized-papers-general` | `fde6d4f5b0` |
+| [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | `lean4` | `community` | 35,133 | `formalized-papers-general` | `386f845dce` |
+| [`google-deepmind/formal-papers-2023`](../by-repo/google-deepmind__formal-papers-2023.md) | `lean4` | `community` | 30,732 | `formalized-papers-general` | `4de92ca6c9` |
+| [`google-deepmind/formal-papers-2022`](../by-repo/google-deepmind__formal-papers-2022.md) | `lean4` | `community` | 26,495 | `formalized-papers-general` | `3945eb921d` |
 | [`google-deepmind/formal-papers-2021`](../by-repo/google-deepmind__formal-papers-2021.md) | `lean4` | `community` | 23,885 | `formalized-papers-general` | `44d59df0aa` |
 | [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | `lean4` | `curated` | 12,734 | `number-theory` | `5b7e1288f0` |
 | [`anthropics/formal-math`](../by-repo/anthropics__formal-math.md) | `lean4` | `curated` | 6,480 | `formalized-papers-general` | `6bb031d7ec` |
-| [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | `lean4` | `community` | 5,671 | `formalized-papers-general` | `fd59c33d2d` |
+| [`google-deepmind/formal-papers-2020`](../by-repo/google-deepmind__formal-papers-2020.md) | `lean4` | `community` | 5,686 | `formalized-papers-general` | `de9e00702b` |
 | [`NousResearch/math-and-science`](../by-repo/NousResearch__math-and-science.md) | `lean4` | `curated` | 3,105 | `tactics-meta-infrastructure` | `02a6933f28` |
-| [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | `lean4` | `community` | 2,569 | `formalized-papers-general` | `cf01160155` |
+| [`google-deepmind/formal-papers-2019`](../by-repo/google-deepmind__formal-papers-2019.md) | `lean4` | `community` | 2,573 | `formalized-papers-general` | `bb6aee3475` |
 | [`kanicoro0/triangle-square-dissection`](../by-repo/kanicoro0__triangle-square-dissection.md) | `lean4` | `curated` | 2,553 | `geometry-topology` | `561802fbc8` |
 | [`google-deepmind/formal-papers-2018`](../by-repo/google-deepmind__formal-papers-2018.md) | `lean4` | `community` | 1,797 | `formalized-papers-general` | `50bbdd6a66` |
 | [`todd866/nine-fourths`](../by-repo/todd866__nine-fourths.md) | `lean4` | `curated` | 1,555 | `tactics-meta-infrastructure` | `a82a4cff24` |
@@ -26,11 +26,11 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | `lean4` | `community` | 1,106 | `formalized-papers-general` | `eabf051523` |
 | [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | `lean4` | `community` | 1,005 | `formalized-papers-general` | `4459a6d58e` |
 | [`google-deepmind/formal-papers-2016`](../by-repo/google-deepmind__formal-papers-2016.md) | `lean4` | `community` | 964 | `formalized-papers-general` | `9ef2b120c0` |
-| [`google-deepmind/formal-papers-2012`](../by-repo/google-deepmind__formal-papers-2012.md) | `lean4` | `community` | 728 | `formalized-papers-general` | `0715c5785a` |
+| [`google-deepmind/formal-papers-2012`](../by-repo/google-deepmind__formal-papers-2012.md) | `lean4` | `community` | 833 | `formalized-papers-general` | `9e6b996403` |
 | [`Apsiape/explicit-game-exponential-entanglement`](../by-repo/Apsiape__explicit-game-exponential-entanglement.md) | `lean4` | `curated` | 727 | `tactics-meta-infrastructure` | `238e4c2a7b` |
 | [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | `lean4` | `community` | 726 | `formalized-papers-general` | `995836181b` |
 | [`google-deepmind/formal-papers-2010`](../by-repo/google-deepmind__formal-papers-2010.md) | `lean4` | `community` | 659 | `formalized-papers-general` | `d8b2ba32c2` |
-| [`google-deepmind/formal-papers-2009`](../by-repo/google-deepmind__formal-papers-2009.md) | `lean4` | `community` | 489 | `formalized-papers-general` | `718bb52956` |
+| [`google-deepmind/formal-papers-2009`](../by-repo/google-deepmind__formal-papers-2009.md) | `lean4` | `community` | 496 | `formalized-papers-general` | `948a0a9e50` |
 | [`Apsiape/perfect-play-arithmetical-hierarchy`](../by-repo/Apsiape__perfect-play-arithmetical-hierarchy.md) | `lean4` | `curated` | 480 | `tactics-meta-infrastructure` | `b4bf52f9c9` |
 | [`google-deepmind/formal-papers-2011`](../by-repo/google-deepmind__formal-papers-2011.md) | `lean4` | `community` | 454 | `formalized-papers-general` | `d434bb9af4` |
 | [`Apsiape/work-price-of-letting-go`](../by-repo/Apsiape__work-price-of-letting-go.md) | `lean4` | `curated` | 452 | `tactics-meta-infrastructure` | `c8dc5d267e` |
@@ -76,17 +76,17 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`google-deepmind/formal-papers-1930s`](../by-repo/google-deepmind__formal-papers-1930s.md) | `lean4` | `community` | 4 | `formalized-papers-general` | `14082123cc` |
 | [`Apsiape/frame-bus`](../by-repo/Apsiape__frame-bus.md) | `lean4` | `curated` | 3 | `tactics-meta-infrastructure` | `889fb365c9` |
 | [`Apsiape/two-query-unitary-synthesis`](../by-repo/Apsiape__two-query-unitary-synthesis.md) | `lean4` | `curated` | 3 | `tactics-meta-infrastructure` | `d9cf2f445d` |
+| [`google-deepmind/formal-papers-1900s`](../by-repo/google-deepmind__formal-papers-1900s.md) | `lean4` | `community` | 3 | `optimization-numerical` | `b6e844f317` |
+| [`google-deepmind/formal-papers-1910s`](../by-repo/google-deepmind__formal-papers-1910s.md) | `lean4` | `community` | 3 | `number-theory` | `c74e50a8bc` |
 | [`google-deepmind/formal-papers-1950s`](../by-repo/google-deepmind__formal-papers-1950s.md) | `lean4` | `community` | 3 | `formalized-papers-general` | `866d8fcc0d` |
 | [`Apsiape/closed-quantum-process-memory-paper`](../by-repo/Apsiape__closed-quantum-process-memory-paper.md) | `lean4` | `curated` | 2 | `quantum-computation-info` | `1942462f08` |
 | [`Apsiape/closed-schur-channel-compression`](../by-repo/Apsiape__closed-schur-channel-compression.md) | `lean4` | `curated` | 2 | `tactics-meta-infrastructure` | `ff9c971e4a` |
 | [`google-deepmind/formal-papers-1600s`](../by-repo/google-deepmind__formal-papers-1600s.md) | `lean4` | `community` | 2 | `number-theory` | `6b9a3212b0` |
-| [`google-deepmind/formal-papers-1900s`](../by-repo/google-deepmind__formal-papers-1900s.md) | `lean4` | `community` | 2 | `optimization-numerical` | `5f598859e1` |
-| [`google-deepmind/formal-papers-1910s`](../by-repo/google-deepmind__formal-papers-1910s.md) | `lean4` | `community` | 2 | `number-theory` | `ffd31916f0` |
+| [`google-deepmind/formal-papers-1800s`](../by-repo/google-deepmind__formal-papers-1800s.md) | `lean4` | `community` | 2 | `number-theory` | `9d1e5015e4` |
 | [`Apsiape/causal-quantum-memory`](../by-repo/Apsiape__causal-quantum-memory.md) | `lean4` | `curated` | 1 | `tactics-meta-infrastructure` | `7c3022879e` |
 | [`Apsiape/finite-question-recovery`](../by-repo/Apsiape__finite-question-recovery.md) | `lean4` | `curated` | 1 | `tactics-meta-infrastructure` | `ae16614cae` |
 | [`google-deepmind/formal-papers-1500s`](../by-repo/google-deepmind__formal-papers-1500s.md) | `lean4` | `community` | 1 | `formalized-papers-general` | `07d6c5d0c8` |
 | [`google-deepmind/formal-papers-1700s`](../by-repo/google-deepmind__formal-papers-1700s.md) | `lean4` | `community` | 1 | `formalized-papers-general` | `27666b75f0` |
-| [`google-deepmind/formal-papers-1800s`](../by-repo/google-deepmind__formal-papers-1800s.md) | `lean4` | `community` | 1 | `number-theory` | `ac90513ca7` |
 | [`google-deepmind/formal-papers-1920s`](../by-repo/google-deepmind__formal-papers-1920s.md) | `lean4` | `community` | 1 | `formalized-papers-general` | `df2869fe54` |
 | [`google-deepmind/formal-papers-1960s`](../by-repo/google-deepmind__formal-papers-1960s.md) | `lean4` | `community` | 1 | `optimization-numerical` | `5b77d0782c` |
 | [`google-deepmind/formal-papers-1970s`](../by-repo/google-deepmind__formal-papers-1970s.md) | `lean4` | `community` | 1 | `formalized-papers-general` | `b08b202955` |
