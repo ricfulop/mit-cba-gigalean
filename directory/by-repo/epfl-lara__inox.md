@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/epfl-lara/inox
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a3e1151cde1f047f3dcb4a92a67cff3057ff317b`
-- **Formal Proof Files:** `323` (out of `1,094` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `259c615f1a42a105f95572cf98cf71e153ff6fa6`
+- **Formal Proof Files:** `327` (out of `1,099` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/epfl-lara__inox.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `597.29 MB` | **Stars:** `104` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T17:56:37Z`
+- **Upstream Git Size:** `597.34 MB` | **Stars:** `104` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T12:15:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,18 +18,18 @@ python3 scripts/gigalean.py fetch epfl-lara/inox --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 322 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 326 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `proofs` | 322 |
+| `tactics-meta-infrastructure` | `proofs` | 326 |
 | `computer-science-verification` | `proofs` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`proofs/semantics/Inox/Semantics.lean`](https://github.com/epfl-lara/inox/blob/a3e1151cde1f047f3dcb4a92a67cff3057ff317b/proofs/semantics/Inox/Semantics.lean)
-- `tactics-meta-infrastructure`: [`proofs/lean/Inox.lean`](https://github.com/epfl-lara/inox/blob/a3e1151cde1f047f3dcb4a92a67cff3057ff317b/proofs/lean/Inox.lean)
-- `tactics-meta-infrastructure`: [`proofs/lean/Inox/Accept.lean`](https://github.com/epfl-lara/inox/blob/a3e1151cde1f047f3dcb4a92a67cff3057ff317b/proofs/lean/Inox/Accept.lean)
-- `tactics-meta-infrastructure`: [`proofs/lean/Inox/Admissible.lean`](https://github.com/epfl-lara/inox/blob/a3e1151cde1f047f3dcb4a92a67cff3057ff317b/proofs/lean/Inox/Admissible.lean)
+- `computer-science-verification`: [`proofs/semantics/Inox/Semantics.lean`](https://github.com/epfl-lara/inox/blob/259c615f1a42a105f95572cf98cf71e153ff6fa6/proofs/semantics/Inox/Semantics.lean)
+- `tactics-meta-infrastructure`: [`proofs/lean/Inox.lean`](https://github.com/epfl-lara/inox/blob/259c615f1a42a105f95572cf98cf71e153ff6fa6/proofs/lean/Inox.lean)
+- `tactics-meta-infrastructure`: [`proofs/lean/Inox/Accept.lean`](https://github.com/epfl-lara/inox/blob/259c615f1a42a105f95572cf98cf71e153ff6fa6/proofs/lean/Inox/Accept.lean)
+- `tactics-meta-infrastructure`: [`proofs/lean/Inox/Admissible.lean`](https://github.com/epfl-lara/inox/blob/259c615f1a42a105f95572cf98cf71e153ff6fa6/proofs/lean/Inox/Admissible.lean)

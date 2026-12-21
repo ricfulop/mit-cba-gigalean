@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/peigongdsd/gate
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `901df96b3dc77d81186505e12352b7c248a9cb70`
+- **Pinned Commit (`main`):** `355454b75b67f41d2dd413cd44f743abf30d04ad`
 - **Formal Proof Files:** `223` (out of `535` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/peigongdsd__gate.jsonl.gz` (2.5 KB)
 - **Upstream Git Size:** `4.18 MB` | **Stars:** `19` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T21:35:36Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T10:30:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch peigongdsd/gate --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/peigongdsd/gate/blob/901df96b3dc77d81186505e12352b7c248a9cb70/verification/Audit.lean)
-- `computer-science-verification`: [`verification/Check.lean`](https://github.com/peigongdsd/gate/blob/901df96b3dc77d81186505e12352b7c248a9cb70/verification/Check.lean)
-- `computer-science-verification`: [`verification/Contract/Audit.lean`](https://github.com/peigongdsd/gate/blob/901df96b3dc77d81186505e12352b7c248a9cb70/verification/Contract/Audit.lean)
+- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/peigongdsd/gate/blob/355454b75b67f41d2dd413cd44f743abf30d04ad/verification/Audit.lean)
+- `computer-science-verification`: [`verification/Check.lean`](https://github.com/peigongdsd/gate/blob/355454b75b67f41d2dd413cd44f743abf30d04ad/verification/Check.lean)
+- `computer-science-verification`: [`verification/Contract/Audit.lean`](https://github.com/peigongdsd/gate/blob/355454b75b67f41d2dd413cd44f743abf30d04ad/verification/Contract/Audit.lean)

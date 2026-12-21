@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mrsoarer-rgb/c49a-sunflower-lean4
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d8bb6c0d7941c753ea5ce39d4d22aa7e768821f9`
+- **Pinned Commit (`main`):** `90fb94111cde54c936e4269b95ee5d9f131f925c`
 - **Formal Proof Files:** `2` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mrsoarer-rgb__c49a-sunflower-lean4.jsonl.gz` (186 B)
-- **Upstream Git Size:** `35.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T23:23:04Z`
+- **Upstream Git Size:** `37.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T11:05:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Formalization of a Lower Bound (> 1.570659483828804) on the Erdos-Szemeredi 3-Sunflower-Free Capacity C_49a.
 
 ## Agent Commands
@@ -27,5 +27,5 @@ python3 scripts/gigalean.py fetch mrsoarer-rgb/c49a-sunflower-lean4 --dest .cach
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/PalomarChallenge.lean`](https://github.com/mrsoarer-rgb/c49a-sunflower-lean4/blob/d8bb6c0d7941c753ea5ce39d4d22aa7e768821f9/lean/PalomarChallenge.lean)
-- `tactics-meta-infrastructure`: [`lean/PalomarSolution.lean`](https://github.com/mrsoarer-rgb/c49a-sunflower-lean4/blob/d8bb6c0d7941c753ea5ce39d4d22aa7e768821f9/lean/PalomarSolution.lean)
+- `tactics-meta-infrastructure`: [`lean/PalomarChallenge.lean`](https://github.com/mrsoarer-rgb/c49a-sunflower-lean4/blob/90fb94111cde54c936e4269b95ee5d9f131f925c/lean/PalomarChallenge.lean)
+- `tactics-meta-infrastructure`: [`lean/PalomarSolution.lean`](https://github.com/mrsoarer-rgb/c49a-sunflower-lean4/blob/90fb94111cde54c936e4269b95ee5d9f131f925c/lean/PalomarSolution.lean)

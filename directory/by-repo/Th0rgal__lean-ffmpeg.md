@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `46` (out of `163` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Th0rgal__lean-ffmpeg.jsonl.gz` (744 B)
 - **Upstream Git Size:** `3.83 MB` | **Stars:** `11` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-19T17:45:47Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-21T10:37:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

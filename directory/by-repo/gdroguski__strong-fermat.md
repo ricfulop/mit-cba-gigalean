@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/gdroguski/strong-fermat
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `bf35934730311cd8d5367529856009d4c2e6b82d`
+- **Pinned Commit (`master`):** `5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d`
 - **Formal Proof Files:** `917` (out of `982` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gdroguski__strong-fermat.jsonl.gz` (10.6 KB)
 - **Upstream Git Size:** `3.89 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T01:59:59Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T10:52:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Strong Fermat from a height inequality, with a finite exclusion at eleven and thirteen.
 
 ## Agent Commands
@@ -43,18 +43,18 @@ python3 scripts/gigalean.py fetch gdroguski/strong-fermat --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`lean-complete/CenterAlgebra.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-complete/CenterAlgebra.lean)
-- `algebra`: [`lean-complete/CurveAlgebra.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-complete/CurveAlgebra.lean)
-- `analysis`: [`lean-openai/VerifiedSpectral.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-openai/VerifiedSpectral.lean)
-- `combinatorics`: [`lean-complete/OAI/Combinatorics/WeakComposition.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-complete/OAI/Combinatorics/WeakComposition.lean)
-- `linear-representation`: [`lean-complete/inputs/upstream/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/FiniteGeneration.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-complete/inputs/upstream/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/FiniteGeneration.lean)
-- `linear-representation`: [`lean-complete/inputs/upstream/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Weights.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-complete/inputs/upstream/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Weights.lean)
-- `linear-representation`: [`lean-complete/inputs/upstream/OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-complete/inputs/upstream/OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean)
-- `logic-foundations`: [`lean-complete/OAI/SetTheory/CountableIncompleteness.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-complete/OAI/SetTheory/CountableIncompleteness.lean)
-- `number-theory`: [`lean-complete/AllPrimes.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-complete/AllPrimes.lean)
-- `number-theory`: [`lean-complete/Assembly.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-complete/Assembly.lean)
-- `number-theory`: [`lean-complete/Boundary.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-complete/Boundary.lean)
-- `optimization-numerical`: [`lean-complete/Descent.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-complete/Descent.lean)
-- `tensors-ml-gpu`: [`lean-complete/KernelBook.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-complete/KernelBook.lean)
-- `tensors-ml-gpu`: [`lean-complete/KernelExtMinus0.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-complete/KernelExtMinus0.lean)
-- `tensors-ml-gpu`: [`lean-complete/KernelExtMinus1.lean`](https://github.com/gdroguski/strong-fermat/blob/bf35934730311cd8d5367529856009d4c2e6b82d/lean-complete/KernelExtMinus1.lean)
+- `algebra`: [`lean-complete/CenterAlgebra.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-complete/CenterAlgebra.lean)
+- `algebra`: [`lean-complete/CurveAlgebra.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-complete/CurveAlgebra.lean)
+- `analysis`: [`lean-openai/VerifiedSpectral.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-openai/VerifiedSpectral.lean)
+- `combinatorics`: [`lean-complete/OAI/Combinatorics/WeakComposition.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-complete/OAI/Combinatorics/WeakComposition.lean)
+- `linear-representation`: [`lean-complete/inputs/upstream/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/FiniteGeneration.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-complete/inputs/upstream/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/FiniteGeneration.lean)
+- `linear-representation`: [`lean-complete/inputs/upstream/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Weights.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-complete/inputs/upstream/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Weights.lean)
+- `linear-representation`: [`lean-complete/inputs/upstream/OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-complete/inputs/upstream/OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean)
+- `logic-foundations`: [`lean-complete/OAI/SetTheory/CountableIncompleteness.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-complete/OAI/SetTheory/CountableIncompleteness.lean)
+- `number-theory`: [`lean-complete/AllPrimes.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-complete/AllPrimes.lean)
+- `number-theory`: [`lean-complete/Assembly.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-complete/Assembly.lean)
+- `number-theory`: [`lean-complete/Boundary.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-complete/Boundary.lean)
+- `optimization-numerical`: [`lean-complete/Descent.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-complete/Descent.lean)
+- `tensors-ml-gpu`: [`lean-complete/KernelBook.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-complete/KernelBook.lean)
+- `tensors-ml-gpu`: [`lean-complete/KernelExtMinus0.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-complete/KernelExtMinus0.lean)
+- `tensors-ml-gpu`: [`lean-complete/KernelExtMinus1.lean`](https://github.com/gdroguski/strong-fermat/blob/5b3de1cc9bcdd8955d551111af0e5d2df9d3b06d/lean-complete/KernelExtMinus1.lean)

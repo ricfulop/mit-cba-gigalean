@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nakanoasaservice/uuid58
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d007bf3af72a7f1e41832b2660664b8f36f33855`
+- **Pinned Commit (`main`):** `8f367e7f1175a4f32e72593edc33f35d4915f823`
 - **Formal Proof Files:** `25` (out of `232` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nakanoasaservice__uuid58.jsonl.gz` (416 B)
-- **Upstream Git Size:** `2.17 MB` | **Stars:** `48` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T02:51:45Z`
+- **Upstream Git Size:** `2.18 MB` | **Stars:** `48` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T09:39:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch nakanoasaservice/uuid58 --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `linear-representation`: [`formal/Audit.lean`](https://github.com/nakanoasaservice/uuid58/blob/d007bf3af72a7f1e41832b2660664b8f36f33855/formal/Audit.lean)
-- `linear-representation`: [`formal/Bytes.lean`](https://github.com/nakanoasaservice/uuid58/blob/d007bf3af72a7f1e41832b2660664b8f36f33855/formal/Bytes.lean)
-- `linear-representation`: [`formal/Chunk.lean`](https://github.com/nakanoasaservice/uuid58/blob/d007bf3af72a7f1e41832b2660664b8f36f33855/formal/Chunk.lean)
+- `linear-representation`: [`formal/Audit.lean`](https://github.com/nakanoasaservice/uuid58/blob/8f367e7f1175a4f32e72593edc33f35d4915f823/formal/Audit.lean)
+- `linear-representation`: [`formal/Bytes.lean`](https://github.com/nakanoasaservice/uuid58/blob/8f367e7f1175a4f32e72593edc33f35d4915f823/formal/Bytes.lean)
+- `linear-representation`: [`formal/Chunk.lean`](https://github.com/nakanoasaservice/uuid58/blob/8f367e7f1175a4f32e72593edc33f35d4915f823/formal/Chunk.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `132dd0d232c418237538c28371c514cc646e8d7a`
+- **Pinned Commit (`main`):** `d39fc50ca7acd2df4f74568a129ba4704fb176e3`
 - **Formal Proof Files:** `175` (out of `196` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RBarish-UTokyo__Durer-Counterexample-Lean4.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `3.00 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-13T04:00:49Z`
+- **Upstream Git Size:** `3.05 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-21T08:22:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Counterexamples to Dürer's conjecture and its flat variants.
 
 ## Agent Commands
@@ -32,12 +32,12 @@ python3 scripts/gigalean.py fetch RBarish-UTokyo/Durer-Counterexample-Lean4 --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`FlatDurer/AllAxes/ProtectedAnalytic.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/132dd0d232c418237538c28371c514cc646e8d7a/FlatDurer/AllAxes/ProtectedAnalytic.lean)
-- `analysis`: [`FlatDurer/Analysis/CellsData.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/132dd0d232c418237538c28371c514cc646e8d7a/FlatDurer/Analysis/CellsData.lean)
-- `analysis`: [`FlatDurer/Analysis/Connect.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/132dd0d232c418237538c28371c514cc646e8d7a/FlatDurer/Analysis/Connect.lean)
-- `geometry-topology`: [`FlatDurer/Geometry/Basic.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/132dd0d232c418237538c28371c514cc646e8d7a/FlatDurer/Geometry/Basic.lean)
-- `geometry-topology`: [`FlatDurer/Geometry/Cap.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/132dd0d232c418237538c28371c514cc646e8d7a/FlatDurer/Geometry/Cap.lean)
-- `geometry-topology`: [`FlatDurer/Geometry/CapAngles.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/132dd0d232c418237538c28371c514cc646e8d7a/FlatDurer/Geometry/CapAngles.lean)
-- `optimization-numerical`: [`Challenge.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/132dd0d232c418237538c28371c514cc646e8d7a/Challenge.lean)
-- `optimization-numerical`: [`FlatDurer.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/132dd0d232c418237538c28371c514cc646e8d7a/FlatDurer.lean)
-- `optimization-numerical`: [`FlatDurer/AllAxes/ApexAux.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/132dd0d232c418237538c28371c514cc646e8d7a/FlatDurer/AllAxes/ApexAux.lean)
+- `analysis`: [`FlatDurer/AllAxes/ProtectedAnalytic.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/d39fc50ca7acd2df4f74568a129ba4704fb176e3/FlatDurer/AllAxes/ProtectedAnalytic.lean)
+- `analysis`: [`FlatDurer/Analysis/CellsData.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/d39fc50ca7acd2df4f74568a129ba4704fb176e3/FlatDurer/Analysis/CellsData.lean)
+- `analysis`: [`FlatDurer/Analysis/Connect.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/d39fc50ca7acd2df4f74568a129ba4704fb176e3/FlatDurer/Analysis/Connect.lean)
+- `geometry-topology`: [`FlatDurer/Geometry/Basic.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/d39fc50ca7acd2df4f74568a129ba4704fb176e3/FlatDurer/Geometry/Basic.lean)
+- `geometry-topology`: [`FlatDurer/Geometry/Cap.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/d39fc50ca7acd2df4f74568a129ba4704fb176e3/FlatDurer/Geometry/Cap.lean)
+- `geometry-topology`: [`FlatDurer/Geometry/CapAngles.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/d39fc50ca7acd2df4f74568a129ba4704fb176e3/FlatDurer/Geometry/CapAngles.lean)
+- `optimization-numerical`: [`Challenge.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/d39fc50ca7acd2df4f74568a129ba4704fb176e3/Challenge.lean)
+- `optimization-numerical`: [`FlatDurer.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/d39fc50ca7acd2df4f74568a129ba4704fb176e3/FlatDurer.lean)
+- `optimization-numerical`: [`FlatDurer/AllAxes/ApexAux.lean`](https://github.com/RBarish-UTokyo/Durer-Counterexample-Lean4/blob/d39fc50ca7acd2df4f74568a129ba4704fb176e3/FlatDurer/AllAxes/ApexAux.lean)

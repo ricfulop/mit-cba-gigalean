@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dlyakhov/polynomial-lieclosure
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4384e80d14ae4ea46fad303e5689ff65b095e214`
+- **Pinned Commit (`main`):** `926a250a3ad32909d8410a977ac17b2dc3c2018b`
 - **Formal Proof Files:** `291` (out of `318` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dlyakhov__polynomial-lieclosure.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `661.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-17T13:44:37Z`
+- **Upstream Git Size:** `666.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T09:19:18Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Deciding finite-dimensionality of Lie algebras of planar polynomial vector fields in Lean.
 
 ## Agent Commands
@@ -46,21 +46,21 @@ python3 scripts/gigalean.py fetch dlyakhov/polynomial-lieclosure --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Challenge.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Challenge.lean)
-- `algebra`: [`Closure/BoundedOrbitDecision.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/BoundedOrbitDecision.lean)
-- `algebra`: [`Closure/CyclicMinimalPolynomial.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/CyclicMinimalPolynomial.lean)
-- `analysis`: [`Closure/CyclicOperatorClosures.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/CyclicOperatorClosures.lean)
-- `analysis`: [`Closure/IdealOperatorWords.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/IdealOperatorWords.lean)
-- `analysis`: [`Closure/OrderedOperatorPowers.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/OrderedOperatorPowers.lean)
-- `category-theory`: [`Closure/AbelianScalarAction.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/AbelianScalarAction.lean)
-- `category-theory`: [`Closure/AbelianScalarCoordinates.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/AbelianScalarCoordinates.lean)
-- `category-theory`: [`Closure/AbelianScalarWords.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/AbelianScalarWords.lean)
-- `combinatorics`: [`Closure/PlanarAutomaticModel.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/PlanarAutomaticModel.lean)
-- `combinatorics`: [`Closure/PlanarAutomaticSolverData.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/PlanarAutomaticSolverData.lean)
-- `combinatorics`: [`Closure/PlanarC1AlgebraicCodeSearch.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/PlanarC1AlgebraicCodeSearch.lean)
-- `geometry-topology`: [`Closure/AffineBaseSubspace.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/AffineBaseSubspace.lean)
-- `linear-representation`: [`Closure/CharacterStableGeneration.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/CharacterStableGeneration.lean)
-- `linear-representation`: [`Closure/ExecutableLieClosure.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/ExecutableLieClosure.lean)
-- `linear-representation`: [`Closure/RationalPrefixMatrix.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/RationalPrefixMatrix.lean)
-- `number-theory`: [`Closure/PlanarC1AlgebraicArithmetic.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/PlanarC1AlgebraicArithmetic.lean)
-- `number-theory`: [`Closure/RationalPrimeOrder.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/4384e80d14ae4ea46fad303e5689ff65b095e214/Closure/RationalPrimeOrder.lean)
+- `algebra`: [`Challenge.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Challenge.lean)
+- `algebra`: [`Closure/BoundedOrbitDecision.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/BoundedOrbitDecision.lean)
+- `algebra`: [`Closure/CyclicMinimalPolynomial.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/CyclicMinimalPolynomial.lean)
+- `analysis`: [`Closure/CyclicOperatorClosures.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/CyclicOperatorClosures.lean)
+- `analysis`: [`Closure/IdealOperatorWords.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/IdealOperatorWords.lean)
+- `analysis`: [`Closure/OrderedOperatorPowers.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/OrderedOperatorPowers.lean)
+- `category-theory`: [`Closure/AbelianScalarAction.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/AbelianScalarAction.lean)
+- `category-theory`: [`Closure/AbelianScalarCoordinates.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/AbelianScalarCoordinates.lean)
+- `category-theory`: [`Closure/AbelianScalarWords.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/AbelianScalarWords.lean)
+- `combinatorics`: [`Closure/PlanarAutomaticModel.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/PlanarAutomaticModel.lean)
+- `combinatorics`: [`Closure/PlanarAutomaticSolverData.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/PlanarAutomaticSolverData.lean)
+- `combinatorics`: [`Closure/PlanarC1AlgebraicCodeSearch.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/PlanarC1AlgebraicCodeSearch.lean)
+- `geometry-topology`: [`Closure/AffineBaseSubspace.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/AffineBaseSubspace.lean)
+- `linear-representation`: [`Closure/CharacterStableGeneration.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/CharacterStableGeneration.lean)
+- `linear-representation`: [`Closure/ExecutableLieClosure.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/ExecutableLieClosure.lean)
+- `linear-representation`: [`Closure/RationalPrefixMatrix.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/RationalPrefixMatrix.lean)
+- `number-theory`: [`Closure/PlanarC1AlgebraicArithmetic.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/PlanarC1AlgebraicArithmetic.lean)
+- `number-theory`: [`Closure/RationalPrimeOrder.lean`](https://github.com/dlyakhov/polynomial-lieclosure/blob/926a250a3ad32909d8410a977ac17b2dc3c2018b/Closure/RationalPrimeOrder.lean)

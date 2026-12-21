@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/twinheterodox/dirichlet-series
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `769d025896af875129fadb1671ec6a554d336019`
-- **Formal Proof Files:** `938` (out of `1,888` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/twinheterodox__dirichlet-series.jsonl.gz` (9.5 KB)
-- **Upstream Git Size:** `23.23 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T21:46:37Z`
+- **Pinned Commit (`main`):** `010274627fd9d36abe7a4b15d37b7c0c7d99938b`
+- **Formal Proof Files:** `939` (out of `1,889` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/twinheterodox__dirichlet-series.jsonl.gz` (9.6 KB)
+- **Upstream Git Size:** `23.25 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T07:26:07Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Linear independence of even Dirichlet beta values.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch twinheterodox/dirichlet-series --dest .cache/c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 938 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 939 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
@@ -27,7 +27,7 @@ python3 scripts/gigalean.py fetch twinheterodox/dirichlet-series --dest .cache/c
 | `tactics-meta-infrastructure` | `uniform-even-beta-intervals` | 127 |
 | `tactics-meta-infrastructure` | `powered-beta-kernels` | 104 |
 | `tactics-meta-infrastructure` | `fifteen-beta-values` | 83 |
-| `tactics-meta-infrastructure` | `asymptotic-even-beta-counts` | 60 |
+| `tactics-meta-infrastructure` | `asymptotic-even-beta-counts` | 61 |
 | `tactics-meta-infrastructure` | `even-beta-independence` | 59 |
 | `tactics-meta-infrastructure` | `even-beta-counts` | 57 |
 | `tactics-meta-infrastructure` | `periodic-dirichlet-values` | 50 |
@@ -41,6 +41,6 @@ python3 scripts/gigalean.py fetch twinheterodox/dirichlet-series --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`asymptotic-even-beta-counts/lean/AsymptoticBeta.lean`](https://github.com/twinheterodox/dirichlet-series/blob/769d025896af875129fadb1671ec6a554d336019/asymptotic-even-beta-counts/lean/AsymptoticBeta.lean)
-- `tactics-meta-infrastructure`: [`asymptotic-even-beta-counts/lean/AsymptoticBeta/AtomBound.lean`](https://github.com/twinheterodox/dirichlet-series/blob/769d025896af875129fadb1671ec6a554d336019/asymptotic-even-beta-counts/lean/AsymptoticBeta/AtomBound.lean)
-- `tactics-meta-infrastructure`: [`asymptotic-even-beta-counts/lean/AsymptoticBeta/Basic.lean`](https://github.com/twinheterodox/dirichlet-series/blob/769d025896af875129fadb1671ec6a554d336019/asymptotic-even-beta-counts/lean/AsymptoticBeta/Basic.lean)
+- `tactics-meta-infrastructure`: [`asymptotic-even-beta-counts/lean/AsymptoticBeta.lean`](https://github.com/twinheterodox/dirichlet-series/blob/010274627fd9d36abe7a4b15d37b7c0c7d99938b/asymptotic-even-beta-counts/lean/AsymptoticBeta.lean)
+- `tactics-meta-infrastructure`: [`asymptotic-even-beta-counts/lean/AsymptoticBeta/AtomBound.lean`](https://github.com/twinheterodox/dirichlet-series/blob/010274627fd9d36abe7a4b15d37b7c0c7d99938b/asymptotic-even-beta-counts/lean/AsymptoticBeta/AtomBound.lean)
+- `tactics-meta-infrastructure`: [`asymptotic-even-beta-counts/lean/AsymptoticBeta/Basic.lean`](https://github.com/twinheterodox/dirichlet-series/blob/010274627fd9d36abe7a4b15d37b7c0c7d99938b/asymptotic-even-beta-counts/lean/AsymptoticBeta/Basic.lean)

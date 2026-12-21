@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/verse-lab/Lentil
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9659a16e2b4e1c234644e2ac930733b3841d1aec`
+- **Pinned Commit (`main`):** `4b5b3b5b5a4ea056c1e9c5437e9b99c1777f0bd3`
 - **Formal Proof Files:** `90` (out of `101` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verse-lab__Lentil.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `687.0 KB` | **Stars:** `56` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T16:56:16Z`
+- **Upstream Git Size:** `689.0 KB` | **Stars:** `56` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-21T07:42:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -32,9 +32,9 @@ python3 scripts/gigalean.py fetch verse-lab/Lentil --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Lentil.lean`](https://github.com/verse-lab/Lentil/blob/9659a16e2b4e1c234644e2ac930733b3841d1aec/Lentil.lean)
-- `formalized-papers-general`: [`Lentil/Basic.lean`](https://github.com/verse-lab/Lentil/blob/9659a16e2b4e1c234644e2ac930733b3841d1aec/Lentil/Basic.lean)
-- `formalized-papers-general`: [`Lentil/Expr.lean`](https://github.com/verse-lab/Lentil/blob/9659a16e2b4e1c234644e2ac930733b3841d1aec/Lentil/Expr.lean)
-- `tactics-meta-infrastructure`: [`Lentil/ProofMode/Tactics/Apply.lean`](https://github.com/verse-lab/Lentil/blob/9659a16e2b4e1c234644e2ac930733b3841d1aec/Lentil/ProofMode/Tactics/Apply.lean)
-- `tactics-meta-infrastructure`: [`Lentil/ProofMode/Tactics/Assumption.lean`](https://github.com/verse-lab/Lentil/blob/9659a16e2b4e1c234644e2ac930733b3841d1aec/Lentil/ProofMode/Tactics/Assumption.lean)
-- `tactics-meta-infrastructure`: [`Lentil/ProofMode/Tactics/CheckGoalForm.lean`](https://github.com/verse-lab/Lentil/blob/9659a16e2b4e1c234644e2ac930733b3841d1aec/Lentil/ProofMode/Tactics/CheckGoalForm.lean)
+- `formalized-papers-general`: [`Lentil.lean`](https://github.com/verse-lab/Lentil/blob/4b5b3b5b5a4ea056c1e9c5437e9b99c1777f0bd3/Lentil.lean)
+- `formalized-papers-general`: [`Lentil/Basic.lean`](https://github.com/verse-lab/Lentil/blob/4b5b3b5b5a4ea056c1e9c5437e9b99c1777f0bd3/Lentil/Basic.lean)
+- `formalized-papers-general`: [`Lentil/Expr.lean`](https://github.com/verse-lab/Lentil/blob/4b5b3b5b5a4ea056c1e9c5437e9b99c1777f0bd3/Lentil/Expr.lean)
+- `tactics-meta-infrastructure`: [`Lentil/ProofMode/Tactics/Apply.lean`](https://github.com/verse-lab/Lentil/blob/4b5b3b5b5a4ea056c1e9c5437e9b99c1777f0bd3/Lentil/ProofMode/Tactics/Apply.lean)
+- `tactics-meta-infrastructure`: [`Lentil/ProofMode/Tactics/Assumption.lean`](https://github.com/verse-lab/Lentil/blob/4b5b3b5b5a4ea056c1e9c5437e9b99c1777f0bd3/Lentil/ProofMode/Tactics/Assumption.lean)
+- `tactics-meta-infrastructure`: [`Lentil/ProofMode/Tactics/CheckGoalForm.lean`](https://github.com/verse-lab/Lentil/blob/4b5b3b5b5a4ea056c1e9c5437e9b99c1777f0bd3/Lentil/ProofMode/Tactics/CheckGoalForm.lean)

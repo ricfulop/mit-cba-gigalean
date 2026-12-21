@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/OpenPremise/openpremise
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8d028b67a5aa869300318d239d0caf0bd80eeee2`
-- **Formal Proof Files:** `622` (out of `15,818` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/OpenPremise__openpremise.jsonl.gz` (7.2 KB)
+- **Pinned Commit (`main`):** `4039240fbb86a26523ad8945b8b6812240d6e978`
+- **Formal Proof Files:** `673` (out of `15,869` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/OpenPremise__openpremise.jsonl.gz` (8.1 KB)
 - **Upstream Git Size:** `21.22 MB` | **Stars:** `92` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T07:40:46Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T12:15:10Z`
 - **Notes:** Formal reasoning kernel and premised formal graphs for security and correctness.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch OpenPremise/openpremise --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 612 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 663 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 7 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 1 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 1 |
@@ -27,7 +27,7 @@ python3 scripts/gigalean.py fetch OpenPremise/openpremise --dest .cache/checkout
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `claims` | 201 |
+| `computer-science-verification` | `claims` | 252 |
 | `computer-science-verification` | `profiles` | 196 |
 | `computer-science-verification` | `grammar` | 136 |
 | `computer-science-verification` | `packs` | 77 |
@@ -40,12 +40,12 @@ python3 scripts/gigalean.py fetch OpenPremise/openpremise --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`grammar/PassportJwtScheme.lean`](https://github.com/OpenPremise/openpremise/blob/8d028b67a5aa869300318d239d0caf0bd80eeee2/grammar/PassportJwtScheme.lean)
-- `computer-science-verification`: [`claims/Harvest/LhActionsPrPinsDecisionRules.lean`](https://github.com/OpenPremise/openpremise/blob/8d028b67a5aa869300318d239d0caf0bd80eeee2/claims/Harvest/LhActionsPrPinsDecisionRules.lean)
-- `computer-science-verification`: [`claims/Harvest/LhActionsPrPinsV2DecisionRules.lean`](https://github.com/OpenPremise/openpremise/blob/8d028b67a5aa869300318d239d0caf0bd80eeee2/claims/Harvest/LhActionsPrPinsV2DecisionRules.lean)
-- `computer-science-verification`: [`claims/Harvest/LhArgon2idParamsDecisionRules.lean`](https://github.com/OpenPremise/openpremise/blob/8d028b67a5aa869300318d239d0caf0bd80eeee2/claims/Harvest/LhArgon2idParamsDecisionRules.lean)
-- `hardware-circuits-zk`: [`grammar/OpsLookup.lean`](https://github.com/OpenPremise/openpremise/blob/8d028b67a5aa869300318d239d0caf0bd80eeee2/grammar/OpsLookup.lean)
-- `measure-dynamics`: [`grammar/MsalAuthCodeFlow.lean`](https://github.com/OpenPremise/openpremise/blob/8d028b67a5aa869300318d239d0caf0bd80eeee2/grammar/MsalAuthCodeFlow.lean)
-- `theoretical-physics-quantum-gravity`: [`claims/Harvest/LhTerraformKmsStateDecisionRules.lean`](https://github.com/OpenPremise/openpremise/blob/8d028b67a5aa869300318d239d0caf0bd80eeee2/claims/Harvest/LhTerraformKmsStateDecisionRules.lean)
-- `theoretical-physics-quantum-gravity`: [`claims/Harvest/LhTerraformKmsStateV2DecisionRules.lean`](https://github.com/OpenPremise/openpremise/blob/8d028b67a5aa869300318d239d0caf0bd80eeee2/claims/Harvest/LhTerraformKmsStateV2DecisionRules.lean)
-- `theoretical-physics-quantum-gravity`: [`claims/LhTerraformKmsStateModel.lean`](https://github.com/OpenPremise/openpremise/blob/8d028b67a5aa869300318d239d0caf0bd80eeee2/claims/LhTerraformKmsStateModel.lean)
+- `algebraic-geometry`: [`grammar/PassportJwtScheme.lean`](https://github.com/OpenPremise/openpremise/blob/4039240fbb86a26523ad8945b8b6812240d6e978/grammar/PassportJwtScheme.lean)
+- `computer-science-verification`: [`claims/Harvest/LhActionsPrPinsDecisionRules.lean`](https://github.com/OpenPremise/openpremise/blob/4039240fbb86a26523ad8945b8b6812240d6e978/claims/Harvest/LhActionsPrPinsDecisionRules.lean)
+- `computer-science-verification`: [`claims/Harvest/LhActionsPrPinsV2DecisionRules.lean`](https://github.com/OpenPremise/openpremise/blob/4039240fbb86a26523ad8945b8b6812240d6e978/claims/Harvest/LhActionsPrPinsV2DecisionRules.lean)
+- `computer-science-verification`: [`claims/Harvest/LhArgon2idParamsDecisionRules.lean`](https://github.com/OpenPremise/openpremise/blob/4039240fbb86a26523ad8945b8b6812240d6e978/claims/Harvest/LhArgon2idParamsDecisionRules.lean)
+- `hardware-circuits-zk`: [`grammar/OpsLookup.lean`](https://github.com/OpenPremise/openpremise/blob/4039240fbb86a26523ad8945b8b6812240d6e978/grammar/OpsLookup.lean)
+- `measure-dynamics`: [`grammar/MsalAuthCodeFlow.lean`](https://github.com/OpenPremise/openpremise/blob/4039240fbb86a26523ad8945b8b6812240d6e978/grammar/MsalAuthCodeFlow.lean)
+- `theoretical-physics-quantum-gravity`: [`claims/Harvest/LhTerraformKmsStateDecisionRules.lean`](https://github.com/OpenPremise/openpremise/blob/4039240fbb86a26523ad8945b8b6812240d6e978/claims/Harvest/LhTerraformKmsStateDecisionRules.lean)
+- `theoretical-physics-quantum-gravity`: [`claims/Harvest/LhTerraformKmsStateV2DecisionRules.lean`](https://github.com/OpenPremise/openpremise/blob/4039240fbb86a26523ad8945b8b6812240d6e978/claims/Harvest/LhTerraformKmsStateV2DecisionRules.lean)
+- `theoretical-physics-quantum-gravity`: [`claims/LhTerraformKmsStateModel.lean`](https://github.com/OpenPremise/openpremise/blob/4039240fbb86a26523ad8945b8b6812240d6e978/claims/LhTerraformKmsStateModel.lean)

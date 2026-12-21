@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kim-em/asm_extern
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `adc3df0c77aef25489c16a28e402cd29bc2c6988`
+- **Pinned Commit (`main`):** `193af401679e288e82b2bf579de76d0fae2c4dc5`
 - **Formal Proof Files:** `295` (out of `443` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__asm_extern.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `2.59 MB` | **Stars:** `14` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-21T00:37:57Z`
+- **Upstream Git Size:** `2.72 MB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-21T11:05:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -48,13 +48,13 @@ python3 scripts/gigalean.py fetch kim-em/asm_extern --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`tests/reader-fixture/Cases/ManifestModule.lean`](https://github.com/kim-em/asm_extern/blob/adc3df0c77aef25489c16a28e402cd29bc2c6988/tests/reader-fixture/Cases/ManifestModule.lean)
-- `computer-science-verification`: [`tests/reader-fixture/Cases/InlineHash.lean`](https://github.com/kim-em/asm_extern/blob/adc3df0c77aef25489c16a28e402cd29bc2c6988/tests/reader-fixture/Cases/InlineHash.lean)
-- `computer-science-verification`: [`tests/reader-fixture/lake_hash.lean`](https://github.com/kim-em/asm_extern/blob/adc3df0c77aef25489c16a28e402cd29bc2c6988/tests/reader-fixture/lake_hash.lean)
-- `formalized-papers-general`: [`AsmExtern.lean`](https://github.com/kim-em/asm_extern/blob/adc3df0c77aef25489c16a28e402cd29bc2c6988/AsmExtern.lean)
-- `formalized-papers-general`: [`AsmExtern/ABI/Float32Bits.lean`](https://github.com/kim-em/asm_extern/blob/adc3df0c77aef25489c16a28e402cd29bc2c6988/AsmExtern/ABI/Float32Bits.lean)
-- `formalized-papers-general`: [`AsmExtern/ABI/FloatBits.lean`](https://github.com/kim-em/asm_extern/blob/adc3df0c77aef25489c16a28e402cd29bc2c6988/AsmExtern/ABI/FloatBits.lean)
-- `hardware-circuits-zk`: [`tests/AsmExternTests/AluMem.lean`](https://github.com/kim-em/asm_extern/blob/adc3df0c77aef25489c16a28e402cd29bc2c6988/tests/AsmExternTests/AluMem.lean)
-- `tactics-meta-infrastructure`: [`mathlib/MathlibFloat/Data/BinaryFloat/Basic.lean`](https://github.com/kim-em/asm_extern/blob/adc3df0c77aef25489c16a28e402cd29bc2c6988/mathlib/MathlibFloat/Data/BinaryFloat/Basic.lean)
-- `tactics-meta-infrastructure`: [`mathlib/MathlibFloat/Data/BinaryFloat/Round.lean`](https://github.com/kim-em/asm_extern/blob/adc3df0c77aef25489c16a28e402cd29bc2c6988/mathlib/MathlibFloat/Data/BinaryFloat/Round.lean)
-- `tactics-meta-infrastructure`: [`mathlib/MathlibFloat/Data/Float/Basic.lean`](https://github.com/kim-em/asm_extern/blob/adc3df0c77aef25489c16a28e402cd29bc2c6988/mathlib/MathlibFloat/Data/Float/Basic.lean)
+- `algebra`: [`tests/reader-fixture/Cases/ManifestModule.lean`](https://github.com/kim-em/asm_extern/blob/193af401679e288e82b2bf579de76d0fae2c4dc5/tests/reader-fixture/Cases/ManifestModule.lean)
+- `computer-science-verification`: [`tests/reader-fixture/Cases/InlineHash.lean`](https://github.com/kim-em/asm_extern/blob/193af401679e288e82b2bf579de76d0fae2c4dc5/tests/reader-fixture/Cases/InlineHash.lean)
+- `computer-science-verification`: [`tests/reader-fixture/lake_hash.lean`](https://github.com/kim-em/asm_extern/blob/193af401679e288e82b2bf579de76d0fae2c4dc5/tests/reader-fixture/lake_hash.lean)
+- `formalized-papers-general`: [`AsmExtern.lean`](https://github.com/kim-em/asm_extern/blob/193af401679e288e82b2bf579de76d0fae2c4dc5/AsmExtern.lean)
+- `formalized-papers-general`: [`AsmExtern/ABI/Float32Bits.lean`](https://github.com/kim-em/asm_extern/blob/193af401679e288e82b2bf579de76d0fae2c4dc5/AsmExtern/ABI/Float32Bits.lean)
+- `formalized-papers-general`: [`AsmExtern/ABI/FloatBits.lean`](https://github.com/kim-em/asm_extern/blob/193af401679e288e82b2bf579de76d0fae2c4dc5/AsmExtern/ABI/FloatBits.lean)
+- `hardware-circuits-zk`: [`tests/AsmExternTests/AluMem.lean`](https://github.com/kim-em/asm_extern/blob/193af401679e288e82b2bf579de76d0fae2c4dc5/tests/AsmExternTests/AluMem.lean)
+- `tactics-meta-infrastructure`: [`mathlib/MathlibFloat/Data/BinaryFloat/Basic.lean`](https://github.com/kim-em/asm_extern/blob/193af401679e288e82b2bf579de76d0fae2c4dc5/mathlib/MathlibFloat/Data/BinaryFloat/Basic.lean)
+- `tactics-meta-infrastructure`: [`mathlib/MathlibFloat/Data/BinaryFloat/Round.lean`](https://github.com/kim-em/asm_extern/blob/193af401679e288e82b2bf579de76d0fae2c4dc5/mathlib/MathlibFloat/Data/BinaryFloat/Round.lean)
+- `tactics-meta-infrastructure`: [`mathlib/MathlibFloat/Data/Float/Basic.lean`](https://github.com/kim-em/asm_extern/blob/193af401679e288e82b2bf579de76d0fae2c4dc5/mathlib/MathlibFloat/Data/Float/Basic.lean)

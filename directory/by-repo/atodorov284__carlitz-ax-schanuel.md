@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/atodorov284/carlitz-ax-schanuel
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `bf012738ecb3634b1e331a79028c9c1139c62cc4`
+- **Pinned Commit (`main`):** `4c0f7e847d5044dc91b9ec4989c98c04178beab2`
 - **Formal Proof Files:** `86` (out of `109` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/atodorov284__carlitz-ax-schanuel.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `458.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T11:30:55Z`
+- **Upstream Git Size:** `463.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T08:10:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Ax–Schanuel for the Carlitz Exponential.
 
 ## Agent Commands
@@ -35,14 +35,14 @@ python3 scripts/gigalean.py fetch atodorov284/carlitz-ax-schanuel --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CarlitzAxSchanuel.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/bf012738ecb3634b1e331a79028c9c1139c62cc4/CarlitzAxSchanuel.lean)
-- `algebra`: [`CarlitzAxSchanuel/Bridge/InitialForm.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/bf012738ecb3634b1e331a79028c9c1139c62cc4/CarlitzAxSchanuel/Bridge/InitialForm.lean)
-- `algebra`: [`CarlitzAxSchanuel/Bridge/Leaves.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/bf012738ecb3634b1e331a79028c9c1139c62cc4/CarlitzAxSchanuel/Bridge/Leaves.lean)
-- `geometry-topology`: [`CarlitzAxSchanuel/Chebotarev/AffinePointCount.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/bf012738ecb3634b1e331a79028c9c1139c62cc4/CarlitzAxSchanuel/Chebotarev/AffinePointCount.lean)
-- `geometry-topology`: [`CarlitzAxSchanuel/Chebotarev/TwistAffinePointCount.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/bf012738ecb3634b1e331a79028c9c1139c62cc4/CarlitzAxSchanuel/Chebotarev/TwistAffinePointCount.lean)
-- `linear-representation`: [`CarlitzAxSchanuel/Chebotarev/FrobeniusCountAssembly.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/bf012738ecb3634b1e331a79028c9c1139c62cc4/CarlitzAxSchanuel/Chebotarev/FrobeniusCountAssembly.lean)
-- `linear-representation`: [`CarlitzAxSchanuel/Chebotarev/FrobeniusCountCofinal.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/bf012738ecb3634b1e331a79028c9c1139c62cc4/CarlitzAxSchanuel/Chebotarev/FrobeniusCountCofinal.lean)
-- `linear-representation`: [`CarlitzAxSchanuel/Chebotarev/TwistEvaluationFrobenius.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/bf012738ecb3634b1e331a79028c9c1139c62cc4/CarlitzAxSchanuel/Chebotarev/TwistEvaluationFrobenius.lean)
-- `number-theory`: [`CarlitzAxSchanuel/Arithmetic/Count.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/bf012738ecb3634b1e331a79028c9c1139c62cc4/CarlitzAxSchanuel/Arithmetic/Count.lean)
-- `number-theory`: [`CarlitzAxSchanuel/Arithmetic/Leaves.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/bf012738ecb3634b1e331a79028c9c1139c62cc4/CarlitzAxSchanuel/Arithmetic/Leaves.lean)
-- `number-theory`: [`CarlitzAxSchanuel/Arithmetic/Rank.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/bf012738ecb3634b1e331a79028c9c1139c62cc4/CarlitzAxSchanuel/Arithmetic/Rank.lean)
+- `algebra`: [`CarlitzAxSchanuel.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/4c0f7e847d5044dc91b9ec4989c98c04178beab2/CarlitzAxSchanuel.lean)
+- `algebra`: [`CarlitzAxSchanuel/Bridge/InitialForm.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/4c0f7e847d5044dc91b9ec4989c98c04178beab2/CarlitzAxSchanuel/Bridge/InitialForm.lean)
+- `algebra`: [`CarlitzAxSchanuel/Bridge/Leaves.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/4c0f7e847d5044dc91b9ec4989c98c04178beab2/CarlitzAxSchanuel/Bridge/Leaves.lean)
+- `geometry-topology`: [`CarlitzAxSchanuel/Chebotarev/AffinePointCount.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/4c0f7e847d5044dc91b9ec4989c98c04178beab2/CarlitzAxSchanuel/Chebotarev/AffinePointCount.lean)
+- `geometry-topology`: [`CarlitzAxSchanuel/Chebotarev/TwistAffinePointCount.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/4c0f7e847d5044dc91b9ec4989c98c04178beab2/CarlitzAxSchanuel/Chebotarev/TwistAffinePointCount.lean)
+- `linear-representation`: [`CarlitzAxSchanuel/Chebotarev/FrobeniusCountAssembly.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/4c0f7e847d5044dc91b9ec4989c98c04178beab2/CarlitzAxSchanuel/Chebotarev/FrobeniusCountAssembly.lean)
+- `linear-representation`: [`CarlitzAxSchanuel/Chebotarev/FrobeniusCountCofinal.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/4c0f7e847d5044dc91b9ec4989c98c04178beab2/CarlitzAxSchanuel/Chebotarev/FrobeniusCountCofinal.lean)
+- `linear-representation`: [`CarlitzAxSchanuel/Chebotarev/TwistEvaluationFrobenius.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/4c0f7e847d5044dc91b9ec4989c98c04178beab2/CarlitzAxSchanuel/Chebotarev/TwistEvaluationFrobenius.lean)
+- `number-theory`: [`CarlitzAxSchanuel/Arithmetic/Count.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/4c0f7e847d5044dc91b9ec4989c98c04178beab2/CarlitzAxSchanuel/Arithmetic/Count.lean)
+- `number-theory`: [`CarlitzAxSchanuel/Arithmetic/Leaves.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/4c0f7e847d5044dc91b9ec4989c98c04178beab2/CarlitzAxSchanuel/Arithmetic/Leaves.lean)
+- `number-theory`: [`CarlitzAxSchanuel/Arithmetic/Rank.lean`](https://github.com/atodorov284/carlitz-ax-schanuel/blob/4c0f7e847d5044dc91b9ec4989c98c04178beab2/CarlitzAxSchanuel/Arithmetic/Rank.lean)

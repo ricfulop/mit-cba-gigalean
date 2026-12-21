@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lfglabs-dev/lean-ui
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `781983149056f79fbe9303cf4623ee6210fde4f4`
+- **Pinned Commit (`main`):** `f909a171c0d2fa1573f38e774de56041b32f34f6`
 - **Formal Proof Files:** `92` (out of `198` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Th0rgal__lean-ui.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `2.41 MB` | **Stars:** `11` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T23:45:31Z`
+- **Upstream Git Size:** `2.50 MB` | **Stars:** `11` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T12:18:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,12 +32,12 @@ python3 scripts/gigalean.py fetch Th0rgal/lean-ui --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`lean/Examples/Counter.lean`](https://github.com/Th0rgal/lean-ui/blob/781983149056f79fbe9303cf4623ee6210fde4f4/lean/Examples/Counter.lean)
-- `formalized-papers-general`: [`lean/Examples/CounterMain.lean`](https://github.com/Th0rgal/lean-ui/blob/781983149056f79fbe9303cf4623ee6210fde4f4/lean/Examples/CounterMain.lean)
-- `formalized-papers-general`: [`lean/Examples/Dashboard.lean`](https://github.com/Th0rgal/lean-ui/blob/781983149056f79fbe9303cf4623ee6210fde4f4/lean/Examples/Dashboard.lean)
-- `tactics-meta-infrastructure`: [`lean/LeanUI.lean`](https://github.com/Th0rgal/lean-ui/blob/781983149056f79fbe9303cf4623ee6210fde4f4/lean/LeanUI.lean)
-- `tactics-meta-infrastructure`: [`lean/LeanUI/Canary.lean`](https://github.com/Th0rgal/lean-ui/blob/781983149056f79fbe9303cf4623ee6210fde4f4/lean/LeanUI/Canary.lean)
-- `tactics-meta-infrastructure`: [`lean/LeanUI/Defs.lean`](https://github.com/Th0rgal/lean-ui/blob/781983149056f79fbe9303cf4623ee6210fde4f4/lean/LeanUI/Defs.lean)
-- `tensors-ml-gpu`: [`tests/typing-damage/Diff.lean`](https://github.com/Th0rgal/lean-ui/blob/781983149056f79fbe9303cf4623ee6210fde4f4/tests/typing-damage/Diff.lean)
-- `tensors-ml-gpu`: [`vm-lab/MonkeyOracle.lean`](https://github.com/Th0rgal/lean-ui/blob/781983149056f79fbe9303cf4623ee6210fde4f4/vm-lab/MonkeyOracle.lean)
-- `tensors-ml-gpu`: [`vm-lab/ReproLean.lean`](https://github.com/Th0rgal/lean-ui/blob/781983149056f79fbe9303cf4623ee6210fde4f4/vm-lab/ReproLean.lean)
+- `formalized-papers-general`: [`lean/Examples/Counter.lean`](https://github.com/Th0rgal/lean-ui/blob/f909a171c0d2fa1573f38e774de56041b32f34f6/lean/Examples/Counter.lean)
+- `formalized-papers-general`: [`lean/Examples/CounterMain.lean`](https://github.com/Th0rgal/lean-ui/blob/f909a171c0d2fa1573f38e774de56041b32f34f6/lean/Examples/CounterMain.lean)
+- `formalized-papers-general`: [`lean/Examples/Dashboard.lean`](https://github.com/Th0rgal/lean-ui/blob/f909a171c0d2fa1573f38e774de56041b32f34f6/lean/Examples/Dashboard.lean)
+- `tactics-meta-infrastructure`: [`lean/LeanUI.lean`](https://github.com/Th0rgal/lean-ui/blob/f909a171c0d2fa1573f38e774de56041b32f34f6/lean/LeanUI.lean)
+- `tactics-meta-infrastructure`: [`lean/LeanUI/Canary.lean`](https://github.com/Th0rgal/lean-ui/blob/f909a171c0d2fa1573f38e774de56041b32f34f6/lean/LeanUI/Canary.lean)
+- `tactics-meta-infrastructure`: [`lean/LeanUI/Defs.lean`](https://github.com/Th0rgal/lean-ui/blob/f909a171c0d2fa1573f38e774de56041b32f34f6/lean/LeanUI/Defs.lean)
+- `tensors-ml-gpu`: [`tests/typing-damage/Diff.lean`](https://github.com/Th0rgal/lean-ui/blob/f909a171c0d2fa1573f38e774de56041b32f34f6/tests/typing-damage/Diff.lean)
+- `tensors-ml-gpu`: [`vm-lab/MonkeyOracle.lean`](https://github.com/Th0rgal/lean-ui/blob/f909a171c0d2fa1573f38e774de56041b32f34f6/vm-lab/MonkeyOracle.lean)
+- `tensors-ml-gpu`: [`vm-lab/ReproLean.lean`](https://github.com/Th0rgal/lean-ui/blob/f909a171c0d2fa1573f38e774de56041b32f34f6/vm-lab/ReproLean.lean)

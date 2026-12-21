@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/conao3/lean-ritsuryo
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `57ced65d0fe2fa5119c642bfb012b0e2238fe0c1`
+- **Pinned Commit (`master`):** `3d3261050ffec4bc308fe83fbd2a981628e04b33`
 - **Formal Proof Files:** `61` (out of `89` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__lean-ritsuryo.jsonl.gz` (930 B)
 - **Upstream Git Size:** `2.47 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-20T23:05:46Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T08:11:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,8 +33,8 @@ python3 scripts/gigalean.py fetch conao3/lean-ritsuryo --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`BasisReport.lean`](https://github.com/conao3/lean-ritsuryo/blob/57ced65d0fe2fa5119c642bfb012b0e2238fe0c1/BasisReport.lean)
-- `formalized-papers-general`: [`Main.lean`](https://github.com/conao3/lean-ritsuryo/blob/57ced65d0fe2fa5119c642bfb012b0e2238fe0c1/Main.lean)
-- `formalized-papers-general`: [`Ritsuryo.lean`](https://github.com/conao3/lean-ritsuryo/blob/57ced65d0fe2fa5119c642bfb012b0e2238fe0c1/Ritsuryo.lean)
-- `hardware-circuits-zk`: [`Ritsuryo/Holiday/Lookup.lean`](https://github.com/conao3/lean-ritsuryo/blob/57ced65d0fe2fa5119c642bfb012b0e2238fe0c1/Ritsuryo/Holiday/Lookup.lean)
-- `tactics-meta-infrastructure`: [`Ritsuryo/Holiday/Data/Generated.lean`](https://github.com/conao3/lean-ritsuryo/blob/57ced65d0fe2fa5119c642bfb012b0e2238fe0c1/Ritsuryo/Holiday/Data/Generated.lean)
+- `formalized-papers-general`: [`BasisReport.lean`](https://github.com/conao3/lean-ritsuryo/blob/3d3261050ffec4bc308fe83fbd2a981628e04b33/BasisReport.lean)
+- `formalized-papers-general`: [`Main.lean`](https://github.com/conao3/lean-ritsuryo/blob/3d3261050ffec4bc308fe83fbd2a981628e04b33/Main.lean)
+- `formalized-papers-general`: [`Ritsuryo.lean`](https://github.com/conao3/lean-ritsuryo/blob/3d3261050ffec4bc308fe83fbd2a981628e04b33/Ritsuryo.lean)
+- `hardware-circuits-zk`: [`Ritsuryo/Holiday/Lookup.lean`](https://github.com/conao3/lean-ritsuryo/blob/3d3261050ffec4bc308fe83fbd2a981628e04b33/Ritsuryo/Holiday/Lookup.lean)
+- `tactics-meta-infrastructure`: [`Ritsuryo/Holiday/Data/Generated.lean`](https://github.com/conao3/lean-ritsuryo/blob/3d3261050ffec4bc308fe83fbd2a981628e04b33/Ritsuryo/Holiday/Data/Generated.lean)

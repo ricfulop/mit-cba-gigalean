@@ -9,7 +9,7 @@ Rocq / Coq Mathematical Components formalizations.
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`math-comp/math-comp`](../by-repo/math-comp__math-comp.md) | 38 | 150 | `142f6530` |
+| [`math-comp/math-comp`](../by-repo/math-comp__math-comp.md) | 38 | 150 | `ea0caae2` |
 | [`verse-lab/lean-ssr`](../by-repo/verse-lab__lean-ssr.md) | 19 | 21 | `4ed25fe6` |
 
 ## Top Auto-Classified Subareas
@@ -26,15 +26,15 @@ Rocq / Coq Mathematical Components formalizations.
 
 ## Sample Indexed Modules
 
-- [`math-comp/math-comp` `all/all.v`](https://github.com/math-comp/math-comp/blob/142f6530b4823e790aa6084d364ef5c8b28f6125/all/all.v)
-- [`math-comp/math-comp` `boot/all_boot.v`](https://github.com/math-comp/math-comp/blob/142f6530b4823e790aa6084d364ef5c8b28f6125/boot/all_boot.v)
-- [`math-comp/math-comp` `boot/bigop.v`](https://github.com/math-comp/math-comp/blob/142f6530b4823e790aa6084d364ef5c8b28f6125/boot/bigop.v)
-- [`math-comp/math-comp` `boot/binomial.v`](https://github.com/math-comp/math-comp/blob/142f6530b4823e790aa6084d364ef5c8b28f6125/boot/binomial.v)
-- [`math-comp/math-comp` `boot/boot.v`](https://github.com/math-comp/math-comp/blob/142f6530b4823e790aa6084d364ef5c8b28f6125/boot/boot.v)
-- [`math-comp/math-comp` `boot/choice.v`](https://github.com/math-comp/math-comp/blob/142f6530b4823e790aa6084d364ef5c8b28f6125/boot/choice.v)
-- [`math-comp/math-comp` `boot/div.v`](https://github.com/math-comp/math-comp/blob/142f6530b4823e790aa6084d364ef5c8b28f6125/boot/div.v)
-- [`math-comp/math-comp` `boot/eqtype.v`](https://github.com/math-comp/math-comp/blob/142f6530b4823e790aa6084d364ef5c8b28f6125/boot/eqtype.v)
-- [`math-comp/math-comp` `boot/finfun.v`](https://github.com/math-comp/math-comp/blob/142f6530b4823e790aa6084d364ef5c8b28f6125/boot/finfun.v)
-- [`math-comp/math-comp` `boot/fingraph.v`](https://github.com/math-comp/math-comp/blob/142f6530b4823e790aa6084d364ef5c8b28f6125/boot/fingraph.v)
-- [`math-comp/math-comp` `boot/finset.v`](https://github.com/math-comp/math-comp/blob/142f6530b4823e790aa6084d364ef5c8b28f6125/boot/finset.v)
-- [`math-comp/math-comp` `boot/fintype.v`](https://github.com/math-comp/math-comp/blob/142f6530b4823e790aa6084d364ef5c8b28f6125/boot/fintype.v)
+- [`math-comp/math-comp` `all/all.v`](https://github.com/math-comp/math-comp/blob/ea0caae248525bf8a0f7be9d96fc46c9469cea08/all/all.v)
+- [`math-comp/math-comp` `boot/all_boot.v`](https://github.com/math-comp/math-comp/blob/ea0caae248525bf8a0f7be9d96fc46c9469cea08/boot/all_boot.v)
+- [`math-comp/math-comp` `boot/bigop.v`](https://github.com/math-comp/math-comp/blob/ea0caae248525bf8a0f7be9d96fc46c9469cea08/boot/bigop.v)
+- [`math-comp/math-comp` `boot/binomial.v`](https://github.com/math-comp/math-comp/blob/ea0caae248525bf8a0f7be9d96fc46c9469cea08/boot/binomial.v)
+- [`math-comp/math-comp` `boot/boot.v`](https://github.com/math-comp/math-comp/blob/ea0caae248525bf8a0f7be9d96fc46c9469cea08/boot/boot.v)
+- [`math-comp/math-comp` `boot/choice.v`](https://github.com/math-comp/math-comp/blob/ea0caae248525bf8a0f7be9d96fc46c9469cea08/boot/choice.v)
+- [`math-comp/math-comp` `boot/div.v`](https://github.com/math-comp/math-comp/blob/ea0caae248525bf8a0f7be9d96fc46c9469cea08/boot/div.v)
+- [`math-comp/math-comp` `boot/eqtype.v`](https://github.com/math-comp/math-comp/blob/ea0caae248525bf8a0f7be9d96fc46c9469cea08/boot/eqtype.v)
+- [`math-comp/math-comp` `boot/finfun.v`](https://github.com/math-comp/math-comp/blob/ea0caae248525bf8a0f7be9d96fc46c9469cea08/boot/finfun.v)
+- [`math-comp/math-comp` `boot/fingraph.v`](https://github.com/math-comp/math-comp/blob/ea0caae248525bf8a0f7be9d96fc46c9469cea08/boot/fingraph.v)
+- [`math-comp/math-comp` `boot/finset.v`](https://github.com/math-comp/math-comp/blob/ea0caae248525bf8a0f7be9d96fc46c9469cea08/boot/finset.v)
+- [`math-comp/math-comp` `boot/fintype.v`](https://github.com/math-comp/math-comp/blob/ea0caae248525bf8a0f7be9d96fc46c9469cea08/boot/fintype.v)

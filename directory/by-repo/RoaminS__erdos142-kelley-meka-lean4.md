@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `58` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RoaminS__erdos142-kelley-meka-lean4.jsonl.gz` (790 B)
 - **Upstream Git Size:** `639.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T06:45:46Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T07:45:40Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Iterative Re-Sifting Quasi-Polynomial Bound (Exponent 1/7) and r_3(N) = o(N / log N) for Erdős Problem #142 in Lean 4.
 
 ## Agent Commands

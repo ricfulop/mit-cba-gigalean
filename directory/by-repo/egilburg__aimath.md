@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c52c7a82d8a0e926d5cfbdd4350f0892dafbc0a9`
 - **Formal Proof Files:** `694` (out of `1,121` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/egilburg__aimath.jsonl.gz` (9.0 KB)
-- **Upstream Git Size:** `23.92 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T04:15:04Z`
+- **Upstream Git Size:** `23.93 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T10:03:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Real corank-one projection monoids.
 
 ## Agent Commands

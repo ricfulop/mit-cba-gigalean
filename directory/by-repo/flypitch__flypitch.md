@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `d72904c17fbb874f01ffe168667ba12663a7b853`
 - **Formal Proof Files:** `49` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/flypitch__flypitch.jsonl.gz` (898 B)
-- **Upstream Git Size:** `1.78 MB` | **Stars:** `154` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.78 MB` | **Stars:** `155` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2024-08-26T15:07:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
