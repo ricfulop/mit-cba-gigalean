@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c6bc52c89749f5107ae57e8a95e802e6f0af290f`
 - **Formal Proof Files:** `209` (out of `352` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pmocz__noether.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `11.90 MB` | **Stars:** `110` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `11.90 MB` | **Stars:** `111` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T17:46:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

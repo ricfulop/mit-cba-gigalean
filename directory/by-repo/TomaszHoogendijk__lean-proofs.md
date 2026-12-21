@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TomaszHoogendijk/lean-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `835c0a2dea6609f31c04786944cc1d1eb7732245`
-- **Formal Proof Files:** `59` (out of `140` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/TomaszHoogendijk__lean-proofs.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `288.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T21:49:20Z`
+- **Pinned Commit (`main`):** `569d82900c1aa722591c755d376810d7a8b2f673`
+- **Formal Proof Files:** `74` (out of `171` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/TomaszHoogendijk__lean-proofs.jsonl.gz` (1.3 KB)
+- **Upstream Git Size:** `333.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T04:33:10Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The proper hat guessing number of the complete graph minus an edge is 2n - 2.
 
 ## Agent Commands
@@ -19,6 +19,7 @@ python3 scripts/gigalean.py fetch TomaszHoogendijk/lean-proofs --dest .cache/che
 | Domain | Files |
 |---|---:|
 | [`combinatorics`](../by-domain/combinatorics.md) | 56 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 15 |
 | [`analysis`](../by-domain/analysis.md) | 1 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 1 |
 | [`number-theory`](../by-domain/number-theory.md) | 1 |
@@ -27,11 +28,13 @@ python3 scripts/gigalean.py fetch TomaszHoogendijk/lean-proofs --dest .cache/che
 | Domain | Subarea | Files |
 |---|---|---:|
 | `combinatorics` | `threshold-distance` | 13 |
+| `information-game-theory` | `litt-game-palomar` | 12 |
 | `combinatorics` | `batch-codes-even-q` | 11 |
 | `combinatorics` | `hat-guessing-palomar` | 9 |
 | `combinatorics` | `hat-guessing` | 8 |
 | `combinatorics` | `pressing-sequences` | 6 |
 | `combinatorics` | `erdos-216` | 5 |
+| `information-game-theory` | `fashion-game-palomar` | 3 |
 | `linear-representation` | `batch-codes-even-q` | 1 |
 | `analysis` | `batch-codes-even-q` | 1 |
 | `combinatorics` | `cubic-residue-codes` | 1 |
@@ -42,9 +45,12 @@ python3 scripts/gigalean.py fetch TomaszHoogendijk/lean-proofs --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`batch-codes-even-q/BatchCodesEvenQ/Spectral.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/835c0a2dea6609f31c04786944cc1d1eb7732245/batch-codes-even-q/BatchCodesEvenQ/Spectral.lean)
-- `combinatorics`: [`batch-codes-even-q/Audit.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/835c0a2dea6609f31c04786944cc1d1eb7732245/batch-codes-even-q/Audit.lean)
-- `combinatorics`: [`batch-codes-even-q/BatchCodesEvenQ.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/835c0a2dea6609f31c04786944cc1d1eb7732245/batch-codes-even-q/BatchCodesEvenQ.lean)
-- `combinatorics`: [`batch-codes-even-q/BatchCodesEvenQ/Classification.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/835c0a2dea6609f31c04786944cc1d1eb7732245/batch-codes-even-q/BatchCodesEvenQ/Classification.lean)
-- `linear-representation`: [`batch-codes-even-q/BatchCodesEvenQ/OrbitMatrix.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/835c0a2dea6609f31c04786944cc1d1eb7732245/batch-codes-even-q/BatchCodesEvenQ/OrbitMatrix.lean)
-- `number-theory`: [`erdos-675/Erdos675/Sieve.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/835c0a2dea6609f31c04786944cc1d1eb7732245/erdos-675/Erdos675/Sieve.lean)
+- `analysis`: [`batch-codes-even-q/BatchCodesEvenQ/Spectral.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/569d82900c1aa722591c755d376810d7a8b2f673/batch-codes-even-q/BatchCodesEvenQ/Spectral.lean)
+- `combinatorics`: [`batch-codes-even-q/Audit.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/569d82900c1aa722591c755d376810d7a8b2f673/batch-codes-even-q/Audit.lean)
+- `combinatorics`: [`batch-codes-even-q/BatchCodesEvenQ.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/569d82900c1aa722591c755d376810d7a8b2f673/batch-codes-even-q/BatchCodesEvenQ.lean)
+- `combinatorics`: [`batch-codes-even-q/BatchCodesEvenQ/Classification.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/569d82900c1aa722591c755d376810d7a8b2f673/batch-codes-even-q/BatchCodesEvenQ/Classification.lean)
+- `information-game-theory`: [`fashion-game-palomar/Challenge.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/569d82900c1aa722591c755d376810d7a8b2f673/fashion-game-palomar/Challenge.lean)
+- `information-game-theory`: [`fashion-game-palomar/Fashion.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/569d82900c1aa722591c755d376810d7a8b2f673/fashion-game-palomar/Fashion.lean)
+- `information-game-theory`: [`fashion-game-palomar/Solution.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/569d82900c1aa722591c755d376810d7a8b2f673/fashion-game-palomar/Solution.lean)
+- `linear-representation`: [`batch-codes-even-q/BatchCodesEvenQ/OrbitMatrix.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/569d82900c1aa722591c755d376810d7a8b2f673/batch-codes-even-q/BatchCodesEvenQ/OrbitMatrix.lean)
+- `number-theory`: [`erdos-675/Erdos675/Sieve.lean`](https://github.com/TomaszHoogendijk/lean-proofs/blob/569d82900c1aa722591c755d376810d7a8b2f673/erdos-675/Erdos675/Sieve.lean)

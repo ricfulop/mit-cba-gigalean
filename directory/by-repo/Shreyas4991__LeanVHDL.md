@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8ac2ca3b9aa5361129a052542c9356a79e59be27`
 - **Formal Proof Files:** `184` (out of `213` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Shreyas4991__LeanVHDL.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `1.10 MB` | **Stars:** `0` | **License:** `GPL-3.0`
+- **Upstream Git Size:** `1.41 MB` | **Stars:** `0` | **License:** `GPL-3.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-21T03:22:22Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 

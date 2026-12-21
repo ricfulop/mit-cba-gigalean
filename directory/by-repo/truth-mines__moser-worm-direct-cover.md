@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `eab1c8c395f6706a8bd91d52d6252dbdad0bd23a`
 - **Formal Proof Files:** `18` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/truth-mines__moser-worm-direct-cover.jsonl.gz` (411 B)
-- **Upstream Git Size:** `416.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-10T22:45:46Z`
+- **Upstream Git Size:** `419.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T03:28:44Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Moser's Worm Problem: Mirror-Symmetric Kite SE(2) Universal Cover (Area <= 0.25780534352) and Chirality Obstruction.
 
 ## Agent Commands

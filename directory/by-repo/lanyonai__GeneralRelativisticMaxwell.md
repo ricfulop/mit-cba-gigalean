@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `10b264433d1c34bd6947af270109a79491fb772c`
 - **Formal Proof Files:** `14` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lanyonai__GeneralRelativisticMaxwell.jsonl.gz` (287 B)
-- **Upstream Git Size:** `483.0 KB` | **Stars:** `29` | **License:** `MIT`
+- **Upstream Git Size:** `483.0 KB` | **Stars:** `30` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T20:53:56Z`
 - **Notes:** Lanyon AI (lanyon.ai): end-to-end formally verified Lean 4 solvers for 1D/2D/3D general relativistic Maxwell equations in curved spacetime.
 

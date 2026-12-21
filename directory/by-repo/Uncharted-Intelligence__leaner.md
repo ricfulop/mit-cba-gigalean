@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `73098b0e1685e8f178775e0c2ae681f750b53b05`
 - **Formal Proof Files:** `7,441` (out of `14,121` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Uncharted-Intelligence__leaner.jsonl.gz` (78.0 KB)
-- **Upstream Git Size:** `140.22 MB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T19:45:03Z`
+- **Upstream Git Size:** `140.87 MB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T05:00:10Z`
 - **Notes:** Fast Lean 4 proof checker and verification suite.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `17afdb9370bf0e391fe3e9be3dbdcebed7b17203`
 - **Formal Proof Files:** `9` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/truth-mines__number-field-subexponential-abc.jsonl.gz` (359 B)
-- **Upstream Git Size:** `142.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-11T06:55:26Z`
+- **Upstream Git Size:** `151.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T03:28:43Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unconditional Sub-Exponential abc Inequality over Arbitrary Algebraic Number Fields.
 
 ## Agent Commands

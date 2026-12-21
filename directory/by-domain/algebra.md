@@ -2,8 +2,8 @@
 
 Abstract algebra, groups, rings, fields, order theory, and equational theories.
 
-- **Total Formal Files:** `521,102`
-- **Contributing Repositories:** `824`
+- **Total Formal Files:** `525,160`
+- **Contributing Repositories:** `829`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebra`
 
 ## Contributing Repositories
@@ -13,14 +13,14 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 64,883 | 93,940 | `0c663552` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 37,866 | 287,698 | `dc2cb6b4` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 18,919 | 100,752 | `d4095ece` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 16,736 | 78,113 | `d68f3cd6` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 16,812 | 78,400 | `ef272ccf` |
 | [`SauersML/group-approximation`](../by-repo/SauersML__group-approximation.md) | 13,254 | 16,596 | `8e2f9299` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 10,756 | 290,184 | `79f5f755` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 11,424 | 303,393 | `d42f3687` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 10,371 | 38,418 | `35194a3e` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 9,625 | 60,478 | `6e837e75` |
 | [`lankp/Formalization-Project`](../by-repo/lankp__Formalization-Project.md) | 8,139 | 64,756 | `bdf9c7e2` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 8,086 | 64,216 | `d759079e` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 7,884 | 113,875 | `42a113a1` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 7,884 | 114,222 | `91f40d25` |
 | [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 7,829 | 48,770 | `f36978f2` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 7,232 | 175,187 | `7cbf7a0c` |
 | [`vlad902/dart-lean`](../by-repo/vlad902__dart-lean.md) | 6,439 | 6,840 | `cbf1196b` |
@@ -36,7 +36,7 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | `CFSG` | 204,760 |
 | `Theory` | 27,677 |
 | `projects` | 18,979 |
-| `Algebra` | 17,655 |
+| `Algebra` | 17,705 |
 | `TauCeti` | 15,926 |
 | `GroupApproximation` | 10,625 |
 | `resolutionOfSingularities` | 10,354 |
@@ -46,7 +46,7 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 | `StacksProject` | 8,128 |
 | `Tengoku` | 7,829 |
 | `_ports` | 7,494 |
-| `RingTheory` | 7,365 |
+| `RingTheory` | 7,380 |
 | `DartLean` | 6,342 |
 | `openai-math` | 5,938 |
 | `vendor` | 5,261 |
@@ -56,15 +56,15 @@ Abstract algebra, groups, rings, fields, order theory, and equational theories.
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AddCircle.lean`](https://github.com/TauCetiProject/TauCeti/blob/d68f3cd6e47bbbcfa15991ebb58d2464750c82f9/TauCeti/Algebra/AddCircle.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AddCircle/FloorDiff.lean`](https://github.com/TauCetiProject/TauCeti/blob/d68f3cd6e47bbbcfa15991ebb58d2464750c82f9/TauCeti/Algebra/AddCircle/FloorDiff.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AddCircle/Fract.lean`](https://github.com/TauCetiProject/TauCeti/blob/d68f3cd6e47bbbcfa15991ebb58d2464750c82f9/TauCeti/Algebra/AddCircle/Fract.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/d68f3cd6e47bbbcfa15991ebb58d2464750c82f9/TauCeti/Algebra/AlbertAlgebra/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Compact.lean`](https://github.com/TauCetiProject/TauCeti/blob/d68f3cd6e47bbbcfa15991ebb58d2464750c82f9/TauCeti/Algebra/AlbertAlgebra/Compact.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Compact/Determinant.lean`](https://github.com/TauCetiProject/TauCeti/blob/d68f3cd6e47bbbcfa15991ebb58d2464750c82f9/TauCeti/Algebra/AlbertAlgebra/Compact/Determinant.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Compact/Jordan.lean`](https://github.com/TauCetiProject/TauCeti/blob/d68f3cd6e47bbbcfa15991ebb58d2464750c82f9/TauCeti/Algebra/AlbertAlgebra/Compact/Jordan.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Derivation/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/d68f3cd6e47bbbcfa15991ebb58d2464750c82f9/TauCeti/Algebra/AlbertAlgebra/Derivation/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Derivation/Finrank.lean`](https://github.com/TauCetiProject/TauCeti/blob/d68f3cd6e47bbbcfa15991ebb58d2464750c82f9/TauCeti/Algebra/AlbertAlgebra/Derivation/Finrank.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Determinant.lean`](https://github.com/TauCetiProject/TauCeti/blob/d68f3cd6e47bbbcfa15991ebb58d2464750c82f9/TauCeti/Algebra/AlbertAlgebra/Determinant.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Jordan.lean`](https://github.com/TauCetiProject/TauCeti/blob/d68f3cd6e47bbbcfa15991ebb58d2464750c82f9/TauCeti/Algebra/AlbertAlgebra/Jordan.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/OctonionDerivation.lean`](https://github.com/TauCetiProject/TauCeti/blob/d68f3cd6e47bbbcfa15991ebb58d2464750c82f9/TauCeti/Algebra/AlbertAlgebra/OctonionDerivation.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AddCircle.lean`](https://github.com/TauCetiProject/TauCeti/blob/ef272ccffc9299f75d34d137386671a44f2374dc/TauCeti/Algebra/AddCircle.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AddCircle/FloorDiff.lean`](https://github.com/TauCetiProject/TauCeti/blob/ef272ccffc9299f75d34d137386671a44f2374dc/TauCeti/Algebra/AddCircle/FloorDiff.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AddCircle/Fract.lean`](https://github.com/TauCetiProject/TauCeti/blob/ef272ccffc9299f75d34d137386671a44f2374dc/TauCeti/Algebra/AddCircle/Fract.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/ef272ccffc9299f75d34d137386671a44f2374dc/TauCeti/Algebra/AlbertAlgebra/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Compact.lean`](https://github.com/TauCetiProject/TauCeti/blob/ef272ccffc9299f75d34d137386671a44f2374dc/TauCeti/Algebra/AlbertAlgebra/Compact.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Compact/Determinant.lean`](https://github.com/TauCetiProject/TauCeti/blob/ef272ccffc9299f75d34d137386671a44f2374dc/TauCeti/Algebra/AlbertAlgebra/Compact/Determinant.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Compact/Jordan.lean`](https://github.com/TauCetiProject/TauCeti/blob/ef272ccffc9299f75d34d137386671a44f2374dc/TauCeti/Algebra/AlbertAlgebra/Compact/Jordan.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Derivation/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/ef272ccffc9299f75d34d137386671a44f2374dc/TauCeti/Algebra/AlbertAlgebra/Derivation/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Derivation/Finrank.lean`](https://github.com/TauCetiProject/TauCeti/blob/ef272ccffc9299f75d34d137386671a44f2374dc/TauCeti/Algebra/AlbertAlgebra/Derivation/Finrank.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Determinant.lean`](https://github.com/TauCetiProject/TauCeti/blob/ef272ccffc9299f75d34d137386671a44f2374dc/TauCeti/Algebra/AlbertAlgebra/Determinant.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/Jordan.lean`](https://github.com/TauCetiProject/TauCeti/blob/ef272ccffc9299f75d34d137386671a44f2374dc/TauCeti/Algebra/AlbertAlgebra/Jordan.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Algebra/AlbertAlgebra/OctonionDerivation.lean`](https://github.com/TauCetiProject/TauCeti/blob/ef272ccffc9299f75d34d137386671a44f2374dc/TauCeti/Algebra/AlbertAlgebra/OctonionDerivation.lean)

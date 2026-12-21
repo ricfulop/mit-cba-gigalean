@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tunaovul/erdos41-even-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `67567dcdee62ab7341aa31a77ee1d62798759d27`
+- **Pinned Commit (`main`):** `9acedd09ed08a1cd6d5ac76f7cf599600599500b`
 - **Formal Proof Files:** `9` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tunaovul__erdos41-even-palomar.jsonl.gz` (281 B)
 - **Upstream Git Size:** `44.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T04:32:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T03:55:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 41 for even h: infinite B_{2k} sets are thin (Chen's theorem).
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch tunaovul/erdos41-even-palomar --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Erdos41Even/Analytic.lean`](https://github.com/tunaovul/erdos41-even-palomar/blob/67567dcdee62ab7341aa31a77ee1d62798759d27/Erdos41Even/Analytic.lean)
-- `optimization-numerical`: [`Challenge.lean`](https://github.com/tunaovul/erdos41-even-palomar/blob/67567dcdee62ab7341aa31a77ee1d62798759d27/Challenge.lean)
-- `optimization-numerical`: [`Erdos41Even.lean`](https://github.com/tunaovul/erdos41-even-palomar/blob/67567dcdee62ab7341aa31a77ee1d62798759d27/Erdos41Even.lean)
-- `optimization-numerical`: [`Erdos41Even/Count.lean`](https://github.com/tunaovul/erdos41-even-palomar/blob/67567dcdee62ab7341aa31a77ee1d62798759d27/Erdos41Even/Count.lean)
+- `analysis`: [`Erdos41Even/Analytic.lean`](https://github.com/tunaovul/erdos41-even-palomar/blob/9acedd09ed08a1cd6d5ac76f7cf599600599500b/Erdos41Even/Analytic.lean)
+- `optimization-numerical`: [`Challenge.lean`](https://github.com/tunaovul/erdos41-even-palomar/blob/9acedd09ed08a1cd6d5ac76f7cf599600599500b/Challenge.lean)
+- `optimization-numerical`: [`Erdos41Even.lean`](https://github.com/tunaovul/erdos41-even-palomar/blob/9acedd09ed08a1cd6d5ac76f7cf599600599500b/Erdos41Even.lean)
+- `optimization-numerical`: [`Erdos41Even/Count.lean`](https://github.com/tunaovul/erdos41-even-palomar/blob/9acedd09ed08a1cd6d5ac76f7cf599600599500b/Erdos41Even/Count.lean)

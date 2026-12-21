@@ -2,8 +2,8 @@
 
 Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.
 
-- **Total Formal Files:** `48,132`
-- **Contributing Repositories:** `330`
+- **Total Formal Files:** `48,261`
+- **Contributing Repositories:** `334`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain hardware-circuits-zk`
 
 ## Contributing Repositories
@@ -14,14 +14,14 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | [`anthropics/FlashProve`](../by-repo/anthropics__FlashProve.md) | 3,904 | 7,736 | `c0b90132` |
 | [`emberian/dregg`](../by-repo/emberian__dregg.md) | 2,998 | 3,656 | `83908efd` |
 | [`leanEthereum/leanVM`](../by-repo/leanEthereum__leanVM.md) | 2,881 | 3,315 | `5693a0f8` |
-| [`SolidiKeY/solidity-lean`](../by-repo/SolidiKeY__solidity-lean.md) | 2,198 | 10,080 | `db4426a0` |
-| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,134 | 2,625 | `c68c9d58` |
+| [`SolidiKeY/solidity-lean`](../by-repo/SolidiKeY__solidity-lean.md) | 2,198 | 10,080 | `c00947a0` |
+| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,132 | 2,624 | `1bc27f6b` |
 | [`Verilean/sparkle`](../by-repo/Verilean__sparkle.md) | 1,105 | 1,485 | `5818b146` |
 | [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | 1,061 | 1,997 | `08dd9464` |
 | [`longfellow-zk/longfellow-zk`](../by-repo/longfellow-zk__longfellow-zk.md) | 963 | 1,214 | `fde2947a` |
 | [`SamuelSchlesinger/complexitylib-v1`](../by-repo/SamuelSchlesinger__complexitylib-v1.md) | 849 | 4,235 | `1d31cd76` |
 | [`zksecurity/zk-golf-challenges`](../by-repo/zksecurity__zk-golf-challenges.md) | 559 | 583 | `482bf6d8` |
-| [`thomasnormal/proglib`](../by-repo/thomasnormal__proglib.md) | 523 | 2,191 | `4d52e04e` |
+| [`thomasnormal/proglib`](../by-repo/thomasnormal__proglib.md) | 523 | 2,192 | `c3c75d68` |
 | [`LayerZero-Labs/jolt-qed`](../by-repo/LayerZero-Labs__jolt-qed.md) | 499 | 771 | `40b42a12` |
 | [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 485 | 2,527 | `073e5997` |
 | [`succinctlabs/sp1-lean`](../by-repo/succinctlabs__sp1-lean.md) | 396 | 396 | `512e944a` |
@@ -41,7 +41,7 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | `metatheory` | 2,201 |
 | `Solidity` | 1,966 |
 | `lean-spec` | 1,377 |
-| `EthLib` | 1,089 |
+| `EthLib` | 1,087 |
 | `Complexitylib` | 849 |
 | `Tests` | 783 |
 | `orb` | 772 |
