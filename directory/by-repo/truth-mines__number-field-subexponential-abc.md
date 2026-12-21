@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/truth-mines/number-field-subexponential-abc
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e92dc93a86e2d164fd0f4148809d153c9ed3fb7a`
+- **Pinned Commit (`main`):** `17afdb9370bf0e391fe3e9be3dbdcebed7b17203`
 - **Formal Proof Files:** `9` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/truth-mines__number-field-subexponential-abc.jsonl.gz` (359 B)
 - **Upstream Git Size:** `142.0 KB` | **Stars:** `1` | **License:** `MIT`
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch truth-mines/number-field-subexponential-abc --
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Challenge.lean`](https://github.com/truth-mines/number-field-subexponential-abc/blob/e92dc93a86e2d164fd0f4148809d153c9ed3fb7a/Challenge.lean)
-- `algebra`: [`NumberFieldSubexponentialAbc.lean`](https://github.com/truth-mines/number-field-subexponential-abc/blob/e92dc93a86e2d164fd0f4148809d153c9ed3fb7a/NumberFieldSubexponentialAbc.lean)
-- `algebra`: [`NumberFieldSubexponentialAbc/AdelicDeterminantBound.lean`](https://github.com/truth-mines/number-field-subexponential-abc/blob/e92dc93a86e2d164fd0f4148809d153c9ed3fb7a/NumberFieldSubexponentialAbc/AdelicDeterminantBound.lean)
-- `number-theory`: [`NumberFieldSubexponentialAbc/ArcsAndPrimes.lean`](https://github.com/truth-mines/number-field-subexponential-abc/blob/e92dc93a86e2d164fd0f4148809d153c9ed3fb7a/NumberFieldSubexponentialAbc/ArcsAndPrimes.lean)
-- `theoretical-physics-quantum-gravity`: [`NumberFieldSubexponentialAbc/MinkowskiShellAndGenerators.lean`](https://github.com/truth-mines/number-field-subexponential-abc/blob/e92dc93a86e2d164fd0f4148809d153c9ed3fb7a/NumberFieldSubexponentialAbc/MinkowskiShellAndGenerators.lean)
+- `algebra`: [`Challenge.lean`](https://github.com/truth-mines/number-field-subexponential-abc/blob/17afdb9370bf0e391fe3e9be3dbdcebed7b17203/Challenge.lean)
+- `algebra`: [`NumberFieldSubexponentialAbc.lean`](https://github.com/truth-mines/number-field-subexponential-abc/blob/17afdb9370bf0e391fe3e9be3dbdcebed7b17203/NumberFieldSubexponentialAbc.lean)
+- `algebra`: [`NumberFieldSubexponentialAbc/AdelicDeterminantBound.lean`](https://github.com/truth-mines/number-field-subexponential-abc/blob/17afdb9370bf0e391fe3e9be3dbdcebed7b17203/NumberFieldSubexponentialAbc/AdelicDeterminantBound.lean)
+- `number-theory`: [`NumberFieldSubexponentialAbc/ArcsAndPrimes.lean`](https://github.com/truth-mines/number-field-subexponential-abc/blob/17afdb9370bf0e391fe3e9be3dbdcebed7b17203/NumberFieldSubexponentialAbc/ArcsAndPrimes.lean)
+- `theoretical-physics-quantum-gravity`: [`NumberFieldSubexponentialAbc/MinkowskiShellAndGenerators.lean`](https://github.com/truth-mines/number-field-subexponential-abc/blob/17afdb9370bf0e391fe3e9be3dbdcebed7b17203/NumberFieldSubexponentialAbc/MinkowskiShellAndGenerators.lean)
