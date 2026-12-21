@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4,785` (out of `5,583` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wispiANt__lean-proofs.jsonl.gz` (50.8 KB)
 - **Upstream Git Size:** `20.41 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T05:33:52Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T12:02:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (10 entries) — Packing directed 4-cycles in Eulerian bipartite tournaments and regular tournaments.
 
 ## Agent Commands

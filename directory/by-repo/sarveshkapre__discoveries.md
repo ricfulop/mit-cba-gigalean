@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sarveshkapre/discoveries
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `baf95f7ce333123d29ae1316286e70704173def1`
-- **Formal Proof Files:** `2,391` (out of `5,738` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `91db18df677f92a02325b9982ce41043f5f64603`
+- **Formal Proof Files:** `2,392` (out of `5,765` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sarveshkapre__discoveries.jsonl.gz` (44.3 KB)
-- **Upstream Git Size:** `188.72 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T06:08:13Z`
+- **Upstream Git Size:** `189.48 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T06:57:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Nested cutoffs for one-round cycle coloring.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch sarveshkapre/discoveries --dest .cache/checkou
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 1,824 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 1,825 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 134 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 122 |
 | [`number-theory`](../by-domain/number-theory.md) | 103 |
@@ -39,7 +39,7 @@ python3 scripts/gigalean.py fetch sarveshkapre/discoveries --dest .cache/checkou
 | Domain | Subarea | Files |
 |---|---|---:|
 | `probability-statistics` | `solves` | 1,013 |
-| `probability-statistics` | `collaborations` | 731 |
+| `probability-statistics` | `collaborations` | 732 |
 | `combinatorics` | `solves` | 133 |
 | `number-theory` | `solves` | 96 |
 | `tactics-meta-infrastructure` | `evidence` | 85 |
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch sarveshkapre/discoveries --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`collaborations/working-notes/sources/research/inversion-sequences/Class129OrbitAlgebra.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/collaborations/working-notes/sources/research/inversion-sequences/Class129OrbitAlgebra.lean)
-- `algebra`: [`solves/colored-partitions-63/PolynomialDigitSections.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/solves/colored-partitions-63/PolynomialDigitSections.lean)
-- `algebra`: [`solves/dyck-path-occurrences/DyckAlgebra.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/solves/dyck-path-occurrences/DyckAlgebra.lean)
-- `algebraic-geometry`: [`collaborations/switkay-divisor-maxima/Comparison.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/collaborations/switkay-divisor-maxima/Comparison.lean)
-- `algebraic-geometry`: [`collaborations/switkay-divisor-maxima/Proof.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/collaborations/switkay-divisor-maxima/Proof.lean)
-- `algebraic-geometry`: [`solves/csirmaz-duality/formal/src/DiscreteScheme.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/solves/csirmaz-duality/formal/src/DiscreteScheme.lean)
-- `analysis`: [`solves/abundant-powerful-density/Asymptotic.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/solves/abundant-powerful-density/Asymptotic.lean)
-- `analysis`: [`solves/cycle-variation/CauchyRule.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/solves/cycle-variation/CauchyRule.lean)
-- `analysis`: [`solves/cycle-variation/Harmonic.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/solves/cycle-variation/Harmonic.lean)
-- `combinatorics`: [`collaborations/sunidhiashtekar/solves/planar-perfect-graphs/PlanarPerfect.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/collaborations/sunidhiashtekar/solves/planar-perfect-graphs/PlanarPerfect.lean)
-- `combinatorics`: [`solves/additive-assignment-benchmarks/AtlasIncidence.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/solves/additive-assignment-benchmarks/AtlasIncidence.lean)
-- `combinatorics`: [`solves/additive-assignment-benchmarks/PermutationLayers.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/solves/additive-assignment-benchmarks/PermutationLayers.lean)
-- `computer-science-verification`: [`collaborations/working-notes/sources/studies/consensus-audit-depth/formal/reviewer-assignment/Assignment.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/collaborations/working-notes/sources/studies/consensus-audit-depth/formal/reviewer-assignment/Assignment.lean)
-- `computer-science-verification`: [`collaborations/working-notes/sources/studies/consensus-audit-depth/formal/reviewer-assignment/Check.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/collaborations/working-notes/sources/studies/consensus-audit-depth/formal/reviewer-assignment/Check.lean)
-- `computer-science-verification`: [`collaborations/working-notes/sources/studies/consensus-audit-depth/formal/reviewer-assignment/Experiment.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/collaborations/working-notes/sources/studies/consensus-audit-depth/formal/reviewer-assignment/Experiment.lean)
-- `geometry-topology`: [`collaborations/sunidhiashtekar/solves/left-to-solve/packages/tangential-odd-spheres/CoincidenceHomotopy.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/collaborations/sunidhiashtekar/solves/left-to-solve/packages/tangential-odd-spheres/CoincidenceHomotopy.lean)
-- `geometry-topology`: [`solves/greedy-bh-sequences/Proof/AffineData.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/solves/greedy-bh-sequences/Proof/AffineData.lean)
-- `hardware-circuits-zk`: [`collaborations/sunidhiashtekar/evidence/small-circuits/upstream/119964/L_meta_114500.lean`](https://github.com/sarveshkapre/discoveries/blob/baf95f7ce333123d29ae1316286e70704173def1/collaborations/sunidhiashtekar/evidence/small-circuits/upstream/119964/L_meta_114500.lean)
+- `algebra`: [`collaborations/working-notes/sources/research/inversion-sequences/Class129OrbitAlgebra.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/collaborations/working-notes/sources/research/inversion-sequences/Class129OrbitAlgebra.lean)
+- `algebra`: [`solves/colored-partitions-63/PolynomialDigitSections.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/solves/colored-partitions-63/PolynomialDigitSections.lean)
+- `algebra`: [`solves/dyck-path-occurrences/DyckAlgebra.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/solves/dyck-path-occurrences/DyckAlgebra.lean)
+- `algebraic-geometry`: [`collaborations/switkay-divisor-maxima/Comparison.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/collaborations/switkay-divisor-maxima/Comparison.lean)
+- `algebraic-geometry`: [`collaborations/switkay-divisor-maxima/Proof.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/collaborations/switkay-divisor-maxima/Proof.lean)
+- `algebraic-geometry`: [`solves/csirmaz-duality/formal/src/DiscreteScheme.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/solves/csirmaz-duality/formal/src/DiscreteScheme.lean)
+- `analysis`: [`solves/abundant-powerful-density/Asymptotic.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/solves/abundant-powerful-density/Asymptotic.lean)
+- `analysis`: [`solves/cycle-variation/CauchyRule.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/solves/cycle-variation/CauchyRule.lean)
+- `analysis`: [`solves/cycle-variation/Harmonic.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/solves/cycle-variation/Harmonic.lean)
+- `combinatorics`: [`collaborations/sunidhiashtekar/solves/planar-perfect-graphs/PlanarPerfect.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/collaborations/sunidhiashtekar/solves/planar-perfect-graphs/PlanarPerfect.lean)
+- `combinatorics`: [`solves/additive-assignment-benchmarks/AtlasIncidence.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/solves/additive-assignment-benchmarks/AtlasIncidence.lean)
+- `combinatorics`: [`solves/additive-assignment-benchmarks/PermutationLayers.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/solves/additive-assignment-benchmarks/PermutationLayers.lean)
+- `computer-science-verification`: [`collaborations/working-notes/sources/studies/consensus-audit-depth/formal/reviewer-assignment/Assignment.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/collaborations/working-notes/sources/studies/consensus-audit-depth/formal/reviewer-assignment/Assignment.lean)
+- `computer-science-verification`: [`collaborations/working-notes/sources/studies/consensus-audit-depth/formal/reviewer-assignment/Check.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/collaborations/working-notes/sources/studies/consensus-audit-depth/formal/reviewer-assignment/Check.lean)
+- `computer-science-verification`: [`collaborations/working-notes/sources/studies/consensus-audit-depth/formal/reviewer-assignment/Experiment.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/collaborations/working-notes/sources/studies/consensus-audit-depth/formal/reviewer-assignment/Experiment.lean)
+- `geometry-topology`: [`collaborations/sunidhiashtekar/solves/left-to-solve/packages/tangential-odd-spheres/CoincidenceHomotopy.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/collaborations/sunidhiashtekar/solves/left-to-solve/packages/tangential-odd-spheres/CoincidenceHomotopy.lean)
+- `geometry-topology`: [`solves/greedy-bh-sequences/Proof/AffineData.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/solves/greedy-bh-sequences/Proof/AffineData.lean)
+- `hardware-circuits-zk`: [`collaborations/sunidhiashtekar/evidence/small-circuits/upstream/119964/L_meta_114500.lean`](https://github.com/sarveshkapre/discoveries/blob/91db18df677f92a02325b9982ce41043f5f64603/collaborations/sunidhiashtekar/evidence/small-circuits/upstream/119964/L_meta_114500.lean)

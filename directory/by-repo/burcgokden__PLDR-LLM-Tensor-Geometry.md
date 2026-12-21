@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5d642fd76228b634e52e93e36284d6cfc87152ea`
+- **Pinned Commit (`main`):** `8205e8585d6254a1dbbcf469805c67730e3f3e89`
 - **Formal Proof Files:** `329` (out of `646` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/burcgokden__PLDR-LLM-Tensor-Geometry.jsonl.gz` (4.2 KB)
-- **Upstream Git Size:** `169.86 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-21T00:28:30Z`
+- **Upstream Git Size:** `169.87 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-21T08:06:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact integer recovery and fixed-grid distortion of polarized Gram tensors.
 
 ## Agent Commands
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch burcgokden/PLDR-LLM-Tensor-Geometry --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`PLDRGeometryExtensions/CyclicObservability/Proofs/Analytic.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/CyclicObservability/Proofs/Analytic.lean)
-- `analysis`: [`PLDRGeometryExtensions/CyclicObservability/Proofs/AnalyticLogits.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/CyclicObservability/Proofs/AnalyticLogits.lean)
-- `analysis`: [`PLDRGeometryExtensions/RecoveryRates/Proofs/Operator.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/RecoveryRates/Proofs/Operator.lean)
-- `combinatorics`: [`PLDRGeometryExtensions/PolarizationPrices/Proofs/Matching.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/PolarizationPrices/Proofs/Matching.lean)
-- `combinatorics`: [`PLDRGeometryExtensions/Shared/SliceCore/Incidence.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/Shared/SliceCore/Incidence.lean)
-- `computer-science-verification`: [`PLDRGeometryExtensions/PolarizationPrices/Proofs/Hash.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/PolarizationPrices/Proofs/Hash.lean)
-- `computer-science-verification`: [`PLDRGeometryExtensions/ResponseSpectrum/Proofs/Compression.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/ResponseSpectrum/Proofs/Compression.lean)
-- `geometry-topology`: [`PLDRGeometryExtensions/CyclicObservability/Proofs/Metric.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/CyclicObservability/Proofs/Metric.lean)
-- `hardware-circuits-zk`: [`PLDRGeometryExtensions/Shared/SliceCore/Fourth/Circuit.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/Shared/SliceCore/Fourth/Circuit.lean)
-- `information-game-theory`: [`PLDRGeometryExtensions/PolarizationPrices/Proofs/Entropy.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/PolarizationPrices/Proofs/Entropy.lean)
-- `information-game-theory`: [`PLDRGeometryExtensions/PolarizationPrices/Proofs/PairEntropy.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/PolarizationPrices/Proofs/PairEntropy.lean)
-- `information-game-theory`: [`PLDRGeometryExtensions/Shared/SliceCore/Capacity.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/Shared/SliceCore/Capacity.lean)
-- `linear-representation`: [`Audit.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/Audit.lean)
-- `linear-representation`: [`PLDRGeometry.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometry.lean)
-- `linear-representation`: [`PLDRGeometry/AllWidths.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometry/AllWidths.lean)
-- `number-theory`: [`PLDRGeometryExtensions/RecoveryRates/Proofs/PrimeLower.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/RecoveryRates/Proofs/PrimeLower.lean)
-- `number-theory`: [`PLDRGeometryExtensions/Shared/RealCore/LargePrime.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/Shared/RealCore/LargePrime.lean)
-- `number-theory`: [`PLDRGeometryExtensions/Shared/RealCore/Square/Arithmetic.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/5d642fd76228b634e52e93e36284d6cfc87152ea/PLDRGeometryExtensions/Shared/RealCore/Square/Arithmetic.lean)
+- `analysis`: [`PLDRGeometryExtensions/CyclicObservability/Proofs/Analytic.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/CyclicObservability/Proofs/Analytic.lean)
+- `analysis`: [`PLDRGeometryExtensions/CyclicObservability/Proofs/AnalyticLogits.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/CyclicObservability/Proofs/AnalyticLogits.lean)
+- `analysis`: [`PLDRGeometryExtensions/RecoveryRates/Proofs/Operator.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/RecoveryRates/Proofs/Operator.lean)
+- `combinatorics`: [`PLDRGeometryExtensions/PolarizationPrices/Proofs/Matching.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/PolarizationPrices/Proofs/Matching.lean)
+- `combinatorics`: [`PLDRGeometryExtensions/Shared/SliceCore/Incidence.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/Shared/SliceCore/Incidence.lean)
+- `computer-science-verification`: [`PLDRGeometryExtensions/PolarizationPrices/Proofs/Hash.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/PolarizationPrices/Proofs/Hash.lean)
+- `computer-science-verification`: [`PLDRGeometryExtensions/ResponseSpectrum/Proofs/Compression.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/ResponseSpectrum/Proofs/Compression.lean)
+- `geometry-topology`: [`PLDRGeometryExtensions/CyclicObservability/Proofs/Metric.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/CyclicObservability/Proofs/Metric.lean)
+- `hardware-circuits-zk`: [`PLDRGeometryExtensions/Shared/SliceCore/Fourth/Circuit.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/Shared/SliceCore/Fourth/Circuit.lean)
+- `information-game-theory`: [`PLDRGeometryExtensions/PolarizationPrices/Proofs/Entropy.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/PolarizationPrices/Proofs/Entropy.lean)
+- `information-game-theory`: [`PLDRGeometryExtensions/PolarizationPrices/Proofs/PairEntropy.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/PolarizationPrices/Proofs/PairEntropy.lean)
+- `information-game-theory`: [`PLDRGeometryExtensions/Shared/SliceCore/Capacity.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/Shared/SliceCore/Capacity.lean)
+- `linear-representation`: [`Audit.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/Audit.lean)
+- `linear-representation`: [`PLDRGeometry.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometry.lean)
+- `linear-representation`: [`PLDRGeometry/AllWidths.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometry/AllWidths.lean)
+- `number-theory`: [`PLDRGeometryExtensions/RecoveryRates/Proofs/PrimeLower.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/RecoveryRates/Proofs/PrimeLower.lean)
+- `number-theory`: [`PLDRGeometryExtensions/Shared/RealCore/LargePrime.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/Shared/RealCore/LargePrime.lean)
+- `number-theory`: [`PLDRGeometryExtensions/Shared/RealCore/Square/Arithmetic.lean`](https://github.com/burcgokden/PLDR-LLM-Tensor-Geometry/blob/8205e8585d6254a1dbbcf469805c67730e3f3e89/PLDRGeometryExtensions/Shared/RealCore/Square/Arithmetic.lean)

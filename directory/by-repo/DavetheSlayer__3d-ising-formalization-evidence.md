@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3c6e9293e33e4cb5f704ebbdc4cbae9515d0adb4`
 - **Formal Proof Files:** `2,058` (out of `2,106` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DavetheSlayer__3d-ising-formalization-evidence.jsonl.gz` (25.8 KB)
-- **Upstream Git Size:** `1.01 MB` | **Stars:** `18` | **License:** `Unknown`
+- **Upstream Git Size:** `8.43 MB` | **Stars:** `21` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T06:01:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

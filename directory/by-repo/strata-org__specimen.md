@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `accc8a4e8f63a3314254719e6d2de03c55cda520`
 - **Formal Proof Files:** `404` (out of `423` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/strata-org__specimen.jsonl.gz` (5.1 KB)
-- **Upstream Git Size:** `2.55 MB` | **Stars:** `14` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T06:04:38Z`
+- **Upstream Git Size:** `2.67 MB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T08:15:39Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

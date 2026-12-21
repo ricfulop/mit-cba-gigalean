@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a41915e0ff87cecea74bdae2913db9b498a39c90`
 - **Formal Proof Files:** `228,491` (out of `264,235` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__CFSG__part01.jsonl.gz`, `index/repos/AxiomMath__CFSG__part02.jsonl.gz`, `index/repos/AxiomMath__CFSG__part03.jsonl.gz`, `index/repos/AxiomMath__CFSG__part04.jsonl.gz`, `index/repos/AxiomMath__CFSG__part05.jsonl.gz`, `index/repos/AxiomMath__CFSG__part06.jsonl.gz`, `index/repos/AxiomMath__CFSG__part07.jsonl.gz`, `index/repos/AxiomMath__CFSG__part08.jsonl.gz`, `index/repos/AxiomMath__CFSG__part09.jsonl.gz`, `index/repos/AxiomMath__CFSG__part10.jsonl.gz` (2.03 MB)
-- **Upstream Git Size:** `12.18 GB` | **Stars:** `185` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `12.18 GB` | **Stars:** `186` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T21:02:41Z`
 - **Notes:** AxiomMath Lean 4 formalization of the Classification of Finite Simple Groups (229,000+ files).
 

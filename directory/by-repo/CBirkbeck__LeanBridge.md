@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/CBirkbeck/LeanBridge
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `22e0597445330824fbc4c9f4bc3b1d4fe80f2627`
+- **Pinned Commit (`main`):** `cc151128362881474c82369d6dc243f2257bc61b`
 - **Formal Proof Files:** `4,020` (out of `5,814` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CBirkbeck__LeanBridge.jsonl.gz` (38.8 KB)
 - **Upstream Git Size:** `718.79 MB` | **Stars:** `10` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-16T09:19:28Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-21T11:29:47Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch CBirkbeck/LeanBridge --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanBridge/ForMathlib/Algebra/Algebra/NatCast.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/ForMathlib/Algebra/Algebra/NatCast.lean)
-- `algebra`: [`LeanBridge/ForMathlib/Algebra/AlgebraicGroup/TorusSplittingField.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/ForMathlib/Algebra/AlgebraicGroup/TorusSplittingField.lean)
-- `algebra`: [`LeanBridge/ForMathlib/Algebra/AlgebraicGroup/TorusSplittingFieldExistence.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/ForMathlib/Algebra/AlgebraicGroup/TorusSplittingFieldExistence.lean)
-- `algebraic-geometry`: [`LeanBridge/ForMathlib/AlgebraicGeometry/AbelianVariety/BaseChangeInjective.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/ForMathlib/AlgebraicGeometry/AbelianVariety/BaseChangeInjective.lean)
-- `algebraic-geometry`: [`LeanBridge/ForMathlib/AlgebraicGeometry/AbelianVariety/ComplexMultiplication.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/ForMathlib/AlgebraicGeometry/AbelianVariety/ComplexMultiplication.lean)
-- `algebraic-geometry`: [`LeanBridge/ForMathlib/AlgebraicGeometry/AbelianVariety/EndomorphismField.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/ForMathlib/AlgebraicGeometry/AbelianVariety/EndomorphismField.lean)
-- `analysis`: [`LeanBridge/ForMathlib/Analysis/AbsoluteValue/Archimedean.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/ForMathlib/Analysis/AbsoluteValue/Archimedean.lean)
-- `analysis`: [`LeanBridge/ForMathlib/Analysis/CStarAlgebra/Matrix.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/ForMathlib/Analysis/CStarAlgebra/Matrix.lean)
-- `analysis`: [`LeanBridge/ForMathlib/Analysis/Complex/RiemannSurface/Coinduced.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/ForMathlib/Analysis/Complex/RiemannSurface/Coinduced.lean)
-- `formalized-papers-general`: [`LeanBridge.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge.lean)
-- `formalized-papers-general`: [`LeanBridge/IdealArithmetic/Examples/NF2_0_231_1/ClassGroupData2_0_231_1.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/IdealArithmetic/Examples/NF2_0_231_1/ClassGroupData2_0_231_1.lean)
-- `formalized-papers-general`: [`LeanBridge/IdealArithmetic/Examples/NF2_0_231_1/ClassGroupSaturated2_0_231_1_2.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/IdealArithmetic/Examples/NF2_0_231_1/ClassGroupSaturated2_0_231_1_2.lean)
-- `geometry-topology`: [`LeanBridge/ForMathlib/AlgebraicTopology/TopologicalGenus.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/ForMathlib/AlgebraicTopology/TopologicalGenus.lean)
-- `geometry-topology`: [`LeanBridge/ForMathlib/Geometry/Lie/MaximalTorusWeylGroup.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/ForMathlib/Geometry/Lie/MaximalTorusWeylGroup.lean)
-- `geometry-topology`: [`LeanBridge/ForMathlib/Geometry/Manifold/Algebra/ClosedSubgroupExp.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/ForMathlib/Geometry/Manifold/Algebra/ClosedSubgroupExp.lean)
-- `hardware-circuits-zk`: [`LeanBridge/Lookup/Basic.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/Lookup/Basic.lean)
-- `hardware-circuits-zk`: [`LeanBridge/Lookup/Demo.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/Lookup/Demo.lean)
-- `hardware-circuits-zk`: [`LeanBridge/Lookup/Lookup.lean`](https://github.com/CBirkbeck/LeanBridge/blob/22e0597445330824fbc4c9f4bc3b1d4fe80f2627/LeanBridge/Lookup/Lookup.lean)
+- `algebra`: [`LeanBridge/ForMathlib/Algebra/Algebra/NatCast.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/ForMathlib/Algebra/Algebra/NatCast.lean)
+- `algebra`: [`LeanBridge/ForMathlib/Algebra/AlgebraicGroup/TorusSplittingField.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/ForMathlib/Algebra/AlgebraicGroup/TorusSplittingField.lean)
+- `algebra`: [`LeanBridge/ForMathlib/Algebra/AlgebraicGroup/TorusSplittingFieldExistence.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/ForMathlib/Algebra/AlgebraicGroup/TorusSplittingFieldExistence.lean)
+- `algebraic-geometry`: [`LeanBridge/ForMathlib/AlgebraicGeometry/AbelianVariety/BaseChangeInjective.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/ForMathlib/AlgebraicGeometry/AbelianVariety/BaseChangeInjective.lean)
+- `algebraic-geometry`: [`LeanBridge/ForMathlib/AlgebraicGeometry/AbelianVariety/ComplexMultiplication.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/ForMathlib/AlgebraicGeometry/AbelianVariety/ComplexMultiplication.lean)
+- `algebraic-geometry`: [`LeanBridge/ForMathlib/AlgebraicGeometry/AbelianVariety/EndomorphismField.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/ForMathlib/AlgebraicGeometry/AbelianVariety/EndomorphismField.lean)
+- `analysis`: [`LeanBridge/ForMathlib/Analysis/AbsoluteValue/Archimedean.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/ForMathlib/Analysis/AbsoluteValue/Archimedean.lean)
+- `analysis`: [`LeanBridge/ForMathlib/Analysis/CStarAlgebra/Matrix.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/ForMathlib/Analysis/CStarAlgebra/Matrix.lean)
+- `analysis`: [`LeanBridge/ForMathlib/Analysis/Complex/RiemannSurface/Coinduced.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/ForMathlib/Analysis/Complex/RiemannSurface/Coinduced.lean)
+- `formalized-papers-general`: [`LeanBridge.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge.lean)
+- `formalized-papers-general`: [`LeanBridge/IdealArithmetic/Examples/NF2_0_231_1/ClassGroupData2_0_231_1.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/IdealArithmetic/Examples/NF2_0_231_1/ClassGroupData2_0_231_1.lean)
+- `formalized-papers-general`: [`LeanBridge/IdealArithmetic/Examples/NF2_0_231_1/ClassGroupSaturated2_0_231_1_2.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/IdealArithmetic/Examples/NF2_0_231_1/ClassGroupSaturated2_0_231_1_2.lean)
+- `geometry-topology`: [`LeanBridge/ForMathlib/AlgebraicTopology/TopologicalGenus.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/ForMathlib/AlgebraicTopology/TopologicalGenus.lean)
+- `geometry-topology`: [`LeanBridge/ForMathlib/Geometry/Lie/MaximalTorusWeylGroup.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/ForMathlib/Geometry/Lie/MaximalTorusWeylGroup.lean)
+- `geometry-topology`: [`LeanBridge/ForMathlib/Geometry/Manifold/Algebra/ClosedSubgroupExp.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/ForMathlib/Geometry/Manifold/Algebra/ClosedSubgroupExp.lean)
+- `hardware-circuits-zk`: [`LeanBridge/Lookup/Basic.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/Lookup/Basic.lean)
+- `hardware-circuits-zk`: [`LeanBridge/Lookup/Demo.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/Lookup/Demo.lean)
+- `hardware-circuits-zk`: [`LeanBridge/Lookup/Lookup.lean`](https://github.com/CBirkbeck/LeanBridge/blob/cc151128362881474c82369d6dc243f2257bc61b/LeanBridge/Lookup/Lookup.lean)

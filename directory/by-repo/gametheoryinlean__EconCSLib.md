@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/gametheoryinlean/EconCSLib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e4b6302a8b6743c9ba57597be67d85814fccc619`
+- **Pinned Commit (`main`):** `343df1d29c8339bb51f633c035992c53131f04cf`
 - **Formal Proof Files:** `270` (out of `910` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gametheoryinlean__EconCSLib.jsonl.gz` (4.2 KB)
-- **Upstream Git Size:** `3.86 MB` | **Stars:** `54` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T17:26:14Z`
+- **Upstream Git Size:** `3.83 MB` | **Stars:** `54` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T08:42:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch gametheoryinlean/EconCSLib --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`EconCSLib/Foundation/OrderedGroup.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/Foundation/OrderedGroup.lean)
-- `algebra`: [`EconCSLib/OpenProblem/New/Complexity/WordRAM/PolynomialTime.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/OpenProblem/New/Complexity/WordRAM/PolynomialTime.lean)
-- `combinatorics`: [`EconCSLib/MarketDesign/Matching/Basic.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/MarketDesign/Matching/Basic.lean)
-- `combinatorics`: [`EconCSLib/MarketDesign/Matching/GaleShapley.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/MarketDesign/Matching/GaleShapley.lean)
-- `combinatorics`: [`EconCSLib/MarketDesign/Matching/Lattice.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/MarketDesign/Matching/Lattice.lean)
-- `formalized-papers-general`: [`EconCSLib.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib.lean)
-- `formalized-papers-general`: [`EconCSLib/Algorithm/Online.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/Algorithm/Online.lean)
-- `formalized-papers-general`: [`EconCSLib/Examples.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/Examples.lean)
-- `geometry-topology`: [`EconCSLib/Foundation/Utility/AffineTransform.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/Foundation/Utility/AffineTransform.lean)
-- `information-game-theory`: [`EconCSLib/GameTheory/CoalitionalGame/Basic.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/GameTheory/CoalitionalGame/Basic.lean)
-- `information-game-theory`: [`EconCSLib/GameTheory/CoalitionalGame/Core.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/GameTheory/CoalitionalGame/Core.lean)
-- `information-game-theory`: [`EconCSLib/GameTheory/CoalitionalGame/ShapleyUniqueness.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/GameTheory/CoalitionalGame/ShapleyUniqueness.lean)
-- `linear-representation`: [`EconCSLib/Math/LinearAlgebra/Farkas.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/Math/LinearAlgebra/Farkas.lean)
-- `linear-representation`: [`EconCSLib/Math/LinearAlgebra/FourierMotzkin.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/Math/LinearAlgebra/FourierMotzkin.lean)
-- `linear-representation`: [`EconCSLib/Math/LinearAlgebra/PerronFrobenius.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/Math/LinearAlgebra/PerronFrobenius.lean)
-- `logic-foundations`: [`EconCSLib/SocialChoice/FairDivision/Cardinal.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/SocialChoice/FairDivision/Cardinal.lean)
-- `measure-dynamics`: [`tests/FiniteLawMeasureSmoke.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/tests/FiniteLawMeasureSmoke.lean)
-- `optimization-numerical`: [`EconCSLib/Math/Minimax/Loomis.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/Math/Minimax/Loomis.lean)
+- `algebra`: [`EconCSLib/Foundation/OrderedGroup.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/Foundation/OrderedGroup.lean)
+- `algebra`: [`EconCSLib/OpenProblem/New/Complexity/WordRAM/PolynomialTime.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/OpenProblem/New/Complexity/WordRAM/PolynomialTime.lean)
+- `combinatorics`: [`EconCSLib/MarketDesign/Matching/Basic.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/MarketDesign/Matching/Basic.lean)
+- `combinatorics`: [`EconCSLib/MarketDesign/Matching/GaleShapley.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/MarketDesign/Matching/GaleShapley.lean)
+- `combinatorics`: [`EconCSLib/MarketDesign/Matching/Lattice.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/MarketDesign/Matching/Lattice.lean)
+- `formalized-papers-general`: [`EconCSLib.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib.lean)
+- `formalized-papers-general`: [`EconCSLib/Algorithm/Online.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/Algorithm/Online.lean)
+- `formalized-papers-general`: [`EconCSLib/Examples.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/Examples.lean)
+- `geometry-topology`: [`EconCSLib/Foundation/Utility/AffineTransform.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/Foundation/Utility/AffineTransform.lean)
+- `information-game-theory`: [`EconCSLib/GameTheory/CoalitionalGame/Basic.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/GameTheory/CoalitionalGame/Basic.lean)
+- `information-game-theory`: [`EconCSLib/GameTheory/CoalitionalGame/Core.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/GameTheory/CoalitionalGame/Core.lean)
+- `information-game-theory`: [`EconCSLib/GameTheory/CoalitionalGame/ShapleyUniqueness.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/GameTheory/CoalitionalGame/ShapleyUniqueness.lean)
+- `linear-representation`: [`EconCSLib/Math/LinearAlgebra/Farkas.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/Math/LinearAlgebra/Farkas.lean)
+- `linear-representation`: [`EconCSLib/Math/LinearAlgebra/FourierMotzkin.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/Math/LinearAlgebra/FourierMotzkin.lean)
+- `linear-representation`: [`EconCSLib/Math/LinearAlgebra/PerronFrobenius.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/Math/LinearAlgebra/PerronFrobenius.lean)
+- `logic-foundations`: [`EconCSLib/SocialChoice/FairDivision/Cardinal.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/SocialChoice/FairDivision/Cardinal.lean)
+- `measure-dynamics`: [`tests/FiniteLawMeasureSmoke.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/tests/FiniteLawMeasureSmoke.lean)
+- `optimization-numerical`: [`EconCSLib/Math/Minimax/Loomis.lean`](https://github.com/gametheoryinlean/EconCSLib/blob/343df1d29c8339bb51f633c035992c53131f04cf/EconCSLib/Math/Minimax/Loomis.lean)
