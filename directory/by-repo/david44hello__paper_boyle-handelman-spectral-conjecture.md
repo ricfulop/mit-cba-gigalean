@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_boyle-handelman-spectral-conjecture
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e298519b543f9bbe3c7f47cfaced8deceb078bab`
+- **Pinned Commit (`main`):** `49b81606ddfa72d64d626230db2d3c2725268107`
 - **Formal Proof Files:** `28` (out of `61` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_boyle-handelman-spectral-conjecture.jsonl.gz` (573 B)
-- **Upstream Git Size:** `1.36 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T17:38:37Z`
+- **Upstream Git Size:** `2.09 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T19:00:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Boyle-Handelman (1991) Spectral Conjecture Is True, and Its Trace Scaling Exponent Equals 1.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch david44hello/paper_boyle-handelman-spectral-co
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_boyle-handelman-spectral-conjecture/blob/e298519b543f9bbe3c7f47cfaced8deceb078bab/comparator/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/BoyleHandelman.lean`](https://github.com/david44hello/paper_boyle-handelman-spectral-conjecture/blob/e298519b543f9bbe3c7f47cfaced8deceb078bab/lean/BoyleHandelman.lean)
-- `tactics-meta-infrastructure`: [`lean/BoyleHandelman/Defs/Basic.lean`](https://github.com/david44hello/paper_boyle-handelman-spectral-conjecture/blob/e298519b543f9bbe3c7f47cfaced8deceb078bab/lean/BoyleHandelman/Defs/Basic.lean)
-- `tactics-meta-infrastructure`: [`lean/BoyleHandelman/Defs/Construction.lean`](https://github.com/david44hello/paper_boyle-handelman-spectral-conjecture/blob/e298519b543f9bbe3c7f47cfaced8deceb078bab/lean/BoyleHandelman/Defs/Construction.lean)
+- `analysis`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_boyle-handelman-spectral-conjecture/blob/49b81606ddfa72d64d626230db2d3c2725268107/comparator/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/BoyleHandelman.lean`](https://github.com/david44hello/paper_boyle-handelman-spectral-conjecture/blob/49b81606ddfa72d64d626230db2d3c2725268107/lean/BoyleHandelman.lean)
+- `tactics-meta-infrastructure`: [`lean/BoyleHandelman/Defs/Basic.lean`](https://github.com/david44hello/paper_boyle-handelman-spectral-conjecture/blob/49b81606ddfa72d64d626230db2d3c2725268107/lean/BoyleHandelman/Defs/Basic.lean)
+- `tactics-meta-infrastructure`: [`lean/BoyleHandelman/Defs/Construction.lean`](https://github.com/david44hello/paper_boyle-handelman-spectral-conjecture/blob/49b81606ddfa72d64d626230db2d3c2725268107/lean/BoyleHandelman/Defs/Construction.lean)

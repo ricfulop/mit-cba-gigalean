@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `4b830e562753aebc6dc601f42e155f5f3e13f070`
 - **Formal Proof Files:** `21` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/objectionary__proof.jsonl.gz` (445 B)
-- **Upstream Git Size:** `4.68 MB` | **Stars:** `8` | **License:** `MIT`
+- **Upstream Git Size:** `4.70 MB` | **Stars:** `8` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-20T18:03:34Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

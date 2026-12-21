@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a3e1151cde1f047f3dcb4a92a67cff3057ff317b`
 - **Formal Proof Files:** `323` (out of `1,094` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/epfl-lara__inox.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `596.75 MB` | **Stars:** `104` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `597.29 MB` | **Stars:** `104` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T17:56:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

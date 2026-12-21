@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fgdorais/lean4-parser
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `58a91f1f8e4ddfa048f30708ea6f7f0c695a3ee3`
+- **Pinned Commit (`main`):** `69d363364d9a53e9382809c4b6afb2eb9ffd4403`
 - **Formal Proof Files:** `25` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__lean4-parser.jsonl.gz` (463 B)
 - **Upstream Git Size:** `19.28 MB` | **Stars:** `89` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-20T08:50:18Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-20T19:27:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch fgdorais/lean4-parser --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Parser.lean`](https://github.com/fgdorais/lean4-parser/blob/58a91f1f8e4ddfa048f30708ea6f7f0c695a3ee3/Parser.lean)
-- `computer-science-verification`: [`Parser/Basic.lean`](https://github.com/fgdorais/lean4-parser/blob/58a91f1f8e4ddfa048f30708ea6f7f0c695a3ee3/Parser/Basic.lean)
-- `computer-science-verification`: [`Parser/Char.lean`](https://github.com/fgdorais/lean4-parser/blob/58a91f1f8e4ddfa048f30708ea6f7f0c695a3ee3/Parser/Char.lean)
-- `formalized-papers-general`: [`examples/BNF.lean`](https://github.com/fgdorais/lean4-parser/blob/58a91f1f8e4ddfa048f30708ea6f7f0c695a3ee3/examples/BNF.lean)
-- `formalized-papers-general`: [`examples/JSON.lean`](https://github.com/fgdorais/lean4-parser/blob/58a91f1f8e4ddfa048f30708ea6f7f0c695a3ee3/examples/JSON.lean)
-- `formalized-papers-general`: [`examples/Roman.lean`](https://github.com/fgdorais/lean4-parser/blob/58a91f1f8e4ddfa048f30708ea6f7f0c695a3ee3/examples/Roman.lean)
+- `computer-science-verification`: [`Parser.lean`](https://github.com/fgdorais/lean4-parser/blob/69d363364d9a53e9382809c4b6afb2eb9ffd4403/Parser.lean)
+- `computer-science-verification`: [`Parser/Basic.lean`](https://github.com/fgdorais/lean4-parser/blob/69d363364d9a53e9382809c4b6afb2eb9ffd4403/Parser/Basic.lean)
+- `computer-science-verification`: [`Parser/Char.lean`](https://github.com/fgdorais/lean4-parser/blob/69d363364d9a53e9382809c4b6afb2eb9ffd4403/Parser/Char.lean)
+- `formalized-papers-general`: [`examples/BNF.lean`](https://github.com/fgdorais/lean4-parser/blob/69d363364d9a53e9382809c4b6afb2eb9ffd4403/examples/BNF.lean)
+- `formalized-papers-general`: [`examples/JSON.lean`](https://github.com/fgdorais/lean4-parser/blob/69d363364d9a53e9382809c4b6afb2eb9ffd4403/examples/JSON.lean)
+- `formalized-papers-general`: [`examples/Roman.lean`](https://github.com/fgdorais/lean4-parser/blob/69d363364d9a53e9382809c4b6afb2eb9ffd4403/examples/Roman.lean)

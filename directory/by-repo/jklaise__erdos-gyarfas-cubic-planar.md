@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e7a195f3efcb74e3bd1945bfd4debb7223dc2cdb`
 - **Formal Proof Files:** `20,100` (out of `20,435` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jklaise__erdos-gyarfas-cubic-planar.jsonl.gz` (133.5 KB)
-- **Upstream Git Size:** `191.37 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `191.37 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T13:12:16Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 

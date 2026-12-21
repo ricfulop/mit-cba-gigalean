@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `15ce1d23859c20b248910daf0e6b056dded4bf7a`
 - **Formal Proof Files:** `9` (out of `219` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catid__lynx.jsonl.gz` (311 B)
-- **Upstream Git Size:** `14.51 MB` | **Stars:** `1` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T18:03:57Z`
+- **Upstream Git Size:** `14.90 MB` | **Stars:** `1` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T20:40:07Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — TransposedParityMds.
 
 ## Agent Commands

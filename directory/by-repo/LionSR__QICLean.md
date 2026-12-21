@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9589affe9143f826d118469c772c744adbbfd29e`
 - **Formal Proof Files:** `2,349` (out of `3,255` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LionSR__QICLean.jsonl.gz` (31.2 KB)
-- **Upstream Git Size:** `35.22 MB` | **Stars:** `16` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `35.22 MB` | **Stars:** `18` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-20T13:41:18Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

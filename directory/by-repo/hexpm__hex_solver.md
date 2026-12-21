@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ae3c0b1f6e669eb1eb9da4da1025051fdac04d8c`
 - **Formal Proof Files:** `24` (out of `79` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hexpm__hex_solver.jsonl.gz` (442 B)
-- **Upstream Git Size:** `1.12 MB` | **Stars:** `12` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T18:56:11Z`
+- **Upstream Git Size:** `1.04 MB` | **Stars:** `12` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T23:03:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

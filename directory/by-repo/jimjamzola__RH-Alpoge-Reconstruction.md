@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4c433b148284967b0675cfe022ca00654d9ec7d1`
 - **Formal Proof Files:** `28` (out of `509` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jimjamzola__RH-Alpoge-Reconstruction.jsonl.gz` (676 B)
-- **Upstream Git Size:** `96.04 MB` | **Stars:** `437` | **License:** `CC-BY-4.0`
+- **Upstream Git Size:** `96.04 MB` | **Stars:** `439` | **License:** `CC-BY-4.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T10:14:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

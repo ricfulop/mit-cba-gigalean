@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Seasawher/lean-book
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `103f10db191398fb8666471a217eb658701d7f44`
+- **Pinned Commit (`main`):** `374648a926dc8c81335efbc41d1429aee29e84d4`
 - **Formal Proof Files:** `4` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Seasawher__lean-book.jsonl.gz` (208 B)
-- **Upstream Git Size:** `269.0 KB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-20T02:31:26Z`
+- **Upstream Git Size:** `270.0 KB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-20T22:54:02Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch Seasawher/lean-book --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`LeanBook/HowToUse.lean`](https://github.com/Seasawher/lean-book/blob/103f10db191398fb8666471a217eb658701d7f44/LeanBook/HowToUse.lean)
-- `formalized-papers-general`: [`LeanBook/PDF.lean`](https://github.com/Seasawher/lean-book/blob/103f10db191398fb8666471a217eb658701d7f44/LeanBook/PDF.lean)
-- `formalized-papers-general`: [`LeanBook/README.lean`](https://github.com/Seasawher/lean-book/blob/103f10db191398fb8666471a217eb658701d7f44/LeanBook/README.lean)
+- `formalized-papers-general`: [`LeanBook/HowToUse.lean`](https://github.com/Seasawher/lean-book/blob/374648a926dc8c81335efbc41d1429aee29e84d4/LeanBook/HowToUse.lean)
+- `formalized-papers-general`: [`LeanBook/PDF.lean`](https://github.com/Seasawher/lean-book/blob/374648a926dc8c81335efbc41d1429aee29e84d4/LeanBook/PDF.lean)
+- `formalized-papers-general`: [`LeanBook/README.lean`](https://github.com/Seasawher/lean-book/blob/374648a926dc8c81335efbc41d1429aee29e84d4/LeanBook/README.lean)

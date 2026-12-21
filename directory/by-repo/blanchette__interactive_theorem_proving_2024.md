@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0f8dda14487c7b6de420c89ff75f0a69aea45738`
 - **Formal Proof Files:** `67` (out of `73` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/blanchette__interactive_theorem_proving_2024.jsonl.gz` (820 B)
-- **Upstream Git Size:** `5.44 MB` | **Stars:** `64` | **License:** `Unknown`
+- **Upstream Git Size:** `5.44 MB` | **Stars:** `65` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2024-08-13T23:15:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

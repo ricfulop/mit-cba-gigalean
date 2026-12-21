@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3619e570a089bdfe279c01e270483124b20e976d`
 - **Formal Proof Files:** `6` (out of `378` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catid__serval.jsonl.gz` (280 B)
-- **Upstream Git Size:** `33.04 MB` | **Stars:** `2` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T18:04:03Z`
+- **Upstream Git Size:** `33.73 MB` | **Stars:** `2` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T20:39:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — ServalV2Bounds.
 
 ## Agent Commands

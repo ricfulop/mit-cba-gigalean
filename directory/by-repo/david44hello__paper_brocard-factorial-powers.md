@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `05386274da9e50cea9f19bfa0f668aed26774f2b`
 - **Formal Proof Files:** `28` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_brocard-factorial-powers.jsonl.gz` (622 B)
-- **Upstream Git Size:** `2.10 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `2.11 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T17:26:18Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Brocard's problem, generalized factorial powers n! +/- 1 = m^k, quantitative simple prime factors of n! +/- 1 and a^n +/.
 
