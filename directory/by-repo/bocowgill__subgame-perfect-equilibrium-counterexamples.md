@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `62` (out of `77` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bocowgill__subgame-perfect-equilibrium-counterexamples.jsonl.gz` (1.2 KB)
 - **Upstream Git Size:** `427.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T03:37:05Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T14:09:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Counterexamples to subgame-perfect equilibrium payoff existence in finite stochastic games.
 
 ## Agent Commands

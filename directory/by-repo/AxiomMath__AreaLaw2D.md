@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7768136b2e90d736e5de25a6d857b2ea4fdea7b2`
 - **Formal Proof Files:** `335` (out of `387` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxiomMath__AreaLaw2D.jsonl.gz` (5.0 KB)
-- **Upstream Git Size:** `6.93 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-11-09T19:05:50Z`
+- **Upstream Git Size:** `6.94 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-21T15:33:18Z`
 - **Notes:** AI-assisted Lean 4 formalization of a 2D entanglement area-law paper.
 
 ## Agent Commands

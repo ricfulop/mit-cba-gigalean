@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3237c1496bb7566637d2bacf51c67d8c984d4e56`
 - **Formal Proof Files:** `643` (out of `57,870` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anthropics__rattle.jsonl.gz` (7.5 KB)
-- **Upstream Git Size:** `147.62 MB` | **Stars:** `27,948` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `147.62 MB` | **Stars:** `28,843` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T18:59:46Z`
 - **Notes:** Auto-discovered via Hacker News (11 pts).
 
