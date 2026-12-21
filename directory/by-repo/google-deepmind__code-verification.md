@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `af5086ea93b3b41e989462d01991333ff78d5553`
 - **Formal Proof Files:** `8,184` (out of `9,209` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__code-verification.jsonl.gz` (89.6 KB)
-- **Upstream Git Size:** `235.27 MB` | **Stars:** `369` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `235.27 MB` | **Stars:** `370` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T18:10:44Z`
 - **Notes:** Google DeepMind machine-code level formal verification of Signal security properties in Lean 4.
 

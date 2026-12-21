@@ -2,8 +2,8 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `184,390`
-- **Contributing Repositories:** `545`
+- **Total Formal Files:** `184,512`
+- **Contributing Repositories:** `550`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
@@ -19,13 +19,13 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`kaminskypavel/lean-israeli-law`](../by-repo/kaminskypavel__lean-israeli-law.md) | 6,248 | 6,248 | `f2595bb0` |
 | [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 3,852 | 3,861 | `e2af1645` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 3,745 | 93,940 | `0c663552` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 2,147 | 290,184 | `79f5f755` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 2,191 | 303,393 | `d42f3687` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 175,187 | `7cbf7a0c` |
 | [`nuodeng33/open-math-lean-studies`](../by-repo/nuodeng33__open-math-lean-studies.md) | 1,484 | 1,792 | `3f64333b` |
 | [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | 1,464 | 1,568 | `4da8d63b` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,388 | 109,395 | `f9657a29` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,396 | 109,894 | `867d7878` |
 | [`philipp-svinger/Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds`](../by-repo/philipp-svinger__Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds.md) | 1,292 | 1,979 | `0ca79aee` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 1,158 | 113,875 | `42a113a1` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 1,165 | 114,222 | `91f40d25` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 1,069 | 287,698 | `dc2cb6b4` |
 | [`deancureton/MovingSofa`](../by-repo/deancureton__MovingSofa.md) | 1,026 | 1,425 | `4d556913` |
 | [`builtin-pb/Lachesis`](../by-repo/builtin-pb__Lachesis.md) | 947 | 1,161 | `bf40794a` |
@@ -52,7 +52,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `FA3` | 1,699 |
 | `_ports` | 1,607 |
 | `NeuralNetworkResearch` | 1,483 |
-| `LeanPool` | 1,388 |
+| `LeanPool` | 1,396 |
 
 ## Sample Indexed Modules
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `ebfd61202e37175873a3c2f47db1a63c222f25ff`
 - **Formal Proof Files:** `8,748` (out of `16,122` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__lean4.jsonl.gz` (93.5 KB)
-- **Upstream Git Size:** `7.98 GB` | **Stars:** `11,110` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `build/release/stage1` | **Last Pushed:** `2026-12-21T02:42:15Z`
+- **Upstream Git Size:** `7.98 GB` | **Stars:** `11,119` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `build/release/stage1` | **Last Pushed:** `2026-12-21T06:20:36Z`
 - **Notes:** Official Lean 4 programming language, standard library (Init/Std), kernel, and theorem prover.
 
 ## Agent Commands

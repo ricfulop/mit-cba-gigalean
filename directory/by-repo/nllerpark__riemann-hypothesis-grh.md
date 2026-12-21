@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nllerpark/riemann-hypothesis-grh
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `016d66a5ae6ac471915c35715fb4942966540639`
-- **Formal Proof Files:** `1,343` (out of `1,451` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521`
+- **Formal Proof Files:** `1,343` (out of `1,494` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nllerpark__riemann-hypothesis-grh.jsonl.gz` (20.2 KB)
-- **Upstream Git Size:** `15.26 MB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T00:51:29Z`
+- **Upstream Git Size:** `15.42 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T05:02:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch nllerpark/riemann-hypothesis-grh --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`OrbitalMasses/IntegralGeometry/ProductFieldCoordinates.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/OrbitalMasses/IntegralGeometry/ProductFieldCoordinates.lean)
-- `algebra`: [`OrbitalMasses/IntegralGeometry/StructuralLeftGroup.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/OrbitalMasses/IntegralGeometry/StructuralLeftGroup.lean)
-- `algebra`: [`OrbitalMasses/IntegralGeometry/StructuralLeftIterationGroup.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/OrbitalMasses/IntegralGeometry/StructuralLeftIterationGroup.lean)
-- `algebraic-geometry`: [`src/Lib/Cohomology/Etale/Basic.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/src/Lib/Cohomology/Etale/Basic.lean)
-- `algebraic-geometry`: [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/src/Lib/Cohomology/Etale/BijectiveComparisons.lean)
-- `algebraic-geometry`: [`src/Lib/Cohomology/Etale/DenseSubfunctors.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/src/Lib/Cohomology/Etale/DenseSubfunctors.lean)
-- `analysis`: [`OrbitalMasses/Determinants/AnalyticCorrectionCardBound.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/OrbitalMasses/Determinants/AnalyticCorrectionCardBound.lean)
-- `analysis`: [`OrbitalMasses/Determinants/AnalyticHookAmbientConsumer.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/OrbitalMasses/Determinants/AnalyticHookAmbientConsumer.lean)
-- `analysis`: [`OrbitalMasses/FourierAnalysis/AnalyticAmbientInducedEnergy.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/OrbitalMasses/FourierAnalysis/AnalyticAmbientInducedEnergy.lean)
-- `category-theory`: [`src/New/Congruences/FontaineLaffaille/YonedaVanishing.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/src/New/Congruences/FontaineLaffaille/YonedaVanishing.lean)
-- `combinatorics`: [`OrbitalMasses/Determinants/WeightedAllCorankPairColoring.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/OrbitalMasses/Determinants/WeightedAllCorankPairColoring.lean)
-- `combinatorics`: [`OrbitalMasses/FourierAnalysis/StructuralCommonLatticePhase.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/OrbitalMasses/FourierAnalysis/StructuralCommonLatticePhase.lean)
-- `combinatorics`: [`OrbitalMasses/OrbitalGeometry/ActualJointIncidence.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/OrbitalMasses/OrbitalGeometry/ActualJointIncidence.lean)
-- `computer-science-verification`: [`OrbitalMasses/Determinants/Compression.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/OrbitalMasses/Determinants/Compression.lean)
-- `computer-science-verification`: [`OrbitalMasses/Determinants/CompressionActual.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/OrbitalMasses/Determinants/CompressionActual.lean)
-- `computer-science-verification`: [`verification/Closure.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/verification/Closure.lean)
-- `geometry-topology`: [`OrbitalMasses/OrbitalGeometry/StructuralAffineOrbit.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/OrbitalMasses/OrbitalGeometry/StructuralAffineOrbit.lean)
-- `geometry-topology`: [`src/Lib/Cohomology/Hodge/CupProduct.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/016d66a5ae6ac471915c35715fb4942966540639/src/Lib/Cohomology/Hodge/CupProduct.lean)
+- `algebra`: [`OrbitalMasses/IntegralGeometry/ProductFieldCoordinates.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/OrbitalMasses/IntegralGeometry/ProductFieldCoordinates.lean)
+- `algebra`: [`OrbitalMasses/IntegralGeometry/StructuralLeftGroup.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/OrbitalMasses/IntegralGeometry/StructuralLeftGroup.lean)
+- `algebra`: [`OrbitalMasses/IntegralGeometry/StructuralLeftIterationGroup.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/OrbitalMasses/IntegralGeometry/StructuralLeftIterationGroup.lean)
+- `algebraic-geometry`: [`src/Lib/Cohomology/Etale/Basic.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/src/Lib/Cohomology/Etale/Basic.lean)
+- `algebraic-geometry`: [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/src/Lib/Cohomology/Etale/BijectiveComparisons.lean)
+- `algebraic-geometry`: [`src/Lib/Cohomology/Etale/DenseSubfunctors.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/src/Lib/Cohomology/Etale/DenseSubfunctors.lean)
+- `analysis`: [`OrbitalMasses/Determinants/AnalyticCorrectionCardBound.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/OrbitalMasses/Determinants/AnalyticCorrectionCardBound.lean)
+- `analysis`: [`OrbitalMasses/Determinants/AnalyticHookAmbientConsumer.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/OrbitalMasses/Determinants/AnalyticHookAmbientConsumer.lean)
+- `analysis`: [`OrbitalMasses/FourierAnalysis/AnalyticAmbientInducedEnergy.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/OrbitalMasses/FourierAnalysis/AnalyticAmbientInducedEnergy.lean)
+- `category-theory`: [`src/New/Congruences/FontaineLaffaille/YonedaVanishing.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/src/New/Congruences/FontaineLaffaille/YonedaVanishing.lean)
+- `combinatorics`: [`OrbitalMasses/Determinants/WeightedAllCorankPairColoring.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/OrbitalMasses/Determinants/WeightedAllCorankPairColoring.lean)
+- `combinatorics`: [`OrbitalMasses/FourierAnalysis/StructuralCommonLatticePhase.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/OrbitalMasses/FourierAnalysis/StructuralCommonLatticePhase.lean)
+- `combinatorics`: [`OrbitalMasses/OrbitalGeometry/ActualJointIncidence.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/OrbitalMasses/OrbitalGeometry/ActualJointIncidence.lean)
+- `computer-science-verification`: [`OrbitalMasses/Determinants/Compression.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/OrbitalMasses/Determinants/Compression.lean)
+- `computer-science-verification`: [`OrbitalMasses/Determinants/CompressionActual.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/OrbitalMasses/Determinants/CompressionActual.lean)
+- `computer-science-verification`: [`verification/Closure.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/verification/Closure.lean)
+- `geometry-topology`: [`OrbitalMasses/OrbitalGeometry/StructuralAffineOrbit.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/OrbitalMasses/OrbitalGeometry/StructuralAffineOrbit.lean)
+- `geometry-topology`: [`src/Lib/Cohomology/Hodge/CupProduct.lean`](https://github.com/nllerpark/riemann-hypothesis-grh/blob/10491fa2f44a5bb89b88d5a4f9cdcc2d425fd521/src/Lib/Cohomology/Hodge/CupProduct.lean)
