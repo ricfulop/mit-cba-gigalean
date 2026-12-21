@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-21T04:11:49Z",
+  "checked_at_utc": "2026-12-21T06:31:58Z",
   "lookback_days": 14,
-  "candidate_count": 59,
+  "candidate_count": 58,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -155,11 +155,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-21T01:37:19Z",
+      "pushed_at": "2026-12-21T04:58:47Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "8bef118b6ea462263568ffc75732b8ef632d84be"
+      "head_sha": "ded58e228e6d6bf488aef4e276e53d1596886b45"
     },
     {
       "full_name": "emberian/qsag",
@@ -171,17 +171,6 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "98878d53cfdddbbe171fc13a63c0d8e0059ce82b"
-    },
-    {
-      "full_name": "futurepaul/bitcoinmath",
-      "html_url": "https://github.com/futurepaul/bitcoinmath",
-      "stars": 5,
-      "default_branch": "main",
-      "pushed_at": "2026-12-21T04:07:45Z",
-      "description": "Open-source Lean 4 research monorepo: Bitcoin/elliptic-curve cryptography (secp256k1, NIST P-521, ECPP, Weil bounds), finite-field & multiplicative complexity, and Boolean/algebraic circuit lower bounds",
-      "suggested_domain": "algebra",
-      "discovery_source": "github_search",
-      "head_sha": "f3dc6afdf7040596dc3ac1465d390517a954d543"
     },
     {
       "full_name": "LionSR/LDT-comparator",
@@ -283,37 +272,37 @@
       "head_sha": "63ad60cfc6eb6add8cd41ceb38f6e90138cec9fb"
     },
     {
-      "full_name": "jeffgurd888/thet-logos",
-      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "full_name": "lfglabs-dev/lean-native",
+      "html_url": "https://github.com/lfglabs-dev/lean-native",
       "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-21T03:27:52Z",
-      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
-      "suggested_domain": "category-theory",
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T06:20:44Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
+      "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "7992aba8c7645c12e1918c2e876c0aaf45c8fc45"
+      "head_sha": "8a8f5390179a1af5f76a25a456855c9f35a88000"
     },
     {
       "full_name": "LionSR/FTQCLean",
       "html_url": "https://github.com/LionSR/FTQCLean",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-21T03:56:24Z",
+      "pushed_at": "2026-12-21T06:30:26Z",
       "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
       "suggested_domain": "quantum-computation-info",
       "discovery_source": "github_search",
       "head_sha": "d7b3aba54fccb6e627ec7d9616ffc1065139eace"
     },
     {
-      "full_name": "lfglabs-dev/lean-native",
-      "html_url": "https://github.com/lfglabs-dev/lean-native",
+      "full_name": "jeffgurd888/thet-logos",
+      "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-21T03:58:33Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
-      "suggested_domain": "tensors-ml-gpu",
+      "default_branch": "master",
+      "pushed_at": "2026-12-21T06:30:37Z",
+      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
+      "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "5c7c2de01d43039a0c463e213fd47a1bc0853fd4"
+      "head_sha": "104bb4d5bceae817d6a1ea907bfd2a904a4c7aed"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -513,7 +502,7 @@
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-21T03:36:46Z",
+      "pushed_at": "2026-12-21T06:02:32Z",
       "description": "M-Gemini · Zero-Mathlib Lean 4.37 diamond + 12 bare-metal Rust crates (metal/): RV64IMW+Sv39 ISA/OS, pure-CIC0 Cmos0 + SKY130A SoC (17/17 HW mutants, 6 PR-0b VCG checks).",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
