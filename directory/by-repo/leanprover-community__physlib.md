@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `8af70c435a859848281452494c6a483405cf372d`
 - **Formal Proof Files:** `1,894` (out of `2,038` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__physlib.jsonl.gz` (27.2 KB)
-- **Upstream Git Size:** `24.34 MB` | **Stars:** `993` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `24.34 MB` | **Stars:** `994` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-20T16:51:55Z`
 - **Notes:** PhysLib (formerly HEPLean): theoretical physics formalization library in Lean 4.
 

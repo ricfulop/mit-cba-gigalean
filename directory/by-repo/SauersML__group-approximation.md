@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8e2f9299d4cb989ef73d9c5829b2a20864b80dc0`
 - **Formal Proof Files:** `16,596` (out of `91,600` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SauersML__group-approximation.jsonl.gz` (202.7 KB)
-- **Upstream Git Size:** `728.20 MB` | **Stars:** `8` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-20T13:40:57Z`
+- **Upstream Git Size:** `728.17 MB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-21T00:46:28Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

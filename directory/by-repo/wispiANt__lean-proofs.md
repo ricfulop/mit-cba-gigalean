@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/wispiANt/lean-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8`
-- **Formal Proof Files:** `4,785` (out of `5,580` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `02b984b5ef2feddbe491eb159c0eb37da0619ade`
+- **Formal Proof Files:** `4,785` (out of `5,581` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wispiANt__lean-proofs.jsonl.gz` (50.8 KB)
-- **Upstream Git Size:** `19.98 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T23:39:11Z`
+- **Upstream Git Size:** `19.99 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T03:06:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (10 entries) — Packing directed 4-cycles in Eulerian bipartite tournaments and regular tournaments.
 
 ## Agent Commands
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch wispiANt/lean-proofs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`alspach-cycle-decomposition/Alspach/AsymRing.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/alspach-cycle-decomposition/Alspach/AsymRing.lean)
-- `algebra`: [`bunger-row-norm/FixedPoint/Brouwer/DetPolynomial.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/bunger-row-norm/FixedPoint/Brouwer/DetPolynomial.lean)
-- `algebra`: [`cao/TauCeti/Algebra/BigOperators/Finset/PartialSum.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/cao/TauCeti/Algebra/BigOperators/Finset/PartialSum.lean)
-- `analysis`: [`badea-real-invariant/Badea/Spectral.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/badea-real-invariant/Badea/Spectral.lean)
-- `analysis`: [`brualdi-interchange-diameter/Brualdi/Transfer/Asymptotic.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/brualdi-interchange-diameter/Brualdi/Transfer/Asymptotic.lean)
-- `analysis`: [`cancellative-five/Cauchy.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/cancellative-five/Cauchy.lean)
-- `combinatorics`: [`alspach-cycle-decomposition/Alspach.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/alspach-cycle-decomposition/Alspach.lean)
-- `combinatorics`: [`alspach-cycle-decomposition/Alspach/AsymChainLocal.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/alspach-cycle-decomposition/Alspach/AsymChainLocal.lean)
-- `combinatorics`: [`alspach-cycle-decomposition/Alspach/AsymEquit.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/alspach-cycle-decomposition/Alspach/AsymEquit.lean)
-- `computer-science-verification`: [`crim-conway-pair/Q4/Automata.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/crim-conway-pair/Q4/Automata.lean)
-- `computer-science-verification`: [`nikiforov-448/Nikiforov/Compression.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/nikiforov-448/Nikiforov/Compression.lean)
-- `computer-science-verification`: [`noncommutative-amgm-four-factors/Recht/Compression.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/noncommutative-amgm-four-factors/Recht/Compression.lean)
-- `geometry-topology`: [`bunger-row-norm/FixedPoint/Common/Euclidean.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/bunger-row-norm/FixedPoint/Common/Euclidean.lean)
-- `geometry-topology`: [`cao/TauCeti/Topology/Algebra/Module/Complement.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/cao/TauCeti/Topology/Algebra/Module/Complement.lean)
-- `geometry-topology`: [`frankl-wang-diversity/OrdinaryDiversity/Affine.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/frankl-wang-diversity/OrdinaryDiversity/Affine.lean)
-- `information-game-theory`: [`bunger-row-norm/Bunger/Equilibrium.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/bunger-row-norm/Bunger/Equilibrium.lean)
-- `information-game-theory`: [`gkwsingletons/Counts/FiniteEntropy.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/gkwsingletons/Counts/FiniteEntropy.lean)
-- `information-game-theory`: [`noncommutative-amgm-four-factors/Norms/Channel.lean`](https://github.com/wispiANt/lean-proofs/blob/3b1e0422fd7bf18fc56b0ec1b9d1a7f7a42dd1d8/noncommutative-amgm-four-factors/Norms/Channel.lean)
+- `algebra`: [`alspach-cycle-decomposition/Alspach/AsymRing.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/alspach-cycle-decomposition/Alspach/AsymRing.lean)
+- `algebra`: [`bunger-row-norm/FixedPoint/Brouwer/DetPolynomial.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/bunger-row-norm/FixedPoint/Brouwer/DetPolynomial.lean)
+- `algebra`: [`cao/TauCeti/Algebra/BigOperators/Finset/PartialSum.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/cao/TauCeti/Algebra/BigOperators/Finset/PartialSum.lean)
+- `analysis`: [`badea-real-invariant/Badea/Spectral.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/badea-real-invariant/Badea/Spectral.lean)
+- `analysis`: [`brualdi-interchange-diameter/Brualdi/Transfer/Asymptotic.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/brualdi-interchange-diameter/Brualdi/Transfer/Asymptotic.lean)
+- `analysis`: [`cancellative-five/Cauchy.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/cancellative-five/Cauchy.lean)
+- `combinatorics`: [`alspach-cycle-decomposition/Alspach.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/alspach-cycle-decomposition/Alspach.lean)
+- `combinatorics`: [`alspach-cycle-decomposition/Alspach/AsymChainLocal.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/alspach-cycle-decomposition/Alspach/AsymChainLocal.lean)
+- `combinatorics`: [`alspach-cycle-decomposition/Alspach/AsymEquit.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/alspach-cycle-decomposition/Alspach/AsymEquit.lean)
+- `computer-science-verification`: [`crim-conway-pair/Q4/Automata.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/crim-conway-pair/Q4/Automata.lean)
+- `computer-science-verification`: [`nikiforov-448/Nikiforov/Compression.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/nikiforov-448/Nikiforov/Compression.lean)
+- `computer-science-verification`: [`noncommutative-amgm-four-factors/Recht/Compression.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/noncommutative-amgm-four-factors/Recht/Compression.lean)
+- `geometry-topology`: [`bunger-row-norm/FixedPoint/Common/Euclidean.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/bunger-row-norm/FixedPoint/Common/Euclidean.lean)
+- `geometry-topology`: [`cao/TauCeti/Topology/Algebra/Module/Complement.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/cao/TauCeti/Topology/Algebra/Module/Complement.lean)
+- `geometry-topology`: [`frankl-wang-diversity/OrdinaryDiversity/Affine.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/frankl-wang-diversity/OrdinaryDiversity/Affine.lean)
+- `information-game-theory`: [`bunger-row-norm/Bunger/Equilibrium.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/bunger-row-norm/Bunger/Equilibrium.lean)
+- `information-game-theory`: [`gkwsingletons/Counts/FiniteEntropy.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/gkwsingletons/Counts/FiniteEntropy.lean)
+- `information-game-theory`: [`noncommutative-amgm-four-factors/Norms/Channel.lean`](https://github.com/wispiANt/lean-proofs/blob/02b984b5ef2feddbe491eb159c0eb37da0619ade/noncommutative-amgm-four-factors/Norms/Channel.lean)

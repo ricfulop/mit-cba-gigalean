@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `71b1e18e17adcb405afa48e8cd473988b5deb21a`
 - **Formal Proof Files:** `2,310` (out of `11,560` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vihren-dev__belay.jsonl.gz` (27.1 KB)
-- **Upstream Git Size:** `70.09 MB` | **Stars:** `22` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-20T16:58:55Z`
+- **Upstream Git Size:** `70.24 MB` | **Stars:** `22` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-21T01:03:32Z`
 - **Notes:** Belay: Lean 4 formal verification of SQLite schema migrations (discovered via Lean Zulip).
 
 ## Agent Commands

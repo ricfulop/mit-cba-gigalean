@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/slitsey/catalan-irrationality-measure
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1efe7bad90010e303499f21a734ac6b61dc0fa8f`
-- **Formal Proof Files:** `32,178` (out of `34,838` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `94bc9ac75a4b5bb2dc8ab913631410855beb94f8`
+- **Formal Proof Files:** `32,178` (out of `34,919` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/slitsey__catalan-irrationality-measure__part01.jsonl.gz`, `index/repos/slitsey__catalan-irrationality-measure__part02.jsonl.gz` (279.2 KB)
-- **Upstream Git Size:** `532.11 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-20T22:21:34Z`
+- **Upstream Git Size:** `535.88 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-21T02:47:04Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch slitsey/catalan-irrationality-measure --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`lean-4.37/CatalanCore/Carried/Chebotarev/Algebra/Group/Conj.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/lean-4.37/CatalanCore/Carried/Chebotarev/Algebra/Group/Conj.lean)
-- `algebra`: [`lean-4.37/CatalanCore/Carried/Chebotarev/Algebra/Group/Subgroup/ZPowers.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/lean-4.37/CatalanCore/Carried/Chebotarev/Algebra/Group/Subgroup/ZPowers.lean)
-- `algebra`: [`lean-4.37/CatalanCore/Carried/Chebotarev/Algebra/Module/ZLattice/Basic.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/lean-4.37/CatalanCore/Carried/Chebotarev/Algebra/Module/ZLattice/Basic.lean)
-- `analysis`: [`CatalanCore/Li2/DecayCert/Holder/Analytic.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/CatalanCore/Li2/DecayCert/Holder/Analytic.lean)
-- `combinatorics`: [`CatalanCore/Arith/Growth.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/CatalanCore/Arith/Growth.lean)
-- `combinatorics`: [`CatalanCore/Arith/Hybrid/BorderCore.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/CatalanCore/Arith/Hybrid/BorderCore.lean)
-- `combinatorics`: [`CatalanCore/Arith/Hybrid/ChainAlgebra.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/CatalanCore/Arith/Hybrid/ChainAlgebra.lean)
-- `computer-science-verification`: [`scripts/uniform-phase1/bank_source_hash.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/scripts/uniform-phase1/bank_source_hash.lean)
-- `geometry-topology`: [`lean-4.37/CatalanCore/Carried/WeakLaplacian/Analysis/PDE/FundamentalSolution/Euclidean/Basic.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/lean-4.37/CatalanCore/Carried/WeakLaplacian/Analysis/PDE/FundamentalSolution/Euclidean/Basic.lean)
-- `geometry-topology`: [`lean-4.37/CatalanCore/Uniform/Content/Generic/UR/TranslatedAffineTemplateUniform/Projective.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/lean-4.37/CatalanCore/Uniform/Content/Generic/UR/TranslatedAffineTemplateUniform/Projective.lean)
-- `hardware-circuits-zk`: [`CatalanCore/Uniform/Bank/Fourths/Pipeline.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/CatalanCore/Uniform/Bank/Fourths/Pipeline.lean)
-- `hardware-circuits-zk`: [`archive/CatalanArchive/CatalanMeasure/GenD/Uniform/W/Charts6/SourceLookup.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/archive/CatalanArchive/CatalanMeasure/GenD/Uniform/W/Charts6/SourceLookup.lean)
-- `hardware-circuits-zk`: [`lean-4.37/CatalanCore/Uniform/Content/Generic/UR/BetaLookupAtom.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/lean-4.37/CatalanCore/Uniform/Content/Generic/UR/BetaLookupAtom.lean)
-- `number-theory`: [`CatalanCore/Arith/Hybrid/PrimeDenominator.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/CatalanCore/Arith/Hybrid/PrimeDenominator.lean)
-- `number-theory`: [`CatalanCore/Lai/ContentPrimes.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/CatalanCore/Lai/ContentPrimes.lean)
-- `number-theory`: [`CatalanCore/Li2/DecayCert/Arithmetic.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/CatalanCore/Li2/DecayCert/Arithmetic.lean)
-- `probability-statistics`: [`archive/CatalanArchive/CatalanMeasure/GenD/Signed/SpikePoisson.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/archive/CatalanArchive/CatalanMeasure/GenD/Signed/SpikePoisson.lean)
-- `probability-statistics`: [`archive/CatalanArchive/Chi3ContourTrials20261025/CatalanCore/Cert/QuarterContour/ModelProbability.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/1efe7bad90010e303499f21a734ac6b61dc0fa8f/archive/CatalanArchive/Chi3ContourTrials20261025/CatalanCore/Cert/QuarterContour/ModelProbability.lean)
+- `algebra`: [`lean-4.37/CatalanCore/Carried/Chebotarev/Algebra/Group/Conj.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/lean-4.37/CatalanCore/Carried/Chebotarev/Algebra/Group/Conj.lean)
+- `algebra`: [`lean-4.37/CatalanCore/Carried/Chebotarev/Algebra/Group/Subgroup/ZPowers.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/lean-4.37/CatalanCore/Carried/Chebotarev/Algebra/Group/Subgroup/ZPowers.lean)
+- `algebra`: [`lean-4.37/CatalanCore/Carried/Chebotarev/Algebra/Module/ZLattice/Basic.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/lean-4.37/CatalanCore/Carried/Chebotarev/Algebra/Module/ZLattice/Basic.lean)
+- `analysis`: [`CatalanCore/Li2/DecayCert/Holder/Analytic.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/CatalanCore/Li2/DecayCert/Holder/Analytic.lean)
+- `combinatorics`: [`CatalanCore/Arith/Growth.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/CatalanCore/Arith/Growth.lean)
+- `combinatorics`: [`CatalanCore/Arith/Hybrid/BorderCore.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/CatalanCore/Arith/Hybrid/BorderCore.lean)
+- `combinatorics`: [`CatalanCore/Arith/Hybrid/ChainAlgebra.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/CatalanCore/Arith/Hybrid/ChainAlgebra.lean)
+- `computer-science-verification`: [`scripts/uniform-phase1/bank_source_hash.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/scripts/uniform-phase1/bank_source_hash.lean)
+- `geometry-topology`: [`lean-4.37/CatalanCore/Carried/WeakLaplacian/Analysis/PDE/FundamentalSolution/Euclidean/Basic.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/lean-4.37/CatalanCore/Carried/WeakLaplacian/Analysis/PDE/FundamentalSolution/Euclidean/Basic.lean)
+- `geometry-topology`: [`lean-4.37/CatalanCore/Uniform/Content/Generic/UR/TranslatedAffineTemplateUniform/Projective.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/lean-4.37/CatalanCore/Uniform/Content/Generic/UR/TranslatedAffineTemplateUniform/Projective.lean)
+- `hardware-circuits-zk`: [`CatalanCore/Uniform/Bank/Fourths/Pipeline.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/CatalanCore/Uniform/Bank/Fourths/Pipeline.lean)
+- `hardware-circuits-zk`: [`archive/CatalanArchive/CatalanMeasure/GenD/Uniform/W/Charts6/SourceLookup.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/archive/CatalanArchive/CatalanMeasure/GenD/Uniform/W/Charts6/SourceLookup.lean)
+- `hardware-circuits-zk`: [`lean-4.37/CatalanCore/Uniform/Content/Generic/UR/BetaLookupAtom.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/lean-4.37/CatalanCore/Uniform/Content/Generic/UR/BetaLookupAtom.lean)
+- `number-theory`: [`CatalanCore/Arith/Hybrid/PrimeDenominator.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/CatalanCore/Arith/Hybrid/PrimeDenominator.lean)
+- `number-theory`: [`CatalanCore/Lai/ContentPrimes.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/CatalanCore/Lai/ContentPrimes.lean)
+- `number-theory`: [`CatalanCore/Li2/DecayCert/Arithmetic.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/CatalanCore/Li2/DecayCert/Arithmetic.lean)
+- `probability-statistics`: [`archive/CatalanArchive/CatalanMeasure/GenD/Signed/SpikePoisson.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/archive/CatalanArchive/CatalanMeasure/GenD/Signed/SpikePoisson.lean)
+- `probability-statistics`: [`archive/CatalanArchive/Chi3ContourTrials20261025/CatalanCore/Cert/QuarterContour/ModelProbability.lean`](https://github.com/slitsey/catalan-irrationality-measure/blob/94bc9ac75a4b5bb2dc8ab913631410855beb94f8/archive/CatalanArchive/Chi3ContourTrials20261025/CatalanCore/Cert/QuarterContour/ModelProbability.lean)

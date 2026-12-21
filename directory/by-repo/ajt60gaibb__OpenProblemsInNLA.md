@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `682a9088485f7c080d1d9de70e72f5644421ea94`
 - **Formal Proof Files:** `8,304` (out of `59,439` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ajt60gaibb__OpenProblemsInNLA.jsonl.gz` (109.5 KB)
-- **Upstream Git Size:** `446.70 MB` | **Stars:** `92` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T17:41:49Z`
+- **Upstream Git Size:** `447.18 MB` | **Stars:** `92` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T01:05:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
