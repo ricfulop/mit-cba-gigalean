@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-21T12:25:31Z",
+  "checked_at_utc": "2026-12-21T18:21:28Z",
   "lookback_days": 14,
-  "candidate_count": 59,
+  "candidate_count": 61,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -155,11 +155,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-21T09:32:18Z",
+      "pushed_at": "2026-12-21T14:39:40Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "3dea3924d9fab312a31e6b9bd8ed5964f8acdf2f"
+      "head_sha": "38b2530044e2c1655836de472bdd20e0dc2832a6"
     },
     {
       "full_name": "emberian/qsag",
@@ -239,15 +239,15 @@
       "head_sha": "b2c36dad68ffe3f525280b89ad798c16e5b1bde5"
     },
     {
-      "full_name": "tytolabs/umst-formal",
-      "html_url": "https://github.com/tytolabs/umst-formal",
+      "full_name": "QED-it/zk-sdk-verification",
+      "html_url": "https://github.com/QED-it/zk-sdk-verification",
       "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-17T22:34:43Z",
-      "description": "Formal verification and categorical semantics for the Unified Material-State Tensor (UMST) — Agda, Coq, Lean 4, Haskell QuickCheck",
-      "suggested_domain": "category-theory",
+      "default_branch": "master",
+      "pushed_at": "2026-12-18T13:38:00Z",
+      "description": "Lean 4 proofs for Solana's ZK-SDK",
+      "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "22fee5f1faddff5ec51ff9a211ca06c1bd900f83"
+      "head_sha": "2e309392a7ec02ddf4e7b4253a7f4c8be0afb008"
     },
     {
       "full_name": "suquark/understanding-rh",
@@ -283,26 +283,48 @@
       "head_sha": "dbb3a6e176577cf99a3be000d489be8077cdda68"
     },
     {
-      "full_name": "LionSR/FTQCLean",
-      "html_url": "https://github.com/LionSR/FTQCLean",
+      "full_name": "tytolabs/umst-formal",
+      "html_url": "https://github.com/tytolabs/umst-formal",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-21T12:04:46Z",
-      "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
-      "suggested_domain": "quantum-computation-info",
+      "pushed_at": "2026-12-21T14:33:20Z",
+      "description": "Formal verification and categorical semantics for the Unified Material-State Tensor (UMST) — Agda, Coq, Lean 4, Haskell QuickCheck",
+      "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "d7b3aba54fccb6e627ec7d9616ffc1065139eace"
+      "head_sha": "c745ef601fda75b34e5b8c0d7f569f83d704baae"
     },
     {
       "full_name": "lfglabs-dev/lean-native",
       "html_url": "https://github.com/lfglabs-dev/lean-native",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-21T12:12:51Z",
+      "pushed_at": "2026-12-21T17:48:16Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "aaf522f82e3ad77c6f503162016bec3676a10577"
+      "head_sha": "6ccff766cbccf1fdb06207bfda3254640f4ae0a3"
+    },
+    {
+      "full_name": "LionSR/FTQCLean",
+      "html_url": "https://github.com/LionSR/FTQCLean",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T18:10:16Z",
+      "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
+      "suggested_domain": "quantum-computation-info",
+      "discovery_source": "github_search",
+      "head_sha": "d7b3aba54fccb6e627ec7d9616ffc1065139eace"
+    },
+    {
+      "full_name": "stave-lang/stave",
+      "html_url": "https://github.com/stave-lang/stave",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T18:13:27Z",
+      "description": "Stave: SIMD-first systems language with C/Rust-like syntax. Static ELF for x86-64 and AArch64 Linux; GPU target in design.",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "edb9f318a02f8d56e7bbaca6fd3aba08064a41a8"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -498,17 +520,6 @@
       "head_sha": "0b4037b9ce5190f5ae76482fdb2ea4a7ed61494f"
     },
     {
-      "full_name": "stave-lang/stave",
-      "html_url": "https://github.com/stave-lang/stave",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-21T09:45:45Z",
-      "description": "Stave: SIMD-first systems language with C/Rust-like syntax. Static ELF for x86-64 and AArch64 Linux; GPU target in design.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "9a7a6ec32e10b5a1e7fb7f114a8b95b567605941"
-    },
-    {
       "full_name": "formalized-si/redstone-verify",
       "html_url": "https://github.com/formalized-si/redstone-verify",
       "stars": 2,
@@ -524,11 +535,11 @@
       "html_url": "https://github.com/lfglabs-dev/lean-infer",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-21T12:14:04Z",
+      "pushed_at": "2026-12-21T16:23:22Z",
       "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "ad1947e92f18e5d8d4d9fea3c388b51aaad22682"
+      "head_sha": "bd6c01bdddea983219ab6854ae8cb82ef5d6cc27"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -1004,6 +1015,31 @@
         "estimated_jaccard": 0.859375
       },
       "head_sha": "d41b3d4e0f1f067da343312db8be63dbe715a107"
+    },
+    {
+      "full_name": "anotb/erdos-687-palomar",
+      "html_url": "https://github.com/anotb/erdos-687-palomar",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-21T05:52:36Z",
+      "description": "",
+      "suggested_domain": "combinatorics",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "anotb/erdos-687-palomar",
+        "head_sha": "d2509d5b084331ee37b4bb68fbd0b1a103b0fdf4",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-21T05:52:36Z",
+        "formal_files": 878,
+        "distinct_files": 878,
+        "source_files": 870,
+        "overlaps": "patators-commits/erdos-687-log-gain-10-69",
+        "reference_sha": "364821dbed797d635c7c94f9da385c30c2058289",
+        "estimated_jaccard": 0.96875
+      },
+      "head_sha": "d2509d5b084331ee37b4bb68fbd0b1a103b0fdf4"
     },
     {
       "full_name": "schlafly1/mathsearch",
