@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `67eb072478c0ba0d89a0a33e3970afcdfdfd77ba`
 - **Formal Proof Files:** `21` (out of `52` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_ding-clutter-common-apex-lehman.jsonl.gz` (502 B)
-- **Upstream Git Size:** `3.28 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.29 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T18:13:32Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exclusions for Ding's (1993) Clutter Conjecture: Common-Apex (Ranks 3-8) and Infinite Lehman-Minor Families.
 

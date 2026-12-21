@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `308` (out of `1,189` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/charlielidbury__ochre.jsonl.gz` (3.8 KB)
 - **Upstream Git Size:** `161.74 MB` | **Stars:** `17` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T09:30:14Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T00:11:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

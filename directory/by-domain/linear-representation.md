@@ -2,22 +2,23 @@
 
 Matrices, spectral theory, Lie/group representations, and quantum groups.
 
-- **Total Formal Files:** `132,229`
-- **Contributing Repositories:** `550`
+- **Total Formal Files:** `163,939`
+- **Contributing Repositories:** `570`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain linear-representation`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
+| [`primaryhosting/brockian-mathematics`](../by-repo/primaryhosting__brockian-mathematics.md) | 30,503 | 43,138 | `23235b25` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 12,746 | 93,940 | `0c663552` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 12,528 | 287,698 | `dc2cb6b4` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 10,460 | 228,491 | `a41915e0` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 8,000 | 77,763 | `9417c6f0` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 8,017 | 77,970 | `234714a1` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 6,655 | 290,184 | `79f5f755` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 5,632 | 100,752 | `d4095ece` |
 | [`AxiomMath/LeanEval-solutions`](../by-repo/AxiomMath__LeanEval-solutions.md) | 4,992 | 89,563 | `88fe48fb` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 4,540 | 175,187 | `7cbf7a0c` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 4,416 | 112,679 | `5481a985` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 4,416 | 113,398 | `d50b2e30` |
 | [`shencebebetterme/CatLib`](../by-repo/shencebebetterme__CatLib.md) | 3,879 | 12,179 | `bc4b7094` |
 | [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 3,538 | 72,306 | `cd8b073e` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 3,445 | 78,648 | `6c564e59` |
@@ -28,19 +29,19 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | [`izulin/thinmatmul`](../by-repo/izulin__thinmatmul.md) | 2,080 | 2,908 | `e922bf6c` |
 | [`1337isnot1337/alpoge-lean-deobfuscated`](../by-repo/1337isnot1337__alpoge-lean-deobfuscated.md) | 1,892 | 45,455 | `f4374042` |
 | [`LucaBlanchi/lean-formalizations`](../by-repo/LucaBlanchi__lean-formalizations.md) | 1,876 | 3,201 | `c48eacad` |
-| [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 1,840 | 95,637 | `9a9dc14e` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
+| `aristotle` | 29,821 |
 | `CFSG` | 11,685 |
 | `Theory` | 11,439 |
 | `TauCeti` | 7,582 |
 | `projects` | 5,812 |
-| `LinearAlgebra` | 5,742 |
+| `LinearAlgebra` | 5,748 |
 | `cfsg` | 4,840 |
 | `_ports` | 4,598 |
-| `RepresentationTheory` | 4,140 |
+| `RepresentationTheory` | 4,149 |
 | `CatLib` | 3,782 |
 | `GRWTSK` | 3,445 |
 | `Development` | 2,843 |
@@ -52,19 +53,18 @@ Matrices, spectral theory, Lie/group representations, and quantum groups.
 | `Lemma` | 1,970 |
 | `EN` | 1,886 |
 | `Edition` | 1,860 |
-| `InfoGeometry` | 1,777 |
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean`](https://github.com/TauCetiProject/TauCeti/blob/9417c6f053b8881b189573ee368b2d9a9610d05a/TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/9417c6f053b8881b189573ee368b2d9a9610d05a/TauCeti/LinearAlgebra/AffineSpace/AffineGroup/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/Irreducible.lean`](https://github.com/TauCetiProject/TauCeti/blob/9417c6f053b8881b189573ee368b2d9a9610d05a/TauCeti/LinearAlgebra/AffineSpace/AffineGroup/Irreducible.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/MultipleTransitivity.lean`](https://github.com/TauCetiProject/TauCeti/blob/9417c6f053b8881b189573ee368b2d9a9610d05a/TauCeti/LinearAlgebra/AffineSpace/AffineGroup/MultipleTransitivity.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/OneDimensional.lean`](https://github.com/TauCetiProject/TauCeti/blob/9417c6f053b8881b189573ee368b2d9a9610d05a/TauCeti/LinearAlgebra/AffineSpace/AffineGroup/OneDimensional.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean`](https://github.com/TauCetiProject/TauCeti/blob/9417c6f053b8881b189573ee368b2d9a9610d05a/TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/Subgroups.lean`](https://github.com/TauCetiProject/TauCeti/blob/9417c6f053b8881b189573ee368b2d9a9610d05a/TauCeti/LinearAlgebra/AffineSpace/AffineGroup/Subgroups.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineMap.lean`](https://github.com/TauCetiProject/TauCeti/blob/9417c6f053b8881b189573ee368b2d9a9610d05a/TauCeti/LinearAlgebra/AffineSpace/AffineMap.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/9417c6f053b8881b189573ee368b2d9a9610d05a/TauCeti/LinearAlgebra/AffineSpace/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/Basis.lean`](https://github.com/TauCetiProject/TauCeti/blob/9417c6f053b8881b189573ee368b2d9a9610d05a/TauCeti/LinearAlgebra/AffineSpace/Basis.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/Centroid.lean`](https://github.com/TauCetiProject/TauCeti/blob/9417c6f053b8881b189573ee368b2d9a9610d05a/TauCeti/LinearAlgebra/AffineSpace/Centroid.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/Codimension.lean`](https://github.com/TauCetiProject/TauCeti/blob/9417c6f053b8881b189573ee368b2d9a9610d05a/TauCeti/LinearAlgebra/AffineSpace/Codimension.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean`](https://github.com/TauCetiProject/TauCeti/blob/234714a1a489a8e5fb9e014c0882eb7973da31ee/TauCeti/LinearAlgebra/AffineSpace/AffineEquiv.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/234714a1a489a8e5fb9e014c0882eb7973da31ee/TauCeti/LinearAlgebra/AffineSpace/AffineGroup/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/Irreducible.lean`](https://github.com/TauCetiProject/TauCeti/blob/234714a1a489a8e5fb9e014c0882eb7973da31ee/TauCeti/LinearAlgebra/AffineSpace/AffineGroup/Irreducible.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/MultipleTransitivity.lean`](https://github.com/TauCetiProject/TauCeti/blob/234714a1a489a8e5fb9e014c0882eb7973da31ee/TauCeti/LinearAlgebra/AffineSpace/AffineGroup/MultipleTransitivity.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/OneDimensional.lean`](https://github.com/TauCetiProject/TauCeti/blob/234714a1a489a8e5fb9e014c0882eb7973da31ee/TauCeti/LinearAlgebra/AffineSpace/AffineGroup/OneDimensional.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean`](https://github.com/TauCetiProject/TauCeti/blob/234714a1a489a8e5fb9e014c0882eb7973da31ee/TauCeti/LinearAlgebra/AffineSpace/AffineGroup/SemidirectProduct.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineGroup/Subgroups.lean`](https://github.com/TauCetiProject/TauCeti/blob/234714a1a489a8e5fb9e014c0882eb7973da31ee/TauCeti/LinearAlgebra/AffineSpace/AffineGroup/Subgroups.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/AffineMap.lean`](https://github.com/TauCetiProject/TauCeti/blob/234714a1a489a8e5fb9e014c0882eb7973da31ee/TauCeti/LinearAlgebra/AffineSpace/AffineMap.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/234714a1a489a8e5fb9e014c0882eb7973da31ee/TauCeti/LinearAlgebra/AffineSpace/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/Basis.lean`](https://github.com/TauCetiProject/TauCeti/blob/234714a1a489a8e5fb9e014c0882eb7973da31ee/TauCeti/LinearAlgebra/AffineSpace/Basis.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/Centroid.lean`](https://github.com/TauCetiProject/TauCeti/blob/234714a1a489a8e5fb9e014c0882eb7973da31ee/TauCeti/LinearAlgebra/AffineSpace/Centroid.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/LinearAlgebra/AffineSpace/Codimension.lean`](https://github.com/TauCetiProject/TauCeti/blob/234714a1a489a8e5fb9e014c0882eb7973da31ee/TauCeti/LinearAlgebra/AffineSpace/Codimension.lean)

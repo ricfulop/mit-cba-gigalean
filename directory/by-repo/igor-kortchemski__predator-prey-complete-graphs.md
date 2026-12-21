@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `62` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/igor-kortchemski__predator-prey-complete-graphs.jsonl.gz` (943 B)
 - **Upstream Git Size:** `285.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T23:12:06Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-20T20:22:17Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A predator-prey SIR type dynamics on large complete graphs with three phase transitions.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `554a8664e47b9158d5d90c620e6452575683d1b0`
 - **Formal Proof Files:** `239` (out of `392` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/facebookresearch__proofcert.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `1.76 MB` | **Stars:** `40` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `1.76 MB` | **Stars:** `41` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T15:53:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

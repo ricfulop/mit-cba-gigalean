@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `645b5a4d754e3c68a54fc2a7ea0c5327c6bf1939`
 - **Formal Proof Files:** `45` (out of `107` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/avigad__mathematics_in_lean_source.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `1.54 MB` | **Stars:** `228` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.54 MB` | **Stars:** `229` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-29T16:16:47Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

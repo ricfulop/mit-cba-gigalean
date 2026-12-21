@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `41a43398e9a764ed433a9b0b1b61788afef9280f`
 - **Formal Proof Files:** `425` (out of `518` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hhu-adam__Robo.jsonl.gz` (5.5 KB)
-- **Upstream Git Size:** `244.35 MB` | **Stars:** `48` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `244.35 MB` | **Stars:** `49` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T14:47:18Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

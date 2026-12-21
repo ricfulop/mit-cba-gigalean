@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/timbrigham/lean-mind-map
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `320482de36077e8f0225f2f1f7855639595f598c`
+- **Pinned Commit (`main`):** `8c7987cf4a561c0f1199e775fc887d9cde1a7a27`
 - **Formal Proof Files:** `54` (out of `138` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/timbrigham__lean-mind-map.jsonl.gz` (980 B)
-- **Upstream Git Size:** `749.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-20T17:20:02Z`
+- **Upstream Git Size:** `719.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-20T22:32:17Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
@@ -38,8 +38,8 @@ python3 scripts/gigalean.py fetch timbrigham/lean-mind-map --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`LeanMindMapTest/graph/Principles.lean`](https://github.com/timbrigham/lean-mind-map/blob/320482de36077e8f0225f2f1f7855639595f598c/LeanMindMapTest/graph/Principles.lean)
-- `formalized-papers-general`: [`LeanMindMap/Examples/CReal.lean`](https://github.com/timbrigham/lean-mind-map/blob/320482de36077e8f0225f2f1f7855639595f598c/LeanMindMap/Examples/CReal.lean)
-- `tensors-ml-gpu`: [`LeanMindMap.lean`](https://github.com/timbrigham/lean-mind-map/blob/320482de36077e8f0225f2f1f7855639595f598c/LeanMindMap.lean)
-- `tensors-ml-gpu`: [`LeanMindMap/Arrows.lean`](https://github.com/timbrigham/lean-mind-map/blob/320482de36077e8f0225f2f1f7855639595f598c/LeanMindMap/Arrows.lean)
-- `tensors-ml-gpu`: [`LeanMindMap/CacheGen.lean`](https://github.com/timbrigham/lean-mind-map/blob/320482de36077e8f0225f2f1f7855639595f598c/LeanMindMap/CacheGen.lean)
+- `combinatorics`: [`LeanMindMapTest/graph/Principles.lean`](https://github.com/timbrigham/lean-mind-map/blob/8c7987cf4a561c0f1199e775fc887d9cde1a7a27/LeanMindMapTest/graph/Principles.lean)
+- `formalized-papers-general`: [`LeanMindMap/Examples/CReal.lean`](https://github.com/timbrigham/lean-mind-map/blob/8c7987cf4a561c0f1199e775fc887d9cde1a7a27/LeanMindMap/Examples/CReal.lean)
+- `tensors-ml-gpu`: [`LeanMindMap.lean`](https://github.com/timbrigham/lean-mind-map/blob/8c7987cf4a561c0f1199e775fc887d9cde1a7a27/LeanMindMap.lean)
+- `tensors-ml-gpu`: [`LeanMindMap/Arrows.lean`](https://github.com/timbrigham/lean-mind-map/blob/8c7987cf4a561c0f1199e775fc887d9cde1a7a27/LeanMindMap/Arrows.lean)
+- `tensors-ml-gpu`: [`LeanMindMap/CacheGen.lean`](https://github.com/timbrigham/lean-mind-map/blob/8c7987cf4a561c0f1199e775fc887d9cde1a7a27/LeanMindMap/CacheGen.lean)

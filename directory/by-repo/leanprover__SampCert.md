@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `170f03ac24af288719adb0eb2727516e53ddd61c`
 - **Formal Proof Files:** `108` (out of `133` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__SampCert.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `1.20 MB` | **Stars:** `115` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.29 MB` | **Stars:** `117` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-20T17:16:36Z`
 - **Notes:** AWS / Lean FRO formally verified differential privacy samplers in Lean 4.
 

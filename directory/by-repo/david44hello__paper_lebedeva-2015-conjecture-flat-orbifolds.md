@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b66424262b478ec0d8d720075604384d6cfd410a`
 - **Formal Proof Files:** `33` (out of `76` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_lebedeva-2015-conjecture-flat-orbifolds.jsonl.gz` (678 B)
-- **Upstream Git Size:** `5.72 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `5.73 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T18:13:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Lebedeva's Conjecture for Flat Orbifolds up to Dimension 3, Abelian Point Groups, and Cocompact Reduction.
 

@@ -13,7 +13,7 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 | [`lamm-mit/FormalGen`](../by-repo/lamm-mit__FormalGen.md) | 66 | 66 | `270a0992` |
 | [`openai/math`](../by-repo/openai__math.md) | 42 | 235,903 | `25d68c07` |
 | [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 16 | 1,894 | `8af70c43` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 14 | 43,527 | `6fbdced1` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 14 | 43,580 | `7f255308` |
 | [`lamm-mit/Principia`](../by-repo/lamm-mit__Principia.md) | 4 | 4 | `ab1cecc1` |
 
 ## Top Auto-Classified Subareas
@@ -32,15 +32,15 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/BiotPoroelasticity.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/BiotPoroelasticity.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/GreenSymbol.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/GreenSymbol.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/HyperelasticPotential.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/HyperelasticPotential.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IncompressibleKinematics.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/IncompressibleKinematics.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IsotropicMonotonicity.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/IsotropicMonotonicity.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IsotropicStrongMonotonicity.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/IsotropicStrongMonotonicity.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IsotropicTensor.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/IsotropicTensor.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/J2Plasticity.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/J2Plasticity.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/Orthotropic.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/Orthotropic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/PlanarPolar.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/PlanarPolar.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/PlaneVoigt.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/PlaneVoigt.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/Poromechanics.lean`](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/Elasticity/Poromechanics.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/BiotPoroelasticity.lean`](https://github.com/google-deepmind/formal-papers/blob/7f25530861ff70bbdf0eaaf1e2710275dd63c378/PaperLib/Analysis/Elasticity/BiotPoroelasticity.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/GreenSymbol.lean`](https://github.com/google-deepmind/formal-papers/blob/7f25530861ff70bbdf0eaaf1e2710275dd63c378/PaperLib/Analysis/Elasticity/GreenSymbol.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/HyperelasticPotential.lean`](https://github.com/google-deepmind/formal-papers/blob/7f25530861ff70bbdf0eaaf1e2710275dd63c378/PaperLib/Analysis/Elasticity/HyperelasticPotential.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IncompressibleKinematics.lean`](https://github.com/google-deepmind/formal-papers/blob/7f25530861ff70bbdf0eaaf1e2710275dd63c378/PaperLib/Analysis/Elasticity/IncompressibleKinematics.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IsotropicMonotonicity.lean`](https://github.com/google-deepmind/formal-papers/blob/7f25530861ff70bbdf0eaaf1e2710275dd63c378/PaperLib/Analysis/Elasticity/IsotropicMonotonicity.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IsotropicStrongMonotonicity.lean`](https://github.com/google-deepmind/formal-papers/blob/7f25530861ff70bbdf0eaaf1e2710275dd63c378/PaperLib/Analysis/Elasticity/IsotropicStrongMonotonicity.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IsotropicTensor.lean`](https://github.com/google-deepmind/formal-papers/blob/7f25530861ff70bbdf0eaaf1e2710275dd63c378/PaperLib/Analysis/Elasticity/IsotropicTensor.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/J2Plasticity.lean`](https://github.com/google-deepmind/formal-papers/blob/7f25530861ff70bbdf0eaaf1e2710275dd63c378/PaperLib/Analysis/Elasticity/J2Plasticity.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/Orthotropic.lean`](https://github.com/google-deepmind/formal-papers/blob/7f25530861ff70bbdf0eaaf1e2710275dd63c378/PaperLib/Analysis/Elasticity/Orthotropic.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/PlanarPolar.lean`](https://github.com/google-deepmind/formal-papers/blob/7f25530861ff70bbdf0eaaf1e2710275dd63c378/PaperLib/Analysis/Elasticity/PlanarPolar.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/PlaneVoigt.lean`](https://github.com/google-deepmind/formal-papers/blob/7f25530861ff70bbdf0eaaf1e2710275dd63c378/PaperLib/Analysis/Elasticity/PlaneVoigt.lean)
+- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/Poromechanics.lean`](https://github.com/google-deepmind/formal-papers/blob/7f25530861ff70bbdf0eaaf1e2710275dd63c378/PaperLib/Analysis/Elasticity/Poromechanics.lean)

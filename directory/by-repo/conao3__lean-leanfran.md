@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/conao3/lean-leanfran
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `e6bf62eccca3453b1f82aa8a6b2986353b26c69d`
+- **Pinned Commit (`master`):** `87b155a754fd9a6d4f59686b57c0b30885ef9d6b`
 - **Formal Proof Files:** `400` (out of `2,253` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__lean-leanfran.jsonl.gz` (5.4 KB)
-- **Upstream Git Size:** `14.38 MB` | **Stars:** `71` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T21:39:34Z`
+- **Upstream Git Size:** `14.39 MB` | **Stars:** `71` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-20T23:00:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,15 +39,15 @@ python3 scripts/gigalean.py fetch conao3/lean-leanfran --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Leanfran/Module.lean`](https://github.com/conao3/lean-leanfran/blob/e6bf62eccca3453b1f82aa8a6b2986353b26c69d/Leanfran/Module.lean)
-- `algebra`: [`Leanfran/Module/Declarations.lean`](https://github.com/conao3/lean-leanfran/blob/e6bf62eccca3453b1f82aa8a6b2986353b26c69d/Leanfran/Module/Declarations.lean)
-- `algebra`: [`Leanfran/Module/Job.lean`](https://github.com/conao3/lean-leanfran/blob/e6bf62eccca3453b1f82aa8a6b2986353b26c69d/Leanfran/Module/Job.lean)
-- `computer-science-verification`: [`langs/C/LeanC/Wasm.lean`](https://github.com/conao3/lean-leanfran/blob/e6bf62eccca3453b1f82aa8a6b2986353b26c69d/langs/C/LeanC/Wasm.lean)
-- `computer-science-verification`: [`maint/C/wasm-fixture/Fixture/Bridge.lean`](https://github.com/conao3/lean-leanfran/blob/e6bf62eccca3453b1f82aa8a6b2986353b26c69d/maint/C/wasm-fixture/Fixture/Bridge.lean)
-- `computer-science-verification`: [`maint/C/wasm-fixture/Fixture/Other.lean`](https://github.com/conao3/lean-leanfran/blob/e6bf62eccca3453b1f82aa8a6b2986353b26c69d/maint/C/wasm-fixture/Fixture/Other.lean)
-- `probability-statistics`: [`langs/C/tests/verify/random/lean/Proofs/Add.lean`](https://github.com/conao3/lean-leanfran/blob/e6bf62eccca3453b1f82aa8a6b2986353b26c69d/langs/C/tests/verify/random/lean/Proofs/Add.lean)
-- `tactics-meta-infrastructure`: [`Leanfran/Check.lean`](https://github.com/conao3/lean-leanfran/blob/e6bf62eccca3453b1f82aa8a6b2986353b26c69d/Leanfran/Check.lean)
-- `tactics-meta-infrastructure`: [`Leanfran/Check/Rejected.lean`](https://github.com/conao3/lean-leanfran/blob/e6bf62eccca3453b1f82aa8a6b2986353b26c69d/Leanfran/Check/Rejected.lean)
-- `tactics-meta-infrastructure`: [`Leanfran/Check/Syntax.lean`](https://github.com/conao3/lean-leanfran/blob/e6bf62eccca3453b1f82aa8a6b2986353b26c69d/Leanfran/Check/Syntax.lean)
-- `tensors-ml-gpu`: [`langs/Go/testdata/kernel/Kernel.lean`](https://github.com/conao3/lean-leanfran/blob/e6bf62eccca3453b1f82aa8a6b2986353b26c69d/langs/Go/testdata/kernel/Kernel.lean)
-- `tensors-ml-gpu`: [`langs/Go/testdata/kernel/Oracle.lean`](https://github.com/conao3/lean-leanfran/blob/e6bf62eccca3453b1f82aa8a6b2986353b26c69d/langs/Go/testdata/kernel/Oracle.lean)
+- `algebra`: [`Leanfran/Module.lean`](https://github.com/conao3/lean-leanfran/blob/87b155a754fd9a6d4f59686b57c0b30885ef9d6b/Leanfran/Module.lean)
+- `algebra`: [`Leanfran/Module/Declarations.lean`](https://github.com/conao3/lean-leanfran/blob/87b155a754fd9a6d4f59686b57c0b30885ef9d6b/Leanfran/Module/Declarations.lean)
+- `algebra`: [`Leanfran/Module/Job.lean`](https://github.com/conao3/lean-leanfran/blob/87b155a754fd9a6d4f59686b57c0b30885ef9d6b/Leanfran/Module/Job.lean)
+- `computer-science-verification`: [`langs/C/LeanC/Wasm.lean`](https://github.com/conao3/lean-leanfran/blob/87b155a754fd9a6d4f59686b57c0b30885ef9d6b/langs/C/LeanC/Wasm.lean)
+- `computer-science-verification`: [`maint/C/wasm-fixture/Fixture/Bridge.lean`](https://github.com/conao3/lean-leanfran/blob/87b155a754fd9a6d4f59686b57c0b30885ef9d6b/maint/C/wasm-fixture/Fixture/Bridge.lean)
+- `computer-science-verification`: [`maint/C/wasm-fixture/Fixture/Other.lean`](https://github.com/conao3/lean-leanfran/blob/87b155a754fd9a6d4f59686b57c0b30885ef9d6b/maint/C/wasm-fixture/Fixture/Other.lean)
+- `probability-statistics`: [`langs/C/tests/verify/random/lean/Proofs/Add.lean`](https://github.com/conao3/lean-leanfran/blob/87b155a754fd9a6d4f59686b57c0b30885ef9d6b/langs/C/tests/verify/random/lean/Proofs/Add.lean)
+- `tactics-meta-infrastructure`: [`Leanfran/Check.lean`](https://github.com/conao3/lean-leanfran/blob/87b155a754fd9a6d4f59686b57c0b30885ef9d6b/Leanfran/Check.lean)
+- `tactics-meta-infrastructure`: [`Leanfran/Check/Rejected.lean`](https://github.com/conao3/lean-leanfran/blob/87b155a754fd9a6d4f59686b57c0b30885ef9d6b/Leanfran/Check/Rejected.lean)
+- `tactics-meta-infrastructure`: [`Leanfran/Check/Syntax.lean`](https://github.com/conao3/lean-leanfran/blob/87b155a754fd9a6d4f59686b57c0b30885ef9d6b/Leanfran/Check/Syntax.lean)
+- `tensors-ml-gpu`: [`langs/Go/testdata/kernel/Kernel.lean`](https://github.com/conao3/lean-leanfran/blob/87b155a754fd9a6d4f59686b57c0b30885ef9d6b/langs/Go/testdata/kernel/Kernel.lean)
+- `tensors-ml-gpu`: [`langs/Go/testdata/kernel/Oracle.lean`](https://github.com/conao3/lean-leanfran/blob/87b155a754fd9a6d4f59686b57c0b30885ef9d6b/langs/Go/testdata/kernel/Oracle.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/T-Brick/c0deine
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5920669bd53815aaaff88a145904b79e93dff844`
+- **Pinned Commit (`main`):** `1c2c30b1f7916dfa2f7fa40e5aa011e30b075520`
 - **Formal Proof Files:** `79` (out of `318` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/T-Brick__c0deine.jsonl.gz` (1.2 KB)
 - **Upstream Git Size:** `951.0 KB` | **Stars:** `45` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T03:50:42Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-20T23:54:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,11 +34,11 @@ python3 scripts/gigalean.py fetch T-Brick/c0deine --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`BuildWasm.lean`](https://github.com/T-Brick/c0deine/blob/5920669bd53815aaaff88a145904b79e93dff844/BuildWasm.lean)
-- `computer-science-verification`: [`C0deine.lean`](https://github.com/T-Brick/c0deine/blob/5920669bd53815aaaff88a145904b79e93dff844/C0deine.lean)
-- `computer-science-verification`: [`C0deine/AbsAsm/AbsAsm2.lean`](https://github.com/T-Brick/c0deine/blob/5920669bd53815aaaff88a145904b79e93dff844/C0deine/AbsAsm/AbsAsm2.lean)
-- `hardware-circuits-zk`: [`C0deine/Target/C.lean`](https://github.com/T-Brick/c0deine/blob/5920669bd53815aaaff88a145904b79e93dff844/C0deine/Target/C.lean)
-- `measure-dynamics`: [`C0deine/ControlFlow/CFG.lean`](https://github.com/T-Brick/c0deine/blob/5920669bd53815aaaff88a145904b79e93dff844/C0deine/ControlFlow/CFG.lean)
-- `measure-dynamics`: [`C0deine/ControlFlow/Hashgraph.lean`](https://github.com/T-Brick/c0deine/blob/5920669bd53815aaaff88a145904b79e93dff844/C0deine/ControlFlow/Hashgraph.lean)
-- `measure-dynamics`: [`C0deine/ControlFlow/Relooper.lean`](https://github.com/T-Brick/c0deine/blob/5920669bd53815aaaff88a145904b79e93dff844/C0deine/ControlFlow/Relooper.lean)
-- `tensors-ml-gpu`: [`C0deine/IrTree/SSA.lean`](https://github.com/T-Brick/c0deine/blob/5920669bd53815aaaff88a145904b79e93dff844/C0deine/IrTree/SSA.lean)
+- `computer-science-verification`: [`BuildWasm.lean`](https://github.com/T-Brick/c0deine/blob/1c2c30b1f7916dfa2f7fa40e5aa011e30b075520/BuildWasm.lean)
+- `computer-science-verification`: [`C0deine.lean`](https://github.com/T-Brick/c0deine/blob/1c2c30b1f7916dfa2f7fa40e5aa011e30b075520/C0deine.lean)
+- `computer-science-verification`: [`C0deine/AbsAsm/AbsAsm2.lean`](https://github.com/T-Brick/c0deine/blob/1c2c30b1f7916dfa2f7fa40e5aa011e30b075520/C0deine/AbsAsm/AbsAsm2.lean)
+- `hardware-circuits-zk`: [`C0deine/Target/C.lean`](https://github.com/T-Brick/c0deine/blob/1c2c30b1f7916dfa2f7fa40e5aa011e30b075520/C0deine/Target/C.lean)
+- `measure-dynamics`: [`C0deine/ControlFlow/CFG.lean`](https://github.com/T-Brick/c0deine/blob/1c2c30b1f7916dfa2f7fa40e5aa011e30b075520/C0deine/ControlFlow/CFG.lean)
+- `measure-dynamics`: [`C0deine/ControlFlow/Hashgraph.lean`](https://github.com/T-Brick/c0deine/blob/1c2c30b1f7916dfa2f7fa40e5aa011e30b075520/C0deine/ControlFlow/Hashgraph.lean)
+- `measure-dynamics`: [`C0deine/ControlFlow/Relooper.lean`](https://github.com/T-Brick/c0deine/blob/1c2c30b1f7916dfa2f7fa40e5aa011e30b075520/C0deine/ControlFlow/Relooper.lean)
+- `tensors-ml-gpu`: [`C0deine/IrTree/SSA.lean`](https://github.com/T-Brick/c0deine/blob/1c2c30b1f7916dfa2f7fa40e5aa011e30b075520/C0deine/IrTree/SSA.lean)

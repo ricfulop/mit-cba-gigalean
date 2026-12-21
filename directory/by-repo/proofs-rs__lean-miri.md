@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `70c2a1fe71d0dde38386ad966716a7ab0a8a95fb`
 - **Formal Proof Files:** `1,815` (out of `5,879` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/proofs-rs__lean-miri.jsonl.gz` (21.6 KB)
-- **Upstream Git Size:** `68.61 MB` | **Stars:** `41` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `68.61 MB` | **Stars:** `42` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T01:39:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

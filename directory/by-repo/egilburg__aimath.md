@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/egilburg/aimath
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e2ca5deaeedb5ad648a5314da8080a30faa37dd0`
-- **Formal Proof Files:** `701` (out of `1,116` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f8f997e20b1e19981c1e192178e7a9ff0b271795`
+- **Formal Proof Files:** `701` (out of `1,131` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/egilburg__aimath.jsonl.gz` (9.1 KB)
-- **Upstream Git Size:** `22.80 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T09:44:12Z`
+- **Upstream Git Size:** `23.66 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T23:58:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Real corank-one projection monoids.
 
 ## Agent Commands
@@ -43,7 +43,7 @@ python3 scripts/gigalean.py fetch egilburg/aimath --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`sofic_markov_order/verification/SemanticComparison.lean`](https://github.com/egilburg/aimath/blob/e2ca5deaeedb5ad648a5314da8080a30faa37dd0/sofic_markov_order/verification/SemanticComparison.lean)
-- `tactics-meta-infrastructure`: [`abstract_freeness/deciding_abstract_freeness/lean/Audit.lean`](https://github.com/egilburg/aimath/blob/e2ca5deaeedb5ad648a5314da8080a30faa37dd0/abstract_freeness/deciding_abstract_freeness/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`abstract_freeness/deciding_abstract_freeness/lean/DecidingAbstractFreeness.lean`](https://github.com/egilburg/aimath/blob/e2ca5deaeedb5ad648a5314da8080a30faa37dd0/abstract_freeness/deciding_abstract_freeness/lean/DecidingAbstractFreeness.lean)
-- `tactics-meta-infrastructure`: [`abstract_freeness/deciding_abstract_freeness/lean/DecidingAbstractFreeness/BinaryPCP.lean`](https://github.com/egilburg/aimath/blob/e2ca5deaeedb5ad648a5314da8080a30faa37dd0/abstract_freeness/deciding_abstract_freeness/lean/DecidingAbstractFreeness/BinaryPCP.lean)
+- `computer-science-verification`: [`sofic_markov_order/verification/SemanticComparison.lean`](https://github.com/egilburg/aimath/blob/f8f997e20b1e19981c1e192178e7a9ff0b271795/sofic_markov_order/verification/SemanticComparison.lean)
+- `tactics-meta-infrastructure`: [`abstract_freeness/deciding_abstract_freeness/lean/Audit.lean`](https://github.com/egilburg/aimath/blob/f8f997e20b1e19981c1e192178e7a9ff0b271795/abstract_freeness/deciding_abstract_freeness/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`abstract_freeness/deciding_abstract_freeness/lean/DecidingAbstractFreeness.lean`](https://github.com/egilburg/aimath/blob/f8f997e20b1e19981c1e192178e7a9ff0b271795/abstract_freeness/deciding_abstract_freeness/lean/DecidingAbstractFreeness.lean)
+- `tactics-meta-infrastructure`: [`abstract_freeness/deciding_abstract_freeness/lean/DecidingAbstractFreeness/BinaryPCP.lean`](https://github.com/egilburg/aimath/blob/f8f997e20b1e19981c1e192178e7a9ff0b271795/abstract_freeness/deciding_abstract_freeness/lean/DecidingAbstractFreeness/BinaryPCP.lean)

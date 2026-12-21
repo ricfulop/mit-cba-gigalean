@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `38f5a43dc360ea3dc0fdc24b83fa312e1bd17b2c`
 - **Formal Proof Files:** `305` (out of `685` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ilyasergey__langlib.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `4.15 MB` | **Stars:** `63` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.15 MB` | **Stars:** `64` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-09-06T15:35:05Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
