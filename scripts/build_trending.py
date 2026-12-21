@@ -222,6 +222,15 @@ def _build_repo_researcher_map(repo_root: Path) -> dict[str, dict[str, str]]:
     return mapping
 
 
+def _load_trending_exclude(repo_root: Path) -> set[str]:
+    """Load lowercased `owner/repo` slugs excluded from trending via `config/registry.json`."""
+    reg = read_json(repo_root / "config" / "registry.json", {}) or {}
+    raw = reg.get("trending_exclude") if isinstance(reg, dict) else None
+    if not isinstance(raw, list):
+        return set()
+    return {str(item).strip().lower() for item in raw if str(item).strip()}
+
+
 def build_trending(
     repo_root: Path,
     *,
@@ -230,8 +239,15 @@ def build_trending(
     snapshots_override: list[tuple[datetime, dict[str, dict[str, Any]]]] | None = None,
 ) -> dict[str, Any]:
     """Compute trending repos & active proof feeds and return the JSON payload."""
+    excluded_repos = _load_trending_exclude(repo_root)
     repos_doc = read_json(repo_root / "api" / "repos.json", {}) or {}
-    current_list = [r for r in (repos_doc.get("repositories") or []) if isinstance(r, dict) and r.get("full_name")]
+    current_list = [
+        r
+        for r in (repos_doc.get("repositories") or [])
+        if isinstance(r, dict)
+        and r.get("full_name")
+        and str(r["full_name"]).strip().lower() not in excluded_repos
+    ]
     current_repos = {r["full_name"]: r for r in current_list}
 
     now_dt = _parse_iso(repos_doc.get("generated_at_utc")) or datetime.now(timezone.utc)

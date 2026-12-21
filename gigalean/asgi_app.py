@@ -481,7 +481,7 @@ class ProductionGigaLeanRuntime:
         # Pre-load hot read-only JSON snapshots in RAM (keyed by snapshot_id for /api/v1/stats)
         self._summary_cache: tuple[str, bytes] | None = None
         self._domains_bytes = self._encode_json({"domains": self.core.env.domains()})
-        self._trending_cache: tuple[float, dict[str, Any]] | None = None
+        self._trending_cache: tuple[float, float, dict[str, Any], frozenset[str]] | None = None
         self._ts_stats_cache: dict[bool, tuple[float, dict[str, Any]]] = {}
         self.rate_limiter = TieredRateLimiter()
         self.decl_autosync = DeclAutoSyncManager(self.repo_root, self.core.loogle.db_path)
@@ -611,18 +611,34 @@ class ProductionGigaLeanRuntime:
         limit: int = 25,
     ) -> dict[str, Any]:
         tpath = self.repo_root / "api" / "trending.json"
+        rpath = self.repo_root / "config" / "registry.json"
         mtime = tpath.stat().st_mtime if tpath.is_file() else -1.0
-        if self._trending_cache is None or self._trending_cache[0] != mtime:
+        rmtime = rpath.stat().st_mtime if rpath.is_file() else -1.0
+        if (
+            self._trending_cache is None
+            or self._trending_cache[0] != mtime
+            or self._trending_cache[1] != rmtime
+        ):
             doc = read_json(tpath, {}) if tpath.is_file() else {}
             if not isinstance(doc, dict):
                 doc = {}
-            self._trending_cache = (mtime, doc)
-        doc = self._trending_cache[1]
+            reg = read_json(rpath, {}) if rpath.is_file() else {}
+            raw_excl = reg.get("trending_exclude") if isinstance(reg, dict) else None
+            excluded = frozenset(
+                str(item).strip().lower()
+                for item in (raw_excl if isinstance(raw_excl, list) else [])
+                if str(item).strip()
+            )
+            self._trending_cache = (mtime, rmtime, doc, excluded)
+        doc = self._trending_cache[2]
+        excluded = self._trending_cache[3]
         lim = max(1, min(int(limit or 25), 100))
         dom_filter = (domain or "").strip().lower()
 
         def _filter(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
             out = items
+            if excluded:
+                out = [x for x in out if str(x.get("repo") or "").strip().lower() not in excluded]
             if dom_filter:
                 out = [x for x in out if str(x.get("domain") or "").lower() == dom_filter]
             return out[:lim]
