@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d42f3687433dd7d14734b4af6f474883d44d0f26`
 - **Formal Proof Files:** `303,393` (out of `309,254` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/humanfia__math__part01.jsonl.gz`, `index/repos/humanfia__math__part02.jsonl.gz`, `index/repos/humanfia__math__part03.jsonl.gz`, `index/repos/humanfia__math__part04.jsonl.gz`, `index/repos/humanfia__math__part05.jsonl.gz`, `index/repos/humanfia__math__part06.jsonl.gz`, `index/repos/humanfia__math__part07.jsonl.gz`, `index/repos/humanfia__math__part08.jsonl.gz`, `index/repos/humanfia__math__part09.jsonl.gz`, `index/repos/humanfia__math__part10.jsonl.gz`, `index/repos/humanfia__math__part11.jsonl.gz`, `index/repos/humanfia__math__part12.jsonl.gz`, `index/repos/humanfia__math__part13.jsonl.gz` (4.31 MB)
-- **Upstream Git Size:** `563.11 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `570.68 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T06:12:54Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
