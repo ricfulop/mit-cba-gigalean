@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T03:31:40Z",
+  "checked_at_utc": "2026-12-21T04:11:49Z",
   "lookback_days": 14,
   "candidate_count": 59,
   "candidates": [
@@ -173,6 +173,17 @@
       "head_sha": "98878d53cfdddbbe171fc13a63c0d8e0059ce82b"
     },
     {
+      "full_name": "futurepaul/bitcoinmath",
+      "html_url": "https://github.com/futurepaul/bitcoinmath",
+      "stars": 5,
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T04:07:45Z",
+      "description": "Open-source Lean 4 research monorepo: Bitcoin/elliptic-curve cryptography (secp256k1, NIST P-521, ECPP, Weil bounds), finite-field & multiplicative complexity, and Boolean/algebraic circuit lower bounds",
+      "suggested_domain": "algebra",
+      "discovery_source": "github_search",
+      "head_sha": "f3dc6afdf7040596dc3ac1465d390517a954d543"
+    },
+    {
       "full_name": "LionSR/LDT-comparator",
       "html_url": "https://github.com/LionSR/LDT-comparator",
       "stars": 4,
@@ -182,17 +193,6 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "2c339e7461f29ccecb96d0ecb1255d3bc1a7e50e"
-    },
-    {
-      "full_name": "futurepaul/bitcoinmath",
-      "html_url": "https://github.com/futurepaul/bitcoinmath",
-      "stars": 4,
-      "default_branch": "main",
-      "pushed_at": "2026-12-21T03:08:22Z",
-      "description": "Open-source Lean 4 research monorepo: Bitcoin/elliptic-curve cryptography (secp256k1, NIST P-521, ECPP, Weil bounds), finite-field & multiplicative complexity, and Boolean/algebraic circuit lower bounds",
-      "suggested_domain": "algebra",
-      "discovery_source": "github_search",
-      "head_sha": "87a308175748ed83a4e594e615749d3ed64bd661"
     },
     {
       "full_name": "QuantuLabs/basalt",
@@ -283,28 +283,6 @@
       "head_sha": "63ad60cfc6eb6add8cd41ceb38f6e90138cec9fb"
     },
     {
-      "full_name": "lfglabs-dev/lean-native",
-      "html_url": "https://github.com/lfglabs-dev/lean-native",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-21T03:23:27Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "fa181890dc252f9bf5c6b2f52cf0f0d376bcb51d"
-    },
-    {
-      "full_name": "LionSR/FTQCLean",
-      "html_url": "https://github.com/LionSR/FTQCLean",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-21T03:25:37Z",
-      "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
-      "suggested_domain": "quantum-computation-info",
-      "discovery_source": "github_search",
-      "head_sha": "d7b3aba54fccb6e627ec7d9616ffc1065139eace"
-    },
-    {
       "full_name": "jeffgurd888/thet-logos",
       "html_url": "https://github.com/jeffgurd888/thet-logos",
       "stars": 3,
@@ -314,6 +292,28 @@
       "suggested_domain": "category-theory",
       "discovery_source": "github_search",
       "head_sha": "7992aba8c7645c12e1918c2e876c0aaf45c8fc45"
+    },
+    {
+      "full_name": "LionSR/FTQCLean",
+      "html_url": "https://github.com/LionSR/FTQCLean",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T03:56:24Z",
+      "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
+      "suggested_domain": "quantum-computation-info",
+      "discovery_source": "github_search",
+      "head_sha": "d7b3aba54fccb6e627ec7d9616ffc1065139eace"
+    },
+    {
+      "full_name": "lfglabs-dev/lean-native",
+      "html_url": "https://github.com/lfglabs-dev/lean-native",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T03:58:33Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "5c7c2de01d43039a0c463e213fd47a1bc0853fd4"
     },
     {
       "full_name": "Tongji708A/verified-trinocchio",
@@ -513,11 +513,11 @@
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-21T02:29:00Z",
+      "pushed_at": "2026-12-21T03:36:46Z",
       "description": "M-Gemini · Zero-Mathlib Lean 4.37 diamond + 12 bare-metal Rust crates (metal/): RV64IMW+Sv39 ISA/OS, pure-CIC0 Cmos0 + SKY130A SoC (17/17 HW mutants, 6 PR-0b VCG checks).",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "ff6fd480e2303c6f7cb0591b11adcf6abbadbf83"
+      "head_sha": "0b4037b9ce5190f5ae76482fdb2ea4a7ed61494f"
     },
     {
       "full_name": "bocowgill/stable-matchings-lower-tail",
