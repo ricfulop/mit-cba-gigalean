@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `209` (out of `352` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pmocz__noether.jsonl.gz` (2.3 KB)
 - **Upstream Git Size:** `11.90 MB` | **Stars:** `112` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T17:46:25Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T17:56:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

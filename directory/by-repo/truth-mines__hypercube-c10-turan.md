@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `33` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/truth-mines__hypercube-c10-turan.jsonl.gz` (582 B)
 - **Upstream Git Size:** `1.24 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T03:28:41Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T12:33:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Upper Bound on the Hypercube C10 Edge Turán Density (< 27/100) and Negative Resolution of Pejić's Question.
 
 ## Agent Commands

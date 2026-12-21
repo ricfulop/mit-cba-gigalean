@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cb374ec23ceb2db6fd827fa88c400dd51a0a979c`
 - **Formal Proof Files:** `153` (out of `183` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jsmy-CTH__why-jepa-can-fail.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `1.14 MB` | **Stars:** `27` | **License:** `Unknown`
+- **Upstream Git Size:** `1.14 MB` | **Stars:** `28` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T17:12:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

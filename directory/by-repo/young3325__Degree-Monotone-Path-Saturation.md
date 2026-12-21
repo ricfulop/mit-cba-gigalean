@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/young3325/Degree-Monotone-Path-Saturation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cdb9af1145a15e4769371fcbdb6fd40ee3658c51`
+- **Pinned Commit (`main`):** `14039359c008768b969e053552bca4495ffe6fc4`
 - **Formal Proof Files:** `19` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/young3325__Degree-Monotone-Path-Saturation.jsonl.gz` (428 B)
-- **Upstream Git Size:** `89.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-20T14:31:56Z`
+- **Upstream Git Size:** `96.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-21T16:08:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Degree-monotone path saturation at order 6m+2.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch young3325/Degree-Monotone-Path-Saturation --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`MathResearch.lean`](https://github.com/young3325/Degree-Monotone-Path-Saturation/blob/cdb9af1145a15e4769371fcbdb6fd40ee3658c51/MathResearch.lean)
-- `combinatorics`: [`MathResearch/Projects/Research001/Challenge.lean`](https://github.com/young3325/Degree-Monotone-Path-Saturation/blob/cdb9af1145a15e4769371fcbdb6fd40ee3658c51/MathResearch/Projects/Research001/Challenge.lean)
-- `combinatorics`: [`MathResearch/Projects/Research001/DisjointBlocks.lean`](https://github.com/young3325/Degree-Monotone-Path-Saturation/blob/cdb9af1145a15e4769371fcbdb6fd40ee3658c51/MathResearch/Projects/Research001/DisjointBlocks.lean)
+- `combinatorics`: [`MathResearch.lean`](https://github.com/young3325/Degree-Monotone-Path-Saturation/blob/14039359c008768b969e053552bca4495ffe6fc4/MathResearch.lean)
+- `combinatorics`: [`MathResearch/Projects/Research001/Challenge.lean`](https://github.com/young3325/Degree-Monotone-Path-Saturation/blob/14039359c008768b969e053552bca4495ffe6fc4/MathResearch/Projects/Research001/Challenge.lean)
+- `combinatorics`: [`MathResearch/Projects/Research001/DisjointBlocks.lean`](https://github.com/young3325/Degree-Monotone-Path-Saturation/blob/14039359c008768b969e053552bca4495ffe6fc4/MathResearch/Projects/Research001/DisjointBlocks.lean)

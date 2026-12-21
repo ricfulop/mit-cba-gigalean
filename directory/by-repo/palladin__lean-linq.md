@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `96093f6054838b2654a2391e4ab67e89caccd0b8`
 - **Formal Proof Files:** `70` (out of `95` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/palladin__lean-linq.jsonl.gz` (1000 B)
-- **Upstream Git Size:** `1.67 MB` | **Stars:** `30` | **License:** `MIT`
+- **Upstream Git Size:** `1.67 MB` | **Stars:** `31` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-21T20:59:54Z`
 - **Notes:** Type-safe, deeply-embedded SQL query DSL for Lean 4 — LINQ-style pipelines and query! comprehensions compiling to parameterized SQL for SQLite, PostgreSQL, and SQL Server
 

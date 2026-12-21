@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `48` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/paulbutcher__lean-markdown.jsonl.gz` (807 B)
 - **Upstream Git Size:** `451.0 KB` | **Stars:** `8` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T23:56:58Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T13:51:10Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

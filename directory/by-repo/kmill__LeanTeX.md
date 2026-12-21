@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d66db4582b6cb4d9fa0b6309168103a248a5fd46`
 - **Formal Proof Files:** `14` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kmill__LeanTeX.jsonl.gz` (312 B)
-- **Upstream Git Size:** `78.0 KB` | **Stars:** `46` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `78.0 KB` | **Stars:** `45` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.18.0-rc1` | **Last Pushed:** `2025-03-05T17:53:22Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

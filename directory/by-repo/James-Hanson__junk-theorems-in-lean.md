@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ad06d7d3b0826eeec9ac877a38fc362d0eb905ee`
 - **Formal Proof Files:** `1` (out of `8` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/James-Hanson__junk-theorems-in-lean.jsonl.gz` (158 B)
-- **Upstream Git Size:** `170.0 KB` | **Stars:** `116` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `170.0 KB` | **Stars:** `117` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `2025-12-24T03:55:16Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

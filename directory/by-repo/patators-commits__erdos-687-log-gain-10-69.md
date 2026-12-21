@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/patators-commits/erdos-687-log-gain-10-69
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `de8c92c9fa41f922f257d6b8001cf3f09df9b1d4`
+- **Pinned Commit (`main`):** `364821dbed797d635c7c94f9da385c30c2058289`
 - **Formal Proof Files:** `883` (out of `904` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/patators-commits__erdos-687-log-gain-10-69.jsonl.gz` (12.8 KB)
 - **Upstream Git Size:** `2.47 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-20T19:12:57Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-21T14:21:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Improved logarithmic gain (2 + 10/69) for unrestricted prime coverings and Jacobsthal's function.
 
 ## Agent Commands
@@ -33,8 +33,8 @@ python3 scripts/gigalean.py fetch patators-commits/erdos-687-log-gain-10-69 --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`JacobsthalLogGain/DivisorRuns.lean`](https://github.com/patators-commits/erdos-687-log-gain-10-69/blob/de8c92c9fa41f922f257d6b8001cf3f09df9b1d4/JacobsthalLogGain/DivisorRuns.lean)
-- `number-theory`: [`Challenge.lean`](https://github.com/patators-commits/erdos-687-log-gain-10-69/blob/de8c92c9fa41f922f257d6b8001cf3f09df9b1d4/Challenge.lean)
-- `number-theory`: [`JacobsthalLogGain/Combined.lean`](https://github.com/patators-commits/erdos-687-log-gain-10-69/blob/de8c92c9fa41f922f257d6b8001cf3f09df9b1d4/JacobsthalLogGain/Combined.lean)
-- `number-theory`: [`JacobsthalLogGain/Comparison.lean`](https://github.com/patators-commits/erdos-687-log-gain-10-69/blob/de8c92c9fa41f922f257d6b8001cf3f09df9b1d4/JacobsthalLogGain/Comparison.lean)
-- `tensors-ml-gpu`: [`deps/AbsorptionCutoff/Supercritical/RenewalKernel.lean`](https://github.com/patators-commits/erdos-687-log-gain-10-69/blob/de8c92c9fa41f922f257d6b8001cf3f09df9b1d4/deps/AbsorptionCutoff/Supercritical/RenewalKernel.lean)
+- `algebraic-geometry`: [`JacobsthalLogGain/DivisorRuns.lean`](https://github.com/patators-commits/erdos-687-log-gain-10-69/blob/364821dbed797d635c7c94f9da385c30c2058289/JacobsthalLogGain/DivisorRuns.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/patators-commits/erdos-687-log-gain-10-69/blob/364821dbed797d635c7c94f9da385c30c2058289/Challenge.lean)
+- `number-theory`: [`JacobsthalLogGain/Combined.lean`](https://github.com/patators-commits/erdos-687-log-gain-10-69/blob/364821dbed797d635c7c94f9da385c30c2058289/JacobsthalLogGain/Combined.lean)
+- `number-theory`: [`JacobsthalLogGain/Comparison.lean`](https://github.com/patators-commits/erdos-687-log-gain-10-69/blob/364821dbed797d635c7c94f9da385c30c2058289/JacobsthalLogGain/Comparison.lean)
+- `tensors-ml-gpu`: [`deps/AbsorptionCutoff/Supercritical/RenewalKernel.lean`](https://github.com/patators-commits/erdos-687-log-gain-10-69/blob/364821dbed797d635c7c94f9da385c30c2058289/deps/AbsorptionCutoff/Supercritical/RenewalKernel.lean)

@@ -2,15 +2,15 @@
 
 Neural theorem provers, Lean REPL environments, corpora extractors, and cross-prover translators.
 
-- **Repositories:** `26` | **Total Formal Files:** `21,479`
+- **Repositories:** `26` | **Total Formal Files:** `21,488`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`Beneficial-AI-Foundation/vericoding`](../by-repo/Beneficial-AI-Foundation__vericoding.md) | `lean4` | `curated` | 8,686 | `tactics-meta-infrastructure` | `b265a3b2bc` |
 | [`Uncharted-Intelligence/leaner`](../by-repo/Uncharted-Intelligence__leaner.md) | `lean4` | `curated` | 7,441 | `tactics-meta-infrastructure` | `73098b0e16` |
-| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 3,530 | `tactics-meta-infrastructure` | `16f03d6ad9` |
+| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 3,539 | `tactics-meta-infrastructure` | `8973cc75d6` |
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | `lean4` | `curated` | 553 | `ai-provers-benchmarks` | `38c59cebaf` |
-| [`stubbi/qed`](../by-repo/stubbi__qed.md) | `lean4` | `curated` | 253 | `tactics-meta-infrastructure` | `6bcdea4dc0` |
+| [`stubbi/qed`](../by-repo/stubbi__qed.md) | `lean4` | `curated` | 253 | `tactics-meta-infrastructure` | `b3356f9b69` |
 | [`mortarsanjaya/IMOSLLean4`](../by-repo/mortarsanjaya__IMOSLLean4.md) | `lean4` | `curated` | 230 | `ai-provers-benchmarks` | `883b0326e5` |
 | [`sunblaze-ucb/verina`](../by-repo/sunblaze-ucb__verina.md) | `lean4` | `curated` | 192 | `ai-provers-benchmarks` | `66b3ce5014` |
 | [`algleaner/algleaner`](../by-repo/algleaner__algleaner.md) | `lean4` | `curated` | 130 | `optimization-numerical` | `24e06b0738` |

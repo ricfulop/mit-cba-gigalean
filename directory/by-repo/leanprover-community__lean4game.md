@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a8e25125fb8de0528d107d687f8eb991755e9d4d`
 - **Formal Proof Files:** `66` (out of `321` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__lean4game.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `40.47 MB` | **Stars:** `634` | **License:** `GPL-3.0`
+- **Upstream Git Size:** `40.47 MB` | **Stars:** `635` | **License:** `GPL-3.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T15:43:14Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

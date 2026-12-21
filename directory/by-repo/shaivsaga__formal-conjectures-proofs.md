@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `218` (out of `476` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shaivsaga__formal-conjectures-proofs.jsonl.gz` (2.8 KB)
 - **Upstream Git Size:** `916.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T23:01:08Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T15:19:51Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Tier-S Batch 1 Formal Conjectures Solutions (6 Problems, 13 Theorems).
 
 ## Agent Commands

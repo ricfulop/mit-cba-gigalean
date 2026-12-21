@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4039240fbb86a26523ad8945b8b6812240d6e978`
 - **Formal Proof Files:** `673` (out of `15,869` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OpenPremise__openpremise.jsonl.gz` (8.1 KB)
-- **Upstream Git Size:** `21.22 MB` | **Stars:** `92` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `21.25 MB` | **Stars:** `92` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T12:15:10Z`
 - **Notes:** Formal reasoning kernel and premised formal graphs for security and correctness.
 
