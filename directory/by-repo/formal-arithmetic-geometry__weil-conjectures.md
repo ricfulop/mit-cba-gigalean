@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `28,029` (out of `28,071` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/formal-arithmetic-geometry__weil-conjectures__part01.jsonl.gz`, `index/repos/formal-arithmetic-geometry__weil-conjectures__part02.jsonl.gz` (376.2 KB)
 - **Upstream Git Size:** `1.22 GB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-21T12:03:33Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-21T15:17:17Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

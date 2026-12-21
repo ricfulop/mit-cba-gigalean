@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/primaryhosting/brockian-mathematics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `23235b25ca821cad3cb52fc9942ba945e3e453b5`
-- **Formal Proof Files:** `43,138` (out of `44,764` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f8b9ef38f0b02280a0c2eb7c16890aa0e4302840`
+- **Formal Proof Files:** `43,142` (out of `44,804` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/primaryhosting__brockian-mathematics__part01.jsonl.gz`, `index/repos/primaryhosting__brockian-mathematics__part02.jsonl.gz` (503.6 KB)
-- **Upstream Git Size:** `78.40 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-20T17:11:59Z`
+- **Upstream Git Size:** `78.54 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-21T14:54:04Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Grouped powers of square tensors under local linear maps.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch primaryhosting/brockian-mathematics --dest .ca
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`linear-representation`](../by-domain/linear-representation.md) | 30,503 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 30,507 |
 | [`number-theory`](../by-domain/number-theory.md) | 4,590 |
 | [`analysis`](../by-domain/analysis.md) | 1,830 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 1,221 |
@@ -59,25 +59,25 @@ python3 scripts/gigalean.py fetch primaryhosting/brockian-mathematics --dest .ca
 | `tensors-ml-gpu` | `aristotle` | 89 |
 | `algebraic-geometry` | `aristotle` | 85 |
 | `hardware-circuits-zk` | `aristotle` | 55 |
-| `category-theory` | `aristotle` | 16 |
+| `linear-representation` | `research` | 18 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Brockian/GaloisCyclicGroup.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/Brockian/GaloisCyclicGroup.lean)
-- `algebra`: [`Brockian/MagmaLawRefutations.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/Brockian/MagmaLawRefutations.lean)
-- `algebra`: [`Brockian/QCPauliAlgebra.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/Brockian/QCPauliAlgebra.lean)
-- `algebraic-geometry`: [`Brockian/DivisorCountStructure.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/Brockian/DivisorCountStructure.lean)
-- `algebraic-geometry`: [`Brockian/DivisorSumStructure.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/Brockian/DivisorSumStructure.lean)
-- `algebraic-geometry`: [`aristotle/best_proofs/Frontier_scholze_perfectoid_tilt.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/aristotle/best_proofs/Frontier_scholze_perfectoid_tilt.lean)
-- `analysis`: [`Brockian/C5SpectralMultiplicities.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/Brockian/C5SpectralMultiplicities.lean)
-- `analysis`: [`Brockian/ConfiningSpectralShape.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/Brockian/ConfiningSpectralShape.lean)
-- `analysis`: [`Brockian/ConstellationSpectralFinal.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/Brockian/ConstellationSpectralFinal.lean)
-- `category-theory`: [`aristotle/best_proofs/Math_baire_category.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/aristotle/best_proofs/Math_baire_category.lean)
-- `category-theory`: [`aristotle/best_proofs/Topology_baire_category.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/aristotle/best_proofs/Topology_baire_category.lean)
-- `category-theory`: [`aristotle/mined_lemmas/Frontier_margulis_superrigidity/margulis_superrigidity_abelian_target.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/aristotle/mined_lemmas/Frontier_margulis_superrigidity/margulis_superrigidity_abelian_target.lean)
-- `combinatorics`: [`Brockian/CatalanClosed.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/Brockian/CatalanClosed.lean)
-- `combinatorics`: [`Brockian/ConstellationGraph.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/Brockian/ConstellationGraph.lean)
-- `combinatorics`: [`Brockian/ConstellationGraphAcyclic.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/Brockian/ConstellationGraphAcyclic.lean)
-- `computer-science-verification`: [`aristotle/best_proofs/CS_dijkstra_correct.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/aristotle/best_proofs/CS_dijkstra_correct.lean)
-- `computer-science-verification`: [`aristotle/best_proofs/CS_huffman_optimal.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/aristotle/best_proofs/CS_huffman_optimal.lean)
-- `computer-science-verification`: [`aristotle/best_proofs/CS_pigeonhole_hash.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/23235b25ca821cad3cb52fc9942ba945e3e453b5/aristotle/best_proofs/CS_pigeonhole_hash.lean)
+- `algebra`: [`Brockian/GaloisCyclicGroup.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/Brockian/GaloisCyclicGroup.lean)
+- `algebra`: [`Brockian/MagmaLawRefutations.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/Brockian/MagmaLawRefutations.lean)
+- `algebra`: [`Brockian/QCPauliAlgebra.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/Brockian/QCPauliAlgebra.lean)
+- `algebraic-geometry`: [`Brockian/DivisorCountStructure.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/Brockian/DivisorCountStructure.lean)
+- `algebraic-geometry`: [`Brockian/DivisorSumStructure.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/Brockian/DivisorSumStructure.lean)
+- `algebraic-geometry`: [`aristotle/best_proofs/Frontier_scholze_perfectoid_tilt.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/aristotle/best_proofs/Frontier_scholze_perfectoid_tilt.lean)
+- `analysis`: [`Brockian/C5SpectralMultiplicities.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/Brockian/C5SpectralMultiplicities.lean)
+- `analysis`: [`Brockian/ConfiningSpectralShape.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/Brockian/ConfiningSpectralShape.lean)
+- `analysis`: [`Brockian/ConstellationSpectralFinal.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/Brockian/ConstellationSpectralFinal.lean)
+- `category-theory`: [`aristotle/best_proofs/Math_baire_category.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/aristotle/best_proofs/Math_baire_category.lean)
+- `category-theory`: [`aristotle/best_proofs/Topology_baire_category.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/aristotle/best_proofs/Topology_baire_category.lean)
+- `category-theory`: [`aristotle/mined_lemmas/Frontier_margulis_superrigidity/margulis_superrigidity_abelian_target.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/aristotle/mined_lemmas/Frontier_margulis_superrigidity/margulis_superrigidity_abelian_target.lean)
+- `combinatorics`: [`Brockian/CatalanClosed.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/Brockian/CatalanClosed.lean)
+- `combinatorics`: [`Brockian/ConstellationGraph.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/Brockian/ConstellationGraph.lean)
+- `combinatorics`: [`Brockian/ConstellationGraphAcyclic.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/Brockian/ConstellationGraphAcyclic.lean)
+- `computer-science-verification`: [`aristotle/best_proofs/CS_dijkstra_correct.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/aristotle/best_proofs/CS_dijkstra_correct.lean)
+- `computer-science-verification`: [`aristotle/best_proofs/CS_huffman_optimal.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/aristotle/best_proofs/CS_huffman_optimal.lean)
+- `computer-science-verification`: [`aristotle/best_proofs/CS_pigeonhole_hash.lean`](https://github.com/primaryhosting/brockian-mathematics/blob/f8b9ef38f0b02280a0c2eb7c16890aa0e4302840/aristotle/best_proofs/CS_pigeonhole_hash.lean)

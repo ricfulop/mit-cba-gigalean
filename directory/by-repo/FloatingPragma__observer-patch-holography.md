@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/FloatingPragma/observer-patch-holography
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e07252c9a47b4ac9bd445a00a8dc09f96dcee912`
-- **Formal Proof Files:** `702` (out of `13,886` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `4371fe9a09e0abd2482cc4b6281371fcc3f56d12`
+- **Formal Proof Files:** `702` (out of `14,077` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FloatingPragma__observer-patch-holography.jsonl.gz` (11.5 KB)
-- **Upstream Git Size:** `5.87 GB` | **Stars:** `795` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T11:30:18Z`
+- **Upstream Git Size:** `5.88 GB` | **Stars:** `796` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T18:11:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -52,21 +52,21 @@ python3 scripts/gigalean.py fetch FloatingPragma/observer-patch-holography --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`model/candidate_laws/unison_loom/RingMemory.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/model/candidate_laws/unison_loom/RingMemory.lean)
-- `algebra`: [`model/candidate_laws/unison_spindle/field_forecast/Forecast.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/model/candidate_laws/unison_spindle/field_forecast/Forecast.lean)
-- `algebra`: [`model/candidate_laws/unison_spindle/field_return/Interaction.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/model/candidate_laws/unison_spindle/field_return/Interaction.lean)
-- `analysis`: [`model/candidate_laws/unison_spindle/WaveStep.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/model/candidate_laws/unison_spindle/WaveStep.lean)
-- `analysis`: [`model/candidate_laws/unison_spindle/two_readings/SpectralOrder.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/model/candidate_laws/unison_spindle/two_readings/SpectralOrder.lean)
-- `analysis`: [`model/candidate_laws/unison_thread/seat_wave/Impulse.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/model/candidate_laws/unison_thread/seat_wave/Impulse.lean)
-- `computer-science-verification`: [`model/candidate_laws/unison/Consensus.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/model/candidate_laws/unison/Consensus.lean)
-- `computer-science-verification`: [`model/candidate_laws/unison/proofs/common/consensus/Readout.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/model/candidate_laws/unison/proofs/common/consensus/Readout.lean)
-- `geometry-topology`: [`Lean/Geometry/CanonicalLorentzModule.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/Lean/Geometry/CanonicalLorentzModule.lean)
-- `geometry-topology`: [`Lean/Geometry/CarrierDynamicsCompatibility.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/Lean/Geometry/CarrierDynamicsCompatibility.lean)
-- `geometry-topology`: [`Lean/Geometry/CausalOrderComposition.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/Lean/Geometry/CausalOrderComposition.lean)
-- `hardware-circuits-zk`: [`model/candidate_laws/unison_latch/Flat.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/model/candidate_laws/unison_latch/Flat.lean)
-- `hardware-circuits-zk`: [`model/candidate_laws/unison_latch/crossing/Centre.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/model/candidate_laws/unison_latch/crossing/Centre.lean)
-- `hardware-circuits-zk`: [`model/candidate_laws/unison_latch/crossing/TwoClocks.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/model/candidate_laws/unison_latch/crossing/TwoClocks.lean)
-- `information-game-theory`: [`model/candidate_laws/unison/proofs/common/settled/relay/Capacity.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/model/candidate_laws/unison/proofs/common/settled/relay/Capacity.lean)
-- `information-game-theory`: [`model/candidate_laws/unison/proofs/entropy/Boundary.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/model/candidate_laws/unison/proofs/entropy/Boundary.lean)
-- `information-game-theory`: [`model/candidate_laws/unison/proofs/entropy/area/Seat.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/model/candidate_laws/unison/proofs/entropy/area/Seat.lean)
-- `measure-dynamics`: [`Lean/Dynamics/ChoiCPTP.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/e07252c9a47b4ac9bd445a00a8dc09f96dcee912/Lean/Dynamics/ChoiCPTP.lean)
+- `algebra`: [`model/candidate_laws/unison_loom/RingMemory.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/model/candidate_laws/unison_loom/RingMemory.lean)
+- `algebra`: [`model/candidate_laws/unison_spindle/field_forecast/Forecast.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/model/candidate_laws/unison_spindle/field_forecast/Forecast.lean)
+- `algebra`: [`model/candidate_laws/unison_spindle/field_return/Interaction.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/model/candidate_laws/unison_spindle/field_return/Interaction.lean)
+- `analysis`: [`model/candidate_laws/unison_spindle/WaveStep.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/model/candidate_laws/unison_spindle/WaveStep.lean)
+- `analysis`: [`model/candidate_laws/unison_spindle/two_readings/SpectralOrder.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/model/candidate_laws/unison_spindle/two_readings/SpectralOrder.lean)
+- `analysis`: [`model/candidate_laws/unison_thread/seat_wave/Impulse.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/model/candidate_laws/unison_thread/seat_wave/Impulse.lean)
+- `computer-science-verification`: [`model/candidate_laws/unison/Consensus.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/model/candidate_laws/unison/Consensus.lean)
+- `computer-science-verification`: [`model/candidate_laws/unison/proofs/common/consensus/Readout.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/model/candidate_laws/unison/proofs/common/consensus/Readout.lean)
+- `geometry-topology`: [`Lean/Geometry/CanonicalLorentzModule.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/Lean/Geometry/CanonicalLorentzModule.lean)
+- `geometry-topology`: [`Lean/Geometry/CarrierDynamicsCompatibility.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/Lean/Geometry/CarrierDynamicsCompatibility.lean)
+- `geometry-topology`: [`Lean/Geometry/CausalOrderComposition.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/Lean/Geometry/CausalOrderComposition.lean)
+- `hardware-circuits-zk`: [`model/candidate_laws/unison_latch/Flat.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/model/candidate_laws/unison_latch/Flat.lean)
+- `hardware-circuits-zk`: [`model/candidate_laws/unison_latch/crossing/Centre.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/model/candidate_laws/unison_latch/crossing/Centre.lean)
+- `hardware-circuits-zk`: [`model/candidate_laws/unison_latch/crossing/TwoClocks.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/model/candidate_laws/unison_latch/crossing/TwoClocks.lean)
+- `information-game-theory`: [`model/candidate_laws/unison/proofs/common/settled/relay/Capacity.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/model/candidate_laws/unison/proofs/common/settled/relay/Capacity.lean)
+- `information-game-theory`: [`model/candidate_laws/unison/proofs/entropy/Boundary.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/model/candidate_laws/unison/proofs/entropy/Boundary.lean)
+- `information-game-theory`: [`model/candidate_laws/unison/proofs/entropy/area/Seat.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/model/candidate_laws/unison/proofs/entropy/area/Seat.lean)
+- `measure-dynamics`: [`Lean/Dynamics/ChoiCPTP.lean`](https://github.com/FloatingPragma/observer-patch-holography/blob/4371fe9a09e0abd2482cc4b6281371fcc3f56d12/Lean/Dynamics/ChoiCPTP.lean)

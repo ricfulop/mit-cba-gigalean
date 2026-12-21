@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/firstpair/verifiedtalmud
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776`
-- **Formal Proof Files:** `50,363` (out of `153,579` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `013feaff6becac7ef021627ddfdf8356ec946ae4`
+- **Formal Proof Files:** `50,363` (out of `189,089` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/firstpair__verifiedtalmud__part01.jsonl.gz`, `index/repos/firstpair__verifiedtalmud__part02.jsonl.gz`, `index/repos/firstpair__verifiedtalmud__part03.jsonl.gz` (726.1 KB)
-- **Upstream Git Size:** `372.57 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T05:51:24Z`
+- **Upstream Git Size:** `477.20 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T14:11:12Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch firstpair/verifiedtalmud --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`VerifiedTalmud/ASeizedFieldAndTheRobbersPart.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/ASeizedFieldAndTheRobbersPart.lean)
-- `algebra`: [`VerifiedTalmud/AbandonedFieldsLikeCaptives.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/AbandonedFieldsLikeCaptives.lean)
-- `algebra`: [`VerifiedTalmud/AccessToTheSeventhYearField.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/AccessToTheSeventhYearField.lean)
-- `algebraic-geometry`: [`VerifiedTalmud/AnUnsecuredFieldAndTheRememberedSheaf.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/AnUnsecuredFieldAndTheRememberedSheaf.lean)
-- `algebraic-geometry`: [`VerifiedTalmud/ClothMotives.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/ClothMotives.lean)
-- `algebraic-geometry`: [`VerifiedTalmud/DoubleSheaf.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/DoubleSheaf.lean)
-- `analysis`: [`VerifiedTalmud/AshHeat.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/AshHeat.lean)
-- `analysis`: [`VerifiedTalmud/AsherahWoodHeatOrFumigate.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/AsherahWoodHeatOrFumigate.lean)
-- `analysis`: [`VerifiedTalmud/ConditionalHeatPrayer.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/ConditionalHeatPrayer.lean)
-- `category-theory`: [`VerifiedTalmud/AFirstOffspringAndTheMaternalCategory.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/AFirstOffspringAndTheMaternalCategory.lean)
-- `category-theory`: [`VerifiedTalmud/AbbahuAndOneGranddaughterCategory.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/AbbahuAndOneGranddaughterCategory.lean)
-- `category-theory`: [`VerifiedTalmud/AgentConsultationCategory.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/AgentConsultationCategory.lean)
-- `combinatorics`: [`VerifiedTalmud/BedLattice.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/BedLattice.lean)
-- `combinatorics`: [`VerifiedTalmud/BostraMatchingGift.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/BostraMatchingGift.lean)
-- `combinatorics`: [`VerifiedTalmud/CommandLanguagePermutation.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/CommandLanguagePermutation.lean)
-- `computer-science-verification`: [`VerifiedTalmud/AdmonSecurity.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/AdmonSecurity.lean)
-- `computer-science-verification`: [`VerifiedTalmud/BasinConcurrentCapacity.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/BasinConcurrentCapacity.lean)
-- `computer-science-verification`: [`VerifiedTalmud/BurningConsensus.lean`](https://github.com/firstpair/verifiedtalmud/blob/9c3c53ca9625a0774bb0a40c7a3e5dc1c3160776/VerifiedTalmud/BurningConsensus.lean)
+- `algebra`: [`VerifiedTalmud/ASeizedFieldAndTheRobbersPart.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/ASeizedFieldAndTheRobbersPart.lean)
+- `algebra`: [`VerifiedTalmud/AbandonedFieldsLikeCaptives.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/AbandonedFieldsLikeCaptives.lean)
+- `algebra`: [`VerifiedTalmud/AccessToTheSeventhYearField.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/AccessToTheSeventhYearField.lean)
+- `algebraic-geometry`: [`VerifiedTalmud/AnUnsecuredFieldAndTheRememberedSheaf.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/AnUnsecuredFieldAndTheRememberedSheaf.lean)
+- `algebraic-geometry`: [`VerifiedTalmud/ClothMotives.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/ClothMotives.lean)
+- `algebraic-geometry`: [`VerifiedTalmud/DoubleSheaf.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/DoubleSheaf.lean)
+- `analysis`: [`VerifiedTalmud/AshHeat.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/AshHeat.lean)
+- `analysis`: [`VerifiedTalmud/AsherahWoodHeatOrFumigate.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/AsherahWoodHeatOrFumigate.lean)
+- `analysis`: [`VerifiedTalmud/ConditionalHeatPrayer.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/ConditionalHeatPrayer.lean)
+- `category-theory`: [`VerifiedTalmud/AFirstOffspringAndTheMaternalCategory.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/AFirstOffspringAndTheMaternalCategory.lean)
+- `category-theory`: [`VerifiedTalmud/AbbahuAndOneGranddaughterCategory.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/AbbahuAndOneGranddaughterCategory.lean)
+- `category-theory`: [`VerifiedTalmud/AgentConsultationCategory.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/AgentConsultationCategory.lean)
+- `combinatorics`: [`VerifiedTalmud/BedLattice.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/BedLattice.lean)
+- `combinatorics`: [`VerifiedTalmud/BostraMatchingGift.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/BostraMatchingGift.lean)
+- `combinatorics`: [`VerifiedTalmud/CommandLanguagePermutation.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/CommandLanguagePermutation.lean)
+- `computer-science-verification`: [`VerifiedTalmud/AdmonSecurity.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/AdmonSecurity.lean)
+- `computer-science-verification`: [`VerifiedTalmud/BasinConcurrentCapacity.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/BasinConcurrentCapacity.lean)
+- `computer-science-verification`: [`VerifiedTalmud/BurningConsensus.lean`](https://github.com/firstpair/verifiedtalmud/blob/013feaff6becac7ef021627ddfdf8356ec946ae4/VerifiedTalmud/BurningConsensus.lean)
