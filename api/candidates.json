@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T12:24:24Z",
+  "checked_at_utc": "2026-12-22T18:20:41Z",
   "lookback_days": 14,
   "candidate_count": 55,
   "candidates": [
@@ -155,11 +155,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-22T11:59:03Z",
+      "pushed_at": "2026-12-22T16:28:22Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "d6d74273d46e4497d0627163aaae1451a0a61200"
+      "head_sha": "c8e64c39ff9a10eee07015f0d4cfaf97ec3ab865"
     },
     {
       "full_name": "emberian/qsag",
@@ -171,6 +171,17 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "98878d53cfdddbbe171fc13a63c0d8e0059ce82b"
+    },
+    {
+      "full_name": "kencyke/quantum-system",
+      "html_url": "https://github.com/kencyke/quantum-system",
+      "stars": 5,
+      "default_branch": "main",
+      "pushed_at": "2026-12-22T12:08:33Z",
+      "description": "A Lean 4 formalization of quantum systems from an operator-algebraic perspective.",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "github_search",
+      "head_sha": "c6749ce81d7e92aa59e1bc1a9207b84827db7dd7"
     },
     {
       "full_name": "LionSR/LDT-comparator",
@@ -188,11 +199,11 @@
       "html_url": "https://github.com/lfglabs-dev/lean-native",
       "stars": 4,
       "default_branch": "main",
-      "pushed_at": "2026-12-22T10:22:57Z",
+      "pushed_at": "2026-12-22T18:07:25Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "2c3b3bdf2f7729bfc5c8c09501b14d6055a30fd3"
+      "head_sha": "3070a057f7f0878d03ea3ef667417e846d10e0f9"
     },
     {
       "full_name": "QuantuLabs/basalt",
@@ -215,17 +226,6 @@
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
       "head_sha": "ac82a70bc0df5d2fcebc24425586b32a580397c0"
-    },
-    {
-      "full_name": "LionSR/RigorousNN",
-      "html_url": "https://github.com/LionSR/RigorousNN",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-16T23:53:32Z",
-      "description": "Lean 4 formalization of neural-network universal approximation and exact quantum many-body state representations over Mathlib, QICLean, and TNLean.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "030ae91bdeeb24172c8db61e3a151d73361ac961"
     },
     {
       "full_name": "troyjlee/quantum-query-complexity",
@@ -309,11 +309,11 @@
       "html_url": "https://github.com/emberian/dregg-winter-workshop",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-22T12:21:13Z",
+      "pushed_at": "2026-12-22T18:16:44Z",
       "description": "Unified R&D workshop for post-quantum custody, zero-knowledge spines, and confidential inference",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "5e58de293c0185ffd3ceb6b0039c8eba665ecc2a"
+      "head_sha": "13c6db88fd7196321fd46712bfb68dd22a34e6fa"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -469,22 +469,22 @@
       "html_url": "https://github.com/lfglabs-dev/lean-infer",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-22T10:30:15Z",
+      "pushed_at": "2026-12-22T15:30:44Z",
       "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "4b8ca9ebe868ed501c216cd1f96a5a1ac4dc81ec"
+      "head_sha": "0cea02a25b33d453cfd6068035497851cc66eb62"
     },
     {
       "full_name": "eunomia-bpf/rupti",
       "html_url": "https://github.com/eunomia-bpf/rupti",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-22T12:11:50Z",
+      "pushed_at": "2026-12-22T18:07:25Z",
       "description": "Formally verified (Lean 4), ultra-low-overhead Linux GPU profiler & drop-in CUPTI 12/13 replacement for PyTorch/CUDA and OpenRM Blackwell telemetry",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "2f85f9186003f6e96c1e6f721c3cf86be42f3592"
+      "head_sha": "e0ba008d28e5a9146f5d99430839637e3b14b0bc"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -887,31 +887,6 @@
       "head_sha": "22546afc0fa970dec142281f95996ceddbf97451"
     },
     {
-      "full_name": "aaddbda/collatz-explicit-density-e146",
-      "html_url": "https://github.com/aaddbda/collatz-explicit-density-e146",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-12-19T09:39:35Z",
-      "description": "",
-      "suggested_domain": "number-theory",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "aaddbda/collatz-explicit-density-e146",
-        "head_sha": "64a3b0deef7e63b6a687706bec1fda594447f7e4",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-19T09:39:35Z",
-        "formal_files": 1144,
-        "distinct_files": 1144,
-        "source_files": 1144,
-        "overlaps": "AxiomMath/CollatzPositiveDensity",
-        "reference_sha": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
-        "estimated_jaccard": 0.875
-      },
-      "head_sha": "64a3b0deef7e63b6a687706bec1fda594447f7e4"
-    },
-    {
       "full_name": "alexgrowing/whalestudio",
       "html_url": "https://github.com/alexgrowing/whalestudio",
       "default_branch": "main",
@@ -960,6 +935,31 @@
         "estimated_jaccard": 0.859375
       },
       "head_sha": "d41b3d4e0f1f067da343312db8be63dbe715a107"
+    },
+    {
+      "full_name": "aaddbda/collatz-explicit-density-e146",
+      "html_url": "https://github.com/aaddbda/collatz-explicit-density-e146",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-22T14:47:31Z",
+      "description": "",
+      "suggested_domain": "number-theory",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "aaddbda/collatz-explicit-density-e146",
+        "head_sha": "8bca50ce92f6d694bb0f3155092ef58da9109516",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-22T14:47:31Z",
+        "formal_files": 1144,
+        "distinct_files": 1144,
+        "source_files": 1144,
+        "overlaps": "AxiomMath/CollatzPositiveDensity",
+        "reference_sha": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
+        "estimated_jaccard": 0.875
+      },
+      "head_sha": "8bca50ce92f6d694bb0f3155092ef58da9109516"
     },
     {
       "full_name": "schlafly1/mathsearch",
