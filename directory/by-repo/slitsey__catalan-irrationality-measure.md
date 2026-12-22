@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7ce2778a0ec32d65af247c2e4479e898c4d15795`
 - **Formal Proof Files:** `32,178` (out of `35,075` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/slitsey__catalan-irrationality-measure__part01.jsonl.gz`, `index/repos/slitsey__catalan-irrationality-measure__part02.jsonl.gz` (279.2 KB)
-- **Upstream Git Size:** `548.96 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `557.72 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-22T05:56:20Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
