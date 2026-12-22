@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hexpm/hex_solver
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ae3c0b1f6e669eb1eb9da4da1025051fdac04d8c`
+- **Pinned Commit (`main`):** `491d9d78c852aa80e1ae8f5b3cab68a7cec136d6`
 - **Formal Proof Files:** `24` (out of `79` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hexpm__hex_solver.jsonl.gz` (442 B)
 - **Upstream Git Size:** `1.04 MB` | **Stars:** `12` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T23:03:06Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T20:42:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch hexpm/hex_solver --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`laws/test/laws/constraint/laws/HexSolverLaws/ConstraintLaws.lean`](https://github.com/hexpm/hex_solver/blob/ae3c0b1f6e669eb1eb9da4da1025051fdac04d8c/laws/test/laws/constraint/laws/HexSolverLaws/ConstraintLaws.lean)
-- `formalized-papers-general`: [`laws/test/laws/constraint/postlude/HexSolverLaws/AllAny.lean`](https://github.com/hexpm/hex_solver/blob/ae3c0b1f6e669eb1eb9da4da1025051fdac04d8c/laws/test/laws/constraint/postlude/HexSolverLaws/AllAny.lean)
-- `formalized-papers-general`: [`laws/test/laws/constraint/postlude/HexSolverLaws/AnyAll.lean`](https://github.com/hexpm/hex_solver/blob/ae3c0b1f6e669eb1eb9da4da1025051fdac04d8c/laws/test/laws/constraint/postlude/HexSolverLaws/AnyAll.lean)
+- `formalized-papers-general`: [`laws/test/laws/constraint/laws/HexSolverLaws/ConstraintLaws.lean`](https://github.com/hexpm/hex_solver/blob/491d9d78c852aa80e1ae8f5b3cab68a7cec136d6/laws/test/laws/constraint/laws/HexSolverLaws/ConstraintLaws.lean)
+- `formalized-papers-general`: [`laws/test/laws/constraint/postlude/HexSolverLaws/AllAny.lean`](https://github.com/hexpm/hex_solver/blob/491d9d78c852aa80e1ae8f5b3cab68a7cec136d6/laws/test/laws/constraint/postlude/HexSolverLaws/AllAny.lean)
+- `formalized-papers-general`: [`laws/test/laws/constraint/postlude/HexSolverLaws/AnyAll.lean`](https://github.com/hexpm/hex_solver/blob/491d9d78c852aa80e1ae8f5b3cab68a7cec136d6/laws/test/laws/constraint/postlude/HexSolverLaws/AnyAll.lean)

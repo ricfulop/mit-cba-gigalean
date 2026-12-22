@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/crispinmuessle/quaternion-sign
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a3d9a8686528bc9b07776cbb9c56eeffe5a444e6`
+- **Pinned Commit (`main`):** `c258969ff08ad7da1f0a71654ca5baf898495282`
 - **Formal Proof Files:** `1` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/crispinmuessle__quaternion-sign.jsonl.gz` (143 B)
 - **Upstream Git Size:** `1.40 MB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch crispinmuessle/quaternion-sign --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`QuaternionSign.lean`](https://github.com/crispinmuessle/quaternion-sign/blob/a3d9a8686528bc9b07776cbb9c56eeffe5a444e6/QuaternionSign.lean)
+- `algebra`: [`QuaternionSign.lean`](https://github.com/crispinmuessle/quaternion-sign/blob/c258969ff08ad7da1f0a71654ca5baf898495282/QuaternionSign.lean)

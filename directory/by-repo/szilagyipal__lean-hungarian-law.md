@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/szilagyipal/lean-hungarian-law
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `08edc692c35ac964e27a153c24e0dee0bc69ace9`
+- **Pinned Commit (`main`):** `66fbdfbcfecbb961de7acb3a01c415a1fd471e36`
 - **Formal Proof Files:** `2,105` (out of `2,123` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/szilagyipal__lean-hungarian-law.jsonl.gz` (12.6 KB)
-- **Upstream Git Size:** `14.52 MB` | **Stars:** `8` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-20T09:14:05Z`
+- **Upstream Git Size:** `14.90 MB` | **Stars:** `8` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-21T21:21:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch szilagyipal/lean-hungarian-law --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`HuLaw.lean`](https://github.com/szilagyipal/lean-hungarian-law/blob/08edc692c35ac964e27a153c24e0dee0bc69ace9/HuLaw.lean)
-- `formalized-papers-general`: [`HuLaw/Basic.lean`](https://github.com/szilagyipal/lean-hungarian-law/blob/08edc692c35ac964e27a153c24e0dee0bc69ace9/HuLaw/Basic.lean)
-- `formalized-papers-general`: [`HuLaw/Gen/All.lean`](https://github.com/szilagyipal/lean-hungarian-law/blob/08edc692c35ac964e27a153c24e0dee0bc69ace9/HuLaw/Gen/All.lean)
+- `formalized-papers-general`: [`HuLaw.lean`](https://github.com/szilagyipal/lean-hungarian-law/blob/66fbdfbcfecbb961de7acb3a01c415a1fd471e36/HuLaw.lean)
+- `formalized-papers-general`: [`HuLaw/Basic.lean`](https://github.com/szilagyipal/lean-hungarian-law/blob/66fbdfbcfecbb961de7acb3a01c415a1fd471e36/HuLaw/Basic.lean)
+- `formalized-papers-general`: [`HuLaw/Gen/All.lean`](https://github.com/szilagyipal/lean-hungarian-law/blob/66fbdfbcfecbb961de7acb3a01c415a1fd471e36/HuLaw/Gen/All.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `793acd058f091f9f312c971b2fb347423ef09d3e`
 - **Formal Proof Files:** `11` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kpcpark__audited-persuasive-calibration.jsonl.gz` (337 B)
-- **Upstream Git Size:** `887.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `881.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T17:46:32Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — audited-persuasive-calibration.
 

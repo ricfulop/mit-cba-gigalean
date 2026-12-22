@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c2dcf610578811e2d6d3aa1ee44521ccc77000d9`
 - **Formal Proof Files:** `14` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kpcpark__low-depth-tfnp.jsonl.gz` (374 B)
-- **Upstream Git Size:** `948.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `947.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T17:47:21Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — low-depth-tfnp.
 

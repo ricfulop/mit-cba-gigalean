@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pml777/collatz-cycle-bound-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3f25790c2cb45b3026e1ce48d1c0e52a67bc0af2`
+- **Pinned Commit (`main`):** `327bb986e50c23093e6290c8907c046fdc0040df`
 - **Formal Proof Files:** `4` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pml777__collatz-cycle-bound-lean.jsonl.gz` (204 B)
-- **Upstream Git Size:** `14.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-21T09:22:33Z`
+- **Upstream Git Size:** `16.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-21T21:54:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Rotating cuts and a conditional lower bound for the length of Collatz cycles.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch pml777/collatz-cycle-bound-lean --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`Challenge.lean`](https://github.com/pml777/collatz-cycle-bound-lean/blob/3f25790c2cb45b3026e1ce48d1c0e52a67bc0af2/Challenge.lean)
-- `number-theory`: [`RotatingCut/Cycle.lean`](https://github.com/pml777/collatz-cycle-bound-lean/blob/3f25790c2cb45b3026e1ce48d1c0e52a67bc0af2/RotatingCut/Cycle.lean)
-- `number-theory`: [`RotatingCut/Step.lean`](https://github.com/pml777/collatz-cycle-bound-lean/blob/3f25790c2cb45b3026e1ce48d1c0e52a67bc0af2/RotatingCut/Step.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/pml777/collatz-cycle-bound-lean/blob/327bb986e50c23093e6290c8907c046fdc0040df/Challenge.lean)
+- `number-theory`: [`RotatingCut/Cycle.lean`](https://github.com/pml777/collatz-cycle-bound-lean/blob/327bb986e50c23093e6290c8907c046fdc0040df/RotatingCut/Cycle.lean)
+- `number-theory`: [`RotatingCut/Step.lean`](https://github.com/pml777/collatz-cycle-bound-lean/blob/327bb986e50c23093e6290c8907c046fdc0040df/RotatingCut/Step.lean)

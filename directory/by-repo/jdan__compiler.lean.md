@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `bdb80356d668d7a8a31e477ab7fd2d6d648af4f4`
 - **Formal Proof Files:** `1` (out of `4` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jdan__compiler.lean.jsonl.gz` (140 B)
-- **Upstream Git Size:** `8.0 KB` | **Stars:** `30` | **License:** `Unknown`
+- **Upstream Git Size:** `8.0 KB` | **Stars:** `29` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2020-11-29T17:33:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

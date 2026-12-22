@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `9f051cbeef5201c29c04e33b6061585c5521d2aa`
 - **Formal Proof Files:** `21` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__flt-regular.jsonl.gz` (445 B)
-- **Upstream Git Size:** `3.69 MB` | **Stars:** `75` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.71 MB` | **Stars:** `75` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-21T17:23:16Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
