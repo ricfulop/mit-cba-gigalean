@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e7309fdd31d43af9bf713ee5cbfb9cfec960f097`
 - **Formal Proof Files:** `1,097` (out of `1,140` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jon-hartley__brocard-ramanujan-erdos393.jsonl.gz` (11.6 KB)
-- **Upstream Git Size:** `14.40 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `14.40 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T01:42:02Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Factorials near squares and products of nearby integers (Brocard–Ramanujan, Erdős 393).
 

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `72` (out of `126` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thefundamentaltheor3m__Sphere-Packing-Lean.jsonl.gz` (1.2 KB)
 - **Upstream Git Size:** `18.16 MB` | **Stars:** `118` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-21T14:42:03Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T15:57:13Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

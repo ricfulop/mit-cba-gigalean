@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gdroguski__erdos-324.jsonl.gz` (276 B)
 - **Upstream Git Size:** `1.10 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T11:05:56Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T13:59:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Degree-nine polynomial Sidon sets from sharp higher abc and sharp bounds for generalized power Diophantine tuples.
 
 ## Agent Commands

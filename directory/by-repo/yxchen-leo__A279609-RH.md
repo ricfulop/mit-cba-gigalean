@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/yxchen-leo/A279609-RH
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `132c007741d8307540f194547c48b58c79d0c57b`
-- **Formal Proof Files:** `200` (out of `280` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/yxchen-leo__A279609-RH.jsonl.gz` (3.1 KB)
+- **Pinned Commit (`main`):** `de74c9e23f17059b73aca6d1663db268db043da6`
+- **Formal Proof Files:** `210` (out of `295` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/yxchen-leo__A279609-RH.jsonl.gz` (3.2 KB)
 - **Upstream Git Size:** `2.93 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T21:33:19Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T17:59:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Riemann hypothesis and the Lagarias difference on colossally abundant numbers.
 
 ## Agent Commands
@@ -18,23 +18,24 @@ python3 scripts/gigalean.py fetch yxchen-leo/A279609-RH --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 119 |
-| [`number-theory`](../by-domain/number-theory.md) | 80 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 127 |
+| [`number-theory`](../by-domain/number-theory.md) | 82 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 119 |
+| `tactics-meta-infrastructure` | `lean` | 127 |
 | `number-theory` | `lean` | 80 |
+| `number-theory` | `scripts` | 2 |
 | `algebra` | `scripts` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`scripts/GroupReplay.lean`](https://github.com/yxchen-leo/A279609-RH/blob/132c007741d8307540f194547c48b58c79d0c57b/scripts/GroupReplay.lean)
-- `number-theory`: [`lean/PrimeNumberTheoremAnd/Auxiliary.lean`](https://github.com/yxchen-leo/A279609-RH/blob/132c007741d8307540f194547c48b58c79d0c57b/lean/PrimeNumberTheoremAnd/Auxiliary.lean)
-- `number-theory`: [`lean/PrimeNumberTheoremAnd/EulerMaclaurin.lean`](https://github.com/yxchen-leo/A279609-RH/blob/132c007741d8307540f194547c48b58c79d0c57b/lean/PrimeNumberTheoremAnd/EulerMaclaurin.lean)
-- `number-theory`: [`lean/PrimeNumberTheoremAnd/Fourier.lean`](https://github.com/yxchen-leo/A279609-RH/blob/132c007741d8307540f194547c48b58c79d0c57b/lean/PrimeNumberTheoremAnd/Fourier.lean)
-- `tactics-meta-infrastructure`: [`lean/A279609.lean`](https://github.com/yxchen-leo/A279609-RH/blob/132c007741d8307540f194547c48b58c79d0c57b/lean/A279609.lean)
-- `tactics-meta-infrastructure`: [`lean/Analytic.lean`](https://github.com/yxchen-leo/A279609-RH/blob/132c007741d8307540f194547c48b58c79d0c57b/lean/Analytic.lean)
-- `tactics-meta-infrastructure`: [`lean/Background.lean`](https://github.com/yxchen-leo/A279609-RH/blob/132c007741d8307540f194547c48b58c79d0c57b/lean/Background.lean)
+- `algebra`: [`scripts/GroupReplay.lean`](https://github.com/yxchen-leo/A279609-RH/blob/de74c9e23f17059b73aca6d1663db268db043da6/scripts/GroupReplay.lean)
+- `number-theory`: [`lean/PrimeNumberTheoremAnd/Auxiliary.lean`](https://github.com/yxchen-leo/A279609-RH/blob/de74c9e23f17059b73aca6d1663db268db043da6/lean/PrimeNumberTheoremAnd/Auxiliary.lean)
+- `number-theory`: [`lean/PrimeNumberTheoremAnd/EulerMaclaurin.lean`](https://github.com/yxchen-leo/A279609-RH/blob/de74c9e23f17059b73aca6d1663db268db043da6/lean/PrimeNumberTheoremAnd/EulerMaclaurin.lean)
+- `number-theory`: [`lean/PrimeNumberTheoremAnd/Fourier.lean`](https://github.com/yxchen-leo/A279609-RH/blob/de74c9e23f17059b73aca6d1663db268db043da6/lean/PrimeNumberTheoremAnd/Fourier.lean)
+- `tactics-meta-infrastructure`: [`lean/A279609.lean`](https://github.com/yxchen-leo/A279609-RH/blob/de74c9e23f17059b73aca6d1663db268db043da6/lean/A279609.lean)
+- `tactics-meta-infrastructure`: [`lean/Analytic.lean`](https://github.com/yxchen-leo/A279609-RH/blob/de74c9e23f17059b73aca6d1663db268db043da6/lean/Analytic.lean)
+- `tactics-meta-infrastructure`: [`lean/Background.lean`](https://github.com/yxchen-leo/A279609-RH/blob/de74c9e23f17059b73aca6d1663db268db043da6/lean/Background.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/cristianoc/TScert
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `bff99ee740bf2d339502fcba847af14085eff911`
-- **Formal Proof Files:** `448` (out of `4,961` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `bfe76a8e7866c4d1139af5ed695454fd534abad6`
+- **Formal Proof Files:** `448` (out of `4,965` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cristianoc__TScert.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `67.60 MB` | **Stars:** `166` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T11:03:19Z`
+- **Upstream Git Size:** `67.60 MB` | **Stars:** `167` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T13:19:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,8 +29,8 @@ python3 scripts/gigalean.py fetch cristianoc/TScert --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`lean/Verification/FramingLogic/EffectLanguage/Model.lean`](https://github.com/cristianoc/TScert/blob/bff99ee740bf2d339502fcba847af14085eff911/lean/Verification/FramingLogic/EffectLanguage/Model.lean)
-- `computer-science-verification`: [`lean/Verification/FramingLogic/EffectLanguage/Rules.lean`](https://github.com/cristianoc/TScert/blob/bff99ee740bf2d339502fcba847af14085eff911/lean/Verification/FramingLogic/EffectLanguage/Rules.lean)
-- `computer-science-verification`: [`lean/Verification/FramingLogic/TolerantFrames/Bridges/ExitProposals.lean`](https://github.com/cristianoc/TScert/blob/bff99ee740bf2d339502fcba847af14085eff911/lean/Verification/FramingLogic/TolerantFrames/Bridges/ExitProposals.lean)
-- `tactics-meta-infrastructure`: [`lean/Main.lean`](https://github.com/cristianoc/TScert/blob/bff99ee740bf2d339502fcba847af14085eff911/lean/Main.lean)
-- `tactics-meta-infrastructure`: [`lean/ProposalsExperiment.lean`](https://github.com/cristianoc/TScert/blob/bff99ee740bf2d339502fcba847af14085eff911/lean/ProposalsExperiment.lean)
+- `computer-science-verification`: [`lean/Verification/FramingLogic/EffectLanguage/Model.lean`](https://github.com/cristianoc/TScert/blob/bfe76a8e7866c4d1139af5ed695454fd534abad6/lean/Verification/FramingLogic/EffectLanguage/Model.lean)
+- `computer-science-verification`: [`lean/Verification/FramingLogic/EffectLanguage/Rules.lean`](https://github.com/cristianoc/TScert/blob/bfe76a8e7866c4d1139af5ed695454fd534abad6/lean/Verification/FramingLogic/EffectLanguage/Rules.lean)
+- `computer-science-verification`: [`lean/Verification/FramingLogic/TolerantFrames/Bridges/ExitProposals.lean`](https://github.com/cristianoc/TScert/blob/bfe76a8e7866c4d1139af5ed695454fd534abad6/lean/Verification/FramingLogic/TolerantFrames/Bridges/ExitProposals.lean)
+- `tactics-meta-infrastructure`: [`lean/Main.lean`](https://github.com/cristianoc/TScert/blob/bfe76a8e7866c4d1139af5ed695454fd534abad6/lean/Main.lean)
+- `tactics-meta-infrastructure`: [`lean/ProposalsExperiment.lean`](https://github.com/cristianoc/TScert/blob/bfe76a8e7866c4d1139af5ed695454fd534abad6/lean/ProposalsExperiment.lean)

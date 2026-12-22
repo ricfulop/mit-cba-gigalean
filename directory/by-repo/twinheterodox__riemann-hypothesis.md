@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `128` (out of `168` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/twinheterodox__riemann-hypothesis.jsonl.gz` (1.6 KB)
 - **Upstream Git Size:** `1.06 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T07:19:30Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T12:45:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Three simplifications in the Alpöge–Claude argument for Dirichlet GRH.
 
 ## Agent Commands

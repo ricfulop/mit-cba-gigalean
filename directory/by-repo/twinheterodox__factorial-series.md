@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `74` (out of `175` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/twinheterodox__factorial-series.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `2.10 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T18:08:09Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T17:54:15Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Factorial divisor sums in residue classes.
 
 ## Agent Commands
