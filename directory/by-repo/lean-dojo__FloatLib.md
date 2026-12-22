@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lean-dojo/FloatLib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1`
-- **Formal Proof Files:** `2,373` (out of `2,997` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lean-dojo__FloatLib.jsonl.gz` (27.2 KB)
-- **Upstream Git Size:** `90.65 MB` | **Stars:** `112` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T06:03:03Z`
+- **Pinned Commit (`main`):** `a91ab1bcbf7a2abe4a400e5d53489d5179146c61`
+- **Formal Proof Files:** `2,378` (out of `3,002` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lean-dojo__FloatLib.jsonl.gz` (27.3 KB)
+- **Upstream Git Size:** `90.71 MB` | **Stars:** `112` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T08:15:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -23,7 +23,7 @@ python3 scripts/gigalean.py fetch lean-dojo/FloatLib --dest .cache/checkouts
 | [`number-theory`](../by-domain/number-theory.md) | 140 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 130 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 33 |
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 14 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 19 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 6 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 6 |
 | [`algebra`](../by-domain/algebra.md) | 5 |
@@ -43,7 +43,7 @@ python3 scripts/gigalean.py fetch lean-dojo/FloatLib --dest .cache/checkouts
 | `tactics-meta-infrastructure` | `benchmarks` | 93 |
 | `tactics-meta-infrastructure` | `tests` | 53 |
 | `probability-statistics` | `tests` | 26 |
-| `hardware-circuits-zk` | `adapters` | 14 |
+| `hardware-circuits-zk` | `third_party` | 19 |
 | `optimization-numerical` | `benchmarks` | 13 |
 | `tensors-ml-gpu` | `benchmarks` | 9 |
 | `tensors-ml-gpu` | `tests` | 9 |
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch lean-dojo/FloatLib --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FloatLib/Floats/Formats/BinaryInterchange/Model/Fields/Optimized.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Floats/Formats/BinaryInterchange/Model/Fields/Optimized.lean)
-- `algebra`: [`FloatLib/Floats/Formats/BinaryInterchange/Model/Fields/Proof.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Floats/Formats/BinaryInterchange/Model/Fields/Proof.lean)
-- `algebra`: [`FloatLib/Floats/Formats/DecimalInterchange/DPD/FieldsProof.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Floats/Formats/DecimalInterchange/DPD/FieldsProof.lean)
-- `computer-science-verification`: [`FloatLib/Kernels/FixedWord/CheckedSqrt/Compiler.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Kernels/FixedWord/CheckedSqrt/Compiler.lean)
-- `computer-science-verification`: [`FloatLib/Kernels/FixedWord/IntegerSquareRoot/Compiler.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Kernels/FixedWord/IntegerSquareRoot/Compiler.lean)
-- `computer-science-verification`: [`FloatLib/Kernels/FixedWord/Quotient/Compiler.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Kernels/FixedWord/Quotient/Compiler.lean)
-- `formalized-papers-general`: [`FloatLib/Examples/BasicOperations.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Examples/BasicOperations.lean)
-- `formalized-papers-general`: [`FloatLib/Examples/CustomFormats.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Examples/CustomFormats.lean)
-- `formalized-papers-general`: [`FloatLib/Examples/FormatComparison.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Examples/FormatComparison.lean)
-- `geometry-topology`: [`FloatLib/Floats/Formats/Flocq/Theory/Rounding/Affine.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Floats/Formats/Flocq/Theory/Rounding/Affine.lean)
-- `geometry-topology`: [`FloatLib/Floats/Formats/Posit/Configured/Projective.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Floats/Formats/Posit/Configured/Projective.lean)
-- `geometry-topology`: [`FloatLib/Floats/Formats/Posit/Quire/Semantics/Projective.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Floats/Formats/Posit/Quire/Semantics/Projective.lean)
-- `hardware-circuits-zk`: [`adapters/HardwareFloat/FloatLibHardware.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/adapters/HardwareFloat/FloatLibHardware.lean)
-- `hardware-circuits-zk`: [`adapters/HardwareFloat/FloatLibHardware/Agreement.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/adapters/HardwareFloat/FloatLibHardware/Agreement.lean)
-- `hardware-circuits-zk`: [`adapters/HardwareFloat/FloatLibHardware/Binary.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/adapters/HardwareFloat/FloatLibHardware/Binary.lean)
-- `information-game-theory`: [`FloatLib/Floats/Formats/Posit/Quire/Capacity.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Floats/Formats/Posit/Quire/Capacity.lean)
-- `linear-representation`: [`FloatLib/Floats/Formats/BinaryInterchange/Conversion/Text/Representation.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Floats/Formats/BinaryInterchange/Conversion/Text/Representation.lean)
-- `linear-representation`: [`FloatLib/Floats/Formats/IEEE754/Native/Model/Representation.lean`](https://github.com/lean-dojo/FloatLib/blob/9b0f015ccb9bfbcbc9d0064874a09cf5227c7da1/FloatLib/Floats/Formats/IEEE754/Native/Model/Representation.lean)
+- `algebra`: [`FloatLib/Floats/Formats/BinaryInterchange/Model/Fields/Optimized.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Floats/Formats/BinaryInterchange/Model/Fields/Optimized.lean)
+- `algebra`: [`FloatLib/Floats/Formats/BinaryInterchange/Model/Fields/Proof.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Floats/Formats/BinaryInterchange/Model/Fields/Proof.lean)
+- `algebra`: [`FloatLib/Floats/Formats/DecimalInterchange/DPD/FieldsProof.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Floats/Formats/DecimalInterchange/DPD/FieldsProof.lean)
+- `computer-science-verification`: [`FloatLib/Kernels/FixedWord/CheckedSqrt/Compiler.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Kernels/FixedWord/CheckedSqrt/Compiler.lean)
+- `computer-science-verification`: [`FloatLib/Kernels/FixedWord/IntegerSquareRoot/Compiler.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Kernels/FixedWord/IntegerSquareRoot/Compiler.lean)
+- `computer-science-verification`: [`FloatLib/Kernels/FixedWord/Quotient/Compiler.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Kernels/FixedWord/Quotient/Compiler.lean)
+- `formalized-papers-general`: [`FloatLib/Examples/BasicOperations.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Examples/BasicOperations.lean)
+- `formalized-papers-general`: [`FloatLib/Examples/CustomFormats.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Examples/CustomFormats.lean)
+- `formalized-papers-general`: [`FloatLib/Examples/FormatComparison.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Examples/FormatComparison.lean)
+- `geometry-topology`: [`FloatLib/Floats/Formats/Flocq/Theory/Rounding/Affine.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Floats/Formats/Flocq/Theory/Rounding/Affine.lean)
+- `geometry-topology`: [`FloatLib/Floats/Formats/Posit/Configured/Projective.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Floats/Formats/Posit/Configured/Projective.lean)
+- `geometry-topology`: [`FloatLib/Floats/Formats/Posit/Quire/Semantics/Projective.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Floats/Formats/Posit/Quire/Semantics/Projective.lean)
+- `hardware-circuits-zk`: [`third_party/HardwareFloat/FloatLibHardware.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/third_party/HardwareFloat/FloatLibHardware.lean)
+- `hardware-circuits-zk`: [`third_party/HardwareFloat/FloatLibHardware/Agreement.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/third_party/HardwareFloat/FloatLibHardware/Agreement.lean)
+- `hardware-circuits-zk`: [`third_party/HardwareFloat/FloatLibHardware/Architectures.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/third_party/HardwareFloat/FloatLibHardware/Architectures.lean)
+- `information-game-theory`: [`FloatLib/Floats/Formats/Posit/Quire/Capacity.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Floats/Formats/Posit/Quire/Capacity.lean)
+- `linear-representation`: [`FloatLib/Floats/Formats/BinaryInterchange/Conversion/Text/Representation.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Floats/Formats/BinaryInterchange/Conversion/Text/Representation.lean)
+- `linear-representation`: [`FloatLib/Floats/Formats/IEEE754/Native/Model/Representation.lean`](https://github.com/lean-dojo/FloatLib/blob/a91ab1bcbf7a2abe4a400e5d53489d5179146c61/FloatLib/Floats/Formats/IEEE754/Native/Model/Representation.lean)

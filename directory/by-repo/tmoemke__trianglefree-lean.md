@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tmoemke/trianglefree-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1`
+- **Pinned Commit (`main`):** `341f3b2552e00b1f947ebc34538823625f095c9d`
 - **Formal Proof Files:** `1,362` (out of `1,399` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tmoemke__trianglefree-lean.jsonl.gz` (11.7 KB)
 - **Upstream Git Size:** `2.66 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-21T15:48:53Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T06:58:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Weighted triangle-free 2-matchings and 2-factors in Lean.
 
 ## Agent Commands
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch tmoemke/trianglefree-lean --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`BitMatch/ScreenGroup.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/BitMatch/ScreenGroup.lean)
-- `algebra`: [`BitMatch/ScreenGroupSpec.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/BitMatch/ScreenGroupSpec.lean)
-- `algebra`: [`TriangleFree/OccupyGroup.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/TriangleFree/OccupyGroup.lean)
-- `analysis`: [`RationalLP.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/RationalLP.lean)
-- `analysis`: [`RationalLP/Codec.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/RationalLP/Codec.lean)
-- `analysis`: [`RationalLP/Feasibility.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/RationalLP/Feasibility.lean)
-- `combinatorics`: [`BitMatch.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/BitMatch.lean)
-- `combinatorics`: [`BitMatch/Cells.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/BitMatch/Cells.lean)
-- `combinatorics`: [`BitMatch/CellsList.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/BitMatch/CellsList.lean)
-- `computer-science-verification`: [`Protocol.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/Protocol.lean)
-- `computer-science-verification`: [`TriangleFree/VisibleSat.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/TriangleFree/VisibleSat.lean)
-- `geometry-topology`: [`TriangleFree/BranchMetric.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/TriangleFree/BranchMetric.lean)
-- `geometry-topology`: [`TriangleFree/ReadAffine.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/TriangleFree/ReadAffine.lean)
-- `information-game-theory`: [`TriangleFree/SpanCapacity.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/TriangleFree/SpanCapacity.lean)
-- `linear-representation`: [`StrongFace/FaceMatrix.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/StrongFace/FaceMatrix.lean)
-- `linear-representation`: [`TriangleFree/EntryMatrix.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/TriangleFree/EntryMatrix.lean)
-- `linear-representation`: [`TriangleFree/IndexMatrix.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/TriangleFree/IndexMatrix.lean)
-- `measure-dynamics`: [`TriangleFree/DarkFlow.lean`](https://github.com/tmoemke/trianglefree-lean/blob/863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1/TriangleFree/DarkFlow.lean)
+- `algebra`: [`BitMatch/ScreenGroup.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/BitMatch/ScreenGroup.lean)
+- `algebra`: [`BitMatch/ScreenGroupSpec.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/BitMatch/ScreenGroupSpec.lean)
+- `algebra`: [`TriangleFree/OccupyGroup.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/TriangleFree/OccupyGroup.lean)
+- `analysis`: [`RationalLP.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/RationalLP.lean)
+- `analysis`: [`RationalLP/Codec.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/RationalLP/Codec.lean)
+- `analysis`: [`RationalLP/Feasibility.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/RationalLP/Feasibility.lean)
+- `combinatorics`: [`BitMatch.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/BitMatch.lean)
+- `combinatorics`: [`BitMatch/Cells.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/BitMatch/Cells.lean)
+- `combinatorics`: [`BitMatch/CellsList.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/BitMatch/CellsList.lean)
+- `computer-science-verification`: [`Protocol.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/Protocol.lean)
+- `computer-science-verification`: [`TriangleFree/VisibleSat.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/TriangleFree/VisibleSat.lean)
+- `geometry-topology`: [`TriangleFree/BranchMetric.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/TriangleFree/BranchMetric.lean)
+- `geometry-topology`: [`TriangleFree/ReadAffine.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/TriangleFree/ReadAffine.lean)
+- `information-game-theory`: [`TriangleFree/SpanCapacity.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/TriangleFree/SpanCapacity.lean)
+- `linear-representation`: [`StrongFace/FaceMatrix.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/StrongFace/FaceMatrix.lean)
+- `linear-representation`: [`TriangleFree/EntryMatrix.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/TriangleFree/EntryMatrix.lean)
+- `linear-representation`: [`TriangleFree/IndexMatrix.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/TriangleFree/IndexMatrix.lean)
+- `measure-dynamics`: [`TriangleFree/DarkFlow.lean`](https://github.com/tmoemke/trianglefree-lean/blob/341f3b2552e00b1f947ebc34538823625f095c9d/TriangleFree/DarkFlow.lean)

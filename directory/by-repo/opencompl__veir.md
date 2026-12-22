@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c94eba76d102c0f21d76de659220d536f10b1f53`
 - **Formal Proof Files:** `469` (out of `2,296` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/opencompl__veir.jsonl.gz` (5.5 KB)
-- **Upstream Git Size:** `191.04 MB` | **Stars:** `174` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-21T22:26:54Z`
+- **Upstream Git Size:** `191.05 MB` | **Stars:** `174` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-22T10:01:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

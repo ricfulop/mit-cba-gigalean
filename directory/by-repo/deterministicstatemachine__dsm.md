@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c4be4805d08d592621ed38656146563edf291ba4`
 - **Formal Proof Files:** `3,406` (out of `7,046` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/deterministicstatemachine__dsm.jsonl.gz` (35.2 KB)
-- **Upstream Git Size:** `422.32 MB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T05:25:11Z`
+- **Upstream Git Size:** `422.76 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T07:38:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
