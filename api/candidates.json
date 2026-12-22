@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-21T18:21:28Z",
+  "checked_at_utc": "2026-12-22T00:34:01Z",
   "lookback_days": 14,
-  "candidate_count": 61,
+  "candidate_count": 54,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -155,11 +155,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-21T14:39:40Z",
+      "pushed_at": "2026-12-22T00:33:00Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "38b2530044e2c1655836de472bdd20e0dc2832a6"
+      "head_sha": "4bfe6bfd54c37728577ab14473aab7fc1e330a6f"
     },
     {
       "full_name": "emberian/qsag",
@@ -250,39 +250,6 @@
       "head_sha": "2e309392a7ec02ddf4e7b4253a7f4c8be0afb008"
     },
     {
-      "full_name": "suquark/understanding-rh",
-      "html_url": "https://github.com/suquark/understanding-rh",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-19T22:37:49Z",
-      "description": "An elementary, constructive bound for weighted prime sums and a Lean 4 proof of the Riemann hypothesis via arithmetic tensor geometry.",
-      "suggested_domain": "number-theory",
-      "discovery_source": "github_search",
-      "head_sha": "7f42ed0b3d2dfd03417ce842e3ffb2e2dd00dafa"
-    },
-    {
-      "full_name": "brandonrdug/holonics",
-      "html_url": "https://github.com/brandonrdug/holonics",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-20T22:26:19Z",
-      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "63ad60cfc6eb6add8cd41ceb38f6e90138cec9fb"
-    },
-    {
-      "full_name": "jeffgurd888/thet-logos",
-      "html_url": "https://github.com/jeffgurd888/thet-logos",
-      "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-21T11:13:08Z",
-      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
-      "suggested_domain": "category-theory",
-      "discovery_source": "github_search",
-      "head_sha": "dbb3a6e176577cf99a3be000d489be8077cdda68"
-    },
-    {
       "full_name": "tytolabs/umst-formal",
       "html_url": "https://github.com/tytolabs/umst-formal",
       "stars": 3,
@@ -294,92 +261,59 @@
       "head_sha": "c745ef601fda75b34e5b8c0d7f569f83d704baae"
     },
     {
-      "full_name": "lfglabs-dev/lean-native",
-      "html_url": "https://github.com/lfglabs-dev/lean-native",
+      "full_name": "suquark/understanding-rh",
+      "html_url": "https://github.com/suquark/understanding-rh",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-21T17:48:16Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
-      "suggested_domain": "tensors-ml-gpu",
+      "pushed_at": "2026-12-21T22:45:55Z",
+      "description": "An elementary, constructive bound for weighted prime sums and a Lean 4 proof of the Riemann hypothesis via arithmetic tensor geometry.",
+      "suggested_domain": "number-theory",
       "discovery_source": "github_search",
-      "head_sha": "6ccff766cbccf1fdb06207bfda3254640f4ae0a3"
+      "head_sha": "f35fdb97550960fbfc4168eea276dd01f7481887"
     },
     {
       "full_name": "LionSR/FTQCLean",
       "html_url": "https://github.com/LionSR/FTQCLean",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-21T18:10:16Z",
+      "pushed_at": "2026-12-21T23:18:37Z",
       "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
       "suggested_domain": "quantum-computation-info",
       "discovery_source": "github_search",
       "head_sha": "d7b3aba54fccb6e627ec7d9616ffc1065139eace"
     },
     {
-      "full_name": "stave-lang/stave",
-      "html_url": "https://github.com/stave-lang/stave",
+      "full_name": "brandonrdug/holonics",
+      "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-21T18:13:27Z",
-      "description": "Stave: SIMD-first systems language with C/Rust-like syntax. Static ELF for x86-64 and AArch64 Linux; GPU target in design.",
+      "pushed_at": "2026-12-21T23:46:05Z",
+      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "edb9f318a02f8d56e7bbaca6fd3aba08064a41a8"
+      "head_sha": "80b254516057fe82741e517ffccbc445607d4202"
     },
     {
-      "full_name": "Tongji708A/verified-trinocchio",
-      "html_url": "https://github.com/Tongji708A/verified-trinocchio",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-07T00:37:49Z",
-      "description": "Lean 4.31.0 formalization of selected algebraic lemmas from Trinocchio (Schoenmakers, Veeningen & de Vreede, ACNS 2016) Shamir-secret-shared MPC Pinocchio SNARK prover. Simplified model; not a full verification of the paper's theorems.",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "full_name": "jeffgurd888/thet-logos",
+      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "stars": 3,
+      "default_branch": "master",
+      "pushed_at": "2026-12-21T23:53:11Z",
+      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
+      "suggested_domain": "category-theory",
       "discovery_source": "github_search",
-      "head_sha": "9b1575fa6942b48b6796ba9684a6f2da8821b86c"
+      "head_sha": "cb45b64ef94b3f26e6f17089d27d18d9274b9b9d"
     },
     {
-      "full_name": "Tongji708A/verified-piranha",
-      "html_url": "https://github.com/Tongji708A/verified-piranha",
-      "stars": 2,
+      "full_name": "lfglabs-dev/lean-native",
+      "html_url": "https://github.com/lfglabs-dev/lean-native",
+      "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T09:53:27Z",
-      "description": "Lean 4.31.0 formalization of selected algebraic lemmas from Piranha (Watson, Wagh & Popa, USENIX Security 2022) native integer-ring GPU kernels and memory-efficient multi-party computation. Simplified model; not a full verification of the paper's theorems.",
+      "pushed_at": "2026-12-22T00:17:06Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "bd56ea153f408f082c6a2c4925790190e4a024d5"
-    },
-    {
-      "full_name": "Tongji708A/verified-lowmc",
-      "html_url": "https://github.com/Tongji708A/verified-lowmc",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-07T16:26:26Z",
-      "description": "Lean 4.31.0 formalization of selected algebraic lemmas from LowMC (Albrecht, Rechberger, Schneider, Tiessen & Zohner, EUROCRYPT 2015) minimal-AND block cipher for MPC, FHE, and Picnic ZK signatures. Simplified model; not a full verification of the paper's theorems.",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "f255d1ed0f3fce430481049fdb3d8d3fa3999178"
-    },
-    {
-      "full_name": "Tongji708A/verified-ciminion",
-      "html_url": "https://github.com/Tongji708A/verified-ciminion",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-07T17:13:44Z",
-      "description": "Lean 4.31.0 formalization of selected algebraic lemmas from Ciminion (Dobraunig, Grassi, Guinet & Kuijsters, EUROCRYPT 2021) 1-multiplication-per-round Toffoli-gate MPC and ZK cipher. Simplified model; not a full verification of the paper's theorems.",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "1d0a72d48914f5a0ab2f8c5b6ec9713231e398cd"
-    },
-    {
-      "full_name": "Tongji708A/verified-gmimc",
-      "html_url": "https://github.com/Tongji708A/verified-gmimc",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-07T21:00:32Z",
-      "description": "Lean 4.31.0 formalization of selected algebraic lemmas from GMiMC (Albrecht et al., ESORICS 2019) generalized unbalanced Feistel x^d block cipher and sponge permutation for MPC and ZK. Simplified model; not a full verification of the paper's theorems.",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "4e3b9a6a502d51ad38a9a7f5856fe743c21164e0"
+      "head_sha": "8f1d25863982320b130e3fbe6e99c810a929591d"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -509,17 +443,6 @@
       "head_sha": "a2210bf660ae12d111ce5e699b236bf871e76f65"
     },
     {
-      "full_name": "mischa-thisness/physproof-system",
-      "html_url": "https://github.com/mischa-thisness/physproof-system",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-21T06:02:32Z",
-      "description": "M-Gemini · Zero-Mathlib Lean 4.37 diamond + 12 bare-metal Rust crates (metal/): RV64IMW+Sv39 ISA/OS, pure-CIC0 Cmos0 + SKY130A SoC (17/17 HW mutants, 6 PR-0b VCG checks).",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "0b4037b9ce5190f5ae76482fdb2ea4a7ed61494f"
-    },
-    {
       "full_name": "formalized-si/redstone-verify",
       "html_url": "https://github.com/formalized-si/redstone-verify",
       "stars": 2,
@@ -535,11 +458,22 @@
       "html_url": "https://github.com/lfglabs-dev/lean-infer",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-21T16:23:22Z",
+      "pushed_at": "2026-12-21T22:39:19Z",
       "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "bd6c01bdddea983219ab6854ae8cb82ef5d6cc27"
+      "head_sha": "d57c4b0596c4cea8ddd1f5fb326be4a7faecc03c"
+    },
+    {
+      "full_name": "mischa-thisness/physproof-system",
+      "html_url": "https://github.com/mischa-thisness/physproof-system",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T22:39:53Z",
+      "description": "M-Gemini · Zero-Mathlib Lean 4.37 diamond + 12 bare-metal Rust crates (metal/): RV64IMW+Sv39 ISA/OS, pure-CIC0 Cmos0 + SKY130A SoC (17/17 HW mutants, 6 PR-0b VCG checks).",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "6f44ee4b604f4bc6f349c01df07b386d969f27ea"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -1015,31 +949,6 @@
         "estimated_jaccard": 0.859375
       },
       "head_sha": "d41b3d4e0f1f067da343312db8be63dbe715a107"
-    },
-    {
-      "full_name": "anotb/erdos-687-palomar",
-      "html_url": "https://github.com/anotb/erdos-687-palomar",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-12-21T05:52:36Z",
-      "description": "",
-      "suggested_domain": "combinatorics",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "anotb/erdos-687-palomar",
-        "head_sha": "d2509d5b084331ee37b4bb68fbd0b1a103b0fdf4",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-21T05:52:36Z",
-        "formal_files": 878,
-        "distinct_files": 878,
-        "source_files": 870,
-        "overlaps": "patators-commits/erdos-687-log-gain-10-69",
-        "reference_sha": "364821dbed797d635c7c94f9da385c30c2058289",
-        "estimated_jaccard": 0.96875
-      },
-      "head_sha": "d2509d5b084331ee37b4bb68fbd0b1a103b0fdf4"
     },
     {
       "full_name": "schlafly1/mathsearch",
