@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-22T04:10:58Z",
+  "checked_at_utc": "2026-12-22T06:25:11Z",
   "lookback_days": 14,
-  "candidate_count": 55,
+  "candidate_count": 54,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -83,10 +83,24 @@
       "html_url": "https://github.com/UOR-Foundation/uor-framework",
       "default_branch": "main",
       "stars": 28,
-      "pushed_at": "2026-12-18T18:46:56Z",
+      "pushed_at": "2026-12-22T02:13:00Z",
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "UOR-Foundation/uor-framework",
+        "head_sha": "34b421dbfccad3717b14519400f984a44211aa09",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 28,
+        "pushed_at": "2026-12-22T02:13:00Z",
+        "formal_files": 801,
+        "distinct_files": 801,
+        "source_files": 774,
+        "overlaps": "UOR-Foundation/f1",
+        "reference_sha": "bd2937c4a38327e112b6f167dce92a2c6fa0ddab",
+        "estimated_jaccard": 0.96875
+      },
       "head_sha": "34b421dbfccad3717b14519400f984a44211aa09"
     },
     {
@@ -104,7 +118,7 @@
       "full_name": "OurGoldbachProofs/kellner-bernoulli-denominators",
       "html_url": "https://github.com/OurGoldbachProofs/kellner-bernoulli-denominators",
       "default_branch": "main",
-      "stars": 15,
+      "stars": 16,
       "pushed_at": "2026-12-14T07:51:48Z",
       "description": "",
       "suggested_domain": "probability-statistics",
@@ -114,7 +128,7 @@
         "head_sha": "77f33c76d9acd8169c3033f65edb323342866af5",
         "status": "review_overlap",
         "default_branch": "main",
-        "stars": 15,
+        "stars": 16,
         "pushed_at": "2026-12-14T07:51:48Z",
         "formal_files": 807,
         "distinct_files": 807,
@@ -141,11 +155,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-22T02:36:13Z",
+      "pushed_at": "2026-12-22T04:51:14Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "9b3739972df2e2ea072c8cd159829afc692a545d"
+      "head_sha": "22ae6ca3960d0f386a487cbbcdec62f9f1616033"
     },
     {
       "full_name": "emberian/qsag",
@@ -168,6 +182,17 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "2c339e7461f29ccecb96d0ecb1255d3bc1a7e50e"
+    },
+    {
+      "full_name": "lfglabs-dev/lean-native",
+      "html_url": "https://github.com/lfglabs-dev/lean-native",
+      "stars": 4,
+      "default_branch": "main",
+      "pushed_at": "2026-12-22T06:00:47Z",
+      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "09e0c48edb02b2597438b7d5f3c42ebd4f1d2e3c"
     },
     {
       "full_name": "QuantuLabs/basalt",
@@ -273,33 +298,22 @@
       "html_url": "https://github.com/LionSR/FTQCLean",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-22T03:39:44Z",
+      "pushed_at": "2026-12-22T04:22:57Z",
       "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
       "suggested_domain": "quantum-computation-info",
       "discovery_source": "github_search",
       "head_sha": "d7b3aba54fccb6e627ec7d9616ffc1065139eace"
     },
     {
-      "full_name": "lfglabs-dev/lean-native",
-      "html_url": "https://github.com/lfglabs-dev/lean-native",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-22T04:01:11Z",
-      "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "3db94620e35fa47433f612d889930a09390472b9"
-    },
-    {
       "full_name": "emberian/dregg-winter-workshop",
       "html_url": "https://github.com/emberian/dregg-winter-workshop",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-22T04:08:12Z",
+      "pushed_at": "2026-12-22T06:22:01Z",
       "description": "Unified R&D workshop for post-quantum custody, zero-knowledge spines, and confidential inference",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "1ed15bfb0ac52194eba32c870307eae1a48ff5c1"
+      "head_sha": "d4aef8a72d4aabfcc425d276b6a4118a71f01db4"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -460,17 +474,6 @@
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
       "head_sha": "228bc716834aaada8679e1b1dc47960e6c966618"
-    },
-    {
-      "full_name": "kim-em/lean-hardware-float",
-      "html_url": "https://github.com/kim-em/lean-hardware-float",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-22T03:39:13Z",
-      "description": "x86-64 scalar SSE floating point (IEEE 754 binary32/64) in Lean 4",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "81c899162583cd077e6b2c92e451650027922ca9"
     },
     {
       "full_name": "anotb/collatz-density-116",
