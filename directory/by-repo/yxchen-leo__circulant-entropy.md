@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `22` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__circulant-entropy.jsonl.gz` (464 B)
 - **Upstream Git Size:** `668.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T17:58:44Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T18:50:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Entropy of partial circulant products and binary Toeplitz matrices.
 
 ## Agent Commands

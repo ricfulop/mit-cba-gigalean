@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5b5dd4f83121662838b99d129b92f632f263c508`
 - **Formal Proof Files:** `52` (out of `61` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alexkeizer__QPFTypes.jsonl.gz` (874 B)
-- **Upstream Git Size:** `706.0 KB` | **Stars:** `58` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `706.0 KB` | **Stars:** `59` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `2026-09-18T14:50:59Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

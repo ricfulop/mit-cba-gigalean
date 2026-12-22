@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Th0rgal/lean-ffmpeg
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b53531111b500e00e68813415d2cebb1e23baf9b`
+- **Pinned Commit (`main`):** `17fbd0d78e37c2893a0661f825ae90211b3dd97e`
 - **Formal Proof Files:** `46` (out of `163` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Th0rgal__lean-ffmpeg.jsonl.gz` (744 B)
 - **Upstream Git Size:** `3.83 MB` | **Stars:** `11` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-21T10:37:14Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-21T23:33:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -36,12 +36,12 @@ python3 scripts/gigalean.py fetch Th0rgal/lean-ffmpeg --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`LeanAV/LavfiGraph.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/b53531111b500e00e68813415d2cebb1e23baf9b/LeanAV/LavfiGraph.lean)
-- `combinatorics`: [`LeanAV/LavfiGraphProofs.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/b53531111b500e00e68813415d2cebb1e23baf9b/LeanAV/LavfiGraphProofs.lean)
-- `formalized-papers-general`: [`LeanAV.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/b53531111b500e00e68813415d2cebb1e23baf9b/LeanAV.lean)
-- `formalized-papers-general`: [`LeanAV/AacLc.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/b53531111b500e00e68813415d2cebb1e23baf9b/LeanAV/AacLc.lean)
-- `formalized-papers-general`: [`LeanAV/AacLcProofs.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/b53531111b500e00e68813415d2cebb1e23baf9b/LeanAV/AacLcProofs.lean)
-- `hardware-circuits-zk`: [`LeanAV/Ffv1Pipeline.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/b53531111b500e00e68813415d2cebb1e23baf9b/LeanAV/Ffv1Pipeline.lean)
-- `hardware-circuits-zk`: [`LeanAV/UnifiedPipeline.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/b53531111b500e00e68813415d2cebb1e23baf9b/LeanAV/UnifiedPipeline.lean)
-- `information-game-theory`: [`LeanAV/H264Entropy.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/b53531111b500e00e68813415d2cebb1e23baf9b/LeanAV/H264Entropy.lean)
-- `information-game-theory`: [`LeanAV/H264EntropyProofs.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/b53531111b500e00e68813415d2cebb1e23baf9b/LeanAV/H264EntropyProofs.lean)
+- `combinatorics`: [`LeanAV/LavfiGraph.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/17fbd0d78e37c2893a0661f825ae90211b3dd97e/LeanAV/LavfiGraph.lean)
+- `combinatorics`: [`LeanAV/LavfiGraphProofs.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/17fbd0d78e37c2893a0661f825ae90211b3dd97e/LeanAV/LavfiGraphProofs.lean)
+- `formalized-papers-general`: [`LeanAV.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/17fbd0d78e37c2893a0661f825ae90211b3dd97e/LeanAV.lean)
+- `formalized-papers-general`: [`LeanAV/AacLc.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/17fbd0d78e37c2893a0661f825ae90211b3dd97e/LeanAV/AacLc.lean)
+- `formalized-papers-general`: [`LeanAV/AacLcProofs.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/17fbd0d78e37c2893a0661f825ae90211b3dd97e/LeanAV/AacLcProofs.lean)
+- `hardware-circuits-zk`: [`LeanAV/Ffv1Pipeline.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/17fbd0d78e37c2893a0661f825ae90211b3dd97e/LeanAV/Ffv1Pipeline.lean)
+- `hardware-circuits-zk`: [`LeanAV/UnifiedPipeline.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/17fbd0d78e37c2893a0661f825ae90211b3dd97e/LeanAV/UnifiedPipeline.lean)
+- `information-game-theory`: [`LeanAV/H264Entropy.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/17fbd0d78e37c2893a0661f825ae90211b3dd97e/LeanAV/H264Entropy.lean)
+- `information-game-theory`: [`LeanAV/H264EntropyProofs.lean`](https://github.com/Th0rgal/lean-ffmpeg/blob/17fbd0d78e37c2893a0661f825ae90211b3dd97e/LeanAV/H264EntropyProofs.lean)

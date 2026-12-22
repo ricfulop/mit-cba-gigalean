@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7a8a572f8b2b50e7a05d3aae6bc9cd10cbbfc941`
 - **Formal Proof Files:** `63` (out of `80` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joelcanary__congruent-number-curves-lean.jsonl.gz` (1007 B)
-- **Upstream Git Size:** `291.0 KB` | **Stars:** `1` | **License:** `CC-BY-SA-4.0`
+- **Upstream Git Size:** `332.0 KB` | **Stars:** `1` | **License:** `CC-BY-SA-4.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T18:05:51Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Congruent-number curves: torsion, the rank criterion, and exact ranks 2 and 3.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `00f5c7b1a5d890ab76807e98883235d090377030`
 - **Formal Proof Files:** `787` (out of `2,300` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sam-xif__ruby-lean.jsonl.gz` (9.1 KB)
-- **Upstream Git Size:** `15.20 MB` | **Stars:** `19` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T15:00:21Z`
+- **Upstream Git Size:** `15.23 MB` | **Stars:** `19` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T18:29:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

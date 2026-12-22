@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `20b716d0b632dc45b31ce53c4f98443e1ee91643`
 - **Formal Proof Files:** `26` (out of `87` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuinnWilton__burnish.jsonl.gz` (631 B)
-- **Upstream Git Size:** `930.0 KB` | **Stars:** `43` | **License:** `MIT`
+- **Upstream Git Size:** `930.0 KB` | **Stars:** `45` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T11:40:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

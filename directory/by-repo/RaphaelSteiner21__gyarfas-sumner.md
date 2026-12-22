@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a6ddb25a09861a21d057407c49386b3de282a165`
 - **Formal Proof Files:** `68` (out of `76` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RaphaelSteiner21__gyarfas-sumner.jsonl.gz` (818 B)
-- **Upstream Git Size:** `317.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `317.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T20:58:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A proof of the Gyárfás-Sumner-conjecture.
 

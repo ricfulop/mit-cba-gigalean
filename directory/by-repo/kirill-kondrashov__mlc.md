@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kirill-kondrashov/mlc
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f66c3433af0f108ff2a8d8364ec0676bea23405a`
-- **Formal Proof Files:** `14,947` (out of `15,086` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/kirill-kondrashov__mlc.jsonl.gz` (89.8 KB)
-- **Upstream Git Size:** `785.16 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T09:10:59Z`
+- **Pinned Commit (`main`):** `4b4ea67c1fed5da77faf840d016d903d1ddb2c12`
+- **Formal Proof Files:** `14,962` (out of `15,104` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/kirill-kondrashov__mlc.jsonl.gz` (90.0 KB)
+- **Upstream Git Size:** `781.13 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T23:59:39Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch kirill-kondrashov/mlc --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 14,752 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 14,767 |
 | [`analysis`](../by-domain/analysis.md) | 133 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 22 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 10 |
@@ -34,7 +34,7 @@ python3 scripts/gigalean.py fetch kirill-kondrashov/mlc --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Mlc` | 14,670 |
+| `formalized-papers-general` | `Mlc` | 14,685 |
 | `analysis` | `Mlc` | 123 |
 | `formalized-papers-general` | `Ray` | 69 |
 | `measure-dynamics` | `Ray` | 20 |
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch kirill-kondrashov/mlc --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Mlc/Foundations/FDynPuzzleRingAB.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/Foundations/FDynPuzzleRingAB.lean)
-- `algebra`: [`Mlc/Foundations/FDynRingBudget.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/Foundations/FDynRingBudget.lean)
-- `algebra`: [`Mlc/Foundations/FDynVirtualRing.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/Foundations/FDynVirtualRing.lean)
-- `algebraic-geometry`: [`Mlc/Research/RedkinScheme.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/Research/RedkinScheme.lean)
-- `analysis`: [`Mlc/Foundations/FDynSnailAnalytic.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/Foundations/FDynSnailAnalytic.lean)
-- `analysis`: [`Mlc/Foundations/FIllWave.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/Foundations/FIllWave.lean)
-- `analysis`: [`Mlc/Research/HarmonicSums.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/Research/HarmonicSums.lean)
-- `combinatorics`: [`Mlc/Research/Wave/WD1Planar.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/Research/Wave/WD1Planar.lean)
-- `combinatorics`: [`Mlc/Research/Wave/WV2Steiner.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/Research/Wave/WV2Steiner.lean)
-- `formalized-papers-general`: [`Mlc.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc.lean)
-- `formalized-papers-general`: [`Mlc/CategoricalRoot.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/CategoricalRoot.lean)
-- `formalized-papers-general`: [`Mlc/Core.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/Core.lean)
-- `geometry-topology`: [`Mlc/Foundations/FHypMetric.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/Foundations/FHypMetric.lean)
-- `geometry-topology`: [`Ray/Manifold/Defs.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Ray/Manifold/Defs.lean)
-- `geometry-topology`: [`Ray/Manifold/GlobalInverse.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Ray/Manifold/GlobalInverse.lean)
-- `linear-representation`: [`Mlc/Foundations/FNewPrimitiveMatrix.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/Foundations/FNewPrimitiveMatrix.lean)
-- `linear-representation`: [`Mlc/Foundations/FNewWielandtMatrix.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/Foundations/FNewWielandtMatrix.lean)
-- `linear-representation`: [`Mlc/Foundations/FWindJordan.lean`](https://github.com/kirill-kondrashov/mlc/blob/f66c3433af0f108ff2a8d8364ec0676bea23405a/Mlc/Foundations/FWindJordan.lean)
+- `algebra`: [`Mlc/Foundations/FDynPuzzleRingAB.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/Foundations/FDynPuzzleRingAB.lean)
+- `algebra`: [`Mlc/Foundations/FDynRingBudget.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/Foundations/FDynRingBudget.lean)
+- `algebra`: [`Mlc/Foundations/FDynVirtualRing.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/Foundations/FDynVirtualRing.lean)
+- `algebraic-geometry`: [`Mlc/Research/RedkinScheme.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/Research/RedkinScheme.lean)
+- `analysis`: [`Mlc/Foundations/FDynSnailAnalytic.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/Foundations/FDynSnailAnalytic.lean)
+- `analysis`: [`Mlc/Foundations/FIllWave.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/Foundations/FIllWave.lean)
+- `analysis`: [`Mlc/Research/HarmonicSums.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/Research/HarmonicSums.lean)
+- `combinatorics`: [`Mlc/Research/Wave/WD1Planar.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/Research/Wave/WD1Planar.lean)
+- `combinatorics`: [`Mlc/Research/Wave/WV2Steiner.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/Research/Wave/WV2Steiner.lean)
+- `formalized-papers-general`: [`Mlc.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc.lean)
+- `formalized-papers-general`: [`Mlc/CategoricalRoot.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/CategoricalRoot.lean)
+- `formalized-papers-general`: [`Mlc/Core.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/Core.lean)
+- `geometry-topology`: [`Mlc/Foundations/FHypMetric.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/Foundations/FHypMetric.lean)
+- `geometry-topology`: [`Ray/Manifold/Defs.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Ray/Manifold/Defs.lean)
+- `geometry-topology`: [`Ray/Manifold/GlobalInverse.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Ray/Manifold/GlobalInverse.lean)
+- `linear-representation`: [`Mlc/Foundations/FNewPrimitiveMatrix.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/Foundations/FNewPrimitiveMatrix.lean)
+- `linear-representation`: [`Mlc/Foundations/FNewWielandtMatrix.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/Foundations/FNewWielandtMatrix.lean)
+- `linear-representation`: [`Mlc/Foundations/FWindJordan.lean`](https://github.com/kirill-kondrashov/mlc/blob/4b4ea67c1fed5da77faf840d016d903d1ddb2c12/Mlc/Foundations/FWindJordan.lean)

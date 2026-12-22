@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7d2707dcacadad7bd159178a7633d06fc05a64ea`
 - **Formal Proof Files:** `17` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kpcpark__big-descents-real-rooted.jsonl.gz` (399 B)
-- **Upstream Git Size:** `843.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `844.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T17:46:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Real-Rootedness and Strict Consecutive Interlacing for Pattern-Avoiding Big-Descent Polynomials.
 

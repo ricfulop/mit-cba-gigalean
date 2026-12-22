@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4da70e1a4394615e89a6352cc7b7367fae307569`
 - **Formal Proof Files:** `5,824` (out of `5,877` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/agerko1729__hilbert-16-quadratic.jsonl.gz` (48.0 KB)
-- **Upstream Git Size:** `34.31 MB` | **Stars:** `3` | **License:** `0BSD`
+- **Upstream Git Size:** `34.31 MB` | **Stars:** `4` | **License:** `0BSD`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T08:04:12Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — H(2) = 4 for the quadratic case of Hilbert's sixteenth problem.
 

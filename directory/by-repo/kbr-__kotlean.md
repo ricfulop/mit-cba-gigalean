@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6aec8459b367fd2513c68b8d29e2105dcbdfc643`
 - **Formal Proof Files:** `79` (out of `140` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kbr-__kotlean.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `1.11 MB` | **Stars:** `12` | **License:** `MIT`
+- **Upstream Git Size:** `1.11 MB` | **Stars:** `13` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-11-13T23:44:47Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

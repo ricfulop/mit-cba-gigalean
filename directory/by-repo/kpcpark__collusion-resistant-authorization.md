@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d847c77cf26e0de3c355a17be357942985c124c8`
 - **Formal Proof Files:** `12` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kpcpark__collusion-resistant-authorization.jsonl.gz` (383 B)
-- **Upstream Git Size:** `852.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `851.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T17:46:44Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — collusion-resistant-authorization.
 

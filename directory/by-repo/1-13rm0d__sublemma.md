@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3c3d57c69050075668c376a1edb90b05c2ff8e3a`
 - **Formal Proof Files:** `21` (out of `296` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/1-13rm0d__sublemma.jsonl.gz` (637 B)
-- **Upstream Git Size:** `946.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-21T17:48:55Z`
+- **Upstream Git Size:** `948.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-21T19:41:46Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A counterexample to the predicted codimension of a unicuspidal stratum.
 
 ## Agent Commands

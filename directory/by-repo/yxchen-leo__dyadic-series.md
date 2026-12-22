@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `10` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__dyadic-series.jsonl.gz` (317 B)
 - **Upstream Git Size:** `493.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T15:34:28Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T20:59:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp bounds and oscillations in a dyadic product series.
 
 ## Agent Commands

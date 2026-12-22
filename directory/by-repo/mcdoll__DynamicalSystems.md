@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `40` (out of `65` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mcdoll__DynamicalSystems.jsonl.gz` (834 B)
 - **Upstream Git Size:** `296.0 KB` | **Stars:** `19` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-21T07:11:37Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-21T23:52:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

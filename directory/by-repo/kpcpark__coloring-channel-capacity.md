@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `53f2856aec60c9824634a7d00e96eeeaf39a6786`
 - **Formal Proof Files:** `13` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kpcpark__coloring-channel-capacity.jsonl.gz` (394 B)
-- **Upstream Git Size:** `938.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `939.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T17:46:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — coloring-channel-capacity.
 

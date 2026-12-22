@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-community/iris-lean
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `2875e0dfa76ed81e71d0df8cdd04973b96c711b1`
+- **Pinned Commit (`master`):** `dcaf9699e025544948d6a7fc3788089be6482e13`
 - **Formal Proof Files:** `356` (out of `399` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__iris-lean.jsonl.gz` (4.1 KB)
-- **Upstream Git Size:** `6.57 MB` | **Stars:** `277` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T21:38:59Z`
+- **Upstream Git Size:** `6.50 MB` | **Stars:** `279` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T23:16:46Z`
 - **Notes:** Lean 4 port of Iris higher-order concurrent separation logic.
 
 ## Agent Commands
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch leanprover-community/iris-lean --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Iris/Iris/Algebra.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/Algebra.lean)
-- `algebra`: [`Iris/Iris/Algebra/Agree.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/Algebra/Agree.lean)
-- `algebra`: [`Iris/Iris/Algebra/Auth.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/Algebra/Auth.lean)
-- `analysis`: [`Iris/Iris/BI/Lib/FixpointBanach.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/BI/Lib/FixpointBanach.lean)
-- `computer-science-verification`: [`Iris/Iris.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris.lean)
-- `computer-science-verification`: [`Iris/Iris/BI.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/BI.lean)
-- `computer-science-verification`: [`Iris/Iris/BI/BI.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/BI/BI.lean)
-- `formalized-papers-general`: [`Iris/Iris/Examples/ClosedProofs.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/Examples/ClosedProofs.lean)
-- `formalized-papers-general`: [`Iris/Iris/Examples/Fix.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/Examples/Fix.lean)
-- `formalized-papers-general`: [`Iris/Iris/Examples/HeapLang.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/Examples/HeapLang.lean)
-- `geometry-topology`: [`Iris/Iris/HeapLang/Lib/LandinsKnot.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/HeapLang/Lib/LandinsKnot.lean)
-- `linear-representation`: [`Iris/Iris/HeapLang/Lib/RwSpinLock.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/HeapLang/Lib/RwSpinLock.lean)
-- `linear-representation`: [`Iris/Iris/HeapLang/Lib/SpinLock.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/HeapLang/Lib/SpinLock.lean)
-- `logic-foundations`: [`Iris/Iris/ProgramLogic.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/ProgramLogic.lean)
-- `logic-foundations`: [`Iris/Iris/ProgramLogic/AbstractEctxLangCompleteness.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/ProgramLogic/AbstractEctxLangCompleteness.lean)
-- `logic-foundations`: [`Iris/Iris/ProgramLogic/AbstractLangCompleteness.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/ProgramLogic/AbstractLangCompleteness.lean)
-- `measure-dynamics`: [`IrisMath/IrisMath/MeasureTheory.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/IrisMath/IrisMath/MeasureTheory.lean)
-- `number-theory`: [`Iris/Iris/Std/Linter/DocPrime.lean`](https://github.com/leanprover-community/iris-lean/blob/2875e0dfa76ed81e71d0df8cdd04973b96c711b1/Iris/Iris/Std/Linter/DocPrime.lean)
+- `algebra`: [`Iris/Iris/Algebra.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/Algebra.lean)
+- `algebra`: [`Iris/Iris/Algebra/Agree.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/Algebra/Agree.lean)
+- `algebra`: [`Iris/Iris/Algebra/Auth.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/Algebra/Auth.lean)
+- `analysis`: [`Iris/Iris/BI/Lib/FixpointBanach.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/BI/Lib/FixpointBanach.lean)
+- `computer-science-verification`: [`Iris/Iris.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris.lean)
+- `computer-science-verification`: [`Iris/Iris/BI.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/BI.lean)
+- `computer-science-verification`: [`Iris/Iris/BI/BI.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/BI/BI.lean)
+- `formalized-papers-general`: [`Iris/Iris/Examples/ClosedProofs.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/Examples/ClosedProofs.lean)
+- `formalized-papers-general`: [`Iris/Iris/Examples/Fix.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/Examples/Fix.lean)
+- `formalized-papers-general`: [`Iris/Iris/Examples/HeapLang.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/Examples/HeapLang.lean)
+- `geometry-topology`: [`Iris/Iris/HeapLang/Lib/LandinsKnot.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/HeapLang/Lib/LandinsKnot.lean)
+- `linear-representation`: [`Iris/Iris/HeapLang/Lib/RwSpinLock.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/HeapLang/Lib/RwSpinLock.lean)
+- `linear-representation`: [`Iris/Iris/HeapLang/Lib/SpinLock.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/HeapLang/Lib/SpinLock.lean)
+- `logic-foundations`: [`Iris/Iris/ProgramLogic.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/ProgramLogic.lean)
+- `logic-foundations`: [`Iris/Iris/ProgramLogic/AbstractEctxLangCompleteness.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/ProgramLogic/AbstractEctxLangCompleteness.lean)
+- `logic-foundations`: [`Iris/Iris/ProgramLogic/AbstractLangCompleteness.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/ProgramLogic/AbstractLangCompleteness.lean)
+- `measure-dynamics`: [`IrisMath/IrisMath/MeasureTheory.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/IrisMath/IrisMath/MeasureTheory.lean)
+- `number-theory`: [`Iris/Iris/Std/Linter/DocPrime.lean`](https://github.com/leanprover-community/iris-lean/blob/dcaf9699e025544948d6a7fc3788089be6482e13/Iris/Iris/Std/Linter/DocPrime.lean)
