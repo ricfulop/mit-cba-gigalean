@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/takoeight0821/malgo
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `8fdc5091ed1014962dcbfa31281ca728bd74956b`
+- **Pinned Commit (`master`):** `9227448f6c6ed9727afd60edda51b226f250df67`
 - **Formal Proof Files:** `60` (out of `995` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/takoeight0821__malgo.jsonl.gz` (955 B)
-- **Upstream Git Size:** `45.91 MB` | **Stars:** `46` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-21T23:25:28Z`
+- **Upstream Git Size:** `46.14 MB` | **Stars:** `46` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-22T10:49:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -37,11 +37,11 @@ python3 scripts/gigalean.py fetch takoeight0821/malgo --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Malgo/Core/Module.lean`](https://github.com/takoeight0821/malgo/blob/8fdc5091ed1014962dcbfa31281ca728bd74956b/Malgo/Core/Module.lean)
-- `category-theory`: [`Malgo/Core/Monad.lean`](https://github.com/takoeight0821/malgo/blob/8fdc5091ed1014962dcbfa31281ca728bd74956b/Malgo/Core/Monad.lean)
-- `computer-science-verification`: [`Main.lean`](https://github.com/takoeight0821/malgo/blob/8fdc5091ed1014962dcbfa31281ca728bd74956b/Main.lean)
-- `computer-science-verification`: [`Malgo/Backend/Go.lean`](https://github.com/takoeight0821/malgo/blob/8fdc5091ed1014962dcbfa31281ca728bd74956b/Malgo/Backend/Go.lean)
-- `computer-science-verification`: [`Malgo/Backend/Go/Runtime.lean`](https://github.com/takoeight0821/malgo/blob/8fdc5091ed1014962dcbfa31281ca728bd74956b/Malgo/Backend/Go/Runtime.lean)
-- `hardware-circuits-zk`: [`Malgo/Debug/Pipeline.lean`](https://github.com/takoeight0821/malgo/blob/8fdc5091ed1014962dcbfa31281ca728bd74956b/Malgo/Debug/Pipeline.lean)
-- `tactics-meta-infrastructure`: [`Malgo/Data/Graph.lean`](https://github.com/takoeight0821/malgo/blob/8fdc5091ed1014962dcbfa31281ca728bd74956b/Malgo/Data/Graph.lean)
-- `tactics-meta-infrastructure`: [`Malgo/Data/ShowFloat.lean`](https://github.com/takoeight0821/malgo/blob/8fdc5091ed1014962dcbfa31281ca728bd74956b/Malgo/Data/ShowFloat.lean)
+- `algebra`: [`Malgo/Core/Module.lean`](https://github.com/takoeight0821/malgo/blob/9227448f6c6ed9727afd60edda51b226f250df67/Malgo/Core/Module.lean)
+- `category-theory`: [`Malgo/Core/Monad.lean`](https://github.com/takoeight0821/malgo/blob/9227448f6c6ed9727afd60edda51b226f250df67/Malgo/Core/Monad.lean)
+- `computer-science-verification`: [`Main.lean`](https://github.com/takoeight0821/malgo/blob/9227448f6c6ed9727afd60edda51b226f250df67/Main.lean)
+- `computer-science-verification`: [`Malgo/Backend/Go.lean`](https://github.com/takoeight0821/malgo/blob/9227448f6c6ed9727afd60edda51b226f250df67/Malgo/Backend/Go.lean)
+- `computer-science-verification`: [`Malgo/Backend/Go/Runtime.lean`](https://github.com/takoeight0821/malgo/blob/9227448f6c6ed9727afd60edda51b226f250df67/Malgo/Backend/Go/Runtime.lean)
+- `hardware-circuits-zk`: [`Malgo/Debug/Pipeline.lean`](https://github.com/takoeight0821/malgo/blob/9227448f6c6ed9727afd60edda51b226f250df67/Malgo/Debug/Pipeline.lean)
+- `tactics-meta-infrastructure`: [`Malgo/Data/Graph.lean`](https://github.com/takoeight0821/malgo/blob/9227448f6c6ed9727afd60edda51b226f250df67/Malgo/Data/Graph.lean)
+- `tactics-meta-infrastructure`: [`Malgo/Data/ShowFloat.lean`](https://github.com/takoeight0821/malgo/blob/9227448f6c6ed9727afd60edda51b226f250df67/Malgo/Data/ShowFloat.lean)

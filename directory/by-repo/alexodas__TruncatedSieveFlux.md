@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/alexodas/TruncatedSieveFlux
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d8e8567915d26e4457ede0fa8c8da038a40215dd`
+- **Pinned Commit (`main`):** `a099e5daa0abc8823f7dbe2eca7a297c6191e35b`
 - **Formal Proof Files:** `64` (out of `107` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alexodas__TruncatedSieveFlux.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `10.65 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-21T21:12:00Z`
+- **Upstream Git Size:** `10.88 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-22T11:49:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Positive linear variance of periodic Möbius rounding errors.
 
 ## Agent Commands
@@ -40,17 +40,17 @@ python3 scripts/gigalean.py fetch alexodas/TruncatedSieveFlux --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Zeta23/Analytic/RectangleLogDeriv.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/d8e8567915d26e4457ede0fa8c8da038a40215dd/Zeta23/Analytic/RectangleLogDeriv.lean)
-- `analysis`: [`Zeta23/FromPNTPlus/Fourier.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/d8e8567915d26e4457ede0fa8c8da038a40215dd/Zeta23/FromPNTPlus/Fourier.lean)
-- `analysis`: [`Zeta23/FromPNTPlus/Sobolev.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/d8e8567915d26e4457ede0fa8c8da038a40215dd/Zeta23/FromPNTPlus/Sobolev.lean)
-- `combinatorics`: [`Zeta23/Analytic/Stirling.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/d8e8567915d26e4457ede0fa8c8da038a40215dd/Zeta23/Analytic/Stirling.lean)
-- `combinatorics`: [`Zeta23/GammaFacts/StirlingVert.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/d8e8567915d26e4457ede0fa8c8da038a40215dd/Zeta23/GammaFacts/StirlingVert.lean)
-- `number-theory`: [`OscillationZetaBridge.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/d8e8567915d26e4457ede0fa8c8da038a40215dd/OscillationZetaBridge.lean)
-- `number-theory`: [`PrimeMarginal.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/d8e8567915d26e4457ede0fa8c8da038a40215dd/PrimeMarginal.lean)
-- `number-theory`: [`PrimeMarginalCRT.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/d8e8567915d26e4457ede0fa8c8da038a40215dd/PrimeMarginalCRT.lean)
-- `probability-statistics`: [`GeneralSpectrographResearch.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/d8e8567915d26e4457ede0fa8c8da038a40215dd/GeneralSpectrographResearch.lean)
-- `probability-statistics`: [`OscillationResearch.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/d8e8567915d26e4457ede0fa8c8da038a40215dd/OscillationResearch.lean)
-- `probability-statistics`: [`SpectrographResearch.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/d8e8567915d26e4457ede0fa8c8da038a40215dd/SpectrographResearch.lean)
-- `tactics-meta-infrastructure`: [`Zeta23/FromPNTPlus/Tactic/AdditiveCombination.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/d8e8567915d26e4457ede0fa8c8da038a40215dd/Zeta23/FromPNTPlus/Tactic/AdditiveCombination.lean)
-- `theoretical-physics-quantum-gravity`: [`ArithmeticQuantumResearch.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/d8e8567915d26e4457ede0fa8c8da038a40215dd/ArithmeticQuantumResearch.lean)
-- `theoretical-physics-quantum-gravity`: [`QuantumRegisterResearch.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/d8e8567915d26e4457ede0fa8c8da038a40215dd/QuantumRegisterResearch.lean)
+- `analysis`: [`Zeta23/Analytic/RectangleLogDeriv.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/a099e5daa0abc8823f7dbe2eca7a297c6191e35b/Zeta23/Analytic/RectangleLogDeriv.lean)
+- `analysis`: [`Zeta23/FromPNTPlus/Fourier.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/a099e5daa0abc8823f7dbe2eca7a297c6191e35b/Zeta23/FromPNTPlus/Fourier.lean)
+- `analysis`: [`Zeta23/FromPNTPlus/Sobolev.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/a099e5daa0abc8823f7dbe2eca7a297c6191e35b/Zeta23/FromPNTPlus/Sobolev.lean)
+- `combinatorics`: [`Zeta23/Analytic/Stirling.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/a099e5daa0abc8823f7dbe2eca7a297c6191e35b/Zeta23/Analytic/Stirling.lean)
+- `combinatorics`: [`Zeta23/GammaFacts/StirlingVert.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/a099e5daa0abc8823f7dbe2eca7a297c6191e35b/Zeta23/GammaFacts/StirlingVert.lean)
+- `number-theory`: [`OscillationZetaBridge.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/a099e5daa0abc8823f7dbe2eca7a297c6191e35b/OscillationZetaBridge.lean)
+- `number-theory`: [`PrimeMarginal.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/a099e5daa0abc8823f7dbe2eca7a297c6191e35b/PrimeMarginal.lean)
+- `number-theory`: [`PrimeMarginalCRT.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/a099e5daa0abc8823f7dbe2eca7a297c6191e35b/PrimeMarginalCRT.lean)
+- `probability-statistics`: [`GeneralSpectrographResearch.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/a099e5daa0abc8823f7dbe2eca7a297c6191e35b/GeneralSpectrographResearch.lean)
+- `probability-statistics`: [`OscillationResearch.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/a099e5daa0abc8823f7dbe2eca7a297c6191e35b/OscillationResearch.lean)
+- `probability-statistics`: [`SpectrographResearch.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/a099e5daa0abc8823f7dbe2eca7a297c6191e35b/SpectrographResearch.lean)
+- `tactics-meta-infrastructure`: [`Zeta23/FromPNTPlus/Tactic/AdditiveCombination.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/a099e5daa0abc8823f7dbe2eca7a297c6191e35b/Zeta23/FromPNTPlus/Tactic/AdditiveCombination.lean)
+- `theoretical-physics-quantum-gravity`: [`ArithmeticQuantumResearch.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/a099e5daa0abc8823f7dbe2eca7a297c6191e35b/ArithmeticQuantumResearch.lean)
+- `theoretical-physics-quantum-gravity`: [`QuantumRegisterResearch.lean`](https://github.com/alexodas/TruncatedSieveFlux/blob/a099e5daa0abc8823f7dbe2eca7a297c6191e35b/QuantumRegisterResearch.lean)

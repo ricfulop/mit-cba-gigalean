@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fd974da2ae3005e88234f4a756561be865078f41`
 - **Formal Proof Files:** `234` (out of `353` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/silverdavi__lonely-runner.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `19.68 MB` | **Stars:** `0` | **License:** `MIT`
+- **Upstream Git Size:** `19.68 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T14:59:46Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 

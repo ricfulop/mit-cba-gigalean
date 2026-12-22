@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9f2fe56adbc6bece8f94541df3bb93dd956c831f`
 - **Formal Proof Files:** `48` (out of `273` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__sos.jsonl.gz` (770 B)
-- **Upstream Git Size:** `728.0 KB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `731.0 KB` | **Stars:** `8` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-22T05:55:38Z`
 - **Notes:** Lean FRO implementation of Harrison's sum-of-squares decision procedure for nonlinear real arithmetic.
 

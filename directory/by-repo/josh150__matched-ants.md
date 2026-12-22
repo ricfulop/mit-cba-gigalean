@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `aba857c6a0163720580be8b16d8c4701414830a3`
 - **Formal Proof Files:** `11` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/josh150__matched-ants.jsonl.gz` (310 B)
-- **Upstream Git Size:** `50.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `51.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T05:33:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Same statistics, opposite fates: matched Langton ants.
 

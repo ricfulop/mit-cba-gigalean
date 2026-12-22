@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/methuku-git-hub/ordinary-designs-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2a9ed7650e2d05b41a6433387ad56a694a9a34ae`
+- **Pinned Commit (`main`):** `7b39081f6f87c4959167244e0a1e654f43c491db`
 - **Formal Proof Files:** `514` (out of `525` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/methuku-git-hub__ordinary-designs-lean.jsonl.gz` (4.9 KB)
 - **Upstream Git Size:** `1.47 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T02:03:15Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-22T07:11:56Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Hitting times for designs in random hypergraphs.
 
 ## Agent Commands
@@ -36,12 +36,12 @@ python3 scripts/gigalean.py fetch methuku-git-hub/ordinary-designs-lean --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`OrdinaryDesigns/FourierCriterion.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/2a9ed7650e2d05b41a6433387ad56a694a9a34ae/OrdinaryDesigns/FourierCriterion.lean)
-- `combinatorics`: [`OrdinaryDesigns/GraphSauer.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/2a9ed7650e2d05b41a6433387ad56a694a9a34ae/OrdinaryDesigns/GraphSauer.lean)
-- `combinatorics`: [`OrdinaryDesigns/GridMatching.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/2a9ed7650e2d05b41a6433387ad56a694a9a34ae/OrdinaryDesigns/GridMatching.lean)
-- `combinatorics`: [`OrdinaryDesigns/Incidence.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/2a9ed7650e2d05b41a6433387ad56a694a9a34ae/OrdinaryDesigns/Incidence.lean)
-- `information-game-theory`: [`OrdinaryDesigns/Capacity.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/2a9ed7650e2d05b41a6433387ad56a694a9a34ae/OrdinaryDesigns/Capacity.lean)
-- `number-theory`: [`OrdinaryDesigns/TilePartition.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/2a9ed7650e2d05b41a6433387ad56a694a9a34ae/OrdinaryDesigns/TilePartition.lean)
-- `probability-statistics`: [`Audit.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/2a9ed7650e2d05b41a6433387ad56a694a9a34ae/Audit.lean)
-- `probability-statistics`: [`Challenge.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/2a9ed7650e2d05b41a6433387ad56a694a9a34ae/Challenge.lean)
-- `probability-statistics`: [`OrdinaryDesigns.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/2a9ed7650e2d05b41a6433387ad56a694a9a34ae/OrdinaryDesigns.lean)
+- `analysis`: [`OrdinaryDesigns/FourierCriterion.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/7b39081f6f87c4959167244e0a1e654f43c491db/OrdinaryDesigns/FourierCriterion.lean)
+- `combinatorics`: [`OrdinaryDesigns/GraphSauer.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/7b39081f6f87c4959167244e0a1e654f43c491db/OrdinaryDesigns/GraphSauer.lean)
+- `combinatorics`: [`OrdinaryDesigns/GridMatching.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/7b39081f6f87c4959167244e0a1e654f43c491db/OrdinaryDesigns/GridMatching.lean)
+- `combinatorics`: [`OrdinaryDesigns/Incidence.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/7b39081f6f87c4959167244e0a1e654f43c491db/OrdinaryDesigns/Incidence.lean)
+- `information-game-theory`: [`OrdinaryDesigns/Capacity.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/7b39081f6f87c4959167244e0a1e654f43c491db/OrdinaryDesigns/Capacity.lean)
+- `number-theory`: [`OrdinaryDesigns/TilePartition.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/7b39081f6f87c4959167244e0a1e654f43c491db/OrdinaryDesigns/TilePartition.lean)
+- `probability-statistics`: [`Audit.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/7b39081f6f87c4959167244e0a1e654f43c491db/Audit.lean)
+- `probability-statistics`: [`Challenge.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/7b39081f6f87c4959167244e0a1e654f43c491db/Challenge.lean)
+- `probability-statistics`: [`OrdinaryDesigns.lean`](https://github.com/methuku-git-hub/ordinary-designs-lean/blob/7b39081f6f87c4959167244e0a1e654f43c491db/OrdinaryDesigns.lean)

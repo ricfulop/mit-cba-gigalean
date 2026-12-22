@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fd4f594696613ab0338209d3e3b92b6fc8f680bc`
 - **Formal Proof Files:** `93` (out of `327` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AeneasVerif__kraken.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `209.45 MB` | **Stars:** `173` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T05:38:32Z`
+- **Upstream Git Size:** `210.08 MB` | **Stars:** `179` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T11:52:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

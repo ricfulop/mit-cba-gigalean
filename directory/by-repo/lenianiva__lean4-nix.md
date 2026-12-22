@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2ad74592e34c2e6ff5e8bec9d8abab8f4e9c3a37`
 - **Formal Proof Files:** `7` (out of `67` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lenianiva__lean4-nix.jsonl.gz` (260 B)
-- **Upstream Git Size:** `409.0 KB` | **Stars:** `130` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `409.0 KB` | **Stars:** `131` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-30T18:44:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

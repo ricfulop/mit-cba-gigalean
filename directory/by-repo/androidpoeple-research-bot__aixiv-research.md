@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/androidpoeple-research-bot/aixiv-research
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `10a6cc6e30e8b5a30b137cefe989c686e4f76b03`
-- **Formal Proof Files:** `57` (out of `261` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c902d492b6ba77355d5ecd09cefb6880edd945d1`
+- **Formal Proof Files:** `57` (out of `264` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/androidpoeple-research-bot__aixiv-research.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `14.85 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T06:19:59Z`
+- **Upstream Git Size:** `15.70 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T11:26:42Z`
 - **Notes:** Auto-discovered via Lean Zulip (#maths).
 
 ## Agent Commands
@@ -36,12 +36,12 @@ python3 scripts/gigalean.py fetch androidpoeple-research-bot/aixiv-research --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`papers/2026-12-lrc-chowla-lean4/LrcMathlib/ToricMeasureBridge.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/10a6cc6e30e8b5a30b137cefe989c686e4f76b03/papers/2026-12-lrc-chowla-lean4/LrcMathlib/ToricMeasureBridge.lean)
-- `analysis`: [`papers/2026-12-lrc-chowla-lean4/LrcMathlib/FourierFKG.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/10a6cc6e30e8b5a30b137cefe989c686e4f76b03/papers/2026-12-lrc-chowla-lean4/LrcMathlib/FourierFKG.lean)
-- `probability-statistics`: [`papers/2026-12-lrc-chowla-lean4/LrcMathlib/ValuationConcentration.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/10a6cc6e30e8b5a30b137cefe989c686e4f76b03/papers/2026-12-lrc-chowla-lean4/LrcMathlib/ValuationConcentration.lean)
-- `tactics-meta-infrastructure`: [`papers/2026-12-bootstrap-sos-lean4/lean/BootstrapSOS.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/10a6cc6e30e8b5a30b137cefe989c686e4f76b03/papers/2026-12-bootstrap-sos-lean4/lean/BootstrapSOS.lean)
-- `tactics-meta-infrastructure`: [`papers/2026-12-bootstrap-sos-lean4/lean/BootstrapSOS/Certificates.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/10a6cc6e30e8b5a30b137cefe989c686e4f76b03/papers/2026-12-bootstrap-sos-lean4/lean/BootstrapSOS/Certificates.lean)
-- `tactics-meta-infrastructure`: [`papers/2026-12-bootstrap-sos-lean4/lean/BootstrapSOS/Engine.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/10a6cc6e30e8b5a30b137cefe989c686e4f76b03/papers/2026-12-bootstrap-sos-lean4/lean/BootstrapSOS/Engine.lean)
-- `theoretical-physics-quantum-gravity`: [`docs/license/OpenLadderDeontic.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/10a6cc6e30e8b5a30b137cefe989c686e4f76b03/docs/license/OpenLadderDeontic.lean)
-- `theoretical-physics-quantum-gravity`: [`papers/2026-12-chaotic-flows-sos-lean4/lean4/Certificates.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/10a6cc6e30e8b5a30b137cefe989c686e4f76b03/papers/2026-12-chaotic-flows-sos-lean4/lean4/Certificates.lean)
-- `theoretical-physics-quantum-gravity`: [`papers/2026-12-chaotic-flows-sos-lean4/lean4/Proofs.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/10a6cc6e30e8b5a30b137cefe989c686e4f76b03/papers/2026-12-chaotic-flows-sos-lean4/lean4/Proofs.lean)
+- `algebraic-geometry`: [`papers/2026-12-lrc-chowla-lean4/LrcMathlib/ToricMeasureBridge.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/c902d492b6ba77355d5ecd09cefb6880edd945d1/papers/2026-12-lrc-chowla-lean4/LrcMathlib/ToricMeasureBridge.lean)
+- `analysis`: [`papers/2026-12-lrc-chowla-lean4/LrcMathlib/FourierFKG.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/c902d492b6ba77355d5ecd09cefb6880edd945d1/papers/2026-12-lrc-chowla-lean4/LrcMathlib/FourierFKG.lean)
+- `probability-statistics`: [`papers/2026-12-lrc-chowla-lean4/LrcMathlib/ValuationConcentration.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/c902d492b6ba77355d5ecd09cefb6880edd945d1/papers/2026-12-lrc-chowla-lean4/LrcMathlib/ValuationConcentration.lean)
+- `tactics-meta-infrastructure`: [`papers/2026-12-bootstrap-sos-lean4/lean/BootstrapSOS.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/c902d492b6ba77355d5ecd09cefb6880edd945d1/papers/2026-12-bootstrap-sos-lean4/lean/BootstrapSOS.lean)
+- `tactics-meta-infrastructure`: [`papers/2026-12-bootstrap-sos-lean4/lean/BootstrapSOS/Certificates.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/c902d492b6ba77355d5ecd09cefb6880edd945d1/papers/2026-12-bootstrap-sos-lean4/lean/BootstrapSOS/Certificates.lean)
+- `tactics-meta-infrastructure`: [`papers/2026-12-bootstrap-sos-lean4/lean/BootstrapSOS/Engine.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/c902d492b6ba77355d5ecd09cefb6880edd945d1/papers/2026-12-bootstrap-sos-lean4/lean/BootstrapSOS/Engine.lean)
+- `theoretical-physics-quantum-gravity`: [`docs/license/OpenLadderDeontic.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/c902d492b6ba77355d5ecd09cefb6880edd945d1/docs/license/OpenLadderDeontic.lean)
+- `theoretical-physics-quantum-gravity`: [`papers/2026-12-chaotic-flows-sos-lean4/lean4/Certificates.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/c902d492b6ba77355d5ecd09cefb6880edd945d1/papers/2026-12-chaotic-flows-sos-lean4/lean4/Certificates.lean)
+- `theoretical-physics-quantum-gravity`: [`papers/2026-12-chaotic-flows-sos-lean4/lean4/Proofs.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/c902d492b6ba77355d5ecd09cefb6880edd945d1/papers/2026-12-chaotic-flows-sos-lean4/lean4/Proofs.lean)

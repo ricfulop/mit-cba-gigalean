@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lflowers01/cycles-weight-divisible-by-k
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `773e6c906b131b36ee17c635c7cdf516c23e1d8c`
+- **Pinned Commit (`main`):** `e316afb5cc142919a2313d49c4d304a22e2bc391`
 - **Formal Proof Files:** `13` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lflowers01__cycles-weight-divisible-by-k.jsonl.gz` (403 B)
-- **Upstream Git Size:** `1.88 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T20:43:21Z`
+- **Upstream Git Size:** `1.89 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T08:13:09Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Cycles of weight divisible by 3 at minimum degree 4 and parity-constrained abelian group extensions (arXiv:2407.01198v1).
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch lflowers01/cycles-weight-divisible-by-k --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CyclesMod3/WalkCycleAlgebra.lean`](https://github.com/lflowers01/cycles-weight-divisible-by-k/blob/773e6c906b131b36ee17c635c7cdf516c23e1d8c/CyclesMod3/WalkCycleAlgebra.lean)
-- `combinatorics`: [`Audit.lean`](https://github.com/lflowers01/cycles-weight-divisible-by-k/blob/773e6c906b131b36ee17c635c7cdf516c23e1d8c/Audit.lean)
-- `combinatorics`: [`Challenge.lean`](https://github.com/lflowers01/cycles-weight-divisible-by-k/blob/773e6c906b131b36ee17c635c7cdf516c23e1d8c/Challenge.lean)
-- `combinatorics`: [`CyclesMod3/ConnectedDeficitK3.lean`](https://github.com/lflowers01/cycles-weight-divisible-by-k/blob/773e6c906b131b36ee17c635c7cdf516c23e1d8c/CyclesMod3/ConnectedDeficitK3.lean)
+- `algebra`: [`CyclesMod3/WalkCycleAlgebra.lean`](https://github.com/lflowers01/cycles-weight-divisible-by-k/blob/e316afb5cc142919a2313d49c4d304a22e2bc391/CyclesMod3/WalkCycleAlgebra.lean)
+- `combinatorics`: [`Audit.lean`](https://github.com/lflowers01/cycles-weight-divisible-by-k/blob/e316afb5cc142919a2313d49c4d304a22e2bc391/Audit.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/lflowers01/cycles-weight-divisible-by-k/blob/e316afb5cc142919a2313d49c4d304a22e2bc391/Challenge.lean)
+- `combinatorics`: [`CyclesMod3/ConnectedDeficitK3.lean`](https://github.com/lflowers01/cycles-weight-divisible-by-k/blob/e316afb5cc142919a2313d49c4d304a22e2bc391/CyclesMod3/ConnectedDeficitK3.lean)

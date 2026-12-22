@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_grh-elliptic-curves-totally-real-cm
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `433cb44f64fc59b58e28434665c5030564d02052`
-- **Formal Proof Files:** `15` (out of `81` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `8e1d41bdfb3365c4f810a6be7553697e88e97da8`
+- **Formal Proof Files:** `15` (out of `95` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_grh-elliptic-curves-totally-real-cm.jsonl.gz` (407 B)
-- **Upstream Git Size:** `3.90 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T12:47:14Z`
+- **Upstream Git Size:** `4.59 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T11:51:51Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Excluding critical-line poles from one-sided Fejér estimates.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_grh-elliptic-curves-totally
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/david44hello/paper_grh-elliptic-curves-totally-real-cm/blob/433cb44f64fc59b58e28434665c5030564d02052/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/david44hello/paper_grh-elliptic-curves-totally-real-cm/blob/433cb44f64fc59b58e28434665c5030564d02052/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/HasseWeilHolomorphy.lean`](https://github.com/david44hello/paper_grh-elliptic-curves-totally-real-cm/blob/433cb44f64fc59b58e28434665c5030564d02052/lean/HasseWeilHolomorphy.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/david44hello/paper_grh-elliptic-curves-totally-real-cm/blob/8e1d41bdfb3365c4f810a6be7553697e88e97da8/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/david44hello/paper_grh-elliptic-curves-totally-real-cm/blob/8e1d41bdfb3365c4f810a6be7553697e88e97da8/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/HasseWeilHolomorphy.lean`](https://github.com/david44hello/paper_grh-elliptic-curves-totally-real-cm/blob/8e1d41bdfb3365c4f810a6be7553697e88e97da8/lean/HasseWeilHolomorphy.lean)

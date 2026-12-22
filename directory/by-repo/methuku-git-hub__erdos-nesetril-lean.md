@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/methuku-git-hub/erdos-nesetril-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lake_project`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d2831dd6c5afa86d5692eaff149833f0401ab46c`
+- **Pinned Commit (`main`):** `9b8a972a72b5f5337629a5cf64d084ad276eb24d`
 - **Formal Proof Files:** `9,958` (out of `9,970` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/methuku-git-hub__erdos-nesetril-lean.jsonl.gz` (67.8 KB)
-- **Upstream Git Size:** `210.23 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T02:00:04Z`
+- **Upstream Git Size:** `210.24 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-22T07:12:14Z`
 - **Notes:** Erdős–Nešetřil for large maximum degree. The root and its direct companion packages follow the project's Lake manifest.
 
 ## Agent Commands
@@ -40,13 +40,13 @@ python3 scripts/gigalean.py fetch methuku-git-hub/erdos-nesetril-lean --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`EN/Rounding/IdealRetention.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/d2831dd6c5afa86d5692eaff149833f0401ab46c/EN/Rounding/IdealRetention.lean)
-- `combinatorics`: [`EN.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/d2831dd6c5afa86d5692eaff149833f0401ab46c/EN.lean)
-- `combinatorics`: [`EN/Certificate/ReplayCertifiedSupport/Objective.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/d2831dd6c5afa86d5692eaff149833f0401ab46c/EN/Certificate/ReplayCertifiedSupport/Objective.lean)
-- `combinatorics`: [`EN/Certificate/ReplayDataCore.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/d2831dd6c5afa86d5692eaff149833f0401ab46c/EN/Certificate/ReplayDataCore.lean)
-- `information-game-theory`: [`EN/Extension/PairCapacity.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/d2831dd6c5afa86d5692eaff149833f0401ab46c/EN/Extension/PairCapacity.lean)
-- `number-theory`: [`EN/Extension/GeneralArithmetic.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/d2831dd6c5afa86d5692eaff149833f0401ab46c/EN/Extension/GeneralArithmetic.lean)
-- `number-theory`: [`EN/Extension/OddThreeArithmetic.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/d2831dd6c5afa86d5692eaff149833f0401ab46c/EN/Extension/OddThreeArithmetic.lean)
-- `number-theory`: [`EN/Extension/OddThreePartition.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/d2831dd6c5afa86d5692eaff149833f0401ab46c/EN/Extension/OddThreePartition.lean)
-- `optimization-numerical`: [`vendor/fixed-point-theorems/FixedPointTheorems/convex_homeos.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/d2831dd6c5afa86d5692eaff149833f0401ab46c/vendor/fixed-point-theorems/FixedPointTheorems/convex_homeos.lean)
-- `probability-statistics`: [`EN/Rounding/UniformConcentration.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/d2831dd6c5afa86d5692eaff149833f0401ab46c/EN/Rounding/UniformConcentration.lean)
+- `algebra`: [`EN/Rounding/IdealRetention.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/9b8a972a72b5f5337629a5cf64d084ad276eb24d/EN/Rounding/IdealRetention.lean)
+- `combinatorics`: [`EN.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/9b8a972a72b5f5337629a5cf64d084ad276eb24d/EN.lean)
+- `combinatorics`: [`EN/Certificate/ReplayCertifiedSupport/Objective.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/9b8a972a72b5f5337629a5cf64d084ad276eb24d/EN/Certificate/ReplayCertifiedSupport/Objective.lean)
+- `combinatorics`: [`EN/Certificate/ReplayDataCore.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/9b8a972a72b5f5337629a5cf64d084ad276eb24d/EN/Certificate/ReplayDataCore.lean)
+- `information-game-theory`: [`EN/Extension/PairCapacity.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/9b8a972a72b5f5337629a5cf64d084ad276eb24d/EN/Extension/PairCapacity.lean)
+- `number-theory`: [`EN/Extension/GeneralArithmetic.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/9b8a972a72b5f5337629a5cf64d084ad276eb24d/EN/Extension/GeneralArithmetic.lean)
+- `number-theory`: [`EN/Extension/OddThreeArithmetic.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/9b8a972a72b5f5337629a5cf64d084ad276eb24d/EN/Extension/OddThreeArithmetic.lean)
+- `number-theory`: [`EN/Extension/OddThreePartition.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/9b8a972a72b5f5337629a5cf64d084ad276eb24d/EN/Extension/OddThreePartition.lean)
+- `optimization-numerical`: [`vendor/fixed-point-theorems/FixedPointTheorems/convex_homeos.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/9b8a972a72b5f5337629a5cf64d084ad276eb24d/vendor/fixed-point-theorems/FixedPointTheorems/convex_homeos.lean)
+- `probability-statistics`: [`EN/Rounding/UniformConcentration.lean`](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/9b8a972a72b5f5337629a5cf64d084ad276eb24d/EN/Rounding/UniformConcentration.lean)
