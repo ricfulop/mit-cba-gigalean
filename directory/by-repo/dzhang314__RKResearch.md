@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dzhang314/RKResearch
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b3f55a16e278e4d219abe367ebc02ebff1d894fd`
+- **Pinned Commit (`main`):** `bcdc8bfd217a35413e7bfe428d52becd5090acbe`
 - **Formal Proof Files:** `17,437` (out of `72,345` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dzhang314__RKResearch.jsonl.gz` (207.2 KB)
-- **Upstream Git Size:** `260.46 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T17:32:26Z`
+- **Upstream Git Size:** `261.29 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T23:31:14Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch dzhang314/RKResearch --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ai-generated/palomar/erk11/LeakPolynomialCode.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/palomar/erk11/LeakPolynomialCode.lean)
-- `algebra`: [`ai-generated/palomar/erk11/LeakPolynomialReal.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/palomar/erk11/LeakPolynomialReal.lean)
-- `algebra`: [`ai-generated/palomar/erk11/PrefixRankAlgebra.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/palomar/erk11/PrefixRankAlgebra.lean)
-- `algebraic-geometry`: [`ai-generated/research/dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth/M5InvariantCubicRepeat.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/research/dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth/M5InvariantCubicRepeat.lean)
-- `algebraic-geometry`: [`ai-generated/research/erk12-eighteen-native-common-opening-scheme/ERK12WidthEighteenCommonOpeningScheme.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/research/erk12-eighteen-native-common-opening-scheme/ERK12WidthEighteenCommonOpeningScheme.lean)
-- `algebraic-geometry`: [`ai-generated/research/erk12-eighteen-native-spread-common-opening-scheme/ERK12WidthEighteenSpreadCommonOpeningScheme.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/research/erk12-eighteen-native-spread-common-opening-scheme/ERK12WidthEighteenSpreadCommonOpeningScheme.lean)
-- `analysis`: [`ai-generated/palomar/erk11/BanachRoot.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/palomar/erk11/BanachRoot.lean)
-- `analysis`: [`ai-generated/palomar/erk11/RKCert/ReviewedNative/EndpointCauchy.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/palomar/erk11/RKCert/ReviewedNative/EndpointCauchy.lean)
-- `analysis`: [`ai-generated/palomar/erk11/RKCert/ReviewedNative/FiniteCauchy.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/palomar/erk11/RKCert/ReviewedNative/FiniteCauchy.lean)
-- `combinatorics`: [`ai-generated/palomar/erk11/AdjGraph.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/palomar/erk11/AdjGraph.lean)
-- `combinatorics`: [`ai-generated/palomar/erk11/BindGraph.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/palomar/erk11/BindGraph.lean)
-- `combinatorics`: [`ai-generated/palomar/erk11/CardGraph.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/palomar/erk11/CardGraph.lean)
-- `computer-science-verification`: [`ai-generated/palomar/erk11/RKCert/ReviewedNative/ERKProfileCompression.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/palomar/erk11/RKCert/ReviewedNative/ERKProfileCompression.lean)
-- `computer-science-verification`: [`ai-generated/research/erk-finite-compression-next-profile-and-unit-tail/ERK12WidthEighteenNonalignedUnitTail.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/research/erk-finite-compression-next-profile-and-unit-tail/ERK12WidthEighteenNonalignedUnitTail.lean)
-- `computer-science-verification`: [`ai-generated/research/erk-finite-compression-next-profile-and-unit-tail/ERKFiniteTreeRankCompressionNext.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/ai-generated/research/erk-finite-compression-next-profile-and-unit-tail/ERKFiniteTreeRankCompressionNext.lean)
-- `formalized-papers-general`: [`RKResearch.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/RKResearch.lean)
-- `formalized-papers-general`: [`RKResearch/ERK.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/RKResearch/ERK.lean)
-- `formalized-papers-general`: [`RKResearch/FiniteRootedTree.lean`](https://github.com/dzhang314/RKResearch/blob/b3f55a16e278e4d219abe367ebc02ebff1d894fd/RKResearch/FiniteRootedTree.lean)
+- `algebra`: [`ai-generated/palomar/erk11/LeakPolynomialCode.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/palomar/erk11/LeakPolynomialCode.lean)
+- `algebra`: [`ai-generated/palomar/erk11/LeakPolynomialReal.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/palomar/erk11/LeakPolynomialReal.lean)
+- `algebra`: [`ai-generated/palomar/erk11/PrefixRankAlgebra.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/palomar/erk11/PrefixRankAlgebra.lean)
+- `algebraic-geometry`: [`ai-generated/research/dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth/M5InvariantCubicRepeat.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/research/dirk14-m5-nonzero-pool-invariant-cubic-divisor-repeated-fourth/M5InvariantCubicRepeat.lean)
+- `algebraic-geometry`: [`ai-generated/research/erk12-eighteen-native-common-opening-scheme/ERK12WidthEighteenCommonOpeningScheme.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/research/erk12-eighteen-native-common-opening-scheme/ERK12WidthEighteenCommonOpeningScheme.lean)
+- `algebraic-geometry`: [`ai-generated/research/erk12-eighteen-native-spread-common-opening-scheme/ERK12WidthEighteenSpreadCommonOpeningScheme.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/research/erk12-eighteen-native-spread-common-opening-scheme/ERK12WidthEighteenSpreadCommonOpeningScheme.lean)
+- `analysis`: [`ai-generated/palomar/erk11/BanachRoot.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/palomar/erk11/BanachRoot.lean)
+- `analysis`: [`ai-generated/palomar/erk11/RKCert/ReviewedNative/EndpointCauchy.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/palomar/erk11/RKCert/ReviewedNative/EndpointCauchy.lean)
+- `analysis`: [`ai-generated/palomar/erk11/RKCert/ReviewedNative/FiniteCauchy.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/palomar/erk11/RKCert/ReviewedNative/FiniteCauchy.lean)
+- `combinatorics`: [`ai-generated/palomar/erk11/AdjGraph.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/palomar/erk11/AdjGraph.lean)
+- `combinatorics`: [`ai-generated/palomar/erk11/BindGraph.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/palomar/erk11/BindGraph.lean)
+- `combinatorics`: [`ai-generated/palomar/erk11/CardGraph.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/palomar/erk11/CardGraph.lean)
+- `computer-science-verification`: [`ai-generated/palomar/erk11/RKCert/ReviewedNative/ERKProfileCompression.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/palomar/erk11/RKCert/ReviewedNative/ERKProfileCompression.lean)
+- `computer-science-verification`: [`ai-generated/research/erk-finite-compression-next-profile-and-unit-tail/ERK12WidthEighteenNonalignedUnitTail.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/research/erk-finite-compression-next-profile-and-unit-tail/ERK12WidthEighteenNonalignedUnitTail.lean)
+- `computer-science-verification`: [`ai-generated/research/erk-finite-compression-next-profile-and-unit-tail/ERKFiniteTreeRankCompressionNext.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/ai-generated/research/erk-finite-compression-next-profile-and-unit-tail/ERKFiniteTreeRankCompressionNext.lean)
+- `formalized-papers-general`: [`RKResearch.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/RKResearch.lean)
+- `formalized-papers-general`: [`RKResearch/ERK.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/RKResearch/ERK.lean)
+- `formalized-papers-general`: [`RKResearch/FiniteRootedTree.lean`](https://github.com/dzhang314/RKResearch/blob/bcdc8bfd217a35413e7bfe428d52becd5090acbe/RKResearch/FiniteRootedTree.lean)

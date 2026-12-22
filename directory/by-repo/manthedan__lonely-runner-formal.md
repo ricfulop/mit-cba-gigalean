@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4eccf8a0e8f7fd7ca5f537958077b4a1e6d94bf4`
 - **Formal Proof Files:** `924` (out of `1,003` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/manthedan__lonely-runner-formal.jsonl.gz` (9.9 KB)
-- **Upstream Git Size:** `2.03 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T17:32:57Z`
+- **Upstream Git Size:** `2.06 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T23:28:12Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A uniform large-cofactor theorem for the rank-three Davenport problem.
 
 ## Agent Commands

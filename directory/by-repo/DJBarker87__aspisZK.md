@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DJBarker87/aspisZK
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f6629aaf7837dc4e87d3f61d212505f06a7bc60d`
+- **Pinned Commit (`main`):** `3ff8c6771acdf7a1e0ee25442aa74677453263f8`
 - **Formal Proof Files:** `13,302` (out of `16,906` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DJBarker87__aspisZK.jsonl.gz` (141.2 KB)
-- **Upstream Git Size:** `1.79 GB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T23:05:48Z`
+- **Upstream Git Size:** `1.82 GB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T22:02:43Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch DJBarker87/aspisZK --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`history/runs/superseded-lean/docs/research/future-version/lean/refine/AspisSemanticFieldTransport.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/history/runs/superseded-lean/docs/research/future-version/lean/refine/AspisSemanticFieldTransport.lean)
-- `algebra`: [`history/runs/superseded-lean/evidence/pv-i3-20261118/lean/I3BooleanSuffixAdjacency.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/history/runs/superseded-lean/evidence/pv-i3-20261118/lean/I3BooleanSuffixAdjacency.lean)
-- `algebra`: [`history/runs/superseded-lean/evidence/pv-i3-20261118/lean/I3RoundBoundaryPolynomial.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/history/runs/superseded-lean/evidence/pv-i3-20261118/lean/I3RoundBoundaryPolynomial.lean)
-- `algebraic-geometry`: [`proofs/foundations/core/ActualScaledDivisorMonic.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/proofs/foundations/core/ActualScaledDivisorMonic.lean)
-- `category-theory`: [`proofs/foundations/core/CanonicalCutEnrichedTranscript.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/proofs/foundations/core/CanonicalCutEnrichedTranscript.lean)
-- `category-theory`: [`proofs/foundations/core/RawEnrichedOpeningWordIdentity.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/proofs/foundations/core/RawEnrichedOpeningWordIdentity.lean)
-- `combinatorics`: [`proofs/foundations/core/AspisFormal/K1/V7ExactCorrelatedAgreementIncidence.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/proofs/foundations/core/AspisFormal/K1/V7ExactCorrelatedAgreementIncidence.lean)
-- `combinatorics`: [`proofs/foundations/core/GSArrayMatchingCount.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/proofs/foundations/core/GSArrayMatchingCount.lean)
-- `combinatorics`: [`proofs/foundations/core/OraclePortMatchingRewordC6.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/proofs/foundations/core/OraclePortMatchingRewordC6.lean)
-- `computer-science-verification`: [`build/proofs/audit/CleanAudit.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/build/proofs/audit/CleanAudit.lean)
-- `computer-science-verification`: [`build/proofs/audit/EpschkAudit.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/build/proofs/audit/EpschkAudit.lean)
-- `computer-science-verification`: [`build/proofs/audit/ExtractorCheck.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/build/proofs/audit/ExtractorCheck.lean)
-- `geometry-topology`: [`proofs/foundations/core/CompPoly/Univariate/EuclideanAlgorithm.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/proofs/foundations/core/CompPoly/Univariate/EuclideanAlgorithm.lean)
-- `geometry-topology`: [`proofs/privacy/many-payments/lean/CampMetricCore.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/proofs/privacy/many-payments/lean/CampMetricCore.lean)
-- `hardware-circuits-zk`: [`history/runs/superseded-lean/evidence/pv-i3-20261118/lean/CompilerRowPoseidonColumns25.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/history/runs/superseded-lean/evidence/pv-i3-20261118/lean/CompilerRowPoseidonColumns25.lean)
-- `hardware-circuits-zk`: [`history/runs/superseded-lean/evidence/pv-i3-20261118/lean/CompilerRowPoseidonRows25.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/history/runs/superseded-lean/evidence/pv-i3-20261118/lean/CompilerRowPoseidonRows25.lean)
-- `hardware-circuits-zk`: [`history/runs/superseded-lean/evidence/pv-i3-20261118/lean/CompilerRowPoseidonStmtEval29.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/history/runs/superseded-lean/evidence/pv-i3-20261118/lean/CompilerRowPoseidonStmtEval29.lean)
-- `information-game-theory`: [`history/runs/superseded-lean/evidence/v1close-20261130/lean/vendor-ms-carriers/UnionGame.lean`](https://github.com/DJBarker87/aspisZK/blob/f6629aaf7837dc4e87d3f61d212505f06a7bc60d/history/runs/superseded-lean/evidence/v1close-20261130/lean/vendor-ms-carriers/UnionGame.lean)
+- `algebra`: [`history/runs/superseded-lean/docs/research/future-version/lean/refine/AspisSemanticFieldTransport.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/history/runs/superseded-lean/docs/research/future-version/lean/refine/AspisSemanticFieldTransport.lean)
+- `algebra`: [`history/runs/superseded-lean/evidence/pv-i3-20261118/lean/I3BooleanSuffixAdjacency.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/history/runs/superseded-lean/evidence/pv-i3-20261118/lean/I3BooleanSuffixAdjacency.lean)
+- `algebra`: [`history/runs/superseded-lean/evidence/pv-i3-20261118/lean/I3RoundBoundaryPolynomial.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/history/runs/superseded-lean/evidence/pv-i3-20261118/lean/I3RoundBoundaryPolynomial.lean)
+- `algebraic-geometry`: [`proofs/foundations/core/ActualScaledDivisorMonic.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/proofs/foundations/core/ActualScaledDivisorMonic.lean)
+- `category-theory`: [`proofs/foundations/core/CanonicalCutEnrichedTranscript.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/proofs/foundations/core/CanonicalCutEnrichedTranscript.lean)
+- `category-theory`: [`proofs/foundations/core/RawEnrichedOpeningWordIdentity.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/proofs/foundations/core/RawEnrichedOpeningWordIdentity.lean)
+- `combinatorics`: [`proofs/foundations/core/AspisFormal/K1/V7ExactCorrelatedAgreementIncidence.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/proofs/foundations/core/AspisFormal/K1/V7ExactCorrelatedAgreementIncidence.lean)
+- `combinatorics`: [`proofs/foundations/core/GSArrayMatchingCount.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/proofs/foundations/core/GSArrayMatchingCount.lean)
+- `combinatorics`: [`proofs/foundations/core/OraclePortMatchingRewordC6.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/proofs/foundations/core/OraclePortMatchingRewordC6.lean)
+- `computer-science-verification`: [`build/proofs/audit/CleanAudit.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/build/proofs/audit/CleanAudit.lean)
+- `computer-science-verification`: [`build/proofs/audit/EpschkAudit.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/build/proofs/audit/EpschkAudit.lean)
+- `computer-science-verification`: [`build/proofs/audit/ExtractorCheck.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/build/proofs/audit/ExtractorCheck.lean)
+- `geometry-topology`: [`proofs/foundations/core/CompPoly/Univariate/EuclideanAlgorithm.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/proofs/foundations/core/CompPoly/Univariate/EuclideanAlgorithm.lean)
+- `geometry-topology`: [`proofs/privacy/many-payments/lean/CampMetricCore.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/proofs/privacy/many-payments/lean/CampMetricCore.lean)
+- `hardware-circuits-zk`: [`history/runs/superseded-lean/evidence/pv-i3-20261118/lean/CompilerRowPoseidonColumns25.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/history/runs/superseded-lean/evidence/pv-i3-20261118/lean/CompilerRowPoseidonColumns25.lean)
+- `hardware-circuits-zk`: [`history/runs/superseded-lean/evidence/pv-i3-20261118/lean/CompilerRowPoseidonRows25.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/history/runs/superseded-lean/evidence/pv-i3-20261118/lean/CompilerRowPoseidonRows25.lean)
+- `hardware-circuits-zk`: [`history/runs/superseded-lean/evidence/pv-i3-20261118/lean/CompilerRowPoseidonStmtEval29.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/history/runs/superseded-lean/evidence/pv-i3-20261118/lean/CompilerRowPoseidonStmtEval29.lean)
+- `information-game-theory`: [`history/runs/superseded-lean/evidence/v1close-20261130/lean/vendor-ms-carriers/UnionGame.lean`](https://github.com/DJBarker87/aspisZK/blob/3ff8c6771acdf7a1e0ee25442aa74677453263f8/history/runs/superseded-lean/evidence/v1close-20261130/lean/vendor-ms-carriers/UnionGame.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/akopjan/math
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4961c47f666aea647bee3e294b4a1160d7b67285`
-- **Formal Proof Files:** `1,951` (out of `2,262` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/akopjan__math.jsonl.gz` (25.3 KB)
-- **Upstream Git Size:** `14.19 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T04:26:50Z`
+- **Pinned Commit (`main`):** `735d4c6367220c7183e40ecaf109815faed9c6ac`
+- **Formal Proof Files:** `1,978` (out of `2,299` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/akopjan__math.jsonl.gz` (25.6 KB)
+- **Upstream Git Size:** `14.82 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T18:28:38Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Piercing boxes in high dimension.
 
 ## Agent Commands
@@ -19,7 +19,7 @@ python3 scripts/gigalean.py fetch akopjan/math --dest .cache/checkouts
 | Domain | Files |
 |---|---:|
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 967 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 410 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 437 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 254 |
 | [`number-theory`](../by-domain/number-theory.md) | 174 |
 | [`analysis`](../by-domain/analysis.md) | 44 |
@@ -49,31 +49,31 @@ python3 scripts/gigalean.py fetch akopjan/math --dest .cache/checkouts
 | `geometry-topology` | `HamSandwich` | 47 |
 | `optimization-numerical` | `Grunbaum-counterexample` | 37 |
 | `number-theory` | `toptverbert-nandakumar` | 28 |
+| `optimization-numerical` | `PL-Nash-Burago-Zalgaller` | 27 |
 | `formalized-papers-general` | `Dolnikov-Karasev-Gromov-Milman` | 26 |
 | `analysis` | `anti-duerer` | 25 |
 | `optimization-numerical` | `toptverbert-nandakumar` | 23 |
 | `formalized-papers-general` | `Box-piercing` | 22 |
 | `computer-science-verification` | `toptverbert-nandakumar` | 16 |
 | `analysis` | `NRR-AAK` | 14 |
-| `geometry-topology` | `anti-duerer` | 13 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Box-piercing/PolynomialLabels.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/Box-piercing/PolynomialLabels.lean)
-- `algebra`: [`Dolnikov-Karasev-Gromov-Milman/RequestProject/Dvoretzky/Dold/Algebra.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/Dolnikov-Karasev-Gromov-Milman/RequestProject/Dvoretzky/Dold/Algebra.lean)
-- `algebra`: [`Dolnikov-Karasev-Gromov-Milman/RequestProject/Dvoretzky/ElemAb/Algebra.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/Dolnikov-Karasev-Gromov-Milman/RequestProject/Dvoretzky/ElemAb/Algebra.lean)
-- `analysis`: [`Box-piercing/Asymptotic.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/Box-piercing/Asymptotic.lean)
-- `analysis`: [`Grunbaum-counterexample/checks/Analytic.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/Grunbaum-counterexample/checks/Analytic.lean)
-- `analysis`: [`HamSandwich/HamSandwich/SphereOddDegree/AlgebraicTopology/BarycentricSubdivisionHomotopyOperator.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/HamSandwich/HamSandwich/SphereOddDegree/AlgebraicTopology/BarycentricSubdivisionHomotopyOperator.lean)
-- `category-theory`: [`toptverbert-nandakumar/Submission/Hurewicz/SingularKan.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/toptverbert-nandakumar/Submission/Hurewicz/SingularKan.lean)
-- `combinatorics`: [`NRR-AAK/NRR/EMP/VariableBody/CanonicalCellGraph.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/NRR-AAK/NRR/EMP/VariableBody/CanonicalCellGraph.lean)
-- `combinatorics`: [`NRR-AAK/NRR/EMP/VariableBody/ClosedGraph.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/NRR-AAK/NRR/EMP/VariableBody/ClosedGraph.lean)
-- `combinatorics`: [`anti-duerer/AntiDurer/Incidence.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/anti-duerer/AntiDurer/Incidence.lean)
-- `computer-science-verification`: [`toptverbert-nandakumar/AkopyanResearch/Completion/MappingCylinderCompression.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/toptverbert-nandakumar/AkopyanResearch/Completion/MappingCylinderCompression.lean)
-- `computer-science-verification`: [`toptverbert-nandakumar/Submission/Hurewicz/Compression.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/toptverbert-nandakumar/Submission/Hurewicz/Compression.lean)
-- `computer-science-verification`: [`toptverbert-nandakumar/Submission/WhiteheadTheorem/RelHomotopyGroup/Compression.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/toptverbert-nandakumar/Submission/WhiteheadTheorem/RelHomotopyGroup/Compression.lean)
-- `formalized-papers-general`: [`Box-piercing/Auxiliary.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/Box-piercing/Auxiliary.lean)
-- `formalized-papers-general`: [`Box-piercing/Challenge.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/Box-piercing/Challenge.lean)
-- `formalized-papers-general`: [`Box-piercing/Clique.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/Box-piercing/Clique.lean)
-- `geometry-topology`: [`HamSandwich/HamSandwich/AlgebraicTopology/Degree.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/HamSandwich/HamSandwich/AlgebraicTopology/Degree.lean)
-- `geometry-topology`: [`HamSandwich/HamSandwich/AlgebraicTopology/ProjectiveSpaceCohomology.lean`](https://github.com/akopjan/math/blob/4961c47f666aea647bee3e294b4a1160d7b67285/HamSandwich/HamSandwich/AlgebraicTopology/ProjectiveSpaceCohomology.lean)
+- `algebra`: [`Box-piercing/PolynomialLabels.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/Box-piercing/PolynomialLabels.lean)
+- `algebra`: [`Dolnikov-Karasev-Gromov-Milman/RequestProject/Dvoretzky/Dold/Algebra.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/Dolnikov-Karasev-Gromov-Milman/RequestProject/Dvoretzky/Dold/Algebra.lean)
+- `algebra`: [`Dolnikov-Karasev-Gromov-Milman/RequestProject/Dvoretzky/ElemAb/Algebra.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/Dolnikov-Karasev-Gromov-Milman/RequestProject/Dvoretzky/ElemAb/Algebra.lean)
+- `analysis`: [`Box-piercing/Asymptotic.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/Box-piercing/Asymptotic.lean)
+- `analysis`: [`Grunbaum-counterexample/checks/Analytic.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/Grunbaum-counterexample/checks/Analytic.lean)
+- `analysis`: [`HamSandwich/HamSandwich/SphereOddDegree/AlgebraicTopology/BarycentricSubdivisionHomotopyOperator.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/HamSandwich/HamSandwich/SphereOddDegree/AlgebraicTopology/BarycentricSubdivisionHomotopyOperator.lean)
+- `category-theory`: [`toptverbert-nandakumar/Submission/Hurewicz/SingularKan.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/toptverbert-nandakumar/Submission/Hurewicz/SingularKan.lean)
+- `combinatorics`: [`NRR-AAK/NRR/EMP/VariableBody/CanonicalCellGraph.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/NRR-AAK/NRR/EMP/VariableBody/CanonicalCellGraph.lean)
+- `combinatorics`: [`NRR-AAK/NRR/EMP/VariableBody/ClosedGraph.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/NRR-AAK/NRR/EMP/VariableBody/ClosedGraph.lean)
+- `combinatorics`: [`anti-duerer/AntiDurer/Incidence.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/anti-duerer/AntiDurer/Incidence.lean)
+- `computer-science-verification`: [`toptverbert-nandakumar/AkopyanResearch/Completion/MappingCylinderCompression.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/toptverbert-nandakumar/AkopyanResearch/Completion/MappingCylinderCompression.lean)
+- `computer-science-verification`: [`toptverbert-nandakumar/Submission/Hurewicz/Compression.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/toptverbert-nandakumar/Submission/Hurewicz/Compression.lean)
+- `computer-science-verification`: [`toptverbert-nandakumar/Submission/WhiteheadTheorem/RelHomotopyGroup/Compression.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/toptverbert-nandakumar/Submission/WhiteheadTheorem/RelHomotopyGroup/Compression.lean)
+- `formalized-papers-general`: [`Box-piercing/Auxiliary.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/Box-piercing/Auxiliary.lean)
+- `formalized-papers-general`: [`Box-piercing/Challenge.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/Box-piercing/Challenge.lean)
+- `formalized-papers-general`: [`Box-piercing/Clique.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/Box-piercing/Clique.lean)
+- `geometry-topology`: [`HamSandwich/HamSandwich/AlgebraicTopology/Degree.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/HamSandwich/HamSandwich/AlgebraicTopology/Degree.lean)
+- `geometry-topology`: [`HamSandwich/HamSandwich/AlgebraicTopology/ProjectiveSpaceCohomology.lean`](https://github.com/akopjan/math/blob/735d4c6367220c7183e40ecaf109815faed9c6ac/HamSandwich/HamSandwich/AlgebraicTopology/ProjectiveSpaceCohomology.lean)
