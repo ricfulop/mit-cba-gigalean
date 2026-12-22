@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `92d87bf2d98fbdde7027ff6ad7e0bdaddcd1a4fb`
 - **Formal Proof Files:** `90,786` (out of `128,472` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/epoch-research__LeanOpenProblems-results__part01.jsonl.gz`, `index/repos/epoch-research__LeanOpenProblems-results__part02.jsonl.gz`, `index/repos/epoch-research__LeanOpenProblems-results__part03.jsonl.gz`, `index/repos/epoch-research__LeanOpenProblems-results__part04.jsonl.gz` (1007.4 KB)
-- **Upstream Git Size:** `508.46 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Upstream Git Size:** `508.46 MB` | **Stars:** `4` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T17:54:26Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
