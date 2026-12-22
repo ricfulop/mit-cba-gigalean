@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6b88beb47aca8505e4677b72e1a93dda014e82ee`
 - **Formal Proof Files:** `273` (out of `304` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__abelian-surface-uniform-torsion.jsonl.gz` (3.4 KB)
-- **Upstream Git Size:** `2.92 MB` | **Stars:** `15` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `2.92 MB` | **Stars:** `16` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T19:55:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

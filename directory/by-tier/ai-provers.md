@@ -2,13 +2,13 @@
 
 Neural theorem provers, Lean REPL environments, corpora extractors, and cross-prover translators.
 
-- **Repositories:** `26` | **Total Formal Files:** `21,573`
+- **Repositories:** `26` | **Total Formal Files:** `21,687`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`Beneficial-AI-Foundation/vericoding`](../by-repo/Beneficial-AI-Foundation__vericoding.md) | `lean4` | `curated` | 8,686 | `tactics-meta-infrastructure` | `b265a3b2bc` |
 | [`Uncharted-Intelligence/leaner`](../by-repo/Uncharted-Intelligence__leaner.md) | `lean4` | `curated` | 7,441 | `tactics-meta-infrastructure` | `73098b0e16` |
-| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 3,624 | `tactics-meta-infrastructure` | `7a627f32d9` |
+| [`vjeux/slean`](../by-repo/vjeux__slean.md) | `lean4` | `curated` | 3,738 | `tactics-meta-infrastructure` | `43d7abc129` |
 | [`ByteDance-Seed/Seed-Prover`](../by-repo/ByteDance-Seed__Seed-Prover.md) | `lean4` | `curated` | 553 | `ai-provers-benchmarks` | `38c59cebaf` |
 | [`stubbi/qed`](../by-repo/stubbi__qed.md) | `lean4` | `curated` | 253 | `tactics-meta-infrastructure` | `b3356f9b69` |
 | [`mortarsanjaya/IMOSLLean4`](../by-repo/mortarsanjaya__IMOSLLean4.md) | `lean4` | `curated` | 230 | `ai-provers-benchmarks` | `883b0326e5` |
@@ -31,4 +31,4 @@ Neural theorem provers, Lean REPL environments, corpora extractors, and cross-pr
 | [`InternLM/InternLM-Math`](../by-repo/InternLM__InternLM-Math.md) | `lean4` | `curated` | 1 | `ai-provers-benchmarks` | `eaead17b7b` |
 | [`Goedel-LM/Goedel-Prover`](../by-repo/Goedel-LM__Goedel-Prover.md) | `lean4` | `curated` | 0 | `ai-provers-benchmarks` | `d80349d93a` |
 | [`deepseek-ai/DeepSeek-Prover-V2`](../by-repo/deepseek-ai__DeepSeek-Prover-V2.md) | `lean4` | `curated` | 0 | `ai-provers-benchmarks` | `e598a57ea3` |
-| [`harmonic-ai/aristotle`](../by-repo/harmonic-ai__aristotle.md) | `lean4` | `curated` | 0 | `ai-provers-benchmarks` | `c37ff23926` |
+| [`harmonic-ai/aristotle`](../by-repo/harmonic-ai__aristotle.md) | `lean4` | `curated` | 0 | `ai-provers-benchmarks` | `f0718f58a9` |

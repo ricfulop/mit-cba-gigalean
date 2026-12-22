@@ -2,15 +2,15 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `186,449`
-- **Contributing Repositories:** `565`
+- **Total Formal Files:** `186,596`
+- **Contributing Repositories:** `568`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 40,285 | 73,584 | `7b1a9e7c` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 26,915 | 83,431 | `e8ec78fa` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 26,915 | 83,431 | `c84cb426` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 26,860 | 228,491 | `a41915e0` |
 | [`joangorting/lean-danish-law`](../by-repo/joangorting__lean-danish-law.md) | 16,479 | 16,611 | `da4d744d` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | 9,446 | 9,449 | `b8c4a771` |
@@ -23,12 +23,12 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 175,187 | `7cbf7a0c` |
 | [`silverdavi/lonely-runner-ten-palomar`](../by-repo/silverdavi__lonely-runner-ten-palomar.md) | 1,524 | 1,525 | `13c84483` |
 | [`nuodeng33/open-math-lean-studies`](../by-repo/nuodeng33__open-math-lean-studies.md) | 1,484 | 1,792 | `3f64333b` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,482 | 112,161 | `eb14c088` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,483 | 112,178 | `93802bab` |
 | [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | 1,464 | 1,568 | `4da8d63b` |
 | [`philipp-svinger/Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds`](../by-repo/philipp-svinger__Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds.md) | 1,292 | 1,979 | `0ca79aee` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 1,196 | 116,283 | `22bdbfa5` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 1,206 | 116,784 | `40aef41c` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 1,069 | 287,698 | `dc2cb6b4` |
-| [`deancureton/MovingSofa`](../by-repo/deancureton__MovingSofa.md) | 1,026 | 1,425 | `4d556913` |
+| [`TUMcps/CORALean`](../by-repo/TUMcps__CORALean.md) | 1,032 | 11,615 | `49d57582` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -52,7 +52,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `FA3` | 1,699 |
 | `_ports` | 1,608 |
 | `LRC89` | 1,497 |
-| `LeanPool` | 1,490 |
+| `LeanPool` | 1,491 |
 
 ## Sample Indexed Modules
 

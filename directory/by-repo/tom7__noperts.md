@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f49925a650958c3080f8bda445d96be537fa48bc`
 - **Formal Proof Files:** `560` (out of `820` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tom7__noperts.jsonl.gz` (6.1 KB)
-- **Upstream Git Size:** `56.02 MB` | **Stars:** `22` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T20:55:04Z`
+- **Upstream Git Size:** `56.05 MB` | **Stars:** `22` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T04:35:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

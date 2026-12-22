@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9a5eebc36665bd999f51535264e39a324909889f`
 - **Formal Proof Files:** `9` (out of `91` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catskillsresearch__pedersen-2014.jsonl.gz` (324 B)
-- **Upstream Git Size:** `6.44 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `8.42 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-21T23:38:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Comparative Expectations (Pedersen, Studia Logica 2014) in Lean 4.
 

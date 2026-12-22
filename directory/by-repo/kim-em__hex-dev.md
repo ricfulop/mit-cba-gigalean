@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kim-em/hex-dev
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `626ba02f555d60a70ede0c2c253aeaf05d63da6a`
-- **Formal Proof Files:** `5,703` (out of `72,085` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/kim-em__hex-dev.jsonl.gz` (60.8 KB)
+- **Pinned Commit (`main`):** `31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a`
+- **Formal Proof Files:** `5,710` (out of `72,099` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/kim-em__hex-dev.jsonl.gz` (60.9 KB)
 - **Upstream Git Size:** `6.60 GB` | **Stars:** `26` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T00:26:55Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T05:58:36Z`
 - **Notes:** Development monorepo for Hex: verified computational algebra in Lean 4 (Scott Morrison / Lean FRO).
 
 ## Agent Commands
@@ -18,11 +18,11 @@ python3 scripts/gigalean.py fetch kim-em/hex-dev --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebra`](../by-domain/algebra.md) | 4,198 |
+| [`algebra`](../by-domain/algebra.md) | 4,199 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 959 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 177 |
-| [`number-theory`](../by-domain/number-theory.md) | 112 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 108 |
+| [`number-theory`](../by-domain/number-theory.md) | 113 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 113 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 95 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 13 |
 | [`analysis`](../by-domain/analysis.md) | 8 |
@@ -43,7 +43,7 @@ python3 scripts/gigalean.py fetch kim-em/hex-dev --dest .cache/checkouts
 | `algebra` | `conformance` | 780 |
 | `algebra` | `bench` | 565 |
 | `algebra` | `HexRealClosureTheory` | 235 |
-| `algebra` | `HexGroebnerTheory` | 224 |
+| `algebra` | `HexGroebnerTheory` | 225 |
 | `algebra` | `HexConway` | 216 |
 | `algebra` | `Root` | 147 |
 | `algebra` | `HexPermGroup` | 122 |
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch kim-em/hex-dev --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Hex.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/Hex.lean)
-- `algebra`: [`Hex/BenchOracle/Carriers.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/Hex/BenchOracle/Carriers.lean)
-- `algebra`: [`Hex/BenchOracle/Flint.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/Hex/BenchOracle/Flint.lean)
-- `algebraic-geometry`: [`HexIntFactor/DivisorEnumeration.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/HexIntFactor/DivisorEnumeration.lean)
-- `algebraic-geometry`: [`HexPolySmith/Divisor.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/HexPolySmith/Divisor.lean)
-- `algebraic-geometry`: [`HexSmith/Divisor.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/HexSmith/Divisor.lean)
-- `analysis`: [`HexCAD/LaplaceWork.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/HexCAD/LaplaceWork.lean)
-- `analysis`: [`HexCoverings/LaplaceWork.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/HexCoverings/LaplaceWork.lean)
-- `analysis`: [`HexCoveringsTheory/Analytic.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/HexCoveringsTheory/Analytic.lean)
-- `combinatorics`: [`HexBerlekampZassenhaus/Lattice.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/HexBerlekampZassenhaus/Lattice.lean)
-- `combinatorics`: [`HexBerlekampZassenhausTheory/Lattice.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/HexBerlekampZassenhausTheory/Lattice.lean)
-- `combinatorics`: [`HexBerlekampZassenhausTheory/Lattice/CandidateCorrectness.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/HexBerlekampZassenhausTheory/Lattice/CandidateCorrectness.lean)
-- `computer-science-verification`: [`bench/HexRCF/BenchHash.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/bench/HexRCF/BenchHash.lean)
-- `formalized-papers-general`: [`Examples/DeterminantKernelProof.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/Examples/DeterminantKernelProof.lean)
-- `formalized-papers-general`: [`Examples/FiniteFields.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/Examples/FiniteFields.lean)
-- `formalized-papers-general`: [`Examples/Release1.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/Examples/Release1.lean)
-- `geometry-topology`: [`HexECPP/Affine.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/HexECPP/Affine.lean)
-- `geometry-topology`: [`HexRootsTheory/RoucheHomotopy.lean`](https://github.com/kim-em/hex-dev/blob/626ba02f555d60a70ede0c2c253aeaf05d63da6a/HexRootsTheory/RoucheHomotopy.lean)
+- `algebra`: [`Hex.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/Hex.lean)
+- `algebra`: [`Hex/BenchOracle/Carriers.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/Hex/BenchOracle/Carriers.lean)
+- `algebra`: [`Hex/BenchOracle/Flint.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/Hex/BenchOracle/Flint.lean)
+- `algebraic-geometry`: [`HexIntFactor/DivisorEnumeration.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/HexIntFactor/DivisorEnumeration.lean)
+- `algebraic-geometry`: [`HexPolySmith/Divisor.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/HexPolySmith/Divisor.lean)
+- `algebraic-geometry`: [`HexSmith/Divisor.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/HexSmith/Divisor.lean)
+- `analysis`: [`HexCAD/LaplaceWork.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/HexCAD/LaplaceWork.lean)
+- `analysis`: [`HexCoverings/LaplaceWork.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/HexCoverings/LaplaceWork.lean)
+- `analysis`: [`HexCoveringsTheory/Analytic.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/HexCoveringsTheory/Analytic.lean)
+- `combinatorics`: [`HexBerlekampZassenhaus/Lattice.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/HexBerlekampZassenhaus/Lattice.lean)
+- `combinatorics`: [`HexBerlekampZassenhausTheory/Lattice.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/HexBerlekampZassenhausTheory/Lattice.lean)
+- `combinatorics`: [`HexBerlekampZassenhausTheory/Lattice/CandidateCorrectness.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/HexBerlekampZassenhausTheory/Lattice/CandidateCorrectness.lean)
+- `computer-science-verification`: [`bench/HexRCF/BenchHash.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/bench/HexRCF/BenchHash.lean)
+- `formalized-papers-general`: [`Examples/DeterminantKernelProof.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/Examples/DeterminantKernelProof.lean)
+- `formalized-papers-general`: [`Examples/FiniteFields.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/Examples/FiniteFields.lean)
+- `formalized-papers-general`: [`Examples/Release1.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/Examples/Release1.lean)
+- `geometry-topology`: [`HexECPP/Affine.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/HexECPP/Affine.lean)
+- `geometry-topology`: [`HexRootsTheory/RoucheHomotopy.lean`](https://github.com/kim-em/hex-dev/blob/31cc62884ada5fae17a2ccfc5e7dfc4ffcf8f55a/HexRootsTheory/RoucheHomotopy.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6b1a33c1a32933e35fb9584b09ac00f74f4eea16`
 - **Formal Proof Files:** `2,515` (out of `2,525` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lsernau__abc-lean.jsonl.gz` (34.6 KB)
-- **Upstream Git Size:** `11.36 MB` | **Stars:** `42` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `11.36 MB` | **Stars:** `43` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T20:51:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

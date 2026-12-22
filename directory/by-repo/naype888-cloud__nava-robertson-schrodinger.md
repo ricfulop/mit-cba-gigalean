@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/naype888-cloud/nava-robertson-schrodinger
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `41e114e8b759886b2145883a518027bc7deb2935`
-- **Formal Proof Files:** `109` (out of `218` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `7681e29422fd3d8b5dfcb0ab84edcb6a0c0ddcc2`
+- **Formal Proof Files:** `109` (out of `219` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/naype888-cloud__nava-robertson-schrodinger.jsonl.gz` (2.0 KB)
 - **Upstream Git Size:** `42.26 MB` | **Stars:** `14` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-14T21:09:42Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-22T01:42:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,13 +38,13 @@ python3 scripts/gigalean.py fetch naype888-cloud/nava-robertson-schrodinger --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`NavaRobertsonCertificados/D49r_EdgeOperator.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/41e114e8b759886b2145883a518027bc7deb2935/NavaRobertsonCertificados/D49r_EdgeOperator.lean)
-- `computer-science-verification`: [`Verification/Certificados.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/41e114e8b759886b2145883a518027bc7deb2935/Verification/Certificados.lean)
-- `computer-science-verification`: [`Verification/Layer1_Mathematics.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/41e114e8b759886b2145883a518027bc7deb2935/Verification/Layer1_Mathematics.lean)
-- `linear-representation`: [`NavaRobertsonCertificados/D50d_GramLipschitz.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/41e114e8b759886b2145883a518027bc7deb2935/NavaRobertsonCertificados/D50d_GramLipschitz.lean)
-- `tactics-meta-infrastructure`: [`NavaRobertsonIndependent/Mathematics/D0_Habitat.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/41e114e8b759886b2145883a518027bc7deb2935/NavaRobertsonIndependent/Mathematics/D0_Habitat.lean)
-- `tactics-meta-infrastructure`: [`NavaRobertsonIndependent/Mathematics/D10_Certificate.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/41e114e8b759886b2145883a518027bc7deb2935/NavaRobertsonIndependent/Mathematics/D10_Certificate.lean)
-- `tactics-meta-infrastructure`: [`NavaRobertsonIndependent/Mathematics/D11_MinimalAreaQuantum.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/41e114e8b759886b2145883a518027bc7deb2935/NavaRobertsonIndependent/Mathematics/D11_MinimalAreaQuantum.lean)
-- `theoretical-physics-quantum-gravity`: [`Lenguaje/ZipfMinimoEsfuerzo.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/41e114e8b759886b2145883a518027bc7deb2935/Lenguaje/ZipfMinimoEsfuerzo.lean)
-- `theoretical-physics-quantum-gravity`: [`NavaRobertsonCertificados.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/41e114e8b759886b2145883a518027bc7deb2935/NavaRobertsonCertificados.lean)
-- `theoretical-physics-quantum-gravity`: [`NavaRobertsonCertificados/CotaCasoA.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/41e114e8b759886b2145883a518027bc7deb2935/NavaRobertsonCertificados/CotaCasoA.lean)
+- `analysis`: [`NavaRobertsonCertificados/D49r_EdgeOperator.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/7681e29422fd3d8b5dfcb0ab84edcb6a0c0ddcc2/NavaRobertsonCertificados/D49r_EdgeOperator.lean)
+- `computer-science-verification`: [`Verification/Certificados.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/7681e29422fd3d8b5dfcb0ab84edcb6a0c0ddcc2/Verification/Certificados.lean)
+- `computer-science-verification`: [`Verification/Layer1_Mathematics.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/7681e29422fd3d8b5dfcb0ab84edcb6a0c0ddcc2/Verification/Layer1_Mathematics.lean)
+- `linear-representation`: [`NavaRobertsonCertificados/D50d_GramLipschitz.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/7681e29422fd3d8b5dfcb0ab84edcb6a0c0ddcc2/NavaRobertsonCertificados/D50d_GramLipschitz.lean)
+- `tactics-meta-infrastructure`: [`NavaRobertsonIndependent/Mathematics/D0_Habitat.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/7681e29422fd3d8b5dfcb0ab84edcb6a0c0ddcc2/NavaRobertsonIndependent/Mathematics/D0_Habitat.lean)
+- `tactics-meta-infrastructure`: [`NavaRobertsonIndependent/Mathematics/D10_Certificate.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/7681e29422fd3d8b5dfcb0ab84edcb6a0c0ddcc2/NavaRobertsonIndependent/Mathematics/D10_Certificate.lean)
+- `tactics-meta-infrastructure`: [`NavaRobertsonIndependent/Mathematics/D11_MinimalAreaQuantum.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/7681e29422fd3d8b5dfcb0ab84edcb6a0c0ddcc2/NavaRobertsonIndependent/Mathematics/D11_MinimalAreaQuantum.lean)
+- `theoretical-physics-quantum-gravity`: [`Lenguaje/ZipfMinimoEsfuerzo.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/7681e29422fd3d8b5dfcb0ab84edcb6a0c0ddcc2/Lenguaje/ZipfMinimoEsfuerzo.lean)
+- `theoretical-physics-quantum-gravity`: [`NavaRobertsonCertificados.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/7681e29422fd3d8b5dfcb0ab84edcb6a0c0ddcc2/NavaRobertsonCertificados.lean)
+- `theoretical-physics-quantum-gravity`: [`NavaRobertsonCertificados/CotaCasoA.lean`](https://github.com/naype888-cloud/nava-robertson-schrodinger/blob/7681e29422fd3d8b5dfcb0ab84edcb6a0c0ddcc2/NavaRobertsonCertificados/CotaCasoA.lean)

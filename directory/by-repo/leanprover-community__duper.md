@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `abc6eddb881d0bf3d5616a9908c26462923a495b`
 - **Formal Proof Files:** `134` (out of `155` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__duper.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `1.76 MB` | **Stars:** `123` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.76 MB` | **Stars:** `124` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T20:56:10Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

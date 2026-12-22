@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `311002d6ef2ee05aa539400c4d13c2fe1a67421f`
 - **Formal Proof Files:** `53` (out of `136` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/duckki__leanfmt.jsonl.gz` (911 B)
-- **Upstream Git Size:** `5.94 MB` | **Stars:** `8` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-19T03:10:24Z`
+- **Upstream Git Size:** `5.95 MB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T05:09:37Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

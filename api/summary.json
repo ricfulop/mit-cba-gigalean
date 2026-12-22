@@ -1,13 +1,13 @@
 {
   "name": "MIT CBA GigaLean Repository",
   "slug": "mit-cba-gigalean",
-  "checked_at_utc": "2026-12-22T00:32:06Z",
-  "lean4_total_files": 7394100,
-  "cross_assistant_total_files": 10886,
-  "grand_total_formal_files": 7404986,
-  "total_all_repo_files": 12117059,
-  "total_repositories": 2650,
-  "lean4_repositories": 2646,
+  "checked_at_utc": "2026-12-22T06:23:41Z",
+  "lean4_total_files": 7402971,
+  "cross_assistant_total_files": 10899,
+  "grand_total_formal_files": 7413870,
+  "total_all_repo_files": 12131094,
+  "total_repositories": 2667,
+  "lean4_repositories": 2663,
   "cross_assistant_repositories": 4,
   "formal_papers_period_repos": 42,
   "total_formalized_papers": 28622,
@@ -16,15 +16,15 @@
   "megatheorem_decl_files": 181,
   "megatheorem_corollary_files": 234,
   "domain_count": 27,
-  "index_gz_bytes": 85850628,
-  "repos_index_gz_bytes": 84968896,
-  "papers_index_gz_bytes": 881732,
-  "upstream_size_kb_lean4": 293575551,
-  "upstream_size_kb_all": 307078882,
+  "index_gz_bytes": 85932397,
+  "repos_index_gz_bytes": 85050654,
+  "papers_index_gz_bytes": 881743,
+  "upstream_size_kb_lean4": 297313335,
+  "upstream_size_kb_all": 310820658,
   "classifier_method_counts": {
-    "keyword": 2002225,
-    "namespace": 2955592,
-    "repo_prior": 2447169
+    "keyword": 2002776,
+    "namespace": 2965547,
+    "repo_prior": 2445547
   },
   "tier_counts": {
     "mit-cba": {
@@ -37,75 +37,75 @@
     "core-foundation": {
       "label": "Core Lean 4 Foundations & AI-Scale Libraries",
       "repositories": 30,
-      "formal_files": 246093,
-      "upstream_size_kb": 38596253,
-      "index_gz_bytes": 3338580
+      "formal_files": 246618,
+      "upstream_size_kb": 38627293,
+      "index_gz_bytes": 3345250
     },
     "formalized-papers": {
       "label": "Formalized Research Papers Archives",
       "repositories": 86,
-      "formal_files": 482616,
-      "upstream_size_kb": 2693342,
-      "index_gz_bytes": 6878869
+      "formal_files": 482597,
+      "upstream_size_kb": 2685939,
+      "index_gz_bytes": 6878590
     },
     "conjectures-blueprints": {
       "label": "Open Conjectures, Domain Libraries & Blueprints",
       "repositories": 76,
-      "formal_files": 929741,
-      "upstream_size_kb": 31645798,
-      "index_gz_bytes": 9619921
+      "formal_files": 930520,
+      "upstream_size_kb": 31820588,
+      "index_gz_bytes": 9626166
     },
     "systems-hardware-physics": {
       "label": "Hardware, Circuits, Tensor/GPU & Applied Physics",
       "repositories": 122,
-      "formal_files": 205097,
-      "upstream_size_kb": 8374770,
-      "index_gz_bytes": 1887593
+      "formal_files": 207695,
+      "upstream_size_kb": 8353245,
+      "index_gz_bytes": 1914590
     },
     "ai-provers": {
       "label": "AI Provers, Autoformalization & Toolchains",
       "repositories": 26,
-      "formal_files": 21573,
-      "upstream_size_kb": 664782,
-      "index_gz_bytes": 218184
+      "formal_files": 21687,
+      "upstream_size_kb": 672641,
+      "index_gz_bytes": 219698
     },
     "cross-assistant": {
       "label": "Cross-Assistant Reference Libraries",
       "repositories": 3,
-      "formal_files": 10849,
-      "upstream_size_kb": 13499687,
-      "index_gz_bytes": 168447
+      "formal_files": 10862,
+      "upstream_size_kb": 13503679,
+      "index_gz_bytes": 168629
     },
     "community-discovered": {
       "label": "Auto-Discovered & Community-Submitted Repositories",
-      "repositories": 2304,
-      "formal_files": 5508484,
-      "upstream_size_kb": 210838390,
-      "index_gz_bytes": 62839081
+      "repositories": 2321,
+      "formal_files": 5513358,
+      "upstream_size_kb": 214391413,
+      "index_gz_bytes": 62879510
     }
   },
   "trust_level_counts": {
     "community": {
-      "repositories": 2348,
-      "formal_files": 5723516
+      "repositories": 2365,
+      "formal_files": 5728390
     },
     "curated": {
       "repositories": 271,
-      "formal_files": 1434848
+      "formal_files": 1438333
     },
     "verified_core": {
       "repositories": 31,
-      "formal_files": 246622
+      "formal_files": 247147
     }
   },
   "assistant_counts": {
     "isabelle": {
       "repositories": 1,
-      "formal_files": 10690
+      "formal_files": 10703
     },
     "lean4": {
-      "repositories": 2646,
-      "formal_files": 7394100
+      "repositories": 2663,
+      "formal_files": 7402971
     },
     "metamath": {
       "repositories": 1,
@@ -121,54 +121,54 @@
     }
   },
   "domain_counts": {
-    "tactics-meta-infrastructure": 2214330,
-    "formalized-papers-general": 1174252,
-    "number-theory": 707678,
-    "algebra": 525808,
-    "combinatorics": 430642,
-    "algebraic-geometry": 363993,
-    "computer-science-verification": 318393,
-    "analysis": 241235,
-    "geometry-topology": 188428,
-    "tensors-ml-gpu": 186449,
-    "linear-representation": 167225,
-    "open-conjectures": 156822,
-    "theoretical-physics-quantum-gravity": 143705,
-    "probability-statistics": 125348,
-    "law-policy-compliance": 105756,
-    "optimization-numerical": 67231,
-    "measure-dynamics": 64141,
-    "category-theory": 61532,
-    "hardware-circuits-zk": 48483,
-    "quantum-computation-info": 38135,
-    "logic-foundations": 34004,
-    "information-game-theory": 32112,
-    "isabelle-afp": 6948,
+    "tactics-meta-infrastructure": 2223494,
+    "formalized-papers-general": 1175021,
+    "number-theory": 708325,
+    "algebra": 526159,
+    "combinatorics": 431075,
+    "algebraic-geometry": 364328,
+    "computer-science-verification": 318623,
+    "analysis": 241306,
+    "geometry-topology": 187163,
+    "tensors-ml-gpu": 186596,
+    "linear-representation": 167416,
+    "open-conjectures": 151513,
+    "theoretical-physics-quantum-gravity": 143804,
+    "probability-statistics": 125390,
+    "law-policy-compliance": 105766,
+    "optimization-numerical": 67244,
+    "measure-dynamics": 64201,
+    "category-theory": 61594,
+    "hardware-circuits-zk": 51234,
+    "quantum-computation-info": 38178,
+    "logic-foundations": 34007,
+    "information-game-theory": 32136,
+    "isabelle-afp": 6961,
     "materials-science-mechanics": 1216,
     "ai-provers-benchmarks": 1055,
     "rocq-mathcomp": 57,
     "metamath-foundations": 8
   },
   "crawl_stats": {
-    "duration_sec": 341.94,
+    "duration_sec": 292.0,
     "status_counts": {
       "api_trees_fresh": 1,
       "cached_on_error": 3,
-      "cached_sha_hit": 2455,
-      "cloned_fresh": 222,
-      "filtered_below_threshold": 23,
-      "filtered_duplicate": 5,
+      "cached_sha_hit": 2515,
+      "cloned_fresh": 181,
+      "filtered_below_threshold": 24,
+      "filtered_duplicate": 4,
       "filtered_empty": 32,
-      "filtered_review_overlap": 3
+      "filtered_review_overlap": 5
     },
     "max_workers": 8
   },
   "truncated_repositories": [],
   "deltas_since_previous": {
-    "lean4_files_delta": 28401,
-    "grand_total_delta": 28401,
-    "repos_delta": 32,
-    "papers_delta": 4,
+    "lean4_files_delta": 8871,
+    "grand_total_delta": 8884,
+    "repos_delta": 17,
+    "papers_delta": 0,
     "megatheorem_decl_delta": 0,
     "megatheorem_corollary_delta": 0
   }

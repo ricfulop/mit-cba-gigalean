@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `798fdcdd43327c4e27dc3955d86882a850cde1f6`
 - **Formal Proof Files:** `747` (out of `1,661` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/miraleung__formal-conjectures-proofs.jsonl.gz` (8.1 KB)
-- **Upstream Git Size:** `17.47 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `22.56 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T00:24:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (33 entries) — Proof of Erdős Problem 1183 Part (iii) (Monochromatic Union-Closed Families).
 

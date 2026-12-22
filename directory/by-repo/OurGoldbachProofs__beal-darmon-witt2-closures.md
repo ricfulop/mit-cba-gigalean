@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8f174267dc5bd3a6e193fa397f44503affdbcc43`
 - **Formal Proof Files:** `57` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__beal-darmon-witt2-closures.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `2.70 MB` | **Stars:** `15` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `2.70 MB` | **Stars:** `16` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T18:55:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

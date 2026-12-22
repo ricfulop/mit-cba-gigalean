@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lean-explore/lean-explore
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6560ac1b6421f1265b7c8bbec72a435b77e2326d`
-- **Formal Proof Files:** `14` (out of `501` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `7a0c30ca51d91589780818f396f4e4354274325c`
+- **Formal Proof Files:** `14` (out of `502` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-explore__lean-explore.jsonl.gz` (414 B)
-- **Upstream Git Size:** `5.27 MB` | **Stars:** `87` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T23:57:25Z`
+- **Upstream Git Size:** `5.36 MB` | **Stars:** `87` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T01:14:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,11 +31,11 @@ python3 scripts/gigalean.py fetch lean-explore/lean-explore --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`src/lean_explore/parser/validation/DumpRanges.lean`](https://github.com/lean-explore/lean-explore/blob/6560ac1b6421f1265b7c8bbec72a435b77e2326d/src/lean_explore/parser/validation/DumpRanges.lean)
-- `computer-science-verification`: [`src/lean_explore/parser/validation/DumpRangesLegacy.lean`](https://github.com/lean-explore/lean-explore/blob/6560ac1b6421f1265b7c8bbec72a435b77e2326d/src/lean_explore/parser/validation/DumpRangesLegacy.lean)
-- `computer-science-verification`: [`src/lean_explore/parser/validation/DumpRangesV40.lean`](https://github.com/lean-explore/lean-explore/blob/6560ac1b6421f1265b7c8bbec72a435b77e2326d/src/lean_explore/parser/validation/DumpRangesV40.lean)
-- `number-theory`: [`lean/flt/FLTExtract.lean`](https://github.com/lean-explore/lean-explore/blob/6560ac1b6421f1265b7c8bbec72a435b77e2326d/lean/flt/FLTExtract.lean)
-- `number-theory`: [`lean/flt/lakefile.lean`](https://github.com/lean-explore/lean-explore/blob/6560ac1b6421f1265b7c8bbec72a435b77e2326d/lean/flt/lakefile.lean)
-- `tactics-meta-infrastructure`: [`lean/cslib/CslibExtract.lean`](https://github.com/lean-explore/lean-explore/blob/6560ac1b6421f1265b7c8bbec72a435b77e2326d/lean/cslib/CslibExtract.lean)
-- `tactics-meta-infrastructure`: [`lean/cslib/lakefile.lean`](https://github.com/lean-explore/lean-explore/blob/6560ac1b6421f1265b7c8bbec72a435b77e2326d/lean/cslib/lakefile.lean)
-- `tactics-meta-infrastructure`: [`lean/formal-conjectures/lakefile.lean`](https://github.com/lean-explore/lean-explore/blob/6560ac1b6421f1265b7c8bbec72a435b77e2326d/lean/formal-conjectures/lakefile.lean)
+- `computer-science-verification`: [`src/lean_explore/parser/validation/DumpRanges.lean`](https://github.com/lean-explore/lean-explore/blob/7a0c30ca51d91589780818f396f4e4354274325c/src/lean_explore/parser/validation/DumpRanges.lean)
+- `computer-science-verification`: [`src/lean_explore/parser/validation/DumpRangesLegacy.lean`](https://github.com/lean-explore/lean-explore/blob/7a0c30ca51d91589780818f396f4e4354274325c/src/lean_explore/parser/validation/DumpRangesLegacy.lean)
+- `computer-science-verification`: [`src/lean_explore/parser/validation/DumpRangesV40.lean`](https://github.com/lean-explore/lean-explore/blob/7a0c30ca51d91589780818f396f4e4354274325c/src/lean_explore/parser/validation/DumpRangesV40.lean)
+- `number-theory`: [`lean/flt/FLTExtract.lean`](https://github.com/lean-explore/lean-explore/blob/7a0c30ca51d91589780818f396f4e4354274325c/lean/flt/FLTExtract.lean)
+- `number-theory`: [`lean/flt/lakefile.lean`](https://github.com/lean-explore/lean-explore/blob/7a0c30ca51d91589780818f396f4e4354274325c/lean/flt/lakefile.lean)
+- `tactics-meta-infrastructure`: [`lean/cslib/CslibExtract.lean`](https://github.com/lean-explore/lean-explore/blob/7a0c30ca51d91589780818f396f4e4354274325c/lean/cslib/CslibExtract.lean)
+- `tactics-meta-infrastructure`: [`lean/cslib/lakefile.lean`](https://github.com/lean-explore/lean-explore/blob/7a0c30ca51d91589780818f396f4e4354274325c/lean/cslib/lakefile.lean)
+- `tactics-meta-infrastructure`: [`lean/formal-conjectures/lakefile.lean`](https://github.com/lean-explore/lean-explore/blob/7a0c30ca51d91589780818f396f4e4354274325c/lean/formal-conjectures/lakefile.lean)
