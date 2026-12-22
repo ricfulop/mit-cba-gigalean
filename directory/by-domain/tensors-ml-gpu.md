@@ -2,15 +2,15 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `186,735`
-- **Contributing Repositories:** `580`
+- **Total Formal Files:** `187,626`
+- **Contributing Repositories:** `594`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 40,285 | 73,584 | `7b1a9e7c` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 26,915 | 83,431 | `8cabecd4` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 40,315 | 73,647 | `d220901d` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 26,915 | 83,431 | `a663beea` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 26,860 | 228,491 | `a41915e0` |
 | [`joangorting/lean-danish-law`](../by-repo/joangorting__lean-danish-law.md) | 16,479 | 16,611 | `da4d744d` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | 9,446 | 9,449 | `b8c4a771` |
@@ -21,14 +21,14 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 3,745 | 93,940 | `0c663552` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 2,192 | 303,979 | `431c6fbf` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,581 | 175,187 | `7cbf7a0c` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,537 | 118,030 | `8b229617` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,537 | 118,745 | `19a14571` |
 | [`silverdavi/lonely-runner-ten-palomar`](../by-repo/silverdavi__lonely-runner-ten-palomar.md) | 1,524 | 1,525 | `13c84483` |
 | [`nuodeng33/open-math-lean-studies`](../by-repo/nuodeng33__open-math-lean-studies.md) | 1,484 | 1,792 | `3f64333b` |
 | [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | 1,464 | 1,568 | `4da8d63b` |
 | [`philipp-svinger/Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds`](../by-repo/philipp-svinger__Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds.md) | 1,292 | 1,979 | `0ca79aee` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 1,218 | 117,176 | `6c979bf0` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 1,226 | 117,527 | `d12beae1` |
+| [`TUMcps/CORALean`](../by-repo/TUMcps__CORALean.md) | 1,086 | 11,756 | `0c6aeb34` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 1,069 | 287,698 | `dc2cb6b4` |
-| [`TUMcps/CORALean`](../by-repo/TUMcps__CORALean.md) | 1,045 | 11,682 | `f9153c67` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -45,8 +45,8 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `Theorems` | 4,536 |
 | `Solutions` | 4,187 |
 | `TNLean` | 3,850 |
+| `Vendor` | 2,126 |
 | `Theory` | 2,114 |
-| `Vendor` | 2,096 |
 | `DeepGEMM` | 2,086 |
 | `FA2` | 1,908 |
 | `FA3` | 1,699 |

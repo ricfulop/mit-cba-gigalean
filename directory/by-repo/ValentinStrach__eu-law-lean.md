@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ValentinStrach/eu-law-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `51e70c8a14ce51d11e66c11606a9b18d04ee94fb`
-- **Formal Proof Files:** `3,756` (out of `8,071` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `184608624e78de638b2d0de8e14e5bc7cb6341bc`
+- **Formal Proof Files:** `3,756` (out of `8,076` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ValentinStrach__eu-law-lean.jsonl.gz` (38.3 KB)
 - **Upstream Git Size:** `52.67 MB` | **Stars:** `28` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T08:39:56Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T18:11:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch ValentinStrach/eu-law-lean --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`EuLawLean/Food/SpecificGroups.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/Food/SpecificGroups.lean)
-- `algebra`: [`EuLawLean/Food/SpecificGroupsTests.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/Food/SpecificGroupsTests.lean)
-- `algebra`: [`EuLawLean/Migration/CountryGroups.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/Migration/CountryGroups.lean)
-- `algebraic-geometry`: [`EuLawLean/Agriculture/PlantVarietyRights.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/Agriculture/PlantVarietyRights.lean)
-- `algebraic-geometry`: [`EuLawLean/Agriculture/PlantVarietyRightsTests.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/Agriculture/PlantVarietyRightsTests.lean)
-- `algebraic-geometry`: [`EuLawLean/Agriculture/PotatoVarietyRight1996.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/Agriculture/PotatoVarietyRight1996.lean)
-- `category-theory`: [`EuLawLean/Agriculture/AnimalHealthDiseaseCategories.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/Agriculture/AnimalHealthDiseaseCategories.lean)
-- `category-theory`: [`EuLawLean/Agriculture/AnimalHealthDiseaseCategoriesTests.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/Agriculture/AnimalHealthDiseaseCategoriesTests.lean)
-- `computer-science-verification`: [`EuLawLean/Aviation/AviationSecurity.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/Aviation/AviationSecurity.lean)
-- `computer-science-verification`: [`EuLawLean/Aviation/AviationSecurityTests.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/Aviation/AviationSecurityTests.lean)
-- `computer-science-verification`: [`EuLawLean/Customs/SecurityDeviceClassification.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/Customs/SecurityDeviceClassification.lean)
-- `formalized-papers-general`: [`EuLawLean.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean.lean)
-- `formalized-papers-general`: [`EuLawLean/AIAct/Classification.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/AIAct/Classification.lean)
-- `formalized-papers-general`: [`EuLawLean/AIAct/GPAI/Compute.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/AIAct/GPAI/Compute.lean)
-- `geometry-topology`: [`EuLawLean/Institutions/FundamentalRightsAgency.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/Institutions/FundamentalRightsAgency.lean)
-- `geometry-topology`: [`EuLawLean/Institutions/FundamentalRightsAgencyTests.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/Institutions/FundamentalRightsAgencyTests.lean)
-- `hardware-circuits-zk`: [`EuLawLean/AirPassenger/Basic.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/AirPassenger/Basic.lean)
-- `hardware-circuits-zk`: [`EuLawLean/AirPassenger/Reg2026_2202.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/51e70c8a14ce51d11e66c11606a9b18d04ee94fb/EuLawLean/AirPassenger/Reg2026_2202.lean)
+- `algebra`: [`EuLawLean/Food/SpecificGroups.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/Food/SpecificGroups.lean)
+- `algebra`: [`EuLawLean/Food/SpecificGroupsTests.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/Food/SpecificGroupsTests.lean)
+- `algebra`: [`EuLawLean/Migration/CountryGroups.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/Migration/CountryGroups.lean)
+- `algebraic-geometry`: [`EuLawLean/Agriculture/PlantVarietyRights.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/Agriculture/PlantVarietyRights.lean)
+- `algebraic-geometry`: [`EuLawLean/Agriculture/PlantVarietyRightsTests.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/Agriculture/PlantVarietyRightsTests.lean)
+- `algebraic-geometry`: [`EuLawLean/Agriculture/PotatoVarietyRight1996.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/Agriculture/PotatoVarietyRight1996.lean)
+- `category-theory`: [`EuLawLean/Agriculture/AnimalHealthDiseaseCategories.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/Agriculture/AnimalHealthDiseaseCategories.lean)
+- `category-theory`: [`EuLawLean/Agriculture/AnimalHealthDiseaseCategoriesTests.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/Agriculture/AnimalHealthDiseaseCategoriesTests.lean)
+- `computer-science-verification`: [`EuLawLean/Aviation/AviationSecurity.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/Aviation/AviationSecurity.lean)
+- `computer-science-verification`: [`EuLawLean/Aviation/AviationSecurityTests.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/Aviation/AviationSecurityTests.lean)
+- `computer-science-verification`: [`EuLawLean/Customs/SecurityDeviceClassification.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/Customs/SecurityDeviceClassification.lean)
+- `formalized-papers-general`: [`EuLawLean.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean.lean)
+- `formalized-papers-general`: [`EuLawLean/AIAct/Classification.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/AIAct/Classification.lean)
+- `formalized-papers-general`: [`EuLawLean/AIAct/GPAI/Compute.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/AIAct/GPAI/Compute.lean)
+- `geometry-topology`: [`EuLawLean/Institutions/FundamentalRightsAgency.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/Institutions/FundamentalRightsAgency.lean)
+- `geometry-topology`: [`EuLawLean/Institutions/FundamentalRightsAgencyTests.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/Institutions/FundamentalRightsAgencyTests.lean)
+- `hardware-circuits-zk`: [`EuLawLean/AirPassenger/Basic.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/AirPassenger/Basic.lean)
+- `hardware-circuits-zk`: [`EuLawLean/AirPassenger/Reg2026_2202.lean`](https://github.com/ValentinStrach/eu-law-lean/blob/184608624e78de638b2d0de8e14e5bc7cb6341bc/EuLawLean/AirPassenger/Reg2026_2202.lean)

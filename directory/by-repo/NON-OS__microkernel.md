@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/NON-OS/microkernel
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b7284f7190ff2916fb5b5a489bac0cb28696e4d2`
-- **Formal Proof Files:** `3,483` (out of `79,145` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6`
+- **Formal Proof Files:** `3,483` (out of `79,237` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NON-OS__microkernel.jsonl.gz` (36.0 KB)
 - **Upstream Git Size:** `1.16 GB` | **Stars:** `221` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T12:12:31Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T18:11:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,17 +39,17 @@ python3 scripts/gigalean.py fetch NON-OS/microkernel --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/Formal/Cap/DemandGroup.lean`](https://github.com/NON-OS/microkernel/blob/b7284f7190ff2916fb5b5a489bac0cb28696e4d2/formal/Formal/Cap/DemandGroup.lean)
-- `algebra`: [`formal/Formal/Cap/FaultGroup.lean`](https://github.com/NON-OS/microkernel/blob/b7284f7190ff2916fb5b5a489bac0cb28696e4d2/formal/Formal/Cap/FaultGroup.lean)
-- `computer-science-verification`: [`formal/Formal/Crypto/Ed25519Verify.lean`](https://github.com/NON-OS/microkernel/blob/b7284f7190ff2916fb5b5a489bac0cb28696e4d2/formal/Formal/Crypto/Ed25519Verify.lean)
-- `computer-science-verification`: [`formal/Formal/Crypto/Ed25519Verify/Scalar.lean`](https://github.com/NON-OS/microkernel/blob/b7284f7190ff2916fb5b5a489bac0cb28696e4d2/formal/Formal/Crypto/Ed25519Verify/Scalar.lean)
-- `computer-science-verification`: [`formal/Formal/Crypto/MlDsaHint.lean`](https://github.com/NON-OS/microkernel/blob/b7284f7190ff2916fb5b5a489bac0cb28696e4d2/formal/Formal/Crypto/MlDsaHint.lean)
-- `hardware-circuits-zk`: [`formal/Formal/Cap/Lookup.lean`](https://github.com/NON-OS/microkernel/blob/b7284f7190ff2916fb5b5a489bac0cb28696e4d2/formal/Formal/Cap/Lookup.lean)
-- `hardware-circuits-zk`: [`formal/Formal/Stark/Hybrid.lean`](https://github.com/NON-OS/microkernel/blob/b7284f7190ff2916fb5b5a489bac0cb28696e4d2/formal/Formal/Stark/Hybrid.lean)
-- `hardware-circuits-zk`: [`formal/Formal/Stark/IndexBias.lean`](https://github.com/NON-OS/microkernel/blob/b7284f7190ff2916fb5b5a489bac0cb28696e4d2/formal/Formal/Stark/IndexBias.lean)
-- `tactics-meta-infrastructure`: [`formal/Formal/Data/CapBits.lean`](https://github.com/NON-OS/microkernel/blob/b7284f7190ff2916fb5b5a489bac0cb28696e4d2/formal/Formal/Data/CapBits.lean)
-- `tactics-meta-infrastructure`: [`formal/Formal/Data/Policy.lean`](https://github.com/NON-OS/microkernel/blob/b7284f7190ff2916fb5b5a489bac0cb28696e4d2/formal/Formal/Data/Policy.lean)
-- `tactics-meta-infrastructure`: [`formal/Formal/Data/Syscalls.lean`](https://github.com/NON-OS/microkernel/blob/b7284f7190ff2916fb5b5a489bac0cb28696e4d2/formal/Formal/Data/Syscalls.lean)
-- `theoretical-physics-quantum-gravity`: [`benchmarks/proofs/reference/01-bound-green-lengths/src/Proof.lean`](https://github.com/NON-OS/microkernel/blob/b7284f7190ff2916fb5b5a489bac0cb28696e4d2/benchmarks/proofs/reference/01-bound-green-lengths/src/Proof.lean)
-- `theoretical-physics-quantum-gravity`: [`formal/Axioms.lean`](https://github.com/NON-OS/microkernel/blob/b7284f7190ff2916fb5b5a489bac0cb28696e4d2/formal/Axioms.lean)
-- `theoretical-physics-quantum-gravity`: [`formal/AxiomsAdmission.lean`](https://github.com/NON-OS/microkernel/blob/b7284f7190ff2916fb5b5a489bac0cb28696e4d2/formal/AxiomsAdmission.lean)
+- `algebra`: [`formal/Formal/Cap/DemandGroup.lean`](https://github.com/NON-OS/microkernel/blob/5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6/formal/Formal/Cap/DemandGroup.lean)
+- `algebra`: [`formal/Formal/Cap/FaultGroup.lean`](https://github.com/NON-OS/microkernel/blob/5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6/formal/Formal/Cap/FaultGroup.lean)
+- `computer-science-verification`: [`formal/Formal/Crypto/Ed25519Verify.lean`](https://github.com/NON-OS/microkernel/blob/5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6/formal/Formal/Crypto/Ed25519Verify.lean)
+- `computer-science-verification`: [`formal/Formal/Crypto/Ed25519Verify/Scalar.lean`](https://github.com/NON-OS/microkernel/blob/5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6/formal/Formal/Crypto/Ed25519Verify/Scalar.lean)
+- `computer-science-verification`: [`formal/Formal/Crypto/MlDsaHint.lean`](https://github.com/NON-OS/microkernel/blob/5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6/formal/Formal/Crypto/MlDsaHint.lean)
+- `hardware-circuits-zk`: [`formal/Formal/Cap/Lookup.lean`](https://github.com/NON-OS/microkernel/blob/5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6/formal/Formal/Cap/Lookup.lean)
+- `hardware-circuits-zk`: [`formal/Formal/Stark/Hybrid.lean`](https://github.com/NON-OS/microkernel/blob/5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6/formal/Formal/Stark/Hybrid.lean)
+- `hardware-circuits-zk`: [`formal/Formal/Stark/IndexBias.lean`](https://github.com/NON-OS/microkernel/blob/5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6/formal/Formal/Stark/IndexBias.lean)
+- `tactics-meta-infrastructure`: [`formal/Formal/Data/CapBits.lean`](https://github.com/NON-OS/microkernel/blob/5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6/formal/Formal/Data/CapBits.lean)
+- `tactics-meta-infrastructure`: [`formal/Formal/Data/Policy.lean`](https://github.com/NON-OS/microkernel/blob/5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6/formal/Formal/Data/Policy.lean)
+- `tactics-meta-infrastructure`: [`formal/Formal/Data/Syscalls.lean`](https://github.com/NON-OS/microkernel/blob/5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6/formal/Formal/Data/Syscalls.lean)
+- `theoretical-physics-quantum-gravity`: [`benchmarks/proofs/reference/01-bound-green-lengths/src/Proof.lean`](https://github.com/NON-OS/microkernel/blob/5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6/benchmarks/proofs/reference/01-bound-green-lengths/src/Proof.lean)
+- `theoretical-physics-quantum-gravity`: [`formal/Axioms.lean`](https://github.com/NON-OS/microkernel/blob/5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6/formal/Axioms.lean)
+- `theoretical-physics-quantum-gravity`: [`formal/AxiomsAdmission.lean`](https://github.com/NON-OS/microkernel/blob/5df7b0ea5d1141af2711ac7d88bfed3156dfb6b6/formal/AxiomsAdmission.lean)

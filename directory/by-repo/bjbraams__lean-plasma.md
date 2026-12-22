@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bjbraams/lean-plasma
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `756062985edb137f5447f93e24a0ea000747f947`
+- **Pinned Commit (`main`):** `8e06d776eec1abfeb742df17389571dd3aa2b202`
 - **Formal Proof Files:** `355` (out of `367` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bjbraams__lean-plasma.jsonl.gz` (5.8 KB)
-- **Upstream Git Size:** `5.76 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T10:47:10Z`
+- **Upstream Git Size:** `5.80 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T13:01:51Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Physlib).
 
 ## Agent Commands
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch bjbraams/lean-plasma --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Alpha/Plasma/Collisions/DreicerField.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/Plasma/Collisions/DreicerField.lean)
-- `algebra`: [`Alpha/Plasma/MagneticSurface/StraightFieldLine.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/Plasma/MagneticSurface/StraightFieldLine.lean)
-- `algebra`: [`Alpha/Plasma/Transport/AmbipolarField.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/Plasma/Transport/AmbipolarField.lean)
-- `analysis`: [`Alpha/FluidDynamics/Magnetohydrodynamics/ForceOperator.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/FluidDynamics/Magnetohydrodynamics/ForceOperator.lean)
-- `analysis`: [`Alpha/Plasma/Collisions/LandauOperator.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/Plasma/Collisions/LandauOperator.lean)
-- `analysis`: [`Alpha/Plasma/Collisions/SelfAdjointOperator.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/Plasma/Collisions/SelfAdjointOperator.lean)
-- `formalized-papers-general`: [`Alpha.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha.lean)
-- `formalized-papers-general`: [`Alpha/FluidDynamics/Magnetohydrodynamics/Basic.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/FluidDynamics/Magnetohydrodynamics/Basic.lean)
-- `formalized-papers-general`: [`Alpha/FluidDynamics/Magnetohydrodynamics/CrossHelicity.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/FluidDynamics/Magnetohydrodynamics/CrossHelicity.lean)
-- `geometry-topology`: [`Alpha/SpaceAndTime/Space/FieldLineCurvature.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/SpaceAndTime/Space/FieldLineCurvature.lean)
-- `information-game-theory`: [`Alpha/FluidDynamics/Magnetohydrodynamics/StaticEquilibrium.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/FluidDynamics/Magnetohydrodynamics/StaticEquilibrium.lean)
-- `information-game-theory`: [`Alpha/KineticTheory/VelocityDistribution/RelativeEntropy.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/KineticTheory/VelocityDistribution/RelativeEntropy.lean)
-- `information-game-theory`: [`Alpha/Plasma/Collisions/EntropyProduction.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/Plasma/Collisions/EntropyProduction.lean)
-- `linear-representation`: [`Alpha/Plasma/Collisions/LandauTensor.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/Plasma/Collisions/LandauTensor.lean)
-- `linear-representation`: [`Alpha/Plasma/Collisions/SonineMatrix.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/Plasma/Collisions/SonineMatrix.lean)
-- `measure-dynamics`: [`Alpha/FluidDynamics/FluidFlow/AdiabaticLaw.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/FluidDynamics/FluidFlow/AdiabaticLaw.lean)
-- `measure-dynamics`: [`Alpha/FluidDynamics/FluidFlow/MaterialDerivative.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/FluidDynamics/FluidFlow/MaterialDerivative.lean)
-- `measure-dynamics`: [`Alpha/KineticTheory/KineticEquation/PhaseFlow.lean`](https://github.com/bjbraams/lean-plasma/blob/756062985edb137f5447f93e24a0ea000747f947/Alpha/KineticTheory/KineticEquation/PhaseFlow.lean)
+- `algebra`: [`Alpha/Plasma/Collisions/DreicerField.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/Plasma/Collisions/DreicerField.lean)
+- `algebra`: [`Alpha/Plasma/MagneticSurface/StraightFieldLine.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/Plasma/MagneticSurface/StraightFieldLine.lean)
+- `algebra`: [`Alpha/Plasma/Transport/AmbipolarField.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/Plasma/Transport/AmbipolarField.lean)
+- `analysis`: [`Alpha/FluidDynamics/Magnetohydrodynamics/ForceOperator.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/FluidDynamics/Magnetohydrodynamics/ForceOperator.lean)
+- `analysis`: [`Alpha/Plasma/Collisions/LandauOperator.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/Plasma/Collisions/LandauOperator.lean)
+- `analysis`: [`Alpha/Plasma/Collisions/SelfAdjointOperator.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/Plasma/Collisions/SelfAdjointOperator.lean)
+- `formalized-papers-general`: [`Alpha.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha.lean)
+- `formalized-papers-general`: [`Alpha/FluidDynamics/Magnetohydrodynamics/Basic.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/FluidDynamics/Magnetohydrodynamics/Basic.lean)
+- `formalized-papers-general`: [`Alpha/FluidDynamics/Magnetohydrodynamics/CrossHelicity.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/FluidDynamics/Magnetohydrodynamics/CrossHelicity.lean)
+- `geometry-topology`: [`Alpha/SpaceAndTime/Space/FieldLineCurvature.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/SpaceAndTime/Space/FieldLineCurvature.lean)
+- `information-game-theory`: [`Alpha/FluidDynamics/Magnetohydrodynamics/StaticEquilibrium.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/FluidDynamics/Magnetohydrodynamics/StaticEquilibrium.lean)
+- `information-game-theory`: [`Alpha/KineticTheory/VelocityDistribution/RelativeEntropy.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/KineticTheory/VelocityDistribution/RelativeEntropy.lean)
+- `information-game-theory`: [`Alpha/Plasma/Collisions/EntropyProduction.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/Plasma/Collisions/EntropyProduction.lean)
+- `linear-representation`: [`Alpha/Plasma/Collisions/LandauTensor.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/Plasma/Collisions/LandauTensor.lean)
+- `linear-representation`: [`Alpha/Plasma/Collisions/SonineMatrix.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/Plasma/Collisions/SonineMatrix.lean)
+- `measure-dynamics`: [`Alpha/FluidDynamics/FluidFlow/AdiabaticLaw.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/FluidDynamics/FluidFlow/AdiabaticLaw.lean)
+- `measure-dynamics`: [`Alpha/FluidDynamics/FluidFlow/MaterialDerivative.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/FluidDynamics/FluidFlow/MaterialDerivative.lean)
+- `measure-dynamics`: [`Alpha/KineticTheory/KineticEquation/PhaseFlow.lean`](https://github.com/bjbraams/lean-plasma/blob/8e06d776eec1abfeb742df17389571dd3aa2b202/Alpha/KineticTheory/KineticEquation/PhaseFlow.lean)

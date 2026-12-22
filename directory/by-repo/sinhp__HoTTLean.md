@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `8a89f6d102155053debdf70b0df184033cd9e184`
 - **Formal Proof Files:** `110` (out of `160` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sinhp__HoTTLean.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `10.13 MB` | **Stars:** `89` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `10.13 MB` | **Stars:** `90` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `2026-12-13T22:17:06Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

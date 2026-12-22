@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/anotb/power-factorials
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5`
+- **Pinned Commit (`main`):** `1b606baed5955b9d5745c8fdf4b71773db655d6c`
 - **Formal Proof Files:** `1,180` (out of `1,214` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anotb__power-factorials.jsonl.gz` (13.2 KB)
-- **Upstream Git Size:** `3.94 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-21T21:44:37Z`
+- **Upstream Git Size:** `4.00 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-22T17:00:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Hickerson's conjecture and uniform finiteness for powers of factorials (Erdős 373).
 
 ## Agent Commands
@@ -50,18 +50,18 @@ python3 scripts/gigalean.py fetch anotb/power-factorials --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`OAI/RingTheory/AdditivePolynomial.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/OAI/RingTheory/AdditivePolynomial.lean)
-- `algebra`: [`Ordered/Polynomial.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/Ordered/Polynomial.lean)
-- `analysis`: [`Hickerson/Spectral.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/Hickerson/Spectral.lean)
-- `analysis`: [`Hickerson/SpectralGain.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/Hickerson/SpectralGain.lean)
-- `analysis`: [`Hickerson/SpectralGlobal.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/Hickerson/SpectralGlobal.lean)
-- `combinatorics`: [`AllPowers/Families.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/AllPowers/Families.lean)
-- `combinatorics`: [`AllPowers/First.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/AllPowers/First.lean)
-- `combinatorics`: [`AllPowers/Generators.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/AllPowers/Generators.lean)
-- `linear-representation`: [`OAI/LinearAlgebra/Determinant/Jacobi.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/OAI/LinearAlgebra/Determinant/Jacobi.lean)
-- `linear-representation`: [`OAI/LinearAlgebra/Unitriangular/Basic.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/OAI/LinearAlgebra/Unitriangular/Basic.lean)
-- `logic-foundations`: [`OAI/SetTheory/CountableIncompleteness.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/OAI/SetTheory/CountableIncompleteness.lean)
-- `number-theory`: [`Hickerson/TransferArithmetic.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/Hickerson/TransferArithmetic.lean)
-- `number-theory`: [`OAI/NumberTheory/ABC/Assembly/Assemble.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/OAI/NumberTheory/ABC/Assembly/Assemble.lean)
-- `number-theory`: [`OAI/NumberTheory/ABC/Assembly/Decode.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/OAI/NumberTheory/ABC/Assembly/Decode.lean)
-- `tensors-ml-gpu`: [`Hickerson/SmallKernel.lean`](https://github.com/anotb/power-factorials/blob/8245f685453a4b0e6ea8fe19837e2ef1f95cdbe5/Hickerson/SmallKernel.lean)
+- `algebra`: [`OAI/RingTheory/AdditivePolynomial.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/OAI/RingTheory/AdditivePolynomial.lean)
+- `algebra`: [`Ordered/Polynomial.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/Ordered/Polynomial.lean)
+- `analysis`: [`Hickerson/Spectral.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/Hickerson/Spectral.lean)
+- `analysis`: [`Hickerson/SpectralGain.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/Hickerson/SpectralGain.lean)
+- `analysis`: [`Hickerson/SpectralGlobal.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/Hickerson/SpectralGlobal.lean)
+- `combinatorics`: [`AllPowers/Families.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/AllPowers/Families.lean)
+- `combinatorics`: [`AllPowers/First.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/AllPowers/First.lean)
+- `combinatorics`: [`AllPowers/Generators.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/AllPowers/Generators.lean)
+- `linear-representation`: [`OAI/LinearAlgebra/Determinant/Jacobi.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/OAI/LinearAlgebra/Determinant/Jacobi.lean)
+- `linear-representation`: [`OAI/LinearAlgebra/Unitriangular/Basic.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/OAI/LinearAlgebra/Unitriangular/Basic.lean)
+- `logic-foundations`: [`OAI/SetTheory/CountableIncompleteness.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/OAI/SetTheory/CountableIncompleteness.lean)
+- `number-theory`: [`Hickerson/TransferArithmetic.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/Hickerson/TransferArithmetic.lean)
+- `number-theory`: [`OAI/NumberTheory/ABC/Assembly/Assemble.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/OAI/NumberTheory/ABC/Assembly/Assemble.lean)
+- `number-theory`: [`OAI/NumberTheory/ABC/Assembly/Decode.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/OAI/NumberTheory/ABC/Assembly/Decode.lean)
+- `tensors-ml-gpu`: [`Hickerson/SmallKernel.lean`](https://github.com/anotb/power-factorials/blob/1b606baed5955b9d5745c8fdf4b71773db655d6c/Hickerson/SmallKernel.lean)

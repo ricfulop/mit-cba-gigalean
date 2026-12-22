@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c602ec6c36a189d5cc63a0dcea79be8392fbb7e7`
 - **Formal Proof Files:** `4,046` (out of `4,099` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/formal-js__lean262.jsonl.gz` (43.1 KB)
-- **Upstream Git Size:** `6.90 MB` | **Stars:** `21` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.90 MB` | **Stars:** `22` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-19T00:47:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
