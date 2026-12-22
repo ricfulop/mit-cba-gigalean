@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/isabelle-prover/mirror-afp-devel
 - **Tier:** [`cross-assistant`](../by-tier/cross-assistant.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`isabelle`](../by-assistant/isabelle.md)
-- **Pinned Commit (`master`):** `29125a5642ee8c815d81fc9d6b6d90bb60ba6975`
-- **Formal Proof Files:** `10,690` (out of `31,677` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz` (162.5 KB)
-- **Upstream Git Size:** `751.96 MB` | **Stars:** `9` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T02:00:10Z`
+- **Pinned Commit (`master`):** `3ef660024a0d0e7b88304166a401e81b25c5ffca`
+- **Formal Proof Files:** `10,703` (out of `31,766` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/isabelle-prover__mirror-afp-devel.jsonl.gz` (162.7 KB)
+- **Upstream Git Size:** `755.85 MB` | **Stars:** `9` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T02:00:22Z`
 - **Notes:** Isabelle/HOL Archive of Formal Proofs development mirror (1,000+ peer-reviewed formal entries).
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch isabelle-prover/mirror-afp-devel --dest .cache
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`isabelle-afp`](../by-domain/isabelle-afp.md) | 6,948 |
+| [`isabelle-afp`](../by-domain/isabelle-afp.md) | 6,961 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,024 |
 | [`number-theory`](../by-domain/number-theory.md) | 362 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 330 |
@@ -66,21 +66,21 @@ python3 scripts/gigalean.py fetch isabelle-prover/mirror-afp-devel --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`thys/Abstract_Substitution/monoid_action/BNF_Setup.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/Abstract_Substitution/monoid_action/BNF_Setup.thy)
-- `algebra`: [`thys/Abstract_Substitution/monoid_action/Bipointed.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/Abstract_Substitution/monoid_action/Bipointed.thy)
-- `algebra`: [`thys/Abstract_Substitution/monoid_action/Const_Function.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/Abstract_Substitution/monoid_action/Const_Function.thy)
-- `algebraic-geometry`: [`thys/CRYSTALS-Kyber/NTT_Scheme.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/CRYSTALS-Kyber/NTT_Scheme.thy)
-- `algebraic-geometry`: [`thys/Grothendieck_Schemes/Comm_Ring.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/Grothendieck_Schemes/Comm_Ring.thy)
-- `algebraic-geometry`: [`thys/Grothendieck_Schemes/Group_Extras.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/Grothendieck_Schemes/Group_Extras.thy)
-- `analysis`: [`thys/Algebraic_Numbers/Cauchy_Root_Bound.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/Algebraic_Numbers/Cauchy_Root_Bound.thy)
-- `analysis`: [`thys/AutoCorres2/tests/proof-tests/ternary_conditional_operator.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/AutoCorres2/tests/proof-tests/ternary_conditional_operator.thy)
-- `analysis`: [`thys/Banach_Steinhaus/Banach_Steinhaus.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/Banach_Steinhaus/Banach_Steinhaus.thy)
-- `category-theory`: [`thys/ADS_Functor/ADS_Construction.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/ADS_Functor/ADS_Construction.thy)
-- `category-theory`: [`thys/ADS_Functor/Canton_Transaction_Tree.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/ADS_Functor/Canton_Transaction_Tree.thy)
-- `category-theory`: [`thys/ADS_Functor/Generic_ADS_Construction.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/ADS_Functor/Generic_ADS_Construction.thy)
-- `combinatorics`: [`thys/AWN/AWN_Term_Graph.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/AWN/AWN_Term_Graph.thy)
-- `combinatorics`: [`thys/Abs_Int_ITP2012/Complete_Lattice_ix.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/Abs_Int_ITP2012/Complete_Lattice_ix.thy)
-- `combinatorics`: [`thys/Alpha_Beta_Pruning/Alpha_Beta_Lattice.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/Alpha_Beta_Pruning/Alpha_Beta_Lattice.thy)
-- `computer-science-verification`: [`thys/ADS_Functor/Merkle_Interface.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/ADS_Functor/Merkle_Interface.thy)
-- `computer-science-verification`: [`thys/Abortable_Linearizable_Modules/Consensus.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/Abortable_Linearizable_Modules/Consensus.thy)
-- `computer-science-verification`: [`thys/Architectural_Design_Patterns/Blockchain.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/29125a5642ee8c815d81fc9d6b6d90bb60ba6975/thys/Architectural_Design_Patterns/Blockchain.thy)
+- `algebra`: [`thys/Abstract_Substitution/monoid_action/BNF_Setup.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/Abstract_Substitution/monoid_action/BNF_Setup.thy)
+- `algebra`: [`thys/Abstract_Substitution/monoid_action/Bipointed.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/Abstract_Substitution/monoid_action/Bipointed.thy)
+- `algebra`: [`thys/Abstract_Substitution/monoid_action/Const_Function.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/Abstract_Substitution/monoid_action/Const_Function.thy)
+- `algebraic-geometry`: [`thys/CRYSTALS-Kyber/NTT_Scheme.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/CRYSTALS-Kyber/NTT_Scheme.thy)
+- `algebraic-geometry`: [`thys/Grothendieck_Schemes/Comm_Ring.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/Grothendieck_Schemes/Comm_Ring.thy)
+- `algebraic-geometry`: [`thys/Grothendieck_Schemes/Group_Extras.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/Grothendieck_Schemes/Group_Extras.thy)
+- `analysis`: [`thys/Algebraic_Numbers/Cauchy_Root_Bound.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/Algebraic_Numbers/Cauchy_Root_Bound.thy)
+- `analysis`: [`thys/AutoCorres2/tests/proof-tests/ternary_conditional_operator.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/AutoCorres2/tests/proof-tests/ternary_conditional_operator.thy)
+- `analysis`: [`thys/Banach_Steinhaus/Banach_Steinhaus.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/Banach_Steinhaus/Banach_Steinhaus.thy)
+- `category-theory`: [`thys/ADS_Functor/ADS_Construction.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/ADS_Functor/ADS_Construction.thy)
+- `category-theory`: [`thys/ADS_Functor/Canton_Transaction_Tree.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/ADS_Functor/Canton_Transaction_Tree.thy)
+- `category-theory`: [`thys/ADS_Functor/Generic_ADS_Construction.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/ADS_Functor/Generic_ADS_Construction.thy)
+- `combinatorics`: [`thys/AWN/AWN_Term_Graph.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/AWN/AWN_Term_Graph.thy)
+- `combinatorics`: [`thys/Abs_Int_ITP2012/Complete_Lattice_ix.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/Abs_Int_ITP2012/Complete_Lattice_ix.thy)
+- `combinatorics`: [`thys/Alpha_Beta_Pruning/Alpha_Beta_Lattice.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/Alpha_Beta_Pruning/Alpha_Beta_Lattice.thy)
+- `computer-science-verification`: [`thys/ADS_Functor/Merkle_Interface.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/ADS_Functor/Merkle_Interface.thy)
+- `computer-science-verification`: [`thys/Abortable_Linearizable_Modules/Consensus.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/Abortable_Linearizable_Modules/Consensus.thy)
+- `computer-science-verification`: [`thys/Architectural_Design_Patterns/Blockchain.thy`](https://github.com/isabelle-prover/mirror-afp-devel/blob/3ef660024a0d0e7b88304166a401e81b25c5ffca/thys/Architectural_Design_Patterns/Blockchain.thy)

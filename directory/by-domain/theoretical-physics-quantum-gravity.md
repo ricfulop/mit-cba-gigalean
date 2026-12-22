@@ -2,18 +2,18 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `143,705`
-- **Contributing Repositories:** `466`
+- **Total Formal Files:** `143,804`
+- **Contributing Repositories:** `467`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 30,704 | 72,304 | `77f8b364` |
+| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 30,704 | 72,292 | `f41d9976` |
 | [`MettaMazza/SFT-v4-LEAN-VERIFIED`](../by-repo/MettaMazza__SFT-v4-LEAN-VERIFIED.md) | 7,918 | 25,897 | `966f5c3f` |
 | [`xishan2024/lean-formalizations-5`](../by-repo/xishan2024__lean-formalizations-5.md) | 7,739 | 7,740 | `963d2a3d` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | 7,618 | 9,477 | `3456e5e7` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,318 | 39,270 | `ce712dbc` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,318 | 39,324 | `37c195e0` |
 | [`dbccpage/omega_codex`](../by-repo/dbccpage__omega_codex.md) | 5,795 | 228,750 | `ee60c403` |
 | [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 5,026 | 6,635 | `cf971ab5` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 4,890 | 74,398 | `1bfed6b6` |
@@ -35,10 +35,10 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 |---|---:|
 | `Theorem` | 16,225 |
 | `Def` | 12,085 |
-| `model` | 8,251 |
+| `model` | 8,253 |
 | `QuantumFormalizations` | 7,736 |
 | `YM` | 7,602 |
-| `formal` | 7,387 |
+| `formal` | 7,333 |
 | `atlas` | 5,794 |
 | `D5` | 5,532 |
 | `sylva_formalization` | 4,046 |
@@ -52,7 +52,7 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `Reg` | 1,786 |
 | `projects` | 1,785 |
 | `quantum-sk-gap-ohmic` | 1,750 |
-| `Root` | 1,704 |
+| `Root` | 1,706 |
 
 ## Sample Indexed Modules
 

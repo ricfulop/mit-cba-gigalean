@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `024b41c5569c1b22bd78620a46e842ca3793401f`
 - **Formal Proof Files:** `4,098` (out of `5,892` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CBirkbeck__LeanBridge.jsonl.gz` (39.7 KB)
-- **Upstream Git Size:** `723.64 MB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `724.85 MB` | **Stars:** `10` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T00:03:35Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

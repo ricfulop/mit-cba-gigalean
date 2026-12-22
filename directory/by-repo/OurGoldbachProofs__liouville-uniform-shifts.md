@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `bee5222beefc5baeb491a3094b83259740a0348f`
 - **Formal Proof Files:** `870` (out of `887` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__liouville-uniform-shifts.jsonl.gz` (13.9 KB)
-- **Upstream Git Size:** `10.00 MB` | **Stars:** `15` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `10.00 MB` | **Stars:** `16` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T08:45:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `77ed6ecda6b66925d5eb9ba94105793d3b68b5f7`
 - **Formal Proof Files:** `736` (out of `749` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__integer-skolem-lean.jsonl.gz` (9.9 KB)
-- **Upstream Git Size:** `2.96 MB` | **Stars:** `15` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.96 MB` | **Stars:** `16` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-18T15:50:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

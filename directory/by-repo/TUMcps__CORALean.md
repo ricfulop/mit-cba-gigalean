@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TUMcps/CORALean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8a4167fe8437ecbdfe90acd13b42da59559a8cbb`
-- **Formal Proof Files:** `11,532` (out of `11,869` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/TUMcps__CORALean.jsonl.gz` (127.7 KB)
-- **Upstream Git Size:** `4.46 GB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-21T23:41:56Z`
+- **Pinned Commit (`main`):** `49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b`
+- **Formal Proof Files:** `11,615` (out of `11,952` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/TUMcps__CORALean.jsonl.gz` (128.7 KB)
+- **Upstream Git Size:** `4.62 GB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-22T05:55:03Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,12 +18,12 @@ python3 scripts/gigalean.py fetch TUMcps/CORALean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 9,759 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 961 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 9,768 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1,032 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 269 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 84 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 81 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 69 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 72 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 65 |
 | [`number-theory`](../by-domain/number-theory.md) | 64 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 58 |
@@ -37,12 +37,12 @@ python3 scripts/gigalean.py fetch TUMcps/CORALean --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `CORALean` | 9,751 |
-| `tensors-ml-gpu` | `CORALean` | 961 |
+| `formalized-papers-general` | `CORALean` | 9,760 |
+| `tensors-ml-gpu` | `CORALean` | 1,032 |
 | `optimization-numerical` | `CORALean` | 269 |
 | `linear-representation` | `CORALean` | 84 |
 | `measure-dynamics` | `CORALean` | 81 |
-| `geometry-topology` | `CORALean` | 69 |
+| `geometry-topology` | `CORALean` | 72 |
 | `probability-statistics` | `CORALean` | 65 |
 | `number-theory` | `CORALean` | 64 |
 | `computer-science-verification` | `CORALean` | 58 |
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch TUMcps/CORALean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`src/CORALean/ContDynamics/NonlinDASys/Theorems/IsTrajectoryFieldMemLinInclusion.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/ContDynamics/NonlinDASys/Theorems/IsTrajectoryFieldMemLinInclusion.lean)
-- `algebra`: [`src/CORALean/ContSet/PolyZonotope/Real/Complexity/Time/Operations/RelaxExpGroupCost.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/ContSet/PolyZonotope/Real/Complexity/Time/Operations/RelaxExpGroupCost.lean)
-- `algebra`: [`src/CORALean/ContSet/PolyZonotope/Real/Complexity/Time/Theorems/RelaxExpGroupCostMono.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/ContSet/PolyZonotope/Real/Complexity/Time/Theorems/RelaxExpGroupCostMono.lean)
-- `analysis`: [`src/CORALean/ContDynamics/Conform/Theorems/ConformantIffLp.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/ContDynamics/Conform/Theorems/ConformantIffLp.lean)
-- `analysis`: [`src/CORALean/ContDynamics/Conform/Theorems/LpCostEq.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/ContDynamics/Conform/Theorems/LpCostEq.lean)
-- `analysis`: [`src/CORALean/ContDynamics/Conform/Theorems/ZcpBoundaryLp.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/ContDynamics/Conform/Theorems/ZcpBoundaryLp.lean)
-- `computer-science-verification`: [`src/CORALean/ContSet/Zonotope/Float/Operations/ConstrSat.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/ContSet/Zonotope/Float/Operations/ConstrSat.lean)
-- `computer-science-verification`: [`src/CORALean/ContSet/Zonotope/Float/Theorems/ConstrSatSound.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/ContSet/Zonotope/Float/Theorems/ConstrSatSound.lean)
-- `computer-science-verification`: [`src/CORALean/ContSet/Zonotope/Real/Operations/ConstrSat.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/ContSet/Zonotope/Real/Operations/ConstrSat.lean)
-- `formalized-papers-general`: [`scripts/check-axioms.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/scripts/check-axioms.lean)
-- `formalized-papers-general`: [`src/CORALean.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean.lean)
-- `formalized-papers-general`: [`src/CORALean/ContDynamics/API.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/ContDynamics/API.lean)
-- `geometry-topology`: [`src/CORALean/ContDynamics/Conform/Theorems/UnrollAffine.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/ContDynamics/Conform/Theorems/UnrollAffine.lean)
-- `geometry-topology`: [`src/CORALean/ContDynamics/LinearSys/Counterexamples/ReachCurvatureInputCora.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/ContDynamics/LinearSys/Counterexamples/ReachCurvatureInputCora.lean)
-- `geometry-topology`: [`src/CORALean/ContDynamics/LinearSys/Counterexamples/VerifySupportFuncCurvatureCora.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/ContDynamics/LinearSys/Counterexamples/VerifySupportFuncCurvatureCora.lean)
-- `hardware-circuits-zk`: [`src/CORALean/Global/Float/Instances/Binary64/Definitions/IsTrustedHardware.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/Global/Float/Instances/Binary64/Definitions/IsTrustedHardware.lean)
-- `hardware-circuits-zk`: [`src/CORALean/Global/Float/Instances/Binary64/Theorems/NotIsTrustedHardware.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/Global/Float/Instances/Binary64/Theorems/NotIsTrustedHardware.lean)
-- `hardware-circuits-zk`: [`src/CORALean/Global/LookupMapConst.lean`](https://github.com/TUMcps/CORALean/blob/8a4167fe8437ecbdfe90acd13b42da59559a8cbb/src/CORALean/Global/LookupMapConst.lean)
+- `algebra`: [`src/CORALean/ContDynamics/NonlinDASys/Theorems/IsTrajectoryFieldMemLinInclusion.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/ContDynamics/NonlinDASys/Theorems/IsTrajectoryFieldMemLinInclusion.lean)
+- `algebra`: [`src/CORALean/ContSet/PolyZonotope/Real/Complexity/Time/Operations/RelaxExpGroupCost.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/ContSet/PolyZonotope/Real/Complexity/Time/Operations/RelaxExpGroupCost.lean)
+- `algebra`: [`src/CORALean/ContSet/PolyZonotope/Real/Complexity/Time/Theorems/RelaxExpGroupCostMono.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/ContSet/PolyZonotope/Real/Complexity/Time/Theorems/RelaxExpGroupCostMono.lean)
+- `analysis`: [`src/CORALean/ContDynamics/Conform/Theorems/ConformantIffLp.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/ContDynamics/Conform/Theorems/ConformantIffLp.lean)
+- `analysis`: [`src/CORALean/ContDynamics/Conform/Theorems/LpCostEq.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/ContDynamics/Conform/Theorems/LpCostEq.lean)
+- `analysis`: [`src/CORALean/ContDynamics/Conform/Theorems/ZcpBoundaryLp.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/ContDynamics/Conform/Theorems/ZcpBoundaryLp.lean)
+- `computer-science-verification`: [`src/CORALean/ContSet/Zonotope/Float/Operations/ConstrSat.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/ContSet/Zonotope/Float/Operations/ConstrSat.lean)
+- `computer-science-verification`: [`src/CORALean/ContSet/Zonotope/Float/Theorems/ConstrSatSound.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/ContSet/Zonotope/Float/Theorems/ConstrSatSound.lean)
+- `computer-science-verification`: [`src/CORALean/ContSet/Zonotope/Real/Operations/ConstrSat.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/ContSet/Zonotope/Real/Operations/ConstrSat.lean)
+- `formalized-papers-general`: [`scripts/check-axioms.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/scripts/check-axioms.lean)
+- `formalized-papers-general`: [`src/CORALean.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean.lean)
+- `formalized-papers-general`: [`src/CORALean/ContDynamics/API.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/ContDynamics/API.lean)
+- `geometry-topology`: [`src/CORALean/ContDynamics/Conform/Theorems/UnrollAffine.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/ContDynamics/Conform/Theorems/UnrollAffine.lean)
+- `geometry-topology`: [`src/CORALean/ContDynamics/LinearSys/Counterexamples/ReachCurvatureInputCora.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/ContDynamics/LinearSys/Counterexamples/ReachCurvatureInputCora.lean)
+- `geometry-topology`: [`src/CORALean/ContDynamics/LinearSys/Counterexamples/VerifySupportFuncCurvatureCora.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/ContDynamics/LinearSys/Counterexamples/VerifySupportFuncCurvatureCora.lean)
+- `hardware-circuits-zk`: [`src/CORALean/Global/Float/Instances/Binary64/Definitions/IsTrustedHardware.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/Global/Float/Instances/Binary64/Definitions/IsTrustedHardware.lean)
+- `hardware-circuits-zk`: [`src/CORALean/Global/Float/Instances/Binary64/Theorems/NotIsTrustedHardware.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/Global/Float/Instances/Binary64/Theorems/NotIsTrustedHardware.lean)
+- `hardware-circuits-zk`: [`src/CORALean/Global/LookupMapConst.lean`](https://github.com/TUMcps/CORALean/blob/49d57582d1621f5cb0a02073d8a2ec1c1ff5c79b/src/CORALean/Global/LookupMapConst.lean)

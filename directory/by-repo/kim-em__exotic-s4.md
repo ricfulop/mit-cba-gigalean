@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3,713` (out of `4,149` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__exotic-s4.jsonl.gz` (44.6 KB)
 - **Upstream Git Size:** `29.69 MB` | **Stars:** `10` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-21T10:53:45Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-22T05:27:09Z`
 - **Notes:** Lean 4 formalization of the claimed Khovanov-homology disproof of the smooth 4D Poincare conjecture.
 
 ## Agent Commands

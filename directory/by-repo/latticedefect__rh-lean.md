@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7b1a9e7cacabfb5ec824046155a61222621df04d`
 - **Formal Proof Files:** `73,584` (out of `94,324` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/latticedefect__rh-lean__part01.jsonl.gz`, `index/repos/latticedefect__rh-lean__part02.jsonl.gz`, `index/repos/latticedefect__rh-lean__part03.jsonl.gz` (907.1 KB)
-- **Upstream Git Size:** `333.60 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `334.54 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-21T23:41:35Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
