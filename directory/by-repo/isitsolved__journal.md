@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dd3710b4232926e4f71dec558b89d3416229db48`
 - **Formal Proof Files:** `667` (out of `7,544` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/isitsolved__journal.jsonl.gz` (18.3 KB)
-- **Upstream Git Size:** `366.92 MB` | **Stars:** `0` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `370.39 MB` | **Stars:** `0` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T11:36:28Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

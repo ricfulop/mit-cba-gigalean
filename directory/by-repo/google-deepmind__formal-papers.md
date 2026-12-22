@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/google-deepmind/formal-papers
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823`
+- **Pinned Commit (`main`):** `1e485778ff7183fbda26b06d4b82a590fb6cd783`
 - **Formal Proof Files:** `43,592` (out of `84,792` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/google-deepmind__formal-papers__part01.jsonl.gz`, `index/repos/google-deepmind__formal-papers__part02.jsonl.gz` (583.7 KB)
-- **Upstream Git Size:** `1.48 GB` | **Stars:** `1,687` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T07:00:50Z`
+- **Upstream Git Size:** `1.48 GB` | **Stars:** `1,690` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T16:05:12Z`
 - **Notes:** Shared PaperLib across 31 mathematical/CS areas plus @[megatheorem] private-axiom tracking.
 
 ## Agent Commands
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch google-deepmind/formal-papers --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`PaperLib/Algebra/AffineMonoid/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/Algebra/AffineMonoid/Basic.lean)
-- `algebra`: [`PaperLib/Algebra/AffineMonoid/ConeSemigroup/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/Algebra/AffineMonoid/ConeSemigroup/Basic.lean)
-- `algebra`: [`PaperLib/Algebra/AffineMonoid/ConeSemigroup/MonomialInvariants.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/Algebra/AffineMonoid/ConeSemigroup/MonomialInvariants.lean)
-- `algebraic-geometry`: [`PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/AbelianTangent.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/AbelianTangent.lean)
-- `algebraic-geometry`: [`PaperLib/AlgebraicGeometry/AbelianVariety/AbelianSubvariety.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/AlgebraicGeometry/AbelianVariety/AbelianSubvariety.lean)
-- `algebraic-geometry`: [`PaperLib/AlgebraicGeometry/AbelianVariety/AlphaP.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/AlgebraicGeometry/AbelianVariety/AlphaP.lean)
-- `analysis`: [`PaperLib/Analysis/AbstractConvexity/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/Analysis/AbstractConvexity/Basic.lean)
-- `analysis`: [`PaperLib/Analysis/AbstractConvexity/ClosureSpace.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/Analysis/AbstractConvexity/ClosureSpace.lean)
-- `analysis`: [`PaperLib/Analysis/AbstractConvexity/Conjugate.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/Analysis/AbstractConvexity/Conjugate.lean)
-- `category-theory`: [`PaperLib/CategoryTheory/AInfinity/DGUnitallyPositive.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/CategoryTheory/AInfinity/DGUnitallyPositive.lean)
-- `category-theory`: [`PaperLib/CategoryTheory/AInfinity/Homotopy.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/CategoryTheory/AInfinity/Homotopy.lean)
-- `category-theory`: [`PaperLib/CategoryTheory/AInfinity/Iso.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/CategoryTheory/AInfinity/Iso.lean)
-- `combinatorics`: [`PaperLib/Combinatorics/AbstractCubeComplex/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/Combinatorics/AbstractCubeComplex/Basic.lean)
-- `combinatorics`: [`PaperLib/Combinatorics/AbstractCubeComplex/CycleComplex.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/Combinatorics/AbstractCubeComplex/CycleComplex.lean)
-- `combinatorics`: [`PaperLib/Combinatorics/AbstractCubeComplex/Links.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/Combinatorics/AbstractCubeComplex/Links.lean)
-- `computer-science-verification`: [`PaperLib/Computability/AlgorithmicRandomness/BaseForRandomness.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/Computability/AlgorithmicRandomness/BaseForRandomness.lean)
-- `computer-science-verification`: [`PaperLib/Computability/AlgorithmicRandomness/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/Computability/AlgorithmicRandomness/Basic.lean)
-- `computer-science-verification`: [`PaperLib/Computability/AlgorithmicRandomness/CylinderMartingale.lean`](https://github.com/google-deepmind/formal-papers/blob/c7d2ccac2252417a1f0333e2fd45dbbc3eb2f823/PaperLib/Computability/AlgorithmicRandomness/CylinderMartingale.lean)
+- `algebra`: [`PaperLib/Algebra/AffineMonoid/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Algebra/AffineMonoid/Basic.lean)
+- `algebra`: [`PaperLib/Algebra/AffineMonoid/ConeSemigroup/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Algebra/AffineMonoid/ConeSemigroup/Basic.lean)
+- `algebra`: [`PaperLib/Algebra/AffineMonoid/ConeSemigroup/MonomialInvariants.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Algebra/AffineMonoid/ConeSemigroup/MonomialInvariants.lean)
+- `algebraic-geometry`: [`PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/AbelianTangent.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/AlgebraicGeometry/AbelianModuliSingularLocus/AbelianTangent.lean)
+- `algebraic-geometry`: [`PaperLib/AlgebraicGeometry/AbelianVariety/AbelianSubvariety.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/AlgebraicGeometry/AbelianVariety/AbelianSubvariety.lean)
+- `algebraic-geometry`: [`PaperLib/AlgebraicGeometry/AbelianVariety/AlphaP.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/AlgebraicGeometry/AbelianVariety/AlphaP.lean)
+- `analysis`: [`PaperLib/Analysis/AbstractConvexity/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/AbstractConvexity/Basic.lean)
+- `analysis`: [`PaperLib/Analysis/AbstractConvexity/ClosureSpace.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/AbstractConvexity/ClosureSpace.lean)
+- `analysis`: [`PaperLib/Analysis/AbstractConvexity/Conjugate.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/AbstractConvexity/Conjugate.lean)
+- `category-theory`: [`PaperLib/CategoryTheory/AInfinity/DGUnitallyPositive.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/CategoryTheory/AInfinity/DGUnitallyPositive.lean)
+- `category-theory`: [`PaperLib/CategoryTheory/AInfinity/Homotopy.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/CategoryTheory/AInfinity/Homotopy.lean)
+- `category-theory`: [`PaperLib/CategoryTheory/AInfinity/Iso.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/CategoryTheory/AInfinity/Iso.lean)
+- `combinatorics`: [`PaperLib/Combinatorics/AbstractCubeComplex/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Combinatorics/AbstractCubeComplex/Basic.lean)
+- `combinatorics`: [`PaperLib/Combinatorics/AbstractCubeComplex/CycleComplex.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Combinatorics/AbstractCubeComplex/CycleComplex.lean)
+- `combinatorics`: [`PaperLib/Combinatorics/AbstractCubeComplex/Links.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Combinatorics/AbstractCubeComplex/Links.lean)
+- `computer-science-verification`: [`PaperLib/Computability/AlgorithmicRandomness/BaseForRandomness.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Computability/AlgorithmicRandomness/BaseForRandomness.lean)
+- `computer-science-verification`: [`PaperLib/Computability/AlgorithmicRandomness/Basic.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Computability/AlgorithmicRandomness/Basic.lean)
+- `computer-science-verification`: [`PaperLib/Computability/AlgorithmicRandomness/CylinderMartingale.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Computability/AlgorithmicRandomness/CylinderMartingale.lean)

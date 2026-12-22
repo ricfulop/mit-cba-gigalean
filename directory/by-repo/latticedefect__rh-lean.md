@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/latticedefect/rh-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7b1a9e7cacabfb5ec824046155a61222621df04d`
-- **Formal Proof Files:** `73,584` (out of `94,324` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/latticedefect__rh-lean__part01.jsonl.gz`, `index/repos/latticedefect__rh-lean__part02.jsonl.gz`, `index/repos/latticedefect__rh-lean__part03.jsonl.gz` (907.1 KB)
-- **Upstream Git Size:** `334.54 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-21T23:41:35Z`
+- **Pinned Commit (`main`):** `d220901d1d14570f1cb3878d0e0e1db315d60316`
+- **Formal Proof Files:** `73,647` (out of `94,414` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/latticedefect__rh-lean__part01.jsonl.gz`, `index/repos/latticedefect__rh-lean__part02.jsonl.gz`, `index/repos/latticedefect__rh-lean__part03.jsonl.gz` (908.1 KB)
+- **Upstream Git Size:** `334.85 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-22T17:56:16Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,20 +18,20 @@ python3 scripts/gigalean.py fetch latticedefect/rh-lean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 40,285 |
-| [`number-theory`](../by-domain/number-theory.md) | 12,869 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 40,315 |
+| [`number-theory`](../by-domain/number-theory.md) | 12,870 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 9,405 |
 | [`analysis`](../by-domain/analysis.md) | 1,857 |
-| [`algebra`](../by-domain/algebra.md) | 1,540 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1,302 |
+| [`algebra`](../by-domain/algebra.md) | 1,545 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1,326 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 1,284 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 1,265 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 1,266 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 1,214 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 862 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 645 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 646 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 445 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 148 |
-| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 145 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 146 |
 | [`category-theory`](../by-domain/category-theory.md) | 138 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 136 |
 | [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 24 |
@@ -49,12 +49,12 @@ python3 scripts/gigalean.py fetch latticedefect/rh-lean --dest .cache/checkouts
 | `tensors-ml-gpu` | `Theorems` | 4,180 |
 | `tensors-ml-gpu` | `Solutions` | 4,177 |
 | `number-theory` | `Ports` | 3,818 |
-| `tensors-ml-gpu` | `Vendor` | 2,096 |
-| `number-theory` | `Vendor` | 1,800 |
+| `tensors-ml-gpu` | `Vendor` | 2,126 |
+| `number-theory` | `Vendor` | 1,801 |
 | `analysis` | `intake` | 1,335 |
 | `algebraic-geometry` | `intake` | 1,127 |
 | `combinatorics` | `intake` | 1,081 |
-| `algebra` | `intake` | 1,052 |
+| `algebra` | `intake` | 1,053 |
 | `probability-statistics` | `intake` | 647 |
 | `linear-representation` | `intake` | 631 |
 | `number-theory` | `Theorems` | 592 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch latticedefect/rh-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Definitions/Def_QuaternionAlgebra_ClassSetHecke.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Definitions/Def_QuaternionAlgebra_ClassSetHecke.lean)
-- `algebra`: [`Definitions/Def_QuaternionAlgebra_Order.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Definitions/Def_QuaternionAlgebra_Order.lean)
-- `algebra`: [`Definitions/Def_QuaternionAlgebra_ReducedNorm.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Definitions/Def_QuaternionAlgebra_ReducedNorm.lean)
-- `algebraic-geometry`: [`Definitions/Def_U64_AlgebraicCurve_Divisor_correspondence_single.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Definitions/Def_U64_AlgebraicCurve_Divisor_correspondence_single.lean)
-- `algebraic-geometry`: [`Ports/GrhCompact/Lib/Cohomology/Etale/AcyclicTests.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Ports/GrhCompact/Lib/Cohomology/Etale/AcyclicTests.lean)
-- `algebraic-geometry`: [`Ports/GrhCompact/Lib/Cohomology/Etale/BijectiveComparisons.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Ports/GrhCompact/Lib/Cohomology/Etale/BijectiveComparisons.lean)
-- `analysis`: [`Definitions/Def_RH_Hardy.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Definitions/Def_RH_Hardy.lean)
-- `analysis`: [`Definitions/Def_RH_HilbertPolya_LemmaA.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Definitions/Def_RH_HilbertPolya_LemmaA.lean)
-- `analysis`: [`Definitions/Def_RH_HilbertPolya_Tower.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Definitions/Def_RH_HilbertPolya_Tower.lean)
-- `category-theory`: [`Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C10/Actual/Functor.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C10/Actual/Functor.lean)
-- `category-theory`: [`Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/Cat/Stack/ColsFunctor.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/Cat/Stack/ColsFunctor.lean)
-- `category-theory`: [`Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/EC/AG/Relative/Adjunction.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/EC/AG/Relative/Adjunction.lean)
-- `combinatorics`: [`Definitions/Def_RH_DoorsMisc_SpecGraphExamples.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Definitions/Def_RH_DoorsMisc_SpecGraphExamples.lean)
-- `combinatorics`: [`Definitions/Def_RH_Lattice_BrandtGolden.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Definitions/Def_RH_Lattice_BrandtGolden.lean)
-- `combinatorics`: [`Definitions/Def_RH_Lattice_CoxeterFrobenius.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Definitions/Def_RH_Lattice_CoxeterFrobenius.lean)
-- `computer-science-verification`: [`Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C02/Dusk/Sat.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C02/Dusk/Sat.lean)
-- `computer-science-verification`: [`Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C03/Coh/LineSat.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C03/Coh/LineSat.lean)
-- `computer-science-verification`: [`Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C03/Coh/SatMono.lean`](https://github.com/latticedefect/rh-lean/blob/7b1a9e7cacabfb5ec824046155a61222621df04d/Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C03/Coh/SatMono.lean)
+- `algebra`: [`Definitions/Def_QuaternionAlgebra_ClassSetHecke.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Definitions/Def_QuaternionAlgebra_ClassSetHecke.lean)
+- `algebra`: [`Definitions/Def_QuaternionAlgebra_Order.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Definitions/Def_QuaternionAlgebra_Order.lean)
+- `algebra`: [`Definitions/Def_QuaternionAlgebra_ReducedNorm.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Definitions/Def_QuaternionAlgebra_ReducedNorm.lean)
+- `algebraic-geometry`: [`Definitions/Def_U64_AlgebraicCurve_Divisor_correspondence_single.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Definitions/Def_U64_AlgebraicCurve_Divisor_correspondence_single.lean)
+- `algebraic-geometry`: [`Ports/GrhCompact/Lib/Cohomology/Etale/AcyclicTests.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Ports/GrhCompact/Lib/Cohomology/Etale/AcyclicTests.lean)
+- `algebraic-geometry`: [`Ports/GrhCompact/Lib/Cohomology/Etale/BijectiveComparisons.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Ports/GrhCompact/Lib/Cohomology/Etale/BijectiveComparisons.lean)
+- `analysis`: [`Definitions/Def_RH_Hardy.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Definitions/Def_RH_Hardy.lean)
+- `analysis`: [`Definitions/Def_RH_HilbertPolya_LemmaA.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Definitions/Def_RH_HilbertPolya_LemmaA.lean)
+- `analysis`: [`Definitions/Def_RH_HilbertPolya_Tower.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Definitions/Def_RH_HilbertPolya_Tower.lean)
+- `category-theory`: [`Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C10/Actual/Functor.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C10/Actual/Functor.lean)
+- `category-theory`: [`Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/Cat/Stack/ColsFunctor.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/Cat/Stack/ColsFunctor.lean)
+- `category-theory`: [`Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/EC/AG/Relative/Adjunction.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/EC/AG/Relative/Adjunction.lean)
+- `combinatorics`: [`Definitions/Def_RH_DoorsMisc_SpecGraphExamples.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Definitions/Def_RH_DoorsMisc_SpecGraphExamples.lean)
+- `combinatorics`: [`Definitions/Def_RH_Lattice_BrandtGolden.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Definitions/Def_RH_Lattice_BrandtGolden.lean)
+- `combinatorics`: [`Definitions/Def_RH_Lattice_CoxeterFrobenius.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Definitions/Def_RH_Lattice_CoxeterFrobenius.lean)
+- `computer-science-verification`: [`Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C02/Dusk/Sat.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C02/Dusk/Sat.lean)
+- `computer-science-verification`: [`Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C03/Coh/LineSat.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C03/Coh/LineSat.lean)
+- `computer-science-verification`: [`Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C03/Coh/SatMono.lean`](https://github.com/latticedefect/rh-lean/blob/d220901d1d14570f1cb3878d0e0e1db315d60316/Ports/OpenaiErh/OAI/NumberTheory/BSD/RADCOM/C03/Coh/SatMono.lean)

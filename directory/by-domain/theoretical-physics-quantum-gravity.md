@@ -2,8 +2,8 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `145,035`
-- **Contributing Repositories:** `473`
+- **Total Formal Files:** `145,782`
+- **Contributing Repositories:** `486`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
@@ -13,18 +13,18 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | [`MettaMazza/SFT-v4-LEAN-VERIFIED`](../by-repo/MettaMazza__SFT-v4-LEAN-VERIFIED.md) | 7,918 | 25,897 | `966f5c3f` |
 | [`xishan2024/lean-formalizations-5`](../by-repo/xishan2024__lean-formalizations-5.md) | 7,739 | 7,740 | `963d2a3d` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | 7,618 | 9,477 | `3456e5e7` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,318 | 39,400 | `cd1301b5` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,318 | 39,428 | `500fcfb1` |
 | [`dbccpage/omega_codex`](../by-repo/dbccpage__omega_codex.md) | 5,795 | 228,750 | `ee60c403` |
 | [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 5,026 | 6,635 | `cf971ab5` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 4,890 | 74,398 | `1bfed6b6` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 4,415 | 287,698 | `dc2cb6b4` |
 | [`yimeng2026/TOE-SYLVA`](../by-repo/yimeng2026__TOE-SYLVA.md) | 4,052 | 22,453 | `270b165b` |
-| [`caiusdfolkerts/research`](../by-repo/caiusdfolkerts__research.md) | 3,763 | 8,503 | `6c7f4efd` |
+| [`caiusdfolkerts/research`](../by-repo/caiusdfolkerts__research.md) | 3,763 | 8,503 | `5ea6fdf9` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 3,411 | 303,979 | `431c6fbf` |
 | [`nickgou-nuke/info-geometry-lean`](../by-repo/nickgou-nuke__info-geometry-lean.md) | 3,244 | 58,522 | `73513a3e` |
 | [`leobon12/lean-formalizations`](../by-repo/leobon12__lean-formalizations.md) | 3,011 | 25,876 | `7a6e17af` |
 | [`LightLikeProject/lightlike`](../by-repo/LightLikeProject__lightlike.md) | 2,589 | 3,902 | `0c175f53` |
-| [`shalunov/math`](../by-repo/shalunov__math.md) | 2,355 | 3,323 | `1e6ead47` |
+| [`shalunov/math`](../by-repo/shalunov__math.md) | 2,355 | 5,712 | `9033cdba` |
 | [`Pauli-Group/Hegemon`](../by-repo/Pauli-Group__Hegemon.md) | 2,252 | 4,027 | `b3a9582e` |
 | [`gilbertalexandre/null-penrose-lean`](../by-repo/gilbertalexandre__null-penrose-lean.md) | 1,931 | 1,933 | `37a78746` |
 | [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 1,900 | 66,244 | `7498ee48` |
@@ -49,10 +49,10 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `Lightlike` | 2,509 |
 | `NullPenrose` | 1,928 |
 | `library` | 1,900 |
+| `Root` | 1,786 |
 | `Reg` | 1,786 |
 | `projects` | 1,785 |
 | `quantum-sk-gap-ohmic` | 1,750 |
-| `Root` | 1,718 |
 
 ## Sample Indexed Modules
 

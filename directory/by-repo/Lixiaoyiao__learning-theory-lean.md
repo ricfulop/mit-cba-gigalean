@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b8fa69814fe4b49fb7a5795e247aec2e554878a1`
 - **Formal Proof Files:** `1,901` (out of `1,973` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Lixiaoyiao__learning-theory-lean.jsonl.gz` (22.2 KB)
-- **Upstream Git Size:** `131.42 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `131.46 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-22T11:26:35Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 

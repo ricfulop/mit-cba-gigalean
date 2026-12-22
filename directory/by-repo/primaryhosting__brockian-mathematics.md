@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fd774550a3e181cf73948ed36bbdded9f2617847`
 - **Formal Proof Files:** `43,150` (out of `44,859` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/primaryhosting__brockian-mathematics__part01.jsonl.gz`, `index/repos/primaryhosting__brockian-mathematics__part02.jsonl.gz` (503.7 KB)
-- **Upstream Git Size:** `78.73 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-22T01:11:24Z`
+- **Upstream Git Size:** `78.81 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-22T15:53:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Grouped powers of square tensors under local linear maps.
 
 ## Agent Commands
