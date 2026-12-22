@@ -752,12 +752,15 @@ def build_lookup_sidecar(
 def init_incremental_decls_db(db_path: Path) -> Path:
     """Initialize (or open existing) persistent volume SQLite FTS5 declaration DB."""
     db_path.parent.mkdir(parents=True, exist_ok=True)
-    with sqlite3.connect(str(db_path)) as conn:
+    conn = sqlite3.connect(str(db_path))
+    try:
         conn.execute("PRAGMA journal_mode=WAL")
         conn.execute("PRAGMA synchronous=NORMAL")
         _create_decls_schema(conn)
         conn.execute("INSERT OR REPLACE INTO meta VALUES ('mode', 'volume')")
         conn.commit()
+    finally:
+        conn.close()
     return db_path
 
 
@@ -808,7 +811,8 @@ def upsert_repo_decls(
     """Atomically replace all FTS5 declaration rows for one repo and commit `repo_state` (streaming O(1) RAM)."""
     now = utcnow_iso()
     inserted = 0
-    with sqlite3.connect(str(db_path), timeout=120.0) as conn:
+    conn = sqlite3.connect(str(db_path), timeout=120.0)
+    try:
         conn.execute("PRAGMA synchronous=NORMAL")
         _create_decls_schema(conn)
         repo_id = _get_or_create_repo_id(conn, repo)
@@ -900,6 +904,8 @@ def upsert_repo_decls(
             ],
         )
         conn.commit()
+    finally:
+        conn.close()
     return inserted
 
 

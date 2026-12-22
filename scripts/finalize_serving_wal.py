@@ -217,13 +217,49 @@ def _backfill_lean4_inline_attr_decls(decls_db: Path) -> None:
     )
 
 
-def main() -> None:
-    if os.environ.get("GIGALEAN_AUTO_SYNC_DECLS", "0").strip().lower() in ("1", "true", "yes", "on"):
+def _detach_aliased_staging(decls_db: Path) -> None:
+    """Boot-time O(1) healing: if a legacy hard-linked staging DB aliases the live snapshot, unlink staging.
+
+    Drops the live snapshot back to `st_nlink == 1` before uvicorn starts so `immutable=1`
+    readers can never observe concurrent WAL writes from `auto_sync`.
+    """
+    staging_db = decls_db.parent / "staging" / f"{decls_db.stem}.staging.db"
+    if not staging_db.is_file():
         return
+    try:
+        st = staging_db.stat()
+    except OSError:
+        return
+    snap_decls = decls_db.parent / "snapshots" / "current" / "decls.db"
+    same_inode = False
+    if snap_decls.is_file():
+        try:
+            sst = snap_decls.stat()
+            same_inode = (st.st_dev, st.st_ino) == (sst.st_dev, sst.st_ino)
+        except OSError:
+            pass
+    if st.st_nlink > 1 or same_inode:
+        print(
+            f"[boot] Detaching hard-linked staging DB {staging_db} (st_nlink={st.st_nlink}) "
+            "so live immutable snapshot is strictly isolated...",
+            flush=True,
+        )
+        for p in (staging_db, Path(f"{staging_db}-wal"), Path(f"{staging_db}-shm"), Path(f"{staging_db}-journal")):
+            try:
+                p.unlink(missing_ok=True)
+            except OSError:
+                pass
+
+
+def main() -> None:
     raw_path = os.environ.get("GIGALEAN_DECLS_DB", "").strip()
     if not raw_path:
         return
     db = Path(raw_path)
+    # Always heal legacy hard-linked staging DBs before uvicorn starts, even when auto-sync is enabled.
+    _detach_aliased_staging(db)
+    if os.environ.get("GIGALEAN_AUTO_SYNC_DECLS", "0").strip().lower() in ("1", "true", "yes", "on"):
+        return
     _finalize_wal(db)
     try:
         _backfill_lean4_inline_attr_decls(db)

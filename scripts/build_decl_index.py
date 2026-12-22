@@ -303,6 +303,185 @@ def _limit_sync_io(db_path: Path, mibps: int, controller: Path = Path("/sys/fs/c
     print(f"[autosync] Limited volume reads and writes to {mibps} MiB/s each", flush=True)
 
 
+def _remove_wal_sidecars(db_path: Path) -> None:
+    for suffix in ("-wal", "-shm", "-journal"):
+        sidecar = Path(f"{db_path}{suffix}")
+        if sidecar.exists():
+            try:
+                sidecar.unlink()
+            except OSError:
+                pass
+
+
+def _is_aliased_inode(db_path: Path, protected_paths: list[Path]) -> bool:
+    """Return True if `db_path` is hard-linked (st_nlink > 1) or shares an inode with any protected live DB."""
+    if not db_path.is_file():
+        return False
+    try:
+        st = db_path.stat()
+    except OSError:
+        return False
+    if st.st_nlink > 1:
+        return True
+    for p in protected_paths:
+        try:
+            if p.is_file():
+                pst = p.stat()
+                if (pst.st_dev, pst.st_ino) == (st.st_dev, st.st_ino):
+                    return True
+        except OSError:
+            continue
+    return False
+
+
+def _ensure_isolated_staging_db(
+    db_path: Path,
+    *,
+    seed_from: Path | None,
+    snapshots_dir: Path | None,
+) -> None:
+    """Guarantee `db_path` is a private, unlinked writable inode before opening for incremental writes.
+
+    Never writes to a file hard-linked to an active read-only snapshot (`st_nlink > 1`),
+    because concurrent WAL checkpoints on a shared inode corrupt `immutable=1` readers.
+    """
+    snapshots_root = (snapshots_dir or (db_path.parent / "snapshots")).resolve()
+    current_decls = snapshots_root / "current" / "decls.db"
+    protected: list[Path] = []
+    if current_decls.is_file():
+        protected.append(current_decls.resolve())
+    if seed_from is not None and seed_from.is_file():
+        protected.append(seed_from.resolve())
+
+    # Prefer the active published snapshot as seed baseline over a stale legacy decls DB.
+    seed_src: Path | None = None
+    if current_decls.is_file():
+        seed_src = current_decls.resolve()
+    elif seed_from is not None and seed_from.is_file():
+        seed_src = seed_from.resolve()
+
+    if db_path.is_file():
+        if _is_aliased_inode(db_path, protected):
+            # Break hard-link aliasing without ever mutating the live snapshot inode!
+            copy_src = seed_src if (seed_src is not None and seed_src.is_file()) else db_path
+            need = copy_src.stat().st_size
+            free = shutil.disk_usage(db_path.parent).free
+            if free < int(need * 1.15):
+                raise RuntimeError(
+                    f"Insufficient disk headroom to copy-on-write aliased staging DB {db_path} "
+                    f"({need/1e9:.1f} GB needed, {free/1e9:.1f} GB free); refusing to mutate live snapshot inode."
+                )
+            print(
+                f"[staging] Breaking hard-link alias on {db_path} -> fresh private copy from {copy_src} ({need/1e9:.2f} GB)...",
+                flush=True,
+            )
+            tmp_copy = db_path.with_suffix(".seed.tmp")
+            shutil.copy2(copy_src, tmp_copy)
+            os.chmod(tmp_copy, 0o644)
+            _remove_wal_sidecars(db_path)
+            tmp_copy.replace(db_path)
+        else:
+            try:
+                os.chmod(db_path, 0o644)
+            except OSError:
+                pass
+        return
+
+    if seed_src is not None and seed_src != db_path:
+        need = seed_src.stat().st_size
+        free = shutil.disk_usage(db_path.parent).free
+        if free < int(need * 1.15):
+            raise RuntimeError(
+                f"Insufficient disk headroom to stage {seed_src} ({need/1e9:.1f} GB needed, {free/1e9:.1f} GB free); "
+                "refusing to write in-place to the live serving DB."
+            )
+        print(f"[staging] Copying read-only baseline {seed_src} -> {db_path} ({need/1e9:.2f} GB)...", flush=True)
+        tmp_copy = db_path.with_suffix(".seed.tmp")
+        shutil.copy2(seed_src, tmp_copy)
+        os.chmod(tmp_copy, 0o644)
+        tmp_copy.replace(db_path)
+
+
+def _prune_old_snapshots(snapshots_root: Path, keep_active: Path, *, keep_previous: int = 1) -> None:
+    """Remove obsolete snapshot directories while retaining `current` + `keep_previous` recent snapshots."""
+    if not snapshots_root.is_dir():
+        return
+    active_resolved = keep_active.resolve()
+    candidates: list[tuple[float, Path]] = []
+    for entry in snapshots_root.iterdir():
+        if entry.name == "current" or entry.is_symlink() or not entry.is_dir():
+            continue
+        if entry.resolve() == active_resolved:
+            continue
+        try:
+            candidates.append((entry.stat().st_mtime, entry))
+        except OSError:
+            continue
+    candidates.sort(key=lambda pair: pair[0], reverse=True)
+    for _, old_dir in candidates[max(0, keep_previous) :]:
+        try:
+            for child in old_dir.rglob("*"):
+                if child.is_file():
+                    try:
+                        os.chmod(child, 0o644)
+                    except OSError:
+                        pass
+            shutil.rmtree(old_dir, ignore_errors=True)
+            print(f"[staging-swap] Pruned old snapshot {old_dir.name}", flush=True)
+        except OSError:
+            pass
+
+
+def _publish_staging_snapshot(
+    db_path: Path,
+    snapshots_root: Path,
+    snap_id: str,
+    manifest: dict[str, Any],
+) -> Path:
+    """Atomically publish finalized staging DB into a private, read-only versioned snapshot directory.
+
+    Moves (never hard-links!) `db_path` into `snap_dir/decls.db` so `st_nlink == 1` and
+    future incremental syncs cannot mutate a live `immutable=1` serving snapshot.
+    """
+    snap_dir = snapshots_root / snap_id
+    snap_dir.mkdir(parents=True, exist_ok=True)
+    snap_decls = snap_dir / "decls.db"
+    snap_lookup = snap_dir / "lookup.db"
+    _remove_wal_sidecars(db_path)
+    if snap_decls.exists():
+        try:
+            os.chmod(snap_decls, 0o644)
+        except OSError:
+            pass
+        snap_decls.unlink()
+    try:
+        os.replace(str(db_path), str(snap_decls))
+    except OSError:
+        shutil.copy2(db_path, snap_decls)
+        db_path.unlink(missing_ok=True)
+    build_lookup_sidecar(snap_decls, snap_lookup, snapshot_id=snap_id)
+    for ro_file in (snap_decls, snap_lookup):
+        if ro_file.is_file():
+            try:
+                os.chmod(ro_file, 0o444)
+            except OSError:
+                pass
+    write_json(
+        snap_dir / "snapshot.json",
+        {
+            "snapshot_id": snap_id,
+            "built_at_utc": manifest["checked_at_utc"],
+            "decl_count": manifest["decl_count"],
+            "repo_count": manifest["repo_count"],
+            "decls_db": str(snap_decls),
+            "lookup_db": str(snap_lookup),
+        },
+    )
+    activate_snapshot_symlink(snapshots_root, snap_dir)
+    _prune_old_snapshots(snapshots_root, snap_dir, keep_previous=1)
+    return snap_dir
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build GigaLean Lean 4 declaration & type-signature index.")
     parser.add_argument("--root", type=Path, default=REPO_ROOT)
@@ -378,23 +557,11 @@ def main() -> None:
     if args.incremental or args.all_repos:
         db_path = (args.db_path or (repo_root / ".cache" / "gigalean_decls_full.db")).resolve()
         db_path.parent.mkdir(parents=True, exist_ok=True)
-        if args.seed_from:
-            seed_src = args.seed_from.resolve()
-            if seed_src.is_file() and seed_src != db_path:
-                # Copy the live read-only DB into staging only if staging does not exist yet
-                # and sufficient disk headroom is available.
-                if not db_path.is_file():
-                    need = seed_src.stat().st_size
-                    free = shutil.disk_usage(db_path.parent).free
-                    if free < int(need * 1.15):
-                        raise RuntimeError(
-                            f"Insufficient disk headroom to stage {seed_src} ({need/1e9:.1f} GB needed, {free/1e9:.1f} GB free); "
-                            "refusing to write in-place to the live serving DB."
-                        )
-                    print(f"[staging] Copying read-only baseline {seed_src} -> {db_path} ({need/1e9:.2f} GB)...", flush=True)
-                    tmp_copy = db_path.with_suffix(".seed.tmp")
-                    shutil.copy2(seed_src, tmp_copy)
-                    tmp_copy.replace(db_path)
+        _ensure_isolated_staging_db(
+            db_path,
+            seed_from=args.seed_from,
+            snapshots_dir=args.snapshots_dir,
+        )
         _seed_db_from_existing_shards(repo_root, db_path)
         init_incremental_decls_db(db_path)
         indexed_shas = get_indexed_repo_shas(db_path)
@@ -477,12 +644,15 @@ def main() -> None:
 
         # Checkpoint WAL cleanly to journal_mode=DELETE so immutable=1 readers never see a WAL
         try:
-            with sqlite3.connect(str(db_path), timeout=60, isolation_level=None) as conn:
-                conn.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+            conn = sqlite3.connect(str(db_path), timeout=60, isolation_level=None)
+            try:
+                conn.execute("PRAGMA wal_checkpoint(TRUNCATE)").fetchall()
                 try:
-                    conn.execute("PRAGMA journal_mode=DELETE")
+                    conn.execute("PRAGMA journal_mode=DELETE").fetchall()
                 except sqlite3.OperationalError:
                     pass
+            finally:
+                conn.close()
         except sqlite3.OperationalError:
             pass
 
@@ -491,30 +661,7 @@ def main() -> None:
             snapshots_root = (args.snapshots_dir or (db_path.parent / "snapshots")).resolve()
             repo_commits = {r["repo"]: str(r.get("head_sha") or "") for r in manifest["repositories"] if r.get("head_sha")}
             snap_id = compute_snapshot_id(db_path, None, manifest, repo_commits)
-            snap_dir = snapshots_root / snap_id
-            snap_dir.mkdir(parents=True, exist_ok=True)
-            snap_decls = snap_dir / "decls.db"
-            snap_lookup = snap_dir / "lookup.db"
-            # Hard-link (O(1), 0 extra disk bytes on same volume) or move staging DB into versioned snapshot dir
-            if snap_decls.exists():
-                snap_decls.unlink()
-            try:
-                os.link(str(db_path), str(snap_decls))
-            except OSError:
-                shutil.copy2(db_path, snap_decls)
-            build_lookup_sidecar(snap_decls, snap_lookup, snapshot_id=snap_id)
-            write_json(
-                snap_dir / "snapshot.json",
-                {
-                    "snapshot_id": snap_id,
-                    "built_at_utc": manifest["checked_at_utc"],
-                    "decl_count": manifest["decl_count"],
-                    "repo_count": manifest["repo_count"],
-                    "decls_db": str(snap_decls),
-                    "lookup_db": str(snap_lookup),
-                },
-            )
-            activate_snapshot_symlink(snapshots_root, snap_dir)
+            snap_dir = _publish_staging_snapshot(db_path, snapshots_root, snap_id, manifest)
             print(f"[staging-swap] Activated atomic read-only snapshot {snap_id} -> {snap_dir}", flush=True)
         print(
             f"=== Full Declaration Index Complete: {manifest['decl_count']:,} decls across "

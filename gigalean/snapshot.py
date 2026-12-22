@@ -158,9 +158,14 @@ def extract_conclusion_head(conclusion: str) -> str:
 
 
 def _can_open_immutable(db_path: Path) -> bool:
-    """Return True when opening with `immutable=1` is safe (no active non-empty WAL sidecar)."""
+    """Return True when opening with `immutable=1` is safe (no active non-empty WAL and unaliased inode)."""
     wal = Path(f"{db_path}-wal")
     try:
+        st = db_path.stat()
+        # A hard-linked SQLite file (st_nlink > 1) may be mutated via another path whose
+        # `-wal` sidecar lives in a different directory, which would corrupt `immutable=1` readers.
+        if st.st_nlink > 1:
+            return False
         if wal.is_file() and wal.stat().st_size > 0:
             return False
     except OSError:
@@ -227,13 +232,38 @@ class ReadOnlySQLitePool:
         self._lock = threading.Lock()
 
     def _new_conn(self) -> sqlite3.Connection:
-        return open_readonly_sqlite(
-            self.db_path,
-            immutable=self.immutable,
-            mmap_bytes=self.mmap_bytes,
-            cache_kib=self.cache_kib,
-            register_fns=self.register_fns,
-        )
+        try:
+            return open_readonly_sqlite(
+                self.db_path,
+                immutable=self.immutable,
+                mmap_bytes=self.mmap_bytes,
+                cache_kib=self.cache_kib,
+                register_fns=self.register_fns,
+            )
+        except sqlite3.DatabaseError:
+            if not self.immutable:
+                raise
+            # Defensive fallback: if an external writer mutated the file or left a WAL,
+            # downgrade this pool to standard `?mode=ro` instead of surfacing SQLITE_CORRUPT.
+            self._downgrade_to_mutable_ro()
+            return open_readonly_sqlite(
+                self.db_path,
+                immutable=False,
+                mmap_bytes=self.mmap_bytes,
+                cache_kib=self.cache_kib,
+                register_fns=self.register_fns,
+            )
+
+    def _downgrade_to_mutable_ro(self) -> None:
+        with self._lock:
+            self.immutable = False
+        while True:
+            try:
+                stale = self._pool.get_nowait()
+            except queue.Empty:
+                break
+            with contextlib.suppress(Exception):
+                stale.close()
 
     @contextlib.contextmanager
     def acquire(self) -> Iterator[sqlite3.Connection]:
@@ -245,6 +275,11 @@ class ReadOnlySQLitePool:
         broken = False
         try:
             yield conn
+        except sqlite3.DatabaseError:
+            broken = True
+            if self.immutable:
+                self._downgrade_to_mutable_ro()
+            raise
         except sqlite3.Error:
             broken = True
             raise
