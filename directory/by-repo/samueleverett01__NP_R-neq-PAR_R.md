@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0dbcbbdf59adf6654c0d6611792e5c18ed4878a0`
 - **Formal Proof Files:** `68` (out of `89` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/samueleverett01__NP_R-neq-PAR_R.jsonl.gz` (929 B)
-- **Upstream Git Size:** `4.72 MB` | **Stars:** `18` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T18:59:45Z`
+- **Upstream Git Size:** `5.29 MB` | **Stars:** `18` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T03:39:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

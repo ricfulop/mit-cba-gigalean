@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hyhmrright/brooks-lint
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `424212ceecf7deccbf572c60b34de06464f6cf20`
-- **Formal Proof Files:** `52` (out of `1,425` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5853493c493182cbcabfa781727a71c2dae3600b`
+- **Formal Proof Files:** `52` (out of `1,426` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyhmrright__brooks-lint.jsonl.gz` (876 B)
-- **Upstream Git Size:** `10.35 MB` | **Stars:** `1,624` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T16:14:22Z`
+- **Upstream Git Size:** `10.65 MB` | **Stars:** `1,623` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T01:01:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch hyhmrright/brooks-lint --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`docs/research/001-autoflake/original.lean`](https://github.com/hyhmrright/brooks-lint/blob/424212ceecf7deccbf572c60b34de06464f6cf20/docs/research/001-autoflake/original.lean)
-- `formalized-papers-general`: [`docs/research/001-autoflake/repair.lean`](https://github.com/hyhmrright/brooks-lint/blob/424212ceecf7deccbf572c60b34de06464f6cf20/docs/research/001-autoflake/repair.lean)
-- `formalized-papers-general`: [`docs/research/001-bump2version/eager.lean`](https://github.com/hyhmrright/brooks-lint/blob/424212ceecf7deccbf572c60b34de06464f6cf20/docs/research/001-bump2version/eager.lean)
-- `logic-foundations`: [`docs/research/logic-lens-001/certificates/buggy.lean`](https://github.com/hyhmrright/brooks-lint/blob/424212ceecf7deccbf572c60b34de06464f6cf20/docs/research/logic-lens-001/certificates/buggy.lean)
-- `logic-foundations`: [`docs/research/logic-lens-001/certificates/fixed.lean`](https://github.com/hyhmrright/brooks-lint/blob/424212ceecf7deccbf572c60b34de06464f6cf20/docs/research/logic-lens-001/certificates/fixed.lean)
-- `logic-foundations`: [`docs/research/logic-lens-002/certificates/buggy.lean`](https://github.com/hyhmrright/brooks-lint/blob/424212ceecf7deccbf572c60b34de06464f6cf20/docs/research/logic-lens-002/certificates/buggy.lean)
+- `formalized-papers-general`: [`docs/research/001-autoflake/original.lean`](https://github.com/hyhmrright/brooks-lint/blob/5853493c493182cbcabfa781727a71c2dae3600b/docs/research/001-autoflake/original.lean)
+- `formalized-papers-general`: [`docs/research/001-autoflake/repair.lean`](https://github.com/hyhmrright/brooks-lint/blob/5853493c493182cbcabfa781727a71c2dae3600b/docs/research/001-autoflake/repair.lean)
+- `formalized-papers-general`: [`docs/research/001-bump2version/eager.lean`](https://github.com/hyhmrright/brooks-lint/blob/5853493c493182cbcabfa781727a71c2dae3600b/docs/research/001-bump2version/eager.lean)
+- `logic-foundations`: [`docs/research/logic-lens-001/certificates/buggy.lean`](https://github.com/hyhmrright/brooks-lint/blob/5853493c493182cbcabfa781727a71c2dae3600b/docs/research/logic-lens-001/certificates/buggy.lean)
+- `logic-foundations`: [`docs/research/logic-lens-001/certificates/fixed.lean`](https://github.com/hyhmrright/brooks-lint/blob/5853493c493182cbcabfa781727a71c2dae3600b/docs/research/logic-lens-001/certificates/fixed.lean)
+- `logic-foundations`: [`docs/research/logic-lens-002/certificates/buggy.lean`](https://github.com/hyhmrright/brooks-lint/blob/5853493c493182cbcabfa781727a71c2dae3600b/docs/research/logic-lens-002/certificates/buggy.lean)

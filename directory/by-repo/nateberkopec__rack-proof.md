@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nateberkopec/rack-proof
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1dbfd26cfc2a6a07849baa99e04d9f17d62ab5be`
+- **Pinned Commit (`main`):** `e104519f251f22c1299841dfb7ced066afd9a972`
 - **Formal Proof Files:** `28` (out of `205` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nateberkopec__rack-proof.jsonl.gz` (471 B)
-- **Upstream Git Size:** `10.37 MB` | **Stars:** `24` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T00:03:53Z`
+- **Upstream Git Size:** `6.36 MB` | **Stars:** `24` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T02:26:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch nateberkopec/rack-proof --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`formal/Audit.lean`](https://github.com/nateberkopec/rack-proof/blob/1dbfd26cfc2a6a07849baa99e04d9f17d62ab5be/formal/Audit.lean)
-- `formalized-papers-general`: [`formal/Declarations.lean`](https://github.com/nateberkopec/rack-proof/blob/1dbfd26cfc2a6a07849baa99e04d9f17d62ab5be/formal/Declarations.lean)
-- `formalized-papers-general`: [`formal/FuzzMain.lean`](https://github.com/nateberkopec/rack-proof/blob/1dbfd26cfc2a6a07849baa99e04d9f17d62ab5be/formal/FuzzMain.lean)
+- `formalized-papers-general`: [`formal/Audit.lean`](https://github.com/nateberkopec/rack-proof/blob/e104519f251f22c1299841dfb7ced066afd9a972/formal/Audit.lean)
+- `formalized-papers-general`: [`formal/Declarations.lean`](https://github.com/nateberkopec/rack-proof/blob/e104519f251f22c1299841dfb7ced066afd9a972/formal/Declarations.lean)
+- `formalized-papers-general`: [`formal/FuzzMain.lean`](https://github.com/nateberkopec/rack-proof/blob/e104519f251f22c1299841dfb7ced066afd9a972/formal/FuzzMain.lean)

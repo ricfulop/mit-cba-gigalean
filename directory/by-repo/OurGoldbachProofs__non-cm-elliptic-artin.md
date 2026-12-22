@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3a1296a80008c4fc3680056755007900908f313f`
 - **Formal Proof Files:** `11` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__non-cm-elliptic-artin.jsonl.gz` (426 B)
-- **Upstream Git Size:** `1.20 MB` | **Stars:** `15` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `1.20 MB` | **Stars:** `16` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T19:55:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

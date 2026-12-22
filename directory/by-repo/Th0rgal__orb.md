@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `343` (out of `2,734` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Th0rgal__orb.jsonl.gz` (4.0 KB)
 - **Upstream Git Size:** `288.33 MB` | **Stars:** `740` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T23:32:04Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T06:11:50Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

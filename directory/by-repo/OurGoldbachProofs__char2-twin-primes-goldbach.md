@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2e6d1e78af486f51b2bc631ca56333f2388afceb`
 - **Formal Proof Files:** `457` (out of `485` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__char2-twin-primes-goldbach.jsonl.gz` (5.5 KB)
-- **Upstream Git Size:** `3.24 MB` | **Stars:** `16` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `3.24 MB` | **Stars:** `17` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T10:35:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

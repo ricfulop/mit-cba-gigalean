@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2dd61f4598a07bbea2a83bc7f7ab0f60b3b7acb6`
 - **Formal Proof Files:** `221` (out of `13,526` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Wendystar0628__AI-All-Round-Bench.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `1.71 GB` | **Stars:** `585` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T20:12:55Z`
+- **Upstream Git Size:** `1.71 GB` | **Stars:** `595` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T01:04:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

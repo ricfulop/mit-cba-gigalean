@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a25835333f876455f37687bc25751467f42ecac0`
 - **Formal Proof Files:** `53` (out of `4,674` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stave-lang__stave.jsonl.gz` (695 B)
-- **Upstream Git Size:** `30.28 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `30.28 MB` | **Stars:** `7` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T21:49:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

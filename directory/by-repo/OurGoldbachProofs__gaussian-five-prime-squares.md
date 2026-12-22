@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fd618e186734b2d781d3657ac51202564a7eb412`
 - **Formal Proof Files:** `90` (out of `104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__gaussian-five-prime-squares.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `610.0 KB` | **Stars:** `15` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `610.0 KB` | **Stars:** `16` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T14:09:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

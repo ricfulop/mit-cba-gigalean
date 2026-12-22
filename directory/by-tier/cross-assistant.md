@@ -2,10 +2,10 @@
 
 Large peer-reviewed formalization archives in Isabelle/HOL, Rocq/Coq, and Metamath.
 
-- **Repositories:** `3` | **Total Formal Files:** `10,849`
+- **Repositories:** `3` | **Total Formal Files:** `10,862`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
-| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | `isabelle` | `curated` | 10,690 | `isabelle-afp` | `29125a5642` |
+| [`isabelle-prover/mirror-afp-devel`](../by-repo/isabelle-prover__mirror-afp-devel.md) | `isabelle` | `curated` | 10,703 | `isabelle-afp` | `3ef660024a` |
 | [`math-comp/math-comp`](../by-repo/math-comp__math-comp.md) | `rocq` | `curated` | 150 | `algebra` | `ea0caae248` |
 | [`metamath/set.mm`](../by-repo/metamath__set.mm.md) | `metamath` | `curated` | 9 | `metamath-foundations` | `8780e96268` |

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a14d6b44c7cf5a69a8a321c8ff3496830ddfd410`
 - **Formal Proof Files:** `38` (out of `51` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rkirov__linear-algebra-done-right-lean.jsonl.gz` (460 B)
-- **Upstream Git Size:** `2.31 MB` | **Stars:** `37` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-09T01:12:13Z`
+- **Upstream Git Size:** `1.04 MB` | **Stars:** `37` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-22T00:31:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

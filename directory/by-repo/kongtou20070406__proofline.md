@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kongtou20070406/proofline
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ce784bdadb1393f73fb60e3fc7f97550e3932cfb`
-- **Formal Proof Files:** `8` (out of `99` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `263629766e5c92540be2844f83e366292dcc991a`
+- **Formal Proof Files:** `8` (out of `104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kongtou20070406__proofline.jsonl.gz` (363 B)
-- **Upstream Git Size:** `2.29 MB` | **Stars:** `42` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T05:47:28Z`
+- **Upstream Git Size:** `2.42 MB` | **Stars:** `43` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T03:41:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,8 +31,8 @@ python3 scripts/gigalean.py fetch kongtou20070406/proofline --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`proofs/DistributedCollectivesBounds.lean`](https://github.com/kongtou20070406/proofline/blob/ce784bdadb1393f73fb60e3fc7f97550e3932cfb/proofs/DistributedCollectivesBounds.lean)
-- `formalized-papers-general`: [`proofs/examples/RecurrentWM_RTX5090_Cert.lean`](https://github.com/kongtou20070406/proofline/blob/ce784bdadb1393f73fb60e3fc7f97550e3932cfb/proofs/examples/RecurrentWM_RTX5090_Cert.lean)
-- `tensors-ml-gpu`: [`proofs/CanonicalEquiv.lean`](https://github.com/kongtou20070406/proofline/blob/ce784bdadb1393f73fb60e3fc7f97550e3932cfb/proofs/CanonicalEquiv.lean)
-- `tensors-ml-gpu`: [`proofs/ConcurrencyAndTrainingBounds.lean`](https://github.com/kongtou20070406/proofline/blob/ce784bdadb1393f73fb60e3fc7f97550e3932cfb/proofs/ConcurrencyAndTrainingBounds.lean)
-- `tensors-ml-gpu`: [`proofs/MoEAndDecodeBounds.lean`](https://github.com/kongtou20070406/proofline/blob/ce784bdadb1393f73fb60e3fc7f97550e3932cfb/proofs/MoEAndDecodeBounds.lean)
+- `computer-science-verification`: [`proofs/DistributedCollectivesBounds.lean`](https://github.com/kongtou20070406/proofline/blob/263629766e5c92540be2844f83e366292dcc991a/proofs/DistributedCollectivesBounds.lean)
+- `formalized-papers-general`: [`proofs/examples/RecurrentWM_RTX5090_Cert.lean`](https://github.com/kongtou20070406/proofline/blob/263629766e5c92540be2844f83e366292dcc991a/proofs/examples/RecurrentWM_RTX5090_Cert.lean)
+- `tensors-ml-gpu`: [`proofs/CanonicalEquiv.lean`](https://github.com/kongtou20070406/proofline/blob/263629766e5c92540be2844f83e366292dcc991a/proofs/CanonicalEquiv.lean)
+- `tensors-ml-gpu`: [`proofs/ConcurrencyAndTrainingBounds.lean`](https://github.com/kongtou20070406/proofline/blob/263629766e5c92540be2844f83e366292dcc991a/proofs/ConcurrencyAndTrainingBounds.lean)
+- `tensors-ml-gpu`: [`proofs/MoEAndDecodeBounds.lean`](https://github.com/kongtou20070406/proofline/blob/263629766e5c92540be2844f83e366292dcc991a/proofs/MoEAndDecodeBounds.lean)

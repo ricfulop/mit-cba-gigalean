@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `aa55e069941165a1d174bb32ba8772da427ff1d2`
 - **Formal Proof Files:** `6` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OurGoldbachProofs__vilenkin-dirichlet-pairing.jsonl.gz` (246 B)
-- **Upstream Git Size:** `864.0 KB` | **Stars:** `15` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `864.0 KB` | **Stars:** `16` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T18:56:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
