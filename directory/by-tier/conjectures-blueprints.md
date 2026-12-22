@@ -2,21 +2,21 @@
 
 Open problem corpora, formal physics libraries, and large collaborative proof blueprints.
 
-- **Repositories:** `76` | **Total Formal Files:** `929,741`
+- **Repositories:** `76` | **Total Formal Files:** `930,520`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | `lean4` | `curated` | 228,491 | `algebra` | `a41915e0ff` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `lean4` | `curated` | 171,322 | `open-conjectures` | `84f9547302` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `lean4` | `curated` | 171,870 | `open-conjectures` | `c2f73519c7` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | `lean4` | `curated` | 148,626 | `tactics-meta-infrastructure` | `4db4bf9514` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | `lean4` | `curated` | 93,940 | `algebra` | `0c6635528a` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | `lean4` | `curated` | 64,216 | `algebraic-geometry` | `d759079eeb` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | `lean4` | `curated` | 60,478 | `number-theory` | `6e837e7535` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | `lean4` | `curated` | 38,418 | `algebraic-geometry` | `35194a3ea0` |
 | [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | `lean4` | `curated` | 25,011 | `analysis` | `1345df2c00` |
-| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | `lean4` | `curated` | 17,365 | `open-conjectures` | `e807ec9b80` |
+| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | `lean4` | `curated` | 17,441 | `open-conjectures` | `aa18fda9f2` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | `lean4` | `curated` | 9,477 | `theoretical-physics-quantum-gravity` | `3456e5e75c` |
-| [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | `lean4` | `curated` | 9,244 | `tactics-meta-infrastructure` | `4ecd83cc04` |
+| [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | `lean4` | `curated` | 9,398 | `tactics-meta-infrastructure` | `6b24abb50a` |
 | [`subfish-zhou/goldbach-lean`](../by-repo/subfish-zhou__goldbach-lean.md) | `lean4` | `curated` | 7,347 | `number-theory` | `9d4c3a4010` |
 | [`lean-dojo/PDEAtlas`](../by-repo/lean-dojo__PDEAtlas.md) | `lean4` | `curated` | 6,939 | `analysis` | `3109340137` |
 | [`vlad902/dart-lean`](../by-repo/vlad902__dart-lean.md) | `lean4` | `curated` | 6,840 | `algebra` | `cbf1196b04` |
@@ -27,7 +27,7 @@ Open problem corpora, formal physics libraries, and large collaborative proof bl
 | [`openai/NavierStokesAndEuler`](../by-repo/openai__NavierStokesAndEuler.md) | `lean4` | `curated` | 2,659 | `analysis` | `f9e8bc5b38` |
 | [`wcook04/plectis-erdos`](../by-repo/wcook04__plectis-erdos.md) | `lean4` | `curated` | 2,374 | `tactics-meta-infrastructure` | `0fc0e21671` |
 | [`hypatiaa/FVLT`](../by-repo/hypatiaa__FVLT.md) | `lean4` | `curated` | 2,345 | `tactics-meta-infrastructure` | `f1e841ac74` |
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | `lean4` | `curated` | 1,922 | `theoretical-physics-quantum-gravity` | `4509749d80` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | `lean4` | `curated` | 1,923 | `theoretical-physics-quantum-gravity` | `7e1f558b28` |
 | [`deancureton/MovingSofa`](../by-repo/deancureton__MovingSofa.md) | `lean4` | `curated` | 1,425 | `tensors-ml-gpu` | `4d55691319` |
 | [`teorth/equational_theories`](../by-repo/teorth__equational_theories.md) | `lean4` | `curated` | 1,348 | `algebra` | `c680a76783` |
 | [`felixpernegger/pibase-lean`](../by-repo/felixpernegger__pibase-lean.md) | `lean4` | `curated` | 1,034 | `geometry-topology` | `fc84891c24` |
