@@ -1,12 +1,12 @@
 # yimeng2026/TOE-SYLVA
 
-- **Upstream URL:** https://github.com/yimeng2026/TOE-SYLVA
+- **Upstream URL:** https://github.com/YIMENGLAOSHI/TOE-SYLVA
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `270b165bfc45adeebfb2626030fdf5793f7aae31`
-- **Formal Proof Files:** `22,453` (out of `26,228` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d6a314e475d3cf19d5fc6dfbba788415abc4cacd`
+- **Formal Proof Files:** `22,453` (out of `26,258` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yimeng2026__TOE-SYLVA.jsonl.gz` (146.8 KB)
-- **Upstream Git Size:** `371.85 MB` | **Stars:** `4` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T09:07:02Z`
+- **Upstream Git Size:** `381.52 MB` | **Stars:** `4` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T10:58:03Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -65,21 +65,21 @@ python3 scripts/gigalean.py fetch yimeng2026/TOE-SYLVA --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`archive/sylva_complete/GravitationalField.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/archive/sylva_complete/GravitationalField.lean)
-- `algebra`: [`archive/sylva_complete/Renormalization_Group_Formalization.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/archive/sylva_complete/Renormalization_Group_Formalization.lean)
-- `algebra`: [`sylva_formalization/SylvaFormalization/MathematicalTools/Renormalization_Group_Formalization.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/sylva_formalization/SylvaFormalization/MathematicalTools/Renormalization_Group_Formalization.lean)
-- `algebraic-geometry`: [`sylva_formalization/SylvaFormalization/CondensedMatter.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/sylva_formalization/SylvaFormalization/CondensedMatter.lean)
-- `algebraic-geometry`: [`sylva_formalization/SylvaFormalization/SYLVA_AbelianVarieties.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/sylva_formalization/SylvaFormalization/SYLVA_AbelianVarieties.lean)
-- `algebraic-geometry`: [`sylva_formalization/SylvaFormalization/SYLVA_AdvancedCondensedMatter1.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/sylva_formalization/SylvaFormalization/SYLVA_AdvancedCondensedMatter1.lean)
-- `analysis`: [`academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean)
-- `analysis`: [`archive/sylva_complete/NavierStokes.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/archive/sylva_complete/NavierStokes.lean)
-- `analysis`: [`releases/src/NavierStokes.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/releases/src/NavierStokes.lean)
-- `category-theory`: [`papers/category_theory_tqft/category_theory_tqft_Formalization.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/papers/category_theory_tqft/category_theory_tqft_Formalization.lean)
-- `category-theory`: [`papers/noncommutative_geometry/noncommutative_geometry_Formalization.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/papers/noncommutative_geometry/noncommutative_geometry_Formalization.lean)
-- `category-theory`: [`sylva_formalization/SylvaFormalization/SYLVA_AbelianCategories.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/sylva_formalization/SylvaFormalization/SYLVA_AbelianCategories.lean)
-- `combinatorics`: [`sylva_formalization/SylvaFormalization/GraphTheoreticCharge.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/sylva_formalization/SylvaFormalization/GraphTheoreticCharge.lean)
-- `combinatorics`: [`sylva_formalization/SylvaFormalization/SYLVA_AdditiveCombinatorics.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/sylva_formalization/SylvaFormalization/SYLVA_AdditiveCombinatorics.lean)
-- `combinatorics`: [`sylva_formalization/SylvaFormalization/SYLVA_AlgebraicCombinatorics.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/sylva_formalization/SylvaFormalization/SYLVA_AlgebraicCombinatorics.lean)
-- `computer-science-verification`: [`archive/sylva_complete/archive/CookLevin_sat_fixed.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/archive/sylva_complete/archive/CookLevin_sat_fixed.lean)
-- `computer-science-verification`: [`sylva_formalization/SylvaFormalization/Complexity/CookLevin_theorem.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/sylva_formalization/SylvaFormalization/Complexity/CookLevin_theorem.lean)
-- `computer-science-verification`: [`sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/270b165bfc45adeebfb2626030fdf5793f7aae31/sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean)
+- `algebra`: [`archive/sylva_complete/GravitationalField.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/archive/sylva_complete/GravitationalField.lean)
+- `algebra`: [`archive/sylva_complete/Renormalization_Group_Formalization.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/archive/sylva_complete/Renormalization_Group_Formalization.lean)
+- `algebra`: [`sylva_formalization/SylvaFormalization/MathematicalTools/Renormalization_Group_Formalization.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/sylva_formalization/SylvaFormalization/MathematicalTools/Renormalization_Group_Formalization.lean)
+- `algebraic-geometry`: [`sylva_formalization/SylvaFormalization/CondensedMatter.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/sylva_formalization/SylvaFormalization/CondensedMatter.lean)
+- `algebraic-geometry`: [`sylva_formalization/SylvaFormalization/SYLVA_AbelianVarieties.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/sylva_formalization/SylvaFormalization/SYLVA_AbelianVarieties.lean)
+- `algebraic-geometry`: [`sylva_formalization/SylvaFormalization/SYLVA_AdvancedCondensedMatter1.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/sylva_formalization/SylvaFormalization/SYLVA_AdvancedCondensedMatter1.lean)
+- `analysis`: [`academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean)
+- `analysis`: [`archive/sylva_complete/NavierStokes.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/archive/sylva_complete/NavierStokes.lean)
+- `analysis`: [`releases/src/NavierStokes.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/releases/src/NavierStokes.lean)
+- `category-theory`: [`papers/category_theory_tqft/category_theory_tqft_Formalization.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/papers/category_theory_tqft/category_theory_tqft_Formalization.lean)
+- `category-theory`: [`papers/noncommutative_geometry/noncommutative_geometry_Formalization.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/papers/noncommutative_geometry/noncommutative_geometry_Formalization.lean)
+- `category-theory`: [`sylva_formalization/SylvaFormalization/SYLVA_AbelianCategories.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/sylva_formalization/SylvaFormalization/SYLVA_AbelianCategories.lean)
+- `combinatorics`: [`sylva_formalization/SylvaFormalization/GraphTheoreticCharge.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/sylva_formalization/SylvaFormalization/GraphTheoreticCharge.lean)
+- `combinatorics`: [`sylva_formalization/SylvaFormalization/SYLVA_AdditiveCombinatorics.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/sylva_formalization/SylvaFormalization/SYLVA_AdditiveCombinatorics.lean)
+- `combinatorics`: [`sylva_formalization/SylvaFormalization/SYLVA_AlgebraicCombinatorics.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/sylva_formalization/SylvaFormalization/SYLVA_AlgebraicCombinatorics.lean)
+- `computer-science-verification`: [`archive/sylva_complete/archive/CookLevin_sat_fixed.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/archive/sylva_complete/archive/CookLevin_sat_fixed.lean)
+- `computer-science-verification`: [`sylva_formalization/SylvaFormalization/Complexity/CookLevin_theorem.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/sylva_formalization/SylvaFormalization/Complexity/CookLevin_theorem.lean)
+- `computer-science-verification`: [`sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean`](https://github.com/yimeng2026/TOE-SYLVA/blob/d6a314e475d3cf19d5fc6dfbba788415abc4cacd/sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean)

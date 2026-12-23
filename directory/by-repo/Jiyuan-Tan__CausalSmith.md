@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cf971ab5b76aa4202073c54a22a20c810a886aff`
 - **Formal Proof Files:** `6,635` (out of `12,599` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Jiyuan-Tan__CausalSmith.jsonl.gz` (89.9 KB)
-- **Upstream Git Size:** `124.15 MB` | **Stars:** `80` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `124.15 MB` | **Stars:** `81` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-15T06:30:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
