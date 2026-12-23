@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `81b6c49f581ab069fb35d092d3ddf891238c4f97`
 - **Formal Proof Files:** `35` (out of `93` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__verso-templates.jsonl.gz` (710 B)
-- **Upstream Git Size:** `253.0 KB` | **Stars:** `51` | **License:** `Unknown`
+- **Upstream Git Size:** `253.0 KB` | **Stars:** `52` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T16:08:08Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
