@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/zinan-huang/Ripple
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `32d9458af9802ab48291d402539cb9063bc6bdd3`
-- **Formal Proof Files:** `2,418` (out of `2,761` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `494d0bf6babf93cb22074ca88ebcf4f773fb1a96`
+- **Formal Proof Files:** `2,418` (out of `2,752` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zinan-huang__Ripple.jsonl.gz` (29.3 KB)
-- **Upstream Git Size:** `39.66 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-22T02:25:17Z`
+- **Upstream Git Size:** `39.93 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-23T06:03:50Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch zinan-huang/Ripple --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Ripple/BoundedUniversality/BGP/ContractField.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/BoundedUniversality/BGP/ContractField.lean)
-- `algebra`: [`Ripple/BoundedUniversality/BGP/FieldPackageMU.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/BoundedUniversality/BGP/FieldPackageMU.lean)
-- `algebra`: [`Ripple/BoundedUniversality/BGP/HoffFieldIntegralNW.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/BoundedUniversality/BGP/HoffFieldIntegralNW.lean)
-- `analysis`: [`Ripple/Analysis/BVIntegrationByParts.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/Analysis/BVIntegrationByParts.lean)
-- `analysis`: [`Ripple/Analysis/BVQuadrature.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/Analysis/BVQuadrature.lean)
-- `analysis`: [`Ripple/Analysis/BochnerSquareIntegrable.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/Analysis/BochnerSquareIntegrable.lean)
-- `combinatorics`: [`Ripple/DualRail/InfectionGraph.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/DualRail/InfectionGraph.lean)
-- `combinatorics`: [`Ripple/Number/CatalanCertified.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/Number/CatalanCertified.lean)
-- `computer-science-verification`: [`Ripple/Kurtz/PopulationProtocol.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/Kurtz/PopulationProtocol.lean)
-- `computer-science-verification`: [`Ripple/LPP/Compiler.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/LPP/Compiler.lean)
-- `computer-science-verification`: [`Ripple/PopulationProtocol.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/PopulationProtocol.lean)
-- `formalized-papers-general`: [`Ripple.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple.lean)
-- `formalized-papers-general`: [`Ripple/BoundedUniversality.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/BoundedUniversality.lean)
-- `formalized-papers-general`: [`Ripple/BoundedUniversality/Assumptions.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/BoundedUniversality/Assumptions.lean)
-- `geometry-topology`: [`Ripple/BoundedUniversality/BGP/SelectorReplicatorWarmEuclidean.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/BoundedUniversality/BGP/SelectorReplicatorWarmEuclidean.lean)
-- `geometry-topology`: [`Ripple/Kurtz/StrongApprox/FundamentalMatrixBounds.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/Kurtz/StrongApprox/FundamentalMatrixBounds.lean)
-- `geometry-topology`: [`Ripple/Kurtz/StrongApprox/FundamentalMatrixRegularity.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/Kurtz/StrongApprox/FundamentalMatrixRegularity.lean)
-- `hardware-circuits-zk`: [`Ripple/BoundedUniversality/BGP/ContractLatch.lean`](https://github.com/zinan-huang/Ripple/blob/32d9458af9802ab48291d402539cb9063bc6bdd3/Ripple/BoundedUniversality/BGP/ContractLatch.lean)
+- `algebra`: [`Ripple/BoundedUniversality/BGP/ContractField.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/BoundedUniversality/BGP/ContractField.lean)
+- `algebra`: [`Ripple/BoundedUniversality/BGP/FieldPackageMU.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/BoundedUniversality/BGP/FieldPackageMU.lean)
+- `algebra`: [`Ripple/BoundedUniversality/BGP/HoffFieldIntegralNW.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/BoundedUniversality/BGP/HoffFieldIntegralNW.lean)
+- `analysis`: [`Ripple/Analysis/BVIntegrationByParts.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/Analysis/BVIntegrationByParts.lean)
+- `analysis`: [`Ripple/Analysis/BVQuadrature.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/Analysis/BVQuadrature.lean)
+- `analysis`: [`Ripple/Analysis/BochnerSquareIntegrable.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/Analysis/BochnerSquareIntegrable.lean)
+- `combinatorics`: [`Ripple/DualRail/InfectionGraph.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/DualRail/InfectionGraph.lean)
+- `combinatorics`: [`Ripple/Number/CatalanCertified.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/Number/CatalanCertified.lean)
+- `computer-science-verification`: [`Ripple/Kurtz/PopulationProtocol.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/Kurtz/PopulationProtocol.lean)
+- `computer-science-verification`: [`Ripple/LPP/Compiler.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/LPP/Compiler.lean)
+- `computer-science-verification`: [`Ripple/PopulationProtocol.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/PopulationProtocol.lean)
+- `formalized-papers-general`: [`Ripple.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple.lean)
+- `formalized-papers-general`: [`Ripple/BoundedUniversality.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/BoundedUniversality.lean)
+- `formalized-papers-general`: [`Ripple/BoundedUniversality/Assumptions.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/BoundedUniversality/Assumptions.lean)
+- `geometry-topology`: [`Ripple/BoundedUniversality/BGP/SelectorReplicatorWarmEuclidean.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/BoundedUniversality/BGP/SelectorReplicatorWarmEuclidean.lean)
+- `geometry-topology`: [`Ripple/Kurtz/StrongApprox/FundamentalMatrixBounds.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/Kurtz/StrongApprox/FundamentalMatrixBounds.lean)
+- `geometry-topology`: [`Ripple/Kurtz/StrongApprox/FundamentalMatrixRegularity.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/Kurtz/StrongApprox/FundamentalMatrixRegularity.lean)
+- `hardware-circuits-zk`: [`Ripple/BoundedUniversality/BGP/ContractLatch.lean`](https://github.com/zinan-huang/Ripple/blob/494d0bf6babf93cb22074ca88ebcf4f773fb1a96/Ripple/BoundedUniversality/BGP/ContractLatch.lean)

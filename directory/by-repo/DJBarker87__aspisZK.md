@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `13,302` (out of `16,906` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DJBarker87__aspisZK.jsonl.gz` (141.2 KB)
 - **Upstream Git Size:** `1.82 GB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T17:40:46Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T06:09:21Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

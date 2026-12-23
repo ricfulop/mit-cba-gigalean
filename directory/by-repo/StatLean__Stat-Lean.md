@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/StatLean/Stat-Lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9d93ce137e52679fd3fd715460ab189514825ac2`
-- **Formal Proof Files:** `1,194` (out of `2,320` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c5092dc08a57b18264a8ba950e072797940a6c72`
+- **Formal Proof Files:** `1,195` (out of `2,323` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/StatLean__Stat-Lean.jsonl.gz` (17.5 KB)
-- **Upstream Git Size:** `31.75 MB` | **Stars:** `21` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T18:59:16Z`
+- **Upstream Git Size:** `31.81 MB` | **Stars:** `21` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-23T11:54:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -20,7 +20,7 @@ python3 scripts/gigalean.py fetch StatLean/Stat-Lean --dest .cache/checkouts
 |---|---:|
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 422 |
 | [`analysis`](../by-domain/analysis.md) | 323 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 313 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 314 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 33 |
 | [`number-theory`](../by-domain/number-theory.md) | 23 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 23 |
@@ -37,7 +37,7 @@ python3 scripts/gigalean.py fetch StatLean/Stat-Lean --dest .cache/checkouts
 |---|---|---:|
 | `formalized-papers-general` | `StatLean` | 419 |
 | `analysis` | `StatLean` | 323 |
-| `probability-statistics` | `StatLean` | 313 |
+| `probability-statistics` | `StatLean` | 314 |
 | `theoretical-physics-quantum-gravity` | `StatLean` | 33 |
 | `number-theory` | `StatLean` | 23 |
 | `tensors-ml-gpu` | `StatLean` | 23 |
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch StatLean/Stat-Lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`StatLean/NonparametricStatistics/LocalPolynomial/Defs.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/NonparametricStatistics/LocalPolynomial/Defs.lean)
-- `algebra`: [`StatLean/NonparametricStatistics/LocalPolynomial/L2Risk.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/NonparametricStatistics/LocalPolynomial/L2Risk.lean)
-- `algebra`: [`StatLean/NonparametricStatistics/LocalPolynomial/PointwiseRisk.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/NonparametricStatistics/LocalPolynomial/PointwiseRisk.lean)
-- `analysis`: [`StatLean/AsymptoticStatistics.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/AsymptoticStatistics.lean)
-- `analysis`: [`StatLean/AsymptoticStatistics/Asymptotics/Discharge/LeastFavorable.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/AsymptoticStatistics/Asymptotics/Discharge/LeastFavorable.lean)
-- `analysis`: [`StatLean/AsymptoticStatistics/Asymptotics/Discharge/LeastFavorableVec.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/AsymptoticStatistics/Asymptotics/Discharge/LeastFavorableVec.lean)
-- `combinatorics`: [`StatLean/HypothesisTesting/ForMathlib/CombinatorialCLT.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/HypothesisTesting/ForMathlib/CombinatorialCLT.lean)
-- `combinatorics`: [`StatLean/HypothesisTesting/ForMathlib/PermutationMarginals.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/HypothesisTesting/ForMathlib/PermutationMarginals.lean)
-- `combinatorics`: [`StatLean/HypothesisTesting/Randomization/TwoSamplePermutation.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/HypothesisTesting/Randomization/TwoSamplePermutation.lean)
-- `formalized-papers-general`: [`Scripts/ExtractDeps.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/Scripts/ExtractDeps.lean)
-- `formalized-papers-general`: [`StatLean.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean.lean)
-- `formalized-papers-general`: [`StatLean/AsymptoticStatistics/Examples/EmpiricalDistribution/Model.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/AsymptoticStatistics/Examples/EmpiricalDistribution/Model.lean)
-- `geometry-topology`: [`StatLean/RobustStatistics/Multivariate/AffineEquivariance.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/RobustStatistics/Multivariate/AffineEquivariance.lean)
-- `information-game-theory`: [`StatLean/AsymptoticStatistics/EmpiricalProcess/UniformEntropyBracketingTransfer.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/AsymptoticStatistics/EmpiricalProcess/UniformEntropyBracketingTransfer.lean)
-- `information-game-theory`: [`StatLean/AsymptoticStatistics/EmpiricalProcess/UniformEntropyChaining.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/AsymptoticStatistics/EmpiricalProcess/UniformEntropyChaining.lean)
-- `information-game-theory`: [`StatLean/AsymptoticStatistics/EmpiricalProcess/UniformEntropyLimitAssembly.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/AsymptoticStatistics/EmpiricalProcess/UniformEntropyLimitAssembly.lean)
-- `linear-representation`: [`StatLean/HighDimensionalStatistics/ForMathlib/GramMatrix.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/HighDimensionalStatistics/ForMathlib/GramMatrix.lean)
-- `measure-dynamics`: [`StatLean/ComputationalStatistics/Core/EmpiricalMeasure.lean`](https://github.com/StatLean/Stat-Lean/blob/9d93ce137e52679fd3fd715460ab189514825ac2/StatLean/ComputationalStatistics/Core/EmpiricalMeasure.lean)
+- `algebra`: [`StatLean/NonparametricStatistics/LocalPolynomial/Defs.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/NonparametricStatistics/LocalPolynomial/Defs.lean)
+- `algebra`: [`StatLean/NonparametricStatistics/LocalPolynomial/L2Risk.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/NonparametricStatistics/LocalPolynomial/L2Risk.lean)
+- `algebra`: [`StatLean/NonparametricStatistics/LocalPolynomial/PointwiseRisk.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/NonparametricStatistics/LocalPolynomial/PointwiseRisk.lean)
+- `analysis`: [`StatLean/AsymptoticStatistics.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/AsymptoticStatistics.lean)
+- `analysis`: [`StatLean/AsymptoticStatistics/Asymptotics/Discharge/LeastFavorable.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/AsymptoticStatistics/Asymptotics/Discharge/LeastFavorable.lean)
+- `analysis`: [`StatLean/AsymptoticStatistics/Asymptotics/Discharge/LeastFavorableVec.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/AsymptoticStatistics/Asymptotics/Discharge/LeastFavorableVec.lean)
+- `combinatorics`: [`StatLean/HypothesisTesting/ForMathlib/CombinatorialCLT.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/HypothesisTesting/ForMathlib/CombinatorialCLT.lean)
+- `combinatorics`: [`StatLean/HypothesisTesting/ForMathlib/PermutationMarginals.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/HypothesisTesting/ForMathlib/PermutationMarginals.lean)
+- `combinatorics`: [`StatLean/HypothesisTesting/Randomization/TwoSamplePermutation.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/HypothesisTesting/Randomization/TwoSamplePermutation.lean)
+- `formalized-papers-general`: [`Scripts/ExtractDeps.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/Scripts/ExtractDeps.lean)
+- `formalized-papers-general`: [`StatLean.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean.lean)
+- `formalized-papers-general`: [`StatLean/AsymptoticStatistics/Examples/EmpiricalDistribution/Model.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/AsymptoticStatistics/Examples/EmpiricalDistribution/Model.lean)
+- `geometry-topology`: [`StatLean/RobustStatistics/Multivariate/AffineEquivariance.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/RobustStatistics/Multivariate/AffineEquivariance.lean)
+- `information-game-theory`: [`StatLean/AsymptoticStatistics/EmpiricalProcess/UniformEntropyBracketingTransfer.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/AsymptoticStatistics/EmpiricalProcess/UniformEntropyBracketingTransfer.lean)
+- `information-game-theory`: [`StatLean/AsymptoticStatistics/EmpiricalProcess/UniformEntropyChaining.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/AsymptoticStatistics/EmpiricalProcess/UniformEntropyChaining.lean)
+- `information-game-theory`: [`StatLean/AsymptoticStatistics/EmpiricalProcess/UniformEntropyLimitAssembly.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/AsymptoticStatistics/EmpiricalProcess/UniformEntropyLimitAssembly.lean)
+- `linear-representation`: [`StatLean/HighDimensionalStatistics/ForMathlib/GramMatrix.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/HighDimensionalStatistics/ForMathlib/GramMatrix.lean)
+- `measure-dynamics`: [`StatLean/ComputationalStatistics/Core/EmpiricalMeasure.lean`](https://github.com/StatLean/Stat-Lean/blob/c5092dc08a57b18264a8ba950e072797940a6c72/StatLean/ComputationalStatistics/Core/EmpiricalMeasure.lean)

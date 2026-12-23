@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `83908efd5970337cf33cb9bbc33970d1c408fad0`
 - **Formal Proof Files:** `3,656` (out of `14,456` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/emberian__dregg.jsonl.gz` (44.2 KB)
-- **Upstream Git Size:** `455.29 MB` | **Stars:** `41` | **License:** `AGPL-3.0`
+- **Upstream Git Size:** `455.29 MB` | **Stars:** `42` | **License:** `AGPL-3.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-16T06:53:29Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 

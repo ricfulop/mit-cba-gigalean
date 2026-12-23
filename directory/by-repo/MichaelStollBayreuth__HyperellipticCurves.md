@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/MichaelStollBayreuth/HyperellipticCurves
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6099617c61e2b2b0550059e40de9ff9028b0bb1c`
+- **Pinned Commit (`main`):** `98b1e69ea36f62c0e795325b63c09f093597b518`
 - **Formal Proof Files:** `326` (out of `374` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MichaelStollBayreuth__HyperellipticCurves.jsonl.gz` (4.8 KB)
-- **Upstream Git Size:** `2.17 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-02T08:08:04Z`
+- **Upstream Git Size:** `2.28 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-22T21:17:07Z`
 - **Notes:** Lean 4 formalization of the Chabauty-Coleman bound for odd-degree hyperelliptic curves.
 
 ## Agent Commands
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch MichaelStollBayreuth/HyperellipticCurves --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`HyperellipticCurves/Archive/ConjugateIdealNorm.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Archive/ConjugateIdealNorm.lean)
-- `algebra`: [`HyperellipticCurves/Archive/FormalGroupExp.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Archive/FormalGroupExp.lean)
-- `algebra`: [`HyperellipticCurves/Archive/Mathlib/Algebra/Polynomial/Degree/Operations.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Archive/Mathlib/Algebra/Polynomial/Degree/Operations.lean)
-- `algebraic-geometry`: [`HyperellipticCurves.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves.lean)
-- `algebraic-geometry`: [`HyperellipticCurves/Archive.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Archive.lean)
-- `algebraic-geometry`: [`HyperellipticCurves/Archive/AuxIndep.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Archive/AuxIndep.lean)
-- `analysis`: [`HyperellipticCurves/Log/Analytic/ColemanIntegral.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Log/Analytic/ColemanIntegral.lean)
-- `analysis`: [`HyperellipticCurves/Log/Analytic/ColemanValue.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Log/Analytic/ColemanValue.lean)
-- `analysis`: [`HyperellipticCurves/Log/Analytic/Lam.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Log/Analytic/Lam.lean)
-- `computer-science-verification`: [`HyperellipticCurves/Log/Analytic/Lambda.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Log/Analytic/Lambda.lean)
-- `geometry-topology`: [`HyperellipticCurves/Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean)
-- `geometry-topology`: [`HyperellipticCurves/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.lean)
-- `hardware-circuits-zk`: [`HyperellipticCurves/Log/Cantor/CantorPipeline.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Log/Cantor/CantorPipeline.lean)
-- `hardware-circuits-zk`: [`HyperellipticCurves/Log/Cantor/GenericPipeline.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Log/Cantor/GenericPipeline.lean)
-- `hardware-circuits-zk`: [`HyperellipticCurves/Log/Cantor/PipelineCerts.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Log/Cantor/PipelineCerts.lean)
-- `linear-representation`: [`HyperellipticCurves/Curve/TraceMatrix.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Curve/TraceMatrix.lean)
-- `linear-representation`: [`HyperellipticCurves/Mathlib/LinearAlgebra/Dual/Lemmas.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Mathlib/LinearAlgebra/Dual/Lemmas.lean)
-- `linear-representation`: [`HyperellipticCurves/Mathlib/LinearAlgebra/Lagrange.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/6099617c61e2b2b0550059e40de9ff9028b0bb1c/HyperellipticCurves/Mathlib/LinearAlgebra/Lagrange.lean)
+- `algebra`: [`HyperellipticCurves/Archive/ConjugateIdealNorm.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Archive/ConjugateIdealNorm.lean)
+- `algebra`: [`HyperellipticCurves/Archive/FormalGroupExp.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Archive/FormalGroupExp.lean)
+- `algebra`: [`HyperellipticCurves/Archive/Mathlib/Algebra/Polynomial/Degree/Operations.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Archive/Mathlib/Algebra/Polynomial/Degree/Operations.lean)
+- `algebraic-geometry`: [`HyperellipticCurves.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves.lean)
+- `algebraic-geometry`: [`HyperellipticCurves/Archive.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Archive.lean)
+- `algebraic-geometry`: [`HyperellipticCurves/Archive/AuxIndep.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Archive/AuxIndep.lean)
+- `analysis`: [`HyperellipticCurves/Log/Analytic/ColemanIntegral.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Log/Analytic/ColemanIntegral.lean)
+- `analysis`: [`HyperellipticCurves/Log/Analytic/ColemanValue.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Log/Analytic/ColemanValue.lean)
+- `analysis`: [`HyperellipticCurves/Log/Analytic/Lam.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Log/Analytic/Lam.lean)
+- `computer-science-verification`: [`HyperellipticCurves/Log/Analytic/Lambda.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Log/Analytic/Lambda.lean)
+- `geometry-topology`: [`HyperellipticCurves/Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean)
+- `geometry-topology`: [`HyperellipticCurves/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.lean)
+- `hardware-circuits-zk`: [`HyperellipticCurves/Log/Cantor/CantorPipeline.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Log/Cantor/CantorPipeline.lean)
+- `hardware-circuits-zk`: [`HyperellipticCurves/Log/Cantor/GenericPipeline.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Log/Cantor/GenericPipeline.lean)
+- `hardware-circuits-zk`: [`HyperellipticCurves/Log/Cantor/PipelineCerts.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Log/Cantor/PipelineCerts.lean)
+- `linear-representation`: [`HyperellipticCurves/Curve/TraceMatrix.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Curve/TraceMatrix.lean)
+- `linear-representation`: [`HyperellipticCurves/Mathlib/LinearAlgebra/Dual/Lemmas.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Mathlib/LinearAlgebra/Dual/Lemmas.lean)
+- `linear-representation`: [`HyperellipticCurves/Mathlib/LinearAlgebra/Lagrange.lean`](https://github.com/MichaelStollBayreuth/HyperellipticCurves/blob/98b1e69ea36f62c0e795325b63c09f093597b518/HyperellipticCurves/Mathlib/LinearAlgebra/Lagrange.lean)

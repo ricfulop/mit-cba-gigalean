@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lean-dojo/BlowupZoo
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1345df2c00b722db6dff6637e4653dbc3e3f56f7`
+- **Pinned Commit (`main`):** `4b2cf4d4bf75a5683efe83f14066b346d17455c1`
 - **Formal Proof Files:** `25,011` (out of `43,957` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-dojo__BlowupZoo__part01.jsonl.gz`, `index/repos/lean-dojo__BlowupZoo__part02.jsonl.gz` (232.0 KB)
-- **Upstream Git Size:** `731.79 MB` | **Stars:** `9` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T19:04:48Z`
+- **Upstream Git Size:** `731.84 MB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-23T02:20:22Z`
 - **Notes:** LeanPDE BlowupZoo: formalization of PDE blowup results in Lean 4 (discovered via Lean Zulip).
 
 ## Agent Commands
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch lean-dojo/BlowupZoo --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`BoussinesqBlowup/Boundary/FiniteRank/NearField.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/BoussinesqBlowup/Boundary/FiniteRank/NearField.lean)
-- `algebra`: [`BoussinesqBlowup/Boundary/Interfaces/FarFieldCertificates.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/BoussinesqBlowup/Boundary/Interfaces/FarFieldCertificates.lean)
-- `algebra`: [`BoussinesqBlowup/Boundary/Stability/FarFieldGlue.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/BoussinesqBlowup/Boundary/Stability/FarFieldGlue.lean)
-- `analysis`: [`BoussinesqBlowup/Analysis/Basic.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/BoussinesqBlowup/Analysis/Basic.lean)
-- `analysis`: [`BoussinesqBlowup/Analysis/CNorm/ConstMul.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/BoussinesqBlowup/Analysis/CNorm/ConstMul.lean)
-- `analysis`: [`BoussinesqBlowup/Analysis/CNorm/Leibniz.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/BoussinesqBlowup/Analysis/CNorm/Leibniz.lean)
-- `combinatorics`: [`AffineCore/Cascade/Construction/PlanarMeanAux.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/AffineCore/Cascade/Construction/PlanarMeanAux.lean)
-- `combinatorics`: [`AffineCore/Cascade/Framework/Planar/SlabCalculus.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/AffineCore/Cascade/Framework/Planar/SlabCalculus.lean)
-- `combinatorics`: [`AffineCore/Cascade/Framework/Planar/SlabNorms.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/AffineCore/Cascade/Framework/Planar/SlabNorms.lean)
-- `computer-science-verification`: [`AffineCore/Design/Statement/Protocol/CurveReadout.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/AffineCore/Design/Statement/Protocol/CurveReadout.lean)
-- `computer-science-verification`: [`AffineCore/Design/Statement/Protocol/Instance.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/AffineCore/Design/Statement/Protocol/Instance.lean)
-- `computer-science-verification`: [`AffineCore/Design/Statement/Protocol/Mat2.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/AffineCore/Design/Statement/Protocol/Mat2.lean)
-- `geometry-topology`: [`AffineCore/Assembly.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/AffineCore/Assembly.lean)
-- `geometry-topology`: [`AffineCore/Assembly/Construction/AssembledFields.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/AffineCore/Assembly/Construction/AssembledFields.lean)
-- `geometry-topology`: [`AffineCore/Assembly/Construction/BaseFacts.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/AffineCore/Assembly/Construction/BaseFacts.lean)
-- `hardware-circuits-zk`: [`BoussinesqBlowup/Num/FlatStepLookup.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/BoussinesqBlowup/Num/FlatStepLookup.lean)
-- `hardware-circuits-zk`: [`BoussinesqBlowup/Original/Num/FlatStepLookup.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/BoussinesqBlowup/Original/Num/FlatStepLookup.lean)
-- `linear-representation`: [`BoussinesqBlowup/Boundary/FiniteRank/Representation.lean`](https://github.com/lean-dojo/BlowupZoo/blob/1345df2c00b722db6dff6637e4653dbc3e3f56f7/BoussinesqBlowup/Boundary/FiniteRank/Representation.lean)
+- `algebra`: [`BoussinesqBlowup/Boundary/FiniteRank/NearField.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/BoussinesqBlowup/Boundary/FiniteRank/NearField.lean)
+- `algebra`: [`BoussinesqBlowup/Boundary/Interfaces/FarFieldCertificates.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/BoussinesqBlowup/Boundary/Interfaces/FarFieldCertificates.lean)
+- `algebra`: [`BoussinesqBlowup/Boundary/Stability/FarFieldGlue.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/BoussinesqBlowup/Boundary/Stability/FarFieldGlue.lean)
+- `analysis`: [`BoussinesqBlowup/Analysis/Basic.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/BoussinesqBlowup/Analysis/Basic.lean)
+- `analysis`: [`BoussinesqBlowup/Analysis/CNorm/ConstMul.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/BoussinesqBlowup/Analysis/CNorm/ConstMul.lean)
+- `analysis`: [`BoussinesqBlowup/Analysis/CNorm/Leibniz.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/BoussinesqBlowup/Analysis/CNorm/Leibniz.lean)
+- `combinatorics`: [`AffineCore/Cascade/Construction/PlanarMeanAux.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/AffineCore/Cascade/Construction/PlanarMeanAux.lean)
+- `combinatorics`: [`AffineCore/Cascade/Framework/Planar/SlabCalculus.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/AffineCore/Cascade/Framework/Planar/SlabCalculus.lean)
+- `combinatorics`: [`AffineCore/Cascade/Framework/Planar/SlabNorms.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/AffineCore/Cascade/Framework/Planar/SlabNorms.lean)
+- `computer-science-verification`: [`AffineCore/Design/Statement/Protocol/CurveReadout.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/AffineCore/Design/Statement/Protocol/CurveReadout.lean)
+- `computer-science-verification`: [`AffineCore/Design/Statement/Protocol/Instance.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/AffineCore/Design/Statement/Protocol/Instance.lean)
+- `computer-science-verification`: [`AffineCore/Design/Statement/Protocol/Mat2.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/AffineCore/Design/Statement/Protocol/Mat2.lean)
+- `geometry-topology`: [`AffineCore/Assembly.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/AffineCore/Assembly.lean)
+- `geometry-topology`: [`AffineCore/Assembly/Construction/AssembledFields.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/AffineCore/Assembly/Construction/AssembledFields.lean)
+- `geometry-topology`: [`AffineCore/Assembly/Construction/BaseFacts.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/AffineCore/Assembly/Construction/BaseFacts.lean)
+- `hardware-circuits-zk`: [`BoussinesqBlowup/Num/FlatStepLookup.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/BoussinesqBlowup/Num/FlatStepLookup.lean)
+- `hardware-circuits-zk`: [`BoussinesqBlowup/Original/Num/FlatStepLookup.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/BoussinesqBlowup/Original/Num/FlatStepLookup.lean)
+- `linear-representation`: [`BoussinesqBlowup/Boundary/FiniteRank/Representation.lean`](https://github.com/lean-dojo/BlowupZoo/blob/4b2cf4d4bf75a5683efe83f14066b346d17455c1/BoussinesqBlowup/Boundary/FiniteRank/Representation.lean)

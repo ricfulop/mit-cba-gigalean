@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/or4nge19/pseudo-riemannian
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `751b4067a720b412fc74e26d6fbdbc46fa408045`
-- **Formal Proof Files:** `796` (out of `811` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `716cd6e1d1563c82c914a9509e9e76ebed07e7e5`
+- **Formal Proof Files:** `800` (out of `815` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/or4nge19__pseudo-riemannian.jsonl.gz` (11.0 KB)
-- **Upstream Git Size:** `7.63 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T19:17:03Z`
+- **Upstream Git Size:** `8.07 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T16:48:46Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Physlib).
 
 ## Agent Commands
@@ -19,8 +19,8 @@ python3 scripts/gigalean.py fetch or4nge19/pseudo-riemannian --dest .cache/check
 | Domain | Files |
 |---|---:|
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 429 |
-| [`analysis`](../by-domain/analysis.md) | 260 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 39 |
+| [`analysis`](../by-domain/analysis.md) | 262 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 41 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 31 |
 | [`algebra`](../by-domain/algebra.md) | 15 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 15 |
@@ -33,8 +33,8 @@ python3 scripts/gigalean.py fetch or4nge19/pseudo-riemannian --dest .cache/check
 |---|---|---:|
 | `geometry-topology` | `PseudoRiemannian` | 416 |
 | `analysis` | `PseudoRiemannian` | 153 |
-| `analysis` | `tests` | 103 |
-| `linear-representation` | `PseudoRiemannian` | 38 |
+| `analysis` | `tests` | 105 |
+| `linear-representation` | `PseudoRiemannian` | 40 |
 | `theoretical-physics-quantum-gravity` | `tests` | 16 |
 | `theoretical-physics-quantum-gravity` | `PseudoRiemannian` | 15 |
 | `algebra` | `PseudoRiemannian` | 14 |
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch or4nge19/pseudo-riemannian --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`PseudoRiemannian/ToMathlib/Algebra/BigOperators/Fin.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian/ToMathlib/Algebra/BigOperators/Fin.lean)
-- `algebra`: [`PseudoRiemannian/ToMathlib/Algebra/Group/Basic.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian/ToMathlib/Algebra/Group/Basic.lean)
-- `algebra`: [`PseudoRiemannian/ToMathlib/Algebra/Lie/Classical.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian/ToMathlib/Algebra/Lie/Classical.lean)
-- `analysis`: [`Challenge.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/Challenge.lean)
-- `analysis`: [`PseudoRiemannian.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian.lean)
-- `analysis`: [`PseudoRiemannian/JT/Action.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian/JT/Action.lean)
-- `geometry-topology`: [`PseudoRiemannian/FLRW/SymplecticForm.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian/FLRW/SymplecticForm.lean)
-- `geometry-topology`: [`PseudoRiemannian/Mechanics/CanonicalSymplectic.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian/Mechanics/CanonicalSymplectic.lean)
-- `geometry-topology`: [`PseudoRiemannian/Mechanics/Symplectic.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian/Mechanics/Symplectic.lean)
-- `linear-representation`: [`PseudoRiemannian/ToMathlib/LinearAlgebra/Alternating/DomCoprod.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian/ToMathlib/LinearAlgebra/Alternating/DomCoprod.lean)
-- `linear-representation`: [`PseudoRiemannian/ToMathlib/LinearAlgebra/Alternating/Expansion.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian/ToMathlib/LinearAlgebra/Alternating/Expansion.lean)
-- `linear-representation`: [`PseudoRiemannian/ToMathlib/LinearAlgebra/Alternating/Trace.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian/ToMathlib/LinearAlgebra/Alternating/Trace.lean)
-- `logic-foundations`: [`PseudoRiemannian/ToMathlib/Logic/Equiv/Fin/Basic.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian/ToMathlib/Logic/Equiv/Fin/Basic.lean)
-- `logic-foundations`: [`tests/Counterexamples/PeanoFamily.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/tests/Counterexamples/PeanoFamily.lean)
-- `logic-foundations`: [`tests/Counterexamples/PeanoProjection.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/tests/Counterexamples/PeanoProjection.lean)
-- `measure-dynamics`: [`PseudoRiemannian/ToMathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian/ToMathlib/MeasureTheory/Function/AbsolutelyContinuous.lean)
-- `measure-dynamics`: [`PseudoRiemannian/ToMathlib/MeasureTheory/Function/FrameDensity.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian/ToMathlib/MeasureTheory/Function/FrameDensity.lean)
-- `measure-dynamics`: [`PseudoRiemannian/ToMathlib/MeasureTheory/Function/Jacobian.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/751b4067a720b412fc74e26d6fbdbc46fa408045/PseudoRiemannian/ToMathlib/MeasureTheory/Function/Jacobian.lean)
+- `algebra`: [`PseudoRiemannian/ToMathlib/Algebra/BigOperators/Fin.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian/ToMathlib/Algebra/BigOperators/Fin.lean)
+- `algebra`: [`PseudoRiemannian/ToMathlib/Algebra/Group/Basic.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian/ToMathlib/Algebra/Group/Basic.lean)
+- `algebra`: [`PseudoRiemannian/ToMathlib/Algebra/Lie/Classical.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian/ToMathlib/Algebra/Lie/Classical.lean)
+- `analysis`: [`Challenge.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/Challenge.lean)
+- `analysis`: [`PseudoRiemannian.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian.lean)
+- `analysis`: [`PseudoRiemannian/JT/Action.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian/JT/Action.lean)
+- `geometry-topology`: [`PseudoRiemannian/FLRW/SymplecticForm.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian/FLRW/SymplecticForm.lean)
+- `geometry-topology`: [`PseudoRiemannian/Mechanics/CanonicalSymplectic.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian/Mechanics/CanonicalSymplectic.lean)
+- `geometry-topology`: [`PseudoRiemannian/Mechanics/Symplectic.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian/Mechanics/Symplectic.lean)
+- `linear-representation`: [`PseudoRiemannian/ToMathlib/LinearAlgebra/Alternating/Contract.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian/ToMathlib/LinearAlgebra/Alternating/Contract.lean)
+- `linear-representation`: [`PseudoRiemannian/ToMathlib/LinearAlgebra/Alternating/DomCoprod.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian/ToMathlib/LinearAlgebra/Alternating/DomCoprod.lean)
+- `linear-representation`: [`PseudoRiemannian/ToMathlib/LinearAlgebra/Alternating/Expansion.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian/ToMathlib/LinearAlgebra/Alternating/Expansion.lean)
+- `logic-foundations`: [`PseudoRiemannian/ToMathlib/Logic/Equiv/Fin/Basic.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian/ToMathlib/Logic/Equiv/Fin/Basic.lean)
+- `logic-foundations`: [`tests/Counterexamples/PeanoFamily.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/tests/Counterexamples/PeanoFamily.lean)
+- `logic-foundations`: [`tests/Counterexamples/PeanoProjection.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/tests/Counterexamples/PeanoProjection.lean)
+- `measure-dynamics`: [`PseudoRiemannian/ToMathlib/MeasureTheory/Function/AbsolutelyContinuous.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian/ToMathlib/MeasureTheory/Function/AbsolutelyContinuous.lean)
+- `measure-dynamics`: [`PseudoRiemannian/ToMathlib/MeasureTheory/Function/FrameDensity.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian/ToMathlib/MeasureTheory/Function/FrameDensity.lean)
+- `measure-dynamics`: [`PseudoRiemannian/ToMathlib/MeasureTheory/Function/Jacobian.lean`](https://github.com/or4nge19/pseudo-riemannian/blob/716cd6e1d1563c82c914a9509e9e76ebed07e7e5/PseudoRiemannian/ToMathlib/MeasureTheory/Function/Jacobian.lean)

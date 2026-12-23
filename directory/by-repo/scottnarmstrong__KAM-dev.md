@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/scottnarmstrong/KAM-dev
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a5dfd2c231300c551ab327f034815d12af4ffdb0`
-- **Formal Proof Files:** `29,638` (out of `38,112` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/scottnarmstrong__KAM-dev__part01.jsonl.gz`, `index/repos/scottnarmstrong__KAM-dev__part02.jsonl.gz` (212.1 KB)
-- **Upstream Git Size:** `372.33 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-22T09:32:56Z`
+- **Pinned Commit (`main`):** `da144960d996ea43ee4661d1c97c958f5f15e928`
+- **Formal Proof Files:** `29,910` (out of `39,298` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/scottnarmstrong__KAM-dev__part01.jsonl.gz`, `index/repos/scottnarmstrong__KAM-dev__part02.jsonl.gz` (214.9 KB)
+- **Upstream Git Size:** `387.88 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-23T12:31:26Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -19,15 +19,15 @@ python3 scripts/gigalean.py fetch scottnarmstrong/KAM-dev --dest .cache/checkout
 | Domain | Files |
 |---|---:|
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 21,240 |
-| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 7,174 |
-| [`analysis`](../by-domain/analysis.md) | 547 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 7,434 |
+| [`analysis`](../by-domain/analysis.md) | 549 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 191 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 116 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 118 |
 | [`number-theory`](../by-domain/number-theory.md) | 116 |
-| [`algebra`](../by-domain/algebra.md) | 81 |
+| [`algebra`](../by-domain/algebra.md) | 86 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 37 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 32 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 32 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 29 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 27 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 18 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 14 |
@@ -40,18 +40,18 @@ python3 scripts/gigalean.py fetch scottnarmstrong/KAM-dev --dest .cache/checkout
 |---|---|---:|
 | `tactics-meta-infrastructure` | `KAM` | 21,200 |
 | `measure-dynamics` | `KAM` | 6,697 |
+| `measure-dynamics` | `applications` | 704 |
 | `analysis` | `KAM` | 546 |
-| `measure-dynamics` | `applications` | 444 |
 | `combinatorics` | `KAM` | 179 |
 | `linear-representation` | `KAM` | 88 |
 | `number-theory` | `applications` | 76 |
-| `algebra` | `applications` | 46 |
+| `algebra` | `applications` | 51 |
 | `number-theory` | `KAM` | 40 |
 | `algebraic-geometry` | `KAM` | 37 |
 | `algebra` | `KAM` | 35 |
 | `theoretical-physics-quantum-gravity` | `KAM` | 32 |
+| `linear-representation` | `applications` | 29 |
 | `optimization-numerical` | `KAM` | 28 |
-| `linear-representation` | `applications` | 27 |
 | `tactics-meta-infrastructure` | `KAMLunarLock` | 23 |
 | `geometry-topology` | `KAM` | 18 |
 | `measure-dynamics` | `KAMSJSU` | 17 |
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch scottnarmstrong/KAM-dev --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`KAM/Canonical/VectorField.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/Canonical/VectorField.lean)
-- `algebra`: [`KAM/EffectiveStability/SJSU/Ham/HtBridgeInst/Groups.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/EffectiveStability/SJSU/Ham/HtBridgeInst/Groups.lean)
-- `algebra`: [`KAM/EffectiveStability/SJSU/Ham/HtBridgeInst/HwGroups.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/EffectiveStability/SJSU/Ham/HtBridgeInst/HwGroups.lean)
-- `algebraic-geometry`: [`KAM/CertificateSharp/Freq/SmallDivisorFiber.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/CertificateSharp/Freq/SmallDivisorFiber.lean)
-- `algebraic-geometry`: [`KAM/CertificateSharp/Freq/SmallDivisorSum.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/CertificateSharp/Freq/SmallDivisorSum.lean)
-- `algebraic-geometry`: [`KAM/Iso/Sharp/Scheme.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/Iso/Sharp/Scheme.lean)
-- `analysis`: [`KAM/Analysis/Iteration.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/Analysis/Iteration.lean)
-- `analysis`: [`KAM/CertificateSharp/Hybrid/Cauchy.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/CertificateSharp/Hybrid/Cauchy.lean)
-- `analysis`: [`KAM/EffectiveStability/Cauchy.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/EffectiveStability/Cauchy.lean)
-- `combinatorics`: [`KAM/Application/AngleGraph.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/Application/AngleGraph.lean)
-- `combinatorics`: [`KAM/Application/ClockGraph.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/Application/ClockGraph.lean)
-- `combinatorics`: [`KAM/Application/ClockGraphCert.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/Application/ClockGraphCert.lean)
-- `computer-science-verification`: [`KAM/Application/LambdaDrift/Bridge.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/Application/LambdaDrift/Bridge.lean)
-- `computer-science-verification`: [`KAM/Application/LambdaDrift/LieCalculus.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/Application/LambdaDrift/LieCalculus.lean)
-- `computer-science-verification`: [`KAM/Application/LambdaDrift/LieRemainder.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/Application/LambdaDrift/LieRemainder.lean)
-- `formalized-papers-general`: [`KAM/Sharp2/Examples/MirrorL1.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/Sharp2/Examples/MirrorL1.lean)
-- `formalized-papers-general`: [`KAM/Sharp2/Examples/MirrorQ.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/Sharp2/Examples/MirrorQ.lean)
-- `formalized-papers-general`: [`KAM/Sharp2/Examples/MirrorQRef.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/a5dfd2c231300c551ab327f034815d12af4ffdb0/KAM/Sharp2/Examples/MirrorQRef.lean)
+- `algebra`: [`KAM/Canonical/VectorField.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/Canonical/VectorField.lean)
+- `algebra`: [`KAM/EffectiveStability/SJSU/Ham/HtBridgeInst/Groups.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/EffectiveStability/SJSU/Ham/HtBridgeInst/Groups.lean)
+- `algebra`: [`KAM/EffectiveStability/SJSU/Ham/HtBridgeInst/HwGroups.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/EffectiveStability/SJSU/Ham/HtBridgeInst/HwGroups.lean)
+- `algebraic-geometry`: [`KAM/CertificateSharp/Freq/SmallDivisorFiber.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/CertificateSharp/Freq/SmallDivisorFiber.lean)
+- `algebraic-geometry`: [`KAM/CertificateSharp/Freq/SmallDivisorSum.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/CertificateSharp/Freq/SmallDivisorSum.lean)
+- `algebraic-geometry`: [`KAM/Iso/Sharp/Scheme.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/Iso/Sharp/Scheme.lean)
+- `analysis`: [`KAM/Analysis/Iteration.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/Analysis/Iteration.lean)
+- `analysis`: [`KAM/CertificateSharp/Hybrid/Cauchy.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/CertificateSharp/Hybrid/Cauchy.lean)
+- `analysis`: [`KAM/EffectiveStability/Cauchy.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/EffectiveStability/Cauchy.lean)
+- `combinatorics`: [`KAM/Application/AngleGraph.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/Application/AngleGraph.lean)
+- `combinatorics`: [`KAM/Application/ClockGraph.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/Application/ClockGraph.lean)
+- `combinatorics`: [`KAM/Application/ClockGraphCert.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/Application/ClockGraphCert.lean)
+- `computer-science-verification`: [`KAM/Application/LambdaDrift/Bridge.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/Application/LambdaDrift/Bridge.lean)
+- `computer-science-verification`: [`KAM/Application/LambdaDrift/LieCalculus.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/Application/LambdaDrift/LieCalculus.lean)
+- `computer-science-verification`: [`KAM/Application/LambdaDrift/LieRemainder.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/Application/LambdaDrift/LieRemainder.lean)
+- `formalized-papers-general`: [`KAM/Sharp2/Examples/MirrorL1.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/Sharp2/Examples/MirrorL1.lean)
+- `formalized-papers-general`: [`KAM/Sharp2/Examples/MirrorQ.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/Sharp2/Examples/MirrorQ.lean)
+- `formalized-papers-general`: [`KAM/Sharp2/Examples/MirrorQRef.lean`](https://github.com/scottnarmstrong/KAM-dev/blob/da144960d996ea43ee4661d1c97c958f5f15e928/KAM/Sharp2/Examples/MirrorQRef.lean)
