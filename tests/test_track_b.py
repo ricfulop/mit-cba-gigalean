@@ -459,3 +459,119 @@ def test_autosync_manager_never_targets_live_serving_db(tmp_path: Path) -> None:
     assert mgr.staging_db_path.resolve() != live_db.resolve()
     assert mgr.status()["mode"] == "staging_swap"
     assert mgr.status()["staging_db_path"] == str(mgr.staging_db_path)
+
+
+def test_prefer_mathlib_sorry_free_and_batch_typesearch(tmp_path: Path, monkeypatch: Any) -> None:
+    """Verify prefer_mathlib ranks core repos ahead of community repos, sorry_free filters sorries,
+    and POST /api/v1/typesearch/batch + MCP gigalean_type_search_batch return deduplicated results."""
+    decls_db, _ = _seed_track_b_workspace(tmp_path)
+
+    # Inject a community repo with matching lemmas AND a sorry lemma into the snapshot
+    ext_repo = "community/external-crowd"
+    ext_sha = "eeeeeeee11112222333344445555666677778888"
+    ext_src = "\n".join(
+        [
+            "namespace Ext",
+            "theorem add_comm (a b : Nat) : a + b = b + a := by sorry",
+            "theorem add_comm_clean (a b : Nat) : a + b = b + a := by omega",
+            "end Ext",
+        ]
+    )
+    snap_dir = tmp_path / "data" / "snapshots" / "snap-trackb-v1"
+    snap_decls = snap_dir / "decls.db"
+    snap_lookup = snap_dir / "lookup.db"
+    ext_rows = extract_lean_declarations(ext_src, repo=ext_repo, rel_path="Ext/Basic.lean")
+    upsert_repo_decls(snap_decls, ext_repo, ext_sha, 1, ext_rows)
+    with sqlite3.connect(str(snap_decls), isolation_level=None) as conn:
+        conn.execute("PRAGMA wal_checkpoint(TRUNCATE);")
+        conn.execute("PRAGMA journal_mode = DELETE;")
+    build_lookup_sidecar(snap_decls, snap_lookup, snapshot_id="snap-trackb-v1")
+
+    monkeypatch.setenv("GIGALEAN_DECLS_DB", str(snap_decls))
+    monkeypatch.setenv("GIGALEAN_VBM_DB", str(tmp_path / "data" / "vbm_store.db"))
+    monkeypatch.setenv("GIGALEAN_SHARDS_DIR", str(tmp_path / "data" / "shards"))
+    monkeypatch.setenv("GIGALEAN_RATE_LIMIT_ENABLED", "0")
+
+    app = create_asgi_app(tmp_path)
+
+    # 1. GET /api/v1/typesearch with prefer_mathlib=true ranks core repos first and tags is_mathlib_core
+    st, _, body = asyncio.run(
+        _call_asgi(
+            app,
+            "GET",
+            "/api/v1/typesearch",
+            query=urlencode({"q": '"add_comm"', "prefer_mathlib": "true", "include_upstream": "false"}),
+        )
+    )
+    assert st == 200
+    doc = json.loads(body)
+    assert doc["count"] >= 2
+    assert doc["hits"][0]["is_mathlib_core"] is True
+    assert doc["hits"][0]["repo"] in (LEAN4_REPO, OTHER_REPO)
+
+    # 2. sorry_free=true filters out Ext.add_comm (which has sorry) while keeping Ext.add_comm_clean
+    st_sf, _, body_sf = asyncio.run(
+        _call_asgi(
+            app,
+            "GET",
+            "/api/v1/typesearch",
+            query=urlencode({"q": '"add_comm"', "repo": ext_repo, "sorry_free": "true", "include_upstream": "false"}),
+        )
+    )
+    assert st_sf == 200
+    sf_hits = json.loads(body_sf)["hits"]
+    assert all(h.get("sorry_free") is True for h in sf_hits)
+    assert not any(h["name"] == "Ext.add_comm" for h in sf_hits)
+
+    # 3. POST /api/v1/typesearch/batch runs multiple queries in 1 RTT with deduplicated Mathlib-first merged_hits
+    batch_payload = {
+        "queries": ['"add_comm"', '"List.length_map"', "|- _ + _ = _ + _"],
+        "prefer_mathlib": True,
+        "exclude_private": True,
+        "sorry_free": True,
+        "limit_per_query": 5,
+        "merged_limit": 10,
+    }
+    st_b, hdrs_b, body_b = asyncio.run(
+        _call_asgi(app, "POST", "/api/v1/typesearch/batch", body=json.dumps(batch_payload).encode())
+    )
+    assert st_b == 200
+    assert hdrs_b["x-snapshot-id"] == "snap-trackb-v1"
+    bdoc = json.loads(body_b)
+    assert bdoc["ok"] is True
+    assert bdoc["query_count"] == 3
+    assert bdoc["merged_count"] >= 2
+    assert bdoc["mathlib_core_count"] >= 2
+    assert bdoc["merged_hits"][0]["is_mathlib_core"] is True
+    assert all(not h.get("is_private") for h in bdoc["merged_hits"])
+    assert all(h.get("sorry_free") is True for h in bdoc["merged_hits"])
+
+    # 4. Stale snapshot_id on batch -> 409
+    st_stale, _, _ = asyncio.run(
+        _call_asgi(
+            app,
+            "POST",
+            "/api/v1/typesearch/batch",
+            body=json.dumps({"queries": ['"add_comm"'], "snapshot_id": "snap-wrong"}).encode(),
+        )
+    )
+    assert st_stale == 409
+
+    # 5. MCP tool gigalean_type_search_batch works via JSON-RPC
+    mcp_req = {
+        "jsonrpc": "2.0",
+        "id": 42,
+        "method": "tools/call",
+        "params": {
+            "name": "gigalean_type_search_batch",
+            "arguments": {"queries": ['"Nat.add_comm"', '"List.map_append"'], "prefer_mathlib": True},
+        },
+    }
+    st_m, _, body_m = asyncio.run(_call_asgi(app, "POST", "/mcp/v1", body=json.dumps(mcp_req).encode()))
+    assert st_m == 200
+    mdoc = json.loads(body_m)
+    inner = json.loads(mdoc["result"]["content"][0]["text"])
+    assert inner["ok"] is True
+    assert inner["merged_count"] >= 2
+    assert inner["merged_hits"][0]["is_mathlib_core"] is True
+

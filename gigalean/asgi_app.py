@@ -1094,6 +1094,62 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 await _send_bytes(send, 200, runtime._encode_json(resp))
                 return
 
+            if norm_path in {"/api/v1/typesearch/batch", "/api/v1/loogle/batch"}:
+                if not isinstance(payload, dict) or not isinstance(payload.get("queries"), list):
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": "Expected JSON object with 'queries' array (1..16)."}),
+                    )
+                    return
+                queries = payload.get("queries") or []
+                if not queries or len(queries) > 16:
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": "Expected between 1 and 16 queries."}),
+                    )
+                    return
+                inc_b = payload.get("include_upstream")
+                if inc_b is None:
+                    inc_b = payload.get("include_loogle", False)
+                try:
+                    res = await asyncio.to_thread(
+                        runtime.core.env.type_search_batch,
+                        queries,
+                        repo=payload.get("repo"),
+                        domain=payload.get("domain"),
+                        kind=payload.get("kind"),
+                        exclude_private=bool(payload.get("exclude_private", True)),
+                        prefer_mathlib=bool(payload.get("prefer_mathlib", True)),
+                        sorry_free=bool(payload.get("sorry_free", False)),
+                        lean_version=payload.get("lean_version"),
+                        commit_sha=payload.get("commit_sha"),
+                        snapshot_id=payload.get("snapshot_id"),
+                        include_upstream=bool(inc_b),
+                        limit_per_query=_clamp_int(str(payload.get("limit_per_query") or 6), 6, 1, 50),
+                        merged_limit=_clamp_int(str(payload.get("merged_limit") or 12), 12, 1, MAX_LIMIT),
+                        timing_out=req_timing,
+                    )
+                except StaleSnapshotError as exc:
+                    await _send_bytes(
+                        send,
+                        409,
+                        runtime._encode_json(
+                            {
+                                **read_error("stale_snapshot"),
+                                "active_snapshot_id": exc.active_snapshot_id,
+                            }
+                        ),
+                    )
+                    return
+                except ValueError as exc:
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}))
+                    return
+                req_timing["db_ms"] = float(res.get("db_ms") or 0.0)
+                await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store")
+                return
+
             if norm_path == "/api/v1/decls/batch":
                 if not isinstance(payload, dict) or not isinstance(payload.get("items"), list):
                     await _send_bytes(
@@ -1613,6 +1669,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             inc_raw = (q1("include_upstream") or q1("include_loogle") or "true").lower()
             include_upstream = inc_raw not in ("0", "false", "no")
             exclude_private = (q1("exclude_private", "0") or "0").lower() in ("1", "true", "yes")
+            prefer_mathlib = (q1("prefer_mathlib", "0") or "0").lower() in ("1", "true", "yes")
+            sorry_free = (q1("sorry_free", "0") or "0").lower() in ("1", "true", "yes")
             res = await asyncio.to_thread(
                 runtime.core.env.type_search,
                 query,
@@ -1620,6 +1678,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 domain=q1("domain"),
                 kind=q1("kind"),
                 exclude_private=exclude_private,
+                prefer_mathlib=prefer_mathlib,
+                sorry_free=sorry_free,
                 lean_version=q1("lean_version"),
                 commit_sha=q1("commit_sha"),
                 include_upstream=include_upstream,

@@ -219,12 +219,37 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "domain": {"type": "string", "description": "Optional canonical domain slug filter."},
                 "kind": {"type": "string", "enum": ["theorem", "lemma", "def", "abbrev", "structure", "class", "inductive", "axiom", "opaque", "instance"], "description": "Optional declaration kind filter."},
                 "exclude_private": {"type": "boolean", "default": False, "description": "If true, filter out private declarations (e.g. private Init.Omega.IntList collisions)."},
-                "lean_version": {"type": "string", "description": "Optional Lean toolchain version filter (e.g. '4.28.0')."},
+                "prefer_mathlib": {"type": "boolean", "default": False, "description": "If true, prioritize directly importable Mathlib 4 / Lean 4 core / Batteries declarations ahead of community repos."},
+                "sorry_free": {"type": "boolean", "default": False, "description": "If true, exclude declarations flagged as containing sorry."},
+                "lean_version": {"type": "string", "description": "Optional Lean toolchain version filter (e.g. '4.36.0')."},
                 "commit_sha": {"type": "string", "description": "Optional commit SHA prefix filter."},
                 "include_upstream": {"type": "boolean", "default": True, "description": "Also merge live Mathlib4 .olean type-unification matches from external upstream."},
                 "limit": {"type": "integer", "default": 20, "minimum": 1, "maximum": 100},
             },
             "required": ["query"],
+        },
+    },
+    {
+        "name": "gigalean_type_search_batch",
+        "description": "Batched Type Search for mid-proof subgoal retrieval: resolve up to 16 type/conclusion/name queries in a single RPC with server-side deduplication, exclude_private=true, and Mathlib-first ranking.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "queries": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 16, "description": "List of up to 16 Type Search queries."},
+                "repo": {"type": "string"},
+                "domain": {"type": "string"},
+                "kind": {"type": "string", "enum": ["theorem", "lemma", "def", "abbrev", "structure", "class", "inductive", "axiom", "opaque", "instance"]},
+                "exclude_private": {"type": "boolean", "default": True},
+                "prefer_mathlib": {"type": "boolean", "default": True},
+                "sorry_free": {"type": "boolean", "default": False},
+                "lean_version": {"type": "string"},
+                "commit_sha": {"type": "string"},
+                "snapshot_id": {"type": "string"},
+                "include_upstream": {"type": "boolean", "default": False},
+                "limit_per_query": {"type": "integer", "default": 6, "minimum": 1, "maximum": 50},
+                "merged_limit": {"type": "integer", "default": 12, "minimum": 1, "maximum": 100},
+            },
+            "required": ["queries"],
         },
     },
     {
@@ -533,12 +558,39 @@ class GigaLeanMCPCore:
                 domain=args.get("domain"),
                 kind=args.get("kind"),
                 exclude_private=bool(args.get("exclude_private", False)),
+                prefer_mathlib=bool(args.get("prefer_mathlib", False)),
+                sorry_free=bool(args.get("sorry_free", False)),
                 lean_version=args.get("lean_version"),
                 commit_sha=args.get("commit_sha"),
                 include_upstream=bool(inc),
                 limit=int(args.get("limit", 20)),
                 timing_out=timing_out,
             )
+        if name in ("gigalean_type_search_batch", "gigalean_loogle_batch"):
+            inc = args.get("include_upstream")
+            if inc is None:
+                inc = args.get("include_loogle", False)
+            try:
+                return self.env.type_search_batch(
+                    list(args.get("queries") or []),
+                    repo=args.get("repo"),
+                    domain=args.get("domain"),
+                    kind=args.get("kind"),
+                    exclude_private=bool(args.get("exclude_private", True)),
+                    prefer_mathlib=bool(args.get("prefer_mathlib", True)),
+                    sorry_free=bool(args.get("sorry_free", False)),
+                    lean_version=args.get("lean_version"),
+                    commit_sha=args.get("commit_sha"),
+                    snapshot_id=args.get("snapshot_id"),
+                    include_upstream=bool(inc),
+                    limit_per_query=int(args.get("limit_per_query", 6)),
+                    merged_limit=int(args.get("merged_limit", 12)),
+                    timing_out=timing_out,
+                )
+            except StaleSnapshotError as exc:
+                return {**read_error("stale_snapshot"), "active_snapshot_id": exc.active_snapshot_id}
+            except ValueError as exc:
+                return {"ok": False, "error": str(exc)}
         if name in ("gigalean_vbm_register", "gigalean_clm_register"):
             auth_ok, _auth_handle = self.authorize_researcher_write(api_key, auth_token)
             if not auth_ok:
@@ -841,6 +893,41 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 self._send_json(200, resp)
                 return
 
+            if path in {"/api/v1/typesearch/batch", "/api/v1/loogle/batch"}:
+                try:
+                    payload = self._read_json_body()
+                except Exception as exc:
+                    self._send_json(400, {"ok": False, "error": str(exc)})
+                    return
+                queries = payload.get("queries")
+                if not isinstance(queries, list) or not (1 <= len(queries) <= 16):
+                    self._send_json(400, {"ok": False, "error": "'queries' must be a list of 1 to 16 query strings"})
+                    return
+                try:
+                    res = core.env.type_search_batch(
+                        [str(q) for q in queries],
+                        repo=payload.get("repo"),
+                        domain=payload.get("domain"),
+                        kind=payload.get("kind"),
+                        include_upstream=bool(payload.get("include_upstream", False)),
+                        exclude_private=bool(payload.get("exclude_private", True)),
+                        prefer_mathlib=bool(payload.get("prefer_mathlib", True)),
+                        sorry_free=bool(payload.get("sorry_free", False)),
+                        lean_version=payload.get("lean_version"),
+                        commit_sha=payload.get("commit_sha"),
+                        snapshot_id=payload.get("snapshot_id"),
+                        limit_per_query=min(25, max(1, int(payload.get("limit_per_query", 6)))),
+                        merged_limit=min(50, max(1, int(payload.get("merged_limit", 12)))),
+                    )
+                except Exception as exc:
+                    if exc.__class__.__name__ == "StaleSnapshotError":
+                        self._send_json(409, {"ok": False, "error": "stale_snapshot", "message": str(exc)})
+                        return
+                    self._send_json(400, {"ok": False, "error": str(exc)})
+                    return
+                self._send_json(200, res)
+                return
+
             if path in {"/api/v1/typesearch", "/api/v1/loogle", "/api/v1/typesearch/stats",
                         "/api/v1/loogle/stats", "/api/v1/leaderboard"}:
                 # Legacy POST aliases use the same query parameters as GET.
@@ -955,12 +1042,21 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                     return
                 inc_raw = (q1("include_upstream") or q1("include_loogle") or "true").lower()
                 include_upstream = inc_raw not in ("0", "false", "no")
+                exclude_private = (q1("exclude_private", "0") or "0").lower() in ("1", "true", "yes")
+                prefer_mathlib = (q1("prefer_mathlib", "0") or "0").lower() in ("1", "true", "yes")
+                sorry_free = (q1("sorry_free", "0") or "0").lower() in ("1", "true", "yes")
                 res = core.env.type_search(
                     q,
                     repo=q1("repo"),
                     domain=q1("domain"),
                     kind=q1("kind"),
                     include_upstream=include_upstream,
+                    exclude_private=exclude_private,
+                    prefer_mathlib=prefer_mathlib,
+                    sorry_free=sorry_free,
+                    lean_version=q1("lean_version"),
+                    commit_sha=q1("commit_sha"),
+                    snapshot_id=q1("snapshot_id"),
                     limit=int(q1("limit", "25") or "25"),
                 )
                 self._send_json(200, res)

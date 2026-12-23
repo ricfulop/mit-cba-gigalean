@@ -51,6 +51,27 @@ class StaleSnapshotError(LookupError):
         self.active_commit_sha = active_commit_sha
 
 
+MATHLIB_CORE_REPOS: frozenset[str] = frozenset(
+    {
+        "leanprover-community/mathlib4",
+        "leanprover/lean4",
+        "leanprover-community/batteries",
+        "leanprover-community/aesop",
+        "leanprover-community/qq",
+        "leanprover-community/importgraph",
+        "leanprover-community/proofwidgets4",
+    }
+)
+
+
+def is_mathlib_core_repo(repo: str | None) -> bool:
+    """True when a repo is part of the directly importable Lean 4 / Mathlib 4 core stack."""
+    r = (repo or "").strip().lower()
+    if not r:
+        return False
+    return r in MATHLIB_CORE_REPOS or r.endswith("/mathlib4") or r.endswith("/lean4")
+
+
 def _short_name(qname: str) -> str:
     return (qname or "").rstrip(".").rsplit(".", 1)[-1]
 
@@ -1691,6 +1712,8 @@ class GigaLeanLoogleEngine:
         domain: str | None = None,
         kind: str | None = None,
         exclude_private: bool = False,
+        prefer_mathlib: bool = False,
+        sorry_free: bool = False,
         lean_version: str | None = None,
         commit_sha: str | None = None,
         limit: int = 25,
@@ -1791,6 +1814,12 @@ class GigaLeanLoogleEngine:
                         if timing_out is not None:
                             timing_out["db_ms"] = round((time.monotonic() - t_db_start) * 1000.0, 2)
                         return []
+                core_repo_ids: list[int] = []
+                if prefer_mathlib and repo_id_filter is None:
+                    for core_name in MATHLIB_CORE_REPOS:
+                        cid = handle.repo_id_for(core_name)
+                        if cid is not None and cid not in core_repo_ids:
+                            core_repo_ids.append(cid)
 
                 index_extra_sql: list[str] = []
                 index_extra_params: list[Any] = []
@@ -1812,6 +1841,11 @@ class GigaLeanLoogleEngine:
                     _add_rows(self._fetch_content_by_rowids(handle, rids, pmap))
                     return len(hits_i)
 
+                def _fetch_core_first(where_sql: str, where_params: list[Any], cap: int) -> None:
+                    if core_repo_ids:
+                        ph = ",".join("?" for _ in core_repo_ids)
+                        _fetch_from_index(f"repo_id IN ({ph}) AND {where_sql}", [*core_repo_ids, *where_params], cap)
+
                 # Fast Path 1: Qualified dotted name (`"Nat.add_comm"`, `"List.map_append"`, `Nat.add_comm`)
                 if qualified:
                     if repo_id_filter is not None:
@@ -1823,8 +1857,14 @@ class GigaLeanLoogleEngine:
                                 max(limit * 4, 100),
                             )
                     else:
+                        _fetch_core_first("qualified_name = ?", [qualified], max(limit * 4, 80))
                         _fetch_from_index("qualified_name = ?", [qualified], max(limit * 6, 150))
                         if len(raw_rows) < limit:
+                            _fetch_core_first(
+                                "qualified_name >= ? AND qualified_name < ?",
+                                [qualified, _prefix_upper_bound(qualified)],
+                                max(limit * 4, 80),
+                            )
                             _fetch_from_index(
                                 "qualified_name >= ? AND qualified_name < ?",
                                 [qualified, _prefix_upper_bound(qualified)],
@@ -1846,6 +1886,7 @@ class GigaLeanLoogleEngine:
                                 if repo_id_filter is not None:
                                     _fetch_from_index("short_name = ? AND repo_id = ?", [q_short, repo_id_filter], max(limit * 6, 150))
                                 else:
+                                    _fetch_core_first("short_name = ?", [q_short], max(limit * 4, 80))
                                     _fetch_from_index("short_name = ?", [q_short], max(limit * 6, 150))
 
                 # Fast Path 2: Exact short name (`"add_comm"`, `add_comm`)
@@ -1859,8 +1900,14 @@ class GigaLeanLoogleEngine:
                                 max(limit * 6, 200),
                             )
                     else:
+                        _fetch_core_first("short_name = ?", [short_exact], max(limit * 4, 100))
                         _fetch_from_index("short_name = ?", [short_exact], max(limit * 8, 250))
                         if len(raw_rows) < limit:
+                            _fetch_core_first(
+                                "short_name >= ? AND short_name < ?",
+                                [short_exact, _prefix_upper_bound(short_exact)],
+                                max(limit * 4, 100),
+                            )
                             _fetch_from_index(
                                 "short_name >= ? AND short_name < ?",
                                 [short_exact, _prefix_upper_bound(short_exact)],
@@ -1881,6 +1928,11 @@ class GigaLeanLoogleEngine:
                                 concl_cap,
                             )
                         else:
+                            _fetch_core_first(
+                                "conclusion_head = ? AND conclusion_head != ''",
+                                [concl_head],
+                                max(150, min(limit * 12, 500)),
+                            )
                             _fetch_from_index(
                                 "conclusion_head = ? AND conclusion_head != ''",
                                 [concl_head],
@@ -1953,6 +2005,14 @@ class GigaLeanLoogleEngine:
                                 _add_rows(batch_out)
                                 return False
 
+                        if prefer_mathlib and not repo and time.monotonic() < deadline_mono:
+                            core_fts = '(repo : "leanprover-community/mathlib4" OR repo : "leanprover/lean4" OR repo : "leanprover-community/batteries")'
+                            core_expr = f"({fts_expr}) AND {core_fts}" if fts_expr else core_fts
+                            if name_expr:
+                                collect(f"({name_expr}) AND {core_fts}", min(120, fetch_cap))
+                            if time.monotonic() < deadline_mono:
+                                collect(core_expr, min(250, fetch_cap))
+
                         if qualified:
                             if not handle.has_decls_index:
                                 collect(f'name : ^"{qualified}"', 150, exact_name=qualified)
@@ -1996,9 +2056,12 @@ class GigaLeanLoogleEngine:
                 rec = self._materialize_hit(row, handle, repo_map)
                 if exclude_private and rec["is_private"]:
                     continue
+                if sorry_free and rec.get("sorry_free") is False:
+                    continue
                 sc = _match_parsed_query(rec, parsed, compiled_concl, compiled_type)
                 if sc is None:
                     continue
+                rec["is_mathlib_core"] = is_mathlib_core_repo(rec.get("repo"))
                 scored.append((sc, rec))
 
             def rank(pair: tuple[float, dict[str, Any]]) -> tuple:
@@ -2006,8 +2069,10 @@ class GigaLeanLoogleEngine:
                 exact_q = bool(qualified and hit["name"] == qualified)
                 exact_s = bool(short_exact and (hit["name"] == short_exact or hit["name"].endswith("." + short_exact)))
                 challenge = (exact_q or exact_s) and "ComparatorChallenges" in hit["path"].split("/")[:-1]
-                # Public declarations rank ahead of private homonyms
-                return (not exact_q, not exact_s, hit["is_private"], challenge, -score, len(hit["type_sig"]), hit["name"])
+                # Public declarations rank ahead of private homonyms; when prefer_mathlib=True,
+                # directly importable Mathlib/Lean core lemmas always rank ahead of community repos.
+                core_first = (not hit.get("is_mathlib_core", False)) if prefer_mathlib else False
+                return (core_first, not exact_q, not exact_s, hit["is_private"], challenge, -score, len(hit["type_sig"]), hit["name"])
 
             scored.sort(key=rank)
             hits = [r for _, r in scored[: max(1, min(limit, 100))]]
@@ -2031,6 +2096,8 @@ class GigaLeanLoogleEngine:
         kind: str | None = None,
         include_loogle: bool = True,
         exclude_private: bool = False,
+        prefer_mathlib: bool = False,
+        sorry_free: bool = False,
         lean_version: str | None = None,
         commit_sha: str | None = None,
         limit: int = 25,
@@ -2073,6 +2140,8 @@ class GigaLeanLoogleEngine:
                     domain=domain,
                     kind=kind,
                     exclude_private=exclude_private,
+                    prefer_mathlib=prefer_mathlib,
+                    sorry_free=sorry_free,
                     lean_version=lean_version,
                     commit_sha=commit_sha,
                     limit=limit,
@@ -2088,6 +2157,8 @@ class GigaLeanLoogleEngine:
                 domain=domain,
                 kind=kind,
                 exclude_private=exclude_private,
+                prefer_mathlib=prefer_mathlib,
+                sorry_free=sorry_free,
                 lean_version=lean_version,
                 commit_sha=commit_sha,
                 limit=limit,
@@ -2097,7 +2168,15 @@ class GigaLeanLoogleEngine:
         merged: list[dict[str, Any]] = []
         local_names = {(h["repo"].lower(), h["name"]) for h in local_hits}
         seen_keys: set[tuple] = set()
-        loogle_hits = [h for h in (loogle_resp.get("hits") or []) if not kind or h.get("kind") == kind]
+        loogle_hits: list[dict[str, Any]] = []
+        for h in loogle_resp.get("hits") or []:
+            if kind and h.get("kind") != kind:
+                continue
+            if sorry_free and h.get("sorry_free") is False:
+                continue
+            h_copy = dict(h)
+            h_copy.setdefault("is_mathlib_core", is_mathlib_core_repo(h_copy.get("repo")))
+            loogle_hits.append(h_copy)
 
         def _append_unique(hit: dict[str, Any]) -> bool:
             k = (hit["repo"].lower(), hit["name"])
@@ -2111,19 +2190,40 @@ class GigaLeanLoogleEngine:
             merged.append(hit)
             return True
 
-        li, ui = 0, 0
-        while len(merged) < limit and (li < len(local_hits) or ui < len(loogle_hits)):
-            for _ in range(2):
-                while li < len(local_hits) and len(merged) < limit:
-                    ok = _append_unique(local_hits[li])
-                    li += 1
+        if prefer_mathlib:
+            local_core = [h for h in local_hits if h.get("is_mathlib_core")]
+            local_ext = [h for h in local_hits if not h.get("is_mathlib_core")]
+            li, ui = 0, 0
+            while len(merged) < limit and (li < len(local_core) or ui < len(loogle_hits)):
+                for _ in range(2):
+                    while li < len(local_core) and len(merged) < limit:
+                        ok = _append_unique(local_core[li])
+                        li += 1
+                        if ok:
+                            break
+                while ui < len(loogle_hits) and len(merged) < limit:
+                    ok = _append_unique(loogle_hits[ui])
+                    ui += 1
                     if ok:
                         break
-            while ui < len(loogle_hits) and len(merged) < limit:
-                ok = _append_unique(loogle_hits[ui])
-                ui += 1
-                if ok:
+            for h in local_ext:
+                if len(merged) >= limit:
                     break
+                _append_unique(h)
+        else:
+            li, ui = 0, 0
+            while len(merged) < limit and (li < len(local_hits) or ui < len(loogle_hits)):
+                for _ in range(2):
+                    while li < len(local_hits) and len(merged) < limit:
+                        ok = _append_unique(local_hits[li])
+                        li += 1
+                        if ok:
+                            break
+                while ui < len(loogle_hits) and len(merged) < limit:
+                    ok = _append_unique(loogle_hits[ui])
+                    ui += 1
+                    if ok:
+                        break
 
         return {
             "query": q,
@@ -2137,6 +2237,125 @@ class GigaLeanLoogleEngine:
             "loogle_ok": bool(loogle_resp.get("ok")),
             "index_stats": stats,
             "hits": merged[:limit],
+        }
+
+    def batch_search(
+        self,
+        queries: list[str],
+        *,
+        repo: str | None = None,
+        domain: str | None = None,
+        kind: str | None = None,
+        include_loogle: bool = False,
+        exclude_private: bool = True,
+        prefer_mathlib: bool = True,
+        sorry_free: bool = False,
+        lean_version: str | None = None,
+        commit_sha: str | None = None,
+        snapshot_id: str | None = None,
+        limit_per_query: int = 6,
+        merged_limit: int = 12,
+        timing_out: dict[str, float] | None = None,
+    ) -> dict[str, Any]:
+        """Run up to 16 type-search queries in one RPC with deduplicated, Mathlib-prioritized merging."""
+        if not isinstance(queries, list) or not queries:
+            raise ValueError("queries must be a non-empty list of query strings")
+        if len(queries) > 16:
+            raise ValueError("batch size exceeds maximum of 16 queries")
+
+        clean_queries: list[str] = []
+        for raw_q in queries:
+            q = str(raw_q or "").strip()
+            if not q:
+                continue
+            if len(q) > 300:
+                raise ValueError("query exceeds maximum length of 300 characters")
+            if q not in clean_queries:
+                clean_queries.append(q)
+        if not clean_queries:
+            raise ValueError("queries must contain at least one non-empty query string")
+
+        self.ensure_db()
+        stats = self.index_stats()
+        active_snap = stats.get("snapshot_id")
+        if snapshot_id and active_snap and snapshot_id != active_snap:
+            raise StaleSnapshotError("stale_snapshot", active_snapshot_id=active_snap)
+
+        per_q_limit = max(1, min(int(limit_per_query or 6), 50))
+        final_limit = max(1, min(int(merged_limit or 12), 100))
+        t0 = time.monotonic()
+
+        def _run_one(q: str) -> dict[str, Any]:
+            qt: dict[str, float] = {"db_ms": 0.0}
+            res = self.search(
+                q,
+                repo=repo,
+                domain=domain,
+                kind=kind,
+                include_loogle=include_loogle,
+                exclude_private=exclude_private,
+                prefer_mathlib=prefer_mathlib,
+                sorry_free=sorry_free,
+                lean_version=lean_version,
+                commit_sha=commit_sha,
+                limit=per_q_limit,
+                timing_out=qt,
+            )
+            return {
+                "query": q,
+                "count": res["count"],
+                "db_ms": round(float(qt.get("db_ms") or 0.0), 2),
+                "hits": res["hits"],
+            }
+
+        if len(clean_queries) == 1:
+            per_results = [_run_one(clean_queries[0])]
+        else:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=min(4, len(clean_queries))) as ex:
+                per_results = list(ex.map(_run_one, clean_queries))
+
+        seen: set[tuple[str, str, str, int]] = set()
+        flat_hits: list[dict[str, Any]] = []
+        for entry in per_results:
+            for hit in entry["hits"]:
+                k = (
+                    str(hit.get("repo") or "").lower(),
+                    str(hit.get("name") or ""),
+                    str(hit.get("path") or ""),
+                    int(hit.get("line") or 0),
+                )
+                if k in seen:
+                    continue
+                seen.add(k)
+                flat_hits.append(hit)
+
+        def _merge_key(item: tuple[int, dict[str, Any]]) -> tuple:
+            idx, h = item
+            core_rank = 0 if (prefer_mathlib and h.get("is_mathlib_core")) else 1
+            sf_rank = 0 if h.get("sorry_free") is True else 1
+            pub_rank = 0 if not h.get("is_private") else 1
+            return (core_rank, pub_rank, sf_rank, idx)
+
+        ranked = [h for _, h in sorted(enumerate(flat_hits), key=_merge_key)][:final_limit]
+        mathlib_count = sum(1 for h in ranked if h.get("is_mathlib_core"))
+        db_ms = round((time.monotonic() - t0) * 1000.0, 2)
+        if timing_out is not None:
+            timing_out["db_ms"] = db_ms
+
+        return {
+            "ok": True,
+            "snapshot_id": active_snap,
+            "query_count": len(clean_queries),
+            "prefer_mathlib": bool(prefer_mathlib),
+            "exclude_private": bool(exclude_private),
+            "sorry_free": bool(sorry_free),
+            "count": len(ranked),
+            "merged_count": len(ranked),
+            "mathlib_core_count": mathlib_count,
+            "external_count": len(ranked) - mathlib_count,
+            "db_ms": db_ms,
+            "merged_hits": ranked,
+            "results": per_results,
         }
 
     def batch_lookup_decls(

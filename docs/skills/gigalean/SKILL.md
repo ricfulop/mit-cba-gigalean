@@ -1,14 +1,16 @@
 ---
 name: gigalean
-description: Query, type-search, slice, audit, and submit verified Lean 4 proofs across 2.1M+ files, 468+ repositories, searchable domains, 28,000+ formalized papers, and millions of declarations via the MIT CBA GigaLean Directory (gigalean.org / api.gigalean.org). Works natively with alphaXiv OpenResearch (`orx`), Claude Code, Cursor, Codex, Gemini CLI, and Lean 4 toolchains (`lean-lsp-mcp`, `lean4-skills`, Lake).
+description: Query, type-search, batch-retrieve, slice, translate, audit, and submit verified Lean 4 proofs across the continually growing MIT CBA GigaLean Directory (gigalean.org / api.gigalean.org). Works natively with alphaXiv OpenResearch (`orx`), Claude Code, Cursor, Codex, Gemini CLI, Zed, and Lean 4 toolchains (`lean-lsp-mcp`, `lean4-skills`, Lake).
 ---
 
 # MIT CBA GigaLean Skill (`gigalean.org`)
 
-Use this skill whenever an agent needs to discover existing Lean 4 theorems, run declaration/type-signature/conclusion Type Search, search 28,000+ formalized research papers, inspect declaration signatures without context rot, audit `@[megatheorem]` axioms, chain verified lemmas across repositories, or submit a new Lean 4 proof to the MIT CBA GigaLean Directory.
+Use this skill whenever an agent needs to discover existing Lean 4 theorems, run Mathlib-first declaration/type-signature/conclusion Type Search (single or batched), search formalized research papers, inspect proof-free declaration headers without context rot, audit `@[megatheorem]` axioms, translate Lean 4 declarations into deterministic English (`EST`/`STE`), chain verified lemmas across repositories, or submit a new Lean 4 proof to the MIT CBA GigaLean Directory.
+
+> **Live Totals:** The corpus grows continuously across automated syncs. Never rely on static counts—call `gigalean_stats` (`GET https://api.gigalean.org/api/v1/stats`, or `gigalean stats`) to inspect live file, repository, declaration, and paper totals.
 
 ## 0. One-Command Install (`curl`)
-Install the standalone `gigalean` CLI, download `SKILL.md`, and auto-configure the hosted Streamable HTTP MCP server (`https://api.gigalean.org/mcp/v1`) for detected agents (Claude Code, Cursor, Codex, Gemini CLI, OpenResearch):
+Install the standalone `gigalean` CLI, download `SKILL.md`, and auto-configure the hosted Streamable HTTP MCP server (`https://api.gigalean.org/mcp/v1`) for detected agents (Claude Code, Cursor, Codex, Gemini CLI, OpenResearch, Zed):
 
 ```bash
 curl -fsSL https://gigalean.org/install.sh | sh
@@ -34,19 +36,22 @@ Connect directly to the hosted production service on `https://api.gigalean.org` 
 - **Streamable HTTP MCP endpoint:** `POST https://api.gigalean.org/mcp/v1` (supports MCP protocol versions `2025-11-25`, `2025-06-18`, `2025-03-26`, and `2024-11-05`; `GET /mcp/v1` with `Accept: text/event-stream` returns `405 Method Not Allowed` per spec).
 - **Hosted REST API (`https://api.gigalean.org`):**
   - `GET /api/openapi.json` — OpenAPI 3.1 spec with typed request/response schemas
-  - `GET /api/v1/search?q=<query>&domain=&repo=&limit=20` — sub-10 ms SQLite FTS5 search over 2.11M+ formal files across 468+ repositories
-  - `GET /api/v1/typesearch?q=<pattern>&repo=&domain=&kind=&include_upstream=true&limit=25` — Lean 4 declaration, type-signature, and `|-` conclusion Type Search (4.37M+ declarations scaling to full corpus + optional Mathlib4 `.olean` pass-through)
+  - `GET /api/v1/stats` — live corpus totals, snapshot ID, domain counts, and sync deltas
+  - `GET /api/v1/search?q=<query>&domain=&repo=&limit=20` — sub-10 ms SQLite FTS5 search over all indexed formal proof modules
+  - `GET /api/v1/typesearch?q=<pattern>&repo=&domain=&kind=&prefer_mathlib=true&exclude_private=true&sorry_free=false&lean_version=&include_upstream=true&limit=25` — Lean 4 declaration, type-signature, and `|-` conclusion Type Search over the full declaration index + optional Mathlib4 `.olean` pass-through. Returns inline `source_header`, `is_private`, `is_mathlib_core`, `module`, `commit_sha`, `lean_toolchain`, and `snapshot_id`.
+  - `POST /api/v1/typesearch/batch` — execute 1–16 type/conclusion queries in a single RTT (`prefer_mathlib=true`, `exclude_private=true` by default) and return per-query results plus deduplicated, Mathlib-prioritized `merged_hits` (`mathlib_core_count`, `external_count`).
   - `GET /api/v1/typesearch/stats?include_repos=1` — live declaration index coverage
-  - `GET /api/v1/papers?q=&domain=&limit=25` — 28,195+ formalized papers + 1,043 Isabelle AFP entries
-  - `GET /api/v1/decl?decl_id=<id>` reads one complete proof-free source header at the indexed SHA. Retry type search on `stale_snapshot`.
-  - `GET /api/v1/decls?repo=<owner/repo>&path=<relpath>&max_decls=200` returns source headers. Omit cursor initially, then pass `next_cursor` while `truncated` is true.
+  - `GET /api/v1/papers?q=&domain=&limit=25` — formalized research papers and Isabelle AFP entries
+  - `GET /api/v1/decl?decl_id=<id>` — read one complete proof-free source header at the indexed SHA. Retry type search on `stale_snapshot`.
+  - `POST /api/v1/decls/batch` — fetch up to 256 pinned declaration headers in one RTT (`snapshot_id`, `exclude_private`).
+  - `GET /api/v1/decls?repo=<owner/repo>&path=<relpath>&max_decls=200` — proof-free source headers for a file. Omit cursor initially, then pass `next_cursor` while `truncated` is true.
   - `GET /api/v1/imports?repo=<owner/repo>&path=<relpath>` — resolve imports to upstream repositories
   - `GET /api/v1/leaderboard?kind=&domain=&repo=&q=&sort=impact&limit=25` — Missing Lemma & `@[megatheorem]` Leaderboard ranked by downstream corollary fan-out & cross-declaration references for autonomous proving fleets
   - `GET /api/v1/megatheorems?repo=<owner/repo>&path=<relpath>` — audit `@[megatheorem]` & unproved axioms
   - `POST /api/v1/translate` & `GET /api/v1/translate` — deterministic zero-LLM Lean 4 → English reader (`EST` / `STE`, raw source or SHA-pinned file)
-  - `POST /api/v1/audit-lean` & `POST /api/v1/submissions` — static Lean 4 audit and public proof/repository submission
+  - `POST /api/v1/audit-lean` & `POST /api/v1/submissions` — static Lean 4 audit and authenticated proof/repository submission
 
-> **Read-Only vs. Layer-3 VBM Persistence:** Treat hosted `https://api.gigalean.org` as a **shared public service** for read-only discovery (`gigalean_search`, `gigalean_type_search`, `gigalean_search_papers`, `gigalean_get_decl`, `gigalean_read_decls`, `gigalean_imports`, `gigalean_megatheorems`) and public proof submissions (`gigalean_submit_proof`). For private or per-project **Layer-3 VBM** persistence (`gigalean_vbm_register` / `gigalean_vbm_audit`), run GigaLean locally via Option B so your verified block store stays isolated on your own disk.
+> **Read-Only vs. Layer-3 VBM Persistence:** Treat hosted `https://api.gigalean.org` as a **shared public service** for read-only discovery (`gigalean_search`, `gigalean_type_search`, `gigalean_type_search_batch`, `gigalean_search_papers`, `gigalean_get_decl`, `gigalean_get_decls_batch`, `gigalean_read_decls`, `gigalean_imports`, `gigalean_megatheorems`) and proof submissions (`gigalean_submit_proof`). For private or per-project **Layer-3 VBM** persistence (`gigalean_vbm_register` / `gigalean_vbm_audit`), run GigaLean locally via Option B so your verified block store stays isolated on your own disk.
 
 ### Option B — Local Stdio / HTTP MCP Daemon (Private Layer-3 VBM & Optional Local Full-Corpus DB)
 For local-first VBM persistence or querying a local full-corpus `gigalean_decls_full.db` alongside hosted `gigalean`:
@@ -73,36 +78,61 @@ Fetch live static snapshots directly from Cloudflare Edge:
 - `GET https://gigalean.org/llms.txt` — agent orientation, REST/MCP endpoints, and current domain map
 - `GET https://gigalean.org/.well-known/mcp.json` — machine-readable MCP & OpenAPI discovery manifest
 - `GET https://gigalean.org/api/summary.json` — live corpus totals, deltas, and domain counts
-- `GET https://gigalean.org/api/repos.json` — all 468+ tracked repositories with exact pinned commit SHAs
+- `GET https://gigalean.org/api/repos.json` — all tracked repositories with exact pinned commit SHAs
 - `GET https://gigalean.org/api/taxonomy.json` — canonical domains (including `materials-science-mechanics`, `law-policy-compliance`, `hardware-circuits-zk`, `tensors-ml-gpu`, `quantum-computation-info`)
-- `GET https://gigalean.org/index/papers.jsonl.gz` — 28,195+ formalized papers & 1,043 AFP entries
+- `GET https://gigalean.org/index/papers.jsonl.gz` — formalized papers & Isabelle AFP entries
 
-## 2. Standard Agent Protocol (Index-First, RLM-Second)
+## 2. Proof-Loop Retrieval Playbook (Mathlib-First & Zero Hallucinated Imports)
+
+When retrieving lemmas during active Lean 4 proving (VBM / tactic repair / subgoal discharge):
+
+1. **Always filter out private collisions (`exclude_private=true`)** unless explicitly inspecting internal repo implementation details. This prevents private helper lemmas (e.g. `Init.Omega.IntList`) from shadowing public APIs.
+2. **Prioritize directly importable lemmas (`prefer_mathlib=true`)** whenever searching without an explicit `--repo` filter. GigaLean fetches `mathlib4`, `lean4`, `batteries`, `aesop`, `qq`, `importgraph`, and `proofwidgets4` candidates first and tags every hit with `is_mathlib_core: true/false`.
+3. **Partition results before invoking them in Lean:**
+   - **`is_mathlib_core: true` (Directly Callable):** Safe to reference directly in a Mathlib4 project (verify exact signature against inline `source_header`).
+   - **`is_mathlib_core: false` (External Reference):** Do **not** blindly invoke these names unless that repository is in your `lakefile.toml` / `lakefile.lean`! Treat them as proof-strategy blueprints or inspect their imports via `gigalean_imports`.
+4. **Pin your Lean version (`lean_version`):** Read the local workspace `lean-toolchain` (e.g. `4.36.0` or `4.28.0`) and pass `lean_version` so retrieved signatures match your local toolchain (`gigalean typesearch --lean-version auto ...`).
+5. **Batch multi-subgoal retrieval (`gigalean_type_search_batch` / `POST /api/v1/typesearch/batch`):** When a proof has multiple subgoals or candidate conclusion patterns, send 2–16 queries in a single batched call instead of serial round trips. Use `sorry_free=true` when filtering strictly for proved lemmas.
+
+## 3. Standard Agent Protocol (Index-First, RLM-Second)
 
 Never blindly clone multi-gigabyte proof archives or dump full proof bodies into context:
 
-1. **Orient:** Call `gigalean_stats` (or fetch `https://gigalean.org/api/summary.json`) to check pinned SHAs and domain counts.
-2. **Narrow (< 10 ms):** Call `gigalean_search(query, domain?, repo?, limit=20)`, `gigalean_type_search(query, repo?, domain?, kind?, include_upstream=true)` (Type Search: Lean 4 declaration, type-signature & `|-` conclusion search across GigaLean + Mathlib4 `.olean`), or `gigalean_search_papers(query, domain?)`.
-3. **Read a declaration.** Pass the pinned hit’s `decl_id` to `gigalean_get_decl`. A null ID indicates an unpinned hit. Retry search on `stale_snapshot`. Treat `uncertain_header` as missing. For a file, use `gigalean_read_decls(repo, path, cursor?, max_decls=200)` and follow `next_cursor`. A syntax scan alone leaves `transitive_status` unknown.
+1. **Orient:** Call `gigalean_stats` (or fetch `https://gigalean.org/api/summary.json`) to check live totals, `snapshot_id`, pinned SHAs, and domain counts.
+2. **Narrow (< 10 ms):** Call `gigalean_search(query, domain?, repo?, limit=20)`, `gigalean_type_search(query, prefer_mathlib=true, exclude_private=true, lean_version?)`, `gigalean_type_search_batch(queries=[...])`, or `gigalean_search_papers(query, domain?)`.
+3. **Read declarations without context rot:** Inline `source_header` is already returned on type-search hits. To fetch a specific pinned header, pass `decl_id` to `gigalean_get_decl` (or batch up to 256 via `gigalean_get_decls_batch`). Retry search on `stale_snapshot`. For a file, use `gigalean_read_decls(repo, path, cursor?, max_decls=200)` and follow `next_cursor`. A syntax scan alone leaves `transitive_status` unknown.
 4. **Audit Dependencies & Axioms:** Call `gigalean_imports(repo, path)` to resolve upstream `Mathlib`/`TauCeti`/`PaperLib`/`Physlib` targets and `gigalean_megatheorems(repo, path)` to find syntactically declared axioms. Use Lean to check transitive assumptions.
 5. **Verify Locally with Lean 4:** Pair retrieved lemmas with `lake build`, `lean-lsp-mcp`, or `lean4-skills` inside an OpenResearch (`orx`) experiment worktree.
 6. **Differential Model-vs-Code Audit (Executable Software/Kernels):** When your Lean 4 model formalizes a real C, Rust, Python, Go, JS, Java, or Julia program, passing Lean's kernel (`Γ ⊢ p : P`) only proves internal consistency — pair with [**Diffo**](https://github.com/pae-labs/Diffo) (`npx skills add pae-labs/Diffo` / `cargo install --locked diffo-cli`, `arXiv:2612.15219`) to differentially fuzz the executable Lean model against the real implementation on shared inputs before registering a VBM block.
 7. **Pin & Persist Locally (Layer 3 VBM):** Register verified syntheses in a local `VBMVerifiedStore` (or local `gigalean-local` MCP via `gigalean_vbm_register`) pinned to exact `head_sha` tuples so `gigalean_vbm_audit` detects upstream moves cleanly.
 
-## 3. Pairing with OpenResearch (`orx`) & Lean 4 Tooling
+## 4. Pairing with OpenResearch (`orx`) & Lean 4 Tooling
 
 Inside an OpenResearch experiment node (`orx up`):
 - Use `alphaXiv` MCP (`https://api.alphaxiv.org/mcp/v1`) to read the informal arXiv paper and extract theorem statements.
-- Use hosted `gigalean` MCP (`https://api.gigalean.org/mcp/v1`: `gigalean_search_papers`, `gigalean_search`, `gigalean_type_search`, `gigalean_get_decl`, `gigalean_read_decls`) to locate existing Lean 4 prerequisites across `mathlib4`, `TauCeti`, `PaperLib`, `Physlib`, commercial ZK/ML/law repos, and MIT CBA repos.
+- Use hosted `gigalean` MCP (`https://api.gigalean.org/mcp/v1`: `gigalean_search_papers`, `gigalean_search`, `gigalean_type_search`, `gigalean_type_search_batch`, `gigalean_get_decl`, `gigalean_get_decls_batch`, `gigalean_read_decls`) to locate existing Lean 4 prerequisites across `mathlib4`, `TauCeti`, `PaperLib`, `Physlib`, commercial ZK/ML/law repos, and MIT CBA repos.
 - Use `lean-lsp-mcp` / `lake` to type-check new bridge lemmas in an isolated `orx` git worktree.
 - Cross-check specialized Mathlib4 queries with **LeanSearch** (`leansearch.net`) and **Reservoir** (`reservoir.lean-lang.org`).
 - For executable Lean 4 models of real code (C/Rust/Python/Julia/etc.), run [**Diffo**](https://github.com/pae-labs/Diffo) (`diffo preflight` + `diffo run --mode random --count 10000`) to catch model-vs-implementation bugs before submission.
 - For deterministic Lean theorem prose (`EST`/`STE`) or arithmetic Fourier / Möbius shell computations, use `gigalean_lean_to_english` or pair with the 34-tool [**FVLT Fourier MCP**](https://hypatiaa.github.io/FVLT/tools/fvlt-fourier/) server (`hypatiaa/FVLT`).
 
-## 4. Submitting New Lean 4 Proofs
+## 5. Submitting New Lean 4 Proofs (Authenticated Write Access)
 
-Submit verified Lean 4 snippets or repositories directly from an agent via MCP (`gigalean_submit_proof`) or REST (`POST https://api.gigalean.org/api/v1/submissions`):
+Submissions (`POST https://api.gigalean.org/api/v1/submissions`) require either:
+- A claimed researcher login key (`glk_...`) or write API key in the `X-GigaLean-Key` header (obtainable from your researcher profile on `https://gigalean.org`), **or**
+- A signed-in researcher session token in `Authorization: Bearer <token>`.
 
+Via CLI:
+```bash
+export GIGALEAN_KEY="glk_..."
+gigalean submit \
+  --title "Spectral Gap Bound on Fuzzy Sphere" \
+  --author "Your Name" \
+  --domain theoretical-physics-quantum-gravity \
+  --file proof.lean
+```
+
+Via MCP (`gigalean_submit_proof`, passing `X-GigaLean-Key` or `Authorization: Bearer` on the MCP HTTP connection):
 ```json
 {
   "tool": "gigalean_submit_proof",
@@ -118,4 +148,4 @@ Submit verified Lean 4 snippets or repositories directly from an agent via MCP (
 }
 ```
 
-Or submit via the web portal at `https://gigalean.org/#submit`.
+Or sign in and submit via the web portal at `https://gigalean.org/#submit`.

@@ -88,15 +88,20 @@ def test_install_sh_isolated_home(tmp_path: Path) -> None:
     chk = subprocess.run(["sh", "-n", str(install_sh)], capture_output=True, text=True)
     assert chk.returncode == 0, chk.stderr
 
-    # Simulate an isolated HOME with Cursor, Codex, Gemini, and OpenResearch dirs
+    # Simulate an isolated HOME with Cursor, Codex, Gemini, OpenResearch, and Zed dirs
     fake_home = tmp_path / "home"
     (fake_home / ".cursor").mkdir(parents=True)
     (fake_home / ".codex").mkdir(parents=True)
     (fake_home / ".gemini").mkdir(parents=True)
     (fake_home / ".config" / "openresearch").mkdir(parents=True)
-    # Seed existing Cursor config to verify non-destructive merge
+    (fake_home / ".config" / "zed").mkdir(parents=True)
+    # Seed existing Cursor and Zed configs to verify non-destructive merge
     (fake_home / ".cursor" / "mcp.json").write_text(
         json.dumps({"mcpServers": {"existing": {"url": "https://example.com/mcp"}}}),
+        encoding="utf-8",
+    )
+    (fake_home / ".config" / "zed" / "settings.json").write_text(
+        json.dumps({"theme": "One Dark", "context_servers": {"other": {"url": "https://example.com/mcp"}}}),
         encoding="utf-8",
     )
 
@@ -126,9 +131,14 @@ def test_install_sh_isolated_home(tmp_path: Path) -> None:
     assert h.returncode == 0
     assert "leaderboard" in h.stdout
     assert "typesearch" in h.stdout
+    assert "typesearch-batch" in h.stdout
+    assert "translate" in h.stdout
+    assert "submit" in h.stdout
     assert "decl," in h.stdout
     page_help = subprocess.check_output([str(cli), "decls", "--help"], env=env, text=True)
     assert "--cursor" in page_help and "--max-decls" in page_help
+    ts_help = subprocess.check_output([str(cli), "typesearch", "--help"], env=env, text=True)
+    assert "--prefer-mathlib" in ts_help and "--include-private" in ts_help and "--sorry-free" in ts_help and "--lean-version" in ts_help
 
     # Verify non-destructive MCP merges across clients
     cursor_cfg = json.loads((fake_home / ".cursor" / "mcp.json").read_text(encoding="utf-8"))
@@ -143,6 +153,11 @@ def test_install_sh_isolated_home(tmp_path: Path) -> None:
 
     orx_cfg = json.loads((fake_home / ".config" / "openresearch" / "mcp.json").read_text(encoding="utf-8"))
     assert orx_cfg["mcpServers"]["gigalean"]["url"] == "https://api.gigalean.org/mcp/v1"
+
+    zed_cfg = json.loads((fake_home / ".config" / "zed" / "settings.json").read_text(encoding="utf-8"))
+    assert zed_cfg["theme"] == "One Dark"
+    assert "other" in zed_cfg["context_servers"]
+    assert zed_cfg["context_servers"]["gigalean"]["url"] == "https://api.gigalean.org/mcp/v1"
 
     # Re-run to verify idempotency (Codex TOML shouldn't duplicate section)
     proc2 = subprocess.run(

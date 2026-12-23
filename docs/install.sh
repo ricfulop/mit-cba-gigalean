@@ -7,7 +7,7 @@
 # Sets up:
 #   1. Standalone zero-dependency `gigalean` CLI (~/.local/bin/gigalean)
 #   2. Portable GigaLean Agent Skill (SKILL.md) for OpenResearch, Claude, Codex, Cursor
-#   3. Hosted Streamable HTTP MCP server (https://api.gigalean.org/mcp/v1) for detected agents
+#   3. Hosted Streamable HTTP MCP server (https://api.gigalean.org/mcp/v1) for detected agents (Claude, Cursor, Codex, Gemini, OpenResearch, Zed)
 #   4. Optional local clone (--local) for offline SQLite FTS5 & private Layer-3 VBM persistence
 
 set -eu
@@ -117,18 +117,47 @@ from typing import Any
 
 DEFAULT_API_URL = os.environ.get("GIGALEAN_API_URL", "https://api.gigalean.org").rstrip("/")
 DEFAULT_SITE_URL = os.environ.get("GIGALEAN_SITE_URL", "https://gigalean.org").rstrip("/")
-USER_AGENT = "gigalean-cli/1.0 (+https://gigalean.org)"
+USER_AGENT = "gigalean-cli/1.1 (+https://gigalean.org)"
 
 
-def _http_json(url: str, *, method: str = "GET", body: dict[str, Any] | None = None, timeout: float = 25.0) -> Any:
+def _http_json(
+    url: str,
+    *,
+    method: str = "GET",
+    body: dict[str, Any] | None = None,
+    extra_headers: dict[str, str] | None = None,
+    timeout: float = 25.0,
+) -> Any:
     data = None
     headers = {"User-Agent": USER_AGENT, "Accept": "application/json"}
+    if extra_headers:
+        headers.update({k: v for k, v in extra_headers.items() if v})
     if body is not None:
         data = json.dumps(body).encode("utf-8")
         headers["Content-Type"] = "application/json"
     req = urllib.request.Request(url, data=data, headers=headers, method=method)
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return json.loads(resp.read().decode("utf-8"))
+
+
+def _detect_lean_version() -> str | None:
+    """Auto-detect Lean version from nearest lean-toolchain file when present."""
+    cwd = Path.cwd()
+    for parent in (cwd, *cwd.parents[:4]):
+        tc = parent / "lean-toolchain"
+        if tc.is_file():
+            try:
+                raw = tc.read_text(encoding="utf-8").strip()
+                if ":v" in raw:
+                    return raw.split(":v", 1)[1].strip()
+                if ":" in raw:
+                    return raw.split(":", 1)[1].lstrip("v").strip()
+                if raw:
+                    return raw.lstrip("v")
+            except OSError:
+                pass
+            break
+    return None
 
 
 def _api_get(api_base: str, path: str, params: dict[str, Any] | None = None, fallback_static: str | None = None) -> Any:
@@ -224,6 +253,7 @@ def _cmd_doctor(api_base: str, as_json: bool) -> None:
         ("codex", Path.home() / ".codex" / "config.toml"),
         ("gemini", Path.home() / ".gemini" / "settings.json"),
         ("openresearch", Path.home() / ".config" / "openresearch" / "mcp.json"),
+        ("zed", Path.home() / ".config" / "zed" / "settings.json"),
         ("gigalean-ref", Path.home() / ".gigalean" / "mcp.json"),
     ]:
         if p.is_file():
@@ -255,9 +285,9 @@ def main() -> None:
     def add_json(p: argparse.ArgumentParser) -> None:
         p.add_argument("--json", action="store_true", help="Emit raw JSON output.")
 
-    add_json(sub.add_parser("stats", help="Show live GigaLean corpus totals."))
+    add_json(sub.add_parser("stats", help="Show live GigaLean corpus totals (always growing)."))
 
-    p_search = sub.add_parser("search", help="Search 2.1M+ formal proof modules via FTS5.")
+    p_search = sub.add_parser("search", help="Search indexed formal proof modules via SQLite FTS5.")
     p_search.add_argument("query")
     p_search.add_argument("--domain", default=None)
     p_search.add_argument("--repo", default=None)
@@ -265,14 +295,33 @@ def main() -> None:
     p_search.add_argument("--limit", type=int, default=20)
     add_json(p_search)
 
-    p_ts = sub.add_parser("typesearch", aliases=["loogle"], help="Search Lean 4 type signatures & conclusions.")
+    p_ts = sub.add_parser("typesearch", aliases=["loogle"], help="Search Lean 4 type signatures & conclusions (Mathlib-first & public by default).")
     p_ts.add_argument("query")
     p_ts.add_argument("--repo", default=None)
     p_ts.add_argument("--domain", default=None)
     p_ts.add_argument("--kind", default=None)
     p_ts.add_argument("--no-upstream", action="store_true")
+    p_ts.add_argument("--include-private", action="store_true", help="Include private/internal declarations (hidden by default).")
+    p_ts.add_argument("--prefer-mathlib", action="store_true", default=None, help="Rank directly importable Mathlib/Lean core lemmas first (default when --repo is omitted).")
+    p_ts.add_argument("--no-prefer-mathlib", action="store_true", help="Disable Mathlib/Lean core prioritization.")
+    p_ts.add_argument("--sorry-free", action="store_true", help="Exclude declarations containing sorry.")
+    p_ts.add_argument("--lean-version", default=None, help="Filter to repos matching Lean version (e.g. 4.36.0; use 'auto' to read lean-toolchain).")
     p_ts.add_argument("--limit", type=int, default=20)
     add_json(p_ts)
+
+    p_tsb = sub.add_parser("typesearch-batch", aliases=["batch-search"], help="Batch up to 16 Lean 4 type/conclusion queries in one RTT.")
+    p_tsb.add_argument("queries", nargs="+", help="1 to 16 Loogle/type-search query strings.")
+    p_tsb.add_argument("--repo", default=None)
+    p_tsb.add_argument("--domain", default=None)
+    p_tsb.add_argument("--kind", default=None)
+    p_tsb.add_argument("--include-upstream", action="store_true")
+    p_tsb.add_argument("--include-private", action="store_true")
+    p_tsb.add_argument("--no-prefer-mathlib", action="store_true")
+    p_tsb.add_argument("--sorry-free", action="store_true")
+    p_tsb.add_argument("--lean-version", default=None)
+    p_tsb.add_argument("--limit-per-query", type=int, default=6)
+    p_tsb.add_argument("--merged-limit", type=int, default=12)
+    add_json(p_tsb)
 
     p_lb = sub.add_parser("leaderboard", help="List top Missing Lemma & @[megatheorem] proving targets.")
     p_lb.add_argument("--kind", choices=["megatheorem", "sorry", "axiom"], default=None)
@@ -284,7 +333,7 @@ def main() -> None:
     p_lb.add_argument("--offset", type=int, default=0)
     add_json(p_lb)
 
-    p_papers = sub.add_parser("papers", help="Search 28,000+ formalized research papers & AFP entries.")
+    p_papers = sub.add_parser("papers", help="Search formalized research papers & Isabelle AFP entries.")
     p_papers.add_argument("query", nargs="?", default="")
     p_papers.add_argument("--domain", default=None)
     p_papers.add_argument("--limit", type=int, default=20)
@@ -311,9 +360,31 @@ def main() -> None:
     p_mega.add_argument("path")
     add_json(p_mega)
 
+    p_trans = sub.add_parser("translate", help="Deterministic zero-LLM Lean 4 -> English reader (EST/STE).")
+    p_trans.add_argument("source", nargs="?", default=None, help="Lean 4 source snippet (or use --file / --repo + --path).")
+    p_trans.add_argument("--file", type=Path, default=None, help="Read Lean 4 source from a local file.")
+    p_trans.add_argument("--repo", default=None, help="Indexed owner/repo to translate.")
+    p_trans.add_argument("--path", default=None, help="File path inside --repo to translate.")
+    p_trans.add_argument("--register", choices=["est", "ste"], default="est")
+    add_json(p_trans)
+
     p_audit = sub.add_parser("audit", help="Run static sorry/axiom/@[megatheorem] audit on a local .lean file.")
     p_audit.add_argument("file", type=Path)
     add_json(p_audit)
+
+    p_sub = sub.add_parser("submit", help="Submit a verified Lean 4 proof snippet or repository (uses X-GigaLean-Key or Bearer token).")
+    p_sub.add_argument("--title", required=True)
+    p_sub.add_argument("--author", required=True)
+    p_sub.add_argument("--domain", required=True)
+    p_sub.add_argument("--kind", choices=["proof_snippet", "repo"], default="proof_snippet")
+    p_sub.add_argument("--affiliation", default="")
+    p_sub.add_argument("--paper-id", default="")
+    p_sub.add_argument("--file", type=Path, default=None, help="Local .lean file for proof_snippet submission.")
+    p_sub.add_argument("--lean-code", default=None, help="Inline Lean 4 source for proof_snippet submission.")
+    p_sub.add_argument("--repo-url", default=None, help="Git repository URL for repo submission.")
+    p_sub.add_argument("--key", default=None, help="GigaLean researcher/write API key (glk_...); defaults to $GIGALEAN_KEY or $GIGALEAN_API_KEY.")
+    p_sub.add_argument("--token", default=None, help="Signed-in researcher session token; defaults to $GIGALEAN_TOKEN.")
+    add_json(p_sub)
 
     add_json(sub.add_parser("doctor", help="Verify API connectivity, MCP setup, SKILL.md, and Lean 4 tools."))
 
@@ -326,6 +397,10 @@ def main() -> None:
         res = _api_get(api, "/api/v1/search", {"q": args.query, "domain": args.domain, "repo": args.repo, "tier": args.tier, "limit": args.limit})
         _emit(res if args.json else res.get("results", []), args.json)
     elif args.cmd in ("typesearch", "loogle"):
+        prefer_ml = (not args.no_prefer_mathlib) if args.prefer_mathlib is None else bool(args.prefer_mathlib)
+        if args.repo:
+            prefer_ml = False
+        lv = _detect_lean_version() if args.lean_version == "auto" else args.lean_version
         res = _api_get(
             api,
             "/api/v1/typesearch",
@@ -335,10 +410,30 @@ def main() -> None:
                 "domain": args.domain,
                 "kind": args.kind,
                 "include_upstream": "false" if args.no_upstream else "true",
+                "exclude_private": "false" if args.include_private else "true",
+                "prefer_mathlib": "true" if prefer_ml else "false",
+                "sorry_free": "true" if args.sorry_free else None,
+                "lean_version": lv,
                 "limit": args.limit,
             },
         )
         _emit(res if args.json else res.get("hits", []), args.json)
+    elif args.cmd in ("typesearch-batch", "batch-search"):
+        lv = _detect_lean_version() if args.lean_version == "auto" else args.lean_version
+        body: dict[str, Any] = {
+            "queries": args.queries[:16],
+            "include_upstream": bool(args.include_upstream),
+            "exclude_private": not bool(args.include_private),
+            "prefer_mathlib": (not bool(args.no_prefer_mathlib)) and (not bool(args.repo)),
+            "sorry_free": bool(args.sorry_free),
+            "limit_per_query": args.limit_per_query,
+            "merged_limit": args.merged_limit,
+        }
+        for k, v in (("repo", args.repo), ("domain", args.domain), ("kind", args.kind), ("lean_version", lv)):
+            if v:
+                body[k] = v
+        res = _http_json(f"{api}/api/v1/typesearch/batch", method="POST", body=body)
+        _emit(res if args.json else res.get("merged_hits", []), args.json)
     elif args.cmd == "leaderboard":
         res = _api_get(
             api,
@@ -367,9 +462,45 @@ def main() -> None:
         _emit(_api_get(api, "/api/v1/imports", {"repo": args.repo, "path": args.path}), args.json)
     elif args.cmd == "megatheorems":
         _emit(_api_get(api, "/api/v1/megatheorems", {"repo": args.repo, "path": args.path}), args.json)
+    elif args.cmd == "translate":
+        if args.repo and args.path:
+            res = _api_get(api, "/api/v1/translate", {"repo": args.repo, "path": args.path, "register": args.register})
+        else:
+            src = args.file.read_text(encoding="utf-8") if args.file else (args.source or "")
+            if not src.strip():
+                raise SystemExit("Provide Lean 4 source text, --file <path>, or --repo + --path.")
+            res = _http_json(f"{api}/api/v1/translate", method="POST", body={"source": src, "register": args.register})
+        _emit(res, args.json)
     elif args.cmd == "audit":
         code = args.file.read_text(encoding="utf-8")
         res = _http_json(f"{api}/api/v1/audit-lean", method="POST", body={"lean_code": code})
+        _emit(res, args.json)
+    elif args.cmd == "submit":
+        key = args.key or os.environ.get("GIGALEAN_KEY") or os.environ.get("GIGALEAN_API_KEY") or ""
+        token = args.token or os.environ.get("GIGALEAN_TOKEN") or ""
+        extra: dict[str, str] = {}
+        if key:
+            extra["X-GigaLean-Key"] = key
+        if token:
+            extra["Authorization"] = f"Bearer {token}"
+        payload: dict[str, Any] = {
+            "kind": args.kind,
+            "title": args.title,
+            "author": args.author,
+            "domain": args.domain,
+            "affiliation": args.affiliation,
+            "paper_id": args.paper_id,
+        }
+        if args.kind == "proof_snippet":
+            code = args.file.read_text(encoding="utf-8") if args.file else (args.lean_code or "")
+            if not code.strip():
+                raise SystemExit("proof_snippet submission requires --file <path> or --lean-code <code>.")
+            payload["lean_code"] = code
+        else:
+            if not args.repo_url:
+                raise SystemExit("repo submission requires --repo-url <url>.")
+            payload["repo_url"] = args.repo_url
+        res = _http_json(f"{api}/api/v1/submissions", method="POST", body=payload, extra_headers=extra)
         _emit(res, args.json)
     elif args.cmd == "doctor":
         _cmd_doctor(api, args.json)
@@ -469,6 +600,30 @@ if (home / ".gemini").is_dir():
 # OpenResearch (orx)
 if (home / ".config" / "openresearch").is_dir():
     merge_json_mcp(home / ".config" / "openresearch" / "mcp.json", {"url": mcp_url}, "OpenResearch")
+
+# Zed editor (~/.config/zed/settings.json -> context_servers.gigalean)
+zed_dir = home / ".config" / "zed"
+if zed_dir.is_dir():
+    zed_cfg = zed_dir / "settings.json"
+    try:
+        if zed_cfg.is_file():
+            zdata = json.loads(zed_cfg.read_text(encoding="utf-8") or "{}")
+            if not isinstance(zdata, dict):
+                zdata = None
+        else:
+            zdata = {}
+        if isinstance(zdata, dict):
+            ctx = zdata.setdefault("context_servers", {})
+            if isinstance(ctx, dict) and "gigalean" not in ctx:
+                ctx["gigalean"] = {"url": mcp_url}
+                tmp = zed_cfg.with_suffix(".json.tmp")
+                tmp.write_text(json.dumps(zdata, indent=2) + "\n", encoding="utf-8")
+                os.replace(tmp, zed_cfg)
+                print(f"[gigalean] Configured Zed MCP server in {zed_cfg}")
+            elif isinstance(ctx, dict):
+                print(f"[gigalean] Zed MCP server already configured in {zed_cfg}")
+    except Exception as exc:
+        print(f"[gigalean] warning: skipped Zed MCP config ({zed_cfg}): {exc}", file=sys.stderr)
 
 # Codex CLI (TOML)
 codex_dir = home / ".codex"

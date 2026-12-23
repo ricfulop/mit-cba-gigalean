@@ -472,6 +472,57 @@
             "description": "Also merge live Mathlib4 .olean type-unification hits from external upstream."
           },
           {
+            "name": "exclude_private",
+            "in": "query",
+            "schema": {
+              "type": "boolean",
+              "default": false
+            },
+            "description": "Exclude private/internal declarations (recommended true for proving loops)."
+          },
+          {
+            "name": "prefer_mathlib",
+            "in": "query",
+            "schema": {
+              "type": "boolean",
+              "default": false
+            },
+            "description": "Prioritize directly importable Mathlib4 / Lean 4 core repositories ahead of community repos and tag hits with is_mathlib_core."
+          },
+          {
+            "name": "sorry_free",
+            "in": "query",
+            "schema": {
+              "type": "boolean",
+              "default": false
+            },
+            "description": "Exclude declarations whose proof body contains sorry."
+          },
+          {
+            "name": "lean_version",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Optional Lean 4 toolchain version filter (e.g. '4.36.0' or '4.28.0')."
+          },
+          {
+            "name": "commit_sha",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Optional commit SHA prefix filter."
+          },
+          {
+            "name": "snapshot_id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Optional snapshot ID pin (returns 409 stale_snapshot if active snapshot changed)."
+          },
+          {
             "name": "limit",
             "in": "query",
             "schema": {
@@ -495,6 +546,116 @@
           },
           "400": {
             "description": "Missing or empty query parameter 'q'.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/typesearch/batch": {
+      "post": {
+        "tags": [
+          "Discovery"
+        ],
+        "operationId": "batchSearchTypeSignatures",
+        "summary": "Batch Type Search: run 1-16 Lean 4 type/conclusion queries in one RTT with Mathlib-first deduplicated merging",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "queries"
+                ],
+                "properties": {
+                  "queries": {
+                    "type": "array",
+                    "minItems": 1,
+                    "maxItems": 16,
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "repo": {
+                    "type": "string"
+                  },
+                  "domain": {
+                    "type": "string"
+                  },
+                  "kind": {
+                    "type": "string"
+                  },
+                  "include_upstream": {
+                    "type": "boolean",
+                    "default": false
+                  },
+                  "exclude_private": {
+                    "type": "boolean",
+                    "default": true
+                  },
+                  "prefer_mathlib": {
+                    "type": "boolean",
+                    "default": true
+                  },
+                  "sorry_free": {
+                    "type": "boolean",
+                    "default": false
+                  },
+                  "lean_version": {
+                    "type": "string"
+                  },
+                  "commit_sha": {
+                    "type": "string"
+                  },
+                  "snapshot_id": {
+                    "type": "string"
+                  },
+                  "limit_per_query": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 25,
+                    "default": 6
+                  },
+                  "merged_limit": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 50,
+                    "default": 12
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Per-query results plus deduplicated, Mathlib-prioritized merged_hits.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid query list or parameters.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Requested snapshot_id is stale.",
             "content": {
               "application/json": {
                 "schema": {

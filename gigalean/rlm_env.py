@@ -434,6 +434,10 @@ class GigaLeanRLMEnv:
         """Return indexed hits with stable IDs, plus optional unpinned upstream results."""
         return self.loogle.search(query, include_loogle=include_upstream, **filters)
 
+    def type_search_batch(self, queries: list[str], *, include_upstream: bool = False, **filters: Any) -> dict[str, Any]:
+        """Run up to 16 type-search queries in one batched RPC with Mathlib-first merging."""
+        return self.loogle.batch_search(queries, include_loogle=include_upstream, **filters)
+
     def get_decl(self, decl_id: str, *, timing_out: dict[str, float] | None = None) -> dict[str, Any]:
         """Revalidate the indexed location on every read against the active immutable snapshot."""
         key = DeclKey.decode(decl_id)
