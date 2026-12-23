@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hgoldstein95/basalt
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ffca97ec79534b2f75b50058cfb8655a24416920`
+- **Pinned Commit (`main`):** `f0211a8798134abe588e3ffd0f5190cb731bd2ed`
 - **Formal Proof Files:** `121` (out of `151` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hgoldstein95__basalt.jsonl.gz` (1.6 KB)
 - **Upstream Git Size:** `2.89 MB` | **Stars:** `10` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T00:10:57Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T20:40:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -41,14 +41,14 @@ python3 scripts/gigalean.py fetch hgoldstein95/basalt --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Basalt/IO/Ideal.lean`](https://github.com/hgoldstein95/basalt/blob/ffca97ec79534b2f75b50058cfb8655a24416920/Basalt/IO/Ideal.lean)
-- `algebra`: [`BasaltExamples/Monoid.lean`](https://github.com/hgoldstein95/basalt/blob/ffca97ec79534b2f75b50058cfb8655a24416920/BasaltExamples/Monoid.lean)
-- `computer-science-verification`: [`BasaltExamples/SortedList/BySorting.lean`](https://github.com/hgoldstein95/basalt/blob/ffca97ec79534b2f75b50058cfb8655a24416920/BasaltExamples/SortedList/BySorting.lean)
-- `formalized-papers-general`: [`Basalt.lean`](https://github.com/hgoldstein95/basalt/blob/ffca97ec79534b2f75b50058cfb8655a24416920/Basalt.lean)
-- `formalized-papers-general`: [`Basalt/Combinators.lean`](https://github.com/hgoldstein95/basalt/blob/ffca97ec79534b2f75b50058cfb8655a24416920/Basalt/Combinators.lean)
-- `formalized-papers-general`: [`Basalt/Fuzz/Basic.lean`](https://github.com/hgoldstein95/basalt/blob/ffca97ec79534b2f75b50058cfb8655a24416920/Basalt/Fuzz/Basic.lean)
-- `probability-statistics`: [`Basalt/Random.lean`](https://github.com/hgoldstein95/basalt/blob/ffca97ec79534b2f75b50058cfb8655a24416920/Basalt/Random.lean)
-- `probability-statistics`: [`Basalt/RandomChoice.lean`](https://github.com/hgoldstein95/basalt/blob/ffca97ec79534b2f75b50058cfb8655a24416920/Basalt/RandomChoice.lean)
-- `tactics-meta-infrastructure`: [`Basalt/Tactic/Faithful.lean`](https://github.com/hgoldstein95/basalt/blob/ffca97ec79534b2f75b50058cfb8655a24416920/Basalt/Tactic/Faithful.lean)
-- `tactics-meta-infrastructure`: [`Basalt/Tactic/MassFixpoint.lean`](https://github.com/hgoldstein95/basalt/blob/ffca97ec79534b2f75b50058cfb8655a24416920/Basalt/Tactic/MassFixpoint.lean)
-- `tactics-meta-infrastructure`: [`Basalt/Tactic/Support.lean`](https://github.com/hgoldstein95/basalt/blob/ffca97ec79534b2f75b50058cfb8655a24416920/Basalt/Tactic/Support.lean)
+- `algebra`: [`Basalt/IO/Ideal.lean`](https://github.com/hgoldstein95/basalt/blob/f0211a8798134abe588e3ffd0f5190cb731bd2ed/Basalt/IO/Ideal.lean)
+- `algebra`: [`BasaltExamples/Monoid.lean`](https://github.com/hgoldstein95/basalt/blob/f0211a8798134abe588e3ffd0f5190cb731bd2ed/BasaltExamples/Monoid.lean)
+- `computer-science-verification`: [`BasaltExamples/SortedList/BySorting.lean`](https://github.com/hgoldstein95/basalt/blob/f0211a8798134abe588e3ffd0f5190cb731bd2ed/BasaltExamples/SortedList/BySorting.lean)
+- `formalized-papers-general`: [`Basalt.lean`](https://github.com/hgoldstein95/basalt/blob/f0211a8798134abe588e3ffd0f5190cb731bd2ed/Basalt.lean)
+- `formalized-papers-general`: [`Basalt/Combinators.lean`](https://github.com/hgoldstein95/basalt/blob/f0211a8798134abe588e3ffd0f5190cb731bd2ed/Basalt/Combinators.lean)
+- `formalized-papers-general`: [`Basalt/Fuzz/Basic.lean`](https://github.com/hgoldstein95/basalt/blob/f0211a8798134abe588e3ffd0f5190cb731bd2ed/Basalt/Fuzz/Basic.lean)
+- `probability-statistics`: [`Basalt/Random.lean`](https://github.com/hgoldstein95/basalt/blob/f0211a8798134abe588e3ffd0f5190cb731bd2ed/Basalt/Random.lean)
+- `probability-statistics`: [`Basalt/RandomChoice.lean`](https://github.com/hgoldstein95/basalt/blob/f0211a8798134abe588e3ffd0f5190cb731bd2ed/Basalt/RandomChoice.lean)
+- `tactics-meta-infrastructure`: [`Basalt/Tactic/Faithful.lean`](https://github.com/hgoldstein95/basalt/blob/f0211a8798134abe588e3ffd0f5190cb731bd2ed/Basalt/Tactic/Faithful.lean)
+- `tactics-meta-infrastructure`: [`Basalt/Tactic/MassFixpoint.lean`](https://github.com/hgoldstein95/basalt/blob/f0211a8798134abe588e3ffd0f5190cb731bd2ed/Basalt/Tactic/MassFixpoint.lean)
+- `tactics-meta-infrastructure`: [`Basalt/Tactic/Support.lean`](https://github.com/hgoldstein95/basalt/blob/f0211a8798134abe588e3ffd0f5190cb731bd2ed/Basalt/Tactic/Support.lean)

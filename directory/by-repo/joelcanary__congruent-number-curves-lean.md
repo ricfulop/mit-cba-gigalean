@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/joelcanary/congruent-number-curves-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0c5a48ac948b1c0aac238a899ce05061ce1bf750`
-- **Formal Proof Files:** `68` (out of `93` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/joelcanary__congruent-number-curves-lean.jsonl.gz` (1.0 KB)
+- **Pinned Commit (`main`):** `1df51cbed468d4c884ca07779ecfafe8ecf04754`
+- **Formal Proof Files:** `74` (out of `123` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/joelcanary__congruent-number-curves-lean.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `417.0 KB` | **Stars:** `1` | **License:** `CC-BY-SA-4.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-22T17:08:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-23T16:56:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Congruent-number curves: torsion, the rank criterion, and exact ranks 2 and 3.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch joelcanary/congruent-number-curves-lean --dest
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 62 |
+| [`number-theory`](../by-domain/number-theory.md) | 68 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 3 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 1 |
@@ -27,7 +27,7 @@ python3 scripts/gigalean.py fetch joelcanary/congruent-number-curves-lean --dest
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `number-theory` | `CongruentNumberCurves` | 31 |
+| `number-theory` | `CongruentNumberCurves` | 37 |
 | `number-theory` | `RankCertificates` | 21 |
 | `number-theory` | `EllipticCurves` | 7 |
 | `number-theory` | `Root` | 3 |
@@ -39,12 +39,12 @@ python3 scripts/gigalean.py fetch joelcanary/congruent-number-curves-lean --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`RankCertificates/GroupIndex.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/0c5a48ac948b1c0aac238a899ce05061ce1bf750/RankCertificates/GroupIndex.lean)
-- `linear-representation`: [`RankCertificates/LocalCharacterRows.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/0c5a48ac948b1c0aac238a899ce05061ce1bf750/RankCertificates/LocalCharacterRows.lean)
-- `number-theory`: [`Challenge.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/0c5a48ac948b1c0aac238a899ce05061ce1bf750/Challenge.lean)
-- `number-theory`: [`CongruentNumberCurves.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/0c5a48ac948b1c0aac238a899ce05061ce1bf750/CongruentNumberCurves.lean)
-- `number-theory`: [`CongruentNumberCurves/Basic.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/0c5a48ac948b1c0aac238a899ce05061ce1bf750/CongruentNumberCurves/Basic.lean)
-- `optimization-numerical`: [`CongruentNumberCurves/RankV2/SecondDescent.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/0c5a48ac948b1c0aac238a899ce05061ce1bf750/CongruentNumberCurves/RankV2/SecondDescent.lean)
-- `optimization-numerical`: [`RankCertificates/AmbientDescent.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/0c5a48ac948b1c0aac238a899ce05061ce1bf750/RankCertificates/AmbientDescent.lean)
-- `optimization-numerical`: [`RankCertificates/LocalDescent.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/0c5a48ac948b1c0aac238a899ce05061ce1bf750/RankCertificates/LocalDescent.lean)
-- `tensors-ml-gpu`: [`RankCertificates/IsogenyKernel.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/0c5a48ac948b1c0aac238a899ce05061ce1bf750/RankCertificates/IsogenyKernel.lean)
+- `algebra`: [`RankCertificates/GroupIndex.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/1df51cbed468d4c884ca07779ecfafe8ecf04754/RankCertificates/GroupIndex.lean)
+- `linear-representation`: [`RankCertificates/LocalCharacterRows.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/1df51cbed468d4c884ca07779ecfafe8ecf04754/RankCertificates/LocalCharacterRows.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/1df51cbed468d4c884ca07779ecfafe8ecf04754/Challenge.lean)
+- `number-theory`: [`CongruentNumberCurves.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/1df51cbed468d4c884ca07779ecfafe8ecf04754/CongruentNumberCurves.lean)
+- `number-theory`: [`CongruentNumberCurves/Basic.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/1df51cbed468d4c884ca07779ecfafe8ecf04754/CongruentNumberCurves/Basic.lean)
+- `optimization-numerical`: [`CongruentNumberCurves/RankV2/SecondDescent.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/1df51cbed468d4c884ca07779ecfafe8ecf04754/CongruentNumberCurves/RankV2/SecondDescent.lean)
+- `optimization-numerical`: [`RankCertificates/AmbientDescent.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/1df51cbed468d4c884ca07779ecfafe8ecf04754/RankCertificates/AmbientDescent.lean)
+- `optimization-numerical`: [`RankCertificates/LocalDescent.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/1df51cbed468d4c884ca07779ecfafe8ecf04754/RankCertificates/LocalDescent.lean)
+- `tensors-ml-gpu`: [`RankCertificates/IsogenyKernel.lean`](https://github.com/joelcanary/congruent-number-curves-lean/blob/1df51cbed468d4c884ca07779ecfafe8ecf04754/RankCertificates/IsogenyKernel.lean)

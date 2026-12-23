@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `157` (out of `189` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chrisflav__proetale.jsonl.gz` (2.5 KB)
 - **Upstream Git Size:** `14.99 MB` | **Stars:** `18` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-09-29T04:24:59Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-23T16:48:40Z`
 - **Notes:** Proétale cohomology formalization in Lean 4.
 
 ## Agent Commands

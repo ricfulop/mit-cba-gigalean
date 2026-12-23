@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vihdzp/combinatorial-games
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `6b1de25631d59c0042ac94b40ae2f27ccfbf0e53`
+- **Pinned Commit (`master`):** `442959f66ff4765c43ed6ba2ddc66acf2e2e4042`
 - **Formal Proof Files:** `72` (out of `85` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vihdzp__combinatorial-games.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `4.17 MB` | **Stars:** `119` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-22T03:07:16Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-22T19:27:45Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch vihdzp/combinatorial-games --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CombinatorialGames/NatOrdinal/AddMonoidAlgebra.lean`](https://github.com/vihdzp/combinatorial-games/blob/6b1de25631d59c0042ac94b40ae2f27ccfbf0e53/CombinatorialGames/NatOrdinal/AddMonoidAlgebra.lean)
-- `combinatorics`: [`CombinatorialGames.lean`](https://github.com/vihdzp/combinatorial-games/blob/6b1de25631d59c0042ac94b40ae2f27ccfbf0e53/CombinatorialGames.lean)
-- `combinatorics`: [`CombinatorialGames/Counterexamples/Multiplication.lean`](https://github.com/vihdzp/combinatorial-games/blob/6b1de25631d59c0042ac94b40ae2f27ccfbf0e53/CombinatorialGames/Counterexamples/Multiplication.lean)
-- `combinatorics`: [`CombinatorialGames/Counterexamples/OrdinalSum.lean`](https://github.com/vihdzp/combinatorial-games/blob/6b1de25631d59c0042ac94b40ae2f27ccfbf0e53/CombinatorialGames/Counterexamples/OrdinalSum.lean)
-- `tactics-meta-infrastructure`: [`CombinatorialGames/Tactic/AddInstances.lean`](https://github.com/vihdzp/combinatorial-games/blob/6b1de25631d59c0042ac94b40ae2f27ccfbf0e53/CombinatorialGames/Tactic/AddInstances.lean)
-- `tactics-meta-infrastructure`: [`CombinatorialGames/Tactic/GameCmp.lean`](https://github.com/vihdzp/combinatorial-games/blob/6b1de25631d59c0042ac94b40ae2f27ccfbf0e53/CombinatorialGames/Tactic/GameCmp.lean)
-- `tactics-meta-infrastructure`: [`CombinatorialGames/Tactic/OrdinalAlias.lean`](https://github.com/vihdzp/combinatorial-games/blob/6b1de25631d59c0042ac94b40ae2f27ccfbf0e53/CombinatorialGames/Tactic/OrdinalAlias.lean)
+- `algebra`: [`CombinatorialGames/NatOrdinal/AddMonoidAlgebra.lean`](https://github.com/vihdzp/combinatorial-games/blob/442959f66ff4765c43ed6ba2ddc66acf2e2e4042/CombinatorialGames/NatOrdinal/AddMonoidAlgebra.lean)
+- `combinatorics`: [`CombinatorialGames.lean`](https://github.com/vihdzp/combinatorial-games/blob/442959f66ff4765c43ed6ba2ddc66acf2e2e4042/CombinatorialGames.lean)
+- `combinatorics`: [`CombinatorialGames/Counterexamples/Multiplication.lean`](https://github.com/vihdzp/combinatorial-games/blob/442959f66ff4765c43ed6ba2ddc66acf2e2e4042/CombinatorialGames/Counterexamples/Multiplication.lean)
+- `combinatorics`: [`CombinatorialGames/Counterexamples/OrdinalSum.lean`](https://github.com/vihdzp/combinatorial-games/blob/442959f66ff4765c43ed6ba2ddc66acf2e2e4042/CombinatorialGames/Counterexamples/OrdinalSum.lean)
+- `tactics-meta-infrastructure`: [`CombinatorialGames/Tactic/AddInstances.lean`](https://github.com/vihdzp/combinatorial-games/blob/442959f66ff4765c43ed6ba2ddc66acf2e2e4042/CombinatorialGames/Tactic/AddInstances.lean)
+- `tactics-meta-infrastructure`: [`CombinatorialGames/Tactic/GameCmp.lean`](https://github.com/vihdzp/combinatorial-games/blob/442959f66ff4765c43ed6ba2ddc66acf2e2e4042/CombinatorialGames/Tactic/GameCmp.lean)
+- `tactics-meta-infrastructure`: [`CombinatorialGames/Tactic/OrdinalAlias.lean`](https://github.com/vihdzp/combinatorial-games/blob/442959f66ff4765c43ed6ba2ddc66acf2e2e4042/CombinatorialGames/Tactic/OrdinalAlias.lean)

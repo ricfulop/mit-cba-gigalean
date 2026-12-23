@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `568742544665c8874c8be529b60d626b3d961a97`
 - **Formal Proof Files:** `31,493` (out of `31,531` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alizeisnotalice__four-corner-favard-lean__part01.jsonl.gz`, `index/repos/alizeisnotalice__four-corner-favard-lean__part02.jsonl.gz` (214.0 KB)
-- **Upstream Git Size:** `704.68 MB` | **Stars:** `0` | **License:** `Unknown`
+- **Upstream Git Size:** `704.68 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-18T12:22:20Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

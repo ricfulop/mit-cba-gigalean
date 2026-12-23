@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/twinheterodox/diophantine-approximation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `83481598c81523486d16920d1689bfbcfbe73fb0`
+- **Pinned Commit (`main`):** `220f43deba40fcb2f1acec6aa2471f1bad6a545a`
 - **Formal Proof Files:** `124` (out of `228` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/twinheterodox__diophantine-approximation.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `2.33 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T17:57:08Z`
+- **Upstream Git Size:** `2.70 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T00:02:29Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Growth criteria for reciprocal series with nonincreasing weights.
 
 ## Agent Commands
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch twinheterodox/diophantine-approximation --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`curve-periods-and-digits/lean/CurveDigits.lean`](https://github.com/twinheterodox/diophantine-approximation/blob/83481598c81523486d16920d1689bfbcfbe73fb0/curve-periods-and-digits/lean/CurveDigits.lean)
-- `tactics-meta-infrastructure`: [`curve-periods-and-digits/lean/CurveDigits/Assemble.lean`](https://github.com/twinheterodox/diophantine-approximation/blob/83481598c81523486d16920d1689bfbcfbe73fb0/curve-periods-and-digits/lean/CurveDigits/Assemble.lean)
-- `tactics-meta-infrastructure`: [`curve-periods-and-digits/lean/CurveDigits/Bases.lean`](https://github.com/twinheterodox/diophantine-approximation/blob/83481598c81523486d16920d1689bfbcfbe73fb0/curve-periods-and-digits/lean/CurveDigits/Bases.lean)
+- `tactics-meta-infrastructure`: [`curve-periods-and-digits/lean/CurveDigits.lean`](https://github.com/twinheterodox/diophantine-approximation/blob/220f43deba40fcb2f1acec6aa2471f1bad6a545a/curve-periods-and-digits/lean/CurveDigits.lean)
+- `tactics-meta-infrastructure`: [`curve-periods-and-digits/lean/CurveDigits/Assemble.lean`](https://github.com/twinheterodox/diophantine-approximation/blob/220f43deba40fcb2f1acec6aa2471f1bad6a545a/curve-periods-and-digits/lean/CurveDigits/Assemble.lean)
+- `tactics-meta-infrastructure`: [`curve-periods-and-digits/lean/CurveDigits/Bases.lean`](https://github.com/twinheterodox/diophantine-approximation/blob/220f43deba40fcb2f1acec6aa2471f1bad6a545a/curve-periods-and-digits/lean/CurveDigits/Bases.lean)

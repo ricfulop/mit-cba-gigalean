@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_kolountzakis-lev-level-zero-tilings
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a612b3d031b9fc00a98745b763eb4a508ef65f2a`
-- **Formal Proof Files:** `30` (out of `71` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c2cb404ba3c98dc9873d65d12a0ab56978d74ef3`
+- **Formal Proof Files:** `30` (out of `80` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_kolountzakis-lev-level-zero-tilings.jsonl.gz` (637 B)
-- **Upstream Git Size:** `3.14 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T17:04:37Z`
+- **Upstream Git Size:** `3.83 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T04:45:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Kolountzakis-Lev (2021) level-zero uniform-density problem has a negative answer.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch david44hello/paper_kolountzakis-lev-level-zero
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_kolountzakis-lev-level-zero-tilings/blob/a612b3d031b9fc00a98745b763eb4a508ef65f2a/comparator/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/KLLevelZero.lean`](https://github.com/david44hello/paper_kolountzakis-lev-level-zero-tilings/blob/a612b3d031b9fc00a98745b763eb4a508ef65f2a/lean/KLLevelZero.lean)
-- `tactics-meta-infrastructure`: [`lean/KLLevelZero/Defs/DensityAndTiling.lean`](https://github.com/david44hello/paper_kolountzakis-lev-level-zero-tilings/blob/a612b3d031b9fc00a98745b763eb4a508ef65f2a/lean/KLLevelZero/Defs/DensityAndTiling.lean)
-- `tactics-meta-infrastructure`: [`lean/KLLevelZero/Defs/ExternalInputs.lean`](https://github.com/david44hello/paper_kolountzakis-lev-level-zero-tilings/blob/a612b3d031b9fc00a98745b763eb4a508ef65f2a/lean/KLLevelZero/Defs/ExternalInputs.lean)
+- `algebra`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_kolountzakis-lev-level-zero-tilings/blob/c2cb404ba3c98dc9873d65d12a0ab56978d74ef3/comparator/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/KLLevelZero.lean`](https://github.com/david44hello/paper_kolountzakis-lev-level-zero-tilings/blob/c2cb404ba3c98dc9873d65d12a0ab56978d74ef3/lean/KLLevelZero.lean)
+- `tactics-meta-infrastructure`: [`lean/KLLevelZero/Defs/DensityAndTiling.lean`](https://github.com/david44hello/paper_kolountzakis-lev-level-zero-tilings/blob/c2cb404ba3c98dc9873d65d12a0ab56978d74ef3/lean/KLLevelZero/Defs/DensityAndTiling.lean)
+- `tactics-meta-infrastructure`: [`lean/KLLevelZero/Defs/ExternalInputs.lean`](https://github.com/david44hello/paper_kolountzakis-lev-level-zero-tilings/blob/c2cb404ba3c98dc9873d65d12a0ab56978d74ef3/lean/KLLevelZero/Defs/ExternalInputs.lean)

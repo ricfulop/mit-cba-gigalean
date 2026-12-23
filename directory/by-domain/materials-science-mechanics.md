@@ -2,8 +2,8 @@
 
 Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase transitions, thermodynamics, transport, and computational design of composites and multiscale materials.
 
-- **Total Formal Files:** `1,216`
-- **Contributing Repositories:** `6`
+- **Total Formal Files:** `1,228`
+- **Contributing Repositories:** `7`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain materials-science-mechanics`
 
 ## Contributing Repositories
@@ -12,8 +12,9 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 | [`lamm-mit/multiscale-fracture-lean`](../by-repo/lamm-mit__multiscale-fracture-lean.md) | 1,074 | 1,074 | `6f32aaf1` |
 | [`lamm-mit/FormalGen`](../by-repo/lamm-mit__FormalGen.md) | 66 | 66 | `270a0992` |
 | [`openai/math`](../by-repo/openai__math.md) | 42 | 235,903 | `25d68c07` |
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 16 | 1,950 | `326d2d7e` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 14 | 43,592 | `1e485778` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | 16 | 1,955 | `133f3179` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 14 | 43,617 | `820146a0` |
+| [`ricfulop/mit-cba-vbm`](../by-repo/ricfulop__mit-cba-vbm.md) | 12 | 96 | `2c8c8bd6` |
 | [`lamm-mit/Principia`](../by-repo/lamm-mit__Principia.md) | 4 | 4 | `ab1cecc1` |
 
 ## Top Auto-Classified Subareas
@@ -25,6 +26,8 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 | `CondensedMatter` | 16 |
 | `Analysis` | 14 |
 | `sim` | 9 |
+| `VBM Aerospace & Robotics Demos` | 6 |
+| `VBM Energy, Materials & Grid Demos` | 6 |
 | `examples` | 4 |
 | `benchmark` | 3 |
 | `Root` | 1 |
@@ -32,15 +35,15 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 
 ## Sample Indexed Modules
 
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/BiotPoroelasticity.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/Elasticity/BiotPoroelasticity.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/GreenSymbol.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/Elasticity/GreenSymbol.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/HyperelasticPotential.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/Elasticity/HyperelasticPotential.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IncompressibleKinematics.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/Elasticity/IncompressibleKinematics.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IsotropicMonotonicity.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/Elasticity/IsotropicMonotonicity.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IsotropicStrongMonotonicity.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/Elasticity/IsotropicStrongMonotonicity.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/IsotropicTensor.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/Elasticity/IsotropicTensor.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/J2Plasticity.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/Elasticity/J2Plasticity.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/Orthotropic.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/Elasticity/Orthotropic.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/PlanarPolar.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/Elasticity/PlanarPolar.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/PlaneVoigt.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/Elasticity/PlaneVoigt.lean)
-- [`google-deepmind/formal-papers` `PaperLib/Analysis/Elasticity/Poromechanics.lean`](https://github.com/google-deepmind/formal-papers/blob/1e485778ff7183fbda26b06d4b82a590fb6cd783/PaperLib/Analysis/Elasticity/Poromechanics.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroAtcSeparation.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/aerospace/AeroAtcSeparation.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroCobotIso.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/aerospace/AeroCobotIso.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroDroneHeadwind.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/aerospace/AeroDroneHeadwind.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroLandingRunway.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/aerospace/AeroLandingRunway.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroRocketDv.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/aerospace/AeroRocketDv.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/aerospace/AeroWingLoad.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/aerospace/AeroWingLoad.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngBmsThermal.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/energy/EngBmsThermal.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngEvPackBalance.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/energy/EngEvPackBalance.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngGridN1.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/energy/EngGridN1.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngMicrogridIsland.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/energy/EngMicrogridIsland.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngSolarInverter.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/energy/EngSolarInverter.lean)
+- [`ricfulop/mit-cba-vbm` `lean_demos/energy/EngTielineThermal.lean`](https://github.com/ricfulop/mit-cba-vbm/blob/2c8c8bd6d9b4a0365aa289f64859aa68b50a33c0/lean_demos/energy/EngTielineThermal.lean)

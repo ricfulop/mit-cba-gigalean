@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `94d147ce899f598322aa339d1bf4099487801901`
 - **Formal Proof Files:** `138` (out of `200` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pandaman64__lean-regex.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `2.43 MB` | **Stars:** `114` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.43 MB` | **Stars:** `115` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T12:48:09Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1512ad9e028cf2697f9c7ec70b7003ba37f8f2da`
 - **Formal Proof Files:** `11` (out of `7,143` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HarperZ9__buildlang.jsonl.gz` (519 B)
-- **Upstream Git Size:** `47.77 MB` | **Stars:** `7` | **License:** `AGPL-3.0`
+- **Upstream Git Size:** `47.77 MB` | **Stars:** `8` | **License:** `AGPL-3.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T02:07:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

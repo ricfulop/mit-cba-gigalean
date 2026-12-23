@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/cryspen/hax-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `394c3c03509e70b46598d4d11beac0bcadb1bd67`
+- **Pinned Commit (`main`):** `a604416f77101dbccf470ee5bd767eba7dd5caf2`
 - **Formal Proof Files:** `49` (out of `59` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cryspen__hax-lean.jsonl.gz` (780 B)
-- **Upstream Git Size:** `472.0 KB` | **Stars:** `8` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T15:14:22Z`
+- **Upstream Git Size:** `476.0 KB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T08:38:15Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -35,10 +35,10 @@ python3 scripts/gigalean.py fetch cryspen/hax-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`CoreModels.lean`](https://github.com/cryspen/hax-lean/blob/394c3c03509e70b46598d4d11beac0bcadb1bd67/CoreModels.lean)
-- `formalized-papers-general`: [`CoreModels/Alloc.lean`](https://github.com/cryspen/hax-lean/blob/394c3c03509e70b46598d4d11beac0bcadb1bd67/CoreModels/Alloc.lean)
-- `formalized-papers-general`: [`CoreModels/Alloc/Funs.lean`](https://github.com/cryspen/hax-lean/blob/394c3c03509e70b46598d4d11beac0bcadb1bd67/CoreModels/Alloc/Funs.lean)
-- `number-theory`: [`CoreModels/Spec/RustPrimitives/Arithmetic.lean`](https://github.com/cryspen/hax-lean/blob/394c3c03509e70b46598d4d11beac0bcadb1bd67/CoreModels/Spec/RustPrimitives/Arithmetic.lean)
-- `tactics-meta-infrastructure`: [`Hax/Tactic/ForLoopWithInvariant.lean`](https://github.com/cryspen/hax-lean/blob/394c3c03509e70b46598d4d11beac0bcadb1bd67/Hax/Tactic/ForLoopWithInvariant.lean)
-- `tactics-meta-infrastructure`: [`Hax/Tactic/ForLoopWithInvariantSpec.lean`](https://github.com/cryspen/hax-lean/blob/394c3c03509e70b46598d4d11beac0bcadb1bd67/Hax/Tactic/ForLoopWithInvariantSpec.lean)
-- `tactics-meta-infrastructure`: [`Hax/Tactic/HaxMvcgen.lean`](https://github.com/cryspen/hax-lean/blob/394c3c03509e70b46598d4d11beac0bcadb1bd67/Hax/Tactic/HaxMvcgen.lean)
+- `formalized-papers-general`: [`CoreModels.lean`](https://github.com/cryspen/hax-lean/blob/a604416f77101dbccf470ee5bd767eba7dd5caf2/CoreModels.lean)
+- `formalized-papers-general`: [`CoreModels/Alloc.lean`](https://github.com/cryspen/hax-lean/blob/a604416f77101dbccf470ee5bd767eba7dd5caf2/CoreModels/Alloc.lean)
+- `formalized-papers-general`: [`CoreModels/Alloc/Funs.lean`](https://github.com/cryspen/hax-lean/blob/a604416f77101dbccf470ee5bd767eba7dd5caf2/CoreModels/Alloc/Funs.lean)
+- `number-theory`: [`CoreModels/Spec/RustPrimitives/Arithmetic.lean`](https://github.com/cryspen/hax-lean/blob/a604416f77101dbccf470ee5bd767eba7dd5caf2/CoreModels/Spec/RustPrimitives/Arithmetic.lean)
+- `tactics-meta-infrastructure`: [`Hax/Tactic/ForLoopWithInvariant.lean`](https://github.com/cryspen/hax-lean/blob/a604416f77101dbccf470ee5bd767eba7dd5caf2/Hax/Tactic/ForLoopWithInvariant.lean)
+- `tactics-meta-infrastructure`: [`Hax/Tactic/ForLoopWithInvariantSpec.lean`](https://github.com/cryspen/hax-lean/blob/a604416f77101dbccf470ee5bd767eba7dd5caf2/Hax/Tactic/ForLoopWithInvariantSpec.lean)
+- `tactics-meta-infrastructure`: [`Hax/Tactic/HaxMvcgen.lean`](https://github.com/cryspen/hax-lean/blob/a604416f77101dbccf470ee5bd767eba7dd5caf2/Hax/Tactic/HaxMvcgen.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lambdaclass/libssz
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a143cac495d87a53619024d5c4f4d1e78a44469c`
-- **Formal Proof Files:** `75` (out of `236` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lambdaclass__libssz.jsonl.gz` (1019 B)
-- **Upstream Git Size:** `207.17 MB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T18:07:56Z`
+- **Pinned Commit (`main`):** `1c64382b601c45d8256dcead7fa2e179095ee1f7`
+- **Formal Proof Files:** `81` (out of `247` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lambdaclass__libssz.jsonl.gz` (1.1 KB)
+- **Upstream Git Size:** `207.41 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T16:36:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,20 +18,20 @@ python3 scripts/gigalean.py fetch lambdaclass/libssz --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 71 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 77 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 4 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `verification` | 71 |
+| `tactics-meta-infrastructure` | `verification` | 77 |
 | `computer-science-verification` | `verification` | 4 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/kraken-crosscheck/Axioms.lean`](https://github.com/lambdaclass/libssz/blob/a143cac495d87a53619024d5c4f4d1e78a44469c/verification/kraken-crosscheck/Axioms.lean)
-- `computer-science-verification`: [`verification/kraken-crosscheck/KrakenCrossCheck.lean`](https://github.com/lambdaclass/libssz/blob/a143cac495d87a53619024d5c4f4d1e78a44469c/verification/kraken-crosscheck/KrakenCrossCheck.lean)
-- `computer-science-verification`: [`verification/kraken-crosscheck/KrakenCrossCheck/Lanes.lean`](https://github.com/lambdaclass/libssz/blob/a143cac495d87a53619024d5c4f4d1e78a44469c/verification/kraken-crosscheck/KrakenCrossCheck/Lanes.lean)
-- `tactics-meta-infrastructure`: [`verification/lean/Axioms.lean`](https://github.com/lambdaclass/libssz/blob/a143cac495d87a53619024d5c4f4d1e78a44469c/verification/lean/Axioms.lean)
-- `tactics-meta-infrastructure`: [`verification/lean/DiffTest.lean`](https://github.com/lambdaclass/libssz/blob/a143cac495d87a53619024d5c4f4d1e78a44469c/verification/lean/DiffTest.lean)
-- `tactics-meta-infrastructure`: [`verification/lean/DiffTestMerkle.lean`](https://github.com/lambdaclass/libssz/blob/a143cac495d87a53619024d5c4f4d1e78a44469c/verification/lean/DiffTestMerkle.lean)
+- `computer-science-verification`: [`verification/kraken-crosscheck/Axioms.lean`](https://github.com/lambdaclass/libssz/blob/1c64382b601c45d8256dcead7fa2e179095ee1f7/verification/kraken-crosscheck/Axioms.lean)
+- `computer-science-verification`: [`verification/kraken-crosscheck/KrakenCrossCheck.lean`](https://github.com/lambdaclass/libssz/blob/1c64382b601c45d8256dcead7fa2e179095ee1f7/verification/kraken-crosscheck/KrakenCrossCheck.lean)
+- `computer-science-verification`: [`verification/kraken-crosscheck/KrakenCrossCheck/Lanes.lean`](https://github.com/lambdaclass/libssz/blob/1c64382b601c45d8256dcead7fa2e179095ee1f7/verification/kraken-crosscheck/KrakenCrossCheck/Lanes.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/Axioms.lean`](https://github.com/lambdaclass/libssz/blob/1c64382b601c45d8256dcead7fa2e179095ee1f7/verification/lean/Axioms.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/DiffTest.lean`](https://github.com/lambdaclass/libssz/blob/1c64382b601c45d8256dcead7fa2e179095ee1f7/verification/lean/DiffTest.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/DiffTestMerkle.lean`](https://github.com/lambdaclass/libssz/blob/1c64382b601c45d8256dcead7fa2e179095ee1f7/verification/lean/DiffTestMerkle.lean)

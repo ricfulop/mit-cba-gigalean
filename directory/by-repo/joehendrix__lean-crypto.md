@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1c7f01d34496245ee0676c7d98f954c0c9748d75`
 - **Formal Proof Files:** `31` (out of `581` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joehendrix__lean-crypto.jsonl.gz` (544 B)
-- **Upstream Git Size:** `4.48 MB` | **Stars:** `54` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.48 MB` | **Stars:** `55` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:nightly-2023-04-20` | **Last Pushed:** `2024-09-09T09:43:04Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

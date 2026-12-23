@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9d132a24bbcba79abcd94dad715edd1ee8cae14c`
 - **Formal Proof Files:** `14` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dawncx0825__jsp-000230-erdos-267.jsonl.gz` (343 B)
-- **Upstream Git Size:** `246.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `246.0 KB` | **Stars:** `2` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-21T06:07:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős 267. Irrationality of sparse reciprocal Fibonacci sums.
 

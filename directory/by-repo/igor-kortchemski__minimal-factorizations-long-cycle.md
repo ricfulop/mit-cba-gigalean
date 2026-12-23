@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `52` (out of `67` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/igor-kortchemski__minimal-factorizations-long-cycle.jsonl.gz` (907 B)
 - **Upstream Git Size:** `475.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-22T09:18:04Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-23T14:34:10Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The geometry of random minimal factorizations of a long cycle via biconditioned bitype random trees.
 
 ## Agent Commands

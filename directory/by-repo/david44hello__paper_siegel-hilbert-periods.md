@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_siegel-hilbert-periods
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9027b293bb134095510be523d8e51b4e812f94e2`
-- **Formal Proof Files:** `20` (out of `49` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `9b6a1a9db654aa445bd78b31c333915380fe0801`
+- **Formal Proof Files:** `20` (out of `56` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_siegel-hilbert-periods.jsonl.gz` (531 B)
-- **Upstream Git Size:** `1.23 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T01:34:42Z`
+- **Upstream Git Size:** `2.30 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T08:31:22Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Affine-basis independence of signed Hilbert periods and critical values.
 
 ## Agent Commands
@@ -31,11 +31,11 @@ python3 scripts/gigalean.py fetch david44hello/paper_siegel-hilbert-periods --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`lean_tauceti/SiegelHilbert118TauCeti/Proofs/TauCetiFieldTrdeg.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9027b293bb134095510be523d8e51b4e812f94e2/lean_tauceti/SiegelHilbert118TauCeti/Proofs/TauCetiFieldTrdeg.lean)
-- `algebra`: [`lean_tauceti/SiegelHilbert118TauCeti/Proofs/TauCetiGroupHodge.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9027b293bb134095510be523d8e51b4e812f94e2/lean_tauceti/SiegelHilbert118TauCeti/Proofs/TauCetiGroupHodge.lean)
-- `analysis`: [`lean_tauceti/Audit.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9027b293bb134095510be523d8e51b4e812f94e2/lean_tauceti/Audit.lean)
-- `analysis`: [`lean_tauceti/SiegelHilbert118TauCeti.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9027b293bb134095510be523d8e51b4e812f94e2/lean_tauceti/SiegelHilbert118TauCeti.lean)
-- `analysis`: [`lean_tauceti/SiegelHilbert118TauCeti/Defs/Basic.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9027b293bb134095510be523d8e51b4e812f94e2/lean_tauceti/SiegelHilbert118TauCeti/Defs/Basic.lean)
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9027b293bb134095510be523d8e51b4e812f94e2/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/PrintAxioms.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9027b293bb134095510be523d8e51b4e812f94e2/lean/PrintAxioms.lean)
-- `tactics-meta-infrastructure`: [`lean/RegistryChallenge.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9027b293bb134095510be523d8e51b4e812f94e2/lean/RegistryChallenge.lean)
+- `algebra`: [`lean_tauceti/SiegelHilbert118TauCeti/Proofs/TauCetiFieldTrdeg.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9b6a1a9db654aa445bd78b31c333915380fe0801/lean_tauceti/SiegelHilbert118TauCeti/Proofs/TauCetiFieldTrdeg.lean)
+- `algebra`: [`lean_tauceti/SiegelHilbert118TauCeti/Proofs/TauCetiGroupHodge.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9b6a1a9db654aa445bd78b31c333915380fe0801/lean_tauceti/SiegelHilbert118TauCeti/Proofs/TauCetiGroupHodge.lean)
+- `analysis`: [`lean_tauceti/Audit.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9b6a1a9db654aa445bd78b31c333915380fe0801/lean_tauceti/Audit.lean)
+- `analysis`: [`lean_tauceti/SiegelHilbert118TauCeti.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9b6a1a9db654aa445bd78b31c333915380fe0801/lean_tauceti/SiegelHilbert118TauCeti.lean)
+- `analysis`: [`lean_tauceti/SiegelHilbert118TauCeti/Defs/Basic.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9b6a1a9db654aa445bd78b31c333915380fe0801/lean_tauceti/SiegelHilbert118TauCeti/Defs/Basic.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9b6a1a9db654aa445bd78b31c333915380fe0801/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/PrintAxioms.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9b6a1a9db654aa445bd78b31c333915380fe0801/lean/PrintAxioms.lean)
+- `tactics-meta-infrastructure`: [`lean/RegistryChallenge.lean`](https://github.com/david44hello/paper_siegel-hilbert-periods/blob/9b6a1a9db654aa445bd78b31c333915380fe0801/lean/RegistryChallenge.lean)

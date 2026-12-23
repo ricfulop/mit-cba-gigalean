@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d0f506f0a695018265dccb33bcb05e2f5ca1c876`
 - **Formal Proof Files:** `68` (out of `78` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YuanheZ__lean-stat-learning-theory.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `2.18 MB` | **Stars:** `148` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.18 MB` | **Stars:** `149` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-07-15T14:56:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d5708f1797dab9179b690484ce379a62077352c1`
 - **Formal Proof Files:** `14` (out of `243` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shosonoda__lean-math-note.jsonl.gz` (335 B)
-- **Upstream Git Size:** `5.89 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `5.89 MB` | **Stars:** `8` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-06-27T11:40:33Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

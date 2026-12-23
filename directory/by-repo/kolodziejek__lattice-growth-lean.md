@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3157ae229d2fd07c4455fc97109530ba5f68aec6`
 - **Formal Proof Files:** `112` (out of `139` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kolodziejek__lattice-growth-lean.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `1.01 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-19T07:19:01Z`
+- **Upstream Git Size:** `1.24 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-23T13:18:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — KPZ and Edwards-Wilkinson scale fluctuation bounds for a generalized class of lattice growth models.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DICTOR-Master/aristotles-pyramid-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `facd2ec2109e0abfbb317ff82220dc2098bd5afe`
+- **Pinned Commit (`main`):** `5242866f50da01d5703e0d5f51e8449099a8aa46`
 - **Formal Proof Files:** `77` (out of `94` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__aristotles-pyramid-lean.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `446.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-22T15:36:36Z`
+- **Upstream Git Size:** `541.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-23T06:04:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Aristotle's Pyramid: which face pyramids fill space; the Cleo-Icos, Antonius and the golden rhombohedron.
 
 ## Agent Commands
@@ -43,11 +43,11 @@ python3 scripts/gigalean.py fetch DICTOR-Master/aristotles-pyramid-lean --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Packets/Rings.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/facd2ec2109e0abfbb317ff82220dc2098bd5afe/Packets/Rings.lean)
-- `combinatorics`: [`FacePyr/GoldenTiling.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/facd2ec2109e0abfbb317ff82220dc2098bd5afe/FacePyr/GoldenTiling.lean)
-- `combinatorics`: [`Packets/Tiling.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/facd2ec2109e0abfbb317ff82220dc2098bd5afe/Packets/Tiling.lean)
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/facd2ec2109e0abfbb317ff82220dc2098bd5afe/Challenge.lean)
-- `formalized-papers-general`: [`DehnCanon/Dehn10Edges.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/facd2ec2109e0abfbb317ff82220dc2098bd5afe/DehnCanon/Dehn10Edges.lean)
-- `formalized-papers-general`: [`DehnCanon/Dehn2Cut.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/facd2ec2109e0abfbb317ff82220dc2098bd5afe/DehnCanon/Dehn2Cut.lean)
-- `optimization-numerical`: [`DehnCanon/Dehn4Simplex.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/facd2ec2109e0abfbb317ff82220dc2098bd5afe/DehnCanon/Dehn4Simplex.lean)
-- `theoretical-physics-quantum-gravity`: [`FacePyr/NullFill.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/facd2ec2109e0abfbb317ff82220dc2098bd5afe/FacePyr/NullFill.lean)
+- `algebra`: [`Packets/Rings.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/5242866f50da01d5703e0d5f51e8449099a8aa46/Packets/Rings.lean)
+- `combinatorics`: [`FacePyr/GoldenTiling.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/5242866f50da01d5703e0d5f51e8449099a8aa46/FacePyr/GoldenTiling.lean)
+- `combinatorics`: [`Packets/Tiling.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/5242866f50da01d5703e0d5f51e8449099a8aa46/Packets/Tiling.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/5242866f50da01d5703e0d5f51e8449099a8aa46/Challenge.lean)
+- `formalized-papers-general`: [`DehnCanon/Dehn10Edges.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/5242866f50da01d5703e0d5f51e8449099a8aa46/DehnCanon/Dehn10Edges.lean)
+- `formalized-papers-general`: [`DehnCanon/Dehn2Cut.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/5242866f50da01d5703e0d5f51e8449099a8aa46/DehnCanon/Dehn2Cut.lean)
+- `optimization-numerical`: [`DehnCanon/Dehn4Simplex.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/5242866f50da01d5703e0d5f51e8449099a8aa46/DehnCanon/Dehn4Simplex.lean)
+- `theoretical-physics-quantum-gravity`: [`FacePyr/NullFill.lean`](https://github.com/DICTOR-Master/aristotles-pyramid-lean/blob/5242866f50da01d5703e0d5f51e8449099a8aa46/FacePyr/NullFill.lean)

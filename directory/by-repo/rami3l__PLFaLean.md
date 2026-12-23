@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `f36a8a17f6d52b831bde86b046b837d66476851d`
 - **Formal Proof Files:** `20` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rami3l__PLFaLean.jsonl.gz` (521 B)
-- **Upstream Git Size:** `225.0 KB` | **Stars:** `122` | **License:** `MIT`
+- **Upstream Git Size:** `225.0 KB` | **Stars:** `123` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-09-23T08:48:53Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

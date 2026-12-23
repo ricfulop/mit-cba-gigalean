@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5746b7d6c47855ce1294bed87329618ff7f1bc31`
 - **Formal Proof Files:** `492` (out of `497` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yangky11__miniF2F-lean4.jsonl.gz` (4.7 KB)
-- **Upstream Git Size:** `397.0 KB` | **Stars:** `77` | **License:** `MIT`
+- **Upstream Git Size:** `397.0 KB` | **Stars:** `78` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-03-25T16:02:13Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

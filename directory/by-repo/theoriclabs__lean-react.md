@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `03589f6a70e870c5a5c736c65a6e6c91506b3d41`
 - **Formal Proof Files:** `155` (out of `308` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/theoriclabs__lean-react.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `3.85 MB` | **Stars:** `14` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T15:57:28Z`
+- **Upstream Git Size:** `3.97 MB` | **Stars:** `14` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T03:19:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
