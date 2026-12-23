@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d42f40d669d60d75cafa322d03afc0f9959beb82`
 - **Formal Proof Files:** `173` (out of `239` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_prevalent_3d_navier_stokes_nonuniqueness.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `4.37 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T14:28:47Z`
+- **Upstream Git Size:** `5.11 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T17:07:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Nonuniqueness for almost every finite-energy initial velocity of the unforced 3D Navier-Stokes equations.
 
 ## Agent Commands
