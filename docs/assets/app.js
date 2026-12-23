@@ -4262,7 +4262,7 @@
     if (prof.verified_level === "github_verified") return `<span class="tag good">GitHub Verified</span>`;
     if (prof.claimed) return `<span class="tag good">Claimed</span>`;
     if (prof.entity_type === "org") return `<span class="tag">Org / Lab</span>`;
-    return `<span class="tag">Auto-indexed</span>`;
+    return "";
   }
 
   function renderServicePills(accounts) {
