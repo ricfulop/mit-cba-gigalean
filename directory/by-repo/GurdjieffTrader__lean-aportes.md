@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/GurdjieffTrader/lean-aportes
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `f4b7048a57bce619a5f9c68851daf46b91847d98`
+- **Pinned Commit (`master`):** `d6a4a6e39dbf21728bc818a215ea44f45b0b5c74`
 - **Formal Proof Files:** `150` (out of `247` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GurdjieffTrader__lean-aportes.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `2.02 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T17:10:56Z`
+- **Upstream Git Size:** `2.09 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T17:59:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (4 entries) — Diameter pairs in the plane (Erdős problem 223, planar case, Hopf and Pannwitz).
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch GurdjieffTrader/lean-aportes --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`FormalConjecturesForMathlib/Combinatorics/SimpleGraph/AnnihilationNumber.lean`](https://github.com/GurdjieffTrader/lean-aportes/blob/f4b7048a57bce619a5f9c68851daf46b91847d98/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/AnnihilationNumber.lean)
-- `combinatorics`: [`FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Connectivity.lean`](https://github.com/GurdjieffTrader/lean-aportes/blob/f4b7048a57bce619a5f9c68851daf46b91847d98/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Connectivity.lean)
-- `combinatorics`: [`FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Degrees.lean`](https://github.com/GurdjieffTrader/lean-aportes/blob/f4b7048a57bce619a5f9c68851daf46b91847d98/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Degrees.lean)
-- `number-theory`: [`LeanAportes/ErdosHall/Sieve.lean`](https://github.com/GurdjieffTrader/lean-aportes/blob/f4b7048a57bce619a5f9c68851daf46b91847d98/LeanAportes/ErdosHall/Sieve.lean)
-- `open-conjectures`: [`LeanAportes/AhmesPair/Challenge.lean`](https://github.com/GurdjieffTrader/lean-aportes/blob/f4b7048a57bce619a5f9c68851daf46b91847d98/LeanAportes/AhmesPair/Challenge.lean)
-- `open-conjectures`: [`LeanAportes/AhmesPair/Solution.lean`](https://github.com/GurdjieffTrader/lean-aportes/blob/f4b7048a57bce619a5f9c68851daf46b91847d98/LeanAportes/AhmesPair/Solution.lean)
-- `open-conjectures`: [`LeanAportes/ArtinSpherical/Challenge.lean`](https://github.com/GurdjieffTrader/lean-aportes/blob/f4b7048a57bce619a5f9c68851daf46b91847d98/LeanAportes/ArtinSpherical/Challenge.lean)
+- `combinatorics`: [`FormalConjecturesForMathlib/Combinatorics/SimpleGraph/AnnihilationNumber.lean`](https://github.com/GurdjieffTrader/lean-aportes/blob/d6a4a6e39dbf21728bc818a215ea44f45b0b5c74/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/AnnihilationNumber.lean)
+- `combinatorics`: [`FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Connectivity.lean`](https://github.com/GurdjieffTrader/lean-aportes/blob/d6a4a6e39dbf21728bc818a215ea44f45b0b5c74/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Connectivity.lean)
+- `combinatorics`: [`FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Degrees.lean`](https://github.com/GurdjieffTrader/lean-aportes/blob/d6a4a6e39dbf21728bc818a215ea44f45b0b5c74/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Degrees.lean)
+- `number-theory`: [`LeanAportes/ErdosHall/Sieve.lean`](https://github.com/GurdjieffTrader/lean-aportes/blob/d6a4a6e39dbf21728bc818a215ea44f45b0b5c74/LeanAportes/ErdosHall/Sieve.lean)
+- `open-conjectures`: [`LeanAportes/AhmesPair/Challenge.lean`](https://github.com/GurdjieffTrader/lean-aportes/blob/d6a4a6e39dbf21728bc818a215ea44f45b0b5c74/LeanAportes/AhmesPair/Challenge.lean)
+- `open-conjectures`: [`LeanAportes/AhmesPair/Solution.lean`](https://github.com/GurdjieffTrader/lean-aportes/blob/d6a4a6e39dbf21728bc818a215ea44f45b0b5c74/LeanAportes/AhmesPair/Solution.lean)
+- `open-conjectures`: [`LeanAportes/ArtinSpherical/Challenge.lean`](https://github.com/GurdjieffTrader/lean-aportes/blob/d6a4a6e39dbf21728bc818a215ea44f45b0b5c74/LeanAportes/ArtinSpherical/Challenge.lean)

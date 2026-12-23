@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/s-sergenton-boop/Theorie
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `dfa3d66386a403823b7ac76ce735396ec41ae98e`
-- **Formal Proof Files:** `435` (out of `556` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/s-sergenton-boop__Theorie.jsonl.gz` (5.6 KB)
+- **Pinned Commit (`main`):** `89d64c069db0e3d291fba629538996919b43f413`
+- **Formal Proof Files:** `444` (out of `566` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/s-sergenton-boop__Theorie.jsonl.gz` (5.7 KB)
 - **Upstream Git Size:** `5.84 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-23T07:42:19Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-23T17:55:51Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
@@ -18,29 +18,29 @@ python3 scripts/gigalean.py fetch s-sergenton-boop/Theorie --dest .cache/checkou
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`combinatorics`](../by-domain/combinatorics.md) | 384 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 392 |
 | [`algebra`](../by-domain/algebra.md) | 19 |
 | [`number-theory`](../by-domain/number-theory.md) | 16 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 6 |
 | [`analysis`](../by-domain/analysis.md) | 5 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 2 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 2 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 2 |
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
 | `combinatorics` | `Reseaux` | 120 |
-| `combinatorics` | `Graphes` | 56 |
+| `combinatorics` | `Graphes` | 59 |
 | `combinatorics` | `Interfaces` | 49 |
 | `combinatorics` | `Exemples` | 43 |
 | `combinatorics` | `Pavages` | 37 |
 | `combinatorics` | `Fondations` | 30 |
-| `combinatorics` | `Certification` | 25 |
+| `combinatorics` | `Certification` | 26 |
 | `combinatorics` | `Constructions` | 17 |
+| `combinatorics` | `Matroides` | 11 |
 | `number-theory` | `Reseaux` | 8 |
 | `algebra` | `Reseaux` | 8 |
-| `combinatorics` | `Matroides` | 7 |
 | `algebra` | `Exemples` | 6 |
 | `analysis` | `Fondations` | 5 |
 | `linear-representation` | `Reseaux` | 4 |
@@ -49,25 +49,25 @@ python3 scripts/gigalean.py fetch s-sergenton-boop/Theorie --dest .cache/checkou
 | `number-theory` | `Constructions` | 2 |
 | `linear-representation` | `Fondations` | 2 |
 | `algebra` | `Graphes` | 2 |
-| `algebra` | `Interfaces` | 2 |
+| `hardware-circuits-zk` | `Graphes` | 2 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Exemples/Carre112x112/Example112x112CriticalGroup.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Exemples/Carre112x112/Example112x112CriticalGroup.lean)
-- `algebra`: [`Exemples/Carre112x112/Example112x112SmithGroup.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Exemples/Carre112x112/Example112x112SmithGroup.lean)
-- `algebra`: [`Exemples/Rectangle130x79/WideExample2CriticalGroup.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Exemples/Rectangle130x79/WideExample2CriticalGroup.lean)
-- `analysis`: [`Fondations/CauchyBinet.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Fondations/CauchyBinet.lean)
-- `analysis`: [`Fondations/CauchyBinetExpansion.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Fondations/CauchyBinetExpansion.lean)
-- `analysis`: [`Fondations/CauchyBinetGram.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Fondations/CauchyBinetGram.lean)
-- `combinatorics`: [`Certification/Certificate.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Certification/Certificate.lean)
-- `combinatorics`: [`Certification/ChaikenCommonRoot.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Certification/ChaikenCommonRoot.lean)
-- `combinatorics`: [`Certification/ChaikenEdgeless.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Certification/ChaikenEdgeless.lean)
-- `geometry-topology`: [`Fondations/EuclideanIntegralLattices.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Fondations/EuclideanIntegralLattices.lean)
-- `geometry-topology`: [`Graphes/FundamentalIntegralBases.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Graphes/FundamentalIntegralBases.lean)
-- `hardware-circuits-zk`: [`Graphes/SignedCircuitsCocircuits.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Graphes/SignedCircuitsCocircuits.lean)
-- `linear-representation`: [`Fondations/IntegerMatrixCokernel.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Fondations/IntegerMatrixCokernel.lean)
-- `linear-representation`: [`Fondations/IntegerMatrixCokernelCard.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Fondations/IntegerMatrixCokernelCard.lean)
-- `linear-representation`: [`Reseaux/TransferMatrices.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Reseaux/TransferMatrices.lean)
-- `number-theory`: [`Certification/CornerPartition.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Certification/CornerPartition.lean)
-- `number-theory`: [`Certification/RectanglePartitionCertificate.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Certification/RectanglePartitionCertificate.lean)
-- `number-theory`: [`Constructions/RotorArithmetic.lean`](https://github.com/s-sergenton-boop/Theorie/blob/dfa3d66386a403823b7ac76ce735396ec41ae98e/Constructions/RotorArithmetic.lean)
+- `algebra`: [`Exemples/Carre112x112/Example112x112CriticalGroup.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Exemples/Carre112x112/Example112x112CriticalGroup.lean)
+- `algebra`: [`Exemples/Carre112x112/Example112x112SmithGroup.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Exemples/Carre112x112/Example112x112SmithGroup.lean)
+- `algebra`: [`Exemples/Rectangle130x79/WideExample2CriticalGroup.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Exemples/Rectangle130x79/WideExample2CriticalGroup.lean)
+- `analysis`: [`Fondations/CauchyBinet.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Fondations/CauchyBinet.lean)
+- `analysis`: [`Fondations/CauchyBinetExpansion.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Fondations/CauchyBinetExpansion.lean)
+- `analysis`: [`Fondations/CauchyBinetGram.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Fondations/CauchyBinetGram.lean)
+- `combinatorics`: [`Certification/Certificate.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Certification/Certificate.lean)
+- `combinatorics`: [`Certification/ChaikenCommonRoot.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Certification/ChaikenCommonRoot.lean)
+- `combinatorics`: [`Certification/ChaikenEdgeless.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Certification/ChaikenEdgeless.lean)
+- `geometry-topology`: [`Fondations/EuclideanIntegralLattices.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Fondations/EuclideanIntegralLattices.lean)
+- `geometry-topology`: [`Graphes/FundamentalIntegralBases.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Graphes/FundamentalIntegralBases.lean)
+- `hardware-circuits-zk`: [`Graphes/SignedCircuitsCocircuits.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Graphes/SignedCircuitsCocircuits.lean)
+- `hardware-circuits-zk`: [`Graphes/WhitneyCircuits.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Graphes/WhitneyCircuits.lean)
+- `linear-representation`: [`Fondations/IntegerMatrixCokernel.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Fondations/IntegerMatrixCokernel.lean)
+- `linear-representation`: [`Fondations/IntegerMatrixCokernelCard.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Fondations/IntegerMatrixCokernelCard.lean)
+- `linear-representation`: [`Reseaux/TransferMatrices.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Reseaux/TransferMatrices.lean)
+- `number-theory`: [`Certification/CornerPartition.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Certification/CornerPartition.lean)
+- `number-theory`: [`Certification/RectanglePartitionCertificate.lean`](https://github.com/s-sergenton-boop/Theorie/blob/89d64c069db0e3d291fba629538996919b43f413/Certification/RectanglePartitionCertificate.lean)

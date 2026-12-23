@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lambek-lang/lambek
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `513d40ed94e8ecc61ec66fb15c991374cd7cec419fbe4d7349f7b5add061a03a`
-- **Formal Proof Files:** `1,060` (out of `1,232` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `1f87ebab045cfd4a3bcd08cfd98c701c2610ee53966a15ea97afcbf26b97d5f6`
+- **Formal Proof Files:** `1,060` (out of `1,235` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lambek-lang__lambek.jsonl.gz` (9.6 KB)
 - **Upstream Git Size:** `5.69 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T16:09:35Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T17:24:26Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 
 ## Agent Commands
@@ -32,9 +32,9 @@ python3 scripts/gigalean.py fetch lambek-lang/lambek --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`docker/lir-tool.lean`](https://github.com/lambek-lang/lambek/blob/513d40ed94e8ecc61ec66fb15c991374cd7cec419fbe4d7349f7b5add061a03a/docker/lir-tool.lean)
-- `formalized-papers-general`: [`examples/forest_chase/ForestChase.lean`](https://github.com/lambek-lang/lambek/blob/513d40ed94e8ecc61ec66fb15c991374cd7cec419fbe4d7349f7b5add061a03a/examples/forest_chase/ForestChase.lean)
-- `formalized-papers-general`: [`examples/forest_chase/ForestChaseCert.lean`](https://github.com/lambek-lang/lambek/blob/513d40ed94e8ecc61ec66fb15c991374cd7cec419fbe4d7349f7b5add061a03a/examples/forest_chase/ForestChaseCert.lean)
-- `tactics-meta-infrastructure`: [`lean/LambekBackend.lean`](https://github.com/lambek-lang/lambek/blob/513d40ed94e8ecc61ec66fb15c991374cd7cec419fbe4d7349f7b5add061a03a/lean/LambekBackend.lean)
-- `tactics-meta-infrastructure`: [`lean/LambekBackend/AArch64Spec.lean`](https://github.com/lambek-lang/lambek/blob/513d40ed94e8ecc61ec66fb15c991374cd7cec419fbe4d7349f7b5add061a03a/lean/LambekBackend/AArch64Spec.lean)
-- `tactics-meta-infrastructure`: [`lean/LambekBackend/ArchSpec.lean`](https://github.com/lambek-lang/lambek/blob/513d40ed94e8ecc61ec66fb15c991374cd7cec419fbe4d7349f7b5add061a03a/lean/LambekBackend/ArchSpec.lean)
+- `formalized-papers-general`: [`docker/lir-tool.lean`](https://github.com/lambek-lang/lambek/blob/1f87ebab045cfd4a3bcd08cfd98c701c2610ee53966a15ea97afcbf26b97d5f6/docker/lir-tool.lean)
+- `formalized-papers-general`: [`examples/forest_chase/ForestChase.lean`](https://github.com/lambek-lang/lambek/blob/1f87ebab045cfd4a3bcd08cfd98c701c2610ee53966a15ea97afcbf26b97d5f6/examples/forest_chase/ForestChase.lean)
+- `formalized-papers-general`: [`examples/forest_chase/ForestChaseCert.lean`](https://github.com/lambek-lang/lambek/blob/1f87ebab045cfd4a3bcd08cfd98c701c2610ee53966a15ea97afcbf26b97d5f6/examples/forest_chase/ForestChaseCert.lean)
+- `tactics-meta-infrastructure`: [`lean/LambekBackend.lean`](https://github.com/lambek-lang/lambek/blob/1f87ebab045cfd4a3bcd08cfd98c701c2610ee53966a15ea97afcbf26b97d5f6/lean/LambekBackend.lean)
+- `tactics-meta-infrastructure`: [`lean/LambekBackend/AArch64Spec.lean`](https://github.com/lambek-lang/lambek/blob/1f87ebab045cfd4a3bcd08cfd98c701c2610ee53966a15ea97afcbf26b97d5f6/lean/LambekBackend/AArch64Spec.lean)
+- `tactics-meta-infrastructure`: [`lean/LambekBackend/ArchSpec.lean`](https://github.com/lambek-lang/lambek/blob/1f87ebab045cfd4a3bcd08cfd98c701c2610ee53966a15ea97afcbf26b97d5f6/lean/LambekBackend/ArchSpec.lean)

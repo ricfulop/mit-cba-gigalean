@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `effc6929a012113a07eb3164f03e4fcebbcc60fc`
 - **Formal Proof Files:** `2,920` (out of `3,117` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/spitters__CatCrypt-core.jsonl.gz` (31.9 KB)
-- **Upstream Git Size:** `17.89 MB` | **Stars:** `10` | **License:** `MIT`
+- **Upstream Git Size:** `21.82 MB` | **Stars:** `10` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T16:23:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

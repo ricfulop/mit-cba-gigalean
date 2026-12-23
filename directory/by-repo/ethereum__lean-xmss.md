@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `85ea0cc29991a8fd3a25fc9ccba0f1282253f468`
 - **Formal Proof Files:** `270` (out of `299` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ethereum__lean-xmss.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `8.49 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `8.44 MB` | **Stars:** `12` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T16:28:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

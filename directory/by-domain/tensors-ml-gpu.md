@@ -2,8 +2,8 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `189,756`
-- **Contributing Repositories:** `625`
+- **Total Formal Files:** `189,803`
+- **Contributing Repositories:** `627`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
@@ -27,7 +27,7 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | [`silverdavi/lonely-runner-ten-palomar`](../by-repo/silverdavi__lonely-runner-ten-palomar.md) | 1,524 | 1,525 | `13c84483` |
 | [`nuodeng33/open-math-lean-studies`](../by-repo/nuodeng33__open-math-lean-studies.md) | 1,484 | 1,792 | `3f64333b` |
 | [`lean-dojo/TorchLean`](../by-repo/lean-dojo__TorchLean.md) | 1,464 | 1,568 | `4da8d63b` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 1,293 | 119,322 | `db119efc` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | 1,295 | 119,445 | `20124de5` |
 | [`philipp-svinger/Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds`](../by-repo/philipp-svinger__Math_Lean_Palomar_Dirichlet-Heat-Kernel-Bounds.md) | 1,292 | 1,979 | `0ca79aee` |
 
 ## Top Auto-Classified Subareas

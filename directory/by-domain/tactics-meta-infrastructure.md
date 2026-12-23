@@ -2,7 +2,7 @@
 
 Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build tooling.
 
-- **Total Formal Files:** `2,653,056`
+- **Total Formal Files:** `2,653,156`
 - **Contributing Repositories:** `780`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tactics-meta-infrastructure`
 
@@ -15,7 +15,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | 148,626 | 148,626 | `4db4bf95` |
 | [`anthropics/crypto-notes`](../by-repo/anthropics__crypto-notes.md) | 125,959 | 139,383 | `a9d52cd5` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 78,791 | 348,176 | `fe75ceca` |
-| [`lluiseriksson/frontier-knowledge-hub`](../by-repo/lluiseriksson__frontier-knowledge-hub.md) | 54,744 | 56,378 | `198220cf` |
+| [`lluiseriksson/frontier-knowledge-hub`](../by-repo/lluiseriksson__frontier-knowledge-hub.md) | 54,744 | 56,378 | `76ab96f4` |
 | [`study8677/obscure-conjectures`](../by-repo/study8677__obscure-conjectures.md) | 52,875 | 53,521 | `dac95b32` |
 | [`zariuq/MeTTapedia`](../by-repo/zariuq__MeTTapedia.md) | 39,579 | 39,964 | `adf800a1` |
 | [`alizeisnotalice/four-corner-favard-lean`](../by-repo/alizeisnotalice__four-corner-favard-lean.md) | 31,491 | 31,493 | `56874254` |
@@ -33,7 +33,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `lean` | 700,039 |
+| `lean` | 700,082 |
 | `k2minus7-cells` | 283,807 |
 | `k2minus7-cells-317-477` | 260,557 |
 | `k2minus6-k9` | 231,887 |
@@ -48,7 +48,7 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 | `GRWTSK` | 22,943 |
 | `KAM` | 21,200 |
 | `resolutionOfSingularities` | 20,349 |
-| `folio` | 19,275 |
+| `folio` | 19,327 |
 | `openai-math` | 19,184 |
 | `data` | 18,310 |
 | `sylva_formalization` | 17,007 |
@@ -56,15 +56,15 @@ Lean 4 metaprogramming, tactics, data utilities, stdlib extensions, and build to
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/Basic/Complex/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/0670fb5269bc23cb10717fced45ebb3c279a9910/TauCeti/Basic/Complex/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Basic/Complex/BigOperators.lean`](https://github.com/TauCetiProject/TauCeti/blob/0670fb5269bc23cb10717fced45ebb3c279a9910/TauCeti/Basic/Complex/BigOperators.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Basic/Complex/ConjZPow.lean`](https://github.com/TauCetiProject/TauCeti/blob/0670fb5269bc23cb10717fced45ebb3c279a9910/TauCeti/Basic/Complex/ConjZPow.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Basic/Complex/IZPow.lean`](https://github.com/TauCetiProject/TauCeti/blob/0670fb5269bc23cb10717fced45ebb3c279a9910/TauCeti/Basic/Complex/IZPow.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Basic/Complex/OfRealSub.lean`](https://github.com/TauCetiProject/TauCeti/blob/0670fb5269bc23cb10717fced45ebb3c279a9910/TauCeti/Basic/Complex/OfRealSub.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Basic/ENNReal/Approximation.lean`](https://github.com/TauCetiProject/TauCeti/blob/0670fb5269bc23cb10717fced45ebb3c279a9910/TauCeti/Basic/ENNReal/Approximation.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Basic/ENNReal/Real.lean`](https://github.com/TauCetiProject/TauCeti/blob/0670fb5269bc23cb10717fced45ebb3c279a9910/TauCeti/Basic/ENNReal/Real.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Basic/ExistsUnique.lean`](https://github.com/TauCetiProject/TauCeti/blob/0670fb5269bc23cb10717fced45ebb3c279a9910/TauCeti/Basic/ExistsUnique.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Basic/NNReal/ISup.lean`](https://github.com/TauCetiProject/TauCeti/blob/0670fb5269bc23cb10717fced45ebb3c279a9910/TauCeti/Basic/NNReal/ISup.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Basic/NNReal/Interval.lean`](https://github.com/TauCetiProject/TauCeti/blob/0670fb5269bc23cb10717fced45ebb3c279a9910/TauCeti/Basic/NNReal/Interval.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Basic/NNReal/MonotoneAdditive.lean`](https://github.com/TauCetiProject/TauCeti/blob/0670fb5269bc23cb10717fced45ebb3c279a9910/TauCeti/Basic/NNReal/MonotoneAdditive.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Basic/NNReal/Pointwise.lean`](https://github.com/TauCetiProject/TauCeti/blob/0670fb5269bc23cb10717fced45ebb3c279a9910/TauCeti/Basic/NNReal/Pointwise.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Basic/Complex/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/ab545a05a8f149e6a5c012f878b38163c490dc31/TauCeti/Basic/Complex/Basic.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Basic/Complex/BigOperators.lean`](https://github.com/TauCetiProject/TauCeti/blob/ab545a05a8f149e6a5c012f878b38163c490dc31/TauCeti/Basic/Complex/BigOperators.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Basic/Complex/ConjZPow.lean`](https://github.com/TauCetiProject/TauCeti/blob/ab545a05a8f149e6a5c012f878b38163c490dc31/TauCeti/Basic/Complex/ConjZPow.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Basic/Complex/IZPow.lean`](https://github.com/TauCetiProject/TauCeti/blob/ab545a05a8f149e6a5c012f878b38163c490dc31/TauCeti/Basic/Complex/IZPow.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Basic/Complex/OfRealSub.lean`](https://github.com/TauCetiProject/TauCeti/blob/ab545a05a8f149e6a5c012f878b38163c490dc31/TauCeti/Basic/Complex/OfRealSub.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Basic/ENNReal/Approximation.lean`](https://github.com/TauCetiProject/TauCeti/blob/ab545a05a8f149e6a5c012f878b38163c490dc31/TauCeti/Basic/ENNReal/Approximation.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Basic/ENNReal/Real.lean`](https://github.com/TauCetiProject/TauCeti/blob/ab545a05a8f149e6a5c012f878b38163c490dc31/TauCeti/Basic/ENNReal/Real.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Basic/ExistsUnique.lean`](https://github.com/TauCetiProject/TauCeti/blob/ab545a05a8f149e6a5c012f878b38163c490dc31/TauCeti/Basic/ExistsUnique.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Basic/NNReal/ISup.lean`](https://github.com/TauCetiProject/TauCeti/blob/ab545a05a8f149e6a5c012f878b38163c490dc31/TauCeti/Basic/NNReal/ISup.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Basic/NNReal/Interval.lean`](https://github.com/TauCetiProject/TauCeti/blob/ab545a05a8f149e6a5c012f878b38163c490dc31/TauCeti/Basic/NNReal/Interval.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Basic/NNReal/MonotoneAdditive.lean`](https://github.com/TauCetiProject/TauCeti/blob/ab545a05a8f149e6a5c012f878b38163c490dc31/TauCeti/Basic/NNReal/MonotoneAdditive.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Basic/NNReal/Pointwise.lean`](https://github.com/TauCetiProject/TauCeti/blob/ab545a05a8f149e6a5c012f878b38163c490dc31/TauCeti/Basic/NNReal/Pointwise.lean)

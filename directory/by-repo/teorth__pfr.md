@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `eccd919605d9dd25c99bd6c7115b1f0f4c9b5531`
 - **Formal Proof Files:** `74` (out of `125` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teorth__pfr.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `5.63 MB` | **Stars:** `247` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `5.63 MB` | **Stars:** `248` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-23T14:31:07Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

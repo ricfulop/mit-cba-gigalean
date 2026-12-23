@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ef077cad3ae56eabcc32f814c35cd8190d45e05b`
 - **Formal Proof Files:** `907` (out of `1,020` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fritzo__hstar-lean.jsonl.gz` (10.6 KB)
-- **Upstream Git Size:** `6.19 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.28 MB` | **Stars:** `11` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-23T16:33:20Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

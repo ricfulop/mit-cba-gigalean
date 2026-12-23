@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b2e241b6b982c481324660d64f6bccb55fb9a197`
 - **Formal Proof Files:** `11,980` (out of `12,318` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TUMcps__CORALean.jsonl.gz` (132.8 KB)
-- **Upstream Git Size:** `5.44 GB` | **Stars:** `2` | **License:** `Unknown`
+- **Upstream Git Size:** `5.50 GB` | **Stars:** `2` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-23T17:10:37Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
