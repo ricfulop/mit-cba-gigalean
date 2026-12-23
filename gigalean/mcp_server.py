@@ -1147,20 +1147,26 @@ def make_http_handler(core: GigaLeanMCPCore) -> type[BaseHTTPRequestHandler]:
                 exclude_private = (q1("exclude_private", "0") or "0").lower() in ("1", "true", "yes")
                 prefer_mathlib = (q1("prefer_mathlib", "0") or "0").lower() in ("1", "true", "yes")
                 sorry_free = (q1("sorry_free", "0") or "0").lower() in ("1", "true", "yes")
-                res = core.env.type_search(
-                    q,
-                    repo=q1("repo"),
-                    domain=q1("domain"),
-                    kind=q1("kind"),
-                    include_upstream=include_upstream,
-                    exclude_private=exclude_private,
-                    prefer_mathlib=prefer_mathlib,
-                    sorry_free=sorry_free,
-                    lean_version=q1("lean_version"),
-                    commit_sha=q1("commit_sha"),
-                    snapshot_id=q1("snapshot_id"),
-                    limit=int(q1("limit", "25") or "25"),
-                )
+                try:
+                    res = core.env.type_search(
+                        q,
+                        repo=q1("repo"),
+                        domain=q1("domain"),
+                        kind=q1("kind"),
+                        include_upstream=include_upstream,
+                        exclude_private=exclude_private,
+                        prefer_mathlib=prefer_mathlib,
+                        sorry_free=sorry_free,
+                        lean_version=q1("lean_version"),
+                        commit_sha=q1("commit_sha"),
+                        snapshot_id=q1("snapshot_id"),
+                        limit=int(q1("limit", "25") or "25"),
+                    )
+                except Exception as exc:
+                    if exc.__class__.__name__ == "StaleSnapshotError":
+                        self._send_json(409, {"ok": False, "error": "stale_snapshot", "message": str(exc)})
+                        return
+                    raise
                 self._send_json(200, res)
                 return
             if path in {"/api/v1/typesearch/stats", "/api/v1/loogle/stats"}:

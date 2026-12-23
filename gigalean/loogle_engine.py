@@ -2114,12 +2114,16 @@ class GigaLeanLoogleEngine:
         sorry_free: bool = False,
         lean_version: str | None = None,
         commit_sha: str | None = None,
+        snapshot_id: str | None = None,
         limit: int = 25,
         timing_out: dict[str, float] | None = None,
     ) -> dict[str, Any]:
         """Hybrid Loogle search combining GigaLean's lock-free declaration index + optional Loogle .olean pass-through."""
         q = query.strip()
         stats = self.index_stats()
+        active_snap = stats.get("snapshot_id")
+        if snapshot_id and active_snap and snapshot_id != active_snap:
+            raise StaleSnapshotError("stale_snapshot", active_snapshot_id=active_snap)
         timing: dict[str, float] = timing_out if timing_out is not None else {"db_ms": 0.0}
         timing.setdefault("db_ms", 0.0)
         if not q:
