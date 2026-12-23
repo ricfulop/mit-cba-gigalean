@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `afcc90f4da1c47496841484c0a5344abc2a74b7d`
 - **Formal Proof Files:** `301` (out of `378` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scilean__NumLeanAD.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `4.16 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.16 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-17T07:48:33Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 

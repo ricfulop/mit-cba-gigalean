@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6a7ebe0209b42f1e9be2874377bc9f373b0b8653`
 - **Formal Proof Files:** `688` (out of `744` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cheolminkimresearch86__lattice-mimics.jsonl.gz` (6.8 KB)
-- **Upstream Git Size:** `8.72 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T02:11:37Z`
+- **Upstream Git Size:** `8.95 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T00:48:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Existence and Multiplicity Thresholds for Lattice Mimics of the Sine Process.
 
 ## Agent Commands

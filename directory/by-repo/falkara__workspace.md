@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/falkara/workspace
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6afcb71c5519e30ef2c6588787ff2632a8d2abf1`
-- **Formal Proof Files:** `469` (out of `896` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a4e0eb3a78ab9697695e304dee636f7814ca4073`
+- **Formal Proof Files:** `469` (out of `908` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/falkara__workspace.jsonl.gz` (5.8 KB)
-- **Upstream Git Size:** `22.16 MB` | **Stars:** `34` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T18:10:46Z`
+- **Upstream Git Size:** `22.36 MB` | **Stars:** `34` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T23:03:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -47,21 +47,21 @@ python3 scripts/gigalean.py fetch falkara/workspace --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`.agents/skills/copyedit/assets/ModuleComment.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/.agents/skills/copyedit/assets/ModuleComment.lean)
-- `algebra`: [`theory/Catalog/Order/Compare.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Catalog/Order/Compare.lean)
-- `algebra`: [`theory/Catalog/Order/Maximum.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Catalog/Order/Maximum.lean)
-- `analysis`: [`theory/Translator/Target/JavaScript/Runtime/Operator.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Translator/Target/JavaScript/Runtime/Operator.lean)
-- `category-theory`: [`theory/Catalog/Category/Functor.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Catalog/Category/Functor.lean)
-- `category-theory`: [`theory/CatalogTest/Category/Functor.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/CatalogTest/Category/Functor.lean)
-- `category-theory`: [`theory/Correctness/Target/JavaScript/Runtime/Monad.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Correctness/Target/JavaScript/Runtime/Monad.lean)
-- `computer-science-verification`: [`theory/Falkara/Simulation/Coalgebra/DeterministicAutomaton.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Falkara/Simulation/Coalgebra/DeterministicAutomaton.lean)
-- `computer-science-verification`: [`theory/Translation/Vectors/Simulation/Coalgebra/DeterministicAutomaton.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Translation/Vectors/Simulation/Coalgebra/DeterministicAutomaton.lean)
-- `computer-science-verification`: [`theory/Translator/Target/JavaScript/Lowering/Declaration/TypeLambda.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Translator/Target/JavaScript/Lowering/Declaration/TypeLambda.lean)
-- `formalized-papers-general`: [`.agents/skills/formalize/assets/Header.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/.agents/skills/formalize/assets/Header.lean)
-- `formalized-papers-general`: [`theory/Audit.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Audit.lean)
-- `formalized-papers-general`: [`theory/Audit/Axioms.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Audit/Axioms.lean)
-- `geometry-topology`: [`theory/Catalog/Affine/Homothety.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Catalog/Affine/Homothety.lean)
-- `geometry-topology`: [`theory/Catalog/Affine/LineMap.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Catalog/Affine/LineMap.lean)
-- `geometry-topology`: [`theory/Catalog/Affine/Midpoint.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Catalog/Affine/Midpoint.lean)
-- `information-game-theory`: [`theory/Correctness/Target/JavaScript/Runtime/Channel.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Correctness/Target/JavaScript/Runtime/Channel.lean)
-- `logic-foundations`: [`theory/Catalog/Logic/And.lean`](https://github.com/falkara/workspace/blob/6afcb71c5519e30ef2c6588787ff2632a8d2abf1/theory/Catalog/Logic/And.lean)
+- `algebra`: [`.agents/skills/copyedit/assets/ModuleComment.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/.agents/skills/copyedit/assets/ModuleComment.lean)
+- `algebra`: [`theory/Catalog/Order/Compare.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Catalog/Order/Compare.lean)
+- `algebra`: [`theory/Catalog/Order/Maximum.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Catalog/Order/Maximum.lean)
+- `analysis`: [`theory/Translator/Target/JavaScript/Runtime/Operator.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Translator/Target/JavaScript/Runtime/Operator.lean)
+- `category-theory`: [`theory/Catalog/Category/Functor.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Catalog/Category/Functor.lean)
+- `category-theory`: [`theory/CatalogTest/Category/Functor.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/CatalogTest/Category/Functor.lean)
+- `category-theory`: [`theory/Correctness/Target/JavaScript/Runtime/Monad.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Correctness/Target/JavaScript/Runtime/Monad.lean)
+- `computer-science-verification`: [`theory/Falkara/Simulation/Coalgebra/DeterministicAutomaton.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Falkara/Simulation/Coalgebra/DeterministicAutomaton.lean)
+- `computer-science-verification`: [`theory/Translation/Vectors/Simulation/Coalgebra/DeterministicAutomaton.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Translation/Vectors/Simulation/Coalgebra/DeterministicAutomaton.lean)
+- `computer-science-verification`: [`theory/Translator/Target/JavaScript/Lowering/Declaration/TypeLambda.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Translator/Target/JavaScript/Lowering/Declaration/TypeLambda.lean)
+- `formalized-papers-general`: [`.agents/skills/formalize/assets/Header.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/.agents/skills/formalize/assets/Header.lean)
+- `formalized-papers-general`: [`theory/Audit.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Audit.lean)
+- `formalized-papers-general`: [`theory/Audit/Axioms.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Audit/Axioms.lean)
+- `geometry-topology`: [`theory/Catalog/Affine/Homothety.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Catalog/Affine/Homothety.lean)
+- `geometry-topology`: [`theory/Catalog/Affine/LineMap.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Catalog/Affine/LineMap.lean)
+- `geometry-topology`: [`theory/Catalog/Affine/Midpoint.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Catalog/Affine/Midpoint.lean)
+- `information-game-theory`: [`theory/Correctness/Target/JavaScript/Runtime/Channel.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Correctness/Target/JavaScript/Runtime/Channel.lean)
+- `logic-foundations`: [`theory/Catalog/Logic/And.lean`](https://github.com/falkara/workspace/blob/a4e0eb3a78ab9697695e304dee636f7814ca4073/theory/Catalog/Logic/And.lean)

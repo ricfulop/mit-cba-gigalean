@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ZenithRains/ns-sharp-integrability-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a335b51259483a866ea27656e0e63478e51285b2`
+- **Pinned Commit (`main`):** `0fbb9850da1a174baeec913636e27525d0765892`
 - **Formal Proof Files:** `867` (out of `889` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ZenithRains__ns-sharp-integrability-lean.jsonl.gz` (8.2 KB)
-- **Upstream Git Size:** `4.97 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T17:44:53Z`
+- **Upstream Git Size:** `7.39 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T08:08:46Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp Spatial Integrability for Navier-Stokes Nonuniqueness.
 
 ## Agent Commands
@@ -46,21 +46,21 @@ python3 scripts/gigalean.py fetch ZenithRains/ns-sharp-integrability-lean --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Hexagon/AdvectionPolynomial.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/AdvectionPolynomial.lean)
-- `algebra`: [`Hexagon/CellIdeal.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/CellIdeal.lean)
-- `algebra`: [`Hexagon/DampedPolynomial.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/DampedPolynomial.lean)
-- `analysis`: [`Audit.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Audit.lean)
-- `analysis`: [`Challenge.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Challenge.lean)
-- `analysis`: [`Hexagon.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon.lean)
-- `geometry-topology`: [`Hexagon/EuclideanEquation.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/EuclideanEquation.lean)
-- `geometry-topology`: [`Hexagon/EuclideanScale.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/EuclideanScale.lean)
-- `geometry-topology`: [`Hexagon/EuclideanWeak.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/EuclideanWeak.lean)
-- `linear-representation`: [`Hexagon/DampedFrobenius.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/DampedFrobenius.lean)
-- `linear-representation`: [`Hexagon/MeasureRepresentation.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/MeasureRepresentation.lean)
-- `linear-representation`: [`Hexagon/TensorAverage.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/TensorAverage.lean)
-- `measure-dynamics`: [`Hexagon/AtlasFlow.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/AtlasFlow.lean)
-- `measure-dynamics`: [`Hexagon/BandMeasurable.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/BandMeasurable.lean)
-- `measure-dynamics`: [`Hexagon/FlowTorus.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/FlowTorus.lean)
-- `number-theory`: [`Hexagon/QuadraticCovariance.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/QuadraticCovariance.lean)
-- `optimization-numerical`: [`Hexagon/CommonGradient.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/CommonGradient.lean)
-- `optimization-numerical`: [`Hexagon/CorrectionInterpolation.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/a335b51259483a866ea27656e0e63478e51285b2/Hexagon/CorrectionInterpolation.lean)
+- `algebra`: [`Hexagon/AdvectionPolynomial.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/AdvectionPolynomial.lean)
+- `algebra`: [`Hexagon/CellIdeal.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/CellIdeal.lean)
+- `algebra`: [`Hexagon/DampedPolynomial.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/DampedPolynomial.lean)
+- `analysis`: [`Audit.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Audit.lean)
+- `analysis`: [`Challenge.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Challenge.lean)
+- `analysis`: [`Hexagon.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon.lean)
+- `geometry-topology`: [`Hexagon/EuclideanEquation.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/EuclideanEquation.lean)
+- `geometry-topology`: [`Hexagon/EuclideanScale.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/EuclideanScale.lean)
+- `geometry-topology`: [`Hexagon/EuclideanWeak.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/EuclideanWeak.lean)
+- `linear-representation`: [`Hexagon/DampedFrobenius.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/DampedFrobenius.lean)
+- `linear-representation`: [`Hexagon/MeasureRepresentation.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/MeasureRepresentation.lean)
+- `linear-representation`: [`Hexagon/TensorAverage.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/TensorAverage.lean)
+- `measure-dynamics`: [`Hexagon/AtlasFlow.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/AtlasFlow.lean)
+- `measure-dynamics`: [`Hexagon/BandMeasurable.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/BandMeasurable.lean)
+- `measure-dynamics`: [`Hexagon/FlowTorus.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/FlowTorus.lean)
+- `number-theory`: [`Hexagon/QuadraticCovariance.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/QuadraticCovariance.lean)
+- `optimization-numerical`: [`Hexagon/CommonGradient.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/CommonGradient.lean)
+- `optimization-numerical`: [`Hexagon/CorrectionInterpolation.lean`](https://github.com/ZenithRains/ns-sharp-integrability-lean/blob/0fbb9850da1a174baeec913636e27525d0765892/Hexagon/CorrectionInterpolation.lean)

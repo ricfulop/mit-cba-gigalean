@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ethereum/lean-xmss
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d0c79c5754a7117acbc98ad2caaa39957729e5d0`
+- **Pinned Commit (`main`):** `85ea0cc29991a8fd3a25fc9ccba0f1282253f468`
 - **Formal Proof Files:** `270` (out of `299` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ethereum__lean-xmss.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `8.22 MB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T16:17:36Z`
+- **Upstream Git Size:** `8.49 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T16:28:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,21 +39,21 @@ python3 scripts/gigalean.py fetch ethereum/lean-xmss --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`formal/Model/SignatureScheme.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Model/SignatureScheme.lean)
-- `algebraic-geometry`: [`formal/Proof/Generic/RpmScheme.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Proof/Generic/RpmScheme.lean)
-- `algebraic-geometry`: [`formal/Proof/Scheme/Code.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Proof/Scheme/Code.lean)
-- `combinatorics`: [`formal/Proof/Generic/OverPermutation.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Proof/Generic/OverPermutation.lean)
-- `computer-science-verification`: [`formal/Proof/Generic/HashSignatures.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Proof/Generic/HashSignatures.lean)
-- `computer-science-verification`: [`formal/Proof/Generic/WithHash.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Proof/Generic/WithHash.lean)
-- `computer-science-verification`: [`formal/Proof/Transfer/GameWithHash.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Proof/Transfer/GameWithHash.lean)
-- `formalized-papers-general`: [`formal/AxiomsCheck.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/AxiomsCheck.lean)
-- `formalized-papers-general`: [`formal/Challenge.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Challenge.lean)
-- `formalized-papers-general`: [`formal/Model/Correctness.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Model/Correctness.lean)
-- `information-game-theory`: [`formal/Proof/MultiUser/Reduction/Game.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Proof/MultiUser/Reduction/Game.lean)
-- `information-game-theory`: [`formal/Proof/MultiUser/Reduction/TableGame.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Proof/MultiUser/Reduction/TableGame.lean)
-- `information-game-theory`: [`formal/Proof/Qrpm/Parallel/CapacityOpCert.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Proof/Qrpm/Parallel/CapacityOpCert.lean)
-- `probability-statistics`: [`formal/Model/RandomPermutationModel.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Model/RandomPermutationModel.lean)
-- `probability-statistics`: [`formal/Proof/MultiUser/Infrastructure/RandomOracleModel.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Proof/MultiUser/Infrastructure/RandomOracleModel.lean)
-- `probability-statistics`: [`formal/Proof/Scheme/RandomOracle.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Proof/Scheme/RandomOracle.lean)
-- `theoretical-physics-quantum-gravity`: [`formal/Model/Quantum/RandomPermutationModel.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Model/Quantum/RandomPermutationModel.lean)
-- `theoretical-physics-quantum-gravity`: [`formal/Model/Quantum/SufCma.lean`](https://github.com/ethereum/lean-xmss/blob/d0c79c5754a7117acbc98ad2caaa39957729e5d0/formal/Model/Quantum/SufCma.lean)
+- `algebraic-geometry`: [`formal/Model/SignatureScheme.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Model/SignatureScheme.lean)
+- `algebraic-geometry`: [`formal/Proof/Generic/RpmScheme.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Proof/Generic/RpmScheme.lean)
+- `algebraic-geometry`: [`formal/Proof/Scheme/Code.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Proof/Scheme/Code.lean)
+- `combinatorics`: [`formal/Proof/Generic/OverPermutation.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Proof/Generic/OverPermutation.lean)
+- `computer-science-verification`: [`formal/Proof/Generic/HashSignatures.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Proof/Generic/HashSignatures.lean)
+- `computer-science-verification`: [`formal/Proof/Generic/WithHash.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Proof/Generic/WithHash.lean)
+- `computer-science-verification`: [`formal/Proof/Transfer/GameWithHash.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Proof/Transfer/GameWithHash.lean)
+- `formalized-papers-general`: [`formal/AxiomsCheck.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/AxiomsCheck.lean)
+- `formalized-papers-general`: [`formal/Challenge.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Challenge.lean)
+- `formalized-papers-general`: [`formal/Model/Correctness.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Model/Correctness.lean)
+- `information-game-theory`: [`formal/Proof/MultiUser/Reduction/Game.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Proof/MultiUser/Reduction/Game.lean)
+- `information-game-theory`: [`formal/Proof/MultiUser/Reduction/TableGame.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Proof/MultiUser/Reduction/TableGame.lean)
+- `information-game-theory`: [`formal/Proof/Qrpm/Parallel/CapacityOpCert.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Proof/Qrpm/Parallel/CapacityOpCert.lean)
+- `probability-statistics`: [`formal/Model/RandomPermutationModel.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Model/RandomPermutationModel.lean)
+- `probability-statistics`: [`formal/Proof/MultiUser/Infrastructure/RandomOracleModel.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Proof/MultiUser/Infrastructure/RandomOracleModel.lean)
+- `probability-statistics`: [`formal/Proof/Scheme/RandomOracle.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Proof/Scheme/RandomOracle.lean)
+- `theoretical-physics-quantum-gravity`: [`formal/Model/Quantum/RandomPermutationModel.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Model/Quantum/RandomPermutationModel.lean)
+- `theoretical-physics-quantum-gravity`: [`formal/Model/Quantum/SufCma.lean`](https://github.com/ethereum/lean-xmss/blob/85ea0cc29991a8fd3a25fc9ccba0f1282253f468/formal/Model/Quantum/SufCma.lean)

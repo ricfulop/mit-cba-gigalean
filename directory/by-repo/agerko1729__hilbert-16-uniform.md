@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b415e7ba0ec3fc30b65fb2a4bc1564c7a0f9f2b2`
 - **Formal Proof Files:** `3,242` (out of `3,258` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/agerko1729__hilbert-16-uniform.jsonl.gz` (31.2 KB)
-- **Upstream Git Size:** `14.60 MB` | **Stars:** `7` | **License:** `0BSD`
+- **Upstream Git Size:** `14.60 MB` | **Stars:** `9` | **License:** `0BSD`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T15:34:18Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A degree-uniform bound on planar polynomial limit cycles.
 

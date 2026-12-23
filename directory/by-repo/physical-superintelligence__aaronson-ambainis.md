@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2a6ceaef872ae993708950f951989134084b851a`
 - **Formal Proof Files:** `95` (out of `164` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/physical-superintelligence__aaronson-ambainis.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `738.0 KB` | **Stars:** `73` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `738.0 KB` | **Stars:** `74` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-11-06T03:19:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
