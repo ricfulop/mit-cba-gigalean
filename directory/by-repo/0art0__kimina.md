@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `25e29d1ee46387afc6a8aa2daa2d6617f4692cb4`
 - **Formal Proof Files:** `6` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0art0__kimina.jsonl.gz` (211 B)
-- **Upstream Git Size:** `44.0 KB` | **Stars:** `11` | **License:** `GPL-3.0`
+- **Upstream Git Size:** `44.0 KB` | **Stars:** `10` | **License:** `GPL-3.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2025-05-02T07:03:08Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

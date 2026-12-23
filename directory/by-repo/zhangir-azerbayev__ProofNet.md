@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `509ad79710ed4f46ff5c282ed5640c1aa9ac3f30`
 - **Formal Proof Files:** `131` (out of `316` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zhangir-azerbayev__ProofNet.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `54.40 MB` | **Stars:** `132` | **License:** `MIT`
+- **Upstream Git Size:** `54.40 MB` | **Stars:** `133` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2024-10-14T00:46:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

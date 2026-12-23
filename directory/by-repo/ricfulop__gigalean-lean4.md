@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ricfulop/gigalean-lean4
 - **Tier:** [`mit-cba`](../by-tier/mit-cba.md) | **Trust:** `community` (`user_keyword`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4531746c23f98a1c3178ecf8f415016dfe7e1163`
+- **Pinned Commit (`main`):** `ed95604ac401d037c2cc2923adb4cfeb10e4cf7e`
 - **Formal Proof Files:** `3` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ricfulop__gigalean-lean4.jsonl.gz` (175 B)
-- **Upstream Git Size:** `7.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T18:11:58Z`
+- **Upstream Git Size:** `11.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T03:20:20Z`
 - **Notes:** Auto-discovered MIT CBA Lean 4 repository under ricfulop.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch ricfulop/gigalean-lean4 --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`GigaLean.lean`](https://github.com/ricfulop/gigalean-lean4/blob/4531746c23f98a1c3178ecf8f415016dfe7e1163/GigaLean.lean)
-- `theoretical-physics-quantum-gravity`: [`Live.lean`](https://github.com/ricfulop/gigalean-lean4/blob/4531746c23f98a1c3178ecf8f415016dfe7e1163/Live.lean)
-- `theoretical-physics-quantum-gravity`: [`Test.lean`](https://github.com/ricfulop/gigalean-lean4/blob/4531746c23f98a1c3178ecf8f415016dfe7e1163/Test.lean)
+- `theoretical-physics-quantum-gravity`: [`GigaLean.lean`](https://github.com/ricfulop/gigalean-lean4/blob/ed95604ac401d037c2cc2923adb4cfeb10e4cf7e/GigaLean.lean)
+- `theoretical-physics-quantum-gravity`: [`Live.lean`](https://github.com/ricfulop/gigalean-lean4/blob/ed95604ac401d037c2cc2923adb4cfeb10e4cf7e/Live.lean)
+- `theoretical-physics-quantum-gravity`: [`Test.lean`](https://github.com/ricfulop/gigalean-lean4/blob/ed95604ac401d037c2cc2923adb4cfeb10e4cf7e/Test.lean)

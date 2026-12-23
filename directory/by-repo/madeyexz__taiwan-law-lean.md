@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/madeyexz/taiwan-law-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `dffb4ab655d3eedbad1fd27588ebb31abe1c95ca`
+- **Pinned Commit (`main`):** `ec8dcfa8c299c43504ec8a1c407f35e87d0dcab1`
 - **Formal Proof Files:** `38` (out of `110` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/madeyexz__taiwan-law-lean.jsonl.gz` (567 B)
-- **Upstream Git Size:** `13.81 MB` | **Stars:** `82` | **License:** `Unlicense`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T14:08:22Z`
+- **Upstream Git Size:** `13.82 MB` | **Stars:** `84` | **License:** `Unlicense`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T09:08:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch madeyexz/taiwan-law-lean --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Export.lean`](https://github.com/madeyexz/taiwan-law-lean/blob/dffb4ab655d3eedbad1fd27588ebb31abe1c95ca/Export.lean)
-- `formalized-papers-general`: [`Federal.lean`](https://github.com/madeyexz/taiwan-law-lean/blob/dffb4ab655d3eedbad1fd27588ebb31abe1c95ca/Federal.lean)
-- `formalized-papers-general`: [`Federal/Rules.lean`](https://github.com/madeyexz/taiwan-law-lean/blob/dffb4ab655d3eedbad1fd27588ebb31abe1c95ca/Federal/Rules.lean)
+- `formalized-papers-general`: [`Export.lean`](https://github.com/madeyexz/taiwan-law-lean/blob/ec8dcfa8c299c43504ec8a1c407f35e87d0dcab1/Export.lean)
+- `formalized-papers-general`: [`Federal.lean`](https://github.com/madeyexz/taiwan-law-lean/blob/ec8dcfa8c299c43504ec8a1c407f35e87d0dcab1/Federal.lean)
+- `formalized-papers-general`: [`Federal/Rules.lean`](https://github.com/madeyexz/taiwan-law-lean/blob/ec8dcfa8c299c43504ec8a1c407f35e87d0dcab1/Federal/Rules.lean)

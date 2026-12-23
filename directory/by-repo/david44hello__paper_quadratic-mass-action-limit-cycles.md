@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_quadratic-mass-action-limit-cycles
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `46b0e201cfdaa567b594f37dcd0a60ce30500eb6`
-- **Formal Proof Files:** `772` (out of `815` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ac6668bd3d154b3efc4e714a1cd133457f3f2f29`
+- **Formal Proof Files:** `772` (out of `822` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_quadratic-mass-action-limit-cycles.jsonl.gz` (8.0 KB)
-- **Upstream Git Size:** `3.12 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T03:37:04Z`
+- **Upstream Git Size:** `3.65 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T04:47:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Uniqueness in two occupied positive nests of planar quadratic fields.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_quadratic-mass-action-limit
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/david44hello/paper_quadratic-mass-action-limit-cycles/blob/46b0e201cfdaa567b594f37dcd0a60ce30500eb6/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/PositiveCycles.lean`](https://github.com/david44hello/paper_quadratic-mass-action-limit-cycles/blob/46b0e201cfdaa567b594f37dcd0a60ce30500eb6/lean/PositiveCycles.lean)
-- `tactics-meta-infrastructure`: [`lean/PositiveCycles/AffinePair.lean`](https://github.com/david44hello/paper_quadratic-mass-action-limit-cycles/blob/46b0e201cfdaa567b594f37dcd0a60ce30500eb6/lean/PositiveCycles/AffinePair.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/david44hello/paper_quadratic-mass-action-limit-cycles/blob/ac6668bd3d154b3efc4e714a1cd133457f3f2f29/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/PositiveCycles.lean`](https://github.com/david44hello/paper_quadratic-mass-action-limit-cycles/blob/ac6668bd3d154b3efc4e714a1cd133457f3f2f29/lean/PositiveCycles.lean)
+- `tactics-meta-infrastructure`: [`lean/PositiveCycles/AffinePair.lean`](https://github.com/david44hello/paper_quadratic-mass-action-limit-cycles/blob/ac6668bd3d154b3efc4e714a1cd133457f3f2f29/lean/PositiveCycles/AffinePair.lean)

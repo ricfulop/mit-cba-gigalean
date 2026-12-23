@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2605a63b6a78407114c692f5dc626531ff62df55`
 - **Formal Proof Files:** `200` (out of `255` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/marcusrossel__lean-egg.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `4.97 MB` | **Stars:** `90` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.97 MB` | **Stars:** `89` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-10-20T11:37:31Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Sinity/consecutive-squares
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1de63d9c4426cc4c122a5841cca820b12ae3049b`
-- **Formal Proof Files:** `2` (out of `17` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Sinity__consecutive-squares.jsonl.gz` (163 B)
-- **Upstream Git Size:** `937.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-22T17:34:16Z`
+- **Pinned Commit (`main`):** `fa9135fd532b981c44b616585bccd47d3a8c9891`
+- **Formal Proof Files:** `4` (out of `19` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Sinity__consecutive-squares.jsonl.gz` (187 B)
+- **Upstream Git Size:** `1.91 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-23T16:59:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Consecutive squares in disjoint rectangles.
 
 ## Agent Commands
@@ -18,14 +18,15 @@ python3 scripts/gigalean.py fetch Sinity/consecutive-squares --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`combinatorics`](../by-domain/combinatorics.md) | 2 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 4 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `combinatorics` | `Root` | 2 |
+| `combinatorics` | `Root` | 4 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/Sinity/consecutive-squares/blob/1de63d9c4426cc4c122a5841cca820b12ae3049b/Challenge.lean)
-- `combinatorics`: [`Solution.lean`](https://github.com/Sinity/consecutive-squares/blob/1de63d9c4426cc4c122a5841cca820b12ae3049b/Solution.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/Sinity/consecutive-squares/blob/fa9135fd532b981c44b616585bccd47d3a8c9891/Challenge.lean)
+- `combinatorics`: [`Integer.lean`](https://github.com/Sinity/consecutive-squares/blob/fa9135fd532b981c44b616585bccd47d3a8c9891/Integer.lean)
+- `combinatorics`: [`IntegerCheck.lean`](https://github.com/Sinity/consecutive-squares/blob/fa9135fd532b981c44b616585bccd47d3a8c9891/IntegerCheck.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kim-em/lean-hardware-float
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0ae140a7068399d94fe54d608a6068a629ee77fc`
-- **Formal Proof Files:** `471` (out of `601` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c910b26433505145f9fd93cf2fc2fd40a5d3aa49`
+- **Formal Proof Files:** `471` (out of `602` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__lean-hardware-float.jsonl.gz` (4.6 KB)
-- **Upstream Git Size:** `7.48 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-22T16:33:45Z`
+- **Upstream Git Size:** `7.65 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-22T22:16:04Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 
 ## Agent Commands
@@ -34,7 +34,7 @@ python3 scripts/gigalean.py fetch kim-em/lean-hardware-float --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`IEEEFloat/Theory/BitFields.lean`](https://github.com/kim-em/lean-hardware-float/blob/0ae140a7068399d94fe54d608a6068a629ee77fc/IEEEFloat/Theory/BitFields.lean)
-- `hardware-circuits-zk`: [`AArch64Float.lean`](https://github.com/kim-em/lean-hardware-float/blob/0ae140a7068399d94fe54d608a6068a629ee77fc/AArch64Float.lean)
-- `hardware-circuits-zk`: [`AArch64Float/API.lean`](https://github.com/kim-em/lean-hardware-float/blob/0ae140a7068399d94fe54d608a6068a629ee77fc/AArch64Float/API.lean)
-- `hardware-circuits-zk`: [`AArch64Float/API/Basic.lean`](https://github.com/kim-em/lean-hardware-float/blob/0ae140a7068399d94fe54d608a6068a629ee77fc/AArch64Float/API/Basic.lean)
+- `algebra`: [`IEEEFloat/Theory/BitFields.lean`](https://github.com/kim-em/lean-hardware-float/blob/c910b26433505145f9fd93cf2fc2fd40a5d3aa49/IEEEFloat/Theory/BitFields.lean)
+- `hardware-circuits-zk`: [`AArch64Float.lean`](https://github.com/kim-em/lean-hardware-float/blob/c910b26433505145f9fd93cf2fc2fd40a5d3aa49/AArch64Float.lean)
+- `hardware-circuits-zk`: [`AArch64Float/API.lean`](https://github.com/kim-em/lean-hardware-float/blob/c910b26433505145f9fd93cf2fc2fd40a5d3aa49/AArch64Float/API.lean)
+- `hardware-circuits-zk`: [`AArch64Float/API/Basic.lean`](https://github.com/kim-em/lean-hardware-float/blob/c910b26433505145f9fd93cf2fc2fd40a5d3aa49/AArch64Float/API/Basic.lean)

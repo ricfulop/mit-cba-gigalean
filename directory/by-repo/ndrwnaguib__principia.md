@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3e3da30b2a9c31bf1f5f0d9602d9c6182e7f2042`
 - **Formal Proof Files:** `4` (out of `65` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ndrwnaguib__principia.jsonl.gz` (229 B)
-- **Upstream Git Size:** `32.35 MB` | **Stars:** `143` | **License:** `Unknown`
+- **Upstream Git Size:** `32.35 MB` | **Stars:** `144` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.8.0-rc2` | **Last Pushed:** `2026-02-05T03:34:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

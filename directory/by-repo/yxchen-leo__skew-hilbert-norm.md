@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `27e5de0507995a5d33ed21a2eb8bf8aee35db026`
 - **Formal Proof Files:** `31` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__skew-hilbert-norm.jsonl.gz` (550 B)
-- **Upstream Git Size:** `585.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `592.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T18:06:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The sharp norm deficit of the finite skew Hilbert matrix.
 

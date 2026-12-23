@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e1a8ecb1c4b3e3390b826a2bc714770cd5959965`
 - **Formal Proof Files:** `296` (out of `311` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bprzybocki__queens-chromatic.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `22.08 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `22.08 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T18:17:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The chromatic number of the queen graph.
 

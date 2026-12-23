@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f9d5c8d39bece41ceedf6346ef50ad1fb393260e`
 - **Formal Proof Files:** `82` (out of `148` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jinshanmu__CrouzeixConjecture.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `6.83 MB` | **Stars:** `545` | **License:** `Unknown`
+- **Upstream Git Size:** `6.83 MB` | **Stars:** `544` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-08-16T01:47:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

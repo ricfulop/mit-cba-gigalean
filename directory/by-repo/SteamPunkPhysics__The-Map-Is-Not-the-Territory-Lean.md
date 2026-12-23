@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/SteamPunkPhysics/The-Map-Is-Not-the-Territory-Lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3e360bf10477051a35d5e57cb21160b80f7a57bc`
+- **Pinned Commit (`main`):** `6af65e8428a00f5ce01c840e8e6811ac23ed6391`
 - **Formal Proof Files:** `6` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SteamPunkPhysics__The-Map-Is-Not-the-Territory-Lean.jsonl.gz` (264 B)
-- **Upstream Git Size:** `1.42 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-20T19:08:27Z`
+- **Upstream Git Size:** `1.43 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-22T21:19:03Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Specification Fidelity and Permanent Boundaries in Formalized Algebraic Circuit Lower Bounds.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch SteamPunkPhysics/The-Map-Is-Not-the-Territory-
 
 ## Sample Module Links (Pinned SHA)
 
-- `hardware-circuits-zk`: [`Challenge.lean`](https://github.com/SteamPunkPhysics/The-Map-Is-Not-the-Territory-Lean/blob/3e360bf10477051a35d5e57cb21160b80f7a57bc/Challenge.lean)
-- `hardware-circuits-zk`: [`PaperProofs.lean`](https://github.com/SteamPunkPhysics/The-Map-Is-Not-the-Territory-Lean/blob/3e360bf10477051a35d5e57cb21160b80f7a57bc/PaperProofs.lean)
-- `hardware-circuits-zk`: [`PaperProofs/ClaudeRefutation.lean`](https://github.com/SteamPunkPhysics/The-Map-Is-Not-the-Territory-Lean/blob/3e360bf10477051a35d5e57cb21160b80f7a57bc/PaperProofs/ClaudeRefutation.lean)
+- `hardware-circuits-zk`: [`Challenge.lean`](https://github.com/SteamPunkPhysics/The-Map-Is-Not-the-Territory-Lean/blob/6af65e8428a00f5ce01c840e8e6811ac23ed6391/Challenge.lean)
+- `hardware-circuits-zk`: [`PaperProofs.lean`](https://github.com/SteamPunkPhysics/The-Map-Is-Not-the-Territory-Lean/blob/6af65e8428a00f5ce01c840e8e6811ac23ed6391/PaperProofs.lean)
+- `hardware-circuits-zk`: [`PaperProofs/ClaudeRefutation.lean`](https://github.com/SteamPunkPhysics/The-Map-Is-Not-the-Territory-Lean/blob/6af65e8428a00f5ce01c840e8e6811ac23ed6391/PaperProofs/ClaudeRefutation.lean)

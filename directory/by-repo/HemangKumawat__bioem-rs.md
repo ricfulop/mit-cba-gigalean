@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/HemangKumawat/bioem-rs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c50375dc867aeb266663fbcad76af8cd887e5b4a`
-- **Formal Proof Files:** `29` (out of `349` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `71f4e9a96a780ae817e3112d036c5f32ed3cfc72`
+- **Formal Proof Files:** `29` (out of `351` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HemangKumawat__bioem-rs.jsonl.gz` (688 B)
 - **Upstream Git Size:** `6.19 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-14T06:50:01Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T12:12:15Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch HemangKumawat/bioem-rs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/AxiomCheck.lean`](https://github.com/HemangKumawat/bioem-rs/blob/c50375dc867aeb266663fbcad76af8cd887e5b4a/lean/AxiomCheck.lean)
-- `tactics-meta-infrastructure`: [`lean/EegOpenProblems.lean`](https://github.com/HemangKumawat/bioem-rs/blob/c50375dc867aeb266663fbcad76af8cd887e5b4a/lean/EegOpenProblems.lean)
-- `tactics-meta-infrastructure`: [`lean/EegOpenProblems/AdjointSensitivity.lean`](https://github.com/HemangKumawat/bioem-rs/blob/c50375dc867aeb266663fbcad76af8cd887e5b4a/lean/EegOpenProblems/AdjointSensitivity.lean)
-- `theoretical-physics-quantum-gravity`: [`docs/clinical/CausalUbmSubspacePrior.lean`](https://github.com/HemangKumawat/bioem-rs/blob/c50375dc867aeb266663fbcad76af8cd887e5b4a/docs/clinical/CausalUbmSubspacePrior.lean)
+- `tactics-meta-infrastructure`: [`lean/AxiomCheck.lean`](https://github.com/HemangKumawat/bioem-rs/blob/71f4e9a96a780ae817e3112d036c5f32ed3cfc72/lean/AxiomCheck.lean)
+- `tactics-meta-infrastructure`: [`lean/EegOpenProblems.lean`](https://github.com/HemangKumawat/bioem-rs/blob/71f4e9a96a780ae817e3112d036c5f32ed3cfc72/lean/EegOpenProblems.lean)
+- `tactics-meta-infrastructure`: [`lean/EegOpenProblems/AdjointSensitivity.lean`](https://github.com/HemangKumawat/bioem-rs/blob/71f4e9a96a780ae817e3112d036c5f32ed3cfc72/lean/EegOpenProblems/AdjointSensitivity.lean)
+- `theoretical-physics-quantum-gravity`: [`docs/clinical/CausalUbmSubspacePrior.lean`](https://github.com/HemangKumawat/bioem-rs/blob/71f4e9a96a780ae817e3112d036c5f32ed3cfc72/docs/clinical/CausalUbmSubspacePrior.lean)

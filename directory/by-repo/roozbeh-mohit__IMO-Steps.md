@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ad033c0d090ca6ed275f9ab81c46726a9c35026c`
 - **Formal Proof Files:** `73` (out of `83` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/roozbeh-mohit__IMO-Steps.jsonl.gz` (835 B)
-- **Upstream Git Size:** `432.0 KB` | **Stars:** `32` | **License:** `MIT`
+- **Upstream Git Size:** `432.0 KB` | **Stars:** `31` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-07-16T07:52:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

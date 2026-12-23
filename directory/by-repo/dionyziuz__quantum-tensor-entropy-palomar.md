@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dionyziuz/quantum-tensor-entropy-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9fe0f29c5064f81bb8f66866764ac3b13fad1ab3`
+- **Pinned Commit (`main`):** `de163f2593325ae6d62fc316086f943b9d69679f`
 - **Formal Proof Files:** `14` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dionyziuz__quantum-tensor-entropy-palomar.jsonl.gz` (320 B)
-- **Upstream Git Size:** `3.26 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-22T09:00:26Z`
+- **Upstream Git Size:** `3.32 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-23T09:31:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Quantum Tensor Entropy: Regularized Crofton Entanglement, Geometric Superadditivity, and Finite Holographic Bounds.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch dionyziuz/quantum-tensor-entropy-palomar --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/dionyziuz/quantum-tensor-entropy-palomar/blob/9fe0f29c5064f81bb8f66866764ac3b13fad1ab3/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/dionyziuz/quantum-tensor-entropy-palomar/blob/9fe0f29c5064f81bb8f66866764ac3b13fad1ab3/Solution.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution/Defs.lean`](https://github.com/dionyziuz/quantum-tensor-entropy-palomar/blob/9fe0f29c5064f81bb8f66866764ac3b13fad1ab3/Solution/Defs.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/dionyziuz/quantum-tensor-entropy-palomar/blob/de163f2593325ae6d62fc316086f943b9d69679f/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/dionyziuz/quantum-tensor-entropy-palomar/blob/de163f2593325ae6d62fc316086f943b9d69679f/Solution.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution/Defs.lean`](https://github.com/dionyziuz/quantum-tensor-entropy-palomar/blob/de163f2593325ae6d62fc316086f943b9d69679f/Solution/Defs.lean)

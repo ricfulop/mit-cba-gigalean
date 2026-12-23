@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b43def81f902a087cc0f27cd8a270986a84aa0f5`
 - **Formal Proof Files:** `5,492` (out of `5,545` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ShouqiaoW__erdos.jsonl.gz` (47.0 KB)
-- **Upstream Git Size:** `12.08 MB` | **Stars:** `233` | **License:** `MIT`
+- **Upstream Git Size:** `12.08 MB` | **Stars:** `232` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-30T05:41:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

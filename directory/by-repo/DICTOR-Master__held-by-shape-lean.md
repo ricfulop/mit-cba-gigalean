@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DICTOR-Master/held-by-shape-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cd93ea36bec1f1f449ffc98f4b4db7c97ab45317`
+- **Pinned Commit (`main`):** `1988bf376f3a84a3443e4b80be75258d64e5febc`
 - **Formal Proof Files:** `8` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__held-by-shape-lean.jsonl.gz` (281 B)
-- **Upstream Git Size:** `90.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-22T09:36:13Z`
+- **Upstream Git Size:** `147.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-23T16:11:14Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Held by Shape Alone, Proposition 2: the Admiral layer locks.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch DICTOR-Master/held-by-shape-lean --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/DICTOR-Master/held-by-shape-lean/blob/cd93ea36bec1f1f449ffc98f4b4db7c97ab45317/Challenge.lean)
-- `formalized-papers-general`: [`DictoHeptahedra/ZPhi.lean`](https://github.com/DICTOR-Master/held-by-shape-lean/blob/cd93ea36bec1f1f449ffc98f4b4db7c97ab45317/DictoHeptahedra/ZPhi.lean)
-- `formalized-papers-general`: [`Rec066/Admiral.lean`](https://github.com/DICTOR-Master/held-by-shape-lean/blob/cd93ea36bec1f1f449ffc98f4b4db7c97ab45317/Rec066/Admiral.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/DICTOR-Master/held-by-shape-lean/blob/1988bf376f3a84a3443e4b80be75258d64e5febc/Challenge.lean)
+- `formalized-papers-general`: [`DictoHeptahedra/ZPhi.lean`](https://github.com/DICTOR-Master/held-by-shape-lean/blob/1988bf376f3a84a3443e4b80be75258d64e5febc/DictoHeptahedra/ZPhi.lean)
+- `formalized-papers-general`: [`Rec066/Admiral.lean`](https://github.com/DICTOR-Master/held-by-shape-lean/blob/1988bf376f3a84a3443e4b80be75258d64e5febc/Rec066/Admiral.lean)

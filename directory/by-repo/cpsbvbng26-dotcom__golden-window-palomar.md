@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/cpsbvbng26-dotcom/golden-window-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `345abc66773174983003db7726556238573c60a4`
+- **Pinned Commit (`main`):** `f5f29fc41c341572ab33ea15b55c4bb6ff88cb5b`
 - **Formal Proof Files:** `4` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cpsbvbng26-dotcom__golden-window-palomar.jsonl.gz` (216 B)
-- **Upstream Git Size:** `96.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-21T16:41:05Z`
+- **Upstream Git Size:** `98.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-23T05:23:32Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Golden-window conjecture: Theorem 3.2(3) (conditional).
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch cpsbvbng26-dotcom/golden-window-palomar --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `measure-dynamics`: [`Challenge.lean`](https://github.com/cpsbvbng26-dotcom/golden-window-palomar/blob/345abc66773174983003db7726556238573c60a4/Challenge.lean)
-- `measure-dynamics`: [`GoldenWindowProof.lean`](https://github.com/cpsbvbng26-dotcom/golden-window-palomar/blob/345abc66773174983003db7726556238573c60a4/GoldenWindowProof.lean)
-- `measure-dynamics`: [`GoldenWindowProof/Basic.lean`](https://github.com/cpsbvbng26-dotcom/golden-window-palomar/blob/345abc66773174983003db7726556238573c60a4/GoldenWindowProof/Basic.lean)
+- `measure-dynamics`: [`Challenge.lean`](https://github.com/cpsbvbng26-dotcom/golden-window-palomar/blob/f5f29fc41c341572ab33ea15b55c4bb6ff88cb5b/Challenge.lean)
+- `measure-dynamics`: [`GoldenWindowProof.lean`](https://github.com/cpsbvbng26-dotcom/golden-window-palomar/blob/f5f29fc41c341572ab33ea15b55c4bb6ff88cb5b/GoldenWindowProof.lean)
+- `measure-dynamics`: [`GoldenWindowProof/Basic.lean`](https://github.com/cpsbvbng26-dotcom/golden-window-palomar/blob/f5f29fc41c341572ab33ea15b55c4bb6ff88cb5b/GoldenWindowProof/Basic.lean)

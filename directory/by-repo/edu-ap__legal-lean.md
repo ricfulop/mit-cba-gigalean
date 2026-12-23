@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `629d404fbfb352c27af2e1e106d7f309e7a87b7c`
 - **Formal Proof Files:** `18` (out of `70` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/edu-ap__legal-lean.jsonl.gz` (410 B)
-- **Upstream Git Size:** `539.0 KB` | **Stars:** `11` | **License:** `MIT`
+- **Upstream Git Size:** `539.0 KB` | **Stars:** `12` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-06-11T08:35:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `48092798045976347e413cedd4e3ecb9c76f1141`
 - **Formal Proof Files:** `3` (out of `8` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/digama0__ast_export.jsonl.gz` (177 B)
-- **Upstream Git Size:** `8.0 KB` | **Stars:** `18` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `8.0 KB` | **Stars:** `17` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `2024-07-25T13:00:15Z`
 - **Notes:** AST export from Lean 4
 

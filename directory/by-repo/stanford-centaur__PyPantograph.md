@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a098035e29f7910a627b8440145b51246ec38484`
 - **Formal Proof Files:** `2` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stanford-centaur__PyPantograph.jsonl.gz` (180 B)
-- **Upstream Git Size:** `67.38 MB` | **Stars:** `155` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `67.38 MB` | **Stars:** `154` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-30T16:52:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `155` (out of `206` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ericmj__decimal.jsonl.gz` (2.0 KB)
 - **Upstream Git Size:** `1.38 MB` | **Stars:** `479` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T14:25:29Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T14:15:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
