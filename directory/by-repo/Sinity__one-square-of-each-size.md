@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `45a5f707e4a4a1ca7527428b5ec47f4c15f4d1af`
 - **Formal Proof Files:** `16` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sinity__one-square-of-each-size.jsonl.gz` (335 B)
-- **Upstream Git Size:** `1.73 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.13 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-23T16:53:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — One square of each size.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fb1ca5fdb83fe5f748efa2dc1f71fd11dfe39ea3`
 - **Formal Proof Files:** `3,646` (out of `29,739` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-cn-law__lean-cn-law.jsonl.gz` (47.8 KB)
-- **Upstream Git Size:** `325.53 MB` | **Stars:** `317` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `325.53 MB` | **Stars:** `318` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T17:10:26Z`
 - **Notes:** Open-source Lean 4 formalization and machine-checked legislative verification for Chinese statutory law.
 

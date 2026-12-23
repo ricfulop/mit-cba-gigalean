@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8ad3e979820340f72a8ddcbaf7f5d3381e6ad3d6`
 - **Formal Proof Files:** `34` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__reading-the-voids-lean.jsonl.gz` (538 B)
-- **Upstream Git Size:** `264.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `274.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-23T16:39:04Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Reading the Voids, Theorem 1: the OG and the cut OG have nonzero Dehn invariants.
 

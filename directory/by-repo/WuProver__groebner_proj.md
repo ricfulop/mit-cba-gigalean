@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `30` (out of `64` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/WuProver__groebner_proj.jsonl.gz` (558 B)
 - **Upstream Git Size:** `5.75 MB` | **Stars:** `36` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-10-22T02:33:33Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-23T17:35:42Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

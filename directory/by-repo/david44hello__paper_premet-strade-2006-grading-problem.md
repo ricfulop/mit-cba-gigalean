@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `22dc4ea18e6c081d338094a94d7978ab574a9288`
 - **Formal Proof Files:** `29` (out of `61` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_premet-strade-2006-grading-problem.jsonl.gz` (588 B)
-- **Upstream Git Size:** `1.15 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.00 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T17:00:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Parametric Regular Moser Lift and Separable Reductive-Quotient Bridge for First-Kind Hamiltonian Automorphism Groups.
 

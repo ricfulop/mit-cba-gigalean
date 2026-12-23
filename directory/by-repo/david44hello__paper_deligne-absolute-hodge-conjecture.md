@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fbadf6c6209c66e738a0f06b5eaebf1b30b562d2`
 - **Formal Proof Files:** `12` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_deligne-absolute-hodge-conjecture.jsonl.gz` (393 B)
-- **Upstream Git Size:** `1.87 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `2.74 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T16:39:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A sharp sampling threshold for dyadic rationality.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fgdorais/lean4-mpn
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e41e7fc857a808baa9bf24fcfb047355c5fcb115`
+- **Pinned Commit (`main`):** `c35f1193855099837f5960d1b645b25d9662109e`
 - **Formal Proof Files:** `159` (out of `194` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__lean4-mpn.jsonl.gz` (1.8 KB)
 - **Upstream Git Size:** `24.58 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-23T07:30:45Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-23T17:44:48Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
@@ -36,8 +36,8 @@ python3 scripts/gigalean.py fetch fgdorais/lean4-mpn --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`MPN/FFT/Algebra.lean`](https://github.com/fgdorais/lean4-mpn/blob/e41e7fc857a808baa9bf24fcfb047355c5fcb115/MPN/FFT/Algebra.lean)
-- `algebra`: [`MPN/Ntt/Field.lean`](https://github.com/fgdorais/lean4-mpn/blob/e41e7fc857a808baa9bf24fcfb047355c5fcb115/MPN/Ntt/Field.lean)
-- `number-theory`: [`Bench/Harness.lean`](https://github.com/fgdorais/lean4-mpn/blob/e41e7fc857a808baa9bf24fcfb047355c5fcb115/Bench/Harness.lean)
-- `number-theory`: [`Bench/Mpn.lean`](https://github.com/fgdorais/lean4-mpn/blob/e41e7fc857a808baa9bf24fcfb047355c5fcb115/Bench/Mpn.lean)
-- `number-theory`: [`Bench/W32.lean`](https://github.com/fgdorais/lean4-mpn/blob/e41e7fc857a808baa9bf24fcfb047355c5fcb115/Bench/W32.lean)
+- `algebra`: [`MPN/FFT/Algebra.lean`](https://github.com/fgdorais/lean4-mpn/blob/c35f1193855099837f5960d1b645b25d9662109e/MPN/FFT/Algebra.lean)
+- `algebra`: [`MPN/Ntt/Field.lean`](https://github.com/fgdorais/lean4-mpn/blob/c35f1193855099837f5960d1b645b25d9662109e/MPN/Ntt/Field.lean)
+- `number-theory`: [`Bench/Harness.lean`](https://github.com/fgdorais/lean4-mpn/blob/c35f1193855099837f5960d1b645b25d9662109e/Bench/Harness.lean)
+- `number-theory`: [`Bench/Mpn.lean`](https://github.com/fgdorais/lean4-mpn/blob/c35f1193855099837f5960d1b645b25d9662109e/Bench/Mpn.lean)
+- `number-theory`: [`Bench/W32.lean`](https://github.com/fgdorais/lean4-mpn/blob/c35f1193855099837f5960d1b645b25d9662109e/Bench/W32.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `341` (out of `378` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_kac-spin-glass-frsb.jsonl.gz` (3.4 KB)
 - **Upstream Git Size:** `4.14 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T16:16:36Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T17:54:13Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Replica symmetry breaking and temperature chaos for Gaussian Kac spin glasses.
 
 ## Agent Commands

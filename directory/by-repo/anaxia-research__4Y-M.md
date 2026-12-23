@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `106` (out of `115` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anaxia-research__4Y-M.jsonl.gz` (1.4 KB)
 - **Upstream Git Size:** `2.21 GB` | **Stars:** `7` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-23T15:12:20Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-23T18:10:30Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

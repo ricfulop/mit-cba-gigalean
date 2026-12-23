@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `607` (out of `1,157` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MachinaIO__mxx.jsonl.gz` (6.3 KB)
 - **Upstream Git Size:** `294.95 MB` | **Stars:** `26` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T12:18:59Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T17:50:00Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
