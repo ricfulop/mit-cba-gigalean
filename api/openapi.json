@@ -667,6 +667,233 @@
         }
       }
     },
+    "/api/v1/search/hybrid": {
+      "post": {
+        "tags": [
+          "Discovery"
+        ],
+        "operationId": "hybridSearch",
+        "summary": "Chat 1.2 Stage 1 hybrid retrieval across declarations, repository modules, and formalized papers",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "query"
+                ],
+                "properties": {
+                  "query": {
+                    "type": "string"
+                  },
+                  "domain": {
+                    "type": "string"
+                  },
+                  "repo": {
+                    "type": "string"
+                  },
+                  "verified_only": {
+                    "type": "boolean",
+                    "default": false
+                  },
+                  "prefer_mathlib": {
+                    "type": "boolean",
+                    "default": true
+                  },
+                  "exclude_private": {
+                    "type": "boolean",
+                    "default": true
+                  },
+                  "sorry_free": {
+                    "type": "boolean",
+                    "default": false
+                  },
+                  "lean_version": {
+                    "type": "string"
+                  },
+                  "commit_sha": {
+                    "type": "string"
+                  },
+                  "snapshot_id": {
+                    "type": "string"
+                  },
+                  "include_upstream": {
+                    "type": "boolean",
+                    "default": false
+                  },
+                  "limit": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 100,
+                    "default": 12
+                  },
+                  "paper_limit": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 50,
+                    "default": 6
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Hybrid declaration, module, and paper results with directly_callable vs external_reference partitioning.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Missing or invalid query.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Requested snapshot_id is stale.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/subgoal-retrieve": {
+      "post": {
+        "tags": [
+          "Discovery"
+        ],
+        "operationId": "subgoalRetrieve",
+        "summary": "v10 P1 mid-proof retrieval: extract up to 4 (max 16) missing-lemma queries from failed proof + Lean diagnostics and run a batched Mathlib-first lookup",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "goal_statement": {
+                    "type": "string"
+                  },
+                  "diagnostic": {
+                    "type": "string"
+                  },
+                  "failed_code": {
+                    "type": "string"
+                  },
+                  "queries": {
+                    "type": "array",
+                    "maxItems": 16,
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "max_queries": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 16,
+                    "default": 4
+                  },
+                  "repo": {
+                    "type": "string"
+                  },
+                  "domain": {
+                    "type": "string"
+                  },
+                  "kind": {
+                    "type": "string"
+                  },
+                  "prefer_mathlib": {
+                    "type": "boolean",
+                    "default": true
+                  },
+                  "exclude_private": {
+                    "type": "boolean",
+                    "default": true
+                  },
+                  "sorry_free": {
+                    "type": "boolean",
+                    "default": true
+                  },
+                  "lean_version": {
+                    "type": "string"
+                  },
+                  "commit_sha": {
+                    "type": "string"
+                  },
+                  "snapshot_id": {
+                    "type": "string"
+                  },
+                  "include_upstream": {
+                    "type": "boolean",
+                    "default": false
+                  },
+                  "limit_per_query": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 50,
+                    "default": 4
+                  },
+                  "merged_limit": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 100,
+                    "default": 8
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Generated diagnostic queries plus Mathlib-first partitioned mid-proof lemma hits.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameters.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Requested snapshot_id is stale.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/typesearch/stats": {
       "get": {
         "tags": [

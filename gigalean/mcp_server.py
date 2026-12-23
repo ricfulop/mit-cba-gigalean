@@ -231,7 +231,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "gigalean_type_search_batch",
-        "description": "Batched Type Search for mid-proof subgoal retrieval: resolve up to 16 type/conclusion/name queries in a single RPC with server-side deduplication, exclude_private=true, and Mathlib-first ranking.",
+        "description": "Batched Type Search for model-directed and mid-proof subgoal retrieval: resolve up to 16 type/conclusion/name queries in a single RPC with server-side deduplication, exclude_private=true, and Mathlib-first ranking.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -250,6 +250,55 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "merged_limit": {"type": "integer", "default": 12, "minimum": 1, "maximum": 100},
             },
             "required": ["queries"],
+        },
+    },
+    {
+        "name": "gigalean_hybrid_search",
+        "description": "Chat 1.2 Stage 1 hybrid retrieval: search declarations (Mathlib-first, public-only by default), repository modules, and formalized papers in one call, partitioning declaration hits into directly_callable (is_mathlib_core=true) vs external_reference.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "query": {"type": "string", "description": "Theorem topic, identifier, or mathematical query."},
+                "domain": {"type": "string"},
+                "repo": {"type": "string"},
+                "verified_only": {"type": "boolean", "default": False},
+                "prefer_mathlib": {"type": "boolean", "default": True},
+                "exclude_private": {"type": "boolean", "default": True},
+                "sorry_free": {"type": "boolean", "default": False},
+                "lean_version": {"type": "string"},
+                "commit_sha": {"type": "string"},
+                "snapshot_id": {"type": "string"},
+                "include_upstream": {"type": "boolean", "default": False},
+                "limit": {"type": "integer", "default": 12, "minimum": 1, "maximum": 100},
+                "paper_limit": {"type": "integer", "default": 6, "minimum": 1, "maximum": 50},
+            },
+            "required": ["query"],
+        },
+    },
+    {
+        "name": "gigalean_subgoal_retrieve",
+        "description": "v10 P1 mid-proof retrieval: extract up to 4 (max 16) missing-lemma queries from a failed Lean proof, compiler diagnostic, and stuck goal statement, then run a single-RTT Mathlib-first sorry-free batched lookup partitioned into directly_callable vs external_reference hits.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "goal_statement": {"type": "string", "default": "", "description": "Theorem/subgoal statement being proved."},
+                "diagnostic": {"type": "string", "default": "", "description": "Lean 4 compiler diagnostic or extracted stuck goal (including ⊢ lines)."},
+                "failed_code": {"type": "string", "default": "", "description": "Failed Lean proof attempt whose attempted qualified names guide retrieval."},
+                "queries": {"type": "array", "items": {"type": "string"}, "maxItems": 16, "description": "Optional explicit extra queries to include before diagnostic extraction."},
+                "max_queries": {"type": "integer", "default": 4, "minimum": 1, "maximum": 16},
+                "repo": {"type": "string"},
+                "domain": {"type": "string"},
+                "kind": {"type": "string", "enum": ["theorem", "lemma", "def", "abbrev", "structure", "class", "inductive", "axiom", "opaque", "instance"]},
+                "prefer_mathlib": {"type": "boolean", "default": True},
+                "exclude_private": {"type": "boolean", "default": True},
+                "sorry_free": {"type": "boolean", "default": True},
+                "lean_version": {"type": "string"},
+                "commit_sha": {"type": "string"},
+                "snapshot_id": {"type": "string"},
+                "include_upstream": {"type": "boolean", "default": False},
+                "limit_per_query": {"type": "integer", "default": 4, "minimum": 1, "maximum": 50},
+                "merged_limit": {"type": "integer", "default": 8, "minimum": 1, "maximum": 100},
+            },
         },
     },
     {
@@ -591,6 +640,54 @@ class GigaLeanMCPCore:
                 return {**read_error("stale_snapshot"), "active_snapshot_id": exc.active_snapshot_id}
             except ValueError as exc:
                 return {"ok": False, "error": str(exc)}
+        if name == "gigalean_hybrid_search":
+            try:
+                return self.env.hybrid_search(
+                    str(args["query"]),
+                    domain=args.get("domain"),
+                    repo=args.get("repo"),
+                    verified_only=bool(args.get("verified_only", False)),
+                    prefer_mathlib=bool(args.get("prefer_mathlib", True)),
+                    exclude_private=bool(args.get("exclude_private", True)),
+                    sorry_free=bool(args.get("sorry_free", False)),
+                    lean_version=args.get("lean_version"),
+                    commit_sha=args.get("commit_sha"),
+                    snapshot_id=args.get("snapshot_id"),
+                    include_upstream=bool(args.get("include_upstream", False)),
+                    limit=int(args.get("limit", 12)),
+                    paper_limit=int(args.get("paper_limit", 6)),
+                    timing_out=timing_out,
+                )
+            except StaleSnapshotError as exc:
+                return {**read_error("stale_snapshot"), "active_snapshot_id": exc.active_snapshot_id}
+            except ValueError as exc:
+                return {"ok": False, "error": str(exc)}
+        if name == "gigalean_subgoal_retrieve":
+            try:
+                return self.env.subgoal_retrieve(
+                    goal_statement=str(args.get("goal_statement") or ""),
+                    diagnostic=str(args.get("diagnostic") or ""),
+                    failed_code=str(args.get("failed_code") or ""),
+                    queries=list(args.get("queries") or []) or None,
+                    max_queries=int(args.get("max_queries", 4)),
+                    repo=args.get("repo"),
+                    domain=args.get("domain"),
+                    kind=args.get("kind"),
+                    prefer_mathlib=bool(args.get("prefer_mathlib", True)),
+                    exclude_private=bool(args.get("exclude_private", True)),
+                    sorry_free=bool(args.get("sorry_free", True)),
+                    lean_version=args.get("lean_version"),
+                    commit_sha=args.get("commit_sha"),
+                    snapshot_id=args.get("snapshot_id"),
+                    include_upstream=bool(args.get("include_upstream", False)),
+                    limit_per_query=int(args.get("limit_per_query", 4)),
+                    merged_limit=int(args.get("merged_limit", 8)),
+                    timing_out=timing_out,
+                )
+            except StaleSnapshotError as exc:
+                return {**read_error("stale_snapshot"), "active_snapshot_id": exc.active_snapshot_id}
+            except ValueError as exc:
+                return {"ok": False, "error": str(exc)}
         if name in ("gigalean_vbm_register", "gigalean_clm_register"):
             auth_ok, _auth_handle = self.authorize_researcher_write(api_key, auth_token)
             if not auth_ok:
@@ -728,9 +825,14 @@ class GigaLeanMCPCore:
                     "capabilities": {"tools": {"listChanged": False}, "resources": {"listChanged": False}},
                     "serverInfo": SERVER_INFO,
                     "instructions": (
-                        "MIT CBA GigaLean Directory (https://gigalean.org). Follow Index-First, RLM-Second: "
-                        "narrow candidates with gigalean_search, gigalean_type_search, or gigalean_search_papers (<10ms), "
-                        "then call gigalean_get_decl with a pinned decl_id or page gigalean_read_decls via next_cursor."
+                        "MIT CBA GigaLean Directory (https://gigalean.org). Follow the v10 + Chat 1.2 Verify-mode loop: "
+                        "(1) Run initial hybrid retrieval across declarations, repos, and papers with gigalean_hybrid_search "
+                        "(prefer_mathlib=true, exclude_private=true); (2) issue up to 5 model-directed follow-up queries "
+                        "via gigalean_type_search_batch / gigalean_search / gigalean_search_papers; (3) when a Lean proof "
+                        "attempt fails, run P1 mid-proof retrieval with gigalean_subgoal_retrieve using the failed proof, "
+                        "Lean diagnostics, and extracted stuck goal (up to 4 queries per repair round); (4) adaptively repair "
+                        "using directly_callable (is_mathlib_core=true) lemmas first and treat external_reference hits as "
+                        "blueprints. Inspect pinned headers with gigalean_get_decl or gigalean_read_decls."
                     ),
                 }
             elif method == "ping":

@@ -323,6 +323,34 @@ def main() -> None:
     p_tsb.add_argument("--merged-limit", type=int, default=12)
     add_json(p_tsb)
 
+    p_hyb = sub.add_parser("hybrid", help="Chat 1.2 Stage 1 hybrid retrieval across declarations, repos/modules, and papers.")
+    p_hyb.add_argument("query")
+    p_hyb.add_argument("--domain", default=None)
+    p_hyb.add_argument("--repo", default=None)
+    p_hyb.add_argument("--verified-only", action="store_true")
+    p_hyb.add_argument("--include-private", action="store_true")
+    p_hyb.add_argument("--no-prefer-mathlib", action="store_true")
+    p_hyb.add_argument("--sorry-free", action="store_true")
+    p_hyb.add_argument("--lean-version", default=None)
+    p_hyb.add_argument("--limit", type=int, default=12)
+    p_hyb.add_argument("--paper-limit", type=int, default=6)
+    add_json(p_hyb)
+
+    p_subg = sub.add_parser("subgoal-retrieve", aliases=["p1-retrieve"], help="v10 P1 mid-proof retrieval from failed proof + Lean diagnostics (up to 4 queries).")
+    p_subg.add_argument("--goal", default="", help="Theorem or subgoal statement being proved.")
+    p_subg.add_argument("--diagnostic", default="", help="Lean 4 compiler diagnostic or extracted stuck goal.")
+    p_subg.add_argument("--failed-code", default="", help="Failed Lean proof text.")
+    p_subg.add_argument("--file", type=Path, default=None, help="Optional .lean file whose contents serve as failed_code.")
+    p_subg.add_argument("--query", dest="queries", action="append", default=[], help="Optional extra query (repeatable).")
+    p_subg.add_argument("--max-queries", type=int, default=4)
+    p_subg.add_argument("--repo", default=None)
+    p_subg.add_argument("--domain", default=None)
+    p_subg.add_argument("--lean-version", default=None)
+    p_subg.add_argument("--no-prefer-mathlib", action="store_true")
+    p_subg.add_argument("--allow-sorry", action="store_true")
+    p_subg.add_argument("--merged-limit", type=int, default=8)
+    add_json(p_subg)
+
     p_lb = sub.add_parser("leaderboard", help="List top Missing Lemma & @[megatheorem] proving targets.")
     p_lb.add_argument("--kind", choices=["megatheorem", "sorry", "axiom"], default=None)
     p_lb.add_argument("--domain", default=None)
@@ -433,6 +461,41 @@ def main() -> None:
             if v:
                 body[k] = v
         res = _http_json(f"{api}/api/v1/typesearch/batch", method="POST", body=body)
+        _emit(res if args.json else res.get("merged_hits", []), args.json)
+    elif args.cmd == "hybrid":
+        lv = _detect_lean_version() if args.lean_version == "auto" else args.lean_version
+        body = {
+            "query": args.query,
+            "verified_only": bool(args.verified_only),
+            "exclude_private": not bool(args.include_private),
+            "prefer_mathlib": (not bool(args.no_prefer_mathlib)) and (not bool(args.repo)),
+            "sorry_free": bool(args.sorry_free),
+            "limit": args.limit,
+            "paper_limit": args.paper_limit,
+        }
+        for k, v in (("repo", args.repo), ("domain", args.domain), ("lean_version", lv)):
+            if v:
+                body[k] = v
+        res = _http_json(f"{api}/api/v1/search/hybrid", method="POST", body=body)
+        _emit(res, args.json)
+    elif args.cmd in ("subgoal-retrieve", "p1-retrieve"):
+        lv = _detect_lean_version() if args.lean_version == "auto" else args.lean_version
+        failed_code = args.failed_code or (args.file.read_text(encoding="utf-8") if args.file else "")
+        body = {
+            "goal_statement": args.goal,
+            "diagnostic": args.diagnostic,
+            "failed_code": failed_code,
+            "max_queries": args.max_queries,
+            "prefer_mathlib": (not bool(args.no_prefer_mathlib)) and (not bool(args.repo)),
+            "sorry_free": not bool(args.allow_sorry),
+            "merged_limit": args.merged_limit,
+        }
+        if args.queries:
+            body["queries"] = args.queries[:16]
+        for k, v in (("repo", args.repo), ("domain", args.domain), ("lean_version", lv)):
+            if v:
+                body[k] = v
+        res = _http_json(f"{api}/api/v1/subgoal-retrieve", method="POST", body=body)
         _emit(res if args.json else res.get("merged_hits", []), args.json)
     elif args.cmd == "leaderboard":
         res = _api_get(

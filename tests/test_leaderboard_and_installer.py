@@ -132,6 +132,8 @@ def test_install_sh_isolated_home(tmp_path: Path) -> None:
     assert "leaderboard" in h.stdout
     assert "typesearch" in h.stdout
     assert "typesearch-batch" in h.stdout
+    assert "hybrid" in h.stdout
+    assert "subgoal-retrieve" in h.stdout
     assert "translate" in h.stdout
     assert "submit" in h.stdout
     assert "decl," in h.stdout
@@ -139,6 +141,10 @@ def test_install_sh_isolated_home(tmp_path: Path) -> None:
     assert "--cursor" in page_help and "--max-decls" in page_help
     ts_help = subprocess.check_output([str(cli), "typesearch", "--help"], env=env, text=True)
     assert "--prefer-mathlib" in ts_help and "--include-private" in ts_help and "--sorry-free" in ts_help and "--lean-version" in ts_help
+    hyb_help = subprocess.check_output([str(cli), "hybrid", "--help"], env=env, text=True)
+    assert "--limit" in hyb_help and "--paper-limit" in hyb_help and "--verified-only" in hyb_help
+    p1_help = subprocess.check_output([str(cli), "subgoal-retrieve", "--help"], env=env, text=True)
+    assert "--goal" in p1_help and "--diagnostic" in p1_help and "--max-queries" in p1_help
 
     # Verify non-destructive MCP merges across clients
     cursor_cfg = json.loads((fake_home / ".cursor" / "mcp.json").read_text(encoding="utf-8"))

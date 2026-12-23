@@ -22,6 +22,8 @@ from .lean_source import declarations, import_statements, uncomment
 from .loogle_engine import GigaLeanLoogleEngine, StaleSnapshotError
 from .snapshot import SnapshotManager, lean_version_matches
 from .submissions import audit_lean_code
+from .verify_loop import hybrid_search as _hybrid_search
+from .verify_loop import subgoal_retrieve as _subgoal_retrieve
 
 # Maps Lean 4 top-level module root to canonical GigaLean repository.
 MODULE_ROOT_TO_REPO: dict[str, str] = {
@@ -437,6 +439,14 @@ class GigaLeanRLMEnv:
     def type_search_batch(self, queries: list[str], *, include_upstream: bool = False, **filters: Any) -> dict[str, Any]:
         """Run up to 16 type-search queries in one batched RPC with Mathlib-first merging."""
         return self.loogle.batch_search(queries, include_loogle=include_upstream, **filters)
+
+    def hybrid_search(self, query: str, **filters: Any) -> dict[str, Any]:
+        """Stage 1 (Chat 1.2): Initial hybrid retrieval across declarations, modules, and papers."""
+        return _hybrid_search(self, query, **filters)
+
+    def subgoal_retrieve(self, **kwargs: Any) -> dict[str, Any]:
+        """Stage 3 (v10 P1): Mid-proof diagnostic-driven batched lemma retrieval."""
+        return _subgoal_retrieve(self, **kwargs)
 
     def get_decl(self, decl_id: str, *, timing_out: dict[str, float] | None = None) -> dict[str, Any]:
         """Revalidate the indexed location on every read against the active immutable snapshot."""

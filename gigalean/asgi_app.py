@@ -116,6 +116,8 @@ class TieredRateLimiter:
             "/api/v1/decls/batch",
             "/api/v1/typesearch/batch",
             "/api/v1/loogle/batch",
+            "/api/v1/search/hybrid",
+            "/api/v1/subgoal-retrieve",
         }:
             return "read"
         if method in {"POST", "DELETE", "PUT", "PATCH"} and norm.startswith("/api/v1/"):
@@ -1158,6 +1160,106 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store")
                 return
 
+            if norm_path == "/api/v1/search/hybrid":
+                if not isinstance(payload, dict) or not str(payload.get("query") or payload.get("q") or "").strip():
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": "Expected JSON object with non-empty 'query'."}),
+                    )
+                    return
+                hq = str(payload.get("query") or payload.get("q") or "")
+                if len(hq) > MAX_QUERY_CHARS:
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": f"Query too long (max {MAX_QUERY_CHARS} chars)."}),
+                    )
+                    return
+                try:
+                    res = await asyncio.to_thread(
+                        runtime.core.env.hybrid_search,
+                        hq,
+                        domain=payload.get("domain"),
+                        repo=payload.get("repo"),
+                        verified_only=bool(payload.get("verified_only", False)),
+                        prefer_mathlib=bool(payload.get("prefer_mathlib", True)),
+                        exclude_private=bool(payload.get("exclude_private", True)),
+                        sorry_free=bool(payload.get("sorry_free", False)),
+                        lean_version=payload.get("lean_version"),
+                        commit_sha=payload.get("commit_sha"),
+                        snapshot_id=payload.get("snapshot_id"),
+                        include_upstream=bool(payload.get("include_upstream", False)),
+                        limit=_clamp_int(str(payload.get("limit") or 12), 12, 1, MAX_LIMIT),
+                        paper_limit=_clamp_int(str(payload.get("paper_limit") or 6), 6, 1, 50),
+                        timing_out=req_timing,
+                    )
+                except StaleSnapshotError as exc:
+                    await _send_bytes(
+                        send,
+                        409,
+                        runtime._encode_json({**read_error("stale_snapshot"), "active_snapshot_id": exc.active_snapshot_id}),
+                    )
+                    return
+                except ValueError as exc:
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}))
+                    return
+                req_timing["db_ms"] = float(res.get("db_ms") or 0.0)
+                await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store")
+                return
+
+            if norm_path == "/api/v1/subgoal-retrieve":
+                if not isinstance(payload, dict):
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": "Expected JSON object."}),
+                    )
+                    return
+                raw_qs = payload.get("queries")
+                if raw_qs is not None and (not isinstance(raw_qs, list) or len(raw_qs) > 16):
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": "'queries' must be an array of at most 16 strings."}),
+                    )
+                    return
+                try:
+                    res = await asyncio.to_thread(
+                        runtime.core.env.subgoal_retrieve,
+                        goal_statement=str(payload.get("goal_statement") or ""),
+                        diagnostic=str(payload.get("diagnostic") or ""),
+                        failed_code=str(payload.get("failed_code") or ""),
+                        queries=raw_qs,
+                        max_queries=_clamp_int(str(payload.get("max_queries") or 4), 4, 1, 16),
+                        repo=payload.get("repo"),
+                        domain=payload.get("domain"),
+                        kind=payload.get("kind"),
+                        prefer_mathlib=bool(payload.get("prefer_mathlib", True)),
+                        exclude_private=bool(payload.get("exclude_private", True)),
+                        sorry_free=bool(payload.get("sorry_free", True)),
+                        lean_version=payload.get("lean_version"),
+                        commit_sha=payload.get("commit_sha"),
+                        snapshot_id=payload.get("snapshot_id"),
+                        include_upstream=bool(payload.get("include_upstream", False)),
+                        limit_per_query=_clamp_int(str(payload.get("limit_per_query") or 4), 4, 1, 50),
+                        merged_limit=_clamp_int(str(payload.get("merged_limit") or 8), 8, 1, MAX_LIMIT),
+                        timing_out=req_timing,
+                    )
+                except StaleSnapshotError as exc:
+                    await _send_bytes(
+                        send,
+                        409,
+                        runtime._encode_json({**read_error("stale_snapshot"), "active_snapshot_id": exc.active_snapshot_id}),
+                    )
+                    return
+                except ValueError as exc:
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}))
+                    return
+                req_timing["db_ms"] = float(res.get("db_ms") or 0.0)
+                await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store")
+                return
+
             if norm_path == "/api/v1/decls/batch":
                 if not isinstance(payload, dict) or not isinstance(payload.get("items"), list):
                     await _send_bytes(
@@ -1478,6 +1580,47 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 cache_control=b"public, max-age=60, s-maxage=300, stale-while-revalidate=600",
                 head_only=head_only,
             )
+            return
+
+        if path == "/api/v1/search/hybrid":
+            query = q1("q", "") or ""
+            if not query.strip():
+                await _send_bytes(send, 400, runtime._encode_json({"error": "Missing query parameter 'q'"}), head_only=head_only)
+                return
+            if len(query) > MAX_QUERY_CHARS:
+                await _send_bytes(send, 400, runtime._encode_json({"error": f"Query too long (max {MAX_QUERY_CHARS} chars)"}), head_only=head_only)
+                return
+            try:
+                res = await asyncio.to_thread(
+                    runtime.core.env.hybrid_search,
+                    query,
+                    domain=q1("domain"),
+                    repo=q1("repo"),
+                    verified_only=(q1("verified_only", "false") or "false").lower() in ("1", "true", "yes"),
+                    prefer_mathlib=(q1("prefer_mathlib", "true") or "true").lower() not in ("0", "false", "no"),
+                    exclude_private=(q1("exclude_private", "true") or "true").lower() not in ("0", "false", "no"),
+                    sorry_free=(q1("sorry_free", "false") or "false").lower() in ("1", "true", "yes"),
+                    lean_version=q1("lean_version"),
+                    commit_sha=q1("commit_sha"),
+                    snapshot_id=q1("snapshot_id"),
+                    include_upstream=(q1("include_upstream", "false") or "false").lower() in ("1", "true", "yes"),
+                    limit=_clamp_int(q1("limit"), 12, 1, MAX_LIMIT),
+                    paper_limit=_clamp_int(q1("paper_limit"), 6, 1, 50),
+                    timing_out=req_timing,
+                )
+            except StaleSnapshotError as exc:
+                await _send_bytes(
+                    send,
+                    409,
+                    runtime._encode_json({**read_error("stale_snapshot"), "active_snapshot_id": exc.active_snapshot_id}),
+                    head_only=head_only,
+                )
+                return
+            except ValueError as exc:
+                await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}), head_only=head_only)
+                return
+            req_timing["db_ms"] = float(res.get("db_ms") or 0.0)
+            await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store", head_only=head_only)
             return
 
         if path == "/api/v1/search":

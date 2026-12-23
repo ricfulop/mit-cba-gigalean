@@ -38,8 +38,10 @@ Connect directly to the hosted production service on `https://api.gigalean.org` 
   - `GET /api/openapi.json` — OpenAPI 3.1 spec with typed request/response schemas
   - `GET /api/v1/stats` — live corpus totals, snapshot ID, domain counts, and sync deltas
   - `GET /api/v1/search?q=<query>&domain=&repo=&limit=20` — sub-10 ms SQLite FTS5 search over all indexed formal proof modules
+  - `POST /api/v1/search/hybrid` (or `GET /api/v1/search/hybrid?q=<query>`) — Chat 1.2 Stage 1 hybrid retrieval across declarations (Mathlib-first, public-only), repository modules, and formalized papers in one call, partitioned into `directly_callable` (`is_mathlib_core=true`) vs `external_reference`
   - `GET /api/v1/typesearch?q=<pattern>&repo=&domain=&kind=&prefer_mathlib=true&exclude_private=true&sorry_free=false&lean_version=&include_upstream=true&limit=25` — Lean 4 declaration, type-signature, and `|-` conclusion Type Search over the full declaration index + optional Mathlib4 `.olean` pass-through. Returns inline `source_header`, `is_private`, `is_mathlib_core`, `module`, `commit_sha`, `lean_toolchain`, and `snapshot_id`.
   - `POST /api/v1/typesearch/batch` — execute 1–16 type/conclusion queries in a single RTT (`prefer_mathlib=true`, `exclude_private=true` by default) and return per-query results plus deduplicated, Mathlib-prioritized `merged_hits` (`mathlib_core_count`, `external_count`).
+  - `POST /api/v1/subgoal-retrieve` — v10 P1 mid-proof retrieval: extract up to 4 (max 16) missing-lemma queries from a failed Lean proof, compiler diagnostic, and stuck goal statement, run a single-RTT Mathlib-first `sorry_free=true` batch lookup, and return `directly_callable` vs `external_reference` hits.
   - `GET /api/v1/typesearch/stats?include_repos=1` — live declaration index coverage
   - `GET /api/v1/papers?q=&domain=&limit=25` — formalized research papers and Isabelle AFP entries
   - `GET /api/v1/decl?decl_id=<id>` — read one complete proof-free source header at the indexed SHA. Retry type search on `stale_snapshot`.
@@ -51,7 +53,7 @@ Connect directly to the hosted production service on `https://api.gigalean.org` 
   - `POST /api/v1/translate` & `GET /api/v1/translate` — deterministic zero-LLM Lean 4 → English reader (`EST` / `STE`, raw source or SHA-pinned file)
   - `POST /api/v1/audit-lean` & `POST /api/v1/submissions` — static Lean 4 audit and authenticated proof/repository submission
 
-> **Read-Only vs. Layer-3 VBM Persistence:** Treat hosted `https://api.gigalean.org` as a **shared public service** for read-only discovery (`gigalean_search`, `gigalean_type_search`, `gigalean_type_search_batch`, `gigalean_search_papers`, `gigalean_get_decl`, `gigalean_get_decls_batch`, `gigalean_read_decls`, `gigalean_imports`, `gigalean_megatheorems`) and proof submissions (`gigalean_submit_proof`). For private or per-project **Layer-3 VBM** persistence (`gigalean_vbm_register` / `gigalean_vbm_audit`), run GigaLean locally via Option B so your verified block store stays isolated on your own disk.
+> **Read-Only vs. Layer-3 VBM Persistence:** Treat hosted `https://api.gigalean.org` as a **shared public service** for read-only discovery (`gigalean_hybrid_search`, `gigalean_search`, `gigalean_type_search`, `gigalean_type_search_batch`, `gigalean_subgoal_retrieve`, `gigalean_search_papers`, `gigalean_get_decl`, `gigalean_get_decls_batch`, `gigalean_read_decls`, `gigalean_imports`, `gigalean_megatheorems`) and proof submissions (`gigalean_submit_proof`). For private or per-project **Layer-3 VBM** persistence (`gigalean_vbm_register` / `gigalean_vbm_audit`), run GigaLean locally via Option B so your verified block store stays isolated on your own disk.
 
 ### Option B — Local Stdio / HTTP MCP Daemon (Private Layer-3 VBM & Optional Local Full-Corpus DB)
 For local-first VBM persistence or querying a local full-corpus `gigalean_decls_full.db` alongside hosted `gigalean`:
@@ -82,17 +84,28 @@ Fetch live static snapshots directly from Cloudflare Edge:
 - `GET https://gigalean.org/api/taxonomy.json` — canonical domains (including `materials-science-mechanics`, `law-policy-compliance`, `hardware-circuits-zk`, `tensors-ml-gpu`, `quantum-computation-info`)
 - `GET https://gigalean.org/index/papers.jsonl.gz` — formalized papers & Isabelle AFP entries
 
-## 2. Proof-Loop Retrieval Playbook (Mathlib-First & Zero Hallucinated Imports)
+## 2. v10 + Chat 1.2 Verify-Mode Proof Loop (`stream_turn` Protocol)
 
-When retrieving lemmas during active Lean 4 proving (VBM / tactic repair / subgoal discharge):
+Single-shot proving without diagnostic-driven retrieval has low success. Always execute the full 4-stage **v10 + Chat 1.2 Verify-mode loop** when proving or repairing Lean 4 theorems:
 
-1. **Always filter out private collisions (`exclude_private=true`)** unless explicitly inspecting internal repo implementation details. This prevents private helper lemmas (e.g. `Init.Omega.IntList`) from shadowing public APIs.
-2. **Prioritize directly importable lemmas (`prefer_mathlib=true`)** whenever searching without an explicit `--repo` filter. GigaLean fetches `mathlib4`, `lean4`, `batteries`, `aesop`, `qq`, `importgraph`, and `proofwidgets4` candidates first and tags every hit with `is_mathlib_core: true/false`.
-3. **Partition results before invoking them in Lean:**
-   - **`is_mathlib_core: true` (Directly Callable):** Safe to reference directly in a Mathlib4 project (verify exact signature against inline `source_header`).
-   - **`is_mathlib_core: false` (External Reference):** Do **not** blindly invoke these names unless that repository is in your `lakefile.toml` / `lakefile.lean`! Treat them as proof-strategy blueprints or inspect their imports via `gigalean_imports`.
-4. **Pin your Lean version (`lean_version`):** Read the local workspace `lean-toolchain` (e.g. `4.36.0` or `4.28.0`) and pass `lean_version` so retrieved signatures match your local toolchain (`gigalean typesearch --lean-version auto ...`).
-5. **Batch multi-subgoal retrieval (`gigalean_type_search_batch` / `POST /api/v1/typesearch/batch`):** When a proof has multiple subgoals or candidate conclusion patterns, send 2–16 queries in a single batched call instead of serial round trips. Use `sorry_free=true` when filtering strictly for proved lemmas.
+1. **Stage 1 — Initial Hybrid Retrieval (Declarations + Repositories + Papers):**
+   Call `gigalean_hybrid_search(query, prefer_mathlib=true, exclude_private=true, lean_version?)` (or `gigalean hybrid "<query>"` / `POST /api/v1/search/hybrid`) to gather candidate Mathlib/Lean core lemmas, repository modules, and formalized papers in one call.
+2. **Stage 2 — Model-Directed Search (Up to 5 Additional Queries):**
+   From your proof plan, issue up to 5 targeted follow-up queries across type/conclusion patterns (`gigalean_type_search_batch` with `prefer_mathlib=true, exclude_private=true`, e.g. `|- <conclusion>` and key operator lemmas), module search (`gigalean_search`), and paper search (`gigalean_search_papers`). Always partition declaration hits:
+   - **`directly_callable` (`is_mathlib_core: true`):** Safe to invoke directly in a Mathlib4 / Lean 4 project (verify exact signature against inline `source_header`).
+   - **`external_reference` (`is_mathlib_core: false`):** Do **not** blindly invoke unless that repository is in your `lakefile.toml` / `lakefile.lean`; treat as a proof-strategy blueprint or inspect its imports via `gigalean_imports`.
+   - Pin `lean_version` from the workspace `lean-toolchain` (`gigalean typesearch --lean-version auto ...`) so signatures match locally.
+3. **Stage 3 — Lean Verification + P0 Amplification + P2 Prefix Goal Extraction:**
+   Compile the candidate proof locally with Lean (`lake env lean` / `lean-lsp-mcp`).
+   - **P0 Lean-side finishers:** When a proof leaves simple open goals, try non-cyclic `rw [...]` + `rfl` and `simp only [<verified_lemmas>]` / `omega` / `ring` / `linarith` / `positivity` leaf finishers before spending another full rewrite round.
+   - **P2 Prefix goal extraction:** When a tactic script fails mid-proof, isolate the deepest valid tactic prefix (insert `sorry` or inspect via `lean-lsp-mcp`) to capture the **exact stuck goal state (`⊢ ...`)** rather than repairing blindly from the top-level theorem.
+4. **Stage 4 — Mid-Proof Retrieval (P1) + Adaptive Repair (Per Repair Round):**
+   On every failed verification round, run **P1 mid-proof retrieval** using the failed proof, Lean diagnostics, and extracted stuck goal to generate up to **4 additional searches per repair round**:
+   - Call `gigalean_subgoal_retrieve(goal_statement, diagnostic, failed_code, max_queries=4, prefer_mathlib=true, sorry_free=true, lean_version?)` (or `gigalean subgoal-retrieve` / `POST /api/v1/subgoal-retrieve`).
+   - Feed the newly retrieved `directly_callable` lemmas + extracted stuck goal into adaptive repair:
+     - **Round 1:** Focused repair targeting the exact stuck subgoal and diagnostic.
+     - **Round 2+ (escalation):** Try orthogonal strategies (direct rewrite/reverse `←` rewrite, structural induction with generalized accumulators, `simp only` with retrieved Mathlib lemmas, explicit `have` bridge lemma, or `calc` chain).
+   - Repeat up to your repair budget; only claim verification after Lean passes with zero `sorry` and clean `#print axioms`.
 
 ## 3. Standard Agent Protocol (Index-First, RLM-Second)
 
@@ -110,7 +123,7 @@ Never blindly clone multi-gigabyte proof archives or dump full proof bodies into
 
 Inside an OpenResearch experiment node (`orx up`):
 - Use `alphaXiv` MCP (`https://api.alphaxiv.org/mcp/v1`) to read the informal arXiv paper and extract theorem statements.
-- Use hosted `gigalean` MCP (`https://api.gigalean.org/mcp/v1`: `gigalean_search_papers`, `gigalean_search`, `gigalean_type_search`, `gigalean_type_search_batch`, `gigalean_get_decl`, `gigalean_get_decls_batch`, `gigalean_read_decls`) to locate existing Lean 4 prerequisites across `mathlib4`, `TauCeti`, `PaperLib`, `Physlib`, commercial ZK/ML/law repos, and MIT CBA repos.
+- Use hosted `gigalean` MCP (`https://api.gigalean.org/mcp/v1`: `gigalean_hybrid_search`, `gigalean_search_papers`, `gigalean_search`, `gigalean_type_search`, `gigalean_type_search_batch`, `gigalean_subgoal_retrieve`, `gigalean_get_decl`, `gigalean_get_decls_batch`, `gigalean_read_decls`) to run the full 4-stage v10 + Chat 1.2 Verify-mode retrieval loop across `mathlib4`, `TauCeti`, `PaperLib`, `Physlib`, commercial ZK/ML/law repos, and MIT CBA repos.
 - Use `lean-lsp-mcp` / `lake` to type-check new bridge lemmas in an isolated `orx` git worktree.
 - Cross-check specialized Mathlib4 queries with **LeanSearch** (`leansearch.net`) and **Reservoir** (`reservoir.lean-lang.org`).
 - For executable Lean 4 models of real code (C/Rust/Python/Julia/etc.), run [**Diffo**](https://github.com/pae-labs/Diffo) (`diffo preflight` + `diffo run --mode random --count 10000`) to catch model-vs-implementation bugs before submission.

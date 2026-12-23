@@ -603,3 +603,197 @@ def test_prefer_mathlib_sorry_free_and_batch_typesearch(tmp_path: Path, monkeypa
     assert fb_doc["hits"][0]["is_mathlib_core"] is True
     assert fb_doc["hits"][0]["repo"] in (LEAN4_REPO, OTHER_REPO)
 
+
+def test_hybrid_search_and_subgoal_retrieve_v10_verify_loop(tmp_path: Path, monkeypatch: Any) -> None:
+    """Verify v10 + Chat 1.2 Verify-mode endpoints:
+    - POST & GET /api/v1/search/hybrid (declarations + modules + papers + directly_callable/external_reference split)
+    - POST /api/v1/subgoal-retrieve (P1 diagnostic/goal extraction + Mathlib-first sorry_free batched lookup)
+    - MCP tools gigalean_hybrid_search & gigalean_subgoal_retrieve + initialize instructions
+    - TieredRateLimiter classifies both POST endpoints as read tier
+    - Stale snapshot_id returns 409
+    """
+    decls_db, _ = _seed_track_b_workspace(tmp_path)
+
+    ext_repo = "community/external-crowd"
+    ext_sha = "eeeeeeee11112222333344445555666677778888"
+    ext_src = "\n".join(
+        [
+            "namespace Ext",
+            "theorem add_comm (a b : Nat) : a + b = b + a := by sorry",
+            "theorem add_comm_clean (a b : Nat) : a + b = b + a := by omega",
+            "end Ext",
+        ]
+    )
+    snap_dir = tmp_path / "data" / "snapshots" / "snap-trackb-v1"
+    snap_decls = snap_dir / "decls.db"
+    snap_lookup = snap_dir / "lookup.db"
+    ext_rows = extract_lean_declarations(ext_src, repo=ext_repo, rel_path="Ext/Basic.lean")
+    upsert_repo_decls(snap_decls, ext_repo, ext_sha, 1, ext_rows)
+    with sqlite3.connect(str(snap_decls), isolation_level=None) as conn:
+        conn.execute("PRAGMA wal_checkpoint(TRUNCATE);")
+        conn.execute("PRAGMA journal_mode = DELETE;")
+    build_lookup_sidecar(snap_decls, snap_lookup, snapshot_id="snap-trackb-v1")
+
+    monkeypatch.setenv("GIGALEAN_DECLS_DB", str(snap_decls))
+    monkeypatch.setenv("GIGALEAN_VBM_DB", str(tmp_path / "data" / "vbm_store.db"))
+    monkeypatch.setenv("GIGALEAN_SHARDS_DIR", str(tmp_path / "data" / "shards"))
+    monkeypatch.setenv("GIGALEAN_RATE_LIMIT_ENABLED", "0")
+
+    app = create_asgi_app(tmp_path)
+
+    # 1. POST /api/v1/search/hybrid
+    hybrid_payload = {
+        "query": '"add_comm"',
+        "prefer_mathlib": True,
+        "exclude_private": True,
+        "sorry_free": True,
+        "limit": 10,
+        "paper_limit": 5,
+    }
+    st_h, hdrs_h, body_h = asyncio.run(
+        _call_asgi(app, "POST", "/api/v1/search/hybrid", body=json.dumps(hybrid_payload).encode())
+    )
+    assert st_h == 200
+    assert hdrs_h["x-snapshot-id"] == "snap-trackb-v1"
+    hdoc = json.loads(body_h)
+    assert hdoc["ok"] is True
+    assert hdoc["snapshot_id"] == "snap-trackb-v1"
+    assert len(hdoc["declarations"]) >= 2
+    assert hdoc["mathlib_core_count"] >= 2
+    assert all(h["is_mathlib_core"] is True for h in hdoc["directly_callable"])
+    assert all(h["is_mathlib_core"] is False for h in hdoc["external_reference"])
+    assert all(h.get("sorry_free") is True for h in hdoc["declarations"])
+    assert isinstance(hdoc["modules"], list)
+    assert isinstance(hdoc["papers"], list)
+
+    # 2. GET /api/v1/search/hybrid
+    st_hg, _, body_hg = asyncio.run(
+        _call_asgi(
+            app,
+            "GET",
+            "/api/v1/search/hybrid",
+            query=urlencode({"q": '"List.map_append"', "include_upstream": "false"}),
+        )
+    )
+    assert st_hg == 200
+    hgdoc = json.loads(body_hg)
+    assert hgdoc["ok"] is True
+    assert any(h["name"] == "List.map_append" for h in hgdoc["directly_callable"])
+
+    # Stale snapshot_id on hybrid -> 409
+    st_hstale, _, _ = asyncio.run(
+        _call_asgi(
+            app,
+            "POST",
+            "/api/v1/search/hybrid",
+            body=json.dumps({"query": '"add_comm"', "snapshot_id": "snap-wrong"}).encode(),
+        )
+    )
+    assert st_hstale == 409
+
+    # 3. POST /api/v1/subgoal-retrieve (P1 mid-proof retrieval from Lean diagnostics + stuck goal)
+    p1_payload = {
+        "goal_statement": "theorem foo (n m : Nat) : n + m = m + n",
+        "diagnostic": (
+            "error: unknown identifier 'Nat.add_comm'\n"
+            "unsolved goals\n"
+            "n m : Nat\n"
+            "⊢ n + m = m + n\n"
+        ),
+        "failed_code": "theorem foo (n m : Nat) : n + m = m + n := by exact Nat.add_comm n m",
+        "max_queries": 4,
+        "prefer_mathlib": True,
+        "exclude_private": True,
+        "sorry_free": True,
+    }
+    st_p1, hdrs_p1, body_p1 = asyncio.run(
+        _call_asgi(app, "POST", "/api/v1/subgoal-retrieve", body=json.dumps(p1_payload).encode())
+    )
+    assert st_p1 == 200
+    assert hdrs_p1["x-snapshot-id"] == "snap-trackb-v1"
+    p1doc = json.loads(body_p1)
+    assert p1doc["ok"] is True
+    assert p1doc["snapshot_id"] == "snap-trackb-v1"
+    assert p1doc["query_count"] >= 1 and p1doc["query_count"] <= 4
+    assert any("Nat.add_comm" in q for q in p1doc["generated_queries"])
+    assert p1doc["mathlib_core_count"] >= 1
+    assert any(h["name"] == "Nat.add_comm" for h in p1doc["directly_callable"])
+    assert all(h.get("sorry_free") is True for h in p1doc["merged_hits"])
+
+    # Stale snapshot_id on subgoal-retrieve -> 409
+    st_p1stale, _, _ = asyncio.run(
+        _call_asgi(
+            app,
+            "POST",
+            "/api/v1/subgoal-retrieve",
+            body=json.dumps({"diagnostic": "error: unknown identifier 'Nat.add_comm'", "snapshot_id": "snap-wrong"}).encode(),
+        )
+    )
+    assert st_p1stale == 409
+
+    # 4. MCP tools: tools/list, initialize instructions, gigalean_hybrid_search, gigalean_subgoal_retrieve
+    st_init, _, body_init = asyncio.run(
+        _call_asgi(
+            app,
+            "POST",
+            "/mcp/v1",
+            body=json.dumps({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {}}).encode(),
+        )
+    )
+    assert st_init == 200
+    init_doc = json.loads(body_init)["result"]
+    assert "gigalean_hybrid_search" in init_doc["instructions"]
+    assert "gigalean_subgoal_retrieve" in init_doc["instructions"]
+
+    st_list, _, body_list = asyncio.run(
+        _call_asgi(
+            app,
+            "POST",
+            "/mcp/v1",
+            body=json.dumps({"jsonrpc": "2.0", "id": 2, "method": "tools/list"}).encode(),
+        )
+    )
+    assert st_list == 200
+    tool_names = {t["name"] for t in json.loads(body_list)["result"]["tools"]}
+    assert "gigalean_hybrid_search" in tool_names
+    assert "gigalean_subgoal_retrieve" in tool_names
+
+    mcp_hybrid = {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "method": "tools/call",
+        "params": {
+            "name": "gigalean_hybrid_search",
+            "arguments": {"query": '"Nat.add_comm"', "prefer_mathlib": True, "sorry_free": True},
+        },
+    }
+    st_mh, _, body_mh = asyncio.run(_call_asgi(app, "POST", "/mcp/v1", body=json.dumps(mcp_hybrid).encode()))
+    assert st_mh == 200
+    mh_inner = json.loads(json.loads(body_mh)["result"]["content"][0]["text"])
+    assert mh_inner["ok"] is True
+    assert mh_inner["mathlib_core_count"] >= 1
+
+    mcp_p1 = {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "method": "tools/call",
+        "params": {
+            "name": "gigalean_subgoal_retrieve",
+            "arguments": {
+                "diagnostic": "error: unknown identifier 'List.map_append'",
+                "max_queries": 4,
+            },
+        },
+    }
+    st_mp1, _, body_mp1 = asyncio.run(_call_asgi(app, "POST", "/mcp/v1", body=json.dumps(mcp_p1).encode()))
+    assert st_mp1 == 200
+    mp1_inner = json.loads(json.loads(body_mp1)["result"]["content"][0]["text"])
+    assert mp1_inner["ok"] is True
+    assert any(h["name"] == "List.map_append" for h in mp1_inner["directly_callable"])
+
+    # 5. TieredRateLimiter classifies POST /api/v1/search/hybrid & POST /api/v1/subgoal-retrieve as read tier
+    from gigalean.asgi_app import TieredRateLimiter
+
+    assert TieredRateLimiter.classify_tier("POST", "/api/v1/search/hybrid") == "read"
+    assert TieredRateLimiter.classify_tier("POST", "/api/v1/subgoal-retrieve") == "read"
+
