@@ -2012,15 +2012,19 @@ class GigaLeanLoogleEngine:
                                 return False
 
                         if prefer_mathlib and not repo and time.monotonic() < deadline_mono:
-                            core_fts = '(repo : "leanprover-community/mathlib4" OR repo : "leanprover/lean4" OR repo : "leanprover-community/batteries")'
-                            if qualified:
-                                collect(f'name : ^"{qualified}" AND {core_fts}', min(80, fetch_cap), exact_name=qualified)
-                            if name_expr and time.monotonic() < deadline_mono:
-                                collect(f"({name_expr}) AND {core_fts}", min(120, fetch_cap))
-                            if not need_core_fts_only and fts_expr and time.monotonic() < deadline_mono:
-                                collect(f"({fts_expr}) AND {core_fts}", min(250, fetch_cap))
-                            elif need_core_fts_only and not name_expr and fts_expr and time.monotonic() < deadline_mono:
-                                collect(f"({fts_expr}) AND {core_fts}", min(160, fetch_cap))
+                            core_cap = max(limit * 3, 25)
+                            for core_repo_name in ("leanprover-community/mathlib4", "leanprover/lean4"):
+                                if time.monotonic() >= deadline_mono:
+                                    break
+                                r_match = f'repo : "{core_repo_name}"'
+                                if qualified:
+                                    collect(f'name : ^"{qualified}" AND {r_match}', min(40, core_cap), exact_name=qualified)
+                                elif name_expr:
+                                    collect(f"({name_expr}) AND {r_match}", min(60, core_cap))
+                                elif fts_expr:
+                                    collect(f"({fts_expr}) AND {r_match}", min(80, core_cap))
+                                if need_core_fts_only and sum(1 for r in raw_rows if is_mathlib_core_repo(str(r[5] or ""))) >= limit:
+                                    break
 
                         if not need_core_fts_only:
                             if qualified:

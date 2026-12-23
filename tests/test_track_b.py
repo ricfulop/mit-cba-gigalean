@@ -581,3 +581,25 @@ def test_prefer_mathlib_sorry_free_and_batch_typesearch(tmp_path: Path, monkeypa
     assert TieredRateLimiter.classify_tier("POST", "/api/v1/typesearch/batch") == "read"
     assert TieredRateLimiter.classify_tier("POST", "/api/v1/loogle/batch") == "read"
 
+    # 7. Even when lookup.db lacks core repos (only in decls_fts), prefer_mathlib falls back to single-repo core FTS5
+    with sqlite3.connect(str(snap_lookup)) as lconn:
+        lconn.execute(
+            "DELETE FROM decls_index WHERE repo_id IN (SELECT repo_id FROM decls_repos WHERE repo IN (?, ?))",
+            (LEAN4_REPO, OTHER_REPO),
+        )
+        lconn.commit()
+    app_fallback = create_asgi_app(tmp_path)
+    st_fb, _, body_fb = asyncio.run(
+        _call_asgi(
+            app_fallback,
+            "GET",
+            "/api/v1/typesearch",
+            query=urlencode({"q": '"add_comm"', "prefer_mathlib": "true", "include_upstream": "false", "limit": "5"}),
+        )
+    )
+    assert st_fb == 200
+    fb_doc = json.loads(body_fb)
+    assert fb_doc["count"] >= 2
+    assert fb_doc["hits"][0]["is_mathlib_core"] is True
+    assert fb_doc["hits"][0]["repo"] in (LEAN4_REPO, OTHER_REPO)
+
