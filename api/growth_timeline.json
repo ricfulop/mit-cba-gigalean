@@ -1,27 +1,27 @@
 {
-  "generated_at_utc": "2026-12-22T18:20:41Z",
-  "snapshot_date": "2026-12-22",
-  "total_lean4_repos": 2768,
-  "total_lean4_files": 7458530,
+  "generated_at_utc": "2026-12-23T17:22:46Z",
+  "snapshot_date": "2026-12-23",
+  "total_lean4_repos": 2951,
+  "total_lean4_files": 8028212,
   "exact_git_repos_count": 46,
   "exact_git_files_covered": 4627735,
-  "exact_git_coverage_pct": 62.0,
+  "exact_git_coverage_pct": 57.6,
   "summary_metrics": {
-    "growth_2022_to_now_x": 652.0,
-    "growth_2026_ytd_x": 66.5,
+    "growth_2022_to_now_x": 701.8,
+    "growth_2026_ytd_x": 71.6,
     "cagr_2022_to_2026_jan_pct": 77.0,
-    "added_since_2026_09_01": 6918320,
-    "days_since_2026_09_01": 112,
-    "added_since_2026_11_01": 5707761,
-    "added_since_2026_12_01": 4393518,
-    "doubling_time_30d_days": 19.5,
-    "doubling_time_14d_days": 19.8,
-    "q4_2026_doubling_time_days": 25.7,
-    "sep_2026_doubling_time_days": 29.6,
-    "repos_added_in_2026": 2147,
+    "added_since_2026_09_01": 7488002,
+    "days_since_2026_09_01": 113,
+    "added_since_2026_11_01": 6277443,
+    "added_since_2026_12_01": 4963200,
+    "doubling_time_30d_days": 18.1,
+    "doubling_time_14d_days": 17.3,
+    "q4_2026_doubling_time_days": 25.2,
+    "sep_2026_doubling_time_days": 29.0,
+    "repos_added_in_2026": 2330,
     "cohort_shares_pct": {
-      "frontier": 23.6,
-      "papers": 3.5,
+      "frontier": 23.8,
+      "papers": 3.2,
       "community": 72.4,
       "core": 0.6
     }
@@ -127,23 +127,32 @@
       "papers": 0
     },
     {
-      "date": "2026-12-22",
-      "total_files": 7458530,
-      "repo_count": 2768,
-      "core": 46376,
-      "community": 5396607,
-      "frontier": 1756927,
-      "papers": 258620
+      "date": "2026-12-23",
+      "total_files": 8028212,
+      "repo_count": 2951,
+      "core": 46842,
+      "community": 5809561,
+      "frontier": 1913164,
+      "papers": 258645
     }
   ],
   "top_surge_repos": [
     {
       "repo": "pj-mathematician/square-packing-proofs",
-      "formal_files": 721389,
+      "formal_files": 983198,
       "launch_date": "2026-12-15",
       "cohort": "community",
       "primary_domain": "tactics-meta-infrastructure",
       "stars": 1,
+      "exact_git_history": true
+    },
+    {
+      "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
+      "formal_files": 348176,
+      "launch_date": "2026-12-04",
+      "cohort": "community",
+      "primary_domain": "tactics-meta-infrastructure",
+      "stars": 0,
       "exact_git_history": true
     },
     {
@@ -156,21 +165,12 @@
       "exact_git_history": true
     },
     {
-      "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-      "formal_files": 287698,
-      "launch_date": "2026-12-04",
-      "cohort": "community",
-      "primary_domain": "tactics-meta-infrastructure",
-      "stars": 0,
-      "exact_git_history": true
-    },
-    {
       "repo": "openai/math",
       "formal_files": 235903,
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 21962,
+      "stars": 21995,
       "exact_git_history": true
     },
     {
@@ -192,22 +192,22 @@
       "exact_git_history": true
     },
     {
+      "repo": "lefttosolve2/open-math-agents",
+      "formal_files": 180424,
+      "launch_date": "2026-11-25",
+      "cohort": "frontier",
+      "primary_domain": "open-conjectures",
+      "stars": 448,
+      "exact_git_history": false
+    },
+    {
       "repo": "CocoSgt/riemann-hypothesis-lean",
       "formal_files": 175187,
       "launch_date": "2026-11-20",
       "cohort": "frontier",
       "primary_domain": "algebraic-geometry",
-      "stars": 630,
+      "stars": 631,
       "exact_git_history": true
-    },
-    {
-      "repo": "lefttosolve2/open-math-agents",
-      "formal_files": 173904,
-      "launch_date": "2026-11-25",
-      "cohort": "frontier",
-      "primary_domain": "open-conjectures",
-      "stars": 445,
-      "exact_git_history": false
     },
     {
       "repo": "open-goat/pequalnp-proofs",
@@ -215,21 +215,21 @@
       "launch_date": "2026-11-22",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 428,
+      "stars": 430,
       "exact_git_history": false
     },
     {
-      "repo": "LeanPool/lean-pool",
-      "formal_files": 118745,
-      "launch_date": "2026-05-09",
+      "repo": "anthropics/crypto-notes",
+      "formal_files": 139383,
+      "launch_date": "2026-12-22",
       "cohort": "frontier",
-      "primary_domain": "formalized-papers-general",
-      "stars": 164,
-      "exact_git_history": true
+      "primary_domain": "tactics-meta-infrastructure",
+      "stars": 1643,
+      "exact_git_history": false
     },
     {
       "repo": "math-yiluo/Langlands-lib",
-      "formal_files": 117527,
+      "formal_files": 119322,
       "launch_date": "2026-10-22",
       "cohort": "community",
       "primary_domain": "number-theory",
@@ -237,12 +237,12 @@
       "exact_git_history": true
     },
     {
-      "repo": "VladimirReshetnikov/ProveIt",
-      "formal_files": 108508,
-      "launch_date": "2026-05-20",
-      "cohort": "community",
-      "primary_domain": "computer-science-verification",
-      "stars": 36,
+      "repo": "LeanPool/lean-pool",
+      "formal_files": 118982,
+      "launch_date": "2026-05-09",
+      "cohort": "frontier",
+      "primary_domain": "formalized-papers-general",
+      "stars": 164,
       "exact_git_history": true
     }
   ],
@@ -1128,6 +1128,15 @@
       "community": 5396607,
       "frontier": 1756927,
       "papers": 258620
+    },
+    {
+      "date": "2026-12-23",
+      "total_files": 8028212,
+      "repo_count": 2951,
+      "core": 46842,
+      "community": 5809561,
+      "frontier": 1913164,
+      "papers": 258645
     }
   ]
 }
