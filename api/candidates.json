@@ -1,24 +1,13 @@
 {
-  "checked_at_utc": "2026-12-23T04:11:10Z",
+  "checked_at_utc": "2026-12-23T17:22:45Z",
   "lookback_days": 14,
-  "candidate_count": 62,
+  "candidate_count": 58,
   "candidates": [
-    {
-      "full_name": "anthropics/crypto-notes",
-      "html_url": "https://github.com/anthropics/crypto-notes",
-      "stars": 1022,
-      "default_branch": "main",
-      "pushed_at": "2026-12-22T19:17:42Z",
-      "description": "",
-      "suggested_domain": "computer-science-verification",
-      "discovery_source": "github_search",
-      "head_sha": "a9d52cd52f439085d5bcb306a8c318cd258878e9"
-    },
     {
       "full_name": "yang-mills-group/YM",
       "html_url": "https://github.com/yang-mills-group/YM",
       "default_branch": "main",
-      "stars": 92,
+      "stars": 93,
       "pushed_at": "2026-11-25T14:44:12Z",
       "description": "",
       "suggested_domain": "formalized-papers-general",
@@ -28,7 +17,7 @@
         "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6",
         "status": "review_overlap",
         "default_branch": "main",
-        "stars": 92,
+        "stars": 93,
         "pushed_at": "2026-11-25T14:44:12Z",
         "formal_files": 9564,
         "distinct_files": 9556,
@@ -40,17 +29,6 @@
       "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6"
     },
     {
-      "full_name": "formal-applied-math/mathfinlib",
-      "html_url": "https://github.com/formal-applied-math/mathfinlib",
-      "stars": 68,
-      "default_branch": "main",
-      "pushed_at": "2026-12-22T19:13:31Z",
-      "description": "The Lean Financial Mathematics Library",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "reservoir_index",
-      "head_sha": "00a7ab9e196b4e9b0ef6cfb487a038a8ccc69fa2"
-    },
-    {
       "full_name": "agenticsnz/unsorry",
       "html_url": "https://github.com/agenticsnz/unsorry",
       "stars": 52,
@@ -59,7 +37,21 @@
       "description": "Autonomous agents proving theorems in Lean 4 - SETI@Home but for maths proofs using LLMs. Git is the queue, the kernel is the gate, no sorry survives.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "reservoir_index",
-      "head_sha": "d5f13a3742ee5b45623635dc255883140f16568d"
+      "content_screen": {
+        "full_name": "agenticsnz/unsorry",
+        "head_sha": "2d9dcaa09749713c31f044b62152b2d524dda7c2",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 52,
+        "pushed_at": "2026-12-23T10:19:55Z",
+        "formal_files": 11330,
+        "distinct_files": 10549,
+        "source_files": 10549,
+        "overlaps": "eureka-aii/eureka",
+        "reference_sha": "dd28768083f264b0ff5114ecdf420323be1bc14d",
+        "estimated_jaccard": 0.96875
+      },
+      "head_sha": "2d9dcaa09749713c31f044b62152b2d524dda7c2"
     },
     {
       "full_name": "AxiomMath/PrimeGapsLib",
@@ -163,11 +155,11 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-23T02:48:11Z",
+      "pushed_at": "2026-12-23T16:15:28Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "0d2edadfe42c95976580b0eec557952d4d2ebbc8"
+      "head_sha": "a98cc7bfa2154587a40ce45bd9fe9f5c0ba3509a"
     },
     {
       "full_name": "emberian/qsag",
@@ -291,17 +283,6 @@
       "head_sha": "f35fdb97550960fbfc4168eea276dd01f7481887"
     },
     {
-      "full_name": "eunomia-bpf/rupti",
-      "html_url": "https://github.com/eunomia-bpf/rupti",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-22T20:16:25Z",
-      "description": "Drop in CUPTI replacement in rust, Formally verified, and much faster",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "9aa0dd5370f59069a6c80c53302ef6ed8d5706cc"
-    },
-    {
       "full_name": "eigenergy/quantum-power-flow-limits",
       "html_url": "https://github.com/eigenergy/quantum-power-flow-limits",
       "stars": 3,
@@ -317,18 +298,18 @@
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-23T01:41:03Z",
+      "pushed_at": "2026-12-23T09:41:34Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "7370263423f3b04d3c6c3e3df4f7fc5b6db1482c"
+      "head_sha": "1589906b2704fd7a1e39a9737597b29f21c801e2"
     },
     {
       "full_name": "LionSR/FTQCLean",
       "html_url": "https://github.com/LionSR/FTQCLean",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-23T03:19:25Z",
+      "pushed_at": "2026-12-23T17:12:38Z",
       "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
       "suggested_domain": "quantum-computation-info",
       "discovery_source": "github_search",
@@ -339,11 +320,22 @@
       "html_url": "https://github.com/emberian/dregg-winter-workshop",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-23T03:57:08Z",
+      "pushed_at": "2026-12-23T17:19:20Z",
       "description": "Unified R&D workshop for post-quantum custody, zero-knowledge spines, and confidential inference",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "14e2ee36bcdce12bb97b12ba92f88a635a7b8269"
+      "head_sha": "455a680efa22f0c0546d870d1f257d1d03d68119"
+    },
+    {
+      "full_name": "SimonVitzethum/Gabbro",
+      "html_url": "https://github.com/SimonVitzethum/Gabbro",
+      "stars": 3,
+      "default_branch": "master",
+      "pushed_at": "2026-12-23T17:20:51Z",
+      "description": "Gabbro is a systems programming language designed so that the user proves only their own logic and named hardware assumptions. Memory safety, race freedom, contracts and time are meant to be carried by the language.",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "65bbdc0ef5f703c914343e496d79a395624d81d5"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -451,17 +443,6 @@
       "head_sha": "42da3058219a8d01a2b1f3ff4541386452864708"
     },
     {
-      "full_name": "LionSR/LGTLean",
-      "html_url": "https://github.com/LionSR/LGTLean",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-20T20:35:15Z",
-      "description": "Hamiltonian lattice gauge theory and gauge-invariant tensor-network states, formalized in Lean 4 on top of TNLean and QICLean.",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "a2210bf660ae12d111ce5e699b236bf871e76f65"
-    },
-    {
       "full_name": "formalized-si/redstone-verify",
       "html_url": "https://github.com/formalized-si/redstone-verify",
       "stars": 2,
@@ -473,62 +454,59 @@
       "head_sha": "90e50b7c03f7d9626ea5253879aa46c1f223c681"
     },
     {
-      "full_name": "colonytech/qbit",
-      "html_url": "https://github.com/colonytech/qbit",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-22T12:51:49Z",
-      "description": "an infinitely nestable quantum bit on silicon · exact interference, entanglement and reversible circuits in softspace · 4,096 bytes of state",
-      "suggested_domain": "quantum-computation-info",
-      "discovery_source": "github_search",
-      "head_sha": "451b528e047b5cdd1f20042607b3e47ee402d201"
-    },
-    {
       "full_name": "inSeas0n/lattice-quantizer-records",
       "html_url": "https://github.com/inSeas0n/lattice-quantizer-records",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-23T00:22:22Z",
+      "pushed_at": "2026-12-23T05:16:36Z",
       "description": "High-D lattice (n=17..23) & periodic quantizers + zero-MC Lean 4/Arb Multi-Shell Deeb, G(NR16)<G(BW16) & pure-Lean G(D7+)<G(E7*) proofs.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "332505483cee88202c27ff5db26dcf3170b1398a"
+      "head_sha": "cbabae09c2312882bb87922d8059a2418b058e23"
     },
     {
       "full_name": "mischa-thisness/physproof-system",
       "html_url": "https://github.com/mischa-thisness/physproof-system",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-23T02:29:57Z",
+      "pushed_at": "2026-12-23T11:13:19Z",
       "description": "M-Gemini · Zero-Mathlib Lean 4.37 diamond + 12 bare-metal Rust crates (metal/): RV64IMW+Sv39 ISA/OS, pure-CIC0 Cmos0 + SKY130A SoC (17/17 HW mutants, 6 PR-0b VCG checks).",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "d95a9d8d1a7e9bb1928bfae951e093b267c21fee"
+      "head_sha": "3d009dd5e98019ff48b731d1ddbd694b2c3f157f"
+    },
+    {
+      "full_name": "colonytech/qbit",
+      "html_url": "https://github.com/colonytech/qbit",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-23T12:11:53Z",
+      "description": "an infinitely nestable quantum bit on silicon · exact interference, entanglement and reversible circuits in softspace · 4,096 bytes of state",
+      "suggested_domain": "quantum-computation-info",
+      "discovery_source": "github_search",
+      "head_sha": "7ac3c3f515ca5a4f495c312a33bee6c0d4187e3a"
     },
     {
       "full_name": "lfglabs-dev/lean-infer",
       "html_url": "https://github.com/lfglabs-dev/lean-infer",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-23T03:18:07Z",
+      "pushed_at": "2026-12-23T15:30:43Z",
       "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "79b8e0a208193901bb133a9ff07e1147f18d0c8c"
+      "head_sha": "fc60e0de790c083a44565086e308742eba0a3db3"
     },
     {
-      "full_name": "IgnatiusPang/collatz-lean4-draft-manuscripts",
-      "html_url": "https://github.com/IgnatiusPang/collatz-lean4-draft-manuscripts",
-      "stars": 1,
+      "full_name": "LionSR/LGTLean",
+      "html_url": "https://github.com/LionSR/LGTLean",
+      "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-22T16:56:35Z",
-      "description": "Draft manuscripts, Lean 4 formalizations, and verification suites",
-      "suggested_domain": "number-theory",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Machine Learning for Theorem Proving",
-      "zulip_topic": "Collatz code repository (dead-ends and intermediate results)",
-      "zulip_mentions": 1,
-      "head_sha": "9bdbd137d030b138c39e8d65291a92bdc1636d8f"
+      "pushed_at": "2026-12-23T15:46:52Z",
+      "description": "Hamiltonian lattice gauge theory and gauge-invariant tensor-network states, formalized in Lean 4 on top of TNLean and QICLean.",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "a2210bf660ae12d111ce5e699b236bf871e76f65"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -985,17 +963,17 @@
       "html_url": "https://github.com/aaddbda/collatz-explicit-density-e146",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-22T14:47:31Z",
+      "pushed_at": "2026-12-23T12:09:50Z",
       "description": "",
       "suggested_domain": "number-theory",
       "discovery_source": "active_lean",
       "content_screen": {
         "full_name": "aaddbda/collatz-explicit-density-e146",
-        "head_sha": "8bca50ce92f6d694bb0f3155092ef58da9109516",
+        "head_sha": "ca3bc7c30591b70a1d642fc5981a5d95d3c79fab",
         "status": "review_overlap",
         "default_branch": "main",
         "stars": 1,
-        "pushed_at": "2026-12-22T14:47:31Z",
+        "pushed_at": "2026-12-23T12:09:50Z",
         "formal_files": 1144,
         "distinct_files": 1144,
         "source_files": 1144,
@@ -1003,35 +981,7 @@
         "reference_sha": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
         "estimated_jaccard": 0.875
       },
-      "head_sha": "8bca50ce92f6d694bb0f3155092ef58da9109516"
-    },
-    {
-      "full_name": "IgnatiusPang/collatz-ccchallenge",
-      "html_url": "https://github.com/IgnatiusPang/collatz-ccchallenge",
-      "stars": 0,
-      "default_branch": "main",
-      "pushed_at": "2026-12-04T04:38:08Z",
-      "description": "Standalone Lean 4 (v4.36.0) formalizations of six peer-reviewed Collatz conjecture papers for ccchallenge",
-      "suggested_domain": "number-theory",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Machine Learning for Theorem Proving",
-      "zulip_topic": "Collatz code repository (dead-ends and intermediate results)",
-      "zulip_mentions": 1,
-      "head_sha": "aead35402695285adaa5d406ae39e06efa08d294"
-    },
-    {
-      "full_name": "IgnatiusPang/tao2022-remark116-natural-density",
-      "html_url": "https://github.com/IgnatiusPang/tao2022-remark116-natural-density",
-      "stars": 0,
-      "default_branch": "main",
-      "pushed_at": "2026-12-09T16:31:31Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Machine Learning for Theorem Proving",
-      "zulip_topic": "Collatz code repository (dead-ends and intermediate results)",
-      "zulip_mentions": 1,
-      "head_sha": "1ed238732163b55228140284c6eb88b784a6c7da"
+      "head_sha": "ca3bc7c30591b70a1d642fc5981a5d95d3c79fab"
     },
     {
       "full_name": "schlafly1/mathsearch",
@@ -1046,6 +996,20 @@
       "zulip_topic": "tool for searching lean theorems",
       "zulip_mentions": 1,
       "head_sha": "436279cad03bbe999408beae88e777c136195779"
+    },
+    {
+      "full_name": "physlib-community/physlib-website",
+      "html_url": "https://github.com/physlib-community/physlib-website",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-23T11:22:25Z",
+      "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Physlib",
+      "zulip_topic": "Trying to get money for Physlib",
+      "zulip_mentions": 1,
+      "head_sha": "f201c0605af80a114f48c608749aa443f228338f"
     }
   ]
 }
