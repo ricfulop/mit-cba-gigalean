@@ -2,12 +2,12 @@
 
 Open problem corpora, formal physics libraries, and large collaborative proof blueprints.
 
-- **Repositories:** `76` | **Total Formal Files:** `941,481`
+- **Repositories:** `76` | **Total Formal Files:** `941,843`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | `lean4` | `curated` | 228,491 | `algebra` | `a41915e0ff` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `lean4` | `curated` | 180,424 | `open-conjectures` | `3bfd4476aa` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `lean4` | `curated` | 180,840 | `open-conjectures` | `4b016c7c2d` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | `lean4` | `curated` | 148,626 | `tactics-meta-infrastructure` | `4db4bf9514` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | `lean4` | `curated` | 93,940 | `algebra` | `0c6635528a` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | `lean4` | `curated` | 64,216 | `algebraic-geometry` | `d759079eeb` |
@@ -18,7 +18,7 @@ Open problem corpora, formal physics libraries, and large collaborative proof bl
 | [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | `lean4` | `curated` | 10,725 | `tactics-meta-infrastructure` | `3936c8bb67` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | `lean4` | `curated` | 9,477 | `theoretical-physics-quantum-gravity` | `3456e5e75c` |
 | [`subfish-zhou/goldbach-lean`](../by-repo/subfish-zhou__goldbach-lean.md) | `lean4` | `curated` | 7,347 | `number-theory` | `9d4c3a4010` |
-| [`lean-dojo/PDEAtlas`](../by-repo/lean-dojo__PDEAtlas.md) | `lean4` | `curated` | 6,939 | `analysis` | `3109340137` |
+| [`lean-dojo/PDEAtlas`](../by-repo/lean-dojo__PDEAtlas.md) | `lean4` | `curated` | 6,885 | `analysis` | `214af299c1` |
 | [`vlad902/dart-lean`](../by-repo/vlad902__dart-lean.md) | `lean4` | `curated` | 6,840 | `algebra` | `cbf1196b04` |
 | [`manolesc/ExoticFourSphere`](../by-repo/manolesc__ExoticFourSphere.md) | `lean4` | `curated` | 6,421 | `geometry-topology` | `5845c7a2c1` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | `lean4` | `curated` | 5,271 | `algebra` | `2062b0e6c9` |

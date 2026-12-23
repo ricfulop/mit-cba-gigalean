@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-23T17:22:45Z",
+  "checked_at_utc": "2026-12-23T18:20:22Z",
   "lookback_days": 14,
   "candidate_count": 58,
   "candidates": [
@@ -206,6 +206,17 @@
       "head_sha": "dba20249d57f86dd68e036a6f34d26daee61105a"
     },
     {
+      "full_name": "emberian/dregg-winter-workshop",
+      "html_url": "https://github.com/emberian/dregg-winter-workshop",
+      "stars": 4,
+      "default_branch": "main",
+      "pushed_at": "2026-12-23T18:19:10Z",
+      "description": "Unified R&D workshop for post-quantum custody, zero-knowledge spines, and confidential inference",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "8208c28893bd202722a6bb5c44250f05b3e41191"
+    },
+    {
       "full_name": "zksecurity/CompStark",
       "html_url": "https://github.com/zksecurity/CompStark",
       "stars": 3,
@@ -305,37 +316,26 @@
       "head_sha": "1589906b2704fd7a1e39a9737597b29f21c801e2"
     },
     {
-      "full_name": "LionSR/FTQCLean",
-      "html_url": "https://github.com/LionSR/FTQCLean",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-23T17:12:38Z",
-      "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
-      "suggested_domain": "quantum-computation-info",
-      "discovery_source": "github_search",
-      "head_sha": "239f5bfd6a43b920bef7ae606a4eb75be3d2a607"
-    },
-    {
-      "full_name": "emberian/dregg-winter-workshop",
-      "html_url": "https://github.com/emberian/dregg-winter-workshop",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-23T17:19:20Z",
-      "description": "Unified R&D workshop for post-quantum custody, zero-knowledge spines, and confidential inference",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "455a680efa22f0c0546d870d1f257d1d03d68119"
-    },
-    {
       "full_name": "SimonVitzethum/Gabbro",
       "html_url": "https://github.com/SimonVitzethum/Gabbro",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-23T17:20:51Z",
+      "pushed_at": "2026-12-23T18:02:11Z",
       "description": "Gabbro is a systems programming language designed so that the user proves only their own logic and named hardware assumptions. Memory safety, race freedom, contracts and time are meant to be carried by the language.",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
       "head_sha": "65bbdc0ef5f703c914343e496d79a395624d81d5"
+    },
+    {
+      "full_name": "LionSR/FTQCLean",
+      "html_url": "https://github.com/LionSR/FTQCLean",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-23T18:15:47Z",
+      "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
+      "suggested_domain": "quantum-computation-info",
+      "discovery_source": "github_search",
+      "head_sha": "239f5bfd6a43b920bef7ae606a4eb75be3d2a607"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -487,17 +487,6 @@
       "head_sha": "7ac3c3f515ca5a4f495c312a33bee6c0d4187e3a"
     },
     {
-      "full_name": "lfglabs-dev/lean-infer",
-      "html_url": "https://github.com/lfglabs-dev/lean-infer",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-23T15:30:43Z",
-      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "fc60e0de790c083a44565086e308742eba0a3db3"
-    },
-    {
       "full_name": "LionSR/LGTLean",
       "html_url": "https://github.com/LionSR/LGTLean",
       "stars": 2,
@@ -507,6 +496,17 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "a2210bf660ae12d111ce5e699b236bf871e76f65"
+    },
+    {
+      "full_name": "lfglabs-dev/lean-infer",
+      "html_url": "https://github.com/lfglabs-dev/lean-infer",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-23T17:31:16Z",
+      "description": "Formally verified bare-metal LLM inference compiler and runtime in Lean 4 (Hexagon CDSP HMX/HVX, ARM64, Metal, CUDA)",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "7376208bb2c03392e38cff9ded45a5c21131e8d6"
     },
     {
       "full_name": "anotb/collatz-density-116",

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8b674073b7b82b7947b3924d7b352c785c26043e`
 - **Formal Proof Files:** `770` (out of `2,116` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FalkorDB__FalkorDB.jsonl.gz` (8.8 KB)
-- **Upstream Git Size:** `685.29 MB` | **Stars:** `10,596` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `685.29 MB` | **Stars:** `10,595` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T14:02:32Z`
 - **Notes:** Production Rust/GraphBLAS graph database with embedded Lean 4 formal verification models (718 .lean files; differentially audited by Diffo).
 
