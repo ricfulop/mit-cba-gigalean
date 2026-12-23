@@ -575,3 +575,9 @@ def test_prefer_mathlib_sorry_free_and_batch_typesearch(tmp_path: Path, monkeypa
     assert inner["merged_count"] >= 2
     assert inner["merged_hits"][0]["is_mathlib_core"] is True
 
+    # 6. TieredRateLimiter classifies POST /api/v1/typesearch/batch as read tier (not write tier)
+    from gigalean.asgi_app import TieredRateLimiter
+
+    assert TieredRateLimiter.classify_tier("POST", "/api/v1/typesearch/batch") == "read"
+    assert TieredRateLimiter.classify_tier("POST", "/api/v1/loogle/batch") == "read"
+

@@ -108,7 +108,15 @@ class TieredRateLimiter:
             return "exempt"
         if method == "POST" and norm in {"/api/v1/vbm/register", "/api/v1/vbm/blocks"}:
             return "vbm"
-        if method == "POST" and norm in {"/mcp", "/mcp/v1", "/api/v1/audit-lean", "/api/v1/translate", "/api/v1/decls/batch"}:
+        if method == "POST" and norm in {
+            "/mcp",
+            "/mcp/v1",
+            "/api/v1/audit-lean",
+            "/api/v1/translate",
+            "/api/v1/decls/batch",
+            "/api/v1/typesearch/batch",
+            "/api/v1/loogle/batch",
+        }:
             return "read"
         if method in {"POST", "DELETE", "PUT", "PATCH"} and norm.startswith("/api/v1/"):
             return "write"

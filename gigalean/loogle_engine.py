@@ -1951,8 +1951,14 @@ class GigaLeanLoogleEngine:
                                     btree_satisfied = True
                                     break
 
-            # --- BOUNDED IMMUTABLE FTS5 FALLBACK (only when B-tree didn't satisfy) ---
-            if not btree_satisfied:
+            # --- BOUNDED IMMUTABLE FTS5 FALLBACK (when B-tree didn't satisfy, or prefer_mathlib found 0 core rows in lookup.db) ---
+            need_core_fts_only = (
+                btree_satisfied
+                and prefer_mathlib
+                and not repo
+                and not any(is_mathlib_core_repo(str(r[5] or "")) for r in raw_rows)
+            )
+            if (not btree_satisfied) or need_core_fts_only:
                 filters: list[str] = []
                 clauses: list[str] = []
                 params: list[str] = []
@@ -2007,23 +2013,27 @@ class GigaLeanLoogleEngine:
 
                         if prefer_mathlib and not repo and time.monotonic() < deadline_mono:
                             core_fts = '(repo : "leanprover-community/mathlib4" OR repo : "leanprover/lean4" OR repo : "leanprover-community/batteries")'
-                            core_expr = f"({fts_expr}) AND {core_fts}" if fts_expr else core_fts
-                            if name_expr:
+                            if qualified:
+                                collect(f'name : ^"{qualified}" AND {core_fts}', min(80, fetch_cap), exact_name=qualified)
+                            if name_expr and time.monotonic() < deadline_mono:
                                 collect(f"({name_expr}) AND {core_fts}", min(120, fetch_cap))
-                            if time.monotonic() < deadline_mono:
-                                collect(core_expr, min(250, fetch_cap))
+                            if not need_core_fts_only and fts_expr and time.monotonic() < deadline_mono:
+                                collect(f"({fts_expr}) AND {core_fts}", min(250, fetch_cap))
+                            elif need_core_fts_only and not name_expr and fts_expr and time.monotonic() < deadline_mono:
+                                collect(f"({fts_expr}) AND {core_fts}", min(160, fetch_cap))
 
-                        if qualified:
-                            if not handle.has_decls_index:
-                                collect(f'name : ^"{qualified}"', 150, exact_name=qualified)
-                            if not (repo and len(raw_rows) >= limit) and time.monotonic() < deadline_mono:
-                                if (not collect(fts_expr, fetch_cap)) and name_expr:
+                        if not need_core_fts_only:
+                            if qualified:
+                                if not handle.has_decls_index:
+                                    collect(f'name : ^"{qualified}"', 150, exact_name=qualified)
+                                if not (repo and len(raw_rows) >= limit) and time.monotonic() < deadline_mono:
+                                    if (not collect(fts_expr, fetch_cap)) and name_expr:
+                                        collect(name_expr, 150)
+                            else:
+                                if name_expr:
                                     collect(name_expr, 150)
-                        else:
-                            if name_expr:
-                                collect(name_expr, 150)
-                            if len(raw_rows) < limit and time.monotonic() < deadline_mono:
-                                collect(fts_expr, fetch_cap)
+                                if len(raw_rows) < limit and time.monotonic() < deadline_mono:
+                                    collect(fts_expr, fetch_cap)
                     finally:
                         conn.set_progress_handler(None, 0)
 
