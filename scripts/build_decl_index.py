@@ -47,6 +47,7 @@ from gigalean.snapshot import activate_snapshot_symlink, compute_snapshot_id
 
 DEFAULT_FLAGSHIP_REPOS: list[str] = [
     "ricfulop/fuzzy-null-cone-gravity",
+    "ricfulop/mit-cba-vbm",
     "leanprover-community/mathlib4",
     "leanprover-community/batteries",
     "leanprover-community/physlib",

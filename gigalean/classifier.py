@@ -539,6 +539,33 @@ def _subarea_for_fuzzy_gravity(rel_path: str) -> tuple[str, str | None]:
     return top, "mit-cba:fuzzy-gravity"
 
 
+_VBM_DEMO_CATEGORIES: dict[str, tuple[str, str, str]] = {
+    "cba_innovations": ("MIT CBA Innovations", "mit-cba:vbm-cba-innovations", "computer-science-verification"),
+    "physics": ("VBM Physics Demos", "mit-cba:vbm-physics", "theoretical-physics-quantum-gravity"),
+    "gnc_orbital": ("VBM GNC & Orbital Demos", "mit-cba:vbm-gnc-orbital", "optimization-numerical"),
+    "hardware": ("VBM Hardware & EDA Demos", "mit-cba:vbm-hardware", "hardware-circuits-zk"),
+    "aerospace": ("VBM Aerospace & Robotics Demos", "mit-cba:vbm-aerospace", "materials-science-mechanics"),
+    "biomed": ("VBM Biomedical & Genomics Demos", "mit-cba:vbm-biomed", "optimization-numerical"),
+    "energy": ("VBM Energy, Materials & Grid Demos", "mit-cba:vbm-energy", "materials-science-mechanics"),
+    "ai_safety": ("VBM AI Safety & Alignment Demos", "mit-cba:vbm-ai-safety", "ai-provers-benchmarks"),
+    "zk_finance_rf": ("VBM ZK, Crypto, Finance & RF Demos", "mit-cba:vbm-zk-finance-rf", "hardware-circuits-zk"),
+    "paper_and_core": ("VBM Paper & Core Kernel Demos", "mit-cba:vbm-paper-core", "ai-provers-benchmarks"),
+}
+
+
+def _subarea_for_mit_cba_vbm(rel_path: str) -> tuple[str, str | None, str | None]:
+    parts = rel_path.split("/")
+    top = parts[0]
+    if top == "lean_demos" and len(parts) >= 2:
+        cat = parts[1]
+        if cat in _VBM_DEMO_CATEGORIES:
+            return _VBM_DEMO_CATEGORIES[cat]
+        return f"VBM Demos: {cat}", f"mit-cba:vbm-{cat}", None
+    if top == "inference":
+        return "VBM v10 Lean Kernel Daemon", "mit-cba:vbm-kernel-v10", "ai-provers-benchmarks"
+    return top, "mit-cba:vbm", None
+
+
 _PATH_ARXIV_RE = re.compile(
     r"(?:^|[/._-])arxiv[/_.\s:-]*((?:0[7-9]|1[0-9]|2[0-9])(?:0[1-9]|1[0-2])[._-]\d{4,5})(?:v\d+)?(?=$|[^0-9])",
     re.IGNORECASE,
@@ -610,6 +637,10 @@ def _extract_paper_id_and_raw_subarea(repo_cfg: dict[str, Any], rel_path: str) -
 
     if style == "fuzzy-gravity":
         subarea, pid = _subarea_for_fuzzy_gravity(rel_path)
+        return pid, subarea
+
+    if style == "mit-cba-vbm":
+        subarea, pid, _ = _subarea_for_mit_cba_vbm(rel_path)
         return pid, subarea
 
     if style == "area-law":
@@ -757,6 +788,10 @@ def classify_file(repo_cfg: dict[str, Any], rel_path: str) -> tuple[str, str, st
 
     # MIT CBA original repos and AI prover suites preserve curated domain unless narrow sub-domain overrides.
     if tier == "mit-cba":
+        if repo_cfg.get("paper_style") == "mit-cba-vbm":
+            _, _, cat_domain = _subarea_for_mit_cba_vbm(rel_path)
+            if cat_domain and cat_domain in DOMAIN_BY_SLUG:
+                return cat_domain, subarea, paper_id, "namespace"
         return default_domain, subarea, paper_id, "namespace"
 
     # Rule 1: Exact namespace hierarchy mapping.

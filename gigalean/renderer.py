@@ -508,6 +508,12 @@ def _render_readme(
                     )
             lines.extend(["", "</details>", ""])
 
+    mit_repos = [r for r in repos if r["tier"] == "mit-cba"]
+    mit_links = ", ".join(
+        f"[`{r['full_name']}`](directory/by-repo/{repo_slug(r['full_name'])}.md)"
+        for r in mit_repos
+    ) or "[`ricfulop/fuzzy-null-cone-gravity`](directory/by-repo/ricfulop__fuzzy-null-cone-gravity.md)"
+
     lines.extend(
         [
         "## Live Corpus Totals",
@@ -519,7 +525,7 @@ def _render_readme(
         f"| **Grand Total Formal Proof Files** | **{summary.get('grand_total_formal_files', 0):,}** | `{_fmt_delta(deltas.get('grand_total_delta', 0))}` | Lean 4 + Isabelle AFP + Rocq MathComp + Metamath |",
         f"| **Tracked Repositories** | **{summary.get('total_repositories', 0)}** | `{_fmt_delta(deltas.get('repos_delta', 0))}` | Incl. {summary.get('formal_papers_period_repos', 0)} `google-deepmind/formal-papers-*` period archives |",
         f"| **Distinct Formalized Papers** | **{summary.get('total_formalized_papers', 0):,}** | `{_fmt_delta(deltas.get('papers_delta', 0))}` | Plus **{summary.get('afp_entries', 0):,}** Isabelle AFP entries |",
-        f"| **MIT CBA Lean 4 Files** | **{summary.get('mit_cba_lean_files', 0):,}** | — | [`ricfulop/fuzzy-null-cone-gravity`](directory/by-repo/ricfulop__fuzzy-null-cone-gravity.md) |",
+        f"| **MIT CBA Lean 4 Files** | **{summary.get('mit_cba_lean_files', 0):,}** | — | {mit_links} |",
         f"| **PaperLib `@[megatheorem]` Axioms** | **{summary.get('megatheorem_decl_files', 0):,}** | `{_fmt_delta(deltas.get('megatheorem_decl_delta', 0))}` | `{summary.get('megatheorem_corollary_files', 0):,}` corollary files tagged |",
         f"| **All Repository Files (Any Ext.)** | **{summary.get('total_all_repo_files', 0):,}** | — | Untruncated `git ls-tree` across all linked heads |",
         f"| **Upstream Source Mirror Footprint** | **{_fmt_kb(upstream_lean4_kb)}** (Lean 4) | — | **{_fmt_kb(upstream_all_kb)}** all {summary.get('total_repositories', len(repos))} repos; compressed index is **{_fmt_bytes(idx_bytes)}** |",
@@ -527,7 +533,6 @@ def _render_readme(
     ])
 
     # Featured MIT CBA section
-    mit_repos = [r for r in repos if r["tier"] == "mit-cba"]
     if mit_repos:
         lines.extend(["## MIT CBA Original Formalizations", ""])
         for r in mit_repos:

@@ -236,7 +236,7 @@ def _reconcile_all_shards(
                             paper_url = github_tree_url(fn, head_sha, f"{parts[0]}/{parts[1]}")
                         elif fn == "isabelle-prover/mirror-afp-devel" and len(parts) >= 2:
                             paper_url = github_tree_url(fn, head_sha, f"{parts[0]}/{parts[1]}")
-                        elif fn == "ricfulop/fuzzy-null-cone-gravity":
+                        elif fn in ("ricfulop/fuzzy-null-cone-gravity", "ricfulop/mit-cba-vbm"):
                             paper_url = github_tree_url(fn, head_sha, "/".join(parts[:-1]))
                         elif fn in ("isitsolved/journal", "isitsolved/lean-receipts") and len(parts) >= 2:
                             paper_url = github_tree_url(fn, head_sha, f"{parts[0]}/{parts[1]}")

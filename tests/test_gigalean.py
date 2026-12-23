@@ -768,6 +768,30 @@ def test_dedupe_by_head_sha(tmp_path: Path) -> None:
     assert not dup_shard.exists()
 
 
+def test_mit_cba_vbm_registered_and_classified() -> None:
+    reg = json.loads((REPO_ROOT / "config" / "registry.json").read_text(encoding="utf-8"))
+    vbm_cfg = next(r for r in reg["curated_repos"] if r["full_name"] == "ricfulop/mit-cba-vbm")
+    assert vbm_cfg["tier"] == "mit-cba"
+    assert vbm_cfg["paper_style"] == "mit-cba-vbm"
+
+    dom, sub, pid, method = classify_file(vbm_cfg, "lean_demos/cba_innovations/CbaFabLabScaling.lean")
+    assert dom == "computer-science-verification"
+    assert sub == "MIT CBA Innovations"
+    assert pid == "mit-cba:vbm-cba-innovations"
+    assert method == "namespace"
+
+    dom2, sub2, pid2, _ = classify_file(vbm_cfg, "lean_demos/physics/QuantumEntanglementChsh.lean")
+    assert dom2 == "theoretical-physics-quantum-gravity"
+    assert sub2 == "VBM Physics Demos"
+    assert pid2 == "mit-cba:vbm-physics"
+
+    dom3, sub3, pid3, _ = classify_file(vbm_cfg, "inference/v10/lean_v8/VbmV8/Kernel.lean")
+    assert dom3 == "ai-provers-benchmarks"
+    assert sub3 == "VBM v10 Lean Kernel Daemon"
+    assert pid3 == "mit-cba:vbm-kernel-v10"
+
+
+
 
 
 

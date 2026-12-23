@@ -57,6 +57,8 @@ CURATED_RESEARCHERS: list[dict[str, Any]] = [
         "extra_attributions": [
             {"role": "paper_author", "repo": "ricfulop/fuzzy-null-cone-gravity", "paper_id": "mit-cba:fuzzy-gravity", "verified": True, "evidence": "MIT CBA manuscript & Lean 4 author"},
             {"role": "formalizer", "repo": "ricfulop/fuzzy-null-cone-gravity", "paper_id": "", "verified": True, "evidence": "MIT CBA primary Lean 4 author"},
+            {"role": "paper_author", "repo": "ricfulop/mit-cba-vbm", "paper_id": "mit-cba:vbm-cba-innovations", "verified": True, "evidence": "MIT CBA Verified Block Models (VBM) manuscript & Lean 4 demo author"},
+            {"role": "formalizer", "repo": "ricfulop/mit-cba-vbm", "paper_id": "", "verified": True, "evidence": "MIT CBA VBM Lean 4 kernel & 89 interactive demos author"},
             GIGALEAN_AUTHOR,
         ],
     },
