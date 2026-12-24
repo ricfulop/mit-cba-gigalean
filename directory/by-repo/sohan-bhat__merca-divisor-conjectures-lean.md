@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sohan-bhat/merca-divisor-conjectures-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ba540275640c42c6d3358a61db22e22bfd3a7653`
+- **Pinned Commit (`main`):** `108c735117719d8ff08cde78880b7157ffcd9658`
 - **Formal Proof Files:** `3` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sohan-bhat__merca-divisor-conjectures-lean.jsonl.gz` (183 B)
-- **Upstream Git Size:** `20.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-22T15:39:19Z`
+- **Upstream Git Size:** `22.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-23T20:55:11Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Four conjectures of Merca on the number of divisors modulo 4.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch sohan-bhat/merca-divisor-conjectures-lean --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`Challenge.lean`](https://github.com/sohan-bhat/merca-divisor-conjectures-lean/blob/ba540275640c42c6d3358a61db22e22bfd3a7653/Challenge.lean)
-- `number-theory`: [`Merca.lean`](https://github.com/sohan-bhat/merca-divisor-conjectures-lean/blob/ba540275640c42c6d3358a61db22e22bfd3a7653/Merca.lean)
-- `number-theory`: [`Solution.lean`](https://github.com/sohan-bhat/merca-divisor-conjectures-lean/blob/ba540275640c42c6d3358a61db22e22bfd3a7653/Solution.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/sohan-bhat/merca-divisor-conjectures-lean/blob/108c735117719d8ff08cde78880b7157ffcd9658/Challenge.lean)
+- `number-theory`: [`Merca.lean`](https://github.com/sohan-bhat/merca-divisor-conjectures-lean/blob/108c735117719d8ff08cde78880b7157ffcd9658/Merca.lean)
+- `number-theory`: [`Solution.lean`](https://github.com/sohan-bhat/merca-divisor-conjectures-lean/blob/108c735117719d8ff08cde78880b7157ffcd9658/Solution.lean)

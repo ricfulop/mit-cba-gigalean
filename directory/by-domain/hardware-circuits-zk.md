@@ -2,29 +2,29 @@
 
 Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STARK, and zkVM verification.
 
-- **Total Formal Files:** `52,018`
-- **Contributing Repositories:** `361`
+- **Total Formal Files:** `52,268`
+- **Contributing Repositories:** `364`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain hardware-circuits-zk`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 9,405 | 73,699 | `ed84be54` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 9,405 | 80,183 | `24b531b9` |
 | [`SlopDotCash/proximityprize`](../by-repo/SlopDotCash__proximityprize.md) | 9,033 | 11,792 | `03053e18` |
 | [`leanEthereum/leanVM`](../by-repo/leanEthereum__leanVM.md) | 5,039 | 5,748 | `521e2b25` |
 | [`anthropics/FlashProve`](../by-repo/anthropics__FlashProve.md) | 3,904 | 7,736 | `c0b90132` |
 | [`emberian/dregg`](../by-repo/emberian__dregg.md) | 2,998 | 3,656 | `83908efd` |
-| [`SolidiKeY/solidity-lean`](../by-repo/SolidiKeY__solidity-lean.md) | 2,175 | 10,299 | `5c2fe97b` |
+| [`SolidiKeY/solidity-lean`](../by-repo/SolidiKeY__solidity-lean.md) | 2,175 | 10,347 | `d26a9fd3` |
 | [`Verified-zkEVM/ArkLib`](../by-repo/Verified-zkEVM__ArkLib.md) | 1,215 | 2,168 | `22814e3b` |
-| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,171 | 2,695 | `5010aacd` |
+| [`ethereum/EthLib`](../by-repo/ethereum__EthLib.md) | 1,171 | 2,703 | `e7ab7218` |
 | [`Verilean/sparkle`](../by-repo/Verilean__sparkle.md) | 1,105 | 1,485 | `5818b146` |
 | [`longfellow-zk/longfellow-zk`](../by-repo/longfellow-zk__longfellow-zk.md) | 963 | 1,214 | `fde2947a` |
 | [`SamuelSchlesinger/complexitylib-v1`](../by-repo/SamuelSchlesinger__complexitylib-v1.md) | 849 | 4,235 | `1d31cd76` |
-| [`aeyakovenko/lean-svm`](../by-repo/aeyakovenko__lean-svm.md) | 633 | 838 | `2a4e1856` |
+| [`aeyakovenko/lean-svm`](../by-repo/aeyakovenko__lean-svm.md) | 674 | 883 | `932673e6` |
 | [`zksecurity/zk-golf-challenges`](../by-repo/zksecurity__zk-golf-challenges.md) | 559 | 583 | `482bf6d8` |
-| [`thomasnormal/proglib`](../by-repo/thomasnormal__proglib.md) | 530 | 2,206 | `0ebb8210` |
+| [`thomasnormal/proglib`](../by-repo/thomasnormal__proglib.md) | 530 | 2,206 | `64c3d222` |
 | [`LayerZero-Labs/jolt-qed`](../by-repo/LayerZero-Labs__jolt-qed.md) | 499 | 771 | `40b42a12` |
-| [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 485 | 2,531 | `32db75d7` |
+| [`Verified-zkEVM/VCVio`](../by-repo/Verified-zkEVM__VCVio.md) | 487 | 2,540 | `5e11ce7f` |
 | [`kim-em/lean-hardware-float`](../by-repo/kim-em__lean-hardware-float.md) | 470 | 471 | `c910b264` |
 | [`succinctlabs/sp1-lean`](../by-repo/succinctlabs__sp1-lean.md) | 396 | 396 | `512e944a` |
 | [`zcash/ironwood`](../by-repo/zcash__ironwood.md) | 395 | 489 | `6ea8611d` |
@@ -45,14 +45,14 @@ Formally verified HDLs, RTL, Verilog, digital/dataflow circuits, R1CS, SNARK/STA
 | `Complexitylib` | 849 |
 | `Tests` | 783 |
 | `orb` | 772 |
-| `LeanSVM` | 627 |
+| `LeanSVM` | 668 |
 | `LeanModels` | 473 |
 | `Solution` | 459 |
+| `library` | 397 |
 | `Zcash` | 395 |
 | `JoltConstraints` | 383 |
 | `Clean` | 369 |
 | `SP1Clean` | 343 |
-| `Silmaril` | 323 |
 
 ## Sample Indexed Modules
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `ae9dcd79a37a21bcda32ed8994532e06ce1253c9`
 - **Formal Proof Files:** `33` (out of `521` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__vscode-lean4.jsonl.gz` (637 B)
-- **Upstream Git Size:** `13.46 MB` | **Stars:** `330` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `13.46 MB` | **Stars:** `331` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T18:16:07Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7e0c5722d8ec84f0eb505e81b64313c00d2a3843`
+- **Pinned Commit (`main`):** `21c6feb5f3778885afca0c205751e0096bae4bc7`
 - **Formal Proof Files:** `30` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/linh-math-proofs__szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail.jsonl.gz` (558 B)
 - **Upstream Git Size:** `4.46 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T23:55:12Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T00:14:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — O(sqrt(n)) Reset Threshold Upper Bounds and Lower-Tail Anti-Concentration for Random Binary Automata.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch linh-math-proofs/szykula-avg-reset-o-sqrt-n-wh
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`BlueGraph.lean`](https://github.com/linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail/blob/7e0c5722d8ec84f0eb505e81b64313c00d2a3843/BlueGraph.lean)
-- `probability-statistics`: [`CayleyForest.lean`](https://github.com/linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail/blob/7e0c5722d8ec84f0eb505e81b64313c00d2a3843/CayleyForest.lean)
-- `probability-statistics`: [`Challenge.lean`](https://github.com/linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail/blob/7e0c5722d8ec84f0eb505e81b64313c00d2a3843/Challenge.lean)
-- `probability-statistics`: [`DFABasics.lean`](https://github.com/linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail/blob/7e0c5722d8ec84f0eb505e81b64313c00d2a3843/DFABasics.lean)
+- `combinatorics`: [`BlueGraph.lean`](https://github.com/linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail/blob/21c6feb5f3778885afca0c205751e0096bae4bc7/BlueGraph.lean)
+- `probability-statistics`: [`CayleyForest.lean`](https://github.com/linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail/blob/21c6feb5f3778885afca0c205751e0096bae4bc7/CayleyForest.lean)
+- `probability-statistics`: [`Challenge.lean`](https://github.com/linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail/blob/21c6feb5f3778885afca0c205751e0096bae4bc7/Challenge.lean)
+- `probability-statistics`: [`DFABasics.lean`](https://github.com/linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail/blob/21c6feb5f3778885afca0c205751e0096bae4bc7/DFABasics.lean)

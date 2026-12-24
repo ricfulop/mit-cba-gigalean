@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c4606a39059256ae1281971cd24180f3e3abef80`
 - **Formal Proof Files:** `44` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/T-Brick__lean-wasm.jsonl.gz` (619 B)
-- **Upstream Git Size:** `247.0 KB` | **Stars:** `36` | **License:** `GPL-3.0`
+- **Upstream Git Size:** `247.0 KB` | **Stars:** `38` | **License:** `GPL-3.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-02T18:49:37Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

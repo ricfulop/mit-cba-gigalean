@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Shreyas4991/LeanVHDL
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `48233d751a81fec0d1096777dbe711d54c7c3a1a`
+- **Pinned Commit (`main`):** `4751ed9eff0671f95ada929000da4b3dba8039d2`
 - **Formal Proof Files:** `295` (out of `410` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Shreyas4991__LeanVHDL.jsonl.gz` (3.8 KB)
 - **Upstream Git Size:** `5.41 MB` | **Stars:** `1` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-23T13:31:41Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-23T20:14:29Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
@@ -45,17 +45,17 @@ python3 scripts/gigalean.py fetch Shreyas4991/LeanVHDL --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`LeanVHDL/ResolvedCore/Semantic/Concurrent/API.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/48233d751a81fec0d1096777dbe711d54c7c3a1a/LeanVHDL/ResolvedCore/Semantic/Concurrent/API.lean)
-- `computer-science-verification`: [`LeanVHDL/ResolvedCore/Semantic/Concurrent/Analyze.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/48233d751a81fec0d1096777dbe711d54c7c3a1a/LeanVHDL/ResolvedCore/Semantic/Concurrent/Analyze.lean)
-- `computer-science-verification`: [`LeanVHDL/ResolvedCore/Semantic/Concurrent/Disconnection.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/48233d751a81fec0d1096777dbe711d54c7c3a1a/LeanVHDL/ResolvedCore/Semantic/Concurrent/Disconnection.lean)
-- `formalized-papers-general`: [`LeanVHDL.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/48233d751a81fec0d1096777dbe711d54c7c3a1a/LeanVHDL.lean)
-- `formalized-papers-general`: [`LeanVHDL/Evaluate.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/48233d751a81fec0d1096777dbe711d54c7c3a1a/LeanVHDL/Evaluate.lean)
-- `formalized-papers-general`: [`LeanVHDL/ResolvedCore/API.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/48233d751a81fec0d1096777dbe711d54c7c3a1a/LeanVHDL/ResolvedCore/API.lean)
-- `hardware-circuits-zk`: [`LeanVHDL/CircuitIR/Basic.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/48233d751a81fec0d1096777dbe711d54c7c3a1a/LeanVHDL/CircuitIR/Basic.lean)
-- `hardware-circuits-zk`: [`LeanVHDL/CircuitIR/Connections.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/48233d751a81fec0d1096777dbe711d54c7c3a1a/LeanVHDL/CircuitIR/Connections.lean)
-- `hardware-circuits-zk`: [`LeanVHDL/CircuitIR/Netlist/Address.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/48233d751a81fec0d1096777dbe711d54c7c3a1a/LeanVHDL/CircuitIR/Netlist/Address.lean)
-- `logic-foundations`: [`LeanVHDL/ResolvedCore/Logic.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/48233d751a81fec0d1096777dbe711d54c7c3a1a/LeanVHDL/ResolvedCore/Logic.lean)
-- `logic-foundations`: [`LeanVHDL/Standard/LogicOperations.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/48233d751a81fec0d1096777dbe711d54c7c3a1a/LeanVHDL/Standard/LogicOperations.lean)
-- `logic-foundations`: [`LeanVHDL/Standard/LogicTables.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/48233d751a81fec0d1096777dbe711d54c7c3a1a/LeanVHDL/Standard/LogicTables.lean)
-- `number-theory`: [`LeanVHDL/Standard/Fixed/Arithmetic.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/48233d751a81fec0d1096777dbe711d54c7c3a1a/LeanVHDL/Standard/Fixed/Arithmetic.lean)
-- `number-theory`: [`LeanVHDL/Standard/Floating/Arithmetic.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/48233d751a81fec0d1096777dbe711d54c7c3a1a/LeanVHDL/Standard/Floating/Arithmetic.lean)
+- `computer-science-verification`: [`LeanVHDL/ResolvedCore/Semantic/Concurrent/API.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/4751ed9eff0671f95ada929000da4b3dba8039d2/LeanVHDL/ResolvedCore/Semantic/Concurrent/API.lean)
+- `computer-science-verification`: [`LeanVHDL/ResolvedCore/Semantic/Concurrent/Analyze.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/4751ed9eff0671f95ada929000da4b3dba8039d2/LeanVHDL/ResolvedCore/Semantic/Concurrent/Analyze.lean)
+- `computer-science-verification`: [`LeanVHDL/ResolvedCore/Semantic/Concurrent/Disconnection.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/4751ed9eff0671f95ada929000da4b3dba8039d2/LeanVHDL/ResolvedCore/Semantic/Concurrent/Disconnection.lean)
+- `formalized-papers-general`: [`LeanVHDL.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/4751ed9eff0671f95ada929000da4b3dba8039d2/LeanVHDL.lean)
+- `formalized-papers-general`: [`LeanVHDL/Evaluate.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/4751ed9eff0671f95ada929000da4b3dba8039d2/LeanVHDL/Evaluate.lean)
+- `formalized-papers-general`: [`LeanVHDL/ResolvedCore/API.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/4751ed9eff0671f95ada929000da4b3dba8039d2/LeanVHDL/ResolvedCore/API.lean)
+- `hardware-circuits-zk`: [`LeanVHDL/CircuitIR/Basic.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/4751ed9eff0671f95ada929000da4b3dba8039d2/LeanVHDL/CircuitIR/Basic.lean)
+- `hardware-circuits-zk`: [`LeanVHDL/CircuitIR/Connections.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/4751ed9eff0671f95ada929000da4b3dba8039d2/LeanVHDL/CircuitIR/Connections.lean)
+- `hardware-circuits-zk`: [`LeanVHDL/CircuitIR/Netlist/Address.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/4751ed9eff0671f95ada929000da4b3dba8039d2/LeanVHDL/CircuitIR/Netlist/Address.lean)
+- `logic-foundations`: [`LeanVHDL/ResolvedCore/Logic.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/4751ed9eff0671f95ada929000da4b3dba8039d2/LeanVHDL/ResolvedCore/Logic.lean)
+- `logic-foundations`: [`LeanVHDL/Standard/LogicOperations.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/4751ed9eff0671f95ada929000da4b3dba8039d2/LeanVHDL/Standard/LogicOperations.lean)
+- `logic-foundations`: [`LeanVHDL/Standard/LogicTables.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/4751ed9eff0671f95ada929000da4b3dba8039d2/LeanVHDL/Standard/LogicTables.lean)
+- `number-theory`: [`LeanVHDL/Standard/Fixed/Arithmetic.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/4751ed9eff0671f95ada929000da4b3dba8039d2/LeanVHDL/Standard/Fixed/Arithmetic.lean)
+- `number-theory`: [`LeanVHDL/Standard/Floating/Arithmetic.lean`](https://github.com/Shreyas4991/LeanVHDL/blob/4751ed9eff0671f95ada929000da4b3dba8039d2/LeanVHDL/Standard/Floating/Arithmetic.lean)

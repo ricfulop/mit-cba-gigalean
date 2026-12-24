@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/richardsondx/lean-canadian-law
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a47c73501f0293b352aa824c19b38483d8d68d1a`
-- **Formal Proof Files:** `838` (out of `24,487` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `46330b85d5a70fd4827f74eca668dc0b947a5c37`
+- **Formal Proof Files:** `838` (out of `24,518` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/richardsondx__lean-canadian-law.jsonl.gz` (10.8 KB)
-- **Upstream Git Size:** `218.83 MB` | **Stars:** `292` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-23T18:11:19Z`
+- **Upstream Git Size:** `222.87 MB` | **Stars:** `292` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-24T00:13:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -36,9 +36,9 @@ python3 scripts/gigalean.py fetch richardsondx/lean-canadian-law --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`CaLaw/Semantics/Adapters.lean`](https://github.com/richardsondx/lean-canadian-law/blob/a47c73501f0293b352aa824c19b38483d8d68d1a/CaLaw/Semantics/Adapters.lean)
-- `computer-science-verification`: [`CaLaw/Semantics/AlternativeMeasuresAMeaning.lean`](https://github.com/richardsondx/lean-canadian-law/blob/a47c73501f0293b352aa824c19b38483d8d68d1a/CaLaw/Semantics/AlternativeMeasuresAMeaning.lean)
-- `computer-science-verification`: [`CaLaw/Semantics/AlternativeMeasuresBMeaning.lean`](https://github.com/richardsondx/lean-canadian-law/blob/a47c73501f0293b352aa824c19b38483d8d68d1a/CaLaw/Semantics/AlternativeMeasuresBMeaning.lean)
-- `tensors-ml-gpu`: [`Bills/C43.lean`](https://github.com/richardsondx/lean-canadian-law/blob/a47c73501f0293b352aa824c19b38483d8d68d1a/Bills/C43.lean)
-- `tensors-ml-gpu`: [`CaLaw.lean`](https://github.com/richardsondx/lean-canadian-law/blob/a47c73501f0293b352aa824c19b38483d8d68d1a/CaLaw.lean)
-- `tensors-ml-gpu`: [`CaLaw/Basic.lean`](https://github.com/richardsondx/lean-canadian-law/blob/a47c73501f0293b352aa824c19b38483d8d68d1a/CaLaw/Basic.lean)
+- `computer-science-verification`: [`CaLaw/Semantics/Adapters.lean`](https://github.com/richardsondx/lean-canadian-law/blob/46330b85d5a70fd4827f74eca668dc0b947a5c37/CaLaw/Semantics/Adapters.lean)
+- `computer-science-verification`: [`CaLaw/Semantics/AlternativeMeasuresAMeaning.lean`](https://github.com/richardsondx/lean-canadian-law/blob/46330b85d5a70fd4827f74eca668dc0b947a5c37/CaLaw/Semantics/AlternativeMeasuresAMeaning.lean)
+- `computer-science-verification`: [`CaLaw/Semantics/AlternativeMeasuresBMeaning.lean`](https://github.com/richardsondx/lean-canadian-law/blob/46330b85d5a70fd4827f74eca668dc0b947a5c37/CaLaw/Semantics/AlternativeMeasuresBMeaning.lean)
+- `tensors-ml-gpu`: [`Bills/C43.lean`](https://github.com/richardsondx/lean-canadian-law/blob/46330b85d5a70fd4827f74eca668dc0b947a5c37/Bills/C43.lean)
+- `tensors-ml-gpu`: [`CaLaw.lean`](https://github.com/richardsondx/lean-canadian-law/blob/46330b85d5a70fd4827f74eca668dc0b947a5c37/CaLaw.lean)
+- `tensors-ml-gpu`: [`CaLaw/Basic.lean`](https://github.com/richardsondx/lean-canadian-law/blob/46330b85d5a70fd4827f74eca668dc0b947a5c37/CaLaw/Basic.lean)

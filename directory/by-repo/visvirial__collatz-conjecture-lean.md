@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c7d1eb39d381b8fa8ecdb0cb633b83b79fdf7fcd`
 - **Formal Proof Files:** `11,957` (out of `12,064` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/visvirial__collatz-conjecture-lean.jsonl.gz` (72.7 KB)
-- **Upstream Git Size:** `1.19 GB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `1.19 GB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T12:43:15Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 

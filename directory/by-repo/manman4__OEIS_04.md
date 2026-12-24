@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7384d257ee6a7c104cacae54087fe9e22513111e`
 - **Formal Proof Files:** `507` (out of `1,120` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/manman4__OEIS_04.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `5.91 MB` | **Stars:** `65` | **License:** `Unknown`
+- **Upstream Git Size:** `5.92 MB` | **Stars:** `65` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T17:24:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

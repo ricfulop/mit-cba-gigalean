@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `210` (out of `218` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jcy13220675751-png__extremal-sine-sums.jsonl.gz` (2.4 KB)
 - **Upstream Git Size:** `1.09 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-23T16:27:30Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-23T23:35:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Extremal Sine Sums with Positive Frequencies.
 
 ## Agent Commands

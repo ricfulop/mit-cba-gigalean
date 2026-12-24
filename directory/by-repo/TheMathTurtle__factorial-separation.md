@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `194e02b9db758dde2275cef58c2c867ed8660943`
 - **Formal Proof Files:** `929` (out of `962` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TheMathTurtle__factorial-separation.jsonl.gz` (10.3 KB)
-- **Upstream Git Size:** `2.69 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.69 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T01:53:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Factorial separation from perfect powers in Lean 4.
 

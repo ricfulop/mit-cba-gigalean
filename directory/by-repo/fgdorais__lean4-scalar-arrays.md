@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fgdorais/lean4-scalar-arrays
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cb603f6a98dd32e455c23cc64d9860963c73a51b`
-- **Formal Proof Files:** `246` (out of `274` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e3308ee389b1701f61645b85801d1a3ae2acd283`
+- **Formal Proof Files:** `247` (out of `275` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__lean4-scalar-arrays.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `23.18 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-22T17:38:14Z`
+- **Upstream Git Size:** `23.31 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-23T22:44:36Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch fgdorais/lean4-scalar-arrays --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 246 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 247 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
@@ -28,9 +28,10 @@ python3 scripts/gigalean.py fetch fgdorais/lean4-scalar-arrays --dest .cache/che
 | `formalized-papers-general` | `Root` | 4 |
 | `formalized-papers-general` | `ScalarArrayExamples` | 3 |
 | `formalized-papers-general` | `ScalarArrayBench` | 2 |
+| `formalized-papers-general` | `.github` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`ScalarArray.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/cb603f6a98dd32e455c23cc64d9860963c73a51b/ScalarArray.lean)
-- `formalized-papers-general`: [`ScalarArray/Bytes.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/cb603f6a98dd32e455c23cc64d9860963c73a51b/ScalarArray/Bytes.lean)
-- `formalized-papers-general`: [`ScalarArray/Conversions.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/cb603f6a98dd32e455c23cc64d9860963c73a51b/ScalarArray/Conversions.lean)
+- `formalized-papers-general`: [`.github/cell_info.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/e3308ee389b1701f61645b85801d1a3ae2acd283/.github/cell_info.lean)
+- `formalized-papers-general`: [`ScalarArray.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/e3308ee389b1701f61645b85801d1a3ae2acd283/ScalarArray.lean)
+- `formalized-papers-general`: [`ScalarArray/Bytes.lean`](https://github.com/fgdorais/lean4-scalar-arrays/blob/e3308ee389b1701f61645b85801d1a3ae2acd283/ScalarArray/Bytes.lean)

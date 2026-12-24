@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_non-periods
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a7944ced5c83ed6a47c55fc9b7567f14a7031880`
-- **Formal Proof Files:** `48` (out of `67` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c26483212fbf1b639e7cccdb666ec9d24892d148`
+- **Formal Proof Files:** `48` (out of `76` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_non-periods.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `2.03 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T02:15:00Z`
+- **Upstream Git Size:** `2.88 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T23:47:02Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Conditional Period Intersections, Wan Dimensions and Modular Period Fields.
 
 ## Agent Commands
@@ -31,11 +31,11 @@ python3 scripts/gigalean.py fetch david44hello/paper_non-periods --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`lean_tauceti/NonPeriodsDeep.lean`](https://github.com/david44hello/paper_non-periods/blob/a7944ced5c83ed6a47c55fc9b7567f14a7031880/lean_tauceti/NonPeriodsDeep.lean)
-- `algebra`: [`lean_tauceti/NonPeriodsDeep/TauCetiBettiOrbit.lean`](https://github.com/david44hello/paper_non-periods/blob/a7944ced5c83ed6a47c55fc9b7567f14a7031880/lean_tauceti/NonPeriodsDeep/TauCetiBettiOrbit.lean)
-- `algebra`: [`lean_tauceti/NonPeriodsDeep/TauCetiHodgeCocharacter.lean`](https://github.com/david44hello/paper_non-periods/blob/a7944ced5c83ed6a47c55fc9b7567f14a7031880/lean_tauceti/NonPeriodsDeep/TauCetiHodgeCocharacter.lean)
-- `number-theory`: [`lean_tauceti/NonPeriodsDeep/TauCetiCFTAndModularCurve.lean`](https://github.com/david44hello/paper_non-periods/blob/a7944ced5c83ed6a47c55fc9b7567f14a7031880/lean_tauceti/NonPeriodsDeep/TauCetiCFTAndModularCurve.lean)
-- `number-theory`: [`lean_tauceti/NonPeriodsDeep/TauCetiModularForms.lean`](https://github.com/david44hello/paper_non-periods/blob/a7944ced5c83ed6a47c55fc9b7567f14a7031880/lean_tauceti/NonPeriodsDeep/TauCetiModularForms.lean)
-- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/david44hello/paper_non-periods/blob/a7944ced5c83ed6a47c55fc9b7567f14a7031880/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/NonPeriods.lean`](https://github.com/david44hello/paper_non-periods/blob/a7944ced5c83ed6a47c55fc9b7567f14a7031880/lean/NonPeriods.lean)
-- `tactics-meta-infrastructure`: [`lean/NonPeriods/Deep/D01_DeltaPositivityAndMellin.lean`](https://github.com/david44hello/paper_non-periods/blob/a7944ced5c83ed6a47c55fc9b7567f14a7031880/lean/NonPeriods/Deep/D01_DeltaPositivityAndMellin.lean)
+- `algebra`: [`lean_tauceti/NonPeriodsDeep.lean`](https://github.com/david44hello/paper_non-periods/blob/c26483212fbf1b639e7cccdb666ec9d24892d148/lean_tauceti/NonPeriodsDeep.lean)
+- `algebra`: [`lean_tauceti/NonPeriodsDeep/TauCetiBettiOrbit.lean`](https://github.com/david44hello/paper_non-periods/blob/c26483212fbf1b639e7cccdb666ec9d24892d148/lean_tauceti/NonPeriodsDeep/TauCetiBettiOrbit.lean)
+- `algebra`: [`lean_tauceti/NonPeriodsDeep/TauCetiHodgeCocharacter.lean`](https://github.com/david44hello/paper_non-periods/blob/c26483212fbf1b639e7cccdb666ec9d24892d148/lean_tauceti/NonPeriodsDeep/TauCetiHodgeCocharacter.lean)
+- `number-theory`: [`lean_tauceti/NonPeriodsDeep/TauCetiCFTAndModularCurve.lean`](https://github.com/david44hello/paper_non-periods/blob/c26483212fbf1b639e7cccdb666ec9d24892d148/lean_tauceti/NonPeriodsDeep/TauCetiCFTAndModularCurve.lean)
+- `number-theory`: [`lean_tauceti/NonPeriodsDeep/TauCetiModularForms.lean`](https://github.com/david44hello/paper_non-periods/blob/c26483212fbf1b639e7cccdb666ec9d24892d148/lean_tauceti/NonPeriodsDeep/TauCetiModularForms.lean)
+- `tactics-meta-infrastructure`: [`lean/NonPeriods.lean`](https://github.com/david44hello/paper_non-periods/blob/c26483212fbf1b639e7cccdb666ec9d24892d148/lean/NonPeriods.lean)
+- `tactics-meta-infrastructure`: [`lean/NonPeriods/Deep/D01_DeltaPositivityAndMellin.lean`](https://github.com/david44hello/paper_non-periods/blob/c26483212fbf1b639e7cccdb666ec9d24892d148/lean/NonPeriods/Deep/D01_DeltaPositivityAndMellin.lean)
+- `tactics-meta-infrastructure`: [`lean/NonPeriods/Deep/D02_CMNonvanishingAndViuSosCube.lean`](https://github.com/david44hello/paper_non-periods/blob/c26483212fbf1b639e7cccdb666ec9d24892d148/lean/NonPeriods/Deep/D02_CMNonvanishingAndViuSosCube.lean)

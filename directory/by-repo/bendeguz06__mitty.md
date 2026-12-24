@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `362` (out of `8,056` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bendeguz06__mitty.jsonl.gz` (7.7 KB)
 - **Upstream Git Size:** `192.08 MB` | **Stars:** `10` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T10:50:35Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T00:16:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

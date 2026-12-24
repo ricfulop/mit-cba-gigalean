@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d0d1bcf584bbeb1852ee035e648c67b99a8f4ddc`
 - **Formal Proof Files:** `472` (out of `1,251` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/maebli__m-bus-parser.jsonl.gz` (5.2 KB)
-- **Upstream Git Size:** `17.87 MB` | **Stars:** `25` | **License:** `MIT`
+- **Upstream Git Size:** `17.89 MB` | **Stars:** `25` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T17:34:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

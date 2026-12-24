@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `786dc6bf87afe55f49877adf85d7b6c834c107a0`
 - **Formal Proof Files:** `385` (out of `568` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/okcontract__zean.jsonl.gz` (4.1 KB)
-- **Upstream Git Size:** `1.58 MB` | **Stars:** `78` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.58 MB` | **Stars:** `79` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-13T08:30:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

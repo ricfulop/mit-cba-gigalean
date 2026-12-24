@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3a75a656104e18dec6169c3f06f340ed9da43370`
 - **Formal Proof Files:** `5` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/roos-j__lean-booleanfun.jsonl.gz` (218 B)
-- **Upstream Git Size:** `218.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `218.0 KB` | **Stars:** `7` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-10-30T17:11:42Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `27140df0f99a5ed08f147e856b3ff050991d177b`
 - **Formal Proof Files:** `642` (out of `663` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dxogrp__morew.jsonl.gz` (7.1 KB)
-- **Upstream Git Size:** `3.74 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.74 MB` | **Stars:** `7` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-13T15:12:37Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

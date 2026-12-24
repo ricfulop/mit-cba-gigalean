@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3fa42cdc6249377a1165e76a673904a7c8735e8c`
 - **Formal Proof Files:** `80` (out of `319` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/T-Brick__c0deine.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `992.0 KB` | **Stars:** `45` | **License:** `Unknown`
+- **Upstream Git Size:** `1003.0 KB` | **Stars:** `45` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-23T18:10:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

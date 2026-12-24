@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_fonarev-minimal-lefschetz-grassmannians
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f461552140c82b24cc1af7d87d3e4b91d95a2f8e`
+- **Pinned Commit (`main`):** `33cbfcac5f50110b6c25e8db73b97fe2d989de65`
 - **Formal Proof Files:** `17` (out of `45` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_fonarev-minimal-lefschetz-grassmannians.jsonl.gz` (431 B)
 - **Upstream Git Size:** `1.13 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T16:01:34Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T18:23:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Finite-set staircase propagation from Fonarev's minimal upper-triangular diagrams.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_fonarev-minimal-lefschetz-g
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_fonarev-minimal-lefschetz-grassmannians/blob/f461552140c82b24cc1af7d87d3e4b91d95a2f8e/comparator/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/FonarevFullness.lean`](https://github.com/david44hello/paper_fonarev-minimal-lefschetz-grassmannians/blob/f461552140c82b24cc1af7d87d3e4b91d95a2f8e/lean/FonarevFullness.lean)
-- `tactics-meta-infrastructure`: [`lean/FonarevFullness/Defs/Fonarev.lean`](https://github.com/david44hello/paper_fonarev-minimal-lefschetz-grassmannians/blob/f461552140c82b24cc1af7d87d3e4b91d95a2f8e/lean/FonarevFullness/Defs/Fonarev.lean)
+- `tactics-meta-infrastructure`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_fonarev-minimal-lefschetz-grassmannians/blob/33cbfcac5f50110b6c25e8db73b97fe2d989de65/comparator/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/FonarevFullness.lean`](https://github.com/david44hello/paper_fonarev-minimal-lefschetz-grassmannians/blob/33cbfcac5f50110b6c25e8db73b97fe2d989de65/lean/FonarevFullness.lean)
+- `tactics-meta-infrastructure`: [`lean/FonarevFullness/Defs/Fonarev.lean`](https://github.com/david44hello/paper_fonarev-minimal-lefschetz-grassmannians/blob/33cbfcac5f50110b6c25e8db73b97fe2d989de65/lean/FonarevFullness/Defs/Fonarev.lean)

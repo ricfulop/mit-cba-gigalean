@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ac9f5938defe171bcdbef7e5469bc4a489392c17`
 - **Formal Proof Files:** `18` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/digama0__ConZF.jsonl.gz` (326 B)
-- **Upstream Git Size:** `277.0 KB` | **Stars:** `23` | **License:** `Unknown`
+- **Upstream Git Size:** `277.0 KB` | **Stars:** `24` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-19T17:07:03Z`
 - **Notes:** Mario Carneiro's proof of the consistency of ZF set theory in axiom-free Lean 4.
 
