@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-24T00:32:35Z",
-  "reference_count": 1435,
+  "checked_at_utc": "2026-12-24T06:28:39Z",
+  "reference_count": 1504,
   "repositories": [
     {
       "full_name": "0thernes/erdos-142-atlas",
@@ -1005,7 +1005,7 @@
       "formal_files": 27952,
       "distinct_files": 27025,
       "source_files": 27025,
-      "failed_rechecks": 37
+      "failed_rechecks": 38
     },
     {
       "full_name": "hodge-computer/sextics",
@@ -1624,20 +1624,6 @@
       "formal_files": 316,
       "distinct_files": 313,
       "source_files": 313
-    },
-    {
-      "full_name": "yang-mills-group/YM",
-      "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6",
-      "status": "review_overlap",
-      "default_branch": "main",
-      "stars": 94,
-      "pushed_at": "2026-11-25T14:44:12Z",
-      "formal_files": 9564,
-      "distinct_files": 9556,
-      "source_files": 9539,
-      "overlaps": "yang-mills-group/OpenAI-YM-20261028",
-      "reference_sha": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
-      "estimated_jaccard": 0.984375
     },
     {
       "full_name": "yang-wc25/global-isometric-embedding-lean",

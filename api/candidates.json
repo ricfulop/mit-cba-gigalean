@@ -1,33 +1,8 @@
 {
-  "checked_at_utc": "2026-12-24T04:13:30Z",
+  "checked_at_utc": "2026-12-24T06:33:05Z",
   "lookback_days": 14,
-  "candidate_count": 56,
+  "candidate_count": 55,
   "candidates": [
-    {
-      "full_name": "yang-mills-group/YM",
-      "html_url": "https://github.com/yang-mills-group/YM",
-      "default_branch": "main",
-      "stars": 94,
-      "pushed_at": "2026-11-25T14:44:12Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "yang-mills-group/YM",
-        "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 94,
-        "pushed_at": "2026-11-25T14:44:12Z",
-        "formal_files": 9564,
-        "distinct_files": 9556,
-        "source_files": 9539,
-        "overlaps": "yang-mills-group/OpenAI-YM-20261028",
-        "reference_sha": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
-        "estimated_jaccard": 0.984375
-      },
-      "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6"
-    },
     {
       "full_name": "agenticsnz/unsorry",
       "html_url": "https://github.com/agenticsnz/unsorry",
@@ -155,7 +130,7 @@
       "html_url": "https://github.com/Layr-Labs/shrincs.golf",
       "stars": 7,
       "default_branch": "master",
-      "pushed_at": "2026-12-24T04:06:51Z",
+      "pushed_at": "2026-12-24T06:13:38Z",
       "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
@@ -188,11 +163,11 @@
       "html_url": "https://github.com/emberian/dregg-winter-workshop",
       "stars": 5,
       "default_branch": "main",
-      "pushed_at": "2026-12-24T04:04:46Z",
+      "pushed_at": "2026-12-24T06:30:25Z",
       "description": "Unified R&D workshop for post-quantum custody, zero-knowledge spines, and confidential inference",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "82f75decaa5acbd0182144282b85e0cae8611b2e"
+      "head_sha": "bd17e0996028b14aa33c1f79af27c692b5bdcee3"
     },
     {
       "full_name": "LionSR/LDT-comparator",
@@ -210,7 +185,7 @@
       "html_url": "https://github.com/lfglabs-dev/lean-native",
       "stars": 4,
       "default_branch": "main",
-      "pushed_at": "2026-12-24T02:41:13Z",
+      "pushed_at": "2026-12-24T05:18:57Z",
       "description": "Standalone formally verified optimizing compiler backend for Lean 4 (LCNF -> LNIR0 -> LLVMAst, hybrid/native codegen & opt-in GPU/MCU targets).",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
@@ -283,17 +258,6 @@
       "head_sha": "c745ef601fda75b34e5b8c0d7f569f83d704baae"
     },
     {
-      "full_name": "suquark/understanding-rh",
-      "html_url": "https://github.com/suquark/understanding-rh",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-21T22:45:55Z",
-      "description": "An elementary, constructive bound for weighted prime sums and a Lean 4 proof of the Riemann hypothesis via arithmetic tensor geometry.",
-      "suggested_domain": "number-theory",
-      "discovery_source": "github_search",
-      "head_sha": "f35fdb97550960fbfc4168eea276dd01f7481887"
-    },
-    {
       "full_name": "eigenergy/quantum-power-flow-limits",
       "html_url": "https://github.com/eigenergy/quantum-power-flow-limits",
       "stars": 3,
@@ -305,44 +269,55 @@
       "head_sha": "4ce8c083e94523ff124e7d5e992acc2f375dcd64"
     },
     {
-      "full_name": "eunomia-bpf/rupti",
-      "html_url": "https://github.com/eunomia-bpf/rupti",
+      "full_name": "suquark/understanding-rh",
+      "html_url": "https://github.com/suquark/understanding-rh",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-23T23:52:49Z",
-      "description": "Drop in CUPTI replacement in rust, Formally verified, and much faster",
-      "suggested_domain": "tensors-ml-gpu",
+      "pushed_at": "2026-12-24T05:06:43Z",
+      "description": "An elementary, constructive bound for weighted prime sums and a Lean 4 proof of the Riemann hypothesis via arithmetic tensor geometry.",
+      "suggested_domain": "number-theory",
       "discovery_source": "github_search",
-      "head_sha": "7deeeeebff7019b921221b2399e4754ac9f73239"
+      "head_sha": "72c2dc697f14dfe27c7b143597ef5023dd65a527"
     },
     {
       "full_name": "SimonVitzethum/Gabbro",
       "html_url": "https://github.com/SimonVitzethum/Gabbro",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-24T03:39:52Z",
+      "pushed_at": "2026-12-24T05:12:46Z",
       "description": "Gabbro is a systems programming language designed so that the user proves only their own logic and named hardware assumptions. Memory safety, race freedom, contracts and time are meant to be carried by the language.",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
       "head_sha": "d57d75b0b89eec8e58305f034bd3bde081682abc"
     },
     {
+      "full_name": "eunomia-bpf/rupti",
+      "html_url": "https://github.com/eunomia-bpf/rupti",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T06:10:08Z",
+      "description": "Drop in CUPTI replacement in rust, Formally verified, and much faster",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "7deeeeebff7019b921221b2399e4754ac9f73239"
+    },
+    {
       "full_name": "brandonrdug/holonics",
       "html_url": "https://github.com/brandonrdug/holonics",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-24T03:44:41Z",
+      "pushed_at": "2026-12-24T06:10:15Z",
       "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "74764f60bfbd3d6197ee84b264d46fc3e8da8e78"
+      "head_sha": "9aa5004c2d5c7a5e2db6cf8490d36dc1046a5cfa"
     },
     {
       "full_name": "LionSR/FTQCLean",
       "html_url": "https://github.com/LionSR/FTQCLean",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-24T04:10:27Z",
+      "pushed_at": "2026-12-24T06:12:12Z",
       "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
       "suggested_domain": "quantum-computation-info",
       "discovery_source": "github_search",
@@ -487,26 +462,26 @@
       "head_sha": "b4ba65244fa98e3931dc902b50f5ea6b9e8ebc9d"
     },
     {
-      "full_name": "mischa-thisness/physproof-system",
-      "html_url": "https://github.com/mischa-thisness/physproof-system",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-24T02:38:39Z",
-      "description": "M-Gemini · Zero-Mathlib Lean 4.37 diamond + 12 bare-metal Rust crates (metal/): RV64IMW+Sv39 ISA/OS, pure-CIC0 Cmos0 + SKY130A SoC (17/17 HW mutants, 6 PR-0b VCG checks).",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "ff234e3e16121e306d79622a5fb63f83cf79a762"
-    },
-    {
       "full_name": "LionSR/LGTLean",
       "html_url": "https://github.com/LionSR/LGTLean",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-24T04:08:54Z",
+      "pushed_at": "2026-12-24T05:10:51Z",
       "description": "Hamiltonian lattice gauge theory and gauge-invariant tensor-network states, formalized in Lean 4 on top of TNLean and QICLean.",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "a2210bf660ae12d111ce5e699b236bf871e76f65"
+    },
+    {
+      "full_name": "mischa-thisness/physproof-system",
+      "html_url": "https://github.com/mischa-thisness/physproof-system",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T05:24:46Z",
+      "description": "M-Gemini · Zero-Mathlib Lean 4.37 diamond + 12 bare-metal Rust crates (metal/): RV64IMW+Sv39 ISA/OS, pure-CIC0 Cmos0 + SKY130A SoC (17/17 HW mutants, 6 PR-0b VCG checks).",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "2e89751484c789e692e6e8985fd1bdde1d1f8bfc"
     },
     {
       "full_name": "anotb/collatz-density-116",
@@ -967,21 +942,7 @@
       "description": "",
       "suggested_domain": "number-theory",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "aaddbda/collatz-explicit-density-e146",
-        "head_sha": "ca3bc7c30591b70a1d642fc5981a5d95d3c79fab",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-23T12:09:50Z",
-        "formal_files": 1144,
-        "distinct_files": 1144,
-        "source_files": 1144,
-        "overlaps": "AxiomMath/CollatzPositiveDensity",
-        "reference_sha": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
-        "estimated_jaccard": 0.875
-      },
-      "head_sha": "ca3bc7c30591b70a1d642fc5981a5d95d3c79fab"
+      "head_sha": "dc101d942bdd883b997b754eee161f34eadfd213"
     }
   ]
 }
